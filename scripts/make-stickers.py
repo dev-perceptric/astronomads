@@ -22,16 +22,16 @@ OUT = os.path.join(ROOT, 'public', 'stickers')
 # are removed while gold, bronze and marble objects stay.
 SOURCES = {
     'moon': ('nasa', 'PIA00224', 34, 'The Moon, western near side (Galileo, NASA/JPL)'),
-    'aphrodite': ('met', 254493, 16, 'Marble statuette of Aphrodite'),
-    'cupid': ('met', 250787, 16, 'Bronze statuette of Cupid'),
+    'venus': ('met', 211504, 30, 'Venus Italica, after Canova'),
+    'psyche': ('met', 188954, 42, 'Cupid and Psyche'),
     'wreath': ('met', 245996, 16, 'Gold wreath'),
     'key': ('met', 206349, 16, 'Key'),
     'stater': ('met', 247144, 16, 'Gold stater'),
     'tetradrachm': ('met', 247146, 16, 'Silver tetradrachm'),
     'casket': ('met', 193605, 16, 'Casket'),
-    'head': ('met', 250655, 16, 'Marble head of a woman'),
+    'nymph': ('met', 826291, 44, 'Nymph with a Shell'),
     'shell': ('met', 244131, 16, 'Shell'),
-    'horse': ('met', 251050, 16, 'Bronze horse'),
+    'horse': ('met', 207009, 32, 'Rearing horse'),
     'pomegranate': ('met', 551684, 16, 'Pomegranate pendant'),
 }
 
