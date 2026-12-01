@@ -11,7 +11,7 @@ export const MERCURY_IN_ARIES: PlacementCopy = {
     strained: ['blurting', 'impatience', 'hot temper in talks', 'skipping details', 'interrupting', 'arguing to win', 'rash choices', 'unfinished projects'],
   },
   description: [
-    'Mercury is the planet of the everyday mind. It shows how you take in facts, how you put thoughts into words, and how you make choices big and small. It rules your texts and emails, the way you study for a test and the voice in your head that talks through a problem. Mercury moves fast and stays close to the Sun, so it always sits in your Sun sign or one of the two signs beside it.',
+    'Mercury is the planet of the everyday mind. It shows how you take in facts and how you make choices big and small. It rules your texts and emails, the way you study for a test and the voice in your head that talks through a problem. Mercury moves fast and stays close to the Sun, so it always sits in your Sun sign or one of the two signs beside it.',
     'Aries is the first sign of the zodiac, a fire sign of the cardinal mode, ruled by Mars. Cardinal signs start things, and Aries starts them with a bang. It is the sign of the first step and the honest gut reaction. Its energy is young and brave, quick to heat and quick to cool. Aries likes a challenge and gets bored by waiting around for permission.',
     "Put Mercury in Aries and the mind becomes a starter motor. Thoughts come in short, hot bursts. Speech is direct and often funny, with little padding. Mercury holds no rulership or exaltation in this sign, so it acts as a guest and takes on the Aries style freely. In practice that means a thinker who trusts the first answer, likes to win a debate, and would rather fix a problem today than plan it for a week.",
   ],
@@ -61,7 +61,7 @@ export const MERCURY_IN_ARIES: PlacementCopy = {
       money: 'Impulse buys and contracts signed before the fine print is read.',
     },
     love: [
-      'In love, the strained side shows up as bluntness without care. A partner shares a worry and hears a quick fix instead of a kind ear. A small spat turns into a shouting match because neither side wants to back down. This placement can also get bored by long talks about feelings and change the subject too soon, which leaves a partner feeling brushed off.',
+      'Romance suffers when bluntness shows up without care. A partner shares a worry and hears a quick fix instead of a kind ear. A small spat turns into a shouting match because neither side wants to back down. This placement can also get bored by long talks about feelings and change the subject too soon, which leaves a partner feeling brushed off.',
       "The fix is simple, though it takes practice. Ask one more question before giving an answer. Wait ten minutes before sending a reply written in anger. Say sorry fast, since this mind is good at fast. Partners usually forgive a hot word when the apology comes just as quickly and sounds like it means it.",
     ],
     career: [
@@ -73,17 +73,17 @@ export const MERCURY_IN_ARIES: PlacementCopy = {
       'A simple rule calms this down: sleep on any purchase over a set amount. Reading the fine print with a ten minute timer also works, because it turns the boring part into a race that this mind actually wants to win. A short wait often saves a long regret.',
     ],
     feelings: [
-      'Inside, the strained side feels like a motor stuck at high revs. Thoughts race, patience runs thin and small delays feel huge. A slow line at the store or a friend who takes an hour to reply can spark real irritation, and that irritation can spill out as a snappy tone toward someone who did nothing wrong.',
+      'The strained side feels like a motor stuck at high revs. Thoughts race and small delays feel huge. A slow line at the store or a friend who takes an hour to reply can spark real irritation, and that irritation can spill out as a snappy tone toward someone who did nothing wrong.',
       "After an outburst, this placement often feels a flash of guilt. It knows it went too far, yet pride can make the apology hard to say. Moving the body first, with a brisk walk or a run, often clears the heat so the right words can come. Once calm, it is usually honest about its part.",
     ],
     actions: [
-      'In action, the strained side starts many things and finishes few. It joins the book club and quits by chapter two. It starts the online course with a burst of energy and stops when the lessons slow down. Half done projects pile up in a corner of the mind and feed the restless feeling.',
+      'A stressed Aries Mercury starts many things and finishes few. It joins the book club and quits by chapter two. It starts the online course with a burst of energy and stops when the lessons slow down. Half done projects pile up in a corner of the mind and feed the restless feeling.',
       'It can also act on a guess instead of on facts. It confronts a friend over a rumor, quits a job after one bad day or posts a hot take it deletes the next morning. Pausing to check one fact before acting turns this rush into a real strength, and it saves a lot of cleanup.',
     ],
   },
   growth: [
     "The main skill for Mercury in Aries is the pause. It can be short. A few seconds is enough. Count to five before answering in a heated talk. Read a text twice before sending it. Ask, 'Is there anything else?' before offering a fix. These tiny breaks keep the honesty and drop the sting, and people start to seek out your advice even more.",
-    'Study works best in short sprints. Set a timer for twenty minutes, work hard, then move for five. Turn learning into a game with points or a race against the clock. Flashcards, quizzes and practice tests suit this mind far more than rereading notes for hours. Saying answers out loud while pacing can help facts stick, too.',
+    'Study works best in short sprints. Set a timer for twenty minutes, work hard, then move for five. Turn learning into a game with points or a race against the clock. Flashcards and practice tests suit this mind far more than rereading notes for hours. Saying answers out loud while pacing can help facts stick, too.',
     'Listening is a skill this placement can train like a sport. Try repeating back what the other person said before giving your view. It feels slow at first. Yet it wins more arguments than speed ever did, because people soften when they feel heard, and then they are ready to hear you.',
     'Give the fast mind a healthy outlet, too. Debate clubs, improv classes, quick strategy games, trivia nights and friendly sports talk all let Mercury in Aries spar for fun. When it gets enough good challenge, it has less need to pick fights in daily life, and its sharp wit becomes something friends look forward to.',
   ],
@@ -102,11 +102,11 @@ export const MERCURY_IN_ARIES: PlacementCopy = {
     },
     {
       q: 'What is Mercury in Aries like in a relationship?',
-      a: 'Expect honesty, teasing and fast replies. People with this placement say how they feel and expect the same back. Fights can flare quickly, yet they usually end quickly too, and grudges are rare. A partner who enjoys banter and can handle a blunt word now and then will get along well with this mind.',
+      a: 'Expect teasing and fast replies. People with this placement say how they feel and expect the same back. Fights can flare quickly, yet they usually end quickly too, and grudges are rare. A partner who enjoys banter and can handle a blunt word now and then will get along well with this mind.',
     },
     {
       q: 'What careers suit Mercury in Aries?',
-      a: 'Jobs with speed, pressure and live talk suit it best. Sales, pitching, sports coaching, news reporting, emergency work, trial law, startups and social media all reward a fast mind. It does well as the person who starts projects and gets people moving, especially with a detail minded partner who enjoys finishing them.',
+      a: 'Jobs with a ticking clock and live talk suit it best. Sales, pitching, sports coaching, news reporting, emergency work, trial law, startups and social media all reward a fast mind. It does well as the person who starts projects and gets people moving, especially with a detail minded partner who enjoys finishing them.',
     },
     {
       q: 'How do I find my Mercury sign?',

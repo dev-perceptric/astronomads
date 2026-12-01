@@ -89,7 +89,7 @@ export const NEPTUNE_IN_CAPRICORN: PlacementCopy = {
   faq: [
     {
       q: 'When was Neptune in Capricorn?',
-      a: 'Neptune was in Capricorn from January 1984 to November 1998. Everyone born in that span shares this placement. Because Neptune spends about fourteen years in a sign, it describes a generation\'s shared dreams about work, success, structure and the institutions that shape a life.',
+      a: 'Neptune was in Capricorn from January 1984 to November 1998. Your Neptune is in Capricorn if you were born in that range. Because Neptune spends about fourteen years in a sign, it describes a generation\'s shared dreams about work, success, structure and the institutions that shape a life.',
     },
     {
       q: 'What does Neptune in Capricorn mean?',

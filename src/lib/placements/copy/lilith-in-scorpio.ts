@@ -18,7 +18,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
   quote: 'Lilith in Scorpio has already looked at the worst, and it chose to stay.',
   best: {
     overview: [
-      'Owned Lilith in Scorpio is very hard to scare. It has looked into its own darkness and come back with its eyes open. People with this placement often become the friend who can hear any confession without flinching. Tell them about the affair, the addiction, the night you wanted to disappear, and they will listen without a trace of judgment.',
+      'Very little scares an owned Scorpio Lilith. It has looked into its own darkness and come back with its eyes open. People with this placement often become the friend who can hear any confession without flinching. Tell them about the affair, the addiction, the night you wanted to disappear, and they will listen without a trace of judgment.',
       'This placement sees through masks. It notices the gap between what someone says and what they mean. When owned, that insight is used to protect and to heal instead of to win. It knows when a friend is lying to themselves and can say so gently. It is the person you want beside you when the truth finally has to come out.',
       'Owned Scorpio Lilith is also a master of renewal. It has lost things and lived. Each ending taught it something, and it carries that knowledge like a tool kit in the trunk of a car. When life burns down, it already knows where the seeds are, and it starts planting before the ash has cooled.',
     ],
@@ -42,7 +42,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
     ],
     feelings: [
       'The inner world of an owned Scorpio Lilith is rich and deep, like a lake with cold, clear water far down. Strong feelings come and stay, and you have stopped being afraid of them. You can feel rage, grief or desire at full strength and still choose what to do with it. That choice is where your power lives.',
-      'There is a deep sense of self that comes from having survived. You trust your gut. You know you can lose almost anything and rebuild. That knowledge brings a calm that people can sense, even when you say very little. Strangers sometimes tell you their secrets within minutes, and you understand why.',
+      'Having survived gives you a solid sense of self. You trust your gut. You know you can lose almost anything and rebuild. That knowledge brings a calm that people can sense, even when you say very little. Strangers sometimes tell you their secrets within minutes, and you understand why.',
     ],
     actions: [
       'In daily life, owned Lilith in Scorpio acts with focus. When it decides to do something, it commits all the way. It digs into research, sticks with therapy through the hard months, finishes the project others dropped. Half measures hold little interest for it, and it would rather skip a task than do it badly.',
@@ -51,7 +51,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Lilith in Scorpio grips too hard. Fear of being hurt or controlled can make it controlling. It may keep secrets, check a partner's phone, or plan how to get even for an old wound. Its sharp eye for weakness can become a weapon in a fight, and it knows exactly where to aim.",
+      "A frightened Scorpio Lilith grips too hard. Fear of being hurt or controlled can make it controlling. It may keep secrets, check a partner's phone, or plan how to get even for an old wound. Its sharp eye for weakness can become a weapon in a fight, and it knows exactly where to aim.",
       'Shame often sits at the root. Many people with this placement carry hurts around sex, power or betrayal from early life. That shame can turn inward as self destruction: risky choices, hidden pain, cutting people off before they get close. Or it turns outward as a need to stay in charge of every situation.',
     ],
     lines: {
@@ -64,7 +64,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
       'Real change comes from risking honesty about fear. Tell your partner what you are afraid of, out loud, before it turns into a test. Ask for reassurance directly. Choose partners who are trustworthy and let their actions show it over time. Therapy that works with trauma can help heal old betrayals so they stop running new love.',
     ],
     career: [
-      'At work, this side may get caught in power struggles, hoard information to stay needed, or hold a grudge against a coworker for years. It may see enemies everywhere and plot to stay ahead of them. It can also burn itself out by taking on every crisis alone and refusing to hand any of it off.',
+      'Office life can turn into a power struggle for this side. It may hoard information to stay needed, or hold a grudge against a coworker for years. It may see enemies everywhere and plot to stay ahead of them. It can also burn itself out by taking on every crisis alone and refusing to hand any of it off.',
       'Pick your battles with care. Ask yourself whether a fight is about the work or about an old wound. Share information that helps the team, since trust grows both ways. If a workplace is truly toxic, plan your exit with the same focus you bring to everything else, and leave on your own terms.',
     ],
     money: [
@@ -72,16 +72,16 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
       'Open the books, at least to yourself and one trusted person. Write down every debt and every account. Light makes money less scary. A financial planner or a clear joint budget can turn this Lilith\'s money skills back toward building instead of guarding, and the relief is often immediate. Secrets cost energy, even money secrets.',
     ],
     feelings: [
-      'From the inside, strained Scorpio Lilith feels like a pressure cooker at the bottom of the sea. Rage, jealousy and grief stay sealed in. There may be very dark thoughts in very hard times. Shame says these feelings make you bad, so you hide them even from yourself, and the pressure keeps rising.',
+      'Inside, this side feels like a pressure cooker at the bottom of the sea. Rage, jealousy and grief stay sealed in. There may be very dark thoughts in very hard times. Shame says these feelings make you bad, so you hide them even from yourself, and the pressure keeps rising.',
       'Please reach out when it gets that heavy. A therapist, a crisis line or one trusted friend can help carry what feels too heavy to hold alone. Dark feelings shared with someone safe lose much of their power. You have survived hard things before, and support makes surviving easier. Asking for help is a form of strength.',
     ],
     actions: [
-      'Under pressure, this Lilith may act in secret: reading messages, making plans without telling anyone, or cutting someone out of its life with no explanation. It may take dangerous risks to feel alive, or seek revenge on someone who hurt it long ago, even when the cost to itself is high.',
+      'Cornered, this Lilith may act in secret: reading messages, making plans without telling anyone, or cutting someone out of its life with no explanation. It may take dangerous risks to feel alive, or seek revenge on someone who hurt it long ago, even when the cost to itself is high.',
       'Before acting from hurt, give it a day. Write the revenge letter and burn it in the sink. Move the body hard: swim, run, dance. Ask what you really want: is it to hurt them, or to stop hurting? The answer usually points to a better move, one you will feel good about next year.',
     ],
   },
   growth: [
-    "The first step for Lilith in Scorpio is making peace with your own intensity. You are deep, and that is a gift. Find places where depth is welcome: a therapist's office, a support group, a close friend who loves big talks at midnight. When your depth has a home, it stops leaking out as control.",
+    "Healing for Lilith in Scorpio begins with making peace with your own intensity. You are deep, and that is a gift. Find places where depth is welcome: a therapist's office, a support group, a close friend who loves big talks at midnight. When your depth has a home, it stops leaking out as control.",
     'Work with shame directly. Write about the parts of you that feel dirty or dangerous. Read about sexuality and the body from kind, honest sources. Shame shrinks in the light, and this Lilith heals by bringing its secrets slowly into safe company, one trusted person at a time. Go at your own pace.',
     'Practice letting go. Scorpio holds on to grudges, people and pain. Try small rituals of release: tearing up an old letter, giving away a gift from an ex, forgiving one small hurt this month. Each release frees energy for something new to grow, and you may be surprised how light it feels.',
     'Last, use your power for good. You can see into people and situations that others miss. Put that gift to work helping someone through a crisis, studying something difficult, or standing up to someone who abuses power. Owned power, used fairly, is the deepest gift of this placement, and the world needs people who can face the dark.',
@@ -89,11 +89,11 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
   faq: [
     {
       q: 'What does Lilith in Scorpio mean?',
-      a: 'Black Moon Lilith in Scorpio puts your wild self in the deep end of life: sex, power, death, secrets and change. You may have felt shame about your intensity or desires. Owning this Lilith brings raw honesty, real power and the ability to rise from loss stronger than before.',
+      a: 'This placement drops your wild self into the deep end of life: sex, power, death, secrets and change. You may have felt shame about your intensity or desires. Owning this Lilith brings raw honesty, real power and the ability to rise from loss stronger than before.',
     },
     {
       q: 'What does Lilith in Scorpio mean in love?',
-      a: 'In love it shows deep, intense desire and a need for total trust. You want a partner who will know you fully and stay. Under strain you may feel jealous, test your partner or try to control the bond. Honest talk about fears, and a partner who keeps their word, bring out its best.',
+      a: 'Desire runs deep and intense, and trust has to be total. You want a partner who will know you fully and stay. Under strain you may feel jealous, test your partner or try to control the bond. Honest talk about fears, and a partner who keeps their word, bring out its best.',
     },
     {
       q: 'Is Lilith strong in Scorpio?',

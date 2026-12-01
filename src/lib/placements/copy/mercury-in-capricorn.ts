@@ -41,11 +41,11 @@ export const MERCURY_IN_CAPRICORN: PlacementCopy = {
       'It also understands money as a tool for security. It sets goals, like owning a home or retiring early, and builds toward them year after year. Its patience with money often pays off handsomely in midlife and beyond, long after flashier spenders have run dry.',
     ],
     feelings: [
-      'Inside, Mercury in Capricorn feels best with a plan. Knowing what comes next brings calm. Ticking off a long term goal gives it deep, lasting satisfaction, more than any quick thrill. A finished project feels like reaching a summit after a long climb.',
+      'Mercury in Capricorn feels best with a plan in hand. Knowing what comes next brings calm. Ticking off a long term goal gives it deep, lasting satisfaction, more than any quick thrill. A finished project feels like reaching a summit after a long climb.',
       'It also feels proud of competence. Being good at something difficult, through years of practice, is one of its greatest joys. It respects its own hard work and the hard work of others, and it feels a kinship with anyone who has earned their skill the slow way.',
     ],
     actions: [
-      'In action, this placement is steady and persistent. It breaks big goals into steps and works on them every day. It rarely gives up, even when progress is slow. Over time, it climbs to places others only talk about reaching.',
+      'Steady and persistent, this placement keeps moving. It breaks big goals into steps and works on them every day. It rarely gives up, even when progress is slow. Over time, it climbs to places others only talk about reaching.',
       'It also takes responsibility. When something goes wrong, it owns its part and fixes it. Others lean on it in a crisis because it keeps its head and gets things done. It is the friend who knows how to deal with the insurance company after the flood.',
     ],
   },
@@ -68,11 +68,11 @@ export const MERCURY_IN_CAPRICORN: PlacementCopy = {
       'Setting firm limits on work hours protects its health and its relationships. Remembering that people work better with encouragement than with criticism helps it lead well. Rest is part of a long career, the way sleep is part of a long life.',
     ],
     money: [
-      'With money, the strained side can hoard. It may refuse to spend on anything fun, even when it can afford it. Fear of being poor may keep it in a job it hates. It may also measure its worth by its bank balance or its job title.',
+      'Hoarding is the money trap for a stressed Capricorn Mercury. It may refuse to spend on anything fun, even when it can afford it. Fear of being poor may keep it in a job it hates. It may also measure its worth by its bank balance or its job title.',
       'Setting aside a joy budget, money meant to be spent on pleasure, helps it relax. Its success is real and deserves to be enjoyed. Money saved for a rainy day can also buy a sunny afternoon now and then. A good dinner out after a big win is a reward, never a waste.',
     ],
     feelings: [
-      'Inside, the strained side feels heavy and anxious about the future. The mind runs through what could go wrong and how it could fail. It may feel it is never doing enough, no matter how much it achieves. Even good news can come with a worry attached.',
+      'Worry about the future weighs on the strained side. The mind runs through what could go wrong and how it could fail. It may feel it is never doing enough, no matter how much it achieves. Even good news can come with a worry attached.',
       'Looking back at how far it has come helps. Keeping a list of achievements and reading it on hard days restores perspective. Spending time with people who make it laugh lightens the load more than another hour of planning ever could.',
     ],
     actions: [

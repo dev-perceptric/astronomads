@@ -13,7 +13,7 @@ export const LIBRA_MIDHEAVEN: PlacementCopy = {
   description: [
     'Your Midheaven, also called the MC from the Latin medium coeli, is the most public point in your chart. It describes how you climb, what you want to be admired for and the role the world tends to hand you. It can also reflect a parent who shaped your goals. Its opposite, the IC, marks your foundation: family, home and the roots that hold you up when the public part of life gets heavy.',
     'Libra is a cardinal air sign ruled by Venus. It is the sign of balance, partnership, beauty and justice. Libra starts things by connecting people and weighing every side before it moves. It loves elegance and a fair outcome. Venus rules your Midheaven, so the sign and house of Venus in your chart describe what you value in work and how opportunity tends to find you.',
-    'With Libra on top, your career often grows through other people. You may rise through a business partner, a mentor, a wide network or a marriage that changes your path. A parent may have taught you to keep the peace, or to care about how things look from the street. Your IC sits in Aries, so at the root there is fire. You may come from a home with strong tempers or early independence, and that hidden courage backs up your gentle public face.',
+    'With Libra on top, your career often grows through other people. You may rise through a business partner, a mentor, a wide network or a marriage that changes your path. Perhaps a parent taught you to keep the peace, or to care about how things look from the street. Your IC sits in Aries, so at the root there is fire. You may come from a home with strong tempers or early independence, and that hidden courage backs up your gentle public face.',
   ],
   quote: 'A Libra Midheaven wins by making sure both sides of the table leave feeling heard.',
   best: {
@@ -29,11 +29,11 @@ export const LIBRA_MIDHEAVEN: PlacementCopy = {
     },
     love: [
       'For a Libra Midheaven, love and career are closely tied. You may meet a partner through work, start a business together or find that marriage shifts your path in a new direction. A good partner can be a real career asset, and you are a gracious, supportive partner in return.',
-      'Your Aries IC means home life needs some spark. Behind your calm public face, you want a partner who is honest and direct, who will argue with you fairly and then make up over pancakes. A little fire at home keeps you from becoming too polished to feel anything at all.',
+      'Down at your Aries IC, home life needs some spark. Behind your calm public face, you want a partner who is honest and direct, who will argue with you fairly and then make up over pancakes. A little fire at home keeps you from becoming too polished to feel anything at all.',
       'You love romance with style. A well planned date or a thank you note on thick cream paper feels like love to you. You do best with a partner who makes an effort for you, who values grace as much as you do, and who notices when you have made the table look lovely.',
     ],
     career: [
-      'Libra Midheavens thrive in jobs built on balance, beauty or partnership. Law, mediation, diplomacy, human resources and couples counseling fit well. So do graphic design, interior design, fashion, beauty, art dealing, gallery work, wedding planning, public relations and client relations. Many people with this placement do their best work as part of a partnership or firm.',
+      'Jobs built on balance, beauty or partnership bring out the best in a Libra Midheaven. Law, mediation, diplomacy, human resources and couples counseling fit well. So do graphic design, interior design, fashion, beauty, art dealing, gallery work, wedding planning, public relations and client relations. Many people with this placement do their best work as part of a partnership or firm.',
       'You do best in pleasant settings with good manners. A harsh, shouting workplace tends to drain you within weeks. Look for a team that values cooperation, gives you a real voice and lets your sense of style shape the work, from the pitch deck to the office plants.',
     ],
     money: [
@@ -42,7 +42,7 @@ export const LIBRA_MIDHEAVEN: PlacementCopy = {
     ],
     feelings: [
       'Peace settles over you when things are in balance. A fair deal or a beautiful finished project brings a deep sense of peace, like the click of a frame hanging perfectly level. You feel proud when people trust you to be fair.',
-      'You may carry a parent\'s lesson about keeping the peace. That lesson gives you real social skill, the kind that can calm a family reunion or a board meeting. At its best, it helps you create harmony while keeping hold of your own voice.',
+      'The lesson about keeping the peace probably came from home. That lesson gives you real social skill, the kind that can calm a family reunion or a board meeting. At its best, it helps you create harmony while keeping hold of your own voice.',
     ],
     actions: [
       'Your daily work is connecting people. You introduce the right client to the right expert, clear up a misunderstanding before it grows, and make sure everyone feels heard. You move goals forward through cooperation, and you rarely need to raise your voice to get there.',
@@ -91,7 +91,7 @@ export const LIBRA_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Libra Midheaven mean?',
-      a: 'It means Libra was at the top of your chart when you were born. Your career and public image center on harmony, fairness, beauty and partnership. You are often seen as charming and fair minded, and you do well in work where you connect people, make deals or create beautiful things.',
+      a: 'Libra on the Midheaven makes partnership and fairness central to your public life. Others often see you as charming, diplomatic and stylish. You do well in roles where you connect people, settle disagreements or make things beautiful, and your career often grows through the people you team up with.',
     },
     {
       q: 'What careers suit a Libra Midheaven?',
@@ -99,7 +99,7 @@ export const LIBRA_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does an Aries IC mean?',
-      a: 'An Aries IC sits opposite a Libra Midheaven. Your roots may include strong tempers, early independence or a family that valued courage. In private you are more fiery and direct than your public face shows. That hidden strength backs up your gentle, diplomatic career style when it counts.',
+      a: 'An Aries IC lies at the bottom of a chart with Libra on top. Your roots may include strong tempers, early independence or a family that prized courage. Behind closed doors you are more fiery and direct than your public face shows, and that hidden strength backs up your gentle, diplomatic style when it counts.',
     },
     {
       q: 'Does a Libra Midheaven mean marriage affects my career?',

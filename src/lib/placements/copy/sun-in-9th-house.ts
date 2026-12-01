@@ -62,6 +62,7 @@ export const SUN_IN_9TH_HOUSE: PlacementCopy = {
     love: [
       "In love, strain can show as restlessness. You may pull away when the relationship turns routine, or keep thinking the grass is greener in another city with another person. You might also lecture a partner instead of listening to them.",
       "Find the adventure inside the relationship. Plan trips together, learn a skill as a couple, explore a part of your own town you have never walked. Knowing one person deeply can be the farthest trip of all.",
+      "Beliefs can also cause friction. If you and your partner see the world through different faiths or philosophies, you may try to win them over instead of learning from them. Curiosity works better than argument. Ask what their beliefs give them on a hard day, and listen for the places where their answer meets your own.",
     ],
     career: [
       "At work, a stressed 9th house Sun may overpromise and underdeliver. You might launch big projects and lose interest when the details pile up, or clash with bosses whose views differ from yours.",

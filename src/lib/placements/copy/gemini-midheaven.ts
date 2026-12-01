@@ -28,13 +28,13 @@ export const GEMINI_MIDHEAVEN: PlacementCopy = {
       money: 'Several income streams, side gigs, and earnings tied to ideas.',
     },
     love: [
-      'In love, a Gemini Midheaven needs a partner who is also a good friend and a good talker. Your work fills your head with stories and ideas, and you want someone who enjoys hearing them over a late dinner. A partner who finds talk tiring will feel like a closed door to you, however kind they are.',
+      'The ideal partner for a Gemini Midheaven is a good friend and a good talker rolled into one. Your work fills your head with stories and ideas, and you want someone who enjoys hearing them over a late dinner. A partner who finds talk tiring will feel like a closed door to you, however kind they are.',
       'Your busy schedule needs room too. Between calls and side projects, you may text a partner from four different places in one afternoon. The right match finds that charming, or keeps a full life of their own. Shared projects, like writing a newsletter together or planning a road trip, bring work and love into the same lane.',
-      'Your Sagittarius IC means home life needs space and meaning. You do well with a partner who shares your beliefs or loves to argue about them with a grin, and a home full of books and open windows. Long drives with long talks feel like real intimacy to you, more than any fancy night out.',
+      'With Sagittarius on your IC, home life needs space and meaning. You do well with a partner who shares your beliefs or loves to argue about them with a grin, and a home full of books and open windows. Long drives with long talks feel like real intimacy to you, more than any fancy night out.',
     ],
     career: [
       'Jobs that suit a Gemini Midheaven involve words, ideas, movement or people. Journalism, writing, editing, teaching, translating and public relations fit well. So do sales, marketing, social media, podcasting, broadcasting, tour guiding, customer success, comedy and tech support. Many people with this placement work in media or run more than one small business at once.',
-      'You do best where the day is varied. A role that mixes meetings, calls, writing and a little travel keeps your mind fed. Jobs that chain you to one repetitive task tend to drain you within months. If your main job is steady, a creative side project in the evenings can keep your Midheaven happy.',
+      'A varied day suits you best. A role that mixes meetings, calls, writing and a little travel keeps your mind fed. Jobs that chain you to one repetitive task tend to drain you within months. If your main job is steady, a creative side project in the evenings can keep your Midheaven happy.',
     ],
     money: [
       'Money often comes to a Gemini Midheaven from more than one place. A salary plus freelance writing, or a teaching job plus an online course, feels natural to you. Multiple streams also give you a safety net, so the loss of one client rarely sinks the whole boat.',
@@ -91,7 +91,7 @@ export const GEMINI_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Gemini Midheaven mean?',
-      a: 'It means Gemini was at the top of your chart when you were born. Your career and public image center on communication, learning and variety. You are often known as clever, quick and easy to talk to, and you may have more than one career or interest running at once throughout your life.',
+      a: 'Gemini sat on the highest point of your chart at the moment of your birth. In career terms, that points to work built on talk, learning and variety. People tend to see you as clever and easy to approach. Many with this placement keep more than one interest or job going at once, and they do well when that range is treated as a strength.',
     },
     {
       q: 'What jobs are good for a Gemini Midheaven?',
@@ -103,7 +103,7 @@ export const GEMINI_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Sagittarius IC mean?',
-      a: 'A Sagittarius IC sits opposite a Gemini Midheaven. Your roots hold a love of meaning, travel, learning or faith. Your family may have moved a lot or talked about big ideas. Deep down, you need a home life with freedom and purpose to balance a busy public life full of small details.',
+      a: 'Opposite your Gemini Midheaven, at the base of the chart, sits a Sagittarius IC. It describes roots full of meaning, travel, study or faith. Your family may have moved often or debated big ideas at the table. In private you need freedom and a sense of purpose to balance a busy public life full of small details.',
     },
     {
       q: 'How do I find my Midheaven sign?',

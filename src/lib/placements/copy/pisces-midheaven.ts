@@ -28,13 +28,13 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
       money: 'Income through creativity or service, with a need for practical structure.',
     },
     love: [
-      'In love, a Pisces Midheaven needs a partner who believes in your dreams. You may follow an unusual creative or spiritual path, and a partner who says "Keep going" on the hard days means the world to you. Romance and inspiration often feed each other in your life, so a happy heart tends to make better work.',
-      'Your Virgo IC means home should be orderly and calm. You do well with a partner who is practical, kind and good at the details you tend to forget, such as renewing the car registration. Someone who handles the bills while you finish the painting is a real gift, and you know it.',
-      'Career and love fit when both people share compassion. You may bond over art, faith, music or helping others. A relationship that feels like a refuge from the noise of the world helps you do your best public work, the way a harbor lets a boat rest before the next voyage.',
+      'Above all, a Pisces Midheaven needs a partner who believes in your dreams. You may follow an unusual creative or spiritual path, and a partner who says "Keep going" on the hard days means the world to you. Romance and inspiration often feed each other in your life, so a happy heart tends to make better work.',
+      'The Virgo IC asks for a home that is orderly and calm. You do well with a partner who is practical, kind and good at the details you tend to forget, such as renewing the car registration. Someone who handles the bills while you finish the painting is a real gift, and you know it.',
+      'The two halves of your life fit when both people share compassion. You may bond over art, faith, music or helping others. A relationship that feels like a refuge from the noise of the world helps you do your best public work, the way a harbor lets a boat rest before the next voyage.',
     ],
     career: [
-      'Pisces Midheavens thrive in work tied to art, healing, care or spirit. Music, film, photography, dance, acting, poetry, painting and design fit well. So do nursing, hospice care, chaplaincy, therapy, social work, charity work, marine biology and work in hospitals or retreat centers. Some people with this placement find their calling in perfume, film editing or a cozy bar where everyone tells them their troubles.',
-      'You do best where your sensitivity is valued and your imagination has room to roam. A gentle team, a creative studio or a caring institution can feel like home. Harsh, cutthroat workplaces tend to wear you down quickly, like sea glass tumbled too long.',
+      'Art, healing, care and spirit are the four big doors for a Pisces Midheaven. Music, film, photography, dance, acting, poetry, painting and design fit well. So do nursing, hospice care, chaplaincy, therapy, social work, charity work, marine biology and work in hospitals or retreat centers. Some people with this placement find their calling in perfume, film editing or a cozy bar where everyone tells them their troubles.',
+      'You flourish where your sensitivity is valued and your imagination has room to roam. A gentle team, a creative studio or a caring institution can feel like home. Harsh, cutthroat workplaces tend to wear you down quickly, like sea glass tumbled too long.',
     ],
     money: [
       'Money for a Pisces Midheaven often comes through creativity, care or service. You may earn from art, music, healing sessions or work for a cause close to your heart. Income can be irregular, especially in creative fields, with fat months and thin ones.',
@@ -42,7 +42,7 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
     ],
     feelings: [
       'Work that touches the heart is what brings you alive. A patient who feels comforted or a stranger moved to tears by your song gives you a deep sense of meaning. You need work that matters to the soul, and work that ignores the soul leaves you empty.',
-      'You may carry a parent\'s unfinished dreams, or a longing to give the world the gentleness you once needed. Those feelings can become a powerful source of compassion and art, a well you draw from for your whole working life.',
+      'Some people with this placement carry a parent\'s unfinished dreams, or a longing to give the world the gentleness you once needed. Those feelings can become a powerful source of compassion and art, a well you draw from for your whole working life.',
     ],
     actions: [
       'You follow your intuition. You may take a job because it simply feels right, and it often turns out to be the right choice. You trust signs, dreams and gut feelings more than spreadsheets, and your hunches have a strange habit of being correct.',
@@ -91,7 +91,7 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Pisces Midheaven mean?',
-      a: 'It means Pisces was at the top of your chart when you were born. Your career and public image center on compassion, imagination, art and healing. You are often seen as gentle, creative and intuitive, and you do best in work that touches people\'s hearts or helps those in need.',
+      a: 'A Pisces Midheaven places the sign of the fish at the peak of your chart. Your calling leans toward compassion, imagination, art and healing. People find you gentle and intuitive, someone safe to confide in. Work that touches hearts or helps those in need tends to feel right, even when the path to it winds.',
     },
     {
       q: 'What careers suit a Pisces Midheaven?',
@@ -99,7 +99,7 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Virgo IC mean?',
-      a: 'A Virgo IC sits opposite a Pisces Midheaven. Your roots ask for order, practical care and useful routines. You may come from a family that valued work, health or tidiness. In private you need a calm, organized home to support your dreamy, creative public life.',
+      a: 'Below a Pisces Midheaven sits a Virgo IC. Your roots ask for order, practical care and useful routines, and your family may have valued work, health or tidiness. Privately you need a calm, organized home, and that grounded base supports your dreamy, creative public life.',
     },
     {
       q: 'Why do I feel lost about my career with a Pisces Midheaven?',

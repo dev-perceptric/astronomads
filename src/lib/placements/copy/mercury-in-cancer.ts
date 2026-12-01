@@ -11,7 +11,7 @@ export const MERCURY_IN_CANCER: PlacementCopy = {
     strained: ['taking things personally', 'moody thinking', 'indirect hints', 'defensiveness', 'clinging to the past', 'sulking', 'worry spirals', 'guilt trips'],
   },
   description: [
-    'Mercury is the planet that handles information. It shows how you learn, how you speak and write, and how you reason your way to a choice. Your Mercury sign colors the tone of your voice in a hard conversation and the kind of notes you take in class. Since Mercury sits close to the Sun in the sky, it shares your Sun sign or sits in a sign right next to it.',
+    'Mercury is the planet that handles information. It shows how you learn and how you reason your way to a choice. Your Mercury sign colors the tone of your voice in a hard conversation and the kind of notes you take in class. Since Mercury sits close to the Sun in the sky, it shares your Sun sign or sits in a sign right next to it.',
     'Cancer is a water sign of the cardinal mode, ruled by the Moon. It is the sign of home, family, memory and the need to belong. Cancer protects what it loves with a hard shell and a soft center, like the crab that stands for it. It moves sideways toward a goal, carefully, and it always remembers where it came from.',
     "Mercury in Cancer gives the logical planet a heart. Thought and feeling run together, so this mind decides with its gut as much as its head. Mercury holds no rulership or exaltation in Cancer and works here as a guest, taking on the Moon's soft, changing tides. In practice, that means someone who senses when a friend's 'I'm fine' means the opposite, and who explains things through stories instead of charts.",
   ],
@@ -41,11 +41,11 @@ export const MERCURY_IN_CANCER: PlacementCopy = {
       'It also has a sentimental eye that can be good business. It knows which antiques and family recipes carry real value. Some people with this placement turn that into income through a vintage shop or home cooking, or by writing about family history for others.',
     ],
     feelings: [
-      'Inside, Mercury in Cancer feels thoughts as moods. A happy memory can warm a whole afternoon. A song from childhood can bring tears in a second. It processes life by remembering it, replaying moments and finding their meaning slowly over time.',
+      'For Mercury in Cancer, thoughts arrive as moods. A happy memory can warm a whole afternoon. A song from childhood can bring tears in a second. It processes life by remembering it, replaying moments and finding their meaning slowly over time.',
       'It feels safest when it can think in a cozy space with people it trusts. A kitchen table with a friend across from it is often where its best ideas come out. Feeling understood is the greatest comfort this mind knows, and it offers that same comfort freely to others.',
     ],
     actions: [
-      'In action, this placement takes care of people through words and small deeds. It writes the thank you card and calls the friend who just lost a job. It notices what people need before they ask, then takes care of it without fuss. A plate of cookies left on a neighbor\'s step is its kind of message.',
+      'This placement takes care of people through words and small deeds. It writes the thank you card and calls the friend who just lost a job. It notices what people need before they ask, then takes care of it without fuss. A plate of cookies left on a neighbor\'s step is its kind of message.',
       'It also protects. When someone it loves is criticized, it speaks up with surprising force. Like the crab, it has claws, and it uses them to defend its people. Once it has decided you are family, it will stand up for you every single time.',
     ],
   },
@@ -73,11 +73,11 @@ export const MERCURY_IN_CANCER: PlacementCopy = {
       'A small budget line for comfort spending, set in advance, keeps treats guilt free. Picking a few treasured keepsakes and letting the rest go, with a photo of each item before it leaves, can free up both space and money.',
     ],
     feelings: [
-      'Inside, the strained side feels like a tide that keeps coming in. Moods rise and color every thought. When it feels low, the mind fills with worst case stories about friends and the future. It may replay a hurtful conversation over and over, hearing the tone again each time.',
+      'Hurt, for a strained Cancer Mercury, feels like a tide that keeps coming in. Moods rise and color every thought. When it feels low, the mind fills with worst case stories about friends and the future. It may replay a hurtful conversation over and over, hearing the tone again each time.',
       'Writing feelings in a journal helps get them out of the head and onto the page. So does talking with a trusted friend who can gently point out where the story has grown bigger than the facts. Often the hurt shrinks the moment it is spoken.',
     ],
     actions: [
-      'In action, a strained Cancer Mercury may retreat into its shell. It stops answering messages, cancels plans and hides at home until the mood passes. Or it may smother people with care they never asked for, as a way to feel needed and safe.',
+      'When the hurt runs high, a Cancer Mercury may retreat into its shell. It stops answering messages, cancels plans and hides at home until the mood passes. Or it may smother people with care they never asked for, as a way to feel needed and safe.',
       "Both habits ease with honesty. Telling a friend 'I need a slow night at home, and I love you' keeps the bond warm while giving space. Asking 'How can I help?' instead of assuming keeps care welcome and light.",
     ],
   },

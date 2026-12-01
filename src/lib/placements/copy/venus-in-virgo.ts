@@ -105,7 +105,7 @@ export const VENUS_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'Which Sun signs pair with Venus in Virgo?',
-      a: "Venus is always within two signs of the Sun, so Venus in Virgo comes with a Sun in Cancer, Leo, Virgo, Libra or Scorpio. A Virgo Sun makes the whole personality careful and helpful. A Leo Sun adds warmth and flair to the modest heart, while a Scorpio Sun gives depth and intensity to its quiet devotion.",
+      a: "Venus never strays more than about two signs from the Sun. That means a Virgo Venus pairs with a Sun in Cancer, Leo, Virgo, Libra or Scorpio. Born with both in Virgo? Expect a doubly careful, helpful nature. A Leo Sun pours warmth and flair over the modest heart, a Libra Sun adds social grace, and a Scorpio Sun gives its devotion more depth and heat.",
     },
   ],
 };

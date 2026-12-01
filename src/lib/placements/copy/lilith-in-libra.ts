@@ -13,7 +13,7 @@ export const LILITH_IN_LIBRA: PlacementCopy = {
   description: [
     "Astrologers use the name Black Moon Lilith for the averaged far point of the Moon's orbit, the place where the Moon drifts farthest from Earth. It is empty space, yet it carries a lot of meaning. Lilith marks the part of you that was rejected, hushed or sent away. It holds raw desire, anger at being controlled, and a stubborn refusal to give up who you are. Many people first meet their Lilith as an old feeling of being too much.",
     'Libra is the seventh sign, an air sign of the cardinal mode, ruled by Venus. It begins at the autumn equinox, when day and night stand equal. Libra deals with partners, marriage, contracts, fairness, beauty, manners and the art of meeting another person halfway. Its symbol, the scales, is the only object in the zodiac, a tool made for weighing what is just.',
-    'With Lilith in Libra, the exiled part of you is your own side of the scale. You may have learned that your needs threatened the peace, so you kept them light. Maybe you watched a parent give up everything for a marriage and swore you never would, then caught yourself doing the same. Some with this placement feel shame about wanting a partner at all, while others feel shame about staying single. Owned, this Lilith brings fairness with teeth. Hidden, it smiles while its resentment grows.',
+    'With Lilith in Libra, your own side of the scale is what went missing. You may have learned that your needs threatened the peace, so you kept them light. Maybe you watched a parent give up everything for a marriage and swore you never would, then caught yourself doing the same. Some with this placement feel shame about wanting a partner at all, while others feel shame about staying single. Owned, this Lilith brings fairness with teeth. Hidden, it smiles while its resentment grows.',
   ],
   quote: 'Lilith in Libra keeps the peace only when the peace is fair.',
   best: {
@@ -72,7 +72,7 @@ export const LILITH_IN_LIBRA: PlacementCopy = {
       'Talk about money early and often. Write down who pays for what. Keep one account in your name only. Fair money habits protect both people and remove a lot of hidden anger from love, which leaves more room for the romance this Lilith wants. Money talk can even become a weekly date with good coffee.',
     ],
     feelings: [
-      'From the inside, strained Libra Lilith feels torn. Every choice seems to have two right answers and no clear path. There may be a low simmer of anger that never quite boils, and guilt for feeling angry at all. You may wonder who you are when nobody else is around to mirror you.',
+      'Inside, a strained Libra Lilith feels torn. Every choice seems to have two right answers and no clear path. There may be a low simmer of anger that never quite boils, and guilt for feeling angry at all. You may wonder who you are when nobody else is around to mirror you.',
       'Time alone is the cure here. A solo walk, a weekend by yourself, a journal where you write only your own opinions. Find your side of the scale. Once you know what you want, choosing gets much easier, and the guilt loses its grip. You can still care deeply about others. You simply stop vanishing to do it.',
     ],
     actions: [
@@ -81,7 +81,7 @@ export const LILITH_IN_LIBRA: PlacementCopy = {
     ],
   },
   growth: [
-    "The first step for Lilith in Libra is learning what you actually think. Before you ask anyone else's opinion, write down your own. Practice small choices alone: the restaurant, the movie, the paint color for the hallway. Your preferences are worth knowing, and they get clearer the more often you check in with them.",
+    "Growth for Libra Lilith begins with learning what you actually think. Before you ask anyone else's opinion, write down your own. Practice small choices alone: the restaurant, the movie, the paint color for the hallway. Your preferences are worth knowing, and they get clearer the more often you check in with them.",
     "Then practice fair conflict. Disagreement is healthy in any close bond. Use simple lines like 'I see it differently' or 'that feels unfair to me.' Each time you speak up and the bond holds, the old fear shrinks a little, and the next honest sentence comes easier. Fights can be fair, and fair fights bring people closer.",
     'Make your relationships truly equal. Look at who does the chores, who plans the dates, who apologizes first. Adjust what needs adjusting. A partner who loves you will welcome the change, and one who resists it is showing you something important about the bond. Listen to that. Equality is a gift you give each other, week after week.',
     'Last, honor beauty as part of your spirit. Make your home lovely, wear what makes you feel good, spend time with art. When you feed this side of yourself without guilt, you need less approval from others, because you already feel at home in your own life. Your own taste becomes a steady compass.',
@@ -89,7 +89,7 @@ export const LILITH_IN_LIBRA: PlacementCopy = {
   faq: [
     {
       q: 'What does Lilith in Libra mean?',
-      a: 'Black Moon Lilith in Libra puts your wild self in relationships, fairness and beauty. You may have learned to keep the peace at your own expense, or felt shame about needing a partner. Owning this Lilith brings fairness with backbone, honest charm and love built between equals.',
+      a: 'With Lilith in Libra, your wild self shows up in relationships, fairness and beauty. You may have learned to keep the peace at your own expense, or felt shame about needing a partner. Owning this Lilith brings fairness with backbone, honest charm and love built between equals.',
     },
     {
       q: 'What does Lilith in Libra mean in love?',

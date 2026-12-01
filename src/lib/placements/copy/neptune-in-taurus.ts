@@ -34,11 +34,11 @@ export const NEPTUNE_IN_TAURUS: PlacementCopy = {
     ],
     career: [
       'Dreams that take a solid shape make the best work for this placement. Farmers, gardeners, chefs, bakers, architects, furniture makers, florists, singers and sound designers all fit. These people can turn an idea into something you can hold, and they tend to work at a steady pace that outlasts flashier coworkers.',
-      'This placement may also bring fresh ideas about value. Some in this generation could work on fair food systems, shared land or businesses that measure success by more than profit. With Neptune in the 2nd, 6th or 10th house, the wish to make work both useful and beautiful grows even stronger.',
+      'It may also bring fresh ideas about value. Some in this generation could work on fair food systems, shared land or businesses that measure success by more than profit. With Neptune in the 2nd, 6th or 10th house, the wish to make work both useful and beautiful grows even stronger.',
     ],
     money: [
       'Wealth, for a grounded Neptune in Taurus, is a way to care for people and places. It may give to a seed library, buy from small farms or pay a little extra so a craftsperson earns a fair wage. It sees money as something that should keep moving, and it enjoys sharing a full table more than staring at a full account.',
-      'When it is grounded, this placement also saves well. It likes the slow comfort of a jar that fills over time, and it can feel deep peace in owning a few good things that last for decades. A single well made coat, worn for twenty winters, says a lot about how this Neptune likes to spend.',
+      'With a little structure, it also saves well. It likes the slow comfort of a jar that fills over time, and it can feel deep peace in owning a few good things that last for decades. A single well made coat, worn for twenty winters, says a lot about how this Neptune likes to spend.',
     ],
     feelings: [
       'Inside, Neptune in Taurus feels like a calm pond. Feelings move slowly and settle deep. People with this placement often soothe themselves through the senses: a hot shower, bare feet on grass, a favorite blanket, the smell of rain on warm pavement. To them comfort is a spiritual need as well as a physical one.',

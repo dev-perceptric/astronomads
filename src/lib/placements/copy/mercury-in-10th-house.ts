@@ -41,11 +41,11 @@ export const MERCURY_IN_10TH_HOUSE: PlacementCopy = {
       "You think strategically about money and career together. You know what the market pays and how to ask for it. Negotiating a raise with a clear case in hand comes naturally to you.",
     ],
     feelings: [
-      "Inside, you feel proud when your ideas are respected in public. A good review or a well received talk gives you a glow that lasts for days.",
+      "Inside, you feel proud when your ideas are respected in public. A good review or a well received talk gives you a glow that lasts for days. Seeing your name in print, even in a small newsletter, can feel like a real win.",
       "You also feel a pull to be useful on a larger scale. You want your words to matter beyond your own circle, and you feel restless when your mind has no public outlet.",
     ],
     actions: [
-      "In action, you are strategic and visible. You volunteer to present, write the report that reaches the top and keep your professional profile up to date.",
+      "In action, you are strategic and visible. You volunteer to present, write the report that reaches the top and keep your professional profile up to date. Your calendar may look like a chess board, with each meeting placed to move a larger plan forward.",
       "You show care by mentoring. You help younger colleagues polish their resumes, give them a tip before a big meeting and put their names forward for jobs.",
     ],
   },
@@ -72,12 +72,12 @@ export const MERCURY_IN_10TH_HOUSE: PlacementCopy = {
       "Base your money choices on your real goals. Save for freedom instead of image. A healthy bank account gives your career more choices than a flashy car ever will.",
     ],
     feelings: [
-      "When it hurts, this Mercury feels judged. You may imagine people talking about your mistakes and feel like a fraud even after a success.",
-      "Keep a file of thank you notes and wins. Read it on hard days. Talk to a mentor who has seen many careers rise and fall.",
+      "When it hurts, this Mercury feels judged. You may imagine people talking about your mistakes and feel like a fraud even after a success. A typo in a sent email can ruin a whole afternoon, as if the entire office will remember it for years.",
+      "Keep a file of thank you notes and wins. Read it on hard days. Talk to a mentor who has seen many careers rise and fall. Ask them about the worst moment in their own work life. Hearing how they recovered puts your own stumble in a kinder light.",
     ],
     actions: [
-      "Under strain you may overpromise to look capable, take credit too quickly or criticize rivals to feel ahead.",
-      "Promise a little less and deliver a little more for a while. Give credit freely. That generosity builds the kind of reputation that lasts.",
+      "Under strain you may overpromise to look capable, take credit too quickly or criticize rivals to feel ahead. A rival's win can make you talk louder in meetings, as if volume could win the room back.",
+      "Promise a little less and deliver a little more for a while. Give credit freely. That generosity builds the kind of reputation that lasts. Let your results speak in their own time. People notice steady quality, even when you step out of the spotlight for a season.",
     ],
   },
   growth: [

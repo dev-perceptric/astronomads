@@ -41,11 +41,11 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
       "It spends on things that feed the mind. Books, podcasts, courses, gadgets and weekend trips soak up most of its spare cash. It enjoys learning about money too, and it can do well with a budgeting app that turns saving into a game. Keeping things light and interesting helps it stay on track.",
     ],
     feelings: [
-      "Inside, Venus in Gemini feels love as a buzz of excitement in the head. A good conversation leaves it lit up for hours. It processes feelings by talking about them, so a friend on the phone or a long journal entry helps it understand what is going on inside.",
+      "For Venus in Gemini, love starts as a buzz of excitement in the head. A good conversation leaves it lit up for hours. It processes feelings by talking about them, so a friend on the phone or a long journal entry helps it understand what is going on inside.",
       "This Venus has a light heart, and it bounces back from setbacks faster than many. It likes to look for the funny side of a sad day. Under the jokes, though, it feels deeply, and it values the rare person who lets it be silly and serious in the same hour.",
     ],
     actions: [
-      "In action, Venus in Gemini keeps people connected. It sends the birthday text, organizes the group dinner and introduces friends who later fall in love. It shows care by sharing: a song it thinks you will like, a link to a job opening, a funny story from its day.",
+      "Day to day, Venus in Gemini keeps people connected. It sends the birthday text, organizes the group dinner and introduces friends who later fall in love. It shows care by sharing: a song it thinks you will like, a link to a job opening, a funny story from its day.",
       "It is also quick to adapt. If plans fall through, it finds a new plan in minutes. If a partner is sad, it can make them laugh. That lightness is a gift in hard times, because it keeps the people around it from sinking too deep for too long.",
     ],
   },
@@ -83,8 +83,8 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
   growth: [
     "The growth path for Venus in Gemini is learning that depth and fun can live together. The deepest bonds can be the most playful, because both people feel safe enough to be silly. Staying with a hard conversation until the end, even when it wants to crack a joke, builds that kind of bond.",
     "Commitment is the other lesson. Choosing one person or one path can feel like closing a door. In truth it means bringing curiosity into one place and letting it grow roots. A long relationship has endless rooms to explore, if this Venus keeps opening doors.",
-    "This Venus also grows by listening as much as it talks. Asking a follow up question, then waiting through the pause, invites others to share what lies under the surface. That kind of listening turns charm into true closeness. A partner who feels fully heard by Venus in Gemini will often say it is the best friend they ever had.",
-    "Finally, Venus in Gemini does well with a creative outlet for its many ideas. A blog, a podcast, a writing group or an evening class gives its mind somewhere to play. Then love can rest, free of the whole job of keeping this Venus entertained, and a partner gets to enjoy the stories it brings home.",
+    "Listening as much as it talks is another way forward. Asking a follow up question, then waiting through the pause, invites others to share what lies under the surface. That kind of listening turns charm into true closeness. A partner who feels fully heard by Venus in Gemini will often say it is the best friend they ever had.",
+    "A creative outlet for its many ideas helps Venus in Gemini a great deal. A blog, a podcast, a writing group or an evening class gives its mind somewhere to play. Then love can rest, free of the whole job of keeping this Venus entertained, and a partner gets to enjoy the stories it brings home.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'Which Sun signs go with Venus in Gemini?',
-      a: "Since Venus travels close to the Sun, a Gemini Venus comes with a Sun in Aries, Taurus, Gemini, Cancer or Leo. A Gemini Sun makes the whole personality chatty and curious. A Taurus Sun grounds the playful heart and adds patience, while a Cancer Sun brings warmth and a need for home underneath the wit.",
+      a: "Since Venus travels close to the Sun, a Gemini Venus comes with a Sun in Aries, Taurus, Gemini, Cancer or Leo. With the Sun in Gemini as well, you get double the chat and curiosity. A Taurus Sun grounds the playful heart and adds patience, while a Cancer Sun brings warmth and a need for home underneath the wit.",
     },
   ],
 };

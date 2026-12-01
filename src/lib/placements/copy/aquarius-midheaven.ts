@@ -13,7 +13,7 @@ export const AQUARIUS_MIDHEAVEN: PlacementCopy = {
   description: [
     'Your Midheaven is where your chart meets the public eye. Placed at the top of the wheel, it describes what you aim for in your career, the reputation you build and the mark you want to leave on the world. It may reflect a parent who stood out in some way or pushed you toward a certain path. The IC, at the bottom of the wheel, holds your roots and the self you are at home with the door closed.',
     'Aquarius is a fixed air sign. Traditional astrology gives it to Saturn, and modern astrology adds Uranus. It is the sign of friendship, groups, science, reform and the future. Aquarius wants fairness for everyone and freedom for each person. With this sign on your Midheaven, Saturn shows where your career needs structure, and Uranus shows where it brings sudden change and invention.',
-    'With Aquarius on top, ambition looks different from the usual climb. You want to make a difference or build something new, and you would rather be respected for your ideas than for your title. A parent may have been unusual, distant, progressive or deeply involved in a cause. Your IC falls in Leo, so at home you are warmer and more playful than your cool public image suggests. In private, you want to be the heart of a small, loving circle.',
+    'With Aquarius on top, ambition looks different from the usual climb. You want to make a difference or build something new, and you would rather be respected for your ideas than for your title. Your parents, or one of them, may have been unusual, distant, progressive or deeply involved in a cause. Your IC falls in Leo, so at home you are warmer and more playful than your cool public image suggests. In private, you want to be the heart of a small, loving circle.',
   ],
   quote: 'An Aquarius Midheaven builds the thing that looks strange today and obvious five years from now.',
   best: {
@@ -30,7 +30,7 @@ export const AQUARIUS_MIDHEAVEN: PlacementCopy = {
     love: [
       'In love, an Aquarius Midheaven needs a partner who is first a friend. You want someone you can talk with for hours about ideas and the future, on a rooftop with a cheap telescope if possible. A partner who respects your freedom and your unusual career path makes you feel deeply seen.',
       'Your Leo IC means home is where your warmth comes out. Behind the cool public face, you love to play, laugh and be adored by the few people closest to you. A partner who celebrates you in private, with real affection and a few silly pet names, fills a deep need.',
-      'Career and love fit best when you share values. You may bond over a cause, a project or a shared picture of the future. Unusual arrangements, such as working remotely side by side or living by rules the two of you wrote yourselves, can suit you very well.',
+      'Shared values are the glue. You may bond over a cause, a project or a shared picture of the future. Unusual arrangements, such as working remotely side by side or living by rules the two of you wrote yourselves, can suit you very well.',
     ],
     career: [
       'Aquarius Midheavens thrive in work tied to the future, technology, science or social change. Software, engineering, data science, aviation, space science and research fit well. So do nonprofits, activism, community organizing, public health, user experience design, broadcasting, astrology and any work built around networks or online communities. Many people with this placement freelance or join startups.',
@@ -91,7 +91,7 @@ export const AQUARIUS_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does an Aquarius Midheaven mean?',
-      a: 'It means Aquarius was at the top of your chart when you were born. Your career and public image center on original ideas, technology, groups and social change. You are often seen as unique, fair and forward thinking, and you do best in work that lets you invent, reform or connect people.',
+      a: 'Aquarius crowning your chart gives your career a forward looking, original streak. Technology, groups, science and social change are common themes. People often see you as fair and a little unusual. You do best in work that lets you invent, reform or connect people around a shared goal.',
     },
     {
       q: 'What jobs suit an Aquarius Midheaven?',
@@ -99,7 +99,7 @@ export const AQUARIUS_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Leo IC mean?',
-      a: 'A Leo IC sits opposite an Aquarius Midheaven. Your roots hold warmth, creativity and a need to be loved and seen at home. In private you are more playful and affectionate than your cool public image suggests. That bright base balances the forward thinking public life of Aquarius.',
+      a: 'Leo lies at the bottom of a chart with Aquarius on top. Your roots hold warmth, creativity and a need to be loved and seen at home. In private you are more playful and affectionate than your cool public image suggests, and that bright base balances the forward thinking public life of Aquarius.',
     },
     {
       q: 'Who rules an Aquarius Midheaven?',

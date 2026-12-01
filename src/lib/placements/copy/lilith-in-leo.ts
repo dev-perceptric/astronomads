@@ -60,11 +60,11 @@ export const LILITH_IN_LEO: PlacementCopy = {
       money: 'Spending to impress, gestures beyond your budget, and money tied to image.',
     },
     love: [
-      'In love, a strained Leo Lilith may need constant reassurance. A partner who forgets to mention a new haircut can feel like a rejection. It may stage dramatic fights to get attention, or flirt with others to feel wanted. It may also pick partners who outshine it, then resent them for taking up the light.',
+      'A hurting Leo Lilith may need constant reassurance from a partner. A partner who forgets to mention a new haircut can feel like a rejection. It may stage dramatic fights to get attention, or flirt with others to feel wanted. It may also pick partners who outshine it, then resent them for taking up the light.',
       "Healthy love starts with filling your own cup first. Praise yourself out loud for small things each day. Ask a partner directly for what you need: 'Tell me what you love about me tonight.' Asking feels risky, and it works far better than waiting and sulking when the words never come.",
     ],
     career: [
-      'At work, this side may fight over credit, sulk when a coworker gets praise, or take over meetings to be seen. Others hide their skills entirely, never pitching ideas and watching less gifted people move ahead. Both paths leave this Lilith feeling overlooked and angry at a world that seems blind to it.',
+      'On the job, this side may fight over credit, sulk when a coworker gets praise, or take over meetings to be seen. Others hide their skills entirely, never pitching ideas and watching less gifted people move ahead. Both paths leave this Lilith feeling overlooked and angry at a world that seems blind to it.',
       'Keep a file of your wins: kind emails, finished projects, numbers you moved. Read it before your review. Share one idea a week in a meeting, even if your voice shakes. Recognition often follows visibility, and visibility is a habit you can build one small step at a time. Your work deserves to be seen.',
     ],
     money: [
@@ -93,7 +93,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Leo mean in love?',
-      a: 'In love it shows a wish to be adored and a gift for romance. You enjoy grand gestures, flirting and being proud of your partner. Under strain you may need constant praise or create drama when ignored. Asking plainly for affection, and giving it freely, brings out the best of this Lilith.',
+      a: 'Romance with this placement means a wish to be adored and a gift for grand gestures. You enjoy grand gestures, flirting and being proud of your partner. Under strain you may need constant praise or create drama when ignored. Asking plainly for affection, and giving it freely, brings out the best of this Lilith.',
     },
     {
       q: 'Is Lilith in Leo narcissistic?',

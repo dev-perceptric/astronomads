@@ -5,7 +5,7 @@ export const NEPTUNE_IN_CANCER: PlacementCopy = {
   sign: 'cancer',
   essence: 'A generation that dreams of home, longing for a table where everyone belongs and nobody goes hungry.',
   intro:
-    'From July 1901 to May 1916, Neptune moved through Cancer, and it returns from July 2065 to July 2079. Everyone born in those windows shares this placement. Neptune is the planet of dreams, faith and longing. Cancer is the water sign of home, family, memory and care. Together they shape a generation that dreams about belonging: the warm kitchen, the loyal family, the homeland held close in the heart. Their gift is deep compassion. Their trap is a misty nostalgia that makes the past look sweeter than it was.',
+    'From July 1901 to May 1916, Neptune moved through Cancer, and it returns from July 2065 to July 2079. Everyone born in those windows shares this placement. Neptune stands for dreams, faith and the ache to belong to something bigger. Cancer is the water sign of home, family, memory and care. Together they shape a generation that dreams about belonging: the warm kitchen, the loyal family, the homeland held close in the heart. Their gift is deep compassion. Their trap is a misty nostalgia that makes the past look sweeter than it was.',
   keywords: {
     best: ['deep compassion', 'family devotion', 'nurturing instinct', 'emotional intuition', 'love of home', 'tender memory', 'care for the vulnerable', 'faith in kinship'],
     strained: ['rose colored nostalgia', 'smothering care', 'family myths', 'codependence', 'moodiness', 'fear of leaving home', 'guilt trips', 'living in the past'],
@@ -28,7 +28,7 @@ export const NEPTUNE_IN_CANCER: PlacementCopy = {
       money: 'Money spent on family and home, saved with a careful heart.',
     },
     love: [
-      'A partner who feels like family from the first hug is the dream here. It is drawn to kind, steady people who like to stay in, cook together and talk about the future over a pot of tea. The romance it wants is a soft one: a nest built slowly, full of shared habits and inside jokes.',
+      'A partner who feels like family from the first hug is the dream here. Neptune in Cancer is drawn to kind, steady people who like to stay in, cook together and talk about the future over a pot of tea. The romance it wants is a soft one: a nest built slowly, full of shared habits and inside jokes.',
       'This placement loves by caring. It remembers a partner\'s favorite comfort food, keeps the medicine cabinet stocked and listens with full attention after a bad day. It can sense a partner\'s sadness from across the room and reach for their hand before being asked. Being loved by this Neptune can feel like being wrapped in a blanket fresh from the dryer.',
       'Your Moon and Venus matter here, so check how Neptune ties to them. A close link to the Moon can give you a deep need to merge with the people you love and a wonderful gift for comfort. A tie to Venus may make you an old soul in love, drawn to lasting bonds and family life.',
     ],
@@ -37,7 +37,7 @@ export const NEPTUNE_IN_CANCER: PlacementCopy = {
       'It also does well with the past. Historians, archivists, family tree researchers, museum staff and antique dealers can all have this gift. With Neptune in the 4th, 6th or 10th house, the urge to build a work life that feels like home, or that protects homes for others, can shape a whole career.',
     ],
     money: [
-      'Money spent with love feels like money well spent to this placement. It pays for the family reunion, saves for a child\'s schooling or helps a cousin with rent during a hard month. Money, to this placement, is a way to keep loved ones safe and fed.',
+      'Spending with love feels right to this placement. It pays for the family reunion, saves for a child\'s schooling or helps a cousin with rent during a hard month. Money, to this placement, is a way to keep loved ones safe and fed.',
       'When it is steady, it also saves with care. It likes a full pantry and a rainy day fund, and it often puts money into a home or a piece of land as a lasting nest egg. The urge to protect the future makes it a patient saver.',
     ],
     feelings: [

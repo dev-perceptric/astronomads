@@ -42,10 +42,10 @@ export const MERCURY_IN_11TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Inside, you feel most alive in good company. A lively group talk or a team win gives you a sense of belonging and purpose that carries you through the week.",
-      "You also feel hopeful about the future. Even in hard times, your mind looks for ways forward and for people to build them with.",
+      "You also feel hopeful about the future. Even in hard times, your mind looks for ways forward and for people to build them with. Reading about a new invention, or a neighborhood project that worked, can lift your mood for a whole day.",
     ],
     actions: [
-      "In action, you organize. You start the shared doc for the trip, set up the volunteer schedule and invite everyone to the planning meeting.",
+      "In action, you organize. You start the shared doc for the trip, set up the volunteer schedule and invite everyone to the planning meeting. When a friend has a crisis, you are the one who sets up a meal sign up sheet and fills the first slot yourself.",
       "You show care by connecting people. You introduce a friend who is job hunting to the right contact, or pass a useful resource to someone who needs it. Helping your community is how you show love.",
     ],
   },
@@ -65,19 +65,19 @@ export const MERCURY_IN_11TH_HOUSE: PlacementCopy = {
     ],
     career: [
       "At work, this side can show up as endless meetings, group drama or ideas that never ship. You may get caught in office politics or take sides in a team conflict that has little to do with you.",
-      "Set clear goals for group projects and stick to them. Choose one cause or team to give your best energy to. Done is better than perfect.",
+      "Set clear goals for group projects and stick to them. Choose one cause or team to give your best energy to. Done is better than perfect. Ship a small version first and improve it with the group's feedback.",
     ],
     money: [
-      "With money, the strained side may give or lend too much to friends, or spend on gadgets and memberships it rarely uses. Group outings can drain the budget fast.",
+      "With money, the strained side may give or lend too much to friends, or spend on gadgets and memberships it rarely uses. Group outings can drain the budget fast. The monthly fee for a club you joined in a burst of hope can keep running long after the hope fades.",
       "Set a limit for loans and gifts to friends. Review memberships every few months. Your generosity stays healthy when it fits your means.",
     ],
     feelings: [
-      "When it hurts, this Mercury feels lonely in a crowd. You may have many friends online and still feel unseen. Being left out of a group can sting hard.",
-      "Reach out to one close friend for a real talk, face to face if you can. Depth can heal what breadth leaves untouched.",
+      "When it hurts, this Mercury feels lonely in a crowd. You may have many friends online and still feel unseen. Being left out of a group can sting hard. Scrolling through photos of a party you skipped can leave you wondering whether anyone missed you.",
+      "Reach out to one close friend for a real talk, face to face if you can. Depth can heal what breadth leaves untouched. Plan a coffee or a long phone call instead of another round of quick replies. One honest hour with a friend can refill you for weeks.",
     ],
     actions: [
-      "Under strain you may join too many causes, start projects without finishing them or go along with the group's view to fit in.",
-      "Ask yourself what you think before the group weighs in. Choose fewer commitments and see them through.",
+      "Under strain you may join too many causes, start projects without finishing them or go along with the group's view to fit in. You might nod along in a meeting while your own idea sits unspoken, then grumble about the plan later.",
+      "Ask yourself what you think before the group weighs in. Choose fewer commitments and see them through. A short list of your values, kept on your phone, helps you check whether a new cause truly fits before you say yes.",
     ],
   },
   growth: [

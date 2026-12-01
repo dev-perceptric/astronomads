@@ -41,11 +41,11 @@ export const VENUS_IN_PISCES: PlacementCopy = {
       "It spends on beauty and comfort for the soul: art supplies, concert tickets, candles, a weekend by the sea. It may also give money away freely when someone it loves is in need. A simple system, with automatic savings and a small fund for giving, helps it stay generous without drifting into worry.",
     ],
     feelings: [
-      "Inside, Venus in Pisces feels love as an ocean. It is vast, deep and full of currents. It can feel a partner's moods as if they were its own, and it often knows when something is wrong before a word is said. Love can feel like a spiritual experience, a merging of two souls into one tide.",
+      "For Venus in Pisces, love is an ocean, vast and deep and full of currents. This Venus can feel a partner's moods as if they were its own, and it often knows when something is wrong before a word is said. Love can feel like a spiritual experience, a merging of two souls into one tide.",
       "This Venus also finds deep comfort in music, art and nature. A favorite song, a quiet afternoon with a sketchbook or the sound of waves can restore it after a hard day. These moments of beauty feed its heart and help it come back to itself after giving so much to others.",
     ],
     actions: [
-      "In action, Venus in Pisces gives. It cooks for a sick friend, sits up late with someone who is grieving and lends its favorite sweater to a shivering stranger. It shows love through countless small kindnesses that make others feel held. A friend going through a breakup may find a care package on the doorstep: tea, tissues, a sad film and a card that says 'You will be okay, and I will be here.'",
+      "Venus in Pisces gives, and then gives some more. It cooks for a sick friend, sits up late with someone who is grieving and lends its favorite sweater to a shivering stranger. It shows love through countless small kindnesses that make others feel held. A friend nursing a broken heart may find a care package on the doorstep: tea, tissues, a sad film and a card that says 'You will be okay, and I will be here.'",
       "It also creates. It writes songs about the people it loves, paints their portraits or makes a scrapbook of their time together. Its gifts are often handmade and full of feeling, like a poem slipped into a coat pocket or a mixtape that tells a love story track by track.",
     ],
   },
@@ -104,12 +104,12 @@ export const VENUS_IN_PISCES: PlacementCopy = {
       a: "Tradition places Venus in its exaltation in Pisces because the sign's boundless compassion lifts the planet's love to its most selfless form. Venus here loves without conditions and finds beauty everywhere. In practice that brings a gift for art and kindness, along with the need to protect itself from people who take too much.",
     },
     {
-      q: 'Which Sun signs come with Venus in Pisces?',
-      a: "Venus stays within two signs of the Sun, so Venus in Pisces comes with a Sun in Capricorn, Aquarius, Pisces, Aries or Taurus. A Pisces Sun makes the whole nature dreamy and kind. An Aries Sun adds courage and directness to the soft heart, while a Capricorn Sun brings practical strength that helps it hold boundaries.",
+      q: 'What does my Sun sign add to Venus in Pisces?',
+      a: "Venus always stays near the Sun, so with Venus in Pisces the Sun falls in Capricorn, Aquarius, Pisces, Aries or Taurus. Doubled in Pisces, the nature turns dreamy and kind. Aries Sun people carry this soft heart inside a bold shell, and they tend to fall fast. A Taurus Sun adds patience and comfort, and a Capricorn Sun lends the backbone to hold boundaries.",
     },
     {
       q: 'Who is Venus in Pisces compatible with?',
-      a: "Water placements in Cancer and Scorpio match its emotional depth, and earth placements in Taurus and Capricorn give it a steady shore. Virgo, across the zodiac, often brings a strong pull and helps it stay grounded. Compare both full charts in our compatibility tool for the clearest picture.",
+      a: "Cancer and Scorpio placements meet it at the same emotional depth. Earth placements in Taurus and Capricorn act like a riverbank that keeps its waters flowing in one direction. Virgo, the opposite sign, often draws it strongly and helps it stay grounded. For a fuller answer, put both birth charts into our compatibility tool.",
     },
   ],
 };

@@ -28,7 +28,7 @@ export const VIRGO_MIDHEAVEN: PlacementCopy = {
       money: 'Careful budgets, steady savings, and income from expertise.',
     },
     love: [
-      'In love, a Virgo Midheaven shows care through acts of service. You fix the leaky faucet, plan the meals for the week and remember that your partner likes oat milk in their coffee. The right partner sees these small acts as the love letters they are, and thanks you for them.',
+      'Love, for a Virgo Midheaven, shows up as acts of service. You fix the leaky faucet, plan the meals for the week and remember that your partner likes oat milk in their coffee. The right partner sees these small acts as the love letters they are, and thanks you for them.',
       'Your Pisces IC means you need softness at home. After a day of precision, you crave a partner who lets you be messy, dreamy and off duty. Someone gentle, artistic or spiritual can help you remember that life holds more than a checklist, and that a lazy Sunday is time well spent.',
       'Career and love fit well when both people respect each other\'s work. You admire a partner who is good at what they do and takes it seriously. Shared routines, like a Saturday walk to the farmers market or cooking from the same recipe card, can feel deeply romantic to you.',
     ],
@@ -42,7 +42,7 @@ export const VIRGO_MIDHEAVEN: PlacementCopy = {
     ],
     feelings: [
       'Satisfaction arrives when work is useful and done well. A clean report, a patient who walks out smiling or a perfectly fitted hem brings a deep, calm satisfaction. You like to know that your effort made something better than it was this morning.',
-      'You may carry a parent\'s voice that says, "If a job is worth doing, it is worth doing well." At its best, that voice gives you high standards and the patience to meet them. You feel proud of the hours that nobody saw, because you know what they built.',
+      'A parent\'s voice may still echo in your head, saying, "If a job is worth doing, it is worth doing well." At its best, that voice gives you high standards and the patience to meet them. You feel proud of the hours that nobody saw, because you know what they built.',
     ],
     actions: [
       'On the job you are steady and precise. You make lists, follow plans and finish tasks properly. You prefer to promise a little and deliver a lot. Coworkers learn that when you say Thursday, you mean Thursday, and that kind of trust is worth more than a flashy pitch.',
@@ -91,7 +91,7 @@ export const VIRGO_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Virgo Midheaven mean?',
-      a: 'It means Virgo was at the top of your chart when you were born. Your career and public image center on skill, service, health and attention to detail. You are often seen as capable, careful and helpful, and you do best in work where you can improve things and see the results of good craft.',
+      a: 'Having Virgo at the top of your chart ties your calling to skill, service and careful work. People see you as capable and helpful, the one who notices what everyone else missed. Health, craft and analysis are common themes. You tend to thrive where you can improve things step by step and see the results of your effort.',
     },
     {
       q: 'What jobs suit a Virgo Midheaven?',
@@ -99,7 +99,7 @@ export const VIRGO_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Pisces IC mean?',
-      a: 'A Pisces IC sits opposite a Virgo Midheaven. Your roots may be soft, dreamy, artistic or spiritual, and home life may have had blurry edges. In private you need rest, imagination and a gentle space. That base balances the precise, hardworking public face of Virgo.',
+      a: 'The point opposite a Virgo Midheaven is a Pisces IC. It speaks of soft, dreamy, artistic or spiritual roots, and perhaps a home life with blurry edges. Privately you need rest, imagination and a gentle space. That base balances the precise, hardworking face you show at work.',
     },
     {
       q: 'Is a Virgo Midheaven good for a career in health?',

@@ -11,7 +11,7 @@ export const MERCURY_IN_VIRGO: PlacementCopy = {
     strained: ['nitpicking', 'worry loops', 'perfectionism', 'harsh self talk', 'overplanning', 'stalling until perfect', 'critical tone', 'nervous tension'],
   },
   description: [
-    'Mercury is the planet of how you process the world. It decides what you notice, how you sort it and how you explain it to others. It is busy every time you compare two phone plans, write a cover letter, follow a recipe or argue about the best route home. Mercury stays close to the Sun, so your Mercury sign is your Sun sign or one right beside it.',
+    'Mercury is the planet of how you process the world. It decides what you notice and how you explain it to others. It is busy every time you compare two phone plans, write a cover letter, follow a recipe or argue about the best route home. Mercury stays close to the Sun, so your Mercury sign is your Sun sign or one right beside it.',
     'Virgo is an earth sign of the mutable mode, and Mercury is its ruler. It is the sign of skill, service, health and daily routines. Virgo wants things to work well and to be useful. It sorts the wheat from the chaff, as the old harvest image of the sign suggests, and it takes real pride in a job done right, even when nobody is watching.',
     'Mercury rules Virgo and is also exalted here, which makes this one of the strongest spots in the zodiac for the planet. In plain terms, Mercury feels both at home and honored in Virgo, so its gifts for analysis and clear speech come out fully. In practice, this mind catches errors and builds systems that save everyone time. It speaks precisely, and when it gives advice, the advice usually works.',
   ],
@@ -37,7 +37,7 @@ export const MERCURY_IN_VIRGO: PlacementCopy = {
       'It is also a natural helper and teacher. It writes the clear guide for new hires and answers questions patiently. Managers value it because it is reliable and thorough. Many people with this placement become the expert everyone goes to when something needs to be done right the first time.',
     ],
     money: [
-      'With money, this placement is careful and smart. It tracks spending in a spreadsheet and reads the fine print on every contract. It likes to know exactly where each dollar goes, and that clarity helps it save steadily without feeling deprived. Surprise fees rarely catch it off guard.',
+      'Money is safe in the hands of this placement. It tracks spending in a spreadsheet and reads the fine print on every contract. It likes to know exactly where each dollar goes, and that clarity helps it save steadily without feeling deprived. Surprise fees rarely catch it off guard.',
       'It also finds value. It knows which store has the best price on coffee and which brands last longest. It rarely wastes money on impulse buys, and it often has a plan for the future that it follows step by step, adjusting as life changes.',
     ],
     feelings: [
@@ -73,11 +73,11 @@ export const MERCURY_IN_VIRGO: PlacementCopy = {
       'A clear plan helps calm the nerves, such as an emergency fund with a target and a fun budget it can spend without guilt. Once those are in place, it can stop checking and start living. Money is a tool, and tools are meant to be used.',
     ],
     feelings: [
-      'Inside, the strained side feels like a buzzing alarm. The mind scans for problems, and it always finds one. Small mistakes feel huge. Nervous tension can show up in the body, too, as a tight stomach or a restless night spent replaying the day.',
+      'A stressed Virgo Mercury feels like a buzzing alarm from the inside. The mind scans for problems, and it always finds one. Small mistakes feel huge. Nervous tension can show up in the body, too, as a tight stomach or a restless night spent replaying the day.',
       'Calming the body calms the mind. A walk, slow breathing, a warm bath or a simple craft like knitting can turn the volume down on worry. Writing worries on paper, then writing one small step for each, turns anxiety into action.',
     ],
     actions: [
-      'In action, a strained Virgo Mercury may get lost in details and lose sight of the big picture. It spends an hour picking a font and runs out of time for the content. It may also overplan, making lists about lists, while the real task waits.',
+      'A tired Virgo Mercury may get lost in details and lose sight of the big picture. It spends an hour picking a font and runs out of time for the content. It may also overplan, making lists about lists, while the real task waits.',
       "Asking 'What matters most here?' at the start of each task brings it back on track. Picking the one or two details that really count, and letting the rest go, keeps its brilliant eye working for it instead of against it.",
     ],
   },

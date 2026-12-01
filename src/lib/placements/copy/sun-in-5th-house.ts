@@ -62,6 +62,7 @@ export const SUN_IN_5TH_HOUSE: PlacementCopy = {
     love: [
       "In love, strain can show as drama. You may pick fights to feel the rush of making up, or flirt with others to feel wanted. Some people with this Sun love falling in love so much that they leave as soon as the sparkle fades.",
       "Real romance gets richer with time. Try to find the thrill in knowing someone well: their odd habits, their childhood stories, the face they make when they are trying to be brave. Lasting love can be the greatest creative project of your life.",
+      "Jealousy can also flare when a partner gets the attention you wanted. You may sulk at a party when they tell the best story of the night. Try clapping the loudest instead. Sharing the stage with someone you love can feel better than holding it alone.",
     ],
     career: [
       "At work, a stressed 5th house Sun may feel invisible and act out, chase credit, or quit when a project gets boring. You might start creative projects you never finish because the first rush wears off.",

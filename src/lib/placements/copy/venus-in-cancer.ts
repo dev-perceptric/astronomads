@@ -41,11 +41,11 @@ export const VENUS_IN_CANCER: PlacementCopy = {
       "It spends on home and the people it loves. Good kitchen tools, cozy furniture, family trips and gifts for children or parents are where its money tends to go. It may also collect old things, like vintage dishes or family photos, which hold both money and memory.",
     ],
     feelings: [
-      "Inside, Venus in Cancer feels love as a warm tide. It rises and falls with the moods of the people around it. When the people it loves are happy, it feels at peace. When they are hurting, it hurts too. It can sense small shifts in tone, which helps it care for others well.",
+      "Love moves through Venus in Cancer like a warm tide. It rises and falls with the moods of the people around it. When the people it loves are happy, it feels at peace. When they are hurting, it hurts too. It can sense small shifts in tone, which helps it care for others well.",
       "This Venus also finds deep comfort in the familiar. A favorite blanket, a childhood recipe or the smell of the sea can bring it home to itself. It treasures these small anchors, and it often keeps them close for years, sometimes in a box under the bed.",
     ],
     actions: [
-      "In action, Venus in Cancer looks after people. It packs lunches, makes the guest bed, sends care packages and checks that everyone got home safely. It shows love through acts of care that make life softer, often without being asked. A partner may come home to find the bed made with fresh sheets and their favorite tea on the counter, with no fuss made about it at all.",
+      "Venus in Cancer looks after people, plain and simple. It packs lunches, makes the guest bed, sends care packages and checks that everyone got home safely. It shows love through acts of care that make life softer, often without being asked. A partner may come home to find the bed made with fresh sheets and their favorite tea on the counter, with no fuss made about it at all.",
       "Traditions matter to it too. It is the one hosting the holiday dinner, keeping the photo albums and copying out family recipes by hand. These rituals tie people together across years and miles, and Venus in Cancer is often the one who makes sure they continue. When a grandparent passes, it is usually the person with this Venus who asks for the recipe box and keeps the Sunday lunch going.",
     ],
   },
@@ -83,8 +83,8 @@ export const VENUS_IN_CANCER: PlacementCopy = {
   growth: [
     "This Venus grows each time it asks for what it needs. Saying it plainly, instead of hoping others will guess, saves a lot of heartache. People who love it want to know, and nobody is a mind reader, however much this Venus wishes they were.",
     "Building safety from the inside is the next step. A strong sense of self, apart from any relationship, lets this Venus love without fear of loss. Friendships, creative hobbies and time alone all help it feel whole on its own. A Venus in Cancer that knows it can comfort itself loves with an open hand, and partners feel the difference right away.",
-    "This Venus also grows by letting go of the past. Keeping a few treasured keepsakes is lovely. Holding on to every old hurt or old love keeps it from fully enjoying the present. A ritual of release, like writing a letter it never sends, can help it move forward.",
-    "Finally, Venus in Cancer shines when it creates a home that welcomes others. Its gift for care can build a circle of friends who feel like family. When it shares that warmth freely, it finds the deep belonging it has always wanted. A long table, a pot of something good and a mix of old and new friends around it is this Venus in its happiest form.",
+    "The past deserves a gentler grip. Keeping a few treasured keepsakes is lovely. Holding on to every old hurt or old love keeps it from fully enjoying the present. A ritual of release, like writing a letter it never sends, can help it move forward.",
+    "A home with an open door is where Venus in Cancer is happiest. Its gift for care can build a circle of friends who feel like family. When it shares that warmth freely, it finds the deep belonging it has always wanted. A long table, a pot of something good and a mix of old and new friends around it is this Venus in its happiest form.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const VENUS_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does my Sun sign shape Venus in Cancer?',
-      a: "Because Venus and the Sun travel together, a Cancer Venus comes with a Sun in Taurus, Gemini, Cancer, Leo or Virgo. A Cancer Sun makes the whole nature caring and home loving. A Leo Sun adds warmth and flair to the tender heart, and a Gemini Sun brings chat and curiosity on top of deep feelings.",
+      a: "Because Venus and the Sun travel together, a Cancer Venus comes with a Sun in Taurus, Gemini, Cancer, Leo or Virgo. Two Cancer placements make for a deeply caring homebody. A Leo Sun adds warmth and flair to the tender heart, and a Gemini Sun brings chat and curiosity on top of deep feelings.",
     },
   ],
 };

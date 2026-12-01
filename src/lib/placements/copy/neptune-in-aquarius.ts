@@ -89,7 +89,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
   faq: [
     {
       q: 'When was Neptune in Aquarius?',
-      a: 'Neptune was in Aquarius from January 1998 to February 2012. Everyone born in that span shares this placement. Because Neptune spends about fourteen years in a sign, Neptune in Aquarius describes a generation\'s shared dreams about community, technology, equality and the future.',
+      a: 'Neptune was in Aquarius from January 1998 to February 2012. Every birthday in that range carries it. Because Neptune spends about fourteen years in a sign, Neptune in Aquarius describes a generation\'s shared dreams about community, technology, equality and the future.',
     },
     {
       q: 'What does Neptune in Aquarius mean?',

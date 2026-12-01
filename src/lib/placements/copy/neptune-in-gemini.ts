@@ -28,7 +28,7 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
       money: 'Income from ideas and words, kept on track with simple written records.',
     },
     love: [
-      'This placement falls in love through the ears and the mind. A clever text, a shared joke or a voice on the phone at midnight can start the spark. This placement dreams of a partner who is also a best friend, someone to trade books with and talk to about everything from the meaning of life to the odd dog down the street.',
+      'This placement falls in love through the ears and the mind. A clever text, a shared joke or a voice on the phone at midnight can start the spark. It dreams of a partner who is also a best friend, someone to trade books with and talk to about everything from the meaning of life to the odd dog down the street.',
       'It keeps romance alive with words. Little notes in a lunch bag, voice messages on a long drive, a poem left on the pillow: these are its love language. Long distance can work for this Neptune better than for most, because letters and calls feel deeply real to it.',
       'For your own love life, look at Neptune\'s links to Mercury and Venus. A close tie to Mercury can make you a natural flirt with a dreamy way of speaking. A tie to Venus may make you fall for someone\'s mind long before you notice their face.',
     ],
@@ -37,7 +37,7 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
       'They do well in roles that link people: sales with heart, customer care, school counseling or community work. With Neptune in the 3rd, 9th or 10th house, the pull toward writing or teaching can become a calling. They make dry facts feel alive, and students remember them for years.',
     ],
     money: [
-      'Income often flows from a talent with words and ideas. A newsletter, freelance writing, tutoring or a side gig translating restaurant menus can all bring income. Having more than one stream of money suits this restless mind and keeps it from feeling trapped.',
+      'Income often flows from a talent with words and ideas. A newsletter, freelance writing, tutoring or a side gig translating restaurant menus can all pay. Having more than one stream of money suits this restless mind and keeps it from feeling trapped.',
       'When it is wise, this placement keeps money simple. A clear list of bills on the fridge, an app that tracks spending and a monthly chat with a partner about the numbers give the mind the structure it needs. Then it is free to dream without worry.',
     ],
     feelings: [

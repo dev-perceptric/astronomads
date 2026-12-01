@@ -53,6 +53,7 @@ export const SUN_IN_10TH_HOUSE: PlacementCopy = {
     overview: [
       "When this Sun overreaches, it can turn into a workaholic. Career takes over, and home, health and love get pushed to the margins. You may feel you are only as good as your last achievement, and a slow quarter can feel like a verdict on your whole life.",
       "Fear of failure can also grip this Sun. A public mistake can feel devastating. You might focus on image over substance, or chase a title for its own sake. A parent's expectations may still be driving the car, years after you left home.",
+      "Authority can also become a sore spot. You may bristle at any boss who seems less capable than you, or turn into the rigid boss you once swore you would never be. The view from the top starts to feel lonely, mostly because you stopped letting anyone see how much the climb costs you.",
     ],
     lines: {
       love: 'Putting career first, and treating love like one more goal to reach.',
@@ -62,6 +63,7 @@ export const SUN_IN_10TH_HOUSE: PlacementCopy = {
     love: [
       "In love, strain can show as neglect. You may miss dinners, forget anniversaries, or bring work stress home and set it on the table. Your partner may feel like they come second to your career, or third after your phone.",
       "Make time for love the way you make time for work. Put date nights on the calendar and treat them like a meeting with your most important client. Your partner wants your presence more than your paycheck.",
+      "Some 10th house Suns also pick partners for how they look on paper: the right job title and the right photo for the holiday card. A match like that can look perfect and feel empty. Choose the person who makes you laugh at the end of a long day, and the image will take care of itself.",
     ],
     career: [
       "At work, a stressed 10th house Sun may burn out from overwork or clash with bosses and authority figures. You might chase a title that brings little joy once you get it. Fear of failure can make you rigid or controlling with your team.",

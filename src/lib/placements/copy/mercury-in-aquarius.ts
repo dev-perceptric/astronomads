@@ -41,11 +41,11 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
       "It is also willing to spend on causes it believes in. Donating to a charity or backing a friend's startup feels like money well spent. At its best, it balances its ideals with a simple long term plan that keeps its own future safe.",
     ],
     feelings: [
-      'Inside, Mercury in Aquarius feels most alive when its mind is free. A new idea or a sudden insight gives it a buzz like a jolt of electricity. It feels calm when it can step back and see a problem clearly, without strong emotions clouding the view.',
+      'Freedom of mind is what makes Mercury in Aquarius feel alive. A new idea or a sudden insight gives it a buzz like a jolt of electricity. It feels calm when it can step back and see a problem clearly, without strong emotions clouding the view.',
       'It also feels connected through ideas. Being part of a group that shares its vision, like an online community or a cause, gives it a sense of belonging. It feels at home among people who think differently, where nobody asks it to fit a mold.',
     ],
     actions: [
-      'In action, this placement experiments. It tests new methods and fixes systems that have stopped working. It is unafraid to fail, because each failure teaches it something new. Its desk may be messy, yet its thinking is often years ahead.',
+      'This placement experiments. It tests new methods and fixes systems that have stopped working. It is unafraid to fail, because each failure teaches it something new. Its desk may be messy, yet its thinking is often years ahead.',
       'It also stands up for fairness. It speaks out against unfair rules and gathers friends around a cause it believes in. Its voice carries the conviction of someone who truly believes things can be better, and that conviction is catching.',
     ],
   },
@@ -69,11 +69,11 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
       'Choosing battles helps. Some rules really are silly, and some are there for good reasons. Asking why a rule exists before fighting it builds respect and often reveals a smarter path to change. A rebel who knows when to cooperate gets far more done than one who fights everything.',
     ],
     money: [
-      "With money, the strained side can chase the next big thing. It may pour savings into an untested tech idea or a friend's startup without checking the details. It may also ignore boring basics like an emergency fund, because they feel too ordinary to bother with.",
+      "The strained side can chase the next big thing with money. It may pour savings into an untested tech idea or a friend's startup without checking the details. It may also ignore boring basics like an emergency fund, because they feel too ordinary to bother with.",
       'Keeping a solid base, like savings and insurance, frees it to experiment with a small slice of money. Then its love of new ideas can grow its wealth instead of risking it all on one bright hunch. Boring money habits are the launch pad for exciting ones.',
     ],
     feelings: [
-      'Inside, the strained side feels detached and lonely. It may feel nobody understands it, or that it is watching life through a pane of glass. It may push emotions down, then feel strangely numb and far away from the people around it.',
+      'Stress can leave this mind feeling detached and lonely. It may feel nobody understands it, or that it is watching life through a pane of glass. It may push emotions down, then feel strangely numb and far away from the people around it.',
       'Reconnecting with the body and with close friends helps. A long walk or a hug from someone who gets it can bring it back to earth. Feelings are data too, and this mind loves data. Paying attention to a feeling the way it would study a puzzle can turn numbness back into warmth.',
     ],
     actions: [

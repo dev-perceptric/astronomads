@@ -41,11 +41,11 @@ export const VENUS_IN_TAURUS: PlacementCopy = {
       "It also spends on quality. Venus in Taurus would rather own one pair of leather boots it can resole for a decade than a closet full of cheap pairs. It values comfort and craft, so its money often goes to good food, a great mattress or a handmade table. These are purchases it enjoys every day, which to this Venus is money well spent.",
     ],
     feelings: [
-      "Inside, Venus in Taurus feels love as a warm, steady glow. It grows slowly and then fills everything. Its feelings run on the body: it feels calm after a hot bath, tender after a long hug, content after a good meal shared with people it loves. When the senses are fed, the heart feels full.",
+      "Love registers in the body for Venus in Taurus, as a warm, steady glow. It grows slowly and then fills everything. Its feelings run on the body: it feels calm after a hot bath, tender after a long hug, content after a good meal shared with people it loves. When the senses are fed, the heart feels full.",
       "This Venus also feels deep peace in nature. A walk in the woods, hands in the soil, the smell of rain on warm pavement all restore it. Time outdoors is more than a hobby. It is how this Venus comes back to itself after a busy or noisy week.",
     ],
     actions: [
-      "In action, Venus in Taurus builds. It plants the tree, saves for the house, learns the recipe and keeps cooking it until it is perfect. It shows love by making life more comfortable, whether that is fixing the wobbly chair or stocking the fridge with your favorite snacks before you arrive.",
+      "Venus in Taurus is a builder. It plants the tree, saves for the house, learns the recipe and keeps cooking it until it is perfect. It shows love by making life more comfortable, whether that is fixing the wobbly chair or stocking the fridge with your favorite snacks before you arrive.",
       "It is also loyal in deeds. It will drive you to the airport at 5 a.m., help you move on a hot day and stay by your side through a long illness without complaint. It rarely makes grand speeches about love. Its proof is in the years of small, warm acts that add up to a shelter.",
     ],
   },
@@ -83,7 +83,7 @@ export const VENUS_IN_TAURUS: PlacementCopy = {
   growth: [
     "Change is the teacher this Venus needs most, and it can turn out to be a friend. Seasons turn, people grow and tastes shift. A garden that never changes is a garden that has stopped growing. Trying one new thing each month, from a dish to a hobby, keeps this Venus fresh and flexible.",
     "Release matters just as much. Clearing out a closet, giving away an old gift or ending a habit that no longer feels good makes room for new pleasures. Love works the same way. Holding a partner with an open hand, trusting them to come home, makes the bond stronger and calmer.",
-    "This Venus also grows by sharing its gifts. Cooking for friends, teaching a craft or opening its home for a holiday turns its love of comfort into something generous. Few people make others feel cared for as well as Venus in Taurus does, and the world could use more of that.",
+    "Sharing its gifts stretches this Venus too. Cooking for friends, teaching a craft or opening its home for a holiday turns its love of comfort into something generous. Few people make others feel cared for as well as Venus in Taurus does, and the world could use more of that.",
     "Finally, this Venus does well when it treats its body as a friend. Regular rest, real food and time outside keep its senses happy, which keeps its heart steady. When the body feels good, this Venus is at its most loving, patient and open to growth.",
   ],
   faq: [

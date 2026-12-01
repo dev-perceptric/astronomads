@@ -33,7 +33,7 @@ export const NEPTUNE_IN_VIRGO: PlacementCopy = {
       'A birth chart shows how much of this is yours: check Neptune\'s ties to Venus and the Moon. A link to Venus can make you a gentle, devoted lover who shows care through service. A tie to the Moon may bring a deep need to look after the people you love and to feel useful in their lives.',
     ],
     career: [
-      'Roles that heal or improve fit Neptune in Virgo. Nurses, doctors, therapists, nutritionists, editors, lab workers, tailors, carpenters and veterinarians all fit. People with this placement bring care and precision to their work, and they notice the small things others miss.',
+      'Roles that heal or improve suit Neptune in Virgo. Nurses, doctors, therapists, nutritionists, editors, lab workers, tailors, carpenters and veterinarians all fit. People with this placement bring care and precision to their work, and they notice the small things others miss.',
       'This placement often feels called to serve. It may work for a charity, a hospital or a school, or it may find its calling in a craft that takes years to master. With Neptune in the 6th, 10th or 12th house, work can feel like a spiritual practice.',
     ],
     money: [

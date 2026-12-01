@@ -41,11 +41,11 @@ export const VENUS_IN_CAPRICORN: PlacementCopy = {
       "When it spends, it chooses quality and lasting value. It would rather have one fine leather bag that ages beautifully than a closet of trendy items. Status can matter too. A good address, a respected brand or a classic car may feel worth the price because they signal hard won success.",
     ],
     feelings: [
-      "Inside, Venus in Capricorn feels love as something solid, like a stone wall that keeps the wind off a garden. It may show its feelings carefully, yet they run deep and last for years. Once it loves, it loves for the long haul, and the feeling grows richer with time.",
+      "To Venus in Capricorn, love is something solid, like a stone wall that keeps the wind off a garden. This Venus may show its feelings carefully, yet they run deep and last for years. Once it loves, it loves for the long haul, and the feeling grows richer with time.",
       "It also feels great pride in shared achievement. Paying off a mortgage together, watching a child graduate or seeing a business it built with a partner succeed brings it deep joy. These are love stories to this Venus, as romantic as any candlelit dinner. Years later, it may keep the paid off loan letter in a drawer beside the wedding photos, and it means just as much.",
     ],
     actions: [
-      "In action, Venus in Capricorn provides and protects. It makes sure the bills are paid, the roof is fixed and the future is planned. It shows love by making life secure for the people it cares about, often working hard behind the scenes. A partner may only learn years later about the extra shifts it took to cover a family emergency.",
+      "Venus in Capricorn provides and protects. It makes sure the bills are paid, the roof is fixed and the future is planned. It shows love by making life secure for the people it loves, often working hard behind the scenes. A partner may only learn years later about the extra shifts it took to cover a family emergency.",
       "It is also loyal in public. It speaks well of its partner, stands by them in hard times and keeps its commitments through thick and thin. Its gifts are often practical and high quality, chosen to last, like a fine pen engraved with your initials.",
     ],
   },
@@ -65,7 +65,7 @@ export const VENUS_IN_CAPRICORN: PlacementCopy = {
     ],
     career: [
       "Ambition can turn into a treadmill. A strained Venus in Capricorn may chase the next title with no finish line in sight, missing birthdays and skipping the doctor because the quarter matters more. It can also judge coworkers by rank, being charming upward and frosty downward, which costs it allies it may need later.",
-      "A firm end to the workday, written in the calendar like a meeting, protects its health and its love life. So does asking what all the climbing is for. If the answer includes a happy home and people to share success with, then those people deserve some of its best hours too, before the top of the ladder arrives.",
+      "A hard stop on work each evening, written in the calendar like a meeting, protects its health and its love life. So does asking what all the climbing is for. If the answer includes a happy home and people to share success with, then those people deserve some of its best hours too, before the top of the ladder arrives.",
     ],
     money: [
       "Fear of loss can make this Venus tight with money in ways that hurt. It may refuse a vacation it can easily afford, haggle over a gift for a partner's birthday or keep a running tally of who paid for dinner. It can also slip into measuring people, including itself, by net worth, as if a bank balance could say who deserves love.",
@@ -84,7 +84,7 @@ export const VENUS_IN_CAPRICORN: PlacementCopy = {
     "The biggest lesson for Venus in Capricorn is that love is a gift, freely given, instead of a wage for good work. It deserves affection on a lazy Sunday when it has achieved nothing at all. Practicing receiving, a compliment or a back rub or a surprise dinner, without rushing to pay it back, helps this truth sink in.",
     "Saying feelings out loud is the next climb. 'I love you' can feel awkward at first for this reserved heart. Said often, it gets easier, and it gives a partner the warmth they may have been guessing at for years. Opening up about fears, too, turns a solid partnership into a truly close one.",
     "Pleasure deserves a place in the calendar. A standing date night, a hobby with no career value or a trip with no business purpose reminds this Venus that the point of all the building is to enjoy what has been built. Play, it turns out, is part of a well run life.",
-    "Finally, Venus in Capricorn shines when its loyalty becomes a legacy. A family that feels safe, a business that treats people well or a friendship kept up for fifty years all carry its mark. Few placements leave behind love as sturdy and lasting as this one, and the warmth it learns along the way makes that legacy sweeter.",
+    "In the long run, the loyalty of Venus in Capricorn becomes a legacy. A family that feels safe, a business that treats people well or a friendship kept up for fifty years all carry its mark. Few placements leave behind love as sturdy and lasting as this one, and the warmth it learns along the way makes that legacy sweeter.",
   ],
   faq: [
     {
@@ -105,11 +105,11 @@ export const VENUS_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'How does my Sun sign change Venus in Capricorn?',
-      a: "Venus stays within two signs of the Sun, so Venus in Capricorn comes with a Sun in Scorpio, Sagittarius, Capricorn, Aquarius or Pisces. A Capricorn Sun makes the whole nature steady and driven. A Pisces Sun adds softness and imagination to the serious heart, while a Sagittarius Sun brings humor and a hunger for adventure.",
+      a: "Your Sun will be in Scorpio, Sagittarius, Capricorn, Aquarius or Pisces, since Venus never wanders far from it. A double Capricorn is steady and driven from top to bottom. Pisces Sun people with this Venus often look dreamy and turn out to be very practical in love. A Sagittarius Sun adds jokes and a taste for travel to the serious heart, and an Aquarius Sun brings original ideas.",
     },
     {
       q: 'Who is Venus in Capricorn compatible with?',
-      a: "Earth placements in Taurus and Virgo share its love of stability, and water placements in Scorpio and Pisces bring the emotional depth that helps it open up. Cancer, across the zodiac, often brings strong attraction and teaches it the warmth of home. Compare both charts in our compatibility tool for a full reading.",
+      a: "Taurus and Virgo placements share its patience and its love of a solid plan. Scorpio and Pisces bring the feeling it sometimes keeps locked away, and they help it open up. Cancer, its opposite, often feels like a magnet and teaches it the warmth of home. Our compatibility tool compares the whole of both charts for a fuller answer.",
     },
   ],
 };

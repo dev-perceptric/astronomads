@@ -13,7 +13,7 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
   description: [
     'Every birth chart has a top and a bottom, and the top is the Midheaven. It is the point where the zodiac crossed the meridian at your birth, and it describes your career path, your public reputation and the hopes you carry out into the wider world. It may also point to the parent who most shaped your ambitions. The IC sits opposite at the bottom of the chart and speaks of home, family and the private life underneath it all.',
     'Sagittarius is a mutable fire sign ruled by Jupiter, the largest planet. It is the sign of travel, higher learning, faith, law and the search for truth. Sagittarius loves open roads and big questions. With Jupiter ruling your Midheaven, the house Jupiter sits in shows where your career luck and growth tend to come from, and its sign shows the flavor of your vision.',
-    'With Sagittarius at the top, ambition is tied to meaning. You want work that teaches you something and lets you share it widely. A parent may have been a seeker, a teacher, a traveler or a person of strong beliefs. Your IC falls in Gemini, so your roots may be full of chatter and siblings and short trips in a crowded car. In private you need conversation and variety to balance your big public dreams.',
+    'With Sagittarius at the top, ambition is tied to meaning. You want work that teaches you something and lets you share it widely. One parent may have been a seeker, a teacher, a traveler or a person of strong beliefs. Your IC falls in Gemini, so your roots may be full of chatter and siblings and short trips in a crowded car. In private you need conversation and variety to balance your big public dreams.',
   ],
   quote: 'A Sagittarius Midheaven aims its career like an arrow at the farthest target in sight.',
   best: {
@@ -28,13 +28,13 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
       money: 'Generous, lucky with growth, and willing to bet on big ideas.',
     },
     love: [
-      'In love, a Sagittarius Midheaven needs a partner who is also a fellow traveler. You want someone who gets excited about your plan to work abroad or go back to school at forty, and who might pack a bag and come along. A partner who fears change will start to feel like an anchor dragging on the sea floor.',
-      'Your Gemini IC means home life needs talk and variety. You enjoy a partner who is funny and curious and full of stories, someone who keeps the conversation going over breakfast. A home with board games on the shelf and friends dropping by suits you far better than a silent one.',
-      'Career and love fit best when you share a philosophy. You do well with a partner whose values match yours, even if your daily lives look very different. Give each other room to grow, and the bond stays fresh for years, like a long road trip where you never run out of things to say.',
+      'A Sagittarius Midheaven looks for a partner who is also a fellow traveler. You want someone who gets excited about your plan to work abroad or go back to school at forty, and who might pack a bag and come along. A partner who fears change will start to feel like an anchor dragging on the sea floor.',
+      'Home, with Gemini on the IC, runs on talk and variety. You enjoy a partner who is funny and curious and full of stories, someone who keeps the conversation going over breakfast. A home with board games on the shelf and friends dropping by suits you far better than a silent one.',
+      'The pairing works best when you share a philosophy. You do well with a partner whose values match yours, even if your daily lives look very different. Give each other room to grow, and the bond stays fresh for years, like a long road trip where you never run out of things to say.',
     ],
     career: [
-      'Sagittarius Midheavens thrive in work tied to learning, travel, belief or big ideas. University teaching, publishing, writing, journalism, law and the courts fit well. So do travel, tourism, airlines, foreign trade, translation, religion, coaching, public speaking, outdoor guiding and sports. Many people with this placement work abroad or with people from many cultures.',
-      'You do best where there is room to grow and explore. A role that lets you travel and share your knowledge keeps you inspired. Strict, small, routine jobs tend to feel like a cage, so look for paths with open horizons and bosses who reward fresh thinking.',
+      'The best fits for a Sagittarius Midheaven involve learning, travel, belief or big ideas. University teaching, publishing, writing, journalism, law and the courts fit well. So do travel, tourism, airlines, foreign trade, translation, religion, coaching, public speaking, outdoor guiding and sports. Many people with this placement work abroad or with people from many cultures.',
+      'Room to grow and explore keeps you going. A role that lets you travel and share your knowledge keeps you inspired. Strict, small, routine jobs tend to feel like a cage, so look for paths with open horizons and bosses who reward fresh thinking.',
     ],
     money: [
       'Income for a Sagittarius Midheaven often comes with growth and good fortune. Jupiter brings chances, and you are willing to take them. You may earn through teaching, writing, travel or deals across borders, and one lucky meeting on a train can turn into years of work.',
@@ -91,7 +91,7 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Sagittarius Midheaven mean?',
-      a: 'It means Sagittarius was at the top of your chart when you were born. Your career and public image center on learning, travel, belief and big ideas. You are often seen as honest, adventurous and inspiring, and you do best in work that lets you grow, explore and teach what you know.',
+      a: 'The archer at the top of your chart points your career toward learning, travel, belief and big ideas. Many people see you as honest, adventurous and inspiring. Work that lets you grow, explore and teach what you know tends to suit you, and your path often bends toward other places or cultures.',
     },
     {
       q: 'What jobs suit a Sagittarius Midheaven?',
@@ -99,7 +99,7 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Gemini IC mean?',
-      a: 'A Gemini IC sits opposite a Sagittarius Midheaven. Your roots may include a busy, talkative home, siblings, books or frequent short moves. In private you need conversation, variety and mental play. That curious base balances the big, far reaching public life of Sagittarius.',
+      a: 'With Sagittarius above, Gemini sits at the base of your chart. Your roots may include a busy, talkative home, siblings, books or frequent short moves. In private you need conversation, variety and mental play. That curious base balances the big, far reaching public life of Sagittarius.',
     },
     {
       q: 'Is a Sagittarius Midheaven lucky?',

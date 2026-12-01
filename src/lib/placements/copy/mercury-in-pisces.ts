@@ -41,7 +41,7 @@ export const MERCURY_IN_PISCES: PlacementCopy = {
       'It is generous, often to a fault, and loves helping people in need. At its best, it builds a simple system, like automatic savings and a set giving budget, so its kindness never leaves it short at the end of the month.',
     ],
     feelings: [
-      'Inside, Mercury in Pisces feels thoughts like weather. A piece of music can change its whole mood. A beautiful sentence can move it to tears. It lives in a rich inner world of images and dreams, and that world is often more vivid than the one outside.',
+      'Thoughts move through Mercury in Pisces like weather. A piece of music can change its whole mood. A beautiful sentence can move it to tears. It lives in a rich inner world of images and dreams, and that world is often more vivid than the one outside.',
       'It feels most at peace near water or lost in a creative project. In those moments the mind goes still and something deeper flows through. It feels connected to everything, and that feeling is a source of real wisdom. A long swim or a rainy afternoon with a sketchbook can reset its whole week.',
     ],
     actions: [
@@ -73,11 +73,11 @@ export const MERCURY_IN_PISCES: PlacementCopy = {
       'Automatic payments and a simple monthly check in bring clarity. A trusted friend or advisor who handles numbers well can help it see the full picture. Kindness with money works best with a clear limit. Helping others is beautiful, and it works best when your own rent is covered first.',
     ],
     feelings: [
-      "Inside, the strained side feels like being lost at sea. Thoughts drift and it becomes hard to tell what is real. It may soak up other people's anxiety and feel it as its own. Escapes like endless scrolling or a few too many drinks can tempt it.",
+      "Stress feels like being lost at sea for this placement. Thoughts drift and it becomes hard to tell what is real. It may soak up other people's anxiety and feel it as its own. Escapes like endless scrolling or a few too many drinks can tempt it.",
       'Grounding helps. Time in nature or a warm shower brings it back to the body. Writing in a journal turns the fog into words. A calm routine is a lighthouse for this mind. Even washing dishes slowly, feeling the warm water, can pull the mind back to the present.',
     ],
     actions: [
-      'In action, a strained Pisces Mercury may drift. It plans to start the project tomorrow, then the next day. It may say yes to things it has no time for, then vanish when the day arrives. Friends may start to doubt its plans, even though its heart was fully in them when it said yes.',
+      'A stressed Pisces Mercury may drift. It plans to start the project tomorrow, then the next day. It may say yes to things it has no time for, then vanish when the day arrives. Friends may start to doubt its plans, even though its heart was fully in them when it said yes.',
       'Small, clear steps help. Pick one task, set a timer for fifteen minutes and begin. Tell a friend what you plan to do. Gentle accountability turns dreams into finished work. Fifteen minutes often turns into an hour once the creative current starts to flow, and each finished piece builds trust in your own word.',
     ],
   },

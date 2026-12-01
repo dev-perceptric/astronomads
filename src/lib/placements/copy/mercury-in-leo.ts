@@ -11,7 +11,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
     strained: ['drama', 'hogging the floor', 'pride in arguments', 'hurt by criticism', 'exaggeration', 'needing to be right', 'bossy tone', 'showing off'],
   },
   description: [
-    'Mercury describes the mind at work. It covers how you think, what you notice first and how you put a thought into words, whether in a toast at a wedding or a reply to your landlord. It also shows how you learn and how you make up your mind. Because Mercury hugs the Sun, it falls in your Sun sign or in one of the two signs that border it.',
+    'Mercury describes the mind at work. It covers what you notice first and how you put a thought into words, whether in a toast at a wedding or a reply to your landlord. It also shows how you learn and how you make up your mind. Because Mercury hugs the Sun, it falls in your Sun sign or in one of the two signs that border it.',
     'Leo is a fire sign of the fixed mode, ruled by the Sun. It is the sign of the heart and of creative self expression. Leo wants to be seen and to shine, and it gives warmth in return. Like the lion, it carries itself with dignity and guards its pride, both the family kind and the personal kind. Its fire burns steady instead of flickering.',
     'With Mercury in Leo, the mind gets a stage. Thoughts want an audience, and words come out with color and feeling. Mercury has no rulership or exaltation in Leo, so it acts as a guest and takes on the lion\'s warm, dramatic style. In practice, this is the person who turns a dull meeting update into a story with a twist at the end, and who stands by their ideas with real loyalty.',
   ],
@@ -41,7 +41,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
       'It likes spending on quality and on others, and it can be very generous. At its best it plans for that generosity, setting aside money for gifts and celebrations so it can give freely without stress later on. A party fund in its budget is a smart idea, never a silly one.',
     ],
     feelings: [
-      'Inside, Mercury in Leo feels thoughts with its heart. Ideas excite it like a crush. When a project inspires it, it can work late with real joy. It feels best when its mind is creating something that others will see and enjoy, from a song to a slideshow.',
+      'Mercury in Leo feels thoughts with its heart. Ideas excite it like a crush. When a project inspires it, it can work late with real joy. It feels best when its mind is creating something that others will see and enjoy, from a song to a slideshow.',
       'Praise feeds this mind. A kind word about its writing or a thank you after a talk can carry it for days. It feels proud of its ideas and takes pleasure in expressing them well, with good timing and just the right phrase to make people smile.',
     ],
     actions: [
@@ -60,7 +60,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
       money: 'Spending to impress and promises bigger than the budget.',
     },
     love: [
-      'In love, a strained Leo Mercury can make arguments into performances. Voices rise, words get dramatic and old hurts are retold with flair. It may need to win, even over small things like how to load the dishwasher. If it feels ignored, it may sulk loudly until someone notices.',
+      'In love, a strained Leo Mercury can make arguments into performances. Voices rise and old hurts are retold with flair. It may need to win, even over small things like how to load the dishwasher. If it feels ignored, it may sulk loudly until someone notices.',
       "What helps most is lowering the stage lights. Speaking softly and saying 'you might be right' can end a fight faster than any clever line. Asking a partner how they see the problem also helps a great deal. A partner who feels heard will usually return the favor.",
     ],
     career: [
@@ -68,11 +68,11 @@ export const MERCURY_IN_LEO: PlacementCopy = {
       'Asking for feedback before it is given can soften the blow, since it puts this mind in charge of the process. Sharing credit generously also pays off: the more a Leo Mercury praises others, the more others want to praise it back. A team that feels seen will carry its ideas further than it could alone.',
     ],
     money: [
-      'With money, the strained side spends to impress. It may pick up the whole bill at dinner when the account is low, or promise a gift far beyond its budget. Keeping up appearances can drain savings bit by bit, and the stress shows up later.',
+      'Money gets spent to impress when this placement feels shaky. It may pick up the whole bill at dinner when the account is low, or promise a gift far beyond its budget. Keeping up appearances can drain savings bit by bit, and the stress shows up later.',
       'A budget with a fun line built in lets it be generous without regret. It also helps to remember that people love its company far more than its spending. Its real gift is warmth, and warmth is free. Friends remember the laugh at the table, never the price of the wine.',
     ],
     feelings: [
-      'Inside, the strained side feels like being overlooked. When nobody notices its work or laughs at its jokes, this mind can feel small and unloved. It may then push harder for attention, which can backfire and leave it feeling even more alone.',
+      'The deepest fear on the strained side is being overlooked. When nobody notices its work or laughs at its jokes, this mind can feel small and unloved. It may then push harder for attention, which can backfire and leave it feeling even more alone.',
       'Self praise can help here. Keeping a private list of wins and rereading kind messages fills the tank from the inside. Then it needs less applause from others to feel good, and its natural warmth flows more freely.',
     ],
     actions: [
@@ -101,7 +101,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
     },
     {
       q: 'What is Mercury in Leo like in love?',
-      a: "Affectionate and generous with praise. People with this placement say 'I love you' often, plan fun dates and brag about their partners. They need to hear appreciation back. Arguments can get dramatic, yet they forgive warmly once they feel respected and heard.",
+      a: "Affectionate and generous with praise. People with this placement say 'I love you' often and brag about their partners. They need to hear appreciation back. Arguments can get dramatic, yet they forgive warmly once they feel respected and heard.",
     },
     {
       q: 'What jobs suit Mercury in Leo?',

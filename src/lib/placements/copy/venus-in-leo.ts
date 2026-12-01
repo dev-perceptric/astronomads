@@ -41,11 +41,11 @@ export const VENUS_IN_LEO: PlacementCopy = {
       "It often earns well in careers that let it shine, and its warmth draws offers and clients its way. Saving works best when there is a fun goal attached, like a big trip or a party to mark a milestone birthday. A budget with room for both treats and goals keeps it happy and secure, without the guilt of a hard limit it will break in a week.",
     ],
     feelings: [
-      "Inside, Venus in Leo feels love as a fire in the chest. It loves with its whole heart, and it is happiest while affection is flowing both ways. A compliment can make its whole day, and a kind word from someone it looks up to can stay with it for years, like a coin kept in a pocket.",
+      "Venus in Leo carries love like a fire in the chest. It loves with its whole heart, and it is happiest while affection is flowing both ways. A compliment can make its whole day, and a kind word from someone it looks up to can stay with it for years, like a coin kept in a pocket.",
       "This Venus also carries a soft fear that it might be ordinary. That fear is the reason praise means so much. When it feels appreciated, it relaxes into a deep, playful warmth that lights up everyone near it. A partner who sees the real person behind the shine gives it the safety it needs to open all the way.",
     ],
     actions: [
-      "In action, Venus in Leo makes things feel special. It books the weekend away, wraps the gift with ribbon it chose for the color and turns a plain birthday into a week of small treats. It shows love through visible gestures that make the other person feel celebrated in front of the world.",
+      "Venus in Leo has a habit of making things feel special. It books the weekend away, wraps the gift with ribbon it chose for the color and turns a plain birthday into a week of small treats. It shows love through visible gestures that make the other person feel celebrated in front of the world.",
       "It is also brave in love. It says how it feels, first and plainly, and it stands up for its partner when others are unkind. Its loyalty is active, backed by time and effort and a lot of heart. When someone it loves is down, it arrives with takeout, a funny film and a plan for the weekend.",
     ],
   },
@@ -84,7 +84,7 @@ export const VENUS_IN_LEO: PlacementCopy = {
     "Venus in Leo grows when it learns that it deserves love on ordinary days. It deserves love on a Tuesday in sweatpants as much as on a Saturday in its best outfit. Letting a partner see it without the costume, tired and unsure, builds a kind of trust that no grand gesture can buy.",
     "Handing over the stage is another lesson. Throwing a party for a friend's promotion, asking a partner to tell the story at dinner, or simply listening for a full evening shows the true generosity of this sign. A sun that lights up others shines even brighter for it.",
     "This Venus also grows by finding a pride that belongs to it alone. Creative work, a sport or a goal it reaches by itself gives it a sense of worth that holds steady whether people clap or stay silent. With that in place, love can be a joy to share instead of a test to pass every week.",
-    "Finally, Venus in Leo does well to keep romance alive on purpose. A standing date night, a note in a lunch bag and kind words said in front of friends keep the fire burning. When both partners feel celebrated, this Venus gives the kind of loyal, playful love that people tell stories about for years.",
+    "Romance, for Venus in Leo, is worth keeping alive on purpose. A standing date night, a note in a lunch bag and kind words said in front of friends keep the fire burning. When both partners feel celebrated, this Venus gives the kind of loyal, playful love that people tell stories about for years.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const VENUS_IN_LEO: PlacementCopy = {
     },
     {
       q: 'What is Venus in Leo like with different Sun signs?',
-      a: "Venus never strays far from the Sun. With Venus in Leo, your Sun is in Gemini, Cancer, Leo, Virgo or Libra. A Leo Sun makes the whole nature bold and warm. A Virgo Sun adds modesty and care to the showy heart, and a Cancer Sun brings softness and a love of home under the sparkle.",
+      a: "Venus never strays far from the Sun. With Venus in Leo, your Sun is in Gemini, Cancer, Leo, Virgo or Libra. Sun and Venus both in Leo turn up the warmth and the boldness. A Virgo Sun adds modesty and care to the showy heart, and a Cancer Sun brings softness and a love of home under the sparkle.",
     },
   ],
 };

@@ -13,7 +13,7 @@ export const LILITH_IN_TAURUS: PlacementCopy = {
   description: [
     "Lilith, often called the Black Moon, is a point worked out by math. Picture the Moon's path around Earth as a slightly stretched loop. The spot where the Moon swings farthest away is the apogee, and that empty spot is Lilith. In a chart it stands for what was cast out: desires you were told to hide, the anger of being managed, and the core you refuse to surrender. It is raw and honest, and it rarely follows the house rules.",
     'Taurus is the second sign, an earth sign of the fixed mode, ruled by Venus. It is late spring, when the fields are thick and green and nothing wants to hurry. Taurus deals in the five senses, money, possessions, food, rest and the worth you feel in your own skin. It builds slowly and holds on. It trusts what it can touch and taste far more than what it is told.',
-    'When Lilith sits in Taurus, the exiled part of you is pleasure itself, along with your claim to own things. You may have grown up where money was tight and wanting was risky, or where bodies were judged at every meal. Perhaps a parent counted your snacks or teased your shape. The wild Taurus self went into hiding, yet it kept its appetite. Owned, this Lilith gives deep self worth and a sensual, grounded calm. Denied, it swings between going without and grabbing too much.',
+    'When Lilith sits in Taurus, what got banished is pleasure itself, along with your claim to own things. You may have grown up where money was tight and wanting was risky, or where bodies were judged at every meal. Perhaps a parent counted your snacks or teased your shape. The wild Taurus self went into hiding, yet it kept its appetite. Owned, this Lilith gives deep self worth and a sensual, grounded calm. Denied, it swings between going without and grabbing too much.',
   ],
   quote: 'Lilith in Taurus moves when it is ready, and never a minute sooner.',
   best: {
@@ -51,7 +51,7 @@ export const LILITH_IN_TAURUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Lilith in Taurus gets stuck between hunger and shame. It may deny itself for weeks, skipping meals, refusing to buy anything nice, pushing the body past tired. Then the dam breaks: a binge, a spending spree, a weekend in bed with the curtains shut. Afterward comes guilt, and the cycle starts again.',
+      'The reversed card shows Lilith in Taurus stuck between hunger and shame. It may deny itself for weeks, skipping meals, refusing to buy anything nice, pushing the body past tired. Then the dam breaks: a binge, a spending spree, a weekend in bed with the curtains shut. Afterward comes guilt, and the cycle starts again.',
       'This side can also turn possessive. When the wild Taurus self feels that nothing is truly its own, it grips hard. It may cling to a partner, a house, a job or a grudge long after it has stopped serving anyone. Change feels like theft. Being rushed feels like an attack, so it digs in its heels and waits for the pressure to pass.',
     ],
     lines: {

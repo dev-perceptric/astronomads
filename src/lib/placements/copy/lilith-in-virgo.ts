@@ -51,7 +51,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Lilith in Virgo turns its sharp eye inward and finds endless flaws. Nothing is ever clean enough or fit enough. The inner critic talks all day: you should have done better, you look wrong, you ate too much. This voice often began with a parent or a strict school, and now it runs on its own like an app nobody can close.',
+      'Stressed and scared, Lilith in Virgo turns its sharp eye inward and finds endless flaws. Nothing is ever clean enough or fit enough. The inner critic talks all day: you should have done better, you look wrong, you ate too much. This voice often began with a parent or a strict school, and now it runs on its own like an app nobody can close.',
       'This side can also control through rules. It may insist on one right way to load the dishwasher, fold towels or plan a trip. Underneath is fear: if things fall apart, it will be blamed. Some people with this placement become martyrs, doing everything for everyone and silently resenting each task they take on.',
     ],
     lines: {
@@ -76,12 +76,12 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
       'Gentle body work helps. Yoga, a massage, a long bath with no phone. Speak to your body kindly, out loud if needed. If health worry takes over, a doctor visit can settle the facts, and a therapist can help with the fear behind them. Worry eases when it is shared with someone trained to hold it, and the body calms when the mind does.',
     ],
     actions: [
-      'Under pressure, this Lilith may clean compulsively, make endless lists, or follow strict food or exercise rules. It may also do the opposite and let everything fall apart, then feel ashamed of the mess. Both swings come from the same belief that you must be perfect or you are worthless.',
+      'Stress sends this Lilith into overdrive. It may clean compulsively, make endless lists, or follow strict food or exercise rules. It may also do the opposite and let everything fall apart, then feel ashamed of the mess. Both swings come from the same belief that you must be perfect or you are worthless.',
       'Pick one area to let be imperfect on purpose. A messy drawer, a meal that is just okay, a draft sent without a third check. Notice that the world keeps turning. Each small act of letting go loosens the grip of the old rules, and life starts to feel roomier.',
     ],
   },
   growth: [
-    'The first step for Lilith in Virgo is to catch the inner critic in the act. When you hear it, write down what it says. Then write a reply as if you were talking to a good friend who made the same mistake. Over time, the kind voice gets louder and the harsh one runs out of breath.',
+    'Catch the inner critic in the act. When you hear it, write down what it says. Then write a reply as if you were talking to a good friend who made the same mistake. Over time, the kind voice gets louder and the harsh one runs out of breath.',
     'Next, reclaim your body as your own. Move it for pleasure instead of punishment. Eat what feels good instead of only what the rules allow. If old shame about sex or bodies runs deep, a body positive therapist or a good book on the subject can help you rewrite those rules.',
     'Set limits on service. Choose who you help and how much. Saying no to one request each week trains the Virgo Lilith that its time belongs to it. The help you do give will feel lighter and more loving, and the people you help will feel the difference. Resentment fades once giving is a choice again.',
     'Last, honor your craft. Pick one skill you love and give it real time: baking bread, sewing, coding, gardening. Mastery done for joy instead of fear is where this Lilith becomes truly free, a maiden who belongs to herself and to her own good work. Let the work be play sometimes, and let it be unfinished when you want to stop.',
@@ -93,7 +93,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Virgo mean in love?',
-      a: 'In love, it shows devotion through practical care and a sensual side that runs deeper than its tidy surface. Under strain it may criticize, hold back desire, or give too much and resent it. Letting a partner see your imperfect side, and asking plainly for what you want, brings this placement to life.',
+      a: 'Expect devotion through practical care and a sensual side that runs deeper than its tidy surface. Under strain it may criticize, hold back desire, or give too much and resent it. Letting a partner see your imperfect side, and asking plainly for what you want, brings this placement to life.',
     },
     {
       q: 'Is Lilith in Virgo a perfectionist?',

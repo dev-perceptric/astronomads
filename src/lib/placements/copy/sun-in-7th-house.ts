@@ -62,6 +62,7 @@ export const SUN_IN_7TH_HOUSE: PlacementCopy = {
     love: [
       "In love, strain can show as giving up too much. You may agree to things you dislike to keep the peace, or wait for your partner to decide everything. Some people with this Sun attract partners who are bossy or self centered, people who mirror a part of themselves they have yet to own.",
       "The way back is building a full life outside the relationship. Keep your own friends, hobbies and goals. Say what you want, even in small things like where to eat. The best partnerships are made of two whole people.",
+      "Breakups can hit this Sun especially hard, since a relationship so often feels like the center of the self. Give yourself a full season to grieve before the next first date. Spend that time finding out what you like when nobody else is choosing: the music in the car, the paint color, the Saturday plan.",
     ],
     career: [
       "At work, a stressed 7th house Sun may struggle to make decisions alone. You might wait for a boss to approve every move, or let a rival get under your skin. Open conflict can feel very uncomfortable, so you may avoid it until it explodes.",

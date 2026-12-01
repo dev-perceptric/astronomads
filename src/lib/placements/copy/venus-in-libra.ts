@@ -105,7 +105,7 @@ export const VENUS_IN_LIBRA: PlacementCopy = {
     },
     {
       q: 'What does my Sun sign add to Venus in Libra?',
-      a: "Venus stays within about two signs of the Sun, so Venus in Libra comes with a Sun in Leo, Virgo, Libra, Scorpio or Sagittarius. A Libra Sun makes the whole nature gracious and partner minded. A Scorpio Sun adds depth and intensity to the charm, while a Sagittarius Sun brings honesty and a love of freedom.",
+      a: "Venus stays within about two signs of the Sun, so Venus in Libra comes with a Sun in Leo, Virgo, Libra, Scorpio or Sagittarius. When the Sun is also in Libra, grace and a partner first outlook color everything. A Scorpio Sun adds depth and intensity to the charm, while a Sagittarius Sun brings honesty and a love of freedom.",
     },
     {
       q: 'Who is Venus in Libra compatible with?',

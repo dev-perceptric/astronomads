@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const VENUS_IN_SAGITTARIUS: PlacementCopy = {
   point: 'venus',
   sign: 'sagittarius',
-  essence: 'A free, funny and honest heart that wants love to feel like an adventure, with a partner who is also a fellow traveler.',
+  essence: 'A free, funny and honest heart that wants love to feel like an adventure, with a partner who doubles as a fellow traveler.',
   intro:
     "Venus in Sagittarius falls in love on the road. Maybe it is a stranger on a night train, a classmate in a pottery course or the person who laughs at the same terrible pun. People with this placement want romance with room to roam. They are generous and honest to a fault, and they would rather hear a hard truth than a pretty lie. The right partner for them is part lover, part travel buddy, part sparring partner in a late night debate. Fences make this heart restless. Open skies make it stay.",
   keywords: {
@@ -37,7 +37,7 @@ export const VENUS_IN_SAGITTARIUS: PlacementCopy = {
       "At work, it brings enthusiasm and a big picture view. It inspires a team with its vision and its humor. It does best with freedom to work its own way, flexible hours and a mission it believes in. A boss who trusts it and gives it room to explore brings out its very best.",
     ],
     money: [
-      "Money and Venus in Sagittarius share an easy, hopeful bond. It often feels lucky with money, and it tends to trust that things will work out. Opportunities can come through travel, teaching, publishing or connections abroad. It is generous, quick to pick up a tab or lend to a friend in need.",
+      "Money and Venus in Sagittarius share an easy, hopeful bond. It often feels lucky with money, and it tends to assume the universe will cover any gap. Opportunities can come through travel, teaching, publishing or connections abroad. It is generous, quick to pick up a tab or lend to a friend in need.",
       "Its money goes toward experiences more than things. Flights, festivals, courses, books and gear for the outdoors are where its spending tends to land. A savings fund labeled for a big trip or a year of study keeps it motivated, because saving for freedom feels worthwhile to this Venus.",
     ],
     feelings: [
@@ -105,11 +105,11 @@ export const VENUS_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'Which Sun signs come with Venus in Sagittarius?',
-      a: "Venus stays within two signs of the Sun, so Venus in Sagittarius comes with a Sun in Libra, Scorpio, Sagittarius, Capricorn or Aquarius. A Sagittarius Sun makes the whole nature free and adventurous. A Capricorn Sun adds ambition and staying power, while a Scorpio Sun brings depth and intensity to the open heart.",
+      a: "Look one or two signs to either side. Venus and the Sun travel close together, so a Sagittarius Venus belongs with a Libra, Scorpio, Sagittarius, Capricorn or Aquarius Sun. With a Capricorn Sun, the wandering heart gains ambition and staying power. A Scorpio Sun gives it depth and a private side. With both in Sagittarius, the whole personality is free, frank and ready to go.",
     },
     {
       q: 'Who is Venus in Sagittarius compatible with?',
-      a: "Fire placements in Aries and Leo match its enthusiasm, and air placements in Libra and Aquarius share its love of ideas and freedom. Gemini, its opposite, often brings a playful pull and lots of talk. A partner's Mars and Moon matter too, so compare both charts in our compatibility tool for a fuller picture.",
+      a: "Aries and Leo placements keep up with its pace, and a partner with Venus or Mars in Libra or Aquarius will happily debate it until dawn. Gemini sits opposite, which often means a playful pull and endless talk. A partner's Mars and Moon count as much as their Venus, so compare both charts in our compatibility tool.",
     },
   ],
 };

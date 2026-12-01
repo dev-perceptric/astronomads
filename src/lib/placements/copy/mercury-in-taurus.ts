@@ -11,7 +11,7 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
     strained: ['stubborn views', 'slow to adapt', 'tuning people out', 'procrastination', 'stuck routines', 'silent resistance', 'closed mind', 'comfort over curiosity'],
   },
   description: [
-    'Mercury governs the working mind: the way you notice, sort and share information. It is at play when you read a lease, explain a recipe, answer a message or choose between two job offers. Think of it as your inner translator, turning raw experience into words and plans. Because Mercury never strays far from the Sun, your Mercury sign is either your Sun sign or a close neighbor.',
+    'Mercury governs the working mind: the way you notice and share information. It is at play when you read a lease, explain a recipe, answer a message or choose between two job offers. Think of it as your inner translator, turning raw experience into words and plans. Because Mercury never strays far from the Sun, your Mercury sign is either your Sun sign or a close neighbor.',
     'Taurus is an earth sign of the fixed mode, ruled by Venus. It is the sign of the body, the senses and things that last. Taurus trusts what it can see, hold and taste. It builds slowly and keeps what it builds. Where other signs chase the new, Taurus asks whether the old way still works, and very often the answer is yes.',
     'Mercury in Taurus slows the quick planet down to a walking pace. That sounds like a loss, yet it gives depth and staying power. Mercury has no rulership or exaltation here, so it borrows the Taurus manner as a guest. Thoughts become solid and useful. Opinions form slowly and then hold firm. In practice, this is the friend who says little in the meeting, then offers the one plan that works because it fits the budget and the calendar.',
   ],
@@ -19,7 +19,7 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
   best: {
     overview: [
       'When this placement is working well, it brings calm to any conversation. It speaks in a measured way and rarely raises its voice. People find its steady tone soothing, like a warm drink on a cold day. It listens all the way to the end of your sentence, which is rarer than it should be, and it answers with care instead of a stock reply.',
-      'Mercury in Taurus learns slowly and remembers forever. It may take an extra week to get the hang of a new skill, yet once the skill lands, it sticks for decades. It favors repetition, real examples and learning with the hands. Show it how to bake bread or set up a spreadsheet and it will master the task through practice long before it cares about the theory.',
+      'Mercury in Taurus learns slowly and remembers forever. It may take an extra week to get the hang of a new skill, yet once the skill lands, it sticks for decades. It favors repetition and learning with the hands. Show it how to bake bread or set up a spreadsheet and it will master the task through practice long before it cares about the theory.',
       'This mind also has strong common sense. It spots the plan that looks great on paper and falls apart in real life. It asks practical questions. How much will it cost? Who will do the work each week? Where will it all go? What happens in winter? Those questions can sound dull at first, yet they save groups from costly mistakes again and again.',
     ],
     lines: {
@@ -41,11 +41,11 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
       'It also explains money well to others. Friends ask it how to start saving or which bank account to open, and it gives plain, sensible advice. It thinks in long term growth, such as an index fund left alone for twenty years or a skill that will earn for decades. Patience is its secret weapon.',
     ],
     feelings: [
-      'Inside, Mercury in Taurus feels best when the mind is calm and the body is comfortable. A cozy chair and a slow afternoon with a book can feel like a small holiday. It thinks clearly when it is unhurried, and it trusts the thoughts that arrive slowly more than the ones that flash by and vanish.',
+      'Mercury in Taurus feels best when the mind is calm and the body is comfortable. A cozy chair and a slow afternoon with a book can feel like a small holiday. It thinks clearly when it is unhurried, and it trusts the thoughts that arrive slowly more than the ones that flash by and vanish.',
       "This mind takes real pleasure in knowing something well. Being the person who knows every step of a family recipe or the full history of a neighborhood brings a deep, settled pride. It feels most at ease when that knowledge is useful to someone it cares about, like a friend asking for the secret to its soup.",
     ],
     actions: [
-      'In action, Mercury in Taurus follows through. It may take a while to agree to something, yet once it says yes, the job gets done. It works at a steady pace and finishes what it starts. It also keeps good habits, like reading a little every night or practicing an instrument at the same hour each day.',
+      'Once it commits, Mercury in Taurus follows through. It may take a while to agree to something, yet once it says yes, the job gets done. It works at a steady pace and finishes what it starts. It also keeps good habits, like reading a little every night or practicing an instrument at the same hour each day.',
       'It builds trust through consistency. Coworkers know its reports will arrive on time. Friends know its advice will be the same next month as it is today. That reliability makes it the person others lean on when things get shaky, and it rarely lets them down.',
     ],
   },
@@ -68,15 +68,15 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
       "Being seen as set in its ways can hurt its prospects. Learning one new tool each season, with a patient tutorial and plenty of practice time, keeps this mind current without overwhelming it. Its loyalty to what works is valuable, as long as it checks now and then that the thing still works.",
     ],
     money: [
-      'With money, the strained side shows up as habit spending. The same pricey lunch every weekday and the streaming service it forgot about can add up to a real sum. It may also stay with a bank or a phone plan that overcharges simply because switching feels like too much effort.',
+      'Habit spending is where the strained side hits the wallet. The same pricey lunch every weekday and the streaming service it forgot about can add up to a real sum. It may also stay with a bank or a phone plan that overcharges simply because switching feels like too much effort.',
       'Comfort spending can creep in during stress, too: a new throw blanket here, fancy takeout there. A yearly money review, done over a nice meal to make it pleasant, helps it cut what it no longer values and keep what truly brings comfort.',
     ],
     feelings: [
-      'Inside, the strained side feels heavy. Thoughts get stuck in a groove and replay. A worry about rent or a harsh comment from a coworker can sit in the mind like a stone for days. This placement may find it hard to talk about the problem until it has chewed on it alone for a long while.',
+      'A strained Taurus Mercury feels heavy inside. Thoughts get stuck in a groove and replay. A worry about rent or a harsh comment from a coworker can sit in the mind like a stone for days. This placement may find it hard to talk about the problem until it has chewed on it alone for a long while.',
       'Gentle movement helps shift the weight. A walk in a park or an hour in the garden can loosen a stuck thought. So can cooking a slow meal from scratch. Once the body relaxes, the mind follows, and the words come more easily.',
     ],
     actions: [
-      'In action, the strained side procrastinates. It knows the task needs doing, yet it waits for a perfect mood that never arrives. The tax forms sit on the counter for weeks. The difficult email stays in drafts. Inertia becomes the default, and small jobs grow into big ones.',
+      'Procrastination is the strained side in action. It knows the task needs doing, yet it waits for a perfect mood that never arrives. The tax forms sit on the counter for weeks. The difficult email stays in drafts. Inertia becomes the default, and small jobs grow into big ones.',
       'Breaking work into tiny steps helps. Commit to five minutes on the tax forms, then stop if you want. Most of the time, starting is the hardest part, and this steady mind keeps going once it gets rolling. A finished task feels wonderful to a Taurus Mercury.',
     ],
   },

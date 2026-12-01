@@ -89,7 +89,7 @@ export const NEPTUNE_IN_SAGITTARIUS: PlacementCopy = {
   faq: [
     {
       q: 'When was Neptune in Sagittarius?',
-      a: 'Neptune was in Sagittarius from January 1970 to November 1984. Everyone born in that span shares this placement. Because Neptune spends about fourteen years in a sign, it describes a generation\'s shared dreams of travel, faith, freedom and meaning more than one person\'s character.',
+      a: 'Neptune was in Sagittarius from January 1970 to November 1984. Anyone born in those years has it. Because Neptune spends about fourteen years in a sign, it describes a generation\'s shared dreams of travel, faith, freedom and meaning more than one person\'s character.',
     },
     {
       q: 'What does Neptune in Sagittarius mean?',

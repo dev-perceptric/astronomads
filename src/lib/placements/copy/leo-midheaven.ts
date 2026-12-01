@@ -13,7 +13,7 @@ export const LEO_MIDHEAVEN: PlacementCopy = {
   description: [
     'Think of the Midheaven as the summit of your chart. It is the degree of the zodiac that stood at its highest, on the meridian, at the moment you arrived. Astrologers use it to read career, status, public image and the legacy you hope to build. It often carries the influence of the parent who shaped your view of success. The IC lies straight across from it at the lowest point of the chart and describes your roots and inner life.',
     'Leo is a fixed fire sign ruled by the Sun. It is the sign of the heart, of play and pride and loyal love. Leo wants to make something of its own and share it with an audience. With the Sun as the ruler of your Midheaven, the house where your Sun sits shows which part of life most powers your public role, and your Sun sign becomes even more central to your career than it is for most people.',
-    'When Leo crowns the chart, you want a career that lets you shine as yourself. You may become the face of a company, the voice of a brand or the leader people rally around. A parent may have cheered your every step, or you may have longed for a spotlight that never came at home. Your IC falls in Aquarius, so your roots may feel a little unusual or cool. In private you need freedom and friends, even while the public sees a warm star.',
+    'When Leo crowns the chart, you want a career that lets you shine as yourself. You may become the face of a company, the voice of a brand or the leader people rally around. Maybe a parent cheered your every step, or you may have longed for a spotlight that never came at home. Your IC falls in Aquarius, so your roots may feel a little unusual or cool. In private you need freedom and friends, even while the public sees a warm star.',
   ],
   quote: 'A Leo Midheaven does its best work with its heart on display and its name signed at the bottom.',
   best: {
@@ -28,8 +28,8 @@ export const LEO_MIDHEAVEN: PlacementCopy = {
       money: 'Earns through visibility, spends with style, and invests in looking the part.',
     },
     love: [
-      'In love, a Leo Midheaven needs a partner who is proud of what you do. Coming home to someone who asks how the big presentation went, and truly listens to the answer, feels like a standing ovation. You also love to show up for a partner\'s big moments, front row and cheering loudest.',
-      'Your Aquarius IC means you need room to breathe at home. Behind the public glow, you want a partner who is also your friend, who respects your independence and lets you be a little odd in private. A home where friends drop by on a whim suits you far better than one sealed off from the world.',
+      'A Leo Midheaven blooms beside a partner who is proud of what you do. Coming home to someone who asks how the big presentation went, and truly listens to the answer, feels like a standing ovation. You also love to show up for a partner\'s big moments, front row and cheering loudest.',
+      'Home, under your Aquarius IC, needs room to breathe. Behind the public glow, you want a partner who is also your friend, who respects your independence and lets you be a little odd in private. A home where friends drop by on a whim suits you far better than one sealed off from the world.',
       'The best pairing is two people who both shine. You do well with a partner who has a strong sense of self, so neither of you feels like a backup singer. Celebrate each other\'s wins with real noise, and plan date nights that feel like events, such as a concert or a rooftop dinner on a warm evening.',
     ],
     career: [
@@ -42,7 +42,7 @@ export const LEO_MIDHEAVEN: PlacementCopy = {
     ],
     feelings: [
       'Your spirits soar when work is creative and appreciated. A thank you card from a client or a crowd laughing at your joke can carry you for weeks. You need to feel that your effort matters and that real people see it with their own eyes.',
-      'You may carry a deep wish to make a parent proud, or to become the star you once dreamed of being at age eight. That wish can push you to do brave and generous things, especially when you share the spotlight with the people who helped you get there.',
+      'Somewhere inside is a deep wish to make a parent proud, or to become the star you once dreamed of being at age eight. That wish can push you to do brave and generous things, especially when you share the spotlight with the people who helped you get there.',
     ],
     actions: [
       'When a moment calls for someone, you step forward. You volunteer to give the toast, chair the meeting or speak for the team. You bring energy to dull tasks and turn them into small shows, so even inventory day gets a playlist. People follow because your enthusiasm is catching.',
@@ -91,7 +91,7 @@ export const LEO_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Leo Midheaven mean?',
-      a: 'A Leo Midheaven means Leo was at the top of your chart when you were born. Your career and public image center on leadership, creativity and confidence. You are often seen as warm, bold and talented, and you do best in work where you can be seen, credited and proud of what you make.',
+      a: 'A Leo Midheaven puts the sign of the lion at the peak of your chart. Your work life leans toward leadership, creativity and being seen. The public often reads you as warm and bold. You do your best work when you can take credit for it, feel proud of it and share it with an audience, large or small.',
     },
     {
       q: 'What careers are good for a Leo Midheaven?',
@@ -103,7 +103,7 @@ export const LEO_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does an Aquarius IC mean?',
-      a: 'An Aquarius IC sits opposite a Leo Midheaven. Your roots may feel unusual, independent or a little detached, and friends can feel like family. In private you need freedom, space and people who accept your quirks. That cool base balances the warm, bright public image of Leo.',
+      a: 'Aquarius at the base of your chart describes roots that may feel unusual, independent or a little detached. Friends can feel like family to you. In private you need freedom, space and people who accept your quirks, and that cool foundation balances the warm, bright public image a Leo Midheaven brings.',
     },
     {
       q: 'How does my Sun sign affect my Leo Midheaven?',

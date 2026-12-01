@@ -13,12 +13,12 @@ export const LILITH_IN_PISCES: PlacementCopy = {
   description: [
     "Black Moon Lilith is the averaged far point of the Moon's orbit. If the Moon's path is a slightly flattened circle, Lilith sits at its most distant edge, unseen and unlit. In astrology, that empty place stands for the parts of you that drifted out of reach because they were unwelcome: raw longing, anger at being controlled, and the inner truth you refuse to surrender. It moves through all twelve signs in about nine years.",
     'Pisces is the twelfth and last sign, a water sign of the mutable mode, ruled by Jupiter in tradition and by Neptune in modern astrology. It closes the winter, when snow melts and everything runs together. Pisces rules dreams, the unconscious, art, music, faith, compassion, endings and the hidden places where people retreat to heal. Its symbol is two fish tied together, swimming in opposite directions.',
-    'With Lilith in Pisces, the exiled part of you is your softness and your link to the unseen. You may have had dreams or hunches that came true and been told you were making things up. You may have felt every emotion in your home, even the ones nobody named. Some people with this placement learned to escape through fantasy, screens or substances. Owned, this Lilith becomes deep compassion and spiritual strength. Hidden, it drifts, rescues the wrong people or loses itself in the fog.',
+    'In Pisces, Lilith hides your softness and your link to the unseen. You may have had dreams or hunches that came true and been told you were making things up. You may have felt every emotion in your home, even the ones nobody named. Some people with this placement learned to escape through fantasy, screens or substances. Owned, this Lilith becomes deep compassion and spiritual strength. Hidden, it drifts, rescues the wrong people or loses itself in the fog.',
   ],
   quote: 'Lilith in Pisces keeps the door to its dreams open, even when the world says to lock it.',
   best: {
     overview: [
-      'Owned Lilith in Pisces moves through the world like someone who has learned to swim in deep water. It feels everything, and it has stopped drowning in it. People with this placement often have an uncanny sense of what others feel. Owned, they use that gift to comfort, to create and to heal, while keeping their own heart safe.',
+      'Some people learn to swim in deep water. Owned Lilith in Pisces is one of them. It feels everything, and it has stopped drowning in it. People with this placement often have an uncanny sense of what others feel. Owned, they use that gift to comfort, to create and to heal, while keeping their own heart safe.',
       'Creativity flows here. This Lilith paints, writes songs, takes photos, dances, makes films. Its art often touches something people struggle to put into words. When owned, it stops hiding its strange visions and shares them, and others feel less alone because of it. A single song from this person can carry a stranger through a hard winter.',
       'There is a deep spiritual courage too. An owned Pisces Lilith trusts its inner life: dreams, hunches, prayers, the feeling of something larger. It may meditate, keep a dream journal, read tarot or sit in an empty chapel at dusk. It has stopped apologizing for believing in more than the eye can see.',
     ],
@@ -51,7 +51,7 @@ export const LILITH_IN_PISCES: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Lilith in Pisces drifts. It may escape into daydreams, screens, sleep, alcohol or other substances to avoid painful feelings. Boundaries blur. It may feel everyone\'s emotions and lose track of its own. Life can feel foggy, as if it is happening to someone else behind thick glass. Days slide by without a clear shape.',
+      'Overwhelmed, Lilith in Pisces drifts. It may escape into daydreams, screens, sleep, alcohol or other substances to avoid painful feelings. Boundaries blur. It may feel everyone\'s emotions and lose track of its own. Life can feel foggy, as if it is happening to someone else behind thick glass. Days slide by without a clear shape.',
       'This side can also slide into a rescuer or victim role. It may give endlessly to people who take advantage, then feel used and helpless. It may feel that life is unfair and that nothing can change. Underneath is often old shame about being sensitive, and a belief that softness makes it weak.',
     ],
     lines: {
@@ -60,11 +60,11 @@ export const LILITH_IN_PISCES: PlacementCopy = {
       money: 'Money that slips away, lending without limits, and avoiding the numbers.',
     },
     love: [
-      'In love, a strained Pisces Lilith may fall for potential instead of reality, staying with someone because of who they could be. It may try to save a partner from addiction or pain, losing itself in the process. It may also vanish when things get hard, ghosting or retreating into fantasy instead of facing a talk.',
+      'Love goes wrong for this placement when it falls for potential instead of reality, staying with someone because of who they could be. It may try to save a partner from addiction or pain, losing itself in the process. It may also vanish when things get hard, ghosting or retreating into fantasy instead of facing a talk.',
       'Clear eyes are the healing tool. Write down how a partner actually treats you, week by week. Notice the gap between the dream and the facts. Choose someone who meets you in daily life. A therapist or a support group for families of people with addiction can help a great deal if rescuing has become a pattern.',
     ],
     career: [
-      "At work, this side may soak up everyone's stress and burn out. It may drift between jobs without a clear direction, or stay in a role that drains it because it fears letting people down. It can be taken advantage of, working extra hours for no pay because saying no feels cruel.",
+      "Jobs can drain this side fast. It may soak up everyone's stress and burn out. It may drift between jobs without a clear direction, or stay in a role that drains it because it fears letting people down. It can be taken advantage of, working extra hours for no pay because saying no feels cruel.",
       'Build walls with doors in them. Set clear work hours and turn off notifications after. Pick one direction for the next year and take small steps toward it. Remember that a no to one task is a yes to your health, and your health is what lets you keep helping anyone at all.',
     ],
     money: [
@@ -72,16 +72,16 @@ export const LILITH_IN_PISCES: PlacementCopy = {
       'Open one bill a day. Set up automatic payments so the basics get covered. Ask a trusted friend to sit with you while you look at the numbers. Small, kind steps bring money out of the fog without overwhelming the gentle Pisces nervous system. Light a candle and play soft music while you do it, if that helps the task feel kinder.',
     ],
     feelings: [
-      "From the inside, strained Pisces Lilith feels like being lost at sea. There may be sadness with no clear cause, a sense of being swamped by the world's pain, or numbness after too much feeling. Shame says you are too fragile for this life, and that voice can be very loud at night.",
+      "This side can feel like being lost at sea. There may be sadness with no clear cause, a sense of being swamped by the world's pain, or numbness after too much feeling. Shame says you are too fragile for this life, and that voice can be very loud at night.",
       'You are far from too fragile. You simply need more rest and more protection than some people. Time alone by water, a calm room, music, prayer or a good cry can help. If sadness lasts for weeks, please reach out to a doctor or therapist, since support is a form of care.',
     ],
     actions: [
-      'Under pressure, this Lilith may disappear: canceling plans, sleeping all day, ignoring calls, numbing out with another episode or another drink. It may also act as a martyr, sacrificing its needs so loudly that others feel guilty and confused about what it really wants. Both moves are cries for care that never get said out loud. Saying them is the brave part.',
+      'When life gets loud, this Lilith may disappear: canceling plans, sleeping all day, ignoring calls, numbing out with another episode or another drink. It may also act as a martyr, sacrificing its needs so loudly that others feel guilty and confused about what it really wants. Both moves are cries for care that never get said out loud. Saying them is the brave part.',
       'Choose one small grounding act each day: a walk, a meal cooked from scratch, a shower with the lights on, a call to a friend. Small acts on solid ground bring you back to shore. Over time, the shore starts to feel like a place you want to be. The sea will still be there when you return to it.',
     ],
   },
   growth: [
-    'The first step for Lilith in Pisces is honoring your sensitivity as a strength. Your ability to feel deeply is rare and valuable. Stop apologizing for tears. Find people and places that welcome your softness, and step back from those that mock it. You deserve rooms where you can exhale.',
+    'Your sensitivity is a strength, so treat it like one. Your ability to feel deeply is rare and valuable. Stop apologizing for tears. Find people and places that welcome your softness, and step back from those that mock it. You deserve rooms where you can exhale.',
     "Next, build gentle boundaries. Decide how much time and energy you can give each week, and protect the rest. Practice the sentence 'I care about you, and this is as much as I can give today.' Boundaries let you keep giving without disappearing, and they make your kindness last. Love with limits is still love.",
     'Give your inner world a daily home. Keep a dream journal by the bed. Make art with no goal. Meditate, pray or sit by water. When your spiritual and creative needs are fed on purpose, you feel less pull to escape in ways that hurt you later. Your inner world is a place to visit with care, and to return from refreshed.',
     'Last, stay grounded in your body. Eat regular meals, sleep at set times, move every day. Water needs a riverbank to flow well. With a steady base under you, your dreams can turn into art you finish, healing you can offer, and love that holds up on an ordinary Tuesday.',
@@ -89,7 +89,7 @@ export const LILITH_IN_PISCES: PlacementCopy = {
   faq: [
     {
       q: 'What does Lilith in Pisces mean?',
-      a: 'Black Moon Lilith in Pisces puts your wild self in sensitivity, dreams and spiritual life. You may have been shamed for being too sensitive, or for experiences others brushed off. Owning this Lilith brings deep compassion, creative gifts and the courage to trust your inner world.',
+      a: 'Here the wild self lives in sensitivity, dreams and spiritual life. You may have been shamed for being too sensitive, or for experiences others brushed off. Owning this Lilith brings deep compassion, creative gifts and the courage to trust your inner world.',
     },
     {
       q: 'What does Lilith in Pisces mean in love?',

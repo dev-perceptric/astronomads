@@ -11,7 +11,7 @@ export const MERCURY_IN_SCORPIO: PlacementCopy = {
     strained: ['suspicion', 'cutting remarks', 'secrecy', 'obsessive thinking', 'silent treatment', 'grudges in words', 'interrogating', 'using information as leverage'],
   },
   description: [
-    'Mercury is the part of you that thinks, speaks and learns. It shows how you take in a new subject, how you argue a point and how you write when it counts. It is also the voice that runs your inner commentary all day long. Mercury always stays near the Sun, so it sits in your Sun sign or in the sign just before or after it.',
+    'Mercury is the part of you that thinks, speaks and learns. It shows how you take in a new subject and how you argue a point. It is also the voice that runs your inner commentary all day long. Mercury always stays near the Sun, so it sits in your Sun sign or in the sign just before or after it.',
     'Scorpio is a water sign of the fixed mode. Its classic ruler is Mars, and modern astrologers give it Pluto as well. Scorpio is the sign of what lies beneath: hidden motives, deep bonds, shared money, endings and new starts. It trusts slowly and holds on with a strong grip once it has decided something matters.',
     'Mercury in Scorpio sends the curious planet underground. The mind goes looking for causes and motives instead of easy answers. Mercury holds no rulership or exaltation in Scorpio, so it works here as a guest and takes on the sign\'s intensity and focus. In practice, this is the friend who knows something is off before anyone else does, and who can keep your secret for twenty years without a slip.',
   ],
@@ -41,11 +41,11 @@ export const MERCURY_IN_SCORPIO: PlacementCopy = {
       'It keeps its money matters private and plans for the long term. It is rarely fooled by a get rich quick scheme, because it asks the questions that expose the catch. A quiet stack of savings that nobody knows about helps it sleep well at night.',
     ],
     feelings: [
-      'Inside, Mercury in Scorpio feels thoughts deeply. An idea is never just an idea to this mind. It carries emotion and meaning, almost like a living thing. When it is solving a mystery or learning something profound, it feels completely absorbed, as if the rest of the world has gone dim.',
+      'Mercury in Scorpio feels its thoughts deeply. An idea is never just an idea to this mind. It carries emotion and meaning, almost like a living thing. When it is solving a mystery or learning something profound, it feels completely absorbed, as if the rest of the world has gone dim.',
       'This mind feels safe when it understands what is going on. Knowing the truth, even a painful one, brings it more peace than comfortable uncertainty. It finds strength in facing facts head on, and it rarely flinches from a hard conversation that needs to happen.',
     ],
     actions: [
-      'In action, this placement is focused and patient. It picks a goal and works toward it steadily, often in private. It can wait for the right moment to speak or act, and when it finally moves, it moves decisively and rarely looks back.',
+      'Focus and patience mark how this placement acts. It picks a goal and works toward it steadily, often in private. It can wait for the right moment to speak or act, and when it finally moves, it moves decisively and rarely looks back.',
       'It also protects people with what it knows. It warns a friend about a shady landlord and spots the scam email before anyone clicks. Its sharp eye becomes a shield for the people it loves, and they often have no idea how many problems it headed off.',
     ],
   },
@@ -73,7 +73,7 @@ export const MERCURY_IN_SCORPIO: PlacementCopy = {
       'Open money talks with a partner, held on a regular schedule, bring this side into balance. Working with a trusted advisor, chosen after careful research, gives its shrewd mind a partner instead of a rival. Honesty about one small purchase can do more for trust than a perfect budget kept in secret.',
     ],
     feelings: [
-      'Inside, the strained side feels like a mind that refuses to rest. It circles a suspicion or an old wound, digging deeper each time. Sleep can suffer. The more it thinks, the darker the story gets, until the thoughts feel more real than the facts.',
+      'Under pressure, this mind refuses to rest. It circles a suspicion or an old wound, digging deeper each time. Sleep can suffer. The more it thinks, the darker the story gets, until the thoughts feel more real than the facts.',
       'Getting the thoughts out of the head helps. Writing them down or talking with a counselor can break the loop. So can pouring the energy into a hard workout. Light and fresh air are good medicine for a mind that dwells in the dark.',
     ],
     actions: [

@@ -11,7 +11,7 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
     strained: ['indecision', 'people pleasing', 'avoiding conflict', 'sitting on the fence', 'hidden resentment', 'echoing others', 'overthinking choices', 'saying yes meaning no'],
   },
   description: [
-    'Mercury is the planet of thought and speech. It shows the way you gather facts, the words you choose and the path your mind takes toward a decision. It is behind every text you draft and every point you make at the dinner table. Mercury travels close to the Sun, so your Mercury shares your Sun sign or sits in the sign next door.',
+    'Mercury is the planet of thought and speech. It shows the words you choose and the path your mind takes toward a decision. It is behind every text you draft and every point you make at the dinner table. Mercury travels close to the Sun, so your Mercury shares your Sun sign or sits in the sign next door.',
     'Libra is an air sign of the cardinal mode, ruled by Venus. Its symbol is the scales, the only sign shown by an object instead of a living creature. Libra is about balance, partnership, beauty and justice. It starts things through connection, reaching out to others and looking for the fair middle ground where everyone can meet.',
     "Mercury in Libra gives the mind a sense of balance and a love of graceful words. It thinks best in dialogue, bouncing ideas off another person. Mercury holds no rulership or exaltation in Libra, so it works here as a guest and adopts the polished, social manners of Venus. In practice, this is the coworker who rewrites the harsh email so it lands softly, and the friend who asks, 'But how do you think they saw it?'",
   ],
@@ -41,7 +41,7 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
       'It is also good at money talks in partnerships. It can discuss a shared budget calmly and find a plan both people like. It does well splitting costs with roommates or partners, because it cares about fairness more than winning, and others trust its sense of what is even.',
     ],
     feelings: [
-      'Inside, Mercury in Libra feels calm when there is harmony around it. A pleasant room and kind voices help it think clearly. It enjoys the feeling of a problem solved in a way that works for everyone, with no one left out or sulking.',
+      'Mercury in Libra feels calm when there is harmony around it. A pleasant room and kind voices help it think clearly. It enjoys the feeling of a problem solved in a way that works for everyone, with no one left out or sulking.',
       'It also feels joy in good conversation. A long talk that goes back and forth, with both people learning something, feels like a dance to this mind. It loves the click of a perfectly chosen word, the way a painter loves the right shade of blue.',
     ],
     actions: [
@@ -68,11 +68,11 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
       'Setting a deadline for decisions helps. Gather input for a set time, then choose. Remember that most choices can be adjusted later. A clear yes or no, said kindly, earns more respect than a long maybe, and it frees everyone to move.',
     ],
     money: [
-      'With money, the strained side may struggle to say no. It splits a pricey dinner it never wanted, or lends a friend money it needs for rent. It may also put off big money choices, like picking a retirement plan, because every option has a downside.',
+      'Saying no about money can be hard for a strained Libra Mercury. It splits a pricey dinner it never wanted, or lends a friend money it needs for rent. It may also put off big money choices, like picking a retirement plan, because every option has a downside.',
       'Writing a short list of money values helps: what matters most and what can wait. With that list in hand, decisions get faster, and saying no to a friend becomes easier because the reason is clear and fair. A friend who respects you will respect a calm, honest no.',
     ],
     feelings: [
-      'Inside, the strained side feels torn. Each option seems right and wrong at once. The mind flips back and forth, and the constant weighing is tiring. It may also feel anxious when others are upset, as if it must fix every tension in the room before it can relax.',
+      'Stress leaves this mind feeling torn. Each option seems right and wrong at once. The mind flips back and forth, and the constant weighing is tiring. It may also feel anxious when others are upset, as if it must fix every tension in the room before it can relax.',
       "Remembering that it is allowed to want things helps. Its own preferences count. Spending time alone, without other people's opinions in its ear, can help it hear its own voice again. A solo walk often settles what a dozen conversations could never decide.",
     ],
     actions: [

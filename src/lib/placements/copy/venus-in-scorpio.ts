@@ -105,7 +105,7 @@ export const VENUS_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'Can my Sun sign soften Venus in Scorpio?',
-      a: "Yes, it can. Venus stays within two signs of the Sun, so Venus in Scorpio comes with a Sun in Virgo, Libra, Scorpio, Sagittarius or Capricorn. A Scorpio Sun doubles the intensity. A Libra Sun adds charm and grace to the deep heart, and a Sagittarius Sun brings humor, honesty and a need for freedom.",
+      a: "Yes, it can. Venus and the Sun are never far apart in the sky, so a Scorpio Venus always sits with a Sun in Virgo, Libra, Scorpio, Sagittarius or Capricorn. When the Sun is in Scorpio too, the intensity doubles. A Libra Sun wraps the deep heart in charm, and a Sagittarius Sun lets in air, humor and a need for freedom. Your rising sign then shapes the first impression.",
     },
     {
       q: 'Who is Venus in Scorpio compatible with?',

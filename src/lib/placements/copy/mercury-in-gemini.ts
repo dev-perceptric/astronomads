@@ -11,7 +11,7 @@ export const MERCURY_IN_GEMINI: PlacementCopy = {
     strained: ['scattered focus', 'nervous chatter', 'gossip', 'half finished tasks', 'overthinking', 'telling people what they want to hear', 'restlessness', 'shallow skimming'],
   },
   description: [
-    'Mercury is your mental wiring. It shapes how fast you think, the words you reach for and the way you file away a new fact. It sets the style of your messages, your study habits and the way you talk yourself through a choice in the grocery aisle. Mercury always travels near the Sun, so it lands either in your Sun sign or in one of the signs on either side.',
+    'Mercury is your mental wiring. It shapes how fast you think and the words you reach for. It sets the style of your messages, your study habits and the way you talk yourself through a choice in the grocery aisle. Mercury always travels near the Sun, so it lands either in your Sun sign or in one of the signs on either side.',
     "Gemini is an air sign of the mutable mode, and Mercury is its ruler. Its symbol is the twins, two figures side by side, which hints at a mind that likes to hold two ideas at once. Gemini is the sign of conversation, neighbors, siblings, short trips and the daily flow of news. It wants variety and a fresh question to chew on.",
     'Mercury rules Gemini, so here the planet is at home and works with total ease. Think of a musician playing their own instrument. The mind is light, fast and playful. It notices patterns, links far apart ideas and finds the joke in a dull meeting. In practice, Mercury in Gemini can switch topics and tones in a single conversation, and it makes people feel that talking is fun again.',
   ],
@@ -41,11 +41,11 @@ export const MERCURY_IN_GEMINI: PlacementCopy = {
       'It is also good at the talk part of money: negotiating a rate, writing a strong pitch for a client or explaining why it deserves a raise. Keeping its many accounts in one simple app helps it see the whole picture instead of losing track of small sums scattered across the internet.',
     ],
     feelings: [
-      'Inside, Mercury in Gemini feels most alive when it is learning. A new fact gives it a little jolt of joy. It enjoys the buzz of a busy day with lots of conversations, and it often thinks best while talking out loud or texting a friend who can bounce ideas back.',
+      'Mercury in Gemini feels most alive when it is learning. A new fact gives it a little jolt of joy. It enjoys the buzz of a busy day with lots of conversations, and it often thinks best while talking out loud or texting a friend who can bounce ideas back.',
       'This mind also feels light. It can bounce back from a bad mood quickly by finding something new to focus on, like a funny video or a long call with a sibling. Humor is how it processes a lot of life, and laughing about a problem often helps it see a way through.',
     ],
     actions: [
-      'In action, this placement multitasks with ease. It can cook dinner while helping a child with spelling homework and still answer a message from work. It thrives on lists, apps and calendars that let it keep many plates spinning. Short trips and errands energize it instead of draining it.',
+      'This placement multitasks with ease. It can cook dinner while helping a child with spelling homework and still answer a message from work. It thrives on lists, apps and calendars that let it keep many plates spinning. Short trips and errands energize it instead of draining it.',
       'It is also quick to share what it learns. It forwards the useful article and explains the new rule to the whole office before lunch. That habit makes it a natural teacher and the person everyone asks when they want the short version of a long story.',
     ],
   },
@@ -69,11 +69,11 @@ export const MERCURY_IN_GEMINI: PlacementCopy = {
       "One tool can change this: a single, short list of the day's top tasks, written each morning. Finishing those before chasing anything new builds a track record that matches its talent. Pairing with a steady, detail minded coworker also helps a great deal.",
     ],
     money: [
-      'With money, the strained side leaks. Impulse buys online and free trials it forgot to cancel add up fast. It may start a side business, buy all the supplies and lose interest a month later, leaving a box of unused gear in the closet and a dent in savings.',
+      'Money leaks when this mind is stretched thin. Impulse buys online and free trials it forgot to cancel add up fast. It may start a side business, buy all the supplies and lose interest a month later, leaving a box of unused gear in the closet and a dent in savings.',
       'A monthly check of bank statements, with a cup of coffee and a funny podcast to make it bearable, catches these leaks. Choosing one side project at a time, and giving it three months before judging it, keeps money and energy pointed in one direction.',
     ],
     feelings: [
-      'Inside, the strained side feels like static on a radio. Thoughts jump and worries multiply. This placement may feel anxious without being able to name why, simply because the mind has had too much input and too little rest. Even fun conversations can start to feel like noise.',
+      'When stressed, this mind feels like static on a radio. Thoughts jump and worries multiply. This placement may feel anxious without being able to name why, simply because the mind has had too much input and too little rest. Even fun conversations can start to feel like noise.',
       'Cutting the input helps. A walk without headphones or an evening with the phone in another room can turn the static down. Writing every racing thought on paper until the page is full also works. A calm mind thinks even faster than a busy one.',
     ],
     actions: [

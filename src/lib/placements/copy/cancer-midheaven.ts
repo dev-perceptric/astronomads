@@ -29,7 +29,7 @@ export const CANCER_MIDHEAVEN: PlacementCopy = {
     },
     love: [
       'For a Cancer Midheaven, love and work often grow from the same root. You may meet a partner through your job, work alongside family, or run a business from your kitchen table. Home is part of your career story, and you want a partner who understands that the line between the two can be soft and blurry.',
-      'Your Capricorn IC means you need a partner who brings stability. Someone steady, who pays the bills on time and keeps promises, helps you feel safe enough to pour your heart into public work. You may admire a partner who is ambitious in a calm, grown up way, the kind who plans five years ahead without fuss.',
+      'Thanks to your Capricorn IC, you need a partner who brings stability. Someone steady, who pays the bills on time and keeps promises, helps you feel safe enough to pour your heart into public work. You may admire a partner who is ambitious in a calm, grown up way, the kind who plans five years ahead without fuss.',
       'You show love the same way you show care at work: by feeding, remembering and protecting. A partner may come home to a favorite meal after a hard day, or find that you already called their mother on her birthday. The right match notices these small acts and says thank you out loud.',
     ],
     career: [
@@ -91,7 +91,7 @@ export const CANCER_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Cancer Midheaven mean?',
-      a: 'It means Cancer was at the top of your chart when you were born. Your career and public image center on care, protection and belonging. You are often seen as warm and trustworthy, and you do well in work that helps people feel safe, fed or at home. Your path may move in seasons.',
+      a: 'When Cancer occupies the top of the chart, care becomes part of your public calling. You are seen as warm and trustworthy, a safe pair of hands. Work that helps people feel fed, sheltered or at home suits you, and your path often moves in seasons, with times of reaching out and times of drawing back to rest.',
     },
     {
       q: 'What jobs suit a Cancer Midheaven?',
@@ -99,7 +99,7 @@ export const CANCER_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Capricorn IC mean?',
-      a: 'A Capricorn IC sits opposite a Cancer Midheaven. Your roots may include early responsibility, a strict or hardworking parent, or a family that valued duty above comfort. That background gives you discipline and inner strength. You need a stable, orderly home life to support your warm public role.',
+      a: 'With Cancer at the top, Capricorn falls at the bottom of your chart. This root hints at early responsibility, a strict or hardworking parent, or a family that valued duty above comfort. It gives you discipline and inner strength. You need a stable, orderly home life to support your warm public role.',
     },
     {
       q: 'Is a Cancer Midheaven good for business?',

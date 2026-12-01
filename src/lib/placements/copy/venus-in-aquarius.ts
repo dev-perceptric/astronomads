@@ -8,11 +8,11 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
     "Venus in Aquarius might meet the love of its life at a robot building club, a climate march or a midnight stargazing meetup in a farmer's field. People with this placement fall for minds and for the odd little details that make someone unlike anyone else. Friendship comes first here, and freedom never leaves the room. They want a partner who is an equal, a fellow weirdo and a teammate in some bigger cause. Love on their terms can look unusual from the outside. From the inside, it feels like finally being understood.",
   keywords: {
     best: ['friendship in love', 'originality', 'open mind', 'loyal to ideals', 'equality', 'freedom', 'quirky charm', 'big picture kindness'],
-    strained: ['aloofness', 'hot and cold', 'avoiding closeness', 'stubborn opinions', 'rebelling for its own sake', 'emotional distance', 'friend zone habits', 'unpredictability'],
+    strained: ['aloofness', 'hot and cold', 'avoiding closeness', 'stubborn opinions', 'a contrarian streak', 'cool detachment', 'friend zone habits', 'unpredictability'],
   },
   description: [
     "Venus maps out what your heart likes. It shows who you are attracted to, how you flirt and what makes you feel valued. It also touches your sense of style, your social life and your values, including what you will spend money on and what you would never sell out. Every friendship you treasure carries a little of your Venus inside it.",
-    "Aquarius is the eleventh sign of the zodiac, an air sign of the fixed mode, ruled by Saturn in the old tradition and by Uranus in modern astrology. It is the sign of friends, groups, hopes for the future and causes bigger than one person. Aquarius thinks for itself. It questions rules that make little sense, welcomes outsiders and imagines how the world could work better for everyone.",
+    "Aquarius is the eleventh sign of the zodiac, an air sign of the fixed mode, ruled by Saturn in the old tradition and by Uranus in modern astrology. Its territory is friendship, clubs and crowds, the hopes we hold for tomorrow and causes bigger than any one person. Aquarius thinks for itself. It questions rules that make little sense, welcomes outsiders and imagines how the world could work better for everyone.",
     "Venus gains no special dignity in Aquarius, so it picks up the sign's cool, inventive style. Love here begins with friendship and grows through shared ideas. People with this Venus value respect, honesty and room to be themselves. They tend to dislike clingy romance and old fashioned roles, and they often design relationships that fit the actual people in them, whatever the neighbors think.",
   ],
   quote: 'Venus in Aquarius loves you for the strange things you were told to hide.',
@@ -41,11 +41,11 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
       "It spends on gadgets, unusual experiences and causes. A new piece of tech, a ticket to a science festival or a monthly donation to a charity can matter more to it than designer clothes. It often likes the idea of living simply, so it can give more and stay free. A budget that leaves room for both curiosity and giving suits it well.",
     ],
     feelings: [
-      "Inside, Venus in Aquarius feels love as a clear, bright connection, like two radio towers finally tuned to the same signal. It may express feelings through ideas and actions more than tears or poetry. That makes some people think it feels little. In truth it feels a great deal, and it often needs time alone to make sense of it all.",
+      "Love, for Venus in Aquarius, is a clear, bright connection, like two radio towers finally tuned to the same signal. This Venus may express feelings through ideas and actions more than tears or poetry. That makes some people think it feels little. In truth it feels a great deal, and it often needs time alone to make sense of it all.",
       "This Venus also feels joy in belonging to a group that shares its values. A club, a team or a circle of friends who get it can feel like family. Being accepted as it truly is, with no pressure to fit a mold, is the deepest comfort it knows.",
     ],
     actions: [
-      "In daily life, Venus in Aquarius shows love through loyalty to people and causes. It shows up for the friend who is moving, organizes the fundraiser and remembers your weird dream from last week. It helps in practical, clever ways, like setting up a better system for shared chores or fixing a partner's broken laptop at midnight.",
+      "Loyalty to people and causes is how Venus in Aquarius shows love. It shows up for the friend who is moving, organizes the fundraiser and remembers your weird dream from last week. It helps in practical, clever ways, like setting up a better system for shared chores or fixing a partner's broken laptop at midnight.",
       "It also gives freedom as a gift. It lets a partner be who they are, cheers their solo adventures and never asks them to shrink. Its gifts are often thoughtful and unexpected, like a star map of the sky on the night you met or a book from a writer you never heard of who turns out to change your life.",
     ],
   },
@@ -64,7 +64,7 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
       "Closeness gets easier when it sees that intimacy can coexist with freedom. Saying 'I need a day to think, and I am coming back' keeps a partner from feeling dropped. Letting someone see its feelings before they are tidy and logical is a big step. A partner who respects its need for space while asking for honest check ins helps it stay warm.",
     ],
     career: [
-      "Rules can rub this Venus the wrong way. At a stressed workplace it may argue with a manager on principle, skip procedures it finds silly or push a radical idea long after the team has moved on. It can be right about the problem and still lose the room by being too cool or too sure of itself.",
+      "Rules can rub this Venus the wrong way. At a stressed workplace it may argue with a manager on principle, skip procedures it finds silly or push a radical idea months after the team has chosen another path. It can be right about the problem and still lose the room by being too cool or too sure of itself.",
       "Picking battles helps. Saving its rebel energy for changes that truly matter, and explaining ideas with warmth, wins more allies than a cold argument. Work with built in freedom, like research, freelancing or a startup, also lets its originality flourish without constant friction with authority.",
     ],
     money: [
@@ -83,8 +83,8 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
   growth: [
     "For Venus in Aquarius, growth means letting love get close. Feelings are messy and illogical, and that is part of their beauty. Sitting with a partner's tears, or its own, without fixing or explaining builds a bond deeper than any shared idea. The first time it says 'I have no clever answer, I just feel sad' may be the moment a partner feels closest to it.",
     "Consistency is the next lesson. A partner needs to know where they stand. Being reliable, even when the mood shifts, makes freedom feel safe for both people. The most original thing this Venus can do may be to love one person, steadily, in its own way, for a very long time.",
-    "This Venus also grows by balancing the big picture with the person in front of it. Saving the world matters, and so does holding a partner's hand at the doctor's office. Both are acts of love, and both deserve its full attention. A partner who feels like a priority, and a member of the cause, will march beside it gladly.",
-    "Finally, Venus in Aquarius shines when it builds community. Bringing people together around a shared hope, whether that is a garden, a club or a cause, turns its love of friendship into something that changes lives. Its heart is wide, and the world is better for it.",
+    "Balance between the big picture and the person in front of it matters too. Saving the world matters, and so does holding a partner's hand at the doctor's office. Both are acts of love, and both deserve its full attention. A partner who feels like a priority, and a member of the cause, will march beside it gladly.",
+    "Community is where Venus in Aquarius does its finest work. Bringing people together around a shared hope, whether that is a garden, a club or a cause, turns its love of friendship into something that changes lives. Its heart is wide, and the world is better for it.",
   ],
   faq: [
     {
@@ -93,7 +93,7 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'Is Venus in Aquarius cold?',
-      a: "It can seem cool, because it handles feelings through ideas and needs space. Underneath, it is loyal and caring. With a partner who respects its independence and accepts its quirks, Venus in Aquarius shows a warm, playful and devoted side that lasts.",
+      a: "Cool, maybe, at first meeting. This Venus thinks its feelings through and needs room to breathe, so it can look detached. Underneath, it is loyal and caring. With a partner who respects its independence and enjoys its quirks, Venus in Aquarius shows a warm, playful and devoted side that keeps growing for years.",
     },
     {
       q: 'What is Venus in Aquarius attracted to?',
@@ -105,7 +105,7 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'What Sun signs go with Venus in Aquarius?',
-      a: "Venus stays within two signs of the Sun, so Venus in Aquarius comes with a Sun in Sagittarius, Capricorn, Aquarius, Pisces or Aries. An Aquarius Sun makes the whole nature independent and original. A Pisces Sun adds softness and imagination to the cool heart, while an Aries Sun brings fire and boldness.",
+      a: "With Venus in Aquarius, the Sun sits in Sagittarius, Capricorn, Aquarius, Pisces or Aries, because the two never drift far apart. Sun and Venus together in Aquarius make for a fiercely original person. An Aries Sun lights a fire under the cool heart and makes it bolder in love. With a Capricorn Sun, the odd taste comes with a practical streak and a solid plan.",
     },
   ],
 };

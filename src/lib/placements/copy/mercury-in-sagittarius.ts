@@ -41,11 +41,11 @@ export const MERCURY_IN_SAGITTARIUS: PlacementCopy = {
       'It also tends to be generous and spends on experiences instead of things. A trip or a class is money well spent in its view. At its best, it sets a travel fund and a learning budget, so its spending matches its values and its savings still grow.',
     ],
     feelings: [
-      'Inside, Mercury in Sagittarius feels most alive when it is discovering something new. A new country or a new idea lights it up like a campfire. It feels free when its mind can roam without limits, and it feels at peace on a long drive with nothing but road ahead.',
+      'Discovery is what makes Mercury in Sagittarius feel most alive. A new country or a new idea lights it up like a campfire. It feels free when its mind can roam without limits, and it feels at peace on a long drive with nothing but road ahead.',
       'It also feels a deep need for meaning. It wants to know why things happen and what life is for. A good conversation about big questions can leave it feeling satisfied for days, the way a big meal fills a hungry traveler.',
     ],
     actions: [
-      'In action, this placement is bold and spontaneous. It books the trip on a whim and signs up for a class in a subject it knows nothing about. Its enthusiasm gets people moving, and friends often say they would never have tried half the things they did without it.',
+      'Bold and spontaneous, this placement acts on impulse more often than on plans. It books the trip on a whim and signs up for a class in a subject it knows nothing about. Its enthusiasm gets people moving, and friends often say they would never have tried half the things they did without it.',
       'It also speaks up for what it believes. It will defend an unpopular truth and stand by its principles even when the room turns cold. Its honesty, when guided by kindness, earns deep respect over time. People may disagree with it, yet they rarely wonder where it stands.',
     ],
   },
@@ -73,7 +73,7 @@ export const MERCURY_IN_SAGITTARIUS: PlacementCopy = {
       'A simple, automatic system helps, such as savings that move on payday and bills on autopay. Add one fun fund just for travel. Then its optimism can run free without hurting its future. Adventure tastes better when the rent is already paid.',
     ],
     feelings: [
-      'Inside, the strained side feels trapped. Routine and long lists of chores can make it feel like a horse stuck in a stall. It may grow restless and irritable, longing for something new and snapping at whoever seems to stand in the way.',
+      'A strained Sagittarius Mercury feels trapped. Routine and long lists of chores can make it feel like a horse stuck in a stall. It may grow restless and irritable, longing for something new and snapping at whoever seems to stand in the way.',
       'Getting outside helps, even a long walk in a new neighborhood. So does reading a book on a fresh topic. Feeding its need for space and ideas lets it return to daily life with more patience and a better mood.',
     ],
     actions: [
@@ -110,7 +110,7 @@ export const MERCURY_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'How can Mercury in Sagittarius handle details better?',
-      a: 'Use systems so your mind can stay free. Calendar alerts, checklists and automatic bill payments catch what you might miss. Read the last page of every contract. Work with a detail minded partner on big projects. These small habits let your big ideas land safely.',
+      a: 'Use systems so your mind can stay free. Calendar alerts and automatic bill payments catch what you might miss. Read the last page of every contract. Work with a detail minded partner on big projects. These small habits let your big ideas land safely.',
     },
   ],
 };

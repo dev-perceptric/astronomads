@@ -28,13 +28,13 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
       money: 'Patient wealth, long term planning, and income that rises with rank.',
     },
     love: [
-      'In love, a Capricorn Midheaven wants a partner who takes life seriously in the best way. You admire someone with goals, a plan and the grit to follow through. Building a home and a future together feels like a shared project you can both be proud of, one brick of trust at a time.',
-      'Your Cancer IC means home is where you finally soften. Behind the composed public face, you crave warmth, family dinners and a partner who takes care of your heart. A caring, emotionally open partner can be a safe place for the feelings you keep locked away during office hours.',
+      'A Capricorn Midheaven wants a partner who takes life seriously in the best way. You admire someone with goals, a plan and the grit to follow through. Building a home and a future together feels like a shared project you can both be proud of, one brick of trust at a time.',
+      'Home is where you finally soften, thanks to your Cancer IC. Behind the composed public face, you crave warmth, family dinners and a partner who takes care of your heart. A caring, emotionally open partner can be a safe place for the feelings you keep locked away during office hours.',
       'You show love through commitment and provision. You plan for the future, keep promises and make sure your family is secure. The right partner sees that steady care as deep love, even on the weeks when you forget to say the words out loud.',
     ],
     career: [
-      'Capricorn Midheavens thrive in work with structure, responsibility and room to climb. Management, business ownership, finance, banking and accounting fit well. So do government, public service, law, politics, engineering, architecture, construction, dentistry, geology and any long established profession with clear ranks and old traditions.',
-      'You do best where effort is rewarded with rank and respect. A clear ladder, fair standards and a long future suit you. Many people with this placement eventually run the company or open a firm of their own, often in the same field where they once made the coffee.',
+      'Look for work with structure, responsibility and room to climb. Management, business ownership, finance, banking and accounting fit well. So do government, public service, law, politics, engineering, architecture, construction, dentistry, geology and any long established profession with clear ranks and old traditions.',
+      'Effort rewarded with rank and respect is what keeps you motivated. A clear ladder, fair standards and a long future suit you. Many people with this placement eventually run the company or open a firm of their own, often in the same field where they once made the coffee.',
     ],
     money: [
       'With money, a Capricorn Midheaven is patient and wise. You save, plan and invest for the long term. Retirement accounts, property and steady businesses suit your style. You are rarely tempted by get rich quick schemes, and you have watched enough people chase them to know how those stories end.',
@@ -42,7 +42,7 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
     ],
     feelings: [
       'Pride comes when hard work pays off. Reaching a goal you set ten years ago brings a deep, solid satisfaction that no quick win can match. You value respect more than fame, and the nod of someone you admire means more than a crowd cheering.',
-      'You may carry a parent\'s lessons about duty and hard work. Those lessons can feel heavy, yet they also give you a backbone of steel. On good days you feel capable of handling whatever life brings, and you usually are.',
+      'Lessons about duty and hard work often came from a parent. Those lessons can feel heavy, yet they also give you a backbone of steel. On good days you feel capable of handling whatever life brings, and you usually are.',
     ],
     actions: [
       'You work in a steady, organized way. You make plans, follow schedules and hold yourself to high standards. People know that if you take on a task, it will get done right and on time, and that kind of trust slowly turns into authority.',
@@ -91,7 +91,7 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Capricorn Midheaven mean?',
-      a: 'It means Capricorn was at the top of your chart when you were born. Your career and public image center on responsibility, structure and long term achievement. You are often seen as serious, capable and reliable, and your success tends to grow with age and experience.',
+      a: 'With Capricorn at the top of your chart, your public life is about responsibility, structure and lasting achievement. People read you as serious and reliable, someone fit to lead. Success tends to grow with age, as patience and experience stack up year after year.',
     },
     {
       q: 'What jobs are good for a Capricorn Midheaven?',
@@ -99,7 +99,7 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Cancer IC mean?',
-      a: 'A Cancer IC sits opposite a Capricorn Midheaven. Your roots hold deep feeling, family ties and a need for a warm, caring home. In private you are softer and more emotional than your public image suggests. That tender base gives your serious career a heart and a reason.',
+      a: 'Opposite a Capricorn Midheaven lies a Cancer IC. It points to roots full of feeling, family ties and a need for a warm, caring home. In private you are softer and more emotional than your public image suggests, and that tender base gives your serious career a heart and a reason.',
     },
     {
       q: 'Is a Capricorn Midheaven a late bloomer?',

@@ -29,7 +29,7 @@ export const NEPTUNE_IN_LEO: PlacementCopy = {
     },
     love: [
       'A true romantic lives in this placement. It dreams of a love story with roses, music and a kiss in the rain. It wants to adore a partner and be adored back, and it is happy to do the work of romance: planning the anniversary dinner, writing a song or showing up with sunflowers for no reason at all.',
-      'This placement is loyal and warm. It sees a partner as a star in their own right and tells them so often. Being loved by Neptune in Leo can feel like being the lead in a film where the camera always finds your best side. It brings play and laughter into a relationship, even after many years.',
+      'Loyal and warm, it sees a partner as a star in their own right and tells them so often. Being loved by Neptune in Leo can feel like being the lead in a film where the camera always finds your best side. It brings play and laughter into a relationship, even after many years.',
       'Personal links decide how loud this gets, so look at Neptune\'s ties to Venus and the Sun. A tie to Venus can make you a dreamy lover with a flair for grand gestures. A tie to the Sun may mean love and creative work feel closely joined, so your partner becomes your muse.',
     ],
     career: [
@@ -38,14 +38,14 @@ export const NEPTUNE_IN_LEO: PlacementCopy = {
     ],
     money: [
       'Joy is where the money goes. This placement buys theater tickets for a friend, pays for a child\'s music lessons or helps fund a local art show. Money is a way to make life bigger and brighter for everyone around it.',
-      'When it is wise, this placement also invests in its own talent. Classes, good tools and time to create are worth the cost to it, and that spending often pays back in work it loves. A budget line labeled "fun" keeps the generosity flowing without trouble.',
+      'A wise Neptune in Leo also invests in its own talent. Classes, good tools and time to create are worth the cost to it, and that spending often pays back in work it loves. A budget line labeled "fun" keeps the generosity flowing without trouble.',
     ],
     feelings: [
       'Inside, Neptune in Leo feels like a warm stage light. There is a glow of hope and pride, a sense that life is meant to be lived fully. People with this placement are often deeply moved by beauty, music and acts of courage.',
       'Many keep a childlike wonder all their lives. A sunset can still stop them in their tracks. A good movie can make them cry. Their hearts stay open, and that openness keeps them young.',
     ],
     actions: [
-      'Leading with heart is the style of this placement. It steps up to give the toast, organizes the talent show and cheers loudest at the finish line. It takes creative risks and shows others that being seen is safe.',
+      'Leading with heart comes first. It steps up to give the toast, organizes the talent show and cheers loudest at the finish line. It takes creative risks and shows others that being seen is safe.',
       'It also protects the young and the shy. People with Neptune in Leo often teach, coach or mentor, giving kids and newcomers the confidence they need. Their faith in others is a gift that lasts long after the lesson ends.',
     ],
   },

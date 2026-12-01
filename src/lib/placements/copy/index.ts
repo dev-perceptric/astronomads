@@ -8,6 +8,7 @@ import { SUN_IN_LIBRA } from './sun-in-libra';
 import { SUN_IN_SCORPIO } from './sun-in-scorpio';
 import { SUN_IN_SAGITTARIUS } from './sun-in-sagittarius';
 import { SUN_IN_CAPRICORN } from './sun-in-capricorn';
+import { SUN_IN_AQUARIUS } from './sun-in-aquarius';
 import { MOON_IN_ARIES } from './moon-in-aries';
 import { MOON_IN_TAURUS } from './moon-in-taurus';
 import { MOON_IN_GEMINI } from './moon-in-gemini';
@@ -149,6 +150,7 @@ import { PART_OF_FORTUNE_IN_VIRGO } from './part-of-fortune-in-virgo';
 import { PART_OF_FORTUNE_IN_LIBRA } from './part-of-fortune-in-libra';
 import { PART_OF_FORTUNE_IN_SCORPIO } from './part-of-fortune-in-scorpio';
 import { PART_OF_FORTUNE_IN_SAGITTARIUS } from './part-of-fortune-in-sagittarius';
+import { PART_OF_FORTUNE_IN_CAPRICORN } from './part-of-fortune-in-capricorn';
 import { LILITH_IN_ARIES } from './lilith-in-aries';
 import { LILITH_IN_TAURUS } from './lilith-in-taurus';
 import { LILITH_IN_GEMINI } from './lilith-in-gemini';
@@ -171,6 +173,8 @@ import { SUN_IN_7TH_HOUSE } from './sun-in-7th-house';
 import { SUN_IN_8TH_HOUSE } from './sun-in-8th-house';
 import { SUN_IN_9TH_HOUSE } from './sun-in-9th-house';
 import { SUN_IN_10TH_HOUSE } from './sun-in-10th-house';
+import { SUN_IN_11TH_HOUSE } from './sun-in-11th-house';
+import { SUN_IN_12TH_HOUSE } from './sun-in-12th-house';
 import { MOON_IN_1ST_HOUSE } from './moon-in-1st-house';
 import { MOON_IN_2ND_HOUSE } from './moon-in-2nd-house';
 import { MOON_IN_3RD_HOUSE } from './moon-in-3rd-house';
@@ -194,6 +198,7 @@ import { MERCURY_IN_8TH_HOUSE } from './mercury-in-8th-house';
 import { MERCURY_IN_9TH_HOUSE } from './mercury-in-9th-house';
 import { MERCURY_IN_10TH_HOUSE } from './mercury-in-10th-house';
 import { MERCURY_IN_11TH_HOUSE } from './mercury-in-11th-house';
+import { MERCURY_IN_12TH_HOUSE } from './mercury-in-12th-house';
 import { VENUS_IN_1ST_HOUSE } from './venus-in-1st-house';
 import { VENUS_IN_2ND_HOUSE } from './venus-in-2nd-house';
 import { VENUS_IN_3RD_HOUSE } from './venus-in-3rd-house';
@@ -203,6 +208,7 @@ import { VENUS_IN_6TH_HOUSE } from './venus-in-6th-house';
 import { VENUS_IN_7TH_HOUSE } from './venus-in-7th-house';
 import { VENUS_IN_8TH_HOUSE } from './venus-in-8th-house';
 import { VENUS_IN_9TH_HOUSE } from './venus-in-9th-house';
+import { VENUS_IN_10TH_HOUSE } from './venus-in-10th-house';
 import { MARS_IN_1ST_HOUSE } from './mars-in-1st-house';
 import { MARS_IN_2ND_HOUSE } from './mars-in-2nd-house';
 import { MARS_IN_3RD_HOUSE } from './mars-in-3rd-house';
@@ -213,6 +219,7 @@ import { MARS_IN_7TH_HOUSE } from './mars-in-7th-house';
 import { MARS_IN_8TH_HOUSE } from './mars-in-8th-house';
 import { MARS_IN_9TH_HOUSE } from './mars-in-9th-house';
 import { MARS_IN_10TH_HOUSE } from './mars-in-10th-house';
+import { MARS_IN_11TH_HOUSE } from './mars-in-11th-house';
 import { JUPITER_IN_1ST_HOUSE } from './jupiter-in-1st-house';
 import { JUPITER_IN_2ND_HOUSE } from './jupiter-in-2nd-house';
 import { JUPITER_IN_3RD_HOUSE } from './jupiter-in-3rd-house';
@@ -236,7 +243,9 @@ import { SATURN_IN_8TH_HOUSE } from './saturn-in-8th-house';
 import { SATURN_IN_9TH_HOUSE } from './saturn-in-9th-house';
 import { SATURN_IN_10TH_HOUSE } from './saturn-in-10th-house';
 import { SATURN_IN_11TH_HOUSE } from './saturn-in-11th-house';
+import { SATURN_IN_12TH_HOUSE } from './saturn-in-12th-house';
 import { URANUS_IN_1ST_HOUSE } from './uranus-in-1st-house';
+import { URANUS_IN_2ND_HOUSE } from './uranus-in-2nd-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -251,6 +260,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'sun-in-scorpio': SUN_IN_SCORPIO,
   'sun-in-sagittarius': SUN_IN_SAGITTARIUS,
   'sun-in-capricorn': SUN_IN_CAPRICORN,
+  'sun-in-aquarius': SUN_IN_AQUARIUS,
   'moon-in-aries': MOON_IN_ARIES,
   'moon-in-taurus': MOON_IN_TAURUS,
   'moon-in-gemini': MOON_IN_GEMINI,
@@ -392,6 +402,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'part-of-fortune-in-libra': PART_OF_FORTUNE_IN_LIBRA,
   'part-of-fortune-in-scorpio': PART_OF_FORTUNE_IN_SCORPIO,
   'part-of-fortune-in-sagittarius': PART_OF_FORTUNE_IN_SAGITTARIUS,
+  'part-of-fortune-in-capricorn': PART_OF_FORTUNE_IN_CAPRICORN,
   'lilith-in-aries': LILITH_IN_ARIES,
   'lilith-in-taurus': LILITH_IN_TAURUS,
   'lilith-in-gemini': LILITH_IN_GEMINI,
@@ -414,6 +425,8 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'sun-in-8th-house': SUN_IN_8TH_HOUSE,
   'sun-in-9th-house': SUN_IN_9TH_HOUSE,
   'sun-in-10th-house': SUN_IN_10TH_HOUSE,
+  'sun-in-11th-house': SUN_IN_11TH_HOUSE,
+  'sun-in-12th-house': SUN_IN_12TH_HOUSE,
   'moon-in-1st-house': MOON_IN_1ST_HOUSE,
   'moon-in-2nd-house': MOON_IN_2ND_HOUSE,
   'moon-in-3rd-house': MOON_IN_3RD_HOUSE,
@@ -437,6 +450,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'mercury-in-9th-house': MERCURY_IN_9TH_HOUSE,
   'mercury-in-10th-house': MERCURY_IN_10TH_HOUSE,
   'mercury-in-11th-house': MERCURY_IN_11TH_HOUSE,
+  'mercury-in-12th-house': MERCURY_IN_12TH_HOUSE,
   'venus-in-1st-house': VENUS_IN_1ST_HOUSE,
   'venus-in-2nd-house': VENUS_IN_2ND_HOUSE,
   'venus-in-3rd-house': VENUS_IN_3RD_HOUSE,
@@ -446,6 +460,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'venus-in-7th-house': VENUS_IN_7TH_HOUSE,
   'venus-in-8th-house': VENUS_IN_8TH_HOUSE,
   'venus-in-9th-house': VENUS_IN_9TH_HOUSE,
+  'venus-in-10th-house': VENUS_IN_10TH_HOUSE,
   'mars-in-1st-house': MARS_IN_1ST_HOUSE,
   'mars-in-2nd-house': MARS_IN_2ND_HOUSE,
   'mars-in-3rd-house': MARS_IN_3RD_HOUSE,
@@ -456,6 +471,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'mars-in-8th-house': MARS_IN_8TH_HOUSE,
   'mars-in-9th-house': MARS_IN_9TH_HOUSE,
   'mars-in-10th-house': MARS_IN_10TH_HOUSE,
+  'mars-in-11th-house': MARS_IN_11TH_HOUSE,
   'jupiter-in-1st-house': JUPITER_IN_1ST_HOUSE,
   'jupiter-in-2nd-house': JUPITER_IN_2ND_HOUSE,
   'jupiter-in-3rd-house': JUPITER_IN_3RD_HOUSE,
@@ -479,5 +495,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'saturn-in-9th-house': SATURN_IN_9TH_HOUSE,
   'saturn-in-10th-house': SATURN_IN_10TH_HOUSE,
   'saturn-in-11th-house': SATURN_IN_11TH_HOUSE,
+  'saturn-in-12th-house': SATURN_IN_12TH_HOUSE,
   'uranus-in-1st-house': URANUS_IN_1ST_HOUSE,
+  'uranus-in-2nd-house': URANUS_IN_2ND_HOUSE,
 };

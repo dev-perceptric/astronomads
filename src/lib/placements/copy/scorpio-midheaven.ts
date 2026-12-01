@@ -28,13 +28,13 @@ export const SCORPIO_MIDHEAVEN: PlacementCopy = {
       money: 'Skilled with shared money, investments and other people\'s resources.',
     },
     love: [
-      'In love, a Scorpio Midheaven brings the same intensity it brings to work. You need a partner you can trust completely, someone who understands that some parts of your job stay private. A partner who can hold a secret and handle a hard conversation feels like a safe harbor after a rough sea.',
-      'Your Taurus IC means home should be calm and sensual. After a day of digging into hard things, you want soft sheets, a slow dinner and a partner who is steady and warm. A loyal, grounded partner balances your deep public work and reminds your body that the danger is over for the day.',
-      'Career and love fit when both people respect each other\'s depth. You may bond over late night talks about meaning, death, money or power. Once you commit, your loyalty is fierce, and you will fight for a partner\'s success as hard as you fight for your own.',
+      'A Scorpio Midheaven loves with the same intensity it brings to work. You need a partner you can trust completely, someone who understands that some parts of your job stay private. A partner who can hold a secret and handle a hard conversation feels like a safe harbor after a rough sea.',
+      'A Taurus IC asks for a home that is calm and sensual. After a day of digging into hard things, you want soft sheets, a slow dinner and a partner who is steady and warm. A loyal, grounded partner balances your deep public work and reminds your body that the danger is over for the day.',
+      'Work and love click when both people respect each other\'s depth. You may bond over late night talks about meaning, death, money or power. Once you commit, your loyalty is fierce, and you will fight for a partner\'s success as hard as you fight for your own.',
     ],
     career: [
-      'Scorpio Midheavens thrive in work that goes deep or deals with power, money or crisis. Psychology, therapy, surgery, emergency medicine and hospice care fit well. So do research, detective work, forensic science, investigative journalism, insurance, banking, investing, tax law and debt counseling. Some are drawn to astrology, tarot or other study of the hidden side of life.',
-      'You do best where you can work with focus and some privacy. A role with real stakes and real influence keeps you engaged for years. Turnaround work, fixing companies in trouble, and any job that turns what is broken into something useful suits you very well.',
+      'Work that goes deep, or that deals with power, money or crisis, is where a Scorpio Midheaven comes alive. Psychology, therapy, surgery, emergency medicine and hospice care fit well. So do research, detective work, forensic science, investigative journalism, insurance, banking, investing, tax law and debt counseling. Some are drawn to astrology, tarot or other study of the hidden side of life.',
+      'Focus and some privacy are what you need most on the job. A role with real stakes and real influence keeps you engaged for years. Turnaround work, fixing companies in trouble, and any job that turns what is broken into something useful suits you very well.',
     ],
     money: [
       'Money for a Scorpio Midheaven often comes through other people\'s resources. You may manage investments, handle estates, raise funds or work with loans and insurance. You are skilled at seeing where money hides and how it can grow, and clients trust you with the accounts they show nobody else.',
@@ -91,7 +91,7 @@ export const SCORPIO_MIDHEAVEN: PlacementCopy = {
   faq: [
     {
       q: 'What does a Scorpio Midheaven mean?',
-      a: 'It means Scorpio was at the top of your chart when you were born. Your career and public image center on depth, power, research and transformation. You are often seen as intense, magnetic and private, and you do best in work that digs below the surface or helps people through crisis and change.',
+      a: 'This placement puts Scorpio at the summit of your chart, so your public role leans toward depth, power and transformation. People sense intensity and privacy in you. Work that digs below the surface, handles crisis or guides others through change tends to bring out your best, and your reputation often carries a hint of mystery.',
     },
     {
       q: 'What careers are good for a Scorpio Midheaven?',
@@ -99,7 +99,7 @@ export const SCORPIO_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Taurus IC mean?',
-      a: 'A Taurus IC sits opposite a Scorpio Midheaven. Your roots ask for comfort, stability and simple pleasures. You may come from a family that valued security, food or land. In private you need a calm, steady home to balance the intense, high stakes public life that Scorpio brings.',
+      a: 'Taurus sits at the IC when Scorpio holds the Midheaven. This root asks for comfort, stability and simple pleasures, and your family may have valued security, food or land. You need a calm, steady home to balance the intense, high stakes public life that Scorpio brings to your career.',
     },
     {
       q: 'Who rules a Scorpio Midheaven, Mars or Pluto?',

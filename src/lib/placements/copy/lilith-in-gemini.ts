@@ -51,7 +51,7 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Lilith in Gemini turns its words into weapons or into walls. The sharp tongue that was once punished can come back as cutting jokes, sarcasm or gossip. Or the voice goes underground and the person chatters about nothing to avoid saying anything real. Both are ways of staying safe, and both leave this Lilith lonely.',
+      'When it feels unsafe, Lilith in Gemini turns its words into weapons or into walls. The sharp tongue that was once punished can come back as cutting jokes, sarcasm or gossip. Or the voice goes underground and the person chatters about nothing to avoid saying anything real. Both are ways of staying safe, and both leave this Lilith lonely.',
       'The mind can also scatter. Twenty tabs, five half finished projects, a stack of books started and none finished. Under the busy surface is often a fear: if I slow down, I might have to feel something, or someone might shut me up again. The scatter is a kind of armor, even though it looks like a simple lack of focus.',
     ],
     lines: {
@@ -81,7 +81,7 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
     ],
   },
   growth: [
-    'The first step for Lilith in Gemini is to find a safe place to speak freely. A journal, a trusted friend, a writing group or a therapist will do. Somewhere your words land without punishment. Once your voice feels safe, it stops needing to come out sideways. A voice that feels heard grows calm.',
+    'Find one safe place to speak freely, and start there. A journal, a trusted friend, a writing group or a therapist will do. Somewhere your words land without punishment. Once your voice feels safe, it stops needing to come out sideways. A voice that feels heard grows calm.',
     'Learn to slow your speech in hard moments. Before you say the clever thing, take one breath and ask if it is kind and true. You keep all your wit. You simply choose when to use it, and people start to trust your humor because it never draws blood. That trust is worth more than any laugh.',
     'Feed the mind on purpose. Take a class, learn a language, read outside your usual shelf. A fed mind is a calmer mind, and curiosity used well heals a lot of the shame that came from being told to stop asking. Teach what you learn to someone else, too. Explaining an idea to a friend makes it truly yours.',
     'Last, finish things. Pick one story to write, one course to complete, one conversation to have all the way through. Finishing teaches your wild Gemini self that it can go deep as well as wide, and that depth is a kind of freedom too. Celebrate each finish with something small and fun.',
@@ -89,11 +89,11 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
   faq: [
     {
       q: 'What does Lilith in Gemini mean?',
-      a: 'It means Black Moon Lilith was in Gemini when you were born. Your wild self lives in your voice, your questions and your curious mind. You may have been told you talked too much or asked rude questions. Owning this Lilith brings honest speech, quick wit and the freedom to think for yourself.',
+      a: 'Your Black Moon Lilith sat in Gemini at your birth. Your wild self lives in your voice, your questions and your curious mind. You may have been told you talked too much or asked rude questions. Owning this Lilith brings honest speech, quick wit and the freedom to think for yourself.',
     },
     {
       q: 'What does Lilith in Gemini mean in love?',
-      a: 'In love it shows attraction through words and wit. You fall for clever minds and enjoy flirty talk, playful sex and partners who are also friends. Under strain you may send mixed signals or dodge real feelings with jokes. Plain, honest words about how you feel bring this placement into its best form.',
+      a: 'Words and wit are the spark. You fall for clever minds and enjoy flirty talk, playful sex and partners who are also friends. Under strain you may send mixed signals or dodge real feelings with jokes. Plain, honest words about how you feel bring this placement into its best form.',
     },
     {
       q: 'Does Lilith in Gemini lie?',
