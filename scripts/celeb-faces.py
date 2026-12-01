@@ -11,7 +11,8 @@ Fair use images on English Wikipedia are skipped. Each kept photo is cropped squ
 to public/faces/<wiki>.webp; the author, license and source go to src/data/faces.json and are shown
 on the page.
 
-  python3 scripts/celeb-faces.py      (needs network and Pillow; gentle on the Wikimedia APIs)
+  python3 scripts/celeb-faces.py          (new people only; needs network and Pillow; gentle on the Wikimedia APIs)
+  python3 scripts/celeb-faces.py --all    (fetch everyone again, for example after changing the crop or color)
 """
 import html, io, json, os, re, sys, time, urllib.parse, urllib.request
 
@@ -118,7 +119,8 @@ def main():
     out_dir = os.path.join(ROOT, 'public/faces')
     os.makedirs(out_dir, exist_ok=True)
     manifest_path = os.path.join(ROOT, 'src/data/faces.json')
-    manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
+    fresh = '--all' in sys.argv
+    manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) and not fresh else {}
     need = {w: n for w, n in people_needed().items() if w not in manifest}
     print(len(need), 'people to look up')
     titles = list(need)
