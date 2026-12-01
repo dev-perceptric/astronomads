@@ -41,7 +41,7 @@ export const MARS_IN_TAURUS: PlacementCopy = {
       'It is also good at spotting value. It would rather pay for one well made coat than five cheap ones, and it often has an eye for things that keep or gain worth over time.',
     ],
     feelings: [
-      'Inside, Mars in Taurus feels like a deep, slow engine. Drive builds over days rather than minutes. When this Mars has a project it believes in, it feels settled and content, with a pleasant tiredness at the end of the day.',
+      'The inner experience here is a deep, slow engine. Drive builds over days rather than minutes. When this Mars has a project it believes in, it feels settled and content, with a pleasant tiredness at the end of the day.',
       'Anger is slow for this placement. It can absorb a lot of small irritations without saying a word. That patience is real, though it has a limit, and the people close to a Taurus Mars learn to notice the signs: a jaw that sets, a voice that goes flat, a long pause before the answer.',
     ],
     actions: [
@@ -81,10 +81,10 @@ export const MARS_IN_TAURUS: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in Taurus is learning that change can be safe. Try one new thing each month, small enough to feel easy: a new route to work, a new recipe, a new class at the gym. Each small change teaches the body that growth and comfort can live together.',
+    'Change can be safe. That is the big lesson for Mars in Taurus, and the body has to learn it before the mind believes it. Try one new thing each month, small enough to feel easy, like a different route to work or a recipe from a country you have never visited. Each small change teaches the body that growth and comfort can live together.',
     'Watch the slow boil. Keep a short note on your phone of things that bug you, and look at it every Sunday. If the same item shows up three weeks in a row, it is time to talk about it calmly before it becomes a blowup.',
     'Use the body as a battery. This Mars builds energy by moving and loses it by sitting too long. A daily walk, a strength routine or time spent working with your hands keeps the engine warm, so starting hard tasks feels lighter.',
-    'Finally, treat your patience as the gift it is. The world needs people who stay, who finish and who build. Pick goals that take years, such as a garden, a business, a savings plan or a skill like woodworking, and let your staying power show what it can do.',
+    'Treat your patience as the gift it is. The world needs people who stay until the job is done. Pick goals that take years, such as a garden, a business, a savings plan or a skill like woodworking, and let your staying power show what it can do.',
   ],
   faq: [
     {

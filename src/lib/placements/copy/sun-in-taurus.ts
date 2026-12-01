@@ -46,7 +46,7 @@ export const SUN_IN_TAURUS: PlacementCopy = {
     ],
     actions: [
       'In action, the Sun in Taurus is steady and thorough. They read the instructions, measure twice and build the shelf so it holds weight for twenty years. Once they start, they keep going, one patient step at a time, long after quicker people have lost interest and wandered off.',
-      'This Sun shows care with its hands and its presence. A Taurus fixes the squeaky door you stopped noticing, brings a toolbox to your new apartment, and sits with you in the hospital waiting room for six hours without checking the time. Showing up, again and again, is how they say "I love you."',
+      'This Sun shows care with its hands and its presence. A Taurus rehangs the sagging gate you stopped noticing, brings a toolbox to your new apartment, and sits with you in the hospital waiting room for six hours without checking the time. Showing up, again and again, is how they say "I love you."',
     ],
   },
   strained: {

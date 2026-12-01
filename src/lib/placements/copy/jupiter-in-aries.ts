@@ -42,7 +42,7 @@ export const JUPITER_IN_ARIES: PlacementCopy = {
     ],
     feelings: [
       'From the inside, Jupiter in Aries feels like a pilot light that never fully goes out. Even on a bad day a small voice says "tomorrow, try again." That inner push keeps hope alive in rough seasons and makes the future feel like something you can grab with both hands.',
-      'This placement feels most alive with a fresh goal in front of it. A blank calendar, a new gym, a city it has never seen: these make the heart beat faster in a good way. Meaning comes from the sense of growing stronger, one brave act at a time.',
+      'A fresh goal is its favorite kind of fuel. A blank calendar, a new gym, a city it has never seen: these make the heart beat faster in a good way. Meaning comes from the sense of growing stronger, one brave act at a time.',
     ],
     actions: [
       'In action, Jupiter in Aries is quick and physical. It thinks with its feet. It would rather test an idea in real life than talk about it for a week. Many people with this placement find something close to faith through the body, whether that means running, lifting, dancing, climbing or a martial art practiced for years.',
@@ -63,7 +63,7 @@ export const JUPITER_IN_ARIES: PlacementCopy = {
     love: [
       'In love, a strained Jupiter in Aries can fall for the chase more than the person. The first weeks are thrilling, then the spark settles into routine, and it starts to wonder what else is out there. A partner can end up feeling like a finish line that got crossed instead of a person to know over the years.',
       'It may also take over. Plans get made without asking, and the partner\'s pace gets treated as a problem to fix. Arguments can flare fast and hot, with Jupiter in Aries sure it is right and saying so loudly enough for the neighbors to hear.',
-      'The way back is to treat the relationship as a long race with its own rewards. Asking a partner "what do you want to try next?" shares the steering wheel. Choosing one small new thing to do together each month feeds the hunger for fresh energy without throwing away a good bond.',
+      'Think of the relationship as a long race with its own rewards. Asking a partner "what do you want to try next?" shares the steering wheel. Choosing one small new thing to do together each month feeds the hunger for fresh energy without throwing away a good bond.',
     ],
     career: [
       'At work, strain shows as big starts and messy follow through. Jupiter in Aries may pitch a plan with huge energy, then lose interest once the weekly meetings begin. It can promise a deadline it has no real way to meet, simply because it trusts its own speed. Coworkers end up finishing what it began.',
@@ -74,7 +74,7 @@ export const JUPITER_IN_ARIES: PlacementCopy = {
       'A simple rule restores the balance: wait three days before any big purchase or investment. If the idea still glows after the wait, go ahead. Keeping a separate fund for fun and risk lets Jupiter in Aries play without betting the rent.',
     ],
     feelings: [
-      'When it is hurting, Jupiter in Aries feels trapped. Slow seasons, a long illness or a job with no room to move can leave it restless and short tempered. It may lose faith fast when effort stops working, because its whole belief system rests on action bringing results.',
+      'Pain, for Jupiter in Aries, usually feels like being trapped. Slow seasons, a long illness or a job with no room to move can leave it restless and short tempered. It may lose faith fast when effort stops working, because its whole belief system rests on action bringing results.',
       'Moving the body helps right away. A hard workout, a long walk, even rearranging the living room can let off the pressure. Remembering past comebacks also helps: this placement has started over before, and it has the scars and the stories to prove it.',
     ],
     actions: [
@@ -95,7 +95,7 @@ export const JUPITER_IN_ARIES: PlacementCopy = {
     },
     {
       q: 'What does Jupiter in Aries mean in love?',
-      a: 'It means you love with enthusiasm and nerve. You tend to make the first move, cheer your partner on and fill the romance with new plans. Your growth edge is staying curious once the early thrill settles, so the bond deepens over the years instead of fading after the first summer.',
+      a: 'It means you love with enthusiasm and nerve. You tend to make the first move, cheer your partner on and fill the romance with new plans. The stretch for you is staying curious once the early thrill settles, so the bond deepens over the years instead of fading after the first summer.',
     },
     {
       q: 'How does Jupiter in Aries work with my Sun or rising sign?',

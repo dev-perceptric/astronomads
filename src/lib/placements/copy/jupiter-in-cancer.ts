@@ -42,7 +42,7 @@ export const JUPITER_IN_CANCER: PlacementCopy = {
     ],
     feelings: [
       'Inside, Jupiter in Cancer feels everything with a big heart. Joy feels huge, and so does sorrow. That emotional range is part of its wisdom. It knows the full size of human feeling, and it can sit with others in theirs.',
-      'This placement feels most hopeful at home. A clean kitchen, a pot of something simmering and the people it loves under one roof can fill it with peace. Faith, for Jupiter in Cancer, often feels like the warmth of being held.',
+      'Home is where its hope lives. A clean kitchen, a pot of something simmering and the people it loves under one roof can fill it with peace. Faith, for Jupiter in Cancer, often feels like the warmth of being held.',
     ],
     actions: [
       'In action, Jupiter in Cancer protects and provides. It shows up with casseroles after a funeral, babysits for a tired neighbor and checks on elderly relatives. Its deeds are often small and constant, and they add up to a huge web of care.',
@@ -63,7 +63,7 @@ export const JUPITER_IN_CANCER: PlacementCopy = {
     love: [
       'In love, a strained Jupiter in Cancer can start mothering a partner. It may manage their meals, their schedule and their friendships, all in the name of care. The partner may feel loved and also a bit trapped.',
       'It can also use guilt to hold on. Phrases like "after everything I do for you" slip out when it feels unappreciated. Underneath is a real fear of being left, which Jupiter magnifies until it feels like a storm.',
-      'The way back is to ask instead of assume. "Would it help if I made dinner?" gives a partner a choice. Saying "I feel scared you might leave" opens a real talk, and that honesty does far more for the bond than any number of favors.',
+      'Asking beats assuming every time. "Would it help if I made dinner?" gives a partner a choice. Saying "I feel scared you might leave" opens a real talk, and that honesty does far more for the bond than any number of favors.',
     ],
     career: [
       'At work, Jupiter in Cancer under pressure may take feedback as a personal attack. A note on a report can feel like rejection. It may form deep loyalties to some coworkers and freeze out others, turning the office into a family with all the drama that brings.',
@@ -74,19 +74,19 @@ export const JUPITER_IN_CANCER: PlacementCopy = {
       'A budget with a clear line for giving helps. It lets Jupiter in Cancer be generous without draining the safety it needs. Talking money openly with family also eases the fear that often sits behind its choices.',
     ],
     feelings: [
-      'When it is hurting, Jupiter in Cancer feels homesick, even in its own living room. Loneliness can grow large, and it may reach for comfort food or old memories to fill the gap.',
+      'Hurt makes Jupiter in Cancer pull its shell tight. Loneliness can grow large even with people in the next room, and it may reach for comfort food or old photo albums to fill the gap.',
       'Reaching out helps more than hiding. A call to a sibling, a visit to an old friend or simply cooking a meal for someone else can turn the heart outward again. Care given often heals care missed.',
     ],
     actions: [
       'In action, strain shows as overdoing for others. Jupiter in Cancer may cook for twenty when ten were coming, or rescue a friend from a problem the friend needed to solve alone.',
-      'Pausing before helping is the cure. Asking "is this mine to carry?" keeps its big heart from carrying the whole family\'s weight.',
+      'One short question before jumping in changes a lot: "is this mine to carry?" It keeps a big heart from hauling the whole family\'s weight up the stairs alone.',
     ],
   },
   growth: [
-    'Your growth path is learning to care without holding too tightly. Love that lets people grow, leave and come back is stronger than love that keeps them close out of fear. Practice letting the people you love make their own choices, even their own mistakes.',
+    'Care that holds loosely is your big lesson. Love that lets people grow, leave and come back is stronger than love that keeps them close out of fear. Practice letting the people you love make their own choices, even their own mistakes.',
     'Mother yourself, too. Jupiter in Cancer pours care outward and can forget its own needs. A regular night in with your favorite meal, a bath, or simply an hour with no one to look after refills the well you give from.',
     'Use the past as roots, and leave it in the ground where roots belong. Keep the recipes and the stories. Let go of the grudges and the old version of home that no longer fits. New traditions can be just as warm as old ones.',
-    'Your Jupiter return, about every twelve years, often brings a change in home or family: a new house, a new baby, a move closer to relatives or a new chosen family. Look forward to these years as chances to build a nest that fits who you are now.',
+    'Write down the family stories while the people who know them can still tell them. Record the recipes, label the old photos, ask an aunt about the street she grew up on. This placement grows wiser by knowing where it comes from, and the record becomes a gift for whoever comes next.',
   ],
   faq: [
     {
@@ -99,11 +99,11 @@ export const JUPITER_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does Jupiter in Cancer work with my Sun or rising sign?',
-      a: 'With a water Sun or rising, it deepens emotional wisdom and care. With an earth Sun or rising, it adds warmth to a practical nature. Fire signs gain a soft, protective side, and air signs get a gentler heart behind their ideas. Look up your full chart to see how your Sun, rising and Jupiter work together.',
+      a: 'Ask what your Sun wants and what your Jupiter trusts. A Cancer Sun or rising doubles the care and the need for home, so looking after yourself matters. A Capricorn Sun or rising, the opposite sign, mixes ambition with this warmth and often builds a family business or a career that protects people. Fire and air Suns may keep Jupiter in Cancer as a soft spot that only close friends get to see.',
     },
     {
       q: 'What is Jupiter in Cancer like as a parent?',
-      a: 'Often warm, generous and protective. People with this placement tend to make home a safe place, keep family traditions alive and remember every milestone. The growth edge is letting children grow up and make their own choices without too much worry.',
+      a: 'Often warm, generous and protective. People with this placement tend to make home a safe place, keep family traditions alive and remember every milestone. The hard part is letting children grow up and make their own choices without too much worry.',
     },
     {
       q: 'What does Jupiter in Cancer want in love?',

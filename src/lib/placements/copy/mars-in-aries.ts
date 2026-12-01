@@ -41,7 +41,7 @@ export const MARS_IN_ARIES: PlacementCopy = {
       'This Mars also bounces back from money mistakes. A bad bet or a lost job hurts, and then it starts hustling the next morning. That resilience lets it take smart risks that more careful people avoid, such as opening a side business or moving across the country for a better role.',
     ],
     feelings: [
-      'Inside, Mars in Aries feels like a motor that idles high. There is always a pull toward the next thing, an itch in the legs when a meeting runs long. When that energy has somewhere to go, it feels like joy. A hard workout or a fresh project leaves this Mars calm and pleased with the world.',
+      'From the inside, an Aries Mars is a motor that idles high. There is always a pull toward the next thing, an itch in the legs when a meeting runs long. When that energy has somewhere to go, it feels like joy. A hard workout or a fresh project leaves this Mars calm and pleased with the world.',
       'Anger arrives fast for this placement, often as heat in the face or a tight jaw. It also leaves fast. Many people with Mars in Aries are surprised to find that others are still upset an hour after a fight they themselves have already forgotten.',
     ],
     actions: [
@@ -82,10 +82,10 @@ export const MARS_IN_ARIES: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in Aries is learning that patience is a form of courage too. Staying with a project through the boring middle, or staying in a hard talk until both people feel heard, takes as much nerve as charging in. Pick one thing each season and finish it all the way, even after the thrill wears off.',
+    'Patience is courage in work boots, and it is the skill Mars in Aries most needs to grow. Staying with a project through the boring middle, or staying in a hard talk until both people feel heard, takes as much nerve as charging in. Pick one thing each season and finish it all the way, even after the thrill wears off.',
     'Give the body a daily outlet. This Mars needs to sweat. A morning run, a boxing class or twenty minutes with a jump rope burns off the extra charge, so it stays off the people you love. Many people with this placement find their temper drops sharply once they move every day.',
     'Learn to fight clean. State the problem, say what you want, listen to the answer, then let it go. Avoid big talks when hungry or tired, because this Mars runs hot on an empty tank. After a blowup, a fast and honest apology repairs more than you might expect.',
-    'Finally, aim the fire at something worth it. Mars in Aries feels best with a cause or a rival that brings out its best. Point it at a marathon, a business, a neighborhood fight for a new crosswalk, or a friend who needs a defender, and this Mars becomes one of the bravest forces in the zodiac.',
+    'Aim the fire at something worth it. Mars in Aries feels best with a cause or a rival that brings out its best. Point it at a marathon, a business, a neighborhood fight for a new crosswalk, or a friend who needs a defender, and this Mars becomes one of the bravest forces in the zodiac.',
   ],
   faq: [
     {

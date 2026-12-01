@@ -11,9 +11,9 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
     strained: ['mixed signals', 'restlessness', 'fickle crushes', 'surface feelings', 'keeping options open', 'gossip', 'scattered spending', 'avoiding depth'],
   },
   description: [
-    "Venus is the planet of attraction and enjoyment. It shows who you are drawn to, how you like to be courted and what you treasure. It also rules taste and values, so it shapes your style, your favorite ways to spend money and the kinds of friends you collect. Where Venus goes in your chart, you will find the things that make you feel lucky to be alive.",
+    "Venus is the planet of attraction and enjoyment. It shows who you are drawn to, the kind of wooing that works on you and what you treasure. It also rules taste and values, so it shapes your style, your favorite ways to spend money and the kinds of friends you collect. Where Venus goes in your chart, you will find the things that make you feel lucky to be alive.",
     "Gemini is the third sign of the zodiac, an air sign of the mutable mode, ruled by Mercury, the planet of the mind and the messenger. It is the sign of talk, questions, siblings, neighbors and quick trips across town. Gemini wants to know how things work and what everyone thinks. It can hold two ideas at once and switch between them faster than most people can blink.",
-    "Venus has no special dignity in Gemini, which means it simply takes on the sign's color. Here love becomes a conversation. Attraction starts in the head and travels down to the heart. People with this Venus want a partner who is also a friend, someone who makes them laugh, teaches them something new and never runs out of things to say over breakfast.",
+    "Gemini gives Venus no special dignity, so the planet simply picks up the sign's quick, bright color. Here love becomes a conversation. Attraction starts in the head and travels down to the heart. People with this Venus want a lover who doubles as a best friend, someone who makes them laugh, teaches them something new and never runs out of things to say over breakfast.",
   ],
   quote: 'For Venus in Gemini, the best date is the one where you look up and the café is closing.',
   best: {
@@ -24,13 +24,13 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
     ],
     lines: {
       love: 'A best friend you also want to kiss, with talk that never runs dry.',
-      career: 'Writing, media, teaching, sales, social media and any job built on words.',
+      career: 'Writing, radio, teaching, sales and work where the talking never stops.',
       money: 'Many small income streams, smart deals and spending on books and trips.',
     },
     love: [
-      "What draws Venus in Gemini in is a quick mind. A sharp sense of humor, a love of books or a habit of sending interesting articles is very attractive to this Venus. Looks matter less than the way someone talks. A person who can tease, debate and change the subject mid sentence without losing the thread will hold its interest for a long time.",
+      "What draws Venus in Gemini in is a quick mind. A sharp sense of humor, a love of books or a habit of sending interesting articles is pure catnip for this Venus. Looks matter less than the way someone talks. A person who can tease, debate and change the subject mid sentence without losing the thread will hold its interest for a long time.",
       "Flirting looks like chatting, and lots of it. Venus in Gemini might send a string of memes, start a playful argument about pineapple on pizza or make up nicknames on the first date. Texting is a real love language here. A partner who answers fast, with a joke, scores high. A partner who leaves it on read for two days may lose its attention.",
-      "To feel loved, this Venus needs to be heard and kept interested. A partner who asks about its day and remembers the details makes it glow. So does variety: new places, new friends, new topics. It also needs some freedom to chat with others and follow its many interests. A partner who trusts it to wander and come back finds that it nearly always does.",
+      "Love lands for this Venus when it feels heard and kept interested. A partner who asks about its day and remembers the details makes it glow. So does variety: new places, new friends, new topics. It also needs some freedom to chat with others and follow its many interests. A partner who trusts it to wander and come back finds that it nearly always does.",
     ],
     career: [
       "In work, Venus in Gemini is a natural communicator. It shines in writing, journalism, teaching, public relations, social media, sales and customer service. It can explain hard ideas in simple words and make a dull topic sound fun. It also tends to know a little about a lot, which makes it a great person to brainstorm with on a Friday afternoon.",
@@ -38,7 +38,7 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
     ],
     money: [
       "With money, Venus in Gemini often has more than one way to earn. A day job plus a side hustle, freelance writing plus tutoring, a shop on the weekends: this Venus likes to keep several small streams flowing. It is good at finding deals, comparing prices and talking its way into a better rate.",
-      "It spends on things that feed the mind. Books, podcasts, courses, gadgets and weekend trips are where its money tends to go. It enjoys learning about money too, and it can do well with a budgeting app that turns saving into a game. Keeping things light and interesting helps it stay on track.",
+      "It spends on things that feed the mind. Books, podcasts, courses, gadgets and weekend trips soak up most of its spare cash. It enjoys learning about money too, and it can do well with a budgeting app that turns saving into a game. Keeping things light and interesting helps it stay on track.",
     ],
     feelings: [
       "Inside, Venus in Gemini feels love as a buzz of excitement in the head. A good conversation leaves it lit up for hours. It processes feelings by talking about them, so a friend on the phone or a long journal entry helps it understand what is going on inside.",
@@ -60,7 +60,7 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
       money: 'Money spread thin across too many plans and small impulse buys.',
     },
     love: [
-      "In love, a stressed Venus in Gemini can keep one foot out the door. It might keep chatting with exes, flirt online or hold back from labels like 'boyfriend' or 'girlfriend'. It fears being bored or trapped more than it fears being alone, so it keeps its options open. Partners can feel like one tab among many.",
+      "When love starts to feel serious, a nervous Venus in Gemini may keep a hand on the door handle. It might keep chatting with exes, flirt online or hold back from labels like 'boyfriend' or 'girlfriend'. It fears being bored or trapped more than it fears being alone, so it keeps its options open. Partners can feel like one tab among many.",
       "The fix is choosing depth on purpose. A Venus in Gemini that says plainly what it feels, and stays in the room when a talk gets serious, finds that closeness can be the most interesting thing of all. Learning a partner's inner world takes years, and there is always more to discover.",
     ],
     career: [
@@ -69,14 +69,14 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
     ],
     money: [
       "With money, strain shows as many small leaks. A subscription here, a gadget there, a last minute trip because a friend asked: these add up fast. Several side projects can also eat money and time without ever paying off. By the end of the month, this Venus may stare at its bank app and wonder where it all went.",
-      "Tracking spending for one month, without judgment, can be eye opening for this Venus. Cutting the subscriptions it never uses and picking one side project to grow, instead of five, often frees up both cash and focus. A weekly money date, ten minutes with a cup of tea and the bank app, keeps it honest without feeling dull.",
+      "Tracking spending for one month, without judgment, can be eye opening for this Venus. Cutting the subscriptions it never uses and picking one side project to grow, instead of five, often frees up both cash and focus. A weekly money date, ten minutes with a coffee and the bank app, keeps it honest without feeling dull.",
     ],
     feelings: [
-      "When it is hurting, Venus in Gemini may overthink. It replays conversations, reads too much into a short text and spins stories in its head. Anxiety can run high, and it may keep busy to avoid sitting with the hurt. At 2 a.m. it may be rereading an old message thread, hunting for clues it already knows by heart.",
+      "Heartache sends Venus in Gemini into overthinking. It replays conversations, reads too much into a short text and spins stories in its head. Anxiety can run high, and it may keep busy to avoid sitting with the hurt. At 2 a.m. it may be rereading an old message thread, hunting for clues it already knows by heart.",
       "Writing the feeling down, or speaking it out loud to one patient listener, helps a lot. So does a break from screens. A walk without a phone gives its busy mind space, and the feeling underneath often shows itself clearly. Sometimes the answer is plain and small: it feels lonely, and it misses someone.",
     ],
     actions: [
-      "Under strain, this Venus may say yes to everything and then cancel at the last minute. It might tell different people different versions of a story, or share a secret it was asked to keep. Most of the time it means no harm, yet the trust it breaks can take a long time to rebuild.",
+      "Stretched thin, this Venus may agree to every invite and then bail an hour before. It might tell different people different versions of a story, or share a secret it was asked to keep. Most of the time it means no harm, yet the trust it breaks can take a long time to rebuild.",
       "Slowing down helps. Making fewer promises, and keeping each one, builds a reputation for being both fun and reliable. Thinking 'Is this mine to share?' before passing on news also saves it from many awkward moments. Friends notice the change fast, and they start to trust it with the things that matter most.",
     ],
   },
@@ -89,7 +89,7 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
   faq: [
     {
       q: 'What does Venus in Gemini mean?',
-      a: "It means Venus was in Gemini when you were born. You love through talk, play and shared ideas. You need a partner who is also a friend and who keeps your mind busy. Your taste leans toward variety, wit and anything new, and you value freedom in love.",
+      a: "Venus sat in Gemini at your birth, so you love through talk, play and shared ideas. You want your lover to be your best friend too, and to keep your mind busy. Your taste leans toward variety, wit and anything new, and you value freedom in love.",
     },
     {
       q: 'Is Venus in Gemini a cheater?',
@@ -104,8 +104,8 @@ export const VENUS_IN_GEMINI: PlacementCopy = {
       a: "Through words and shared time. It sends messages, shares songs and links, plans fun outings and asks about your day. It shows love by being interested in you. Long talks, inside jokes and trying new things together are its favorite ways to bond.",
     },
     {
-      q: 'How does Venus in Gemini work with my Sun sign?',
-      a: "Venus is never far from the Sun, so Venus in Gemini comes with a Sun in Aries, Taurus, Gemini, Cancer or Leo. A Gemini Sun makes the whole personality chatty and curious. A Taurus Sun grounds the playful heart and adds patience, while a Cancer Sun brings warmth and a need for home underneath the wit.",
+      q: 'Which Sun signs go with Venus in Gemini?',
+      a: "Since Venus travels close to the Sun, a Gemini Venus comes with a Sun in Aries, Taurus, Gemini, Cancer or Leo. A Gemini Sun makes the whole personality chatty and curious. A Taurus Sun grounds the playful heart and adds patience, while a Cancer Sun brings warmth and a need for home underneath the wit.",
     },
   ],
 };

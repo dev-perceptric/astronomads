@@ -41,7 +41,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
       'Property and home tend to be strong areas for this placement. Buying a house, fixing up an old one or renting out a room can all turn its protective instincts into wealth over time.',
     ],
     feelings: [
-      'Inside, Mars in Cancer feels drive as a mood. Some days it wakes up full of energy and gets everything done. Other days the tank feels empty and the bed feels like the only safe place. Learning to ride those waves, instead of fighting them, is a big part of feeling well.',
+      'For Mars in Cancer, drive arrives as a mood. Some days it wakes up full of energy and gets everything done. Other days the tank feels empty and the bed feels like the only safe place. Learning to ride those waves, instead of fighting them, is a big part of feeling well.',
       'Anger is often mixed with hurt for this placement. A harsh word from a loved one stings more than it would for many people, and the hurt can turn into a sharp reaction to protect the soft spot underneath.',
     ],
     actions: [
@@ -81,10 +81,10 @@ export const MARS_IN_CANCER: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in Cancer is learning to fight for yourself the way you fight for others. Try asking for one thing you want each week, out loud and in plain words. Each time you do, you show yourself that your needs matter as much as anyone\'s.',
+    'Fight for yourself the way you would fight for a little sister. That one shift changes almost everything for Mars in Cancer. Try asking for one thing you want each week, out loud and in plain words. Each time you do, you show yourself that your needs matter as much as anyone\'s.',
     'Work with your rhythm instead of against it. Track your energy for a month and notice the patterns. Plan big tasks for high energy days and gentle tasks for low ones. This Mars runs on feelings, and respecting them makes you far more productive.',
     'Turn the sulk into a sentence. When you feel the urge to slam a door or go silent, pause and finish this line: "I feel hurt because..." Saying it out loud, even to yourself first, keeps anger from leaking out sideways.',
-    'Finally, build a home base that refuels you. A cozy corner, a weekly family dinner, a garden or a place by the water gives this Mars a place to recharge. From that safe shell, it can go out and take on the world.',
+    'Build a home base that refuels you. A cozy corner, a weekly family dinner, a garden or a place by the water gives this Mars a place to recharge. From that safe shell, it can go out and take on the world.',
   ],
   faq: [
     {

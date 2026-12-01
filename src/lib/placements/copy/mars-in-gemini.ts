@@ -41,7 +41,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
       'Its gift is turning skills and contacts into cash. A chat at a party can become a freelance contract by Friday. Keeping a simple spreadsheet of all those streams helps it see what truly pays.',
     ],
     feelings: [
-      'Inside, Mars in Gemini feels like a mind with many tabs open. Ideas arrive in bursts, and the urge to follow each one is strong. When it is learning, writing or talking about something it loves, it feels electric and alive.',
+      'Inside, Mars in Gemini feels like a mind with many tabs open. Ideas arrive in bursts, and the urge to follow each one is strong. When it is deep in a conversation about something it loves, it feels electric.',
       'Anger shows up as a sharp thought before it becomes a feeling. This Mars often knows exactly what it wants to say in a fight, sometimes too well. Once it says it, the anger usually drains away, and it is ready to chat about something else.',
     ],
     actions: [
@@ -81,10 +81,10 @@ export const MARS_IN_GEMINI: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in Gemini is learning to finish. Pick one project that matters and give it a deadline. Tell a friend about it so someone checks in. Let the other ideas wait in a notebook instead of chasing all of them at once.',
+    'Finishing is the skill Mars in Gemini has to build on purpose. Pick one project that matters and give it a deadline. Tell a friend about it so someone checks in. Let the other ideas wait in a notebook instead of chasing all of them at once.',
     'Use words with care. Before a hard talk, ask yourself whether the clever line will help or hurt. A Gemini Mars has real power in its voice, and when it chooses kindness, its words can heal as fast as they can cut.',
     'Move the body to calm the mind. This Mars stores stress in its nerves, so it needs regular exercise that keeps it interested. Rotate sports, join a class with a fun teacher, or listen to an audiobook on long walks. A tired body makes for a clearer head.',
-    'Finally, feed the curiosity on purpose. Take a class, learn a language, or read about a topic far outside your field. When this Mars is learning, its restless energy turns into growth instead of nerves.',
+    'Feed the curiosity on purpose. Sign up for a pottery class, or read about a topic far outside your field. When this Mars is learning, its restless energy turns into growth instead of nerves.',
   ],
   faq: [
     {

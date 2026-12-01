@@ -41,8 +41,8 @@ export const JUPITER_IN_GEMINI: PlacementCopy = {
       'This placement is also good at learning about money. It reads up on budgets, compares prices and asks friends how they handle taxes. Once it turns that curiosity on its own finances, it can grow savings in clever, flexible ways.',
     ],
     feelings: [
-      'From the inside, Jupiter in Gemini feels like a mind full of open windows with a breeze moving through. Boredom is its main enemy, and a new idea is its favorite medicine. Learning something new can lift its mood faster than almost anything.',
-      'This placement feels most hopeful when it is in contact with people. A long phone call with a sibling or a lively group chat can restore its faith in the world. Meaning, for Jupiter in Gemini, often arrives in the middle of a sentence.',
+      'The inner weather of Jupiter in Gemini is a house full of open windows with a breeze moving through. Boredom is its main enemy, and a new idea is its favorite medicine. Learning something new can lift its mood faster than almost anything.',
+      'Hope comes back fastest through contact with people. A long phone call with a sibling or a lively group chat can restore its faith in the world. Meaning, for Jupiter in Gemini, often arrives in the middle of a sentence.',
     ],
     actions: [
       'In action, Jupiter in Gemini is quick and adaptable. It can switch tasks, pick up a new tool in an afternoon and find a workaround when the usual path is blocked. It thrives in fast moving settings that would tire other placements out.',
@@ -63,7 +63,7 @@ export const JUPITER_IN_GEMINI: PlacementCopy = {
     love: [
       'In love, a strained Jupiter in Gemini can keep its options open a little too long. It enjoys the early sparkle of flirting, then gets restless once things settle. Texts may be warm one day and missing the next, and a partner is left trying to read the mood.',
       'It may also talk around feelings instead of through them. A serious moment gets a joke, and a hard question gets a clever dodge. The partner wants depth and receives a fun fact.',
-      'The way back is to slow the conversation down. Choosing one topic and staying with it, asking "how did that feel?" and waiting for the answer, or putting phones away at dinner helps Jupiter in Gemini give the depth it is capable of.',
+      'What helps most is slowing the conversation down. Choosing one topic and staying with it, asking "how did that feel?" and waiting for the answer, or putting phones away at dinner helps Jupiter in Gemini give the depth it is capable of.',
     ],
     career: [
       'At work, strain looks like a desk covered in sticky notes. Jupiter in Gemini says yes to every project because each one sounds interesting, then drowns in deadlines. It may hop jobs often, chasing novelty, and end up with lots of starts and few deep skills.',
@@ -74,12 +74,12 @@ export const JUPITER_IN_GEMINI: PlacementCopy = {
       'A monthly money check fixes a lot. Reviewing every subscription and canceling the unused ones takes twenty minutes and can save real money. Before any big investment, Jupiter in Gemini does well to sleep on it and ask one person who knows more.',
     ],
     feelings: [
-      'When it is hurting, Jupiter in Gemini can get stuck in its head. Thoughts race, and every worry spawns three more. It may scroll for hours looking for an answer that never shows up, and come away more anxious than before.',
+      'Stress sends Jupiter in Gemini up into its head. Thoughts race, and every worry spawns three more. It may scroll for hours looking for an answer that never shows up, and come away more anxious than before.',
       'Writing it down helps. A journal turns spinning thoughts into lines on a page, where they look smaller. Talking it through with one calm friend, out loud, often untangles in ten minutes what hours of solo thinking could never sort.',
     ],
     actions: [
       'In action, strain shows as busy without direction. Jupiter in Gemini may rush from errand to errand, promise to call everyone back and run late to all of it.',
-      'Doing one thing at a time is the cure. Closing the extra tabs, finishing the email before opening the next and keeping fewer promises with better follow through all turn its energy into real progress.',
+      'One thing at a time sounds dull to this placement, and it works. Closing the extra tabs, finishing the email before opening the next and keeping fewer promises with better follow through all turn its energy into real progress.',
     ],
   },
   growth: [
@@ -99,7 +99,7 @@ export const JUPITER_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'How does Jupiter in Gemini work with my Sun or rising sign?',
-      a: 'With an air Sun or rising, it adds even more curiosity and talk, so focus matters. With an earth Sun or rising, it lightens a practical nature and brings fresh ideas. Fire signs gain a sharp tongue and quick wit, and water signs find words for their deep feelings. Your birth chart shows the whole picture.',
+      a: 'If your Sun or rising is also Gemini, you may be a born talker who needs help picking one path. A Sagittarius Sun or rising, the opposite sign, pulls all these facts toward one big meaning, which can feel like a lucky balance. Earth Suns put this Jupiter to work on practical problems, and water Suns finally find words for feelings they could never name. Your birth chart shows the whole picture.',
     },
     {
       q: 'What jobs suit Jupiter in Gemini?',
@@ -107,7 +107,7 @@ export const JUPITER_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'What is Jupiter in Gemini like in love?',
-      a: 'It is playful, chatty and curious. It falls for minds first and needs a partner who can keep up with its talk. It shows love through attention and shared ideas. The growth edge is staying present when feelings get serious and giving clear signals.',
+      a: 'It is playful, chatty and curious. It falls for minds first and needs a partner who can keep up with its talk. It shows love through attention and shared ideas. The lesson is staying present when feelings get serious and giving clear signals.',
     },
   ],
 };

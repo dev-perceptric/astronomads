@@ -41,7 +41,7 @@ export const VENUS_IN_ARIES: PlacementCopy = {
       'This Venus spends with joy, more on experiences than on things: a race entry, a weekend away, a new pair of running shoes. It saves best with a clear target. A labeled savings goal, such as "Japan trip" or "new bike", turns saving into a challenge it wants to win. Watching the number climb each month gives it the same rush as crossing a finish line.',
     ],
     feelings: [
-      'Inside, Venus in Aries feels attraction like a jolt of electricity. Desire arrives fast and fills the whole body. It feels most alive when it is wanting something and moving toward it, whether that is a person, a goal or a pair of boots in a shop window. Stillness can feel strange to this Venus, and a slow week can leave it restless and itchy for something new.',
+      'Inside, Venus in Aries feels attraction like a jolt of electricity. Desire arrives fast and fills the whole body. It comes most alive while it is wanting something and moving toward it, whether that is a person, a goal or a pair of boots in a shop window. Stillness can feel strange to this Venus, and a slow week can leave it restless and itchy for something new.',
       'This Venus also has a tender core that few people see. Under the bold front sits a real fear of being ignored or passed over. When a partner shows steady interest, that fear calms down, and the warmth inside comes out as loyalty and play. Being wanted, and told so, is the thing that lets this heart relax and soften.',
     ],
     actions: [
@@ -56,23 +56,23 @@ export const VENUS_IN_ARIES: PlacementCopy = {
     ],
     lines: {
       love: 'Hot starts, fast exits, and fights picked to feel the spark again.',
-      career: 'Clashes with bosses, boredom with routine, and quitting in a huff.',
+      career: 'Butting heads with managers, yawning at routine, and walking out in a huff.',
       money: 'Impulse buys, spending for the rush, and savings that vanish fast.',
     },
     love: [
-      'In love, a stressed Venus in Aries can create drama to feel alive. It might pick a fight to get a reaction, flirt with a stranger to test a partner, or push for big steps too soon. When it feels bored, it may look for the next crush instead of looking for the spark inside the bond it already has. A partner can end up feeling like a trophy that was won and then left on the shelf.',
+      'A bored or anxious Venus in Aries can create drama just to feel alive. It might pick a fight to get a reaction, flirt with a stranger to test a partner, or push for big steps too soon. When it feels bored, it may look for the next crush instead of looking for the spark inside the bond it already has. A partner can end up feeling like a trophy that was won and then left on the shelf.',
       'The way back is learning that closeness can be exciting too. Planning new adventures together, keeping a little playful rivalry alive, and naming the boredom out loud ("I miss how wild we used to be together") all help. A partner who understands this about Venus in Aries can meet the need for spark without feeling pushed away, and the two of them can turn restlessness into a shared plan.',
     ],
     career: [
-      'At work, this Venus under pressure may clash with a boss, take feedback as a personal attack or lose interest once a project stops feeling new. It can start ten things and finish two, leaving loose ends for others to tie up. When it feels held back, it may quit on the spot, sometimes before it has a plan for what comes next.',
-      'Breaking long projects into short sprints helps a great deal, because each sprint gives it a finish line to cross. So does a mentor it respects, someone who can push back without bruising its pride. A habit of counting to twenty, or taking a walk around the block, before sending an angry email will save this Venus from many awkward Monday mornings.',
+      'On a bad stretch at work, this Venus may clash with a boss, take feedback as a personal attack or lose interest once a project stops feeling new. It can start ten things and finish two, leaving loose ends for others to tie up. When it feels held back, it may quit on the spot, sometimes before it has a plan for what comes next.',
+      'Short pushes suit it far better than long hauls. A big project cut into two week chunks gives it a finish line to cross, again and again. So does a mentor it respects, someone who can push back without bruising its pride. A habit of counting to twenty, or taking a walk around the block, before sending an angry email will save this Venus from many awkward Monday mornings.',
     ],
     money: [
-      'With money, strain shows as spending for the rush. A bad day can end with a shopping cart full of things it will return next week, or a pricey gadget it uses twice. It may also chase fast gains, such as a risky bet or a hot tip from a friend, because waiting for slow growth feels unbearable to this impatient heart.',
+      'Stress turns its wallet into a pressure valve, and shopping becomes a way to get a rush. A bad day can end with a shopping cart full of things it will return next week, or a pricey gadget it uses twice. It may also chase fast gains, such as a risky bet or a hot tip from a friend, because waiting for slow growth feels unbearable to this impatient heart.',
       'A simple rule helps: wait two days before any purchase over a set amount. Automatic transfers into savings, made right after payday, also work well, because the money is gone before the urge to spend arrives. Some people with this Venus like to give their savings a name and a picture, so the future reward feels as real as the shiny thing in front of them.',
     ],
     feelings: [
-      'When it is hurting, Venus in Aries feels rejection as a blow to its pride. It may act as if it never cared, or rush into someone new to prove it is still wanted. Underneath, it can feel lonely and unsure of its own worth. The louder it gets about being fine, the more likely it is that something inside has been stung.',
+      'Rejection lands on Venus in Aries like a punch to its pride. It may act as if it never cared, or rush into someone new to prove it is still wanted. Underneath, it can feel lonely and unsure of its own worth. The louder it gets about being fine, the more likely it is that something inside has been stung.',
       'Moving the body is often the fastest way through. A hard run, a boxing class or a long bike ride lets the heat burn off, so the real feeling, often hurt or fear, can come up and be named. Once it has a name, this Venus can talk about it honestly, which is the thing it does best.',
     ],
     actions: [
@@ -100,12 +100,12 @@ export const VENUS_IN_ARIES: PlacementCopy = {
       a: 'Directly. It makes eye contact, starts the conversation and often makes the first move. It likes playful bets, light teasing and friendly contests, such as who can find the best taco spot. If someone with Venus in Aries is interested in you, they usually make it plain within the first few meetings.',
     },
     {
-      q: 'How does Venus in Aries work with my Sun sign?',
+      q: 'What does Venus in Aries mean with my Sun sign?',
       a: 'Venus is never more than about 47 degrees from the Sun, so Venus in Aries comes with a Sun in Aquarius, Pisces, Aries, Taurus or Gemini. With an Aries Sun, the whole personality leans bold. A Pisces Sun adds softness and imagination to the fast heart, while a Taurus Sun slows it down and adds staying power. Your rising sign then shapes how people first meet that love style.',
     },
     {
       q: 'Who is Venus in Aries compatible with?',
-      a: 'Fire signs, Leo and Sagittarius, match its energy, and air signs like Gemini and Aquarius keep things lively. Libra, the opposite sign, brings strong attraction and teaches balance. Mars matters too: a partner whose Mars is in a fire sign often feels like a perfect fit. Compare both full charts in our compatibility tool for the real picture.',
+      a: 'A partner with Venus or Mars in Leo or Sagittarius keeps pace with its fire, and air placements in Gemini or Aquarius fan the flames. Libra sits across the wheel, so a Libra partner can feel like a magnet that also teaches give and take. The partner\'s Mars matters as much as their Venus here. Compare both full charts in our compatibility tool for the real picture.',
     },
     {
       q: 'How long does Venus stay in Aries?',

@@ -74,7 +74,7 @@ export const JUPITER_IN_TAURUS: PlacementCopy = {
       'A budget with a clear line for pleasure helps a great deal. So does a yearly clear out: anything unused for a year goes to a friend or a thrift store. Freeing up space tends to free up energy, and often money too.',
     ],
     feelings: [
-      'When it is hurting, Jupiter in Taurus can go numb with comfort. Food, sleep, screens and shopping become ways to avoid hard feelings. The pain stays in the body like a heavy coat it forgets to take off.',
+      'A hurting Jupiter in Taurus can go numb with comfort. Food, sleep, screens and shopping become ways to avoid hard feelings. The pain stays in the body like a heavy coat it forgets to take off.',
       'Gentle movement helps more than force. A walk in the park, a swim or stretching on the floor lets the heaviness shift. Talking to one steady friend over a simple meal can do more good than another night alone with dessert.',
     ],
     actions: [
@@ -86,7 +86,7 @@ export const JUPITER_IN_TAURUS: PlacementCopy = {
     'Your biggest strength is patience, so aim it at the right things. Choose a few long goals that truly matter, such as a home, a skill or a savings target, and let Jupiter in Taurus do its slow magic there. Then allow everything else to change more freely.',
     'Make room for one new pleasure each season. Try a cuisine you have never had, learn an instrument, plant something you have never grown. Fresh experiences keep comfort from turning into a rut and remind you that growth can feel good.',
     'Practice generosity that costs you a little. This placement grows richer, inside and out, when it shares. Cook for a neighbor going through a rough patch, give away good things you no longer use, or teach a younger person how to budget.',
-    'Your Jupiter return comes about every twelve years. Those years tend to bring a chance to build something lasting: buying land, starting a craft business, setting down roots in a new place. Look ahead to them and get your soil ready.',
+    'Spend time on land you love. A weekly walk in the same park, a plot in a community garden or a window box of basil keeps you in touch with the slow rhythms that feed your faith. When life speeds up, your hands in the soil remind you how real growth works.',
   ],
   faq: [
     {
@@ -99,7 +99,7 @@ export const JUPITER_IN_TAURUS: PlacementCopy = {
     },
     {
       q: 'How does Jupiter in Taurus work with my Sun or rising sign?',
-      a: 'With an earth Sun or rising, it adds even more patience and practical sense. With a fire Sun or rising, it slows down a fast nature and teaches staying power. Air signs gain a steady base for their ideas, and water signs find comfort in a calm, sensual home life. Your birth chart shows the full mix.',
+      a: 'Think of your Sun as the engine and Jupiter in Taurus as the pace of the road. A fast Sun, such as Aries or Sagittarius, gains a calmer, more patient streak and better staying power. An earth Sun feels right at home here and may need a nudge toward change. Your rising sign adds the first impression: a Taurus or Libra rising wears this Venus flavored grace openly. Your birth chart shows the full mix.',
     },
     {
       q: 'Who was born with Jupiter in Taurus?',

@@ -41,7 +41,7 @@ export const MARS_IN_LEO: PlacementCopy = {
       'It loves to spend on people it cares about. A big dinner for friends or a special gift for a partner brings it real joy. A savings plan with room for generosity keeps that warm heart from emptying the wallet.',
     ],
     feelings: [
-      'Inside, Mars in Leo feels drive as a glow in the chest. When it is creating, leading or performing, it feels fully alive. Praise lifts it up, and being ignored can feel like the sun going behind a cloud.',
+      'Drive, for a Leo Mars, is a glow in the chest. On stage or at the head of a team, it feels fully alive. Praise lifts it up, and being ignored can feel like the sun going behind a cloud.',
       'Anger usually starts with hurt pride. If this Mars feels disrespected or overlooked, the heat rises fast. Once it feels seen and heard again, the anger often melts as quickly as it came.',
     ],
     actions: [
@@ -82,10 +82,10 @@ export const MARS_IN_LEO: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in Leo is learning to shine without needing applause. Do one good thing each week that nobody will ever see. Notice how it feels. That private pride is a steady fuel that never runs out.',
+    'A Leo Mars grows most when it learns to shine in an empty room. Do one good thing each week that nobody will ever see. Notice how it feels. That private pride is a steady fuel that never runs out.',
     'Practice the apology. Keep it short and real: "I was wrong, I am sorry, here is what I will do differently." Each time you say it, your pride gets stronger in the right way.',
     'Make room for others on the stage. Next time the team wins, name the coworker who did the dull part of the work, out loud, in front of the boss. A Leo Mars that lifts others in public becomes a leader people would follow anywhere.',
-    'Finally, keep creating. This Mars needs an outlet for its fire: a band, a theater group, a dance class, a craft, a business with its name on the door. When the heart has a place to play, the ego has less need to roar.',
+    'Keep creating. This Mars needs an outlet for its fire: a band, a theater group, a dance class, a craft, a business with its name on the door. When the heart has a place to play, the ego has less need to roar.',
   ],
   faq: [
     {
