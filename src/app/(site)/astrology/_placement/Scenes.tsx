@@ -134,7 +134,8 @@ function Label({ x, y, rot, text, anchor = 'start' }: { x: number; y: number; ro
 /** The planet: its NASA photograph where we have one, otherwise a vinyl decal of its symbol. */
 function PlanetPiece({ id, theme, x, y, h, rot }: { id: string; theme: Theme; x: number; y: number; h: number; rot: number }) {
   const photo = (theme.point === 'moon' ? 'moon' : `planet-${theme.point}`) as StickerName;
-  if (photo in STICKERS) return <Sticker id={id} name={photo} p={{ x, y, h: theme.point === 'saturn' ? h * 0.8 : h, rot }} delay={1.2} />;
+  // Saturn is wide with its rings, so it is sized by width.
+  if (photo in STICKERS) return <Sticker id={id} name={photo} p={theme.point === 'saturn' ? { x, y, w: h * 1.3, rot } : { x, y, h: theme.point === 'moon' ? h : h * 0.82, rot }} delay={1.2} />;
   return <Decal id={id} name={theme.point} x={x} y={y} size={h * 0.55} rot={rot} />;
 }
 

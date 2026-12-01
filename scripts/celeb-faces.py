@@ -2,12 +2,13 @@
 """
 Portraits for the famous people on placement pages, only where the photo is free to reuse.
 
-For every written placement (src/lib/placements/copy/<planet>-<sign>.ts) this finds the people the page
-lists (same rule as famousWith: noon positions from public/data/celebs.json, only people whose planet held
-the sign all day, most famous first, 12 per page), looks up each person's main Wikipedia image, and keeps it
+For every written placement in a sign (src/lib/placements/copy/<planet>-in-<sign>.ts, and lilith-in-<sign>.ts)
+this finds the people the page lists (same rules as famousWith and famousLilith: noon positions from
+public/data/celebs.json or mean Lilith from the birth date, only people whose point held the sign all day,
+most famous first, 12 per page), looks up each person's main Wikipedia image, and keeps it
 only when it is hosted on Wikimedia Commons under a free license (public domain, CC0, CC BY or CC BY-SA).
-Fair use images on English Wikipedia are skipped. Each kept photo is cropped square, turned black and white
-and saved to public/faces/<wiki>.webp; the author, license and source go to src/data/faces.json and are shown
+Fair use images on English Wikipedia are skipped. Each kept photo is cropped square, kept in color and saved
+to public/faces/<wiki>.webp; the author, license and source go to src/data/faces.json and are shown
 on the page.
 
   python3 scripts/celeb-faces.py      (needs network and Pillow; gentle on the Wikimedia APIs)
@@ -48,6 +49,17 @@ def get_bytes(url, tries=5):
     return None
 
 
+def mean_lilith(date):
+    # Same formula as src/lib/astro/lilith.ts (Meeus mean perigee + 180).
+    y, m, d = (int(x) for x in date.split('-'))
+    a = (14 - m) // 12
+    yy, mm = y + 4800 - a, m + 12 * a - 3
+    jd = d + (153 * mm + 2) // 5 + 365 * yy + yy // 4 - yy // 100 + yy // 400 - 32045  # Julian day number at noon
+    T = (jd - 2451545.0) / 36525
+    per = 83.3532465 + 4069.0137287 * T - 0.01032 * T * T - T ** 3 / 80053 + T ** 4 / 18999000
+    return (per + 180) % 360
+
+
 def people_needed():
     data = json.load(open(os.path.join(ROOT, 'public/data/celebs.json')))
     f = data['fields']
@@ -55,12 +67,22 @@ def people_needed():
     copy_dir = os.path.join(ROOT, 'src/lib/placements/copy')
     need = {}
     for fn in sorted(os.listdir(copy_dir)):
-        m = re.match(r'^([a-z]+)-([a-z]+)\.ts$', fn)
-        if not m or m.group(2) not in SIGNS:
+        m = re.match(r'^([a-z]+)-in-([a-z]+)\.ts$', fn)
+        if not m or m.group(2) not in SIGNS or (m.group(1) not in DAILY and m.group(1) != 'lilith'):
             continue
         body, sign = m.group(1), SIGNS.index(m.group(2))
         n = 0
         for p in data['people']:
+            if body == 'lilith':
+                lon = mean_lilith(p[at['date']])
+                d = lon - sign * 30
+                if int(lon // 30) != sign or d < 0.2614 or 30 - d < 0.2614:  # LILITH_DAILY + 0.15, as in famous.ts
+                    continue
+                need[p[at['wiki']]] = p[at['name']]
+                n += 1
+                if n >= 12:
+                    break
+                continue
             lon = p[at[body]] / 10
             if int(lon // 30) != sign:
                 continue
@@ -141,13 +163,13 @@ def main():
         if not raw:
             skipped += 1
             continue
-        im = Image.open(io.BytesIO(raw)).convert('L')
+        im = Image.open(io.BytesIO(raw)).convert('RGB')
         w, h = im.size
         side = min(w, h)
         # Portraits: a square from near the top, where the face usually is.
         top = int(max(0, (h - side) * 0.15))
         left = (w - side) // 2
-        im = ImageOps.autocontrast(im.crop((left, top, left + side, top + side)).resize((180, 180), Image.LANCZOS), cutoff=1)
+        im = ImageOps.autocontrast(im.crop((left, top, left + side, top + side)).resize((180, 180), Image.LANCZOS), cutoff=0.5)
         safe = re.sub(r'[^A-Za-z0-9_.-]', '_', wiki)
         im.save(os.path.join(out_dir, f'{safe}.webp'), 'WEBP', quality=70, method=6)
         artist = clean_artist(strip(meta.get('Artist', {}).get('value')))

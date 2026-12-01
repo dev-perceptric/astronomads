@@ -43,6 +43,12 @@ function parts(slug: string) {
   return { copy, point, sign, house, tone, title: titleFor(copy.point, where) };
 }
 
+/** Where each planet's photograph comes from (public/stickers/CREDITS.md). */
+const MISSION: Partial<Record<string, string>> = {
+  sun: 'the Solar Dynamics Observatory', moon: 'Galileo', mercury: 'MESSENGER', venus: 'Mariner 10', mars: 'Viking',
+  jupiter: 'Cassini', saturn: 'Cassini', uranus: 'Voyager 2', neptune: 'Voyager 2', pluto: 'New Horizons',
+};
+
 const KIND_TEXT = {
   angular: 'Angular houses (the 1st, 4th, 7th and 10th) give the planets in them extra strength and a public face.',
   succedent: 'Succedent houses (the 2nd, 5th, 8th and 11th) build on and keep what the angular houses start.',
@@ -396,7 +402,8 @@ export default function PlacementPage({ slug }: { slug: string }) {
             </div>
 
             <p className={z.credit}>
-              Pictures: collage cutouts of public domain objects from The Met Open Access collection (CC0) and photographs by NASA (Galileo, the Solar Dynamics Observatory and the International Space Station crews).
+              Pictures: collage cutouts of public domain objects from The Met Open Access collection (CC0) and photographs by NASA
+              {MISSION[point.key] ? ` (the ${point.name} from ${MISSION[point.key]}; backdrops from the Solar Dynamics Observatory and International Space Station crews)` : ' (backdrops from the Solar Dynamics Observatory and International Space Station crews)'}.
             </p>
           </article>
         </div>
