@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { PLACEMENT_COPY } from './copy';
@@ -14,9 +14,17 @@ function allText(c: PlacementCopy): string[] {
   return [c.essence, c.intro, c.quote, ...c.keywords.best, ...c.keywords.strained, ...c.description, ...side(c.best), ...side(c.strained), ...c.growth, ...c.faq.flatMap((q) => [q.q, q.a])];
 }
 
+/** Every copy file in the folder, so a new page is checked even before the index is rebuilt. */
+const copyDir = path.join(process.cwd(), 'src/lib/placements/copy');
+const FILES: Record<string, Record<string, PlacementCopy>> = {};
+for (const f of readdirSync(copyDir).filter((x) => /^[a-z]+-[a-z]+\.ts$/.test(x))) FILES[f] = (await import(/* @vite-ignore */ `./copy/${f.replace(/\.ts$/, '')}`)) as Record<string, PlacementCopy>;
+
 describe('placement pages', () => {
-  const entries = Object.entries(PLACEMENT_COPY);
+  const entries = Object.values(FILES).map((mod) => Object.values(mod)[0]).map((c) => [`${c.body}-in-${c.sign}`, c] as const);
   it('has at least one written page', () => expect(entries.length).toBeGreaterThan(0));
+  it('lists every written page in the index', () => {
+    for (const [slug] of entries) expect(PLACEMENT_COPY[slug], slug).toBeDefined();
+  });
 
   for (const [slug, c] of entries) {
     describe(slug, () => {

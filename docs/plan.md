@@ -24,7 +24,7 @@
 | Support (`/support`): common questions and a contact form to the support inbox | Built (needs the mailbox) |
 | Reader payouts through Stripe Connect (Accounts v2, Express Dashboard, destination charges, `PLATFORM_FEE_PERCENT`) | Built (needs Connect turned on in Stripe) |
 | Reviews and ratings, live chat by the minute | Next |
-| Placement pages (`/astrology/<planet>-in-<sign>`), plain blog articles laid out like a tarot card meaning page, with the `/astrology` hub; first page: Moon in Scorpio | Built (119 more planet in sign pages to write, see `docs/content-plan.md`) |
+| Placement pages (`/astrology/<planet>-in-<sign>`), plain blog articles laid out like a tarot card meaning page, with the `/astrology` hub; all 12 Moon signs written | Built (108 more planet in sign pages to write, see `docs/content-plan.md`) |
 | Astrocartography map | Next |
 | Sign and Learn pages for SEO | Next |
 | Celebrity charts | After the birth time data is settled |
