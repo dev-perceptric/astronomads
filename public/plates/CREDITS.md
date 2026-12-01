@@ -9,4 +9,4 @@ Public domain NASA imagery (NASA media is not copyrighted; no endorsement implie
 | earth.webp | iss074e0603582 | Himalayan glaciers from the International Space Station (NASA/JSC) |
 | air.webp | iss071e364425 | Noctilucent clouds from the International Space Station (NASA/JSC) |
 
-Illustrations on the plates use icons from game-icons.net (CC BY 3.0), via @iconify-json/game-icons.
+The cutout stickers placed on the plates are listed in public/stickers/CREDITS.md.

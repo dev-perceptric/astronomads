@@ -8,9 +8,18 @@
 .plate text { font-family: var(--mono); }
 
 /* Photograph layer */
-.photo { opacity: 0.62; animation: drift-photo 40s ease-in-out infinite alternate; transform-origin: center; }
+.photo { opacity: 0.78; animation: drift-photo 40s ease-in-out infinite alternate; transform-origin: center; }
 @keyframes drift-photo { from { transform: scale(1.04) translate(-6px, 0); } to { transform: scale(1.1) translate(6px, -4px); } }
-.tint { fill: var(--el); mix-blend-mode: color; opacity: 0.85; }
+.tint { fill: var(--el); mix-blend-mode: color; opacity: 0.7; }
+
+/* Collage */
+.sticker { }
+.floaty { animation: floaty 7s ease-in-out infinite alternate; }
+@keyframes floaty { from { transform: translateY(0) rotate(0deg); } to { transform: translateY(-5px) rotate(0.6deg); } }
+.tape { fill: rgba(236, 226, 198, 0.78); stroke: rgba(255, 255, 255, 0.35); stroke-width: 0.6; }
+.labelStrip { fill: var(--marble); filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5)); }
+.labelText { fill: var(--void); font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.doodle { fill: none; stroke: var(--marble); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 7; opacity: 0.9; }
 
 /* Library art */
 .hero { filter: drop-shadow(0 0 14px color-mix(in srgb, var(--gold) 45%, transparent)) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.6)); animation: hero-in 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
@@ -192,6 +201,7 @@
 @media (prefers-reduced-motion: reduce) {
   .plate *, .wheel *, .lineIcon path { animation: none !important; }
   .heartLine, .vine, .vineCorner .vineStem { stroke-dashoffset: 0; }
+  .floaty { animation: none; }
   .coinRise, .fallLeaf { opacity: 0.9; }
   .leafPair, .riseHeart { opacity: 0.9; }
   .lineIcon path { stroke-dashoffset: 0; }

@@ -357,7 +357,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             </div>
 
             <p className={z.credit}>
-              Pictures: illustrations from <a href="https://game-icons.net" target="_blank" rel="noreferrer">game-icons.net</a> by Lorc, Delapouite and contributors (CC BY 3.0), photographs by NASA (Solar Dynamics Observatory and the International Space Station crews).
+              Pictures: collage cutouts of public domain objects from The Met Open Access collection (CC0) and photographs by NASA (Galileo, the Solar Dynamics Observatory and the International Space Station crews).
             </p>
           </article>
         </div>

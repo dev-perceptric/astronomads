@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react';
-import { Glyph, GlyphAt, type SignKey } from '@/components/Glyph';
+import { Glyph, GlyphAt, type GlyphName, type SignKey } from '@/components/Glyph';
 import { Glyph3D, Glyph3DAt } from '@/components/Glyph3D';
 import { SIGNS, type BodyKey, type Element } from '@/lib/astro/constants';
 import { pointColor } from '@/lib/astro/points';
-import GAME_ICONS from '@iconify-json/game-icons/icons.json';
+import STICKERS from '@/data/stickers.json';
 import v from './scenes.module.css';
 
 /*
@@ -112,20 +112,56 @@ function Medallion({ id, theme, x, y, r, signAngle = -38, showSign = true }: { i
   );
 }
 
-/* ---------- Library art: game-icons.net silhouettes (CC BY 3.0) and NASA photographs ---------- */
+/* ---------- Collage: black and white cutouts of public domain photographs, stuck on like stickers ---------- */
 
-type IconName = keyof typeof GAME_ICONS.icons;
-/** A game-icons.net silhouette, painted with `paint` (a color or a gradient url), centered on (x, y). */
-function GI({ name, x, y, size, paint, className, flip = false }: { name: IconName; x: number; y: number; size: number; paint: string; className?: string; flip?: boolean }) {
-  const icon = GAME_ICONS.icons[name] as { body: string };
-  const k = size / 512;
-  const body = icon.body.replace(/currentColor/g, paint);
-  // The class goes on an outer group, so an animated transform never replaces the placement.
+type StickerName = keyof typeof STICKERS;
+type Place = { x: number; y: number; h?: number; w?: number; rot: number; tape?: 'top' | 'left' | 'corner' };
+
+/** A cutout photograph with a white die-cut edge and a drop shadow (both from the SVG filter), maybe taped down. */
+function Sticker({ id, name, p, delay = 0 }: { id: string; name: StickerName; p: Place; delay?: number }) {
+  const [iw, ih] = STICKERS[name] as [number, number];
+  const h = p.h ?? ((p.w ?? 100) * ih) / iw;
+  const w = p.w ?? (h * iw) / ih;
   return (
-    <g className={className}>
-      <g transform={`translate(${r1(x - size / 2 + (flip ? size : 0))} ${r1(y - size / 2)}) scale(${flip ? -k : k} ${k})`} dangerouslySetInnerHTML={{ __html: body }} />
+    <g className={v.floaty} style={{ animationDelay: `${delay}s` }}>
+      <g transform={`translate(${p.x} ${p.y}) rotate(${p.rot})`}>
+        <image href={`/stickers/${name}.webp`} x={r1(-w / 2)} y={r1(-h / 2)} width={r1(w)} height={r1(h)} filter={`url(#${id}-sticker)`} className={v.sticker} />
+        {p.tape === 'top' && <rect x="-26" y={r1(-h / 2 - 10)} width="52" height="18" className={v.tape} transform="rotate(-4)" />}
+        {p.tape === 'left' && <rect x={r1(-w / 2 - 20)} y="-9" width="46" height="18" className={v.tape} transform={`rotate(-38 ${r1(-w / 2)} 0)`} />}
+        {p.tape === 'corner' && <rect x={r1(w / 2 - 44)} y={r1(-h / 2 + 2)} width="46" height="16" className={v.tape} transform={`rotate(38 ${r1(w / 2 - 21)} ${r1(-h / 2 + 10)})`} />}
+      </g>
     </g>
   );
+}
+
+/** A symbol cut from black vinyl with a white edge: used for the sign, and for planets without a photograph. */
+function Decal({ id, name, x, y, size, rot }: { id: string; name: GlyphName; x: number; y: number; size: number; rot: number }) {
+  return (
+    <g className={v.floaty} style={{ animationDelay: '0.6s' }}>
+      <g transform={`translate(${x} ${y}) rotate(${rot})`} filter={`url(#${id}-decal)`}>
+        <GlyphAt name={name} x={0} y={0} size={size} color="var(--void)" weight={2.8} />
+      </g>
+    </g>
+  );
+}
+
+/** A label-maker strip. */
+function Label({ x, y, rot, text, anchor = 'start' }: { x: number; y: number; rot: number; text: string; anchor?: 'start' | 'end' }) {
+  const w = Math.round(text.length * 8.9 + 22);
+  const x0 = anchor === 'end' ? -w : 0;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${rot})`}>
+      <rect x={x0} y="-13" width={w} height="22" className={v.labelStrip} />
+      <text x={x0 + 11} y="2.5" className={v.labelText}>
+        {text}
+      </text>
+    </g>
+  );
+}
+
+/** The planet: its NASA photograph where we have one, otherwise a vinyl decal of its symbol. */
+function PlanetPiece({ id, theme, x, y, h, rot }: { id: string; theme: Theme; x: number; y: number; h: number; rot: number }) {
+  return theme.body === 'moon' ? <Sticker id={id} name="moon" p={{ x, y, h, rot }} delay={1.2} /> : <Decal id={id} name={theme.body} x={x} y={y} size={h * 0.55} rot={rot} />;
 }
 
 /** The element's NASA photograph, in black and white, tinted with the element color and vignetted. */
@@ -139,108 +175,62 @@ function Photo({ id, element }: { id: string; element: Element }) {
   );
 }
 
-function Motif({ id, kind, theme, seed }: { id: string; kind: SceneKind; theme: Theme; seed: string }) {
-  const r = seeded(seed + kind);
-  const cx = W / 2;
-  const gold = `url(#${id}-gold)`;
+function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme }) {
   switch (kind) {
     case 'love':
       return (
         <g>
-          <circle cx={cx} cy={170} r="130" fill={`url(#${id}-rose)`} className={v.halo} />
-          <path d={`M${cx - 150} 112 C ${cx - 80} 40, ${cx + 80} 40, ${cx + 150} 112`} className={v.starArc} />
-          <Medallion id={id} theme={theme} x={cx - 160} y={118} r={30} showSign={false} />
-          <g transform={`translate(${cx + 160} 118)`}>
-            <circle r="44" fill={`url(#${id}-halo2)`} className={v.halo} />
-            <circle r="30" className={v.satDisc} />
-            <circle r="24" className={v.ringThin} />
-            <GlyphAt name={theme.sign} x={0} y={0} size={34} color={theme.elLight} weight={1.6} />
-          </g>
-          <GI name="lovers" x={cx} y={176} size={176} paint={gold} className={v.hero} />
-          <GI name="rose" x={86} y={244} size={66} paint={`url(#${id}-roseFill)`} className={v.prop} />
-          <GI name="rose" x={W - 86} y={244} size={66} paint={`url(#${id}-roseFill)`} className={v.prop} flip />
-          {Array.from({ length: 7 }, (_, i) => (
-            <g key={i} transform={`translate(${r1(170 + r() * 380)} ${r1(200 + r() * 40)}) scale(${r1(0.35 + r() * 0.4)})`}>
-              <path d={HEART} className={v.riseHeart} style={{ animationDelay: `${r1(r() * 6)}s`, fill: i % 2 ? theme.pcLight : 'var(--p-venus)' }} />
-            </g>
-          ))}
+          <PlanetPiece id={id} theme={theme} x={110} y={120} h={150} rot={-10} />
+          <Sticker id={id} name="aphrodite" p={{ x: 260, y: 168, h: 236, rot: -5, tape: 'top' }} />
+          <Sticker id={id} name="cupid" p={{ x: 470, y: 172, h: 196, rot: 7, tape: 'top' }} delay={0.8} />
+          <Decal id={id} name={theme.sign} x={620} y={104} size={64} rot={8} />
         </g>
       );
     case 'career':
       return (
         <g>
-          <GI name="stairs-goal" x={cx + 10} y={176} size={190} paint={gold} className={v.hero} />
-          <Medallion id={id} theme={theme} x={W - 140} y={100} r={34} signAngle={150} />
-          {Array.from({ length: 12 }, (_, i) => {
-            const a = ((i * 30 - 90) * Math.PI) / 180;
-            return <line key={i} x1={r1(W - 140 + Math.cos(a) * 56)} y1={r1(100 + Math.sin(a) * 56)} x2={r1(W - 140 + Math.cos(a) * (i % 2 ? 64 : 74))} y2={r1(100 + Math.sin(a) * (i % 2 ? 64 : 74))} className={v.ray} style={{ animationDelay: `${i * 0.1}s` }} />;
-          })}
+          <PlanetPiece id={id} theme={theme} x={110} y={150} h={170} rot={6} />
+          <Sticker id={id} name="wreath" p={{ x: 370, y: 82, w: 300, rot: -3, tape: 'left' }} />
+          <Sticker id={id} name="key" p={{ x: 370, y: 198, w: 330, rot: -10 }} delay={0.7} />
+          <Decal id={id} name={theme.sign} x={620} y={196} size={64} rot={-8} />
         </g>
       );
     case 'money':
       return (
         <g>
-          <path d={`M${cx - 36} 118 L${cx + 36} 118 L${cx + 130} 262 L${cx - 130} 262 Z`} fill={`url(#${id}-beam)`} className={v.beam} />
-          <Medallion id={id} theme={theme} x={cx} y={84} r={30} signAngle={-10} />
-          <GI name="open-treasure-chest" x={cx} y={202} size={160} paint={gold} className={v.hero} />
-          <GI name="coins-pile" x={cx - 170} y={236} size={84} paint={gold} className={v.prop} />
-          <GI name="coins-pile" x={cx + 170} y={236} size={84} paint={gold} className={v.prop} flip />
-          {Array.from({ length: 6 }, (_, i) => (
-            <g key={`f${i}`} transform={`translate(${r1(cx - 70 + r() * 140)} 170)`}>
-              <g className={v.coinRise} style={{ animationDelay: `${r1(i * 0.9)}s` }}>
-                <circle r="9" fill={`url(#${id}-coin)`} className={v.coinEdge} />
-                <GlyphAt name={theme.sign} x={0} y={0} size={10} color="color-mix(in oklch, var(--p-sun), black 50%)" weight={1.5} />
-              </g>
-            </g>
-          ))}
+          <PlanetPiece id={id} theme={theme} x={92} y={104} h={140} rot={-8} />
+          <Sticker id={id} name="stater" p={{ x: 196, y: 214, h: 124, rot: -12 }} delay={0.5} />
+          <Sticker id={id} name="casket" p={{ x: 370, y: 176, h: 200, rot: -2, tape: 'top' }} />
+          <Sticker id={id} name="tetradrachm" p={{ x: 548, y: 210, h: 132, rot: 10 }} delay={0.9} />
+          <Decal id={id} name={theme.sign} x={630} y={84} size={58} rot={10} />
         </g>
       );
     case 'feelings':
       return (
         <g>
-          <Medallion id={id} theme={theme} x={W - 170} y={96} r={40} signAngle={160} />
-          {[0, 1, 2].map((i) => (
-            <ellipse key={i} cx={250} cy={262} rx="90" ry="12" className={v.rippleRing} style={{ animationDelay: `${i * 1.4}s` }} />
-          ))}
-          <GI name="meditation" x={250} y={184} size={168} paint={gold} className={v.hero} />
-          <GI name="lotus-flower" x={110} y={262} size={52} paint={`url(#${id}-roseFill)`} className={v.prop} />
-          <GI name="lotus-flower" x={410} y={268} size={40} paint={`url(#${id}-roseFill)`} className={v.prop} />
-          {Array.from({ length: 6 }, (_, i) => (
-            <circle key={i} cx={r1(300 + r() * 300)} cy={r1(140 + r() * 90)} r="1.8" className={v.firefly} style={{ animationDelay: `${r1(r() * 4)}s` }} />
-          ))}
+          <Sticker id={id} name="head" p={{ x: 262, y: 168, h: 232, rot: -4, tape: 'top' }} />
+          <PlanetPiece id={id} theme={theme} x={500} y={100} h={160} rot={-6} />
+          <Sticker id={id} name="shell" p={{ x: 560, y: 222, h: 116, rot: 12 }} delay={0.8} />
+          <Decal id={id} name={theme.sign} x={110} y={92} size={60} rot={-8} />
         </g>
       );
     case 'actions':
       return (
         <g>
-          <path d="M70 70 C 220 40, 330 50, 432 80" stroke={`url(#${id}-tail)`} className={v.tail} />
-          <Medallion id={id} theme={theme} x={456} y={88} r={30} showSign={false} />
-          <g transform="translate(610 176)">
-            {[0, 1, 2].map((i) => (
-              <circle key={i} r={22 + i * 10} className={v.target} style={{ animationDelay: `${i * 0.45}s` }} />
-            ))}
-            <circle r="21" className={v.satDisc} />
-            <GlyphAt name={theme.sign} x={0} y={0} size={24} color={theme.elLight} weight={1.8} />
-          </g>
-          <GI name="hooded-figure" x={210} y={190} size={170} paint={gold} className={v.hero} />
-          <g transform="translate(296 150)">
-            <circle r="34" fill={`url(#${id}-glow)`} className={v.halo} />
-            <GI name="lantern-flame" x={0} y={0} size={40} paint={gold} className={v.lanternIcon} />
-          </g>
+          <PlanetPiece id={id} theme={theme} x={100} y={104} h={150} rot={-12} />
+          <path d="M392 78 C 460 30, 540 40, 592 96" className={v.doodle} />
+          <path d="M582 84 L594 98 L576 100" className={v.doodle} />
+          <Sticker id={id} name="horse" p={{ x: 300, y: 174, h: 226, rot: -3 }} />
+          <Decal id={id} name={theme.sign} x={624} y={130} size={70} rot={6} />
         </g>
       );
     case 'growth':
       return (
         <g>
-          <GI name="holy-oak" x={cx} y={168} size={226} paint={gold} className={v.hero} />
-          <Medallion id={id} theme={theme} x={cx + 210} y={96} r={32} signAngle={160} />
-          <GI name="sprout" x={cx - 210} y={244} size={56} paint={`url(#${id}-leafFill)`} className={v.prop} />
-          <GI name="seedling" x={cx - 150} y={250} size={44} paint={`url(#${id}-leafFill)`} className={v.prop} />
-          {Array.from({ length: 6 }, (_, i) => (
-            <g key={i} transform={`translate(${r1(cx - 110 + r() * 220)} 130)`}>
-              <ellipse rx="4.5" ry="2" className={v.fallLeaf} style={{ animationDelay: `${r1(r() * 7)}s`, fill: GOLD }} />
-            </g>
-          ))}
+          <PlanetPiece id={id} theme={theme} x={124} y={130} h={168} rot={-6} />
+          <Sticker id={id} name="wreath" p={{ x: 380, y: 262, w: 320, rot: -2 }} delay={0.6} />
+          <Sticker id={id} name="pomegranate" p={{ x: 380, y: 146, h: 196, rot: 6, tape: 'top' }} />
+          <Decal id={id} name={theme.sign} x={612} y={118} size={64} rot={6} />
         </g>
       );
   }
@@ -313,6 +303,34 @@ export function Scene({ kind, theme, strained = false, label }: { kind: SceneKin
             <stop offset="0" stopColor={theme.pcLight} stopOpacity="0.55" />
             <stop offset="1" stopColor={theme.pcLight} stopOpacity="0" />
           </linearGradient>
+          <filter id={`${id}-sticker`} x="-25%" y="-25%" width="150%" height="150%" colorInterpolationFilters="sRGB">
+            <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="edge" />
+            <feFlood floodColor="white" />
+            <feComposite in2="edge" operator="in" result="paper" />
+            <feGaussianBlur in="edge" stdDeviation="5" result="soft" />
+            <feOffset in="soft" dx="4" dy="8" result="off" />
+            <feFlood floodColor="black" floodOpacity="0.6" />
+            <feComposite in2="off" operator="in" result="shadow" />
+            <feMerge>
+              <feMergeNode in="shadow" />
+              <feMergeNode in="paper" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+          <filter id={`${id}-decal`} x="-40%" y="-40%" width="180%" height="180%" colorInterpolationFilters="sRGB">
+            <feMorphology in="SourceAlpha" operator="dilate" radius="4" result="edge" />
+            <feFlood floodColor="white" />
+            <feComposite in2="edge" operator="in" result="paper" />
+            <feGaussianBlur in="edge" stdDeviation="3" result="soft" />
+            <feOffset in="soft" dx="3" dy="5" result="off" />
+            <feFlood floodColor="black" floodOpacity="0.55" />
+            <feComposite in2="off" operator="in" result="shadow" />
+            <feMerge>
+              <feMergeNode in="shadow" />
+              <feMergeNode in="paper" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
           <linearGradient id={`${id}-gold`} x1="0" y1="0" x2="0.4" y2="1">
             <stop offset="0" stopColor="color-mix(in oklch, var(--gold), white 45%)" />
             <stop offset="0.45" stopColor={GOLD} />
@@ -371,7 +389,7 @@ export function Scene({ kind, theme, strained = false, label }: { kind: SceneKin
         <g className={v.art}>
           <Photo id={id} element={theme.element} />
           <Sky id={id} seed={seed} strained={strained} />
-          <Motif id={id} kind={kind} theme={theme} seed={seed} />
+          <Motif id={id} kind={kind} theme={theme} />
         </g>
         {strained && (
           <g>
@@ -388,23 +406,8 @@ export function Scene({ kind, theme, strained = false, label }: { kind: SceneKin
           </g>
         )}
  <rect x="0" y={H - 64} width={W} height="64" fill={`url(#${id}-scrim)`} />
-        <g className={v.frame}>
-          <rect x="10" y="10" width={W - 20} height={H - 20} rx="12" />
-          {[
-            [24, 24],
-            [W - 24, 24],
-            [24, H - 24],
-            [W - 24, H - 24],
-          ].map(([x, y]) => (
-            <path key={`${x}${y}`} d={SPARK(5)} transform={`translate(${x} ${y})`} className={v.corner} />
-          ))}
-          <text x="40" y={H - 20} className={v.caption}>
-            {bodyName} · {signName}
-          </text>
-          <text x={W - 40} y={H - 20} textAnchor="end" className={v.caption}>
-            {strained ? 'Under strain' : 'At its best'} · {SECTION_LABEL[kind]}
-          </text>
-        </g>
+        <Label x={34} y={H - 28} rot={-2} text={`${bodyName} in ${signName}`} />
+        <Label x={W - 34} y={H - 26} rot={1.5} anchor="end" text={`${strained ? 'Under strain' : 'At its best'} · ${SECTION_LABEL[kind]}`} />
       </svg>
     </figure>
   );

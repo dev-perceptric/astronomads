@@ -12,7 +12,6 @@
     "cities": "node scripts/build-cities.mjs"
   },
   "dependencies": {
-    "@iconify-json/game-icons": "^1.2.4",
     "astronomy-engine": "^2.1.19",
     "mysql2": "^3.24.6",
     "next": "^15.5.29",
