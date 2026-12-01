@@ -30,7 +30,7 @@ export const URANUS_IN_LEO: PlacementCopy = {
     love: [
       'In love, Uranus in Leo wants fireworks. It falls fast and loves to court with grand, unusual gestures, like a scavenger hunt that ends with a picnic on the roof, or a playlist with a hidden message spelled out in the song titles. It needs a partner who adores its oddities instead of trying to tone them down.',
       'Freedom and admiration both matter. This Uranus wants a partner who claps loudly at its show, then lets it go to rehearsal alone. The best match is someone with a spark of their own, who shines beside it instead of standing in its shadow.',
-      'In your chart, look for Uranus touching your Venus, Sun or Moon. A Venus contact can bring sudden, dramatic love and a taste for partners who stand out in a crowd. A Sun contact can make your whole sense of self original. If Uranus sits in your 5th house, romance and creativity become places of constant surprise, and dating may follow rules you invent as you go.',
+      'Check your birth chart for links between Uranus and your Venus, Sun or Moon. A Venus contact can bring sudden, dramatic love and a taste for partners who stand out in a crowd. A Sun contact can make your whole sense of self original. If Uranus sits in your 5th house, romance and creativity become places of constant surprise, and dating may follow rules you invent as you go.',
     ],
     career: [
       'At work, Uranus in Leo shines where it can create and be seen. Acting, music, design, games, comedy, fashion and teaching all suit it. It brings new ideas to old art forms and makes even a plain sales pitch feel like opening night.',

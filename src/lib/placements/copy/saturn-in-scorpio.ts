@@ -20,7 +20,7 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     overview: [
       'At its best, Saturn in Scorpio is the person you call at three in the morning when the worst has happened. It stays calm, takes in the facts and knows what to do next. It has faced hard things before and knows that people survive them. That steadiness in a crisis is one of its greatest gifts.',
       'Many people with this placement met loss, illness or family secrets early in life. Some saw how money or power could be used to control. Others learned to lock their feelings away to stay safe. Those early lessons were hard, and they built a deep strength. As adults, they understand power and pain in a way few others do.',
-      "People born with Saturn in Scorpio share a generational lesson about trust, power and endings. As a group, they tend to ask how to share power fairly and how to face loss with courage. In each person's chart, the house Saturn sits in shows where that lesson lives.",
+      "People born with Saturn in Scorpio share a generational lesson about trust, power and endings. As a group, they tend to ask how to share power fairly and how to face loss with courage. Where it bites hardest depends on the house Saturn occupies in a given chart.",
     ],
     lines: {
       love: 'Slow to trust and loyal for life once the walls come down.',
@@ -42,7 +42,7 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn feels deeply and keeps much of it private. At its best, it has made peace with its own darkness. It can look at fear, anger or grief without flinching, and it lets those feelings pass through instead of setting up camp.',
-      'With maturity, Saturn in Scorpio finds that its walls can have doors. It learns to open up to a few trusted people and discovers that this makes it stronger. The fear of being hurt loses its grip, one honest talk at a time.',
+      'Given time, Saturn in Scorpio finds that its walls can have doors. It learns to open up to a few trusted people and discovers that this makes it stronger. The fear of being hurt loses its grip, one honest talk at a time.',
     ],
     actions: [
       'In action, Saturn in Scorpio is focused and patient. It plays the long game, like a chess player thinking eight moves ahead, and waits for the right moment to act. When it commits to a goal, it pursues it with a will that rarely bends.',
@@ -61,7 +61,7 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     },
     love: [
       "In love, a stressed Saturn in Scorpio can hold a partner at arm's length while also demanding total loyalty. It may check a partner's phone, keep its own feelings secret or pull away at the first sign of trouble. Jealousy can flare over very little.",
-      'The way back is to name the fear instead of acting on it. Saying "I am scared you will leave" takes great courage, and it often brings a partner closer. Therapy can help this Saturn see that old betrayals belong to the past and to other people.',
+      'Naming the fear instead of acting on it is the bravest move here. Saying "I am scared you will leave" takes great courage, and it often brings a partner closer. Therapy can help this Saturn see that old betrayals belong to the past and to other people.',
     ],
     career: [
       'At work, strain shows as power games and distrust. This Saturn may keep information to itself, assume coworkers have hidden motives or clash with bosses over control. It may also overwork to feel safe, as if one more late night could guard it from every threat.',
@@ -72,24 +72,24 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
       'Open talks about money and a shared budget that both partners can see restore balance. Learning to accept help when it is needed is a sign of strength, never weakness.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Scorpio sinks deep. It may brood over an old wound for years, feel that it can trust no one, or dwell on fears of loss and death. The pain stays hidden behind a calm face.',
+      'Pain sends Saturn in Scorpio deep underground. It may brood over an old wound for years, feel that it can trust no one, or dwell on fears of loss and death. The pain stays hidden behind a calm face.',
       'Letting feelings move helps: writing them down, talking to a therapist, hard exercise or a ritual of letting go. Each small release shows this Saturn that it can feel pain and still stay standing.',
     ],
     actions: [
-      'Under pressure, this Saturn may cut people off with no warning, act in secret or try to punish those who hurt it. It may also take big risks just to feel in control again.',
-      'The way through is to pause before acting on a wound. Ask what you truly need, and then ask for it directly. Saturn in Scorpio heals when it chooses honesty over strategy.',
+      'Cornered, this Saturn may cut people off with no warning, act in secret or try to punish those who hurt it. It may also take big risks just to feel in control again.',
+      'Pausing before acting on a wound changes the outcome. Ask what you truly need, and then ask for it directly. Saturn in Scorpio heals when it chooses honesty over strategy.',
     ],
   },
   growth: [
     'The core lesson of Saturn in Scorpio is learning to trust without losing yourself. Trust is something you can build slowly, one test at a time, with people who show up again and again. Start small. Share one private thing with one safe person and see what happens.',
     'Let go of what is finished. This Saturn holds on hard to grudges, old loves and past pain. Rituals of release help, such as burning an old letter or writing down a grudge and tearing it up. Each ending you choose makes room for something new to grow.',
-    'Your Saturn return, around ages 29 and 30, often brings a deep turning point. You may face a loss, a big debt, a change in a close bond or a hard truth about yourself. It can feel like a small death. On the other side waits a stronger, wiser you. The second return near 58 often brings the reward: deep inner peace and the respect of everyone who watched you grow.',
+    'A deep turning point often arrives with the Saturn return, around ages 29 and 30. You may face a loss, a big debt, a change in a close bond or a hard truth about yourself. It can feel like a small death. On the other side waits a stronger, wiser you. The second return near 58 often brings the reward: deep inner peace and the respect of everyone who watched you grow.',
     'Use your power well. Saturn in Scorpio has real strength, and it grows with age. Pointed at helping others through their hardest times, it becomes a gift that changes lives, including your own.',
   ],
   faq: [
     {
       q: 'What does Saturn in Scorpio mean?',
-      a: 'It means Saturn was in Scorpio when you were born. Your life lessons center on trust, intimacy, shared money, power and endings. You may fear betrayal or losing control, and over time you build deep emotional strength. This placement often makes people steady in a crisis and wise about power.',
+      a: 'Your birth chart has Saturn in Scorpio, so your hardest and most rewarding lessons involve trust, intimacy, shared money, power and endings. You may fear betrayal or losing control, and over time you build deep emotional strength. This placement often makes people steady in a crisis and wise about power.',
     },
     {
       q: 'Is Saturn in Scorpio bad?',
@@ -101,7 +101,7 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Scorpio?',
-      a: 'Around ages 29 and 30, Saturn returns to Scorpio in your chart. This often brings deep change in relationships, money or your sense of self. Some people face a loss or a big decision about debt or intimacy. It can feel intense, and it often leaves you stronger and more honest with yourself.',
+      a: 'When Saturn returns to Scorpio in your late twenties, it often brings deep change in relationships, money or your sense of self. Some people face a loss or a big decision about debt or intimacy. It can feel intense, and it often leaves you stronger and more honest with yourself.',
     },
     {
       q: 'How does Saturn in Scorpio work with my rising sign?',

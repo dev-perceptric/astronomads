@@ -5,7 +5,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
   sign: 'capricorn',
   essence: 'Mars exalted: disciplined ambition, steady stamina and a cool head that climbs to the top one ledge at a time.',
   intro:
-    'Mars in Capricorn climbs like a mountain goat. It picks a summit, studies the rock and then moves up one sure step at a time, never wasting a jump. People with this placement have drive with a plan behind it. They work hard, think in decades and rarely lose their cool in public. Their anger runs cold and controlled. In love they can seem reserved at first, then reveal a strong, earthy passion that grows with time and trust. Few signs get as much done over a lifetime.',
+    'Mars in Capricorn climbs like a mountain goat. It studies the rock and then moves up one sure step at a time, never wasting a jump. People with this placement have drive with a plan behind it. They think in decades and rarely lose their cool in public. Their anger runs cold and controlled. In love they can seem reserved at first, then reveal a strong, earthy passion that grows with time and trust. Few signs get as much done over a lifetime.',
   keywords: {
     best: ['discipline', 'ambition', 'stamina', 'self control', 'strategy', 'responsibility', 'earthy passion', 'long term vision'],
     strained: ['workaholism', 'coldness', 'ruthlessness', 'status hunger', 'rigid rules', 'pessimism', 'suppressed anger', 'control'],
@@ -23,9 +23,9 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'It also has a long view. A Capricorn Mars will happily give up a small pleasure today for a large reward in ten years. It opens a retirement account at twenty two and checks the balance every quarter with a small, private grin.',
     ],
     lines: {
-      love: 'Slow burning passion, steady loyalty and a partner who builds a future with you.',
+      love: 'Slow burning passion and a partner who builds a future with you.',
       career: 'Leadership, business, engineering, law and any long climb to the top.',
-      money: 'Disciplined saving, smart investing and wealth that grows with time.',
+      money: 'Disciplined saving and wealth that grows with time.',
     },
     love: [
       'Courtship runs slow with this Mars. It may seem formal on a first date, asking thoughtful questions and keeping its own feelings close. It wants to know if you are serious before it lets its guard down. That patience is a sign of respect, since it plans to stick around.',
@@ -56,9 +56,9 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'Pessimism can creep in as well. A Capricorn Mars under pressure may expect the worst, plan for every disaster and forget to enjoy the view from the ledge it has already reached. The climb starts to feel endless, and each new peak just reveals a taller one behind it.',
     ],
     lines: {
-      love: 'Emotional distance, work before love and passion pushed to the side.',
-      career: 'Burnout, ruthlessness and a climb that leaves people behind.',
-      money: 'Money as a measure of worth, stinginess or status spending.',
+      love: 'Work before love, and passion pushed to the side.',
+      career: 'Burnout, or a ruthless climb that leaves people behind.',
+      money: 'Stinginess, or money treated as a scorecard of worth.',
     },
     love: [
       'Work can crowd out love when this Mars is stressed. It cancels the dinner, brings the laptop to bed and answers emails during a movie. It may hold back affection and seem cold, even when it cares deeply. Partners can feel like they are always second to the job.',
@@ -83,7 +83,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
   },
   growth: [
     'You are more than your output. For Mars in Capricorn, that sentence can feel strange at first. Spend one day a week with no goals at all. Take a nap or wander a museum with no plan. Notice that you are still you on the days you achieve nothing.',
-    'Let people see your softer side. Share a worry with a friend or tell a partner what you need. Strength includes letting others help you carry the load.',
+    'Let people see your softer side. Share a worry with a friend or tell a partner what you need. Strength includes letting others help you carry the load. Most people feel honored when a steady person finally leans on them for once.',
     'Use your discipline for joy too. Plan a dream trip with the same care you give your career. This Mars can reach almost any goal it sets, and happiness can be one of them.',
     'Lead with kindness. Your ambition can lift others as you climb. Mentor someone younger and remember who helped you on the way up. A Capricorn Mars that leads with heart builds a legacy that lasts long after the job titles fade.',
   ],

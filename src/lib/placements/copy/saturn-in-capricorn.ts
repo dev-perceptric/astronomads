@@ -61,7 +61,7 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Capricorn may put work first again and again. Dates get canceled, birthdays forgotten, and partners feel second to the job. It may also hold back feelings, fearing that softness looks weak.',
-      'The way back is to schedule love like any other priority. Block out date nights and protect them. Say "I love you" out loud, even when it feels awkward. A partner who feels chosen will forgive a lot of long workdays.',
+      'Schedule love like any other priority. Block out date nights and protect them. Say "I love you" out loud, even when it feels awkward. A partner who feels chosen will forgive a lot of long workdays.',
     ],
     career: [
       'At work, strain shows as burnout and status worry. This Saturn may chase a title it never truly wanted, compare itself to peers all the time, or stay in a draining job because quitting feels like failure.',
@@ -72,24 +72,24 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
       'A balanced plan helps: save steadily, and also set aside money for joy and connection. Wealth means more when it buys time with the people you love.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Capricorn feels heavy and alone. It may feel that it has to carry everything, and that nobody else can be trusted with the load. Depression can creep in as a gray, flat mood.',
+      'At its lowest, Saturn in Capricorn feels heavy and alone. It may feel that it has to carry everything, and that nobody else can be trusted with the load. Depression can creep in as a gray, flat mood.',
       'Rest, connection and play help lift the weight. Ask for help with one task. Spend an evening doing something purely for fun. A counselor can also help this Saturn see that its worth goes far beyond what it achieves.',
     ],
     actions: [
-      'Under pressure, this Saturn may become controlling, harsh with itself and others, or rigid about rules. It may refuse to change a plan even when the plan is clearly failing.',
-      'The way through is flexibility. A goat on a mountain changes its path when the rock crumbles, and it still reaches the top. Adjusting a plan is a sign of wisdom, and Saturn in Capricorn grows stronger when it learns to bend.',
+      'When it feels the ground shift, this Saturn may become controlling, harsh with itself and others, or rigid about rules. It may refuse to change a plan even when the plan is clearly failing.',
+      'Flexibility saves it. A goat on a mountain changes its path when the rock crumbles, and it still reaches the top. Adjusting a plan is a sign of wisdom, and Saturn in Capricorn grows stronger when it learns to bend.',
     ],
   },
   growth: [
     'The core lesson of Saturn in Capricorn is learning that you are more than what you achieve. Your worth is in who you are, how you treat people and how you live. Success is good, and it means more when it rests on a life with warmth and rest in it.',
     'Build on purpose, and enjoy the climb. The patience of this Saturn is a real advantage, so set long term goals and work steadily toward them. Along the way, celebrate each milestone. A promotion or a paid off loan deserves a toast with the people who helped.',
-    'Your Saturn return, around ages 29 and 30, is especially strong with Saturn in its own sign. It often brings a big career move, a new level of responsibility or a hard look at whether your path truly fits. Many people with this placement step into real authority then. The second return near 58 often crowns the climb with respect, security and the freedom that comes with them.',
+    'With Saturn in its own sign, the Saturn return around ages 29 and 30 hits with extra force. It often brings a big career move, a new level of responsibility or a hard look at whether your path truly fits. Many people with this placement step into real authority then. The second return near 58 often crowns the climb with respect, security and the freedom that comes with them.',
     'Let yourself be young. Many people with Saturn in Capricorn missed out on carefree childhood days. Go back and claim some of that now: play a game, take a silly class, laugh loudly. The older you get, the more this Saturn lets you enjoy what you have built.',
   ],
   faq: [
     {
       q: 'What does Saturn in Capricorn mean?',
-      a: 'It means Saturn was in Capricorn, its own sign, when you were born. Your life lessons center on ambition, responsibility, authority and building something that lasts. You may carry a heavy load early and fear failure, and you tend to grow more successful, confident and relaxed with age.',
+      a: 'You were born with Saturn in Capricorn, its own sign. Your life lessons center on ambition, responsibility, authority and building something that lasts. You may carry a heavy load early and fear failure, and you tend to grow more successful, confident and relaxed with age.',
     },
     {
       q: 'Is Saturn strong in Capricorn?',
@@ -101,7 +101,7 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Capricorn?',
-      a: 'Around ages 29 and 30, Saturn returns to its home sign in your chart. Career, status and responsibility take center stage. Many people get promoted, start a business, or realize they are on the wrong path and change course. It is a powerful time to build the structure of your adult life.',
+      a: 'When Saturn returns home to Capricorn near age 29, career, status and responsibility take center stage. Many people get promoted, start a business, or realize they are on the wrong path and change course. It is a powerful time to build the structure of your adult life.',
     },
     {
       q: 'How does Saturn in Capricorn work with my Sun sign?',

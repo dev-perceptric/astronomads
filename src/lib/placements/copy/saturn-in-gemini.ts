@@ -20,7 +20,7 @@ export const SATURN_IN_GEMINI: PlacementCopy = {
     overview: [
       'This Saturn at its best is the friend who thinks before speaking and means every word. It reads the fine print, checks the facts and rarely spreads a rumor. When it gives advice, it has done the homework. People bring it their hard questions because they trust the answer will be careful and honest.',
       'Many people with Saturn in Gemini were late bloomers in school or felt slow next to faster talkers. Some struggled with reading or speaking up. Others had a sibling who seemed to shine brighter. That pressure built a habit of study. By adulthood they often know more about their chosen subject than anyone in the room, and they can explain it in plain words.',
-      'Born in a span of about two and a half years, this group shares a lesson about information. They tend to ask which facts can be trusted and how to say hard things clearly. Each person meets that lesson in a different part of life, set by the house Saturn sits in and the planets it touches.',
+      'Born in a span of about two and a half years, this group shares a lesson about information. They tend to ask which facts can be trusted and how to say hard things clearly. Each person meets that lesson in a different corner of life, depending on where Saturn falls in their chart.',
     ],
     lines: {
       love: 'A partner who listens closely and keeps every promise made in words.',
@@ -42,7 +42,7 @@ export const SATURN_IN_GEMINI: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn wants to understand. Feelings make more sense once it can name them. Journaling, talking with a good friend or reading about what it is going through helps it settle. A clear word for a messy feeling brings real relief, like opening a window in a stuffy room.',
-      'With maturity, Saturn in Gemini stops fearing that it will look foolish. It learns that asking a question takes strength, and that "I need to think about that" is a perfectly good answer. Its inner voice becomes kinder and much more patient with its own mistakes.',
+      'Over the years, Saturn in Gemini stops fearing that it will look foolish. It learns that asking a question takes strength, and that "I need to think about that" is a perfectly good answer. Its inner voice becomes kinder and much more patient with its own mistakes.',
     ],
     actions: [
       'In action, Saturn in Gemini makes lists, keeps calendars and does what it said it would do. Its word is its bond, so it promises less and delivers more. When it agrees to call you back on Thursday, the phone rings on Thursday.',
@@ -61,7 +61,7 @@ export const SATURN_IN_GEMINI: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Gemini can go silent just when a partner needs it to speak. It may fear saying the wrong thing so much that it says nothing. Or it argues like a lawyer, winning the point and losing the warmth. Partners can end up feeling managed instead of met.',
-      'The way back is to speak before the words are perfect. "I am having trouble finding the words, and I want to try" opens a door. A partner who hears the effort usually meets it halfway, and this Saturn learns that clumsy honesty beats polished silence.',
+      'Speaking before the words are perfect is the cure. "I am having trouble finding the words, and I want to try" opens a door. A partner who hears the effort usually meets it halfway, and this Saturn learns that clumsy honesty beats polished silence.',
     ],
     career: [
       'At work, strain looks like freezing. This Saturn may hand in a report late because it kept polishing, or dodge a presentation it would do well. It can feel like a fraud even when it knows more than anyone, and it may let louder coworkers take credit for its ideas.',
@@ -72,24 +72,24 @@ export const SATURN_IN_GEMINI: PlacementCopy = {
       'A simple rule breaks the loop: research for a set time, then decide. A good enough choice made today often beats a perfect one made too late. Setting a fair rate and sticking to it is part of the same lesson.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Gemini replays conversations at three in the morning. It hears the one awkward thing it said and forgets the twenty kind ones. Worry loops can leave it tired and jumpy the next day.',
+      'In a low season, Saturn in Gemini replays conversations at three in the morning. It hears the one awkward thing it said and forgets the twenty kind ones. Worry loops can leave it tired and jumpy the next day.',
       'Getting thoughts out of the head and onto paper helps. So does talking to someone who listens without trying to fix. Moving the body, even a short walk around the block, breaks the loop and lets the mind rest.',
     ],
     actions: [
-      'Under pressure, this Saturn may dodge calls, leave messages unanswered for days, or bury itself in research to escape a hard choice. It can also turn rigid about grammar, schedules or facts, correcting others to feel in control of something.',
+      'On a bad week, this Saturn may dodge calls, leave messages unanswered for days, or bury itself in research to escape a hard choice. It can also turn rigid about grammar, schedules or facts, correcting others to feel in control of something.',
       'Small acts of courage turn this around. Send the text. Make the call. Raise a hand in the meeting with a half formed thought. Each small act proves that the feared judgment rarely comes, and the next one gets easier.',
     ],
   },
   growth: [
     'The main lesson of Saturn in Gemini is trusting your own voice. You have something worth saying, even when it is unfinished. Practice speaking in low stakes places first, such as a book club or a short talk at work. Confidence with words grows like a muscle, slowly and with use.',
     'Pick a subject and go deep. This Saturn grows strongest when it trades breadth for depth. Ten years spent mastering one field, one language or one craft gives you an authority that quick learners rarely reach. Let curiosity lead you to the topic, then let Saturn keep you there.',
-    'Your Saturn return, around ages 29 and 30, often brings a test of learning or speaking. You might go back to school, start writing for real, take a teaching job, or face a hard talk with a sibling. Many people with this placement find their voice in those years. The second return near 58 often makes them the elder others come to for advice.',
+    'When Saturn comes back to its birth place, around ages 29 and 30, it often tests how you learn or speak. You might go back to school, start writing for real, take a teaching job, or face a hard talk with a sibling. Many people with this placement find their voice in those years. The second return near 58 often makes them the elder others come to for advice.',
     'Be kind to the younger you who felt slow or unheard. That child did the best it could, and the careful habits it built are now your strengths. Talk to yourself the way a good teacher would: with patience, clear feedback and real belief that you will get it.',
   ],
   faq: [
     {
       q: 'What does Saturn in Gemini mean?',
-      a: 'It means Saturn was in Gemini at your birth. Your life lessons center on thinking, speaking, learning and staying in touch. You may doubt your mind or your voice early on, and over time you grow into a careful, trusted thinker. Many people with this placement become teachers, writers or experts in their field.',
+      a: 'Saturn sat in Gemini at your birth, which puts your big lessons in thinking, speaking, learning and staying in touch. You may doubt your mind or your voice early on, and over time you grow into a careful, trusted thinker. Many people with this placement become teachers, writers or experts in their field.',
     },
     {
       q: 'Does Saturn in Gemini make learning hard?',
@@ -101,7 +101,7 @@ export const SATURN_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'What does the Saturn return bring for Saturn in Gemini?',
-      a: 'Around ages 29 and 30, Saturn returns to Gemini in your chart. This often brings a turning point in how you learn, write or speak. Some go back to school or change fields, while others finally say something they held back for years. It is a time to take your own mind seriously.',
+      a: 'Your first Saturn return, close to your thirtieth birthday, often marks a turning point in how you learn, write or speak. Some go back to school or change fields, while others finally say something they held back for years. It is a time to take your own mind seriously.',
     },
     {
       q: 'How does Saturn in Gemini work with my Sun sign?',

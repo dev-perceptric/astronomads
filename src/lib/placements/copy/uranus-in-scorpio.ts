@@ -30,11 +30,11 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     love: [
       'In love, Uranus in Scorpio wants depth and truth from the very start. Small talk bores it. On a second date, it might ask about your biggest fear or your strangest recurring dream. Attraction can strike like lightning, sudden and impossible to ignore, sometimes with a person it never expected to want.',
       'Intimacy is where this Uranus breaks the rules. It wants a bond where both people can share their whole selves, including the parts others hide. It may explore unusual ways of being close, and it values a partner who is honest about desire and open to growing together over the years.',
-      'In your chart, look for Uranus touching your Venus, Mars or Moon. A Venus or Mars contact can bring sudden, powerful attractions and a strong need for freedom in intimacy. A Moon contact may bring emotional ups and downs that ask for honesty. If Uranus sits in your 8th or 7th house, your closest bonds may transform you more than once.',
+      'In your own birth chart, Venus, Mars and the Moon are the planets to check. A Venus or Mars contact can bring sudden, powerful attractions and a strong need for freedom in intimacy. A Moon contact may bring emotional ups and downs that ask for honesty. If Uranus sits in your 8th or 7th house, your closest bonds may transform you more than once.',
     ],
     career: [
       'At work, Uranus in Scorpio shines where it can dig deep. Research, psychology, investigation, finance, medicine, crisis work and cybersecurity all suit it. It may expose a fraud that others missed, or sit with families on their worst night in a hospital waiting room.',
-      'These people are calm under pressure and good with secrets. They thrive in roles where the stakes are high and the work matters. If Uranus is in your 10th or 6th house, your career may transform suddenly, often after a crisis that reveals your true calling.',
+      'These people are calm under pressure and good with secrets. They thrive in roles where the stakes are high and the work matters. When Uranus falls in the 10th or 6th house, a crisis at work can turn into the moment that reveals your true calling.',
     ],
     money: [
       'With money, this Uranus is bold with shared resources. It may invest in something new and unusual, or handle a family inheritance with a fresh plan. It understands debt, taxes and insurance better than most, and it rarely panics during a hard money talk.',
@@ -83,7 +83,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Scorpio is learning to use its power for healing. Your ability to face hard truths is rare. Use it to help yourself and others grow, and let go of the urge to control.',
-    'Find your Uranus house. In the 8th, it may bring sudden changes in shared money or intimacy. In the 2nd, it may bring bold ideas about earning and owning. The house shows where your deep, restless energy does its work.',
+    'Pin down your Uranus house with an exact birth time. In the 8th, it may bring sudden changes in shared money or intimacy. In the 2nd, it may bring bold ideas about earning and owning. The house shows where your deep, restless energy does its work.',
     'Check the aspects to Mars and Pluto, the rulers of Scorpio. A smooth link brings courage and staying power. A hard link may bring intense moments that ask you to stay calm and wise.',
     'Finally, mark your endings on purpose. When a chapter closes, do something with your hands, like planting a tree or cutting your hair short. A clear ending tells the deep self it can rest and begin again.',
   ],
@@ -109,8 +109,8 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
       a: 'It brings a need for honesty and freedom in close bonds. You may explore new ways of being close, or need a partner who can talk openly about desire. Uranus in the 8th house, or touching your Venus and Mars, makes this theme stronger.',
     },
     {
-      q: 'How do I find my Uranus house?',
-      a: 'You need your birth date, time and place. A birth chart shows the house where Uranus sits, which tells you where in life the Scorpio urge to dig deep and transform shows up for you.',
+      q: 'When is the Uranus opposition for Uranus in Scorpio?',
+      a: 'Uranus moved through Taurus, the sign opposite Scorpio, from May 2018 to April 2026. People born from 1974 to 1981 met their Uranus opposition in those years, in their forties. Many felt a sudden push to change money habits, values or relationships that had grown stale.',
     },
   ],
 };

@@ -23,12 +23,12 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       'It is also deeply helpful. A Virgo Mars shows care by doing. When a parent gets sick, this is the child who builds the pill chart, color codes it and tapes it to the fridge. Its courage is practical, and its love often arrives with tools in hand.',
     ],
     lines: {
-      love: 'Attentive desire, devoted care and a lover who learns exactly what you like.',
+      love: 'A devoted lover who learns exactly what you like.',
       career: 'Health, editing, trades, analysis and any role that rewards precision.',
-      money: 'Careful budgets, smart savings and a sharp eye for value.',
+      money: 'Careful budgets and a sharp eye for value.',
     },
     love: [
-      'Shyness often comes first with this Mars. It may watch, plan and wait for the right moment before it makes a move. When it does, the move is often thoughtful, like a coffee handed over made exactly the way you mentioned once, weeks ago, in passing.',
+      'Shyness often comes first with this Mars. It may plan for weeks before it makes a move. When it does, the move is often thoughtful, like a coffee handed over made exactly the way you mentioned once, weeks ago, in passing.',
       'Desire grows through attention here. People with this Mars tend to be observant lovers. They notice what makes a partner sigh, remember it and get better at it over time. Cleanliness and comfort matter, and a calm, private setting helps them relax. Once they feel safe, they can be surprisingly passionate and generous.',
       'A Virgo Mars shows commitment through daily acts. It fixes the squeaky door before you even ask and remembers your dentist appointment. It wants a partner who notices these small gifts and gives some back. Big romantic speeches matter less to it than steady, reliable care.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       'This Mars is often the backbone of a team. It catches errors before they cost money, builds better systems and keeps projects on track. Bosses who value precision find it priceless. Given clear standards and room to improve the process, it can become a true master of its field.',
     ],
     money: [
-      'Few people read a bank statement as closely as a Virgo Mars. It tracks spending, compares prices and finds the best deal. A budget spreadsheet with color codes may be one of its favorite tools. It saves steadily and avoids debt where it can.',
+      'Few people read a bank statement as closely as a Virgo Mars. It tracks spending and hunts down the best deal. A budget spreadsheet with color codes may be one of its favorite tools. It saves steadily and avoids debt where it can.',
       'It also earns well through skill. Freelance editing, bookkeeping, repair work or a specialized trade can pay well for this placement, especially once its reputation for quality spreads by word of mouth.',
     ],
     feelings: [
@@ -55,9 +55,9 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       'It can be even harder on itself. Perfectionism may stop it from starting at all, because the first draft will never be good enough. Worry can take over, filling the mind with lists of things that might go wrong. This Mars may work late every night and still feel behind, wearing itself down in the process.',
     ],
     lines: {
-      love: 'Picking at flaws, holding back desire and showing love only through chores.',
-      career: 'Perfectionism, burnout and friction with sloppy coworkers.',
-      money: 'Money anxiety, extreme penny pinching or freezing on big choices.',
+      love: 'Picking at flaws and showing love only through chores.',
+      career: 'Perfectionism that tips into burnout.',
+      money: 'Money anxiety that freezes every big choice.',
     },
     love: [
       'A stressed Virgo Mars can start picking at a partner over a cup left by the sink or a towel folded the wrong way. It may offer more correction than affection. It can also hold back sexually when it feels anxious, self conscious or overly critical of its own body.',
@@ -69,7 +69,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
     ],
     money: [
       'Money worries can take over. This Mars may check its bank account many times a day or refuse to spend on anything, even things that would make life better. It can also freeze on big money decisions, researching for months.',
-      'A simple rule helps: set a budget, include room for joy, and trust it. Making one money decision a week, even a small one, builds confidence and breaks the freeze.',
+      'A simple rule helps: set a budget with room for joy, then trust it. Making one money decision a week, even a small one, builds confidence and breaks the freeze.',
     ],
     feelings: [
       'When stressed, Mars in Virgo can feel restless and on edge. The mind races with worries, and the body may hold tension in the stomach or the back. Health worries may also flare during hard times.',
@@ -89,11 +89,11 @@ export const MARS_IN_VIRGO: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in Virgo mean?',
-      a: 'It means Mars was in Virgo when you were born. Your drive is careful, skilled and focused on improvement. You go after goals with planning and hard work, and you like to be useful. You may handle conflict with facts and logic, and your challenge is to ease up on perfectionism.',
+      a: 'It means Mars was in Virgo when you were born. Your drive is careful and focused on improvement. You go after goals with planning and hard work, and you like to be useful. You may handle conflict with facts and logic, and your challenge is to ease up on perfectionism.',
     },
     {
       q: 'What is Mars in Virgo like in bed?',
-      a: 'Attentive and devoted, often shy at first. This Mars learns what a partner enjoys and gets better with time. It likes a clean, calm and private setting, and it relaxes most with someone it trusts. Once comfortable, it can be generous and passionate, with great care for the details.',
+      a: 'Attentive and devoted, often shy at first. This Mars learns what a partner enjoys and gets better with time. It likes a clean, private setting, and it relaxes most with someone it trusts. Once comfortable, it can be generous and passionate, with great care for the details.',
     },
     {
       q: 'How does Mars in Virgo show anger?',
@@ -109,7 +109,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'Is Mars in Virgo a good placement?',
-      a: 'It has no special dignity in traditional terms, yet it is a strong placement for anyone who values skill and effort. It gives patience, precision and a deep work ethic. The main challenge is perfectionism, which can turn into worry or harsh self criticism if left unchecked.',
+      a: 'It has no special dignity in traditional terms, yet it is a strong placement for anyone who values skill and effort. It gives precision and a deep work ethic. The main challenge is perfectionism, which can turn into worry or harsh self criticism if left unchecked.',
     },
   ],
 };

@@ -20,7 +20,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     overview: [
       'A lighthouse stands still in the storm so that ships can find their way home. Saturn in Pisces, at its best, is that kind of presence. It can stay calm beside suffering without being swept away. People in pain feel safe with it, because it understands, and because it has learned to keep its own light burning.',
       'Many people with this placement had early lessons in uncertainty. Maybe home felt unpredictable, or a parent was lost in their own troubles. Some children found refuge in books, music or prayer. That early need for something steady pushed them to build an inner anchor, and that anchor later becomes their greatest strength.',
-      'People born with Saturn in Pisces share a generational lesson about faith, compassion and limits. As a group they tend to ask how to care for the suffering without drowning in it, and what to believe when old certainties fade. In each chart, the house Saturn sits in shows where that lesson flows.',
+      'People born with Saturn in Pisces share a generational lesson about faith, compassion and limits. As a group they tend to ask how to care for the suffering without drowning in it, and what to believe when old certainties fade. Your house placement decides which stretch of life that lesson flows through.',
     ],
     lines: {
       love: 'A devoted, gentle partner who loves deeply and learns healthy limits.',
@@ -42,7 +42,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     ],
     feelings: [
       "Inside, this Saturn feels the world's joy and pain at full volume. At its best, it has learned to hold those feelings without being swept away. Meditation, prayer, music or time near water helps it find its center again.",
-      'With maturity, Saturn in Pisces finds a faith that holds, whether religious, spiritual or simply a deep trust in life. That faith steadies it through loss and change. It becomes the calm one others turn to when the waves get high.',
+      'Over the decades, Saturn in Pisces finds a faith that holds, whether religious, spiritual or simply a deep trust in life. That faith steadies it through loss and change. It becomes the calm one others turn to when the waves get high.',
     ],
     actions: [
       'In action, Saturn in Pisces shows up to serve. It volunteers at the shelter every Tuesday and listens to a friend on the phone for two hours without checking the clock. Its kindness is steady and practical, and it lasts.',
@@ -61,7 +61,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Pisces may rescue partners who need saving, or stay with someone who drains it. It may hide its own needs to keep the peace, then feel resentful and invisible. Fear of being alone can keep it in a bond that has run its course.',
-      'The way back is to treat your own needs as real. Saying "I need some time for myself tonight" is an act of love for both people. A partner who respects your limits is a partner worth keeping.',
+      'Treat your own needs as real. Saying "I need some time for myself tonight" is an act of love for both people. A partner who respects your limits is a partner worth keeping.',
     ],
     career: [
       'At work, strain shows as drifting or burnout. This Saturn may jump between jobs without finding one that fits, or give so much in a caring role that it collapses. It may also doubt its creative talent and keep it hidden in a sketchbook nobody sees.',
@@ -72,24 +72,24 @@ export const SATURN_IN_PISCES: PlacementCopy = {
       'One small habit changes a lot: open the mail every Sunday and look at your balance once a week. Gentle, regular contact with money takes away its power to frighten you.',
     ],
     feelings: [
-      "When it is hurting, Saturn in Pisces feels overwhelmed and alone. It may sink into sadness without knowing why, or feel the weight of the whole world's pain. Fear can show up as a vague dread about the future.",
+      "In rough water, Saturn in Pisces feels overwhelmed and alone. It may sink into sadness without knowing why, or feel the weight of the whole world's pain. Fear can show up as a vague dread about the future.",
       'Gentle care helps: rest, music, time near water and talking to someone who understands. A steady daily routine, even a simple one, gives the mind something solid to hold.',
     ],
     actions: [
-      'Under pressure, this Saturn may avoid hard tasks, run from conflict or disappear into its own world. It may also sacrifice its own health for others until it falls ill.',
-      'The way through is one small, solid step. Make the bed. Take a walk. Send the email. Each small act builds the banks of the river, and the water starts to flow again.',
+      'When the tide rises too fast, this Saturn may avoid hard tasks, run from conflict or disappear into its own world. It may also sacrifice its own health for others until it falls ill.',
+      'One small, solid step is enough to begin. Make the bed. Take a walk. Send the email. Each small act builds the banks of the river, and the water starts to flow again.',
     ],
   },
   growth: [
     'The core lesson of Saturn in Pisces is building limits that protect your kindness. Compassion is your gift, and it lasts longer when you guard it. Practice saying no to small things. Notice when you feel drained, and step back before you run dry.',
     'Give your dreams a structure. Whether your path is art, music, writing or a spiritual practice, set aside regular time and treat it seriously. Daily practice turns a vague longing into real skill. Many people with this placement do their finest work after years of steady effort.',
-    'Your Saturn return, around ages 29 and 30, often brings a test of faith and limits. You may face a loss, leave a draining relationship, commit to a spiritual practice or finally take your creative work seriously. It can feel like a fog lifting. The second return near 58 often brings deep peace and a wisdom that others seek out in their own hard times.',
+    'Faith and limits often meet a test at the Saturn return, around ages 29 and 30. You may face a loss, leave a draining relationship, commit to a spiritual practice or finally take your creative work seriously. It can feel like a fog lifting. The second return near 58 often brings deep peace and a wisdom that others seek out in their own hard times.',
     'Find a practice that steadies you. Swimming laps, journaling or walking by the water can all become anchors. Choose one and return to it every day. Over the years, that simple habit becomes the solid ground under your feet.',
   ],
   faq: [
     {
       q: 'What does Saturn in Pisces mean?',
-      a: 'It means Saturn was in Pisces when you were born. Your life lessons center on compassion, faith, imagination, solitude and boundaries. You may fear chaos or struggle with limits early on, and over time you learn to give shape to your dreams and protect your kindness. This placement can build a rare, gentle strength.',
+      a: 'Saturn was in Pisces when you were born, and your lessons gather around compassion, faith, imagination, solitude and boundaries. You may fear chaos or struggle with limits early on, and over time you learn to give shape to your dreams and protect your kindness. This placement can build a rare, gentle strength.',
     },
     {
       q: 'Is Saturn in Pisces bad?',
@@ -101,7 +101,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Pisces?',
-      a: 'Around ages 29 and 30, Saturn returns to Pisces in your chart. Faith, creativity and boundaries often come into focus. Many people commit to an art form or a spiritual practice, set firmer limits in relationships or leave a situation that drained them. It is a time to build a life that protects your sensitivity.',
+      a: 'Saturn returns to Pisces in your chart around age 29, often bringing faith, creativity and boundaries into focus. Many people commit to an art form or a spiritual practice, set firmer limits in relationships or leave a situation that drained them. It is a time to build a life that protects your sensitivity.',
     },
     {
       q: 'How does Saturn in Pisces work with my Sun sign?',

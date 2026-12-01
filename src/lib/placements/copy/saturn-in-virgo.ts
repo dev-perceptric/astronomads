@@ -42,7 +42,7 @@ export const SATURN_IN_VIRGO: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn wants to feel useful and in charge of its days. At its best, it finds peace in routine: a morning walk, a tidy desk, a list with every box checked. Order on the outside helps it feel calm on the inside.',
-      'With maturity, Saturn in Virgo learns that being imperfect is simply human. It can laugh at a burnt dinner, forgive itself for a missed deadline, and rest without earning it first. That gentleness toward itself becomes one of its greatest strengths.',
+      'Age teaches Saturn in Virgo a softer lesson: being imperfect is simply human. It can laugh at a burnt dinner, forgive itself for a missed deadline, and rest without earning it first. That gentleness toward itself becomes one of its greatest strengths.',
     ],
     actions: [
       'In action, Saturn in Virgo improves things step by step. Give it a messy process and it hands back a checklist. Give it a sore back and it builds a stretching habit that lasts for years. Slow, careful progress is its natural speed.',
@@ -61,7 +61,7 @@ export const SATURN_IN_VIRGO: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Virgo can become critical. It notices the dishes left in the sink and the late text, and it says so. Partners may feel judged even when Virgo means to help. Underneath, this Saturn often feels it has to fix things to be worthy of love.',
-      'The way back is to praise more than correct. Five kind words for every critical one helps a relationship breathe. And letting a partner see your own flaws, without apology, builds a closeness that perfection never could.',
+      'Praise more than you correct. Five kind words for every critical one helps a relationship breathe. And letting a partner see your own flaws, without apology, builds a closeness that perfection never could.',
     ],
     career: [
       'At work, strain shows as overwork and fear of mistakes. This Saturn may redo tasks again and again, stay late to check details nobody else would notice, or refuse to hand off work because others might do it wrong. Burnout follows close behind.',
@@ -72,24 +72,24 @@ export const SATURN_IN_VIRGO: PlacementCopy = {
       'A simple, kind budget fixes much of this. Give every dollar a job, including a small one for fun. Review it once a week instead of every day. This turns money from a source of fear back into a tool.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Virgo feels anxious and restless. Its mind runs through lists of what could go wrong. It may feel useless when it is unable to work, or guilty for resting even when it is sick.',
+      'Anxious and restless: that is how Saturn in Virgo feels when it is hurting. Its mind runs through lists of what could go wrong. It may feel useless when it is unable to work, or guilty for resting even when it is sick.',
       'Slow breathing, moving the body and getting outside help calm the nerves. So does talking to someone who reminds this Saturn that its worth lies in who it is, far beyond what it does.',
     ],
     actions: [
-      'Under pressure, this Saturn may become rigid about routines, upset when plans change, or fixated on cleaning and organizing. It may also neglect its own health while caring for everyone else around it.',
-      'The way through is one small act of self care each day: a real lunch break, an early bedtime, a walk without a phone. Saturn in Virgo heals by treating itself with the same care it gives others.',
+      'Stress can make this Saturn rigid about routines, upset when plans change, or fixated on cleaning and organizing. It may also neglect its own health while caring for everyone else around it.',
+      'One small act of self care each day starts the repair: a real lunch break, an early bedtime, a walk without a phone. Saturn in Virgo heals by treating itself with the same care it gives others.',
     ],
   },
   growth: [
     'The core lesson of Saturn in Virgo is learning that you are worthy as you are, flaws and all. Your value comes from being human, and your skills are a gift you give, never a price you pay to be loved. Say this to yourself on hard days, out loud if it helps.',
     'Build routines that support you instead of punishing you. Choose one habit at a time, such as a walk after dinner or a set bedtime. Keep it simple. Routines that fit your real life become the backbone of a long, healthy future, and they free your mind for better things.',
-    'Your Saturn return, around ages 29 and 30, often brings a test of work and health. You may change jobs, start a serious fitness routine, face a health wake up call or train in a new skill. It asks you to build a daily life you can keep up. The second return near 58 often brings the fruit: mastery in your field and a body you have cared for well.',
+    'Work and health tend to face a test near ages 29 and 30, when Saturn returns to Virgo. You may change jobs, start a serious fitness routine, face a health wake up call or train in a new skill. It asks you to build a daily life you can keep up. The second return near 58 often brings the fruit: mastery in your field and a body you have cared for well.',
     'Learn to rest. Saturn in Virgo tends to see rest as lazy, and that belief wears it down. Rest is part of good work, the way a carpenter sharpens tools between jobs. Put it on the calendar like any other task, and guard it.',
   ],
   faq: [
     {
       q: 'What does Saturn in Virgo mean?',
-      a: 'It means Saturn was in Virgo when you were born. Your life lessons center on work, health, daily routine, service and doing things well. You may struggle with worry or perfectionism, and you grow into a skilled, reliable expert over time. This placement turns attention to detail into true mastery.',
+      a: 'Saturn was passing through Virgo when you were born. Your lessons live in work, health, daily routine, service and doing things well. You may struggle with worry or perfectionism, and you grow into a skilled, reliable expert over time. This placement turns attention to detail into true mastery.',
     },
     {
       q: 'Is Saturn in Virgo good?',
@@ -101,7 +101,7 @@ export const SATURN_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Virgo?',
-      a: 'Around ages 29 and 30, Saturn returns to Virgo in your chart. Work, health and daily habits come under review. Many people change jobs, commit to a healthier routine or train for a skilled career. It is a time to build a daily life that supports you for the long run.',
+      a: 'At your first Saturn return, close to 29, work, health and daily habits come under review. Many people change jobs, commit to a healthier routine or train for a skilled career. It is a time to build a daily life that supports you for the long run.',
     },
     {
       q: 'How does Saturn in Virgo work with my rising sign?',

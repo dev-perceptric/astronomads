@@ -5,7 +5,7 @@ export const MARS_IN_LIBRA: PlacementCopy = {
   sign: 'libra',
   essence: 'A graceful drive that fights for fairness, wins with charm and works best side by side with someone.',
   intro:
-    'Mars in Libra fights like a fencer. Every move is measured, polite and aimed with care, and it would much rather win with a smile than a shout. People with this placement go after goals through partnership, talk and good timing. They have a fierce sense of fairness and will stand up for someone treated badly. Their own anger, though, can be harder to show. In love, they are romantic and attentive, and they find desire in beauty, balance and a partner who meets them halfway.',
+    'Mars in Libra fights like a fencer. Every move is measured and aimed with care, and it would much rather win with a smile than a shout. People with this placement go after goals through partnership, talk and good timing. They have a fierce sense of fairness and will stand up for someone treated badly. Their own anger, though, can be harder to show. In love, they are romantic and attentive, and they find desire in beauty, balance and a partner who meets them halfway.',
   keywords: {
     best: ['fairness', 'charm', 'diplomacy', 'teamwork', 'romantic desire', 'grace under pressure', 'justice', 'strategic timing'],
     strained: ['indecision', 'people pleasing', 'passive aggression', 'hidden resentment', 'avoiding conflict', 'keeping score', 'leaning on others', 'fighting by proxy'],
@@ -23,21 +23,21 @@ export const MARS_IN_LIBRA: PlacementCopy = {
       'This placement also knows the power of timing. It waits for the right moment to ask for a raise or to lean in for a first kiss. That patience often wins more than a direct charge ever could.',
     ],
     lines: {
-      love: 'Romantic pursuit, mutual pleasure and a lover who makes every moment feel lovely.',
+      love: 'Romantic pursuit and a lover who cares about your pleasure as much as its own.',
       career: 'Law, design, mediation, sales and any role that needs charm and balance.',
       money: 'Earns through partnerships and taste, splits the bill with fairness.',
     },
     love: [
       'In love, Mars in Libra is a natural romantic. It courts with style, like a handwritten card tucked under a windshield wiper or a table booked at the place with candles in old wine bottles. It loves the dance of flirting and enjoys a slow build where both people lean in.',
       'Desire here is mutual. People with this Mars care deeply about a partner\'s pleasure, and they feel most turned on when they sense the other person is enjoying themselves too. Beauty matters here, so soft light and a room that smells good do half the work. Rough or rushed encounters tend to leave them cold, while tenderness and care light them up.',
-      'Once committed, a Libra Mars is a devoted partner. It thinks in terms of "we" and makes plans that work for both people. It fights fair, listens to both sides and is often the first to suggest a compromise after an argument.',
+      'Once committed, a Libra Mars is a devoted partner. It thinks in terms of "we" and makes plans that work for both people. It fights fair and is often the first to suggest a compromise after an argument.',
     ],
     career: [
       'Roles that need people skills and a sense of balance bring out the best in this Mars. Law, mediation, human resources, diplomacy, sales, design, fashion, art dealing, event and wedding planning, and public relations all suit it. It is often the person who calms a heated meeting and gets a deal over the line.',
       'This Mars works best with a partner or a team. It sharpens its ideas by talking them through and often does its best work in a duo. Bosses value its ability to win over difficult clients and smooth tension between departments.',
     ],
     money: [
-      'Partnerships and good taste are the best earners for this Mars. Business partnerships, client work and roles in beauty, design or the arts can all pay well for it. It has an eye for quality and knows how to present things beautifully.',
+      'Partnerships and good taste are the best earners for this Mars. Client work and roles in design or the arts can pay well for it. It has an eye for quality and knows how to present things beautifully.',
       'It tends to believe in fairness with shared money. Splitting costs evenly and talking through every big purchase with a partner feel natural to it. A shared budget that both people help build suits it well.',
     ],
     feelings: [
@@ -55,9 +55,9 @@ export const MARS_IN_LIBRA: PlacementCopy = {
       'Its anger can also go underground. Instead of saying "I am upset," it smiles and agrees, then builds a quiet store of resentment. That resentment may come out sideways as sarcasm, or as a long list of old wrongs during a fight that seemed to be about something small. It may also push others to fight its battles for it.',
     ],
     lines: {
-      love: 'People pleasing, hidden anger and a scorecard that never stops running.',
-      career: 'Indecision, avoiding hard calls and leaning on others to take the lead.',
-      money: 'Overspending on beauty, joint money tension or deals that favor others.',
+      love: 'People pleasing, with a scorecard running in secret.',
+      career: 'Indecision and leaning on others to take the lead.',
+      money: 'Overspending on beauty or deals that favor the other side.',
     },
     love: [
       'In love, a stressed Libra Mars may lose itself in a partner. It says yes when it means no, and it swallows hard talks to keep the peace. Over time, it may feel invisible and resentful, keeping a mental score of everything it has given up.',

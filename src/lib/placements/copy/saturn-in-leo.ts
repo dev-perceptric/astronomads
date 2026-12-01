@@ -42,7 +42,7 @@ export const SATURN_IN_LEO: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn longs to be loved for who it is. At its best, it has learned to give itself that love first. It can enjoy praise without depending on it and hear criticism without crumbling. That steady inner warmth is its true crown.',
-      'With maturity, Saturn in Leo finds joy in simple play again: dancing in the kitchen, painting badly for fun, laughing at itself. It discovers that the inner child it once put away was waiting patiently all along, crayons in hand.',
+      'Later in life, Saturn in Leo finds joy in simple play again: dancing in the kitchen, painting badly for fun, laughing at itself. It discovers that the inner child it once put away was waiting patiently all along, crayons in hand.',
     ],
     actions: [
       'In action, Saturn in Leo practices. It rehearses the toast before the wedding, sketches every day in a pocket notebook and shows up to the community theater all season. This steady work turns raw talent into skill that others can see and trust.',
@@ -61,7 +61,7 @@ export const SATURN_IN_LEO: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Leo can hold back affection for fear of being rejected. It may wait for the other person to make every move, then feel hurt when they do too little. Or it may need constant reassurance, testing whether a partner truly admires it.',
-      'The way back is to show the soft side on purpose. Telling a partner "I need to hear that you are proud of me sometimes" is brave, and most loving partners respond warmly. Love grows when it is asked for plainly instead of earned through performance.',
+      'Showing the soft side on purpose turns this around. Telling a partner "I need to hear that you are proud of me sometimes" is brave, and most loving partners respond warmly. Love grows when it is asked for plainly instead of earned through performance.',
     ],
     career: [
       'At work, strain shows as fear of failing where others can see. This Saturn may turn down a promotion, skip the audition or keep a finished project in a drawer for years. As a boss, it can become rigid and proud, needing control to feel safe.',
@@ -72,24 +72,24 @@ export const SATURN_IN_LEO: PlacementCopy = {
       'The balance is spending on what truly brings joy and saving for what truly builds the future. A small monthly fund just for fun teaches this Saturn that pleasure belongs in a good life.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Leo feels invisible and unloved. It may compare itself to friends whose lives look brighter online, and feel like a failure. Shame can creep in around its wants, especially the wish for attention and praise.',
+      'In its low moments, Saturn in Leo feels invisible and unloved. It may compare itself to friends whose lives look brighter online, and feel like a failure. Shame can creep in around its wants, especially the wish for attention and praise.',
       'Kindness to the inner child heals much of this. Look at an old photo of yourself as a kid and talk to that child warmly. Make something just for fun, with no audience. Joy that needs no witness rebuilds the heart.',
     ],
     actions: [
-      'Under pressure, this Saturn may act proud and distant, refuse help to avoid looking weak, or cling to control at home or at work. Some people with this placement stop creating altogether when life gets heavy.',
-      'The way through is play. Ten minutes of drawing, dancing or singing breaks the spell. When Saturn in Leo remembers that creating can be fun, it loosens its grip and starts to shine again.',
+      'When the pressure builds, this Saturn may act proud and distant, refuse help to avoid looking weak, or cling to control at home or at work. Some people with this placement stop creating altogether when life gets heavy.',
+      'Play is the medicine. Ten minutes of drawing, dancing or singing breaks the spell. When Saturn in Leo remembers that creating can be fun, it loosens its grip and starts to shine again.',
     ],
   },
   growth: [
     "The main lesson of Saturn in Leo is giving yourself permission to shine. You need no one's approval to sing, paint, lead or love out loud. Start small: wear the bright shirt, share the poem with one friend, take the solo in the choir. Each brave act widens the circle of light.",
     'Practice is your friend. This Saturn turns talent into mastery through steady effort, so pick one creative skill and stick with it for years. Track your progress in a notebook. The confidence that comes from real skill is far sturdier than the confidence that comes from praise.',
-    'Your Saturn return, around ages 29 and 30, often brings a test of self expression. You may finally chase a creative dream, start a family, step up as a leader or face whatever has kept you hidden. It can feel exposing. The second return near 58 often brings recognition for the work you kept doing, a warm public respect that took decades to build.',
+    'Self expression gets its big test at the Saturn return, around ages 29 and 30. You may finally chase a creative dream, start a family, step up as a leader or face whatever has kept you hidden. It can feel exposing. The second return near 58 often brings recognition for the work you kept doing, a warm public respect that took decades to build.',
     'Let others shine too. Saturn in Leo grows wise when it learns to cheer for others without feeling smaller. Teaching, mentoring young people or raising kids who feel seen can become one of the deepest joys of this placement.',
   ],
   faq: [
     {
       q: 'What does Saturn in Leo mean?',
-      a: 'It means Saturn was in Leo when you were born. Your life lessons center on self expression, creativity, romance, children and being seen. You may feel shy about shining or fear being ordinary. Through practice and courage, this placement builds lasting confidence and a mastery that grows with age.',
+      a: 'With Saturn in Leo at birth, your life lessons revolve around self expression, creativity, romance, children and being seen. You may feel shy about shining or fear being ordinary. Through practice and courage, this placement builds lasting confidence and a mastery that grows with age.',
     },
     {
       q: 'Is Saturn in Leo bad?',
@@ -101,7 +101,7 @@ export const SATURN_IN_LEO: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Leo?',
-      a: 'Around ages 29 and 30, Saturn comes back to Leo in your chart. Creativity, romance and children often take center stage. Many people commit to a creative path, have a child or step into a leadership role. The return asks you to stop hiding and start building a life you are proud of.',
+      a: 'Saturn takes about 29 years to come back to Leo in your chart, and when it does, creativity, romance and children often take center stage. Many people commit to a creative path, have a child or step into a leadership role. The return asks you to stop hiding and start building a life you are proud of.',
     },
     {
       q: 'How does Saturn in Leo work with my Sun sign?',

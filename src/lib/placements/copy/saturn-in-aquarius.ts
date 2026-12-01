@@ -42,7 +42,7 @@ export const SATURN_IN_AQUARIUS: PlacementCopy = {
     ],
     feelings: [
       'Inside, Saturn in Aquarius often feels a little different, a little apart. At its best, it has made peace with that. It sees its difference as a strength and finds belonging with others who think freely.',
-      'With maturity, this Saturn learns that feelings are part of being human, and that sharing them makes a group stronger. It grows warmer and more open, and much better at letting people close.',
+      'Over time, this Saturn learns that feelings are part of being human, and that sharing them makes a group stronger. It grows warmer and more open, and much better at letting people close.',
     ],
     actions: [
       'In action, Saturn in Aquarius organizes. It starts the club, writes the bylaws, keeps the mailing list and makes sure meetings end on time. It turns good ideas into working systems that keep running after it steps away.',
@@ -61,7 +61,7 @@ export const SATURN_IN_AQUARIUS: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Aquarius may keep a partner at a distance. It can treat feelings like problems to solve, or need so much space that a partner feels shut out. Fear of losing its freedom can make it pull away just when things get close.',
-      'The way back is to name feelings in plain words, even when it feels awkward. "I care about you, and I get nervous when we are this close" is honest and brave. Partners usually respond with warmth once they see the effort.',
+      'Plain words for feelings, even awkward ones, open the door. "I care about you, and I get nervous when we are this close" is honest and brave. Partners usually respond with warmth once they see the effort.',
     ],
     career: [
       'At work, strain shows as clashes with groups. This Saturn may feel no one listens to its ideas, push too hard for its own vision or refuse to bend on principles. It may also feel lonely even on a big team.',
@@ -72,24 +72,24 @@ export const SATURN_IN_AQUARIUS: PlacementCopy = {
       'A simple plan that balances personal security with giving helps. Set aside a fixed amount for causes, and protect the rest. You help others more from a stable base.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Aquarius feels alone in a crowd. It may decide nobody understands it, and it may withdraw further. Feelings it has ignored can build up and come out as tiredness or a sudden outburst.',
+      'A hurting Saturn in Aquarius feels alone in a crowd. It may decide nobody understands it, and it may withdraw further. Feelings it has ignored can build up and come out as tiredness or a sudden outburst.',
       'Talking to one trusted friend helps more than you might expect. So does joining a small group that shares your interests. Belonging grows from small, steady contact over time.',
     ],
     actions: [
-      'Under pressure, this Saturn may rebel without a clear reason, cut ties with a group overnight or cling to a principle even when it hurts people. It may also hide behind screens and avoid real contact for weeks.',
-      'The way through is connection. Meet a friend face to face. Help a neighbor carry groceries. Each act of warmth reminds Saturn in Aquarius that people matter as much as ideas.',
+      'Feeling boxed in, this Saturn may rebel without a clear reason, cut ties with a group overnight or cling to a principle even when it hurts people. It may also hide behind screens and avoid real contact for weeks.',
+      'Connection is the remedy. Meet a friend face to face. Help a neighbor carry groceries. Each act of warmth reminds Saturn in Aquarius that people matter as much as ideas.',
     ],
   },
   growth: [
     'The core lesson of Saturn in Aquarius is learning that you can belong and still be yourself. Your quirks are welcome somewhere. Find the people who share your values, and let them see the real you, odd hobbies and all. Belonging grows when you stop hiding.',
     'Balance head and heart. This Saturn thinks clearly, and it grows wiser when it lets feelings in too. Practice naming one feeling each day. Over time, warmth and logic work together instead of fighting.',
-    'Your Saturn return, around ages 29 and 30, often brings a test of belonging. You may find a new community, leave a group that held you back, commit to a cause or change how you show up with friends. It is a time to build the network you want for life. The second return near 58 often makes people with this placement trusted leaders in their communities, respected for their fairness and vision.',
+    'Around your thirtieth birthday, the Saturn return often asks where you belong. You may find a new community, leave a group that held you back, commit to a cause or change how you show up with friends. It is a time to build the network you want for life. The second return near 58 often makes people with this placement trusted leaders in their communities, respected for their fairness and vision.',
     'Build something for the group. Saturn in Aquarius finds deep meaning in creating systems that help many people. Start a club, organize a fundraiser or write a guide for newcomers. Your gift for structure, used for the common good, becomes your legacy.',
   ],
   faq: [
     {
       q: 'What does Saturn in Aquarius mean?',
-      a: 'It means Saturn was in Aquarius when you were born. Your life lessons center on friendship, community, fairness and being true to yourself in a group. You may feel like an outsider early on, and over time you learn to build communities and systems that serve many people.',
+      a: 'Saturn was in Aquarius on your birthday, so your lessons focus on friendship, community, fairness and being true to yourself in a group. You may feel like an outsider early on, and over time you learn to build communities and systems that serve many people.',
     },
     {
       q: 'Is Saturn strong in Aquarius?',
@@ -101,7 +101,7 @@ export const SATURN_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Aquarius?',
-      a: 'Around ages 29 and 30, Saturn returns to Aquarius in your chart. Friendships, groups and your place in the wider world come up for review. Many people find a new community, commit to a cause or leave a circle that no longer fits. It is a time to build lasting, true connections.',
+      a: 'In your late twenties, Saturn comes back to Aquarius, and friendships, groups and your place in the wider world come up for review. Many people find a new community, commit to a cause or leave a circle that no longer fits. It is a time to build lasting, true connections.',
     },
     {
       q: 'How does Saturn in Aquarius work with my rising sign?',

@@ -23,9 +23,9 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'This placement also has a gift for renewal. It can lose a job, a marriage or a whole version of itself and build again from the ashes, often stronger. Endings rarely scare it for long, because it trusts that something new grows from them.',
     ],
     lines: {
-      love: 'Magnetic desire, total loyalty and a passion that grows with trust.',
+      love: 'Magnetic desire and a loyalty that lasts for life.',
       career: 'Investigation, surgery, research, finance and work with high stakes.',
-      money: 'Strategic investing, private reserves and a talent for shared resources.',
+      money: 'Strategic investing and private reserves nobody else knows about.',
     },
     love: [
       'Magnetic is the word people use most for this Mars in love. It may say very little at first, yet a single long look across a crowded bar can say plenty. When it finally moves, the intent is clear. It skips the weather and the weekend plans and asks what you are afraid of, and somehow you answer.',
@@ -56,9 +56,9 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'Secrecy can harden into a habit as well. This Mars may keep even small facts about its day locked away, simply because sharing feels risky. People close to it can end up feeling like guests in a house they thought they shared, and that distance is often the very thing it fears most.',
     ],
     lines: {
-      love: 'Jealousy, control and tests of loyalty that wear a partner down.',
-      career: 'Power struggles, secrecy and trouble trusting a team.',
-      money: 'Money used as control, hidden spending or risky all in bets.',
+      love: 'Jealousy and tests of loyalty that wear a partner down.',
+      career: 'Power struggles and trouble trusting a team.',
+      money: 'Money used as control, or risky all in bets.',
     },
     love: [
       'In love, a stressed Scorpio Mars can become jealous and possessive. It may scroll through a partner\'s phone while they shower, or set up a small test to see if they pass. It may also hold back affection as a way to keep the upper hand.',
@@ -110,7 +110,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'What is the difference between Mars in Aries and Mars in Scorpio?',
-      a: 'Mars rules both signs in traditional astrology, yet it acts in very different ways. In Aries it is fire: fast, open and quick to forgive. In Scorpio it is water: slow, private and strategic, with a long memory. Aries wins the sprint, and Scorpio wins the siege.',
+      a: 'Mars rules both signs in traditional astrology, yet it acts in very different ways. In Aries it is fire, fast and quick to forgive. In Scorpio it is water, slow and private, with a long memory. Aries wins the sprint, and Scorpio wins the siege.',
     },
   ],
 };

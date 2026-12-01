@@ -30,11 +30,11 @@ export const URANUS_IN_AQUARIUS: PlacementCopy = {
     love: [
       'In love, Uranus in Aquarius starts with friendship. It often falls for someone it has known for months, after long talks about ideas and the future. It wants a partner who is a best friend first, someone who laughs at the same weird memes and shares the same values.',
       'Freedom is a must. This Uranus needs space for its own friends and causes. It may enjoy unusual relationship setups, such as living apart or keeping separate social lives. Clinging or jealousy push it away fast, while trust and room to roam draw it closer.',
-      'In your chart, look for Uranus touching your Venus, Moon or Sun. A Venus contact can bring sudden love, often with someone met online or through a group. A Moon contact may bring a need for emotional space and a cool head in love. If Uranus sits in your 7th or 11th house, friends may become partners, and partners stay friends.',
+      'Your own Venus, Moon and Sun tell the rest of the story. A Venus contact can bring sudden love, often with someone met online or through a group. A Moon contact may bring a need for emotional space and a cool head in love. If Uranus sits in your 7th or 11th house, friends may become partners, and partners stay friends.',
     ],
     career: [
       'At work, Uranus in Aquarius shines in tech, science, research, nonprofits, social work, design and online media. It loves work that serves a bigger purpose. It may build an app that helps people find food banks, or spend years in a lab working on cleaner energy.',
-      'These people do well in teams with a shared mission. They need freedom to try new ideas. If Uranus is in your 10th or 11th house, your career may change suddenly, often toward work that helps a community or uses new technology.',
+      'These people do well in teams with a shared mission. They need freedom to try new ideas. Uranus in the 10th or 11th house points toward work that serves a community or puts new technology to use, and the switch can come overnight.',
     ],
     money: [
       'With money, this Uranus likes new and shared ways of earning. It may crowdfund a project, or join a tool library that cuts costs for the whole block. It often gives to causes it believes in, even when the budget is tight.',
@@ -83,14 +83,14 @@ export const URANUS_IN_AQUARIUS: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Aquarius is learning to balance the head and the heart. Your vision for the future is a gift. Bring warmth to it, and let the people closest to you feel your care.',
-    'Find your Uranus house. In the 11th, it may bring a wide, changing circle of friends and causes. In the 1st, it may make you look and act like a true original. The house shows where your bright, odd spirit shines most.',
+    'Your Uranus house tells you where this spirit lives day to day. In the 11th, it may bring a wide, changing circle of friends and causes. In the 1st, it may make you look and act like a true original. The house shows where your bright, odd spirit shines most.',
     'Check the aspects to your Moon and Venus. A smooth link brings easy warmth. A hard link may bring a pull between freedom and closeness, and you may need to practice showing feelings.',
     'Finally, log off now and then. Your mind thrives on connection, yet real presence feeds the heart. A day without screens can bring fresh ideas and deeper bonds.',
   ],
   faq: [
     {
       q: 'What years was Uranus in Aquarius?',
-      a: 'Uranus was in Aquarius from January 1912 to January 1920, and again from April 1995 to December 2003. It returns from March 2079 to February 2087. Near the edges of these dates it moved back and forth, so check a birth chart if you were born close to them.',
+      a: 'Uranus was in Aquarius from January 1912 to January 1920, and again from April 1995 to December 2003. It returns from March 2079 to February 2087. Around each change of sign it crossed the line more than once, so a birth chart settles it for anyone born near those months.',
     },
     {
       q: 'Why is Uranus strong in Aquarius?',
@@ -102,7 +102,7 @@ export const URANUS_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Aquarius work with my Sun sign?',
-      a: 'Your Sun is your core self, and Uranus is where you break the mold. With an air Sun, like Gemini or Libra, the two blend into an easy, inventive style. With a fire Sun, it adds big ideas to a bold nature. A Leo Sun, opposite your Uranus, may feel a pull between self and group.',
+      a: 'Uranus in Aquarius is shared by millions, and your Sun makes it yours. With an air Sun, like Gemini or Libra, the two blend into an easy, inventive style. With a fire Sun, it adds big ideas to a bold nature. A Leo Sun, opposite your Uranus, may feel a pull between self and group.',
     },
     {
       q: 'Is Uranus in Aquarius good?',

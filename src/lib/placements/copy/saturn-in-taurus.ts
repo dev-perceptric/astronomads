@@ -42,7 +42,7 @@ export const SATURN_IN_TAURUS: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn longs to feel safe and settled. At its best, it finds that safety in simple routines: a morning walk, a favorite chair, a pot of soup on a Sunday. These small anchors keep it calm when the news is loud and the world feels shaky.',
-      'With maturity, Saturn in Taurus learns that its worth is separate from its bank balance. That shift changes everything. It can enjoy what it has without fearing loss at every turn, and it gives more freely to others as a result. Generosity becomes a sign of its security.',
+      'Somewhere along the way, often in its thirties, Saturn in Taurus learns that its worth is separate from its bank balance. That shift changes everything. It can enjoy what it has without fearing loss at every turn, and it gives more freely to others as a result. Generosity becomes a sign of its security.',
     ],
     actions: [
       'In action, Saturn in Taurus is slow to start and very hard to stop. It sets a pace it can keep for years. Whether it is paying off a loan, learning the cello or restoring an old house, it chips away a little each day until the job is done.',
@@ -61,7 +61,7 @@ export const SATURN_IN_TAURUS: PlacementCopy = {
     },
     love: [
       'In love, a worried Saturn in Taurus can become possessive or tight with affection. It may feel that love, like money, could run out, so it guards both. Partners may hear "that costs too much" about every small treat, until the relationship starts to feel like a budget meeting.',
-      'Another pattern is staying too long. This Saturn may hold on to a cold relationship because leaving means starting over. The way back is to name the fear out loud and to remember that you have built from nothing before. You can build again, and you can build better.',
+      'Another pattern is staying too long. This Saturn may hold on to a cold relationship because leaving means starting over. Naming the fear out loud helps, and so does remembering that you have built from nothing before. You can build again, and you can build better.',
     ],
     career: [
       'At work, strain looks like a rut. This Saturn may keep a safe, dull job for a decade while a real talent sits unused. It can also resist new tools or methods, insisting the old way is better, which costs it chances to grow and leaves it behind younger coworkers.',
@@ -72,24 +72,24 @@ export const SATURN_IN_TAURUS: PlacementCopy = {
       'A clear plan settles this Saturn. Knowing the exact size of the emergency fund, and setting aside a small amount each month for pleasure, turns money back into a tool. Pleasure is part of Taurus, and it belongs in the budget on purpose.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Taurus feels heavy and stuck. It may struggle to get off the couch, or eat for comfort instead of hunger. Underneath sits an old belief that it is worth only what it produces, and that rest has to be paid for.',
+      'On its hard days, Saturn in Taurus feels heavy and stuck. It may struggle to get off the couch, or eat for comfort instead of hunger. Underneath sits an old belief that it is worth only what it produces, and that rest has to be paid for.',
       'Gentle movement, time outdoors and touch from someone safe help the weight lift. So does a reminder that rest does real work. A field left alone for a season grows a better crop the next year.',
     ],
     actions: [
-      'Under pressure, this Saturn digs in its heels. It may refuse to discuss a problem, repeat the same habit that keeps failing, or shut down when pushed. Change forced on it from outside can feel like an attack, even when it is meant as help.',
-      'The way through is choice. When Saturn in Taurus picks the change itself, even a tiny one, the resistance softens. Moving one piece of furniture can be the first step toward moving the whole life in a better direction.',
+      'Push this Saturn too hard and it digs in its heels. It may refuse to discuss a problem, repeat the same habit that keeps failing, or shut down when pushed. Change forced on it from outside can feel like an attack, even when it is meant as help.',
+      'Choice is the key. When Saturn in Taurus picks the change itself, even a tiny one, the resistance softens. Moving one piece of furniture can be the first step toward moving the whole life in a better direction.',
     ],
   },
   growth: [
     'The core lesson of Saturn in Taurus is learning that you are enough before the savings account says so. Your worth lives in who you are, how you treat people and what you make with care. Money is a tool to protect that life, and it works best when you hold it with a loose grip.',
     'Build on purpose. Pick one long term goal, such as a home or a skill, and give it a small, regular slice of your time and money. This Saturn shines when it can see slow progress, so track it with a chart on the wall or a logbook of hours practiced. Watching the line climb is its own reward.',
-    'Your Saturn return, around ages 29 and 30, often brings a reckoning with security. You may buy a first home, leave a job that paid well and felt empty, or sort out debts once and for all. It is a time to ask what you truly value. The second return near 58 tends to show the fruit of those choices: a settled life built on your own terms.',
+    'Expect a reckoning with security around ages 29 and 30, when Saturn returns to the place it held at your birth. You may buy a first home, leave a job that paid well and felt empty, or sort out debts once and for all. It is a time to ask what you truly value. The second return near 58 tends to show the fruit of those choices: a settled life built on your own terms.',
     'Make room for pleasure. Saturn can make Taurus feel that joy has to be earned first. Treat yourself anyway: a good meal, a long bath, an afternoon in the garden with dirt under your nails. Comfort refills you, and a full person works and loves far better than an empty one.',
   ],
   faq: [
     {
       q: 'What does Saturn in Taurus mean?',
-      a: 'It means Saturn was in Taurus when you were born. Your life lessons center on security, money, the body and self worth. You may worry about having enough, and over time you learn to build lasting comfort through patience and steady effort. This placement grows wealth and wisdom slowly, and it keeps both.',
+      a: 'Saturn was moving through Taurus on the day you were born, so security, money, the body and self worth are where your life lessons gather. You may worry about having enough, and over time you learn to build lasting comfort through patience and steady effort. This placement grows wealth and wisdom slowly, and it keeps both.',
     },
     {
       q: 'Does Saturn in Taurus make you rich?',
@@ -101,7 +101,7 @@ export const SATURN_IN_TAURUS: PlacementCopy = {
     },
     {
       q: 'What is the Saturn return like for Saturn in Taurus?',
-      a: 'Near ages 29 and 30, Saturn comes back to Taurus in your chart. Money, home and self worth tend to take center stage. Some people buy property or pay off debt, while others leave a stable job that felt hollow. The return asks you to build security that matches your values.',
+      a: 'The first return lands near ages 29 and 30, and it tends to put money, home and self worth at center stage. Some people buy property or pay off debt, while others leave a stable job that felt hollow. The return asks you to build security that matches your values.',
     },
     {
       q: 'How does Saturn in Taurus work with my rising sign?',

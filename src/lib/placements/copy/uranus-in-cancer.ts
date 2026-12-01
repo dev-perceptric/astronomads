@@ -34,7 +34,7 @@ export const URANUS_IN_CANCER: PlacementCopy = {
     ],
     career: [
       'At work, Uranus in Cancer does well where care meets new ideas. Home design, real estate, cooking, childcare, nursing, family therapy and hospitality all suit it. It may invent a better way to look after aging parents, or start a food business from its own kitchen with a borrowed mixer.',
-      'Many people with this placement thrive when they work from home or bring a homey feel to the office. They build teams that feel like families, with birthday cakes and real check ins. If Uranus is in your 10th or 6th house, expect your career path to bend toward work that feels personal and meaningful.',
+      'Many people with this placement thrive when they work from home or bring a homey feel to the office. They build teams that feel like families, with birthday cakes and real check ins. Uranus in the 10th or 6th house tends to bend the career path toward work that feels personal and meaningful.',
     ],
     money: [
       'With money, this Uranus puts home first. It might save hard to buy a fixer upper and turn it into something special, or pool money with siblings to care for a parent. It often finds clever ways to live well for less, like growing herbs on the windowsill and swapping kids\' clothes with friends.',
@@ -83,7 +83,7 @@ export const URANUS_IN_CANCER: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Cancer is learning that home can be both safe and free. You can love your roots and still choose new branches. Build a home that holds you, and let it change as you change.',
-    'Find your Uranus house. In the 4th house, it may bring many moves or an unusual family life. In the 10th, it may make your workplace feel like a family in its own right. The house shows where your need for new forms of belonging shows up most clearly.',
+    'Look up the house that holds your Uranus. In the 4th house, it may bring many moves or an unusual family life. In the 10th, it may make your workplace feel like a family in its own right. The house shows where your need for new forms of belonging shows up most clearly.',
     'Check the aspects to your Moon. A smooth link helps you ride emotional change with grace. A hard link calls for steady habits that calm the nervous system, like regular meals and early bedtimes.',
     'Finally, make peace with your family story. You get to keep the good parts and drop the rest. Therapy, journaling or long talks with a sibling can help you sort which is which, so you can pass on the best of it to whoever comes next.',
   ],
@@ -102,15 +102,15 @@ export const URANUS_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Cancer work with my Sun sign?',
-      a: 'Your Sun is your core self, and Uranus is where you break the mold. With a water Sun, like Scorpio or Pisces, Uranus in Cancer deepens your feelings. With a fire or air Sun, it adds a strong pull toward home that may surprise you. Your Moon sign matters a lot here too, since the Moon rules Cancer.',
+      a: 'Think of the Sun as the main character and Uranus as the plot twist. With a water Sun, like Scorpio or Pisces, Uranus in Cancer deepens your feelings. With a fire or air Sun, it adds a strong pull toward home that may surprise you. Your Moon sign matters a lot here too, since the Moon rules Cancer.',
     },
     {
       q: 'What does Uranus in Cancer mean for family?',
       a: 'It suggests a need to do family your own way. You may live far from your birthplace or build a chosen family of friends. You may also start new traditions that suit the people you love. The house Uranus falls in shows where that urge plays out.',
     },
     {
-      q: 'How do I find my Uranus house?',
-      a: 'You need your birth date, time and place. A birth chart shows which house Uranus sits in, and that house tells you where this restless, caring energy shows up in your daily life.',
+      q: 'Will Uranus return to Cancer in my lifetime?',
+      a: 'Uranus comes back to Cancer from August 2032 to May 2040. People born from 1948 to 1956 will see it near their birth position around age 84, the time astrologers call the Uranus return. It often brings a fresh look at home and family, and at what you want to pass on.',
     },
   ],
 };

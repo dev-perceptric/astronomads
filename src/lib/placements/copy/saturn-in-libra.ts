@@ -20,7 +20,7 @@ export const SATURN_IN_LIBRA: PlacementCopy = {
     overview: [
       'At its best, Saturn in Libra is the friend who can sit two angry people down and leave them shaking hands. It listens to both sides, names what is fair and holds firm. It has learned that peace built on truth lasts longer than peace built on silence. That calm, even voice is rare, and people value it highly.',
       'Many people with this placement grew up around relationships that taught hard lessons. Some watched parents struggle in a marriage. Others felt they had to keep everyone happy to stay safe. That early training sharpened their sense of balance. As adults they know what a healthy partnership needs, because they saw what happens without it.',
-      'A whole generation shares Saturn in Libra, and with it a lesson about partnership and justice. They tend to ask what a fair relationship looks like, at home, at work and in the wider world. In each life, the house Saturn sits in shows where that lesson gets tested most.',
+      'A whole generation shares Saturn in Libra, and with it a lesson about partnership and justice. They tend to ask what a fair relationship looks like, at home, at work and in the wider world. Your own chart shows whether it plays out mostly in love, in business or in public life.',
     ],
     lines: {
       love: 'A committed partner who keeps promises and plays fair.',
@@ -42,7 +42,7 @@ export const SATURN_IN_LIBRA: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn longs for balance. At its best, it has learned that inner peace comes from being fair to itself as well as others. It can say no kindly and yes fully, and feel calm either way.',
-      'With maturity, Saturn in Libra stops fearing conflict. It sees that honest disagreement, handled with respect, makes relationships stronger. That freedom lets it speak its mind with grace, even when the room goes still.',
+      'Growing older, Saturn in Libra stops fearing conflict. It sees that honest disagreement, handled with respect, makes relationships stronger. That freedom lets it speak its mind with grace, even when the room goes still.',
     ],
     actions: [
       'In action, Saturn in Libra weighs its choices carefully and then commits. It may take longer than others to decide, and its decisions tend to hold. Once it signs on, it follows through with a reliability that people come to count on.',
@@ -61,7 +61,7 @@ export const SATURN_IN_LIBRA: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Libra may hold back its real feelings to keep things smooth. A partner might never know what bothers it until it suddenly leaves or explodes. Others with this placement fear being single so much that they settle for someone who is a poor fit.',
-      'The way back is honest talk, even when it is uncomfortable. Saying "I need us to talk about something hard" is an act of love. Couples who learn to disagree well tend to last, and Saturn in Libra is built to learn that skill.',
+      'Honest talk, even when it is uncomfortable, is the road home. Saying "I need us to talk about something hard" is an act of love. Couples who learn to disagree well tend to last, and Saturn in Libra is built to learn that skill.',
     ],
     career: [
       'At work, strain shows as indecision and fear of conflict. This Saturn may put off hard conversations, let others take advantage, or freeze when asked to choose sides. It may also stay in an unfair partnership or job, because rocking the boat feels too risky.',
@@ -76,20 +76,20 @@ export const SATURN_IN_LIBRA: PlacementCopy = {
       'Writing out both sides of a problem, then asking "what do I want?" helps a great deal. So does time with friends who love it without needing it to keep the peace.',
     ],
     actions: [
-      'Under pressure, this Saturn may stall on decisions, dodge hard talks or turn coldly polite. It may also rush into commitments to escape the fear of being alone, then regret the haste.',
-      'The way through is small, honest choices. Pick the restaurant. Say the true thing. Each choice made from your own center builds the calm strength this placement is meant to have.',
+      'Pressed for an answer, this Saturn may stall, dodge hard talks or turn coldly polite. It may also rush into commitments to escape the fear of being alone, then regret the haste.',
+      'Small, honest choices help most. Pick the restaurant. Say the true thing. Each choice made from your own center builds the calm strength this placement is meant to have.',
     ],
   },
   growth: [
     'The heart of the lesson for Saturn in Libra is putting yourself on the scale. Fairness that leaves you out is out of balance. Practice asking for what you need in small ways, like choosing the movie or saying you are tired. Each time, the scales come closer to true.',
     'Learn to disagree well. Conflict handled with respect makes bonds stronger. Use plain words, stay on one topic and listen as much as you speak. This Saturn has a natural gift for fair talks once it stops fearing them.',
-    'Your Saturn return, around ages 29 and 30, often brings big partnership decisions. Many people marry, divorce, sign a business deal or end a relationship that kept them small. It is a time to commit to the bonds that are truly fair. The second return near 58 often makes this Saturn the wise counselor others seek out for advice on love and justice.',
+    'Big partnership decisions often cluster around the Saturn return, at ages 29 and 30. Many people marry, divorce, sign a business deal or end a relationship that kept them small. It is a time to commit to the bonds that are truly fair. The second return near 58 often makes this Saturn the wise counselor others seek out for advice on love and justice.',
     'Choose partners who match your effort. Saturn in Libra gives a lot in relationships, so pick people who give back. A partnership of equals is what this placement was built for, and it is worth the wait.',
   ],
   faq: [
     {
       q: 'What does Saturn in Libra mean?',
-      a: "It means Saturn was in Libra when you were born. Your life lessons center on partnership, fairness, commitment and balance. You may fear conflict or being alone early on, and you grow into a fair, steady partner and a wise judge of people. This is one of Saturn's strongest placements.",
+      a: "Saturn was in Libra at your birth, and that places your life lessons in partnership, fairness, commitment and balance. You may fear conflict or being alone early on, and you grow into a fair, steady partner and a wise judge of people. This is one of Saturn's strongest placements.",
     },
     {
       q: 'Why is Saturn exalted in Libra?',
@@ -109,7 +109,7 @@ export const SATURN_IN_LIBRA: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Libra?',
-      a: 'Around ages 29 and 30, Saturn returns to Libra in your chart. Partnerships come under review. Many people marry, end a relationship or make a business deal that shapes the next decade. It is a time to commit to fair, grown up bonds and to let go of those that are out of balance.',
+      a: 'Close to age 29, Saturn finishes its first circle and returns to Libra, and partnerships come under review. Many people marry, end a relationship or make a business deal that shapes the next decade. It is a time to commit to fair, grown up bonds and to let go of those that are out of balance.',
     },
   ],
 };

@@ -23,9 +23,9 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
       'It also fights for what it believes. A healthy Sagittarius Mars will spend a whole Saturday knocking on doors for a cause it cares about, grinning at every slammed door. Its fire burns brightest when it is aimed at something bigger than itself.',
     ],
     lines: {
-      love: 'Playful passion, honest talk and a partner who doubles as a travel buddy.',
+      love: 'Playful passion and a partner who doubles as a travel buddy.',
       career: 'Teaching, travel, law, publishing, coaching and any job with room to roam.',
-      money: 'Earns through big ideas, spends on adventure and trusts that luck will turn.',
+      money: 'Earns through big ideas and spends on adventure.',
     },
     love: [
       'In love, Mars in Sagittarius flirts with laughter. A debate about aliens over late night pancakes can light it up faster than any candlelit dinner. It wants a partner who is curious and game for anything.',
@@ -56,9 +56,9 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
       'This Mars may also overpromise. It says yes to everything in a burst of excitement and then falls behind, leaving a trail of half kept promises and friends who stop counting on it.',
     ],
     lines: {
-      love: 'Fear of commitment, tactless words and a foot always halfway out the door.',
-      career: 'Overpromising, boredom with details and clashes over rules.',
-      money: 'Risky bets, overspending on trips and trusting luck too much.',
+      love: 'A foot always halfway out the door, and words that sting.',
+      career: 'Overpromising and clashes over rules.',
+      money: 'Risky bets and trusting luck too much.',
     },
     love: [
       'Fear of being tied down can creep into love. It may keep one foot out the door and dodge any talk of labels. Its blunt words can also sting a partner who needs gentler care.',
@@ -111,7 +111,7 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'Is Mars in Sagittarius a good placement?',
-      a: 'It holds no special dignity in traditional astrology, yet fire suits Mars well, and many astrologers see it as a lively, lucky spot. It gives courage, hope and a love of adventure. The main risks are restlessness and blunt words. When this Mars learns to stay the course and speak with care, it can achieve remarkable things.',
+      a: 'It holds no special dignity in traditional astrology, yet fire suits Mars well, and many astrologers see it as a lively, lucky spot. It gives courage and a love of adventure. The main risks are restlessness and blunt words. When this Mars learns to stay the course and speak with care, it can achieve remarkable things.',
     },
   ],
 };

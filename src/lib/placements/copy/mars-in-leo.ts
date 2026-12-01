@@ -5,7 +5,7 @@ export const MARS_IN_LEO: PlacementCopy = {
   sign: 'leo',
   essence: 'A warm, proud drive that loves a stage, fights with heart and wants its effort to be seen.',
   intro:
-    'Mars in Leo puts drive under a spotlight. People with this placement go after their goals with pride and flair, and they want to do things in a way that feels big and true to who they are. They play to win, they love an audience, and they give their whole heart to the people and projects they care about. When angry, they roar, then forgive fast if they feel respected. In love they are generous and loyal, and they court like someone in an old movie.',
+    'Mars in Leo puts drive under a spotlight. People with this placement go after their goals with pride and flair, and they want to do things in a way that feels big and true to who they are. They play to win and give their whole heart to the people and projects they care about. When angry, they roar, then forgive fast if they feel respected. In love they are generous and loyal, and they court like someone in an old movie.',
   keywords: {
     best: ['confidence', 'generosity', 'creative drive', 'warm leadership', 'loyalty', 'playful passion', 'courage under pressure', 'big heart'],
     strained: ['pride', 'need for credit', 'drama', 'bossiness', 'stubborn ego', 'sulking when ignored', 'showing off', 'trouble saying sorry'],
@@ -23,18 +23,18 @@ export const MARS_IN_LEO: PlacementCopy = {
       'This placement also has a gift for making effort fun. Spring cleaning turns into a contest with a pizza for the winner. It knows that people work harder when they feel joy, and it carries that joy into offices, kitchens and locker rooms alike.',
     ],
     lines: {
-      love: 'Grand gestures, playful passion and a loyal lover who treats you like royalty.',
+      love: 'Grand gestures from a loyal lover who treats you like royalty.',
       career: 'Performing, leading, teaching, creative work and any role with a spotlight.',
       money: 'Earns through talent and charm, spends with a generous hand.',
     },
     love: [
       'In love, Mars in Leo courts out loud. It plans the surprise trip, sends flowers to the office and tells its friends about you on the first week. It wants romance to feel like a story worth telling, and it is happy to play the lead.',
-      'Desire is warm, playful and generous. People with this Mars love to give pleasure and to be admired in return. Compliments work like fuel, and a partner who says "you look amazing" at the right moment can light a fire that lasts all night. Fun matters too: laughing in bed is a good sign with this Mars.',
+      'Desire is warm and generous. People with this Mars love to give pleasure and to be admired in return. Compliments work like fuel, and a partner who says "you look amazing" at the right moment can light a fire that lasts all night. Fun matters too: laughing in bed is a good sign with this Mars.',
       'Once committed, a Leo Mars is fiercely loyal. It shows up to your events, cheers the loudest and defends your name in any room. In return, it needs to feel valued and chosen. Small signs of respect, like asking its opinion or praising its effort, go a long way.',
     ],
     career: [
       'Leading or creating, ideally both, is what this Mars wants from a job. It shines in performing arts, teaching, coaching, event planning, fashion, design, marketing, politics at the local level and running its own business. It does best when it can put its personal stamp on the result.',
-      'This Mars motivates people. It gives pep talks, celebrates wins and makes the team feel like part of something special. When the boss gives credit where it is due, a Leo Mars will work late and give its best, because it takes pride in a job well done.',
+      'This Mars motivates people. It celebrates every small win and makes the team feel like part of something special. When the boss gives credit where it is due, a Leo Mars will work late and give its best, because it takes pride in a job well done.',
     ],
     money: [
       'Confidence and talent are its best earners. It is often good at selling itself, asking for a fair price and turning a creative skill into income. Performing, teaching or running a brand can all pay well for this placement.',
@@ -46,7 +46,7 @@ export const MARS_IN_LEO: PlacementCopy = {
     ],
     actions: [
       'This Mars moves best when someone is watching. It enjoys workouts with music, an audience or a team: dance classes, cheerleading, martial arts with belts to earn, team sports, or a gym where people know its name. A crowd at the finish line can make it run faster.',
-      'It also acts with generosity. It organizes the fundraiser, throws the surprise party and buys the round. For this Mars, doing something big and kind for others is one of the best uses of its energy.',
+      'It also acts with generosity. It throws the surprise party and buys the round. For this Mars, doing something big and kind for others is one of the best uses of its energy.',
     ],
   },
   strained: {
@@ -56,9 +56,9 @@ export const MARS_IN_LEO: PlacementCopy = {
       'This Mars can also get bossy. It may assume its way is best and run over quieter people who have good ideas too.',
     ],
     lines: {
-      love: 'Jealousy over attention, dramatic fights and pride that blocks a needed apology.',
-      career: 'Clashing for the spotlight, bossiness and trouble with team credit.',
-      money: 'Showy spending, buying status and gifts that strain the budget.',
+      love: 'Jealousy over attention and pride that blocks a needed apology.',
+      career: 'Fights for the spotlight and trouble sharing credit.',
+      money: 'Showy spending and gifts that strain the budget.',
     },
     love: [
       'A stressed Leo Mars can need constant attention from a partner. It may feel neglected if a partner spends time on work or friends, and it can pick fights to get noticed. Jealousy often grows from a fear of being less important.',
@@ -69,7 +69,7 @@ export const MARS_IN_LEO: PlacementCopy = {
       'Learning to share credit pays off. When this Mars lifts others up, they follow it gladly, and its leadership grows stronger. A mentor or coach who gives honest feedback with warmth helps a lot.',
     ],
     money: [
-      'Spending to impress is the money trap here. Designer labels, expensive nights out or a car beyond the budget may feel like proof of worth. The bills that follow can sting.',
+      'Spending to impress is the money trap here. Designer labels or a car beyond the budget may feel like proof of worth. The bills that follow can sting.',
       'A simple question helps: "Am I buying this for me, or for an audience?" Spending on real joy beats spending on image. A set monthly fun budget lets this Mars stay generous with friends without a money hangover at the end of the month.',
     ],
     feelings: [
@@ -78,7 +78,7 @@ export const MARS_IN_LEO: PlacementCopy = {
     ],
     actions: [
       'Stress can push this Mars to act for show. It may take on a risky stunt to prove itself or start a fight to save face. It may also refuse help, wanting to be the hero who does it all alone.',
-      'Remember that real strength includes asking for help and admitting when you are wrong. A Leo Mars that can apologize with grace earns more respect than any show of force.',
+      'Remember that real strength includes asking for help and admitting when you are wrong. A Leo Mars that can apologize with grace earns more respect than any show of force. The crowd it truly wants is the one that stays after the show, and that crowd values honesty over polish.',
     ],
   },
   growth: [
@@ -90,7 +90,7 @@ export const MARS_IN_LEO: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in Leo mean?',
-      a: 'It means Mars was in Leo when you were born. Your drive is warm, proud and creative. You go after goals with heart and flair, and you want your effort to be seen and valued. You fight hard for what you love and give generously to the people close to you.',
+      a: 'It means Mars was in Leo when you were born. Your drive is warm and creative. You go after goals with heart and flair, and you want your effort to be seen and valued. You fight hard for what you love and give generously to the people close to you.',
     },
     {
       q: 'Is Mars in Leo good in love?',
@@ -110,7 +110,7 @@ export const MARS_IN_LEO: PlacementCopy = {
     },
     {
       q: 'What attracts Mars in Leo?',
-      a: 'Confidence, warmth and a person who seems to light up a room. Mars in Leo is drawn to people who take pride in how they look and live, and who give praise freely. It loves a partner who laughs at its jokes and has a spark of their own. Fire signs often match its heat, and Aquarius, the opposite sign, can bring a striking pull.',
+      a: 'Confidence and a person who seems to light up a room. Mars in Leo is drawn to people who take pride in how they look and live, and who give praise freely. It loves a partner who laughs at its jokes and has a spark of their own. Fire signs often match its heat, and Aquarius, the opposite sign, can bring a striking pull.',
     },
   ],
 };

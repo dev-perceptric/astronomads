@@ -18,27 +18,27 @@ export const MARS_IN_CANCER: PlacementCopy = {
   quote: 'Mars in Cancer may back away from its own fight, then charge in headfirst for yours.',
   best: {
     overview: [
-      'When this Mars is healthy, its strength is in caring. It is the cousin who drives four hours when a family member is in the hospital, then sleeps in the waiting room chair. It packs the lunches, fixes the porch light and remembers whose birthday is coming. Its acts of courage often look like acts of love, because for this Mars they are the same thing.',
+      'When this Mars is healthy, its strength is in caring. It is the cousin who drives four hours when a family member is in the hospital, then sleeps in the waiting room chair. It is also the one who remembers whose birthday is coming and has the card signed by Tuesday. Its acts of courage often look like acts of love, because for this Mars they are the same thing.',
       'It is also tough in a way that people miss. The crab has a hard shell for a reason. Mars in Cancer can take a lot of pressure and keep going, and once it decides to protect something, it holds on with a grip that is almost impossible to break.',
       'This placement reads moods well. It can feel when a room is tense and often knows the right move before anyone speaks. That instinct makes it a wise ally in a conflict, since it understands what the other side truly fears.',
     ],
     lines: {
-      love: 'Tender passion, loyal care and a lover who makes you feel at home.',
+      love: 'A lover who makes you feel at home, with passion that grows in safety.',
       career: 'Caregiving, food, real estate, family business and work that protects people.',
-      money: 'Saves for a rainy day, builds a nest egg and guards the family budget.',
+      money: 'Builds a nest egg and guards the family budget.',
     },
     love: [
-      'A loud first move is rare for this Mars. It might show interest by cooking for you, remembering your favorite song, or texting to check that you got home safe. It wants to feel the other person out before it risks its heart, and it often waits for clear signs that the feeling is mutual.',
-      'Desire here is deeply tied to emotion. Physical closeness feels best when trust is strong, and once that trust is in place, this Mars can be passionate, sensual and very giving. A cozy room, a slow evening at home and a partner who whispers the right words matter more than any wild adventure.',
-      'Once committed, a Cancer Mars treats a partner like family. It defends them fiercely, plans for the future and builds a home that feels like a shelter. It needs a partner who values loyalty and who will say "I am here" when the waves come in.',
+      'A loud first move is rare for this Mars. It might show interest by texting late at night to check that you got home safe. It wants to feel the other person out before it risks its heart, and it often waits for clear signs that the feeling is mutual.',
+      'Desire here is deeply tied to emotion. Physical closeness feels best when trust is strong, and once that trust is in place, this Mars can be passionate and very giving. A slow evening at home with a partner who whispers the right words matters more than any wild adventure.',
+      'Once committed, a Cancer Mars treats a partner like family. It defends them fiercely and builds a home that feels like a shelter. It needs a partner who values loyalty and who will say "I am here" when the waves come in.',
     ],
     career: [
       'At work, Mars in Cancer does best when it believes the job protects or feeds someone. Nursing, social work, teaching young children, cooking, hospitality, childcare, real estate, home renovation and family businesses all suit it. It also does well in roles that preserve the past, such as museum work or local history.',
-      'This Mars builds loyal teams. It looks after coworkers, remembers their kids\' names and notices when someone is struggling. Its leadership is warm and protective, and people often work harder for a Cancer Mars because they feel cared for.',
+      'This Mars builds loyal teams. It remembers the names of its coworkers\' kids and notices when someone is struggling. Its leadership is warm and protective, and people often work harder for a Cancer Mars because they feel cared for.',
     ],
     money: [
-      'Saving comes naturally to Mars in Cancer. It likes a stocked pantry, a full emergency fund and a home that feels secure. It will push hard to earn when its family needs it, and it is often good at stretching a budget a long way.',
-      'Property and home tend to be strong areas for this placement. Buying a house, fixing up an old one or renting out a room can all turn its protective instincts into wealth over time.',
+      'Saving comes naturally to Mars in Cancer. A stocked pantry and a full emergency fund let it sleep well. It will push hard to earn when its family needs it, and it is often good at stretching a budget a long way.',
+      'Property and home tend to be strong areas for this placement. Fixing up an old house, one room at a time, can turn its protective instincts into wealth over the years.',
     ],
     feelings: [
       'For Mars in Cancer, drive arrives as a mood. Some days it wakes up full of energy and gets everything done. Other days the tank feels empty and the bed feels like the only safe place. Learning to ride those waves, instead of fighting them, is a big part of feeling well.',
@@ -51,13 +51,13 @@ export const MARS_IN_CANCER: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Stress sends this Mars sideways in the wrong way. Instead of saying it is angry, it may sigh loudly, slam the cupboard doors or answer "I am fine" in a voice that means the opposite. Passive aggression becomes its main weapon because direct conflict feels too risky.',
+      'Stress sends this Mars sideways in the wrong way. Instead of saying it is angry, it may slam the cupboard doors and answer "I am fine" in a voice that means the opposite. Passive aggression becomes its main weapon because direct conflict feels too risky.',
       'Moods can also drive the bus. When this Mars feels hurt or unsafe, its energy drops, and it may pull into its shell for days. It can hold onto old wounds for years, bringing up a fight from last spring in the middle of a new one. Guilt trips may replace honest requests, and the people around it end up guessing what is wrong.',
     ],
     lines: {
-      love: 'Sulking, clinging and anger hidden behind a hurt silence.',
-      career: 'Taking feedback personally, moody effort and a team that walks on eggshells.',
-      money: 'Fear driven saving, emotional spending or money used to keep people close.',
+      love: 'Sulking, and anger hidden behind a hurt silence.',
+      career: 'Taking feedback personally while the team walks on eggshells.',
+      money: 'Fear driven saving, or money used to keep people close.',
     },
     love: [
       'In love, a stressed Cancer Mars can cling. It may fear being left and hold a partner too tightly, or test them with moods to see if they will stay. It can also turn cold and withdrawn after a fight, waiting for the partner to come and make it right.',
@@ -93,7 +93,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'What is Mars in Cancer like in a relationship?',
-      a: 'Caring, loyal and protective. This Mars shows love through acts of care and treats a partner like family. Desire grows with emotional trust, so feeling safe is key. Under stress it can sulk or cling, so open talk about feelings keeps the bond strong.',
+      a: 'Caring and protective. This Mars shows love through acts of care and treats a partner like family. Desire grows with emotional trust, so feeling safe is key. Under stress it can sulk or cling, so open talk about feelings keeps the bond strong.',
     },
     {
       q: 'How does Mars in Cancer handle anger?',

@@ -23,9 +23,9 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       'It is also a fine team player, as long as the team respects each person\'s freedom. It brings odd skills and fresh angles to a group and helps everyone think bigger. People often remember an Aquarius Mars as the one who changed how they saw a problem.',
     ],
     lines: {
-      love: 'Friendship first, mental spark and a lover open to the unusual.',
+      love: 'Friendship first, then a spark of the mind that turns into desire.',
       career: 'Tech, science, social causes and any work that pushes the future forward.',
-      money: 'Income from new ideas, side projects and a knack for odd opportunities.',
+      money: 'Income from new ideas and a knack for odd opportunities.',
     },
     love: [
       'In love, Mars in Aquarius often starts as a friend. It might spend months debating science fiction with someone before it realizes it wants more. Attraction begins in the mind, and an original thinker is far more appealing to this Mars than a conventional beauty.',
@@ -56,9 +56,9 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       'There can also be a gap between its ideals and its daily life. This Mars may fight hard for strangers online and then forget a close friend\'s birthday, or argue about fairness for all while the dishes pile up for a roommate to do. Loving humanity is easier, some days, than loving the one person in the next room.',
     ],
     lines: {
-      love: 'Emotional distance, need for space and trouble with closeness.',
-      career: 'Clashes with authority, erratic effort and ideas without follow through.',
-      money: 'Unpredictable income, risky tech bets or neglecting the basics.',
+      love: 'Emotional distance and trouble with closeness.',
+      career: 'Clashes with authority and ideas without follow through.',
+      money: 'Unpredictable income and the basics left to chance.',
     },
     love: [
       'Closeness can start to feel like a cage, and this Mars may pull away when things get too intimate. It may need so much space that a partner feels shut out, or treat emotional talks like debates to win. It can also seem more interested in a cause than in the person beside it.',

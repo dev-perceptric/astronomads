@@ -34,7 +34,7 @@ export const URANUS_IN_GEMINI: PlacementCopy = {
     ],
     career: [
       'At work, Uranus in Gemini shines anywhere ideas move. Journalism, teaching, podcasting, coding, translation, marketing and sales all suit it. It can juggle many tasks at once and often spots the clever shortcut that saves the team a week of work.',
-      'These people also make great connectors. They know who to call and how to explain a hard idea in plain words. If Uranus is in your 10th or 6th house, your career may change direction more than once, often because you learned something new and the old path stopped fitting.',
+      'These people also make great connectors. They know who to call and how to explain a hard idea in plain words. Placed in the 10th or 6th house, this Uranus can change your direction more than once, often because you learned something new and the old path stopped fitting.',
     ],
     money: [
       'With money, this Uranus likes many small streams instead of one big river. It might tutor online, sell an ebook and drive for a delivery app all in the same month. That variety feels safe to it, because one stream can dry up without the whole household going thirsty.',

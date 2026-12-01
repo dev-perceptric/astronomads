@@ -30,11 +30,11 @@ export const URANUS_IN_SAGITTARIUS: PlacementCopy = {
     love: [
       'In love, Uranus in Sagittarius wants a fellow traveler. It falls for people who make it laugh and think, often people from a different background or culture. A first date might be a sunrise hike, or a long talk about the meaning of life on a park bench that runs past midnight.',
       'Freedom is the heart of the matter. This Uranus needs a partner who lets it explore, alone or together. Long distance can work well here, as long as the reunions are joyful. Honesty matters a great deal, and it can handle a hard truth far better than a sweet lie.',
-      'In your chart, look for Uranus touching your Venus, Moon or Jupiter. A Venus contact can bring sudden love abroad or with someone very different from you. A Jupiter contact makes love feel like a grand adventure. If Uranus sits in your 9th or 7th house, a partner may change your beliefs or take you around the world.',
+      'Turn to your own chart for the details, where contacts between Uranus and your Venus, Moon or Jupiter matter most. A Venus contact can bring sudden love abroad or with someone very different from you. A Jupiter contact makes love feel like a grand adventure. If Uranus sits in your 9th or 7th house, a partner may change your beliefs or take you around the world.',
     ],
     career: [
       'At work, Uranus in Sagittarius shines where ideas and borders meet. Teaching, travel, publishing, online media, law, coaching and international business all suit it. It may build an online school, or lead tours to places most people only see in photos.',
-      'These people need freedom and meaning at work. A job that only pays the bills leaves them restless. If Uranus is in your 10th or 9th house, your career may change suddenly, often after a trip or a class that opens a new door. A work exchange abroad or a role with travel built in can keep them loyal for years.',
+      'These people need freedom and meaning at work. A job that only pays the bills leaves them restless. With Uranus in the 10th or 9th house, one trip or one class can open a door that changes the whole career. A work exchange abroad or a role with travel built in can keep them loyal for years.',
     ],
     money: [
       'With money, this Uranus spends on experience. A plane ticket or a language course feels like money well spent. It may earn in unusual ways, such as teaching online to students in other countries or writing about its travels for a small but loyal crowd of readers.',
@@ -83,14 +83,14 @@ export const URANUS_IN_SAGITTARIUS: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Sagittarius is learning to stay while still growing. Your love of freedom is a gift. Find ways to explore without always leaving, such as a night class or a friend from another culture.',
-    'Find your Uranus house. In the 9th, it may bring sudden travel or a change in beliefs. In the 3rd, it may make your daily talks full of big ideas. The house shows where your free spirit roams.',
+    'Your birth time reveals the house, and the house reveals the theme. In the 9th, it may bring sudden travel or a change in beliefs. In the 3rd, it may make your daily talks full of big ideas. The house shows where your free spirit roams.',
     'Check the aspects to Jupiter, the ruler of Sagittarius. A smooth link brings luck and wisdom. A hard link may bring overreach, and you may need to check your plans with a steady friend.',
     'Finally, share what you learn. Teach a class or simply tell a good story at dinner. Your search for truth means the most when it helps others find theirs.',
   ],
   faq: [
     {
       q: 'What years was Uranus in Sagittarius?',
-      a: 'Uranus was in Sagittarius from December 1897 to December 1904, and again from February 1981 to December 1988. It returns from January 2065 to November 2072. Near the edges of these dates it moved back and forth, so check a birth chart if you were born close to them.',
+      a: 'Uranus was in Sagittarius from December 1897 to December 1904, and again from February 1981 to December 1988. It returns from January 2065 to November 2072. Retrograde loops near each border mean a birth chart is the surest check for people born close to them.',
     },
     {
       q: 'What does Uranus in Sagittarius mean for a generation?',
@@ -102,7 +102,7 @@ export const URANUS_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Sagittarius work with my Sun sign?',
-      a: 'Your Sun is your core self, and Uranus is where you break the mold. With a fire Sun, like Aries or Leo, Uranus in Sagittarius blends into bold adventure. With an earth Sun, it adds a love of big ideas to a practical nature. A Gemini Sun, opposite your Uranus, may feel a pull between facts and meaning.',
+      a: 'Your Sun sign colors how this restless Uranus comes out. With a fire Sun, like Aries or Leo, Uranus in Sagittarius blends into bold adventure. With an earth Sun, it adds a love of big ideas to a practical nature. A Gemini Sun, opposite your Uranus, may feel a pull between facts and meaning.',
     },
     {
       q: 'What does Uranus in Sagittarius mean for beliefs?',

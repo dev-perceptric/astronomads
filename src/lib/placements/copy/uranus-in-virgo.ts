@@ -30,7 +30,7 @@ export const URANUS_IN_VIRGO: PlacementCopy = {
     love: [
       'In love, Uranus in Virgo shows care by doing. It fixes the leaky faucet, or makes a soup with extra ginger when a partner has a cold. These acts are its love letters, and a partner who learns to read them feels deeply cared for, even on days when few words are spoken.',
       'This Uranus also needs a partner who respects its way of doing things. It may keep an unusual routine, like a run at 5 a.m. or a firm rule about dishes. The best match likes order and still enjoys a surprise, and treats daily life as a shared project instead of a chore.',
-      'In your chart, look for Uranus touching your Venus, Moon or Mercury. A Venus contact can bring love with someone who works in tech or health, or love that starts on the job. A Mercury contact makes talk with a partner fast and clever. If Uranus sits in your 6th or 7th house, your relationship may run on an unusual schedule that suits you both.',
+      'Which of your personal planets does Uranus touch? Venus, the Moon and Mercury matter most here. A Venus contact can bring love with someone who works in tech or health, or love that starts on the job. A Mercury contact makes talk with a partner fast and clever. If Uranus sits in your 6th or 7th house, your relationship may run on an unusual schedule that suits you both.',
     ],
     career: [
       'At work, Uranus in Virgo shines in tech, health, engineering, data, research and repair. It loves solving puzzles that make life better for real people. It might design software for a hospital, or find a new way to cut waste on a factory floor.',
@@ -83,14 +83,14 @@ export const URANUS_IN_VIRGO: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Virgo is learning that helping and fixing are different things. Your skill at improving the world is a gift. Use it where it is welcome, and let people be imperfect.',
-    'Find your Uranus house. In the 6th, it may bring unusual work habits or a strong interest in health. In the 2nd, it may bring clever ways to earn and save. The house shows where your inventive care is most at home.',
+    'Then look at the house. In the 6th, it may bring unusual work habits or a strong interest in health. In the 2nd, it may bring clever ways to earn and save. The house shows where your inventive care is most at home.',
     'Check the aspects to Mercury, the ruler of Virgo. A smooth link brings clear, original thinking. A hard link may bring nervous energy that needs rest and movement to settle down.',
     'Finally, care for your body the way you would care for a machine you love. Regular sleep, simple meals and daily movement keep the nervous system calm. A calm Uranus in Virgo can fix almost anything.',
   ],
   faq: [
     {
       q: 'What years was Uranus in Virgo?',
-      a: 'Uranus was in Virgo from November 1961 to June 1969. It returns from October 2045 to September 2052. Near the edges of these dates Uranus moves back and forth, so check a birth chart if you were born close to them.',
+      a: 'Uranus was in Virgo from November 1961 to June 1969. It returns from October 2045 to September 2052. In the months near each switch, Uranus went back and forth, so a birth chart is worth checking for those birthdays.',
     },
     {
       q: 'What does Uranus in Virgo mean for a generation?',
@@ -102,7 +102,7 @@ export const URANUS_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Virgo work with my Sun sign?',
-      a: 'Your Sun is your core self, and Uranus is where you break the mold. With an earth Sun, like Taurus or Capricorn, Uranus in Virgo blends into practical invention. With a fire Sun, it adds a careful, clever side to a bold nature. A Pisces Sun, opposite your Uranus, may feel a pull between order and dreams.',
+      a: 'The element of your Sun decides how easily this Uranus fits in. With an earth Sun, like Taurus or Capricorn, Uranus in Virgo blends into practical invention. With a fire Sun, it adds a careful, clever side to a bold nature. A Pisces Sun, opposite your Uranus, may feel a pull between order and dreams.',
     },
     {
       q: 'Is Uranus in Virgo good for health?',

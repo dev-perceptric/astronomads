@@ -20,7 +20,7 @@ export const SATURN_IN_CANCER: PlacementCopy = {
     overview: [
       "When Saturn in Cancer is at its best, it is the person who holds the family together. It organizes the holiday meal, remembers who needs a ride to the doctor and keeps the cousins' group chat alive. Its care is practical and lasting. It may say \"I love you\" only now and then, and you will still feel it every day.",
       "Many people with this placement had a childhood that asked a lot of them. Maybe a parent was ill, worked long hours or struggled with their own feelings. The child became the small adult in the house, packing a younger sibling's lunch or keeping the peace at dinner. That early weight builds great strength. As adults they know how to make others feel safe, because they know what it costs to go without.",
-      'Everyone born with Saturn in Cancer shares a lesson about belonging. As a group they tend to ask what makes a family, how to care for elders and what home means when the old one fell short. In one person, the house Saturn sits in shows where that question gets answered.',
+      'Everyone born with Saturn in Cancer shares a lesson about belonging. As a group they tend to ask what makes a family, how to care for elders and what home means when the old one fell short. One person answers it through career, another through marriage, depending on the house Saturn occupies.',
     ],
     lines: {
       love: 'A protective partner who builds a safe home and stays for good.',
@@ -42,7 +42,7 @@ export const SATURN_IN_CANCER: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Saturn feels a lot and shows a little. At its best, it has learned that its feelings are safe to have, and it gives them room in private before sharing them with a trusted few. That inner steadiness lets it stay calm while others fall apart around it.',
-      'With maturity, Saturn in Cancer learns to let itself be cared for. Accepting a meal from a friend, asking for a hug, or taking a sick day without guilt becomes possible. That shift brings a deep sense of peace, as if the house inside finally has heat.',
+      'In time, Saturn in Cancer learns to let itself be cared for. Accepting a meal from a friend, asking for a hug, or taking a sick day without guilt becomes possible. That shift brings a deep sense of peace, as if the house inside finally has heat.',
     ],
     actions: [
       "In action, Saturn in Cancer protects. It checks the locks, keeps the first aid kit stocked and shows up with soup when someone is sick. It keeps traditions alive too, copying Grandma's recipes onto cards so they will outlast her, and hosting the reunion when no one else steps up.",
@@ -61,7 +61,7 @@ export const SATURN_IN_CANCER: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Cancer can swing between pushing away and holding too tight. It may keep a partner at a distance to avoid being hurt, or it may mother them so much that the partner feels like a child. Both patterns come from the same fear: that love can vanish without warning.',
-      'The way back is to let the partner in on the fear. Saying "I get scared when you seem far away" sounds simple, and it can change everything. Couples counseling, or a weekly talk about feelings over a cup of tea, helps this Saturn trust that love can stay steady.',
+      'Letting the partner in on the fear changes the pattern. Saying "I get scared when you seem far away" sounds simple, and it can change everything. Couples counseling, or a weekly talk about feelings over a cup of tea, helps this Saturn trust that love can stay steady.',
     ],
     career: [
       "At work, strain shows as burnout. This Saturn may look after every coworker, cover every shift and never say no, until it breaks down. It can also take criticism very personally, hearing a boss's note on a report as rejection from a parent.",
@@ -72,24 +72,24 @@ export const SATURN_IN_CANCER: PlacementCopy = {
       'A family budget with clear lines helps. Deciding ahead of time what you can give, and what you keep for yourself, lets this Saturn be generous without fear. Your own safety counts too.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Cancer can feel alone even in a crowded room. It may sink into old memories, feel guilty for things outside its control or shut down when someone gets close. Feelings that stay locked away tend to come out as tiredness or illness.',
+      'On a bad night, Saturn in Cancer can feel alone even in a crowded room. It may sink into old memories, feel guilty for things outside its control or shut down when someone gets close. Feelings that stay locked away tend to come out as tiredness or illness.',
       "Gentle steps help: crying when the tears come, talking to a counselor, writing a letter to the younger self who had to grow up fast. Each small act of self care teaches this Saturn that its feelings matter as much as anyone else's.",
     ],
     actions: [
-      'Under pressure, this Saturn may retreat into its shell, cancel plans and stop answering calls. Or it may try to control the home and everyone in it, fussing over every detail so that nothing can go wrong while it is watching.',
-      'The way through is a small step outside the shell. Accepting one invitation, or letting someone else cook dinner for once, can break the habit of doing everything alone.',
+      'When life presses hard, this Saturn may retreat into its shell, cancel plans and stop answering calls. Or it may try to control the home and everyone in it, fussing over every detail so that nothing can go wrong while it is watching.',
+      'Healing starts with a small step outside the shell. Accepting one invitation, or letting someone else cook dinner for once, can break the habit of doing everything alone.',
     ],
   },
   growth: [
     'The heart of the lesson for Saturn in Cancer is learning to parent yourself. Give yourself the care you give others: rest when tired, food when hungry, comfort when sad. It may feel strange at first, even selfish. With practice it becomes a habit that steadies everything else.',
     'Build a home on purpose. That might be a house, an apartment or simply a corner that feels safe and yours. Fill it with things that comfort you. People with this placement often feel their roots grow stronger once they have a space that belongs to them, whatever its size.',
-    'Your Saturn return, around ages 29 and 30, often brings a reckoning with family and home. You may move out for good, start a family, set limits with a parent or buy a first place. Old wounds may surface so they can heal. The second return near 58 often finds people with this Saturn as the wise elder of the family, the one everyone calls when they need to feel at home.',
+    'Family and home tend to take center stage at the Saturn return, around ages 29 and 30. You may move out for good, start a family, set limits with a parent or buy a first place. Old wounds may surface so they can heal. The second return near 58 often finds people with this Saturn as the wise elder of the family, the one everyone calls when they need to feel at home.',
     'Let the shell soften. Share one feeling a day with someone you trust, even a small one. The goal is a door with a good lock that you open when you choose, so the people who love you can find their way in.',
   ],
   faq: [
     {
       q: 'What does Saturn in Cancer mean?',
-      a: 'It means Saturn was in Cancer when you were born. Your life lessons center on home, family, feelings and care. You may have taken on duties early or felt you had to hide your needs. Over time this placement builds deep emotional strength and the ability to create a safe, lasting home.',
+      a: 'Saturn was in Cancer at your birth, so your deepest lessons involve home, family, feelings and care. You may have taken on duties early or felt you had to hide your needs. Over time this placement builds deep emotional strength and the ability to create a safe, lasting home.',
     },
     {
       q: 'Why is Saturn in detriment in Cancer?',
@@ -101,7 +101,7 @@ export const SATURN_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return for Saturn in Cancer?',
-      a: 'Near ages 29 and 30, Saturn comes back to Cancer in your chart. Questions about home and family come to the front. Many people move, buy a home, have a child, or change how they relate to their parents. It is a time to build the kind of home you want for the rest of your life.',
+      a: 'As you near 30, Saturn completes its first lap and returns to Cancer, and questions about home and family come to the front. Many people move, buy a home, have a child, or change how they relate to their parents. It is a time to build the kind of home you want for the rest of your life.',
     },
     {
       q: 'How does Saturn in Cancer work with my Sun sign?',

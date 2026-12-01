@@ -42,7 +42,7 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     ],
     feelings: [
       'Inside, Saturn in Sagittarius wants life to make sense. At its best, it has built a personal philosophy that steadies it through good times and bad. When things fall apart, it has something solid to stand on.',
-      'With maturity, it learns that doubt and faith can live together. It can admit what it is unsure about and still feel steady. That humble, open confidence makes it a calm presence for others who feel lost.',
+      'Years of living teach it that doubt and faith can share a home. It can admit what it is unsure about and still feel steady. That humble, open confidence makes it a calm presence for others who feel lost.',
     ],
     actions: [
       'In action, Saturn in Sagittarius keeps its word. It values honesty highly and acts in line with what it believes, even when that costs it a friend or a promotion. People come to trust its integrity.',
@@ -61,7 +61,7 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     },
     love: [
       'In love, a stressed Saturn in Sagittarius may fear being trapped. It can pull away when a partner wants more, or keep one foot out the door. Others with this placement grow rigid, insisting their partner share every belief and lecturing when they differ.',
-      'The way back is curiosity. Ask your partner what they believe and why, and listen without planning a rebuttal. Freedom inside a relationship can be built through trust and clear agreements, so neither person feels caged.',
+      'Curiosity is the cure. Ask your partner what they believe and why, and listen without planning a rebuttal. Freedom inside a relationship can be built through trust and clear agreements, so neither person feels caged.',
     ],
     career: [
       'At work, strain shows as doubt about the whole path. This Saturn may drop a degree halfway, switch fields again and again, or feel its work has no meaning. It can also clash with bosses or institutions whose values it rejects.',
@@ -72,24 +72,24 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
       'A travel and learning fund fixes much of this. Put a set amount away each month for growth, and spend it with intention. Freedom feels better when it is already paid for.',
     ],
     feelings: [
-      'When it is hurting, Saturn in Sagittarius feels lost. Without a sense of meaning, the days blur together. It may feel that it took a wrong turn somewhere and can never find the way back.',
+      'In a dark stretch, Saturn in Sagittarius feels lost. Without a sense of meaning, the days blur together. It may feel that it took a wrong turn somewhere and can never find the way back.',
       'Long walks, time in nature and honest talks with a wise friend help. So does reading the stories of people who lost their faith and found a new one. Meaning can be rebuilt, often stronger than before.',
     ],
     actions: [
-      'Under pressure, this Saturn may break promises, run from hard situations or argue to win instead of to understand. It may also bury itself in books to avoid real life.',
-      'The way through is small, honest action in line with your values. Keep one promise. Learn one thing and use it. Saturn in Sagittarius finds its footing again when belief and action line up.',
+      'Stressed, this Saturn may break promises, run from hard situations or argue to win instead of to understand. It may also bury itself in books to avoid real life.',
+      'Small, honest action in line with your values brings it back. Keep one promise. Learn one thing and use it. Saturn in Sagittarius finds its footing again when belief and action line up.',
     ],
   },
   growth: [
     'The main lesson of Saturn in Sagittarius is building beliefs you have tested yourself. Read widely, travel when you can and talk with people who disagree with you. Keep the ideas that hold up in real life and let go of the rest. Your philosophy should fit you like a well worn pair of hiking boots.',
     'Balance freedom with commitment. This Saturn needs room to roam, and it also needs roots. Choose a few promises worth keeping, and keep them. Freedom feels richer when it rests on a foundation you built.',
-    'Your Saturn return, around ages 29 and 30, often brings a test of belief or direction. You may go back to school, move abroad, leave a faith or find one, or change careers to match your values. It can feel like starting over. The second return near 58 often brings the payoff: a hard earned wisdom that younger people seek out.',
+    'Belief and direction get tested at the Saturn return, around ages 29 and 30. You may go back to school, move abroad, leave a faith or find one, or change careers to match your values. It can feel like starting over. The second return near 58 often brings the payoff: a hard earned wisdom that younger people seek out.',
     'Share what you learn. The slow lessons of this Saturn are valuable, and teaching them to others gives them even more meaning. Whether in a classroom, a book or a long talk with a younger friend, your wisdom deserves an audience.',
   ],
   faq: [
     {
       q: 'What does Saturn in Sagittarius mean?',
-      a: 'It means Saturn was in Sagittarius when you were born. Your life lessons center on belief, truth, higher learning, travel and meaning. You may struggle with doubt or feel fenced in early on, and you grow into a person with tested, grounded wisdom. Many become teachers or trusted guides.',
+      a: 'Saturn stood in Sagittarius when you were born. Your big lessons concern belief, truth, higher learning, travel and meaning. You may struggle with doubt or feel fenced in early on, and you grow into a person with tested, grounded wisdom. Many become teachers or trusted guides.',
     },
     {
       q: 'Is Saturn in Sagittarius good?',
@@ -101,7 +101,7 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in Sagittarius?',
-      a: 'Around ages 29 and 30, Saturn returns to Sagittarius in your chart. Questions of belief, study and direction come up. Many people go back to school, move abroad, or change careers to match their values. It is a time to build a philosophy that will carry you for decades.',
+      a: 'Your first Saturn return, at about 29, brings questions of belief, study and direction to the surface. Many people go back to school, move abroad, or change careers to match their values. It is a time to build a philosophy that will carry you for decades.',
     },
     {
       q: 'How does Saturn in Sagittarius work with my Sun sign?',

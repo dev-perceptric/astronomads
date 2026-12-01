@@ -30,11 +30,11 @@ export const URANUS_IN_LIBRA: PlacementCopy = {
     love: [
       'In love, Uranus in Libra wants an equal. It looks for a partner who is also a friend, someone who can argue about a movie over dinner and still hold hands on the walk home. It falls for minds and manners, and it often meets love in odd places, like a jury duty waiting room or a dance class it almost skipped.',
       'Freedom inside the bond is key. This Uranus needs room for its own friends and interests. It thrives with clear agreements, such as who cooks on which nights and how much alone time each person needs. Talking openly about these details feels romantic to it, because it means both people matter.',
-      'In your chart, look for Uranus touching your Venus, Moon or Descendant. A Venus contact can bring sudden love, or partners who differ from you in age, culture or lifestyle. A Moon contact may bring a need for emotional space even when deeply in love. If Uranus sits in your 7th house, your partnerships may follow a pattern all their own, with surprises along the way.',
+      'Your Venus, Moon and Descendant are the places to look in your own chart. A Venus contact can bring sudden love, or partners who differ from you in age, culture or lifestyle. A Moon contact may bring a need for emotional space even when deeply in love. If Uranus sits in your 7th house, your partnerships may follow a pattern all their own, with surprises along the way.',
     ],
     career: [
       'At work, Uranus in Libra shines where people meet and agree. Law, mediation, human resources, diplomacy, design, fashion and event planning all suit it. It may invent a fairer way to hire people, or design an office that pulls coworkers out of their corners.',
-      'These people do well in business partnerships too. A shop with a friend can thrive when roles are clear from the first day. If Uranus is in your 10th house, your public image may center on fairness or style, and your career could change through a sudden partnership offer.',
+      'These people do well in business partnerships too. A shop with a friend can thrive when roles are clear from the first day. With Uranus in the 10th house, people may know you for fairness or style, and a sudden partnership offer could reroute your career.',
     ],
     money: [
       'With money, this Uranus likes clear, fair systems. It might keep a joint account for bills and separate accounts for fun. It handles shared money with calm talks instead of fights, and it often earns through partnerships, like a studio run with a friend.',
@@ -83,14 +83,14 @@ export const URANUS_IN_LIBRA: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Libra is learning that freedom and commitment can live together. Your need for space is real. So is your need for a partner. Build bonds where both people agree on the rules, and let those rules change as you grow.',
-    'Find your Uranus house. In the 7th, it may bring unusual partners or sudden changes in close bonds. In the 1st, it may make you look and act like a rebel with charm. The house shows where your fair, free spirit plays out.',
+    'Next, locate Uranus among your twelve houses. In the 7th, it may bring unusual partners or sudden changes in close bonds. In the 1st, it may make you look and act like a rebel with charm. The house shows where your fair, free spirit plays out.',
     'Check the aspects to Venus, the ruler of Libra. A smooth link brings easy grace in love. A hard link may bring sudden turns in relationships, and you may need extra honesty to keep bonds steady.',
     'Finally, practice making decisions. Start small: pick the restaurant in under a minute. Build up to bigger choices. Each clear choice makes the scales a little steadier.',
   ],
   faq: [
     {
       q: 'What years was Uranus in Libra?',
-      a: 'Uranus was in Libra from September 1968 to September 1975. It returns from December 2051 to August 2059. Near the edges of these dates, Uranus moves back and forth, so if you were born close to them, check a birth chart.',
+      a: 'Uranus was in Libra from September 1968 to September 1975. It returns from December 2051 to August 2059. Uranus rocked back and forth over the sign line in the first and last months, so a chart helps if your birthday sits near them.',
     },
     {
       q: 'What does Uranus in Libra mean for a generation?',
@@ -102,7 +102,7 @@ export const URANUS_IN_LIBRA: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Libra work with my Sun sign?',
-      a: 'Your Sun is your core self, and Uranus is where you break the mold. With an air Sun, like Gemini or Aquarius, Uranus in Libra blends into social, inventive ease. With a fire Sun, it adds charm to boldness. An Aries Sun, opposite your Uranus, may feel a pull between self and partner.',
+      a: 'The Sun is the steady center of your chart, and Uranus is the spark at the edge. With an air Sun, like Gemini or Aquarius, Uranus in Libra blends into social, inventive ease. With a fire Sun, it adds charm to boldness. An Aries Sun, opposite your Uranus, may feel a pull between self and partner.',
     },
     {
       q: 'What does Uranus in Libra mean in the 7th house?',

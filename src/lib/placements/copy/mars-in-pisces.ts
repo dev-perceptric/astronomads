@@ -23,9 +23,9 @@ export const MARS_IN_PISCES: PlacementCopy = {
       'It also knows how to adapt. When a plan falls apart, a Pisces Mars rarely fights the wave. It bends with the water and finds another way through, often arriving at the goal by a path nobody else saw.',
     ],
     lines: {
-      love: 'Tender romance, soulful desire and a lover who seems to read your mind.',
+      love: 'Tender romance from a lover who seems to read your mind.',
       career: 'Art, music, healing, film, charity and any work that serves a dream.',
-      money: 'Earns through creativity and care, gives freely and trusts the tide.',
+      money: 'Earns through creativity and care, and gives freely.',
     },
     love: [
       'Romance is the native tongue of this Mars. It falls for the poetry of a person: the way they hum while they cook, the sadness behind a joke. It may make a playlist that tells the whole story of your first month together, track by track.',
@@ -51,14 +51,14 @@ export const MARS_IN_PISCES: PlacementCopy = {
   },
   strained: {
     overview: [
-      'When life gets heavy, Mars in Pisces can drift. It may lose direction, put off hard tasks and escape into screens, sleep, daydreams or substances. Goals blur, and it may wonder where the months went.',
+      'When life gets heavy, Mars in Pisces can drift. It may lose direction and escape into screens, sleep, daydreams or substances. Goals blur, and it may wonder where the months went.',
       'It can also avoid conflict at any cost. Instead of saying it is angry, it may go silent or play the victim. Over time, unspoken anger can turn into resentment or sadness. It may also give so much to others that it has nothing left for itself, feeling like a martyr.',
       'Boundaries can blur as well. A Pisces Mars under pressure may take on a friend\'s crisis as if it were its own, staying up night after night on the phone until its own work and health start to slide. Helping turns into rescuing, and rescuing slowly drains the well it draws from.',
     ],
     lines: {
-      love: 'Rose colored glasses, weak boundaries and anger that leaks out sideways.',
-      career: 'Drifting, missed deadlines and feeling drained by the needs of others.',
-      money: 'Fuzzy budgets, lending too freely and money slipping through the fingers.',
+      love: 'Rose colored glasses and anger that leaks out sideways.',
+      career: 'Drifting, and feeling drained by the needs of others.',
+      money: 'Fuzzy budgets and money slipping through the fingers.',
     },
     love: [
       'In love, a stressed Pisces Mars may idealize a partner and ignore red flags. It may give far too much and stay far too long in a relationship that hurts. It can also avoid hard talks, hoping problems will fade on their own.',
@@ -66,7 +66,7 @@ export const MARS_IN_PISCES: PlacementCopy = {
     ],
     career: [
       'Deadlines and structure can feel like a cage to this side. It may drift between projects or burn out from soaking up everyone\'s stress.',
-      'A simple routine and clear priorities help a great deal. So does choosing work that feels meaningful, since this Mars runs on purpose more than on pressure.',
+      'A simple routine and clear priorities help a great deal. So does choosing work that feels meaningful, since this Mars runs on purpose more than on pressure. Headphones and a closed door for one focused hour each morning can protect its energy from the noise of the office.',
     ],
     money: [
       'Fuzziness is the money problem here. Bills may sit unopened on the counter while money slips away to anyone with a sad story. It may also spend to soothe its feelings.',

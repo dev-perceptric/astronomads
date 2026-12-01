@@ -30,11 +30,11 @@ export const URANUS_IN_CAPRICORN: PlacementCopy = {
     love: [
       'In love, Uranus in Capricorn takes commitment seriously and still writes its own rules. It may marry later than its parents did, or skip the big wedding and put the money toward a down payment. It wants a partner who is a teammate in building a life, someone with goals of their own.',
       'Respect is the base of love here. This Uranus loves a partner who backs its ambitions and gives it room to grow. Shared plans, like a five year goal for travel or a home, feel romantic. Steady actions speak louder than roses.',
-      'In your chart, look for Uranus touching your Venus, Moon or Saturn. A Venus contact can bring love with someone older or from a very different walk of life. A Saturn contact may bring a pull between freedom and duty in love. If Uranus sits in your 7th or 10th house, your partnerships may be tied to your career in unusual ways, such as a marriage that is also a business.',
+      'The personal picture depends on what Uranus touches, so check your Venus, Moon and Saturn. A Venus contact can bring love with someone older or from a very different walk of life. A Saturn contact may bring a pull between freedom and duty in love. If Uranus sits in your 7th or 10th house, your partnerships may be tied to your career in unusual ways, such as a marriage that is also a business.',
     ],
     career: [
       'At work, Uranus in Capricorn shines in leadership, management, government, architecture, engineering and any job where systems can be improved. It may bring new technology to an old industry, or start a company that challenges the giants.',
-      'These people often build careers that zigzag. A resume might list teacher, coder and small business owner, all within ten years. If Uranus is in your 10th house, your career may change suddenly more than once, often toward work you design yourself.',
+      'These people often build careers that zigzag. A resume might list teacher, coder and small business owner, all within ten years. Uranus in the 10th house adds even more zigzags, often ending in work you design yourself.',
     ],
     money: [
       'With money, this Uranus plans for the long term with new tools. It may set up automatic savings or build a side business that grows a little each year. It is skeptical of old money advice and tests ideas before trusting them.',
@@ -83,14 +83,14 @@ export const URANUS_IN_CAPRICORN: PlacementCopy = {
   },
   growth: [
     'The growth path for Uranus in Capricorn is learning that freedom and structure can work together. Your drive to reform is a gift. Build new systems that serve people, and let yourself rest inside them.',
-    'Find your Uranus house. In the 10th, it may bring sudden career changes and a public image as a reformer. In the 4th, it may bring an unusual family structure or home. The house shows where your inventive ambition plays out.',
+    'The house matters as much as the sign. In the 10th, it may bring sudden career changes and a public image as a reformer. In the 4th, it may bring an unusual family structure or home. The house shows where your inventive ambition plays out.',
     'Check the aspects to Saturn, the ruler of Capricorn. A smooth link brings steady success and wise reform. A hard link may bring tension between duty and freedom, and you may need to find a middle path.',
     'Finally, watch your timing. Your Saturn return around age 29 and your Uranus opposition around age 42 are big turning points for this placement. Use them to rebuild your life on a stronger, freer foundation.',
   ],
   faq: [
     {
       q: 'What years was Uranus in Capricorn?',
-      a: 'Uranus was in Capricorn from December 1904 to November 1912, and again from February 1988 to January 1996. It returns from January 2072 to December 2079. Near the edges of these dates it moved back and forth, so check a birth chart if you were born close to them.',
+      a: 'Uranus was in Capricorn from December 1904 to November 1912, and again from February 1988 to January 1996. It returns from January 2072 to December 2079. Births close to these start and end months need a chart to confirm, because Uranus slipped back and forth across the border.',
     },
     {
       q: 'What does Uranus in Capricorn mean for a generation?',
@@ -102,15 +102,15 @@ export const URANUS_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Capricorn work with my Sun sign?',
-      a: 'Your Sun is your core self, and Uranus is where you break the mold. With an earth Sun, like Taurus or Virgo, Uranus in Capricorn blends into practical reform. With a water Sun, it adds ambition to a feeling nature. A Cancer Sun, opposite your Uranus, may feel a pull between home and career.',
+      a: 'Your Sun sets the tone, and Uranus adds the twist. With an earth Sun, like Taurus or Virgo, Uranus in Capricorn blends into practical reform. With a water Sun, it adds ambition to a feeling nature. A Cancer Sun, opposite your Uranus, may feel a pull between home and career.',
     },
     {
       q: 'Is Uranus in Capricorn good for career?',
       a: 'Very much. It brings ambition and a talent for new ways of working. The challenge is burnout. Rest, balance and a career path you design yourself help this placement thrive.',
     },
     {
-      q: 'How do I find my Uranus house?',
-      a: 'You need your birth date, time and place. A birth chart shows where Uranus sits, which tells you where the Capricorn urge to rebuild and reform shows up most in your life.',
+      q: 'When is the Uranus opposition for people born from 1988 to 1996?',
+      a: 'Uranus moves through Cancer, the sign opposite Capricorn, from August 2032 to May 2040. For this group that lands in their forties. Expect a strong urge to rebalance work and home, and perhaps a sudden career or family change that has been building for years.',
     },
   ],
 };
