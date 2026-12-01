@@ -64,7 +64,7 @@ export default function ServicesPage() {
       <section className={`nm-section nm-marble ${s.group}`}>
         <p className="nm-label">04 · For readers</p>
         <h2 className="nm-title">Read on Astronomads</h2>
-        <p className={m.lede}>Set your own price, session length and the ways you meet clients. We bring the clients and take the payment.</p>
+        <p className={m.lede}>Set your own price, session length and the ways you meet clients. Clients pay when they book, and Stripe sends your share to your bank.</p>
         <Link href="/services/join" className="nm-btn nm-btn-primary">
           Become a reader
         </Link>

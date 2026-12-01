@@ -40,7 +40,7 @@ const FAQ: { q: string; a: React.ReactNode; id: string }[] = [
     q: 'How do I become a reader?',
     a: (
       <>
-        Create a free account and apply on the <Link href="/services/join">Become a reader</Link> page. We read every application and email you once your profile is live.
+        Create a free account and apply on the <Link href="/services/join">Become a reader</Link> page. We read every application. Once you are approved, set up payouts with Stripe on the same page, and your profile goes live.
       </>
     ),
   },

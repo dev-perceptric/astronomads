@@ -103,3 +103,22 @@ export function parseBooking(b: Record<string, unknown>, emailOk: (e: string) =>
   const birth = text(b.birth, 200);
   return { ok: true, value: { slug, name, email, format: format as SessionFormat, question, times, birth } };
 }
+
+/* Payouts */
+
+/** Our share of each booking, as a whole percent from PLATFORM_FEE_PERCENT (0 to 90). */
+export function feePercent(raw: string | undefined): number {
+  const n = Number(raw);
+  return Number.isFinite(n) && n >= 0 && n <= 90 ? Math.round(n) : 20;
+}
+
+/** The fee we keep on a booking, in cents, rounded down so the reader never gets less than their share. */
+export const platformFee = (price: number, percent: number) => Math.floor((price * percent) / 100);
+
+/** Countries where readers can get paid out. Stripe moves money across borders between the US, Canada, the UK, the EEA and Switzerland. */
+export const PAYOUT_COUNTRIES: Record<string, string> = {
+  US: 'United States', CA: 'Canada', GB: 'United Kingdom', IE: 'Ireland', FR: 'France', DE: 'Germany', ES: 'Spain', IT: 'Italy', NL: 'Netherlands',
+  BE: 'Belgium', PT: 'Portugal', AT: 'Austria', CH: 'Switzerland', SE: 'Sweden', DK: 'Denmark', NO: 'Norway', FI: 'Finland', PL: 'Poland',
+  GR: 'Greece', CZ: 'Czech Republic', RO: 'Romania', HU: 'Hungary', LU: 'Luxembourg',
+};
+export const isPayoutCountry = (c: unknown): c is string => typeof c === 'string' && c.toUpperCase() in PAYOUT_COUNTRIES;

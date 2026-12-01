@@ -144,6 +144,10 @@ const MIGRATIONS: { sql: string; ignore?: string }[] = [
   // Sign in with Google: accounts may have no password.
   { sql: 'ALTER TABLE users MODIFY password_hash VARCHAR(255) NULL' },
   { sql: 'ALTER TABLE users ADD COLUMN google_sub VARCHAR(64) NULL UNIQUE', ignore: 'ER_DUP_FIELDNAME' },
+  // Reader payouts through Stripe Connect.
+  { sql: 'ALTER TABLE readers ADD COLUMN stripe_account VARCHAR(64) NULL UNIQUE', ignore: 'ER_DUP_FIELDNAME' },
+  { sql: 'ALTER TABLE readers ADD COLUMN payouts_ready TINYINT(1) NOT NULL DEFAULT 0', ignore: 'ER_DUP_FIELDNAME' },
+  { sql: 'ALTER TABLE bookings ADD COLUMN fee INT UNSIGNED NULL', ignore: 'ER_DUP_FIELDNAME' },
 ];
 
 /** Creates the tables on first use, once per server process. */

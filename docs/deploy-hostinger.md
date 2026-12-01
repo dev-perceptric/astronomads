@@ -75,7 +75,20 @@ These use the same Stripe key, database and mailbox as above. Add in hPanel → 
 - `SUPPORT_EMAIL` = where support messages, new reader applications and packing notes go (defaults to `SMTP_USER`).
 - `SHIP_COUNTRIES` = two letter country codes decks ship to (defaults to `US,CA,GB,AU,NZ,IE`).
 
-Tarot decks go in `src/lib/shop/catalog.ts` (`DECKS`), with photos in `public/shop/`. The cart checks out only while at least one deck is in stock. Readers are paid outside the site for now: Stripe collects each booking into the Astronomads account.
+Tarot decks go in `src/lib/shop/catalog.ts` (`DECKS`), with photos in `public/shop/`. The cart checks out only while at least one deck is in stock.
+
+## Turn on reader payouts (Stripe Connect)
+
+Readers get paid through Stripe Connect. Each booking is a destination charge: the client pays Astronomads, Stripe moves the reader's share to their connected account right away, and we keep the platform fee. A reader shows in the lists and takes bookings only once they are approved and their payouts are ready.
+
+1. In the Stripe Dashboard, open **Connect** and finish the platform setup: choose a marketplace, complete the **platform profile**, and accept responsibility for connected account losses (we cover Stripe fees and negative balances on reader accounts).
+2. **Connect → Settings → Onboarding**: add the Astronomads name, color and icon. Turn on the payout countries you want (the site offers the US, Canada, the UK, the EEA and Switzerland, where Stripe supports cross-border payouts; check each one in the Dashboard).
+3. If your account asks for it, turn on **Accounts v2** under **Settings → Early access**.
+4. Add `PLATFORM_FEE_PERCENT` in hPanel (our share of each booking, a whole number from 0 to 90; 20 if unset). `STRIPE_API_VERSION` is optional and pins the version sent to the Accounts v2 API (default `2026-11-18.endive`).
+5. Test in a sandbox first: apply as a reader, approve yourself at `/services/admin`, set up payouts with Stripe's test data, then book yourself from a second account with card 4242 4242 4242 4242. The payment shows in the Dashboard with a transfer to the reader's account.
+
+Refunds: refund the payment in the Stripe Dashboard and tick **Reverse transfer** (and **Refund application fee** for a full refund), so the reader's share comes back too.
+
 
 ## After that
 
