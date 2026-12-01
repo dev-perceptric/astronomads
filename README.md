@@ -23,6 +23,9 @@ npm run build
 - `/` Birth details form and an example chart
 - `/chart` The birth chart: wheel, big three, placements, aspects and element balance. Reads `?n=&d=&t=&c=` (name, date, time, GeoNames city id) or the chart saved on this device
 - `/today` Moon phase and sign, what to lean into and let go of, today's contacts with your chart, and the sky now
+- `/shop` Tarot decks and astrology readings, with `/cart`
+- `/services` Tarot readers and astrologers: browse, book and pay; `/services/join` to become a reader
+- `/support` Common questions and a contact form
 - `/api/cities?q=` City search, `/api/cities?id=` one city
 
 ## Data

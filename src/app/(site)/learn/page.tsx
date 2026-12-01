@@ -23,7 +23,7 @@ export default function LearnPage() {
       <section className={`nm-section nm-void ${s.hero}`}>
         <Stipple kind="field" tone="astral" className={s.field} />
         <div className={`nm-bracket ${s.heroFrame}`}>
-          <p className="nm-label">Learn</p>
+          <p className="nm-label">Blog</p>
           <h1 className={`${s.title} fade-up`}>How a chart works</h1>
           <p className={s.lead}>Long reads on the structure of astrology, each with drawings and a live tool for your own chart.</p>
         </div>

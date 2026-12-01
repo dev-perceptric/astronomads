@@ -102,15 +102,17 @@
 }
 .nm-header-bar {
   pointer-events: auto;
-  max-width: 1360px; margin: 0 auto; height: 60px; padding: 0 10px 0 20px;
-  display: flex; align-items: center; gap: 12px;
+  max-width: 1360px; margin: 0 auto; height: 60px; padding: 0 10px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px;
   border-radius: 24px; background: rgba(255, 255, 255, 0.86); backdrop-filter: blur(12px) saturate(1.2); -webkit-backdrop-filter: blur(12px) saturate(1.2);
   box-shadow: 0 0 30px rgba(0, 0, 0, 0.06), inset 0 0 0 1px rgba(255, 255, 255, 0.25);
   color: var(--void);
 }
-.nm-header-logo { display: inline-flex; align-items: center; color: inherit; margin-right: auto; }
+.nm-header-logo { display: inline-flex; align-items: center; justify-self: center; color: inherit; }
 .nm-header-logo svg { height: 26px; width: auto; display: block; }
-.nm-header-links { display: flex; gap: 2px; position: absolute; left: 50%; transform: translateX(-50%); }
+.nm-header-side { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.nm-header-start { justify-content: flex-start; }
+.nm-header-links { display: flex; gap: 2px; }
 .nm-header-trigger, .nm-header-signin {
   display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border: 0; border-radius: 30px; background: none; cursor: pointer;
   font-family: var(--mono); font-size: 12px; letter-spacing: -0.02em; text-transform: uppercase;
@@ -120,7 +122,19 @@
 .nm-header-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
 .nm-header-trigger:hover, .nm-header-signin:hover { background: rgba(0, 0, 0, 0.05); }
 .nm-header-trigger[aria-current="page"], .nm-header-trigger[aria-expanded="true"] { background: rgba(0, 0, 0, 0.07); }
-.nm-header-end { display: flex; align-items: center; gap: 6px; }
+.nm-header-end { justify-content: flex-end; gap: 6px; }
+.nm-header-cart {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 40px; border-radius: 30px;
+  background: var(--void); color: var(--marble); text-decoration: none; transition: background-color 0.2s;
+}
+.nm-header-cart:hover, .nm-header-cart[aria-current="page"] { background: var(--astral); }
+.nm-header-cart svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.nm-header-count {
+  position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px;
+  background: var(--astral); color: var(--marble); box-shadow: 0 0 0 2px var(--marble);
+  font-family: var(--mono); font-size: 11px; line-height: 20px; text-align: center;
+}
+.nm-header-cart:hover .nm-header-count { background: var(--void); }
 .nm-header-cta {
   display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 30px;
   font-family: var(--mono); font-size: 12px; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap;
@@ -185,7 +199,9 @@
 .nm-mega-grid { display: grid; gap: 28px; }
 .nm-mega-tools { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .nm-mega-learn { grid-template-columns: minmax(0, 2fr) minmax(0, 1.1fr) minmax(0, 1fr); }
-.nm-mega-shop { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
+.nm-mega-shop { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
+.nm-mega-services { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 0.9fr); }
+.nm-mega-services > .nm-mega-now:first-child .nm-mega-product { flex: 1; }
 .nm-mega-label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--ash); margin: 0 0 10px; padding-left: 10px; min-height: 1em; }
 .nm-mega-item, .nm-mega-sign { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; border-radius: 12px; color: var(--void); text-decoration: none; transition: background-color 0.15s; }
 .nm-mega-item svg, .nm-mega-sign svg { margin-top: 2px; }
@@ -216,7 +232,7 @@
 .nm-mega-note { font-size: 12px; line-height: 1.4; letter-spacing: -0.02em; color: var(--ash); margin: 12px 0 0; padding-left: 10px; }
 @media (max-width: 1180px) {
   .nm-mega-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .nm-mega-learn { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .nm-mega-learn, .nm-mega-shop, .nm-mega-services { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .nm-mega-now { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; }
   .nm-mega-now .nm-mega-label { width: 100%; }
   .nm-mega-now .nm-mega-card { flex: 1 1 200px; }
@@ -238,6 +254,7 @@
 .nm-sheet-group { display: flex; flex-direction: column; }
 .nm-sheet-signs { display: grid; grid-template-columns: 1fr 1fr; }
 .nm-header-sheet .nm-sheet-body a, .nm-header-sheet .nm-sheet-body button { gap: 10px; min-height: 44px; text-transform: none; font-size: 14px; }
+.nm-header-sheet .nm-sheet-link { min-height: 52px; border-bottom: 1px solid rgba(0, 0, 0, 0.08); border-radius: 0; }
 .nm-header-sheet .nm-sheet-cta { justify-content: center; margin-top: 8px; background: var(--astral); color: var(--marble); border-radius: 30px; }
 .nm-header-sheet .nm-sheet-cta:hover { background: var(--astral-ink); }
 .nm-header-sheet { max-height: calc(100svh - 90px); overflow-y: auto; }
@@ -246,9 +263,13 @@
   .nm-header-links, .nm-mega { display: none; }
   .nm-header-toggle { display: inline-flex; }
 }
+@media (min-width: 901px) and (max-width: 1080px) {
+  .nm-header-trigger { padding: 0 10px; }
+  .nm-header-logo svg { height: 22px; }
+}
 @media (max-width: 760px) {
   .nm-root { padding-top: 76px; }
-  .nm-header-bar { height: 56px; padding: 0 8px 0 16px; }
+  .nm-header-bar { height: 56px; padding: 0 8px; }
   .nm-header-logo svg { height: 22px; }
   .nm-header-cta, .nm-header-signin, .nm-account { display: none; }
 }
@@ -263,7 +284,7 @@
 .nm-foot-links a:hover { text-decoration: underline; }
 
 @media (prefers-reduced-motion: reduce) {
-  .nm-header a, .nm-header button, .nm-btn { transition: none; }
+  .nm-header a, .nm-header button, .nm-btn, .nm-header-cart { transition: none; }
   .nm-account-menu, .nm-header-sheet, .nm-mega { animation: none; }
   .nm-mega-item, .nm-mega-sign, .nm-mega-card, .nm-mega-product, .nm-header-trigger svg, .nm-sheet-section summary::after { transition: none; }
 }

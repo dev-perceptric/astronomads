@@ -18,6 +18,11 @@
 | Free calculators at `/tools`: big three with share card, Moon sign, rising sign, elements and modes, chart ruler, Venus and Mars, retrograde checker, transits for any date with monthly ephemeris, solar return, lunar return, Saturn return, progressions, planetary hours | Built |
 | Two-person tools: big three match, friendship, work, parent and child, composite, Davison, synastry double wheel, celebrity match, couple's year ahead, best dates | Built |
 | Sign compatibility pages: all 78 Sun sign pairings | Built |
+| Header: Shop and Services left, logo center, Blog, Support, account and cart right | Built |
+| Shop (`/shop`): tarot decks with a cart and Stripe checkout with shipping address, plus the two astrology readings | Built (needs the deck list, photos, prices and fulfilment) |
+| Services (`/services`): tarot reader and astrologer directory, reader sign up and profile, admin approval, paid bookings with emails to both sides | Built (needs Stripe, the database and `ADMIN_EMAILS`) |
+| Support (`/support`): common questions and a contact form to the support inbox | Built (needs the mailbox) |
+| Reader payouts through Stripe Connect, reviews and ratings, live chat by the minute | Next |
 | Astrocartography map | Next |
 | Sign and Learn pages for SEO | Next |
 | Celebrity charts | After the birth time data is settled |
@@ -55,5 +60,18 @@ Hosting is Hostinger Cloud Startup (Node.js web app), see `docs/deploy-hostinger
 | Calculators (`/tools`, math runs in the visitor's browser) | $0 | $0 |
 | Chart engine (astronomy-engine, MIT), cities (GeoNames), fonts (Google Fonts) | $0 | $0 |
 | **Total with accounts** | **~$4 to $17** | **~$10 to $30** |
+
+### Added by the shop, services and support
+
+No new server or paid service. Readers, bookings and shop orders use the same MySQL database, and their emails go through the same Hostinger mailbox.
+
+| Item | Beta (50k visits a month) | Growth (2M visits a month) |
+|---|---|---|
+| New tables (readers, bookings, shop orders) in Hostinger MySQL | $0 (check) | $0 (check) |
+| Booking, order and support emails (Hostinger mailbox) | $0 (check) | $0 (check; a busy month may pass the daily send cap, then a sender such as Resend at about $20 a month, check) |
+| Stripe on decks and bookings | about 2.9% + $0.30 per sale (check) | same |
+| Deck stock, printing and postage | paid per order from the sale price, not a monthly fee | same |
+| Claude tokens | $0 | $0 |
+| **Change to the monthly total** | **$0** (still ~$4 to $17) | **$0 to ~$20** (~$10 to $50) |
 
 Optional: Astro-Databank SADBY5, about $16 a month spread over 5 years. Domain renewal about $10 to $15 a year.
