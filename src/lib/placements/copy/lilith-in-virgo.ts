@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const LILITH_IN_VIRGO: PlacementCopy = {
   point: 'lilith',
   sign: 'virgo',
-  essence: 'A wild self that belongs to itself, with sharp standards, earthy wisdom and no wish to be anyone\'s tidy helper.',
+  essence: 'Earthy, exacting and self owned: a spirit with sharp standards and no wish to be anyone\'s tidy helper.',
   intro:
     "Lilith in Virgo hides its wildness inside the word 'good.' Good student, good worker, good kid. People with this placement often learned that love came from being useful and spotless, so they kept the room clean, the grades high and their own messy needs out of sight. The untamed Virgo self has an earthy body and a sharp mind, and it believes it belongs to nobody but itself. This page is about letting that self out of the cleaning closet and back into its own life.",
   keywords: {

@@ -60,11 +60,11 @@ export const MOON_IN_7TH_HOUSE: PlacementCopy = {
       money: 'Money tied to a partner, and trouble standing up for yourself in deals.',
     },
     love: [
-      'In love, strain can show as clinging. You may text again and again when a partner goes silent, or stay in a relationship long after it stops working because being alone feels worse. You might also pick partners who need rescuing, then feel drained.',
-      'The way back is to build a life that holds you up even when you are single. Spend time with friends, try a solo trip, learn to soothe yourself. When you feel whole on your own, you choose partners from strength instead of need.',
+      'Fear in love can turn into clinging. You may text again and again when a partner goes silent, or stay in a relationship long after it stops working because being alone feels worse. You might also pick partners who need rescuing, then feel drained.',
+      'Build a life that holds you up even when you are single. Spend time with friends, try a solo trip, learn to soothe yourself. When you feel whole on your own, you choose partners from strength instead of need.',
     ],
     career: [
-      'At work, a stressed 7th house Moon can take client complaints and team conflicts very personally. You may bend over backward to please, agree to unfair terms or avoid hard talks that need to happen.',
+      'Client complaints and team conflicts can land on you like personal attacks. You may bend over backward to please, agree to unfair terms or avoid hard talks that need to happen.',
       "Practice saying what you need in plain words. A simple script, like 'I can have this done by Friday,' helps you set limits kindly. Choose colleagues and partners who respect fair play. Your skill at seeing both sides works best when you include your own side too.",
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_7TH_HOUSE: PlacementCopy = {
       'Keep some money of your own and learn the basics of your shared finances. Read contracts slowly and ask questions. Standing up for yourself in money matters is a form of self care.',
     ],
     feelings: [
-      'When you are hurting, loneliness can feel sharp. A breakup or a fight can shake your whole sense of self. You may feel like half a person when a key relationship wobbles.',
+      'Loneliness cuts sharp in hard times. A breakup or a fight can shake your whole sense of self. You may feel like half a person when a key relationship wobbles.',
       'Turn toward other bonds: friends, family, a counselor. Write about what you feel without trying to fix it. Over time, you learn that you can hold your own heart, and that makes every relationship stronger.',
     ],
     actions: [
-      'Under strain, you may rush into relationships to escape being alone, or go along with the plans of a partner to keep the peace. You might also blame a partner for feelings that belong to you.',
+      'Fear of being alone can rush you into relationships, or keep you nodding along with the plans of a partner to keep the peace. You might also blame a partner for feelings that belong to you.',
       'Pause before big relationship moves. Ask yourself what you want, apart from what your partner wants. A trusted friend or counselor can help you see the bond clearly. Choosing with open eyes leads to healthier love.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 7th house is learning to be a whole person inside a relationship. You can care deeply for a partner and still know your own needs. Check in with yourself each day: what do I feel, and what do I want?',
+    'Being a whole person inside a relationship is the big skill a 7th house Moon learns. You can care deeply for a partner and still know your own needs. Check in with yourself each day: what do I feel, and what do I want?',
     'Build friendships and interests that belong to you. A weekly class, a solo hobby, a friend group outside your relationship: these give your heart more than one place to rest. They also make you a more interesting and balanced partner.',
     'Choose partners who give as well as receive. Notice whether someone asks about your day, cares for you when you are sick and shares the work of the relationship. A bond with two caretakers is far stronger than a bond with one.',
-    'Finally, use your gift for connection in the wider world. Mediate a family dispute, mentor a younger colleague, support a friend through a hard time. Your talent for making people feel understood is rare, and it shines brightest when you also feel understood.',
+    'Take your gift for connection out into the wider world. Mediate a family dispute, mentor a younger colleague, support a friend through a hard time. Your talent for making people feel understood is rare, and it shines brightest when you also feel understood.',
   ],
   faq: [
     {

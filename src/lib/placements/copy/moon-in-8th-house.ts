@@ -60,11 +60,11 @@ export const MOON_IN_8TH_HOUSE: PlacementCopy = {
       money: 'Debt, hidden spending and money used to keep control.',
     },
     love: [
-      "In love, strain can show as jealousy or a need to know everything. You may scroll through a partner's phone, ask probing questions or withdraw affection when you feel unsafe. Fear of being abandoned can push you to hold on too tightly, or to leave first.",
-      "The way back is to name your fear out loud. 'I get scared when I feel shut out' is a brave and healing sentence. Choose partners who are honest and consistent, and work with a counselor if old wounds keep showing up.",
+      "Jealousy, or a need to know everything, is the usual sign that love feels unsafe. You may scroll through a partner's phone, ask probing questions or withdraw affection when you feel unsafe. Fear of being abandoned can push you to hold on too tightly, or to leave first.",
+      "Name your fear out loud. 'I get scared when I feel shut out' is a brave and healing sentence. Choose partners who are honest and consistent, and work with a counselor if old wounds keep showing up.",
     ],
     career: [
-      'At work, a stressed 8th house Moon may hoard information, distrust colleagues or get pulled into power plays. In helping jobs, you may absorb so much pain from clients that you burn out.',
+      'Pressure at work can make you hoard information, distrust colleagues or get pulled into power plays. In helping jobs, you may absorb so much pain from clients that you burn out.',
       'Protect your energy. Debrief with a trusted colleague or therapist after hard days. Share knowledge with your team instead of holding it back. Remember that you can care deeply and still set down the weight at the end of the shift.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_8TH_HOUSE: PlacementCopy = {
       'Bring money into the light. List every debt, talk openly with your partner about joint finances and set up clear agreements. A financial counselor can help untangle old knots. Honesty about money often brings surprising relief.',
     ],
     feelings: [
-      'When you are hurting, feelings can sink deep and stay there. Grief, anger or shame may linger for a long time. You may brood over old wounds, and dark thoughts can feel heavier than usual.',
+      'Pain tends to sink deep and stay there. Grief, anger or shame may linger for a long time. You may brood over old wounds, and dark thoughts can feel heavier than usual.',
       'Let the feelings move. Talk with a therapist, write in a private journal, swim, run or dance. If you are grieving, give yourself time and support. If dark thoughts feel overwhelming, reach out for help right away. The deepest things were never meant to be carried alone.',
     ],
     actions: [
-      'Under strain, you may cut people off suddenly, keep secrets or try to control situations to feel safe. You might also seek intense experiences to feel alive when you feel numb.',
+      'Old fear can make you cut people off suddenly, keep secrets or try to control situations to feel safe. You might also seek intense experiences to feel alive when you feel numb.',
       'Pause before big moves. Ask yourself what you are afraid of losing. Then take a smaller, more honest step: share one fear, ask one question, let one person in. Trust grows from small risks.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 8th house is learning that it is safe to be known. Each time you share a feeling with someone who handles it with care, your trust grows. Start small, with one person and one truth, and let the circle widen over time.',
+    'It is safe to be known. Every step of growth for this Moon comes back to that. Each time you share a feeling with someone who handles it with care, your trust grows. Start small, with one person and one truth, and let the circle widen over time.',
     'Make peace with endings. You may face more loss or change than some, and each time you learn that you can survive it. Rituals help: lighting a candle for someone you lost, writing down what a chapter taught you, giving away what you have outgrown.',
     'Get clear about shared money. Know what you owe, what you own and what you share. Clear agreements with partners and family protect your heart as much as your wallet. When money is honest, intimacy flows more easily.',
-    'Finally, put your depth to use. Volunteer in hospice, study psychology, sit with a friend through grief, or simply be the person who listens when others look away. Your strength in hard times is a rare gift, and sharing it gives your own heart meaning.',
+    'Put your depth to use. Volunteer in hospice, study psychology, sit with a friend through grief, or simply be the person who listens when others look away. Your strength in hard times is a rare gift, and sharing it gives your own heart meaning.',
   ],
   faq: [
     {

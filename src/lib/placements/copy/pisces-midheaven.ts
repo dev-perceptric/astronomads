@@ -42,7 +42,7 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
     ],
     feelings: [
       'Work that touches the heart is what brings you alive. A patient who feels comforted or a stranger moved to tears by your song gives you a deep sense of meaning. You need work that matters to the soul, and work that ignores the soul leaves you empty.',
-      'Some people with this placement carry a parent\'s unfinished dreams, or a longing to give the world the gentleness you once needed. Those feelings can become a powerful source of compassion and art, a well you draw from for your whole working life.',
+      'You might carry a parent\'s unfinished dreams, or a longing to give the world the gentleness you once needed. Those feelings can become a powerful source of compassion and art, a well you draw from for your whole working life.',
     ],
     actions: [
       'You follow your intuition. You may take a job because it simply feels right, and it often turns out to be the right choice. You trust signs, dreams and gut feelings more than spreadsheets, and your hunches have a strange habit of being correct.',

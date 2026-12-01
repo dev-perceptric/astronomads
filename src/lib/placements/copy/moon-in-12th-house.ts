@@ -60,11 +60,11 @@ export const MOON_IN_12TH_HOUSE: PlacementCopy = {
       money: 'Money that slips away, hidden costs and giving beyond your means.',
     },
     love: [
-      'In love, strain can show as keeping your feelings secret until they spill out all at once. You may attract partners who need saving, or stay in a relationship out of guilt. You might withdraw when you feel hurt, leaving a partner confused.',
-      "The way back is to share small feelings before they become big ones. A simple 'I am feeling low today' can open the door. Choose partners who give as much as they take. Therapy can help you understand old patterns and choose love that heals.",
+      'Feelings kept secret in love tend to build until they spill out all at once. You may attract partners who need saving, or stay in a relationship out of guilt. You might withdraw when you feel hurt, leaving a partner confused.',
+      "Share small feelings before they become big ones. A simple 'I am feeling low today' can open the door. Choose partners who give as much as they take. Therapy can help you understand old patterns and choose love that heals.",
     ],
     career: [
-      'At work, a stressed 12th house Moon may feel invisible or overlooked. You might do the hard work behind the scenes and never ask for recognition. In caring roles, you may absorb so much pain that you burn out.',
+      'Work can leave you feeling invisible or overlooked. You might do the hard work behind the scenes and never ask for recognition. In caring roles, you may absorb so much pain that you burn out.',
       'Speak up for your work. Keep a simple list of what you have done and share it at reviews. Protect your energy with regular breaks and time off. You deserve care as much as the people you help.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_12TH_HOUSE: PlacementCopy = {
       'Bring money into the light gently. Look at your accounts once a week, with a cup of tea and some calm music. Use automatic bill pay and savings. Set a giving budget so your generosity can last.',
     ],
     feelings: [
-      'When you are hurting, you may feel a vague sadness, a sense of being lost or a pull to hide. Old grief or fear can surface in dreams or in the small hours of the night. You might feel lonely even among people who love you.',
+      'Pain often comes as a vague sadness, a sense of being lost or a pull to hide. Old grief or fear can surface in dreams or in the small hours of the night. You might feel lonely even among people who love you.',
       'Give your feelings a safe place to land. Write in a journal, talk to a therapist, pray or meditate, make art. If sadness lingers or deepens, reach out for professional help. Hidden feelings lose their weight once they are gently brought into the light.',
     ],
     actions: [
-      'Under strain, you may withdraw, sleep too much, numb out with screens or substances, or put your needs last until you collapse. You might also keep secrets that weigh on you.',
+      'Escape can look like withdrawing, sleeping too much, numbing out with screens or substances, or putting your needs last until you collapse. You might also keep secrets that weigh on you.',
       'Choose ways to retreat that refresh you: a walk, a nap, a slow day with a book. Tell one trusted person what you are going through. Small acts of honesty and self care build a bridge back to the world.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 12th house is learning that your feelings deserve to be seen, first by you and then by a few trusted people. Spend time each day noticing what you feel. A simple journal, a few deep breaths or a moment of prayer can help.',
+    'Your feelings deserve to be seen, first by you and then by a few trusted people. This Moon grows from there. Spend time each day noticing what you feel. A simple journal, a few deep breaths or a moment of prayer can help.',
     'Honor your need for solitude without hiding in it. Plan regular time alone to rest and recharge, and also plan time with people who make you feel safe. A balance between retreat and connection keeps this Moon healthy.',
     'Pay attention to dreams and hunches. Keep a notebook by your bed and jot down dreams when you wake. Over time, you may notice patterns that show what your heart is working through. Art, music and nature can also give voice to what words miss.',
-    'Finally, care for yourself as tenderly as you care for others. Rest when you are tired, ask for help when you need it and set limits on how much you give. Your compassion is a rare gift, and it lasts longest when it includes you.',
+    'Care for yourself as tenderly as you care for others. Rest when you are tired, ask for help when you need it and set limits on how much you give. Your compassion is a rare gift, and it lasts longest when it includes you.',
   ],
   faq: [
     {

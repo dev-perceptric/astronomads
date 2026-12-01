@@ -20,7 +20,7 @@ export const VENUS_IN_ARIES: PlacementCopy = {
     overview: [
       'At its best, Venus in Aries brings a clean, bright honesty to love. There are no games here and no mixed signals. If this Venus likes you, you will know by Thursday. It says the compliment out loud, asks for the date in person and tells you exactly what it wants for dinner. People find that refreshing, especially after a run of partners who kept them guessing for months.',
       'This Venus also brings energy. It turns an ordinary evening into an event: a race up the hill to catch the sunset, a last minute concert, a cooking contest where the loser does the dishes. It keeps things moving, and it brings out the brave side of the people it loves. Friends often say they tried more new things in one year with a Venus in Aries pal than in the five years before.',
-      'Finally, Venus in Aries is a fierce defender. It will stand up for a partner or a friend in public without stopping to think about how it looks. Its love is active. It shows up, takes your side and fights for the bond when the bond is worth fighting for. Being loved by this Venus can feel like having your own personal cheer squad and bodyguard rolled into one.',
+      'Finally, Venus in Aries is a fierce defender. It will stand up for a partner or a friend in public without stopping to think about how it looks. Its love is active. It shows up, takes your side and fights for the bond when the bond is worth fighting for.',
     ],
     lines: {
       love: 'Bold flirting, honest desire, and a partner who feels chosen every day.',
@@ -34,18 +34,18 @@ export const VENUS_IN_ARIES: PlacementCopy = {
     ],
     career: [
       'In work, Venus in Aries shines where speed and charm meet. It can sell, pitch and persuade, because people trust its enthusiasm and feel its belief in the product. Sales, sports, fitness coaching, event launches and startups all suit it well. It also has a flair for bold design: strong colors, sharp lines and fashion that makes a statement from across the street.',
-      'Coworkers often like this Venus because it is easy to read and quick to cheer for a team win. It does best with a boss who gives clear goals and then gets out of the way. A job with a scoreboard, a deadline or a new project every few months keeps its interest alive. It can also be the person who smooths a tense meeting by saying the obvious thing everyone else was afraid to say.',
+      'Coworkers often like this Venus because it is easy to read and quick to cheer for a team win. It does best with a boss who gives clear goals and then gets out of the way. A job with a scoreboard, a deadline or a new project every few months keeps its interest alive.',
     ],
     money: [
       'With money, Venus in Aries earns with drive. It likes to see a direct line between effort and reward, which is why commission, bonuses and freelance work can suit it so well. When it wants something, it works hard to get it, and it enjoys the feeling of buying a reward it earned with its own two hands. Money feels best to this Venus when it is moving toward a goal.',
-      'This Venus spends with joy, more on experiences than on things: a race entry, a weekend away, a new pair of running shoes. It saves best with a clear target. A labeled savings goal, such as "Japan trip" or "new bike", turns saving into a challenge it wants to win. Watching the number climb each month gives it the same rush as crossing a finish line.',
+      'This Venus spends with joy, more on experiences than on things: a race entry, a weekend away, a new pair of running shoes. It saves best with a clear target. A labeled savings goal, such as "Japan trip" or "new bike", turns saving into a challenge it wants to win.',
     ],
     feelings: [
       'Inside, Venus in Aries feels attraction like a jolt of electricity. Desire arrives fast and fills the whole body. It comes most alive while it is wanting something and moving toward it, whether that is a person, a goal or a pair of boots in a shop window. Stillness can feel strange to this Venus, and a slow week can leave it restless and itchy for something new.',
       'This Venus also has a tender core that few people see. Under the bold front sits a real fear of being ignored or passed over. When a partner shows steady interest, that fear calms down, and the warmth inside comes out as loyalty and play. Being wanted, and told so, is the thing that lets this heart relax and soften.',
     ],
     actions: [
-      'In action, Venus in Aries takes the first step. It asks the question, books the table and plans the trip while others are still checking the weather. When a relationship hits a rough patch, it would rather talk it through tonight than let it simmer for weeks. It likes problems that can be solved with a direct conversation and a hug at the end.',
+      'In action, Venus in Aries takes the first step. It asks the question, books the table and plans the trip while others are still checking the weather. When a relationship hits a rough patch, it would rather talk it through tonight than let it simmer for weeks.',
       'It shows love by doing. It carries the heavy bags, drives across town at midnight when your car breaks down and cheers loudest at your race. Its gifts are often spontaneous: a bunch of flowers bought on the way home simply because it was thinking of you, or a ticket to the show you mentioned once in passing two weeks ago.',
     ],
   },
@@ -69,11 +69,11 @@ export const VENUS_IN_ARIES: PlacementCopy = {
     ],
     money: [
       'Stress turns its wallet into a pressure valve, and shopping becomes a way to get a rush. A bad day can end with a shopping cart full of things it will return next week, or a pricey gadget it uses twice. It may also chase fast gains, such as a risky bet or a hot tip from a friend, because waiting for slow growth feels unbearable to this impatient heart.',
-      'A simple rule helps: wait two days before any purchase over a set amount. Automatic transfers into savings, made right after payday, also work well, because the money is gone before the urge to spend arrives. Some people with this Venus like to give their savings a name and a picture, so the future reward feels as real as the shiny thing in front of them.',
+      'A forty eight hour rule helps: anything pricier than a nice dinner waits two days in the cart. Automatic transfers into savings, made right after payday, also work well, because the money is gone before the urge to spend arrives. Giving the savings goal a name, like "Lisbon in spring", makes the future reward feel as real as the shiny thing on the screen.',
     ],
     feelings: [
       'Rejection lands on Venus in Aries like a punch to its pride. It may act as if it never cared, or rush into someone new to prove it is still wanted. Underneath, it can feel lonely and unsure of its own worth. The louder it gets about being fine, the more likely it is that something inside has been stung.',
-      'Moving the body is often the fastest way through. A hard run, a boxing class or a long bike ride lets the heat burn off, so the real feeling, often hurt or fear, can come up and be named. Once it has a name, this Venus can talk about it honestly, which is the thing it does best.',
+      'Moving the body is often the fastest way through. Sprinting up a hill or pounding a heavy bag at the gym lets the heat burn off, so the real feeling, often hurt or fear, can come up and be named. Once it has a name, this Venus can talk about it honestly, and honest talk is its home turf.',
     ],
     actions: [
       'Under strain, this Venus acts first and thinks later. It may end a relationship by text in a flash of anger, buy a plane ticket before asking a partner, or say yes to a date while still tangled up in another relationship. Speed feels like strength in the moment, and only later does the cost show up.',
@@ -81,9 +81,9 @@ export const VENUS_IN_ARIES: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in Aries is learning that love is a long game with plenty of new levels. The first rush is wonderful, and it is only the opening round. Each year with a person brings fresh things to discover, if this Venus stays curious and keeps asking questions. People change, and a partner of ten years can still surprise you on an ordinary Tuesday.',
+    'The growth path for Venus in Aries is learning that love is a long game with plenty of new levels. The first rush is wonderful, and it is only the opening round. Each year with a person brings fresh things to discover, if this Venus stays curious and keeps asking questions.',
     'Patience is the second lesson. Practicing it in small places, such as letting a partner choose the movie or waiting a day before replying to a heated text, builds the muscle for bigger moments. Compromise can feel like losing at first. Over time it starts to feel like teamwork, and Aries loves a team that wins.',
-    'This Venus also does well when it gives its fire a healthy outlet outside the relationship. A sport, a creative project or a big personal goal soaks up the restless energy, so romance carries less pressure to be the only source of excitement in life. A partner is then free to be a partner, instead of a constant thrill.',
+    'This Venus also does well when it gives its fire a healthy outlet outside the relationship. A sport, a creative project or a big personal goal soaks up the restless energy, so romance carries less pressure to be the only source of excitement in life.',
     'Finally, Venus in Aries grows when it learns to receive. It is quick to give and to chase, and slower to let itself be chased, cared for and comforted. Letting a partner plan the date, make breakfast on a lazy Sunday or hold it after a bad day takes a different kind of courage. That softness, added to its fire, makes this Venus a lover people never forget.',
   ],
   faq: [

@@ -60,11 +60,11 @@ export const MOON_IN_3RD_HOUSE: PlacementCopy = {
       money: 'Small impulse buys, piled up subscriptions and money spent to stay busy.',
     },
     love: [
-      'In love, strain can show as reading too much into a text or the lack of one. A short reply can send your mind racing. You may also talk a feeling to pieces with your partner, asking again and again what they meant, until both of you are worn out.',
-      "The way back is to say the feeling in one plain sentence and then pause. 'I felt hurt when you went silent' is enough. Then let your partner answer without filling the space. Fewer words, chosen with care, often bring you closer than a long debate.",
+      'In a tense patch of love, you read too much into a text or the lack of one. A short reply can send your mind racing. You may also talk a feeling to pieces with your partner, asking again and again what they meant, until both of you are worn out.',
+      "Try saying the feeling in one plain sentence and then pausing. 'I felt hurt when you went silent' is enough. Then let your partner answer without filling the space. Fewer words, chosen with care, often bring you closer than a long debate.",
     ],
     career: [
-      'At work, a stressed 3rd house Moon can lose focus. You jump between emails, chats and tasks without finishing any of them, and your mood rises and falls with each new ping. Office gossip may draw you in and later cause trouble.',
+      'Focus is the first thing to go at work when you feel stretched. You jump between emails, chats and tasks without finishing any of them, and your mood rises and falls with each new ping. Office gossip may draw you in and later cause trouble.',
       'Simple structure helps. Close extra tabs, answer messages in batches and keep a short daily list. When you feel the urge to vent about a coworker, write it in a private note first. Usually the feeling fades before it reaches the break room.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_3RD_HOUSE: PlacementCopy = {
       'Review your subscriptions every few months and cancel the ones you forgot you had. Give yourself a monthly allowance for books and gadgets, and use your library card more often. Your mind stays fed, and your wallet stays calmer.',
     ],
     feelings: [
-      'When you are hurting, your mind may race ahead of your heart. You may try to think your way out of a feeling, or turn it into a story before you have truly felt it. Anxiety can show up as a busy head and shallow breath.',
+      'Hurt sends your mind racing ahead of your heart. You may try to think your way out of a feeling, or turn it into a story before you have truly felt it. Anxiety can show up as a busy head and shallow breath.',
       'Slow the mind through the body. A walk around the block, a few long breaths, or writing by hand for ten minutes lets the feeling land. Then talk to one trusted person instead of five. Depth heals you more than speed.',
     ],
     actions: [
-      'Under strain, you may start lots of things and finish few. You might fire off a sharp text and regret it an hour later, or repeat a private story that was meant to stay between two people. Restlessness can push you out the door with no plan, just to escape your own thoughts.',
+      'On restless weeks you start lots of things and finish few. You might fire off a sharp text and regret it an hour later, or repeat a private story that was meant to stay between two people. Restlessness can push you out the door with no plan, just to escape your own thoughts.',
       'Give your energy a channel. Keep a journal, take a class, or plan a short day trip. Before you send a strong message, wait twenty minutes. Small pauses protect your relationships and your peace.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 3rd house is to let words serve your feelings, instead of using them to escape. Notice when talking makes you feel lighter and when it makes you feel more anxious. Choose the first kind of talk, and give the second kind a rest.',
+    'Let words serve your feelings instead of helping you escape them. That one habit changes a great deal for a 3rd house Moon. Notice when talking makes you feel lighter and when it makes you feel more anxious. Choose the first kind of talk, and give the second kind a rest.',
     'Writing is your best friend. A daily journal, even five lines, helps you sort thoughts from feelings. Some people with this placement keep a gratitude list on their phone; others write letters they never send. Either way, the page holds what your mind no longer has to carry.',
     'Tend your close ties. Call your brother or sister, visit the neighbor who lives alone, mail a postcard to a cousin you miss. These bonds feed this Moon in deep ways, and mending an old sibling rift can lift a weight you have carried for years.',
-    'Finally, keep learning. A language app, a pottery class, a walking tour of your own city: fresh knowledge keeps your heart curious and calm. Since this is the house of the Moon\'s joy, simple daily learning may bring you more peace than any big trip ever could.',
+    'Keep learning, too. A language app, a pottery class, a walking tour of your own city: fresh knowledge keeps your heart curious and calm. Since this is the house of the Moon\'s joy, simple daily learning may bring you more peace than any big trip ever could.',
   ],
   faq: [
     {

@@ -60,11 +60,11 @@ export const MOON_IN_5TH_HOUSE: PlacementCopy = {
       money: 'Splurging on good times, gambling, and spending to impress.',
     },
     love: [
-      'In love, strain can show as a craving for drama. When things feel calm, you may stir up a fight just to feel the spark again. You might fall hard and fast, then lose interest once the newness fades. A partner can start to feel like an audience instead of an equal.',
-      'The way back is to find excitement in shared growth instead of conflict. Try a new hobby together, take a class or plan a trip. Tell your partner plainly when you need more attention. Asking for affection out loud is far healthier than testing them.',
+      'A bored heart can start to crave drama. When things feel calm, you may stir up a fight just to feel the spark again. You might fall hard and fast, then lose interest once the newness fades. A partner can start to feel like an audience instead of an equal.',
+      'Look for excitement in shared growth instead of conflict. Try a new hobby together, take a class or plan a trip. Tell your partner plainly when you need more attention. Asking for affection out loud is far healthier than testing them.',
     ],
     career: [
-      'At work, a stressed 5th house Moon may lose heart when praise dries up. You might sulk after feedback, hear a critique of your work as a critique of you, or jump ship once a job feels routine.',
+      'Praise drying up at work can take the wind out of you. You might sulk after feedback, hear a critique of your work as a critique of you, or jump ship once a job feels routine.',
       'Build an inner source of approval. Keep a folder of thank you notes and wins to read on hard days. Remind yourself why you started. A creative outlet outside of work also takes pressure off the job to be your only source of joy.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_5TH_HOUSE: PlacementCopy = {
       'Set a fun budget each month and enjoy it fully. Look for joy that costs little: picnics, game nights, free museum days. Steer clear of gambling when you feel low, since that is exactly when it pulls hardest.',
     ],
     feelings: [
-      'When you are hurting, you may feel invisible. A friend forgetting your birthday or a partner missing your show can cut deep. Under the hurt often sits an old wish to be noticed and loved simply for being you.',
+      'Hurt makes you feel invisible. A friend forgetting your birthday or a partner missing your show can cut deep. Under the hurt often sits an old wish to be noticed and loved simply for being you.',
       'Give yourself the attention you crave. Make something just for you, with no plan to share it. Spend time with people who cheer you on. Remind yourself that your worth stays the same with or without applause.',
     ],
     actions: [
-      'Under strain, you may act out to be noticed: picking a fight, posting something you regret, or taking a dare that puts you at risk. You might also overspend on your kids or try to be their best friend instead of their parent.',
+      'Feeling unseen can push you to act out: picking a fight, posting something you regret, or taking a dare that puts you at risk. You might also overspend on your kids or try to be their best friend instead of their parent.',
       'Pause and ask what you truly need. Often it is simple affection or a creative outlet. Call a friend, pick up your guitar, or hug someone you love. Meeting the real need calms the urge to act out.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 5th house is learning to play for its own sake, without needing an audience. Joy is your medicine, and you can take it daily. Sing in the car, dance in the kitchen, paint badly and laugh about it. Each small act of play refills your heart.',
+    'Learn to play for its own sake, with nobody watching. This Moon grows every time you do. Joy is your medicine, and you can take it daily. Sing in the car, dance in the kitchen, paint badly and laugh about it. Each small act of play refills your heart.',
     'Keep a creative practice that belongs only to you. It can be a sketchbook, a garden, a home recording setup or a pottery wheel. When you make something for love alone, you build a sense of worth that no review can touch.',
     'Spend time with children or with your own inner child. Volunteer at a youth program, babysit for a friend, or watch cartoons in your pajamas on a Sunday morning. Young energy reminds you of the openness you were born with.',
-    'Finally, share your light without chasing it. Invite friends to a game night, set up a backyard movie, start a book club with good snacks. When you create joy for others, it returns to you in ways that feel steady and real.',
+    'Share your light without chasing it. Invite friends to a game night, set up a backyard movie, start a book club with good snacks. When you create joy for others, it returns to you in ways that feel steady and real.',
   ],
   faq: [
     {

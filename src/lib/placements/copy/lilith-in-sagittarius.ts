@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const LILITH_IN_SAGITTARIUS: PlacementCopy = {
   point: 'lilith',
   sign: 'sagittarius',
-  essence: 'A wild self that needs open roads and its own truth, and refuses any fence or creed chosen for it by others.',
+  essence: 'Open roads and a truth of its own, with no patience for any fence or creed chosen by others.',
   intro:
     'Lilith in Sagittarius keeps a bag packed by the door, even if it never leaves. The wild self here wants to roam: across borders, through big ideas, past whatever rules it was raised on. Many people with this placement grew up with strict beliefs at home, or felt mocked for asking questions about faith. Others were called reckless or too blunt for saying what they saw. This Lilith is hungry for meaning it finds for itself, and it bristles at anyone who claims to own the truth.',
   keywords: {
@@ -68,7 +68,7 @@ export const LILITH_IN_SAGITTARIUS: PlacementCopy = {
       'Choose work with built in variety, such as projects with clear endings or roles that include travel. Pick one big goal and see it through before starting the next. Learn to accept a few rules as the price of a bigger freedom later, the way a pilot accepts a checklist.',
     ],
     money: [
-      'With money, strain can look like reckless spending on trips, gear or courses, or betting on luck with money that was meant for rent. It may avoid budgets because they feel like a cage. Debt can pile up from chasing one adventure after another, until the bills start to feel like chains.',
+      'Money trouble here looks like reckless spending on trips, gear or courses, or betting on luck with money that was meant for rent. It may avoid budgets because they feel like a cage. Debt can pile up from chasing one adventure after another, until the bills start to feel like chains.',
       'Make a freedom fund: a savings account just for travel and big experiences. Fill it before you spend. That way, adventure becomes a plan instead of a gamble, and the bills stay paid while you roam. Watching the fund grow can become its own small thrill. Pin a photo of the next place you want to see above your desk.',
     ],
     feelings: [

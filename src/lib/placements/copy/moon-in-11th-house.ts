@@ -60,11 +60,11 @@ export const MOON_IN_11TH_HOUSE: PlacementCopy = {
       money: 'Overspending to keep up with friends, or lending money you need yourself.',
     },
     love: [
-      "In love, strain can show as keeping a partner at the friendship level, wary of deeper intimacy. You may also let your friends' opinions decide who you date, or spend so much time with your group that your partner feels left out.",
-      'The way back is to give your romantic bond its own space. Plan time just for the two of you, share feelings you keep from the group, and trust your own heart about who is right for you. Friends can support your love without running it.',
+      "You may keep a partner at the friendship level, wary of deeper intimacy. You may also let your friends' opinions decide who you date, or spend so much time with your group that your partner feels left out.",
+      'Give your romantic bond its own space. Plan time just for the two of you, share feelings you keep from the group, and trust your own heart about who is right for you. Friends can support your love without running it.',
     ],
     career: [
-      'At work, a stressed 11th house Moon may get tangled in office cliques or team drama. You might take group conflicts very personally or overwork for a cause until you burn out.',
+      'Office cliques and team drama can tangle you up at work. You might take group conflicts very personally or overwork for a cause until you burn out.',
       'Set limits on your energy. Choose one or two causes to focus on, and let others carry the rest. Build friendships at work, and keep a few close ties outside it too. A balanced network protects your peace.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_11TH_HOUSE: PlacementCopy = {
       'Be honest with friends about your budget. Suggest low cost plans like potlucks or park picnics. When you lend money, only lend what you could live without. Real friends respect your limits.',
     ],
     feelings: [
-      "When you are hurting, you may feel excluded or forgotten. A friend's canceled plan or a group chat that goes silent can sting deeply. You might feel like an outsider pressing your nose to the glass.",
+      "Hurt shows up as feeling excluded or forgotten. A friend's canceled plan or a group chat that goes silent can sting deeply. You might feel like an outsider pressing your nose to the glass.",
       'Reach out to one friend directly instead of waiting for the group. Join a new community that fits who you are now. Remember that your worth stays whole whether one person calls or fifty.',
     ],
     actions: [
-      'Under strain, you may people please, join groups that drain you, or drop old friends suddenly when a new circle appears. You might also pour yourself into a cause to avoid your own feelings.',
+      'A hungry need to belong can make you people please, join groups that drain you, or drop old friends suddenly when a new circle appears. You might also pour yourself into a cause to avoid your own feelings.',
       'Pause and ask which friendships truly feed you. Spend more time with those people and less with the rest. Give yourself time alone, too. A heart that can rest in solitude chooses friends more wisely.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 11th house is learning to belong to yourself first. When you feel at home in your own company, you choose friends and groups from a place of strength. Spend some time alone each week doing something that comforts you.',
+    'Belong to yourself first. That is the lesson at the root of this placement. When you feel at home in your own company, you choose friends and groups from a place of strength. Spend some time alone each week doing something that comforts you.',
     'Tend your friendships with care. A short message, a regular coffee date, a yearly trip with old friends: these small rituals keep your bonds strong. For your heart, a few deep friendships matter more than a long contact list.',
     'Choose causes that match your values and your energy. Volunteer where you can make a real difference without burning out. Your hope for a better world is a gift, and it shines brightest when you protect your own well being too.',
-    'Finally, let your community care for you. Ask for help when you need it, accept invitations, let a friend drive you to the doctor. You give so much to your circle. Letting them give back is how belonging becomes real.',
+    'Let your community care for you. Ask for help when you need it, accept invitations, let a friend drive you to the doctor. You give so much to your circle. Letting them give back is how belonging becomes real.',
   ],
   faq: [
     {

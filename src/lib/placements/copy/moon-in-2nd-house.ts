@@ -60,11 +60,11 @@ export const MOON_IN_2ND_HOUSE: PlacementCopy = {
       money: 'Comfort spending, hoarding, and panic when the balance dips.',
     },
     love: [
-      'In love, strain can show as treating a partner like something you own, or keeping score in dollars. You may feel hurt when a partner forgets a gift, or anxious when they spend on something you think is wasteful. A fight about a bill can carry far more feeling than the amount involved.',
-      "The way back is to talk about money early and often, and to name the feeling behind it. 'I get scared when we have no savings' is easier to hear than a fight over a pair of sneakers. A shared plan, written down, gives both of you a sense of safety.",
+      'Money worries can slip into love. You may treat a partner like something you own, or keep score in dollars. You may feel hurt when a partner forgets a gift, or anxious when they spend on something you think is wasteful. A fight about a bill can carry far more feeling than the amount involved.',
+      "Talk about money early and often, and name the feeling behind it. 'I get scared when we have no savings' is easier to hear than a fight over a pair of sneakers. A shared plan, written down, gives both of you a sense of safety.",
     ],
     career: [
-      'At work, a stressed 2nd house Moon may cling to a job only because it feels safe. You might stay in a role that bores or drains you for years, afraid to lose the steady pay. You may also undervalue your work and ask for less than you deserve.',
+      'A job can become a security blanket, held long after it stops fitting. You might stay in a role that bores or drains you for years, afraid to lose the steady pay. You may also undervalue your work and ask for less than you deserve.',
       'Build a small safety fund so fear has less say over your choices. Then look honestly at your skills and what they fetch on the market. Many people with this Moon find that once they ask for a fair price, the work feels better and their confidence grows.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_2ND_HOUSE: PlacementCopy = {
       'A simple budget with room for pleasure helps both habits. Set aside a small amount for comfort each week and enjoy it without guilt. Track your spending for a month and notice which purchases came from a feeling. Seeing the pattern on paper softens it.',
     ],
     feelings: [
-      'When you are hurting, you may feel an emptiness that things try to fill. A sense of lack can follow you even when your needs are met. You might compare your home, your clothes or your income to the lives of others online and feel small.',
+      'Hurt often arrives as an emptiness that things try to fill. A sense of lack can follow you even when your needs are met. You might compare your home, your clothes or your income to the lives of others online and feel small.',
       'Return to your body and your senses. Bake something, walk barefoot on grass, make a cup of tea and drink it slowly. Remind yourself of what you have built and what you can do. Your worth was there before you earned a single dollar.',
     ],
     actions: [
-      'Under strain, you may become stubborn about change. You might refuse to move, refuse to sell, refuse to try a new way of working, even when the old way has stopped serving you. You may also overeat or overspend when you feel unsettled.',
+      'Stress can make you dig in your heels against change. You might refuse to move, refuse to sell, refuse to try a new way of working, even when the old way has stopped serving you. You may also overeat or overspend when you feel unsettled.',
       'Small changes work better than big ones. Clear one drawer, donate one bag, try one new habit for a month. Each step shows your heart that letting go can be safe, and that comfort can come from open space as well as full shelves.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 2nd house is learning that safety lives inside you as well as in your bank account. Your skills, your loyalty and your ability to care for yourself are assets nobody can take away. Make a list of what you can do, and read it on days when money feels tight.',
+    'Safety lives inside you as well as in your bank account. That is the big lesson of a 2nd house Moon. Your skills, your loyalty and your ability to care for yourself are assets nobody can take away. Make a list of what you can do, and read it on days when money feels tight.',
     'Build security on purpose. An emergency fund, even a small one, calms this Moon more than almost anything else. Set up an automatic transfer on payday so saving happens without a fight. When the basics feel covered, you can enjoy life with a lighter heart.',
     'Use your senses as medicine. Good food, soft clothes, music, a garden bed or a long bath can reset your mood in ways that shopping never quite reaches. Choose pleasures that leave you feeling rich instead of broke the next morning.',
-    'Finally, share what you have. Give to a food bank, cook for a friend, teach a younger cousin how to budget. Giving shows your heart that there is enough, and the generosity you offer tends to come back as a deeper sense of plenty.',
+    'Share what you have. Give to a food bank, cook for a friend, teach a younger cousin how to budget. Giving shows your heart that there is enough, and the generosity you offer tends to come back as a deeper sense of plenty.',
   ],
   faq: [
     {

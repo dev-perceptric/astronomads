@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const LILITH_IN_AQUARIUS: PlacementCopy = {
   point: 'lilith',
   sign: 'aquarius',
-  essence: 'A wild self that never fit the mold and refuses to trade its strangeness for a seat at the popular table.',
+  essence: 'The kid who never fit the mold, grown up and refusing to trade its strangeness for a seat at the popular table.',
   intro:
     'Lilith in Aquarius is the outsider\'s placement. It belongs to the kid who ate lunch in the library, the teen with the homemade haircut, the adult whose ideas arrive ten years early. People with this placement often learned that being different made them a target, so they tried to blend in or pulled away entirely. The wild Aquarius self refuses to be one more face in the crowd. It wants freedom and friends who accept it whole, and it has little patience for rules that make no sense.',
   keywords: {
@@ -41,7 +41,7 @@ export const LILITH_IN_AQUARIUS: PlacementCopy = {
       "Owned, it uses money to support causes and community. It may give to a mutual aid fund, back a friend's crowdfunding campaign, or invest in companies whose values it shares. It believes money should help build a better future, and it spends with that future in mind. A thrift store sweater and a monthly gift to a cause feel richer to it than a designer label.",
     ],
     feelings: [
-      'The inner world of an owned Aquarius Lilith is clear and calm, like a cold winter night full of stars. It thinks before it feels, and it has learned that both are valuable. Owned, it lets feelings in instead of explaining them away, and it shares them with the people it trusts most.',
+      'Emotionally, an owned Aquarius Lilith is clear and calm, like a cold winter night full of stars. It thinks before it feels, and it has learned that both are valuable. Owned, it lets feelings in instead of explaining them away, and it shares them with the people it trusts most.',
       'You belong to yourself. Even when you feel out of step with the crowd, you know who you are. That steadiness makes you a calm presence in a crisis, the one who can think clearly while others panic. People lean on that calm more than you may realize.',
     ],
     actions: [
@@ -68,7 +68,7 @@ export const LILITH_IN_AQUARIUS: PlacementCopy = {
       'Pick your battles. Some rules are worth breaking, and others simply help people work together. Find one ally at work and share your ideas with them first. Change often happens faster through a group than through a lone rebel, and a group can carry an idea further. Belonging to a team can feel strange at first, then surprisingly good.',
     ],
     money: [
-      'With money, strain may look like chaos: no budget, sudden swings in income, rejecting stable jobs as boring or as selling out. It may give away money it needs to a cause, or ignore bills because they feel like part of a broken system. Then the late fees arrive, and the stress eats the very freedom it wanted.',
+      'Money can slide into chaos: no budget, sudden swings in income, rejecting stable jobs as boring or as selling out. It may give away money it needs to a cause, or ignore bills because they feel like part of a broken system. Then the late fees arrive, and the stress eats the very freedom it wanted.',
       'Freedom needs a base. A simple budget and a small emergency fund give you more choices, since a cushion lets you say no to bad work. Think of money as fuel for your ideals. A rebel with savings can hold out much longer than a rebel with debt. Automate the boring bills.',
     ],
     feelings: [

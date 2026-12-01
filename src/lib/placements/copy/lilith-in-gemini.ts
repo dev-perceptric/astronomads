@@ -68,7 +68,7 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
       'Pick one project to finish this month. Keep a single notebook for ideas so they have a home, and let yourself chase new ones only after the main task is done. When you feel the itch to gossip, ask yourself what you are avoiding saying to the person directly. Most of the time, a short honest talk solves more than a week of whispers.',
     ],
     money: [
-      'With money, strain can mean spreading yourself so thin that nothing pays well. It can also look like small impulse buys that add up: an app here, a gadget there, a course you never open. Some people with this Lilith tell themselves stories about money that skip over the real numbers.',
+      'Financial stress can come from spreading yourself so thin that nothing pays well. It can also look like small impulse buys that add up: an app here, a gadget there, a course you never open. Some people with this Lilith tell themselves stories about money that skip over the real numbers.',
       'A weekly money check of fifteen minutes helps. Write down what came in and what went out. Cancel one subscription you forgot about. Facts on paper calm the busy mind and stop the stories from running the show. If the numbers feel scary, sit with a friend while you look, and give yourself a treat at the end.',
     ],
     feelings: [

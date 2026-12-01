@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const LILITH_IN_LEO: PlacementCopy = {
   point: 'lilith',
   sign: 'leo',
-  essence: 'A wild self that wants to be seen in full color and refuses to dim its light for anyone.',
+  essence: 'Full color and full volume: a self that wants to be seen and refuses to dim its light for anyone.',
   intro:
     'Lilith in Leo is the part of you that wants the spotlight and was told that wanting it was rude. Maybe you sang too loud in the car, wore the sparkly shoes to school, or cried when nobody came to your show. Somewhere you learned to shrink so others would like you. Yet the wild Leo self never stopped wanting applause, romance and a stage of its own. This placement asks you to stop hiding your glow and to shine with a warm heart instead of a hungry one.',
   keywords: {
@@ -68,7 +68,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
       'Keep a file of your wins: kind emails, finished projects, numbers you moved. Read it before your review. Share one idea a week in a meeting, even if your voice shakes. Recognition often follows visibility, and visibility is a habit you can build one small step at a time. Your work deserves to be seen.',
     ],
     money: [
-      'With money, strain often shows as spending to impress. The designer bag on a credit card, the round of drinks the budget never allowed, the wedding that costs more than a car. It feels good in the moment, because people are watching. Later the bill arrives, and with it a wave of shame.',
+      'Spending to impress is the usual money trap. The designer bag on a credit card, the round of drinks the budget never allowed, the wedding that costs more than a car. It feels good in the moment, because people are watching. Later the bill arrives, and with it a wave of shame.',
       'Separate your worth from your wallet. Pick one way to treat yourself each month that fits your budget, and enjoy it fully. Spend on making things, which lasts, more than on showing things, which fades. A simple rule helps: if nobody would ever see this purchase, would I still want it?',
     ],
     feelings: [

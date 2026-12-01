@@ -60,11 +60,11 @@ export const MOON_IN_10TH_HOUSE: PlacementCopy = {
       money: 'Income tied to image, and spending to look successful.',
     },
     love: [
-      'In love, strain can show as a partner who feels like second place to your career. You may cancel dates for work, check emails at dinner or bring stress home every night. You might also choose partners for how they look to others instead of how they make you feel.',
-      'The way back is to protect time for love. Set work hours, put your phone in a drawer at dinner and plan regular time together. Ask yourself what you need from a partner when the public role falls away. That answer points to the love that truly feeds you.',
+      'When work runs your life, a partner can feel like second place to your career. You may cancel dates for work, check emails at dinner or bring stress home every night. You might also choose partners for how they look to others instead of how they make you feel.',
+      'Protect time for love. Set work hours, put your phone in a drawer at dinner and plan regular time together. Ask yourself what you need from a partner when the public role falls away. That answer points to the love that truly feeds you.',
     ],
     career: [
-      'At work, a stressed 10th house Moon may try too hard to please bosses, fear failure or take every critique as proof of weakness. A public mistake may haunt you for weeks. You might also change jobs often, searching for one that finally feels safe.',
+      'Fear of failure can make you try too hard to please bosses and take every critique as proof of weakness. A public mistake may haunt you for weeks. You might also change jobs often, searching for one that finally feels safe.',
       'Build a sense of worth outside your job. Hobbies, friends and slow evenings at home remind you who you are without a title. At work, seek mentors who encourage you and leaders who value care. Remember that every reputation can recover.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_10TH_HOUSE: PlacementCopy = {
       'Separate your worth from your image. Build savings that cushion the ups and downs, and spend on what you truly value instead of what looks good from the street. A simple, steady plan protects your peace.',
     ],
     feelings: [
-      "When you are hurting, you may feel like a public failure, even when nobody else sees it that way. Shame about a career setback can sink deep. You may hear a parent's disappointed voice in your head.",
+      "A stumble can make you feel like a public failure, even when nobody else sees it that way. Shame about a career setback can sink deep. You may hear a parent's disappointed voice in your head.",
       'Talk to someone who knows you outside your role. Write down your successes, big and small. Remind yourself that your worth was never measured by your title. A kind voice, from a friend or from within, can heal the sting.',
     ],
     actions: [
-      'Under strain, you may overwork, chase status or hide your feelings behind a professional mask. You might also snap at colleagues when stress builds, or storm out of a job after one hard moment.',
+      'Pressure pushes you to overwork, chase status or hide your feelings behind a professional mask. You might also snap at colleagues when stress builds, or storm out of a job after one hard moment.',
       'Pause before big career moves. Rest, talk with a mentor and ask what you truly want. Often the right answer comes when you stop trying to impress anyone. Careers built on real care last longer than careers built on fear.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 10th house is learning that your worth lives in you, apart from your title. Your success is real and valuable, and so is the person who goes home at night. Give both of them care.',
+    'Your worth lives in you, apart from your title. Taking that in is the deepest work of a 10th house Moon. Your success is real and valuable, and so is the person who goes home at night. Give both of them care.',
     'Find work that matches your heart. Ask yourself what kind of contribution would make you proud in twenty years. Then take one small step toward it. A career built on care keeps this Moon steady through every rise and fall.',
     'Create a private refuge. A home that feels safe, a partner or friends who know you without the public role, and regular rest all protect you from burnout. Your public life shines brighter when your private life is fed.',
-    'Finally, look honestly at your bond with the parent who shaped your ambitions. That may mean thanking them, setting limits, or simply understanding their hopes and fears. When you choose your goals freely, your career becomes a true expression of who you are.',
+    'Look honestly, too, at your bond with the parent who shaped your ambitions. That may mean thanking them, setting limits, or simply understanding their hopes and fears. When you choose your goals freely, your career becomes a true expression of who you are.',
   ],
   faq: [
     {

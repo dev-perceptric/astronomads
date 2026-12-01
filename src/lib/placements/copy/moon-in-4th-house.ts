@@ -60,11 +60,11 @@ export const MOON_IN_4TH_HOUSE: PlacementCopy = {
       money: 'Money tangled with family, or overspending on the house to feel safe.',
     },
     love: [
-      'In love, strain can show as asking a partner to be the parent you needed. You may want constant care, then feel smothered when it comes. Or you may keep a partner at the door of your inner life, letting them into your home yet never quite into your heart.',
-      'The way back is to notice which feelings belong to the past. When a small slight feels huge, ask whether it echoes something from childhood. Sharing that link with a partner, gently, turns a fight into a moment of understanding.',
+      'Sometimes you ask a partner to be the parent you needed. You may want constant care, then feel smothered when it comes. Or you may keep a partner at the door of your inner life, letting them into your home yet never quite into your heart.',
+      'Notice which feelings belong to the past. When a small slight feels huge, ask whether it echoes something from childhood. Sharing that link with a partner, gently, turns a fight into a moment of understanding.',
     ],
     career: [
-      'At work, a stressed 4th house Moon may carry every frustration home and pour it onto family. You may also turn down a good job because it means moving away, or let family duties block your growth.',
+      'Work stress tends to ride home with you and spill onto family. You may also turn down a good job because it means moving away, or let family duties block your growth.',
       'A clear line between work and home helps a lot. A short walk after work, a change of clothes or a few minutes in the parked car before going inside lets you leave the day behind. Talking openly with family about your goals often brings more support than you expect.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_4TH_HOUSE: PlacementCopy = {
       'Write down your home budget and take on one project at a time. Put money agreements with family in writing, even when it feels awkward. Clear terms protect both the money and the love.',
     ],
     feelings: [
-      'When you are hurting, old wounds can rise to the surface. A smell, a song or a holiday can bring back childhood pain as if it happened yesterday. You may withdraw into your home and refuse to come out.',
+      'Old wounds rise to the surface when you are low. A smell, a song or a holiday can bring back childhood pain as if it happened yesterday. You may withdraw into your home and refuse to come out.',
       'Some retreat is healthy for you, so give yourself a cozy day. Then reach for one person who knows you well. Therapy, family history work or simply talking with a sibling about shared memories can help you heal what you inherited.',
     ],
     actions: [
-      'Under strain, you may shut people out, stay home for weeks, or cling to routines so tightly that any change feels like a threat. You might also take on every family duty alone and resent it in silence.',
+      'In a rough season you shut people out, stay home for weeks, or cling to routines so tightly that any change feels like a threat. You may also take on every family duty alone and resent it in silence.',
       'Let others help. Share the holiday hosting, ask a sibling to take a turn with a parent, invite a friend over instead of waiting to feel ready. Opening your door, even a crack, lets fresh air into the heart.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 4th house is learning that home can be something you carry inside. You can honor your roots and still choose your own way of living. Look at the family patterns you inherited, keep the ones that nourish you and let the rest go.',
+    'Home can be something you carry inside you. Learning that is the central task of this Moon. You can honor your roots and still choose your own way of living. Look at the family patterns you inherited, keep the ones that nourish you and let the rest go.',
     'Make your space truly yours. Paint a wall your favorite color, hang art that matters to you, cook the foods that comfort you. A home that reflects who you are now, instead of who you were as a child, gives your heart a firm place to stand.',
     'Heal the family story where you can. That may mean a long talk with a parent, a letter to a grandparent who has passed, or a family tree project. Some people with this Moon find that learning where their family came from settles something deep inside.',
-    'Finally, open your home to others. Host a simple dinner, give a friend a place to crash, start a tradition with the neighbors. Your gift is making people feel they belong, and sharing it widens the circle of family you can lean on.',
+    'Open your home to others. Host a simple dinner, give a friend a place to crash, start a tradition with the neighbors. Your gift is making people feel they belong, and sharing it widens the circle of family you can lean on.',
   ],
   faq: [
     {

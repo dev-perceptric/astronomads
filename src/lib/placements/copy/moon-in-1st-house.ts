@@ -60,11 +60,11 @@ export const MOON_IN_1ST_HOUSE: PlacementCopy = {
       money: 'Shopping for the mirror, impulse buys and spending to change a mood.',
     },
     love: [
-      "In love, strain can show as a partner who feels in charge of your moods. If you sulk when you are tired or snap when you are hungry, the other person may start walking on eggshells. You may also read their silence as rejection and ask 'are you mad at me?' when they are only thinking about work.",
-      "The way back is to name your mood before it names you. Saying 'I am low today, and it has nothing to do with you' takes the weight off a partner and lets them help. A partner who knows your patterns can care for you far better than one who has to guess.",
+      "Love gets bumpy when a partner starts to feel in charge of your moods. If you sulk when you are tired or snap when you are hungry, the other person may start walking on eggshells. You may also read their silence as rejection and ask 'are you mad at me?' when they are only thinking about work.",
+      "Name your mood before it names you. Saying 'I am low today, and it has nothing to do with you' takes the weight off a partner and lets them help. A partner who knows your patterns can care for you far better than one who has to guess.",
     ],
     career: [
-      'At work, a stressed 1st house Moon can wear its feelings like a sign around the neck. Coworkers notice the sighs and the closed face, and a boss may see you as moody even when your work is strong. Feedback can sting so much that you go home and replay it all evening.',
+      'On the job, you can end up wearing your feelings like a sign around your neck. Coworkers notice the sighs and the closed face, and a boss may see you as moody even when your work is strong. Feedback can sting so much that you go home and replay it all evening.',
       'A short pause helps a great deal. Step away, drink some water, and let the first wave pass before you answer an email that upset you. Choose workplaces with kind managers and some room to recover, and keep a private spot where you can let your face fall for five minutes.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_1ST_HOUSE: PlacementCopy = {
       'Before a purchase, ask whether you want the item or the feeling. If it is the feeling, try another way to get it: a walk, a call to a friend, a shower and clean clothes you already own. Keep a wish list and buy from it a week later, once the mood has changed.',
     ],
     feelings: [
-      'When you are hurting, the feeling can seem like the whole truth about you. Shame or anger takes over your body, and it is hard to remember that this, too, will pass like a cloud over the Moon. You may also pick up the moods of others and feel them as if they were your own.',
+      'Pain, for you, can seem like the whole truth about who you are. Shame or anger takes over your body, and it is hard to remember that this, too, will pass like a cloud over the Moon. You may also pick up the moods of others and feel them as if they were your own.',
       'Your body is the best way back. Sleep, warm food, a hot bath, a slow walk outside: caring for the body settles the heart faster than any argument with yourself. When you feel steady physically, your sense of self returns.',
     ],
     actions: [
-      'Under strain, you may act on a feeling before checking the facts: sending the angry text, quitting on a bad day, cutting your own bangs at midnight. You may also hide away when you feel unattractive or unsure, canceling plans because being seen feels like too much.',
+      'A strong feeling can push you to act before checking the facts: sending the angry text, quitting on a bad day, cutting your own bangs at midnight. You may also hide away when you feel unattractive or unsure, canceling plans because being seen feels like too much.',
       'A simple rule helps: sleep on any big decision that came from a strong feeling. Morning has a way of turning a crisis into a problem you can solve. Telling one trusted friend what you plan to do also gives you a second pair of eyes before you act.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 1st house is learning that your feelings are part of you without being all of you. You can notice a mood, give it a name and let it pass, while still knowing who you are underneath. A short daily check in helps many people here: one line in a notebook about how the body feels and what the heart needs.',
+    'Your feelings are part of you without being all of you, and learning that is the heart of this placement. You can notice a mood, give it a name and let it pass, while still knowing who you are underneath. A short daily check in helps many people here: one line in a notebook about how the body feels and what the heart needs.',
     'Care for your body as the home of your feelings. Regular meals, enough rest and movement you enjoy do more for your mood than you might expect. Many people with this placement find their emotional life smooths out once they stop skipping lunch and start going to bed at a steady hour.',
     'Practice letting people see you on a low day. Your gift is honesty, and the people who love you would rather see your real face than a brave mask. Each time you are met with kindness on a hard day, the fear of being seen eases a little more.',
-    'Finally, use your warmth on purpose. You have a presence that makes people feel safe. Mentor someone, host the dinner, greet the new neighbor with a plate of cookies. When you turn that natural care outward, it comes back to you, and your sense of self grows stronger with each kindness.',
+    'Use your warmth on purpose. You have a presence that makes people feel safe. Mentor someone, host the dinner, greet the new neighbor with a plate of cookies. When you turn that natural care outward, it comes back to you, and your sense of self grows stronger with each kindness.',
   ],
   faq: [
     {

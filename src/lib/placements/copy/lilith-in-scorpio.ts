@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const LILITH_IN_SCORPIO: PlacementCopy = {
   point: 'lilith',
   sign: 'scorpio',
-  essence: 'A wild self that lives in the deep end, owning power, desire and the truths most people keep locked away.',
+  essence: 'Life in the deep end: owning power, desire and the truths most people keep locked away.',
   intro:
     'Lilith in Scorpio goes where polite talk stops. It is drawn to the things people whisper about: sex, death, money, power, secrets, the urge for revenge. People with this placement often felt their intensity frightened others, so they learned to keep the deep end covered. Some grew up with secrets in the house, or felt shame about their bodies and desires very early. The wild Scorpio self refuses to look away from the truth. Owned, it becomes rare strength. Hidden, it can turn on itself.',
   keywords: {
@@ -41,7 +41,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
       'Owned, it also uses money to give power to others: a loan to a friend starting over, a fund for a cause it cares about, help with a funeral bill nobody else could cover. It knows money can trap people or free them, and it chooses to free them whenever it can.',
     ],
     feelings: [
-      'The inner world of an owned Scorpio Lilith is rich and deep, like a lake with cold, clear water far down. Strong feelings come and stay, and you have stopped being afraid of them. You can feel rage, grief or desire at full strength and still choose what to do with it. That choice is where your power lives.',
+      'Owned Scorpio Lilith carries an inner world that is rich and deep, like a lake with cold, clear water far down. Strong feelings come and stay, and you have stopped being afraid of them. You can feel rage, grief or desire at full strength and still choose what to do with it. That choice is where your power lives.',
       'Having survived gives you a solid sense of self. You trust your gut. You know you can lose almost anything and rebuild. That knowledge brings a calm that people can sense, even when you say very little. Strangers sometimes tell you their secrets within minutes, and you understand why.',
     ],
     actions: [
@@ -68,7 +68,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
       'Pick your battles with care. Ask yourself whether a fight is about the work or about an old wound. Share information that helps the team, since trust grows both ways. If a workplace is truly toxic, plan your exit with the same focus you bring to everything else, and leave on your own terms.',
     ],
     money: [
-      'With money, strain can show as hidden debts, secret accounts, or using money to control a partner. It may refuse to share financial details even with a spouse, or turn down help from anyone out of fear of owing them. Risky bets made in a dark mood can also cost a lot.',
+      'Hidden debts and secret accounts are the money signs of strain, along with using money to control a partner. It may refuse to share financial details even with a spouse, or turn down help from anyone out of fear of owing them. Risky bets made in a dark mood can also cost a lot.',
       'Open the books, at least to yourself and one trusted person. Write down every debt and every account. Light makes money less scary. A financial planner or a clear joint budget can turn this Lilith\'s money skills back toward building instead of guarding, and the relief is often immediate. Secrets cost energy, even money secrets.',
     ],
     feelings: [

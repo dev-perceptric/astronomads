@@ -60,11 +60,11 @@ export const MOON_IN_6TH_HOUSE: PlacementCopy = {
       money: 'Stress about bills, and spending on remedies to calm worry.',
     },
     love: [
-      "In love, strain can show as nagging or fixing. You may point out every dish left in the sink, or try to manage your partner's health and habits. You might also do so much for a partner that you feel bitter when they fail to notice.",
-      "The way back is to ask for what you need in plain words. 'Can you take over the dishes this week?' is kinder than a sigh. Let your partner care for you too, even if they do it their own way. Shared effort feels better than doing it all alone.",
+      "Tired love can slide into nagging or fixing. You may point out every dish left in the sink, or try to manage your partner's health and habits. You might also do so much for a partner that you feel bitter when they fail to notice.",
+      "Ask for what you need in plain words. 'Can you take over the dishes this week?' is kinder than a sigh. Let your partner care for you too, even if they do it their own way. Shared effort feels better than doing it all alone.",
     ],
     career: [
-      'At work, a stressed 6th house Moon can become the person who does everything and gets credit for nothing. You may stay late, skip lunch and answer emails at midnight. Over time, this can lead to burnout or illness.',
+      'On a bad stretch you become the coworker who does everything and gets credit for nothing. You may stay late, skip lunch and answer emails at midnight. Over time, this can lead to burnout or illness.',
       'Set limits on your time and energy. Take your breaks, leave at a set hour and say no to tasks that belong to others. Look for a workplace that values care and balance. You do your best work when you are rested.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_6TH_HOUSE: PlacementCopy = {
       'Keep a simple monthly budget and look at it once a week instead of every day. Before buying a new health product, ask a doctor or a trusted friend if it is worth it. Peace often comes from simple habits more than costly fixes.',
     ],
     feelings: [
-      'When you are hurting, worry may take over. You might scan your body for signs of illness or replay small mistakes from work. Anxiety can feel like a buzzing in your chest that refuses to settle.',
+      'Worry takes over when you are low. You might scan your body for signs of illness or replay small mistakes from work. Anxiety can feel like a buzzing in your chest that refuses to settle.',
       'Gentle routines help. A warm shower, a short walk, a cup of herbal tea or ten minutes of stretching can calm your nerves. If worry about your health lingers, see a doctor for clear answers. Facts often soothe this Moon better than guesses.',
     ],
     actions: [
-      'Under strain, you may stay busy to avoid feeling. You scrub the whole kitchen at 11 p.m., reorganize the closet or take on more work instead of facing a hard emotion. You might also criticize yourself or others for small flaws.',
+      'Busyness becomes a hiding place. You scrub the whole kitchen at 11 p.m., reorganize the closet or take on more work instead of facing a hard emotion. You might also criticize yourself or others for small flaws.',
       'Try doing one thing imperfectly on purpose: leave a dish in the sink, take a nap in the afternoon, skip the extra task. Notice that the world keeps turning. Rest is part of a healthy routine, too.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 6th house is learning that you deserve care as much as you give it. Your worth is bigger than your usefulness. Schedule rest the same way you schedule work, and protect it like an appointment you refuse to cancel.',
+    'You deserve care as much as you give it. Everything else on this list grows from that one idea. Your worth is bigger than your usefulness. Schedule rest the same way you schedule work, and protect it like an appointment you refuse to cancel.',
     'Build routines that feed you instead of draining you. A simple morning ritual, a weekly meal prep, a regular walk with a friend or a pet can anchor your mood. Keep them flexible enough to bend on busy days.',
     'Listen to your body as a messenger. When your stomach knots or your shoulders creep up toward your ears, ask what feeling sits underneath. Gentle movement, good food and enough sleep do more for your heart than you might think.',
-    'Finally, find work that lets you serve without losing yourself. Look for teams that say thank you and leaders who respect limits. Helping others is your gift, and it shines brightest when you are cared for too.',
+    'Look for work that lets you serve without losing yourself. Look for teams that say thank you and leaders who respect limits. Helping others is your gift, and it shines brightest when you are cared for too.',
   ],
   faq: [
     {

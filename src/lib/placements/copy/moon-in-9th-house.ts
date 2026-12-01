@@ -60,11 +60,11 @@ export const MOON_IN_9TH_HOUSE: PlacementCopy = {
       money: 'Overspending on travel and courses, and money spent to escape.',
     },
     love: [
-      'In love, strain can show as always looking for something better. You may lose interest once daily life sets in, or keep one foot out the door. You might also judge a partner for beliefs that differ from yours.',
-      'The way back is to find adventure inside the relationship. Plan trips together, learn something side by side, explore your own city like tourists. Talk about beliefs with curiosity instead of debate. Freedom and commitment can live under one roof.',
+      'A restless heart keeps looking for something better. You may lose interest once daily life sets in, or keep one foot out the door. You might also judge a partner for beliefs that differ from yours.',
+      'Find adventure inside the relationship. Plan trips together, learn something side by side, explore your own city like tourists. Talk about beliefs with curiosity instead of debate. Freedom and commitment can live under one roof.',
     ],
     career: [
-      'At work, a stressed 9th house Moon may lose patience with routine tasks, jump from job to job or pour itself into a cause until burnout hits. You might also preach to coworkers or clash over values.',
+      'Routine tasks wear thin fast, and you may jump from job to job or pour yourself into a cause until burnout hits. You might also preach to coworkers or clash over values.',
       'Give your big vision a solid base. Pair each dream with one small daily step. Choose work that has meaning, and accept that every meaningful job also has dull parts. Listening to the views of others keeps your wisdom humble and real.',
     ],
     money: [
@@ -72,19 +72,19 @@ export const MOON_IN_9TH_HOUSE: PlacementCopy = {
       'Plan big trips and courses with a budget and a savings goal. Look for low cost ways to learn and explore, like library books, local festivals or free online lectures. A grounded plan lets you keep wandering without stress.',
     ],
     feelings: [
-      'When you are hurting, you may feel lost or empty of meaning. A crisis of faith or the loss of a dream can shake you deeply. You might feel trapped where you are and long to escape.',
+      'Hard times can leave you feeling lost or empty of meaning. A crisis of faith or the loss of a dream can shake you deeply. You might feel trapped where you are and long to escape.',
       'Look for small sources of meaning close to home. Read a book that moves you, talk with a wise friend, spend time in nature. Meaning often grows from the inside out. You can find wide horizons in a single honest conversation.',
     ],
     actions: [
-      'Under strain, you may flee: booking a one way ticket, quitting a job with no plan or cutting off people who question your beliefs. You might also lecture others when you feel unsure inside.',
+      'The urge to flee can be strong: booking a one way ticket, quitting a job with no plan or cutting off people who question your beliefs. You might also lecture others when you feel unsure inside.',
       'Before a big leap, give it a week. Talk it over with someone you trust. Ask whether you are running toward something or away from something. Wise moves come from curiosity, while hasty ones come from fear.',
     ],
   },
   growth: [
-    'The main lesson for the Moon in the 9th house is learning that home and adventure can live together. You can build a steady base and still roam. Create rituals that carry meaning wherever you go, like a morning reading, a favorite tea or a journal that comes on every trip.',
+    'Home and adventure can live together, and learning that is the work of a 9th house Moon. You can build a steady base and still roam. Create rituals that carry meaning wherever you go, like a morning reading, a favorite tea or a journal that comes on every trip.',
     'Keep learning, and share it. Teach a class, write about what you discover, mentor a younger person. When your wisdom flows outward, it grows richer and keeps you grounded.',
     'Hold beliefs with an open hand. Stay curious about other views, even ones that challenge you. Your heart grows when your mind stays humble, and your faith becomes stronger when it can face hard questions.',
-    'Finally, travel with your whole self. When you go somewhere new, slow down, meet people and listen. Let the place change you. Then bring the lessons home and use them to make your daily life feel as wide as the world you love.',
+    'Travel with your whole self. When you go somewhere new, slow down, meet people and listen. Let the place change you. Then bring the lessons home and use them to make your daily life feel as wide as the world you love.',
   ],
   faq: [
     {

@@ -5,7 +5,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
   sign: 'capricorn',
   essence: "Your luck is built like a stone wall, one solid piece at a time, and it grows stronger the older you get.",
   intro:
-    "The Part of Fortune in Capricorn finds its ease in progress you can measure. People with this placement feel well when they have a goal and a clear next step. Good fortune often comes late and lasts long, through years of steady work and a name people respect. A finished project or a paid off loan gives them a deep sense of peace. For them, luck looks a lot like discipline wearing a smile, and the smile tends to get wider with every passing decade.",
+    "The Part of Fortune in Capricorn finds its ease in progress you can measure. Wellbeing, for these people, starts with a goal and a clear next step. Good fortune often comes late and lasts long, through years of steady work and a name people respect. A finished project or a paid off loan gives them a deep sense of peace. For them, luck looks a lot like discipline wearing a smile, and the smile tends to get wider with every passing decade.",
   keywords: {
     best: ['discipline', 'patience', 'ambition', 'reliability', 'long term planning', 'mastery', 'dry humor', 'wealth that lasts'],
     strained: ['workaholism', 'scarcity fears', 'rigidity', 'coldness', 'pessimism', 'status chasing', 'joy put on hold', 'fear of failure'],
@@ -20,7 +20,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
     overview: [
       "Good things come to you through the long climb. You are willing to do the boring work that others skip, and over time that effort compounds. The coworker who learned every part of the business, or the saver who never missed a month, is a picture of this placement at its strongest.",
       "Structure is your friend. A daily schedule or a five year plan gives you a sense of control, and control gives you calm. When you know what to do next, your mind is free to spot the chances that move you up. Many people with Capricorn fortune keep a planner that looks like a small work of art.",
-      "Respect is a source of real fortune for you. As you build a reputation for reliability, doors open. People with this placement often find that their luck improves around age thirty, when Saturn completes its first lap around the chart and the work of youth starts to pay.",
+      "Respect works like money in the bank for you. As you build a reputation for reliability, doors open. People with this placement often find that their luck improves around age thirty, when Saturn completes its first lap around the chart and the work of youth starts to pay.",
     ],
     lines: {
       love: 'Love feels lucky when it is built to last.',
@@ -60,7 +60,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
       money: 'Scarcity fears and joy postponed for too long.',
     },
     love: [
-      "In love, strain can make you distant. You may put work ahead of your partner or hide your feelings behind a calm, practical front. Your partner may start to feel like one more line on your to do list.",
+      "In love, strain can make you distant. You may put work ahead of your partner or hide your feelings behind a calm, practical front. Your partner may start to feel like one more line on your to do list. Birthdays get a card and a gift card, both on time, both a little stiff.",
       "Schedule time for love the way you schedule meetings, then show up fully. Say the warm thing out loud. Your luck in love returns when your devotion shows up as tenderness as well as reliability.",
     ],
     career: [
@@ -69,21 +69,21 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
     ],
     money: [
       "Money strain often shows as scarcity thinking. You may hoard savings and feel guilty spending on anything without a practical purpose. Or you may judge your worth by your bank balance, which makes every dip feel like a disaster.",
-      "Give yourself permission to enjoy what you have built. Set a fun budget and use it. Money is a tool for a good life, and a good life includes pleasure today as well as security tomorrow.",
+      "Give yourself permission to enjoy what you have built. Set a fun budget and use it. Money is a tool for a good life, and a good life includes pleasure today as well as security tomorrow. A dinner out with old friends is a fine use of the money you worked so hard to earn.",
     ],
     feelings: [
-      "On hard days, you may feel a heavy weight, as if everything rests on your shoulders. Pessimism can creep in, and you might expect the worst before it arrives.",
+      "On hard days, you may feel a heavy weight, as if everything rests on your shoulders. Pessimism can creep in, and you might expect the worst before it arrives. You may lie awake doing math about bills that are already paid, or replay a small slip from a meeting as if it were a disaster.",
       "Share the load. Ask for help, or talk to someone who makes you laugh. Rest is part of the plan, and laughter lightens the climb.",
     ],
     actions: [
-      "Under strain, you may become rigid. You stick to the plan even when it stops working, or control every detail because you fear things will fall apart without you.",
+      "Under strain, you may become rigid. You stick to the plan even when it stops working, or control every detail because you fear things will fall apart without you. Coworkers may stop bringing you new ideas because they expect a no.",
       "Allow a little flexibility. Ask yourself whether the plan still serves the goal. Your luck returns when your discipline makes room for joy and change.",
     ],
   },
   growth: [
     "Set long term goals that excite you, then break them into steps. Your fortune loves a plan, and it grows each time you finish a step. Celebrate each milestone so the climb feels as good as the summit.",
-    "Saturn is your guiding planet. The house it occupies shows where hard work pays off most, and its aspects show where you meet help or delay. Your Saturn return, around age twenty nine, often marks a turning point in your luck.",
-    "Build in rest and pleasure on purpose. A weekly hike or a long dinner with friends can refill your energy. You work hard, and you deserve rewards along the way.",
+    "Saturn is your guiding planet. The house it occupies shows where hard work pays off most, and the planets it touches show what speeds you up or slows you down. Your Saturn return, around age twenty nine, often marks a turning point in your luck.",
+    "Build in rest and pleasure on purpose. A weekly hike or a long dinner with friends can refill your energy. You work hard, and you deserve rewards along the way. A day with no plans at all may feel strange at first. Try it anyway, and watch what your mind does with the space.",
     "Finally, find a mentor and become one. Learning from people who have climbed before you speeds your progress, and guiding those behind you deepens your sense of purpose. Your fortune grows when your wisdom flows both ways.",
   ],
   faq: [
@@ -102,6 +102,10 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
     {
       q: 'How does the house of my Part of Fortune change its meaning?',
       a: "The sign shows how your luck works, and the house shows where it lands. Capricorn fortune in the 10th house points to career success. In the 2nd house it points to money built slowly. In the 4th it may mean luck through property or family. Read the sign and house together for the full picture.",
+    },
+    {
+      q: 'Does Part of Fortune in Capricorn mean I will be rich?',
+      a: "It often points to wealth built over time instead of money that falls from the sky. People with this placement tend to do well with steady saving, property and businesses that grow for decades. No single point can promise riches, yet this one rewards patience more than most.",
     },
     {
       q: 'Is Part of Fortune in Capricorn good with a Capricorn Sun?',

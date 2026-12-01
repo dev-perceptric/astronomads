@@ -41,7 +41,7 @@ export const LILITH_IN_CAPRICORN: PlacementCopy = {
       'This Lilith also knows that money is power, and it uses that power with care. It may help family, fund a scholarship, or invest in a friend\'s new venture. It believes in earning its way, and it likes knowing that nobody can take away what it built with its own hands and years.',
     ],
     feelings: [
-      'The inner landscape of an owned Capricorn Lilith is like a winter field: still, clear and strong under the frost. Feelings run deep, even if they show slowly. It has learned that feeling something fully is a strength, and it lets itself be tender with the few people it trusts. Those people see a softness others never guess at.',
+      'Picture a winter field to know how owned Capricorn Lilith feels inside: still, clear and strong under the frost. Feelings run deep, even if they show slowly. It has learned that feeling something fully is a strength, and it lets itself be tender with the few people it trusts. Those people see a softness others never guess at.',
       'Self respect sits at the center of this placement. You know you can handle hard things. That knowledge gives you calm in a crisis and a steady hand when others panic. You have stopped measuring your worth by your last success, and you can rest on a Sunday afternoon without guilt.',
     ],
     actions: [
@@ -68,7 +68,7 @@ export const LILITH_IN_CAPRICORN: PlacementCopy = {
       "Set limits on work hours and keep them like any other appointment. Ask yourself whom you are trying to impress, and whether that person's opinion still matters. Apply for one stretch goal this year. Failing in public is survivable, and it often teaches more than an easy win. Nobody climbs without a slip or two.",
     ],
     money: [
-      'With money, strain can show as stinginess, refusing to spend even on needs, or using money as a scorecard of worth. It may never feel secure, no matter how much is saved. It may also control a partner through money, keeping all the accounts in its own name and all the decisions in its own hands.',
+      'Stinginess can creep in: refusing to spend even on needs, or using money as a scorecard of worth. It may never feel secure, no matter how much is saved. It may also control a partner through money, keeping all the accounts in its own name and all the decisions in its own hands.',
       'Pick a number that means enough, and write it down. When you reach it, let yourself enjoy some of what you have built. Share financial decisions with a partner openly. Security grows from trust as much as from savings, and a life with no joy in it is a poor return on all that work.',
     ],
     feelings: [

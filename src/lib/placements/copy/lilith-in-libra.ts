@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const LILITH_IN_LIBRA: PlacementCopy = {
   point: 'lilith',
   sign: 'libra',
-  essence: 'A wild self that refuses to keep the peace at its own cost, and wants love between true equals.',
+  essence: 'Fairness with teeth: a heart that refuses to keep the peace at its own cost and wants love between equals.',
   intro:
     'Lilith in Libra hides behind a pleasant smile. People with this placement were often the peacemakers: the child who calmed the fight at dinner, the friend who never said what they really wanted. Being liked felt like safety. Under that smile sits a fierce sense of fairness and a hunger for love that is truly equal. The wild Libra self is done swallowing its opinions to keep the room calm. It wants beauty and a real partner, and it wants them on honest terms.',
   keywords: {
@@ -37,7 +37,7 @@ export const LILITH_IN_LIBRA: PlacementCopy = {
       'Owned Libra Lilith is a fair boss and a firm negotiator. It can charm a client and still hold its price. It makes sure credit is shared and that shy coworkers get a turn to speak. Its sense of justice makes workplaces better for everyone, and it is unafraid to name a bad policy in front of the people who wrote it.',
     ],
     money: [
-      'With money, this placement wants fairness. It splits bills in a way both partners agree on, keeps shared accounts open, and reads contracts with care. Owned, it is comfortable talking about money in a relationship, which many people avoid until a crisis forces the talk. It would rather have the awkward chat early.',
+      'Fairness rules its money too. It splits bills in a way both partners agree on, keeps shared accounts open, and reads contracts with care. Owned, it is comfortable talking about money in a relationship, which many people avoid until a crisis forces the talk. It would rather have the awkward chat early.',
       'It also enjoys spending on beauty: a good haircut, art for the walls, flowers for the table. When owned, those treats fit a plan. It knows that a lovely home lifts its mood, and it budgets for that on purpose instead of feeling guilty or hiding the receipt. Pretty things, for this Lilith, are fuel.',
     ],
     feelings: [
