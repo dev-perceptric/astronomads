@@ -1,21 +1,31 @@
 import type { ReactNode } from 'react';
 import { Glyph, GlyphAt, type GlyphName, type SignKey } from '@/components/Glyph';
-import { Glyph3D, Glyph3DAt } from '@/components/Glyph3D';
-import { SIGNS, type BodyKey, type Element } from '@/lib/astro/constants';
-import { pointColor } from '@/lib/astro/points';
+import { Glyph3D } from '@/components/Glyph3D';
+import { SIGNS, type Element } from '@/lib/astro/constants';
 import STICKERS from '@/data/stickers.json';
 import v from './scenes.module.css';
 
 /*
- * Drawn scenes for placement pages: plain SVG and CSS, no photos and no generated images. Each scene
- * pairs a subject for the section (two hearts for love, rising bars for career, coins for money, ripples
- * for feelings, a comet path for actions, steps for growth) with the sign's element along the bottom
- * (waves, flames, hills, wind). "At its best" scenes sit on a light card tinted with the element color;
- * "under strain" scenes turn to night with clouds and rain. Motion stops under prefers-reduced-motion.
+ * Collage plates for placement pages: the element's NASA photograph as the backdrop, cutout stickers of
+ * public domain objects on top (The Met, CC0), the planet as its NASA photograph or a vinyl decal of its
+ * symbol, and the sign (or the house number) as a vinyl decal. "Under strain" plates add clouds, rain and
+ * lightning. Plain SVG and CSS; motion stops under prefers-reduced-motion.
  */
 
 export type SceneKind = 'love' | 'career' | 'money' | 'feelings' | 'actions' | 'growth';
-export type Theme = { body: BodyKey; sign: SignKey; element: Element; color: string; elLight: string; pcLight: string };
+/** What a plate shows: the point (planet, angle or calculated point) and the sign or house it sits in. */
+export type Theme = {
+  slug: string;
+  title: string;
+  point: GlyphName;
+  /** The point's color */
+  pc: string;
+  mark: { sign: SignKey } | { roman: string };
+  element: Element;
+  color: string;
+  elLight: string;
+  pcLight: string;
+};
 
 /** Same stars on server and browser: a small seeded random. */
 function seeded(seed: string) {
@@ -32,6 +42,7 @@ const W = 720;
 const H = 320;
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const GOLD = 'var(--gold)';
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 
 /** A four point sparkle centered on 0,0. */
 const SPARK = (s: number) => `M0 ${-s} C${s * 0.12} ${-s * 0.12} ${s * 0.12} ${-s * 0.12} ${s} 0 C${s * 0.12} ${s * 0.12} ${s * 0.12} ${s * 0.12} 0 ${s} C${-s * 0.12} ${s * 0.12} ${-s * 0.12} ${s * 0.12} ${-s} 0 C${-s * 0.12} ${-s * 0.12} ${-s * 0.12} ${-s * 0.12} 0 ${-s} Z`;
@@ -69,45 +80,6 @@ function Sky({ id, seed, strained }: { id: string; seed: string; strained: boole
             <path d={SPARK(s)} className={v.spark} style={{ animationDelay: `${i * 0.7}s` }} />
           </g>
         ))}
-    </g>
-  );
-}
-
-/** The planet in an astrolabe medallion, its sign in a smaller medallion on an orbit. */
-function Medallion({ id, theme, x, y, r, signAngle = -38, showSign = true }: { id: string; theme: Theme; x: number; y: number; r: number; signAngle?: number; showSign?: boolean }) {
-  const ticks = Array.from({ length: 72 }, (_, i) => {
-    const a = (i * 5 * Math.PI) / 180;
-    const long = i % 6 === 0;
-    const r0 = r + 4;
-    const r2 = r + (long ? 12 : 8);
-    return <line key={i} x1={r1(Math.cos(a) * r0)} y1={r1(Math.sin(a) * r0)} x2={r1(Math.cos(a) * r2)} y2={r1(Math.sin(a) * r2)} />;
-  });
-  const sr = r * 0.42;
-  const orbit = r + 34;
-  const sa = (signAngle * Math.PI) / 180;
-  return (
-    <g transform={`translate(${x} ${y})`}>
-      <circle r={r * 1.9} fill={`url(#${id}-halo)`} className={v.halo} />
-      {showSign && <circle r={orbit} className={v.orbitPath} />}
-      <g className={v.ticks}>{ticks}</g>
-      <circle r={r + 16} className={v.ringThin} />
-      <circle r={r} fill={`url(#${id}-disc)`} className={v.ring} />
-      <circle r={r - 7} className={v.ringThin} />
-      <Glyph3DAt name={theme.body} x={0} y={0} size={r * 1.15} color={theme.pcLight} ground="dark" />
-      {showSign && (
-        <g>
-          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="60s" repeatCount="indefinite" />
-          <g transform={`translate(${r1(Math.cos(sa) * orbit)} ${r1(Math.sin(sa) * orbit)})`}>
-            <g>
-              <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="-360 0 0" dur="60s" repeatCount="indefinite" />
-              <circle r={sr + 9} fill={`url(#${id}-halo2)`} />
-              <circle r={sr} className={v.satDisc} />
-              <circle r={sr - 4} className={v.ringThin} />
-              <GlyphAt name={theme.sign} x={0} y={0} size={sr * 1.15} color={theme.elLight} weight={1.7} />
-            </g>
-          </g>
-        </g>
-      )}
     </g>
   );
 }
@@ -161,7 +133,23 @@ function Label({ x, y, rot, text, anchor = 'start' }: { x: number; y: number; ro
 
 /** The planet: its NASA photograph where we have one, otherwise a vinyl decal of its symbol. */
 function PlanetPiece({ id, theme, x, y, h, rot }: { id: string; theme: Theme; x: number; y: number; h: number; rot: number }) {
-  return theme.body === 'moon' ? <Sticker id={id} name="moon" p={{ x, y, h, rot }} delay={1.2} /> : <Decal id={id} name={theme.body} x={x} y={y} size={h * 0.55} rot={rot} />;
+  const photo = (theme.point === 'moon' ? 'moon' : `planet-${theme.point}`) as StickerName;
+  if (photo in STICKERS) return <Sticker id={id} name={photo} p={{ x, y, h: theme.point === 'saturn' ? h * 0.8 : h, rot }} delay={1.2} />;
+  return <Decal id={id} name={theme.point} x={x} y={y} size={h * 0.55} rot={rot} />;
+}
+
+/** The sign as a vinyl decal, or on house pages the house number in Roman numerals. */
+function Mark({ id, theme, x, y, size, rot }: { id: string; theme: Theme; x: number; y: number; size: number; rot: number }) {
+  if ('sign' in theme.mark) return <Decal id={id} name={theme.mark.sign} x={x} y={y} size={size} rot={rot} />;
+  return (
+    <g className={v.floaty} style={{ animationDelay: '0.6s' }}>
+      <g transform={`translate(${x} ${y}) rotate(${rot})`} filter={`url(#${id}-decal)`}>
+        <text x="0" y={r1(size * 0.3)} textAnchor="middle" className={v.numeral} style={{ fontSize: `${r1(size * (theme.mark.roman.length > 2 ? 0.62 : 0.8))}px` }}>
+          {theme.mark.roman}
+        </text>
+      </g>
+    </g>
+  );
 }
 
 /** The element's NASA photograph, in black and white, tinted with the element color and vignetted. */
@@ -183,7 +171,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
           <PlanetPiece id={id} theme={theme} x={110} y={120} h={150} rot={-10} />
           <Sticker id={id} name="venus" p={{ x: 252, y: 160, h: 262, rot: -4 }} />
           <Sticker id={id} name="psyche" p={{ x: 466, y: 184, w: 250, rot: 5 }} delay={0.8} />
-          <Decal id={id} name={theme.sign} x={620} y={104} size={64} rot={8} />
+          <Mark id={id} theme={theme} x={620} y={104} size={64} rot={8} />
         </g>
       );
     case 'career':
@@ -192,7 +180,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
           <PlanetPiece id={id} theme={theme} x={110} y={150} h={170} rot={6} />
           <Sticker id={id} name="wreath" p={{ x: 370, y: 82, w: 300, rot: -3, tape: 'left' }} />
           <Sticker id={id} name="key" p={{ x: 370, y: 198, w: 330, rot: -10 }} delay={0.7} />
-          <Decal id={id} name={theme.sign} x={620} y={196} size={64} rot={-8} />
+          <Mark id={id} theme={theme} x={620} y={196} size={64} rot={-8} />
         </g>
       );
     case 'money':
@@ -202,7 +190,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
           <Sticker id={id} name="stater" p={{ x: 196, y: 214, h: 124, rot: -12 }} delay={0.5} />
           <Sticker id={id} name="casket" p={{ x: 370, y: 176, h: 200, rot: -2, tape: 'top' }} />
           <Sticker id={id} name="tetradrachm" p={{ x: 548, y: 210, h: 132, rot: 10 }} delay={0.9} />
-          <Decal id={id} name={theme.sign} x={630} y={84} size={58} rot={10} />
+          <Mark id={id} theme={theme} x={630} y={84} size={58} rot={10} />
         </g>
       );
     case 'feelings':
@@ -211,7 +199,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
           <PlanetPiece id={id} theme={theme} x={520} y={98} h={150} rot={-6} />
           <Sticker id={id} name="nymph" p={{ x: 300, y: 196, w: 360, rot: -3 }} />
           <Sticker id={id} name="shell" p={{ x: 600, y: 226, h: 100, rot: 12 }} delay={0.8} />
-          <Decal id={id} name={theme.sign} x={100} y={86} size={60} rot={-8} />
+          <Mark id={id} theme={theme} x={100} y={86} size={60} rot={-8} />
         </g>
       );
     case 'actions':
@@ -221,7 +209,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
           <path d="M392 78 C 460 30, 540 40, 592 96" className={v.doodle} />
           <path d="M582 84 L594 98 L576 100" className={v.doodle} />
           <Sticker id={id} name="horse" p={{ x: 320, y: 168, h: 250, rot: -3 }} />
-          <Decal id={id} name={theme.sign} x={624} y={130} size={70} rot={6} />
+          <Mark id={id} theme={theme} x={624} y={130} size={70} rot={6} />
         </g>
       );
     case 'growth':
@@ -229,7 +217,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
         <g>
           <PlanetPiece id={id} theme={theme} x={124} y={130} h={168} rot={-6} />
           <Sticker id={id} name="peacock" p={{ x: 380, y: 160, h: 262, rot: 3 }} />
-          <Decal id={id} name={theme.sign} x={612} y={118} size={64} rot={6} />
+          <Mark id={id} theme={theme} x={612} y={118} size={64} rot={6} />
         </g>
       );
   }
@@ -239,12 +227,10 @@ const SECTION_LABEL: Record<SceneKind, string> = { love: 'Love', career: 'Career
 
 /** A framed celestial plate for one section, with the article's planet and sign. `strained` turns it to storm. */
 export function Scene({ kind, theme, strained = false, label }: { kind: SceneKind; theme: Theme; strained?: boolean; label: string }) {
-  const id = `sc-${theme.body}-${theme.sign}-${kind}${strained ? '-x' : ''}`;
-  const seed = `${theme.body}-${theme.sign}-${kind}`;
-  const bodyName = theme.body[0].toUpperCase() + theme.body.slice(1);
-  const signName = theme.sign[0].toUpperCase() + theme.sign.slice(1);
+  const id = `sc-${theme.slug}-${kind}${strained ? '-x' : ''}`;
+  const seed = `${theme.slug}-${kind}`;
   return (
-    <figure className={`${v.plate} ${strained ? v.storm : ''}`} style={{ ['--el' as string]: theme.color, ['--pc' as string]: pointColor(theme.body) }} role="img" aria-label={label}>
+    <figure className={`${v.plate} ${strained ? v.storm : ''}`} style={{ ['--el' as string]: theme.color, ['--pc' as string]: theme.pc }} role="img" aria-label={label}>
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <defs>
           <radialGradient id={`${id}-nebA`}>
@@ -405,22 +391,23 @@ export function Scene({ kind, theme, strained = false, label }: { kind: SceneKin
           </g>
         )}
  <rect x="0" y={H - 64} width={W} height="64" fill={`url(#${id}-scrim)`} />
-        <Label x={34} y={H - 28} rot={-2} text={`${bodyName} in ${signName}`} />
+        <Label x={34} y={H - 28} rot={-2} text={theme.title} />
         <Label x={W - 34} y={H - 26} rot={1.5} anchor="end" text={`${strained ? 'Under strain' : 'At its best'} · ${SECTION_LABEL[kind]}`} />
       </svg>
     </figure>
   );
 }
 
-/** The zodiac wheel with the planet gliding round to its sign: the picture for the description. */
-export function OrbitWheel({ theme, signIndex }: { theme: Theme; signIndex: number }) {
+/** The zodiac wheel (or the wheel of houses) with the point gliding round to its place: the picture for the description. */
+export function OrbitWheel({ theme, index, ring = 'signs' }: { theme: Theme; index: number; ring?: 'signs' | 'houses' }) {
+  const signIndex = index;
   const R = 150;
   const C = 180;
   const mid = signIndex * 30 + 15;
   // Aries starts at the left (like a chart wheel), signs run counterclockwise.
   const at = (deg: number, r: number): [number, number] => [C - r * Math.cos((deg * Math.PI) / 180), C + r * Math.sin((deg * Math.PI) / 180)];
   return (
-    <figure className={v.wheel} style={{ ['--el' as string]: theme.color, ['--target' as string]: `${-mid}deg` }} aria-label={`The ${SIGNS[signIndex].name} part of the zodiac`} role="img">
+    <figure className={v.wheel} style={{ ['--el' as string]: theme.color, ['--target' as string]: `${-mid}deg` }} aria-label={ring === 'signs' ? `The ${SIGNS[signIndex].name} part of the zodiac` : `The ${ROMAN[signIndex]} house of the chart`} role="img">
       <svg viewBox="0 0 360 360" aria-hidden="true">
         <circle cx={C} cy={C} r={R + 22} className={v.ring} />
         <circle cx={C} cy={C} r={R - 22} className={v.ring} />
@@ -433,15 +420,21 @@ export function OrbitWheel({ theme, signIndex }: { theme: Theme; signIndex: numb
             <g key={s.key}>
               <line x1={x1} y1={y1} x2={x2} y2={y2} className={v.tick} />
               {here && <path d={sector(C, R - 22, R + 22, i * 30, i * 30 + 30)} className={v.sector} />}
-              <foreignObject x={gx - 11} y={gy - 11} width="22" height="22">
-                <Glyph name={s.key as SignKey} size={22} color={here ? 'var(--marble)' : 'currentColor'} weight={1.8} />
-              </foreignObject>
+              {ring === 'signs' ? (
+                <foreignObject x={gx - 11} y={gy - 11} width="22" height="22">
+                  <Glyph name={s.key as SignKey} size={22} color={here ? 'var(--marble)' : 'currentColor'} weight={1.8} />
+                </foreignObject>
+              ) : (
+                <text x={r1(gx)} y={r1(gy + 5)} textAnchor="middle" className={v.wheelNumeral} style={here ? { fill: 'var(--marble)' } : undefined}>
+                  {ROMAN[i]}
+                </text>
+              )}
             </g>
           );
         })}
         <g className={v.orbit}>
           <foreignObject x={C - R + 22 + 8} y={C - 22} width="44" height="44" className={v.orbitBody}>
-            <Glyph3D name={theme.body} size={44} color={pointColor(theme.body)} />
+            <Glyph3D name={theme.point} size={44} color={theme.pc} />
           </foreignObject>
         </g>
         <circle cx={C} cy={C} r="6" className={v.hub} />

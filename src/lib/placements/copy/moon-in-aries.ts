@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_ARIES: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_ARIES: PlacementCopy = {
+  point: 'moon',
   sign: 'aries',
   essence: 'Feelings that flare fast, clear fast, and push you to act the moment something matters.',
   intro:

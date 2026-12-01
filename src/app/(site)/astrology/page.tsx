@@ -1,53 +1,65 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import { Glyph, type SignKey } from '@/components/Glyph';
 import { Glyph3D } from '@/components/Glyph3D';
-import { BODIES, ELEMENT_COLORS, SIGNS } from '@/lib/astro/constants';
-import { pointColor } from '@/lib/astro/points';
+import { ELEMENT_COLORS, SIGNS } from '@/lib/astro/constants';
 import { PLACEMENT_COPY } from '@/lib/placements/copy';
+import { HOUSES, POINTS, slugFor, titleFor, type PointMeta } from '@/lib/placements/meta';
 import Hero from '../_market/Hero';
 import s from '../tools/hub.module.css';
 import p from './_placement/placement.module.css';
 
-const title = 'Planets in Signs: Astrology Placement Meanings';
-const description = 'What every planet means in every zodiac sign, from Sun in Aries to Pluto in Pisces: love, career, money, strengths and challenges, with famous people and dates.';
+const title = 'Astrology Placements: Planets in Signs and Houses';
+const description = 'What every planet and point means in every sign and house, from Sun in Aries to Lilith in the 12th house, with rising and Midheaven signs: love, career, money, strengths and challenges.';
 
 export const metadata: Metadata = { title: { absolute: `${title} · Astronomads` }, description, alternates: { canonical: '/astrology' }, openGraph: { title, description, url: '/astrology' } };
+
+function List({ items }: { items: { slug: string; label: string; glyph: ReactNode }[] }) {
+  return (
+    <ul className={p.navList}>
+      {items.map((x) => (
+        <li key={x.slug}>
+          {PLACEMENT_COPY[x.slug] ? (
+            <Link href={`/astrology/${x.slug}`}>
+              {x.glyph} {x.label}
+            </Link>
+          ) : (
+            <span>
+              {x.glyph} {x.label}
+              <span className={p.soon}>Soon</span>
+            </span>
+          )}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+const heading = (m: PointMeta) => (m.key === 'asc' ? 'Rising signs' : m.key === 'mc' ? 'Midheaven signs' : m.name);
 
 export default function AstrologyHub() {
   return (
     <>
-      <Hero label="Astrology" title="Planets in signs" lead="What each planet means in each sign of the zodiac, read in depth for love, work, money and growth." />
-      {BODIES.map((b, i) => (
-        <section key={b.key} id={b.key} className={`nm-section ${i % 2 ? 'nm-void' : 'nm-marble'} ${s.group}`}>
+      <Hero label="Astrology" title="Planets in signs and houses" lead="What each planet and point means in each sign of the zodiac and each house of the chart, read in depth for love, work, money and growth." />
+      {POINTS.map((m, i) => (
+        <section key={m.key} id={m.slug} className={`nm-section ${i % 2 ? 'nm-void' : 'nm-marble'} ${s.group}`}>
           <p className="nm-label">
-            {String(i + 1).padStart(2, '0')} · {b.name}
+            {String(i + 1).padStart(2, '0')} · {m.name}
           </p>
           <h2 className="nm-title" style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-            <Glyph3D name={b.key} size={40} color={pointColor(b.key)} ground={i % 2 ? 'dark' : 'light'} /> {b.name} in the signs
+            <Glyph3D name={m.key} size={40} color={m.color} ground={i % 2 ? 'dark' : 'light'} /> {heading(m)}
           </h2>
-          <ul className={p.navList}>
-            {SIGNS.map((sg) => {
-              const slug = `${b.key}-in-${sg.key}`;
-              const inner = (
-                <>
-                  <Glyph name={sg.key as SignKey} size={18} color={ELEMENT_COLORS[sg.element]} weight={1.8} /> {b.name} in {sg.name}
-                </>
-              );
-              return (
-                <li key={slug}>
-                  {PLACEMENT_COPY[slug] ? (
-                    <Link href={`/astrology/${slug}`}>{inner}</Link>
-                  ) : (
-                    <span>
-                      {inner}
-                      <span className={p.soon}>Soon</span>
-                    </span>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+          <h3 className={p.navTitle}>{m.key === 'asc' || m.key === 'mc' ? 'In the signs' : `${m.name} in the signs`}</h3>
+          <List items={SIGNS.map((sg) => ({ slug: slugFor(m.key, { sign: sg.key as SignKey }), label: titleFor(m.key, { sign: sg.key as SignKey }), glyph: <Glyph name={sg.key as SignKey} size={18} color={ELEMENT_COLORS[sg.element]} weight={1.8} /> }))} />
+          {m.houses && (
+            <>
+              <h3 className={p.navTitle} style={{ marginTop: 28 }}>
+                {m.name} in the houses
+              </h3>
+              <List items={HOUSES.map((h) => ({ slug: slugFor(m.key, { house: h.n }), label: titleFor(m.key, { house: h.n }), glyph: <span className={p.navNumeral}>{h.roman}</span> }))} />
+            </>
+          )}
         </section>
       ))}
     </>

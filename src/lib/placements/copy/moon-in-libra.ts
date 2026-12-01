@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_LIBRA: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_LIBRA: PlacementCopy = {
+  point: 'moon',
   sign: 'libra',
   essence: 'A heart that settles in peace, loves in pairs, and wants every person at the table treated fairly.',
   intro:

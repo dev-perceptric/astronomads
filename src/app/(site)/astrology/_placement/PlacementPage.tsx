@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import type { ReactNode } from 'react';
 import { Glyph, type SignKey } from '@/components/Glyph';
 import { Glyph3D } from '@/components/Glyph3D';
 import Stipple from '@/components/Stipple';
-import { BODIES, ELEMENT_COLORS, SIGNS, type BodyKey } from '@/lib/astro/constants';
-import { POINT_INFO } from '@/lib/astro/interpretations';
-import { pointColor } from '@/lib/astro/points';
+import { ELEMENT_COLORS } from '@/lib/astro/constants';
 import { DIGNITY_TEXT, STAY, dignity } from '@/lib/placements/facts';
-import { famousWith } from '@/lib/placements/famous';
+import { famousLilith, famousWith } from '@/lib/placements/famous';
+import { HOUSES, JOYS, POINTS, isBody, movementNote, pointMeta, slugFor, titleFor } from '@/lib/placements/meta';
 import FACES from '@/data/faces.json';
 import { PLACEMENT_COPY } from '@/lib/placements/copy';
 import type { SideCopy } from '@/lib/placements/types';
@@ -23,7 +23,7 @@ import { LineIcon, OrbitWheel, Scene, type SceneKind } from './Scenes';
 import v from './scenes.module.css';
 
 /*
- * One page per placement ("Moon in Scorpio"), each in its own plain folder (astrology/moon-in-scorpio),
+ * One page per placement ("Moon in Scorpio", "Leo Rising", "Venus in the 7th House"), each in its own plain folder (astrology/moon-in-scorpio),
  * written as a blog article laid out like a tarot card meaning page: keywords, description, the placement at
  * its best and under strain (each with love, career, money, feelings and actions), a cheat sheet and quick navigation.
  */
@@ -34,16 +34,26 @@ const UPDATED = '1 December 2026';
 function parts(slug: string) {
   const copy = PLACEMENT_COPY[slug];
   if (!copy) return null;
-  const body = BODIES.find((b) => b.key === copy.body)!;
-  const sign = SIGN_FACTS.find((f) => f.key === copy.sign)!;
-  return { copy, body, sign, title: `${body.name} in ${sign.name}` };
+  const point = pointMeta(copy.point);
+  const sign = copy.sign ? SIGN_FACTS.find((f) => f.key === copy.sign)! : null;
+  const house = copy.house ? HOUSES[copy.house - 1] : null;
+  // Pictures take the sign's element; a house takes the element of its natural sign (Aries for the 1st).
+  const tone = sign ?? SIGN_FACTS[house!.sign];
+  const where = house ? { house: house.n } : { sign: sign!.key as SignKey };
+  return { copy, point, sign, house, tone, title: titleFor(copy.point, where) };
 }
+
+const KIND_TEXT = {
+  angular: 'Angular houses (the 1st, 4th, 7th and 10th) give the planets in them extra strength and a public face.',
+  succedent: 'Succedent houses (the 2nd, 5th, 8th and 11th) build on and keep what the angular houses start.',
+  cadent: 'Cadent houses (the 3rd, 6th, 9th and 12th) are houses of learning, sorting and getting ready.',
+};
 
 export function placementMetadata(slug: string): Metadata {
   const p = parts(slug);
   if (!p) return {};
   const title = `${p.title} Meaning: Love, Career, Strengths and Challenges`;
-  const description = `${p.title}: ${p.copy.essence} What it means at its best and under strain, in love, work and money, with famous people.`;
+  const description = `${p.title}: ${p.copy.essence} What it means at its best and under strain, in love, work and money.`;
   return {
     title: { absolute: `${title} · Astronomads` },
     description,
@@ -107,20 +117,59 @@ function Side({ id, label, title, side, theme, strained = false }: { id: string;
 export default function PlacementPage({ slug }: { slug: string }) {
   const p = parts(slug);
   if (!p) notFound();
-  const { copy, body, sign, title } = p;
-  const color = ELEMENT_COLORS[sign.element];
-  const dig = dignity(body.key, sign.index);
-  const famous = famousWith(body.key, sign.index);
+  const { copy, point, sign, house, tone, title } = p;
+  const color = ELEMENT_COLORS[tone.element];
+  const body = isBody(point.key) ? point.key : null;
+  const dig = body && sign ? dignity(body, sign.index) : null;
+  const famous = sign && body ? famousWith(body, sign.index) : sign && point.key === 'lilith' ? famousLilith(sign.index) : [];
   const site = process.env.SITE_URL || 'https://astronomads.com';
   // Lighter versions of the element and planet colors, so they glow on the night plates.
   const theme: Theme = {
-    body: body.key,
-    sign: sign.key as SignKey,
-    element: sign.element,
+    slug,
+    title,
+    point: point.key,
+    pc: point.color,
+    mark: sign ? { sign: sign.key as SignKey } : { roman: house!.roman },
+    element: tone.element,
     color,
     elLight: `color-mix(in oklch, ${color}, white 38%)`,
-    pcLight: `color-mix(in oklch, ${pointColor(body.key)}, white 12%)`,
+    pcLight: `color-mix(in oklch, ${point.color}, white 12%)`,
   };
+  const ruler = (f: typeof tone) => `${f.ruler}${f.modernRuler ? `, ${f.modernRuler}` : ''}`;
+  const facts: [string, ReactNode][] = house
+    ? [
+        [body ? 'Planet' : 'Point', point.name],
+        ['House', `${house.ord} house`],
+        ['Life area', cap(house.area)],
+        ['House type', cap(house.kind)],
+        ['Natural sign', tone.name],
+        ['Natural ruler', ruler(tone)],
+      ]
+    : [
+        [body ? 'Planet' : 'Point', point.name],
+        ['Sign', sign!.name],
+        [
+          'Element',
+          <>
+            <span className={z.dot} style={{ background: color }} /> {cap(sign!.element)}
+          </>,
+        ],
+        ['Mode', cap(sign!.mode)],
+        [point.key === 'asc' ? 'Chart ruler' : point.key === 'mc' ? 'Career ruler' : 'Sign ruler', ruler(sign!)],
+        dig
+          ? ['Dignity', cap(dig)]
+          : point.key === 'asc'
+            ? ['Descendant', SIGN_FACTS.find((f) => f.key === sign!.opposite)!.name]
+            : point.key === 'mc'
+              ? ['IC', SIGN_FACTS.find((f) => f.key === sign!.opposite)!.name]
+              : ['Moves', point.key === 'lilith' ? 'About 9 months a sign' : 'Round the zodiac daily'],
+      ];
+  const note = house
+    ? `${title}: houses come from your birth time and place, and show where in life a planet does its work. ${KIND_TEXT[house.kind]}${body && JOYS[body] === house.n ? ` The ${house.ord} house is the ${point.name}’s joy, where tradition says it is happiest.` : ''}`
+    : dig && body
+      ? `${title}: ${DIGNITY_TEXT[dig]} The ${point.name} stays in each sign for ${STAY[body]}.`
+      : `${movementNote(point.key)}${point.key === 'asc' ? ` ${sign!.ruler}, the ruler of ${sign!.name}, becomes your chart ruler.` : point.key === 'mc' ? ` ${sign!.ruler}, the ruler of ${sign!.name}, colors the path your career takes.` : ''}`;
+  const sameWhere = house ? POINTS.filter((x) => x.houses) : POINTS;
   const toc = [
     { id: 'keywords', title: `${title} keywords` },
     { id: 'description', title: `${title} description` },
@@ -170,49 +219,32 @@ export default function PlacementPage({ slug }: { slug: string }) {
           <div className={s.heroGrid}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
               <p className="nm-label" style={{ margin: 0 }}>
-                {body.name} · {sign.name} · {cap(sign.element)} · {cap(sign.mode)}
+                {house ? `${point.name} · ${house.ord} house · ${cap(house.kind)}` : `${point.name} · ${sign!.name} · ${cap(sign!.element)} · ${cap(sign!.mode)}`}
               </p>
               <h1 className={`${s.title} fade-up`}>{title} meaning</h1>
               <p className={s.essence}>{copy.essence}</p>
               <p className={s.byline}>By Astronomads · Updated {UPDATED}</p>
             </div>
             <div className={s.heroArt} aria-hidden="true">
-              <Constellation sign={sign.key as SignKey} color={color} name={sign.name} />
+              {sign ? (
+                <Constellation sign={sign.key as SignKey} color={color} name={sign.name} />
+              ) : (
+                <span className={s.heroNumeral} style={{ ['--el' as string]: color }}>
+                  {house!.roman}
+                </span>
+              )}
               <span className={s.heroBody}>
-                <Glyph3D name={body.key} size={96} color={pointColor(body.key)} ground="dark" />
+                <Glyph3D name={point.key} size={96} color={point.color} ground="dark" />
               </span>
             </div>
           </div>
           <dl className={z.facts}>
-            <div>
-              <dt>Planet</dt>
-              <dd>{body.name}</dd>
-            </div>
-            <div>
-              <dt>Sign</dt>
-              <dd>{sign.name}</dd>
-            </div>
-            <div>
-              <dt>Element</dt>
-              <dd>
-                <span className={z.dot} style={{ background: color }} /> {cap(sign.element)}
-              </dd>
-            </div>
-            <div>
-              <dt>Mode</dt>
-              <dd>{cap(sign.mode)}</dd>
-            </div>
-            <div>
-              <dt>Sign ruler</dt>
-              <dd>
-                {sign.ruler}
-                {sign.modernRuler ? `, ${sign.modernRuler}` : ''}
-              </dd>
-            </div>
-            <div>
-              <dt>Dignity</dt>
-              <dd>{cap(dig)}</dd>
-            </div>
+            {facts.map(([dt, dd]) => (
+              <div key={dt}>
+                <dt>{dt}</dt>
+                <dd>{dd}</dd>
+              </div>
+            ))}
           </dl>
         </div>
       </section>
@@ -232,16 +264,20 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <div className={s.deck} style={{ ['--el' as string]: color }}>
               {(['best', 'strained'] as const).map((side) => (
                 <figure key={side} className={`${s.tarot} ${side === 'strained' ? s.reversed : ''}`} data-reveal>
-                  <span className={s.tarotPhoto} style={{ backgroundImage: `url(/plates/${sign.element}.webp)` }} aria-hidden="true" />
+                  <span className={s.tarotPhoto} style={{ backgroundImage: `url(/plates/${tone.element}.webp)` }} aria-hidden="true" />
                   <span className={s.tarotTint} aria-hidden="true" />
                   <span className={s.tarotSheen} aria-hidden="true" />
                   <span className={s.tarotTape} aria-hidden="true" />
                   <span className={s.tarotInner}>
                     <span className={s.tarotLabel}>{side === 'best' ? 'At its best' : 'Under strain'}</span>
                     <span className={s.tarotSigil} aria-hidden="true">
-                      <Glyph3D name={body.key} size={46} color={pointColor(body.key)} ground="dark" />
+                      <Glyph3D name={point.key} size={46} color={point.color} ground="dark" />
                       <span className={s.tarotDot} />
-                      <Glyph name={sign.key as SignKey} size={42} color={`color-mix(in oklch, ${color}, white 45%)`} weight={1.6} />
+                      {sign ? (
+                        <Glyph name={sign.key as SignKey} size={42} color={`color-mix(in oklch, ${color}, white 45%)`} weight={1.6} />
+                      ) : (
+                        <span className={s.tarotNumeral}>{house!.roman}</span>
+                      )}
                     </span>
                     <ul className={s.tarotWords}>
                       {copy.keywords[side].map((k, i) => (
@@ -257,15 +293,13 @@ export default function PlacementPage({ slug }: { slug: string }) {
                 </figure>
               ))}
             </div>
-            <p className={s.dignity}>
-              {body.name} in {sign.name}: {DIGNITY_TEXT[dig]} The {body.name} stays in each sign for {STAY[body.key]}.
-            </p>
+            <p className={s.dignity}>{note}</p>
 
             <h2 id="description" className={z.sectionTitle}>
               {title} description
             </h2>
             <div data-reveal className={v.reveal}>
-              <OrbitWheel theme={theme} signIndex={sign.index} />
+              <OrbitWheel theme={theme} index={sign ? sign.index : house!.n - 1} ring={sign ? 'signs' : 'houses'} />
             </div>
             {copy.description.map((x, i) => (
               <p key={i} className={`${z.para} ${v.reveal}`} data-reveal>
@@ -279,7 +313,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <Side id="best" label={`${title}`} title={title} side={copy.best} theme={theme} />
 
             <blockquote className={`${z.quote} ${v.reveal}`} data-reveal>
-              <Glyph name={sign.key as SignKey} size={26} color={color} weight={1.8} />
+              {sign ? <Glyph name={sign.key as SignKey} size={26} color={color} weight={1.8} /> : <Glyph3D name={point.key} size={26} color={point.color} />}
               <p>{copy.quote}</p>
             </blockquote>
 
@@ -287,7 +321,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
               <p className="nm-label">Go deeper</p>
               <p className={s.promoTitle}>Your whole chart, in one long read</p>
               <p className={s.promoText}>
-                The {PRODUCTS.portrait.name} explains every planet, point and aspect in your own chart, {body.name} included.
+                The {PRODUCTS.portrait.name} explains every planet, point and aspect in your own chart, {point.name === 'Part of Fortune' ? 'the Part of Fortune' : `your ${point.name}`} included.
               </p>
               <div className={s.promoRow}>
                 <Link href="/reports/portrait" className="nm-btn nm-btn-primary">
@@ -320,19 +354,19 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <div className={`${s.sheet} ${v.card} ${v.reveal}`} data-reveal>
               <div className={s.sheetArt}>
                 <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
-                  <Glyph3D name={body.key} size={56} color={pointColor(body.key)} ground="dark" />
-                  <Glyph name={sign.key as SignKey} size={56} color={color} weight={1.6} />
+                  <Glyph3D name={point.key} size={56} color={point.color} ground="dark" />
+                  {sign ? <Glyph name={sign.key as SignKey} size={56} color={color} weight={1.6} /> : <span className={s.sheetNumeral}>{house!.roman}</span>}
                 </div>
                 <span className={s.sheetName}>{title}</span>
               </div>
               <dl>
                 <div>
-                  <dt>{body.name} rules</dt>
-                  <dd>{POINT_INFO[body.key].role}</dd>
+                  <dt>{point.name} stands for</dt>
+                  <dd>{cap(point.role)}</dd>
                 </div>
                 <div>
-                  <dt>{sign.name} style</dt>
-                  <dd>{sign.keywords.slice(0, 3).join(', ')}</dd>
+                  <dt>{sign ? `${sign.name} style` : `${house!.ord} house rules`}</dt>
+                  <dd>{sign ? sign.keywords.slice(0, 3).join(', ') : cap(house!.area)}</dd>
                 </div>
                 <div>
                   <dt>At its best</dt>
@@ -351,14 +385,12 @@ export default function PlacementPage({ slug }: { slug: string }) {
                   <dd>{copy.best.lines.career}</dd>
                 </div>
                 <div>
-                  <dt>Dignity</dt>
-                  <dd>{cap(dig)}</dd>
+                  <dt>{dig ? 'Dignity' : house ? 'House type' : 'Ruler'}</dt>
+                  <dd>{dig ? cap(dig) : house ? cap(house.kind) : ruler(sign!)}</dd>
                 </div>
                 <div>
-                  <dt>Element, mode</dt>
-                  <dd>
-                    {cap(sign.element)}, {sign.mode}
-                  </dd>
+                  <dt>{house ? 'Natural sign' : 'Element, mode'}</dt>
+                  <dd>{house ? tone.name : `${cap(sign!.element)}, ${sign!.mode}`}</dd>
                 </div>
               </dl>
             </div>
@@ -400,7 +432,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
                     </a>
                     <span className={z.personMeta}>{x.occupation}</span>
                     <span className={z.personMeta}>
-                      Born {new Date(`${x.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} · {body.name} about {Math.floor(x.lon % 30)}° {sign.name}
+                      Born {new Date(`${x.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} · {point.name} about {Math.floor(x.lon % 30)}° {sign!.name}
                     </span>
                     {face && (
                       <a href={face.source} target="_blank" rel="noreferrer" className={s.photoCredit}>
@@ -413,7 +445,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             })}
           </ol>
           <p className={z.credit}>
-            Famous people from Pantheon by Datawheel (CC BY-SA 4.0), positions by Astronomads. Portraits from Wikimedia Commons under the licenses shown, cropped and turned black and white. Only people whose {body.name} stayed in {sign.name} for their whole birth day are listed, since most birth times are unknown.
+            Famous people from Pantheon by Datawheel (CC BY-SA 4.0), positions by Astronomads. Portraits from Wikimedia Commons under the licenses shown, cropped to a square. Only people whose {point.name} stayed in {sign!.name} for their whole birth day are listed, since most birth times are unknown.
           </p>
         </section>
       )}
@@ -435,12 +467,25 @@ export default function PlacementPage({ slug }: { slug: string }) {
       <section className={`nm-section nm-void ${z.all}`}>
         <div className={s.nav}>
           <div>
-            <h2 className={s.navTitle}>{body.name} in every sign</h2>
-            <PlacementList items={SIGNS.map((sg) => ({ body: body.key, sign: sg.key as SignKey }))} current={slug} label={(x) => `${body.name} in ${SIGN_FACTS.find((f) => f.key === x.sign)!.name}`} glyph={(x) => <Glyph name={x.sign} size={18} color={ELEMENT_COLORS[SIGN_FACTS.find((f) => f.key === x.sign)!.element]} weight={1.8} />} />
+            <h2 className={s.navTitle}>{house ? `${point.name} in every house` : point.key === 'asc' ? 'Every rising sign' : point.key === 'mc' ? 'Every Midheaven sign' : `${point.name} in every sign`}</h2>
+            <PlacementList
+              current={slug}
+              items={
+                house
+                  ? HOUSES.map((h) => ({ slug: slugFor(point.key, { house: h.n }), label: titleFor(point.key, { house: h.n }), glyph: <span className={s.navNumeral}>{h.roman}</span> }))
+                  : SIGN_FACTS.map((f) => ({ slug: slugFor(point.key, { sign: f.key as SignKey }), label: titleFor(point.key, { sign: f.key as SignKey }), glyph: <Glyph name={f.key as SignKey} size={18} color={ELEMENT_COLORS[f.element]} weight={1.8} /> }))
+              }
+            />
           </div>
           <div>
-            <h2 className={s.navTitle}>Every planet in {sign.name}</h2>
-            <PlacementList items={BODIES.map((b) => ({ body: b.key, sign: sign.key as SignKey }))} current={slug} label={(x) => `${BODIES.find((b) => b.key === x.body)!.name} in ${sign.name}`} glyph={(x) => <Glyph3D name={x.body} size={18} color={pointColor(x.body)} ground="dark" />} />
+            <h2 className={s.navTitle}>{house ? `Every planet and point in the ${house.ord} house` : `Every planet and point in ${sign!.name}`}</h2>
+            <PlacementList
+              current={slug}
+              items={sameWhere.map((x) => {
+                const w = house ? { house: house.n } : { sign: sign!.key as SignKey };
+                return { slug: slugFor(x.key, w), label: titleFor(x.key, w), glyph: <Glyph3D name={x.key} size={18} color={x.color} ground="dark" /> };
+              })}
+            />
           </div>
         </div>
       </section>
@@ -474,26 +519,25 @@ export default function PlacementPage({ slug }: { slug: string }) {
   );
 }
 
-type Item = { body: BodyKey; sign: SignKey };
-function PlacementList({ items, current, label, glyph }: { items: Item[]; current: string; label: (x: Item) => string; glyph: (x: Item) => React.ReactNode }) {
+type Item = { slug: string; label: string; glyph: ReactNode };
+function PlacementList({ items, current }: { items: Item[]; current: string }) {
   return (
     <ul className={s.navList}>
       {items.map((x) => {
-        const slug = `${x.body}-in-${x.sign}`;
-        const written = Boolean(PLACEMENT_COPY[slug]);
+        const written = Boolean(PLACEMENT_COPY[x.slug]);
         return (
-          <li key={slug}>
-            {slug === current ? (
+          <li key={x.slug}>
+            {x.slug === current ? (
               <span aria-current="page">
-                {glyph(x)} {label(x)}
+                {x.glyph} {x.label}
               </span>
             ) : written ? (
-              <Link href={`/astrology/${slug}`}>
-                {glyph(x)} {label(x)}
+              <Link href={`/astrology/${x.slug}`}>
+                {x.glyph} {x.label}
               </Link>
             ) : (
               <span>
-                {glyph(x)} {label(x)}
+                {x.glyph} {x.label}
                 <span className={s.soon}>Soon</span>
               </span>
             )}

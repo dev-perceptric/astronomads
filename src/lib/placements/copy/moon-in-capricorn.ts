@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_CAPRICORN: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_CAPRICORN: PlacementCopy = {
+  point: 'moon',
   sign: 'capricorn',
   essence: 'A steady, self reliant heart that shows love through effort and grows warmer with every year.',
   intro:

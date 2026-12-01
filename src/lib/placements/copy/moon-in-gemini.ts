@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_GEMINI: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_GEMINI: PlacementCopy = {
+  point: 'moon',
   sign: 'gemini',
   essence: 'Feelings that move through words, a mind that comforts the heart, and a curiosity that keeps every bond lively.',
   intro:

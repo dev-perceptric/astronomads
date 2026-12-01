@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_SAGITTARIUS: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_SAGITTARIUS: PlacementCopy = {
+  point: 'moon',
   sign: 'sagittarius',
   essence: 'A restless, hopeful heart that heals on the open road and keeps looking for the bright side.',
   intro:

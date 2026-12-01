@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_LEO: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_LEO: PlacementCopy = {
+  point: 'moon',
   sign: 'leo',
   essence: 'A warm, proud heart that lights up a room and loves with loyalty and big gestures.',
   intro:

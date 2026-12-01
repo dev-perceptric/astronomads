@@ -1,7 +1,7 @@
 import type { PlacementCopy } from '../types';
 
-export const MOON_VIRGO: PlacementCopy = {
-  body: 'moon',
+export const MOON_IN_VIRGO: PlacementCopy = {
+  point: 'moon',
   sign: 'virgo',
   essence: 'A careful, caring heart that finds calm in order and shows love through useful help.',
   intro:

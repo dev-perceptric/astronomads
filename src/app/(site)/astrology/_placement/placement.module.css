@@ -82,7 +82,7 @@
 .face > .faceText { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
 .face :global(a) { overflow-wrap: anywhere; }
 .portrait { grid-row: span 1; width: 88px; height: 88px; padding: 4px; background: var(--marble); box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--rule); transform: rotate(var(--tilt, 0deg)); transition: transform 0.3s ease; display: block; }
-.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.05); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .face:hover .portrait { transform: rotate(0deg) scale(1.06); }
 .initials { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--void); color: var(--marble); font-family: var(--display); font-size: 30px; }
 .photoCredit { font-size: 11px; color: var(--faint-foreground); text-decoration: none; margin-top: 2px; }
@@ -127,3 +127,10 @@
   .tarot, .tarot:hover, .reversed:hover { transition: none; transform: none; }
   .tarotPhoto, .tarotSheen { animation: none !important; }
 }
+
+/* House pages: the house number in Roman numerals where sign pages show the sign */
+.heroNumeral { display: grid; place-items: center; aspect-ratio: 1; width: 100%; font-family: var(--display); font-size: clamp(140px, 30vw, 300px); line-height: 1; color: transparent; -webkit-text-stroke: 1.5px color-mix(in oklch, var(--el), white 30%); text-shadow: 0 0 60px color-mix(in oklch, var(--el) 40%, transparent); opacity: 0.85; }
+.tarotNumeral, .sheetNumeral { font-family: var(--display); font-weight: 600; line-height: 1; color: color-mix(in oklch, var(--el), white 45%); }
+.tarotNumeral { font-size: 34px; min-width: 42px; text-align: center; }
+.sheetNumeral { font-size: 48px; color: var(--el, currentColor); }
+.navNumeral { font-family: var(--display); font-weight: 600; font-size: 15px; min-width: 26px; text-align: center; padding: 0 !important; }
