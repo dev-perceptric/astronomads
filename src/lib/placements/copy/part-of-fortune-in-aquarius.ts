@@ -11,9 +11,9 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
     strained: ['aloofness', 'rebellion for its own sake', 'detachment', 'loneliness in a crowd', 'stubborn opinions', 'restless change', 'ignoring the body', 'giving away too much'],
   },
   description: [
-    "The Part of Fortune is drawn from three places in your chart. For a day birth, it sits as far from your Ascendant as your Moon sits from your Sun. For a night birth, the measure runs from the Moon to the Sun instead. Old Greek astrologers watched this point for health, wealth and the turns of fortune. Today it is widely read as a sign of where life flows with ease and the body feels well.",
+    "Three places in your chart combine to make the Part of Fortune. For a day birth, it sits as far from your Ascendant as your Moon sits from your Sun. For a night birth, the measure runs from the Moon to the Sun instead. Old Greek astrologers watched this point for health, wealth and the turns of fortune. Today it is widely read as a sign of where life flows with ease and the body feels well.",
     "Aquarius is the eleventh sign, a fixed air sign. Its traditional ruler is Saturn, and modern astrologers add Uranus. It falls in the depth of winter, when people gather indoors and share ideas to get through the cold. Aquarius is the sign of friendship, groups, hopes, causes, invention and the future. It values freedom, fairness and the right to be different.",
-    "With your fortune here, ease flows through networks and fresh thinking. Luck tends to come through your community and through ideas ahead of their time. Saturn, the classic ruler, shows how structure helps your luck, and Uranus can point to sudden breaks and surprising turns. Checking both in your chart gives a fuller picture of how this placement works for you.",
+    "Placed in Aquarius, fortune flows through networks and fresh thinking. Luck tends to come through your community and through ideas ahead of their time. Saturn, the classic ruler, shows how structure helps your luck, and Uranus can point to sudden breaks and surprising turns. Checking both in your chart gives a fuller picture of how this placement works for you.",
   ],
   quote: 'Your luck shows up with your friends, usually carrying a strange new idea.',
   best: {
@@ -33,11 +33,11 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
       "Shared values matter a lot. A shared cause, like volunteering at a food bank or building a greener home, can bind you to a partner for years. Working toward something bigger than yourselves makes love feel lucky and meaningful.",
     ],
     career: [
-      "Your work luck favors invention and teamwork. Technology, science, engineering, social work, nonprofit work, research, design and anything tied to the future can suit you. You often do best in teams where everyone's ideas count and rank matters less than results.",
+      "Invention and teamwork are where your career finds its luck. Technology, science, engineering, social work, nonprofit work, research, design and anything tied to the future can suit you. You often do best in teams where everyone's ideas count and rank matters less than results.",
       "Networking is a natural strength, even if you think of it as just hanging out. Jobs often find you through friends or online communities. Staying active in your field's groups and forums can bring a steady stream of luck and the occasional big surprise.",
     ],
     money: [
-      "Money tends to come through networks and new ideas. A side project that catches on online can turn into real income. You may find that the more people you help, the more money finds its way back to you through referrals and goodwill.",
+      "Networks and new ideas are where your money comes from. A side project that catches on online can turn into real income. You may find that the more people you help, the more money finds its way back to you through referrals and goodwill.",
       "You also like to use money to support what you believe in. Giving to causes, or backing a friend's new business, can feel just as rewarding as saving. Your fortune grows when your money matches your values.",
     ],
     feelings: [
@@ -51,7 +51,7 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      "When this placement is under strain, the need for freedom can turn into distance. You may keep people at arm's length, or live so much in your head that you forget your body. Since the Part of Fortune is tied to the body, that detachment can drain your wellbeing without you noticing.",
+      "The need for freedom can harden into distance when life gets tense. You may keep people at arm's length, or live so much in your head that you forget your body. Since the Part of Fortune is tied to the body, that detachment can drain your wellbeing without you noticing.",
       "Rebellion for its own sake can creep in too. You may resist rules just because they are rules, or push away help to prove your independence. You might feel lonely even in a crowd, surrounded by people and still unseen.",
     ],
     lines: {
@@ -60,15 +60,15 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
       money: 'Chasing the next big idea or giving too freely to every cause.',
     },
     love: [
-      "In love, strain can make you aloof. You may pull away when things get emotional, or treat your partner more like a friend than a lover. Partners may feel you are always halfway out the door. You might answer a tearful talk with a list of fixes, when what your partner wanted was a hug.",
+      "A stressed Aquarius fortune can turn aloof in love. You may pull away when things get emotional, or treat your partner more like a friend than a lover. Partners may feel you are always halfway out the door. You might answer a tearful talk with a list of fixes, when what your partner wanted was a hug.",
       "Let yourself feel, even when it is messy. Share one honest feeling a day with your partner. Your luck in love returns when closeness and freedom can live side by side.",
     ],
     career: [
-      "At work, a stressed Aquarius fortune may clash with authority. You may resist every rule or jump from job to job looking for a place that truly fits. Brilliant ideas can go nowhere when you refuse to work within any system.",
+      "Bosses and rules can become your sparring partners. You may resist every rule or jump from job to job looking for a place that truly fits. Brilliant ideas can go nowhere when you refuse to work within any system.",
       "Pick your battles. Some rules protect good work. Find allies who share your vision and change things from the inside. Your fortune grows when your fresh ideas meet patience and teamwork.",
     ],
     money: [
-      "Money strain often comes from chasing the next big thing. You may sink money into an untested idea or a friend's venture without checking the numbers. Or you may give so much to causes that your own needs go unmet.",
+      "The next big thing can drain your wallet. You may sink money into an untested idea or a friend's venture without checking the numbers. Or you may give so much to causes that your own needs go unmet.",
       "Set aside money for your own security first, then give. Research any new idea before you invest. Your luck works best when your vision has a budget behind it.",
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
       "Come back to your body. Take a walk, or cook a real meal and eat it slowly. Then reach out to one friend. Simple, physical comfort reconnects you to the wellbeing your Part of Fortune is all about.",
     ],
     actions: [
-      "Under strain, you may act just to be different. You say the shocking thing at dinner, or drop a plan at the last minute because it felt too ordinary.",
+      "Sometimes the urge to be different starts making your choices for you. You say the shocking thing at dinner, or drop a plan at the last minute because it felt too ordinary.",
       "Ask whether your choice serves your real goals or just your need to stand out. Your luck returns when your originality has a purpose. Your quirks are a gift when they solve a problem, and a burden when they only start fights.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
     "Find your people and show up for them. Join a club or an online community that shares your interests. Your fortune grows through these networks, so tend them like a garden. Show up even on weeks you feel like skipping, because steady presence builds the trust that luck rides on.",
     "Look at both rulers of Aquarius. Saturn's house shows where structure supports your luck, and the house of Uranus can point to sudden breakthroughs. Planets touching either one add more detail about how your fortune moves.",
     "Take care of your body on purpose. Regular sleep and daily movement keep you grounded. Since this point is tied to the body, physical care is one of the fastest ways to feel lucky.",
-    "Finally, let people in. Share your feelings as well as your ideas. Your fortune is at its strongest when your big heart for humanity also makes room for the people closest to you.",
+    "Most of all, let people in. Share your feelings as well as your ideas. Your fortune is at its strongest when your big heart for humanity also makes room for the people closest to you.",
   ],
   faq: [
     {

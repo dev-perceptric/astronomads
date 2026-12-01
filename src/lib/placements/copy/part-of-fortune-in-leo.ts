@@ -11,7 +11,7 @@ export const PART_OF_FORTUNE_IN_LEO: PlacementCopy = {
     strained: ['craving attention', 'wounded pride', 'drama', 'showing off', 'overspending to impress', 'sulking', 'touchiness', 'needing applause'],
   },
   description: [
-    "The Part of Fortune is one of the oldest points in astrology. The recipe is short. For people born in daylight, take the Ascendant, add the Moon and subtract the Sun. For people born at night, the two lights trade places in the sum. In old texts the point stood for the body and the goods of life, and it was read almost like a second rising sign. Many modern astrologers see it as a pointer to happiness that comes without strain.",
+    "Few points in astrology are older than the Part of Fortune. The recipe is short. For people born in daylight, take the Ascendant, add the Moon and subtract the Sun. For people born at night, the two lights trade places in the sum. In old texts the point stood for the body and the goods of life, and it was read almost like a second rising sign. Many modern astrologers see it as a pointer to happiness that comes without strain.",
     "Leo is the fifth sign, a fixed fire sign ruled by the Sun. It holds the height of summer, when the heat is steady and the light lasts late into the evening. Leo is the sign of the heart, of play, romance, children and creative pride. It wants to shine, and it wants the people it loves to shine with it.",
     "Here your fortune is tied to self expression. Luck tends to arrive when you create, perform, lead with warmth or simply let your real personality show. The Sun plays a double role: it is part of the formula for the point and also the ruler of Leo. The sign and house of your Sun show where your light, and so your luck, wants to go.",
   ],
@@ -46,12 +46,12 @@ export const PART_OF_FORTUNE_IN_LEO: PlacementCopy = {
     ],
     actions: [
       "You act with flair and confidence. When you walk into a room, people notice, and you use that attention to lift others. You make the toast at the wedding, or rally the team on a hard day when everyone else is drooping.",
-      "You are also loyal in deeds. You show up to a friend's first art show and tell everyone you know about it. Your support makes people feel like stars, and that kind of loyalty tends to come back to you when you need it.",
+      "Loyalty shows in your deeds. You show up to a friend's first art show and tell everyone you know about it. Your support makes people feel like stars, and that kind of loyalty tends to come back to you when you need it.",
     ],
   },
   strained: {
     overview: [
-      "When this placement is starved, the need to be seen can turn into a hunger. You may chase praise, check your phone for likes or feel crushed when no one notices your new haircut. Luck feels far away when it depends on applause.",
+      "A starved Leo fortune turns the wish to be seen into a hunger. You may chase praise, check your phone for likes or feel crushed when no one notices your new haircut. Luck feels far away when it depends on applause.",
       "Pride can also get in the way. You might turn away help to save face, or hold a grudge for months after being slighted. The fire that warms people can start to burn them, and the circle that once fed your luck grows smaller.",
     ],
     lines: {
@@ -64,7 +64,7 @@ export const PART_OF_FORTUNE_IN_LEO: PlacementCopy = {
       "Tell your partner plainly what makes you feel loved. Then return the favor by celebrating them. Romance gets lucky again when both people feel like the star of the show.",
     ],
     career: [
-      "At work, a stressed Leo fortune can grow touchy. A comment on your project might feel like an attack on you as a person. You may also crave a leading role so much that you overlook the steady work that would build your name over time.",
+      "Touchiness is the workplace risk for a stressed Leo fortune. A comment on your project might feel like an attack on you as a person. You may also crave a leading role so much that you overlook the steady work that would build your name over time.",
       "Separate your worth from any one piece of work. Ask for feedback early, when changes are easy. Your fortune grows when you can take a note gracefully and still shine. A mentor who believes in you can soften the sting of hard feedback and help you hear the useful part.",
     ],
     money: [
@@ -76,7 +76,7 @@ export const PART_OF_FORTUNE_IN_LEO: PlacementCopy = {
       "Sing loud in the car, or dance in the kitchen with the blinds down. Creating without an audience reminds you that your light belongs to you, with or without a crowd.",
     ],
     actions: [
-      "Under strain, you may act for show. You take on a big project to impress, then lose interest when the praise fades. Or you may sulk instead of saying you feel left out.",
+      "Some days the show matters more than the deed. You take on a big project to impress, then lose interest when the praise fades. Or you may sulk instead of saying you feel left out.",
       "Ask yourself who you are doing it for. If the answer is you, keep going. If it is for applause, find a smaller, truer version of the goal that you would enjoy even in an empty room.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_LEO: PlacementCopy = {
     "Play on purpose. Joy is upkeep for you, as needed as sleep or water. Put fun on your calendar the way you would a meeting. A weekly class or a game night with friends keeps your heart warm and your luck flowing.",
     "Your Sun matters here more than usual. As the ruler of Leo, the Sun's sign and house point to where your light wants to shine, and its aspects show what helps or blocks it. Spending time in the life area of your Sun's house often brings a surge of good fortune.",
     "Give praise as freely as you hope to receive it. Thank the barista by name, or tell a friend exactly what you admire about her. Generous attention grows your circle and your luck.",
-    "Finally, make something that lasts. A garden, a book of photos, a mural, a song: creative work carries your fortune into the world long after the party ends.",
+    "Make something that lasts. A garden, a book of photos, a mural, a song: creative work carries your fortune into the world long after the party ends.",
   ],
   faq: [
     {

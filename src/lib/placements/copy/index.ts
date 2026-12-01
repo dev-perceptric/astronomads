@@ -265,7 +265,9 @@ import { PART_OF_FORTUNE_IN_1ST_HOUSE } from './part-of-fortune-in-1st-house';
 import { PART_OF_FORTUNE_IN_2ND_HOUSE } from './part-of-fortune-in-2nd-house';
 import { PART_OF_FORTUNE_IN_3RD_HOUSE } from './part-of-fortune-in-3rd-house';
 import { PART_OF_FORTUNE_IN_4TH_HOUSE } from './part-of-fortune-in-4th-house';
+import { PART_OF_FORTUNE_IN_5TH_HOUSE } from './part-of-fortune-in-5th-house';
 import { LILITH_IN_1ST_HOUSE } from './lilith-in-1st-house';
+import { LILITH_IN_2ND_HOUSE } from './lilith-in-2nd-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -537,5 +539,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'part-of-fortune-in-2nd-house': PART_OF_FORTUNE_IN_2ND_HOUSE,
   'part-of-fortune-in-3rd-house': PART_OF_FORTUNE_IN_3RD_HOUSE,
   'part-of-fortune-in-4th-house': PART_OF_FORTUNE_IN_4TH_HOUSE,
+  'part-of-fortune-in-5th-house': PART_OF_FORTUNE_IN_5TH_HOUSE,
   'lilith-in-1st-house': LILITH_IN_1ST_HOUSE,
+  'lilith-in-2nd-house': LILITH_IN_2ND_HOUSE,
 };

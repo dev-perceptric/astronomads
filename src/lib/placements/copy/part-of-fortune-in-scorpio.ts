@@ -28,12 +28,12 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
       money: 'Gains often come through investments and shared money handled with care.',
     },
     love: [
-      "Your romantic luck grows from intensity and trust. You want a partner who can handle the real you, including the dark jokes and the hard feelings. When you find that person, the bond can feel almost fated, and it becomes a deep source of wellbeing for you both.",
+      "Intensity and trust are the soil of your love life. You want a partner who can handle the real you, including the dark jokes and the hard feelings. When you find that person, the bond can feel almost fated, and it becomes a deep source of wellbeing for you both.",
       "Intimacy matters a great deal. Physical and emotional closeness are linked for you, and a partner who is fully present in both brings out your best. Long talks that run past midnight and promises that hold for decades suit this placement far better than casual flings.",
       "You also bring healing to love. You can sit with a partner through grief or illness without flinching. That steady presence makes you the kind of partner people never forget, and it often draws loyal love your way in return.",
     ],
     career: [
-      "Your career luck lives in work that digs. Research, investigation, finance, insurance, surgery, psychology, crisis work, tax law and data security can all suit you. You do well where secrets are kept and the stakes are high, and you rarely mind the pressure.",
+      "Work that digs is where your career catches its breaks. Research, investigation, finance, insurance, surgery, psychology, crisis work, tax law and data security can all suit you. You do well where secrets are kept and the stakes are high, and you rarely mind the pressure.",
       "You also handle other people's money and problems with skill. You may do well as an advisor, managing investments or guiding clients through debt and big life changes. Your calm under pressure earns trust, and trust brings steady work and loyal clients who stay for years.",
     ],
     money: [
@@ -42,11 +42,11 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
     ],
     feelings: [
       "Under a calm surface, your feelings run strong. When you face them honestly, you feel powerful and clear. A hard workout or a long night of journaling can turn heavy feelings into fuel for the next day. Water helps too. A swim or the sound of rain on the roof can wash a mood clean.",
-      "You feel well when life has meaning. Small talk can drain you, while a deep talk with a friend or a book that changes how you see things can fill you up. You need depth the way others need sunshine.",
+      "A life with meaning is a life that feels good to you. Small talk can drain you, while a deep talk with a friend or a book that changes how you see things can fill you up. You need depth the way others need sunshine.",
     ],
     actions: [
-      "You act with focus and nerve. Once you decide on a goal, you pursue it with steady force until it is done. Obstacles only sharpen your resolve, and people learn to stop betting against you.",
-      "You are also good in a crisis. When others panic, you take charge and make the hard calls. People remember who held steady in the storm, and that memory often turns into luck for you years later.",
+      "Focus and nerve drive your actions. Once you decide on a goal, you pursue it with steady force until it is done. Obstacles only sharpen your resolve, and people learn to stop betting against you.",
+      "Crises bring out your best. When others panic, you take charge and make the hard calls. People remember who held steady in the storm, and that memory often turns into luck for you years later.",
     ],
   },
   strained: {
@@ -68,7 +68,7 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
       "Choose allies you trust and be open with them. Put your intensity into the work itself. Your luck returns when your sharp mind solves problems instead of fighting people.",
     ],
     money: [
-      "Money strain often shows as secrecy or risk. You may hide debts, take big gambles to feel in control or use money to hold power over a partner. Debt can grow in the dark, where you avoid looking at it.",
+      "Secrecy and risk are the two faces of money trouble here. You may hide debts, take big gambles to feel in control or use money to hold power over a partner. Debt can grow in the dark, where you avoid looking at it.",
       "Bring your finances into the light. Make a list of every debt and every account, then share it with someone you trust. Facing the numbers is hard at first, yet it gives you back your power. Many people find that the dread was bigger than the debt.",
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
       "Find a safe place to let it out. Therapy, a trusted friend or a long walk by water can help the feeling move. You are built to transform pain, and you heal best when you stop hiding it.",
     ],
     actions: [
-      "Under strain, you may act in secret or cut people off without warning. You may also chase intense experiences, like risky deals or dramatic fights, just to feel alive.",
+      "Hurt can push you to act in secret or cut people off without warning. You may also chase intense experiences, like risky deals or dramatic fights, just to feel alive.",
       "Pause before any move made from hurt. Ask yourself what you truly need. Often the answer is safety or honesty, and you can ask for both directly. A short text that says 'I am hurt and need a day' does far less damage than a slammed door.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
     "Choose depth on purpose. A research project, a therapy practice, a serious hobby or a cause you care about gives your intensity a healthy home. When your depth has somewhere to go, your luck flows.",
     "Mars, the traditional ruler of Scorpio, is your key planet. Its house shows where your courage pays off, and its aspects show where you meet help or resistance. Some astrologers also watch Pluto, which can point to the area of life where deep change brings fortune.",
     "Practice letting go. Give away what belongs to an old life. End things clearly when they are done. Each ending makes space for the renewal that brings you luck.",
-    "Finally, build a few bonds of deep trust. A handful is plenty. Choose people who keep their word and share their own truth, and offer them the same. Those bonds can become the richest source of fortune you have.",
+    "Build a few bonds of deep trust. A handful is plenty. Choose people who keep their word and share their own truth, and offer them the same. Those bonds can become the richest source of fortune you have.",
   ],
   faq: [
     {

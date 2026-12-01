@@ -23,7 +23,7 @@ export const GEMINI_RISING: PlacementCopy = {
       'Your mind also moves fast. You can pick up a new app or a card game in an afternoon, and you can hold two ideas side by side without getting stuck. When plans change at the last minute, you shrug and find another way. That ease with change keeps you light on your feet through all kinds of chaos.',
     ],
     lines: {
-      love: 'Flirting through words, endless talks, and a partner who doubles as a best friend.',
+      love: 'Flirting through words, endless talks, and a partner whose name you hope to see on your phone.',
       career: 'Writing, teaching, sales, media and any job with variety and people.',
       money: 'Several income streams, quick deals, and a knack for spotting a trend early.',
     },
@@ -33,7 +33,7 @@ export const GEMINI_RISING: PlacementCopy = {
       'Over the long run, your love stays young. You keep asking your partner questions after years together, and you notice when they change. Couples with a Gemini rising often treat each other as best friends first. The bond thrives on shared projects, new places and a running stream of conversation that never quite ends.',
     ],
     career: [
-      'Interviewers remember Gemini rising for its quick answers and easy humor. Gemini rising thrives where every day brings something different: journalism, teaching, sales, social media, translation, tour guiding, retail and any role that runs on talk. You do well with a full inbox and a phone that buzzes all day.',
+      'Interviewers remember Gemini rising for its quick answers and easy humor. Gemini rising thrives where every day brings something different: journalism, teaching, sales, social media, translation, tour guiding, retail and any role that runs on talk. Forty unread messages and a ringing phone feel like a normal Tuesday to you.',
       'You often carry two jobs or two skills at once, and that mix makes you hard to replace. Your chart ruler, Mercury, tells the rest of the story. Its house points to the field where your words and ideas pay the most. A Mercury in the 10th house can put your voice in public view. A Mercury in the 6th house shines in hands on daily work.',
     ],
     money: [

@@ -23,7 +23,7 @@ export const AQUARIUS_RISING: PlacementCopy = {
       'Your mind is inventive. You see better ways of doing things and feel free to suggest them. When others panic, you often stay calm and logical, looking for a clever fix. Change excites you instead of scaring you, and you are often a few years ahead of the trends.',
     ],
     lines: {
-      love: 'Friendship first, freedom inside the bond, and a partner who is also a true ally.',
+      love: 'Friendship first, freedom inside the bond, and a lover you can count as your best ally.',
       career: 'Technology, science, social causes, design and any field that shapes the future.',
       money: 'Unusual income, smart tech choices, and money used for freedom and good causes.',
     },

@@ -13,7 +13,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
   description: [
     "Every birth chart holds a Part of Fortune, a point found by simple arithmetic. The Ascendant is the starting place. Someone born by day adds the Moon and subtracts the Sun. Someone born by night adds the Sun and subtracts the Moon. Ancient astrologers read the result as a marker of the body, wealth and fortune in daily life. Today many people treat it as the place where they feel at ease and things go their way.",
     "Capricorn is the tenth sign, a cardinal earth sign ruled by Saturn. It begins at the winter solstice, the darkest day of the year, when the light starts its slow return. Capricorn is the sign of ambition, structure, patience and mastery. Its symbol is the sea goat, a creature that climbs mountains and swims the depths, steady in both.",
-    "With your fortune in Capricorn, ease grows through effort and time. Luck tends to come through hard work and building something that lasts. Saturn, the ruler, is a demanding planet that rewards patience. Look to Saturn's place in your chart to see where the work pays off. A strong Saturn often means your fortune ripens beautifully with age.",
+    "In Capricorn, this point finds ease through effort and time. Luck tends to come through hard work and building something that lasts. Saturn, the ruler, is a demanding planet that rewards patience. Look to Saturn's place in your chart to see where the work pays off. A strong Saturn often means your fortune ripens beautifully with age.",
   ],
   quote: 'Your luck climbs the mountain one switchback at a time.',
   best: {
@@ -28,16 +28,16 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
       money: 'Wealth tends to grow slowly and keep growing with age.',
     },
     love: [
-      "Your romantic luck tends to grow from commitment. You may take your time choosing a partner, and once you do, you build something solid. A partner who shares your values and works toward common goals brings you deep wellbeing, the kind that feels like firm ground underfoot.",
+      "Commitment is where your love life finds its luck. You may take your time choosing a partner, and once you do, you build something solid. A partner who shares your values and works toward common goals brings you deep wellbeing, the kind that feels like firm ground underfoot.",
       "You show love through reliability. You keep your word and plan for the future you share. A partner who notices that steadiness and returns it makes you feel truly fortunate. Gifts from you are often practical, like a good winter coat, and full of care.",
       "Love often gets better with age for this placement. Many people with Capricorn fortune find that their happiest relationships come later in life, or that their bond with a long term partner deepens year after year. Patience in love pays off, sometimes in ways that surprise even you.",
     ],
     career: [
-      "Your career luck favors ambition and patience. Business, management, government, finance, engineering, architecture, law and any field with a clear ladder to climb can suit you. You often rise steadily to positions of real responsibility, and you tend to stay there.",
+      "Ambition paired with patience is your career formula. Business, management, government, finance, engineering, architecture, law and any field with a clear ladder to climb can suit you. You often rise steadily to positions of real responsibility, and you tend to stay there.",
       "You may also build something of your own. A small business that grows over decades, or a family firm that you take over and improve, can be a lasting source of fortune. You think in years, and that long view gives you an edge over people chasing quick wins.",
     ],
     money: [
-      "Money tends to grow for you through discipline. A retirement account opened early and fed every month can turn into real wealth by midlife. You understand the power of time, and you use it with the patience of a farmer planting an orchard.",
+      "Discipline is how your money grows. A retirement account opened early and fed every month can turn into real wealth by midlife. You understand the power of time, and you use it with the patience of a farmer planting an orchard.",
       "You also value quality over flash. You would rather buy one good pair of boots that lasts ten years than five cheap pairs. That habit saves money and builds a life of solid, lasting comfort.",
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
       "You also feel well when you are in charge of your own life. Independence and a plan for the future calm your nerves. With those in place, you can relax and even let your dry sense of humor out to play.",
     ],
     actions: [
-      "You act with purpose and patience. You set a goal, break it into steps and work through them one by one. Setbacks slow you down without stopping you, and you often finish races that others quit halfway.",
+      "Every move you make has a purpose behind it. You set a goal, break it into steps and work through them one by one. Setbacks slow you down without stopping you, and you often finish races that others quit halfway.",
       "You also take responsibility. When something needs to be done, you step up, whether it is organizing a family reunion or leading a team through a hard quarter. People learn to rely on you, and that trust becomes luck.",
     ],
   },
   strained: {
     overview: [
-      "When this placement is under pressure, ambition can crowd out joy. You may work long hours and put off happiness until some future goal is reached. The goal moves further away each time you get close, like a summit hidden behind one more ridge.",
+      "Ambition can crowd out joy when the pressure builds. You may work long hours and put off happiness until some future goal is reached. The goal moves further away each time you get close, like a summit hidden behind one more ridge.",
       "Fear of scarcity can also take hold. You may feel that there is never enough money, however much you have. That fear can make you rigid and overly cautious, and luck needs some warmth and some play to grow.",
     ],
     lines: {
@@ -60,23 +60,23 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
       money: 'Scarcity fears and joy postponed for too long.',
     },
     love: [
-      "In love, strain can make you distant. You may put work ahead of your partner or hide your feelings behind a calm, practical front. Your partner may start to feel like one more line on your to do list. Birthdays get a card and a gift card, both on time, both a little stiff.",
+      "Distance is the risk in romance. You may put work ahead of your partner or hide your feelings behind a calm, practical front. Your partner may start to feel like one more line on your to do list. Birthdays get a card and a gift card, both on time, both a little stiff.",
       "Schedule time for love the way you schedule meetings, then show up fully. Say the warm thing out loud. Your luck in love returns when your devotion shows up as tenderness as well as reliability.",
     ],
     career: [
-      "At work, a stressed Capricorn fortune can tip into workaholism. You may chase titles or salaries that never quite satisfy, or fear failure so much that you avoid any risk. Burnout can creep in slowly, one skipped lunch at a time.",
+      "The office light still on at nine is a warning sign for you, since effort can tip into workaholism. You may chase titles or salaries that never quite satisfy, or fear failure so much that you avoid any risk. Burnout can creep in slowly, one skipped lunch at a time.",
       "Define what success means to you, then check whether your work is moving you toward it. Take real breaks. Your fortune grows when ambition serves your life instead of running it.",
     ],
     money: [
-      "Money strain often shows as scarcity thinking. You may hoard savings and feel guilty spending on anything without a practical purpose. Or you may judge your worth by your bank balance, which makes every dip feel like a disaster.",
+      "Scarcity thinking is the money trap for this placement. You may hoard savings and feel guilty spending on anything without a practical purpose. Or you may judge your worth by your bank balance, which makes every dip feel like a disaster.",
       "Give yourself permission to enjoy what you have built. Set a fun budget and use it. Money is a tool for a good life, and a good life includes pleasure today as well as security tomorrow. A dinner out with old friends is a fine use of the money you worked so hard to earn.",
     ],
     feelings: [
-      "On hard days, you may feel a heavy weight, as if everything rests on your shoulders. Pessimism can creep in, and you might expect the worst before it arrives. You may lie awake doing math about bills that are already paid, or replay a small slip from a meeting as if it were a disaster.",
+      "Some evenings it seems as if everything rests on your shoulders. Pessimism can creep in, and you might expect the worst before it arrives. You may lie awake doing math about bills that are already paid, or replay a small slip from a meeting as if it were a disaster.",
       "Share the load. Ask for help, or talk to someone who makes you laugh. Rest is part of the plan, and laughter lightens the climb.",
     ],
     actions: [
-      "Under strain, you may become rigid. You stick to the plan even when it stops working, or control every detail because you fear things will fall apart without you. Coworkers may stop bringing you new ideas because they expect a no.",
+      "Pressure can turn your steady hand into a rigid one. You stick to the plan even when it stops working, or control every detail because you fear things will fall apart without you. Coworkers may stop bringing you new ideas because they expect a no.",
       "Allow a little flexibility. Ask yourself whether the plan still serves the goal. Your luck returns when your discipline makes room for joy and change.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
     "Set long term goals that excite you, then break them into steps. Your fortune loves a plan, and it grows each time you finish a step. Celebrate each milestone so the climb feels as good as the summit.",
     "Saturn is your guiding planet. The house it occupies shows where hard work pays off most, and the planets it touches show what speeds you up or slows you down. Your Saturn return, around age twenty nine, often marks a turning point in your luck.",
     "Build in rest and pleasure on purpose. A weekly hike or a long dinner with friends can refill your energy. You work hard, and you deserve rewards along the way. A day with no plans at all may feel strange at first. Try it anyway, and watch what your mind does with the space.",
-    "Finally, find a mentor and become one. Learning from people who have climbed before you speeds your progress, and guiding those behind you deepens your sense of purpose. Your fortune grows when your wisdom flows both ways.",
+    "Find a mentor, and later become one. Learning from people who have climbed before you speeds your progress, and guiding those behind you deepens your sense of purpose. Your fortune grows when your wisdom flows both ways.",
   ],
   faq: [
     {

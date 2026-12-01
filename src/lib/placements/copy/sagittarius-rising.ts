@@ -23,8 +23,8 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
       'Honesty is a core gift. You say what you think, and friends value that you never pretend. You also have a deep faith that things will work out, which helps the people around you keep going through hard times. That hope spreads from person to person, and it often turns out to be right.',
     ],
     lines: {
-      love: 'Adventure together, laughter, and a partner who doubles as a best friend and travel buddy.',
-      career: 'Teaching, travel, publishing, law, sports and any work with room to roam.',
+      love: 'Adventure together, laughter, and a lover who wants the window seat next to yours.',
+      career: 'Teaching, travel, publishing, law, sports and any work without a fence around it.',
       money: 'Generous giving, lucky breaks, and faith that money will come when needed.',
     },
     love: [
@@ -51,7 +51,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Restlessness is where Sagittarius rising gets into trouble. You may chase the next adventure so hard that you miss the one in front of you. Promises get made in a burst of excitement and broken when something shinier appears. Freedom can turn into running away, and commitment can start to feel like a cage.',
+      'Restlessness is where Sagittarius rising gets into trouble. You may chase the next adventure so hard that you miss the one in front of you. Promises get made in a burst of excitement and broken when something shinier appears. Freedom can slide into escape, and commitment can start to feel like a cage.',
       'Bluntness can also sting. Your honest comment about a friend\'s new haircut may land like a slap. You may preach your beliefs a little too loudly or assume you know best. The body can suffer from excess too: rich food, late nights, sore hips and a tired liver after a long season of good living.',
       'Grounding starts with one honest look at what you have promised. Make fewer promises and keep them well. Add a pause before the blunt remark. Your freedom grows when people trust you, and trust comes from showing up when you said you would, even on a boring Tuesday.',
     ],
@@ -61,7 +61,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
       money: 'Overspending, risky bets on luck, and debt from too many adventures.',
     },
     love: [
-      'Commitment can scare a Sagittarius rising. You may keep one foot out the door, flirt with others or vanish on a solo trip when things get serious. Your honesty can turn careless, and a partner may feel hurt by a joke or a truth told too bluntly at the wrong moment.',
+      'Commitment can scare a Sagittarius rising. You may keep your bags half packed, flirt with others or vanish on a solo trip when things get serious. Your honesty can turn careless, and a partner may feel hurt by a joke or a truth told too bluntly at the wrong moment.',
       'The Gemini Descendant can draw you to partners who are flighty or full of mixed messages, which feeds your own restlessness. Choosing freedom inside the bond solves a lot. Plan adventures together, keep some solo time and say kind words as freely as blunt ones. Love can be the home base for every trip.',
     ],
     career: [
@@ -69,7 +69,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
       'Pair your vision with a detail partner, a checklist or a project tool. Promise a little less and deliver a little more. Your enthusiasm is a huge asset when it comes with follow through, and people remember the person who finishes long after they forget who pitched the idea.',
     ],
     money: [
-      'Money slips away from a stressed Sagittarius rising. Big trips, generous rounds and risky bets on luck can leave you with debt. You may trust that things will work out and skip the budget altogether, then feel shocked when the card bill arrives.',
+      'Money slips away from a stressed Sagittarius rising. Big trips, generous rounds and risky bets on luck can leave you with debt. You may assume luck will cover it and leave the budget unwritten, then feel shocked when the card bill arrives.',
       'A simple plan saves the day. Set a monthly travel fund and stick to it. Check your accounts weekly, even when it feels dull. Luck works best with a safety net, and a small cushion lets you say yes to the next adventure without worry.',
     ],
     feelings: [

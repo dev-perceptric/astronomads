@@ -8,12 +8,12 @@ export const LIBRA_RISING: PlacementCopy = {
     'Libra rising enters like the host of the party, even when it is someone else\'s house. You greet people by name, find the guest standing alone and steer the talk away from politics before dessert. The rising sign shows your body, your style and how you meet new situations, and Libra brings grace and a strong sense of beauty to all of it. People often find you easy to like on sight. Under the charm sits a sharp mind that is always weighing one side against the other, looking for the fairest way through.',
   keywords: {
     best: ['charm', 'fairness', 'grace', 'diplomacy', 'a pleasing look', 'good taste', 'teamwork', 'a gift for listening'],
-    strained: ['people pleasing', 'indecision', 'avoiding conflict', 'vanity', 'losing yourself in a partner', 'passive anger', 'sitting on the fence', 'fear of being disliked'],
+    strained: ['people pleasing', 'indecision', 'avoiding conflict', 'vanity', 'vanishing into a partner', 'passive anger', 'sitting on the fence', 'fear of being disliked'],
   },
   description: [
     'Your rising sign is fixed by the clock and the map. It is the zodiac sign that was climbing over the eastern horizon at your exact time and place of birth. That sign sits on the cusp of the first house, which rules your body, your face and the style that comes naturally to you. The Ascendant also describes your opening move, the way you step into a party, a job or a new stage of life.',
     'Libra is a cardinal air sign ruled by Venus, and its symbol is the scales, the only sign of the zodiac shown as an object. It is about balance, beauty, fairness and the space between two people. Venus, then, is the ruler of your chart, and its placement shows where you look for harmony and how you attract people. Put Venus in Virgo and you get a careful polish. Put it in Sagittarius and your charm turns breezy and bold.',
-    'On the Ascendant, Libra turns every meeting into a small act of diplomacy. You read what the other person needs and offer it gracefully. Opposite your rising, the Descendant falls in Aries, the sign of courage and directness. That is the energy you seek in a partner: someone bold who says what they want, takes the lead and teaches you that a fair fight can bring two people closer.',
+    'On the Ascendant, Libra turns every meeting into a small act of diplomacy. You read the mood of the person across from you and offer just what they seem to want. Opposite your rising, the Descendant falls in Aries, the sign of courage and directness. That is the energy you seek in a partner: someone bold who says what they want, takes the lead and teaches you that a fair fight can bring two people closer.',
   ],
   quote: 'Libra rising sets an extra place at the table before anyone knocks.',
   best: {

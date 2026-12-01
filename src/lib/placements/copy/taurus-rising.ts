@@ -28,7 +28,7 @@ export const TAURUS_RISING: PlacementCopy = {
       money: 'Patient saving, a good eye for quality, and wealth built over years.',
     },
     love: [
-      'Love moves at a walking pace for Taurus rising. You may sit across from someone at three dinners before you decide how you feel. That pace can look cool from the outside, yet it comes from wanting to be sure. Once you choose a person, you show it through the senses: a home cooked meal, a back rub after a long shift, a scarf knitted in their favorite color.',
+      'Love moves at a walking pace for Taurus rising. You may sit across from someone at three dinners before you decide how you feel. That pace can look cool from the outside, yet it comes from wanting to be sure. Once you choose a person, you show it through the senses: a home cooked meal, fresh sheets after their hard week, a scarf knitted in their favorite color.',
       'Your Scorpio Descendant explains the pull you feel toward intense people. Mild, easy partners may bore you after a while. You tend to fall for someone with depth, a sharp stare and strong feelings under the surface. They bring the storm, and you bring the shelter. When it works, the bond grows deep and private, and you change each other in ways that last.',
       'Rituals are your love language over the long haul. Friday pizza on the floor and the same park bench every anniversary are the kind of habits you guard. These small things make a partner feel held. Your loyalty runs deep, and you rarely walk away from someone you love before you have tried everything you can think of.',
     ],
@@ -41,7 +41,7 @@ export const TAURUS_RISING: PlacementCopy = {
       'You spend on comfort and beauty, and you tend to buy once and buy well. A good mattress or a wool coat that lasts twenty winters feels like a smart choice to you. Money is safety you can touch, and a full pantry calms your nerves as much as a healthy bank balance does.',
     ],
     feelings: [
-      'Life with a rhythm keeps Taurus rising happy. Regular meals, a clean bed and time outdoors keep your mood even. You notice small comforts that others miss, like sun on your arm through a window or the smell of rain on hot stone. These moments refill you more than any big party could.',
+      'Life with a rhythm keeps Taurus rising happy. Regular meals, a clean bed and time outdoors keep your mood even. You notice small comforts that others miss, like sun on your arm through a train window or the creak of a wooden floor in an old house. These moments refill you more than any big party could.',
       'You feel deeply, yet you take a long time to show it. Feelings settle into you slowly, like water sinking into soil. Once something matters, it matters for years. That steadiness gives the people around you a sense of home, even on the days when you say very little out loud.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const TAURUS_RISING: PlacementCopy = {
     overview: [
       'Steady turns into stuck when Taurus rising is under strain. You can dig in your heels and refuse to move even when the ground is shifting. A job that stopped growing years ago or a flat you outgrew long ago can still feel safer than the unknown. Change starts to feel like a threat to your body, and you hold on harder.',
       'Comfort can turn into a hiding place. Stress sends you to the couch, the snack drawer or the online shopping cart. The body that loves pleasure can start using it to go numb. Throat trouble, a stiff neck and slow digestion often show up when you swallow feelings instead of saying them.',
-      'Recovery starts with one small change. Taurus rising adapts best in steps, so a new route to work or one new dish on the menu can loosen a stuck season. Time in nature helps too. A walk through a garden reminds your body that growth and change belong together.',
+      'Recovery starts with one small change. Taurus rising adapts best in steps, so rearranging one room or trying a new bakery can loosen a stuck season. Time in nature helps too. A walk through a garden reminds your body that growth and change belong together.',
     ],
     lines: {
       love: 'Possessive moods, silent standoffs, and staying long after the love has gone.',
@@ -61,8 +61,8 @@ export const TAURUS_RISING: PlacementCopy = {
       money: 'Spending to soothe, hoarding out of worry, and fear of any risk.',
     },
     love: [
-      'Possessiveness is the shadow side of Taurus rising in love. You may treat a partner like a treasure to guard, and jealousy can flare when they spend time elsewhere. Or you may freeze during a fight and go silent for days, waiting for the other person to give in first.',
-      'The Scorpio Descendant can pull you toward partners who play power games, and you may hold on long after the bond has turned sour. Ask yourself one plain question: am I staying for love or for habit? Saying your needs out loud, early and kindly, keeps the bond honest and keeps the silence from setting like concrete.',
+      'Possessiveness is the shadow side of Taurus rising in love. You may guard a partner the way a dragon guards gold, and jealousy can flare when they spend time elsewhere. Or you may freeze during a fight and stop talking until the other person caves.',
+      'The Scorpio Descendant can pull you toward partners who play power games, and you may hang on well past the point where the bond feels good. Ask yourself one plain question: am I staying for love or for habit? Saying your needs out loud, early and kindly, keeps the bond honest and keeps the silence from setting like concrete.',
     ],
     career: [
       'Resistance is how strain looks for Taurus rising on the job. A new system, a new boss or a change in schedule can feel like a personal attack. You may drag your feet until the change passes you by. Coworkers may see you as stubborn, even when you simply need more time to adjust.',
@@ -82,7 +82,7 @@ export const TAURUS_RISING: PlacementCopy = {
     ],
   },
   growth: [
-    'Taurus rising grows most by learning that change can be safe. Practice with small things, like a new café on Saturday or a bold color in your closet. Each small change teaches your body that the ground stays solid even when the scenery shifts around you.',
+    'Taurus rising grows most by testing change in small doses. Practice with little things, like a new café on Saturday or a bold color in your closet. Each small shift teaches your body that the ground holds firm even when the scenery moves around you.',
     'Look at your chart ruler. The sign and house of your Venus show what you truly value and where pleasure should flow. A Venus in the 6th house finds joy in daily craft. A Venus in the 9th house needs travel and big ideas. Feeding your Venus keeps you from seeking comfort in places that keep you stuck.',
     'Scorpio, your Descendant, can teach you depth without fear. Partners and close friends who ask hard questions are gifts. When someone presses on a sore spot, try staying in the talk a little longer than feels easy. Growth for you often comes through one deep bond that asks you to open up.',
     'Your neck and throat deserve extra care. Sing in the car, hum while you cook, stretch your shoulders and speak your mind before it turns into a lump in your throat. Your voice is one of your strongest tools, and using it often keeps you healthy and honest.',

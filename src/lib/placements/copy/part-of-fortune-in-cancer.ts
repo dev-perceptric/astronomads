@@ -33,7 +33,7 @@ export const PART_OF_FORTUNE_IN_CANCER: PlacementCopy = {
       "You also need a partner who looks after you back. Your instinct is to give, and a partner who notices when you are tired and makes you tea without being asked restores your luck. Love that flows both ways makes this placement glow.",
     ],
     career: [
-      "Your work luck tends to show up in jobs that care for people. Nursing, teaching young children, social work, hospitality, cooking, real estate, interior design and running a family business are all classic fits. Any role where you create a sense of home for others can feel lucky.",
+      "Jobs that care for people tend to bring you luck. Nursing, teaching young children, social work, hospitality, cooking, real estate, interior design and running a family business are all classic fits. Any role where you create a sense of home for others can feel lucky.",
       "Working from home or in a small, close team often suits you better than a big open office. You do your best when coworkers feel like a second family. Careers for this placement often grow through loyalty, with bosses and clients who stay for years and send their friends your way.",
     ],
     money: [
@@ -76,7 +76,7 @@ export const PART_OF_FORTUNE_IN_CANCER: PlacementCopy = {
       "Gentle care works best. Call someone who loves you, or cook something your grandmother used to make. Small acts of comfort remind your body that it is safe again.",
     ],
     actions: [
-      "Under strain, you might retreat sideways like a crab, dodging the hard talk or the scary task. You may also use guilt to get what you need instead of asking directly. Hints and long silences take the place of a clear request, and the people around you are left guessing.",
+      "Like a crab, you might scuttle sideways when stressed, dodging the hard talk or the scary task. You may also use guilt to get what you need instead of asking directly. Hints and long silences take the place of a clear request, and the people around you are left guessing.",
       "Face one hard thing at a time, and ask clearly for help. Your luck returns when you step out of the shell for a moment and let the world see what you need.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_CANCER: PlacementCopy = {
     "Make your home a place that heals you. Keep it calm enough to rest in, and fill it with things that hold good memories. Your fortune grows from this base like a plant grows from good soil.",
     "Your Moon deserves extra attention, since it rules both Cancer and the spirit of the Part of Fortune. Learn its sign and house, and notice what it needs to feel safe. Meeting those needs is one of the surest ways to keep your luck flowing.",
     "Give care, and also receive it. Let a friend cook for you. Book a massage. Say yes when someone offers to help with the move. Letting others look after you keeps your own well from running dry.",
-    "Finally, honor your roots without living in them. Make the old recipes and tell the family stories. Then use that strength to build something new for the people who will come after you.",
+    "Honor your roots without living in them. Make the old recipes and tell the family stories. Then use that strength to build something new for the people who will come after you.",
   ],
   faq: [
     {

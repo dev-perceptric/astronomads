@@ -28,7 +28,7 @@ export const VIRGO_RISING: PlacementCopy = {
       money: 'Careful budgets, smart shopping, and steady savings built through good habits.',
     },
     love: [
-      'Shyness often shapes the start of a Virgo rising romance. You may watch someone for weeks before saying anything, and your flirting can be so gentle it goes unnoticed. Once you feel safe, you show love through actions, like fixing their bike or remembering that they hate cilantro. These small acts are your love letters, and the right person learns to read them.',
+      'Shyness often shapes the start of a Virgo rising romance. You may admire someone from across the office for a whole season before saying a word, and your flirting can be so gentle it goes unnoticed. Once you feel safe, you show love through actions, like fixing their bike or remembering that they hate cilantro. These small acts are your love letters, and the right person learns to read them.',
       'Your Pisces Descendant draws you toward dreamy, creative, kind partners. You may fall for an artist, a musician, a healer or someone who simply goes with the flow. They teach you to relax and forgive the small stuff. You give them structure and a steady hand when life gets messy. Together you can make a gentle, balanced pair.',
       'In a long relationship, you keep things running. The bills get paid, the doctor visits get booked and the fridge stays stocked. You notice when your partner seems tired and make them tea before they ask. Your devotion lives in the details, and those details add up to a deep, lasting love.',
     ],
@@ -66,11 +66,11 @@ export const VIRGO_RISING: PlacementCopy = {
     ],
     career: [
       'Perfectionism is the Virgo rising work curse. You may redo work that was already fine, miss deadlines because nothing feels ready or take on other people\'s tasks because you trust only yourself. Over time this leads to burnout and resentment toward the people who leave on time while you stay.',
-      'Set limits on how much you polish. Decide what "done" looks like before you start. Hand off some tasks, even if others do them differently. Your skill shines brightest when you have energy left to enjoy it, and a rested Virgo rising catches more errors than a tired one.',
+      'Cap how long you polish. Decide what "done" looks like before you start. Hand off some tasks, even if others do them differently. Your skill shines brightest when you have energy left to enjoy it, and a rested Virgo rising catches more errors than a tired one.',
     ],
     money: [
       'Worry can run the bank account. You may track every cent and still feel unsafe. Some Virgo risings refuse to spend on themselves, even on needs like dental care or new shoes, while gladly helping others. Money anxiety can keep you up at night, running numbers in your head.',
-      'Build a clear budget with a set amount for your own care. Once it is planned, spend it without guilt. Checking your accounts once a week instead of every day also helps calm the mind and gives the worry less to chew on.',
+      'Build a clear budget with a line just for your own care. Once it is planned, spend it without guilt. Checking your accounts once a week instead of every day also helps calm the mind and gives the worry less to chew on.',
     ],
     feelings: [
       'Anxiety hums under the skin of a stressed Virgo rising. Thoughts loop around small problems. You may feel guilty for resting or worry that you have let someone down. Your body can tense up, especially in the stomach and shoulders, and you may forget to eat lunch.',

@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_ARIES: PlacementCopy = {
       "A simple rule helps: wait one full day before any purchase over a set amount. If the urge is still there after you sleep on it, buy with a clear head. If it fades, you just saved your future self some money and kept your fortune for something that matters more.",
     ],
     feelings: [
-      "When this placement is hurting, you may feel like a car revving in neutral. Anger builds with nowhere to go. You might lie awake at night with a racing heart and a list of things you wish you had said.",
+      "Some weeks you may feel like a car revving in neutral. Anger builds with nowhere to go. You might lie awake at night with a racing heart and a list of things you wish you had said.",
       "Moving your body is the fastest way back. Ten minutes of push ups, a sprint up a steep hill or a long walk with loud music can drain the extra charge. Once the heat has somewhere to go, you can think again and choose your next step with care.",
     ],
     actions: [

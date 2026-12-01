@@ -30,7 +30,7 @@ export const SCORPIO_RISING: PlacementCopy = {
     love: [
       'Attraction for a Scorpio rising works like a slow burn under the floorboards. You rarely flirt openly. Instead you watch, ask a few sharp questions and test the waters with long eye contact. Once you trust someone, the walls come down and you love with full force, loyal to the bone and fiercely protective of the person you chose.',
       'Calm people win your heart, and your Taurus Descendant explains why. Your heart tends to settle on someone steady, warm and easy in their body, a person who loves good food and can sit with you in silence for an hour. They give you safety. You give them depth and a passion that makes them feel truly seen. The bond you build can last for decades.',
-      'Over the years, your love deepens instead of fading. You keep the secrets your partner tells you, stand by them in a crisis and grow closer through every hard season. For you, desire follows trust, and once trust is solid, the bond holds a heat that surprises people who only know your cool outer face.',
+      'Over the years, your love deepens instead of fading. You keep the secrets your partner tells you, stand by them in a crisis and grow closer through every hard season. For you, desire follows trust, and once trust is solid, the bond holds a heat that would shock anyone who has only met your cool outer face.',
     ],
     career: [
       'Job interviews with a Scorpio rising feel serious in a good way. You come across as focused, capable and hard to rattle. Work that asks for depth and nerve suits you: surgery, forensics, psychology, crisis work, insurance, detective work, research, finance and any role where a secret has to stay a secret.',

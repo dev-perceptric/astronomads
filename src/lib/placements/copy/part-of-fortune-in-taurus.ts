@@ -51,7 +51,7 @@ export const PART_OF_FORTUNE_IN_TAURUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      "When this placement is under pressure, the wish for comfort can harden into a grip. You may hold on to a job long after it stopped feeding you, simply because change feels risky. Security becomes the only goal, and the joy that security was meant to protect slips away without anyone noticing.",
+      "Stress can harden the wish for comfort into a grip. You may hold on to a job long after it stopped feeding you, simply because change feels risky. Security becomes the only goal, and the joy that security was meant to protect slips away without anyone noticing.",
       "Strain can also show up as too much of a good thing. A second slice of cake turns into a nightly habit. A cozy evening on the couch turns into a month without fresh air. The body that holds your luck starts to feel heavy, and your sense of wellbeing dims along with it.",
     ],
     lines: {
@@ -60,15 +60,15 @@ export const PART_OF_FORTUNE_IN_TAURUS: PlacementCopy = {
       money: 'Hoarding cash or spending on comfort to soothe a bad day.',
     },
     love: [
-      "In love, strain can make you possessive. You may treat a partner like something you own, or feel threatened by every change in their routine. Or you might stay in a stale relationship because the furniture is shared and the dog loves you both.",
+      "Possessiveness can creep into love when you feel unsure. You may treat a partner like something you own, or feel threatened by every change in their routine. Or you might stay in a stale relationship because the furniture is shared and the dog loves you both.",
       "The way back is to tend love the way you tend a garden. Pull a weed when you see one, which means saying the hard thing early. Plant something new each season, like a class you take together or a new restaurant every month. Love that grows needs fresh soil.",
     ],
     career: [
-      "At work, a stuck Part of Fortune in Taurus may cling to the safe paycheck while dreading every Monday. You might resist a new system or skip training because the old way still works. Over time, that resistance can cost you the promotion that would have brought more of the security you want.",
+      "Some people with this placement cling to the safe paycheck while dreading every Monday. You might resist a new system or skip training because the old way still works. Over time, that resistance can cost you the promotion that would have brought more of the security you want.",
       "Try small changes first. Learn one new skill a year, or ask for one new duty that excites you. Earth signs grow best with steady water, and slow growth is still growth.",
     ],
     money: [
-      "With money, strain often shows as one of two extremes. Some people with this placement hoard, keeping cash in a drawer and feeling pain at every bill. Others spend for comfort, filling online carts with throw pillows and snacks after a hard week.",
+      "Money stress tends to push you toward one of two extremes. Some people with this placement hoard, keeping cash in a drawer and feeling pain at every bill. Others spend for comfort, filling online carts with throw pillows and snacks after a hard week.",
       "Name what you are really buying. If the answer is calm, look for calm that costs less, like a bath or a long walk. If you hoard, give yourself a small, regular amount to spend on pleasure. Money exists to make life sweeter, and you are allowed to taste it.",
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const PART_OF_FORTUNE_IN_TAURUS: PlacementCopy = {
       "The body is your way out. A good meal eaten slowly, a nap, a barefoot walk on grass or ten minutes in the sun can reset your system faster than any pep talk ever could.",
     ],
     actions: [
-      "Under strain, you may refuse to move. A friend suggests a new plan and you say you will think about it, then never do. Projects stall because starting feels harder than staying still.",
+      "A stuck Taurus fortune can simply refuse to move. A friend suggests a new plan and you say you will think about it, then never do. Projects stall because starting feels harder than staying still.",
       "Pick the smallest possible step and take it today. Open the email. Pack one box. Your luck comes back the moment the ground starts to move under you, even a little.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_TAURUS: PlacementCopy = {
     "Build a life that feeds your senses on purpose. Cook real food, keep fresh herbs on the windowsill and protect your sleep. These are the roots of your luck, and they matter more than any big break.",
     "Look at Venus in your chart. Its sign and house show where your comfort and money like to come from, and planets touching Venus show helpers or hurdles. If Venus sits in a social sign, for example, your fortune may grow through friends and shared pleasures as much as through saving.",
     "Practice letting go in small, safe ways. Give away one thing you no longer use each week. Try a new dish at your favorite restaurant. Each small change teaches your body that change can bring good things too.",
-    "Finally, trust your pace. The world may reward speed, yet your fortune rewards staying power. Plant seeds you may wait years to harvest, such as a craft you practice every week, and let time do the work it does so well for you.",
+    "Trust your pace. The world may reward speed, yet your fortune rewards staying power. Plant seeds you may wait years to harvest, such as a craft you practice every week, and let time do the work it does so well for you.",
   ],
   faq: [
     {

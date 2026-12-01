@@ -12,7 +12,7 @@ export const PISCES_RISING: PlacementCopy = {
   },
   description: [
     'At the moment of your birth, one sign of the zodiac was lifting above the eastern horizon. That sign is your Ascendant, and it sits on the first house cusp, the line where the chart begins. It rules your body, your face and the air you give off before you speak. It also shows the instinct you trust when you face something new, such as a new school, a new love or a new city.',
-    'Pisces is a mutable water sign, the last sign of the zodiac. Traditional astrology gives it to Jupiter, and modern astrologers add Neptune, the planet of dreams, art and spirit. The symbol is two fish swimming in opposite directions, joined by a cord. The sign holds compassion, imagination, faith and the wish to merge with something larger. For you, Jupiter is the chart ruler and Neptune a modern co ruler. Jupiter\'s sign and house show where you find grace, and Neptune shows where you dream.',
+    'Pisces is a mutable water sign, the twelfth and final sign. Traditional astrology gives it to Jupiter, and modern astrologers add Neptune, the planet of dreams, art and spirit. The symbol is two fish swimming in opposite directions, joined by a cord. The sign holds compassion, imagination, faith and the wish to merge with something larger. For you, Jupiter is the chart ruler and Neptune a modern co ruler. Jupiter\'s sign and house show where you find grace, and Neptune shows where you dream.',
     'Pisces rising gives a soft, open, changeable presence. You can blend into almost any room and feel what others feel. Its partner point, the Descendant, falls in Virgo, the sign of order, care and practical help. You want that in a partner: someone grounded and capable who keeps the calendar, fixes the leak and helps you turn dreams into real plans.',
   ],
   quote: 'Pisces rising walks into a room and feels the weather of every heart in it.',
@@ -51,12 +51,12 @@ export const PISCES_RISING: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Pisces rising loses its way when the fog gets too thick. You may drift without direction, avoid hard decisions or tell yourself a kinder story than the truth. Boundaries can melt, and you may soak up so much of other people\'s pain that you forget your own needs.',
-      'Escape can become a habit. Too much sleep, screens, fantasy or alcohol may tempt you when life feels harsh. Your body is sensitive, so medicines and other substances may hit you harder than they hit others. Your feet, lymph and immune system often show strain first, with colds, swelling or sore soles.',
+      'Pisces rising loses its way when the fog gets too thick. You may drift without direction, avoid hard decisions or tell yourself a kinder story than the truth. Boundaries can melt, and the hurt of everyone around you can drown out your own needs.',
+      'Numbing out can turn into a routine. Too much sleep, screens, fantasy or alcohol may tempt you when life feels harsh. Your body is sensitive, so medicines and other substances may hit you harder than they hit others. Your feet, lymph and immune system often show strain first, with colds, swelling or sore soles.',
       'The tide turns when you add a little structure. Keep a simple daily routine, set one clear limit and check in with a grounded friend. A small frame lets your dreams flow without flooding your life. Even a fixed bedtime counts.',
     ],
     lines: {
-      love: 'Rescuing the wrong people, rose colored glasses, and losing yourself in a partner.',
+      love: 'Rescuing the wrong people, rose colored glasses, and melting into a partner until you disappear.',
       career: 'Missed deadlines, vague plans, and being taken advantage of at work.',
       money: 'Overgiving, unclear finances, and avoiding the numbers.',
     },

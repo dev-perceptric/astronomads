@@ -12,7 +12,7 @@ export const ARIES_RISING: PlacementCopy = {
   },
   description: [
     'The Ascendant, or rising sign, is the sign that was coming up over the eastern horizon at the moment you were born. It marks the start of your first house and sets the order of every house after it. In plain terms, it shows your body, your looks, your natural style and the way you step into new places. It is the first page of your story, the part people read before they know you.',
-    'Aries is the first sign of the zodiac, a cardinal fire sign ruled by Mars. It stands for early spring and the push of a green shoot through cold soil. Because Mars rules Aries, Mars becomes your chart ruler. The sign and house where Mars sits in your chart show where your energy wants to go and which fights are worth your time. Mars in Cancer softens the charge, while Mars in Leo turns up the heat.',
+    'Aries opens the zodiac. It is a cardinal fire sign ruled by Mars. It stands for early spring and the push of a green shoot through cold soil. Because Mars rules Aries, Mars becomes your chart ruler. The sign and house where Mars sits in your chart show where your energy wants to go and which fights are worth your time. Mars in Cancer softens the charge, while Mars in Leo turns up the heat.',
     'When the first sign sits on the first house, the meaning doubles. Aries rising is the most "first" a chart can get. You tend to act before you talk and to learn by doing. The seventh house cusp, called the Descendant, sits opposite in Libra, the sign of balance and grace. That opposite point shows what you look for in partners: someone calm and fair who can slow you down without putting out your fire.',
   ],
   quote: 'Aries rising opens the door before the knock is finished.',
@@ -38,7 +38,7 @@ export const ARIES_RISING: PlacementCopy = {
     ],
     money: [
       'With money, Aries rising acts fast. You can spot a chance and jump on it while others are still reading reviews. This works well for side hustles, small businesses and any income that rewards the first person through the door. You also tend to believe you can earn your way out of a bad month, and often you do.',
-      'Your spending runs toward things that help you move: running shoes, a bike, gym fees, a ticket to somewhere new. At your best you treat money as fuel for action. A simple rule, such as waiting one night before any big buy, keeps the speed and cuts out most of the regret.',
+      'Your spending runs toward things that help you move, like a mountain bike, boxing gloves or a last minute train ticket. At your best you treat money as fuel for action. Sleeping on any big buy keeps the speed and cuts out most of the regret.',
     ],
     feelings: [
       'Inside, Aries rising often feels like a motor that idles high. You wake up ready and fall asleep mid thought. Sitting still can feel strange, yet a hard workout or a fast walk clears your head better than any amount of talking. You work through feelings by moving through them, one step at a time.',
@@ -69,7 +69,7 @@ export const ARIES_RISING: PlacementCopy = {
       'Pick fewer fights and fewer projects. Ask a steady coworker to own the last mile, or set a rule that you finish one thing before you pitch the next. Your drive works best with a clear target and a short deadline you can actually see from where you stand.',
     ],
     money: [
-      'With money, impatience costs the most. You may buy the expensive gear on day one of a new hobby, put cash into a hot tip, or walk out of a steady job after one bad meeting. The rush feels great for a day, and the bill lasts for months.',
+      'Impatience costs the most where money is concerned. You may buy the expensive gear on day one of a new hobby, put cash into a hot tip, or walk out of a steady job after one bad meeting. The rush feels great for a day, and the bill lasts for months.',
       'An automatic transfer into savings on payday takes the choice away from your mood. So does a cooling off rule: any purchase over a set amount waits a week. You still get to be bold. You just aim the boldness at a plan you made on a calm day.',
     ],
     feelings: [
@@ -106,7 +106,7 @@ export const ARIES_RISING: PlacementCopy = {
     },
     {
       q: 'What is the chart ruler for Aries rising?',
-      a: 'Mars rules Aries, so Mars is your chart ruler. Its sign shows your style of action, and its house shows the part of life where you pour your energy. A Mars in the 10th house aims the drive at career. A Mars in the 4th house pours it into home and family.',
+      a: 'Mars rules Aries, so Mars is your chart ruler. Its sign shows your style of action, and its house shows where in life you pour your energy. A Mars in the 10th house aims the drive at career. A Mars in the 4th house pours it into home and family.',
     },
     {
       q: 'Why do people think Aries rising is angry?',

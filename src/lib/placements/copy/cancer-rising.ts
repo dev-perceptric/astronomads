@@ -41,7 +41,7 @@ export const CANCER_RISING: PlacementCopy = {
       'You spend most freely on home and family. A good set of pots, a comfy chair or a gift for a niece feels worth every coin. You rarely gamble with money meant for safety. That patience often pays off in later life, when the nest egg you built slowly brings real peace of mind.',
     ],
     feelings: [
-      'Cancer rising feels everything as it happens. Moods move like tides, rising and falling with the people around you. You may cry at adverts, laugh until your stomach hurts and feel homesick in a hotel after one night away. Feeling deeply is simply how you are made, and it gives you a rare kind of wisdom.',
+      'Cancer rising feels everything as it happens. Moods move like tides, rising and falling with the people around you. You may cry at adverts, laugh until your stomach hurts and feel homesick in a hotel after one night away. Feeling deeply is simply how you are made, and it makes you wise about people in ways no book could teach.',
       'At home with safe people, you relax completely. You become playful, silly and very funny, a side strangers rarely see. Comfort food, old films and a blanket on the sofa refill you fast. Home is where your energy comes back, and where you are at your most generous.',
     ],
     actions: [
@@ -61,11 +61,11 @@ export const CANCER_RISING: PlacementCopy = {
       money: 'Saving out of fear, spending out of feeling, and trouble letting go of things.',
     },
     love: [
-      'Clinging and withdrawing can trade places in a single week when a Cancer rising feels unsure of love. You might hint at what you need and then feel hurt when a partner misses the hint. Old wounds from family can play out with a lover, and you may test them to see if they will stay.',
-      'You may notice a pattern of falling for people who seem cold or married to their jobs. That is your Capricorn Descendant at its hardest, and it leaves you lonely. Ask for what you need in plain words, like "I need a hug and ten minutes of your full attention." A good partner will gladly give it, and you can stop waiting for them to guess.',
+      'Clinging and withdrawing can trade places in a single week when a Cancer rising feels unsure of love. You might hint at what you need and then feel hurt when a partner misses the hint. Old wounds from family can play out with a lover, and you may push them away just to check whether they come back.',
+      'You may notice a pattern of falling for people who seem cold or married to their jobs. That is your Capricorn Descendant at its hardest, and it leaves you lonely. Name the need out loud, as in "I need a hug and ten minutes of your full attention." A good partner will gladly give it, and you can stop waiting for them to guess.',
     ],
     career: [
-      'Hurt feelings follow a Cancer rising into the office. A sharp email or a critical review can feel like a blow to the heart. You may avoid conflict, stay silent in meetings or quit a job over one bad boss. You might also mother your coworkers to the point of burnout.',
+      'Hurt feelings follow a Cancer rising into the office. A sharp email or a critical review can sting for a week. You may avoid conflict, stay silent in meetings or quit a job over one bad boss. You might also mother your coworkers to the point of burnout.',
       'Separate the task from the feeling. Ask yourself what the feedback says about the work, and leave aside what it seems to say about you. Set clear limits on how much care you give at work, and save your best energy for home and the people waiting there.',
     ],
     money: [
@@ -110,7 +110,7 @@ export const CANCER_RISING: PlacementCopy = {
     },
     {
       q: 'What is the chart ruler for Cancer rising?',
-      a: 'The Moon holds that job, since it rules Cancer. Its sign shows your emotional style, and its house shows where you most need to feel safe. A Moon in the 1st house makes feelings very visible. A Moon in the 9th house finds a sense of home through travel and study.',
+      a: 'The Moon holds that job, since it rules Cancer. Its sign shows your emotional style, and its house shows the area of life where safety matters most to you. A Moon in the 1st house makes feelings very visible. A Moon in the 9th house finds a sense of home through travel and study.',
     },
   ],
 };

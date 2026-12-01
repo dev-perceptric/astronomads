@@ -33,7 +33,7 @@ export const PART_OF_FORTUNE_IN_LIBRA: PlacementCopy = {
       "Many people with this placement meet partners at a friend's wedding or through work. Saying yes to social events widens the circle where love can find you. Once you are in a couple, the two of you often become a team that attracts good luck as a pair.",
     ],
     career: [
-      "Your career luck tends to come through partnerships and people skills. Law, mediation, human resources, design, fashion, the arts, sales, public relations and event planning are all natural fits. You often do your best work alongside a trusted partner whose strengths balance your own.",
+      "People skills are your career engine, and partnerships multiply them. Law, mediation, human resources, design, fashion, the arts, sales, public relations and event planning are all natural fits. You often do your best work alongside a trusted partner whose strengths balance your own.",
       "You have a gift for making deals feel fair to everyone. That skill can bring loyal clients and long contracts. Running a business with a partner, or acting as the friendly face of a team, often suits this placement.",
     ],
     money: [
@@ -42,10 +42,10 @@ export const PART_OF_FORTUNE_IN_LIBRA: PlacementCopy = {
     ],
     feelings: [
       "Harmony feeds your soul. When your home is peaceful and your relationships are in good shape, you feel light and lucky. Even small kindnesses, like a smile from a stranger on the train, can lift your day.",
-      "You feel well when life looks and feels balanced. A good mix of time with others and time alone keeps you steady. Soft music and pleasant surroundings restore you when the world feels harsh. A tidy room with good light can reset your mood in minutes.",
+      "Balance, inside and out, is your idea of wellbeing. A good mix of time with others and time alone keeps you steady. Soft music and pleasant surroundings restore you when the world feels harsh. A tidy room with good light can reset your mood in minutes.",
     ],
     actions: [
-      "You act with tact and charm. You can say a hard thing kindly, and you know when to wait and when to speak. That timing helps you win people over and bring them together.",
+      "Tact and charm guide what you do. You can say a hard thing kindly, and you know when to wait and when to speak. That timing helps you win people over and bring them together.",
       "You often take the role of peacemaker. When friends fight, you help them see each other's side. When a group gets stuck, you find the compromise. Each bridge you build becomes a path for good fortune to travel back to you.",
     ],
   },
@@ -68,15 +68,15 @@ export const PART_OF_FORTUNE_IN_LIBRA: PlacementCopy = {
       "Practice small acts of honesty. Speak up in one meeting a week. Ask for what you are worth in clear terms. Fair treatment for yourself is part of the balance you value.",
     ],
     money: [
-      "With money, strain can show as dependence. You may rely on a partner to handle the finances, or spend on clothes and beauty to keep up an image. When your money sits in someone else's hands, your fortune feels shaky.",
+      "Dependence is the money risk for this placement. You may rely on a partner to handle the finances, or spend on clothes and beauty to keep up an image. When your money sits in someone else's hands, your fortune feels shaky.",
       "Learn the basics of your own finances, even if you share them. Know what comes in and what goes out. Having your own savings, however small, gives you the freedom that true partnership needs.",
     ],
     feelings: [
-      "On hard days, you may feel torn in two. Every choice seems to hurt someone, and the stress of trying to please everyone can leave you drained and anxious. You might replay a choice for days, wondering if the other option would have kept everyone happier.",
+      "Stress can leave you feeling torn in two. Every choice seems to hurt someone, and the stress of trying to please everyone can leave you drained and anxious. You might replay a choice for days, wondering if the other option would have kept everyone happier.",
       "Spend time alone in a beautiful place, like a park bench or a calm café. Ask yourself what you want, without thinking about anyone else. The answer often brings relief.",
     ],
     actions: [
-      "Under strain, you may stall. You put off decisions or let others choose for you. Or you may say what people want to hear and then do something different. Friends may start to feel unsure where you really stand.",
+      "Stalling is the classic Libra move under stress. You put off decisions or let others choose for you. Or you may say what people want to hear and then do something different. Friends may start to feel unsure where you really stand.",
       "Set a time limit for each choice and decide when it runs out. Most decisions can be adjusted later. Your luck returns when you trust your own judgment as much as you trust everyone else's.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_LIBRA: PlacementCopy = {
     "Choose your partners with care, in love and in work. Since so much of your luck flows through other people, the right partner can multiply your fortune. Look for someone who respects you and treats you as an equal.",
     "Venus is the planet to study here. Its sign describes your taste, and its house points to where pleasure and partnership pay off most. A Venus in Taurus or Capricorn, for instance, often ties your luck to partnerships built around money or property.",
     "Surround yourself with beauty on purpose. Keep fresh flowers by the window and make your home a place you love. A pleasing setting calms your nerves and keeps you open to luck.",
-    "Finally, practice balance from the inside. Spend time alone as well as with others. Make some choices just for yourself. The more centered you are, the better your partnerships, and the more freely your fortune can flow.",
+    "Practice balance from the inside as well. Spend time alone as well as with others. Make some choices just for yourself. The more centered you are, the better your partnerships, and the more freely your fortune can flow.",
   ],
   faq: [
     {

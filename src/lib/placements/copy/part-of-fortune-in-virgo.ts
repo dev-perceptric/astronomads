@@ -11,7 +11,7 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
     strained: ['perfectionism', 'worry', 'overwork', 'harsh self talk', 'nitpicking', 'health anxiety', 'penny pinching', 'trouble resting'],
   },
   description: [
-    "The Part of Fortune is a sensitive point, found with a little arithmetic on your birth chart. The Ascendant is the anchor. To it you add one of the two lights and subtract the other, and which one you add depends on whether you were born by day or by night. Old astrologers watched this point for health, money and the general run of luck. Today it is often read as a map to what makes you feel well.",
+    "Hidden in every birth chart is a sensitive point found with a little arithmetic: the Part of Fortune. The Ascendant is the anchor. To it you add one of the two lights and subtract the other, and which one you add depends on whether you were born by day or by night. Old astrologers watched this point for health, money and the general run of luck. Today it is often read as a map to what makes you feel well.",
     "Virgo is the sixth sign, a mutable earth sign ruled by Mercury. It comes at the end of summer, at harvest time, when crops are sorted and stored for the cold months. Virgo is the sign of skill, health, service and careful work. It notices what others miss and loves to make things better, one detail at a time.",
     "When the Part of Fortune lands in Virgo, wellbeing comes through order and craft. Luck tends to arrive through good habits and the steady growth of a skill. Mercury rules Virgo and is also exalted here, so your Mercury carries real weight. Its sign and aspects show how easily your careful mind turns into good fortune.",
   ],
@@ -33,11 +33,11 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
       "A partner who respects your need for order and also helps you relax is a real find. Someone who can drag you away from the to do list for a lazy afternoon is a gift. In return, you bring care and clear thinking to every part of shared life.",
     ],
     career: [
-      "Your work luck lives in jobs that call for skill and care. Health care, nutrition, editing, accounting, research, lab work, crafts, data analysis and any form of service that fixes problems can suit you. Luck often comes when you master a skill that few others have the patience to learn.",
+      "Skill and care are what your career runs on. Health care, nutrition, editing, accounting, research, lab work, crafts, data analysis and any form of service that fixes problems can suit you. Luck often comes when you master a skill that few others have the patience to learn.",
       "Steady effort gets noticed. You may never chase the spotlight, yet the boss knows whose work is always clean and on time. Over the years, that trust turns into promotions and the freedom to set your own standards.",
     ],
     money: [
-      "Money tends to do well in your hands because you pay attention. You read the fine print and notice when a bill creeps up. A simple budget spreadsheet can feel almost soothing to you, like a crossword with a happy ending.",
+      "Money does well in your hands because you pay attention. You read the fine print and notice when a bill creeps up. A simple budget spreadsheet can feel almost soothing to you, like a crossword with a happy ending.",
       "Income often grows through skill and service. Freelance editing, bookkeeping, repairs, pet care or coaching can bring in steady extra money. Each skill you add to your toolkit widens your luck. A neighbor who pays you to walk her dog can turn into three neighbors, and then into a small business with a waiting list.",
     ],
     feelings: [
@@ -68,7 +68,7 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
       "Set a finish line for each task and stop when you reach it. Ask for credit for your work in plain words. Good enough, delivered on time, often brings more luck than perfect delivered late.",
     ],
     money: [
-      "Money strain often looks like worry. You may feel guilty about every treat, or keep checking your accounts as if something might vanish. That stress can make even a healthy balance feel scary. Some people with this placement put off the dentist or wear shoes with holes to save a few dollars, which often costs more later.",
+      "Worry is the usual shape of money stress for you. You may feel guilty about every treat, or keep checking your accounts as if something might vanish. That stress can make even a healthy balance feel scary. Some people with this placement put off the dentist or wear shoes with holes to save a few dollars, which often costs more later.",
       "Build a buffer you trust, then give yourself a small, guilt free amount to spend each week. Knowing the numbers is your strength. Letting the numbers rest for a while is your growth.",
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
       "Write the list down and close the notebook. Take a slow walk, or do something with your hands, like baking bread or pulling weeds. Your body knows how to calm your mind when you give it the chance.",
     ],
     actions: [
-      "Under strain, you may get lost in small tasks to avoid big ones. Cleaning the fridge feels safer than making the hard phone call. Or you may take on other people's chores and then feel worn down.",
+      "Busywork is a favorite hiding place for a tired Virgo fortune. Cleaning the fridge feels safer than making the hard phone call. Or you may take on other people's chores and then feel worn down.",
       "Each morning, pick one task that truly matters and do it first. The rest can wait. Your luck returns when your careful energy goes toward the things that move your life forward.",
     ],
   },
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
     "Build routines that care for your body and mind. A regular bedtime and a short daily walk form the base of your luck. These habits may seem small, yet for you they are the soil where good fortune grows.",
     "Pay attention to Mercury, the ruler of Virgo. Its house shows where your skills and careful thinking pay off, and planets touching it show where you get help or pushback. Mercury in a fire sign, for example, may bring luck through bold ideas you then refine with care.",
     "Practice being kind to yourself. Speak to yourself the way you would to a friend who made a small mistake. Self kindness lowers stress, and lower stress opens the door to luck.",
-    "Finally, make room for rest that has no purpose. A nap or a novel read just for fun reminds you that you deserve care, even with the list unfinished.",
+    "Make room, too, for rest that has no purpose. A nap or a novel read just for fun reminds you that you deserve care, even with the list unfinished.",
   ],
   faq: [
     {

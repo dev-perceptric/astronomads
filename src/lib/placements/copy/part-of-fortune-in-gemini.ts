@@ -42,7 +42,7 @@ export const PART_OF_FORTUNE_IN_GEMINI: PlacementCopy = {
     ],
     feelings: [
       "Your inner weather is like a radio tuned to many stations at once. When the music is good, you feel light and lucky. A new idea can lift your mood in seconds, and a good chat can fix a bad day.",
-      "You feel well when you can name what you feel. Talking it out, journaling or sending a long voice note to a friend helps your feelings settle. Once you have words for it, the weight lifts and your usual spark comes back.",
+      "Naming a feeling helps you feel well. Talking it out, journaling or sending a long voice note to a friend helps your feelings settle. Once you have words for it, the weight lifts and your usual spark comes back.",
     ],
     actions: [
       "You move fast and in many directions. You run errands, answer messages and sketch a plan on a napkin, all before lunch. That speed lets you catch chances that slower people miss.",
@@ -64,11 +64,11 @@ export const PART_OF_FORTUNE_IN_GEMINI: PlacementCopy = {
       "The fix is to let one conversation go deeper. Ask a question you are scared to ask, and then listen to the whole answer. Your luck in love grows when your curiosity points at one person long enough to really know them.",
     ],
     career: [
-      "At work, a stressed Gemini fortune can become the person with great ideas and no follow through. You may jump jobs every year or take on so many side gigs that none of them gets your best. Gossip can also creep in when you are bored, and it can cost you trust.",
+      "The office version of this strain is the person with great ideas and no follow through. You may jump jobs every year or take on so many side gigs that none of them gets your best. Gossip can also creep in when you are bored, and it can cost you trust.",
       "Choose one main project per season and give it the first hour of each day. Keep a notebook for new ideas so you can capture them without chasing them. Your fortune returns when your many threads start to weave into one strong rope.",
     ],
     money: [
-      "With money, strain tends to show as small leaks. A few apps you forgot to cancel and a new gadget every other month can add up fast. Because no single cost feels big, it is easy to miss the total until the statement arrives.",
+      "Small leaks are the money problem to watch. A few apps you forgot to cancel and a new gadget every other month can add up fast. Because no single cost feels big, it is easy to miss the total until the statement arrives.",
       "Once a month, sit down and read your statement line by line. Cancel what you no longer use. Treat it like a puzzle, which your mind enjoys, and you will often find money you forgot you had.",
     ],
     feelings: [
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_GEMINI: PlacementCopy = {
     "Feed your curiosity every day on purpose. Read a chapter at lunch, or take a walk through a part of town you rarely visit. Fresh input keeps your mind lively, and a lively mind finds luck.",
     "Mercury, the ruler of Gemini, deserves a close look in your chart. Its sign shows how you think, and its house shows where your ideas tend to pay off. If Mercury is in an earth sign, for example, your luck may come from turning ideas into practical plans and checklists.",
     "Talk with people often, and listen as well as you speak. Join a book club or a local group where conversation is the whole point. Each new contact is a thread, and your fortune travels along those threads.",
-    "Finally, practice finishing. Choose a small project, such as one short online course, and see it through to the last lesson. The joy of completion gives your quick mind a solid place to stand.",
+    "Practice finishing, too. Choose a small project, such as one short online course, and see it through to the last lesson. The joy of completion gives your quick mind a solid place to stand.",
   ],
   faq: [
     {
