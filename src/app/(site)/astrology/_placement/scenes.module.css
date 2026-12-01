@@ -69,6 +69,62 @@
 .leafPair { fill: color-mix(in oklch, var(--el), white 35%); opacity: 0; transform-box: fill-box; transform-origin: 50% 100%; animation: bud 0.8s ease forwards; }
 @keyframes bud { from { opacity: 0; transform: scale(0); } to { opacity: 0.9; transform: none; } }
 
+/* Illustration: silhouettes with a rim of light */
+.person path, .person ellipse, .person rect { fill: color-mix(in srgb, var(--void) 88%, var(--rim)); stroke: var(--rim); stroke-width: 0.9; stroke-opacity: 0.7; paint-order: stroke; vector-effect: non-scaling-stroke; }
+.person .cloak { fill: color-mix(in srgb, var(--void) 80%, var(--rim)); }
+.person .limb { fill: none; stroke: color-mix(in srgb, var(--void) 88%, var(--rim)); stroke-width: 5.2; stroke-linecap: round; vector-effect: none; }
+.starArc { fill: none; stroke: var(--gold); stroke-width: 1.2; stroke-dasharray: 1 7; stroke-linecap: round; opacity: 0.8; }
+.touch { fill: var(--gold); filter: drop-shadow(0 0 6px var(--gold)); animation: breathe 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+.rose .petalOuter { fill: color-mix(in oklch, var(--rc), black 25%); }
+.rose .petal { fill: var(--rc); }
+.rose .petalCore { fill: color-mix(in oklch, var(--rc), white 35%); }
+.rose .vineLeaf { --vc: color-mix(in oklch, var(--p-jupiter), black 20%); }
+
+/* Mountain */
+.farHill { fill: color-mix(in srgb, var(--marble) 10%, var(--void)); }
+.snow { fill: var(--marble); opacity: 0.85; }
+.trail { fill: none; stroke: var(--gold); stroke-width: 1.6; stroke-dasharray: 3 5; stroke-linecap: round; opacity: 0.9; }
+.staff { stroke: var(--gold); stroke-width: 1.6; stroke-linecap: round; }
+.pole { stroke: var(--marble); stroke-width: 2; }
+.flag { animation: flag 2.2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 0 50%; }
+@keyframes flag { from { transform: skewY(-3deg) scaleX(0.94); } to { transform: skewY(3deg) scaleX(1.02); } }
+
+/* Treasure */
+.beam { animation: beam 4s ease-in-out infinite; }
+@keyframes beam { 50% { opacity: 0.55; } }
+.wood { fill: color-mix(in oklch, var(--el), black 35%); stroke: var(--gold); stroke-width: 1.4; }
+.band { fill: var(--gold); opacity: 0.9; }
+.lock { fill: var(--gold); stroke: color-mix(in oklch, var(--p-sun), black 30%); stroke-width: 1.4; }
+.coinRise { opacity: 0; animation: coinRise 5.4s ease-out infinite; }
+@keyframes coinRise { 0% { opacity: 0; transform: translateY(0) scale(0.6); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-110px) scale(1); } }
+
+/* Shore */
+.reed { fill: none; stroke: color-mix(in oklch, var(--el), white 20%); stroke-width: 1.6; stroke-linecap: round; transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite alternate; }
+.firefly { fill: var(--gold); filter: drop-shadow(0 0 4px var(--gold)); animation: firefly 4s ease-in-out infinite; }
+@keyframes firefly { 0%, 100% { opacity: 0.1; transform: translate(0, 0); } 50% { opacity: 1; transform: translate(10px, -8px); } }
+
+/* Road and lantern */
+.lantern { fill: color-mix(in srgb, var(--void) 70%, var(--gold)); stroke: var(--gold); stroke-width: 1.2; }
+.flameDot { fill: var(--gold); animation: flicker 0.9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+@keyframes flicker { from { transform: scale(0.8); opacity: 0.8; } to { transform: scale(1.15); opacity: 1; } }
+
+/* Tree */
+.trunk { fill: color-mix(in oklch, var(--el), black 45%); stroke: var(--gold); stroke-width: 0.8; stroke-opacity: 0.5; }
+.branch { fill: none; stroke: color-mix(in oklch, var(--el), black 40%); stroke-width: 6; stroke-linecap: round; }
+.root { fill: none; stroke: color-mix(in oklch, var(--el), black 30%); stroke-width: 3; stroke-linecap: round; opacity: 0.8; }
+.canopy { animation: canopy 6s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes canopy { from { transform: rotate(-0.8deg); } to { transform: rotate(0.8deg); } }
+.fallLeaf { opacity: 0; animation: fall 7s ease-in infinite; }
+@keyframes fall { 0% { opacity: 0; transform: translate(0, 0) rotate(0); } 15% { opacity: 0.9; } 100% { opacity: 0; transform: translate(40px, 120px) rotate(320deg); } }
+
+/* Corner vines */
+.vineStem { fill: none; stroke: var(--gold); stroke-width: 1.1; stroke-linecap: round; opacity: 0.85; }
+.rose .vineLeaf, .vineStem + .vineLeaf { }
+.vineLeaf { fill: var(--vc); opacity: 0.7; }
+.vineBud { fill: var(--gold); }
+.vineCorner .vineStem { stroke-dasharray: 120; stroke-dashoffset: 120; animation: vine 2.4s ease forwards 0.4s; }
+@keyframes vine { to { stroke-dashoffset: 0; } }
+
 /* Under strain: night, cloud, rain and the odd flash */
 .storm .art { filter: saturate(0.3) brightness(0.72) contrast(1.05); }
 .storm { box-shadow: 0 18px 50px -24px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.06); }
@@ -124,7 +180,8 @@
 
 @media (prefers-reduced-motion: reduce) {
   .plate *, .wheel *, .lineIcon path { animation: none !important; }
-  .heartLine, .vine { stroke-dashoffset: 0; }
+  .heartLine, .vine, .vineCorner .vineStem { stroke-dashoffset: 0; }
+  .coinRise, .fallLeaf { opacity: 0.9; }
   .leafPair, .riseHeart { opacity: 0.9; }
   .lineIcon path { stroke-dashoffset: 0; }
   .reveal, .flip, .chips li { opacity: 1 !important; transform: none !important; transition: none !important; }
