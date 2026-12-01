@@ -18,14 +18,14 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
   quote: 'Mars in the 7th house wants a partner who can match it, step for step and spark for spark.',
   best: {
     overview: [
-      'In good health, this Mars makes partnership an active sport. It likes a partner who pushes it, teases it and dares it to grow. Two people training for the same marathon, or building a business across the kitchen table at night, is the kind of energy it craves. Bonds with this Mars feel alive, and they are seldom dull.',
+      'In good health, this Mars makes partnership an active sport. It likes a partner who pushes it and dares it to grow. Two people training for the same marathon, or building a business across the kitchen table at night, is the kind of energy it craves. Bonds with this Mars feel alive, and they are seldom dull.',
       'It is also a fierce advocate. People with Mars in the 7th house will fight hard for a partner, a client or a friend who needs backup. They often do well as lawyers, agents, negotiators or mediators, because they can step into the middle of a conflict and stay steady while the sparks fly on both sides.',
       'This placement thrives on fair rivalry. A worthy opponent brings out its best, whether on the court, in a sales race or across a debate stage. It respects people who stand their ground, and many of its closest friendships begin as rivalries that slowly turned into deep mutual respect, with a running joke about who won the last round.',
     ],
     lines: {
-      love: 'Passionate bonds, honest fights and a partner who matches its fire.',
+      love: 'Passionate bonds and a partner who matches its fire.',
       career: 'Law, negotiation, sales, consulting or business with a strong partner.',
-      money: 'Earns through deals, contracts and partnerships that push both sides.',
+      money: 'Earns through deals and partnerships that push both sides.',
     },
     love: [
       'In love, Mars in the 7th house wants heat. It is drawn to confident partners with strong opinions and plenty of drive, people who walk into a room and own it. Attraction can be instant and intense, and the chemistry often carries an edge of challenge, like a playful argument about a movie that ends in a kiss on the walk home.',
@@ -55,9 +55,9 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
       'Projection is the hidden trap. When this Mars avoids its own anger, it tends to find that anger in others: a partner who yells, a boss who bullies, a business partner who cheats. The same story keeps showing up with new faces. Spotting the pattern, and the part it plays, is the first step to writing a new one.',
     ],
     lines: {
-      love: 'Constant fights, power struggles and partners with hot tempers.',
-      career: 'Lawsuits, clashing partners and seeing every coworker as a rival.',
-      money: 'Costly breakups, contract disputes and money fights with a spouse.',
+      love: 'Power struggles and partners with hot tempers.',
+      career: 'Lawsuits and seeing every coworker as a rival.',
+      money: 'Costly breakups and money fights with a spouse.',
     },
     love: [
       'When stressed, a 7th house Mars may pick fights to feel close, or stay in a stormy relationship because calm feels boring. It can swing between heat and ice, breaking up and making up on a loop. Each round wears down trust a little more, until both people feel tired instead of wanted.',
@@ -65,7 +65,7 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
     ],
     career: [
       'On the job, a stressed 7th house Mars may see colleagues as rivals and treat every meeting as a match to win. Business partnerships can end in bitter disputes, sometimes in court. It may also stay far too long with a partner who takes advantage, simply because walking away feels like losing.',
-      'Strong contracts, clear roles and a willingness to leave a bad deal protect this Mars. So does remembering that a good partner is worth far more than one more win. The best colleagues it will ever have might be people it once saw as the competition.',
+      'Strong contracts and a willingness to leave a bad deal protect this Mars. So does remembering that a good partner is worth far more than one more win. The best colleagues it will ever have might be people it once saw as the competition.',
     ],
     money: [
       'Strain costs real money here, through breakups, legal fees or arguments with a spouse over spending. A 7th house Mars may pour money into a fight on principle that a simple settlement would have solved in a week. Pride can be very expensive in this house.',
@@ -93,7 +93,7 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Mars in the 7th house bad for marriage?',
-      a: 'It is far from a curse. It brings passion, honesty and a partner with real drive. The challenge is conflict: arguments, power struggles or choosing hot tempered partners. Couples who set rules for fighting, share goals and keep the spark alive often have marriages that feel lively and strong for decades.',
+      a: 'It is far from a curse. It brings passion and a partner with real drive. The challenge is conflict: arguments, power struggles or choosing hot tempered partners. Couples who set rules for fighting, share goals and keep the spark alive often have marriages that feel lively and strong for decades.',
     },
     {
       q: 'Why do I attract angry partners with Mars in the 7th house?',
@@ -101,11 +101,11 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What careers suit Mars in the 7th house?',
-      a: 'One to one work suits it best: law, mediation, negotiation, sales, consulting, coaching, personal training and agent work. It also does well in business partnerships with clear roles. This Mars likes to represent, advocate and compete directly, and it stays steady when the other side pushes back.',
+      a: 'One to one work suits it best: law, mediation, negotiation, sales, consulting, coaching, personal training and agent work. It also does well in business partnerships with clear roles. This Mars likes to advocate and compete directly, and it stays steady when the other side pushes back.',
     },
     {
       q: 'What kind of partner suits Mars in the 7th house?',
-      a: 'Someone confident, active and honest, who can hold their ground without turning cruel. This Mars needs a partner who enjoys a lively debate and then lets it go. Shared goals, like a sport, a business or a big trip, give both people a target for their energy.',
+      a: 'Someone confident and honest, who can hold their ground without turning cruel. This Mars needs a partner who enjoys a lively debate and then lets it go. Shared goals, like a sport, a business or a big trip, give both people a target for their energy.',
     },
     {
       q: 'How do I know if Mars is in my 7th house?',

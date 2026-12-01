@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const MARS_IN_5TH_HOUSE: PlacementCopy = {
   point: 'mars',
   house: 5,
-  essence: 'Play with the throttle open: a Mars that flirts hard, competes for fun and creates with real heat.',
+  essence: 'Play with the throttle open: a Mars that flirts hard and creates with real heat.',
   intro:
     'Mars in the 5th house turns play into a contest and romance into a chase. People with this placement want life to feel exciting. They are the first on the dance floor and the friend who suggests skydiving for a birthday. Creative drive runs strong here, and so does sexual heat. Kids tend to adore them, since they still know how to play hard. The risk is chasing thrills past the point of fun. In balance, this Mars makes joy a daily practice instead of a weekend luxury.',
   keywords: {
@@ -11,7 +11,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
     strained: ['drama in dating', 'reckless bets', 'sore loser', 'thrill seeking', 'showing off', 'short lived crushes', 'ego battles', 'clashes with kids'],
   },
   description: [
-    'Mars is the planet of action and appetite. It shows how you chase goals and pleasures, how you compete, how you fight and how sexual desire moves through you. It is hot, quick and direct. In the house it occupies, life feels like something that needs to be won, or at least played at full speed.',
+    'Mars is the planet of action and appetite. It shows how you chase goals and pleasures, how you compete, how you fight and how sexual desire moves through you. It is hot and direct. In the house it occupies, life feels like something that needs to be won, or at least played at full speed.',
     'The 5th house covers joy, romance, dating, children, creativity, play and risk. It is the house of the first date, the art class, the board game night, the birthday party and the lottery ticket. It is a succedent house, and Leo is its natural sign. By tradition, Venus finds its joy in the 5th, which is why astrologers often call it the house of pleasure.',
     'When Mars walks into Venus\'s playground, the games get louder. Pleasure turns into pursuit. You may love to win at cards, chase a crush across a crowded room or paint until sunrise because an idea refuses to wait. The fire here is generous and warm when it plays fair. The challenge is keeping the fun fun, so the thrill of winning never costs you the people you were playing with.',
   ],
@@ -23,12 +23,12 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
       'This Mars also loves a fair contest. Board games, sports leagues, chili cook offs and trivia nights all call its name: if there is a score, it is in. At its best, it competes with a grin and shakes hands after a loss, because the game itself was the point and the people around the table matter more than the result.',
     ],
     lines: {
-      love: 'A bold chase, playful heat and dates that feel like adventures.',
+      love: 'A bold chase and dates that feel like adventures.',
       career: 'Sport, performance, coaching or any creative field with a stage.',
       money: 'Earns through talent and takes measured risks for a big payoff.',
     },
     love: [
-      'In love, Mars in the 5th house is a natural flirt. It enjoys the chase as much as the catch: the playful teasing, the bold invitation, the surprise picnic on a rooftop. Attraction is fast and fun, and it likes partners who play back. A date with this Mars might be go karts, a salsa class or a midnight swim at the lake.',
+      'In love, Mars in the 5th house is a natural flirt. It enjoys the chase as much as the catch: the playful teasing, the bold invitation, the surprise picnic on a rooftop. Attraction is fast and fun, and it likes partners who play back. A date with this Mars might be go karts or a midnight swim at the lake.',
       'Sexual energy is strong and joyful here. People with this placement tend to treat desire as a form of play, open and confident, with plenty of room for laughter. They like a partner who brings ideas and enthusiasm to the bedroom. Routine can dull the spark, so they keep things fresh with new places, small surprises and a sense of humor.',
       'When love settles into a long relationship, this Mars still needs fun. Date nights, games, weekend trips and shared hobbies keep it engaged. A partner who will still race it to the end of the pier after ten years together has found the secret to keeping this Mars close and keeping its fire pointed home.',
     ],
@@ -55,9 +55,9 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
       'Ego can flare too. This Mars may need to be the star, the winner, the one everyone watches. When someone else steals the spotlight, it can get jealous or show off harder. With kids, it may push them toward its own dreams, or butt heads with a child who turned out just as headstrong as their parent.',
     ],
     lines: {
-      love: 'Drama, short flings and a chase that ends once the prize is won.',
-      career: 'Ego clashes, sulking when unnoticed and chasing fame over craft.',
-      money: 'Gambling, reckless bets and spending big to impress.',
+      love: 'Short flings and a chase that ends once the prize is won.',
+      career: 'Ego clashes and chasing fame over craft.',
+      money: 'Gambling and spending big to impress.',
     },
     love: [
       'A stressed 5th house Mars can love the chase and lose interest the moment it wins. It may jump from crush to crush, or stir up drama to keep a relationship exciting. Jealousy can flare when a partner gets attention from others, even harmless attention at a party.',
@@ -65,7 +65,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
     ],
     career: [
       'At work, this Mars may crave the spotlight so much that it steps on teammates. It can sulk when its ideas go unpraised, or drop a creative project the moment it gets hard. Chasing applause over craft leads to shallow work that fades fast and leaves it hungry again.',
-      'Focusing on the skill itself helps. Practice, honest feedback and small wins build real talent, and real talent earns applause that lasts. Sharing credit also turns this Mars into a leader others want to follow, which brings more spotlight in the end than grabbing it ever did.',
+      'Focusing on the skill itself helps. Practice and honest feedback build real talent, and real talent earns applause that lasts. Sharing credit also turns this Mars into a leader others want to follow, which brings more spotlight in the end than grabbing it ever did.',
     ],
     money: [
       'Gambling is the big money risk, whether at a casino table, on a sports app or in the stock market. A 5th house Mars may chase a big win, double down after a loss and hide the damage from the people it loves. It may also spend big on dates, parties or gifts to impress someone new.',
@@ -93,7 +93,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Mars in the 5th house good for love?',
-      a: 'It brings passion, playfulness and the courage to make the first move. Dates tend to be fun and memorable. The risk is losing interest once the chase ends, or creating drama to keep things exciting. Partners who share adventures and keep a sense of play tend to bring out the best in this Mars.',
+      a: 'It brings passion and the courage to make the first move. Dates tend to be fun and memorable. The risk is losing interest once the chase ends, or creating drama to keep things exciting. Partners who share adventures and keep a sense of play tend to bring out the best in this Mars.',
     },
     {
       q: 'Does Mars in the 5th house mean gambling?',
@@ -101,7 +101,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What is Mars in the 5th house like as a parent?',
-      a: 'Often energetic and fun. This parent plays hard, coaches the team and encourages kids to be brave. The challenge is pushing children toward its own goals, or clashing with a strong willed child. Letting kids choose their own passions and cheering them on keeps the bond warm and strong.',
+      a: 'Often energetic and fun. This parent plays hard and encourages kids to be brave. The challenge is pushing children toward its own goals, or clashing with a strong willed child. Letting kids choose their own passions and cheering them on keeps the bond warm and strong.',
     },
     {
       q: 'Why is the 5th house called Venus\'s joy?',

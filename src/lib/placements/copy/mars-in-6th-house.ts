@@ -23,7 +23,7 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
       'It also serves with courage. People with Mars in the 6th house tend to run toward the mess, like the nurse who takes the hardest night shift or the friend who shows up with a shovel and a mop after a flood. They feel most at peace when their strength is helping someone, and they rarely ask for credit for it.',
     ],
     lines: {
-      love: 'Love shown through work: fixing, helping and showing up every day.',
+      love: 'Love shown through work: fixing things and showing up every day.',
       career: 'Trades, healthcare, fitness, the armed forces and any job that needs grit.',
       money: 'Earns through steady labor, overtime and skills that keep improving.',
     },
@@ -55,8 +55,8 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
       'Irritation with others makes things worse. This Mars can lose patience with slow coworkers, sloppy systems or a boss who wastes time in long meetings. It may nitpick, or redo other people\'s work behind their backs, which breeds tension and leaves it doing everyone\'s job on top of its own.',
     ],
     lines: {
-      love: 'Nagging, chore wars and bringing work stress to bed.',
-      career: 'Burnout, clashes with coworkers and doing everyone else\'s job.',
+      love: 'Chore wars and bringing work stress to bed.',
+      career: 'Burnout and doing everyone else\'s job.',
       money: 'Overwork for little pay, or medical bills from pushing too hard.',
     },
     love: [
@@ -82,14 +82,14 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
   },
   growth: [
     'Start by honoring the joy of this placement. The 6th house is where Mars loves to be, so give it good work. Choose a job or a daily practice that uses your strength and skill, and let it be hard in a healthy way, the kind of hard that leaves you proud instead of broken.',
-    'Build rest into the routine. Schedule recovery days the way you schedule workouts. Sleep, stretching and slow walks are part of training, and they keep this hard working Mars going for decades instead of a few blazing years. Put the rest day on the calendar in ink, and guard it like a shift you were paid to work.',
+    'Build rest into the routine. Schedule recovery days the way you schedule workouts. Sleep and slow walks are part of training, and they keep this hard working Mars going for decades instead of a few blazing years. Put the rest day on the calendar in ink, and guard it like a shift you were paid to work.',
     'Let others help. Hand off tasks, trust coworkers and accept that a job done differently is still a job done. Sharing the load protects your health, and it turns you from the person who does everything into the person who helps everyone do their best.',
     'Use your energy for service that matters to you. Volunteering at an animal shelter, coaching a beginner running group or helping a neighbor rebuild a fence lets this Mars feel deeply alive. Its work feels best when it lifts someone else as well.',
   ],
   faq: [
     {
       q: 'What does Mars in the 6th house mean?',
-      a: 'Your drive goes into daily work, health and habits. You work hard, like routines and feel best when your body is active. You may clash with coworkers or push your body too far. Tradition calls the 6th house the joy of Mars, so this placement often brings real stamina and skill.',
+      a: 'Your drive goes into daily work, health and habits. You work hard and feel best when your body is active. You may clash with coworkers or push your body too far. Tradition calls the 6th house the joy of Mars, so this placement often brings real stamina and skill.',
     },
     {
       q: 'Why is the 6th house the joy of Mars?',
@@ -97,7 +97,7 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Mars in the 6th house good for health?',
-      a: 'It gives strong energy and a love of exercise, which is great for health when balanced with rest. The risk is overwork, stress injuries, headaches and burnout. Regular training, real breaks and attention to early warning signs help this placement stay strong for life.',
+      a: 'It gives strong energy and a love of exercise, which is great for health when balanced with rest. The risk is overwork, stress injuries, headaches and burnout. Regular training and attention to early warning signs help this placement stay strong for life.',
     },
     {
       q: 'What jobs suit Mars in the 6th house?',

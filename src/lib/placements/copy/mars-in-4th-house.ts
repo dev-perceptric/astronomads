@@ -25,7 +25,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
     lines: {
       love: 'A partner in building a home, with heat that grows in private.',
       career: 'Real estate, building, family business or a busy home office.',
-      money: 'Puts money into property, repairs and a home made to last.',
+      money: 'Puts money into property and a home made to last.',
     },
     love: [
       'In love, Mars in the 4th house wants a teammate for life at home. Desire grows in private, in a familiar bed and a safe space where nobody is watching. This Mars may seem reserved at a party and turn warm and playful once the front door closes. Partners get to see a side of it that the outside world rarely meets.',
@@ -55,9 +55,9 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
       'Old family anger can also stay alive here. A harsh parent, a loud childhood house or a fight that never got settled may still shape how this Mars reacts. It can feel like it is fighting old ghosts, even in a peaceful new home. Restlessness may push it to move again and again, chasing a calm that it actually has to build inside first.',
     ],
     lines: {
-      love: 'Fights at home, moods behind closed doors and a need to rule the house.',
+      love: 'Moods behind closed doors and a need to rule the house.',
       career: 'Bringing work anger home, or a job that eats into family life.',
-      money: 'Money sunk into endless repairs, frequent moves or family disputes.',
+      money: 'Money sunk into endless repairs or family disputes.',
     },
     love: [
       'Stress can make a 4th house Mars try to control the home: how the dishes go in, who sits where, what time the lights go off. Small household fights grow big because they touch its deep need for safety. A partner may start to feel like a guest in someone else\'s castle instead of a co owner of a shared home.',

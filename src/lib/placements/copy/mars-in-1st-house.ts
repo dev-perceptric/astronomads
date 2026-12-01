@@ -23,7 +23,7 @@ export const MARS_IN_1ST_HOUSE: PlacementCopy = {
       'Their honesty is part of the charm. You can read a healthy 1st house Mars on its face. When it likes you, you know. When it is annoyed, you know that too, and the moment usually passes fast. There is very little buried anger here, which makes these people easy to trust and easy to make up with after a clash.',
     ],
     lines: {
-      love: 'Bold moves, open attraction and chemistry felt in the body first.',
+      love: 'Bold moves and chemistry felt in the body first.',
       career: 'Self run work, physical jobs, sport and any role that needs a face out front.',
       money: 'Earns through personal hustle and spends on gear and fresh starts.',
     },
@@ -34,7 +34,7 @@ export const MARS_IN_1ST_HOUSE: PlacementCopy = {
     ],
     career: [
       'At work, this Mars needs to be visible and in motion. It does well where the person is the product: personal training, coaching, sport, sales, acting, emergency services, the armed forces, or a business under its own name. A role where it can see the effect of its own effort keeps it hungry.',
-      'People with this placement are natural first movers. They pitch the idea, open the new branch and take the first client call while the rest of the team is still deciding. They chafe at long approval chains, so they do best with a boss who sets the goal and then steps aside, or with no boss at all and a calendar they control.',
+      'People with this placement are natural first movers. They pitch the idea and take the first client call while the rest of the team is still deciding. They chafe at long approval chains, so they do best with a boss who sets the goal and then steps aside, or with no boss at all and a calendar they control.',
     ],
     money: [
       'With money, Mars in the 1st house earns best by putting itself on the line. Commission, freelance work, tips, prize money and side gigs fit its style better than a slow, fixed raise once a year. When it wants something, it rarely waits for the money to appear. It goes out and makes the money for that exact thing.',
@@ -46,19 +46,19 @@ export const MARS_IN_1ST_HOUSE: PlacementCopy = {
     ],
     actions: [
       'This Mars moves first and adjusts on the way. It tends to love workouts with a clear finish line, such as sprints, boxing rounds, races or a timed climb up the stadium stairs. Hitting a personal best gives it a real thrill, and a training log with numbers going up is one of its favorite things to read.',
-      'When it wants something, it asks. It applies for the job, sends the message and knocks on the door. This directness opens a surprising number of doors, simply because people with this placement are willing to ask while others sit back and hope to be invited.',
+      'When it wants something, it asks. It applies for the job and knocks on the door. This directness opens a surprising number of doors, simply because people with this placement are willing to ask while others sit back and hope to be invited.',
     ],
   },
   strained: {
     overview: [
       'Under strain, all that visible drive can come off as a threat. People with Mars in the 1st house may be read as angry when they are only focused, or as pushy when they only meant to help. A sharp tone in a meeting or a hard stare in traffic can start a conflict they never planned, and then pride keeps them from backing down.',
-      'Rushing causes most of the rest of the trouble. This Mars wants results now, so it skips the warmup, the instructions and the second look. Bumps, small cuts and twisted ankles are the classic signs. So is starting six projects and finishing one, because for this placement the thrill lives in the first step and fades once the work turns slow.',
+      'Rushing causes most of the rest of the trouble. This Mars wants results now, so it skips the warmup and the second look. Bumps, small cuts and twisted ankles are the classic signs. So is starting six projects and finishing one, because for this placement the thrill lives in the first step and fades once the work turns slow.',
       'Sometimes the fight turns inward. A 1st house Mars that feels blocked may push its body too hard, train through pain or treat every setback as a personal defeat. Rest is part of strength, and this placement has to learn that on purpose.',
     ],
     lines: {
-      love: 'Coming on too strong, quick flare ups and a need to win every fight.',
-      career: 'Clashes with bosses, going it alone and leaving projects half done.',
-      money: 'Impulse buys, risky bets on itself and money spent to blow off steam.',
+      love: 'Coming on too strong and needing to win every fight.',
+      career: 'Clashes with bosses, going it alone, skipping the dull parts and leaving projects half done.',
+      money: 'Impulse buys and money spent to blow off steam.',
     },
     love: [
       'A stressed 1st house Mars can treat a relationship like a contest. It may need the last word, push for answers too early or lose interest once the chase is over. Partners can feel steamrolled by its pace, even when the feelings behind it are warm and real.',
@@ -98,7 +98,7 @@ export const MARS_IN_1ST_HOUSE: PlacementCopy = {
     },
     {
       q: 'Does Mars in the 1st house make you aggressive?',
-      a: 'It makes you direct and quick to react, which can look aggressive when you are stressed or tired. Most people with this placement simply carry strong energy that needs an outlet. Regular exercise, clear goals and a short pause before replying turn that energy into courage instead of conflict.',
+      a: 'It makes you direct and quick to react, which can look aggressive when you are stressed or tired. Most people with this placement simply carry strong energy that needs an outlet. Regular exercise and a short pause before replying turn that energy into courage instead of conflict.',
     },
     {
       q: 'Is Mars strong in the 1st house?',

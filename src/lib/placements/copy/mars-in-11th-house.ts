@@ -25,7 +25,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
     lines: {
       love: 'Love that grows from friendship, with a partner who shares the cause.',
       career: 'Team leadership, nonprofits, tech, organizing or work with a mission.',
-      money: 'Earns through networks, teamwork and big goals reached together.',
+      money: 'Earns through networks and big goals reached together.',
     },
     love: [
       'In love, Mars in the 11th house often falls for a friend first. Attraction grows from shared activity, like a hiking group, a volunteer shift or a band that practices in someone\'s garage. Before either person admits it, the post practice hangout has turned into a date. A partner who is also a teammate feels exactly right to this Mars.',
@@ -55,9 +55,9 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
       'Burnout on causes is a real danger too. This Mars may throw itself into activism until it is exhausted, angry and bitter. It can also fight for change without a plan, stirring up trouble that helps nobody and leaves its allies tired and confused about where the fight was meant to go.',
     ],
     lines: {
-      love: 'Friends versus partner, jealousy over the group and too little time alone.',
-      career: 'Group clashes, rebellion against leaders and burnout on missions.',
-      money: 'Loans to friends, group ventures gone wrong and overspending on causes.',
+      love: 'Friends pulling against a partner, and too little time alone.',
+      career: 'Group clashes and burnout on missions.',
+      money: 'Loans to friends and group ventures gone wrong.',
     },
     love: [
       'A stressed 11th house Mars may give more energy to friends or causes than to its partner. It may also drag friends into couple fights, or compete with a partner for status in the group. The partner ends up feeling like one more member of the crowd instead of the person who matters most.',

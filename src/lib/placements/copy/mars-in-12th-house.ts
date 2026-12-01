@@ -23,7 +23,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
       'There is also a spiritual courage here. This Mars can face its own fears in meditation, therapy or prayer, sitting with what scares it instead of running. It finds strength in solitude, and it often trains its mind as hard as other people train their bodies. Over the years, that inner training turns into a calm that others lean on.',
     ],
     lines: {
-      love: 'Private passion, deep devotion and desire that needs trust to surface.',
+      love: 'Private passion and desire that needs trust to surface.',
       career: 'Healthcare, charity, research, the arts or any role behind the scenes.',
       money: 'Earns through private work and service, and guards against hidden leaks.',
     },
@@ -55,9 +55,9 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
       'Self sabotage follows close behind. This Mars may undercut its own goals through putting things off, oversleeping or picking the wrong fights. It may sense hidden rivals at work, or feel that unseen forces are working against it. Often the biggest opponent is its own buried fire, waiting for permission to come out.',
     ],
     lines: {
-      love: 'Hidden resentments, secret affairs or desire kept locked away.',
-      career: 'Working in the shadows, hidden rivals and burnout without a word.',
-      money: 'Hidden spending, money lost to secrets and giving until empty.',
+      love: 'Hidden resentments or desire kept locked away.',
+      career: 'Hidden rivals and burnout without a word.',
+      money: 'Hidden spending and giving until empty.',
     },
     love: [
       'With a partner, a stressed 12th house Mars may avoid conflict until it boils over, or show anger through coldness and distance instead of words. Secret crushes or affairs can tempt it when real needs go unspoken at home for too long.',

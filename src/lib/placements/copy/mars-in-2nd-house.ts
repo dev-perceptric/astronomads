@@ -23,7 +23,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
       'This placement also guards what matters. It keeps its tools oiled and stands up for a friend who is being cheated at the car lot. Its values are firm. Once it decides something is worth having or worth protecting, it puts in the time and sweat to make sure that thing lasts, whether it is a house, a skill or a promise.',
     ],
     lines: {
-      love: 'Steady desire, loyal effort and love shown through things done and built.',
+      love: 'Steady desire and love shown through things done and built.',
       career: 'Sales, trades, finance, food, building and any work paid by results.',
       money: 'A strong earner who saves with a target in mind and recovers fast.',
     },
@@ -55,8 +55,8 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
       'Possessiveness is the other shadow. A stressed 2nd house Mars may guard its things too closely, keep score of who paid for what, or feel attacked when someone borrows a sweater without asking. The anger is usually about safety, even when it looks like it is about stuff. Underneath the fuss over a sweater sits a fear of losing ground.',
     ],
     lines: {
-      love: 'Money fights, possessive moods and love that starts to feel like a deal.',
-      career: 'Overwork, bitter fights over pay and a refusal to ask for help.',
+      love: 'Money fights and love that starts to feel like a deal.',
+      career: 'Overwork and a stubborn refusal to ask for help.',
       money: 'Impulse buys after a fight, or a grip so tight it chokes the joy.',
     },
     love: [

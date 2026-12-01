@@ -11,7 +11,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
     strained: ['clashes with bosses', 'ruthless climbing', 'known for a temper', 'burnout', 'status hunger', 'fear of failure', 'public feuds', 'work over love'],
   },
   description: [
-    'Mars is the planet that wants to win. It shows your drive, your courage, your sexual desire and the way you fight. It is the force behind every goal you chase and every rival you size up. Where Mars falls in your chart, you feel the strongest urge to act, to compete and to prove yourself.',
+    'Mars is the planet that wants to win. It shows your drive, your courage, your sexual desire and the way you fight. It is the force behind every goal you chase and every rival you size up. Where Mars falls in your chart, you feel the strongest urge to compete and to prove yourself.',
     'The 10th house covers career, status, reputation, public life and one of your parents, often the one who shaped your ambitions. It begins at the Midheaven, the highest point of the chart, the part of the sky that was overhead at your birth. It is the most public of the angular houses. Capricorn is its natural sign.',
     'Capricorn is the sign where Mars is exalted, and some of that strength carries into the 10th house. Mars does well with a long climb and a clear summit. In practice, this placement brings drive that is focused and patient enough to play the long game. Mars near the Midheaven is one of the most visible spots for any planet, so people tend to know you for your energy. The lesson is leading without crushing the people on the way up.',
   ],
@@ -25,12 +25,12 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
     lines: {
       love: 'A partner who backs the climb, with desire fed by shared success.',
       career: 'Leadership, business, sport, the armed forces or any field with a ladder.',
-      money: 'Earns through rank, results and a reputation it built by hand.',
+      money: 'Earns through results and a reputation it built by hand.',
     },
     love: [
       'In love, Mars in the 10th house is drawn to people who are going places. Ambition is attractive to it, and it respects partners with their own big goals. A first date might drift into talk about five year plans, and both people leave feeling taller. A partner who drifts with no aim can frustrate it fast.',
       'Desire grows when it feels admired. Being seen as capable and strong by a partner lights it up. It also wants someone who cheers its wins and stays honest about its mistakes, someone who sees the person under the title and the work clothes. That mix of respect and truth keeps it close.',
-      'It shows love by building a life. It wants to provide, to protect and to make its family proud. At its best, it balances its drive with real time at home, leaving the laptop closed at dinner and showing up for the school play. It knows that success with nobody to share it with feels hollow.',
+      'It shows love by building a life. It wants to provide and to make its family proud. At its best, it balances its drive with real time at home, leaving the laptop closed at dinner and showing up for the school play. It knows that success with nobody to share it with feels hollow.',
     ],
     career: [
       'At work, this Mars is a natural leader. Business management, entrepreneurship, public office, the armed forces, police work, surgery, engineering, sport and any field with clear ranks suit it well. It likes to know where the top is and what it takes to get there, and then it starts walking.',
@@ -45,8 +45,8 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
       'There is a deep need to make a mark. It wants its life\'s work to mean something and to be recognized by people who matter. That hunger can carry it a long way, past setbacks that would make others quit, and it tends to grow wiser and steadier as the years add up.',
     ],
     actions: [
-      'In action, this Mars trains like an athlete with a season ahead. It sets targets, tracks progress and pushes through plateaus with stubborn focus. Workouts with clear goals, like a race date or a lifting total, suit it far better than wandering around the gym.',
-      'It takes on responsibility. It volunteers to lead the project, chair the committee or captain the team. It makes decisions quickly and owns the results, good or bad. That habit of owning the outcome is a big part of why people trust it with more.',
+      'In action, this Mars trains like an athlete with a season ahead. It sets targets and pushes through plateaus with stubborn focus. Workouts with clear goals, like a race date or a lifting total, suit it far better than wandering around the gym.',
+      'It takes on responsibility. It volunteers to lead the project or captain the team. It makes decisions quickly and owns the results, good or bad. That habit of owning the outcome is a big part of why people trust it with more.',
     ],
   },
   strained: {
@@ -56,11 +56,11 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
     ],
     lines: {
       love: 'Work over love, and a partner who starts to feel like a second priority.',
-      career: 'Clashes with bosses, ruthless moves and a hot temper on record.',
-      money: 'Overwork, spending for status and big risks to prove a point.',
+      career: 'Clashes with bosses and a hot temper on record.',
+      money: 'Overwork and spending for status.',
     },
     love: [
-      'A stressed 10th house Mars may put work first every time. Missed dinners, canceled plans and constant phone checks can leave a partner feeling like an afterthought. It may also bring its competitive edge home, needing to be the more successful one in the relationship.',
+      'A stressed 10th house Mars may put work first every time. Missed dinners and constant phone checks can leave a partner feeling like an afterthought. It may also bring its competitive edge home, needing to be the more successful one in the relationship.',
       'Try scheduling love like a meeting that matters. Protect date nights, put the phone in a drawer and celebrate a partner\'s wins as eagerly as its own. A partner who feels like a teammate, instead of a rival or a fan, keeps this Mars grounded through every career storm.',
     ],
     career: [
@@ -89,11 +89,11 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 10th house mean?',
-      a: 'Your drive is aimed at career, status and public life. You want to climb, lead and be known for your work. People often see you as strong and ambitious. You may clash with bosses or authority figures. With patience, it builds authority and a name that rests on real effort.',
+      a: 'Your drive is aimed at career, status and public life. You want to climb and be known for your work. People often see you as strong and ambitious. You may clash with bosses or authority figures. With patience, it builds authority and a name that rests on real effort.',
     },
     {
       q: 'Is Mars in the 10th house good for career?',
-      a: 'It is one of the strongest career placements. It gives ambition, stamina and the nerve to lead in public. The risks are burnout, clashes with authority and a reputation for a temper. With patience and respect for others, many people with this placement rise high in their field.',
+      a: 'It is one of the strongest career placements. It gives ambition and the nerve to lead in public. The risks are burnout, clashes with authority and a reputation for a temper. With patience and respect for others, many people with this placement rise high in their field.',
     },
     {
       q: 'What careers suit Mars in the 10th house?',

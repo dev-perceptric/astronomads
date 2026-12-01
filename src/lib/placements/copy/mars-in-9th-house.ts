@@ -13,19 +13,19 @@ export const MARS_IN_9TH_HOUSE: PlacementCopy = {
   description: [
     'Mars is the force in your chart that pushes. It shows your drive and your desire, how you compete and how you fight. It is a planet of action, quick and hot, and it works best with a cause to serve. The house where it lands tells you where you go looking for that cause, and where you will spend your courage once you find it.',
     'The 9th house covers long travel, higher study, faith, philosophy, law and publishing. It is the house of the passport and the university library, the house of worship and the courtroom, and the big questions about what life is for. It is a cadent house, Sagittarius is its natural sign, and by tradition the Sun has its joy here.',
-    'Mars in the 9th house gives your beliefs muscle. You do more than hold opinions. You act on them, march for them and pack a bag to test them against the real world. Learning feels like an adventure, and adventure feels like learning. This fire can light the way for others. It can also burn bridges when certainty turns into a crusade, so the work here is pairing conviction with an open mind.',
+    'Mars in the 9th house gives your beliefs muscle. You do more than hold opinions. You march for them and pack a bag to test them against the real world. Learning feels like an adventure, and adventure feels like learning. This fire can light the way for others. It can also burn bridges when certainty turns into a crusade, so the work here is pairing conviction with an open mind.',
   ],
   quote: 'Mars in the 9th house would rather climb the mountain than read about the view.',
   best: {
     overview: [
       'When this Mars is thriving, it is a seeker with boots on. It hikes the old pilgrim trail, studies abroad on a shoestring and stays up late in hostel kitchens swapping stories with strangers. Every new place sharpens its sense of what matters. It comes home with dust on its shoes, a few new words in another language and a bigger picture of the world.',
       'It is also a fighter for fairness. People with Mars in the 9th house speak up against injustice, whether at a city council meeting, in a courtroom or in a letter to the editor. They believe ideas can change lives, and they will take a stand even when it costs them a promotion or a few friends.',
-      'Learning gives this Mars real fuel. It loves a demanding course, a tough professor and a debate with someone who knows more than it does. It reads widely and argues back with the authors in the margins of the book. Knowledge, for this placement, is something you go out and win, like a summit or a title.',
+      'Learning gives this Mars real fuel. It loves a tough professor and a debate with someone who knows more than it does. It reads widely and argues back with the authors in the margins of the book. Knowledge, for this placement, is something you go out and win, like a summit or a title.',
     ],
     lines: {
       love: 'A partner in adventure, with desire fed by big talks and new places.',
       career: 'Law, teaching, publishing, travel, sport abroad or work for a cause.',
-      money: 'Earns through knowledge, travel and bold bets on big ideas.',
+      money: 'Earns through knowledge and bold bets on big ideas.',
     },
     love: [
       'In love, Mars in the 9th house wants a fellow explorer. It is drawn to people from other places, with different views and plenty of stories to tell. A long debate about philosophy over a cheap bottle of wine can feel like flirting of the highest order. Attraction sparks when a partner stretches its world a little wider.',
@@ -51,13 +51,13 @@ export const MARS_IN_9TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, conviction turns into zealotry. A stressed 9th house Mars may preach, lecture and treat every conversation as a chance to convert someone. It can pick fights over politics or religion at family dinners, and lose old friends over a heated online thread that nobody will remember in a year.',
+      'Under strain, conviction turns into zealotry. A stressed 9th house Mars may preach and treat every conversation as a chance to convert someone. It can pick fights over politics or religion at family dinners, and lose old friends over a heated online thread that nobody will remember in a year.',
       'Restlessness adds to the trouble. This Mars may run from problems by booking another trip or signing up for another course. It can take reckless risks abroad, or throw itself into a new belief with the same fire it used to drop the old one. Movement starts to replace real growth.',
     ],
     lines: {
-      love: 'Arguments over beliefs, restlessness and clashes with in laws.',
-      career: 'Preachiness, fights with institutions and burnout from crusades.',
-      money: 'Overspending on travel, courses and causes with little return.',
+      love: 'Arguments over beliefs and clashes with in laws.',
+      career: 'Preachiness and burnout from crusades.',
+      money: 'Overspending on trips and courses with little return.',
     },
     love: [
       'At home, a stressed 9th house Mars may try to convert a partner to its views or lose patience with differences. Fights over religion, politics or how to raise children can get heated fast. Clashes with in laws, especially across cultures, can add strain to an otherwise good match.',
@@ -72,7 +72,7 @@ export const MARS_IN_9TH_HOUSE: PlacementCopy = {
       'Budgeting for adventure helps. Save before booking, choose courses with clear goals, and give to causes within a set limit. A travel fund that grows each month lets this Mars dream big without paying for it for years afterward.',
     ],
     feelings: [
-      'When it hurts, this Mars can feel trapped, bored or disillusioned. It may lose faith in a cause, a teacher or a belief system and feel bitter anger at having been misled. That anger can make it cynical about everything for a while.',
+      'When it hurts, this Mars can feel trapped or disillusioned. It may lose faith in a cause, a teacher or a belief system and feel bitter anger at having been misled. That anger can make it cynical about everything for a while.',
       'Exploring that doubt honestly, instead of rushing to the next certainty, can lead to a deeper and more personal sense of meaning. Some of the wisest people with this placement are the ones who once lost their faith and then built a new one with their own hands.',
     ],
     actions: [
@@ -82,14 +82,14 @@ export const MARS_IN_9TH_HOUSE: PlacementCopy = {
   },
   growth: [
     'Pair conviction with curiosity. Hold your beliefs firmly, and hold your questions just as firmly. The strongest minds can change, and changing your view after a fair fight is a win, never a loss.',
-    'Feed your need for adventure on purpose. Plan trips, take courses and read widely. A steady diet of growth keeps restlessness from turning into recklessness, and it gives you something to look forward to on the dull Tuesdays.',
+    'Feed your need for adventure on purpose. Plan trips and read widely. A steady diet of growth keeps restlessness from turning into recklessness, and it gives you something to look forward to on the dull Tuesdays.',
     'Fight for causes with care. Choose a few that matter most, learn the facts and work alongside others. Lasting change grows from steady effort far more than from one heated speech, and this Mars has the stamina for the long haul when it paces itself.',
     'Teach what you know. Sharing your hard won wisdom, whether in a classroom, on a trail or over coffee with a younger friend, gives your fire a purpose that outlasts any single argument. Students, younger coworkers and curious kids all gain from a guide who has actually walked the road and still gets excited about it.',
   ],
   faq: [
     {
       q: 'What does Mars in the 9th house mean?',
-      a: 'Your drive goes into travel, learning, beliefs and big ideas. You want adventure and meaning, and you stand up for what you think is right. You may love debate and long trips. The challenge is preaching or restlessness. With curiosity to match its fire, it makes a gifted teacher, traveler and advocate.',
+      a: 'Your drive goes into travel, learning, beliefs and big ideas. You want adventure and meaning, and you stand up for what you think is right. You may love debate and long trips. The challenge is preaching or restlessness. With curiosity to match its fire, it makes a gifted teacher and advocate.',
     },
     {
       q: 'Is Mars in the 9th house good for travel?',

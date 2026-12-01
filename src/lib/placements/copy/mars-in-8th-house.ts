@@ -19,21 +19,21 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
   best: {
     overview: [
       'This Mars has nerve where it counts. When a family member is rushed to the hospital, it is the one who stays calm, asks the doctor the hard questions and signs the forms. When a business is sinking, it reads every line of the debt and makes a plan. Crisis brings out its best, and people remember who held steady when everything shook.',
-      'It also seeks the truth. People with Mars in the 8th house dig. They research, investigate and question until they find what was hidden, whether that is a billing error, a family secret or the real reason a project failed. A surface answer rarely satisfies them. They want to see the wiring behind the wall.',
+      'It also seeks the truth. People with Mars in the 8th house dig. They research and question until they find what was hidden, whether that is a billing error, a family secret or the real reason a project failed. A surface answer rarely satisfies them. They want to see the wiring behind the wall.',
       'Transformation is part of the gift. This Mars knows how to end a chapter and start over, like quitting a bad habit cold or leaving a toxic job with nothing lined up but its own resolve. Each time, it comes back stronger, the way a forest returns greener a few years after a fire.',
     ],
     lines: {
-      love: 'Deep desire, fierce loyalty and closeness that changes both people.',
+      love: 'Deep desire and closeness that changes both people.',
       career: 'Finance, research, medicine, psychology and work that handles crisis.',
       money: 'Strong with shared money, debt payoff, investments and inheritance.',
     },
     love: [
       'In love, Mars in the 8th house wants all or nothing. A casual fling rarely satisfies it. It wants to know a partner fully, to share secrets and fears as well as a bed. Desire here is strong and private, and it grows with trust. A slow glance across a candlelit table can say more to this Mars than a hundred texts.',
-      'Physical intimacy carries real meaning for this placement. It can be a way to bond, to heal and to feel fully alive. People with Mars in the 8th house tend to be passionate, attentive partners who want honesty about desire. They are often at ease with topics that make others blush, and that ease can bring a lot of freedom to a relationship.',
+      'Physical intimacy carries real meaning for this placement. It can be a way to heal and to feel fully alive. People with Mars in the 8th house tend to be passionate, attentive partners who want honesty about desire. They are often at ease with topics that make others blush, and that ease can bring a lot of freedom to a relationship.',
       'Loyalty runs deep once the bond is real. This Mars will defend a partner fiercely and stick around through illness, money trouble or grief. It wants the same in return. A partner who stays steady in the hard seasons earns a devotion that lasts, and a lover who sees them at their darkest and stays becomes family.',
     ],
     career: [
-      'At work, this Mars thrives where the stakes are high. Finance, banking, insurance, tax work, investing, surgery, emergency medicine, psychology, crisis counseling and forensic science all fit. It holds steady around blood, debt and difficult conversations, and it often takes the jobs that make other people squirm.',
+      'At work, this Mars thrives where the stakes are high. Finance, banking, insurance, tax work, investing, surgery, emergency medicine, psychology, crisis counseling and forensic science all fit. It holds steady around blood and difficult conversations, and it often takes the jobs that make other people squirm.',
       'It also does well managing other people\'s money or resources. Estate planning, fundraising, debt recovery and turnaround work need someone who can stay firm and fair under pressure, and this Mars can do both. Clients trust it because it tells them the hard numbers without flinching.',
     ],
     money: [
@@ -42,7 +42,7 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       'Every feeling arrives at full strength for this Mars. It may look calm while a storm moves through. Strong emotions hold little fear for it, and it would rather feel deeply than live on the surface, even when the depth hurts for a while.',
-      'There is a powerful pull toward the hidden side of life. Questions about death, power and meaning fascinate it. Exploring them through reading, therapy or a spiritual practice gives it a sense of purpose, and it often becomes the friend people call when they need to talk about the things nobody else will touch.',
+      'There is a powerful pull toward the hidden side of life. Questions about death and meaning fascinate it. Exploring them through reading, therapy or a spiritual practice gives it a sense of purpose, and it often becomes the friend people call when they need to talk about the things nobody else will touch.',
     ],
     actions: [
       'In action, this Mars commits fully. It trains with focus, often in workouts that test endurance and willpower, like long distance running, free diving, martial arts or a sauna followed by a cold plunge. It likes the moment of pushing past a limit it once thought was fixed.',
@@ -55,9 +55,9 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
       'Hidden anger feeds the problem. This Mars can bottle rage until it bursts, or seek revenge in subtle, slow ways. Fights over shared money, debts or an inheritance can tear families apart, with siblings who stop speaking over a house or a watch. The heat goes underground and burns for a long time.',
     ],
     lines: {
-      love: 'Jealousy, power games and intimacy used as a weapon.',
-      career: 'Power struggles, secrets and risky moves with other people\'s money.',
-      money: 'Debt fights, hidden spending and battles over inheritance.',
+      love: 'Jealousy and intimacy used as a weapon.',
+      career: 'Secrets and risky moves with other people\'s money.',
+      money: 'Debt fights and battles over inheritance.',
     },
     love: [
       'A stressed 8th house Mars may confuse intensity with love. It can be drawn to dramatic, unstable relationships, or try to control a partner through jealousy, guilt or withholding affection. Trust issues can poison even a good bond, until the partner feels watched instead of wanted.',
@@ -65,7 +65,7 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
     ],
     career: [
       'At work, this Mars may get pulled into power games, office politics or risky deals with other people\'s money. It may keep secrets that later blow up, or clash with authority over who controls a budget. Its talent for strategy can slide into scheming when it feels threatened.',
-      'Openness protects it. Clear records, honest reports and a firm refusal to play dirty keep its reputation strong. Over time, this Mars earns more power by being the most trusted person in the room than it ever could by holding secrets.',
+      'Openness protects it. Clear records and a firm refusal to play dirty keep its reputation strong. Over time, this Mars earns more power by being the most trusted person in the room than it ever could by holding secrets.',
     ],
     money: [
       'Strained finances look like debt that spirals, hidden spending or using money to control a partner. Fights over an inheritance or a divorce settlement can drag on for years and drain everyone involved, sometimes costing more in legal fees than the prize was worth.',
@@ -89,7 +89,7 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 8th house mean?',
-      a: 'Your drive goes into intimacy, shared money, crisis and deep change. You want intense bonds and honest closeness, and you stay strong when life gets hard. You may face power struggles over money or trust. Its gifts are courage, depth and the ability to rebuild after any loss.',
+      a: 'Your drive goes into intimacy, shared money, crisis and deep change. You want intense bonds and honest closeness, and you stay strong when life gets hard. You may face power struggles over money or trust. Its gifts are courage and the ability to rebuild after any loss.',
     },
     {
       q: 'Does Mars in the 8th house mean a strong sex drive?',
@@ -101,11 +101,11 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Mars in the 8th house good for money?',
-      a: 'It can be strong for shared money, investing and paying off debt with focus. It may bring income through a partner, insurance or inheritance. The risks are debt fights, hidden spending and power struggles over money. Clear agreements and open books turn this placement into a real financial asset.',
+      a: 'It can be strong for shared money, investing and paying off debt with focus. It may bring income through a partner, insurance or inheritance. The risks are debt fights and power struggles over money. Clear agreements and open books turn this placement into a real financial asset.',
     },
     {
       q: 'What careers suit Mars in the 8th house?',
-      a: 'High stakes work suits it: finance, insurance, tax, investing, surgery, emergency medicine, psychology, crisis counseling, forensic science and research. It also does well with estates, fundraising and turnaround work. This Mars likes digging, handling pressure and helping people through the hardest moments of their lives.',
+      a: 'High stakes work suits it: finance, insurance, tax, investing, surgery, emergency medicine, psychology, crisis counseling, forensic science and research. It also does well with estates, fundraising and turnaround work. This Mars likes digging deep and helping people through the hardest moments of their lives.',
     },
     {
       q: 'What if my Mars is close to the 9th house cusp?',
