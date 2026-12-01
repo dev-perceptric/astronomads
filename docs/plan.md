@@ -91,6 +91,6 @@ These costs grow only with readers who earn that month, so the platform fee cove
 
 ### Added by placement pages
 
-Static pages, so no new server cost: $0 a month at Beta and at Growth. Writing them is a one-time Claude cost of about $0.16 a page on Claude Opus 5.5, or $0.08 through the Batch API (Anthropic price list; see `docs/content-plan.md`): about $19 for all 120 planet in sign pages. Keyword volumes from DataForSEO cost about $0.27 a refresh.
+Static pages, so no new server cost: $0 a month at Beta and at Growth. Their pictures are drawn in code (SVG and CSS), so they add no image files, no image service and about 15 KB to each page. Writing them is a one-time Claude cost of about $0.16 a page on Claude Opus 5.5, or $0.08 through the Batch API (Anthropic price list; see `docs/content-plan.md`): about $19 for all 120 planet in sign pages. Keyword volumes from DataForSEO cost about $0.27 a refresh.
 
 Optional: Astro-Databank SADBY5, about $16 a month spread over 5 years. Domain renewal about $10 to $15 a year.

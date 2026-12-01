@@ -1,0 +1,102 @@
+/* Drawn scenes for placement pages. Day cards are tinted with the element color; storm cards are night. */
+.scene { margin: 8px 0 22px; border-radius: 20px; overflow: hidden; aspect-ratio: 640 / 220; position: relative; }
+.scene svg { width: 100%; height: 100%; display: block; }
+.day { background: linear-gradient(180deg, color-mix(in srgb, var(--el) 10%, var(--marble)) 0%, color-mix(in srgb, var(--el) 22%, var(--marble)) 100%); color: var(--void); }
+.storm { background: linear-gradient(180deg, var(--void) 0%, color-mix(in srgb, var(--el) 18%, var(--void)) 100%); color: var(--marble); }
+.storm .stars circle { fill: var(--marble); opacity: 0.5; }
+.storm .waves path, .storm .wind path, .storm .flames path, .storm .hills path, .storm .sprout path { filter: saturate(0.3) brightness(0.8); }
+.storm .heartA, .storm .float, .storm .bar, .storm .coin, .storm .step { filter: saturate(0.35) brightness(0.75); }
+
+.stars circle { fill: var(--el); opacity: 0.25; animation: twinkle 4s ease-in-out infinite; }
+@keyframes twinkle { 50% { opacity: 0.8; } }
+
+/* Element bands */
+.waves path { fill: none; stroke: var(--el); stroke-width: 3; stroke-linecap: round; animation: drift linear infinite; }
+@keyframes drift { to { transform: translateX(-120px); } }
+.flames path { fill: var(--el); opacity: 0.75; transform-box: fill-box; transform-origin: 50% 100%; animation: flicker 1.4s ease-in-out infinite alternate; }
+@keyframes flicker { from { transform: scaleY(0.85) scaleX(1.05); } to { transform: scaleY(1.12) scaleX(0.94); } }
+.hills path { fill: color-mix(in srgb, var(--el) 45%, transparent); }
+.hills .hillFront { fill: color-mix(in srgb, var(--el) 70%, transparent); }
+.sprout path { fill: none; stroke: var(--el); stroke-width: 2.2; stroke-linecap: round; }
+.sprout { animation: sway 3s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+.wind path { fill: none; stroke: var(--el); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 60 240; animation: gust 3.2s linear infinite; }
+@keyframes gust { from { stroke-dashoffset: 300; } to { stroke-dashoffset: 0; } }
+
+/* Subjects */
+.pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: scale(1.06); } }
+.heartA { opacity: 0.9; }
+.heartB { fill: none; stroke-width: 4; }
+.float { opacity: 0; animation: rise 4s ease-in infinite; }
+@keyframes rise { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 0.8; } 100% { opacity: 0; transform: translateY(-90px); } }
+.bar { fill: color-mix(in srgb, currentColor 22%, transparent); transform-box: fill-box; transform-origin: 50% 100%; animation: grow 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes grow { from { transform: scaleY(0); } }
+.line { stroke: currentColor; stroke-width: 2; opacity: 0.4; }
+.twinkle { animation: spin 6s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.coin { fill: color-mix(in srgb, currentColor 14%, var(--marble)); stroke: currentColor; stroke-width: 2; }
+.storm .coin { fill: color-mix(in srgb, var(--marble) 25%, var(--void)); }
+.coinSide { fill: color-mix(in srgb, currentColor 30%, transparent); }
+.coinMark { stroke: var(--marble); stroke-width: 2; opacity: 0.8; }
+.drop { animation: drop 2.8s cubic-bezier(0.5, 0, 0.75, 0) infinite; }
+@keyframes drop { 0% { transform: translate(366px, -60px); opacity: 0; } 20% { opacity: 1; } 70% { transform: translate(366px, 60px); opacity: 1; } 100% { transform: translate(366px, 60px); opacity: 0; } }
+.ripple { fill: none; stroke-width: 2; transform-box: fill-box; transform-origin: center; animation: ripple 3.3s ease-out infinite; }
+@keyframes ripple { from { transform: scale(0.3); opacity: 0.9; } to { transform: scale(2.4); opacity: 0; } }
+.bob { animation: bob 4s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-8px); } }
+.path { fill: none; stroke: currentColor; stroke-width: 2; stroke-dasharray: 3 9; opacity: 0.45; }
+.comet { filter: drop-shadow(0 0 6px var(--pc)); }
+.arrow { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.step { fill: color-mix(in srgb, currentColor 12%, transparent); stroke: color-mix(in srgb, currentColor 40%, transparent); animation: light 4s ease-in-out infinite; }
+@keyframes light { 0%, 100% { fill: color-mix(in srgb, currentColor 12%, transparent); } 20% { fill: color-mix(in srgb, var(--el) 55%, transparent); } }
+
+/* Storm */
+.cloud { fill: color-mix(in srgb, var(--marble) 22%, var(--void)); animation: cloud 18s linear infinite; }
+@keyframes cloud { from { transform: translateX(-40px); } 50% { transform: translateX(60px); } to { transform: translateX(-40px); } }
+.rain { stroke: color-mix(in srgb, var(--marble) 55%, transparent); stroke-width: 1.4; stroke-linecap: round; animation: rain 0.9s linear infinite; }
+@keyframes rain { from { transform: translate(0, -20px); opacity: 0; } 30% { opacity: 1; } to { transform: translate(-10px, 120px); opacity: 0; } }
+
+/* Zodiac wheel */
+.wheel { margin: 8px auto 28px; width: min(100%, 360px); color: var(--muted-foreground); }
+.wheel svg { width: 100%; height: auto; display: block; overflow: visible; }
+.ring { fill: none; stroke: currentColor; stroke-width: 1; opacity: 0.5; }
+.tick { stroke: currentColor; stroke-width: 1; opacity: 0.5; }
+.sector { fill: var(--el); }
+.hub { fill: currentColor; opacity: 0.5; }
+.orbit { transform-origin: 180px 180px; animation: orbit 3.6s cubic-bezier(0.3, 0.7, 0.2, 1) 0.3s both; }
+@keyframes orbit { from { transform: rotate(calc(var(--target) + 300deg)); } to { transform: rotate(var(--target)); } }
+.orbitBody { overflow: visible; }
+:global([data-motion='on']) [data-reveal]:not([data-seen='true']) .orbit { animation-play-state: paused; }
+
+/* Line icons draw themselves */
+.lineIcon { flex: none; vertical-align: -7px; margin-right: 10px; }
+:global([data-motion='on']) [data-reveal]:not([data-seen='true']) .lineIcon path { animation-play-state: paused; }
+.lineIcon path { fill: none; stroke: var(--el, currentColor); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s ease forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+
+/* Scroll reveal: sections slide up as they come into view (class added by Reveal). */
+:global([data-motion='on']) .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+:global([data-motion='on']) .reveal[data-seen='true'] { opacity: 1; transform: none; }
+/* Keyword cards flip in like tarot cards */
+:global([data-motion='on']) .flip { opacity: 0; transform: perspective(900px) rotateY(-80deg); transition: opacity 0.6s ease, transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+:global([data-motion='on']) .flip[data-seen='true'] { opacity: 1; transform: none; }
+.flip + .flip { transition-delay: 0.25s; }
+:global([data-motion='on']) .chips li { opacity: 0; transform: scale(0.85); transition: opacity 0.4s ease, transform 0.4s ease; }
+:global([data-motion='on']) [data-seen='true'] .chips li { opacity: 1; transform: none; }
+.chips li:nth-child(2) { transition-delay: 0.05s; } .chips li:nth-child(3) { transition-delay: 0.1s; } .chips li:nth-child(4) { transition-delay: 0.15s; } .chips li:nth-child(5) { transition-delay: 0.2s; } .chips li:nth-child(6) { transition-delay: 0.25s; } .chips li:nth-child(7) { transition-delay: 0.3s; } .chips li:nth-child(8) { transition-delay: 0.35s; }
+
+/* Reading progress */
+.progress { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 60; transform-origin: 0 50%; background: var(--astral); transform: scaleX(var(--p, 0)); }
+
+/* Cheat sheet as a tarot card */
+.card { transition: transform 0.4s ease; }
+.card:hover { transform: rotate(-1deg) translateY(-4px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene *, .wheel *, .lineIcon path { animation: none !important; }
+  .lineIcon path { stroke-dashoffset: 0; }
+  .reveal, .flip, .chips li { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .progress, .card { transition: none; }
+  .float, .drop { display: none; }
+}
