@@ -31,8 +31,8 @@ SOURCES = {
     'casket': ('met', 193605, 16, 'Casket'),
     'nymph': ('met', 826291, 44, 'Nymph with a Shell'),
     'shell': ('met', 244131, 16, 'Shell'),
-    'horse': ('met', 207009, 32, 'Rearing horse'),
-    'pomegranate': ('met', 551684, 16, 'Pomegranate pendant'),
+    'horse': ('met', 195356, 28, 'Pegasus', 'dark'),
+    'peacock': ('met', 205629, 30, 'Peacock'),
 }
 
 
@@ -56,7 +56,7 @@ def source_image(kind, ident):
     return Image.open(io.BytesIO(data)), f'NASA, {ident}, public domain', f'https://images.nasa.gov/details/{ident}'
 
 
-def cut(im, tol):
+def cut(im, tol, mode='light'):
     im = im.convert('RGB')
     im.thumbnail((900, 900), Image.LANCZOS)
     a = np.asarray(im).astype(np.float32)
@@ -71,7 +71,13 @@ def cut(im, tol):
     A = np.stack([np.ones_like(X), X, Y, X * X, Y * Y, X * Y], axis=-1)
     coef, *_ = np.linalg.lstsq(A[ring], gray[ring], rcond=None)
     pred = A @ coef
-    near = (np.abs(gray - pred) < tol) & (chroma < 28)
+    if mode == 'dark':
+        # A dark object on a light backdrop: backdrop is anything not clearly darker than the fitted surface.
+        near = gray > pred - tol
+        strict = near
+    else:
+        near = (np.abs(gray - pred) < tol) & (chroma < 28)
+        strict = (np.abs(gray - pred) < tol * 0.6) & (chroma < 18)
     # Soft cast shadows on the backdrop: a little darker than it, colorless and smooth (almost no texture).
     def box(img, r):
         # Mean over a (2r+1) square window, from cumulative sums.
@@ -81,7 +87,8 @@ def cut(im, tol):
     m1, m2 = box(gray, 3), box(gray * gray, 3)
     texture = np.sqrt(np.maximum(m2 - m1 * m1, 0))
     shadow = (gray < pred + 4) & (gray > pred - 140) & (gray > 30) & (chroma < 22) & (texture < 3.2)
-    near |= shadow
+    if mode != 'dark':
+        near |= shadow
     seen = np.zeros((h, w), bool)
     q = deque()
     for y in range(h):
@@ -100,7 +107,7 @@ def cut(im, tol):
                 q.append((ny, nx))
     # Backdrop showing through closed gaps (between a horse's legs, inside a key's bow): large enclosed
     # patches of backdrop-colored pixels are removed too.
-    holes = near & ~seen
+    holes = strict & ~seen
     hl = np.zeros((h, w), np.int32)
     cur = 0
     for sy, sx in zip(*np.nonzero(holes)):
@@ -155,11 +162,13 @@ def main():
     only = set(sys.argv[1:])
     sizes = {}
     lines = ['# Collage stickers', '', 'Cut out of public domain images by `scripts/make-stickers.py` (flood fill from the edges, no AI), turned to black and white.', '', '| File | Source | Link |', '|---|---|---|']
-    for name, (kind, ident, tol, note) in SOURCES.items():
+    for name, spec in SOURCES.items():
+        kind, ident, tol, note = spec[:4]
+        mode = spec[4] if len(spec) > 4 else 'light'
         if only and name not in only:
             continue
         im, credit, link = source_image(kind, ident)
-        st = cut(im, tol).convert('RGBA')
+        st = cut(im, tol, mode).convert('RGBA')
         st.save(os.path.join(OUT, f'{name}.webp'), 'WEBP', quality=72, method=6)
         sizes[name] = [st.width, st.height]
         lines.append(f'| {name}.webp | {credit} | {link} |')

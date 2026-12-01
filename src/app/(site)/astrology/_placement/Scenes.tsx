@@ -181,7 +181,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
       return (
         <g>
           <PlanetPiece id={id} theme={theme} x={110} y={120} h={150} rot={-10} />
-          <Sticker id={id} name="venus" p={{ x: 252, y: 160, h: 262, rot: -4, tape: 'top' }} />
+          <Sticker id={id} name="venus" p={{ x: 252, y: 160, h: 262, rot: -4 }} />
           <Sticker id={id} name="psyche" p={{ x: 466, y: 184, w: 250, rot: 5 }} delay={0.8} />
           <Decal id={id} name={theme.sign} x={620} y={104} size={64} rot={8} />
         </g>
@@ -220,7 +220,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
           <PlanetPiece id={id} theme={theme} x={100} y={104} h={150} rot={-12} />
           <path d="M392 78 C 460 30, 540 40, 592 96" className={v.doodle} />
           <path d="M582 84 L594 98 L576 100" className={v.doodle} />
-          <Sticker id={id} name="horse" p={{ x: 320, y: 170, h: 240, rot: -2, tape: 'top' }} />
+          <Sticker id={id} name="horse" p={{ x: 320, y: 168, h: 250, rot: -3 }} />
           <Decal id={id} name={theme.sign} x={624} y={130} size={70} rot={6} />
         </g>
       );
@@ -228,8 +228,7 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
       return (
         <g>
           <PlanetPiece id={id} theme={theme} x={124} y={130} h={168} rot={-6} />
-          <Sticker id={id} name="wreath" p={{ x: 380, y: 262, w: 320, rot: -2 }} delay={0.6} />
-          <Sticker id={id} name="pomegranate" p={{ x: 380, y: 146, h: 196, rot: 6, tape: 'top' }} />
+          <Sticker id={id} name="peacock" p={{ x: 380, y: 160, h: 262, rot: 3 }} />
           <Decal id={id} name={theme.sign} x={612} y={118} size={64} rot={6} />
         </g>
       );

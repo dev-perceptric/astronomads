@@ -14,5 +14,5 @@ Cut out of public domain images by `scripts/make-stickers.py` (flood fill from t
 | casket.webp | The Met, Casket (late 16th–early 17th century), object 193605, CC0 | https://www.metmuseum.org/art/collection/search/193605 |
 | nymph.webp | The Met, Nymph with a Shell (Late 17th century), object 826291, CC0 | https://www.metmuseum.org/art/collection/search/826291 |
 | shell.webp | The Met, Shell (n.d.), object 244131, CC0 | https://www.metmuseum.org/art/collection/search/244131 |
-| horse.webp | The Met, Rearing Horse (19th century), object 207009, CC0 | https://www.metmuseum.org/art/collection/search/207009 |
-| pomegranate.webp | The Met, Pomegranate Pendant (ca. 1386–1347 BCE), object 551684, CC0 | https://www.metmuseum.org/art/collection/search/551684 |
+| horse.webp | The Met, Pegasus (1575–1599), object 195356, CC0 | https://www.metmuseum.org/art/collection/search/195356 |
+| peacock.webp | The Met, Peacock (1741), object 205629, CC0 | https://www.metmuseum.org/art/collection/search/205629 |
