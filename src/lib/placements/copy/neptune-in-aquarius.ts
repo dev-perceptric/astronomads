@@ -5,7 +5,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
   sign: 'aquarius',
   essence: 'A generation that dreams through screens and crowds, hoping a connected world can feel like one big, fair family.',
   intro:
-    'Neptune was in Aquarius from January 1998 to February 2012, so most of Generation Z shares it. Neptune is the planet of dreams and oneness. Aquarius is the air sign of community, the future, technology and equal rights. Together they made a generation that grew up online and dreams about a world linked together, where every voice counts. Their gift is a wide, welcoming compassion. Their trap is a fog of screens and group opinion, where the real self can get lost in the feed.',
+    'If you were born from January 1998 to February 2012, Neptune was in Aquarius, a span that covers most of Generation Z. Neptune is the planet of dreams and oneness. Aquarius is the air sign of community, the future, technology and equal rights. Together they made a generation that grew up online and dreams about a world linked together, where every voice counts. Their gift is a wide, welcoming compassion. Their trap is a fog of screens and group opinion, where the real self can get lost in the feed.',
   keywords: {
     best: ['welcoming compassion', 'digital imagination', 'faith in community', 'humanitarian ideals', 'original vision', 'friends as family', 'love of science and the future', 'shared hope'],
     strained: ['online escapism', 'groupthink', 'detached feelings', 'curated personas', 'blind spots about utopia', 'doomscrolling', 'lonely in a crowd', 'causes without follow through'],
@@ -34,7 +34,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
     ],
     career: [
       'Jobs that blend ideas with ideals fit this placement. Software developers, game designers, scientists, researchers, online creators, activists, nonprofit workers and community organizers can all draw on its gifts. People with Neptune in Aquarius often work best on teams with a shared mission.',
-      'Many feel called to use technology for good: apps that connect people, research that helps the planet or art that shows a better future. With Neptune in the 11th or 10th house, causes and networks can shape a whole career.',
+      'Technology for good is a natural fit: apps that connect people, research that helps the planet or art that shows a better future. With Neptune in the 11th or 10th house, causes and networks can shape a whole career.',
     ],
     money: [
       'Shared resources appeal to this placement. It may love tool libraries, clothing swaps, group gifts and crowdfunding. It sees money as something that can flow through a community, helping whoever needs it most right now.',
@@ -76,7 +76,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
       'Bring feelings back into the body. Take a walk outside, call a friend instead of texting or spend an hour without any screens. Name one feeling and share it with one real person.',
     ],
     actions: [
-      'Stress can make this placement scatter its energy across too many causes and groups. A person might post about an issue and then feel too drained to act, or rebel against every rule just to stand apart.',
+      'Energy scatters across too many causes and groups. A person might post about an issue and then feel too drained to act, or rebel against every rule just to stand apart.',
       'Choose one small, concrete action a day. Help a neighbor, show up to a local meeting or finish one task. Real change grows from steady, local steps.',
     ],
   },

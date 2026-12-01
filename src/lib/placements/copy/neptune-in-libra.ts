@@ -34,7 +34,7 @@ export const NEPTUNE_IN_LIBRA: PlacementCopy = {
     ],
     career: [
       'Jobs that bring people together suit this placement well. Mediators, counselors, lawyers, judges, diplomats, wedding planners, interior designers and artists all draw on its gifts. People with Neptune in Libra tend to ease tension in a team and help coworkers see each other\'s side.',
-      'Many feel called to work for fairness, in civil rights, human resources, social causes or the courts. Others express the dream through beauty: fashion, music, design or fine art. With Neptune in the 7th or 10th house, partnership and public life can become the stage for these ideals.',
+      'Fairness work draws many of them, in civil rights, human resources, social causes or the courts. Others express the dream through beauty: fashion, music, design or fine art. With Neptune in the 7th or 10th house, partnership and public life can become the stage for these ideals.',
     ],
     money: [
       'Shared money is where this placement often shines. It likes splitting costs evenly, making joint plans and talking through big purchases as a team. It sees money as a tool for building a fair and pleasant life for two, or for many.',
@@ -76,7 +76,7 @@ export const NEPTUNE_IN_LIBRA: PlacementCopy = {
       'Naming your own feeling first helps. Before asking someone "Are you okay?" ask yourself the same question. Write in a journal, talk to a counselor or spend an afternoon alone with music you love. Your feelings count as much as anyone\'s.',
     ],
     actions: [
-      'Stress can make this placement freeze at a fork in the road. A person might put off a choice for months, let others decide for them or switch sides to dodge an argument. Some escape into romance novels, shopping or daydreams about a different partner.',
+      'A fork in the road can freeze this placement in place. A person might put off a choice for months, let others decide for them or switch sides to dodge an argument. Some escape into romance novels, shopping or daydreams about a different partner.',
       'Make one small decision a day without asking anyone else. Choose the restaurant, the movie or the paint color. Each choice builds trust in your own judgment.',
     ],
   },

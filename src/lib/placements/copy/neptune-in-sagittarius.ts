@@ -29,12 +29,12 @@ export const NEPTUNE_IN_SAGITTARIUS: PlacementCopy = {
     },
     love: [
       'Freedom and faith sit at the heart of this placement\'s love life. It dreams of a partner who is also a fellow traveler, someone to share road trips with, along with late night talks about the universe and bad coffee in train stations. A relationship that keeps growing and exploring can keep it happy for decades.',
-      'As a partner, it is honest, warm and playful. It gives a loved one room to be themselves and expects the same in return. Romance might look like a surprise weekend in a town neither of you has seen, or a promise to learn a language together before the next trip.',
+      'It is honest, warm and playful with a partner. It gives a loved one room to be themselves and expects the same in return. Romance might look like a surprise weekend in a town neither of you has seen, or a promise to learn a language together before the next trip.',
       'In your chart, a link between Neptune and Venus can make you fall for people from other cultures or with very different beliefs. A tie to the Moon may bring a need for a partner who shares your spiritual life, or at least respects it deeply.',
     ],
     career: [
       'Careers with a wide view suit this placement. Professors, teachers, travel writers, tour guides, pilots, publishers, chaplains, lawyers and aid workers abroad can all use its gifts. People with Neptune in Sagittarius bring vision and hope to their work, and they often inspire coworkers to aim higher.',
-      'Many feel called to share wisdom, whether through books, podcasts, sermons or the classroom. With Neptune in the 9th or 10th house, the drive to teach or travel can shape a whole career, sometimes in more than one country.',
+      'Sharing wisdom is a calling for many of them, whether through books, podcasts, sermons or the classroom. With Neptune in the 9th or 10th house, the drive to teach or travel can shape a whole career, sometimes in more than one country.',
     ],
     money: [
       'Money, for this placement, is a ticket to growth. It spends on courses, books, travel and experiences that open the mind. It tends to trust that money will come when it is needed, and that faith can carry it through lean times.',

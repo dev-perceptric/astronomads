@@ -18,7 +18,7 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
   quote: 'Neptune in Gemini hears poetry in the static between two radio stations.',
   best: {
     overview: [
-      'At its best, Neptune in Gemini gives a person a gift for words that reach the heart. They can explain a hard idea with a picture everyone gets, or write a birthday card that makes someone cry in a good way. Their mind floats from topic to topic, picking up odd facts like shells on a beach, and then strings them together into something surprising.',
+      'Words that reach the heart are the first gift of Neptune in Gemini. They can explain a hard idea with a picture everyone gets, or write a birthday card that makes someone cry in a good way. Their mind floats from topic to topic, picking up odd facts like shells on a beach, and then strings them together into something surprising.',
       'This placement is curious about the unseen. It asks big questions in small ways: What do dreams mean? Why do some songs make us homesick? How do whales talk to each other? Many people with Neptune in Gemini love myths, riddles, foreign languages and the strange coincidences that make a good story.',
       'They also build bridges. A person with this placement can translate between two friends who are fighting, two cultures that misread each other, or a doctor and a scared patient. They sense what someone means under what they say, and they find the words to carry it across.',
     ],
@@ -28,30 +28,30 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
       money: 'Income from ideas and words, kept on track with simple written records.',
     },
     love: [
-      'In love, Neptune in Gemini falls through the ears and the mind. A clever text, a shared joke or a voice on the phone at midnight can start the spark. This placement dreams of a partner who is also a best friend, someone to trade books with and talk to about everything from the meaning of life to the odd dog down the street.',
+      'This placement falls in love through the ears and the mind. A clever text, a shared joke or a voice on the phone at midnight can start the spark. This placement dreams of a partner who is also a best friend, someone to trade books with and talk to about everything from the meaning of life to the odd dog down the street.',
       'It keeps romance alive with words. Little notes in a lunch bag, voice messages on a long drive, a poem left on the pillow: these are its love language. Long distance can work for this Neptune better than for most, because letters and calls feel deeply real to it.',
-      'In your own chart, look at Neptune\'s links to Mercury and Venus. A close tie to Mercury can make you a natural flirt with a dreamy way of speaking. A tie to Venus may make you fall for someone\'s mind long before you notice their face.',
+      'For your own love life, look at Neptune\'s links to Mercury and Venus. A close tie to Mercury can make you a natural flirt with a dreamy way of speaking. A tie to Venus may make you fall for someone\'s mind long before you notice their face.',
     ],
     career: [
-      'At work, Neptune in Gemini shines in any job built on words, stories or ideas. Writers, poets, reporters, translators, teachers, librarians, radio hosts, voice actors and songwriters all fit. People with this placement often juggle several projects, and the variety keeps their imagination fed.',
+      'Any job built on words, stories or ideas can suit Neptune in Gemini. Writers, poets, reporters, translators, teachers, librarians, radio hosts, voice actors and songwriters all fit. People with this placement often juggle several projects, and the variety keeps their imagination fed.',
       'They do well in roles that link people: sales with heart, customer care, school counseling or community work. With Neptune in the 3rd, 9th or 10th house, the pull toward writing or teaching can become a calling. They make dry facts feel alive, and students remember them for years.',
     ],
     money: [
-      'With money, the best of Neptune in Gemini earns through talent with words and ideas. A newsletter, freelance writing, tutoring or a side gig translating restaurant menus can all bring income. Having more than one stream of money suits this restless mind and keeps it from feeling trapped.',
+      'Income often flows from a talent with words and ideas. A newsletter, freelance writing, tutoring or a side gig translating restaurant menus can all bring income. Having more than one stream of money suits this restless mind and keeps it from feeling trapped.',
       'When it is wise, this placement keeps money simple. A clear list of bills on the fridge, an app that tracks spending and a monthly chat with a partner about the numbers give the mind the structure it needs. Then it is free to dream without worry.',
     ],
     feelings: [
       'Inside, Neptune in Gemini feels like a radio picking up many stations at once. Moods shift with conversations, songs and the news. People with this placement often understand their feelings by talking or writing them out. A journal, a long chat with a sibling or a voice memo to themselves helps them make sense of what is going on inside.',
-      'When they are well, they have a light, hopeful spirit. They can laugh at their own worries and find a fresh angle on a bad day. Curiosity carries them through hard times, because there is always one more thing to learn.',
+      'In easy times, they have a light, hopeful spirit. They can laugh at their own worries and find a fresh angle on a bad day. Curiosity carries them through hard times, because there is always one more thing to learn.',
     ],
     actions: [
-      'In action, this placement connects. It sends the article to the friend who needs it, introduces two people who should meet and remembers the name of your cat. It moves fast and covers a lot of ground, often running small errands for other people along the way.',
+      'Connecting people is what this placement does all day. It sends the article to the friend who needs it, introduces two people who should meet and remembers the name of your cat. It moves fast and covers a lot of ground, often running small errands for other people along the way.',
       'It also teaches by sharing. A person with Neptune in Gemini may start a book club, a podcast or a neighborhood newsletter. They love passing on what they learn, and they do it in a way that makes others curious too.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Neptune in Gemini can turn the mind into a foggy switchboard. Too many messages come in at once, and none of them get a clear answer. The person may start ten books and finish none, forget promises made in passing or repeat a rumor before checking it. Words that once built bridges now spread confusion.',
+      'Overloaded, Neptune in Gemini can turn the mind into a foggy switchboard. Too many messages come in at once, and none of them get a clear answer. The person may start ten books and finish none, forget promises made in passing or repeat a rumor before checking it. Words that once built bridges now spread confusion.',
       'Honesty can blur too. This placement may tell small white lies to keep things smooth, or change a story a little each time it tells it. There is rarely any harm meant. Still, the people around them start to feel unsure of what is true. The way back is slower speech and clear facts.',
     ],
     lines: {
@@ -60,28 +60,28 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
       money: 'Signing without reading, forgotten bills and talking yourself into a deal.',
     },
     love: [
-      'In love, a stressed Neptune in Gemini may live in its head. It can fall for a pen pal it has never met, or build a whole romance out of text messages that mean less than it hopes. Mixed signals flow both ways: it might say one thing, feel another and leave a partner confused.',
+      'Romance can drift up into the head. It can fall for a pen pal it has never met, or build a whole romance out of text messages that mean less than it hopes. Mixed signals flow both ways: it might say one thing, feel another and leave a partner confused.',
       'Clear words fix a lot. Say what you want in a full sentence. Ask what your partner means instead of guessing from an emoji. Meet in person, spend time in silence together and notice how you feel when no one is talking.',
     ],
     career: [
-      'At work, strain shows as too many tabs open. Deadlines slip, emails go unanswered and small details fall through the cracks. A person may promise more than they can deliver, because every idea sounds exciting in the moment.',
+      'Picture a browser with forty tabs open. That is work under strain for this placement. Deadlines slip, emails go unanswered and small details fall through the cracks. A person may promise more than they can deliver, because every idea sounds exciting in the moment.',
       'A simple system helps most. One list, one calendar and one task at a time. Before saying yes to a new project, check what is already on the plate. Ask a coworker to read important messages before they go out.',
     ],
     money: [
-      'With money, Neptune in Gemini under strain may sign a contract without reading the fine print, or forget a bill until a late fee shows up. A fast talking seller can win them over with a good story. Small subscriptions pile up because each one seemed harmless on its own.',
+      'A contract signed without reading the fine print is the classic money slip here, along with a bill forgotten until a late fee shows up. A fast talking seller can win them over with a good story. Small subscriptions pile up because each one seemed harmless on its own.',
       'Read every money paper twice, once for the gist and once for the numbers. Set up automatic payments for bills. Sleep on any deal that comes with a clever pitch. Clarity on paper protects a mind that loves a good tale.',
     ],
     feelings: [
-      'When it hurts, this placement can overthink feelings until they get lost in words. The person may talk about a problem for hours and still feel stuck, or joke about it so nobody sees how much it hurts. Nervous energy can make sleep hard, with the mind replaying conversations at 3 a.m.',
+      'Hurt can get buried under words. The person may talk about a problem for hours and still feel stuck, or joke about it so nobody sees how much it hurts. Nervous energy can make sleep hard, with the mind replaying conversations at 3 a.m.',
       'Silence helps more than another talk. A walk without headphones, a warm bath or a few minutes of slow breathing lets the feeling settle below the words. Then a single honest sentence, such as "I am sad," can say more than a long speech.',
     ],
     actions: [
-      'Under strain, the actions scatter. A person might start a new hobby every week, rush from errand to errand, or say yes to every invite and then cancel half of them. They may also gossip, passing along stories that are only half true.',
+      'Scattered action is the tell. A person might start a new hobby every week, rush from errand to errand, or say yes to every invite and then cancel half of them. They may also gossip, passing along stories that are only half true.',
       'Slowing down turns the scatter into focus. Finish one thing before starting another. Check a story before sharing it. Make fewer promises, and keep every one.',
     ],
   },
   growth: [
-    'The growth path for Neptune in Gemini is learning to anchor words in truth. Check facts before you share them, and say what you mean in plain language. Your gift with words grows stronger when people know they can trust every sentence you speak.',
+    'Anchor your words in truth. Check facts before you share them, and say what you mean in plain language. Your gift with words grows stronger when people know they can trust every sentence you speak.',
     'Give your imagination a home. Write stories, keep a dream journal, learn a language or make up songs on the drive to work. A mind this dreamy needs a place to play, or it will play with rumors and worries instead.',
     'Look at Neptune\'s house in your chart. In the 3rd house it shapes school, siblings and daily talk. In the 7th it colors partnerships with words and dreams. Close ties to Mercury make the whole mind more poetic, and more open to confusion when you are tired.',
     'Practice silence. Time without input lets the many voices settle, so you can hear your own. Even ten minutes a day with no phone, no music and no talk can clear a surprising amount of fog.',

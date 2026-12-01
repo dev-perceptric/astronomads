@@ -189,6 +189,7 @@ import { MERCURY_IN_7TH_HOUSE } from './mercury-in-7th-house';
 import { MERCURY_IN_8TH_HOUSE } from './mercury-in-8th-house';
 import { MERCURY_IN_9TH_HOUSE } from './mercury-in-9th-house';
 import { MERCURY_IN_10TH_HOUSE } from './mercury-in-10th-house';
+import { MERCURY_IN_11TH_HOUSE } from './mercury-in-11th-house';
 import { VENUS_IN_1ST_HOUSE } from './venus-in-1st-house';
 import { VENUS_IN_2ND_HOUSE } from './venus-in-2nd-house';
 import { VENUS_IN_3RD_HOUSE } from './venus-in-3rd-house';
@@ -423,6 +424,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'mercury-in-8th-house': MERCURY_IN_8TH_HOUSE,
   'mercury-in-9th-house': MERCURY_IN_9TH_HOUSE,
   'mercury-in-10th-house': MERCURY_IN_10TH_HOUSE,
+  'mercury-in-11th-house': MERCURY_IN_11TH_HOUSE,
   'venus-in-1st-house': VENUS_IN_1ST_HOUSE,
   'venus-in-2nd-house': VENUS_IN_2ND_HOUSE,
   'venus-in-3rd-house': VENUS_IN_3RD_HOUSE,

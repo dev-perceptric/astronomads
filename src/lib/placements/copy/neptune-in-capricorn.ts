@@ -5,7 +5,7 @@ export const NEPTUNE_IN_CAPRICORN: PlacementCopy = {
   sign: 'capricorn',
   essence: 'A generation that dreams of building something that lasts, and keeps asking whether the ladder leans against the right wall.',
   intro:
-    'Neptune was in Capricorn from January 1984 to November 1998, so most millennials share it. Neptune is the planet of dreams and dissolving. Capricorn is the earth sign of work, structure, ambition and time. Together they made a generation that dreams about meaningful work and institutions worth trusting, and that watched many old structures wobble as it came of age. Their gift is the power to give a dream a solid frame. Their trap is chasing a ladder that leads nowhere, or burning out on a dream job that turned out to be a mirage.',
+    'Most millennials, everyone born from January 1984 to November 1998, have Neptune in Capricorn. Neptune is the planet of dreams and dissolving. Capricorn is the earth sign of work, structure, ambition and time. Together they made a generation that dreams about meaningful work and institutions worth trusting, and that watched many old structures wobble as it came of age. Their gift is the power to give a dream a solid frame. Their trap is chasing a ladder that leads nowhere, or burning out on a dream job that turned out to be a mirage.',
   keywords: {
     best: ['practical idealism', 'purpose driven work', 'patient ambition', 'building dreams to last', 'calm authority', 'responsible compassion', 'respect for craft', 'long range vision'],
     strained: ['burnout', 'dream job illusions', 'status anxiety', 'losing faith in systems', 'work as identity', 'fear of failure', 'cynicism', 'blurred work boundaries'],
@@ -29,12 +29,12 @@ export const NEPTUNE_IN_CAPRICORN: PlacementCopy = {
     },
     love: [
       'Commitment can feel romantic to this placement. It dreams of a partner who will build a life alongside it: a home, a business, a family or a shared goal that takes years. Romance might look like making a five year plan together over Saturday pancakes, or showing up for each other\'s big career moments.',
-      'As a partner, it is loyal, responsible and steady. It keeps promises and takes the long view. Under the serious surface sits a tender heart that longs to feel safe enough to dream out loud with someone.',
+      'Loyal and steady, it keeps promises and takes the long view. Under the serious surface sits a tender heart that longs to feel safe enough to dream out loud with someone.',
       'In your chart, a tie between Neptune and Venus can blend romance with ambition, drawing you to partners who seem accomplished or wise. A link to Saturn may bring a slow, careful approach to love that grows deeper with every year.',
     ],
     career: [
       'Neptune in Capricorn can turn a career into a calling. Architects, engineers, city planners, nonprofit leaders, founders of businesses that do good, managers, public servants and teachers all fit. People with this placement often bring vision and discipline at once, a rare mix that helps them lead teams through change.',
-      'Many feel called to reform systems from the inside, in schools, hospitals, companies or government. With Neptune in the 10th or 6th house, the wish for meaningful work can define a life, and the person may become known for doing business with a conscience.',
+      'Reforming systems from the inside appeals to many of them, in schools, hospitals, companies or government. With Neptune in the 10th or 6th house, the wish for meaningful work can define a life, and the person may become known for doing business with a conscience.',
     ],
     money: [
       'Savings with a purpose suit this placement. It may set aside money for a house, a business or a child\'s future, and it can stay patient for years. It often values security far more than flash.',
@@ -76,7 +76,7 @@ export const NEPTUNE_IN_CAPRICORN: PlacementCopy = {
       'Rest and honesty help. Take a real break, talk to a friend or counselor and let yourself feel disappointment without judgment. Ask what success would feel like, more than what it would look like.',
     ],
     actions: [
-      'Stress can make this placement rigid. A person might cling to rules, control every detail or refuse help out of pride. Others swing the other way and give up, deciding that nothing is worth the effort.',
+      'Rigid control is the stress response. A person might cling to rules, control every detail or refuse help out of pride. Others swing the other way and give up, deciding that nothing is worth the effort.',
       'Small acts of trust loosen the grip. Hand off one task. Try a new approach. Let a plan change without calling it a failure. Flexibility is a strength the sea goat needs too.',
     ],
   },

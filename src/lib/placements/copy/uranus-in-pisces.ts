@@ -46,7 +46,7 @@ export const URANUS_IN_PISCES: PlacementCopy = {
     ],
     actions: [
       'In action, this Uranus helps and creates. It may volunteer at an animal shelter, or make art that raises money for a cause. Its action is gentle and inspired, and it often reaches further than anyone expected.',
-      'People with Uranus in Pisces also break barriers between people. They welcome those others overlook and find common ground across differences. Their kindness opens doors.',
+      'People with Uranus in Pisces also break barriers between people. They welcome those others overlook and find common ground across differences. Their kindness opens doors. At a party, they find the person standing alone by the snacks and pull them into the circle.',
     ],
   },
   strained: {

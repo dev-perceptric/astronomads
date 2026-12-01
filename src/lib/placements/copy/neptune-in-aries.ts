@@ -18,8 +18,8 @@ export const NEPTUNE_IN_ARIES: PlacementCopy = {
   quote: 'Neptune in Aries dreams with its eyes open and its shoes already laced.',
   best: {
     overview: [
-      'At its best, Neptune in Aries gives people the nerve to follow a vision before anyone else can see it. Picture a kid who stands up on the playground when a smaller child gets shoved, with no plan beyond a hot certainty that it is wrong. That instinct, grown up, becomes the adult who starts a shelter, a band, a small business or a rescue team, because the dream gave them no rest until they tried.',
-      'This placement links faith with motion. Prayer for this group may look like a long run at dawn, a martial arts class or a hard climb up a hill with the wind in their face. They feel closest to something sacred when the body is working and the heart is pounding. Stillness can come later. First the spirit wants to move, and moving clears the fog.',
+      'The bright side of Neptune in Aries is the nerve to follow a vision before anyone else can see it. Picture a kid who stands up on the playground when a smaller child gets shoved, with no plan beyond a hot certainty that it is wrong. That instinct, grown up, becomes the adult who starts a shelter, a band, a small business or a rescue team, because the dream gave them no rest until they tried.',
+      'This placement links faith with motion. Prayer for this group may look like a long run at dawn, a martial arts class or a hard climb up a hill. They feel closest to something sacred when the body is working and the heart is pounding. Stillness can come later. First the spirit wants to move, and moving clears the fog.',
       'People with Neptune in Aries also carry a hopeful kind of innocence. They believe a fresh start is always possible, for them and for others. A friend who failed gets a second chance. A town that lost its factory gets a new idea. Their compassion comes with a push behind it: "You can get up again, and I will help you."',
     ],
     lines: {
@@ -28,32 +28,32 @@ export const NEPTUNE_IN_ARIES: PlacementCopy = {
       money: 'Money spent on a bold dream, backed by hope and fast action.',
     },
     love: [
-      'In love, Neptune in Aries is a romantic with a racing pulse. It falls for bravery: the person who speaks up at the meeting, who jumps into the cold lake first, who tells the truth when it costs them. Attraction can strike in a single glance, and the feeling of being swept off your feet is part of the joy. The love story this placement wants has a spark at the start and an adventure in the middle.',
-      'Once it bonds, this Neptune becomes a partner\'s champion. It sees the hero inside the person it loves, sometimes before they see it themselves, and it says so out loud. A partner with a shaky dream finds someone who buys the paint, clears out the garage and stands in the front row on opening night. Your belief can be the push that gets someone moving after years of stalling.',
-      'How strongly this shows in your own love life depends on Neptune\'s links to your Venus, Mars and Moon. A tie to Mars can make desire feel almost holy, a mix of passion and devotion. A tie to Venus adds tenderness and a taste for romance with a dash of daring, like a first date that turns into a midnight drive to watch the sun come up over the water.',
+      'Romance with this placement comes with a racing pulse. It falls for bravery: the person who speaks up at the meeting, who jumps into the cold lake first, who tells the truth when it costs them. Attraction can strike in a single glance, and the feeling of being swept off your feet is part of the joy. The love story this placement wants has a spark at the start and an adventure in the middle.',
+      'Once it bonds, this Neptune becomes a partner\'s champion. It sees the hero inside the person it loves, sometimes before they see it themselves, and it says so out loud. A partner with a shaky dream finds someone who buys the paint, clears out the garage and stands in the front row on opening night.',
+      'How strongly this shows in your own love life depends on Neptune\'s links to your Venus, Mars and Moon. A tie to Mars can make desire feel almost holy, a mix of passion and devotion. A tie to Venus adds tenderness and a taste for romance with a dash of daring, like a first date that ends with a drive to watch the sunrise.',
     ],
     career: [
-      'At work, Neptune in Aries shines wherever a vision needs someone brave enough to go first. Founders, inventors, coaches, emergency crews, dancers, stunt performers and campaigners for a cause all fit. People with this placement often do their best work when the job feels like a mission, and they bring an energy that pulls a team forward on a hard Monday morning.',
+      'Any job where a vision needs someone brave enough to go first suits Neptune in Aries. Founders, inventors, coaches, emergency crews, dancers, stunt performers and campaigners for a cause all fit. People with this placement often do their best work when the job feels like a mission.',
       'Its creative side leans toward bold art: loud colors, fast music, films with a hero who stands alone against the odds. If Neptune sits in your 10th or 6th house, or touches your Sun or Midheaven, work can become the place where you act out your ideals. You may feel called to defend people who have no voice, and that call can shape a whole career.',
     ],
     money: [
-      'With money, the best of Neptune in Aries is the courage to fund a dream. These are the people who put their savings into the bakery, the studio or the first tour, and then back it with long hours. Money matters to them as fuel for a vision more than as a pile to sit on. When the vision is sound and the work is steady, that daring pays.',
-      'This placement can also be generous on the spot. A stranger\'s car breaks down and they pay for the tow. A friend\'s fundraiser gets a quick donation before the link has been up an hour. That fast kindness works well when it rests on a simple plan, such as a monthly giving amount set aside first, so the heart can act fast without draining the account.',
+      'The money gift here is the courage to fund a dream. These are the people who put their savings into the bakery, the studio or the first tour, and then back it with long hours. Money matters to them as fuel for a vision more than as a pile to sit on. When the vision is sound and the work is steady, that daring pays.',
+      'This placement can also be generous on the spot. A stranger\'s car breaks down and they pay for the tow. A friend\'s fundraiser gets a quick donation. That fast kindness works well when it rests on a simple plan, such as a monthly giving amount set aside first, so the heart can act fast without draining the account.',
     ],
     feelings: [
       'Inside, Neptune in Aries feels like a pilot light that never goes all the way out. Even on a gray week there is a flicker of hope that something new is about to begin. People with this placement often wake up with an idea already burning, or feel a rush of purpose when a song comes on that sounds like a battle cry.',
       'Their feelings are fast and clean when they are well. Anger arrives, moves through and leaves room for forgiveness. Sorrow can lift after a workout or a walk in the wind. They feel a kind of holy joy in simply being alive in a body, and they want the people around them to feel it too.',
     ],
     actions: [
-      'In action, this placement starts things. It signs up for the race, sends the first message and knocks on the door of the person who might say yes. It trusts its gut and moves while others are still talking about moving. That speed, guided by a dream, can open doors that caution would keep shut for years.',
+      'This placement starts things. It signs up for the race, sends the first message and knocks on the door of the person who might say yes. It trusts its gut and moves while others are still talking about moving. That speed, guided by a dream, can open doors that caution would keep shut.',
       'It also protects. People with Neptune in Aries step between a bully and a target, take the night shift so a worn out coworker can rest, or speak up when a joke turns cruel. Their kindness is active. It shows up with its sleeves rolled up and asks where to start.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Neptune in Aries can turn into a fight with fog. The urge to act stays strong, yet the target goes blurry. A person may pick battles that belong to someone else, rage at a vague enemy online, or charge into a new plan every month without finishing the last one. The energy is real. The aim is off.',
+      'Reversed, Neptune in Aries can turn into a fight with fog. The urge to act stays strong, yet the target goes blurry. A person may pick battles that belong to someone else, rage at a vague enemy online, or charge into a new plan every month without finishing the last one. The energy is real. The aim is off.',
       'There can also be confusion about the self. Aries asks "Who am I?" and Neptune can answer with a mirage. Some people with this placement copy their heroes too closely, or pour themselves into an image of toughness that hides how tired they feel. When the image cracks, they may feel lost and even ashamed of being tired at all.',
-      'Martyr energy is the other trap: the warrior who gives and fights until there is nothing left, then feels used and bitter. The way back always starts with two things, a clear target and an honest rest.',
+      'Martyr energy is the other trap: the warrior who fights until there is nothing left, then feels used. The way back starts with a clear target and an honest rest.',
     ],
     lines: {
       love: 'Crushes on a fantasy hero, rescue missions and fast burnouts.',
@@ -61,36 +61,36 @@ export const NEPTUNE_IN_ARIES: PlacementCopy = {
       money: 'Impulse bets on a dream and generosity that empties the tank.',
     },
     love: [
-      'In love, a stressed Neptune in Aries can fall for a fantasy of strength. It may chase someone who seems bold and a little dangerous, then find the boldness was mostly a pose. Or it may cast itself as the rescuer, rushing in to save a partner who keeps needing to be saved. The spark burns hot, and then the person feels drained or let down.',
-      'The fix is to slow the first chapter. Give a crush a few months of real dates before you build a life story around them. Watch what a partner does on a dull Tuesday, when there is nothing to prove. The love that lasts for you will still have adventure in it, and it will also hold up in plain daylight.',
+      'A stressed heart here can fall for a fantasy of strength. It may chase someone who seems bold and a little dangerous, then find the boldness was mostly a pose. Or it may cast itself as the rescuer, rushing in to save a partner who keeps needing to be saved. The spark burns hot, and then the person feels drained or let down.',
+      'Slow the first chapter down. Give a crush a few months of real dates before you build a life story around them. Watch what a partner does on a dull Tuesday, when there is nothing to prove. The love that lasts for you will still have adventure in it, and it will also hold up in plain daylight.',
     ],
     career: [
-      'At work, strain shows as crusades that fizzle. A person might quit a steady job on a sudden vision, launch a project with no budget, or turn every office disagreement into a moral battle. Coworkers can feel swept along at first and then left behind when the passion moves on to the next thing.',
+      'Crusades that fizzle are the career shadow. A person might quit a steady job on a sudden vision, launch a project with no budget, or turn every office disagreement into a moral battle. Coworkers feel swept along, then left behind when the passion moves on.',
       'The repair is a finish line. Pick one goal, write down what done looks like and tell someone who will ask you about it every Friday. Pair your spark with a partner who loves details. Your fire is a gift to any team once it has a direction and an end point.',
     ],
     money: [
-      'With money, this placement can bet on a hunch. A friend\'s startup, a flashy offer that promises fast results, a new hobby with expensive gear bought in one late night: any of these can drain savings when the dream outruns the facts. Generosity can turn reckless too, with loans that never come back.',
+      'Money gets bet on hunches. A friend\'s startup, a flashy offer that promises fast results, a new hobby with expensive gear bought in one late night: any of these can drain savings when the dream outruns the facts. Generosity can turn reckless too, with loans that never come back.',
       'A simple rule helps: wait one full day before any big purchase or loan, and check the numbers with someone calm. Keep a separate fund for bold ideas, so you can still take risks without putting the rent on the line.',
     ],
     feelings: [
-      'When it hurts, Neptune in Aries can feel restless and cloudy at once, like an engine revving in neutral. Anger may show up with no clear cause, or hide behind a smile until it bursts. Some people feel a vague guilt about wanting things for themselves, as if desire were selfish.',
+      'Pain makes this placement restless and cloudy at once, like an engine revving in neutral. Anger may show up with no clear cause, or hide behind a smile until it bursts. Some people feel a vague guilt about wanting things for themselves, as if desire were selfish.',
       'Moving the body is the fastest way through. A hard walk, a punching bag at the gym or dancing alone in the kitchen lets the charge out, and then the real feeling underneath has room to speak. Often it turns out to be grief or fear wearing armor.',
     ],
     actions: [
-      'Under strain, the actions get rash. A person might quit, move, cut off a friend or sign up for something huge in a single burst, then wonder a week later why they did it. Others swing the opposite way and freeze, waiting for a perfect sign before they move at all.',
+      'Rash moves are the warning sign. A person might quit, move, cut off a friend or sign up for something huge in a single burst, then wonder why they did it. Others swing the opposite way and freeze, waiting for a perfect sign before they move at all.',
       'A short pause between the urge and the act changes everything. Ask two questions: "Whose fight is this?" and "What would a small first step look like?" The answers usually turn a wild charge into a brave and useful move.',
     ],
   },
   growth: [
-    'The growth path for Neptune in Aries is learning to aim the dream. Write your vision down in plain words, then name one action you can take this week. A dream with a first step stays alive. A dream with no first step turns into restless fog. Keep the list short, and finish things before you start new ones.',
-    'Rest is part of courage. This placement can treat tiredness as weakness, and that leads straight to burnout. Plan your recovery the way an athlete does: sleep, good food, slow days after hard ones. A warrior who rests can fight for years. One who never stops lasts a season.',
+    'Aim the dream. That is the main work for Neptune in Aries. Write your vision down in plain words, then name one action you can take this week. A dream with a first step stays alive. A dream with no first step turns into restless fog. Keep the list short, and finish things before you start new ones.',
+    'Rest is part of courage. This placement can treat tiredness as weakness, which leads straight to burnout. Plan your recovery the way an athlete does: sleep, good food, slow days after hard ones. A warrior who rests can fight for years. One who never stops lasts a season.',
     'Find your own house placement and aspects. Neptune in the 1st house or close to your Sun makes this energy personal and strong. In another house it may show up mostly in that life area, such as friendships in the 11th or daily work in the 6th. A free birth chart shows you where it sits and which planets it touches.',
     'If you are raising a child with Neptune in Aries, give their bravery a safe place to grow. Let them climb, race and stand up for others, and teach them to name their feelings before they swing. Stories about kind heroes will feed them. So will adults who keep their word.',
   ],
   faq: [
     {
       q: 'When is Neptune in Aries?',
-      a: 'Neptune first entered Aries in April 2025, slipped back into Pisces for a few months, then returned to Aries for the long stay. It leaves Aries for good in March 2039. Anyone born in that window has Neptune in Aries, so it marks a generation. Neptune takes about 165 years to circle the zodiac, so this is the first Aries Neptune group in living memory.',
+      a: 'Neptune first entered Aries in April 2025, slipped back into Pisces for a few months, then returned for the long stay. It leaves Aries for good in March 2039. Everyone born in that window shares it. Neptune takes about 165 years to circle the zodiac, so this is the first Aries Neptune group in living memory.',
     },
     {
       q: 'What does Neptune in Aries mean for kids born now?',
@@ -98,7 +98,7 @@ export const NEPTUNE_IN_ARIES: PlacementCopy = {
     },
     {
       q: 'How does Neptune in Aries work with my Sun sign?',
-      a: 'Everyone born in these years shares Neptune in Aries, so your Sun sign shapes how you use it. Fire Suns tend to feel its push toward action most easily. Water Suns may feel it as brave compassion, and earth or air Suns often turn it into practical plans or causes. A close aspect between your Sun and Neptune matters even more: it makes you a dreamer at your core.',
+      a: 'Your Sun sign shapes how you use this shared Neptune. Fire Suns tend to feel its push toward action most easily. Water Suns may feel it as brave compassion, and earth or air Suns often turn it into plans or causes. A close aspect between your Sun and Neptune matters even more: it makes you a dreamer at your core.',
     },
     {
       q: 'Is Neptune in Aries good or bad?',

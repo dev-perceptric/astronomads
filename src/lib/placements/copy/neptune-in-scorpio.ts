@@ -5,7 +5,7 @@ export const NEPTUNE_IN_SCORPIO: PlacementCopy = {
   sign: 'scorpio',
   essence: 'A generation that dreams in the dark, drawn to secrets, soul deep bonds and change that remakes a life from the roots.',
   intro:
-    'Neptune was in Scorpio from December 1955 to November 1970, so people born across the late 1950s and the 1960s share it. Neptune is the planet of dreams, mystery and surrender. Scorpio is the water sign of intimacy, power, death and rebirth. Together they made a generation that dreams about what lies beneath: hidden truths, love that reaches the soul and healing that goes all the way down. Their gift is fearless depth. Their trap is a dark glamour that can pull them into secrets, obsession or escape.',
+    'Anyone born from December 1955 to November 1970 has Neptune in Scorpio, a span that covers the late 1950s and the 1960s. Neptune is the planet of dreams, mystery and surrender. Scorpio is the water sign of intimacy, power, death and rebirth. Together they made a generation that dreams about what lies beneath: hidden truths, love that reaches the soul and healing that goes all the way down. Their gift is fearless depth. Their trap is a dark glamour that can pull them into secrets, obsession or escape.',
   keywords: {
     best: ['psychological insight', 'soul deep intimacy', 'healing power', 'fearless depth', 'spiritual rebirth', 'loyal devotion', 'a nose for hidden truth', 'courage with taboo topics'],
     strained: ['secrecy', 'obsession', 'dark escapism', 'power games', 'jealous fantasies', 'merging too far', 'self destruction', 'clinging to old wounds'],

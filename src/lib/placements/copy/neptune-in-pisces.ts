@@ -5,7 +5,7 @@ export const NEPTUNE_IN_PISCES: PlacementCopy = {
   sign: 'pisces',
   essence: 'A generation born with the tide in its veins, soft hearted and wildly imaginative, at home where the real and the dreamed blur.',
   intro:
-    'Neptune was in Pisces from April 2011 to January 2026, so the children and teens born in those years share it. Neptune is the planet of dreams, compassion and the unseen. Pisces is the last sign of the zodiac, the water sign of oneness and imagination. The result is a generation with huge empathy, rich inner worlds and a natural pull toward art and spirit. Their trap is a world where screens, moods and other people\'s feelings wash over them with nothing to hold back the tide. Here is what it means for them and for the adults who love them.',
+    'The children and teens born from April 2011 to January 2026 all have Neptune in Pisces. Neptune is the planet of dreams, compassion and the unseen. Pisces is the last sign of the zodiac, the water sign of oneness and imagination. The result is a generation with huge empathy, rich inner worlds and a natural pull toward art and spirit. Their trap is a world where screens, moods and other people\'s feelings wash over them with nothing to hold back the tide. Here is what it means for them and for the adults who love them.',
   keywords: {
     best: ['boundless empathy', 'vivid imagination', 'artistic gifts', 'spiritual openness', 'gentle kindness', 'healing presence', 'deep intuition', 'love of the ocean'],
     strained: ['escapism', 'lost in screens', 'soaking up moods', 'blurry boundaries', 'easily led', 'waiting to be rescued', 'overwhelm', 'avoiding hard truths'],
@@ -76,7 +76,7 @@ export const NEPTUNE_IN_PISCES: PlacementCopy = {
       'Grounding practices help. Walk barefoot on grass, hold an ice cube, take slow breaths or write down what you feel. Ask, "Is this feeling mine?" Then let the ones that belong to others drift away.',
     ],
     actions: [
-      'Stress can make this placement freeze or float away. A person might avoid decisions, hide in a daydream or let others choose for them. Some tell small lies to dodge conflict or to protect someone\'s feelings.',
+      'Freezing or floating away are the two stress modes. A person might avoid decisions, hide in a daydream or let others choose for them. Some tell small lies to dodge conflict or to protect someone\'s feelings.',
       'One small, real step at a time helps. Finish one task, make one choice, say one honest sentence. Each step builds a shore the dreamer can stand on.',
     ],
   },
