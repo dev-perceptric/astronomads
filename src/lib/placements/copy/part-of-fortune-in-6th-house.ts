@@ -105,7 +105,7 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What jobs suit the Part of Fortune in the 6th house?',
-      a: 'Jobs that use skill and routine suit it well. Health care, nursing, nutrition, fitness, veterinary work, skilled trades, administration, quality control, editing and many service roles fit. You do best where each day brings clear tasks and visible results.',
+      a: 'Jobs that use skill and routine suit it well. Health care, nursing, nutrition, fitness, veterinary work, skilled trades, administration, quality control, editing and many service roles fit. You do best where each day brings clear tasks and visible results, and where good work is noticed and paid fairly.',
     },
     {
       q: 'What happens when the Part of Fortune sits right before the Descendant?',

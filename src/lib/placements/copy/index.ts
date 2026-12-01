@@ -308,6 +308,7 @@ import { LILITH_IN_7TH_HOUSE } from './lilith-in-7th-house';
 import { LILITH_IN_8TH_HOUSE } from './lilith-in-8th-house';
 import { LILITH_IN_9TH_HOUSE } from './lilith-in-9th-house';
 import { LILITH_IN_10TH_HOUSE } from './lilith-in-10th-house';
+import { LILITH_IN_11TH_HOUSE } from './lilith-in-11th-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -622,4 +623,5 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'lilith-in-8th-house': LILITH_IN_8TH_HOUSE,
   'lilith-in-9th-house': LILITH_IN_9TH_HOUSE,
   'lilith-in-10th-house': LILITH_IN_10TH_HOUSE,
+  'lilith-in-11th-house': LILITH_IN_11TH_HOUSE,
 };
