@@ -23,18 +23,18 @@ export const PART_OF_FORTUNE_IN_SAGITTARIUS: PlacementCopy = {
       "Your optimism draws people in. You believe things will work out, and that faith gives you the nerve to try. Even after a setback, you tend to bounce back with a new plan and a joke. That spirit is magnetic, and it brings helpers to your side when you least expect them.",
     ],
     lines: {
-      love: 'Love feels lucky when it feels like an adventure shared.',
+      love: 'Your heart is luckiest with a partner who travels well.',
       career: 'Teaching, travel, publishing, law and any work with a wide view.',
       money: 'Money flows when you think big and take generous, well judged risks.',
     },
     love: [
       "Your romantic luck often comes from far away or from someone very different from you. A partner from another country or faith may open your world in ways that feel lucky. You fall for people who make you laugh and teach you something new.",
-      "Freedom matters in love. You do best with a partner who likes to explore and gives you room to roam. Couples with this placement often bond over road trips and long talks about the meaning of life under a sky full of stars.",
+      "Freedom matters in love. A partner who likes to explore and gives you room to roam suits you best. Couples with this placement often bond over road trips and long talks about the meaning of life under a sky full of stars.",
       "Honesty is another key. You prefer blunt truth to polite fog, and a partner who speaks plainly makes you feel safe. Laughter, too, is essential. A home full of jokes and plans for the next trip is a lucky home for you.",
     ],
     career: [
       "Your career luck favors work with a wide view. Teaching, higher education, publishing, travel, law, journalism, outdoor guiding, religion and international business are classic fits. You often do best when your job lets you share knowledge or move around the world.",
-      "Big ideas come easily to you, and that is a gift at work. You see where things are heading and inspire others to follow. Pair that vision with someone who loves the details, and your projects can grow far beyond what others thought possible.",
+      "Big ideas come easily to you, and that is a gift at work. You see where things are heading and inspire others to follow. Pair that vision with someone who loves the details, and your projects can grow far beyond what others thought possible. Many of your best moments at work happen in front of a room, explaining why something matters.",
     ],
     money: [
       "Money often comes to you through generosity and vision. Teaching what you know, writing a book, leading tours or running a business that spans borders can bring income. You tend to think in large numbers, and sometimes the world matches your faith.",
@@ -42,10 +42,10 @@ export const PART_OF_FORTUNE_IN_SAGITTARIUS: PlacementCopy = {
     ],
     feelings: [
       "Hope is your natural state. When you feel free and have something to look forward to, your mood soars. A trip on the calendar, even months away, can carry you through a long gray winter.",
-      "You feel well when life has meaning. A sense of purpose, or a goal that stretches you, keeps your spirit bright. Without it, you feel restless, so you keep searching until you find the next thing worth chasing.",
+      "Meaning is fuel for you. A sense of purpose, or a goal that stretches you, keeps your spirit bright. Without it, you feel restless, so you keep searching until you find the next thing worth chasing.",
     ],
     actions: [
-      "You act with enthusiasm and speed. When an idea grabs you, you jump in with both feet. That boldness lets you catch chances that more careful people miss.",
+      "You act with enthusiasm and speed. When an idea grabs you, you jump in with both feet. That boldness lets you catch chances that more careful people miss. Friends call you when they need a push to sign up for the marathon or book the flight.",
       "You also share freely. You lend books and introduce friends to new places. Your generosity spreads luck around, and much of it finds its way back to you along roads you never expected.",
     ],
   },
@@ -61,10 +61,10 @@ export const PART_OF_FORTUNE_IN_SAGITTARIUS: PlacementCopy = {
     },
     love: [
       "In love, strain can make you restless. You may fear being tied down and keep one foot out the door. Or you may make grand promises in the excitement of new love and struggle to keep them later.",
-      "Commitment can be its own adventure. Plan trips together, or set a shared goal that gives you both room to grow. Your luck returns when love feels like a wide road you walk together.",
+      "Commitment can be its own adventure. Plan trips together, or set a shared goal that gives you both room to grow. Your luck returns when love feels like a wide road you walk together. A partner who shares your hunger for growth will rarely feel like a cage.",
     ],
     career: [
-      "At work, a stressed Sagittarius fortune can chase every new idea and finish few of them. You may preach your views a little too loudly or ignore the details that make a plan work. Bosses may love your vision and worry about your follow through.",
+      "At work, a stressed Sagittarius fortune can chase every new idea and finish few of them. You may preach your views a little too loudly or ignore the details that make a plan work. Bosses may love your vision and worry about your follow through. You may also feel boxed in by a narrow role and start job hunting the week after you were hired.",
       "Partner with someone who handles the details, and give yourself checkpoints. Finish one big project before starting the next. Your fortune grows when your vision has solid ground under it.",
     ],
     money: [
@@ -72,7 +72,7 @@ export const PART_OF_FORTUNE_IN_SAGITTARIUS: PlacementCopy = {
       "Make a travel fund and a learning fund, and pay into them before you book or enroll. Check the numbers on any big bet with a skeptical friend. Your luck works best with a little planning behind it.",
     ],
     feelings: [
-      "On hard days, you may feel trapped, as if life has shrunk to a small room. Boredom can turn into gloom, and you might lose faith in the future.",
+      "On hard days, you may feel trapped, as if life has shrunk to a small room. Boredom can turn into gloom, and you might lose faith in the future. A month of the same commute and the same dinners can make you snappish, and you may scroll through travel photos late at night, wishing you were anywhere else.",
       "Get outside and look at something big, like the ocean or a wide night sky. Even a walk to the top of a hill can remind you that the world is wide and full of possibility.",
     ],
     actions: [
@@ -97,15 +97,19 @@ export const PART_OF_FORTUNE_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'Does Part of Fortune in Sagittarius mean I should live abroad?',
-      a: "It often points to luck through travel and foreign places, and some people with this placement do very well overseas. Others find the same luck through study, faith or friends from other cultures. The house of your Part of Fortune and the state of Jupiter show where your wide horizons pay off most.",
+      a: "It often points to luck through travel and foreign places, and some people with this placement do very well overseas. Others find the same luck through study, faith or friends from other cultures. Your chart as a whole, and Jupiter in particular, shows where your wide horizons pay off most.",
+    },
+    {
+      q: 'What does Part of Fortune in Sagittarius mean in love?',
+      a: "Love often feels luckiest with someone who widens your world. A partner from a different place, or one who loves to learn and travel, tends to suit you. You need honesty and room to breathe. When both people keep growing, the relationship itself becomes a source of good fortune.",
     },
     {
       q: 'Why is my Part of Fortune in the same sign as my rising sign?',
-      a: "That happens when you are born close to a New Moon, when the Sun and Moon sit together. The gap between them is tiny, so the point lands near the Ascendant. With Sagittarius rising, your fortune sits right in your first impression, so your optimism and love of adventure become your luck.",
+      a: "A birth close to a New Moon does this. The Sun and Moon sit together then, so the gap between them is tiny and the point lands near the Ascendant. With Sagittarius rising, your fortune sits right in your first impression, so your optimism and love of adventure become your luck.",
     },
     {
       q: 'What is the difference between Jupiter and the Part of Fortune in Sagittarius?',
-      a: "Jupiter is a planet that shows where you grow and find meaning. The Part of Fortune is a calculated point that shows where wellbeing flows. In Sagittarius, Jupiter rules your Part of Fortune, so the two are linked. A strong Jupiter tends to make this placement especially generous.",
+      a: "Jupiter is a planet that shows where you grow and find meaning. Fortune is a point worked out from your Sun, Moon and Ascendant, and it shows where wellbeing flows. In Sagittarius, Jupiter rules your Part of Fortune, so the two are linked. A strong Jupiter tends to make this placement especially generous.",
     },
   ],
 };

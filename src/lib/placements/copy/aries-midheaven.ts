@@ -41,11 +41,11 @@ export const ARIES_MIDHEAVEN: PlacementCopy = {
       'Your financial wins often come from bold timing: asking for the raise before anyone else, launching ahead of rivals, or buying in early. A simple rule helps you keep what you earn. Move a set share of every big check into savings before you celebrate, and the celebrations last longer.',
     ],
     feelings: [
-      'Inside, an Aries Midheaven feels a steady itch to move forward. Standing still at work can feel almost physical, like sitting too long in a parked car on a hot day. A new goal gives you a rush of life, and finishing a hard task brings a clean, proud feeling that lasts for days.',
+      'Deep down, you feel a steady itch to move forward. Standing still at work can feel almost physical, like sitting too long in a parked car on a hot day. A new goal gives you a rush of life, and finishing a hard task brings a clean, proud feeling that lasts for days.',
       'You may carry a memory of a parent or coach who told you to toughen up and go for it. Even if that voice was loud, it gave you a belief that you can handle whatever comes. On good days you feel brave, and you feel lucky to be in the fight at all.',
     ],
     actions: [
-      'In action, you lead from the front. You volunteer for the hard shift, you try the new software before the training session, and you speak up when a plan looks weak. People follow you because you are already moving, and momentum is its own kind of authority.',
+      'Out in the world, you lead from the front. You volunteer for the hard shift, you try the new software before the training session, and you speak up when a plan looks weak. People follow you because you are already moving, and momentum is its own kind of authority.',
       'You also protect your team. If a coworker is treated unfairly, an Aries Midheaven is likely to say so in the meeting, out loud and on the record. That courage builds loyalty, and loyalty is the strongest base a public name can have.',
     ],
   },
@@ -63,10 +63,10 @@ export const ARIES_MIDHEAVEN: PlacementCopy = {
     love: [
       'When the pressure is high, an Aries Midheaven can bring the battle home. A bad day at work becomes a short temper at dinner, and a partner who asks a simple question gets a sharp answer. Your Libra IC wants peace at home, yet you may be the one who breaks it.',
       'Another trap is treating love like a race you have already won. Busy with goals, you may forget a birthday or cancel plans for a work call, then feel surprised when your partner says they feel like a side project. Love needs the same attention you give a new launch.',
-      'The way back is simple and takes practice. Name the stress out loud ("Work was rough, I need ten minutes") and keep one evening a week free of work talk. Then ask about your partner\'s goals with the same hunger you bring to your own. They will feel the difference within a week.',
+      'Repair here is simple and takes practice. Name the stress out loud ("Work was rough, I need ten minutes") and keep one evening a week free of work talk. Then ask about your partner\'s goals with the same hunger you bring to your own. They will feel the difference within a week.',
     ],
     career: [
-      'At work, strain shows as a pile of half built projects and a few bridges on fire. You may argue with a manager in public, send an angry email at midnight, or leave a job a month before your bonus pays out. Each move feels right in the moment and costly a year later.',
+      'On the job, the warning signs are a pile of half built projects and a few bridges on fire. You may argue with a manager in public, send an angry email at midnight, or leave a job a month before your bonus pays out. Each move feels right in the moment and costly a year later.',
       'A useful habit is the 24 hour rule: when you want to quit or fight, wait one full day and then decide. Finding a mentor you respect, someone who has climbed the long way, can also turn your rebel streak into real leadership that people trust.',
     ],
     money: [
@@ -74,19 +74,19 @@ export const ARIES_MIDHEAVEN: PlacementCopy = {
       'An emergency fund of a few months of bills gives you the freedom to make brave moves without panic. Set your savings to move on payday, so the money is gone from your checking account before your impulses get a vote.',
     ],
     feelings: [
-      'Inside, strain feels like frustration with nowhere to go. You may feel stuck, held back by slow people or rules that make little sense to you. That frustration can flare into anger, or sink into a flat, tired feeling once the adrenaline runs out.',
+      'The inner weather here is frustration with nowhere to go. You may feel stuck, held back by slow people or rules that make little sense to you. That frustration can flare into anger, or sink into a flat, tired feeling once the adrenaline runs out.',
       'Under the anger there is often fear: of being ordinary, of losing, of hearing no. Moving your body every day burns off the extra heat. A hard run or a boxing class before work can make the difference between a sharp email and a smart one.',
     ],
     actions: [
-      'In action, strain looks like rushing. You skip the plan, cut corners and say yes to five things at once. Then you drop three of them. People start to doubt your follow through, even though your first effort was strong and your instincts were right.',
+      'The telltale move is rushing. You skip the plan, cut corners and say yes to five things at once. Then you drop three of them. People start to doubt your follow through, even though your first effort was strong and your instincts were right.',
       'Slowing your first move by a beat changes everything. Ask one question before you act: "What will this look like in six months?" That small pause keeps all your courage and adds aim to it, like a pitcher who still throws hard but finally hits the corner.',
     ],
   },
   growth: [
-    'The main lesson for an Aries Midheaven is learning to finish. Pick one project a year that you promise to carry to the end, even after the excitement fades. The pride you feel at the finish line runs deeper than the rush of any start, and finished work is what builds a lasting name.',
+    'Your biggest task is learning to finish. Pick one project a year that you promise to carry to the end, even after the excitement fades. The pride you feel at the finish line runs deeper than the rush of any start, and finished work is what builds a lasting name.',
     'Look at your Mars. Its sign and house show where your career fire burns hottest and how you best go after goals. A Mars in an earth sign may slow you down in helpful ways. A Mars in a fire sign doubles the speed, so you may need more rest built into your week on purpose.',
     'Use your Libra IC as a home base. A calm bedroom, a fair routine with your partner and friends who listen can refill you after a week of battles. The steadier your roots, the braver you can be at the top, because you know there is a soft place to land.',
-    'Finally, pick fights worth having. Your courage is a gift to any team that needs someone to speak first. When you save it for real wrongs and real chances, people learn to trust your fire instead of bracing for it, and that trust becomes the reputation you were after all along.',
+    'Pick fights worth having. Your courage is a gift to any team that needs someone to speak first. When you save it for real wrongs and real chances, people learn to trust your fire instead of bracing for it, and that trust becomes the reputation you were after all along.',
   ],
   faq: [
     {

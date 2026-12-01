@@ -83,7 +83,7 @@ export const NEPTUNE_IN_LEO: PlacementCopy = {
   growth: [
     'Shine from the inside. Create because it brings you joy, and let praise be a bonus. Your light matters even on days when nobody claps.',
     'Find a creative outlet that is just for you. A sketchbook, a dance class, a garden full of loud orange flowers or a band that plays in the garage can feed this placement\'s need to express itself. Regular play keeps the heart young and the ego steady.',
-    'Look at Neptune\'s house in your chart. In the 5th house it brings romance, children and art to the center. In the 10th it shapes a public image with glamour and dreams. Aspects to your Sun make the whole sense of self more creative and more sensitive to praise.',
+    'Your Neptune house tells the rest of the story. In the 5th house it brings romance, children and art to the center. In the 10th it shapes a public image with glamour and dreams. Aspects to your Sun make the whole sense of self more creative and more sensitive to praise.',
     'Share the stage. Lift others up, teach what you know and celebrate other people\'s wins. Leo energy grows when it is given away, and Neptune adds the faith that there is always enough light for everyone.',
   ],
   faq: [

@@ -212,6 +212,7 @@ import { MARS_IN_6TH_HOUSE } from './mars-in-6th-house';
 import { MARS_IN_7TH_HOUSE } from './mars-in-7th-house';
 import { MARS_IN_8TH_HOUSE } from './mars-in-8th-house';
 import { MARS_IN_9TH_HOUSE } from './mars-in-9th-house';
+import { MARS_IN_10TH_HOUSE } from './mars-in-10th-house';
 import { JUPITER_IN_1ST_HOUSE } from './jupiter-in-1st-house';
 import { JUPITER_IN_2ND_HOUSE } from './jupiter-in-2nd-house';
 import { JUPITER_IN_3RD_HOUSE } from './jupiter-in-3rd-house';
@@ -223,6 +224,7 @@ import { JUPITER_IN_8TH_HOUSE } from './jupiter-in-8th-house';
 import { JUPITER_IN_9TH_HOUSE } from './jupiter-in-9th-house';
 import { JUPITER_IN_10TH_HOUSE } from './jupiter-in-10th-house';
 import { JUPITER_IN_11TH_HOUSE } from './jupiter-in-11th-house';
+import { JUPITER_IN_12TH_HOUSE } from './jupiter-in-12th-house';
 import { SATURN_IN_1ST_HOUSE } from './saturn-in-1st-house';
 import { SATURN_IN_2ND_HOUSE } from './saturn-in-2nd-house';
 import { SATURN_IN_3RD_HOUSE } from './saturn-in-3rd-house';
@@ -453,6 +455,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'mars-in-7th-house': MARS_IN_7TH_HOUSE,
   'mars-in-8th-house': MARS_IN_8TH_HOUSE,
   'mars-in-9th-house': MARS_IN_9TH_HOUSE,
+  'mars-in-10th-house': MARS_IN_10TH_HOUSE,
   'jupiter-in-1st-house': JUPITER_IN_1ST_HOUSE,
   'jupiter-in-2nd-house': JUPITER_IN_2ND_HOUSE,
   'jupiter-in-3rd-house': JUPITER_IN_3RD_HOUSE,
@@ -464,6 +467,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'jupiter-in-9th-house': JUPITER_IN_9TH_HOUSE,
   'jupiter-in-10th-house': JUPITER_IN_10TH_HOUSE,
   'jupiter-in-11th-house': JUPITER_IN_11TH_HOUSE,
+  'jupiter-in-12th-house': JUPITER_IN_12TH_HOUSE,
   'saturn-in-1st-house': SATURN_IN_1ST_HOUSE,
   'saturn-in-2nd-house': SATURN_IN_2ND_HOUSE,
   'saturn-in-3rd-house': SATURN_IN_3RD_HOUSE,

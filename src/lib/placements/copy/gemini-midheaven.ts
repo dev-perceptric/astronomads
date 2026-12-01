@@ -18,7 +18,7 @@ export const GEMINI_MIDHEAVEN: PlacementCopy = {
   quote: 'A Gemini Midheaven makes a living by turning curiosity into something other people can use.',
   best: {
     overview: [
-      'At its best, a Gemini Midheaven is the bridge between people who would otherwise never meet. You can explain the tech team to the sales team and the doctor to the worried patient. You pick up the language of any room fast. That gift makes you priceless wherever ideas need to travel from one desk to another.',
+      'Working well, a Gemini Midheaven becomes a bridge between people who would otherwise never meet. You can explain the tech team to the sales team and the doctor to the worried patient. You pick up the language of any room fast. That gift makes you priceless wherever ideas need to travel from one desk to another.',
       'You learn at speed. Hand you a new program on Monday and by Wednesday you are showing others the shortcuts. This keeps you adaptable when an industry shifts, so you rarely get left behind. Many people with this placement have a career that looks like a winding country road, and every bend added a new skill to the bag.',
       'Your wit helps too. A good line in a tense meeting or a clear email that ends a week of confusion can do more than an hour of slides. People remember the person who made them laugh and made things simple. Over the years, that memory hardens into a public name, and the name brings the next offer.',
     ],
@@ -41,17 +41,17 @@ export const GEMINI_MIDHEAVEN: PlacementCopy = {
       'You are good at selling ideas, which means you can often talk your way into better pay. Practice naming your price out loud in front of a mirror. A simple spreadsheet that tracks each income stream will show you which ones are worth your hours and which ones only feel busy.',
     ],
     feelings: [
-      'Inside, a Gemini Midheaven feels most alive when learning. A new book, a new class or a new conversation gives you a buzz that lasts all day. You like to feel that your mind is being used well, and boredom hits you harder than almost any other mood.',
+      'Learning is what makes you feel most alive. A new book, a new class or a new conversation gives you a buzz that lasts all day. You like to feel that your mind is being used well, and boredom hits you harder than almost any other mood.',
       'You may take real pride in being the person people ask. Being known as someone who explains things well or links the right people together feels like the best compliment there is. That pride is healthy when it pushes you to keep learning and to share what you learn.',
     ],
     actions: [
-      'In action, you are fast and flexible. You answer emails quickly, switch tasks with ease and keep a dozen threads moving at once. People rely on you to keep the messages flowing, and teams often notice how much slower things get when you are on vacation.',
+      'Day to day, you are fast and flexible. You answer emails quickly, switch tasks with ease and keep a dozen threads moving at once. People rely on you to keep the messages flowing, and teams often notice how much slower things get when you are on vacation.',
       'You also build networks without trying. You remember names, you introduce people who should meet, and you follow up with a funny message a week later. Years on, those small threads open doors you never expected, often from people you met once at a conference coffee stand.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, a Gemini Midheaven can scatter like a dropped bag of marbles. You start a course, then a podcast, then a new job, and finish none of them. Friends may joke that they never know what you do this year. On low days you may feel the same way about yourself.',
+      'On a bad stretch, a Gemini Midheaven can scatter like a dropped bag of marbles. You start a course, then a podcast, then a new job, and finish none of them. Friends may joke that they never know what you do this year. On low days you may feel the same way about yourself.',
       'Restless energy can also show as fear of choosing. Picking one path feels like losing all the others, so you keep every door open and walk through none. Your reputation can slide into that of a gifted person who never quite lands anywhere long enough to be known for it.',
       'The fix is focus that still has variety in it. A main path with side branches, instead of a dozen equal paths, lets your curious mind thrive. You keep the fun of many interests and gain the weight of one clear direction.',
     ],
@@ -61,32 +61,32 @@ export const GEMINI_MIDHEAVEN: PlacementCopy = {
       money: 'Income spread thin across small gigs, with little saved.',
     },
     love: [
-      'In love, a stressed Gemini Midheaven can talk a lot and say little. You may keep things light to dodge hard conversations, or stay so busy with work chats that your partner gets only the leftovers of your attention. Phones at the dinner table become a sore spot that nobody names.',
+      'Overloaded, you can talk a lot at home and say little. You may keep things light to dodge hard conversations, or stay so busy with work chats that your partner gets only the leftovers of your attention. Phones at the dinner table become a sore spot that nobody names.',
       'Mixed messages are another risk. You may say one thing in the morning and another at night, simply because your mind moved on in between. A partner may start to feel unsure of where they stand, even when your feelings never changed at all.',
-      'The way back is to slow one conversation down. Put the phone in another room for an hour, ask one deep question and listen to the whole answer. Depth is a skill like any other, and you happen to learn skills fast.',
+      'Try slowing one conversation down. Put the phone in another room for an hour, ask one deep question and listen to the whole answer. Depth is a skill like any other, and you happen to learn skills fast.',
     ],
     career: [
-      'At work, strain shows as overcommitting. You say yes to every project because each one sounds interesting, then fall behind on all of them. Gossip can become a trap too, since you hear everything first and love passing on news.',
+      'The office version is overcommitting. You say yes to every project because each one sounds interesting, then fall behind on all of them. Gossip can become a trap too, since you hear everything first and love passing on news.',
       'Keep a short list of active projects, no longer than a sticky note, and finish one before adding another. Before passing on a story about a coworker, ask yourself if it is yours to tell. Your name grows faster as the person who keeps a confidence.',
     ],
     money: [
-      'With money, strain looks like many small gigs that pay little and eat up time. You may chase every new side hustle and earn less than if you had picked one and grown it. Spending can scatter too, with small taps on your phone adding up to a surprise at the end of the month.',
+      'Financially, the risk is many small gigs that pay little and eat up time. You may chase every new side hustle and earn less than if you had picked one and grown it. Spending can scatter too, with small taps on your phone adding up to a surprise at the end of the month.',
       'Pick your two best income streams and pour your energy there. Check your banking app once a week, every Sunday morning. A little structure goes a long way for a mind that moves this fast. Cancel the subscriptions you forgot you had, and set one savings goal with a real number and a date on it.',
     ],
     feelings: [
-      'Inside, strain feels like a buzzing head. Thoughts race at night, worries jump from one topic to the next, and you may feel anxious without knowing why. Hours of scrolling before bed pour fuel on the noise. You may reread an old email five times, sure that you said the wrong thing.',
+      'Stress lives in your head as a buzz. Thoughts race at night, worries jump from one topic to the next, and you may feel anxious without knowing why. Hours of scrolling before bed pour fuel on the noise. You may reread an old email five times, sure that you said the wrong thing.',
       'Writing helps a great deal. A notebook by the bed for the thoughts that arrive at 1 a.m., or a long walk without headphones, lets the noise settle into something clear enough to act on. Once a worry sits on paper, it usually looks smaller and easier to solve.',
     ],
     actions: [
-      'In action, strain looks like jumping tasks every few minutes. You open ten tabs and close none. Projects stall at 80 percent. You may also skip details because in your head you have already moved on to the next shiny thing.',
+      'You may find yourself jumping tasks every few minutes. You open ten tabs and close none. Projects stall at 80 percent. You may also skip details because in your head you have already moved on to the next shiny thing.',
       'Try time blocks: one hour on one task with alerts switched off. A kitchen timer on your desk can be a surprising friend. Finishing small things builds the trust that big careers rest on. Start with the task you most want to avoid while your mind is fresh, and save the fun one as the reward.',
     ],
   },
   growth: [
-    'The main lesson for a Gemini Midheaven is learning to go deep in at least one area. Your range is a gift, and it shines brightest when it rests on one solid skill. Think of a hub airport: flights leave for every corner of the map, yet they all take off from one home base.',
+    'Going deep in at least one area is the skill this placement asks you to build. Your range is a gift, and it shines brightest when it rests on one solid skill. Think of a hub airport: flights leave for every corner of the map, yet they all take off from one home base.',
     'Look at your Mercury. Its sign and house show how your mind works best and where your career voice should aim. Mercury in the 3rd suits writing and teaching, while Mercury in the 10th puts your voice right in public view. Use those clues to choose your main lane.',
-    'Feed your Sagittarius IC. Travel, study and long conversations about meaning refill you at the root. A career built only on fast chatter can start to feel hollow, while one tied to a bigger purpose feels like coming home.',
-    'Finally, finish things and share them. A finished article or a launched product does more for your name than ten clever ideas in a notebook. Let people see your work all the way through, from the first spark to the final draft.',
+    'Tend your Sagittarius IC. Travel, study and long conversations about meaning refill you at the root. A career built only on fast chatter can start to feel hollow, while one tied to a bigger purpose feels like coming home.',
+    'And finish things, then share them. A finished article or a launched product does more for your name than ten clever ideas in a notebook. Let people see your work all the way through, from the first spark to the final draft.',
   ],
   faq: [
     {

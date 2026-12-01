@@ -41,17 +41,17 @@ export const CANCER_MIDHEAVEN: PlacementCopy = {
       'You often earn well when your work feeds or houses people, so real estate, food and home goods can pay nicely for this placement. You are also generous with family. A clear budget line for helping loved ones keeps your kindness from slowly draining your own account.',
     ],
     feelings: [
-      'Inside, a Cancer Midheaven feels proud when people are taken care of. A patient who goes home well, or a team that thanks you at the holiday party, gives you a warm glow that lasts for weeks. You need work with a heartbeat, and a job that feels cold leaves you hungry.',
+      'Pride, for a Cancer Midheaven, comes when people are taken care of. A patient who goes home well, or a team that thanks you at the holiday party, gives you a warm glow that lasts for weeks. You need work with a heartbeat, and a job that feels cold leaves you hungry.',
       'You may feel a strong tie to the parent who shaped your ambitions, and you may want to make them proud or give back what they gave you. Those feelings can be a powerful fuel, as long as the goals you chase stay your own.',
     ],
     actions: [
-      'In action, you lead by caring. You check in on people, bring snacks to long meetings and stand up for coworkers who are treated badly. You move toward goals sideways, like the crab, building trust first and asking for the promotion later, once everyone already knows you deserve it.',
+      'Your leadership style is care. You check in on people, bring snacks to long meetings and stand up for coworkers who are treated badly. You move toward goals sideways, like the crab, building trust first and asking for the promotion later, once everyone already knows you deserve it.',
       'You also create safe spaces. A break room that feels like a kitchen, or a meeting where everyone gets a turn to speak, often comes from your touch. You shape places so that people want to stay, and that skill is far rarer than it looks.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the soft shell of a Cancer Midheaven grows too thin. A small comment from a boss can feel like a wound, and one bad online review can ruin your week. You may take every business problem personally, as if the company were your own child and every complaint were about your parenting.',
+      'Under pressure, the soft shell of a Cancer Midheaven grows too thin. A small comment from a boss can feel like a wound, and one bad online review can ruin your week. You may take every business problem personally, as if the company were your own child and every complaint were about your parenting.',
       'Moods also show more than you want. On low days, you may pull back into your shell at work, go silent in meetings and avoid the spotlight. People who only see you then may misread you as cold or unhappy, and that image can stick longer than the mood itself.',
       'Under the moods is usually a need for safety. Once you feel secure again, your strength returns fast, the way a tide that went far out always comes back in. A steady routine, a boss you trust and a desk that feels like yours can make the low tides much shorter.',
     ],
@@ -61,32 +61,32 @@ export const CANCER_MIDHEAVEN: PlacementCopy = {
       money: 'Spending to feel safe, or giving too much to family and friends.',
     },
     love: [
-      'In love, a stressed Cancer Midheaven may carry work home like heavy grocery bags. You worry about a client over dinner and lie awake thinking about your team. A partner may feel like they are sharing you with a whole office full of people.',
+      'Love takes a hit when you carry work home like heavy grocery bags. You worry about a client over dinner and lie awake thinking about your team. A partner may feel like they are sharing you with a whole office full of people.',
       'You may also overgive. Caring for coworkers all day and then caring for everyone at home leaves nothing for yourself, and resentment can build in silence. Your Capricorn IC may push you to keep going long after your body has asked for rest.',
-      'The way back is to let someone care for you. Ask your partner to cook one night, say "I need a hug" instead of hoping they guess, and keep one evening a week free of anyone\'s needs but your own.',
+      'Healing here means letting someone care for you. Ask your partner to cook one night, say "I need a hug" instead of hoping they guess, and keep one evening a week free of anyone\'s needs but your own.',
     ],
     career: [
-      'At work, strain shows as guilt about wanting more. You may hold yourself back from a promotion because you fear leaving your team, or feel selfish for asking for a raise. You might also stay in a job that drains you, out of loyalty to people who would want you to go.',
+      'Guilt about wanting more is the career trap here. You may hold yourself back from a promotion because you fear leaving your team, or feel selfish for asking for a raise. You might also stay in a job that drains you, out of loyalty to people who would want you to go.',
       'Remember that taking care of yourself lets you take care of others for longer. Write down what you need from your job each year, and ask for it plainly. Good leaders also train someone to step into their place, which frees them to rise.',
     ],
     money: [
-      'With money, stress can lead a Cancer Midheaven to spend on comfort: a new sofa, takeout every night, gifts for everyone on the list. You may also lend money to family again and again, even when it puts your own plans at risk.',
+      'Stress can lead a Cancer Midheaven to spend on comfort: a new sofa, takeout every night, gifts for everyone on the list. You may also lend money to family again and again, even when it puts your own plans at risk.',
       'A family support budget, decided ahead of time, helps you give from a full cup. Keep an emergency fund that belongs to you alone, and treat it like a locked pantry that only opens in a real storm.',
     ],
     feelings: [
-      'Inside, strain feels like being flooded. Other people\'s moods soak into you, and you may come home tired from feelings that were never yours to carry. Old memories of family pressure can surface when a boss reminds you of a strict parent.',
+      'A hard season feels like being flooded. Other people\'s moods soak into you, and you may come home tired from feelings that were never yours to carry. Old memories of family pressure can surface when a boss reminds you of a strict parent.',
       'Time near water helps your feelings settle, whether that means a warm bath or a slow walk along a lake. So does a clear end to your workday, like changing clothes the minute you walk in the door.',
     ],
     actions: [
-      'In action, strain looks like retreating. You may avoid hard conversations, let others take credit, or snap and then apologize too much. Some Cancer Midheavens become so protective of their team that they turn away outside help that would make everyone stronger.',
+      'Your first instinct under fire is to retreat. You may avoid hard conversations, let others take credit, or snap and then apologize too much. Some Cancer Midheavens become so protective of their team that they turn away outside help that would make everyone stronger.',
       'Try speaking up early and kindly. A short sentence, such as "I feel unsure about this plan," keeps small hurts from hardening into a shell you hide inside for weeks. Early words are small words, and small words are easy to say.',
     ],
   },
   growth: [
-    'The main lesson for a Cancer Midheaven is that caring for others and caring for yourself belong in the same plan. Your career lasts longer when you rest, eat well and set limits. Count yourself as a member of the family you look after, with the same right to a warm meal and a day off.',
-    'Watch your Moon. As the ruler of your Midheaven, its sign and house show what feeds your public life. A Moon in the 6th may point to health or service work, while a Moon in the 7th may point to partnership businesses or client care. The monthly Moon cycle may even shape your energy at work.',
+    'Caring for others and caring for yourself belong in the same plan. Your career lasts longer when you rest, eat well and set limits. Count yourself as a member of the family you look after, with the same right to a warm meal and a day off.',
+    'Watch your Moon, which rules your Midheaven. Its sign and house show what feeds your public life. A Moon in the 6th may point to health or service work, while a Moon in the 7th may point to partnership businesses or client care. The monthly Moon cycle may even shape your energy at work.',
     'Lean on your Capricorn IC. The discipline you learned at home can give your career a frame. Set clear goals with dates, keep a budget, and treat your talent as a business worth running well. A soft heart does its best work inside a strong structure.',
-    'Finally, let yourself be seen. Cancer Midheavens often prefer to work behind the scenes. Step out once in a while: give the talk, sign the article, accept the award. Your care is easier for the world to find when you stand where the light can reach you.',
+    'Let yourself be seen, too. Cancer Midheavens often prefer to work behind the scenes. Step out once in a while: give the talk, sign the article, accept the award. Your care is easier for the world to find when you stand where the light can reach you.',
   ],
   faq: [
     {

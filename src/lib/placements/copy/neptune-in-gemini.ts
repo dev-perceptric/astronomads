@@ -83,7 +83,7 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
   growth: [
     'Anchor your words in truth. Check facts before you share them, and say what you mean in plain language. Your gift with words grows stronger when people know they can trust every sentence you speak.',
     'Give your imagination a home. Write stories, keep a dream journal, learn a language or make up songs on the drive to work. A mind this dreamy needs a place to play, or it will play with rumors and worries instead.',
-    'Look at Neptune\'s house in your chart. In the 3rd house it shapes school, siblings and daily talk. In the 7th it colors partnerships with words and dreams. Close ties to Mercury make the whole mind more poetic, and more open to confusion when you are tired.',
+    'Where Neptune sits in your chart adds the details. In the 3rd house it shapes school, siblings and daily talk. In the 7th it colors partnerships with words and dreams. Close ties to Mercury make the whole mind more poetic, and more open to confusion when you are tired.',
     'Practice silence. Time without input lets the many voices settle, so you can hear your own. Even ten minutes a day with no phone, no music and no talk can clear a surprising amount of fog.',
   ],
   faq: [

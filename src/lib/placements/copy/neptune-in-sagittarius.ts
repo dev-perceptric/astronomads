@@ -83,7 +83,7 @@ export const NEPTUNE_IN_SAGITTARIUS: PlacementCopy = {
   growth: [
     'Truth is something you live, more than something you find. Neptune in Sagittarius grows when it brings its faith home: kindness to neighbors, honesty in daily choices and patience with people who see the world differently.',
     'Keep exploring, and also put down roots. Travel, study and adventure feed your spirit, and so do a steady home, long friendships and promises you keep. Both kinds of growth make you wise.',
-    'Look at Neptune\'s house in your chart. In the 9th it makes the search for meaning a central theme. In the 3rd it turns faith toward words, siblings and learning. In the 7th it may draw partners from far away. Aspects to Jupiter make the dreams even bigger.',
+    'The house Neptune sits in narrows things down. In the 9th it makes the search for meaning a central theme. In the 3rd it turns faith toward words, siblings and learning. In the 7th it may draw partners from far away. Aspects to Jupiter make the dreams even bigger.',
     'Test your teachers. Respect wisdom from many sources, and keep your own judgment. A good teacher welcomes your questions and points you back to your own sense of what is true.',
   ],
   faq: [

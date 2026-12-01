@@ -41,19 +41,19 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
       'You are generous, sometimes too generous. A practical system helps a great deal, such as a separate account for taxes and a trusted person to look over contracts. Your Virgo IC loves these routines once they are in place, and they free your mind to dream.',
     ],
     feelings: [
-      'Inside, a Pisces Midheaven feels most alive when work touches the heart. A patient who feels comforted or a stranger moved to tears by your song gives you a deep sense of meaning. You need work that matters to the soul, and work that ignores the soul leaves you empty.',
+      'Work that touches the heart is what brings you alive. A patient who feels comforted or a stranger moved to tears by your song gives you a deep sense of meaning. You need work that matters to the soul, and work that ignores the soul leaves you empty.',
       'You may carry a parent\'s unfinished dreams, or a longing to give the world the gentleness you once needed. Those feelings can become a powerful source of compassion and art, a well you draw from for your whole working life.',
     ],
     actions: [
-      'In action, you follow your intuition. You may take a job because it simply feels right, and it often turns out to be the right choice. You trust signs, dreams and gut feelings more than spreadsheets, and your hunches have a strange habit of being correct.',
+      'You follow your intuition. You may take a job because it simply feels right, and it often turns out to be the right choice. You trust signs, dreams and gut feelings more than spreadsheets, and your hunches have a strange habit of being correct.',
       'You also serve without fuss. You stay late with a patient, offer your art for a good cause or sit with a coworker who is struggling. That kindness builds a reputation as someone safe and good, and people send others to you for exactly that reason.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, a Pisces Midheaven can drift without direction. You may change paths often, unsure what you want to be known for. Your public image can feel blurry, even to you, like a photo taken through a rainy window.',
+      'Adrift, a Pisces Midheaven can lose its sense of direction. You may change paths often, unsure what you want to be known for. Your public image can feel blurry, even to you, like a photo taken through a rainy window.',
       'Boundaries can also dissolve. You may give too much at work, soak up everyone\'s stress or let others take advantage of your kindness. Some people with this placement burn out from rescuing coworkers, clients and bosses, then wonder why nobody rescues them.',
-      'The way back is to give your dreams a shape. A gentle structure lets your gifts flow without washing you away. Even the ocean has a shoreline, and the shore is what makes the waves visible.',
+      'Give your dreams a shape. A gentle structure lets your gifts flow without washing you away. Even the ocean has a shoreline, and the shore is what makes the waves visible.',
     ],
     lines: {
       love: 'Rescuing a partner, losing yourself, or escaping into fantasy.',
@@ -61,32 +61,32 @@ export const PISCES_MIDHEAVEN: PlacementCopy = {
       money: 'Money slipping away, vague deals, or fear of charging for your gifts.',
     },
     love: [
-      'In love, a stressed Pisces Midheaven may try to rescue a partner the way it rescues people at work. You might put their needs so far ahead of yours that you lose track of who you are and what you wanted from your own life.',
+      'Love can turn into rescue work, and a partner becomes one more person to save. You might put their needs so far ahead of yours that you lose track of who you are and what you wanted from your own life.',
       'You may also escape into fantasy, idealizing a partner or a future life instead of facing what is real. Your Virgo IC can turn anxious and critical when home life feels out of control, so the dreamer and the worrier take turns at the wheel.',
-      'The way back is to ask for what you need, plainly and kindly. Keep one area of life that belongs only to you, like a sketchbook or a solo walk by the water each morning. A self that is cared for makes a better partner.',
+      'Ask for what you need, plainly and kindly. Keep one area of life that belongs only to you, like a sketchbook or a solo walk by the water each morning. A self that is cared for makes a better partner.',
     ],
     career: [
-      'At work, strain shows as saying yes to everything, avoiding hard truths or working for free because asking for money feels wrong. You may also feel lost about your direction and wait for a sign that seems to take forever to arrive.',
+      'On the job, the trouble starts with saying yes to everything, avoiding hard truths or working for free because asking for money feels wrong. You may also feel lost about your direction and wait for a sign that seems to take forever to arrive.',
       'Write down what you want your work to give others and what you need it to give you. Then choose your next step based on both answers. A calling can be sacred and still pay the rent.',
     ],
     money: [
-      'With money, stress can show as vague deals, late invoices or giving money away to anyone who asks. You may avoid looking at your bank balance because it feels scary, and the fear grows the longer the envelope stays closed.',
+      'Money leaks away through vague deals, late invoices or gifts to anyone who asks. You may avoid looking at your bank balance because it feels scary, and the fear grows the longer the envelope stays closed.',
       'Set up a weekly money check and put every agreement in writing. Name your fee without apology. Ask a practical friend to sit with you if numbers make you anxious, and reward yourself with something lovely after.',
     ],
     feelings: [
-      'Inside, strain feels like being lost at sea. You may feel swamped by other people\'s feelings, unsure of your worth or tempted to escape through screens, sleep, alcohol or daydreams. The pull to disappear can be strong.',
+      'Overwhelm feels like being lost at sea. You may feel swamped by other people\'s feelings, unsure of your worth or tempted to escape through screens, sleep, alcohol or daydreams. The pull to disappear can be strong.',
       'Gentle grounding helps. Time near water, prayer or meditation, a creative outlet and a tidy space can bring you back to shore. Your Virgo IC thrives on small, steady routines, like making the bed and drinking a glass of water before the first email.',
     ],
     actions: [
-      'In action, strain looks like putting things off, missing deadlines or vanishing when things get hard. You may promise to help and then feel too drained to follow through, which adds guilt to the tiredness.',
+      'The pattern shows as putting things off, missing deadlines or vanishing when things get hard. You may promise to help and then feel too drained to follow through, which adds guilt to the tiredness.',
       'Try small, clear steps. Break big projects into tiny tasks, set a timer and celebrate each finished piece. Little by little, your dreams take solid form, the way a sandcastle rises one bucket at a time.',
     ],
   },
   growth: [
-    'The main lesson for a Pisces Midheaven is to give your gifts a container. Your imagination and compassion are rare. They reach the most people when they come with a schedule and a clear way to be shared. Structure is what protects your sensitivity, much like a bottle protects the message inside.',
-    'Look at both rulers. Jupiter shows where your career grows through faith, teaching and generosity, and Neptune shows where it draws on art, healing and inspiration. Their houses and aspects point to where your calling lies and what helps it along.',
-    'Lean on your Virgo IC. Clean your space, keep a simple daily routine, eat well and care for your body. These practical habits make it safe to dive deep at work, because you know the floor will be there when you come back up.',
-    'Finally, set kind boundaries. You can help many people without carrying all of them. Charge fairly for your gifts, rest when you are tired and let others care for you too. A full cup can pour for years, and an empty one helps nobody.',
+    'Your gifts need a container. Your imagination and compassion are rare. They reach the most people when they come with a schedule and a clear way to be shared. Structure is what protects your sensitivity, much like a bottle protects the message inside.',
+    'Check both rulers. Jupiter shows where your career grows through faith, teaching and generosity, and Neptune shows where it draws on art, healing and inspiration. Their houses and aspects point to where your calling lies and what helps it along.',
+    'Trust your Virgo IC. Clean your space, keep a simple daily routine, eat well and care for your body. These practical habits make it safe to dive deep at work, because you know the floor will be there when you come back up.',
+    'Set kind boundaries. You can help many people without carrying all of them. Charge fairly for your gifts, rest when you are tired and let others care for you too. A full cup can pour for years, and an empty one helps nobody.',
   ],
   faq: [
     {

@@ -18,7 +18,7 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
   quote: 'A Sagittarius Midheaven aims its career like an arrow at the farthest target in sight.',
   best: {
     overview: [
-      'At its best, a Sagittarius Midheaven is a natural teacher and guide. You can take a hard idea and make it exciting, the way a good campfire storyteller makes the dark woods feel like an adventure. People leave a conversation with you feeling bigger and more hopeful. That gift to inspire builds a strong public name.',
+      'Flying true, a Sagittarius Midheaven is a natural teacher and guide. You can take a hard idea and make it exciting, the way a good campfire storyteller makes the dark woods feel like an adventure. People leave a conversation with you feeling bigger and more hopeful. That gift to inspire builds a strong public name.',
       'You also see the big picture. While others argue over small details, you ask where the whole thing is going. Leaders value your vision, and you often spot chances in new markets, new countries or new ideas long before anyone else has packed a bag.',
       'Your honesty is a strength. You say what you believe, and people trust that you mean it. In a world of spin and careful corporate phrases, a Sagittarius Midheaven speaking plainly can become a respected voice in its field, the person quoted because they said the thing everyone else was thinking.',
     ],
@@ -37,23 +37,23 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
       'You do best where there is room to grow and explore. A role that lets you travel and share your knowledge keeps you inspired. Strict, small, routine jobs tend to feel like a cage, so look for paths with open horizons and bosses who reward fresh thinking.',
     ],
     money: [
-      'Money for a Sagittarius Midheaven often comes with growth and good fortune. Jupiter brings chances, and you are willing to take them. You may earn through teaching, writing, travel or deals across borders, and one lucky meeting on a train can turn into years of work.',
+      'Income for a Sagittarius Midheaven often comes with growth and good fortune. Jupiter brings chances, and you are willing to take them. You may earn through teaching, writing, travel or deals across borders, and one lucky meeting on a train can turn into years of work.',
       'You are generous with money and may spend freely on travel, books and experiences. That is fine when it feeds your career. A simple rule, like saving a set share of every windfall before you book the next flight, helps your luck last.',
     ],
     feelings: [
-      'Inside, a Sagittarius Midheaven feels most alive when it is learning and moving. A new country or a new student gives you energy that lasts for weeks. You need to feel that your work has meaning beyond the paycheck, or the paycheck starts to feel very small.',
+      'You feel most alive while learning and moving. A new country or a new student gives you energy that lasts for weeks. You need to feel that your work has meaning beyond the paycheck, or the paycheck starts to feel very small.',
       'You may carry a parent\'s love of big questions, or a wish to go farther than your family ever went. That longing can lead you to remarkable places, both on the map and in your mind, and it keeps you young at every age.',
     ],
     actions: [
-      'In action, you aim high. You set big goals, share them boldly and bring others along with your enthusiasm. You often say yes to chances others fear, and a surprising number of them pay off, sometimes years later and in ways nobody planned.',
+      'You aim high. You set big goals, share them boldly and bring others along with your enthusiasm. You often say yes to chances others fear, and a surprising number of them pay off, sometimes years later and in ways nobody planned.',
       'You also mentor freely. You love to share what you know, write it down and pass it on. That generosity builds a wide network of grateful students and friends, scattered across cities and time zones, who remember the person who believed in them.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, a Sagittarius Midheaven can promise more than it can deliver. Big plans and a packed calendar can outrun real follow through. People may start to see you as long on ideas and short on results, and that image is hard to shake once it settles in.',
+      'Off target, a Sagittarius Midheaven can promise more than it can deliver. Big plans and a packed calendar can outrun real follow through. People may start to see you as long on ideas and short on results, and that image is hard to shake once it settles in.',
       'Restlessness is the other trap. You may change jobs, cities or fields every time things feel routine. The grass always looks greener in the next country, and you may never stay long enough to reach the top of any one path.',
-      'The way back is to find meaning in commitment. Depth can be its own adventure. Climbing one mountain all the way to the top shows you views that a hundred base camps never will.',
+      'Meaning can live inside commitment. Depth can be its own adventure. Climbing one mountain all the way to the top shows you views that a hundred base camps never will.',
     ],
     lines: {
       love: 'Freedom first, a partner left behind, and promises that drift.',
@@ -61,32 +61,32 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
       money: 'Overspending on travel and dreams, or betting too big on luck.',
     },
     love: [
-      'In love, a stressed Sagittarius Midheaven may put freedom ahead of the relationship. You might accept a job abroad after one short talk, or keep one foot out the door in case something better comes along. A partner can feel like a stop on your route instead of a fellow traveler.',
+      'Restless seasons can push freedom ahead of the relationship. You might accept a job abroad after one short talk, or keep one foot out the door in case something better comes along. A partner can feel like a stop on your route instead of a fellow traveler.',
       'Your Gemini IC can make home life scattered when you are restless, with a full calendar and little time alone together. Conversations stay on the surface because there is always another plan to discuss. Try one weekend a month with no plans at all, just the two of you and a long breakfast.',
-      'The way back is to make your partner part of the adventure. Plan the next big move together and keep your promises small and solid. Show up for the ordinary Tuesday nights as well as the trips, because love lives mostly in the Tuesdays.',
+      'Make your partner part of the adventure. Plan the next big move together and keep your promises small and solid. Show up for the ordinary Tuesday nights as well as the trips, because love lives mostly in the Tuesdays.',
     ],
     career: [
-      'At work, strain shows as preaching. You may lecture coworkers, push your beliefs or wave away details as beneath you. Blunt honesty can wound people, and your reputation can take a hit that no amount of charm will fix quickly.',
+      'Preaching is the workplace pitfall. You may lecture coworkers, push your beliefs or wave away details as beneath you. Blunt honesty can wound people, and your reputation can take a hit that no amount of charm will fix quickly.',
       'Try asking two questions for every opinion you give. Let others teach you too. Pair your vision with a partner who loves details and can turn big ideas into real plans with dates and budgets attached.',
     ],
     money: [
-      'With money, stress can lead to overspending on travel, gear, courses and dreams. You may also bet too much on a lucky break or a hunch. Jupiter can make you feel that money will always appear, right up until the day it stays away.',
+      'Overspending on travel, gear, courses and dreams drains the account. You may also bet too much on a lucky break or a hunch. Jupiter can make you feel that money will always appear, right up until the day it stays away.',
       'Keep a travel and learning fund, and spend from it with joy. Outside that fund, use simple limits. Luck works best when it lands on a solid plan, the way a seed does best in a field that someone already plowed.',
     ],
     feelings: [
-      'Inside, strain feels like being caged. Routine and rules can make you restless, even angry. You may feel that life is passing you by while you sit in the same chair answering the same emails. Some people with this placement start planning an escape to a new country every Sunday night.',
+      'Some weeks feel like a cage. Routine and rules can make you restless, even angry. You may feel that life is passing you by while you sit in the same chair answering the same emails. Some people with this placement start planning an escape to a new country every Sunday night.',
       'Movement and learning help. A long hike or a new book can reset your spirit within hours. Remember that meaning can be found close to home too, in a local class or a stranger at the coffee shop with a good story.',
     ],
     actions: [
-      'In action, strain looks like jumping ship, overcommitting or speaking without thinking. You may leave projects half done when a shinier one appears on the horizon. Emails go out with typos, and the facts in your big talk wobble because you checked them in the car on the way. Small slips like these chip away at the trust your vision needs.',
+      'Jumping ship, overcommitting and speaking without thinking are the usual slips. You may leave projects half done when a shinier one appears on the horizon. Emails go out with typos, and the facts in your big talk wobble because you checked them in the car on the way. Small slips like these chip away at the trust your vision needs.',
       'Before you leap, ask, "What will I finish first?" A single completed goal will carry you farther than ten bold starts. Finishing is the part of the adventure most people skip, and it is where the real reward waits.',
     ],
   },
   growth: [
-    'The main lesson for a Sagittarius Midheaven is to pair vision with follow through. Your big ideas are a gift, and they become a legacy when you carry them all the way to the end. Choose one big goal at a time and finish it before you aim at the next.',
-    'Look at your Jupiter. As the ruler of your Midheaven, its sign and house show where your career growth and luck tend to flow. Jupiter in the 9th doubles the love of travel and learning, while Jupiter in the 2nd brings money skills into the picture.',
-    'Feed your Gemini IC. Talk with siblings and old friends, read widely, take short weekend trips and keep your mind busy at home. These small adventures refill you between the big ones and keep the restlessness from building.',
-    'Finally, listen as well as you speak. Your honest voice is strongest when it also makes room for others. The best teachers stay students for life, and people follow a guide who listens to the road as well as the map.',
+    'Pair vision with follow through. Your big ideas are a gift, and they become a legacy when you carry them all the way to the end. Choose one big goal at a time and finish it before you aim at the next.',
+    'Find your Jupiter, which rules your Midheaven. Its sign and house show where your career growth and luck tend to flow. Jupiter in the 9th doubles the love of travel and learning, while Jupiter in the 2nd brings money skills into the picture.',
+    'Nourish your Gemini IC. Talk with siblings and old friends, read widely, take short weekend trips and keep your mind busy at home. These small adventures refill you between the big ones and keep the restlessness from building.',
+    'Listen as well as you speak. Your honest voice is strongest when it also makes room for others. The best teachers stay students for life, and people follow a guide who listens to the road as well as the map.',
   ],
   faq: [
     {

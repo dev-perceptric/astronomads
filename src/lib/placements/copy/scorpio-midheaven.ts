@@ -41,19 +41,19 @@ export const SCORPIO_MIDHEAVEN: PlacementCopy = {
       'You tend to keep your own finances private and to plan them with care. A long term plan and a private cushion help you feel powerful and free. You may also earn well from research or rare expert knowledge, the kind of skill that people pay a premium to borrow.',
     ],
     feelings: [
-      'Inside, a Scorpio Midheaven feels alive when work has real stakes. Solving a mystery or pulling a company back from the edge brings a deep, fierce satisfaction. Shallow work feels like a waste of your energy, like using a scalpel to butter toast.',
+      'Real stakes make you feel alive. Solving a mystery or pulling a company back from the edge brings a deep, fierce satisfaction. Shallow work feels like a waste of your energy, like using a scalpel to butter toast.',
       'You may carry memories of a parent who held power, or of a time when you felt powerless. Those memories give you a strong drive to master your own life. At its best, that drive grows into a wish to help others find their strength too.',
     ],
     actions: [
-      'In action, you are focused and strategic. You study the situation, wait for the right moment and then act with full force. You rarely waste a move. Rivals learn to respect your patience, and they rarely see your next step coming until it has already landed.',
+      'Your moves are focused and strategic. You study the situation, wait for the right moment and then act with full force. You rarely waste a move. Rivals learn to respect your patience, and they rarely see your next step coming until it has already landed.',
       'You are also loyal to your people. If someone on your team is in trouble, you protect them. You keep confidences, honor deals and remember who helped you climb, sometimes for decades after everyone else has forgotten.',
     ],
   },
   strained: {
     overview: [
       'Under strain, the power of a Scorpio Midheaven can turn into a struggle for control. You may clash with bosses, guard information or try to steer outcomes from behind the scenes. Office politics can swallow your energy until the real work comes second.',
-      'Secrecy is another trap. You may fear being exposed so much that you hide mistakes, keep your plans locked away or trust no one. That can make others suspicious of you in turn, and your reputation can take on a dark edge that you never meant to give it.',
-      'The way back is to use your power in the open. Honest strength, shared wisely, earns more trust than hidden control ever can. A lantern held up in a cave helps everyone find the way, including you.',
+      'Secrecy brings its own trouble. You may fear being exposed so much that you hide mistakes, keep your plans locked away or trust no one. That can make others suspicious of you in turn, and your reputation can take on a dark edge that you never meant to give it.',
+      'Use your power in the open. Honest strength, shared wisely, earns more trust than hidden control ever can. A lantern held up in a cave helps everyone find the way, including you.',
     ],
     lines: {
       love: 'Work intensity takes over, and trust becomes a battlefield.',
@@ -61,32 +61,32 @@ export const SCORPIO_MIDHEAVEN: PlacementCopy = {
       money: 'Money used as power, hidden debts, or high risk bets.',
     },
     love: [
-      'In love, a stressed Scorpio Midheaven may bring home the suspicion it uses at work. You may question a partner\'s motives, keep secrets of your own or test their loyalty. Work pressure can make you moody and withdrawn, present in body and far away in mind.',
+      'Pressure at work can follow you home as suspicion, the same sharp eye you use on the job. You may question a partner\'s motives, keep secrets of your own or test their loyalty. Work pressure can make you moody and withdrawn, present in body and far away in mind.',
       'You may also try to control shared life the way you control projects. Your Taurus IC can turn possessive when you feel unsafe, holding tight to your partner and your routine as if loosening your grip for one moment would let everything slip away.',
-      'The way back is to leave the armor at the door. Tell your partner one true thing about your day, especially the hard parts. Openness shared with a safe person is the deepest kind of power there is.',
+      'Try leaving the armor at the door. Tell your partner one true thing about your day, especially the hard parts. Openness shared with a safe person is the deepest kind of power there is.',
     ],
     career: [
-      'At work, strain shows as power plays. You may refuse to share credit, plot against a rival or quit in a dramatic exit when you feel betrayed. All or nothing moves can leave a trail of burned bridges behind you.',
+      'Power plays are the office danger. You may refuse to share credit, plot against a rival or quit in a dramatic exit when you feel betrayed. All or nothing moves can leave a trail of burned bridges behind you.',
       'Look for allies before you look for enemies. A trusted mentor or therapist can help you see when fear is doing the driving. Clear agreements in writing also lower suspicion on both sides, so energy goes back into the work.',
     ],
     money: [
-      'With money, stress can lead to secrecy or risk. Hidden debts, wild investments or using money to control others are all signs that this placement is under strain and needs attention. You might keep a credit card your partner has never seen, or pour savings into a long shot because the thrill feels like control.',
+      'Secrecy or risk can take over the money side. Hidden debts, wild investments or using money to control others are all signs that this placement is under strain and needs attention. You might keep a credit card your partner has never seen, or pour savings into a long shot because the thrill feels like control.',
       'Open books help. Share money plans with a partner or advisor you trust, and set firm limits on risky bets. Real security comes from honesty, and hidden stashes only add to the worry they were meant to calm.',
     ],
     feelings: [
-      'Inside, strain feels like a storm under a calm surface. You may feel jealous of others\' success, afraid of losing status or haunted by old betrayals at work. Feelings can build until they burst out at the worst possible time.',
+      'A hard stretch is a storm under a calm surface. You may feel jealous of others\' success, afraid of losing status or haunted by old betrayals at work. Feelings can build until they burst out at the worst possible time.',
       'Deep release helps. Therapy, journaling, intense exercise or time near water can move heavy feelings through. Your Taurus IC also loves simple comforts like a good meal or a long nap on a rainy afternoon. Give a feeling somewhere to go, and it stops leaking into your work.',
     ],
     actions: [
-      'In action, strain looks like cutting people off, taking revenge or chasing a goal until it eats your whole life. You may work in secret or push others out of your way without a word of warning.',
+      'The darker moves include cutting people off, taking revenge or chasing a goal until it eats your whole life. You may work in secret or push others out of your way without a word of warning.',
       'Pause before you strike. Ask yourself, "What am I afraid of?" Naming the fear often loosens its grip and lets you act with clear strength instead of old pain. Then sleep on it. Morning light shrinks most of the things that felt huge at midnight.',
     ],
   },
   growth: [
-    'The main lesson for a Scorpio Midheaven is to use power with honesty. You have real influence, and people feel it the moment you walk in. When you lead in the open, share credit and admit mistakes, that power turns into trust, and trust is a power nobody can take from you.',
-    'Look at both rulers. Mars shows how you go after goals, and Pluto shows where your career brings deep change. Their houses and aspects reveal where your intensity is best spent. Mars in the 6th suits hard daily work in health or research, while Pluto close to the Midheaven turns up the volume on everything.',
+    'Power used with honesty is the heart of this placement. You have real influence, and people feel it the moment you walk in. When you lead in the open, share credit and admit mistakes, that power turns into trust, and trust is a power nobody can take from you.',
+    'Read both rulers. Mars shows how you go after goals, and Pluto shows where your career brings deep change. Their houses and aspects reveal where your intensity is best spent. Mars in the 6th suits hard daily work in health or research, while Pluto close to the Midheaven turns up the volume on everything.',
     'Build a calm base with your Taurus IC. Good sleep, steady meals, a stable home and a slow hobby like gardening or baking bread give you the strength to dive deep at work and come back up for air.',
-    'Finally, let endings happen. Scorpio Midheavens often have careers with big chapters and sharp turns. When one chapter closes, let it close fully, the way a snake leaves its old skin on the rock. Many people with this placement reinvent themselves more than once, and each version is stronger.',
+    'Let endings happen. Scorpio Midheavens often have careers with big chapters and sharp turns. When one chapter closes, let it close fully, the way a snake leaves its old skin on the rock. Many people with this placement reinvent themselves more than once, and each version is stronger.',
   ],
   faq: [
     {

@@ -18,7 +18,7 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
   quote: 'A Capricorn Midheaven climbs slowly, keeps its eyes on the peak, and plants a flag that stays.',
   best: {
     overview: [
-      'At its best, a Capricorn Midheaven is the person everyone trusts to run things. You set goals, build plans and keep your word. When the deadline is real and the stakes are high, people look to you, because your calm, practical approach gets results without fuss or speeches.',
+      'On solid footing, a Capricorn Midheaven is the person everyone trusts to run things. You set goals, build plans and keep your word. When the deadline is real and the stakes are high, people look to you, because your calm, practical approach gets results without fuss or speeches.',
       'You understand how institutions work. You learn the rules and the budget lines of any organization and then use them well. That skill lets you rise in large companies, government, law or business, the very places where others lose months in red tape and give up.',
       'Time is on your side. Many Capricorn Midheavens start slowly, with hard jobs and little praise. Year by year, skill and reputation pile up like snow on a high peak, thin at first and then deep. By midlife you may hold real authority, the kind nobody can hand you and nobody can easily take away.',
     ],
@@ -41,19 +41,19 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
       'Your income tends to rise with your rank. Each promotion or new title brings a solid step up. Over the decades, that steady climb can build real wealth and security for your whole family, and sometimes for the generation after.',
     ],
     feelings: [
-      'Inside, a Capricorn Midheaven feels proud when hard work pays off. Reaching a goal you set ten years ago brings a deep, solid satisfaction that no quick win can match. You value respect more than fame, and the nod of someone you admire means more than a crowd cheering.',
+      'Pride comes when hard work pays off. Reaching a goal you set ten years ago brings a deep, solid satisfaction that no quick win can match. You value respect more than fame, and the nod of someone you admire means more than a crowd cheering.',
       'You may carry a parent\'s lessons about duty and hard work. Those lessons can feel heavy, yet they also give you a backbone of steel. On good days you feel capable of handling whatever life brings, and you usually are.',
     ],
     actions: [
-      'In action, you are steady and organized. You make plans, follow schedules and hold yourself to high standards. People know that if you take on a task, it will get done right and on time, and that kind of trust slowly turns into authority.',
+      'You work in a steady, organized way. You make plans, follow schedules and hold yourself to high standards. People know that if you take on a task, it will get done right and on time, and that kind of trust slowly turns into authority.',
       'You also lead by example. You show up early, work hard and keep calm in a crisis. Junior staff learn from watching you, and many look back years later and thank you for the standards you set when they were new.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, a Capricorn Midheaven can turn into all work and no rest. You may tie your whole worth to your job, skip vacations and miss family moments for one more meeting. Success starts to feel like an endless climb with fog at the top and no view at all.',
-      'Fear of failure is another trap. You may avoid risks, stay in a safe role or freeze when you might look foolish. Some people with this placement come across as cold or rigid in public, even when they care deeply about the people around them.',
-      'The way back is to remember why you are climbing. A career is a means to a good life, and a good life includes rest and love. The summit means little if you reach it alone and exhausted.',
+      'Overloaded, a Capricorn Midheaven can turn into all work and no rest. You may tie your whole worth to your job, skip vacations and miss family moments for one more meeting. Success starts to feel like an endless climb with fog at the top and no view at all.',
+      'Fear of failure adds weight. You may avoid risks, stay in a safe role or freeze when you might look foolish. Some people with this placement come across as cold or rigid in public, even when they care deeply about the people around them.',
+      'Remember why you are climbing. A career is a means to a good life, and a good life includes rest and love. The summit means little if you reach it alone and exhausted.',
     ],
     lines: {
       love: 'Work comes first, home feels like an afterthought, and feelings go unspoken.',
@@ -61,32 +61,32 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
       money: 'Saving too hard, fearing loss, or tying self worth to net worth.',
     },
     love: [
-      'In love, a stressed Capricorn Midheaven may put work ahead of everything. Late nights, weekend emails and missed dinners can leave a partner feeling like the second priority. You may tell yourself you are doing it all for the family, while the family mostly wants you at the table.',
+      'Ambition can push work ahead of everything, love included. Late nights, weekend emails and missed dinners can leave a partner feeling like the second priority. You may tell yourself you are doing it all for the family, while the family mostly wants you at the table.',
       'Your Cancer IC can feel lonely when you neglect it. Deep down, you need care too, yet asking for it may feel like weakness. Feelings you hide at work can stay hidden at home, until the people you love feel like they live with a stranger.',
-      'The way back is to schedule love like a meeting that matters. Put date nights and family time on the calendar and guard them like a deadline. Then say "I love you" in plain words as well as in deeds.',
+      'Schedule love like a meeting that matters. Put date nights and family time on the calendar and guard them like a deadline. Then say "I love you" in plain words as well as in deeds.',
     ],
     career: [
-      'At work, strain shows as rigidity and burnout. You may hold everyone to impossible standards, micromanage or refuse to delegate. You might also keep climbing toward a title you no longer want, simply because you started the climb years ago.',
+      'Rigidity and burnout are the career dangers. You may hold everyone to impossible standards, micromanage or refuse to delegate. You might also keep climbing toward a title you no longer want, simply because you started the climb years ago.',
       'Check your goals once a year and ask, "Do I still want this?" Let go of ladders that lead somewhere you no longer want to be. Delegation is a leadership skill, and rest is part of good performance, the way sleep is part of training for a race.',
     ],
     money: [
-      'With money, stress can turn into saving so hard that you never enjoy anything. You may also fear loss so much that you avoid all risk, or start measuring your worth by your bank balance and checking it far too often.',
+      'Thrift can harden into saving so hard that you never enjoy anything. You may also fear loss so much that you avoid all risk, or start measuring your worth by your bank balance and checking it far too often.',
       'Set aside money for joy each month and spend it without guilt. A financial plan that includes fun lasts longer, because you stop fighting it. Security is meant to help you live, and a good life today is part of the plan.',
     ],
     feelings: [
-      'Inside, strain feels like heavy pressure. You may feel that everything depends on you and that rest is a weakness. Loneliness at the top is real for this placement, and it can creep in even when your calendar is full of people.',
+      'A heavy weight settles on your shoulders. You may feel that everything depends on you and that rest is a weakness. Loneliness at the top is real for this placement, and it can creep in even when your calendar is full of people.',
       'Small comforts help. A home cooked meal or a call with family can remind you that you are loved for who you are, beyond what you produce. Old friends who knew you before the titles are a medicine no promotion can replace.',
     ],
     actions: [
-      'In action, strain looks like overwork and control. You stay late every night, take on more than you can carry and turn down help. Sooner or later your body or your family sends a warning, and it rarely comes at a convenient time.',
+      'Overwork and control show up in what you do. You stay late every night, take on more than you can carry and turn down help. Sooner or later your body or your family sends a warning, and it rarely comes at a convenient time.',
       'Build rest into your plans the way you build in deadlines. A real weekend and a yearly vacation protect your career by protecting you. Even a mountain goat stops on a ledge to rest before the next stretch of rock.',
     ],
   },
   growth: [
-    'The main lesson for a Capricorn Midheaven is that success includes a life worth living. Climb with purpose, and stop to enjoy the view now and then. The top is sweeter when you arrive with your health and your relationships still in one piece.',
-    'Look at your Saturn. As the ruler of your Midheaven, its sign and house show where your biggest career lessons and rewards lie. Saturn in the 2nd ties career to money skills, while Saturn in the 7th ties it to partners and contracts. Your Saturn return, around age 29, often marks a career turning point.',
-    'Honor your Cancer IC. Cook for people, call your family, make your home cozy and spend time with people who knew you before your titles. That warm base gives your public strength a heart, and it keeps you human on the hard days.',
-    'Finally, mentor others. Many Capricorn Midheavens reach a point where helping the next generation climb becomes the most meaningful part of the work. Your legacy is the people you lift as much as the things you build, and those people carry your name farther than any plaque.',
+    'Success includes a life worth living. Climb with purpose, and stop to enjoy the view now and then. The top is sweeter when you arrive with your health and your relationships still in one piece.',
+    'Get to know your Saturn. Ruling your Midheaven, it shows by sign and house where your biggest career lessons and rewards lie. Saturn in the 2nd ties career to money skills, while Saturn in the 7th ties it to partners and contracts. Your Saturn return, around age 29, often marks a career turning point.',
+    'Come home to your Cancer IC. Cook for people, call your family, make your home cozy and spend time with people who knew you before your titles. That warm base gives your public strength a heart, and it keeps you human on the hard days.',
+    'Mentor others. Many Capricorn Midheavens reach a point where helping the next generation climb becomes the most meaningful part of the work. Your legacy is the people you lift as much as the things you build, and those people carry your name farther than any plaque.',
   ],
   faq: [
     {

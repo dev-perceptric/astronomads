@@ -83,7 +83,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
   growth: [
     'Your heart for the world is real, so let it start at home. Neptune in Aquarius grows when it brings big ideals down to the person beside it: a friend, a sibling or a neighbor who needs help carrying groceries up the stairs.',
     'Build a healthy relationship with screens. Set times to log off, fill your feeds with kindness and keep some parts of life offline. Your attention is a gift, so give it to what matters.',
-    'Look at Neptune\'s house in your chart. In the 11th it makes friends and causes central. In the 3rd it shapes how you talk and learn online. In the 7th it can bring partners met through groups or unusual paths. Aspects to Uranus or Mercury add more electricity to the mind.',
+    'Each house gives this dream a different address. In the 11th it makes friends and causes central. In the 3rd it shapes how you talk and learn online. In the 7th it can bring partners met through groups or unusual paths. Aspects to Uranus or Mercury add more electricity to the mind.',
     'Find your own voice. Spend time alone with your thoughts. Write what you believe without checking what others think. A community is strongest when each person brings a clear, honest self.',
   ],
   faq: [

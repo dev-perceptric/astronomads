@@ -18,7 +18,7 @@ export const TAURUS_MIDHEAVEN: PlacementCopy = {
   quote: 'A Taurus Midheaven builds a reputation the way a river shapes stone: slowly, and for good.',
   best: {
     overview: [
-      'At its best, a Taurus Midheaven is the person everyone wants on a long project. You show up on a gray Monday in March with the same energy you had on the first day. You keep the deadlines you set. When things go wrong, your calm voice lowers the temperature of the room, and people remember who stayed steady when it mattered.',
+      'On a good day, a Taurus Midheaven is the person everyone wants on a long project. You show up on a gray Monday in March with the same energy you had on the first day. You keep the deadlines you set. When things go wrong, your calm voice lowers the temperature of the room, and people remember who stayed steady when it mattered.',
       'You also have an eye and an ear for quality. You can tell real oak from a thin veneer, a sound contract from a shaky one, a song that will last from a passing hit. Clients and bosses learn to trust your taste. Over time, that taste becomes part of your brand, and people pay more simply because your name is on the work.',
       'Patience is your secret weapon. You are willing to spend years getting good at one thing, and you rarely chase every new trend. That focus means that by midlife many people with this placement hold real mastery, the kind you can see in a perfect loaf of bread or a stone house that still stands a century after the builder is gone.',
     ],
@@ -41,17 +41,17 @@ export const TAURUS_MIDHEAVEN: PlacementCopy = {
       'Your income often climbs in steady steps instead of leaps, with each raise built on the last. By the time friends notice how comfortable you are, you have been stacking small wins for twenty years. Few people see the habit behind the result, yet the habit is the whole secret.',
     ],
     feelings: [
-      'Inside, a Taurus Midheaven feels best when work has a rhythm. A clear routine, a pleasant desk and a job you know well bring a deep, settled kind of contentment. You feel proudest of things you can point to with your finger: a finished cabinet, a balanced account, a garden in full bloom.',
+      'Contentment, for you, comes when work has a rhythm. A clear routine, a pleasant desk and a job you know well bring a deep, settled kind of contentment. You feel proudest of things you can point to with your finger: a finished cabinet, a balanced account, a garden in full bloom.',
       'There may be a parent in the background who taught you that security matters. Maybe they worked one job for thirty years or kept a coffee can of cash for a rainy day. That lesson gives you a calm confidence that you can always provide for yourself, whatever the economy does.',
     ],
     actions: [
-      'In action, you move slowly and surely. You research before you buy, you test before you launch, and you rarely make the same mistake twice. When you finally commit, you commit for good, and people know that a yes from you means something solid.',
+      'Your pace is slow and sure. You research before you buy, you test before you launch, and you rarely make the same mistake twice. When you finally commit, you commit for good, and people know that a yes from you means something solid.',
       'You also make work pleasant for others. You might bring good coffee to the office, fix the wobbly chair everyone else has ignored, or play soft music during a long shift. Small comforts like these turn you into the steady heart of a team, the one people miss when you take a week off.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the patience of a Taurus Midheaven turns into staying too long. You may keep a job that bores you for a decade because it feels safe, while your talent gathers dust like good china in a cabinet. Change starts to feel like a threat, even when it is the only door out.',
+      'When this placement goes sour, patience turns into staying too long. You may keep a job that bores you for a decade because it feels safe, while your talent gathers dust like good china in a cabinet. Change starts to feel like a threat, even when it is the only door out.',
       'Stubbornness is the other trap. Once you have decided how a thing should be done, it can be hard to hear a better idea, especially from someone younger or newer. Coworkers may start to see you as the person who blocks change, and your reputation can stall right along with your growth.',
       'None of this is fixed in stone. The same staying power that keeps you stuck can carry you through a hard but needed change, once you decide that change is worth the effort. A bull that finally moves is very hard to stop.',
     ],
@@ -61,12 +61,12 @@ export const TAURUS_MIDHEAVEN: PlacementCopy = {
       money: 'Fear of loss, hoarding, or measuring worth only by salary.',
     },
     love: [
-      'In love, a stressed Taurus Midheaven may cling to the familiar. A relationship can drift into a routine of takeout and television, with both people too comfortable to say they want more. You may also fear that a partner\'s big career move will shake the life you have worked so hard to build.',
+      'At home, worry can make you cling to the familiar. A relationship can drift into a routine of takeout and television, with both people too comfortable to say they want more. You may also fear that a partner\'s big career move will shake the life you have worked so hard to build.',
       'Your Scorpio IC can add jealousy or control when you feel insecure. You might want to see every line of the shared bank statement, or feel threatened by a partner\'s sudden success. Under it is usually a plain fear of losing what you love.',
-      'The way back starts with small changes you choose together, like a new restaurant once a month or a weekend somewhere unfamiliar. Talk openly about money and about fears. Stability that grows feels far better than stability that stands still and slowly hardens.',
+      'Repair starts with small changes you choose together, like a new restaurant once a month or a weekend somewhere unfamiliar. Talk openly about money and about fears. Stability that grows feels far better than stability that stands still and slowly hardens.',
     ],
     career: [
-      'At work, strain shows as staying in a role long after it stopped teaching you anything. You may turn down a promotion because it means new tasks, or resist software that everyone else adopted a year ago. Over time, others pass you by, and a slow resentment builds in the space they leave.',
+      'Professionally, the trouble sign is staying in a role long after it stopped teaching you anything. You may turn down a promotion because it means new tasks, or resist software that everyone else adopted a year ago. Over time, others pass you by, and a slow resentment builds in the space they leave.',
       'A good fix is to schedule growth the way you schedule bills. Learn one new skill each year, take one course, or ask for one stretch assignment. Change in small, planned doses suits your nature and keeps your reputation fresh instead of dated.',
     ],
     money: [
@@ -74,19 +74,19 @@ export const TAURUS_MIDHEAVEN: PlacementCopy = {
       'Remember that skills are an asset too, often the best one you own. Spending on a course, a better tool or a career coach pays you back for years, much like a good piece of land. Treat yourself as the investment worth protecting.',
     ],
     feelings: [
-      'Inside, strain feels heavy, like walking through wet sand. You may feel bored and yet too tired to change, or anxious when anyone suggests a new plan. Comfort food and long nights on the couch can become a way of hiding from what you want.',
+      'Stuck days feel heavy, like walking through wet sand. You may feel bored and yet too tired to change, or anxious when anyone suggests a new plan. Comfort food and long nights on the couch can become a way of hiding from what you want.',
       'Gentle movement and time outdoors help a lot. A walk through a park, an hour in the garden, or cooking a real meal from scratch reminds your body that change can feel good. Your senses are the fastest road back to yourself.',
     ],
     actions: [
-      'In action, strain looks like digging in your heels. You might say no before you hear the whole idea, guard your desk and duties like private land, or drag your feet on a project you dislike until it is too late to do well.',
+      'Outwardly, stress looks like digging in your heels. You might say no before you hear the whole idea, guard your desk and duties like private land, or drag your feet on a project you dislike until it is too late to do well.',
       'Try saying "Let me think about it" instead of an instant no. Give that thinking a deadline, such as one week, and then decide. You keep your careful nature and lose the name for blocking, which is a trade that pays off for years.',
     ],
   },
   growth: [
-    'The main lesson for a Taurus Midheaven is that growth and security can live together. A career can be stable and still change, the way a tree adds a new ring every year without ever leaving its spot. Plan small, regular steps toward the work you want, and your need for safety will feel respected the whole way.',
-    'Check your Venus. As the ruler of your Midheaven, its sign and house show what kind of work feels valuable to you. Venus in the 2nd may point to money skills, while Venus in the 5th may point to art, children or performance. Follow those clues when you choose your next step.',
+    'Growth and security can live together, and learning that is the heart of this placement. A career can be stable and still change, the way a tree adds a new ring every year without ever leaving its spot. Plan small, regular steps toward the work you want, and your need for safety will feel respected the whole way.',
+    'Check your Venus, the planet that rules your Midheaven. Its sign and house show what kind of work feels valuable to you. Venus in the 2nd may point to money skills, while Venus in the 5th may point to art, children or performance. Follow those clues when you choose your next step.',
     'Let your Scorpio IC do its work. Time alone and honest talks with people you trust help you see what needs to end so that something better can grow. Every harvest includes cutting back. A Taurus Midheaven that learns to prune grows stronger branches.',
-    'Finally, put your name on your work. Many Taurus Midheavens do excellent work in the background and let others take the credit. Sign your designs, ask for the title that matches your role, and let people know what you built. A good reputation needs daylight to grow.',
+    'Put your name on your work, too. Many Taurus Midheavens do excellent work in the background and let others take the credit. Sign your designs, ask for the title that matches your role, and let people know what you built. A good reputation needs daylight to grow.',
   ],
   faq: [
     {
