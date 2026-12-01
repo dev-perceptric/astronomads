@@ -111,7 +111,15 @@ export default function PlacementPage({ slug }: { slug: string }) {
   const dig = dignity(body.key, sign.index);
   const famous = famousWith(body.key, sign.index);
   const site = process.env.SITE_URL || 'https://astronomads.com';
-  const theme: Theme = { body: body.key, sign: sign.key as SignKey, element: sign.element, color };
+  // Lighter versions of the element and planet colors, so they glow on the night plates.
+  const theme: Theme = {
+    body: body.key,
+    sign: sign.key as SignKey,
+    element: sign.element,
+    color,
+    elLight: `color-mix(in oklch, ${color}, white 38%)`,
+    pcLight: `color-mix(in oklch, ${pointColor(body.key)}, white 12%)`,
+  };
   const toc = [
     { id: 'keywords', title: `${title} keywords` },
     { id: 'description', title: `${title} description` },
