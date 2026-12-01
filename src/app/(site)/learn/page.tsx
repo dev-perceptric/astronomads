@@ -42,6 +42,14 @@ export default function LearnPage() {
         </div>
       </section>
       <section className={`nm-section nm-marble ${s.group}`}>
+        <p className="nm-label">Placements</p>
+        <h2 className="nm-title">Planets in signs</h2>
+        <p className={s.groupText}>What every planet means in every sign, at its best and under strain.</p>
+        <Link href="/astrology" className="nm-btn nm-btn-primary">
+          Read the placements
+        </Link>
+      </section>
+      <section className={`nm-section nm-marble ${s.group}`}>
         <p className="nm-label">02 The zodiac</p>
         <h2 className="nm-title">The twelve signs</h2>
         <div className={s.cards}>

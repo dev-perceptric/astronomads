@@ -3,14 +3,14 @@
 .field { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.45; }
 .heroFrame { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 18px; padding-block: 40px; }
 .heroFrame :global(.nm-label) { margin: 0; }
-.title, .names { font-family: var(--serif); font-weight: 400; font-size: clamp(56px, 9vw, 140px); line-height: 0.92; letter-spacing: -0.03em; margin: 0; overflow-wrap: anywhere; }
+.title, .names { font-family: var(--display); font-weight: 400; font-size: clamp(56px, 9vw, 140px); line-height: 0.92; letter-spacing: -0.03em; margin: 0; overflow-wrap: anywhere; }
 .amp { font-style: italic; color: var(--astral); }
 .lead { font-family: var(--serif); font-size: clamp(20px, 2vw, 26px); line-height: 1.3; margin: 0; max-width: 40ch; }
 
 .pick { padding-top: 56px; }
 .pickGrid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 20px; align-items: start; }
 @media (max-width: 860px) { .pickGrid { grid-template-columns: minmax(0, 1fr); } .and { justify-self: center; } }
-.and { font-family: var(--serif); font-style: italic; font-size: 64px; line-height: 1; color: var(--astral); padding-top: 40px; }
+.and { font-family: var(--display); font-style: italic; font-size: 64px; line-height: 1; color: var(--astral); padding-top: 40px; }
 @media (max-width: 860px) { .and { padding-top: 0; } }
 .pickActions { margin-top: 28px; display: flex; justify-content: center; }
 
@@ -19,7 +19,7 @@
 @media (max-width: 720px) { .scoreRow { grid-template-columns: minmax(0, 1fr); } }
 .ring { width: 200px; height: 200px; }
 .ringArc { transition: stroke-dasharray 0.8s cubic-bezier(0.2, 0.8, 0.2, 1); }
-.ringNum { font-family: var(--serif); font-size: 64px; fill: var(--marble); }
+.ringNum { font-family: var(--display); font-size: 64px; fill: var(--marble); }
 .ringLabel { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; fill: var(--stone); }
 .suns { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .sunLine { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: var(--serif); font-size: 24px; margin: 0; }
@@ -56,7 +56,7 @@
 .cta { padding-block: 56px 72px; }
 .ctaFrame { display: flex; flex-direction: column; gap: 18px; padding-block: 48px; align-items: flex-start; }
 .ctaFrame :global(.nm-label) { margin: 0; }
-.ctaTitle { font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 5vw, 64px); line-height: 1; margin: 0; max-width: 18ch; }
+.ctaTitle { font-family: var(--display); font-weight: 400; font-size: clamp(36px, 5vw, 64px); line-height: 1; margin: 0; max-width: 18ch; }
 .ctaActions { display: flex; gap: 12px; flex-wrap: wrap; }
 
 @media (prefers-reduced-motion: reduce) { .ringArc { transition: none; } }

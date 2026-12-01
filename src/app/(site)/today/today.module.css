@@ -5,7 +5,7 @@
 @media (max-width: 860px) { .heroFrame { grid-template-columns: minmax(0, 1fr); } .moon { order: -1; max-width: 220px; } }
 .heroText { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
 .heroText :global(.nm-label) { margin: 0; }
-.title { font-family: var(--serif); font-weight: 400; font-size: clamp(52px, 8vw, 120px); line-height: 0.92; letter-spacing: -0.03em; margin: 0; overflow-wrap: anywhere; }
+.title { font-family: var(--display); font-weight: 400; font-size: clamp(52px, 8vw, 120px); line-height: 0.92; letter-spacing: -0.03em; margin: 0; overflow-wrap: anywhere; }
 .moonLine { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 15px; letter-spacing: -0.02em; color: var(--stone); margin: 0; }
 .dayLine { font-family: var(--serif); font-size: clamp(24px, 2.6vw, 34px); line-height: 1.2; margin: 0; max-width: 28ch; }
 .whose { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--stone); margin-top: 8px; }

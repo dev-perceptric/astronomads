@@ -38,7 +38,7 @@ function sectionOf(path: string): Here {
   if (path.startsWith('/shop') || path.startsWith('/reports')) return 'shop';
   if (path.startsWith('/cart')) return 'cart';
   if (path.startsWith('/support')) return 'support';
-  if (path.startsWith('/zodiac') || path.startsWith('/learn') || /^\/compatibility\/[a-z]+-and-[a-z]+/.test(path)) return 'blog';
+  if (path.startsWith('/zodiac') || path.startsWith('/learn') || path.startsWith('/astrology') || /^\/compatibility\/[a-z]+-and-[a-z]+/.test(path)) return 'blog';
   if (path.startsWith('/services') || path.startsWith('/tools') || path === '/compatibility' || path === '/chart' || path === '/today') return 'services';
   return null;
 }
@@ -231,6 +231,7 @@ export default function SiteHeader() {
                   </Link>
                 ))}
               </div>
+              <Link href="/astrology">Planets in signs</Link>
               <Link href="/compatibility#signs">Sign compatibility</Link>
               <Link href="/learn">The whole blog</Link>
             </SheetSection>
