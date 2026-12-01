@@ -64,7 +64,7 @@ export const SUN_IN_AQUARIUS: PlacementCopy = {
       'The way back is to name feelings, even clumsily. "I am bad at this part, and I want to get better at it with you" is a sentence that can melt a long chill. An Aquarius who learns that closeness and freedom can live together discovers a deeper kind of independence.',
     ],
     career: [
-      'At work, this Sun under pressure rebels. It may ignore rules it finds pointless, challenge every decision from above or quit in a huff when it feels unheard. Its ideas can get lost because the delivery feels like a lecture.',
+      'At work, this Sun under pressure rebels. It may ignore rules it finds pointless, challenge every decision from above or quit in a huff when it feels unheard. Its ideas can get lost because the delivery feels like a lecture. Coworkers start to brace when an Aquarius raises a hand, even when the idea is a good one.',
       'The fix is to build allies before pushing for change. Sharing an idea with two colleagues over coffee, and letting them shape it, turns a lone rebel into the voice of a movement. An Aquarius who brings people along becomes the reformer others want to follow.',
     ],
     money: [
@@ -76,15 +76,15 @@ export const SUN_IN_AQUARIUS: PlacementCopy = {
       'Finding their people changes everything. A group that shares their odd passion, whether that is amateur astronomy, robotics or old synthesizers, reminds them they are far from alone. A long talk with someone who loves them for their strangeness can warm the frozen places faster than any theory.',
     ],
     actions: [
-      'Under strain, this Sun can make sudden breaks, quitting a job, ending a friendship or moving across the country with little warning. It may also become rigid, defending an idea so hard that it forgets the people it was meant to help.',
+      'Under strain, this Sun can make sudden breaks, quitting a job, ending a friendship or moving across the country with little warning. It may also become rigid, defending an idea so hard that it forgets the people it was meant to help. Friends can be left reading a short goodbye note and wondering what they missed.',
       'A pause before any big break helps. Asking "am I running toward something, or away from a feeling?" turns a shock into a choice. Most of the time, one honest conversation does more than a dramatic exit, and it leaves the door open for later.',
     ],
   },
   growth: [
     'The growth path for the Sun in Aquarius is bringing the heart into the vision. Love humanity, and love the one person in front of you too: remember their birthday and sit with them when they cry. Personal warmth is what makes big ideals real to the people who live next door.',
     'Aquarius also grows by learning from Leo, its opposite sign. Leo teaches play, pride and open affection. Try doing something just for fun, with no cause attached, or let someone praise you without brushing it off. A little Leo warmth makes the Aquarius light easier to stand near.',
-    'Practice bending. Fixed signs can mistake stubbornness for principle. Once a month, change your mind about something small on purpose, and notice that you are still yourself. That flexibility makes your big convictions more persuasive when they truly count.',
-    'Finally, finish the inventions. Aquarius often has a garage full of brilliant starts. Choose one idea a year and carry it into the world, with help from steadier friends if needed. The future you picture needs builders as well as dreamers.',
+    'Practice bending. Fixed signs can mistake stubbornness for principle. Once a month, change your mind about something small on purpose, and notice that you are still yourself. Try a dish you swore you hated, or let a friend pick the movie without comment. That flexibility makes your big convictions more persuasive when they truly count.',
+    'Finally, finish the inventions. Aquarius often has a garage full of brilliant starts. Choose one idea a year and carry it into the world, with help from steadier friends if needed. The future you picture needs builders as well as dreamers. One finished invention, even a small one, teaches more than ten brilliant sketches pinned to the wall.',
   ],
   faq: [
     {

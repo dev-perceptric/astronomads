@@ -81,7 +81,7 @@ export const SATURN_IN_10TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 10th house is that real success is built slowly and honestly. Choose a path that matters to you, then commit to it for years. Let your reputation grow from steady work, and resist the pull of shortcuts.",
+    "Real success is built slowly and honestly. Saturn in the 10th house knows this in its bones. Choose a path that matters to you, then commit to it for years. Let your reputation grow from steady work, and resist the pull of shortcuts.",
     "Make peace with authority, both inside and outside. Look at what you learned from your parents about success. Keep the lessons that help and let the rest go. Become the kind of leader you wish you had when you were starting out.",
     "Use the Saturn return near 29 as a career checkpoint. Ask whether your path fits who you are becoming. Many people with this placement change careers or step into leadership in these years. The second return near 58 often brings recognition for decades of work.",
     "Finally, balance ambition with life. Make time for love, rest and joy. Success means more when it rests on a full life. Saturn in the 10th house reaches great heights, and it enjoys the view more when it brings others along.",

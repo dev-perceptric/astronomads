@@ -77,7 +77,7 @@ export const SUN_IN_TAURUS: PlacementCopy = {
     ],
     actions: [
       'Under strain, this Sun can freeze. It puts off the hard call, the doctor visit or the overdue talk until life makes the choice instead. It may also cling to old habits that once helped and now only hold it in place, like a winter coat still worn in June.',
-      'One small step breaks the freeze. Book the appointment. Send one email. Pack one box. A Taurus who moves an inch tends to find the next inch easier, and before long the whole heavy cart is rolling again, steady as ever.',
+      'One small step breaks the freeze. Book the appointment. Send one email. Pack one box. A Taurus who moves an inch tends to find the next inch easier, and before long the whole heavy cart is rolling again, steady as ever. Momentum is the bull\'s secret strength, once it gets going.',
     ],
   },
   growth: [

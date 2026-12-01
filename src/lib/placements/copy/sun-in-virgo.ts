@@ -77,7 +77,7 @@ export const SUN_IN_VIRGO: PlacementCopy = {
     ],
     actions: [
       'Under strain, this Sun can hide inside a task. It may reorganize the spice rack at midnight, or join three committees at once so there is never a free minute to feel anything. It can also turn small choices into big research projects and stall for weeks over which blender to buy.',
-      'A simple rule helps: when the urge to fix something rises, pause and ask what is really bothering you. Often the answer is a feeling that needs naming, and five minutes of honesty does more good than five hours of tidying.',
+      'A simple rule helps: when the urge to fix something rises, pause and ask what is really bothering you. Often the answer is a feeling that needs naming, and five minutes of honesty does more good than five hours of tidying. The spice rack can wait until morning.',
     ],
   },
   growth: [

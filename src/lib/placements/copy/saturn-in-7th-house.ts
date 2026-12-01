@@ -60,19 +60,19 @@ export const SATURN_IN_7TH_HOUSE: PlacementCopy = {
       money: 'Shared money as a source of control, or a partner\'s debts on your shoulders.',
     },
     love: [
-      "In love, a strained Saturn in the 7th house can freeze. You might keep partners at a distance or set rigid rules for how love should look. Or you might attach to someone who feels safe and familiar, even if the bond lacks warmth. Fear of failure can make you avoid love altogether.",
+      "Under pressure, this Saturn can freeze in love. You might keep partners at a distance or set rigid rules for how love should look. Or you might attach to someone who feels safe and familiar, even if the bond lacks warmth. Fear of failure can make you avoid love altogether.",
       "Notice the fear and name it to yourself. Ask what love would look like if you felt safe. Small steps help, like sharing one honest feeling or letting a partner help you. Over time, love becomes less of a test and more of a home.",
     ],
     career: [
-      "At work, this placement under stress may face difficult partners or tough rivals. A business partnership could feel unequal, or a contract might bind you longer than you want. You may also avoid partnerships out of fear and try to do everything alone.",
+      "Professional life may bring difficult partners or tough rivals. A business partnership could feel unequal, or a contract might bind you longer than you want. You may also avoid partnerships out of fear and try to do everything alone.",
       "Read every contract closely and ask for fair terms. Choose partners for shared values as well as skills. If a rival keeps showing up, ask what lesson they bring. Saturn often teaches through the people who challenge you.",
     ],
     money: [
-      "With money, strain can show as financial control in a relationship, either you controlling or being controlled. A partner's debts or money habits may become your burden. Fear of losing money in a breakup can keep you stuck in a bond that ended in all but name.",
+      "Money can become a tool of control in a relationship, either you controlling or being controlled. A partner's debts or money habits may become your burden. Fear of losing money in a breakup can keep you stuck in a bond that ended in all but name.",
       "Keep some money in your own name, even in a happy partnership. Talk about money openly and early. Clear agreements, like a shared budget and separate savings, protect both people and the bond itself.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 7th house feels lonely. You may feel unseen by a partner, or alone even in a crowded room. Old breakups can sting for years. You might believe that love always requires sacrifice or that you are hard to love.",
+      "Loneliness is the ache of this placement. You may feel unseen by a partner, or alone even in a crowded room. Old breakups can sting for years. You might believe that love always requires sacrifice or that you are hard to love.",
       "Remind yourself that love is a skill, and skills can grow. Talk with a counselor, read about healthy bonds, practice asking for what you need. Each step builds the trust that Saturn needs to soften.",
     ],
     actions: [
@@ -81,10 +81,10 @@ export const SATURN_IN_7TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 7th house is that love is something you build together, day after day. Look for partners with shared values, then commit to the slow work of growing side by side. The best bonds for you are friendships at heart, with respect at the center.",
+    "Love is something two people build, day after day. Saturn in the 7th house learns this better than almost anyone. Look for partners with shared values, then commit to the slow work of growing side by side. The best bonds for you are friendships at heart, with respect at the center.",
     "Work on your own fears of closeness. Write down what you learned about love from your parents. Notice which lessons help and which hurt. Therapy or a couples workshop can help you keep the good and let the rest go.",
-    "Use the Saturn return near 29 as a time to review your partnerships. Many people marry, divorce or redefine a bond in these years. Ask what you truly want from a partner. Choices made then often shape the next three decades of love, and the second return near 58 can bring a deep renewal.",
-    "Finally, be patient with timing. Love may arrive later for you than for friends, and that is fine. When it comes, it tends to be the real thing. Saturn in the 7th house saves its best gifts for those who wait and do the inner work.",
+    "Review your partnerships during the Saturn return near 29. Many people marry, divorce or redefine a bond in these years. Ask what you truly want from a partner. Choices made then often shape the next three decades of love, and the second return near 58 can bring a deep renewal.",
+    "Be patient with timing. Love may arrive later for you than for friends, and that is fine. When it comes, it tends to be the real thing. Saturn in the 7th house saves its best gifts for those who wait and do the inner work.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const SATURN_IN_7TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in the 7th house?',
-      a: 'Near 29, Saturn returns to the house of partners. Relationships come under review. Some people marry, some end a bond that no longer fits, and some redefine what they want. It is a time to choose love with your eyes open.',
+      a: 'Around your 29th birthday, Saturn comes back to the house of partners. Relationships come under review. Some people marry, some end a bond that no longer fits, and some redefine what they want. It is a time to choose love with your eyes open.',
     },
     {
       q: 'How do I know if Saturn is in my 7th house?',

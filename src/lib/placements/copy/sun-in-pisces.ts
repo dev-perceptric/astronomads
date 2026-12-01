@@ -77,7 +77,7 @@ export const SUN_IN_PISCES: PlacementCopy = {
     ],
     actions: [
       'Under strain, this Sun avoids. It puts off hard talks, tells small fibs to dodge conflict and vanishes when things get tense. It may promise help it has no energy to give, then disappear, leaving friends confused and the Pisces full of guilt.',
-      'A simple practice helps: before saying yes, wait one breath and check how the body feels. A tight chest means no. Honoring that signal saves both the Pisces and the people who count on it from a great deal of pain.',
+      'A simple practice helps: before saying yes, wait one breath and check how the body feels. A tight chest means no. Honoring that signal saves both the Pisces and the people who count on it from a great deal of pain. A kind no today is gentler than a broken yes next week.',
     ],
   },
   growth: [

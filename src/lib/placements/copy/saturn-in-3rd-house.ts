@@ -5,7 +5,7 @@ export const SATURN_IN_3RD_HOUSE: PlacementCopy = {
   house: 3,
   essence: 'A careful mind that speaks once and means it. Saturn in the 3rd house turns early doubts about talking into deep, earned expertise.',
   intro:
-    "Saturn in the 3rd house sits in the part of the chart that handles everyday thinking and talking. People with this placement often weigh every word. As kids, some dreaded reading aloud in class, or felt slower than a fast talking brother or sister. Others were the sibling who had to act like a second parent. The result is a mind that learns slowly and holds on for good. Given time, Saturn here makes a careful writer or a patient teacher, someone whose opinion carries weight because it was never handed out lightly.",
+    "Saturn in the 3rd house settles into the chart's message center, the place that handles everyday thinking and talking. People with this placement often weigh every word. As kids, some dreaded reading aloud in class, or felt slower than a fast talking brother or sister. Others were the sibling who had to act like a second parent. The result is a mind that learns slowly and holds on for good. Given time, Saturn here makes a careful writer or a patient teacher, someone whose opinion carries weight because it was never handed out lightly.",
   keywords: {
     best: ['careful speech', 'deep focus', 'patient learning', 'clear writing', 'a word you can trust', 'teaching skill', 'practical thinking', 'mental discipline'],
     strained: ['fear of speaking up', 'self doubt in school', 'sibling burdens', 'rigid opinions', 'gloomy thoughts', 'overthinking texts', 'learning blocks', 'feeling unheard'],
@@ -60,19 +60,19 @@ export const SATURN_IN_3RD_HOUSE: PlacementCopy = {
       money: 'Missed chances from overthinking, or trouble asking about pay.',
     },
     love: [
-      "In love, a strained Saturn in the 3rd house can freeze when it matters most. You might draft a message about your feelings ten times and then delete it. A partner may read your silence as distance when really you are searching for perfect words. Small misunderstandings grow because nobody says the plain thing.",
+      "Romance is where this placement tends to freeze, often right when it matters most. You might draft a message about your feelings ten times and then delete it. A partner may read your silence as distance when really you are searching for perfect words. Small misunderstandings grow because nobody says the plain thing.",
       "Try saying it rough. A short, simple sentence beats a perfect speech that never arrives. 'I miss you' or 'that hurt my feelings' is enough. A partner who cares will meet you halfway, and each honest try makes the next one easier.",
     ],
     career: [
-      "At work, this placement under stress may dread presentations, avoid calls or take forever on reports because nothing feels good enough to send. A critical boss can feel crushing. You may also cling to one method and resist new tools, which can slow your growth.",
+      "Stressed at work, you may dread presentations, avoid calls or take forever on reports because nothing feels good enough to send. A critical boss can feel crushing. You may also cling to one method and resist new tools, which can slow your growth.",
       "Practice in low stakes places: a small group, a friendly coworker, a recorded run through you watch alone. Saturn builds confidence through repetition. Set a time limit on each draft and send it when the timer ends, whatever state it is in.",
     ],
     money: [
-      "With money, strain can show as overthinking that costs you. You might research a purchase so long that the deal ends, or skip a raise talk because you fear saying it wrong. Some people with this placement also feel stuck in a job tied to one skill they learned young.",
+      "Overthinking can cost you real money. You might research a purchase so long that the deal ends, or skip a raise talk because you fear saying it wrong. Some people with this placement also feel stuck in a job tied to one skill they learned young.",
       "Write out the key points before money talks, then speak from the page. Keep learning new skills each year, even small ones. Saturn rewards the mind that keeps growing, and fresh skills open fresh income.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 3rd house can feel trapped in its own head. Negative thoughts repeat like a song stuck on loop. You may feel misunderstood, as if nobody hears what you really mean. Old school memories of being called slow or lazy can still sting decades later.",
+      "In low moods, Saturn in the 3rd house can feel trapped in its own head. Negative thoughts repeat like a song stuck on loop. You may feel misunderstood, as if nobody hears what you really mean. Old school memories of being called slow or lazy can still sting decades later.",
       "Writing things down helps. A daily page of thoughts moves the loop from your head to paper, where it looks smaller. Talking with a patient friend or counselor helps too, since saying a fear out loud often shrinks it to a size you can handle.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_3RD_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 3rd house is that your voice deserves to be heard, even when it shakes. Start where it feels safe: a journal, a blog with no readers, a voice memo to yourself. Then move to a trusted friend. Each step trains your mind that speaking up is survivable.",
+    "Your voice deserves to be heard, even when it shakes. That is the first thing Saturn in the 3rd house has to learn. Start where it feels safe: a journal, a blog with no readers, a voice memo to yourself. Then move to a trusted friend. Each step trains your mind that speaking up is survivable.",
     "Treat learning as a long game. Pick one subject you love and study it for years. Take a class, read the classic texts, find a mentor. Saturn here becomes an expert by staying with a topic long after others move on, and that depth is your edge.",
     "Mend or set clear terms with siblings and neighbors. Some bonds heal with one honest talk. Others do better with kind limits. Either way, settling these old stories frees up mental space that Saturn has been using to keep watch.",
-    "Use the Saturn return near 29 as a time to choose what you want your mind to master. Many people with this placement write their first serious piece, change fields or earn a degree then. What you study in those years can shape the next three decades.",
+    "Around your Saturn return near 29, choose what you want your mind to master. Many people with this placement write their first serious piece, change fields or earn a degree then. What you study in those years can shape the next three decades.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 3rd house mean?',
-      a: 'It means Saturn sat in the house of communication, learning and siblings at your birth. You may have felt shy or slow with words early on, or carried weight in your sibling bond. With time, you build a careful, deep mind and a voice people trust. Writing and teaching often become strengths.',
+      a: 'Saturn was moving through the house of communication, learning and siblings when you were born. You may have felt shy or slow with words early on, or carried weight in your sibling bond. With time, you build a careful, deep mind and a voice people trust. Writing and teaching often become strengths.',
     },
     {
       q: 'Is Saturn in the 3rd house bad for school?',

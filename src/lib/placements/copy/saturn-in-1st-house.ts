@@ -60,11 +60,11 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
       money: 'Spending too little on yourself, as if comfort has to be earned twice.',
     },
     love: [
-      "In love, a strained Saturn in the 1st house can keep people at arm's length. You might decide on the second date that the other person sees all your flaws, and pull back before they can say so. Or you might play the role of the calm, sorted partner and hide every need you have. Either way, closeness stays out of reach.",
+      "Romance under this kind of pressure can keep people at arm's length. You might decide on the second date that the other person sees all your flaws, and pull back before they can say so. Or you might play the role of the calm, sorted partner and hide every need you have. Either way, closeness stays out of reach.",
       "The way back starts small. Let someone see you in the middle of things: hair messy, plan unfinished, mood low. Say one true thing about how you feel on a hard day. Each time the other person stays, your body learns that being seen is safe, and the walls come down a brick at a time.",
     ],
     career: [
-      "At work, this placement under stress can show up as a fear of stepping forward. You might know the answer in a meeting and keep it to yourself, or wait for permission that never comes. The opposite can happen too: you take charge of everything because trusting others feels risky, and you end up worn thin.",
+      "On the job, the strain often looks like a fear of stepping forward. You might know the answer in a meeting and keep it to yourself, or wait for permission that never comes. The opposite can happen too: you take charge of everything because trusting others feels risky, and you end up worn thin.",
       "Choose one place each week to put yourself forward, even in a small way. Pitch the idea. Ask for the raise. Then choose one task to hand off. Saturn learns balance through practice, and both moves count as practice. Over a few months, the fear shrinks to a size you can carry.",
     ],
     money: [
@@ -72,7 +72,7 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
       "A small, regular budget line just for your own care helps break that belief. Call it the self fund. Use it for the gym, the haircut or the better mattress, and treat it as a bill that must be paid each month, the same as rent.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 1st house can feel like a lonely weight. You may sense that you are always on duty, always being graded. Rest can feel lazy. Asking for help can feel like failing. Over time, that pressure can settle into the body as tension, headaches or a habit of holding your breath.",
+      "On the bad days, this placement can feel like a lonely weight. You may sense that you are always on duty, always being graded. Rest can feel lazy. Asking for help can feel like failing. Over time, that pressure can settle into the body as tension, headaches or a habit of holding your breath.",
       "Notice the voice that grades you and ask whose voice it really is. Often it belongs to an old teacher, a strict parent or a younger you who had to be careful. You can thank it for trying to protect you and then choose a kinder coach for the years ahead.",
     ],
     actions: [
@@ -84,12 +84,12 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
     "The main lesson of Saturn in the 1st house is that you are allowed to take up space. Practice it in your body first. Stand with your weight on both feet. Speak at a normal volume. Let a photo of you stay up without editing it six times. These small acts teach the self that it belongs in the room.",
     "Build structure that serves you instead of punishing you. A steady sleep time, a simple training plan and a set day for rest give Saturn the order it loves. When the structure feels like care, the body relaxes and the face softens. People will notice the change before you do.",
     "Watch the big Saturn dates. Around 29, and again around 58, Saturn returns to its birth spot in your 1st house. These are times to redraw who you are. Many people change their look, their health habits or their whole direction then. Treat those years as a renovation of the self, with you as the builder.",
-    "Finally, keep a record of your progress. A journal, a photo from each birthday, a list of things you once feared and now do with ease. Saturn in the 1st house tends to forget how far it has come. Evidence on paper reminds you that the slow work is working.",
+    "Keep a record of your progress, too. A journal, a photo from each birthday, a list of things you once feared and now do with ease. Saturn in the 1st house tends to forget how far it has come. Evidence on paper reminds you that the slow work is working.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 1st house mean?',
-      a: 'It means Saturn sat in the house of the self when you were born. You likely grew up feeling serious or responsible, and you take care with how you present yourself. Life asks you to build confidence slowly. The payoff is a strong, trusted presence that gets better with age, often clearly after the Saturn return near 29.',
+      a: 'Saturn was in the house of the self when you were born. You likely grew up feeling serious or responsible, and you take care with how you present yourself. Life asks you to build confidence slowly. The payoff is a strong, trusted presence that gets better with age, often clearly after the Saturn return near 29.',
     },
     {
       q: 'Does Saturn in the 1st house make you look older?',

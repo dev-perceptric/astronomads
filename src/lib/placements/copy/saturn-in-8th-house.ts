@@ -20,7 +20,7 @@ export const SATURN_IN_8TH_HOUSE: PlacementCopy = {
     overview: [
       "At its best, Saturn in the 8th house has rare emotional strength. When a crisis hits, you stay calm, make the calls and handle the paperwork. Friends lean on you after a loss because you can face hard things without flinching. You know that endings are part of life, and you help others through them with care.",
       "This placement also gives skill with shared money. You understand loans, interest and taxes better than most. You may pay off a large debt with steady discipline, then build investments that grow for decades. Picture a student loan paid down for ten years, then a savings account that keeps climbing long after the last payment.",
-      "Over time, Saturn here learns deep trust. The Saturn return near 29 often brings a turning point in intimacy or shared money: a marriage with joint accounts, a debt cleared, or a loss that changes your view of life. What comes after is a calmer, wiser relationship with closeness and change.",
+      "Over time, Saturn here learns deep trust. Your Saturn return, near 29, can mark a turning point in intimacy or shared money: a marriage with joint accounts, a debt cleared, or a loss that changes your view of life. What comes after is a calmer, wiser relationship with closeness and change.",
     ],
     lines: {
       love: 'Slow, sacred trust that grows into deep and lasting closeness.',
@@ -42,7 +42,7 @@ export const SATURN_IN_8TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Inside, Saturn in the 8th house feels strong after facing hard things. Each loss or change you get through adds to your inner strength. You come to trust that you can survive whatever life brings, and that trust gives you a deep calm.",
-      "With age, you also feel more at ease with closeness. The walls that once felt necessary become doors you can open when you choose. You feel safe sharing, because you have learned whom to trust. That freedom feels like a treasure dug up after years of work.",
+      "Later in life, closeness gets easier. The walls that once felt necessary become doors you can open when you choose. You feel safe sharing, because you have learned whom to trust. That freedom feels like a treasure dug up after years of work.",
     ],
     actions: [
       "In action, you handle the hard tasks. You read the fine print, sort out the estate and talk to the lawyer. You keep track of joint bills and make sure taxes are filed on time. People rely on you when money or loss gets complicated.",
@@ -60,19 +60,19 @@ export const SATURN_IN_8TH_HOUSE: PlacementCopy = {
       money: 'Debt that drags on, fear of sharing money, or tangled inheritances.',
     },
     love: [
-      "In love, a strained Saturn in the 8th house can turn intimacy into a fortress. You might share your body and keep your heart locked away, or share nothing until you feel fully sure, a day that may never arrive. Jealousy or fear of loss can also show up, making you hold on too tightly.",
+      "Intimacy can turn into a fortress when this Saturn is under strain. You might share your body and keep your heart locked away, or share nothing until you feel fully sure, a day that may never arrive. Jealousy or fear of loss can also show up, making you hold on too tightly.",
       "Trust grows in small steps. Share one private thing at a time and notice how your partner responds. If they handle it with care, share a bit more. A therapist can help you work through old wounds that keep the walls up.",
     ],
     career: [
-      "At work, this placement under stress may get caught in power struggles over money or control. You might take on others' crises until you feel drained. Some people with this placement stay in high stress roles long after the strain begins to harm them.",
+      "Workplaces can pull you into power struggles over money or control. You might take on others' crises until you feel drained. Some people with this placement stay in high stress roles long after the strain begins to harm them.",
       "Set firm limits on how much of others' pain you carry. Take breaks and get support for yourself. Saturn here does best when it handles hard things from a steady base, with rest and help built in.",
     ],
     money: [
-      "With money, strain can show as debt that drags on for years, a partner's money problems landing on you, or fights over a family estate. You may also fear sharing money so much that you keep everything separate and secret, which can strain a relationship.",
+      "The money trouble here is often debt that drags on for years, a partner's money problems landing on you, or fights over a family estate. You may also fear sharing money so much that you keep everything separate and secret, which can strain a relationship.",
       "Make a clear plan for any debt, with steady monthly payments you can see shrinking. Talk openly with partners about money. Get legal advice on inheritances. Clarity turns money fears into tasks you can complete.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 8th house can hold on to grief or fear for a long time. A loss from years ago may still feel fresh. You may fear more loss and brace for it, which makes it hard to relax and enjoy closeness.",
+      "Grief and fear can stay a long time with Saturn in the 8th house. A loss from years ago may still feel fresh. You may fear more loss and brace for it, which makes it hard to relax and enjoy closeness.",
       "Let grief move. Write about it, talk about it, light a candle on the day it began. Grief that is honored loses some of its weight. Saturn heals slowly, and every honest step helps.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_8TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 8th house is that trust is a skill. Build it slowly, with people who show they are safe. Notice who keeps your secrets and who handles your feelings with care. Give more trust to those people and less to those who break it.",
+    "Trust is a skill, and it is the one Saturn in the 8th house came here to practice. Build it slowly, with people who show they are safe. Notice who keeps your secrets and who handles your feelings with care. Give more trust to those people and less to those who break it.",
     "Face money matters head on. Make a list of every debt, every account and every shared bill. Write a will. Learn the basics of investing. These tasks may feel heavy, yet each one turns fear into control, and Saturn loves control it has earned.",
-    "Use the Saturn return near 29 to clear old weight. Many people with this placement pay down debt, work through grief or change how they share intimacy in these years. The second return near 58 often brings a further deepening, sometimes with an inheritance or a big life change.",
-    "Finally, remember that change is your teacher. The 8th house is the house of rebirth, and Saturn here learns that endings make room for new growth. Each time you let something end with grace, you come out stronger and more able to love deeply.",
+    "Clear old weight around the Saturn return near 29. Many people with this placement pay down debt, work through grief or change how they share intimacy in these years. Near 58, the second return can bring a further deepening, sometimes with an inheritance or a big life change.",
+    "Remember that change is your teacher. The 8th house is the house of rebirth, and Saturn here learns that endings make room for new growth. Each time you let something end with grace, you come out stronger and more able to love deeply.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 8th house mean?',
-      a: 'It means Saturn sat in the house of shared money, intimacy and deep change at your birth. You may be slow to trust and careful with debt and closeness. Over time, this placement builds strong emotional resilience, wise money habits and deep, lasting intimacy with the right person.',
+      a: 'At your birth, Saturn stood in the house of shared money, intimacy and deep change. You may be slow to trust and careful with debt and closeness. Over time, this placement builds strong emotional resilience, wise money habits and deep, lasting intimacy with the right person.',
     },
     {
       q: 'Is Saturn in the 8th house bad for intimacy?',
@@ -105,7 +105,7 @@ export const SATURN_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in the 8th house?',
-      a: 'Near 29, Saturn returns to the house of shared money and intimacy. Debts, joint finances and closeness come into focus. Some people marry and merge money, others face a loss or clear a big debt. It is a time of deep change and real growth.',
+      a: 'At about 29, Saturn reaches its birth spot again in the house of shared money and intimacy. Debts, joint finances and closeness come into focus. Some people marry and merge money, others face a loss or clear a big debt. It is a time of deep change and real growth.',
     },
     {
       q: 'How do I find out if Saturn is in my 8th house?',

@@ -20,7 +20,7 @@ export const SATURN_IN_6TH_HOUSE: PlacementCopy = {
     overview: [
       "At its best, Saturn in the 6th house runs on solid routines. You wake at the same time, keep a clear list and finish what you start. Coworkers rely on you because you show up prepared and you catch the small mistakes before they become big ones. In a messy office, you are the calm one with the color coded calendar.",
       "This placement also builds deep health wisdom. You learn what your body needs, often through trial and error. You might know which foods drain your energy and which walks clear your head. With years of steady care, people with Saturn here often feel stronger in their fifties than they did in their twenties.",
-      "The Saturn return near 29 often brings a turning point in daily life. Some people change jobs. Some build new health habits after a wake up call, and some finally set limits on how much they work. These choices lay the base for a working life that feels useful and fair.",
+      "Your late twenties, when Saturn returns, tend to shake up daily life. Some people change jobs. Some build new health habits after a wake up call, and some finally set limits on how much they work. These choices lay the base for a working life that feels useful and fair.",
     ],
     lines: {
       love: 'Love shown through daily care, steady help and a home that runs smoothly.',
@@ -42,7 +42,7 @@ export const SATURN_IN_6TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Inside, Saturn in the 6th house feels calm when the day has order. A finished list, a clean desk or a walk taken on time brings a deep sense of peace. You like feeling useful, and doing good work gives you a steady pride that needs no applause.",
-      "With age, you also feel more at home in your body. You learn its signals and treat it with patience. That care pays off in energy and ease, and you feel grateful for a body that has carried you through so many long shifts and busy seasons.",
+      "Year by year, your body starts to feel like home. You learn its signals and treat it with patience. That care pays off in energy and ease, and you feel grateful for a body that has carried you through so many long shifts and busy seasons.",
     ],
     actions: [
       "In action, you are steady and thorough. You do the boring parts of a project that others skip. You test the smoke alarm, file the paperwork and wash the dishes before bed. People notice your reliability, even if they rarely say so out loud.",
@@ -60,19 +60,19 @@ export const SATURN_IN_6TH_HOUSE: PlacementCopy = {
       money: 'Working endless hours for too little, or fear of missing a single paycheck.',
     },
     love: [
-      "In love, a strained Saturn in the 6th house can put work first again and again. Dates get canceled for deadlines. You might also criticize your partner's habits, from how they load the dishwasher to how they spend their weekends. Help can slide into control without you noticing.",
+      "Partners of a stressed Saturn in the 6th house often come second to work, again and again. Dates get canceled for deadlines. You might also criticize your partner's habits, from how they load the dishwasher to how they spend their weekends. Help can slide into control without you noticing.",
       "Set a hard stop on work nights and protect time for love. Notice when you want to fix your partner, and ask whether they asked for help. Love grows best when daily care runs both ways.",
     ],
     career: [
-      "At work, this placement under stress may take on too much, never say no and burn out. You might feel stuck in a job you dislike because leaving feels risky. Coworker conflicts can feel heavy, especially if you feel others do less than you.",
+      "The job itself can become the problem: you take on too much, never say no and burn out. You might feel stuck in a job you dislike because leaving feels risky. Coworker conflicts can feel heavy, especially if you feel others do less than you.",
       "Learn to say 'I can do that next week' instead of 'yes, tonight.' Ask for help before you feel crushed. Look for work that respects your skill. Saturn here deserves a job that values its care, and you can go find one.",
     ],
     money: [
-      "With money, strain can show as working long hours for low pay because you fear asking for more. You may also spend a lot on health worries, from supplements to tests, out of anxiety more than need.",
+      "Pay is a sore spot. You may work long hours for low wages because you fear asking for more. You may also spend a lot on health worries, from supplements to tests, out of anxiety more than need.",
       "Track your hours against your pay and see what you really earn per hour. Bring that number to your next review. For health, find one doctor you trust and follow a clear plan, instead of chasing every worry.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 6th house feels like a machine that can never switch off. You may feel tired all the time, yet guilty for resting. Small mistakes can feel huge. You might lie awake going over tomorrow's tasks while the clock ticks toward morning.",
+      "Running on empty, Saturn in the 6th house feels like a machine that can never switch off. You may feel tired all the time, yet guilty for resting. Small mistakes can feel huge. You might lie awake going over tomorrow's tasks while the clock ticks toward morning.",
       "Build rest into your schedule as a task, since Saturn respects tasks. A real lunch break, a set bedtime, one full day off each week. Your body is a tool that needs care, and caring for it is part of doing good work.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_6TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 6th house is that your worth goes beyond your work. Make a list of what you love that has nothing to do with being useful. Give time to those things each week. You are a whole person, and a full life makes you better at your job too.",
+    "Your worth goes beyond your work, and Saturn in the 6th house needs reminding of it often. Make a list of what you love that has nothing to do with being useful. Give time to those things each week. You are a whole person, and a full life makes you better at your job too.",
     "Build habits that support your body. Simple, steady routines, like a daily walk, regular meals and a fixed bedtime, do more for you than any extreme plan. Saturn loves consistency, so use that love to care for yourself.",
-    "Use the Saturn return near 29 to rethink your daily life. Ask whether your job fits who you are becoming. Look at your health habits with honest eyes. Changes made in these years often last for decades and set the tone for a working life you can keep up.",
-    "Finally, share the load. Teach others what you know. Delegate tasks you have mastered. Saturn in the 6th house grows into a wise mentor when it lets others help, and the work gets lighter for everyone.",
+    "Rethink your daily life when the Saturn return arrives near 29. Ask whether your job fits who you are becoming. Look at your health habits with honest eyes. Changes made in these years often last for decades and set the tone for a working life you can keep up.",
+    "Share the load as well. Teach others what you know. Delegate tasks you have mastered. Saturn in the 6th house grows into a wise mentor when it lets others help, and the work gets lighter for everyone.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 6th house mean?',
-      a: 'It means Saturn sat in the house of daily work, health and habits at your birth. You likely take your job and routines seriously, and you may need to care for your health with extra patience. Over time, this placement builds real mastery in your craft and strong, steady habits.',
+      a: 'Saturn occupied the house of daily work, health and habits when you were born. You likely take your job and routines seriously, and you may need to care for your health with extra patience. Over time, this placement builds real mastery in your craft and strong, steady habits.',
     },
     {
       q: 'Is Saturn in the 6th house bad for health?',

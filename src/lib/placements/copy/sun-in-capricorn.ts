@@ -46,7 +46,7 @@ export const SUN_IN_CAPRICORN: PlacementCopy = {
     ],
     actions: [
       'In action, the Sun in Capricorn moves like the mountain goat: slow, sure and steady on ground that would scare others. They plan the route, test each foothold and keep climbing in bad weather. Setbacks rarely stop them. They simply adjust the plan and take the next step.',
-      'This Sun shows care through responsibility. A Capricorn sets up a college fund for a niece and teaches a younger cousin how to read a pay stub. Their love looks like structure, and it holds people up when life gets shaky.',
+      'This Sun shows care through responsibility. A Capricorn sets up a college fund for a niece and teaches a younger cousin how to read a pay stub. Their love looks like structure, and it holds people up when life gets shaky. Ask the people around a Capricorn who they call in an emergency, and the answer is usually the same name.',
     ],
   },
   strained: {
@@ -65,19 +65,19 @@ export const SUN_IN_CAPRICORN: PlacementCopy = {
     ],
     career: [
       'At work, this Sun under pressure can become a machine. It may stay at the office until ten, demand the same from its team and judge anyone who leaves at five. Fear of failure can make it cautious to the point of freezing, or ruthless toward rivals.',
-      'Taking every vacation day, and treating it as part of the plan, keeps the engine from overheating. It also helps to remember that the people who matter most will never ask for a list of achievements.',
+      'Taking every vacation day, and treating it as part of the plan, keeps the engine from overheating. A hobby with no goal attached, like fishing or sketching birds, gives the mind a place to idle. It also helps to remember that the people who matter most will never ask for a list of achievements. They mostly want an evening of your full attention.',
     ],
     money: [
       'With money, strain shows up as scarcity fear or status spending. A Capricorn may refuse to spend on comfort even with plenty saved, living like a student at fifty. Others buy luxury to prove they made it, then feel empty when the thrill fades.',
-      'Naming a clear number that means "enough" helps both sides. Knowing what enough looks like lets a Capricorn relax and enjoy the fruit of all that work. Money becomes a tool for a good life instead of a scoreboard.',
+      'Naming a clear number that means "enough" helps both sides. Knowing what enough looks like lets a Capricorn relax and enjoy the fruit of all that work. Money becomes a tool for a good life instead of a scoreboard. Some Capricorns find real joy in spending on time, such as a sabbatical or a long summer with family, once the number is reached.',
     ],
     feelings: [
       'When a Capricorn Sun is hurting, it may feel heavy, gray and alone. They tell themselves to toughen up and push through, which only makes the weight heavier. Some people with this Sun believe deep down that they are loved for what they do, and when they fail, they fear the love will go too.',
       'Letting one trusted person see them struggle changes everything. So does time in nature, where the long patience of rock and tree reminds them that slow growth is still growth. A Capricorn who treats itself with the patience it gives its goals heals faster.',
     ],
     actions: [
-      'Under strain, this Sun can turn controlling. It may micromanage, insist on doing things the old way or use rank to win an argument. It can also become cold and calculating, choosing people for their usefulness over their warmth.',
-      'Asking "will this matter in ten years?" before digging in helps a Capricorn sort real priorities from pride. Most of the time, a softer move wins more loyalty, and loyalty is the strongest foundation this sign can build on.',
+      'Under strain, this Sun can turn controlling. It may micromanage, insist on doing things the old way or use rank to win an argument. It can also become cold and calculating, choosing people for their usefulness over their warmth. Friends may notice that the invitations only come when there is a project to finish.',
+      'Asking "will this matter in ten years?" before digging in helps a Capricorn sort real priorities from pride. Most of the time, a softer move wins more loyalty, and loyalty is the strongest foundation this sign can build on. A team that feels trusted will climb a long way for a Capricorn who leads with respect instead of rank.',
     ],
   },
   growth: [

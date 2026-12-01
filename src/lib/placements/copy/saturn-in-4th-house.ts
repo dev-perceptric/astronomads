@@ -60,19 +60,19 @@ export const SATURN_IN_4TH_HOUSE: PlacementCopy = {
       money: 'Fear of losing the roof over your head, or tying all savings to one house.',
     },
     love: [
-      "In love, a strained Saturn in the 4th house can hold back from settling down. You might fear repeating your parents' mistakes or worry that a home could break apart. Some people with this placement stay in relationships that feel safe yet cold, because cold feels familiar.",
+      "When love gets serious, this placement may hold back from settling down. You might fear repeating your parents' mistakes or worry that a home could break apart. Some people with this placement stay in relationships that feel safe yet cold, because cold feels familiar.",
       "Talk openly with your partner about your family story. Name the patterns you want to keep and the ones you want to end. A partner who knows your past can help you build a different future, and naming the fear makes it easier to choose warmth.",
     ],
     career: [
-      "At work, strain can show as family duties pulling you away from your goals. You may care for a parent, run a family business you never chose or feel guilty when work takes you far from home. Others with this placement work long hours to avoid going home to tension.",
+      "On the job, family duties can pull you away from your goals. You may care for a parent, run a family business you never chose or feel guilty when work takes you far from home. Others with this placement work long hours to avoid going home to tension.",
       "Set clear limits on family duties and ask other relatives to share them. Home and career can both have a place in your life. A counselor or a trusted friend can help you sort duty from guilt, so you can make choices that feel right to you.",
     ],
     money: [
-      "With money, this placement under stress may fear losing its home above all else. You might overpay on the mortgage while skipping every pleasure, or stay in a home that no longer fits because selling feels too risky. Some carry family debts or feel they must support relatives far beyond their means.",
+      "Money fear here centers on the roof over your head, and losing it can feel like the worst thing possible. You might overpay on the mortgage while skipping every pleasure, or stay in a home that no longer fits because selling feels too risky. Some carry family debts or feel they must support relatives far beyond their means.",
       "Spread your security across more than one place: an emergency fund, a retirement account, a skill that earns. That way your sense of safety rests on more than four walls. Kind limits with family about money help too.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 4th house feels like an empty room inside. You may long for comfort and find it hard to accept. Old memories of eating alone at the kitchen table or tiptoeing around a parent's mood can return in still moments, often late at night.",
+      "At its lowest, Saturn in the 4th house feels like an empty room inside. You may long for comfort and find it hard to accept. Old memories of eating alone at the kitchen table or tiptoeing around a parent's mood can return in still moments, often late at night.",
       "Be the parent to yourself that you needed. Cook a warm meal, keep a soft blanket on the couch, say kind words when you make a mistake. Therapy can help too, especially work on family history. Saturn heals slowly, and each kind act adds a brick.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_4TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 4th house is that you can build the home you needed. Start with your own space. Choose objects that feel good, set a gentle evening routine and give yourself permission to rest there. A safe home begins with how you treat yourself inside it.",
+    "You can build the home you needed. Everything else about Saturn in the 4th house grows from that idea. Start with your own space. Choose objects that feel good, set a gentle evening routine and give yourself permission to rest there. A safe home begins with how you treat yourself inside it.",
     "Look at your family story with honest eyes. Write down what your parents gave you and what they could give only in part. You can honor both. Many people with this placement find that understanding their parents' own struggles brings deep relief.",
-    "Use the Saturn return near 29 to lay foundations. These are strong years to buy or settle a home, start a family or begin therapy about the past. The choices you make then can shape your roots for decades, and the second return near 58 often brings the harvest.",
-    "Finally, trust that time is on your side. Saturn in the 4th house often saves its best gifts for later life. The person who felt homeless inside at twenty can become, at sixty, the warm center of a large and loving family. Plant trees you may sit under one day.",
+    "Lay foundations during your Saturn return, near 29. These are strong years to buy or settle a home, start a family or begin therapy about the past. The choices you make then can shape your roots for decades, and the harvest tends to come with the second return near 58.",
+    "Trust that time is on your side. Saturn in the 4th house often saves its best gifts for later life. The person who felt homeless inside at twenty can become, at sixty, the warm center of a large and loving family. Plant trees you may sit under one day.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 4th house mean?',
-      a: 'It means Saturn sat in the house of home and family at your birth. Early home life may have felt strict, lonely or heavy with duty. Your lesson is to build security from the inside out. Over time, this placement often creates strong roots, a lasting home and a peaceful later life.',
+      a: 'Saturn was in the house of home and family when you arrived. Early home life may have felt strict, lonely or heavy with duty. Your lesson is to build security from the inside out. Over time, this placement often creates strong roots, a lasting home and a peaceful later life.',
     },
     {
       q: 'Does Saturn in the 4th house mean a bad childhood?',

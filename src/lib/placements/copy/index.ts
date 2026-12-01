@@ -250,7 +250,9 @@ import { SATURN_IN_12TH_HOUSE } from './saturn-in-12th-house';
 import { URANUS_IN_1ST_HOUSE } from './uranus-in-1st-house';
 import { URANUS_IN_2ND_HOUSE } from './uranus-in-2nd-house';
 import { NEPTUNE_IN_1ST_HOUSE } from './neptune-in-1st-house';
+import { PLUTO_IN_1ST_HOUSE } from './pluto-in-1st-house';
 import { PART_OF_FORTUNE_IN_1ST_HOUSE } from './part-of-fortune-in-1st-house';
+import { PART_OF_FORTUNE_IN_2ND_HOUSE } from './part-of-fortune-in-2nd-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -507,5 +509,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'uranus-in-1st-house': URANUS_IN_1ST_HOUSE,
   'uranus-in-2nd-house': URANUS_IN_2ND_HOUSE,
   'neptune-in-1st-house': NEPTUNE_IN_1ST_HOUSE,
+  'pluto-in-1st-house': PLUTO_IN_1ST_HOUSE,
   'part-of-fortune-in-1st-house': PART_OF_FORTUNE_IN_1ST_HOUSE,
+  'part-of-fortune-in-2nd-house': PART_OF_FORTUNE_IN_2ND_HOUSE,
 };

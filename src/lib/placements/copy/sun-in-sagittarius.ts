@@ -46,7 +46,7 @@ export const SUN_IN_SAGITTARIUS: PlacementCopy = {
     ],
     actions: [
       'In action, the Sun in Sagittarius aims high and moves fast. They sign up for a marathon in a city they have never seen and enroll in a night class on a subject they know nothing about. They learn by doing, and they would rather try and laugh at the result than never try at all.',
-      'This Sun pushes others to grow. A Sagittarius talks a shy friend into applying for the scholarship and lends them the book that changes everything. Their faith in people often becomes a gift that lasts long after the conversation ends.',
+      'This Sun pushes others to grow. A Sagittarius talks a shy friend into applying for the scholarship and lends them the book that changes everything. Their faith in people often becomes a gift that lasts long after the conversation ends. Years later, someone will tell them, "you were the first person who thought I could do it."',
     ],
   },
   strained: {
@@ -65,11 +65,11 @@ export const SUN_IN_SAGITTARIUS: PlacementCopy = {
     ],
     career: [
       'At work, this Sun under pressure overpromises. It agrees to five big projects and delivers two, full of energy at the start and gone by the details. Rules and red tape feel like insults, and a stressed Sagittarius may argue with a boss on principle over something small.',
-      'A trusted partner who loves details can turn a Sagittarius vision into reality. So can a habit of writing every promise down and checking the list each Friday. Choosing work with real freedom cuts down on the fights with authority.',
+      'A trusted partner who loves details can turn a Sagittarius vision into reality. So can a habit of writing every promise down and checking the list each Friday. Choosing work with real freedom cuts down on the fights with authority, and a boss who explains the reason behind a rule gets far more cooperation than one who simply hands it down.',
     ],
     money: [
       'With money, strain shows up as excess. A Sagittarius may book the expensive trip on credit, lend money they need to a friend with a sad story, or put savings on a long shot because it "feels lucky." Bills can pile up while they trust that something will work out.',
-      'A separate account for adventures, filled on payday before anything else, lets them have fun without wrecking the future. A yearly check of debts, done with a friend who is good with numbers, keeps hope from turning into denial.',
+      'A separate account for adventures, filled on payday before anything else, lets them have fun without wrecking the future. A yearly check of debts, done with a friend who is good with numbers, keeps hope from turning into denial. Luck tends to favor a Sagittarius who has a cushion, because a cushion lets them say yes to the right chance when it finally shows up.',
     ],
     feelings: [
       'When a Sagittarius Sun is hurting, the deepest pain is often a loss of meaning. If a faith, a dream or a big plan falls apart, they can feel lost in a way that surprises people who know them as the cheerful one. Some cover it with jokes and constant motion, staying too busy to feel the drop.',
@@ -77,7 +77,7 @@ export const SUN_IN_SAGITTARIUS: PlacementCopy = {
     ],
     actions: [
       'Under strain, this Sun can act carelessly. It may run late to everything, break things by moving too fast or say yes to so much that every commitment suffers. Preaching can replace listening, and a Sagittarius may push its beliefs on people who never asked for them.',
-      'A short pause before agreeing to anything big helps. So does asking, "am I trying to help, or trying to be right?" before giving advice. Those two small questions turn a careless archer into a wise one.',
+      'A short pause before agreeing to anything big helps. So does asking, "am I trying to help, or trying to be right?" before giving advice. Those two small questions turn a careless archer into a wise one. An archer who checks the wind before letting go hits far more targets than one who fires at everything that moves.',
     ],
   },
   growth: [

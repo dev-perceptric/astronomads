@@ -5,7 +5,7 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
   house: 5,
   essence: 'Joy learned on purpose. Saturn in the 5th house takes play, love and art to heart, and its best work arrives with age.',
   intro:
-    "Saturn in the 5th house sits in the part of the chart meant for fun, which can feel like a strict teacher showing up at recess. People with this placement often learned young that play had rules, that showing off could bring a scolding, or that joy had to wait until the work was done. As adults they may find dating stiff, art scary and free time oddly hard to enjoy. Yet Saturn always pays for effort. Over the years, this placement turns hobbies into crafts and crushes into lasting devotion, and it is often more playful at fifty than it was at fifteen.",
+    "Saturn in the 5th house lands in the chart's playground, the part meant for fun, which can feel like a strict teacher showing up at recess. People with this placement often learned young that play had rules, that showing off could bring a scolding, or that joy had to wait until the work was done. As adults they may find dating stiff, art scary and free time oddly hard to enjoy. Yet Saturn always pays for effort. Over the years, this placement turns hobbies into crafts and crushes into lasting devotion, and it is often more playful at fifty than it was at fifteen.",
   keywords: {
     best: ['creative discipline', 'lasting romance', 'devoted parenting', 'craft mastery', 'mature joy', 'careful risk', 'loyal heart', 'art that endures'],
     strained: ['fear of rejection', 'stage fright', 'blocked creativity', 'joy postponed', 'strict with children', 'dating anxiety', 'trouble playing', 'harsh self critique'],
@@ -20,7 +20,7 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
     overview: [
       "At its best, Saturn in the 5th house makes joy a craft. You might pick up the guitar at thirty five and practice every evening until, at forty five, you play in a band at the local bar. You understand that real fun often comes after effort, and that a skill earned slowly feels sweeter than a talent handed over.",
       "This placement also brings loyalty to love. You may date rarely, yet each romance matters to you. You treat the heart with respect, yours and the other person's. When you fall, you fall with intention, and you stay to build something that can outlast the first rush of feeling.",
-      "Many people with Saturn here grow lighter with time. The Saturn return near 29 often brings a creative project, a serious relationship or a child into focus. After that, life often feels more playful. The strict inner voice softens, and you finally give yourself permission to enjoy what you have built.",
+      "Many people with Saturn here grow lighter with time. Around 29, the Saturn return tends to put a creative project, a serious relationship or a child at the center of life. After that, life often feels more playful. The strict inner voice softens, and you finally give yourself permission to enjoy what you have built.",
     ],
     lines: {
       love: 'Slow to fall, steady to stay, and romance that deepens instead of fading.',
@@ -60,19 +60,19 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
       money: 'Too tight with fun money, or fear of any risk at all.',
     },
     love: [
-      "In love, a strained Saturn in the 5th house can turn dating into a chore. You might over prepare, overthink texts and pull back at the first sign of rejection. You may also struggle to be playful in a relationship, keeping things serious when your partner wants to goof around.",
+      "Dating can turn into a chore under this strain. You might over prepare, overthink texts and pull back at the first sign of rejection. You may also struggle to be playful in a relationship, keeping things serious when your partner wants to goof around.",
       "Try lowering the stakes. Plan a silly date, like mini golf or a cooking class where you can fail together. Laugh at your mistakes out loud. Each light moment teaches your heart that love can be fun and still be real.",
     ],
     career: [
-      "At work, this placement under stress may abandon creative dreams for a safe job. You might tell yourself art is a luxury or that you lack talent. When you do create, you may judge your work so harshly that you never share it. That self criticism can stall a promising path for years.",
+      "Career choices can drift toward safety, and creative dreams get traded for a steady job. You might tell yourself art is a luxury or that you lack talent. When you do create, you may judge your work so harshly that you never share it. That self criticism can stall a promising path for years.",
       "Set a small goal: share one piece of work a month with a trusted friend. Join a class or group where everyone is learning. Saturn needs structure to feel safe, and a regular routine of making and sharing gives creative work a home.",
     ],
     money: [
-      "With money, strain can show as a refusal to spend on anything fun. Vacations get postponed and hobbies go unfunded. Treats feel wrong. On the other side, some people with this placement swing into risky bets to escape the tight feeling, then regret it.",
+      "The wallet stays shut whenever fun is on the table. Vacations get postponed and hobbies go unfunded. Treats feel wrong. On the other side, some people with this placement swing into risky bets to escape the tight feeling, then regret it.",
       "Set a monthly fun budget and spend it fully. Choose experiences that bring real joy, like a concert or a weekend away. Saturn learns that joy is a valid need when it sees joy fit inside a sensible plan.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 5th house feels like a child who was told to sit still too often. You may long for joy and yet feel blocked from it. Watching others play freely can bring envy or sadness. The heart wants to shine and fears being laughed at.",
+      "In hard seasons, Saturn in the 5th house feels like a child who was told to sit still too often. You may long for joy and yet feel blocked from it. Watching others play freely can bring envy or sadness. The heart wants to shine and fears being laughed at.",
       "Give your inner child time each week. Color, play a board game, dance alone in your room. Do it badly on purpose. These small acts loosen Saturn's grip and remind you that joy needs no permission slip.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 5th house is that joy is a skill you can learn. Start small. Pick one hobby and give it a set hour each week. Let yourself be a beginner. Over months, the practice becomes a pleasure, and the pleasure becomes part of who you are.",
+    "Joy is a skill, and Saturn in the 5th house can learn it like any other. Start small. Pick one hobby and give it a set hour each week. Let yourself be a beginner. Over months, the practice becomes a pleasure, and the pleasure becomes part of who you are.",
     "Work on how you see your creative work. Keep a folder of everything you make, even the rough stuff. Look back after a year and notice how much you have grown. Saturn believes progress it can see, and a full folder speaks louder than any inner critic.",
-    "Use the Saturn return near 29 and later near 58 as times to commit to what you love. These years often bring a creative turning point, a serious romance or a choice about children. Make decisions from desire as well as duty, and the next decades will feel lighter.",
-    "Finally, let other people see you play. Sing at the party. Show the painting. Laugh loudly. Each time you share joy in public, Saturn learns that being seen having fun is safe, and the strict old voice loses its hold.",
+    "Both Saturn returns, near 29 and near 58, are good times to commit to what you love. These years often bring a creative turning point, a serious romance or a choice about children. Make decisions from desire as well as duty, and the next decades will feel lighter.",
+    "Let other people see you play. Sing at the party. Show the painting. Laugh loudly. Each time you share joy in public, Saturn learns that being seen having fun is safe, and the strict old voice loses its hold.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 5th house mean?',
-      a: 'It means Saturn sat in the house of joy, romance, children and creativity at your birth. Fun may have felt serious or restricted when you were young. Your lesson is to take joy seriously in a good way: to build creative skill, commit to love and grow into playfulness with age.',
+      a: 'Your Saturn fell in the house of joy, romance, children and creativity at birth. Fun may have felt serious or restricted when you were young. Your lesson is to take joy seriously in a good way: to build creative skill, commit to love and grow into playfulness with age.',
     },
     {
       q: 'Does Saturn in the 5th house delay children?',

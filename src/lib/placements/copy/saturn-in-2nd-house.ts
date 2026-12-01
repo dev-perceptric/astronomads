@@ -64,7 +64,7 @@ export const SATURN_IN_2ND_HOUSE: PlacementCopy = {
       "Honest talks about money help a lot. Share what money meant in your childhood and ask about theirs. Set up a system you both trust, such as a shared account for bills plus separate fun money for each of you. When fear has a plan, it gets much softer.",
     ],
     career: [
-      "At work, this placement under stress may cling to a job it has outgrown, simply because the paycheck feels safe. You might skip a better opening because the move feels risky. Or you might put in endless hours and still feel underpaid, unsure how to ask for more without sounding greedy.",
+      "In a career, fear can make you cling to a job you have outgrown, simply because the paycheck feels safe. You might skip a better opening because the move feels risky. Or you might put in endless hours and still feel underpaid, unsure how to ask for more without sounding greedy.",
       "Research what your skill earns elsewhere, then practice saying that number out loud. A friend can play your boss in a mock talk. Saturn responds to preparation. The more you rehearse your worth, the more natural it feels to claim it when the real meeting comes.",
     ],
     money: [
@@ -81,9 +81,9 @@ export const SATURN_IN_2ND_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The core lesson of Saturn in the 2nd house is that your worth comes first and money follows. Begin by naming what you value. Write a short list of what matters most, then compare it with where your money and time go. Where the two line up, you will feel calm. Where they clash, you have found your next change.",
+    "Your worth comes first and money follows: that is the heart of Saturn in the 2nd house. Begin by naming what you value. Write a short list of what matters most, then compare it with where your money and time go. Where the two line up, you will feel calm. Where they clash, you have found your next change.",
     "Build money habits that feel kind. Automate savings so you never have to fight yourself. Keep a simple tracker you check once a week instead of ten times a day. Mark milestones, like a paid off card or a full emergency fund, with a small treat that fits your budget.",
-    "Use the Saturn return near 29 and the second one near 58 as money checkups. These are good years to clear debt, raise your rates, start a retirement plan or rethink what you own. Many people with this placement find their finances turn for the better in those seasons.",
+    "Treat the Saturn return near 29, and the second one near 58, as money checkups. These are good years to clear debt, raise your rates, start a retirement plan or rethink what you own. Many people with this placement find their finances turn for the better in those seasons.",
     "Keep your talents in use. The skill you practice for an hour on a weeknight can become the business that carries you later. Saturn in the 2nd house pays you back for patience, and the earliest deposits, in skill or in savings, grow the most.",
   ],
   faq: [

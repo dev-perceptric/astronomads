@@ -20,7 +20,7 @@ export const SATURN_IN_9TH_HOUSE: PlacementCopy = {
     overview: [
       "At its best, Saturn in the 9th house has a worldview built to last. You thought hard about what you believe, tested it against real life and kept only what held. When others jump on trends, you stay steady. People come to you for advice because your views are grounded and honest.",
       "This placement also loves serious study. You may go back to school at thirty five, finish a degree over ten years of night classes, or become a self taught expert on a subject you read about every evening. Learning is a long project for you, and you enjoy the slow build of knowledge, the way a wall of books fills shelf by shelf.",
-      "The Saturn return near 29 often brings a turn in belief or education. Some people start graduate school. Others move abroad, leave a faith or deepen one. These years shape the philosophy you live by for decades, so they often feel weighty even when they go well.",
+      "Belief and education often take a turn at the Saturn return near 29. Some people start graduate school. Others move abroad, leave a faith or deepen one. These years shape the philosophy you live by for decades, so they often feel weighty even when they go well.",
     ],
     lines: {
       love: 'A partner who shares your values, and a bond grounded in shared meaning.',
@@ -60,19 +60,19 @@ export const SATURN_IN_9TH_HOUSE: PlacementCopy = {
       money: 'Student debt that weighs heavy, or fear of spending on growth.',
     },
     love: [
-      "In love, a strained Saturn in the 9th house may judge a partner's beliefs or try to convert them. Differences in faith, politics or culture can turn into battles. You might also avoid partners from different backgrounds out of fear.",
+      "When this Saturn is stressed, it may judge a partner's beliefs or try to convert them. Differences in faith, politics or culture can turn into battles. You might also avoid partners from different backgrounds out of fear.",
       "Practice curiosity instead of judgment. Ask your partner why they believe what they believe, and listen fully. Respect for difference can become one of your greatest strengths in love.",
     ],
     career: [
-      "At work, this placement under stress may face setbacks in education or with institutions. A rejected application, an unfinished degree or a legal problem can feel crushing. You might also become rigid about methods, resisting new ideas.",
+      "Schools and institutions can become the site of setbacks. A rejected application, an unfinished degree or a legal problem can feel crushing. You might also become rigid about methods, resisting new ideas.",
       "Treat setbacks as steps along the way. Apply again, finish the course part time, find a mentor. Saturn rewards persistence, and many people with this placement succeed on the second or third try.",
     ],
     money: [
-      "With money, strain can show as heavy student debt or a fear of spending on travel and growth. You may skip a course or a trip that could change your life because it feels too expensive or risky.",
+      "The money side of strain here is often heavy student debt or a fear of spending on travel and growth. You may skip a course or a trip that could change your life because it feels too expensive or risky.",
       "Make a clear plan for any education debt. Look for scholarships, employer support or low cost ways to learn. Budget for one meaningful trip, even a short one, so that growth has a place in your plans.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 9th house feels lost. You may question everything and find no answers. A loss of faith can leave an empty space. You might feel stuck in a small world, longing for meaning that seems far away.",
+      "In a crisis of meaning, Saturn in the 9th house feels lost. You may question everything and find no answers. A loss of faith can leave an empty space. You might feel stuck in a small world, longing for meaning that seems far away.",
       "Start small. Read one book that challenges you. Take a short trip to a new town. Talk with someone whose views differ from yours. Meaning grows step by step, and Saturn builds faith the same way it builds everything else: slowly.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_9TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 9th house is that wisdom comes from testing ideas against life. Hold your beliefs firmly enough to guide you and loosely enough to grow. Ask hard questions, and let the answers change you when they need to.",
+    "Wisdom comes from testing ideas against life, and that testing is the work of Saturn in the 9th house. Hold your beliefs firmly enough to guide you and loosely enough to grow. Ask hard questions, and let the answers change you when they need to.",
     "Keep learning all your life. Take a class, read the classics, study a language or a faith different from your own. Saturn here becomes wise through steady study, and the learning you do in your forties and fifties may be the richest of all.",
-    "Use the Saturn return near 29 to choose your path of meaning. Many people with this placement start a degree, move abroad or rethink their faith in these years. The second return near 58 often brings a chance to teach what you have learned.",
-    "Finally, travel with purpose. You need adventure as much as anyone, even if it takes planning. A carefully planned trip can open your mind more than a dozen quick getaways. Let the world teach you, and come home ready to share.",
+    "Choose your path of meaning in the years of your first Saturn return. Many people with this placement start a degree, move abroad or rethink their faith in these years. By the second return near 58, you may be the one teaching.",
+    "Travel with purpose. You need adventure as much as anyone, even if it takes planning. A carefully planned trip can open your mind more than a dozen quick getaways. Let the world teach you, and come home ready to share.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 9th house mean?',
-      a: 'It means Saturn sat in the house of faith, travel and higher learning at your birth. You may question easy answers, face hurdles in education or feel cautious about travel. Over time, you build a solid worldview and often become a wise teacher or expert in your field.',
+      a: 'Your birth chart placed Saturn in the house of faith, travel and higher learning. You may question easy answers, face hurdles in education or feel cautious about travel. Over time, you build a solid worldview and often become a wise teacher or expert in your field.',
     },
     {
       q: 'Is Saturn in the 9th house bad for education?',
@@ -105,7 +105,7 @@ export const SATURN_IN_9TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in the 9th house?',
-      a: 'Near 29, Saturn returns to the house of meaning. Questions about faith, education and travel come up. Some people start graduate school, some move abroad, and some change their beliefs. It is a time to build a philosophy you can live by.',
+      a: 'In your late twenties, Saturn completes its first lap and comes home to the house of meaning. Questions about faith, education and travel come up. Some people start graduate school, some move abroad, and some change their beliefs. It is a time to build a philosophy you can live by.',
     },
     {
       q: 'How do I know if my Saturn is in the 9th house?',

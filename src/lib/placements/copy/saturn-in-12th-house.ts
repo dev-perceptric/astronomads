@@ -20,7 +20,7 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
     overview: [
       "At its best, Saturn in the 12th house is at peace with solitude. You can spend a weekend alone and come back refreshed. You might keep a daily meditation practice, a long running journal or a private prayer routine that holds you steady. Your inner life has structure, and that structure gives you strength when the outer world gets loud.",
       "This placement also shines behind the scenes. You may be the stagehand who makes the show run, the researcher whose work appears under someone else's name, or the night nurse who keeps a ward calm until sunrise. You do important work without needing applause, and the people who know, know.",
-      "The Saturn return near 29 often brings a season of retreat or inner work. You may face fears you have carried since childhood, start therapy or deepen a spiritual path. What comes after is a calmer mind and a stronger sense of your inner ground, the kind that holds when life shakes.",
+      "A season of retreat or inner work often arrives with the Saturn return near 29. You may face fears you have carried since childhood, start therapy or deepen a spiritual path. What comes after is a calmer mind and a stronger sense of your inner ground, the kind that holds when life shakes.",
     ],
     lines: {
       love: 'A partner who respects your need for solitude and your rich inner world.',
@@ -60,19 +60,19 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
       money: 'Hidden debts, secret spending, or money fears you keep to yourself.',
     },
     love: [
-      "In love, a strained Saturn in the 12th house may hide its feelings or pull away when closeness grows. You might fear being a burden and keep your pain to yourself. Partners may feel shut out, unsure what you need or how to reach you.",
+      "As closeness grows, this Saturn may hide its feelings or pull away. You might fear being a burden and keep your pain to yourself. Partners may feel shut out, unsure what you need or how to reach you.",
       "Share one hidden worry with your partner. Let them help. You deserve support as much as anyone. Closeness grows when you let someone into your private world, even one room at a time.",
     ],
     career: [
-      "At work, this placement under stress may work hard without credit, or fear stepping into view. You might let others take the spotlight for your work. Some people with this placement feel stuck in roles that drain them, like long night shifts with no rest.",
+      "Behind the scenes can turn into a hiding place. You may work hard without credit, or fear stepping into view. You might let others take the spotlight for your work. Some people with this placement feel stuck in roles that drain them, like long night shifts with no rest.",
       "Ask for credit when it is due. Take small steps into visibility, like presenting one finding at a meeting. Make sure your work has limits and rest. Saturn here deserves recognition for its steady effort.",
     ],
     money: [
-      "With money, strain can show as hidden debts, secret spending or fears you never share. You may avoid looking at your accounts because they feel overwhelming. Money worries can keep you awake at night, staring at the ceiling.",
+      "Money troubles here tend to hide: secret debts, private spending, fears you never share. You may avoid looking at your accounts because they feel overwhelming. Money worries can keep you awake at night, staring at the ceiling.",
       "Bring money matters into the light. Write down every debt and account. Share your situation with a trusted person or advisor. Hidden fears shrink when they see daylight.",
     ],
     feelings: [
-      "When it hurts, Saturn in the 12th house feels like a heavy fog. You may feel sad, anxious or guilty without a clear cause. Old fears from childhood can rise in dreams or late at night. You might feel alone with burdens nobody else sees.",
+      "In its dark stretches, Saturn in the 12th house feels like a heavy fog. You may feel sad, anxious or guilty without a clear cause. Old fears from childhood can rise in dreams or late at night. You might feel alone with burdens nobody else sees.",
       "Talk to a therapist or counselor. Write down your dreams and worries. Practice simple rituals that bring calm, like a nightly cup of tea or a short prayer. Saturn heals the hidden places when you bring them gently into view.",
     ],
     actions: [
@@ -81,15 +81,15 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main lesson of Saturn in the 12th house is that solitude can heal when it has structure. Build a daily practice of stillness, such as meditation, prayer, journaling or a long walk alone. Give your inner world the same care you give your outer one.",
+    "Solitude heals when it has structure. That is the gift Saturn in the 12th house can learn to use. Build a daily practice of stillness, such as meditation, prayer, journaling or a long walk alone. Give your inner world the same care you give your outer one.",
     "Face your hidden fears with help. Therapy, dream work or a trusted spiritual guide can help you bring what is hidden into the light. Saturn here does well with slow, steady inner work, and every fear named loses some power.",
-    "Use the Saturn return near 29 as a time of inner review. Many people with this placement go through a period of retreat or deep reflection in these years. What you learn then about yourself can guide you for decades. The second return near 58 often brings spiritual depth and peace.",
+    "Treat the years around your Saturn return, near 29, as a time of inner review. Keep a journal through them. What you learn then about yourself can guide you for decades. Spiritual depth and peace often come with the second return near 58.",
     "Finally, serve the hidden. Help people in hospitals, prisons or care homes. Support those who struggle out of sight. Saturn in the 12th house finds its joy in this kind of service, and it brings meaning to your own solitude.",
   ],
   faq: [
     {
       q: 'What does Saturn in the 12th house mean?',
-      a: 'It means Saturn sat in the house of solitude, the hidden and spiritual life at your birth. You may carry private fears or feel most at ease alone. This is Saturn\'s house of joy, and over time it often brings strong inner discipline, spiritual depth and skill in behind the scenes work.',
+      a: 'Saturn was placed in the house of solitude, the hidden and spiritual life when you were born. You may carry private fears or feel most at ease alone. This is Saturn\'s house of joy, and over time it often brings strong inner discipline, spiritual depth and skill in behind the scenes work.',
     },
     {
       q: 'Why is the 12th house Saturn\'s joy?',
@@ -105,7 +105,7 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What happens at the Saturn return with Saturn in the 12th house?',
-      a: 'Near 29, Saturn returns to the house of solitude and the hidden. You may need more time alone, face old fears or begin a spiritual practice. Some people go through a period of endings. It is a time of deep inner work that prepares you for a new chapter.',
+      a: 'The Saturn return near 29 brings Saturn back to the house of solitude and the hidden. You may need more time alone, face old fears or begin a spiritual practice. Some people go through a period of endings. It is a time of deep inner work that prepares you for a new chapter.',
     },
     {
       q: 'What if my Saturn is in the 12th house close to the Ascendant?',
