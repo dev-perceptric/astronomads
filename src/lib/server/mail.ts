@@ -37,3 +37,26 @@ export async function sendReportEmail(to: string, name: string, link: string): P
     html: `<p>Thank you for your order. Your ${name} is ready.</p><p><a href="${link}">Open your report</a></p><p>Keep this link: it opens your report any time, and you can save it as a PDF from the page.</p>`,
   });
 }
+
+/** Any plain message from the site, such as a booking notice or a support request. */
+export async function sendMail(o: { to: string; subject: string; text: string; replyTo?: string }): Promise<void> {
+  const port = Number(process.env.SMTP_PORT || 465);
+  const transport = nodemailer.createTransport({ host: process.env.SMTP_HOST, port, secure: port === 465, auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS } });
+  const from = process.env.MAIL_FROM || `Astronomads <${process.env.SMTP_USER}>`;
+  await transport.sendMail({ from, to: o.to, subject: o.subject, text: o.text, replyTo: o.replyTo });
+}
+
+/** Where support requests and new reader applications go: SUPPORT_EMAIL, or the sending mailbox. */
+export const supportInbox = () => process.env.SUPPORT_EMAIL || process.env.SMTP_USER || '';
+
+/** Sends without failing the request: a mail hiccup is logged, and the page still answers. */
+export async function trySend(o: Parameters<typeof sendMail>[0]): Promise<boolean> {
+  if (!mailConfigured() || !o.to) return false;
+  try {
+    await sendMail(o);
+    return true;
+  } catch (e) {
+    console.error('[mail]', e);
+    return false;
+  }
+}

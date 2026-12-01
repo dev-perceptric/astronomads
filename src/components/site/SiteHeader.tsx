@@ -10,11 +10,15 @@ import { ELEMENT_COLORS, SIGNS, bodyByKey } from '@/lib/astro/constants';
 import { stations } from '@/lib/astro/timing';
 import { signOut, useAccount } from '@/lib/account';
 import { PRODUCTS, price } from '@/lib/reports/products';
+import { KINDS } from '@/lib/services/readers';
+import { useCart } from '@/lib/shop/cart';
+import { DECKS, money } from '@/lib/shop/catalog';
 import { TOOLS, type ToolInfo } from '@/lib/tools/registry';
 import { ARTICLES } from '@/lib/learn';
 import { SIGN_FACTS } from '@/lib/zodiac/signs';
 
-type Section = 'tools' | 'learn' | 'shop';
+type Section = 'shop' | 'services';
+type Here = Section | 'blog' | 'support' | 'cart' | null;
 
 /** A symbol for each tool in the menu. */
 const TOOL_GLYPH: Record<string, GlyphName> = {
@@ -29,27 +33,31 @@ const GROUPS: { key: ToolInfo['group']; title: string }[] = [
   { key: 'pairs', title: 'Two people' },
 ];
 
-/** Which menu a page belongs to, for the current marker. */
-function sectionOf(path: string): Section | null {
-  if (path.startsWith('/reports')) return 'shop';
-  if (path.startsWith('/zodiac') || path.startsWith('/learn') || /^\/compatibility\/[a-z]+-and-[a-z]+/.test(path)) return 'learn';
-  if (path.startsWith('/tools') || path === '/compatibility' || path === '/chart' || path === '/today') return 'tools';
+/** Which part of the header a page belongs to, for the current marker. */
+function sectionOf(path: string): Here {
+  if (path.startsWith('/shop') || path.startsWith('/reports')) return 'shop';
+  if (path.startsWith('/cart')) return 'cart';
+  if (path.startsWith('/support')) return 'support';
+  if (path.startsWith('/zodiac') || path.startsWith('/learn') || /^\/compatibility\/[a-z]+-and-[a-z]+/.test(path)) return 'blog';
+  if (path.startsWith('/services') || path.startsWith('/tools') || path === '/compatibility' || path === '/chart' || path === '/today') return 'services';
   return null;
 }
 
 /**
- * The header of the brand pages: logo, Tools, Learn and Shop with wide panels, New chart and the
- * account menu. A floating glass bar at the top; on phones everything folds into one menu.
+ * The header of the brand pages: Shop and Services on the left, the logo in the middle, Blog, Support,
+ * the account menu and the cart on the right. Shop and Services open wide panels. On phones the links
+ * fold into one menu, with the logo kept in the middle and the cart on the right.
  */
 export default function SiteHeader() {
   const path = usePathname();
   const router = useRouter();
   const account = useAccount();
+  const cart = useCart();
   const [open, setOpen] = useState<Section | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const header = useRef<HTMLElement>(null);
   const hoverTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
-  const triggers = useRef<Record<Section, HTMLButtonElement | null>>({ tools: null, learn: null, shop: null });
+  const triggers = useRef<Record<Section, HTMLButtonElement | null>>({ shop: null, services: null });
 
   // Close everything when the page changes.
   useEffect(() => {
@@ -88,6 +96,11 @@ export default function SiteHeader() {
     hoverTimer.current = setTimeout(() => setOpen(null), 220);
   };
   const keep = () => hoverTimer.current && clearTimeout(hoverTimer.current);
+  const calm = () => {
+    if (!fine()) return;
+    if (hoverTimer.current) clearTimeout(hoverTimer.current);
+    hoverTimer.current = setTimeout(() => setOpen(null), 120);
+  };
 
   const leave = async () => {
     setMobileOpen(false);
@@ -99,58 +112,100 @@ export default function SiteHeader() {
   return (
     <header className="nm-header" ref={header} onMouseLeave={hoverLeave} onMouseEnter={keep}>
       <div className="nm-header-bar">
-        <Link href="/" className="nm-header-logo" aria-label="Astronomads home">
-          <Logo kind="lockup" fg="var(--void)" ground="var(--marble)" cut={false} />
-        </Link>
-
-        <nav className="nm-header-links" aria-label="Main">
-          {(['tools', 'learn', 'shop'] as Section[]).map((s) => (
-            <button
-              key={s}
-              ref={(el) => {
-                triggers.current[s] = el;
-              }}
-              type="button"
-              className="nm-header-trigger"
-              aria-expanded={open === s}
-              aria-controls={`nm-mega-${s}`}
-              aria-current={here === s ? 'page' : undefined}
-              onClick={() => setOpen((o) => (o === s ? null : s))}
-              onMouseEnter={() => hoverOpen(s)}
-            >
-              {s === 'tools' ? 'Tools' : s === 'learn' ? 'Learn' : 'Shop'}
-              <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
-                <path d="M6 9l6 6 6-6" />
-              </svg>
-            </button>
-          ))}
-        </nav>
-
-        <div className="nm-header-end">
-          <Link href="/#start" className="nm-header-cta">
-            New chart
-          </Link>
-          {account.status !== 'loading' && <AccountMenu account={account} onSignOut={leave} />}
+        <div className="nm-header-side nm-header-start">
           <button className="nm-header-toggle" aria-expanded={mobileOpen} aria-controls="nm-header-sheet" aria-label={mobileOpen ? 'Close menu' : 'Open menu'} onClick={() => setMobileOpen((o) => !o)}>
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
               {mobileOpen ? <path d="M6 6 18 18M18 6 6 18" /> : <path d="M4 8h16M4 16h16" />}
             </svg>
           </button>
+          <nav className="nm-header-links" aria-label="Shop and services">
+            {(['shop', 'services'] as Section[]).map((s) => (
+              <button
+                key={s}
+                ref={(el) => {
+                  triggers.current[s] = el;
+                }}
+                type="button"
+                className="nm-header-trigger"
+                aria-expanded={open === s}
+                aria-controls={`nm-mega-${s}`}
+                aria-current={here === s ? 'page' : undefined}
+                onClick={() => setOpen((o) => (o === s ? null : s))}
+                onMouseEnter={() => hoverOpen(s)}
+              >
+                {s === 'shop' ? 'Shop' : 'Services'}
+                <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </button>
+            ))}
+          </nav>
+        </div>
+
+        <Link href="/" className="nm-header-logo" aria-label="Astronomads home" onMouseEnter={calm}>
+          <Logo kind="lockup" fg="var(--void)" ground="var(--marble)" cut={false} />
+        </Link>
+
+        <div className="nm-header-side nm-header-end" onMouseEnter={calm}>
+          <nav className="nm-header-links" aria-label="Blog and support">
+            <Link href="/learn" className="nm-header-trigger" aria-current={here === 'blog' ? 'page' : undefined}>
+              Blog
+            </Link>
+            <Link href="/support" className="nm-header-trigger" aria-current={here === 'support' ? 'page' : undefined}>
+              Support
+            </Link>
+          </nav>
+          {account.status !== 'loading' && <AccountMenu account={account} onSignOut={leave} />}
+          <Link href="/cart" className="nm-header-cart" aria-current={here === 'cart' ? 'page' : undefined} aria-label={cart.count ? `Cart, ${cart.count} item${cart.count === 1 ? '' : 's'}` : 'Cart'}>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M3 4h2.2l2.3 11h10.3l2.2-8H6.6" />
+              <circle cx="9.5" cy="19.5" r="1.4" />
+              <circle cx="16.5" cy="19.5" r="1.4" />
+            </svg>
+            {cart.count > 0 && <span className="nm-header-count">{cart.count > 99 ? '99+' : cart.count}</span>}
+          </Link>
         </div>
       </div>
 
       {open && (
         <div id={`nm-mega-${open}`} className="nm-mega" onMouseEnter={keep}>
-          {open === 'tools' && <ToolsPanel />}
-          {open === 'learn' && <LearnPanel />}
           {open === 'shop' && <ShopPanel />}
+          {open === 'services' && <ServicesPanel />}
         </div>
       )}
 
       {mobileOpen && (
         <div id="nm-header-sheet" className="nm-header-sheet">
           <nav aria-label="Main" className="nm-sheet-sections">
-            <SheetSection title="Tools" defaultOpen>
+            <SheetSection title="Shop" defaultOpen>
+              <p className="nm-mega-label">Tarot decks</p>
+              {DECKS.length ? (
+                DECKS.map((d) => (
+                  <Link key={d.id} href={`/shop/deck?d=${d.id}`}>
+                    {d.name} · {money(d.amount)}
+                  </Link>
+                ))
+              ) : (
+                <Link href="/shop#decks">First decks arrive soon</Link>
+              )}
+              <p className="nm-mega-label">Astrology readings</p>
+              {Object.values(PRODUCTS).map((p) => (
+                <Link key={p.key} href={`/reports/${p.key}`}>
+                  {p.name} · {price(p)}
+                </Link>
+              ))}
+              <Link href="/shop">The whole shop</Link>
+            </SheetSection>
+            <SheetSection title="Services">
+              {Object.values(KINDS).map((k) => (
+                <Link key={k.key} href={k.href}>
+                  <Glyph name={k.key === 'tarot' ? 'moon' : 'sun'} size={18} color="var(--astral)" weight={1.8} /> {k.plural}
+                </Link>
+              ))}
+              <Link href="/services/join">Become a reader</Link>
+              <Link href="/services">How it works</Link>
+            </SheetSection>
+            <SheetSection title="Free tools">
               {GROUPS.map((g) => (
                 <div key={g.key} className="nm-sheet-group">
                   <p className="nm-mega-label">{g.title}</p>
@@ -163,7 +218,12 @@ export default function SiteHeader() {
               ))}
               <Link href="/tools">All tools</Link>
             </SheetSection>
-            <SheetSection title="Learn">
+            <SheetSection title="Blog">
+              {ARTICLES.map((a) => (
+                <Link key={a.slug} href={`/learn/${a.slug}`}>
+                  {a.h1}
+                </Link>
+              ))}
               <div className="nm-sheet-signs">
                 {SIGN_FACTS.map((s) => (
                   <Link key={s.key} href={`/zodiac/${s.key}`}>
@@ -171,22 +231,8 @@ export default function SiteHeader() {
                   </Link>
                 ))}
               </div>
-              {ARTICLES.map((a) => (
-                <Link key={a.slug} href={`/learn/${a.slug}`}>
-                  {a.h1}
-                </Link>
-              ))}
-              <Link href="/zodiac">All zodiac signs</Link>
               <Link href="/compatibility#signs">Sign compatibility</Link>
-              <Link href="/learn">All guides</Link>
-            </SheetSection>
-            <SheetSection title="Shop">
-              {Object.values(PRODUCTS).map((p) => (
-                <Link key={p.key} href={`/reports/${p.key === 'portrait' ? 'portrait' : 'synastry'}`}>
-                  {p.name} · {price(p)}
-                </Link>
-              ))}
-              <Link href="/reports">All reports</Link>
+              <Link href="/learn">The whole blog</Link>
             </SheetSection>
             <SheetSection title="Account">
               {account.status === 'in' && <p className="nm-header-email">{account.email}</p>}
@@ -196,6 +242,7 @@ export default function SiteHeader() {
                 <>
                   <Link href="/account">My birth profiles</Link>
                   <Link href="/account#reports">My reports</Link>
+                  <Link href="/services/join">My reader profile</Link>
                   <Link href="/account/settings">Settings</Link>
                   <button onClick={leave}>Sign out</button>
                 </>
@@ -206,9 +253,12 @@ export default function SiteHeader() {
                 </>
               ) : null}
             </SheetSection>
+            <Link href="/support" className="nm-sheet-link">
+              Support
+            </Link>
           </nav>
           <Link href="/#start" className="nm-sheet-cta">
-            New chart
+            Free birth chart
           </Link>
         </div>
       )}
@@ -222,114 +272,6 @@ function SheetSection({ title, defaultOpen, children }: { title: string; default
       <summary>{title}</summary>
       <div className="nm-sheet-body">{children}</div>
     </details>
-  );
-}
-
-function ToolsPanel() {
-  const pairs = TOOLS.filter((t) => t.group === 'pairs');
-  const half = Math.ceil(pairs.length / 2);
-  const cols: { title: string; list: ToolInfo[] }[] = [
-    { title: 'Your chart', list: TOOLS.filter((t) => t.group === 'chart') },
-    { title: 'Timing', list: TOOLS.filter((t) => t.group === 'timing') },
-    { title: 'Two people', list: pairs.slice(0, half) },
-    { title: '', list: pairs.slice(half) },
-  ];
-  return (
-    <>
-      <div className="nm-mega-grid nm-mega-tools">
-        {cols.map((c, i) => (
-          <div key={i}>
-            <p className="nm-mega-label" aria-hidden={!c.title}>
-              {c.title || '\u00a0'}
-            </p>
-            <ul>
-              {c.list.map((t) => (
-                <li key={t.slug}>
-                  <Link href={t.href} className="nm-mega-item nm-mega-tool" title={t.short}>
-                    <Glyph name={TOOL_GLYPH[t.slug] ?? 'sun'} size={18} color="var(--astral)" weight={1.8} />
-                    <span className="nm-mega-name">{t.name}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
-      </div>
-      <div className="nm-mega-foot">
-        <Link href="/tools">All {TOOLS.length} tools</Link>
-      </div>
-    </>
-  );
-}
-
-function LearnPanel() {
-  return (
-    <div className="nm-mega-grid nm-mega-learn">
-      <div>
-        <p className="nm-mega-label">Zodiac signs</p>
-        <ul className="nm-mega-signs">
-          {SIGN_FACTS.map((s) => (
-            <li key={s.key}>
-              <Link href={`/zodiac/${s.key}`} className="nm-mega-sign">
-                <Glyph name={s.key as SignKey} size={26} color={ELEMENT_COLORS[s.element]} weight={1.6} />
-                <span>
-                  <span className="nm-mega-name">{s.name}</span>
-                  <span className="nm-mega-line">
-                    {s.usual[0].replace(/^(\d+ \w{3})\w*$/, '$1')} to {s.usual[1].replace(/^(\d+ \w{3})\w*$/, '$1')}
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <div className="nm-mega-foot nm-mega-foot-inline">
-          <Link href="/zodiac">All zodiac signs</Link> · <Link href="/learn">All guides</Link>
-        </div>
-      </div>
-      <div>
-        <p className="nm-mega-label">Guides</p>
-        <ul style={{ marginBottom: 18 }}>
-          {ARTICLES.map((a) => (
-            <li key={a.slug}>
-              <Link href={`/learn/${a.slug}`} className="nm-mega-item">
-                <Glyph name={a.slug === 'house-systems' ? 'mc' : 'asc'} size={18} color="var(--astral)" weight={1.8} />
-                <span>
-                  <span className="nm-mega-name">{a.h1}</span>
-                  <span className="nm-mega-line">{a.minutes} minute read</span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <p className="nm-mega-label">Compatibility</p>
-        <ul>
-          <li>
-            <Link href="/compatibility#signs" className="nm-mega-item">
-              <Glyph name="opposition" size={18} color="var(--astral)" weight={1.8} />
-              <span>
-                <span className="nm-mega-name">Sign compatibility</span>
-                <span className="nm-mega-line">All 78 pairings, read for love, friendship and work.</span>
-              </span>
-            </Link>
-          </li>
-          {[
-            ['aries', 'leo'],
-            ['cancer', 'scorpio'],
-          ].map(([a, b]) => (
-            <li key={a + b}>
-              <Link href={`/compatibility/${a}-and-${b}`} className="nm-mega-item nm-mega-pair">
-                <Glyph name={a as SignKey} size={16} color="currentColor" weight={1.8} />
-                <Glyph name={b as SignKey} size={16} color="currentColor" weight={1.8} />
-                <span className="nm-mega-name">
-                  {a[0].toUpperCase() + a.slice(1)} and {b[0].toUpperCase() + b.slice(1)}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </div>
-      <RightNow />
-    </div>
   );
 }
 
@@ -377,9 +319,38 @@ function RightNow() {
 function ShopPanel() {
   return (
     <div className="nm-mega-grid nm-mega-shop">
+      <div>
+        <p className="nm-mega-label">Tarot decks</p>
+        {DECKS.length ? (
+          <ul>
+            {DECKS.slice(0, 5).map((d) => (
+              <li key={d.id}>
+                <Link href={`/shop/deck?d=${d.id}`} className="nm-mega-item">
+                  <Glyph name="moon" size={18} color="var(--astral)" weight={1.8} />
+                  <span>
+                    <span className="nm-mega-name">{d.name}</span>
+                    <span className="nm-mega-line">
+                      {money(d.amount)} · {d.inStock ? d.tagline : 'Sold out'}
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <Link href="/shop#decks" className="nm-mega-card">
+            <span className="nm-mega-line">Coming soon</span>
+            <span className="nm-mega-big">Our first decks</span>
+            <span className="nm-mega-line">Printed tarot decks, shipped to your door.</span>
+          </Link>
+        )}
+        <div className="nm-mega-foot nm-mega-foot-inline">
+          <Link href="/shop#decks">All decks</Link>
+        </div>
+      </div>
       {Object.values(PRODUCTS).map((p) => (
         <Link key={p.key} href={`/reports/${p.key}`} className="nm-mega-product">
-          <span className="nm-mega-label">{p.people === 1 ? 'One person' : 'Two people'}</span>
+          <span className="nm-mega-label">Astrology reading · {p.people === 1 ? 'One person' : 'Two people'}</span>
           <span className="nm-mega-product-name">{p.name}</span>
           <span className="nm-mega-line">{p.tagline}</span>
           <span className="nm-mega-product-foot">
@@ -389,11 +360,16 @@ function ShopPanel() {
         </Link>
       ))}
       <div>
-        <p className="nm-mega-label">Reports</p>
+        <p className="nm-mega-label">Shop</p>
         <ul>
           <li>
-            <Link href="/reports" className="nm-mega-item">
-              <span className="nm-mega-name">All reports</span>
+            <Link href="/shop" className="nm-mega-item">
+              <span className="nm-mega-name">The whole shop</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/cart" className="nm-mega-item">
+              <span className="nm-mega-name">Your cart</span>
             </Link>
           </li>
           <li>
@@ -402,9 +378,70 @@ function ShopPanel() {
             </Link>
           </li>
         </ul>
-        <p className="nm-mega-note">Delivered as a page you keep, with Save as PDF.</p>
+        <p className="nm-mega-note">Readings arrive as a page you keep, with Save as PDF. Decks ship by post.</p>
       </div>
     </div>
+  );
+}
+
+function ServicesPanel() {
+  const chartTools = TOOLS.filter((t) => t.group === 'chart').slice(0, 6);
+  return (
+    <>
+      <div className="nm-mega-grid nm-mega-services">
+        <div className="nm-mega-now">
+          <p className="nm-mega-label">Talk to a reader</p>
+          {Object.values(KINDS).map((k) => (
+            <Link key={k.key} href={k.href} className="nm-mega-product">
+              <span className="nm-mega-label">{k.key === 'tarot' ? 'Tarot' : 'Astrology'}</span>
+              <span className="nm-mega-product-name">{k.plural}</span>
+              <span className="nm-mega-line">{k.line}</span>
+              <span className="nm-mega-product-foot">
+                <span className="nm-mega-preview">Browse readers</span>
+              </span>
+            </Link>
+          ))}
+        </div>
+        <div>
+          <p className="nm-mega-label">For readers</p>
+          <ul style={{ marginBottom: 18 }}>
+            <li>
+              <Link href="/services/join" className="nm-mega-item">
+                <Glyph name="jupiter" size={18} color="var(--astral)" weight={1.8} />
+                <span>
+                  <span className="nm-mega-name">Become a reader</span>
+                  <span className="nm-mega-line">Set your price and hours, and take paid bookings.</span>
+                </span>
+              </Link>
+            </li>
+            <li>
+              <Link href="/services#how" className="nm-mega-item">
+                <Glyph name="trine" size={18} color="var(--astral)" weight={1.8} />
+                <span>
+                  <span className="nm-mega-name">How booking works</span>
+                  <span className="nm-mega-line">Pick a reader, ask your question, pay, and meet.</span>
+                </span>
+              </Link>
+            </li>
+          </ul>
+          <p className="nm-mega-label">Free tools</p>
+          <ul>
+            {chartTools.map((t) => (
+              <li key={t.slug}>
+                <Link href={t.href} className="nm-mega-item nm-mega-tool" title={t.short}>
+                  <Glyph name={TOOL_GLYPH[t.slug] ?? 'sun'} size={18} color="var(--astral)" weight={1.8} />
+                  <span className="nm-mega-name">{t.name}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <div className="nm-mega-foot nm-mega-foot-inline">
+            <Link href="/tools">All {TOOLS.length} free tools</Link>
+          </div>
+        </div>
+        <RightNow />
+      </div>
+    </>
   );
 }
 
@@ -502,6 +539,9 @@ function AccountMenu({ account, onSignOut }: { account: ReturnType<typeof useAcc
               </Link>
               <Link href="/account#reports" role="menuitem" className="nm-account-item">
                 My reports
+              </Link>
+              <Link href="/services/join" role="menuitem" className="nm-account-item">
+                My reader profile
               </Link>
               <Link href="/account/settings" role="menuitem" className="nm-account-item">
                 Settings

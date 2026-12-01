@@ -12,8 +12,8 @@ export const clientIp = (req: NextRequest) => req.headers.get('x-forwarded-for')
  * Guards every request that changes something: the database must be set up, the request must come
  * from our own pages (Origin check against cross-site forms), and the body must be small JSON.
  */
-export async function readBody(req: NextRequest): Promise<{ ok: true; body: Record<string, unknown> } | { ok: false; res: NextResponse }> {
-  if (!dbConfigured()) return { ok: false, res: fail('Accounts are not set up on this server yet.', 503) };
+export async function readBody(req: NextRequest, o: { needsDb?: boolean } = {}): Promise<{ ok: true; body: Record<string, unknown> } | { ok: false; res: NextResponse }> {
+  if (o.needsDb !== false && !dbConfigured()) return { ok: false, res: fail('Accounts are not set up on this server yet.', 503) };
   const origin = req.headers.get('origin');
   const host = req.headers.get('x-forwarded-host') || req.headers.get('host');
   if (origin && host && new URL(origin).host !== host) return { ok: false, res: fail('Request blocked.', 403) };

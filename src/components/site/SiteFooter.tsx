@@ -13,14 +13,18 @@ export default function SiteFooter() {
         </p>
         <Logo kind="wordmark" fg="#fff" ground="#000" className="nm-signature-mark" title="Astronomads" />
         <div className="nm-foot-links">
+          <Link href="/shop">Shop</Link>
+          <Link href="/services/tarot">Tarot readers</Link>
+          <Link href="/services/astrology">Astrologers</Link>
+          <Link href="/services/join">Become a reader</Link>
+          <Link href="/learn">Blog</Link>
+          <Link href="/support">Support</Link>
           <Link href="/chart">My chart</Link>
           <Link href="/today">Today</Link>
           <Link href="/zodiac">Zodiac</Link>
           <Link href="/compatibility">Compatibility</Link>
-          <Link href="/tools">Tools</Link>
-          <Link href="/reports">Reports</Link>
+          <Link href="/tools">Free tools</Link>
           <Link href="/account">Account</Link>
-          <Link href="/brand">Brand</Link>
           <span>
             City data © <a href="https://www.geonames.org" target="_blank" rel="noreferrer">GeoNames</a> (CC BY 4.0)
           </span>

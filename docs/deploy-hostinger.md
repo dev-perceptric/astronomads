@@ -67,6 +67,16 @@ The report pages show "On sale very soon" until Stripe is set up. Cost: no month
 3. In hPanel → the app's **Environment variables**, add `STRIPE_SECRET_KEY` with that key. `SITE_URL` must be `https://astronomads.com` (the return links are built from it).
 4. Redeploy. Buy a report once to check: Stripe's page opens, you return to the report, and the link arrives by email (if the mailbox is set up).
 
+## Turn on the shop, reader bookings and support
+
+These use the same Stripe key, database and mailbox as above. Add in hPanel → **Environment variables**:
+
+- `ADMIN_EMAILS` = the account emails that may approve readers at `/services/admin` (comma separated).
+- `SUPPORT_EMAIL` = where support messages, new reader applications and packing notes go (defaults to `SMTP_USER`).
+- `SHIP_COUNTRIES` = two letter country codes decks ship to (defaults to `US,CA,GB,AU,NZ,IE`).
+
+Tarot decks go in `src/lib/shop/catalog.ts` (`DECKS`), with photos in `public/shop/`. The cart checks out only while at least one deck is in stock. Readers are paid outside the site for now: Stripe collects each booking into the Astronomads account.
+
 ## After that
 
 - Every push to the connected branch rebuilds and redeploys by itself.

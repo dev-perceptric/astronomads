@@ -38,8 +38,13 @@ export default function AccountView() {
 
 function SignIn({ google, onDone }: { google: boolean; onDone: () => void }) {
   const [mode, setMode] = useState<'in' | 'up' | 'forgot'>('in');
+  const [next, setNext] = useState('/account');
   useEffect(() => {
-    if (new URLSearchParams(window.location.search).get('mode') === 'up') setMode('up');
+    const q = new URLSearchParams(window.location.search);
+    if (q.get('mode') === 'up') setMode('up');
+    // Only our own pages: a path that starts with one slash.
+    const n = q.get('next');
+    if (n && /^\/(?!\/)[^\s\\]*$/.test(n) && n.length < 300) setNext(n);
   }, []);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -67,6 +72,10 @@ function SignIn({ google, onDone }: { google: boolean; onDone: () => void }) {
     const r = await api(mode === 'up' ? '/api/auth/signup' : '/api/auth/login', 'POST', { email, password });
     setBusy(false);
     if (!r.ok) return setError(r.error);
+    if (next !== '/account') {
+      window.location.href = next;
+      return;
+    }
     onDone();
   };
 
@@ -103,7 +112,7 @@ function SignIn({ google, onDone }: { google: boolean; onDone: () => void }) {
           )}
           {google && mode !== 'forgot' && (
             <>
-              <a className={s.google} href="/api/auth/google?next=/account">
+              <a className={s.google} href={`/api/auth/google?next=${encodeURIComponent(next)}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src="/brand/google-g.svg" alt="" width={18} height={18} />
                 Continue with Google

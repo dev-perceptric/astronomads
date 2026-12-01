@@ -21,7 +21,7 @@ An astrology site: free birth charts, a daily sky, compatibility and astrocartog
 - `data/celebs/top5500.csv` is the working list (Pantheon 2025, CC BY-SA 4.0).
 
 ## Rule: one look
-- The brand is Night and Marble (`docs/brand.md`). The homepage and the birth chart (`src/app/(site)/`, with `site.css`, `SiteHeader` (logo; Tools, Learn and Shop with wide panels built from the tools registry, sign facts and products; New chart; the account menu with My chart and Today; one tap-to-open menu on phones) and `SiteFooter` shared in its layout) already use it, and the chart wheel takes `variant="brand"` there; the pages under `src/app/(app)/` still use the neutral system below until they move over. Use `Logo` for the logo, never typed text.
+- The brand is Night and Marble (`docs/brand.md`). The homepage and the birth chart (`src/app/(site)/`, with `site.css`, `SiteHeader` (Shop and Services with wide panels on the left, the logo in the middle, Blog, Support, the account menu and the cart on the right; one tap-to-open menu on phones) and `SiteFooter` shared in its layout) already use it, and the chart wheel takes `variant="brand"` there; the pages under `src/app/(app)/` still use the neutral system below until they move over. Use `Logo` for the logo, never typed text.
 - Neutral oklch tokens in `globals.css`, light by default with a dark theme (`data-theme` plus the system setting, switched by `ThemeToggle`). Never a raw hex in components: chart colors come from `--p-*`, `--el-*` and `--asp-*`.
 - Geist for text and headings (bold, tight tracking), Geist Mono for eyebrows, tables and degrees, Noto Sans Symbols for glyphs. Eyebrows read `01 · label`.
 - Primary buttons are filled with the foreground color, 44px tall, `rounded 8px`. Cards are 16px rounded with a soft border and shadow. One warm accent, `--peak`, used sparingly.
@@ -36,6 +36,13 @@ An astrology site: free birth charts, a daily sky, compatibility and astrocartog
 - Every date is computed: season start and end from `sunSeason`, the birthday check from `sunSignForDay` (asks for time and city on a cusp day), the live sky from the engine. Famous people come from the Pantheon list, filed under a sign only when their Sun was there all day.
 - Long reading text is set in the serif. Each page has metadata, a canonical link, Article, Breadcrumb and FAQ structured data, and a share image made by `node scripts/og-zodiac.mjs <base url> <sign>`; new pages join `sitemap.xml` by themselves.
 - `src/lib/zodiac/zodiac.test.ts` checks facts, copy rules, the famous-people filing, and that every written sign has its folder.
+
+## Rule: shop, services and support
+- The header (`SiteHeader`) puts Shop and Services on the left with wide panels, the logo in the middle, and Blog (`/learn`, with `/blog` redirecting there), Support, the account menu and the cart on the right. Free tools live in the Services panel and the phone menu.
+- Shop (`/shop`): tarot decks from `DECKS` in `src/lib/shop/catalog.ts` and the paid reports. The cart lives in the browser (`src/lib/shop/cart.ts`); `/api/shop/checkout` runs every cart through `cleanCart`, so only catalog prices reach Stripe. Orders live in `shop_orders`; paid orders email the buyer and a packing note to `SUPPORT_EMAIL`.
+- Services (`/services`): tarot readers and astrologers (`src/lib/services/readers.ts`, server side in `src/lib/server/marketplace.ts`). Readers apply at `/services/join` with an account, wait as `pending`, and go live when an admin in `ADMIN_EMAILS` approves them at `/services/admin`. Profiles open at `/services/reader?r=<slug>` (no bracket routes). Bookings pay through Stripe Checkout; when paid, the client and the reader each get one email with the other as the reply address.
+- Support (`/support`): common questions and a form to `SUPPORT_EMAIL`. Never write a refund or shipping promise the business hasn't set.
+- `src/lib/services/market.test.ts` checks the cart, reader applications and bookings.
 
 ## Rule: compatibility, today and reports
 - `/compatibility` compares two charts with `synastry()` (`src/lib/astro/synastry.ts`): cross-chart aspects at 0.75 orbs and five theme scores (a guide, 8 to 97). Readings: `SYNASTRY` and `THEME_TEXT`. People come from `PersonPicker` (saved chart, account profiles, or new details) and travel in the address (`pairQuery`).
