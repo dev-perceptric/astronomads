@@ -7,7 +7,7 @@ import { money } from '@/lib/shop/catalog';
 import { FORMATS, KINDS, type Reader } from '@/lib/services/readers';
 import m from '../../_market/market.module.css';
 
-type Row = Reader & { id: number; email: string; status: 'pending' | 'approved' | 'paused' | 'rejected'; createdAt: string };
+type Row = Reader & { id: number; email: string; status: 'pending' | 'approved' | 'paused' | 'rejected'; createdAt: string; payoutsReady: boolean };
 const ACTIONS = [
   ['approved', 'Approve'],
   ['paused', 'Pause'],
@@ -43,7 +43,10 @@ export default function AdminView() {
         {rows?.map((r) => (
           <div key={r.id} className={m.adminRow}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-              <span className={`${m.status} ${r.status === 'approved' ? '' : m.statusPending}`}>{r.status}</span>
+              <span className={`${m.status} ${r.status === 'approved' && r.payoutsReady ? '' : m.statusPending}`}>
+                {r.status}
+                {r.payoutsReady ? ' · payouts ready' : ' · no payouts yet'}
+              </span>
               <p className={m.readerName}>
                 {r.name} <span className={m.readerKind}>· {KINDS[r.kind].title} · {r.email}</span>
               </p>
@@ -54,7 +57,7 @@ export default function AdminView() {
               <p className={m.fine}>
                 {money(r.price)} for {r.minutes} min · {r.formats.map((f) => FORMATS[f]).join(', ')} · {r.years} years · {r.specialties.join(', ')} · {r.languages.join(', ')}
               </p>
-              {r.status === 'approved' && (
+              {r.status === 'approved' && r.payoutsReady && (
                 <Link href={`/services/reader?r=${r.slug}`} className={m.fine}>
                   Public page
                 </Link>

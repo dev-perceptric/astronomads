@@ -24,9 +24,11 @@ type ReaderRow = {
   minutes: number;
   status: ReaderStatus;
   created_at: string;
+  stripe_account: string | null;
+  payouts_ready: number;
 };
 
-const COLS = 'id, user_id, slug, kind, name, headline, bio, specialties, languages, formats, years, price, minutes, status, created_at';
+const COLS = 'id, user_id, slug, kind, name, headline, bio, specialties, languages, formats, years, price, minutes, status, created_at, stripe_account, payouts_ready';
 
 const toReader = (r: ReaderRow): Reader => ({
   slug: r.slug,
@@ -51,25 +53,36 @@ export const isAdmin = (email: string | undefined | null) =>
     .filter(Boolean)
     .includes(email!.toLowerCase());
 
-/** Approved readers, newest last so early readers stay at the top. */
+/** Approved readers who can be paid, newest last so early readers stay at the top. */
 export async function listReaders(kind?: ReaderKind): Promise<Reader[]> {
   const rows = kind
-    ? await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE status = 'approved' AND kind = ? ORDER BY id LIMIT 500`, [kind])
-    : await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE status = 'approved' ORDER BY id LIMIT 500`);
+    ? await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE status = 'approved' AND payouts_ready = 1 AND kind = ? ORDER BY id LIMIT 500`, [kind])
+    : await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE status = 'approved' AND payouts_ready = 1 ORDER BY id LIMIT 500`);
   return rows.map(toReader);
 }
 
-export async function readerBySlug(slug: string): Promise<(Reader & { id: number; userId: number }) | null> {
+/** An approved reader who can be paid; anyone else reads as missing. */
+export async function readerBySlug(slug: string): Promise<(Reader & { id: number; userId: number; stripeAccount: string }) | null> {
   if (!/^[a-z0-9-]{3,64}$/.test(slug)) return null;
-  const rows = await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE slug = ? AND status = 'approved'`, [slug]);
-  return rows[0] ? { ...toReader(rows[0]), id: rows[0].id, userId: rows[0].user_id } : null;
+  const rows = await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE slug = ? AND status = 'approved' AND payouts_ready = 1 AND stripe_account IS NOT NULL`, [slug]);
+  return rows[0] ? { ...toReader(rows[0]), id: rows[0].id, userId: rows[0].user_id, stripeAccount: rows[0].stripe_account! } : null;
 }
 
 /** The signed-in person's own reader profile, in any status. */
-export async function myReader(userId: number): Promise<(Reader & { status: ReaderStatus }) | null> {
+export async function myReader(userId: number): Promise<(Reader & { status: ReaderStatus; payouts: 'none' | 'started' | 'ready' }) | null> {
   const rows = await query<ReaderRow[]>(`SELECT ${COLS} FROM readers WHERE user_id = ?`, [userId]);
-  return rows[0] ? { ...toReader(rows[0]), status: rows[0].status } : null;
+  const r = rows[0];
+  return r ? { ...toReader(r), status: r.status, payouts: r.payouts_ready ? 'ready' : r.stripe_account ? 'started' : 'none' } : null;
 }
+
+/** The reader's Stripe connected account, if they started payouts. */
+export async function payoutAccount(userId: number): Promise<{ account: string | null; name: string; ready: boolean } | null> {
+  const rows = await query<{ stripe_account: string | null; name: string; payouts_ready: number }[]>('SELECT stripe_account, name, payouts_ready FROM readers WHERE user_id = ?', [userId]);
+  return rows[0] ? { account: rows[0].stripe_account, name: rows[0].name, ready: Boolean(rows[0].payouts_ready) } : null;
+}
+
+export const savePayoutAccount = (userId: number, account: string) => query('UPDATE readers SET stripe_account = ? WHERE user_id = ? AND stripe_account IS NULL', [account, userId]);
+export const setPayoutsReady = (userId: number, ready: boolean) => query('UPDATE readers SET payouts_ready = ? WHERE user_id = ?', [ready ? 1 : 0, userId]);
 
 /**
  * Saves an application, or updates the person's profile. A new application waits for approval;
@@ -93,27 +106,29 @@ export async function saveReader(userId: number, email: string, r: ReaderInput):
   return { created: true, slug };
 }
 
-export type AdminReader = Reader & { id: number; email: string; status: ReaderStatus; createdAt: string };
+export type AdminReader = Reader & { id: number; email: string; status: ReaderStatus; createdAt: string; payoutsReady: boolean };
 
 export async function allReaders(): Promise<AdminReader[]> {
   const rows = await query<(ReaderRow & { email: string })[]>(
-    `SELECT r.id, r.user_id, r.slug, r.kind, r.name, r.headline, r.bio, r.specialties, r.languages, r.formats, r.years, r.price, r.minutes, r.status, r.created_at, u.email
+    `SELECT r.id, r.user_id, r.slug, r.kind, r.name, r.headline, r.bio, r.specialties, r.languages, r.formats, r.years, r.price, r.minutes, r.status, r.created_at, r.stripe_account, r.payouts_ready, u.email
      FROM readers r JOIN users u ON u.id = r.user_id ORDER BY FIELD(r.status, 'pending', 'approved', 'paused', 'rejected'), r.id DESC LIMIT 1000`,
   );
-  return rows.map((r) => ({ ...toReader(r), id: r.id, email: r.email, status: r.status, createdAt: r.created_at }));
+  return rows.map((r) => ({ ...toReader(r), id: r.id, email: r.email, status: r.status, createdAt: r.created_at, payoutsReady: Boolean(r.payouts_ready) }));
 }
 
 /** Sets a reader's status and tells them by email when they are approved. */
 export async function setReaderStatus(id: number, status: ReaderStatus): Promise<boolean> {
-  const rows = await query<(ReaderRow & { email: string })[]>(`SELECT r.status, r.slug, r.name, u.email FROM readers r JOIN users u ON u.id = r.user_id WHERE r.id = ?`, [id]);
+  const rows = await query<(ReaderRow & { email: string })[]>(`SELECT r.status, r.slug, r.name, r.payouts_ready, u.email FROM readers r JOIN users u ON u.id = r.user_id WHERE r.id = ?`, [id]);
   const row = rows[0];
   if (!row) return false;
   await query('UPDATE readers SET status = ? WHERE id = ?', [status, id]);
   if (status === 'approved' && row.status !== 'approved') {
     await trySend({
       to: row.email,
-      subject: 'You are live on Astronomads',
-      text: `Welcome, ${row.name}. Your reader profile is live:\n${siteUrl()}/services/reader?r=${row.slug}\n\nWhen a client books and pays, we email you their question and the times that suit them. Reply to them from your own email to set the time.`,
+      subject: row.payouts_ready ? 'You are live on Astronomads' : 'You are approved on Astronomads',
+      text: row.payouts_ready
+        ? `Welcome, ${row.name}. Your reader profile is live:\n${siteUrl()}/services/reader?r=${row.slug}\n\nWhen a client books and pays, we email you their question and the times that suit them. Reply to them from your own email to set the time. Your share of each booking goes to your Stripe account.`
+        : `Welcome, ${row.name}. You are approved to read on Astronomads.\n\nOne step left: set up payouts so we can pay you for each booking. It takes a few minutes with Stripe:\n${siteUrl()}/services/join\n\nYour profile goes live as soon as payouts are ready.`,
     });
   }
   return true;
@@ -153,9 +168,9 @@ type BookingRow = {
   r_email: string;
 };
 
-export async function createBooking(reader: { id: number; price: number }, b: BookingInput, userId: number | null): Promise<string> {
+export async function createBooking(reader: { id: number; price: number }, b: BookingInput, userId: number | null, fee: number): Promise<string> {
   const token = newToken();
-  await query('INSERT INTO bookings (token, reader_id, user_id, name, email, format, question, times, birth, amount, currency) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [
+  await query('INSERT INTO bookings (token, reader_id, user_id, name, email, format, question, times, birth, amount, currency, fee) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [
     token,
     reader.id,
     userId,
@@ -167,6 +182,7 @@ export async function createBooking(reader: { id: number; price: number }, b: Bo
     b.birth,
     reader.price,
     'usd',
+    fee,
   ]);
   return token;
 }

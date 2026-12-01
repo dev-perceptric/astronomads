@@ -3,7 +3,7 @@ import { allow } from '@/lib/server/auth';
 import { dbConfigured } from '@/lib/server/db';
 import { currentUser, fail, json, readBody, serverError } from '@/lib/server/http';
 import { bookingsForReader, isAdmin, myReader, saveReader } from '@/lib/server/marketplace';
-import { parseReader } from '@/lib/services/readers';
+import { feePercent, parseReader } from '@/lib/services/readers';
 
 /** The signed-in person's reader profile (or null) and their paid bookings. */
 export async function GET(req: NextRequest) {
@@ -12,7 +12,7 @@ export async function GET(req: NextRequest) {
     const user = await currentUser(req);
     if (!user) return fail('Sign in first.', 401);
     const reader = await myReader(user.id);
-    return json({ reader, bookings: reader ? await bookingsForReader(user.id) : [], admin: isAdmin(user.email) });
+    return json({ reader, bookings: reader ? await bookingsForReader(user.id) : [], admin: isAdmin(user.email), feePercent: feePercent(process.env.PLATFORM_FEE_PERCENT) });
   } catch (e) {
     return serverError(e);
   }

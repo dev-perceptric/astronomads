@@ -22,7 +22,8 @@
 | Shop (`/shop`): tarot decks with a cart and Stripe checkout with shipping address, plus the two astrology readings | Built (needs the deck list, photos, prices and fulfilment) |
 | Services (`/services`): tarot reader and astrologer directory, reader sign up and profile, admin approval, paid bookings with emails to both sides | Built (needs Stripe, the database and `ADMIN_EMAILS`) |
 | Support (`/support`): common questions and a contact form to the support inbox | Built (needs the mailbox) |
-| Reader payouts through Stripe Connect, reviews and ratings, live chat by the minute | Next |
+| Reader payouts through Stripe Connect (Accounts v2, Express Dashboard, destination charges, `PLATFORM_FEE_PERCENT`) | Built (needs Connect turned on in Stripe) |
+| Reviews and ratings, live chat by the minute | Next |
 | Astrocartography map | Next |
 | Sign and Learn pages for SEO | Next |
 | Celebrity charts | After the birth time data is settled |
@@ -73,5 +74,18 @@ No new server or paid service. Readers, bookings and shop orders use the same My
 | Deck stock, printing and postage | paid per order from the sale price, not a monthly fee | same |
 | Claude tokens | $0 | $0 |
 | **Change to the monthly total** | **$0** (still ~$4 to $17) | **$0 to ~$20** (~$10 to $50) |
+
+### Added by reader payouts (Stripe Connect)
+
+No new server. Stripe charges the platform for Connect when we set the readers' fees (check stripe.com/connect/pricing): about $2 a month for each reader who gets paid that month, plus about 0.25% + $0.25 for each payout to their bank (check). Card fees on bookings stay as before and come out of our fee.
+
+| Item | Beta (50k visits a month, say 20 active readers) | Growth (2M visits a month, say 300 active readers) |
+|---|---|---|
+| Connect active accounts, ~$2 each (check) | ~$40 | ~$600 |
+| Payouts, ~0.25% + $0.25 each, about 4 a month per reader (check) | ~$20 plus 0.25% of reader earnings | ~$300 plus 0.25% of reader earnings |
+| Claude tokens | $0 | $0 |
+| **Change to the monthly total** | **~$60** (~$64 to $77 in all) | **~$900** (~$910 to $950 in all) |
+
+These costs grow only with readers who earn that month, so the platform fee covers them as long as each reader takes a few bookings.
 
 Optional: Astro-Databank SADBY5, about $16 a month spread over 5 years. Domain renewal about $10 to $15 a year.

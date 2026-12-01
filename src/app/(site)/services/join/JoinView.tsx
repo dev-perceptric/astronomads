@@ -5,8 +5,15 @@ import { useEffect, useState } from 'react';
 import { api, useAccount } from '@/lib/account';
 import { FORMATS, KINDS, MAX_PRICE, MIN_PRICE, type Reader, type ReaderKind, type SessionFormat } from '@/lib/services/readers';
 import m from '../../_market/market.module.css';
+import Payouts from './Payouts';
 
-type Mine = { reader: (Reader & { status: 'pending' | 'approved' | 'paused' | 'rejected' }) | null; bookings: { name: string; email: string; format: SessionFormat; question: string; times: string; birth: string; createdAt: string }[]; admin: boolean };
+type PayoutState = 'none' | 'started' | 'ready';
+type Mine = {
+  reader: (Reader & { status: 'pending' | 'approved' | 'paused' | 'rejected'; payouts: PayoutState }) | null;
+  bookings: { name: string; email: string; format: SessionFormat; question: string; times: string; birth: string; createdAt: string }[];
+  admin: boolean;
+  feePercent: number;
+};
 
 const STATUS: Record<string, string> = {
   pending: 'Waiting for review',
@@ -25,12 +32,14 @@ export default function JoinView() {
   const [error, setError] = useState('');
   const [saved, setSaved] = useState('');
   const [busy, setBusy] = useState(false);
+  const [payouts, setPayouts] = useState<PayoutState>('none');
 
   const load = () =>
     api<Mine>('/api/readers/me').then((r) => {
       if (!r.ok) return;
       setMine(r.data);
       const x = r.data.reader;
+      if (x) setPayouts(x.payouts);
       if (x)
         setForm({
           kind: x.kind,
@@ -105,6 +114,7 @@ export default function JoinView() {
     );
 
   const r = mine?.reader;
+  const live = r?.status === 'approved' && payouts === 'ready';
   return (
     <>
       {intro}
@@ -197,12 +207,13 @@ export default function JoinView() {
             {r ? (
               <>
                 <p className="nm-label">Status</p>
-                <span className={`${m.status} ${r.status === 'approved' ? '' : m.statusPending}`}>{STATUS[r.status]}</span>
-                {r.status === 'approved' && (
+                <span className={`${m.status} ${live ? '' : m.statusPending}`}>{r.status === 'approved' && !live ? 'Approved: set up payouts to go live' : STATUS[r.status]}</span>
+                {live && (
                   <Link href={`/services/reader?r=${r.slug}`} className="nm-btn nm-btn-outline">
                     See your public page
                   </Link>
                 )}
+                <Payouts initial={r.payouts} feePercent={mine?.feePercent ?? 20} onChange={setPayouts} />
                 <p className="nm-label" style={{ marginTop: 10 }}>
                   Paid bookings
                 </p>
@@ -234,7 +245,7 @@ export default function JoinView() {
                   <li>Clients pay when they book. You get their question and times by email.</li>
                   <li>You reply to set the time and meet them your way.</li>
                 </ul>
-                <p className={m.fine}>We email you payout details when we approve your profile.</p>
+                <p className={m.fine}>After you apply, you set up payouts with Stripe so we can pay you for each booking.</p>
                 {mine?.admin && (
                   <Link href="/services/admin" className={m.fine}>
                     Review applications
