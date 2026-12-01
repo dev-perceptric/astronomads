@@ -89,7 +89,7 @@ export const PLUTO_IN_CANCER: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Cancer mean?',
-      a: "It means Pluto was in Cancer at birth. This generation carries deep power tied to home and family, along with a long emotional memory. They know how to protect and provide through hard times. In one chart, the house Pluto sits in and its contacts to the Moon and other personal planets show where these themes run strongest.",
+      a: "When Pluto sits in Cancer in a birth chart, the person belongs to a generation whose power grew from home and family, along with a long emotional memory. They know how to protect and provide through hard times. Its house, and its contacts to the Moon and other personal planets, show where these themes ran strongest for one person.",
     },
     {
       q: 'What years was Pluto in Cancer?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Cancer work with the Sun sign or rising sign?',
-      a: "Pluto sets the tone for a generation, while your Sun and rising sign describe you. If Pluto in Cancer sits close to your Sun, family and protection become central to your identity. Near the Ascendant, it gives a guarded first impression with deep warmth underneath. Water signs blend with it naturally. Fire and air signs may feel its pull toward home more than they expect.",
+      a: "Think of the Sun and rising sign as the house, and Pluto in Cancer as the ground it stands on. If Pluto touches your Sun, family and protection move to the center of your identity. Near the Ascendant, it gives a guarded first impression with deep warmth underneath. Water signs feel at home with it. Fire and air signs may feel its pull toward home more than they expect.",
     },
     {
       q: 'What does Pluto in Cancer mean in love?',

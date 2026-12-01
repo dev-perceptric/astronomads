@@ -12,8 +12,8 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
   },
   description: [
     'Ask an astrologer for the most personal point in your chart and many will name the Ascendant. It is the zodiac sign that was rising in the east at your birth, and it changes about every two hours. It marks the start of the first house, which describes your body, your look and your natural pace. It also shows the attitude you bring to every fresh start, from a new hobby to a new country.',
-    'Sagittarius is a mutable fire sign ruled by Jupiter, the largest planet. Its symbol is the archer, half human and half horse, aiming an arrow at a far target. The sign is about travel, faith, learning, freedom and the big picture. With Sagittarius rising, Jupiter is your chart ruler. Its sign and house show where you find luck, growth and meaning. A Jupiter in Cancer pours your generosity into family. A Jupiter in Aquarius spreads it through friends and causes.',
-    'On the Ascendant, Sagittarius gives an open, sunny presence that always seems to lean forward. You meet people as possible friends and new places as possible homes. Across the chart, the Descendant falls in Gemini, the sign of talk, wit and the details of daily life. That is the partner you seek: someone clever and curious who keeps the conversation going and remembers the facts you forgot to check.',
+    'Sagittarius is a mutable fire sign ruled by Jupiter, the largest planet. Its symbol is the archer, half human and half horse, aiming an arrow at a far target. The sign is about travel, faith, learning, freedom and the big picture. Jupiter steers your chart as its ruler, and its placement by sign and house shows where you find luck, growth and meaning. In Cancer, Jupiter pours your generosity into family. In Aquarius, it spreads that generosity through friends and causes.',
+    'With Sagittarius on the horizon at birth, you get an open, sunny presence that always seems to lean forward. You meet people as possible friends and new places as possible homes. Directly opposite, the Descendant falls in Gemini, the sign of talk, wit and the details of daily life. That is the partner you seek: someone clever and curious who keeps the conversation going and remembers the facts you forgot to check.',
   ],
   quote: 'Sagittarius rising sees a horizon and starts walking toward it.',
   best: {
@@ -29,12 +29,12 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
     },
     love: [
       'Romance, for Sagittarius rising, starts as an adventure. You flirt with jokes, big stories and invitations like a sunrise hike or a weekend in a town neither of you knows. You want a partner who says yes to life. Freedom matters to you, and the person who lets you roam is the one you keep coming home to.',
-      'Your Gemini Descendant draws you toward clever, chatty, curious people. You may fall for someone witty and young at heart, a person who can talk about anything and keeps you guessing. They fill in the details while you see the big picture. Together you can laugh for hours and plan a dozen trips on the back of a napkin.',
-      'In a long relationship, you keep things fresh. You plan the road trips and bring home odd souvenirs, like a carved spoon from a mountain village. You give your partner room to grow and expect the same in return. A bond with a Sagittarius rising feels like an open window, full of fresh air and possibility.',
+      'Clever, chatty, curious people are your weakness, a gift of the Gemini Descendant. Someone witty and young at heart, who can talk about anything and keeps you guessing, can win you in one evening. They fill in the details while you see the big picture. Together you can laugh for hours and plan a dozen trips on the back of a napkin.',
+      'Years into a relationship, you still keep things fresh. You plan the road trips and bring home odd souvenirs, like a carved spoon from a mountain village. You give your partner room to grow and expect the same in return. A bond with a Sagittarius rising feels like an open window, full of fresh air and possibility.',
     ],
     career: [
       'Put a Sagittarius rising in front of a hiring panel and the room warms up. You come across as confident, upbeat and full of ideas. You thrive in work that has room to roam: teaching, travel, tourism, publishing, law, philosophy, coaching, sports, outdoor work, religion, import and export, and anything that crosses borders.',
-      'You do your best work with freedom and a big goal. Being watched over every hour dulls your spark, while trust and a mission set you on fire. Your chart ruler, Jupiter, shows where growth comes easiest. A Jupiter in the 10th house can bring public success and respect. A Jupiter in the 6th house finds luck in daily service and health work.',
+      'Freedom and a big goal bring out your best work. Being watched over every hour dulls your spark, while trust and a mission set you on fire. Your chart ruler, Jupiter, shows where growth comes easiest. A Jupiter in the 10th house can bring public success and respect. A Jupiter in the 6th house finds luck in daily service and health work.',
     ],
     money: [
       'Sagittarius rising treats money as a ticket to experience. You would rather spend on a trip, a class or a great meal with friends than on things that sit on a shelf. You are generous, often too generous, and you pick up the bill without blinking. Luck seems to follow you, with money turning up just when you need it.',
@@ -62,7 +62,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
     },
     love: [
       'Commitment can scare a Sagittarius rising. You may keep one foot out the door, flirt with others or vanish on a solo trip when things get serious. Your honesty can turn careless, and a partner may feel hurt by a joke or a truth told too bluntly at the wrong moment.',
-      'The Gemini Descendant can draw you to partners who are flighty or full of mixed messages, which feeds your own restlessness. The fix is to choose freedom inside the bond. Plan adventures together, keep some solo time and say kind words as freely as blunt ones. Love can be the home base for every trip.',
+      'The Gemini Descendant can draw you to partners who are flighty or full of mixed messages, which feeds your own restlessness. Choosing freedom inside the bond solves a lot. Plan adventures together, keep some solo time and say kind words as freely as blunt ones. Love can be the home base for every trip.',
     ],
     career: [
       'Strain at work often shows as overpromising. You say yes to a big project, then miss the details that make it work. Boredom with routine can lead to job hopping, and you may clash with rules or bosses who seem narrow minded. A great start with no follow up can hurt your name.',
@@ -83,14 +83,14 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
   },
   growth: [
     'Real freedom, for a Sagittarius rising, comes from depth as much as distance. Stay with one place, one person or one craft long enough to know it well. You may find that the meaning you have been chasing across the map was waiting close to home the whole time.',
-    'Jupiter, your chart ruler, shows where your luck lives. Look at its sign and house. A Jupiter in the 2nd house brings growth through money and skill. A Jupiter in the 12th house finds grace in solitude and service. Following your Jupiter keeps your optimism aimed at the right targets.',
+    'Jupiter, your chart ruler, shows where your luck lives. Check where it sits by sign and house. A Jupiter in the 2nd house brings growth through money and skill. A Jupiter in the 12th house finds grace in solitude and service. Following your Jupiter keeps your optimism aimed at the right targets.',
     'Your Gemini Descendant has a gift for you: the details. Listen closely, ask questions and check the facts before you speak. Partners and friends who love small things help you land your big ideas. Curiosity about the person in front of you can be as thrilling as a trip abroad.',
     'Protect your hips, thighs and liver. Stretch, walk, ride or dance often, and go easy on rich food and late nights. A body that moves well carries you further, and you have many miles of adventure still ahead of you.',
   ],
   faq: [
     {
       q: 'What does Sagittarius rising look like?',
-      a: 'Sagittarius rising often looks tall or long legged, with an athletic frame, an open face and a wide, easy smile. Many have expressive hands and a hearty laugh. Style is casual and ready for travel, with boots, soft layers, scarves and souvenirs. The overall look is friendly, outdoorsy and full of energy.',
+      a: 'Sagittarius rising often looks tall or long legged, with an athletic frame, an open face and a wide, easy smile. Many have expressive hands and a hearty laugh. Style is casual and ready for travel, with boots, soft layers, scarves and souvenirs. You look like you just got back from somewhere sunny.',
     },
     {
       q: 'Are Sagittarius risings tall?',
@@ -98,7 +98,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
     },
     {
       q: 'How does Sagittarius rising work with my Sun sign?',
-      a: 'Sagittarius rising adds cheer and openness to any Sun. A Virgo Sun with Sagittarius rising looks easygoing at first, then shows a careful, detailed mind. A Scorpio Sun hides its depth behind a big laugh. A fire Sun doubles the enthusiasm. People meet your friendly, frank Sagittarius face first and find your Sun underneath.',
+      a: 'Sagittarius rising throws open the windows of any Sun. Behind that breezy front, a Virgo Sun still checks every detail, and a Scorpio Sun keeps its depths hidden under a big laugh. Aries and Leo Suns double the fire. People meet the frank, friendly traveler first. The longer they stay, the more of your Sun comes into view.',
     },
     {
       q: 'Who is Sagittarius rising attracted to?',
@@ -110,7 +110,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
     },
     {
       q: 'What is the chart ruler of Sagittarius rising?',
-      a: 'Jupiter rules Sagittarius, so Jupiter is your chart ruler. Its sign shows how you grow and where you find faith, and its house shows where luck tends to find you. A Jupiter in the 9th house doubles the love of travel and study. A Jupiter in the 4th house brings blessings through home and family.',
+      a: 'Jupiter takes the role, since it rules Sagittarius. Its sign colors how you grow and what you believe, and its house marks where luck tends to find you. A Jupiter in the 9th house doubles the love of travel and study. A Jupiter in the 4th house brings blessings through home and family.',
     },
   ],
 };

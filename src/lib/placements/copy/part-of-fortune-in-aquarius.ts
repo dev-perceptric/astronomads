@@ -89,7 +89,7 @@ export const PART_OF_FORTUNE_IN_AQUARIUS: PlacementCopy = {
   faq: [
     {
       q: 'What does Part of Fortune in Aquarius mean?',
-      a: "Friendship, community and original ideas are where your luck lives. You feel best when you belong to a group that shares your values and you have the freedom to be yourself. Good fortune often comes through friends, networks and ideas ahead of their time.",
+      a: "Friendship, community and original ideas are where your luck lives. You feel best when you belong to a group that shares your values and you have the freedom to be yourself. Good fortune often comes through friends, networks and ideas ahead of their time. Your days feel brightest when you are working with others on something that could make the world a little better.",
     },
     {
       q: 'Is Part of Fortune in Aquarius good for friendships?',

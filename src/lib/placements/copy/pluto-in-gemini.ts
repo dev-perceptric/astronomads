@@ -89,7 +89,7 @@ export const PLUTO_IN_GEMINI: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Gemini mean?',
-      a: "It means Pluto was in Gemini at birth. This generation put deep power into words and ideas. People with it tend to have sharp, curious minds and a talent for changing others through talk. The house Pluto sits in, and its contacts with Mercury and the other personal planets, show where this mental power works hardest in one life.",
+      a: "This placement belongs to people born while Pluto crossed Gemini, and it puts deep power into words and ideas. They tend to have sharp, curious minds and a talent for changing others through talk. Look at Pluto's house, and at any contact it makes with Mercury, to see where that mental power worked hardest in one person's life.",
     },
     {
       q: 'What years was Pluto in Gemini?',
@@ -101,11 +101,11 @@ export const PLUTO_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Gemini work with the Sun sign or rising sign?',
-      a: "Pluto marks a generation, while the Sun and rising sign belong to one person. When Pluto in Gemini sits close to someone's Sun, their identity takes on a sharp, searching mind. Near the Ascendant, it shows up as an intense, watchful way of talking and listening. Air signs work with it easily. Earth and water signs may feel it pulls them into their heads.",
+      a: "For someone with a Gemini Pluto, the Sun sign shows the self, and Pluto adds a sharp, searching layer when the two touch. A Pluto close to the rising degree shows up as an intense, watchful way of talking and listening, the kind of person who remembers every word. Air Suns and risings work with it easily. Earth and water signs may feel it pulls them into their heads.",
     },
     {
       q: 'Is Pluto in Gemini good?',
-      a: "Pluto has no classic dignity in Gemini, so it acts as a guest in the sign. That gives a quick, clever mind with real power behind it. At its best, this brings honest talk and fast learning. Under strain, it brings gossip and nervous worry. The rest of the chart, and the choices a person makes, decide which side shows more.",
+      a: "Good and hard at once, like most placements. Pluto is a guest in Gemini, with no classic dignity, so it borrows the sign's quick, clever style. At its best, this brings honest talk and fast learning. Under strain, it brings gossip and nervous worry. The rest of the chart, and the choices a person makes, decide which side shows more.",
     },
   ],
 };

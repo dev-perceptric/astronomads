@@ -89,7 +89,7 @@ export const PLUTO_IN_TAURUS: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Taurus mean?',
-      a: "It means Pluto was in Taurus at birth. This placement gives slow, deep power tied to the body and to money. People with it value what lasts, and they change at their own pace. The house Pluto sits in, and its links to personal planets like the Sun and Venus, show where this staying power shapes one person's life.",
+      a: "Pluto in Taurus marks people born with Pluto in the sign of the bull. Their power is slow and deep, tied to the body and to money. They value what lasts and change at their own pace, the way a riverbank shifts over decades. Pluto's house, and its links to Venus and the other personal planets, show where that staying power shapes one life.",
     },
     {
       q: 'When is Pluto in Taurus?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_TAURUS: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Taurus work with my Sun or rising sign?',
-      a: "Your Sun and rising sign are yours alone, while Pluto's sign is shared by everyone born in those years. If Pluto in Taurus touches your Sun, its staying power becomes part of who you are. Near the Ascendant, it gives a calm, solid presence that people feel right away. Earth signs blend with it easily. Fire and air signs may find it slows them down.",
+      a: "Pluto in Taurus is shared by everyone born in its years, so the personal story depends on contacts. Touching your Sun, it adds staying power to who you are and makes you hard to push around. Sitting near the Ascendant, it gives a calm, solid presence people trust. An earth Sun or rising blends with it like soil with rain. Fire and air signs may feel it slows them down.",
     },
     {
       q: 'What does Pluto in Taurus mean for money?',

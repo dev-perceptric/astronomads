@@ -89,7 +89,7 @@ export const PLUTO_IN_AQUARIUS: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Aquarius mean?',
-      a: "It means Pluto was in Aquarius at birth. This generation carries deep power tied to groups and new ideas. People with it tend to think about the future and about what is fair for everyone. The house Pluto sits in, and its contacts with the personal planets, show where this group power plays out in one person's life.",
+      a: "Children born with Pluto in Aquarius belong to a generation whose power lives in groups and new ideas. They will likely think hard about the future and about what is fair for everyone. As each child grows, Pluto's house and its contacts with the personal planets will show where this group power plays out in their own life.",
     },
     {
       q: 'When is Pluto in Aquarius?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Aquarius work with the Sun sign or rising sign?',
-      a: "Pluto sets a generation's tone, while the Sun and rising sign belong to one person. If Pluto in Aquarius sits close to the Sun, the person's identity may center on ideas and change. Near the Ascendant, it gives an original, slightly cool first impression. Air signs blend with it easily. Earth and water signs may find it pulls them toward the future.",
+      a: "The Sun and rising sign will shape each child's personality, while Pluto in Aquarius sets the tone for the whole group they grow up in. Where Pluto touches the Sun, identity may center on ideas and change. Near the Ascendant, it gives an original, slightly cool first impression. Air signs blend with it easily, and earth and water signs may feel it pulling them toward the future.",
     },
     {
       q: 'What does Pluto in Aquarius mean for kids born now?',

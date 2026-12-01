@@ -5,7 +5,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
   house: 5,
   essence: 'Play with the throttle open: a Mars that flirts hard, competes for fun and creates with real heat.',
   intro:
-    'Mars in the 5th house turns play into a contest and romance into a chase. People with this placement want life to feel exciting. They are the first on the dance floor and the friend who suggests skydiving for a birthday. Creative drive runs strong here, and so does sexual heat. Kids tend to adore them, since they still know how to play hard. The risk is chasing thrills past the point of fun. Pointed well, this Mars makes joy a daily practice instead of a weekend luxury.',
+    'Mars in the 5th house turns play into a contest and romance into a chase. People with this placement want life to feel exciting. They are the first on the dance floor and the friend who suggests skydiving for a birthday. Creative drive runs strong here, and so does sexual heat. Kids tend to adore them, since they still know how to play hard. The risk is chasing thrills past the point of fun. In balance, this Mars makes joy a daily practice instead of a weekend luxury.',
   keywords: {
     best: ['playful courage', 'creative fire', 'bold romance', 'healthy competition', 'zest for life', 'active parenting', 'sexual confidence', 'smart risks'],
     strained: ['drama in dating', 'reckless bets', 'sore loser', 'thrill seeking', 'showing off', 'short lived crushes', 'ego battles', 'clashes with kids'],
@@ -41,7 +41,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
       'When it takes risks wisely, the payoff can be big. It does best when it treats investing like a sport with rules: a set budget for the bet, a plan for the loss, and the discipline to leave the table while it is still ahead. Rules turn its love of risk into a real edge.',
     ],
     feelings: [
-      'Inside, this Mars feels most alive when it is having fun. Joy is fuel for it, and a week without play can leave it flat and grumpy. A good laugh, a winning shot or a finished painting refills the tank fast, often faster than a full night of sleep.',
+      'Nothing makes this Mars feel more alive than fun. Joy is its fuel, and a week without play can leave it flat and grumpy. A good laugh, a winning shot or a finished painting refills the tank fast, often faster than a full night of sleep.',
       'There is also a strong need to be seen. This placement wants its efforts noticed and its talents cheered. A little applause, from a crowd or from one person who matters, gives it the courage to try even bigger things next time. Being ignored stings more than losing.',
     ],
     actions: [
@@ -60,7 +60,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
       money: 'Gambling, reckless bets and spending big to impress.',
     },
     love: [
-      'In love, a stressed 5th house Mars can love the chase and lose interest the moment it wins. It may jump from crush to crush, or stir up drama to keep a relationship exciting. Jealousy can flare when a partner gets attention from others, even harmless attention at a party.',
+      'A stressed 5th house Mars can love the chase and lose interest the moment it wins. It may jump from crush to crush, or stir up drama to keep a relationship exciting. Jealousy can flare when a partner gets attention from others, even harmless attention at a party.',
       'The way back is to find excitement inside the relationship instead of outside it. Plan new adventures together, try something neither of you has done, and talk honestly about what keeps desire alive. Steady love can be thrilling when both people keep playing and keep surprising each other.',
     ],
     career: [
@@ -68,11 +68,11 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
       'Focusing on the skill itself helps. Practice, honest feedback and small wins build real talent, and real talent earns applause that lasts. Sharing credit also turns this Mars into a leader others want to follow, which brings more spotlight in the end than grabbing it ever did.',
     ],
     money: [
-      'With money, the risk is gambling, whether at a casino table, on a sports app or in the stock market. A 5th house Mars may chase a big win, double down after a loss and hide the damage from the people it loves. It may also spend big on dates, parties or gifts to impress someone new.',
+      'Gambling is the big money risk, whether at a casino table, on a sports app or in the stock market. A 5th house Mars may chase a big win, double down after a loss and hide the damage from the people it loves. It may also spend big on dates, parties or gifts to impress someone new.',
       'Set a fun budget and stick to it. Treat any bet as entertainment money that is already gone. If gambling starts to feel like a need, reaching out for support early protects both the bank account and the relationships that matter far more than any jackpot.',
     ],
     feelings: [
-      'When it is hurting, this Mars can feel bored, unseen and restless. Life without excitement looks gray, so it may stir things up just to feel something. A loss in a game or in love can sting far more than it should, and the hurt can turn into a sulk that lasts all weekend.',
+      'Hurt often shows up as boredom here. This Mars can feel unseen and restless. Life without excitement looks gray, so it may stir things up just to feel something. A loss in a game or in love can sting far more than it should, and the hurt can turn into a sulk that lasts all weekend.',
       'Small daily joys help balance the hunger for big thrills. A walk with loud music, a new recipe or a pickup game with friends counts. Steady, simple fun keeps the craving for drama under control and reminds this Mars that delight lives in ordinary days too.',
     ],
     actions: [
@@ -89,7 +89,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 5th house mean?',
-      a: 'It means your drive and desire flow into romance, play, creativity and fun. You chase what you love with energy and enjoy a good contest. Dating feels like an adventure, and creative projects get your full heat. The challenge is chasing thrills too far. Pointed well, this Mars brings courage and joy to everything it touches.',
+      a: 'Your drive and desire flow into romance, play, creativity and fun. You chase what you love with energy and enjoy a good contest. Dating feels like an adventure, and creative projects get your full heat. The challenge is chasing thrills too far. When it plays fair, this Mars brings courage and joy to everything it touches.',
     },
     {
       q: 'Is Mars in the 5th house good for love?',

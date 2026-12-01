@@ -89,11 +89,11 @@ export const PLUTO_IN_CAPRICORN: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Capricorn mean?',
-      a: "It means Pluto was in Capricorn at birth. This generation carries deep power tied to structure and building what lasts. People with it tend to be patient and driven, with an early sense of duty. The house Pluto sits in, and its contacts with Saturn and the personal planets, show where this building power works hardest in one life.",
+      a: "Pluto in Capricorn ties a generation's power to structure and to building things that last. People with it tend to be patient and driven, with an early sense of duty that can surprise the adults around them. The house holding Pluto, and its contacts with Saturn and the personal planets, show where this building power works hardest.",
     },
     {
       q: 'What years was Pluto in Capricorn?',
-      a: "Pluto entered Capricorn in January 2008 and left for good in November 2024. It moved back and forth with Sagittarius until November 2008, and with Aquarius from March 2023, so people born near either edge should check their chart. Most people born from 2009 to 2022 have Pluto in Capricorn.",
+      a: "Capricorn held Pluto from January 2008 until November 2024. The planet wavered at both ends, stepping back into Sagittarius until November 2008 and dipping into Aquarius from March 2023, so a birth chart is the only sure answer for those edge years. Nearly everyone born from 2009 to 2022 has Pluto in Capricorn.",
     },
     {
       q: 'What generation has Pluto in Capricorn?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Capricorn work with the Sun sign or rising sign?',
-      a: "Pluto describes a generation, and your Sun and rising sign describe you. If Pluto in Capricorn sits close to your Sun, ambition and responsibility become part of your identity. Near the Ascendant, it gives a serious, capable first impression. Earth signs blend with it easily. Fire and air signs may find it adds weight and focus to a quicker style.",
+      a: "Most young people with Pluto in Capricorn will feel it through one strong contact. If it sits on the Sun, ambition and responsibility become part of their identity early. If it sits near the Ascendant, they come across as serious and capable, even as kids. Earth signs blend with it easily. Fire and air signs may find it adds weight and focus to a quicker style.",
     },
     {
       q: 'What does Pluto in Capricorn mean for kids?',

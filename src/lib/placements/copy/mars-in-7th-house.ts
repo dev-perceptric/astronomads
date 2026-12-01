@@ -5,7 +5,7 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
   house: 7,
   essence: 'Sparks across the table: a Mars that finds its fire in partners, rivals and every one to one match.',
   intro:
-    'Mars in the 7th house puts the planet of drive directly across from you, in the house of partners. People with this placement meet their own fire through other people. They are drawn to bold, sometimes hot headed partners, and their closest bonds come with real heat in both senses of the word. They also attract open rivals and do well when competing face to face. Learning to own their anger, instead of finding it only in a partner, is the big work here. Done well, it brings passion that lasts.',
+    'With Mars in the 7th house, your drive sits directly across from you, in the house of partners. People with this placement meet their own fire through other people. They are drawn to bold, sometimes hot headed partners, and their closest bonds come with real heat in both senses of the word. They also attract open rivals and do well when competing face to face. Learning to own their anger, instead of finding it only in a partner, is the big work here. Done well, it brings passion that lasts.',
   keywords: {
     best: ['passionate partnerships', 'fighting fair', 'strong advocate', 'healthy rivalry', 'teamwork with heat', 'honest conflict', 'nerve in negotiations', 'loyal defender'],
     strained: ['constant arguments', 'power struggles', 'attracting angry partners', 'projection', 'legal battles', 'competing with a partner', 'keeping score', 'sudden breakups'],
@@ -41,7 +41,7 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
       'It likes to win a fair deal. Haggling over a used car or the terms of a lease feels like a sport to it, and it walks away proud when both sides got something good. Being known as tough but fair brings repeat business and better offers over time.',
     ],
     feelings: [
-      'Inside, this Mars feels most awake in relationship. A good partner, a strong rival or a demanding client switches its energy on. After too long alone, it can feel flat, as if its fire needs someone to bounce off. Even a lively phone call with a sharp friend can lift its mood for the whole evening.',
+      'This Mars feels most awake in relationship. A good partner, a strong rival or a demanding client switches its energy on. After too long alone, it can feel flat, as if its fire needs someone to bounce off. Even a lively phone call with a sharp friend can lift its mood for the whole evening.',
       'It also carries a deep need for fairness. Lopsided deals or one sided relationships bother it intensely, like a picture hanging crooked on the wall. When things feel even, it relaxes and pours its full energy into the bond, and that is when its warmth shows best.',
     ],
     actions: [
@@ -60,15 +60,15 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
       money: 'Costly breakups, contract disputes and money fights with a spouse.',
     },
     love: [
-      'In love, a stressed 7th house Mars may pick fights to feel close, or stay in a stormy relationship because calm feels boring. It can swing between heat and ice, breaking up and making up on a loop. Each round wears down trust a little more, until both people feel tired instead of wanted.',
+      'When stressed, a 7th house Mars may pick fights to feel close, or stay in a stormy relationship because calm feels boring. It can swing between heat and ice, breaking up and making up on a loop. Each round wears down trust a little more, until both people feel tired instead of wanted.',
       'The way back starts with owning its share. Saying "I am angry" instead of "you make me angry" changes the whole conversation. Couples therapy, clear rules for fighting and a night apart to cool down can turn a battlefield back into a partnership worth keeping.',
     ],
     career: [
-      'At work, this Mars may see colleagues as rivals and treat every meeting as a match to win. Business partnerships can end in bitter disputes, sometimes in court. It may also stay far too long with a partner who takes advantage, simply because walking away feels like losing.',
+      'On the job, a stressed 7th house Mars may see colleagues as rivals and treat every meeting as a match to win. Business partnerships can end in bitter disputes, sometimes in court. It may also stay far too long with a partner who takes advantage, simply because walking away feels like losing.',
       'Strong contracts, clear roles and a willingness to leave a bad deal protect this Mars. So does remembering that a good partner is worth far more than one more win. The best colleagues it will ever have might be people it once saw as the competition.',
     ],
     money: [
-      'With money, strain can show up as costly breakups, legal fees or arguments with a spouse over spending. A 7th house Mars may pour money into a fight on principle that a simple settlement would have solved in a week. Pride can be very expensive in this house.',
+      'Strain costs real money here, through breakups, legal fees or arguments with a spouse over spending. A 7th house Mars may pour money into a fight on principle that a simple settlement would have solved in a week. Pride can be very expensive in this house.',
       'Getting agreements in writing, keeping some money separate and choosing battles with care protect its savings. Sometimes the best win is a fair compromise reached over coffee instead of a victory won through lawyers after two years of stress.',
     ],
     feelings: [
@@ -89,7 +89,7 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 7th house mean?',
-      a: 'It means your drive and desire come alive through partners, marriage and one to one bonds. You are drawn to strong, passionate people and may meet open rivals often. Relationships bring both heat and conflict. Owning your own anger and fighting fair turns this placement into a source of lasting passion and strong teamwork.',
+      a: 'Your drive and desire come alive through partners, marriage and one to one bonds. You are drawn to strong, passionate people and may meet open rivals often. Relationships bring both heat and conflict. Owning your own anger and fighting fair turns this placement into a source of lasting passion and strong teamwork.',
     },
     {
       q: 'Is Mars in the 7th house bad for marriage?',

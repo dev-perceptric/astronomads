@@ -12,7 +12,7 @@ export const LIBRA_RISING: PlacementCopy = {
   },
   description: [
     'Your rising sign is fixed by the clock and the map. It is the zodiac sign that was climbing over the eastern horizon at your exact time and place of birth. That sign sits on the cusp of the first house, which rules your body, your face and the style that comes naturally to you. The Ascendant also describes your opening move, the way you step into a party, a job or a new stage of life.',
-    'Libra is a cardinal air sign ruled by Venus, and its symbol is the scales, the only sign of the zodiac shown as an object. It is about balance, beauty, fairness and the space between two people. With Libra rising, Venus becomes your chart ruler. Its sign and house show where you look for harmony and how you attract people. A Venus in Virgo adds a careful polish. A Venus in Sagittarius makes your charm breezy and bold.',
+    'Libra is a cardinal air sign ruled by Venus, and its symbol is the scales, the only sign of the zodiac shown as an object. It is about balance, beauty, fairness and the space between two people. Venus, then, is the ruler of your chart, and its placement shows where you look for harmony and how you attract people. Put Venus in Virgo and you get a careful polish. Put it in Sagittarius and your charm turns breezy and bold.',
     'On the Ascendant, Libra turns every meeting into a small act of diplomacy. You read what the other person needs and offer it gracefully. Opposite your rising, the Descendant falls in Aries, the sign of courage and directness. That is the energy you seek in a partner: someone bold who says what they want, takes the lead and teaches you that a fair fight can bring two people closer.',
   ],
   quote: 'Libra rising sets an extra place at the table before anyone knocks.',
@@ -33,7 +33,7 @@ export const LIBRA_RISING: PlacementCopy = {
       'In a long bond, you work to keep things fair. You share chores, plan date nights and make sure both people feel valued. You know that love needs care the way a garden needs water. Partners of Libra risings often say they feel like the most important person in the world.',
     ],
     career: [
-      'Hiring managers tend to like Libra rising within the first minute. You dress well for the interview, smile easily and answer with tact. You thrive in work that brings people together or makes the world more beautiful: law, mediation, human resources, counseling, design, fashion, the arts, event planning, diplomacy and customer relations.',
+      'Hiring managers tend to like Libra rising within the first minute. You dress well for the interview, smile easily and answer with tact. Work that brings people together or makes the world more beautiful suits you best: law, mediation, human resources, counseling, design, fashion, the arts, event planning, diplomacy and customer relations.',
       'You work best in a team or a partnership. Many Libra risings do their finest work with one trusted colleague or business partner at their side. Your chart ruler, Venus, shows where your talents find reward. A Venus in the 10th house can bring public charm and success. A Venus in the 3rd house shines in writing and talk.',
     ],
     money: [
@@ -62,7 +62,7 @@ export const LIBRA_RISING: PlacementCopy = {
     },
     love: [
       'When a relationship wobbles, Libra rising may bend too far. You may shape yourself around a partner\'s wants until your own fade away. Fear of being alone can keep you in a bond long after it has stopped working. You might avoid hard talks until resentment spills out sideways.',
-      'The Aries Descendant can draw you to partners who are pushy or quick to anger. You may let them lead, then feel resentful. The fix is to speak your needs early and plainly. Saying "I disagree" with kindness keeps love honest, and a strong relationship can handle a fair fight.',
+      'Your Aries Descendant has a shadow side: pushy partners with quick tempers. You may let them lead, then feel resentful. Speaking your needs early and plainly changes the pattern. Saying "I disagree" with kindness keeps love honest, and a strong relationship can handle a fair fight.',
     ],
     career: [
       'Office tension can freeze you. You may avoid giving feedback, sit on a decision too long or say yes to everyone and then struggle to deliver. Colleagues may see you as charming and unreliable at once. Avoiding conflict can let small problems grow into big ones that land on your desk.',
@@ -98,11 +98,11 @@ export const LIBRA_RISING: PlacementCopy = {
     },
     {
       q: 'How does Libra rising work with my Sun sign?',
-      a: 'Libra rising adds grace and charm to any Sun. A Scorpio Sun with Libra rising seems light and friendly at first, then proves intense and deep. An Aries Sun gets a softer, more polished front. An air Sun turns up the social skills. People meet the pleasant Libra surface first, then discover the Sun behind it.',
+      a: 'Libra rising wraps your Sun in good manners. Under the wrapping, a Scorpio Sun still runs intense and deep, while an Aries Sun gains a polished, softer front. Gemini and Aquarius Suns turn the social skill all the way up. People enjoy the pleasant Libra greeting first. Your Sun is what they discover once the small talk ends.',
     },
     {
       q: 'Who is Libra rising attracted to?',
-      a: 'Your Descendant is in Aries, so you are often drawn to bold, direct, energetic people who know what they want and go after it. They bring courage and spark. Fire signs often excite you, and air signs feel easy. The best match respects your need for fairness and helps you find your own voice.',
+      a: 'Your Descendant is in Aries, so you are often drawn to bold, direct, energetic people who know what they want and go after it. They bring courage and spark. Fire signs often excite you, and air signs feel easy. A good long term partner plays fair and helps you find your own voice.',
     },
     {
       q: 'Are Libra risings fake?',
@@ -110,7 +110,7 @@ export const LIBRA_RISING: PlacementCopy = {
     },
     {
       q: 'What planet rules Libra rising?',
-      a: 'Venus rules Libra, so Venus is your chart ruler. Its sign shows your taste and style in love, and its house shows where you seek balance and beauty. A Venus in the 7th house makes partnership a central theme. A Venus in the 1st house adds extra charm to your appearance.',
+      a: 'Venus, ruler of the scales, is your chart ruler. Its sign shows your taste and style in love, and its house shows where you seek balance and beauty. A Venus in the 7th house makes partnership a central theme. A Venus in the 1st house adds extra charm to your appearance.',
     },
   ],
 };

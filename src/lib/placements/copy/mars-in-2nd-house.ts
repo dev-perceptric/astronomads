@@ -5,7 +5,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
   house: 2,
   essence: 'Money as a sport and worth as something you earn with your hands: a Mars that fights hard for what it owns.',
   intro:
-    'Mars in the 2nd house points your drive at money, things and self worth. People with this placement want to earn their own way, and many start young, with a paper route at twelve and a real job at fifteen. Desire here is solid and sensual. It wants what it can hold. Anger rises fast when someone touches their things or questions their value. Pointed well, this Mars builds real wealth, one hard won paycheck at a time, and it enjoys every step of the climb.',
+    'Mars in the 2nd house points your drive at money, things and self worth. People with this placement want to earn their own way, and many start young, with a paper route at twelve and a real job at fifteen. Desire here is solid and sensual. It wants what it can hold. Anger rises fast when someone touches their things or questions their value. Aimed at a clear target, this Mars builds real wealth, one hard won paycheck at a time, and it enjoys every step of the climb.',
   keywords: {
     best: ['earning power', 'self made', 'steady effort', 'guarding what matters', 'strong appetite', 'practical courage', 'knowing your worth', 'building assets'],
     strained: ['impulse spending', 'money fights', 'possessiveness', 'overwork', 'worth tied to income', 'stubborn pride', 'scarcity panic', 'hoarding'],
@@ -28,7 +28,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
       money: 'A strong earner who saves with a target in mind and recovers fast.',
     },
     love: [
-      'In love, Mars in the 2nd house is sensual and loyal. Desire works through the senses: the smell of a partner\'s skin, a long slow back rub, a good meal shared before anything else happens. It takes its time getting started. Once it wants someone, though, it wants them for keeps, and it shows that with a steady, grounded kind of heat.',
+      'Mars in the 2nd house loves in a sensual, loyal way. Desire works through the senses: the smell of a partner\'s skin, a long slow back rub, a good meal shared before anything else happens. It takes its time getting started. Once it wants someone, though, it wants them for keeps, and it shows that with a steady, grounded kind of heat.',
       'This Mars shows love by providing. It may cover the rent during a partner\'s rough patch, build a bookshelf by hand or keep the car\'s tank full without being asked. People with this placement are drawn to partners who know their own worth. Someone who undersells themselves frustrates them, while someone who stands firm earns both their respect and their desire.',
       'Fights in love tend to circle money or respect. When a 2nd house Mars feels taken for granted, it digs in its heels. At its best, it says so plainly and then sits down with its partner to build a fair plan, like a shared budget with room for each person\'s fun money. Solving the problem together feels romantic to this Mars.',
     ],
@@ -41,7 +41,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
       'It also loves to save for something specific: a down payment, a work truck, a little shop of its own. A clear target turns saving into a game it wants to win, and watching the account climb toward that number is deeply satisfying. Many people with this placement own more by middle age than their early paychecks would suggest.',
     ],
     feelings: [
-      'Inside, this Mars feels calmest when the bills are paid and the fridge is full. Security is something it builds with its own hands, and that gives it a solid sense of pride. It sleeps best after a long day of useful work, the kind that leaves sore arms and a finished job behind.',
+      'This Mars feels calmest when the bills are paid and the fridge is full. Security is something it builds with its own hands, and that gives it a solid sense of pride. It sleeps best after a long day of useful work, the kind that leaves sore arms and a finished job behind.',
       'Self worth for this placement grows through doing. Each skill learned and each goal met adds to an inner bank of confidence that nobody can take away. People with Mars in the 2nd house often feel taller after paying off a debt or buying their first piece of real furniture, because it proves they can provide for themselves.',
     ],
     actions: [
@@ -64,7 +64,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
       'The way back is a shared plan and plain talk. Agree on a budget, keep some money each person can spend freely, and say out loud what feels unfair before it turns into a grudge. Money talks go far better on a calm Sunday morning with coffee than in the middle of a fight about a credit card bill.',
     ],
     career: [
-      'At work, this Mars can grind itself down chasing the next paycheck. It may stay in a job it hates because the pay is good, or fight bitterly over a raise and then hold a grudge against the boss for years. It can also refuse to hand off tasks, sure that nobody else will do the job right.',
+      'On the job, a stressed 2nd house Mars can grind itself down chasing the next paycheck. It may stay in a job it hates because the pay is good, or fight bitterly over a raise and then hold a grudge against the boss for years. It can also refuse to hand off tasks, sure that nobody else will do the job right.',
       'Asking a simple question helps: is this work building the life I want, or only the bank balance? Pay matters, and so does the body doing the work. A career that respects both lasts much longer and leaves energy for the people and pleasures the money was meant to support in the first place.',
     ],
     money: [
@@ -76,7 +76,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
       'It helps to write down the things you value that money will never buy, like a friend who picks up the phone at 2 a.m. or the skill in your own hands. Worth is far bigger than a bank balance. Reading that list on a bad day can break the spell of comparison faster than any raise.',
     ],
     actions: [
-      'Under strain, this Mars can get stuck in place. It digs in on a bad deal because quitting feels like losing. It may also hold on to clutter, old tools or broken gadgets "just in case," afraid to let anything go. The garage fills up while the energy drains out.',
+      'Stress can also freeze this Mars in place. It digs in on a bad deal because quitting feels like losing. It may also hold on to clutter, old tools or broken gadgets "just in case," afraid to let anything go. The garage fills up while the energy drains out.',
       'Letting go of one thing at a time builds trust that more will come. Sell the unused gear, cancel the forgotten subscription, or finally drop the project that stopped making sense a year ago. Each clean break frees money and energy for a goal that actually lights you up.',
     ],
   },
@@ -89,7 +89,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 2nd house mean?',
-      a: 'It means your drive is aimed at money, possessions and self worth. You want to earn your own way, and you work hard for security. Desire is sensual and steady. Anger often rises around money or respect. Pointed well, this placement builds wealth through effort and a clear sense of your own value.',
+      a: 'This placement aims your drive at money, possessions and self worth. You want to earn your own way, and you work hard for security. Desire is sensual and steady. Anger often rises around money or respect. Used wisely, this placement builds wealth through effort and a clear sense of your own value.',
     },
     {
       q: 'Is Mars in the 2nd house good for money?',

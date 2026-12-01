@@ -73,11 +73,11 @@ export const PART_OF_FORTUNE_IN_2ND_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "When you feel off, everything can seem scarce. Time, money, love and energy all feel like they might run out. You may become stubborn and slow to change, even when change would help.",
-      "Ground yourself through the body. Cook a simple meal, walk barefoot on grass, or sort one drawer. Small acts of care remind you that you have more than you think.",
+      "Ground yourself through the body. Cook a simple meal, walk barefoot on grass, or sort one drawer. Small acts of care remind you that you have more than you think. Some people with this placement keep a short list of what they already own and love, and read it on the hard days.",
     ],
     actions: [
       "Under strain, you may freeze. You put off a choice for so long that the chance slips away. Or you cling to an old routine because it feels safe, long after it stops serving you.",
-      "Try one small change at a time. Give away one thing you no longer use. Sign up for one class. Movement breaks the freeze and lets fresh luck flow back in.",
+      "Try one small change at a time. Give away one thing you no longer use. Sign up for one class, or move your savings to an account that pays better interest. Movement breaks the freeze and lets fresh luck flow back in, the way turning soil lets air reach the roots.",
     ],
   },
   growth: [

@@ -33,19 +33,19 @@ export const MERCURY_IN_7TH_HOUSE: PlacementCopy = {
       "Traditional astrologers say Mercury here can bring a younger partner, a partner who works with words, or a match that starts through school or work. Whatever the details, the bond tends to be friendly and lively, with a good dose of teasing and debate that keeps both of you sharp.",
     ],
     career: [
-      "At work, Mercury in the 7th house shines in one to one roles. Counseling, coaching, law, mediation, sales, agenting, recruiting, consulting and client relations all fit. You read the person in front of you and adjust your words to reach them.",
+      "One to one roles are where you shine. Counseling, coaching, law, mediation, sales, agenting, recruiting, consulting and client relations all fit. You read the person in front of you and adjust your words to reach them.",
       "Business partnerships can work well for you, especially with someone whose skills fill your gaps. You often prefer a cohost or a cofounder to working alone. Contracts are a strength: you read the terms, ask the right questions and spot the clause that tilts the deal.",
     ],
     money: [
-      "With money, this placement often does well through joint ventures, client work and partnerships. A partner may bring money skills that you lack, or you may be the one who negotiates the deals for both of you.",
+      "Joint ventures, client work and partnerships often pay well for you. A partner may bring money skills that you lack, or you may be the one who negotiates the deals for both of you.",
       "You are careful with contracts, leases and loans, reading them line by line. Fair splits matter to you. You like to talk money through with a partner before big choices, which keeps surprises low.",
     ],
     feelings: [
-      "Inside, you feel most like yourself in good company. A long talk with someone who gets you leaves you feeling clear and calm, like a window just wiped clean.",
+      "You feel most like yourself in good company. A long talk with someone who gets you leaves you feeling clear and calm, like a window just wiped clean.",
       "You also feel a strong need for fairness. When a talk is balanced, with both people heard, you relax. When it tips, you notice right away.",
     ],
     actions: [
-      "In action, you consult before you commit. You might call two friends before taking a job, or ask your partner to read your email before you hit send.",
+      "You consult before you commit. You might call two friends before taking a job, or ask your partner to read your email before you hit send.",
       "You show care by listening and offering a fair view. You are the friend who helps a couple talk through a fight, or helps a coworker word a tactful message to the boss.",
     ],
   },
@@ -60,31 +60,31 @@ export const MERCURY_IN_7TH_HOUSE: PlacementCopy = {
       money: 'Vague agreements, money arguments with a partner and deals signed in a hurry.',
     },
     love: [
-      "In love, a stressed 7th house Mercury may bicker. Small debates about the right way to fold towels can turn into long arguments about who is right. Or you may mirror a partner so closely that you lose track of your own opinions and feel lost when they leave the room.",
+      "Bickering is the usual stress sign in love. Small debates about the right way to fold towels can turn into long arguments about who is right. Or you may mirror a partner so closely that you lose track of your own opinions and feel lost when they leave the room.",
       "Try 'I think' statements and a pause. Say your view clearly, then ask for theirs. You can agree to disagree. A weekly talk where you each share one need, with no rebuttal allowed, keeps the conversation a bridge instead of a battlefield.",
     ],
     career: [
-      "At work, this side can show up as indecision. You may wait for a colleague to confirm every idea, or take on a partner's view and drop your own good plan. Disputes with clients over who said what can drag on for weeks.",
+      "Indecision is the work version of this strain. You may wait for a colleague to confirm every idea, or take on a partner's view and drop your own good plan. Disputes with clients over who said what can drag on for weeks.",
       "Put agreements in writing, even small ones. Before you ask others, write down your own answer first. You can still consult, and you will know where you stand.",
     ],
     money: [
-      "With money, the strained side may sign agreements in a rush to please a partner, or skip the fine print because someone else read it. Money talks can turn into debates where the loudest voice wins.",
+      "Money trouble here often starts with an agreement signed in a rush to please a partner, or with fine print skipped because someone else read it. Money talks can turn into debates where the loudest voice wins.",
       "Read every contract yourself, and sleep on big deals. Agree on clear rules for shared money, such as how much either of you can spend alone. Clarity protects both the bond and the bank.",
     ],
     feelings: [
-      "When it hurts, this Mercury feels unsure without someone to talk to. Being single or alone for a long stretch can make your thoughts feel loud and unanchored.",
+      "Without someone to talk to, this Mercury feels unsure. Being single or alone for a long stretch can make your thoughts feel loud and unanchored.",
       "Learning to be your own good company helps. Journaling as if writing to a friend, or talking through a choice on a long walk, gives you a partner inside your own head.",
     ],
     actions: [
-      "Under strain you may chase a debate to feel connected, or pick a fight because silence feels worse. You might also stay in a relationship too long because the talk is good even after the rest has faded.",
+      "You may chase a debate to feel connected, or pick a fight because silence feels worse. You might also stay in a relationship too long because the talk is good even after the rest has faded.",
       "Ask yourself whether you want connection or a win. Choose one, and say so. That honesty turns a sharp exchange into a real one.",
     ],
   },
   growth: [
-    "The growth path for Mercury in the 7th house is learning to hold your own view while staying open to others. Before every big choice, write your gut answer on a sticky note. Then ask for advice and compare. Over time you will trust your own judgment more, and others will value your input even more.",
+    "Holding your own view while staying open to others is the lifelong skill for Mercury in the 7th house. Before every big choice, write your gut answer on a sticky note. Then ask for advice and compare. Over time you will trust your own judgment more, and others will value your input even more.",
     "Choose partners whose minds respect yours. In love and at work, notice who listens back. A bond where both people can disagree kindly and still feel safe is worth more than a spark that runs on arguments.",
     "Use your gift for fair talk out in the world. Train as a mediator, volunteer at a community dispute center or simply become the friend who helps others work through conflict. Your ability to see both sides is rare, and it helps people mend.",
-    "Finally, practice solitude in small doses. A solo trip, a weekend of reading alone or a day of choices made without asking anyone can feel strange at first. It builds an inner partner, a calm voice you can talk to when nobody else is around.",
+    "Practice solitude in small doses. A solo trip, a weekend of reading alone or a day of choices made without asking anyone can feel strange at first. It builds an inner partner, a calm voice you can talk to when nobody else is around.",
   ],
   faq: [
     {

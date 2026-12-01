@@ -11,14 +11,14 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
     strained: ['overspending', 'clutter', 'trusting money to appear', 'worth tied to stuff', 'lending too freely', 'comfort eating', 'pricing yourself wrong', 'waste'],
   },
   description: [
-    'Jupiter is the planet of growth. Wherever it sits in your chart, life tends to give a little extra, and you tend to want a little extra too. It shows where you find faith, meaning and luck. It is a slow planet, spending about a year in each sign, so its sign speaks for a whole age group. Its house is the personal part, because the houses depend on your exact birth time and place.',
+    'Think of Jupiter as the planet of more. Wherever it sits in your chart, life tends to give a little extra, and you tend to want a little extra too. It shows where you find faith, meaning and luck. It is a slow planet, spending about a year in each sign, so its sign speaks for a whole age group. Its house is the personal part, because the houses depend on your exact birth time and place.',
     'The 2nd house is the house of money and what you value. It covers income, savings, belongings, the comforts of the body and the talents you were born with. It also covers self worth, the private number you put on yourself. It is a succedent house, which means it gathers and holds what the angular houses start. Its natural sign is Taurus, the sign of the garden and the full table.',
     'Jupiter in this house widens the flow of resources. It often brings a natural ease with earning, or a talent that people will gladly pay for. It also asks a deeper question: what makes something truly valuable to you? People with this placement grow richer, in every sense, when their money follows their values. When the two drift apart, Jupiter can shrink into simple wanting.',
   ],
   quote: 'With Jupiter in the 2nd house, the garden gives more zucchini than anyone can eat, so you learn to share.',
   best: {
     overview: [
-      'At its best, Jupiter in the 2nd house is the friend whose fridge is always full. You like having enough to share, and you share without keeping score. Guests leave your place with leftovers in a container. A friend between jobs finds a twenty in their coat pocket and has a good guess who put it there.',
+      'Jupiter in the 2nd house, at its best, is the friend whose fridge is always full. You like having enough to share, and you share without keeping score. Guests leave your place with leftovers in a container. A friend between jobs finds a twenty in their coat pocket and has a good guess who put it there.',
       'This placement often carries a gift that pays. It might be a voice, a pair of skilled hands, a head for numbers or a talent for making rooms look beautiful. Many people with Jupiter here find that money arrives when they use the talent they were born with, even if it took years to see it as worth anything.',
       'Self worth tends to be sturdy here. You know you deserve good things, and that belief helps you ask for a fair price and walk away from a bad deal. Confidence about value is a form of luck all by itself.',
     ],
@@ -28,7 +28,7 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
       money: 'A gift for growing what you have, and for knowing what it is worth.',
     },
     love: [
-      'In love, Jupiter in the 2nd house shows care through comfort. You cook the big dinner, buy the good sheets, remember the snack your partner likes from the corner store. Love, for you, is something you can touch and taste. A partner tends to feel spoiled in the best way.',
+      'Care, for you, comes through comfort. You cook the big dinner, buy the good sheets, remember the snack your partner likes from the corner store. Love, for you, is something you can touch and taste. A partner tends to feel spoiled in the best way.',
       'You also look for steadiness. A thrilling date is nice, yet what wins your heart is someone who shows up on time and wants to build something that lasts. Shared values matter more than shared hobbies. Two people with the same picture of a good life can weather almost any money storm.',
       'Over the years, this placement often grows a home and a life with real substance. You and a partner might buy a first place together, pay off a debt as a team, or start a small business at the kitchen table. Growth in love, here, looks like a bank balance and a garden both getting fuller.',
     ],
@@ -41,17 +41,17 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
       'You do best with money when you let it grow slowly. Jupiter in the 2nd house rewards patience: an account that earns interest, a fruit tree you plant now, a talent you practice for years. Think of your savings like a garden. Tend it each month and it feeds you for a long time.',
     ],
     feelings: [
-      'Inside, Jupiter in the 2nd house feels safe when there is plenty. A full pantry, a good coat and a bit of money set aside settle your nerves in a way that runs deeper than comfort. You trust life more when your hands are full.',
+      'Safety, for Jupiter in the 2nd house, looks like plenty. A full pantry, a good coat and a bit of money set aside calm your nerves in a way that runs deeper than comfort. You trust life more when your hands are full.',
       'You also feel a warm pride in your own gifts. Making something with your hands, earning your own way or helping a friend out of a tight spot gives you a sense of worth that no one can take.',
     ],
     actions: [
-      'In action, this placement builds. You save, invest, collect and repair. You buy the sturdy tool that lasts twenty years instead of the cheap one that breaks in two. When others panic about money, you calmly look at what is there and make a plan.',
+      'Day to day, you build. You save, invest, collect and repair. You buy the sturdy tool that lasts twenty years instead of the cheap one that breaks in two. When others panic about money, you calmly look at what is there and make a plan.',
       'You also act generously with what you have. You lend the car, cover the bill, donate to the bake sale, and teach a younger cousin how to budget. Your giving is practical, and people remember it for years.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Jupiter in the 2nd house can turn plenty into too much. The cupboards overflow, the closet holds clothes with the tags still on, and the credit card bill grows a little every month. Jupiter loves more, and in the house of things, more can quickly fill every shelf.',
+      'Plenty can tip into too much. The cupboards overflow, the closet holds clothes with the tags still on, and the credit card bill grows a little every month. Jupiter loves more, and in the house of things, more can quickly fill every shelf.',
       "Self worth can also get tangled with what you own. If the paycheck shrinks or the car breaks down, you may feel smaller as a person. Or you may trust that money will always show up, and spend as if next month's luck is already in the bank.",
     ],
     lines: {
@@ -60,7 +60,7 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
       money: 'Overspending, clutter, and trusting luck to refill the account.',
     },
     love: [
-      'In love, a strained 2nd house Jupiter may try to buy closeness. The surprise gift after a fight, the expensive dinner in place of a hard talk: these can feel generous to you and empty to a partner who wanted an apology. You might also judge a date by their bank account, or feel uneasy when a partner earns more than you.',
+      'A strained 2nd house Jupiter may try to buy closeness. The surprise gift after a fight, the expensive dinner in place of a hard talk: these can feel generous to you and empty to a partner who wanted an apology. You might also judge a date by their bank account, or feel uneasy when a partner earns more than you.',
       'The fix is to name your values out loud as a couple. What do you each want money to do for you? When you share that picture, gifts become a bonus instead of a stand in for being present.',
     ],
     career: [
@@ -72,19 +72,19 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
       'A plain budget helps a great deal. Write down what comes in and what goes out for one month. Set a giving limit you can afford. Clear out one drawer a week. Jupiter grows best in a space with room to grow.',
     ],
     feelings: [
-      'When it is hurting, this Jupiter can feel worth less than it truly is. A lost job or a slow sales month can shake your sense of self far more than it should. You may comfort yourself with food, shopping or another delivery box at the door.',
+      'On a bad day, this Jupiter can feel worth less than it truly is. A lost job or a slow sales month can shake your sense of self far more than it should. You may comfort yourself with food, shopping or another delivery box at the door.',
       'Remind yourself what you are worth without the price tags. List the things you can do, the people you have helped, the skills in your hands. That list is your real savings, and it never goes down.',
     ],
     actions: [
-      'Under strain, you may hoard or splurge, sometimes both in the same week. You might keep three broken lamps in the garage just in case, then buy a new sofa on a whim. Comfort becomes the goal instead of the reward.',
+      'Hoarding and splurging can take turns, sometimes in the same week. You might keep three broken lamps in the garage just in case, then buy a new sofa on a whim. Comfort becomes the goal instead of the reward.',
       'Before any big purchase, sleep on it. Sell or give away what you no longer use. Each small act of release makes room for the kind of plenty that actually feeds you.',
     ],
   },
   growth: [
-    'The growth path for Jupiter in the 2nd house is linking money to meaning. Ask what each dollar is for. When your spending matches your values, you feel richer even on a small income, and your luck with money tends to grow along with that feeling.',
+    'Your biggest growth comes from linking money to meaning. Ask what each dollar is for. When your spending matches your values, you feel richer even on a small income, and your luck with money tends to grow along with that feeling.',
     'Invest in your talents first. A class, a better tool, an hour of practice each week: these pay you back for years. The gift you were born with is the root of your wealth, and roots need care.',
     'Practice giving on purpose. Pick a cause, a friend or a neighbor and give on a schedule, in money or in time. Jupiter in the 2nd house flows best when it moves. Generous people with this placement often find that what they give comes back larger.',
-    'Finally, keep your worth separate from your wallet. Your value as a person stays the same on payday and on the last day of the month. Holding on to that truth lets you enjoy money without being ruled by it.',
+    'Above all, keep your worth separate from your wallet. Your value as a person stays the same on payday and on the last day of the month. Holding on to that truth lets you enjoy money without being ruled by it.',
   ],
   faq: [
     {

@@ -89,7 +89,7 @@ export const PLUTO_IN_SAGITTARIUS: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Sagittarius mean?',
-      a: "It means Pluto was in Sagittarius at birth. This generation carries deep power tied to beliefs and the search for meaning. People with it tend to question old answers and look for their own. The house Pluto sits in, and its contacts with Jupiter and the personal planets, show where this search runs deepest in one person's life.",
+      a: "A Pluto in Sagittarius chart belongs to someone born from 1995 to 2008, when the search for meaning took on new force. This generation questions old answers and goes looking for its own. Pluto's house, and its contacts with Jupiter and the personal planets, show where the search runs deepest in one person's life.",
     },
     {
       q: 'What years was Pluto in Sagittarius?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Sagittarius work with the Sun sign or rising sign?',
-      a: "Your Sun and rising sign are personal, while Pluto marks your generation. If Pluto in Sagittarius sits close to your Sun, the search for meaning becomes part of who you are. Near the Ascendant, it gives a bold, frank presence that people remember. Fire signs feel at home with it. Earth signs may find it pushes them to think bigger than usual.",
+      a: "Pluto is a generational backdrop, and your Sun and rising sign are the actors in front of it. When Pluto in Sagittarius touches your Sun, the search for meaning becomes part of your identity. Near the Ascendant, it gives a bold, frank presence people remember. Fire signs feel at home with it, while earth signs may find it pushes them to think bigger than usual.",
     },
     {
       q: 'Is Pluto in Sagittarius lucky?',

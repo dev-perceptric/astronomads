@@ -18,7 +18,7 @@ export const MERCURY_IN_4TH_HOUSE: PlacementCopy = {
   quote: 'Mercury in the 4th house keeps its best thoughts in a drawer at home, next to the old photos.',
   best: {
     overview: [
-      "At its best, Mercury in the 4th house is the family memory keeper. You know how your grandparents met, why your uncle stopped speaking to his brother for a decade and where the old recipe card for lemon cake is stored. At reunions, younger cousins come to you for the stories. You make sure the past gets passed on.",
+      "In its best form, a 4th house Mercury is the family memory keeper. You know how your grandparents met, why your uncle stopped speaking to his brother for a decade and where the old recipe card for lemon cake is stored. At reunions, younger cousins come to you for the stories. You make sure the past gets passed on.",
       "This placement builds a home that feeds the mind. Your living room may have shelves stacked two rows deep, a desk by the window and a pile of magazines by the bath. Home is where ideas come to you, often late at night or early in the morning while the house is still. Many people with Mercury here thrive working from home or running a business out of the spare room.",
       "You also think with care and depth. Instead of firing off an opinion, you like to sit with a question for a day or two, as if letting soup simmer on the stove. When you speak, your words carry feeling and memory. Friends value your advice because it comes from a place that feels grounded and personal.",
     ],
@@ -28,30 +28,30 @@ export const MERCURY_IN_4TH_HOUSE: PlacementCopy = {
       money: 'Thinks long term about property and family security, and spends on the home.',
     },
     love: [
-      "In love, Mercury in the 4th house opens up most behind closed doors. On a first date in a loud bar you may seem reserved. Invite you over for a home cooked meal and the talk can run until two in the morning. You fall for people you can be cozy and chatty with, the kind who will sit on the kitchen floor eating cereal and talking about life.",
+      "A 4th house Mercury opens up most behind closed doors. On a first date in a loud bar you may seem reserved. Invite you over for a home cooked meal and the talk can run until two in the morning. You fall for people you can be cozy and chatty with, the kind who will sit on the kitchen floor eating cereal and talking about life.",
       "Family matters a great deal to you, so a partner's way with your relatives counts. You notice how they speak to your parents, whether they ask about your childhood and how they describe their own. Shared stories, both funny and sad, build trust between you faster than any grand gesture.",
       "Over time you like a home life full of small rituals of talk, such as coffee in bed on Sundays and a daily debrief after work. These habits are how you say that the two of you belong together. A partner who keeps up these little check ins makes you feel deeply at home.",
     ],
     career: [
-      "At work, this placement does well in jobs tied to home, land, family or the past. Real estate, interior design, history, archives, genealogy, family therapy, elder care, food writing and running a family business all fit. Remote work suits you, since you think most clearly in your own space with your own mug.",
+      "Jobs tied to home, land, family or the past suit this placement. Real estate, interior design, history, archives, genealogy, family therapy, elder care, food writing and running a family business all fit. Remote work suits you, since you think most clearly in your own space with your own mug.",
       "You may bring a family feeling to any workplace. You remember coworkers' birthdays, keep the team's shared notes in order and know the history behind old decisions. Bosses come to you to ask how things were done before. That sense of continuity makes you a steady anchor in a changing office.",
     ],
     money: [
-      "With money, Mercury in the 4th house thinks about the long run and the family. You may research mortgages for fun, compare neighborhoods for years before buying, or plan how to help a parent later in life. Property and the home are where your money mind likes to work.",
+      "Your money mind looks at the long run and at the family. You may research mortgages for fun, compare neighborhoods for years before buying, or plan how to help a parent later in life. Property and the home are where your money mind likes to work.",
       "You may earn from home through writing, consulting, online sales or renting a room. You also tend to spend on books, a good desk and repairs that make the house feel right. A clear fund for home projects keeps those costs from creeping.",
     ],
     feelings: [
-      "Inside, you feel safest when your home is calm and your family is in touch. A message from a parent or the smell of a familiar dish can settle a busy mind fast.",
+      "You feel safest when your home is calm and your family is in touch. A message from a parent or the smell of a familiar dish can settle a busy mind fast.",
       "Your thoughts often turn to memory. A song can take you straight back to a summer at your aunt's house. This inner archive gives you depth and a strong sense of who you are and where you come from.",
     ],
     actions: [
-      "In action, you take care of the home front. You fix the leaky tap after watching a tutorial, label the spice jars and plan the family holiday down to who brings the pie.",
+      "You take care of the home front. You fix the leaky tap after watching a tutorial, label the spice jars and plan the family holiday down to who brings the pie.",
       "You show love by keeping family connected through the cousins' group chat, the birthday calls and the photo book you make every year. You often become the bridge between generations, explaining parents to children and children to parents.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, Mercury in the 4th house can get stuck in old family patterns. You may hear a parent's critical voice in your own head, or repeat the same arguments your family had when you were small. Thoughts loop at night, often about the past or about family worries you feel you must solve alone.",
+      "When life presses hard, a 4th house Mercury can get stuck in old family patterns. You may hear a parent's critical voice in your own head, or repeat the same arguments your family had when you were small. Thoughts loop at night, often about the past or about family worries you feel you must solve alone.",
       "Home itself can become restless. Some people with this placement move many times, rearrange the furniture every month or never feel settled in one place. Others keep their mind so private that even close friends feel shut out. The busy inner life stays behind a locked door.",
     ],
     lines: {
@@ -60,31 +60,31 @@ export const MERCURY_IN_4TH_HOUSE: PlacementCopy = {
       money: 'Worry about family money and costly projects that keep the house in turmoil.',
     },
     love: [
-      "In love, stress can show as bringing family scripts into the relationship. You might sulk the way a parent did, or expect a partner to read your mind the way family members once seemed to. Family arguments may also become couple arguments, especially around the holidays.",
+      "Family scripts can slip into the relationship when you are stressed. You might sulk the way a parent did, or expect a partner to read your mind the way family members once seemed to. Family arguments may also become couple arguments, especially around the holidays.",
       "Notice which lines are yours and which are inherited. Say 'that came from my dad, and I want to do it differently'. Talk about family plans early, such as where to spend the holidays, so you can agree before the stress hits.",
     ],
     career: [
-      "At work, this side can make it hard to speak up in public. Your best ideas stay at home, written in a notebook nobody sees. If you work from home, the lines may blur, with emails at the dinner table and laundry in the middle of a video call.",
+      "Speaking up in public can feel hard when this side takes over. Your best ideas stay at home, written in a notebook nobody sees. If you work from home, the lines may blur, with emails at the dinner table and laundry in the middle of a video call.",
       "Set a clear workspace with a door you can close, and a time each day when work ends. Practice sharing one idea in each meeting. Your rooted thinking is valuable, and the world gains when it leaves the house.",
     ],
     money: [
-      "With money, the strained side may worry about family security all the time. You might lend to relatives when you can barely afford it, or feel guilty spending on yourself. A home renovation can spiral as you keep changing the plan.",
+      "Family security can turn into a constant money worry. You might lend to relatives when you can barely afford it, or feel guilty spending on yourself. A home renovation can spiral as you keep changing the plan.",
       "Write down what you can give to family each year and stick to it. Finish one home project before you start the next. Clear limits protect both your bank balance and your peace of mind.",
     ],
     feelings: [
-      "When it hurts, this Mercury lives in the past. You may replay a childhood moment or an old family fight as if it happened yesterday. Nostalgia can turn heavy, and the present feels thin by comparison.",
+      "Pain pulls this Mercury into the past. You may replay a childhood moment or an old family fight as if it happened yesterday. Nostalgia can turn heavy, and the present feels thin by comparison.",
       "Writing a family story or a letter to your younger self can help. Putting the memory into words gives it shape and lets you choose what to keep and what to set down.",
     ],
     actions: [
-      "Under strain you may hide at home. You might cancel plans, keep the curtains drawn and spend the weekend sorting files instead of seeing friends. Or you might nag family members about small things to feel more in control.",
+      "Hiding at home is the classic stress move. You might cancel plans, keep the curtains drawn and spend the weekend sorting files instead of seeing friends. Or you might nag family members about small things to feel more in control.",
       "Open the door a little. Invite one friend over for tea, or walk to a nearby park with a notebook. A change of scene helps your home loving mind breathe.",
     ],
   },
   growth: [
-    "The growth path for Mercury in the 4th house is turning your inner archive into a source of wisdom instead of a cage. Write down family stories, record an elder talking about their life or build a family tree. Doing this on purpose shows you where your thought patterns came from, so you can choose which ones to keep.",
+    "For Mercury in the 4th house, the task is turning your inner archive into a source of wisdom instead of a cage. Write down family stories, record an elder talking about their life or build a family tree. Doing this on purpose shows you where your thought patterns came from, so you can choose which ones to keep.",
     "Make your home a good thinking space. Clear a spot by a window, keep a notebook by the bed and set up a shelf for the books you mean to read this year. When your space supports your mind, your thoughts flow with less worry and more ease.",
     "Practice taking your private voice into public. Share one idea at work that you would usually save for home, or write a short post about something you care about. Start small. The more your rooted thinking is heard, the more confident you will feel in rooms that are less familiar.",
-    "Finally, be gentle with family talk. Some old wounds heal with a direct conversation, and others heal better with a letter or with time. Your gift for words can rebuild bridges in your family when you lead with curiosity, asking about your parents' early lives instead of only defending your own.",
+    "Be gentle with family talk. Some old wounds heal with a direct conversation, and others heal better with a letter or with time. Your gift for words can rebuild bridges in your family when you lead with curiosity, asking about your parents' early lives instead of only defending your own.",
   ],
   faq: [
     {

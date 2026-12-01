@@ -5,7 +5,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
   house: 10,
   essence: 'Ambition in full view: a Mars that climbs toward the top and wants its name known for the fight it put in.',
   intro:
-    'Mars in the 10th house puts the planet of drive at the top of the chart, where the whole world can see it. People with this placement are built to climb. They want a title that means something and work that proves what they can do. Others often see them as leaders or fighters, sometimes before they see it in themselves. A parent may have modeled fierce ambition or a hard temper. Pointed well, this Mars earns real authority through effort the public can watch.',
+    'Mars in the 10th house puts the planet of drive at the top of the chart, where the whole world can see it. People with this placement are built to climb. They want a title that means something and work that proves what they can do. Others often see them as leaders or fighters, sometimes before they see it in themselves. A parent may have modeled fierce ambition or a hard temper. Given a worthy summit, this Mars earns real authority through effort the public can watch.',
   keywords: {
     best: ['ambition', 'natural leader', 'public courage', 'strategic drive', 'career stamina', 'earned authority', 'competitive edge', 'getting results'],
     strained: ['clashes with bosses', 'ruthless climbing', 'known for a temper', 'burnout', 'status hunger', 'fear of failure', 'public feuds', 'work over love'],
@@ -41,7 +41,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
       'It tends to invest in its own rise: further training, a sharp suit for the big interview, a coach who helps it see blind spots. These choices raise its ceiling and bring better offers over the years. Money spent on climbing rarely feels wasted to this Mars.',
     ],
     feelings: [
-      'Inside, this Mars feels most like itself when it is making progress. A clear goal and a path forward give it a deep calm. Stalling makes it restless and frustrated, like a climber stuck on a ledge waiting for the weather to turn.',
+      'Progress is what makes this Mars feel like itself. A clear goal and a path forward give it a deep calm. Stalling makes it restless and frustrated, like a climber stuck on a ledge waiting for the weather to turn.',
       'There is a deep need to make a mark. It wants its life\'s work to mean something and to be recognized by people who matter. That hunger can carry it a long way, past setbacks that would make others quit, and it tends to grow wiser and steadier as the years add up.',
     ],
     actions: [
@@ -60,7 +60,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
       money: 'Overwork, spending for status and big risks to prove a point.',
     },
     love: [
-      'In love, a stressed 10th house Mars may put work first every time. Missed dinners, canceled plans and constant phone checks can leave a partner feeling like an afterthought. It may also bring its competitive edge home, needing to be the more successful one in the relationship.',
+      'A stressed 10th house Mars may put work first every time. Missed dinners, canceled plans and constant phone checks can leave a partner feeling like an afterthought. It may also bring its competitive edge home, needing to be the more successful one in the relationship.',
       'Try scheduling love like a meeting that matters. Protect date nights, put the phone in a drawer and celebrate a partner\'s wins as eagerly as its own. A partner who feels like a teammate, instead of a rival or a fan, keeps this Mars grounded through every career storm.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
       'Learning to work with authority, and to lead with respect, keeps its climb steady. Mentors help a lot, and so do honest peers who will tell it when it is pushing too hard. Real authority grows from trust, and trust takes time to build and seconds to lose.',
     ],
     money: [
-      'With money, strain can show as spending to look successful: the expensive car, the designer watch, the house that stretches the budget to its limit. It may also take big career gambles just to prove it can, like leaving a stable job for a risky venture after one bad review.',
+      'Money strain shows up as spending to look successful: the expensive car, the designer watch, the house that stretches the budget to its limit. It may also take big career gambles just to prove it can, like leaving a stable job for a risky venture after one bad review.',
       'Building wealth slowly and privately, instead of showing it off, gives this Mars real security. A healthy savings account and a solid retirement plan do more for its peace of mind than any badge of status ever will.',
     ],
     feelings: [
@@ -89,7 +89,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 10th house mean?',
-      a: 'It means your drive is aimed at career, status and public life. You want to climb, lead and be known for your work. People often see you as strong and ambitious. You may clash with bosses or authority figures. Pointed well, this Mars earns real authority and a reputation built on effort.',
+      a: 'Your drive is aimed at career, status and public life. You want to climb, lead and be known for your work. People often see you as strong and ambitious. You may clash with bosses or authority figures. With patience, it builds authority and a name that rests on real effort.',
     },
     {
       q: 'Is Mars in the 10th house good for career?',

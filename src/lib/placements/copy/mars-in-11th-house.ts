@@ -5,7 +5,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
   house: 11,
   essence: 'A captain for the crowd: a Mars that rallies friends, fights for causes and chases big hopes with a team behind it.',
   intro:
-    'Mars in the 11th house points the planet of drive at friends, groups and the future. People with this placement are the ones who start the run club and push the group chat from talk to action. They fight for causes bigger than themselves, and they rarely fight alone. Friendships can be lively and sometimes heated, since they bond through shared goals and friendly rivalry. Pointed well, this Mars turns a loose circle of friends into a force that actually changes things in the neighborhood and beyond.',
+    'Mars in the 11th house turns its fire toward friends, groups and the future. People with this placement are the ones who start the run club and push the group chat from talk to action. They fight for causes bigger than themselves, and they rarely fight alone. Friendships can be lively and sometimes heated, since they bond through shared goals and friendly rivalry. With a clear goal, this Mars turns a loose circle of friends into a force that actually changes things in the neighborhood and beyond.',
   keywords: {
     best: ['team spirit', 'rallying people', 'fighting for causes', 'loyal friend', 'future focus', 'group leadership', 'activist energy', 'shared goals'],
     strained: ['friendship fights', 'group drama', 'rebel without a plan', 'bossy in groups', 'burning out on causes', 'competing with friends', 'restless hopes', 'cutting people off'],
@@ -41,7 +41,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
       'It may pool money with friends for a shared goal, such as a small business, a group trip or a community garden. When the plan is clear and the roles are written down, these group efforts can pay off well, both in money and in memories.',
     ],
     feelings: [
-      'Inside, this Mars feels most alive as part of something bigger. A team win, a successful rally or a group project finished on deadline gives it a deep sense of purpose. It feels its own strength most when that strength adds to a shared push.',
+      'Being part of something bigger makes this Mars feel alive. A team win, a successful rally or a group project finished on deadline gives it a deep sense of purpose. It feels its own strength most when that strength adds to a shared push.',
       'It holds strong hopes for the future. Picturing how things could be better fills it with energy and keeps it moving. Working toward that picture gives it fuel even on hard days, and it often lends that hope to friends who have run low on their own.',
     ],
     actions: [
@@ -52,7 +52,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, group energy turns into group drama. A stressed 11th house Mars may fight with friends, try to take over a club or rebel against group rules just to prove a point. Friendships can end in heated fallouts that split a whole circle into camps.',
-      'Burnout on causes is the other trap. This Mars may throw itself into activism until it is exhausted, angry and bitter. It can also fight for change without a plan, stirring up trouble that helps nobody and leaves its allies tired and confused about where the fight was meant to go.',
+      'Burnout on causes is a real danger too. This Mars may throw itself into activism until it is exhausted, angry and bitter. It can also fight for change without a plan, stirring up trouble that helps nobody and leaves its allies tired and confused about where the fight was meant to go.',
     ],
     lines: {
       love: 'Friends versus partner, jealousy over the group and too little time alone.',
@@ -60,7 +60,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
       money: 'Loans to friends, group ventures gone wrong and overspending on causes.',
     },
     love: [
-      'In love, a stressed 11th house Mars may give more energy to friends or causes than to its partner. It may also drag friends into couple fights, or compete with a partner for status in the group. The partner ends up feeling like one more member of the crowd instead of the person who matters most.',
+      'A stressed 11th house Mars may give more energy to friends or causes than to its partner. It may also drag friends into couple fights, or compete with a partner for status in the group. The partner ends up feeling like one more member of the crowd instead of the person who matters most.',
       'Clear time set aside for the relationship helps, along with keeping couple matters private and treating the partner as a true teammate in group life. A weekly night with no friends, no meetings and no group chat can restore a lot of closeness.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
       'Building alliances, listening to other views and turning complaints into clear proposals make its leadership far stronger. Management listens to a well organized plan from a united team far more readily than to an angry speech in the break room.',
     ],
     money: [
-      'With money, strain can show as lending to friends who never pay back, group ventures that fall apart or overspending on causes. Mixing money and friendship can wear down both, and a missing few hundred dollars can end a ten year friendship.',
+      'Money strain often comes from lending to friends who never pay back, group ventures that fall apart or overspending on causes. Mixing money and friendship can wear down both, and a missing few hundred dollars can end a ten year friendship.',
       'Written agreements, even with close friends, protect both the money and the bond. So does a set yearly budget for giving. This Mars can stay generous for life once it builds a few simple rules around its generosity.',
     ],
     feelings: [
@@ -89,7 +89,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 11th house mean?',
-      a: 'It means your drive goes into friends, groups, causes and hopes for the future. You like to rally people and turn ideas into action. Friendships are active and sometimes heated. You may fight for causes with real passion. Pointed well, this Mars makes a natural team captain and a powerful voice for change.',
+      a: 'Your drive goes into friends, groups, causes and hopes for the future. You like to rally people and turn ideas into action. Friendships are active and sometimes heated. You may fight for causes with real passion. At its best, it makes a natural team captain and a powerful voice for change.',
     },
     {
       q: 'Is Mars in the 11th house good for friendships?',

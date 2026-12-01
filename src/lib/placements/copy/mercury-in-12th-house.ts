@@ -18,7 +18,7 @@ export const MERCURY_IN_12TH_HOUSE: PlacementCopy = {
   quote: 'Mercury in the 12th house says its truest things to a notebook at midnight.',
   best: {
     overview: [
-      "At its best, Mercury in the 12th house is a wise and gentle listener. You hear the sigh behind 'I'm fine' and the worry tucked under a joke. People open up to you about things they tell nobody else, because you listen without judgment and keep what you hear safe.",
+      "In its gentlest form, a 12th house Mercury is a wise listener. You hear the sigh behind 'I'm fine' and the worry tucked under a joke. People open up to you about things they tell nobody else, because you listen without judgment and keep what you hear safe.",
       "This placement has a rich inner world. You may write poems you never show anyone, dream in vivid scenes or solve problems in your sleep. Creative ideas arrive while you stare out at a rainy window. Many people with Mercury here find that their best thinking happens alone, early or late, while the rest of the house sleeps.",
       "You also work well behind the scenes. You can research for weeks in a library basement, write a speech someone else will give or edit a book with another person's name on the cover. You care more about the work than the credit, and that makes you a trusted helper on any team.",
     ],
@@ -28,30 +28,30 @@ export const MERCURY_IN_12TH_HOUSE: PlacementCopy = {
       money: 'Private about money, earns through solo work and gives to those in need.',
     },
     love: [
-      "In love, Mercury in the 12th house often feels more than it says. You may sense what your partner needs before they speak and show care in small, silent ways, like a cup of tea left by the bed or a song sent at just the right moment. Words of love may come more easily in a letter than face to face.",
+      "In matters of the heart, this Mercury feels far more than it says. You may sense what your partner needs before they speak and show care in small, silent ways, like a cup of tea left by the bed or a song sent at just the right moment. Words of love may come more easily in a letter than face to face.",
       "You are drawn to partners who understand silence. A walk without much talk or a night reading side by side can feel deeply intimate to you. A partner who gives you time to find your words, and who waits without rushing you, wins your trust.",
       "Sometimes love begins in secret or at a distance for this placement, such as a long exchange of letters or a crush you kept to yourself for years. Over time, the right partner helps you say out loud what you once only wrote. Being heard in plain words can feel like healing.",
     ],
     career: [
-      "At work, Mercury in the 12th house thrives behind the scenes. Writing, editing, ghostwriting, research, archives, library work, therapy, hospital work, chaplaincy and sound or film editing all fit. You do your best work with focus and few interruptions.",
+      "Behind the scenes is where your work thrives. Writing, editing, ghostwriting, research, archives, library work, therapy, hospital work, chaplaincy and sound or film editing all fit. You do your best work with focus and few interruptions.",
       "You may also work with people in hard places, like hospitals, prisons or shelters. Your gentle words and patient listening comfort people at their lowest. Many people with this placement find meaning in helping others through endings.",
     ],
     money: [
-      "With money, this placement tends to be private. You may keep your savings to yourself and avoid talking about pay. Solo work, writing, research or online work from home can bring in income.",
+      "You tend to keep money matters private. You may keep your savings to yourself and avoid talking about pay. Solo work, writing, research or online work from home can bring in income.",
       "You may also give to charity, or help someone in need without telling anyone. Money spent on retreat, like a cabin weekend in the woods or a meditation course, feels well spent to you.",
     ],
     feelings: [
-      "Inside, your mind is like a deep pool. Thoughts and feelings mix, and insights rise slowly from below, often at odd hours. A hunch that seemed silly in the morning can turn out to be right by dinner.",
+      "Your mind is like a deep pool. Thoughts and feelings mix, and insights rise slowly from below, often at odd hours. A hunch that seemed silly in the morning can turn out to be right by dinner.",
       "You feel most at peace in solitude. Time alone, a long bath or a walk at dusk lets your mind sort itself out and fill back up.",
     ],
     actions: [
-      "In action, you prepare in private. You rehearse what you will say, research before you act and do your best work when nobody is watching. Before a hard talk, you may write what you want to say on a card and keep it in your pocket.",
+      "You prepare in private. You rehearse what you will say, research before you act and do your best work when nobody is watching. Before a hard talk, you may write what you want to say on a card and keep it in your pocket.",
       "You show care through unseen help. You pray for a friend, leave an unsigned note of thanks or volunteer at the hospital on weekends. Your kindness often goes unnoticed, and you like it that way.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, Mercury in the 12th house can turn its inner world into a maze of worry. Thoughts loop at night, often about fears you never say out loud. You may doubt your own mind, feel unsure of your words or believe that others misunderstand you.",
+      "In hard seasons, a 12th house Mercury can turn its inner world into a maze of worry. Thoughts loop at night, often about fears you never say out loud. You may doubt your own mind, feel unsure of your words or believe that others misunderstand you.",
       "This placement can also hide. You might keep secrets, avoid hard talks or escape into fantasy, screens or sleep. Words may come out muddled in public, and you may replay a simple exchange for days, sure you said the wrong thing.",
     ],
     lines: {
@@ -60,36 +60,36 @@ export const MERCURY_IN_12TH_HOUSE: PlacementCopy = {
       money: 'Avoiding money talk, confusion about bills and giving away too much.',
     },
     love: [
-      "In love, a stressed 12th house Mercury may expect a partner to read its mind. You may hold back hurts until they grow into a wall, or keep part of your life secret. Misunderstandings are common when words stay locked inside.",
+      "Expecting a partner to read your mind is the classic trap. You may hold back hurts until they grow into a wall, or keep part of your life secret. Misunderstandings are common when words stay locked inside.",
       "Practice saying one small need each day. Write it down first if that helps. 'I need a hug' or 'I felt hurt by that' are simple and strong. Each plain sentence gives your partner a door to walk through.",
     ],
     career: [
-      "At work, this side can show up as staying silent in meetings, letting others take credit or doubting your own ideas. You may feel invisible even when your work is excellent. Sharing an idea late, after someone else has said it first, can leave you frustrated with yourself.",
+      "Silence in meetings, credit handed to others and doubt about your own ideas can all hold you back at work. You may feel invisible even when your work is excellent. Sharing an idea late, after someone else has said it first, can leave you frustrated with yourself.",
       "Send your ideas in writing after a meeting if speaking up feels hard. Keep a record of your work. Ask a trusted colleague to help you share your wins.",
     ],
     money: [
-      "With money, the strained side may avoid looking at bills, lose track of spending or give money to people who take advantage. Confusion about paperwork can lead to late fees.",
-      "Set up automatic payments and a simple monthly check. Ask a trusted friend or adviser for help with paperwork. Give from a clear budget so your kindness stays safe.",
+      "You may avoid looking at bills, lose track of spending or give money to people who take advantage. Confusion about paperwork can lead to late fees.",
+      "Set up automatic payments and a simple monthly check. Ask a trusted friend or adviser for help with paperwork. Give from a clear budget so your kindness stays safe. A short list of the causes you care about most helps you say no to the rest without guilt.",
     ],
     feelings: [
-      "When it hurts, this Mercury feels lost in fog. Worries feel bigger in the dark, and you may struggle to name what is wrong. A small comment from a coworker can echo in your head long after everyone else has forgotten it.",
+      "Hurt feels like fog to this Mercury. Worries feel bigger in the dark, and you may struggle to name what is wrong. A small comment from a coworker can echo in your head long after everyone else has forgotten it.",
       "Writing, prayer, meditation or talking with a therapist can bring words to the fog. Naming a feeling often shrinks it. Even a few lines in a notebook before bed can move a worry out of your head and onto the page, where it looks smaller.",
     ],
     actions: [
-      "Under strain you may withdraw, sleep too much or lose yourself in screens. You may also say yes to avoid conflict and then resent it later. A pile of unopened messages can grow while you wait to feel ready to answer them.",
+      "You may withdraw, sleep too much or lose yourself in screens. You may also say yes to avoid conflict and then resent it later. A pile of unopened messages can grow while you wait to feel ready to answer them.",
       "Take small steps back into the world. A short walk, a call with one friend or a single honest sentence can break the spell. Reply to one message today, even briefly. Momentum grows from tiny moves.",
     ],
   },
   growth: [
-    "The growth path for Mercury in the 12th house is learning that your inner voice deserves to be heard. Start with a journal. Write every morning, without editing, for ten minutes. Over time, your thoughts get clearer, and speaking them gets easier.",
+    "Your inner voice deserves to be heard. Believing that is the first step for Mercury in the 12th house. Start with a journal. Write every morning, without editing, for ten minutes. Over time, your thoughts get clearer, and speaking them gets easier.",
     "Honor your need for solitude. Plan time alone each week, such as a solo walk or a morning in the library. Rest is how your mind does its deepest work. Guard it the way others guard a meeting.",
     "Use your gifts for healing and creativity. Write stories or songs, volunteer in a hospital or hospice, or study dreams and symbols. Your imagination and compassion can help others find words for what they feel.",
-    "Finally, practice speaking up in safe places. Share a poem with one friend, say your idea first in a small meeting or join a writing group. Each time, notice that the world listens. Your private mind has a lot to say, and it is worth hearing.",
+    "Practice speaking up in safe places. Share a poem with one friend, say your idea first in a small meeting or join a writing group. Each time, notice that the world listens. Your private mind has a lot to say, and it is worth hearing.",
   ],
   faq: [
     {
       q: 'What does Mercury in the 12th house mean?',
-      a: "It means Mercury sat in the twelfth house of your birth chart, the house of solitude, the hidden, rest and the unconscious. Your mind is private, intuitive and imaginative. You may think best alone, find words more easily in writing and sense things others miss.",
+      a: "At the moment of your birth, Mercury was in the twelfth house, the house of solitude, the hidden, rest and the unconscious. Your mind is private, intuitive and imaginative. You may think best alone, find words more easily in writing and sense things others miss.",
     },
     {
       q: 'Is Mercury in the 12th house bad?',

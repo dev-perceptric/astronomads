@@ -89,7 +89,7 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Pisces mean?',
-      a: "It means Pluto was in Pisces at birth. This generation carries deep power tied to compassion and imagination. People with it will likely be sensitive and creative, with a gift for healing. The house Pluto sits in, and its contacts with the personal planets, show where this soft but strong power plays out in one person's life.",
+      a: "Pluto in Pisces describes a generation still to come, whose power will flow through compassion and imagination. People with it will likely be sensitive and creative, with a gift for healing. In a single chart, Pluto's house and its contacts with the Moon and other personal planets will show where this soft but strong power plays out.",
     },
     {
       q: 'When will Pluto be in Pisces?',
@@ -101,11 +101,11 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Pisces work with the Sun sign or rising sign?',
-      a: "Pluto shapes a generation, and the Sun and rising sign make it personal. If Pluto in Pisces sits close to someone's Sun, compassion and imagination become part of who they are. Near the Ascendant, it gives a soft, dreamy presence that draws people in. Water signs feel at ease with it. Fire and earth signs may find it adds tenderness to a more direct style.",
+      a: "Pluto in Pisces will touch each person differently. Close to the Sun, it makes compassion and imagination part of who they are. Close to the Ascendant, it gives a soft, dreamy presence that draws people in, the face strangers tell their troubles to. Water signs will feel at ease with it. Fire and earth signs may find it adds tenderness to a more direct style.",
     },
     {
       q: 'Is Pluto in Pisces good?',
-      a: "Pluto has no classic dignity in Pisces, so it takes on the sign's gentle, flowing nature. At its best, it brings deep compassion and creative healing. Under strain, it brings escape and weak boundaries. Like any placement, it holds both sides, and the rest of the chart, along with the choices a person makes, shows which one leads.",
+      a: "Every placement has two faces, and this one is no different. As a guest in Pisces, with no classic dignity, Pluto takes on the sign's gentle, flowing nature. At its best, it brings deep compassion and creative healing. Under strain, it brings escape and weak boundaries. The rest of the chart, along with the choices a person makes, shows which face leads.",
     },
   ],
 };

@@ -18,7 +18,7 @@ export const MERCURY_IN_8TH_HOUSE: PlacementCopy = {
   quote: 'Mercury in the 8th house asks the question everyone else was hoping to avoid.',
   best: {
     overview: [
-      "At its best, Mercury in the 8th house is a brave thinker. You can sit with a friend who just lost a parent and talk about death with honesty and warmth. You ask the follow up question that helps a person say what they really feel. Hard topics hold no fear for you, so people trust you with the things they tell nobody else.",
+      "In top form, an 8th house Mercury is a brave thinker. You can sit with a friend who just lost a parent and talk about death with honesty and warmth. You ask the follow up question that helps a person say what they really feel. Hard topics hold no fear for you, so people trust you with the things they tell nobody else.",
       "This placement has a gift for research. You may lose a whole weekend tracing your family tree back five generations, or reading every review and court record about a company before you take a job there. You like going to the source, and you rarely settle for a surface answer. When you find the truth, it is usually solid.",
       "You also understand power and money in relationships. You can see who holds the purse strings in a family, a business or a couple, and who gives way in an argument. That insight lets you set up fair deals and protect both yourself and the people you love.",
     ],
@@ -28,30 +28,30 @@ export const MERCURY_IN_8TH_HOUSE: PlacementCopy = {
       money: 'Smart with shared money, debt, taxes and long term investing.',
     },
     love: [
-      "In love, Mercury in the 8th house wants a meeting of minds that goes all the way down. You want to know your partner's fears, hopes and the stories they never tell at parties. Small talk on a first date may bore you, while a talk about what scares them most may make you fall a little in love.",
+      "An 8th house Mercury wants a meeting of minds that goes all the way down. You want to know your partner's fears, hopes and the stories they never tell at parties. Small talk on a first date may bore you, while a talk about what scares them most may make you fall a little in love.",
       "You tend to be frank about desire. Talking about what you want in bed and what you need to feel safe comes more easily to you than to most. Words and closeness are tied together for you, so pillow talk and long late night messages can feel as intimate as touch.",
       "Once trust is built, you keep a partner's secrets like a bank vault. You also offer deep loyalty and a willingness to face hard times together, from a job loss to a family funeral. A partner who opens up in return gets a bond with remarkable depth.",
     ],
     career: [
-      "At work, this placement thrives where digging is the job. Research, investigative journalism, psychology, therapy, finance, tax, insurance, estate law, forensic work and hospice care all fit. You can focus for hours on a single problem while the coffee goes cold.",
-      "You handle confidential matters well. Colleagues trust you with sensitive files, hard news and private budgets. You may also be the one who spots the fraud in the numbers, or the risk in the plan that everyone else missed.",
+      "You thrive where digging is the job. Research, investigative journalism, psychology, therapy, finance, tax, insurance, estate law, forensic work and hospice care all fit. You can focus for hours on a single problem while the coffee goes cold.",
+      "You handle confidential matters well. Colleagues trust you with sensitive files, hard news and private budgets. You may also be the one who spots the fraud in the numbers, or the risk in the plan that everyone else missed. Clients come back to you because you remember the small detail they mentioned once, months ago.",
     ],
     money: [
-      "With money, Mercury in the 8th house is skilled with other people's money and shared money. You may handle the family finances, manage a partner's investments or read loan terms with a magnifying glass. Taxes and insurance may even interest you.",
+      "Other people's money and shared money are where this Mercury shows real skill. You may handle the family finances, manage a partner's investments or read loan terms with a magnifying glass. Taxes and insurance may even interest you.",
       "You think long term and like to understand where money goes. Many people with this placement do well with investing once they research it. Inheritance, a partner's income or a settlement may play a part in your finances at some point.",
     ],
     feelings: [
-      "Inside, your mind runs deep and private. You think through feelings slowly and fully, often long before you speak about them. A friend may only learn months later that you were sorting through something big, because you like to understand a feeling all the way before you name it out loud.",
+      "Your inner life runs deep and private. You think through feelings slowly and fully, often long before you speak about them. A friend may only learn months later that you were sorting through something big, because you like to understand a feeling all the way before you name it out loud.",
       "You feel most at ease when you know the whole truth. Even painful facts feel better to you than vague comfort. Understanding a hard thing is how you heal from it.",
     ],
     actions: [
-      "In action, you investigate. You read the fine print, look up the history and ask direct questions. When you commit to learning something, you go all the way to the bottom.",
+      "Your instinct is to investigate. You read the fine print, look up the history and ask direct questions. When you commit to learning something, you go all the way to the bottom.",
       "You show care by being present in the dark moments. You visit the hospital, help sort the estate papers and listen to grief without flinching.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, Mercury in the 8th house can turn its deep focus into suspicion. You might read hidden meanings into a simple text, check a partner's phone or replay a conversation looking for the lie. Thoughts can loop on dark themes, like loss or betrayal, until they crowd out the light.",
+      "When trust breaks down, an 8th house Mercury can turn its deep focus into suspicion. You might read hidden meanings into a simple text, check a partner's phone or replay a conversation looking for the lie. Thoughts can loop on dark themes, like loss or betrayal, until they crowd out the light.",
       "Secrecy can also grow. You might keep your own thoughts so locked away that even close people feel shut out, while still wanting to know everything about them. Words can become weapons, sharp and precise, aimed at the spot you know will hurt most.",
     ],
     lines: {
@@ -60,36 +60,36 @@ export const MERCURY_IN_8TH_HOUSE: PlacementCopy = {
       money: 'Hidden debts, tangles over shared money and worry about loss.',
     },
     love: [
-      "In love, a stressed 8th house Mercury may pry. You might dig through a partner's past, test them with trick questions or hold on to a small lie for years. Jealousy can show up as endless questions, and your partner may feel questioned like a suspect instead of loved.",
+      "Prying is the habit to watch in love. You might dig through a partner's past, test them with trick questions or hold on to a small lie for years. Jealousy can show up as endless questions, and your partner may feel questioned like a suspect instead of loved.",
       "The way back is to share as much as you ask. Tell your partner what scares you, in plain words. Agree on what privacy means for both of you. Trust grows when it flows both ways.",
     ],
     career: [
-      "At work, this side can show up as hoarding information to keep power, or suspecting coworkers of hidden plans. You may also fixate on a single problem until it eats your evenings and weekends.",
+      "On the job, it can look like hoarding information to keep power, or suspecting coworkers of hidden plans. You may also fixate on a single problem until it eats your evenings and weekends.",
       "Share key facts with the team, even when keeping them feels safer. Set a stop time for research. Your depth is an asset when it serves the group.",
     ],
     money: [
-      "With money, the strained side may hide debts, avoid opening the bills or fight over shared accounts. Fear of loss can make you grip money tightly, or take risky bets to win it back.",
+      "Debts may get hidden, bills left unopened and shared accounts fought over. Fear of loss can make you grip money tightly, or take risky bets to win it back.",
       "Look at the numbers once a week, together if you share money. Get help from a financial planner for big choices. Honesty about money brings real relief.",
     ],
     feelings: [
-      "When it hurts, this Mercury sinks. Dark thoughts can feel like truth, and you may brood on old wounds or on fears about loss. Late at night, a single worry about money or health can grow into a full story with a sad ending.",
+      "In pain, this Mercury sinks. Dark thoughts can feel like truth, and you may brood on old wounds or on fears about loss. Late at night, a single worry about money or health can grow into a full story with a sad ending.",
       "Talk to someone trained to listen, such as a therapist. Writing out the darkest thought and then a kinder reply under it can help the thought lose its grip.",
     ],
     actions: [
-      "Under strain you may keep secrets, dig into other people's lives or say the cutting thing in an argument just to win. You might also test a friend by holding back a piece of news to see whether they hear it elsewhere. Afterward the guilt can sit with you for days.",
+      "You may keep secrets, dig into other people's lives or say the cutting thing in an argument just to win. You might also test a friend by holding back a piece of news to see whether they hear it elsewhere. Afterward the guilt can sit with you for days.",
       "Pause before you strike. Ask what you truly need, such as honesty or reassurance, and ask for it in plain words. Then wait an hour before you send the angry text. Most of the time, the calmer version you write later says what you meant with far less damage.",
     ],
   },
   growth: [
-    "The growth path for Mercury in the 8th house is learning that your depth is a gift to share, and that your secrets are safe with a few people. Choose one person you trust and tell them something you usually hide. Notice how the bond deepens instead of breaking.",
+    "Your depth is a gift to share, and your secrets are safe with a few people. Learning both is the work of Mercury in the 8th house. Choose one person you trust and tell them something you usually hide. Notice how the bond deepens instead of breaking.",
     "Give your probing mind good material. Study psychology, history, medicine or finance. Read mysteries or take a course on grief support. When your digging has a purpose, it turns into wisdom instead of worry.",
     "Make peace with endings. Write a simple will, talk with your family about their wishes, or keep a journal about the big changes you have lived through. Facing these topics with calm helps your mind rest at night.",
-    "Finally, use your words to heal. You know where the hurt is, and that knowledge can soothe as well as sting. Choose kindness, especially in a fight, and you will find people trust you even more.",
+    "Use your words to heal. You know where the hurt is, and that knowledge can soothe as well as sting. Choose kindness, especially in a fight, and you will find people trust you even more.",
   ],
   faq: [
     {
       q: 'What does Mercury in the 8th house mean?',
-      a: "It means Mercury sat in the eighth house of your birth chart, the house of shared money, intimacy, death, inheritance and deep change. Your mind is probing and private. You like to understand what lies under the surface and can talk about hard topics with calm and honesty.",
+      a: "Mercury sat in the eighth house of your birth chart, the house of shared money, intimacy, death, inheritance and deep change. Your mind is probing and private. You like to understand what lies under the surface and can talk about hard topics with calm and honesty.",
     },
     {
       q: 'Is Mercury in the 8th house bad?',

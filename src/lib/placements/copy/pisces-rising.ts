@@ -12,8 +12,8 @@ export const PISCES_RISING: PlacementCopy = {
   },
   description: [
     'At the moment of your birth, one sign of the zodiac was lifting above the eastern horizon. That sign is your Ascendant, and it sits on the first house cusp, the line where the chart begins. It rules your body, your face and the air you give off before you speak. It also shows the instinct you trust when you face something new, such as a new school, a new love or a new city.',
-    'Pisces is a mutable water sign, the last sign of the zodiac. Traditional astrology gives it to Jupiter, and modern astrologers add Neptune, the planet of dreams, art and spirit. The symbol is two fish swimming in opposite directions, joined by a cord. The sign holds compassion, imagination, faith and the wish to merge with something larger. With Pisces rising, Jupiter is your chart ruler, with Neptune as a modern co ruler. Jupiter\'s sign and house show where you find grace, and Neptune shows where you dream.',
-    'On the Ascendant, Pisces gives a soft, open, changeable presence. You can blend into almost any room and feel what others feel. Across the chart, your Descendant falls in Virgo, the sign of order, care and practical help. That is what you seek in a partner: someone grounded and capable who keeps the calendar, fixes the leak and helps you turn dreams into real plans.',
+    'Pisces is a mutable water sign, the last sign of the zodiac. Traditional astrology gives it to Jupiter, and modern astrologers add Neptune, the planet of dreams, art and spirit. The symbol is two fish swimming in opposite directions, joined by a cord. The sign holds compassion, imagination, faith and the wish to merge with something larger. For you, Jupiter is the chart ruler and Neptune a modern co ruler. Jupiter\'s sign and house show where you find grace, and Neptune shows where you dream.',
+    'Pisces rising gives a soft, open, changeable presence. You can blend into almost any room and feel what others feel. Its partner point, the Descendant, falls in Virgo, the sign of order, care and practical help. You want that in a partner: someone grounded and capable who keeps the calendar, fixes the leak and helps you turn dreams into real plans.',
   ],
   quote: 'Pisces rising walks into a room and feels the weather of every heart in it.',
   best: {
@@ -29,12 +29,12 @@ export const PISCES_RISING: PlacementCopy = {
     },
     love: [
       'Pisces rising falls in love with a feeling first. You may sense a bond with someone before you know their last name, and you adore the magic of romance, from love letters to slow dances in the kitchen. You give your heart fully and see the best in your partner, sometimes more clearly than they see it themselves.',
-      'Your Virgo Descendant explains why practical people win your heart. You may fall for someone organized, helpful and down to earth, a person who brings soup when you are sick and remembers your dentist appointment. They give your dreams a solid frame. You give them softness and a reason to slow down. Together you blend heart and hands.',
+      'Practical people have a strange power over you, and the Virgo Descendant is the reason. Organized, helpful, down to earth types make your heart flutter, especially the kind who bring soup when you are sick and remember your dentist appointment. They give your dreams a solid frame. You give them softness and a reason to slow down. Together you blend heart and hands.',
       'In a long relationship, your devotion runs deep. You care for your partner in body and spirit, and you are often the one who senses trouble before anyone speaks it. You make home feel like a sanctuary, with soft lights, music and room to rest. Love with a Pisces rising feels tender and safe.',
     ],
     career: [
       'Interviewers often leave a meeting with Pisces rising feeling oddly understood. You come across as kind, creative and easy to talk to. You thrive in art, music, film, photography, poetry, nursing, therapy, social work, spiritual work, charity and any field where care or imagination matters more than rigid rules.',
-      'You do your best work when you believe in the mission. A job that helps people or creates beauty feeds you, while cold, cutthroat places drain you fast. Your chart ruler, Jupiter, shows where growth and luck flow in your work. A Jupiter in the 10th house can bring public success through kindness. A Jupiter in the 6th house thrives in daily healing work.',
+      'Belief in the mission is your fuel. A job that helps people or creates beauty feeds you, while cold, cutthroat places drain you fast. Your chart ruler, Jupiter, shows where growth and luck flow in your work. A Jupiter in the 10th house can bring public success through kindness. A Jupiter in the 6th house thrives in daily healing work.',
     ],
     money: [
       'Money and Pisces rising have a dreamy relationship. You give generously, often more than you can afford, and you trust that what you need will come. Surprisingly often, it does. You may earn through creative work, healing, care or jobs that change from week to week.',
@@ -62,7 +62,7 @@ export const PISCES_RISING: PlacementCopy = {
     },
     love: [
       'Rose colored glasses can blur love for a stressed Pisces rising. You may fall for potential instead of reality, try to rescue a partner who keeps hurting you or ignore red flags because you see their wounded heart. Your own needs can vanish inside the relationship.',
-      'The Virgo Descendant can draw you to partners who criticize or try to manage you, which makes you shrink. The fix is clear limits. Say what you will accept and what you will refuse. A partner who truly loves you will respect both, and you will feel stronger for saying it out loud.',
+      'On the hard side, your Virgo Descendant can attract partners who criticize every choice or try to manage your life, and you shrink around them. Clear limits change that. Say what you will accept and what you will refuse. A partner who truly loves you will respect both, and you will feel stronger for saying it out loud.',
     ],
     career: [
       'Work under pressure can feel like swimming through syrup. You may miss deadlines, lose track of details or feel overwhelmed by harsh office energy. Some Pisces risings get taken advantage of because they say yes to everything and rarely complain.',
@@ -98,11 +98,11 @@ export const PISCES_RISING: PlacementCopy = {
     },
     {
       q: 'How does Pisces rising work with my Sun sign?',
-      a: 'Pisces rising adds softness and intuition to any Sun. An Aries Sun with Pisces rising looks gentle at first, then shows bold drive. A Capricorn Sun puts a practical, ambitious core behind a dreamy face. A water Sun deepens the feeling. People meet your gentle Pisces surface first, then find your Sun underneath.',
+      a: 'Your Sun swims under the surface of Pisces rising. An Aries Sun there surprises people with bold drive once the dreamy first look fades. A Capricorn Sun keeps a practical, ambitious core behind soft eyes. Cancer and Scorpio Suns make the waters even deeper. Strangers see the mist, and friends see the fish.',
     },
     {
       q: 'Who is Pisces rising attracted to?',
-      a: 'Your Descendant falls in Virgo, so you are often drawn to practical, caring, organized people who help you feel grounded. They bring order and care, and you bring imagination and compassion. Earth and water signs often feel natural. The best match respects your sensitivity and helps you build a steady life.',
+      a: 'Practical, caring, organized people feel like solid ground to you, which fits a Virgo Descendant. They bring order and care, and you bring imagination and compassion. Earth and water signs often feel natural. Look for someone gentle with your sensitivity who also helps you build a steady life.',
     },
     {
       q: 'Is Pisces rising rare?',

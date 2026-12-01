@@ -5,7 +5,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
   house: 12,
   essence: 'Fire behind the curtain: a Mars that works unseen, fights for the forgotten and learns to let its anger see daylight.',
   intro:
-    'Mars in the 12th house hides the planet of drive behind a curtain. People with this placement tend to keep their anger and desire out of sight, sometimes even from themselves. They may seem gentle, then surprise everyone with a fierce stand for someone who has no voice. They work best behind the scenes and recharge alone, often through solo sport or long stretches of stillness. The task is learning to name what they want and feel before it leaks out sideways. Pointed well, this Mars becomes a hidden strength that carries others.',
+    'Mars in the 12th house hides the planet of drive behind a curtain. People with this placement tend to keep their anger and desire out of sight, sometimes even from themselves. They may seem gentle, then surprise everyone with a fierce stand for someone who has no voice. They work best behind the scenes and recharge alone, often through solo sport or long stretches of stillness. The task is learning to name what they want and feel before it leaks out sideways. Once it finds its voice, this Mars becomes a hidden strength that carries others.',
   keywords: {
     best: ['hidden strength', 'fighting for the underdog', 'spiritual courage', 'solo stamina', 'compassionate action', 'inner discipline', 'healing work', 'strong intuition'],
     strained: ['buried anger', 'passive aggression', 'self sabotage', 'secret desires', 'low energy', 'fear of conflict', 'hidden rivals', 'silent burnout'],
@@ -41,7 +41,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
       'It also gives generously, often without signing its name. Supporting a cause or helping a friend in secret feels right to it. Clear tracking keeps that giving sustainable, so its kindness can continue for years without draining the account it needs for itself.',
     ],
     feelings: [
-      'Inside, this Mars has a rich inner life. Dreams can be vivid, often full of chases, battles or long journeys through strange buildings. Its intuition is sharp, and it often senses tension in a room before anyone else notices a thing.',
+      'This Mars has a rich inner life. Dreams can be vivid, often full of chases, battles or long journeys through strange buildings. Its intuition is sharp, and it often senses tension in a room before anyone else notices a thing.',
       'Solitude restores it. Time alone in nature, in a still room or on a long solo walk lets it recharge and sort through its feelings. Without that time, it can feel drained and foggy, as if its battery is being used by something it can barely name.',
     ],
     actions: [
@@ -52,7 +52,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, anger goes underground. A stressed 12th house Mars may smile while seething, agree while resenting or forget a promise as a hidden protest. Passive aggression is the classic sign. Unspoken anger can also turn into guilt, low energy or tension headaches that no painkiller seems to touch.',
-      'Self sabotage is the other trap. This Mars may undercut its own goals through putting things off, oversleeping or picking the wrong fights. It may sense hidden rivals at work, or feel that unseen forces are working against it. Often the biggest opponent is its own buried fire, waiting for permission to come out.',
+      'Self sabotage follows close behind. This Mars may undercut its own goals through putting things off, oversleeping or picking the wrong fights. It may sense hidden rivals at work, or feel that unseen forces are working against it. Often the biggest opponent is its own buried fire, waiting for permission to come out.',
     ],
     lines: {
       love: 'Hidden resentments, secret affairs or desire kept locked away.',
@@ -60,7 +60,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
       money: 'Hidden spending, money lost to secrets and giving until empty.',
     },
     love: [
-      'In love, a stressed 12th house Mars may avoid conflict until it boils over, or show anger through coldness and distance instead of words. Secret crushes or affairs can tempt it when real needs go unspoken at home for too long.',
+      'With a partner, a stressed 12th house Mars may avoid conflict until it boils over, or show anger through coldness and distance instead of words. Secret crushes or affairs can tempt it when real needs go unspoken at home for too long.',
       'Honesty in small doses brings it back. Naming a frustration early, even clumsily, keeps resentment from building. A partner who makes it safe to speak helps this Mars bring both its desire and its anger into the light, where they can actually be met.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
       'Speaking up for its own contributions and keeping clear records protect it. Asking for help before exhaustion sets in keeps it going. A short weekly note to a manager about what got done can change how its hidden effort is seen.',
     ],
     money: [
-      'With money, strain can show as hidden spending, secret debts or giving away more than it can afford. It may avoid opening bank statements, hoping the problem will fade if it stays unseen. Meanwhile late fees pile up in the dark, and the worry grows heavier than the actual numbers.',
+      'Money strain hides too, in the form of hidden spending, secret debts or giving away more than it can afford. It may avoid opening bank statements, hoping the problem will fade if it stays unseen. Meanwhile late fees pile up in the dark, and the worry grows heavier than the actual numbers.',
       'Regular check ins with its finances, ideally with a trusted helper, bring things into the open. Clear limits on giving keep its generosity healthy, and a simple monthly review takes away much of the dread. Facing the numbers is a small act of courage that pays off every single month.',
     ],
     feelings: [
@@ -89,7 +89,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 12th house mean?',
-      a: 'It means your drive and anger tend to work behind the scenes. You may find it hard to show anger directly, and you recharge best alone. You often fight for the underdog and do well in healing or creative work. Learning to name your feelings early turns this Mars into a deep, steady strength.',
+      a: 'Your drive and anger tend to work behind the scenes. You may find it hard to show anger directly, and you recharge best alone. You often fight for the underdog and do well in healing or creative work. Learning to name your feelings early turns this Mars into a deep, steady strength.',
     },
     {
       q: 'Why is it hard to express anger with Mars in the 12th house?',

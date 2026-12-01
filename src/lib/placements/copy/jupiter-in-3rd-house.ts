@@ -5,7 +5,7 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
   house: 3,
   essence: 'A lucky mind and a friendly mouth: good fortune through words, learning, neighbors and the short trips that fill an ordinary week.',
   intro:
-    'Jupiter in the 3rd house turns the everyday mind into a place of growth. People with this placement tend to collect facts the way some people collect mugs. They chat with the bus driver, learn the names of the neighbor\'s kids, and come home from a quick errand with a story. Jupiter spends about a year in each sign, so many people your age share its sign. The house is yours alone, set by the minute you were born. Here, luck travels by word of mouth.',
+    'Jupiter in the 3rd house turns the everyday mind into a place of growth. People with this placement tend to collect facts the way some people collect mugs. They chat with the bus driver, learn the names of the neighbor\'s kids, and come home from a quick errand with a story. Everyone born in your year shares your Jupiter sign, since the planet lingers about a year in each one. The house is yours alone, set by the minute you were born. Here, luck travels by word of mouth.',
   keywords: {
     best: ['a curious mind', 'easy conversation', 'lucky with words', 'good neighbor', 'close with siblings', 'quick learner', 'local know how', 'teaching on the fly'],
     strained: ['talking too much', 'gossip', 'scattered focus', 'opinions on everything', 'tall tales', 'promises to call back', 'a restless commute', 'shallow learning'],
@@ -33,7 +33,7 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
       'Siblings and neighbors often play a part in your love life. Maybe a brother sets you up, or you meet a partner on your own street. Your relationships also grow stronger when you learn something side by side, whether it is a dance class or a tricky new recipe.',
     ],
     career: [
-      'At work, Jupiter in the 3rd house shines wherever words or learning matter. Writing, editing, journalism, teaching, tutoring, social media, sales, translation, radio and customer service all suit you. You can sell an idea without pushing, simply by explaining it with real enthusiasm.',
+      'Words and learning are where your career shines. Writing, editing, journalism, teaching, tutoring, social media, sales, translation, radio and customer service all suit you. You can sell an idea without pushing, simply by explaining it with real enthusiasm.',
       'You also do well in jobs with movement and variety. Delivery routes, local reporting, house showings, field visits: a day spent crossing town feels like a day well spent. Coworkers count on you to pass along news and to make the new hire feel welcome on day one.',
     ],
     money: [
@@ -41,11 +41,11 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
       'You also find value in information. You read the reviews, compare the prices and know which store has the better deal on Tuesdays. That habit saves real money over a lifetime. Sharing what you learn can even become a paid service of its own.',
     ],
     feelings: [
-      'Inside, Jupiter in the 3rd house feels most alive when the mind is busy. A new book or a good puzzle lifts your mood fast. Boredom is your weak spot, and you feel it as a kind of hunger.',
+      'Your spirits rise when the mind is busy. A new book or a good puzzle lifts your mood fast. Boredom is your weak spot, and you feel it as a kind of hunger.',
       'You process feelings by talking them through. A phone call with a sister or a long text to a friend helps you make sense of what happened. Once you have the words for a feeling, it loses its grip on you.',
     ],
     actions: [
-      'In action, this placement moves around. You run errands, visit friends, take the long way home to see a new street. You are often the one who knows the shortcut, the best taco truck and the date of the town fair.',
+      'You are always on the move. You run errands, visit friends, take the long way home to see a new street. You are often the one who knows the shortcut, the best taco truck and the date of the town fair.',
       'You also act as a link between people. You pass along tips, introduce friends and share useful articles. That small, steady habit of connecting folks builds a web of goodwill that catches you when you need it.',
     ],
   },
@@ -60,36 +60,36 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
       money: 'Paying for courses you never finish and deals that sounded great.',
     },
     love: [
-      'In love, a strained 3rd house Jupiter may say more than it means. You flirt with ease, promise to call, then get swept into the next thing. A partner can feel like one of many conversations in your day. You may also share private details about the relationship with siblings or friends, and your partner may feel exposed.',
+      'Romance under strain can mean saying more than you mean. You flirt with ease, promise to call, then get swept into the next thing. A partner can feel like one of many conversations in your day. You may also share private details about the relationship with siblings or friends, and your partner may feel exposed.',
       'Slow the talk down. Put the phone away at dinner. Ask your partner a question and then listen to the full answer. Your gift for words becomes a deep comfort when it is matched with attention.',
     ],
     career: [
-      'At work, strain shows as scattered effort. You juggle emails, chats and side ideas, and the main task slips. You might also overstate what you know in a meeting, or skim a contract that needed a careful read.',
+      'Scattered effort is the trouble at work. You juggle emails, chats and side ideas, and the main task slips. You might also overstate what you know in a meeting, or skim a contract that needed a careful read.',
       'Pick one skill and go deep this year. Keep a notebook for the stray ideas so they stop pulling at you. When you slow down enough to master something, your natural flair turns into real expertise.',
     ],
     money: [
-      'With money, strain can show as spending on information you never use: courses, subscriptions, books stacked by the bed. It can also look like falling for a smooth pitch, because a good story is hard for you to resist.',
+      'Money tends to leak toward information you never use: courses, subscriptions, books stacked by the bed. It can also look like falling for a smooth pitch, because a good story is hard for you to resist.',
       'Before you sign up for anything new, finish one thing you already paid for. Read the fine print twice. Ask a friend who loves details to check the numbers. Your curiosity is valuable, and it deserves a budget.',
     ],
     feelings: [
-      'When it is hurting, this Jupiter can feel anxious and wired. The mind runs ahead, picturing every possible outcome. You may scroll late into the night, or replay a conversation over and over.',
+      'Stress makes this Jupiter anxious and wired. The mind runs ahead, picturing every possible outcome. You may scroll late into the night, or replay a conversation over and over.',
       'Move the body to calm the mind. A walk around the block or a few minutes writing down what is on your mind lets your thoughts settle like dust in a jar.',
     ],
     actions: [
-      'Under strain, you may rush from place to place without getting much done. Errands multiply, plans overlap, and you arrive late to all of them. You may also fall out with a sibling or a neighbor over a careless remark.',
+      'On a scattered week, you may rush from place to place without getting much done. Errands multiply, plans overlap, and you arrive late to all of them. You may also fall out with a sibling or a neighbor over a careless remark.',
       'Plan your week on paper. Leave gaps between commitments. If a word slipped out wrong, call and fix it the same day. A short, honest apology goes a long way in the house of everyday contact.',
     ],
   },
   growth: [
-    'The growth path for Jupiter in the 3rd house is turning a busy mind into a wise one. Read widely, then choose a few subjects to study deeply. Breadth gives you charm, and depth gives you trust.',
+    'Your task is to turn a busy mind into a wise one. Read widely, then choose a few subjects to study deeply. Breadth gives you charm, and depth gives you trust.',
     'Use your voice for good. You can teach and encourage, and people listen when you do. Pick ideas worth spreading. A kind word from you travels further than you think, often along a chain of friends you never meet.',
     'Care for your local ties. Call your siblings, wave to the neighbors, buy your bread from the shop down the street. These small bonds are where much of your luck comes from, and they grow stronger with simple attention.',
-    'Finally, practice listening as a skill. Count to three before you answer. Ask one more question. When people feel heard by you, your conversations grow into friendships, and your words gain real weight.',
+    'Practice listening as a skill, too. Count to three before you answer. Ask one more question. When people feel heard by you, your conversations grow into friendships, and your words gain real weight.',
   ],
   faq: [
     {
       q: 'What does Jupiter in the 3rd house mean?',
-      a: 'It means Jupiter was in your third house at birth. You likely have a curious, friendly mind and a gift for words. Luck tends to come through conversation, learning, siblings and your local area. The lesson is to balance a love of talk with focus and good listening.',
+      a: 'Jupiter sat in your third house when you were born. You likely have a curious, friendly mind and a gift for words. Luck tends to come through conversation, learning, siblings and your local area. The lesson is to balance a love of talk with focus and good listening.',
     },
     {
       q: 'Is Jupiter in the 3rd house good for writers?',

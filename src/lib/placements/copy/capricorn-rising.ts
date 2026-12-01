@@ -12,13 +12,13 @@ export const CAPRICORN_RISING: PlacementCopy = {
   },
   description: [
     'Your Ascendant is the sign that stood on the eastern horizon at the minute and place of your birth. It is the cusp of the first house, the part of the chart tied to your body, your bearing and the face you show strangers. Astrologers also read it as your method for getting started, the default way you climb into anything new. Because it moves fast, you need an accurate birth time to know it.',
-    'Capricorn is a cardinal earth sign ruled by Saturn, the planet of time, structure and hard won mastery. Its symbol is the sea goat, with the body of a goat and the tail of a fish, able to climb mountains and swim the deep. The sign is about goals, duty and building things that last. With Capricorn rising, Saturn is your chart ruler, so its sign and house show where you work hardest and where your lessons arrive. A Saturn in Libra builds through partnership. A Saturn in Sagittarius builds through study.',
+    'Capricorn is a cardinal earth sign ruled by Saturn, the planet of time, structure and hard won mastery. Its symbol is the sea goat, with the body of a goat and the tail of a fish, able to climb mountains and swim the deep. The sign is about goals, duty and building things that last. Saturn rules your whole chart as a result, so its sign and house show where you work hardest and where your lessons arrive. Saturn in Libra builds through partnership, and Saturn in Sagittarius builds through study.',
     'On the Ascendant, Capricorn gives a composed, capable presence. You meet the world with caution and a plan. Across the chart, the Descendant falls in Cancer, the sign of home, care and feeling. That is the warmth you seek in a partner: someone nurturing who gives you a soft place to land after a long climb and reminds you that you are loved for who you are as well as for what you do.',
   ],
   quote: 'Capricorn rising climbs slowly, and it rarely has to climb the same step twice.',
   best: {
     overview: [
-      'A healthy Capricorn rising has a face built to last. Many people with this rising have strong cheekbones, a firm jaw, good teeth and a lean, sturdy frame. As children they often looked serious beyond their years, and as adults they seem to age in reverse, looking better at fifty than at twenty. You carry yourself with dignity, like someone who expects to be taken seriously.',
+      'A healthy Capricorn rising has a face built to last. Strong cheekbones, a firm jaw, good teeth and a lean, sturdy frame show up again and again with this rising. As children they often looked serious beyond their years, and as adults they seem to age in reverse, looking better at fifty than at twenty. You carry yourself with dignity, like someone who expects to be taken seriously.',
       'Your gift is reliability. If you say you will be there at eight, you are there at five to eight. You take responsibility without being asked and finish what you start. Friends and coworkers lean on you in a crisis, because you stay calm, make a plan and see it through to the end.',
       'You also have a dry, sharp sense of humor that sneaks up on people. A deadpan line at the right moment can crack up a whole table. Under the serious surface, you enjoy life deeply, though you may wait until the work is done before you let yourself play.',
     ],
@@ -29,7 +29,7 @@ export const CAPRICORN_RISING: PlacementCopy = {
     },
     love: [
       'Trust comes before romance for Capricorn rising. You date carefully, often with an eye on the long term, and you may wait months before saying "I love you." Once you choose a partner, you are loyal and dependable. You show love through acts of support, like fixing the leaky tap or showing up early to every big event in their life.',
-      'Your Cancer Descendant explains your pull toward warm, caring people. You may fall for someone who cooks for you and makes your apartment feel like a home. They soften your edges and teach you to rest. You give them safety and a partner who keeps every promise. Together you can build a family or a life that stands for decades.',
+      'Your Cancer Descendant explains your pull toward warm, caring people. The person who cooks for you and makes your apartment feel like a home can win you faster than any fancy date. They soften your edges and teach you to rest. You give them safety and a partner who keeps every promise. The two of you can build a family, or a life, as solid as stone.',
       'Love grows warmer with each year. Many Capricorn risings become more open and playful in their thirties and forties, once they feel secure. In a long bond you are the rock, steady through illness and hard years. Your partner knows you will stay and work on it when things get difficult.',
     ],
     career: [
@@ -37,8 +37,8 @@ export const CAPRICORN_RISING: PlacementCopy = {
       'You are patient with long goals. You will spend ten years building a business or climbing to the top of a field, and you rarely give up. Your chart ruler, Saturn, shows where effort pays off most. A Saturn in the 10th house brings authority after hard work. A Saturn in the 2nd house builds wealth slowly and surely.',
     ],
     money: [
-      'A Capricorn rising budget usually exists on paper, in ink. You save early, plan for retirement in your twenties and buy quality that lasts. You are rarely tempted by get rich quick schemes. Many people with this rising build solid wealth through steady work, smart investing and patience.',
-      'You spend on things that hold value: a good watch, a home, an education, a well made coat. You see money as a tool for security and freedom later in life. That long view often pays off, and many Capricorn risings enjoy their most comfortable years after fifty.',
+      'A Capricorn rising budget usually exists on paper, in ink. You save early, plan for retirement in your twenties and buy quality that lasts. You are rarely tempted by get rich quick schemes. Solid wealth tends to come to you through steady work, smart investing and patience.',
+      'Purchases need to hold their value: a good watch, a home, an education, a well made coat. You see money as a tool for security and freedom later in life. That long view often pays off, and many Capricorn risings enjoy their most comfortable years after fifty.',
     ],
     feelings: [
       'Duty sits close to the heart of a Capricorn rising. You want to be useful, respected and in charge of your own life. Reaching a goal gives you a deep, steady satisfaction. You may keep feelings private, sorting them out alone before sharing, and you show care more through deeds than words.',
@@ -62,7 +62,7 @@ export const CAPRICORN_RISING: PlacementCopy = {
     },
     love: [
       'Closeness can feel risky to a stressed Capricorn rising. Showing need may seem weak, so you keep partners at arm\'s length or put work first again and again. You might express love only through providing and forget the words and hugs a partner also needs.',
-      'The Cancer Descendant can draw you to partners who feel very emotional or needy, which may make you pull back further. The fix is to let feelings in. Say "I missed you" out loud. Accept care without feeling you must earn it first. A warm partner is a gift, and you deserve one.',
+      'When a partner gets very emotional or needy, your first move may be to pull back further. Your Cancer Descendant asks for the opposite: let feelings in. Say "I missed you" out loud. Accept care without feeling you must earn it first. A warm partner is a gift, and you deserve one.',
     ],
     career: [
       'Burnout lurks for Capricorn rising at work. You may take on every responsibility, control every detail and refuse help. Harsh standards can make you a tough boss or a bitter employee. You may feel that nobody works as hard as you, and resentment grows month by month.',
@@ -98,7 +98,7 @@ export const CAPRICORN_RISING: PlacementCopy = {
     },
     {
       q: 'How does Capricorn rising work with my Sun sign?',
-      a: 'Capricorn rising adds structure and seriousness to any Sun. A Sagittarius Sun with Capricorn rising looks reserved at first, then shows a wild love of adventure. A Pisces Sun hides a dreamy heart behind a practical front. An earth Sun doubles the drive. People meet your composed Capricorn face first and find your Sun with time.',
+      a: 'Capricorn rising is the strong frame around the picture of your Sun. A Sagittarius Sun in that frame looks reserved until a wild love of adventure breaks out. A Pisces Sun keeps a dreamy heart behind a practical face. Taurus and Virgo Suns double the drive. The frame shows first, and the colors inside reveal themselves over time.',
     },
     {
       q: 'Who is Capricorn rising attracted to?',

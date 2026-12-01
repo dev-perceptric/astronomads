@@ -41,11 +41,11 @@ export const MARS_IN_3RD_HOUSE: PlacementCopy = {
       'It spends on things that feed the mind and keep it moving: a good laptop, a reliable bike, a stack of books from the used shop. Information is a smart buy for this placement, since what it learns this week often pays off next month. A class fee rarely feels like a waste to it.',
     ],
     feelings: [
-      'Inside, this Mars feels like a radio that never fully turns off. Thoughts arrive in a rush, and it needs to get them out by talking, writing or moving. A good conversation can leave it buzzing for hours afterward, replaying the best lines and planning the next round.',
+      'Its inner world sounds like a radio that never fully turns off. Thoughts arrive in a rush, and it needs to get them out by talking, writing or moving. A good conversation can leave it buzzing for hours afterward, replaying the best lines and planning the next round.',
       'There is real joy in figuring things out. A tricky puzzle, a new language or the fact that wins trivia night gives a little hit of victory. This Mars feels most alive when its mind is in a fair fight with a hard problem, and it feels flat and cranky when every day is the same.',
     ],
     actions: [
-      'In action, this placement moves around a lot. It walks or cycles through the neighborhood, takes the long way home to think, and knows every shortcut in town by heart. Workouts with variety suit it best: a spin class one day, pickup soccer the next, then table tennis with a friend who talks trash between points.',
+      'Day to day, this placement moves around a lot. It walks or cycles through the neighborhood, takes the long way home to think, and knows every shortcut in town by heart. Workouts with variety suit it best: a spin class one day, pickup soccer the next, then table tennis with a friend who talks trash between points.',
       'It speaks up fast. If something is wrong at the school board or the building meeting, this Mars is the one with its hand raised. It writes letters, posts honest reviews and starts petitions. Its actions often begin as words and end as real change on the block, like a new stop sign at a dangerous corner.',
     ],
   },
@@ -60,11 +60,11 @@ export const MARS_IN_3RD_HOUSE: PlacementCopy = {
       money: 'Speeding tickets, impulse gadget buys and money lost to rushed choices.',
     },
     love: [
-      'In love, a stressed 3rd house Mars may pick fights over small details or keep score in every conversation. Texting becomes a battlefield: a short reply reads as an insult, and a late reply reads as a betrayal. Words said in heat linger long after the anger is gone, and partners remember them word for word.',
+      'A stressed 3rd house Mars may pick fights with a partner over small details or keep score in every conversation. Texting becomes a battlefield: a short reply reads as an insult, and a late reply reads as a betrayal. Words said in heat linger long after the anger is gone, and partners remember them word for word.',
       'A simple rule helps a lot: big topics happen face to face, never by text. Slowing down to ask "what did you mean by that?" before reacting saves many long nights. Partners also respond well when this Mars says sorry with the same speed it argues, and means it.',
     ],
     career: [
-      'At work, this Mars can get into email wars, correct people in public or argue with a boss over a tiny point. It may jump between tasks and finish few of them. Coworkers start to see it as clever but difficult, which slows its rise even when its ideas are the best in the room.',
+      'Strained at work, this Mars can get into email wars, correct people in public or argue with a boss over a tiny point. It may jump between tasks and finish few of them. Coworkers start to see it as clever but difficult, which slows its rise even when its ideas are the best in the room.',
       'Writing the angry email and leaving it in drafts until morning is a classic fix. So is choosing one project to finish before starting the next. A calm reputation lets its sharp ideas get a fair hearing, and it turns a difficult genius into a trusted voice.',
     ],
     money: [
@@ -89,7 +89,7 @@ export const MARS_IN_3RD_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 3rd house mean?',
-      a: 'It means your drive and courage show up in how you think, talk and learn. You have a quick mind and a bold voice, and you enjoy a good debate. Siblings, neighbors and short trips play a lively role in your life. Pointed well, this Mars makes a brave speaker and a fast learner.',
+      a: 'Your drive and courage show up in how you think, talk and learn. You have a quick mind and a bold voice, and you enjoy a good debate. Siblings, neighbors and short trips play a lively role in your life. Trained with care, this Mars makes a brave speaker and a fast learner.',
     },
     {
       q: 'Is Mars in the 3rd house a good placement?',

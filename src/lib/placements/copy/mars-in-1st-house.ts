@@ -45,14 +45,14 @@ export const MARS_IN_1ST_HOUSE: PlacementCopy = {
       'At the core of this placement sits a deep sense of "I can handle this." People with it feel most like themselves when life tests them. A hard climb, a tight deadline or a cold plunge into a lake in spring reminds them of their own strength.',
     ],
     actions: [
-      'In action, this Mars moves first and adjusts on the way. It tends to love workouts with a clear finish line, such as sprints, boxing rounds, races or a timed climb up the stadium stairs. Hitting a personal best gives it a real thrill, and a training log with numbers going up is one of its favorite things to read.',
+      'This Mars moves first and adjusts on the way. It tends to love workouts with a clear finish line, such as sprints, boxing rounds, races or a timed climb up the stadium stairs. Hitting a personal best gives it a real thrill, and a training log with numbers going up is one of its favorite things to read.',
       'When it wants something, it asks. It applies for the job, sends the message and knocks on the door. This directness opens a surprising number of doors, simply because people with this placement are willing to ask while others sit back and hope to be invited.',
     ],
   },
   strained: {
     overview: [
       'Under strain, all that visible drive can come off as a threat. People with Mars in the 1st house may be read as angry when they are only focused, or as pushy when they only meant to help. A sharp tone in a meeting or a hard stare in traffic can start a conflict they never planned, and then pride keeps them from backing down.',
-      'Rushing is the other trap. This Mars wants results now, so it skips the warmup, the instructions and the second look. Bumps, small cuts and twisted ankles are the classic signs. So is starting six projects and finishing one, because for this placement the thrill lives in the first step and fades once the work turns slow.',
+      'Rushing causes most of the rest of the trouble. This Mars wants results now, so it skips the warmup, the instructions and the second look. Bumps, small cuts and twisted ankles are the classic signs. So is starting six projects and finishing one, because for this placement the thrill lives in the first step and fades once the work turns slow.',
       'Sometimes the fight turns inward. A 1st house Mars that feels blocked may push its body too hard, train through pain or treat every setback as a personal defeat. Rest is part of strength, and this placement has to learn that on purpose.',
     ],
     lines: {
@@ -61,15 +61,15 @@ export const MARS_IN_1ST_HOUSE: PlacementCopy = {
       money: 'Impulse buys, risky bets on itself and money spent to blow off steam.',
     },
     love: [
-      'In love, a stressed 1st house Mars can treat the relationship like a contest. It may need the last word, push for answers too early or lose interest once the chase is over. Partners can feel steamrolled by its pace, even when the feelings behind it are warm and real.',
+      'A stressed 1st house Mars can treat a relationship like a contest. It may need the last word, push for answers too early or lose interest once the chase is over. Partners can feel steamrolled by its pace, even when the feelings behind it are warm and real.',
       'The fix is simple and hard: slow down and ask. A question like "what do you want here?" cools the heat without putting out the fire. A partner who feels heard is far more likely to match this Mars and its passion than to back away from it.',
     ],
     career: [
-      'At work, this Mars under pressure can bristle at every rule and every boss. It may go rogue on a project, grab credit too fast or snap at a teammate who moves slowly. Coworkers can start to see it as a loose cannon, which costs it the trust it needs to lead.',
+      'Under pressure on the job, this Mars can bristle at every rule and every boss. It may go rogue on a project, grab credit too fast or snap at a teammate who moves slowly. Coworkers can start to see it as a loose cannon, which costs it the trust it needs to lead.',
       'It helps to pick battles on purpose. Before pushing back, ask whether the issue will still matter in a month. Saving the fire for the fights that count makes this Mars far more powerful, and it gives bosses a reason to hand over the keys instead of keeping a nervous eye on the door.',
     ],
     money: [
-      'With money, strain looks like spending to burn off a mood. A bad day at work turns into new sneakers, or a weekend away booked on a phone at midnight. This Mars may also bet big on a plan before testing it, sinking savings into gear for a business that only exists in its head.',
+      'Money trouble here looks like spending to burn off a mood. A bad day at work turns into new sneakers, or a weekend away booked on a phone at midnight. This Mars may also bet big on a plan before testing it, sinking savings into gear for a business that only exists in its head.',
       'A short waiting rule fixes a lot. Sleep on any purchase over a set amount. If the want is still there in the morning, buy it with a clear head. If it faded overnight, the money just stayed home where it can work for a goal that actually matters.',
     ],
     feelings: [

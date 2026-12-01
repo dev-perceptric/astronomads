@@ -89,11 +89,11 @@ export const PLUTO_IN_LIBRA: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Libra mean?',
-      a: "It means Pluto was in Libra at birth. This generation carries deep power tied to relationships and fairness. People with it want balance and justice, and they are changed most by the people they love. The house Pluto sits in, and its contacts with Venus and the other personal planets, show where this plays out in one life.",
+      a: "With Pluto in Libra, deep power runs through relationships and a strong sense of fairness. People born with it want balance and justice, and they are often changed most by the people they love. To make it personal, look at the house Pluto sits in and at its contacts with Venus, the Moon and your Ascendant.",
     },
     {
       q: 'What years was Pluto in Libra?',
-      a: "Pluto entered Libra in October 1971 and left for good in August 1984. It moved back and forth with Virgo until August 1972 and with Scorpio from November 1983, so people born near either edge should check their chart. Most people born from 1972 to 1983 have Pluto in Libra.",
+      a: "The Libra years run from October 1971 to August 1984. Pluto crossed the border with Virgo a few times before August 1972, and with Scorpio after November 1983, so a chart settles it for anyone born in those edge months. Most births from 1972 to 1983 put Pluto in Libra.",
     },
     {
       q: 'What does Pluto in Libra mean in relationships?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_LIBRA: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Libra work with the Sun sign or rising sign?',
-      a: "Pluto marks a generation, while your Sun and rising sign are yours alone. If Pluto in Libra sits close to your Sun, relationships and fairness become central to who you are. Near the Ascendant, it gives a poised first impression with real intensity underneath. Air signs work with it easily. Earth and water signs may feel its pull toward partnership in surprising ways.",
+      a: "Libra rising people often feel Pluto in Libra most strongly, since it may sit right in their first house. For other signs, look for a contact to the Sun: when Pluto touches it, relationships and fairness become central to who you are. Near the Ascendant, it gives a poised manner with real intensity underneath. Earth and water signs may feel its pull toward partnership in surprising ways.",
     },
     {
       q: 'Is Pluto in Libra the Gen X placement?',

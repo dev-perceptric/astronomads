@@ -89,11 +89,11 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Virgo mean?',
-      a: "It means Pluto was in Virgo at birth. This generation carries deep power tied to work and health. People with it want to fix and heal what is broken, and they trust skill over luck. The house Pluto sits in, and its contacts with Mercury and the other personal planets, show where this drive to improve shows most in one life.",
+      a: "Having Pluto in Virgo places you in a generation that finds power through skill and health. People with it want to fix and heal what is broken, and they trust effort over luck. Pluto's house, and any close contact it makes with Mercury or another personal planet, shows where that drive to improve does its best work in your life.",
     },
     {
       q: 'What years was Pluto in Virgo?',
-      a: "Pluto entered Virgo in October 1956 and left for good in August 1972. It moved back and forth with Leo until June 1958 and with Libra from October 1971, so people born near either edge should check their chart. Most people born from 1958 to 1971 have Pluto in Virgo.",
+      a: "Pluto first crossed into Virgo in October 1956 and made its final exit in August 1972. Until June 1958 it slipped back into Leo at times, and from October 1971 it dipped into Libra, so births near those edges need a chart check. Most people born from 1958 to 1971 have Pluto in Virgo.",
     },
     {
       q: 'What does Pluto in Virgo mean for health?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Virgo work with the Sun sign or rising sign?',
-      a: "Pluto describes a generation, while the Sun and rising sign describe you. If Pluto in Virgo sits close to your Sun, your sense of self may be tied to being useful and skilled. Near the Ascendant, it gives a careful, observant first impression. Earth signs blend with it easily. Fire signs may find it asks them to slow down and mind the details.",
+      a: "Your Sun sign says who you are. Pluto in Virgo, shared by your whole generation, turns personal when it touches that Sun or your rising degree. Near the Sun, it ties your sense of self to being skilled and useful. Near the Ascendant, it gives a careful, observant first impression. Earth signs blend with it easily, while fire signs may feel it asks them to slow down.",
     },
     {
       q: 'Is Pluto in Virgo a perfectionist placement?',

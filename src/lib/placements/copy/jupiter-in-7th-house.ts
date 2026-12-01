@@ -11,7 +11,7 @@ export const JUPITER_IN_7TH_HOUSE: PlacementCopy = {
     strained: ['waiting for a rescuer', 'idealizing partners', 'too many commitments', 'losing yourself in a couple', 'marrying for status', 'overpromising in deals', 'legal overconfidence', 'keeping score'],
   },
   description: [
-    'Jupiter is the planet of growth and good faith. Its place in your chart shows where doors open, where you find meaning and where you may push too far. It circles the zodiac in about twelve years and stays in each sign for around one, so the sign is shared with your whole birth cohort. The house is your own, decided by the hour and place of your birth.',
+    'Jupiter brings growth and good faith wherever it lands. Its place in your chart shows where doors open, where you find meaning and where you may push too far. It circles the zodiac in about twelve years and stays in each sign for around one, so the sign is shared with your whole birth cohort. The house is your own, decided by the hour and place of your birth.',
     'The 7th house begins at the Descendant, the point directly across from your rising sign. It is the house of partners: marriage, long term love, business partners, clients, contracts and open rivals, anyone you face one on one. It is angular, so what sits here acts with force. Its natural sign is Libra, the sign of balance and fair exchange. Where the 1st house is you, the 7th is the other person.',
     'Jupiter here makes other people a source of luck. You tend to attract partners who are generous, hopeful, educated or simply big hearted, and they often help you grow. In turn, you bring faith and kindness into every one to one bond. The risk is leaning on others for the growth you could find in yourself, or saying yes to every offer of partnership because it all sounds wonderful.',
   ],
@@ -41,18 +41,18 @@ export const JUPITER_IN_7TH_HOUSE: PlacementCopy = {
       'You also tend to strike good deals. You know how to ask for fair terms and how to make the other side feel respected. Contracts, leases and agreements tend to favor you when you read them closely and negotiate with an open hand.',
     ],
     feelings: [
-      'Inside, Jupiter in the 7th house feels whole when it is in a strong bond. You think out loud with a partner, and their view helps you understand your own. A good talk with someone you trust can lift a whole week.',
+      'A strong bond makes you feel whole. You think out loud with a partner, and their view helps you understand your own. A good talk with someone you trust can lift a whole week.',
       'You also feel a deep faith in people. Even after a letdown, part of you believes that most folks mean well. That hope makes you easy to know and a joy to work with.',
     ],
     actions: [
-      'In action, this placement reaches out. You call the possible partner, pitch the joint project, ask a friend to go halves on a trip. You prefer doing things with someone, and you are good at finding the right someone.',
+      'You reach out first. You call the possible partner, pitch the joint project, ask a friend to go halves on a trip. You prefer doing things with someone, and you are good at finding the right someone.',
       "You also show up for the people you commit to. You keep your side of a deal, defend a partner's name and celebrate their wins as if they were your own. Loyalty in partnership is one of your strongest traits.",
     ],
   },
   strained: {
     overview: [
       'Under strain, Jupiter in the 7th house can put too much faith in other people. You may wait for the perfect partner to fix your life, or expect a spouse to bring the luck, the money and the meaning. When they turn out to be human, the letdown can feel huge.',
-      'You may also say yes to too many partnerships. A new business deal, a new friend who wants to collaborate, a new romance before the old one is over: Jupiter loves more, and in the house of others, more can mean a crowded calendar and promises you struggle to keep.',
+      'You may also say yes to too many partnerships. A new business deal, a new friend who wants to collaborate, a new romance before the old one is over. A crowded calendar follows, full of promises you struggle to keep.',
     ],
     lines: {
       love: 'Idealizing a partner, then feeling let down when they are human.',
@@ -60,11 +60,11 @@ export const JUPITER_IN_7TH_HOUSE: PlacementCopy = {
       money: "Leaning on a spouse's money or signing contracts too fast.",
     },
     love: [
-      "In love, a strained 7th house Jupiter may fall for a picture instead of a person. You see a partner's best self and overlook the rest. You might marry for status, for a shared faith that later fades, or simply because the wedding sounded fun. Some people with this placement have more than one marriage, each one starting with great hope.",
+      "A strained 7th house Jupiter can marry the dream and miss the real person. You see a partner's best self and overlook the rest. You might marry for status, for a shared faith that later fades, or simply because the wedding sounded fun. Some people with this placement have more than one marriage, each one starting with great hope.",
       'Look at the partner in front of you with both eyes open. Talk about money, kids and values before the big step. A strong bond is built on two whole people, and it grows best when neither one is cast as the hero who saves the other.',
     ],
     career: [
-      'At work, strain shows as vague partnerships and loose agreements. You shake hands on a deal without writing it down, or trust a new partner with too much too soon. You may also be too sure of yourself in a legal fight or a negotiation.',
+      'On the job, the risk is vague partnerships and loose agreements. You shake hands on a deal without writing it down, or trust a new partner with too much too soon. You may also be too sure of yourself in a legal fight or a negotiation.',
       'Get every deal in writing. Ask a lawyer or a careful friend to read contracts before you sign. Choose fewer partners and work with them more deeply. Jupiter in the 7th house rewards good faith, and good faith works best with clear terms.',
     ],
     money: [
@@ -81,19 +81,19 @@ export const JUPITER_IN_7TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Jupiter in the 7th house is learning that partnership grows two people instead of one. Look for partners who make you braver, and be that partner for them. A strong bond is a place where both of you get bigger.',
+    'Your lesson is that partnership grows two people instead of one. Look for partners who make you braver, and be that partner for them. A strong bond is a place where both of you get bigger.',
     'Grow your own life alongside the shared one. Keep friends, hobbies and money that are yours. Partners who love you will enjoy watching you grow, and your own luck will keep flowing even when a bond changes.',
     'Use your gift for fairness out in the world. Mediate, counsel, coach or simply help two friends make up after a fight. Your sense of balance is rare, and the world needs more of it.',
-    'Finally, treat agreements as sacred. Write them down, read them closely and keep your side. Jupiter in the 7th house brings good people your way. Clear promises make sure those bonds last.',
+    'Treat agreements as sacred. Write them down, read them closely and keep your side. Jupiter in the 7th house brings good people your way. Clear promises make sure those bonds last.',
   ],
   faq: [
     {
       q: 'What does Jupiter in the 7th house mean?',
-      a: 'It means Jupiter was in your seventh house at birth, the house of partners, marriage and contracts. You tend to find luck through other people: a generous spouse, a helpful business partner, good clients. You bring warmth and fairness to every one to one bond. The lesson is to grow yourself as well as your partnerships.',
+      a: 'At your birth, Jupiter was in the seventh house, the house of partners, marriage and contracts. You tend to find luck through other people: a generous spouse, a helpful business partner, good clients. You bring warmth and fairness to every one to one bond. The lesson is to grow yourself as well as your partnerships.',
     },
     {
       q: 'Does Jupiter in the 7th house mean a happy marriage?',
-      a: 'It is one of the classic signs of a fortunate partnership. Many people with this placement marry someone kind, wise or well off, and grow through the bond. The rest of the chart and the choices you make still matter. Clear eyes and honest talks before the wedding help the luck land.',
+      a: 'Tradition counts it among the happiest marks for partnership. Many people with this placement marry someone kind, wise or well off, and grow through the bond. The rest of the chart and the choices you make still matter. Clear eyes and honest talks before the wedding help the luck land.',
     },
     {
       q: 'What will my spouse be like with Jupiter in the 7th house?',
@@ -109,7 +109,7 @@ export const JUPITER_IN_7TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if my Jupiter is in the 6th house close to my Descendant?',
-      a: 'A planet within a few degrees of the 7th house cusp often acts like a 7th house planet. Jupiter late in the 6th house, close to the Descendant, may bring a partner through work, or a marriage that grows from shared routines and service. Read this page alongside the 6th house page.',
+      a: 'Astrologers often count a planet just before the Descendant as a 7th house planet. Jupiter late in the 6th house, close to the Descendant, may bring a partner through work, or a marriage that grows from shared routines and service. Read this page alongside the 6th house page.',
     },
   ],
 };

@@ -153,6 +153,7 @@ import { PART_OF_FORTUNE_IN_SCORPIO } from './part-of-fortune-in-scorpio';
 import { PART_OF_FORTUNE_IN_SAGITTARIUS } from './part-of-fortune-in-sagittarius';
 import { PART_OF_FORTUNE_IN_CAPRICORN } from './part-of-fortune-in-capricorn';
 import { PART_OF_FORTUNE_IN_AQUARIUS } from './part-of-fortune-in-aquarius';
+import { PART_OF_FORTUNE_IN_PISCES } from './part-of-fortune-in-pisces';
 import { LILITH_IN_ARIES } from './lilith-in-aries';
 import { LILITH_IN_TAURUS } from './lilith-in-taurus';
 import { LILITH_IN_GEMINI } from './lilith-in-gemini';
@@ -212,6 +213,7 @@ import { VENUS_IN_8TH_HOUSE } from './venus-in-8th-house';
 import { VENUS_IN_9TH_HOUSE } from './venus-in-9th-house';
 import { VENUS_IN_10TH_HOUSE } from './venus-in-10th-house';
 import { VENUS_IN_11TH_HOUSE } from './venus-in-11th-house';
+import { VENUS_IN_12TH_HOUSE } from './venus-in-12th-house';
 import { MARS_IN_1ST_HOUSE } from './mars-in-1st-house';
 import { MARS_IN_2ND_HOUSE } from './mars-in-2nd-house';
 import { MARS_IN_3RD_HOUSE } from './mars-in-3rd-house';
@@ -251,10 +253,14 @@ import { SATURN_IN_12TH_HOUSE } from './saturn-in-12th-house';
 import { URANUS_IN_1ST_HOUSE } from './uranus-in-1st-house';
 import { URANUS_IN_2ND_HOUSE } from './uranus-in-2nd-house';
 import { URANUS_IN_3RD_HOUSE } from './uranus-in-3rd-house';
+import { URANUS_IN_4TH_HOUSE } from './uranus-in-4th-house';
 import { NEPTUNE_IN_1ST_HOUSE } from './neptune-in-1st-house';
+import { NEPTUNE_IN_2ND_HOUSE } from './neptune-in-2nd-house';
 import { PLUTO_IN_1ST_HOUSE } from './pluto-in-1st-house';
+import { PLUTO_IN_2ND_HOUSE } from './pluto-in-2nd-house';
 import { PART_OF_FORTUNE_IN_1ST_HOUSE } from './part-of-fortune-in-1st-house';
 import { PART_OF_FORTUNE_IN_2ND_HOUSE } from './part-of-fortune-in-2nd-house';
+import { PART_OF_FORTUNE_IN_3RD_HOUSE } from './part-of-fortune-in-3rd-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -414,6 +420,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'part-of-fortune-in-sagittarius': PART_OF_FORTUNE_IN_SAGITTARIUS,
   'part-of-fortune-in-capricorn': PART_OF_FORTUNE_IN_CAPRICORN,
   'part-of-fortune-in-aquarius': PART_OF_FORTUNE_IN_AQUARIUS,
+  'part-of-fortune-in-pisces': PART_OF_FORTUNE_IN_PISCES,
   'lilith-in-aries': LILITH_IN_ARIES,
   'lilith-in-taurus': LILITH_IN_TAURUS,
   'lilith-in-gemini': LILITH_IN_GEMINI,
@@ -473,6 +480,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'venus-in-9th-house': VENUS_IN_9TH_HOUSE,
   'venus-in-10th-house': VENUS_IN_10TH_HOUSE,
   'venus-in-11th-house': VENUS_IN_11TH_HOUSE,
+  'venus-in-12th-house': VENUS_IN_12TH_HOUSE,
   'mars-in-1st-house': MARS_IN_1ST_HOUSE,
   'mars-in-2nd-house': MARS_IN_2ND_HOUSE,
   'mars-in-3rd-house': MARS_IN_3RD_HOUSE,
@@ -512,8 +520,12 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'uranus-in-1st-house': URANUS_IN_1ST_HOUSE,
   'uranus-in-2nd-house': URANUS_IN_2ND_HOUSE,
   'uranus-in-3rd-house': URANUS_IN_3RD_HOUSE,
+  'uranus-in-4th-house': URANUS_IN_4TH_HOUSE,
   'neptune-in-1st-house': NEPTUNE_IN_1ST_HOUSE,
+  'neptune-in-2nd-house': NEPTUNE_IN_2ND_HOUSE,
   'pluto-in-1st-house': PLUTO_IN_1ST_HOUSE,
+  'pluto-in-2nd-house': PLUTO_IN_2ND_HOUSE,
   'part-of-fortune-in-1st-house': PART_OF_FORTUNE_IN_1ST_HOUSE,
   'part-of-fortune-in-2nd-house': PART_OF_FORTUNE_IN_2ND_HOUSE,
+  'part-of-fortune-in-3rd-house': PART_OF_FORTUNE_IN_3RD_HOUSE,
 };

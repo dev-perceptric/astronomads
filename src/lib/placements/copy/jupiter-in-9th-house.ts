@@ -41,7 +41,7 @@ export const JUPITER_IN_9TH_HOUSE: PlacementCopy = {
       'You also tend to have luck with money from far away. A client in another country, a job abroad, a stake in a foreign market. Spending on education and travel tends to come back to you, because it grows the skills that earn.',
     ],
     feelings: [
-      'Inside, Jupiter in the 9th house feels a deep hunger for meaning. You want to know why. Simple answers rarely satisfy you, and you feel most alive when you are learning something that changes how you see the world.',
+      'Deep down, you hunger for meaning. You want to know why. Simple answers rarely satisfy you, and you feel most alive when you are learning something that changes how you see the world.',
       'You also feel a strong sense of hope. Even in dark times, part of you believes that life is good and that tomorrow can be better. That faith is one of your greatest gifts, and others lean on it.',
     ],
     actions: [
@@ -52,7 +52,7 @@ export const JUPITER_IN_9TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, Jupiter in the 9th house can turn wisdom into preaching. You may be so sure of your beliefs that you lecture friends, argue at family dinners or brush off people who see things differently. The open mind can close around one big idea.',
-      'Restlessness is another risk. Jupiter loves more, and in the house of the horizon, more can mean always planning the next trip, the next degree, the next big move, and never settling into the life you have. The grass always looks greener in the next country.',
+      'Restlessness shadows this placement too. You may always be planning the next trip, the next degree, the next big move, and never settle into the life you have. The grass always looks greener in the next country.',
     ],
     lines: {
       love: 'Always seeking someone more exotic, or lecturing a partner on how to live.',
@@ -68,15 +68,15 @@ export const JUPITER_IN_9TH_HOUSE: PlacementCopy = {
       'Set a date to use what you know. Teach the class, publish the article, apply for the job. Knowledge grows into wisdom when it meets the real world, and Jupiter in the 9th house rewards action.',
     ],
     money: [
-      'With money, strain can mean overspending on travel, schooling or causes you believe in. Student loans can pile up. You may also trust a big idea too much and back a scheme that sounds inspiring and lacks a real plan.',
+      'Your wallet suffers when travel, schooling or causes you believe in take more than you have. Student loans can pile up. You may also trust a big idea too much and back a scheme that sounds inspiring and lacks a real plan.',
       'Make a travel and learning budget each year. Choose one big trip or one course at a time. Before you invest, ask for proof as well as vision. Your faith is a strength, and it works best with a spreadsheet beside it.',
     ],
     feelings: [
-      'When it is hurting, this Jupiter can feel trapped and bored. Daily life feels small, and you may dream of escape. You might also go through a crisis of faith, when old beliefs stop making sense and new ones have yet to arrive.',
+      'In a stuck season, you can feel trapped and bored. Daily life feels small, and you may dream of escape. You might also go through a crisis of faith, when old beliefs stop making sense and new ones have yet to arrive.',
       'Let the questions breathe. A crisis of faith is often the start of a deeper one. Talk to a wise friend and give yourself time. Your search for meaning lasts a lifetime, and every stage has its own gifts.',
     ],
     actions: [
-      'Under strain, you may run from problems by moving away, or start arguments to prove you are right. You might promise to change the world and then lose interest when the work gets slow.',
+      'At your worst, you may run from problems by moving away, or start arguments to prove you are right. You might promise to change the world and then lose interest when the work gets slow.',
       'Stay for one season more than you want to. Finish the degree, keep the job a little longer, make up after the argument. Roots give your wings something to push off from.',
     ],
   },

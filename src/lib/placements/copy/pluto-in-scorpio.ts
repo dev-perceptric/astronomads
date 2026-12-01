@@ -89,7 +89,7 @@ export const PLUTO_IN_SCORPIO: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Scorpio mean?',
-      a: "It means Pluto was in Scorpio, its home sign, at birth. This generation carries Pluto's power at full strength: deep feelings and a gift for rebirth after loss. The house Pluto sits in, and its contacts with the personal planets, show where this intensity shows up most in one person's life, whether in love, family, money or work.",
+      a: "Pluto was in its home sign at your birth, so this generation carries Pluto's power at full strength: deep feelings and a gift for rebirth after loss. Where that intensity lands depends on the house Pluto sits in and its contacts with your personal planets, whether the story plays out in love, family, money or work.",
     },
     {
       q: 'What years was Pluto in Scorpio?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Scorpio work with the Sun sign or rising sign?',
-      a: "Pluto sets the mood for a generation, and your Sun and rising sign make it personal. If Pluto in Scorpio sits close to your Sun, you may feel things more deeply than most and look for the truth in everything. Near the Ascendant, it gives a magnetic, intense presence. Water signs blend with it easily. Air and fire signs may find it adds unexpected depth to a lighter style.",
+      a: "A Scorpio Sun or Scorpio rising doubles the dose: the planet and the sign speak with one voice, and life tends to run deep. For other signs, look for a close aspect. If Pluto touches your Sun, you may feel things more deeply than most and look for the truth in everything. Water signs blend with it easily. Air and fire signs may find it adds unexpected depth to a lighter style.",
     },
     {
       q: 'Why did Pluto spend only twelve years in Scorpio?',

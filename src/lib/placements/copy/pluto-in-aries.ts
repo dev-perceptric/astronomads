@@ -89,7 +89,7 @@ export const PLUTO_IN_ARIES: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Aries mean?',
-      a: "It means Pluto was in Aries at birth. This generation carries power that works through action and fresh starts. They rebuild themselves by doing instead of waiting, and they meet challenges head on. In a single chart, the house Pluto sits in and its contacts to the Sun, Moon and other personal planets show where this force comes through most strongly.",
+      a: "Born with Pluto in Aries, a person carries power that works through action and fresh starts. This generation rebuilds itself by doing instead of waiting, and it meets challenges head on. For one person, the details live in Pluto's house and in any close contact with the Sun, Moon or Mars, which show where this force comes through most strongly.",
     },
     {
       q: 'When will Pluto be in Aries?',
@@ -101,7 +101,7 @@ export const PLUTO_IN_ARIES: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Aries work with my Sun sign or rising sign?',
-      a: "Pluto shapes a whole generation, while your Sun and rising sign are personal. If Pluto in Aries forms a conjunction, square or opposition to your Sun, its drive becomes part of your identity. If it sits near your Ascendant, people meet that intensity first. Fire Suns and fire rising signs feel at ease with it. Water and earth signs may feel pushed to act faster than they like.",
+      a: "Start with the aspects. A conjunction, square or opposition from Pluto in Aries to your Sun pulls its drive into the center of your identity, so you may feel born to fight for something. A Pluto close to the Ascendant shows first, as a direct, intense manner people notice in the first minute. Fire Suns and fire risings wear it easily. Water and earth signs may feel hurried by it.",
     },
     {
       q: 'What will happen when Pluto moves into Aries?',

@@ -41,7 +41,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
       'It is often willing to work hard to support family. It may help a parent with bills or chip in for a younger sibling\'s first car without being asked. Money spent on the people under its roof feels like money well spent, and a full pantry gives it more peace than a fat bank balance.',
     ],
     feelings: [
-      'Inside, this Mars has a strong private fire. It may look calm at work and feel everything at full volume once the front door closes. Home is where it recharges, and it needs that space to feel like its own, with its own smells, its own music and its own rules.',
+      'Privately, this Mars burns hot. It may look calm at work and feel everything at full volume once the front door closes. Home is where it recharges, and it needs that space to feel like its own, with its own smells, its own music and its own rules.',
       'There is a deep need to feel rooted. People with this placement often feel restless until they find the right place to live. Once they do, a calm settles in, and their drive can turn outward toward the rest of life. A good home base works like a launch pad for everything they want to do.',
     ],
     actions: [
@@ -60,7 +60,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
       money: 'Money sunk into endless repairs, frequent moves or family disputes.',
     },
     love: [
-      'In love, a stressed 4th house Mars can try to control the home: how the dishes go in, who sits where, what time the lights go off. Small household fights grow big because they touch its deep need for safety. A partner may start to feel like a guest in someone else\'s castle instead of a co owner of a shared home.',
+      'Stress can make a 4th house Mars try to control the home: how the dishes go in, who sits where, what time the lights go off. Small household fights grow big because they touch its deep need for safety. A partner may start to feel like a guest in someone else\'s castle instead of a co owner of a shared home.',
       'The way through is to share the space on purpose. Give each person a corner that is fully theirs. Talk about chores and family plans at a calm moment, never in the middle of a mess. Naming the real fear, often "I feel unsafe when the house is chaos," takes much of the heat out of the next fight.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
       'Clear borders help. A set time when the laptop closes, a walk between work and dinner, and a promise to never answer emails in bed protect both the job and the family. This Mars does best when home feels like a refuge again instead of an annex of the office.',
     ],
     money: [
-      'With money, strain can show up as a house that swallows the budget. A renovation that keeps growing, or moving three times in five years, can drain savings fast. Family money fights over an inheritance or a parent\'s care can also open deep rifts that last longer than the money does.',
+      'Money strain often takes the shape of a house that swallows the budget. A renovation that keeps growing, or moving three times in five years, can drain savings fast. Family money fights over an inheritance or a parent\'s care can also open deep rifts that last longer than the money does.',
       'Getting family agreements in writing and setting a firm renovation budget before the first wall comes down help a great deal. So does talking about a parent\'s future care before a crisis forces the topic. A calm plan made early beats a heated fight in a hospital hallway.',
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
       'Naming feelings early is the cure. Saying "I am upset about this" before it boils keeps the house calm. Therapy or honest talks with a sibling can also help sort through old family patterns, so they stop steering today\'s choices from the back seat.',
     ],
     actions: [
-      'Under strain, this Mars may start big home projects and leave them half done, with tools on the floor and plastic sheeting over a doorway for months. It can also pick fights with neighbors over fences or noise, guarding its territory a bit too fiercely for anyone\'s comfort.',
+      'A restless 4th house Mars may start big home projects and leave them half done, with tools on the floor and plastic sheeting over a doorway for months. It can also pick fights with neighbors over fences or noise, guarding its territory a bit too fiercely for anyone\'s comfort.',
       'Finishing one project before starting the next keeps the house, and the mood, in order. A friendly chat with the neighbor before a dispute grows saves a lot of grief and a few lawyer bills. Good fences may make good neighbors, and so does a plate of cookies over the old one.',
     ],
   },
@@ -89,7 +89,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 4th house mean?',
-      a: 'It means your drive and your temper are closely tied to home and family. You may pour energy into building or fixing up where you live, and you protect your family fiercely. Home can also be where anger flares most. Learning to express it openly turns this Mars into a strong, warm protector.',
+      a: 'Your drive and your temper are closely tied to home and family. You may pour energy into building or fixing up where you live, and you protect your family fiercely. Home can also be where anger flares most. Learning to express it openly turns this Mars into a strong, warm protector.',
     },
     {
       q: 'Does Mars in the 4th house mean a difficult childhood?',

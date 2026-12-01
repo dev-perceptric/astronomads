@@ -89,7 +89,7 @@ export const PLUTO_IN_LEO: PlacementCopy = {
   faq: [
     {
       q: 'What does Pluto in Leo mean?',
-      a: "It means Pluto was in Leo at birth. This generation carries deep power tied to self expression and creativity. People with it want to shine and leave a lasting mark. The house Pluto sits in, and its contacts with the Sun and other personal planets, show where this drive to be seen runs strongest in one person's life.",
+      a: "People born with Pluto in Leo carry a deep need to create and to be seen for it. Self expression is their source of power, and they want to leave a mark that lasts. In one person's chart, Pluto's house and its ties to the Sun show where that drive to shine burns hottest, whether in romance, children, art or a public career.",
     },
     {
       q: 'What years was Pluto in Leo?',

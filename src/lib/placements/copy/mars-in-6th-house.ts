@@ -45,14 +45,14 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
       'There is a deep pride in competence. Knowing how to do something well, and then doing it, feeds this placement\'s sense of worth. A clean kitchen, a finished report or a new personal best on the rowing machine each feels like a small victory worth savoring for a moment.',
     ],
     actions: [
-      'In action, this Mars trains on a schedule. Running plans, lifting programs, swim sets and daily step counts appeal to it because they turn health into a task it can complete. It loves to track progress, and a fitness app full of streaks makes it far happier than it would ever admit at a party.',
+      'Training happens on a schedule for this Mars. Running plans, lifting programs, swim sets and daily step counts appeal to it because they turn health into a task it can complete. It loves to track progress, and a fitness app full of streaks makes it far happier than it would ever admit at a party.',
       'It also cares for animals with energy. Many people with this placement keep an active dog, a horse or a house full of rescued pets. Long walks and daily feeding routines fit its love of rhythm and its urge to protect creatures that depend on it.',
     ],
   },
   strained: {
     overview: [
       'Under strain, the work ethic turns into workaholism. A stressed 6th house Mars may skip meals, ignore pain and stay late every night, sure that everything will fall apart without it. The body keeps the score: headaches, tight shoulders, a sore back, small burns and cuts from rushing through the job.',
-      'Irritation with others is the other trap. This Mars can lose patience with slow coworkers, sloppy systems or a boss who wastes time in long meetings. It may nitpick, or redo other people\'s work behind their backs, which breeds tension and leaves it doing everyone\'s job on top of its own.',
+      'Irritation with others makes things worse. This Mars can lose patience with slow coworkers, sloppy systems or a boss who wastes time in long meetings. It may nitpick, or redo other people\'s work behind their backs, which breeds tension and leaves it doing everyone\'s job on top of its own.',
     ],
     lines: {
       love: 'Nagging, chore wars and bringing work stress to bed.',
@@ -60,7 +60,7 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
       money: 'Overwork for little pay, or medical bills from pushing too hard.',
     },
     love: [
-      'In love, a stressed 6th house Mars can turn into a manager. It may correct how a partner folds towels, nag about skipped workouts or keep a running list of every chore left undone. Partners start to feel like employees on probation instead of lovers, and desire drains out of the house.',
+      'Stress can turn a 6th house Mars into a manager at home. It may correct how a partner folds towels, nag about skipped workouts or keep a running list of every chore left undone. Partners start to feel like employees on probation instead of lovers, and desire drains out of the house.',
       'Letting some things stay imperfect helps. So does a sincere thank you for the help a partner gives, even when it is done differently. A night off from fixing anything, with no to do list in sight, can bring back the warmth faster than any long talk.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
       'Clear roles help. Saying no to extra tasks, handing off work and taking real breaks protect its health and its working relationships. A Mars that rests works better and lasts longer, and its coworkers get to see its skill instead of its temper.',
     ],
     money: [
-      'With money, strain can show as overwork for too little pay. A 6th house Mars may stay in an underpaid job out of loyalty, or put in extra hours without asking for fair wages. Injuries and stress related illness can also bring medical costs that eat into savings.',
+      'Money strain usually means overwork for too little pay. A 6th house Mars may stay in an underpaid job out of loyalty, or put in extra hours without asking for fair wages. Injuries and stress related illness can also bring medical costs that eat into savings.',
       'Asking for a raise, tracking every hour and setting limits on unpaid overtime help a great deal. Paying for prevention, like a good mattress or a few sessions of physical therapy, often saves far more money down the line than it costs today.',
     ],
     feelings: [
@@ -89,7 +89,7 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Mars in the 6th house mean?',
-      a: 'It means your drive goes into daily work, health and habits. You work hard, like routines and feel best when your body is active. You may clash with coworkers or push your body too far. Tradition calls the 6th house the joy of Mars, so this placement often brings real stamina and skill.',
+      a: 'Your drive goes into daily work, health and habits. You work hard, like routines and feel best when your body is active. You may clash with coworkers or push your body too far. Tradition calls the 6th house the joy of Mars, so this placement often brings real stamina and skill.',
     },
     {
       q: 'Why is the 6th house the joy of Mars?',

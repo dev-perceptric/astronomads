@@ -13,12 +13,12 @@ export const SCORPIO_RISING: PlacementCopy = {
   description: [
     'Each chart has a rising sign, set by the exact minute and place of birth. It is the sign that sat on the eastern horizon, and it opens the first house. Here live your body, your face, your physical energy and the instinct that guides you when you step onto new ground. It is the mask you wear before you trust someone, and over the years it becomes part of who you are.',
     'Scorpio is a fixed water sign. Traditional astrology gives it to Mars, and modern astrologers add Pluto as a co ruler. Its symbol is the scorpion, with the eagle and the phoenix as older images of rising up and being reborn. Scorpio governs depth, desire, shared money, secrets and transformation. With Scorpio rising, your chart ruler is Mars, with Pluto adding weight. The sign and house of your Mars show how you act and fight, and Pluto\'s house shows where life asks you to change at the root.',
-    'On the Ascendant, Scorpio gives a strong, guarded presence. You protect your inner life and reveal it slowly, and only to people who earn it. Across the chart, your Descendant falls in Taurus, the sign of calm, comfort and steady loyalty. That is what you seek in a partner: someone grounded, sensual and patient, a warm harbor where your intensity can finally rest.',
+    'Rising in the east, Scorpio makes a strong, guarded first impression. You protect your inner life and reveal it slowly, and only to people who earn it. The western point of your chart, the Descendant, falls in Taurus, the sign of calm, comfort and steady loyalty. There lies what you seek in a partner: someone grounded, sensual and patient, a warm harbor where your intensity can finally rest.',
   ],
   quote: 'Scorpio rising sees the whole room in one glance and shows it nothing.',
   best: {
     overview: [
-      'Scorpio rising, at its strongest, is magnetic. Many people with this rising have deep, intense eyes that seem to look right through you, along with strong brows and a still, composed face. You may have a compact, powerful build or a lean, wiry one, and you move with control. People feel drawn to you, often without knowing why, and they remember your gaze long after you leave.',
+      'Scorpio rising, at its strongest, is magnetic. The eyes give you away first: deep and intense, they seem to look right through people, set under strong brows in a still, composed face. You may have a compact, powerful build or a lean, wiry one, and you move with control. People feel drawn to you, often without knowing why, and they remember your gaze long after you leave.',
       'Your instincts are sharp. You read body language and notice what is left unsaid, and you sense a lie quickly. That makes you a wise friend, a strong ally and a hard person to fool. When someone you love is in trouble, you see it first and step in without fuss or speeches.',
       'Your greatest strength is resilience. You can lose a great deal and rebuild, shedding an old self the way a snake sheds its skin. A layoff or a move across the country becomes a doorway for you. Hard times leave you wiser instead of broken, and friends who have watched you start over know you rarely stay down for long.',
     ],
@@ -29,11 +29,11 @@ export const SCORPIO_RISING: PlacementCopy = {
     },
     love: [
       'Attraction for a Scorpio rising works like a slow burn under the floorboards. You rarely flirt openly. Instead you watch, ask a few sharp questions and test the waters with long eye contact. Once you trust someone, the walls come down and you love with full force, loyal to the bone and fiercely protective of the person you chose.',
-      'Your Taurus Descendant explains why calm people win your heart. You may fall for someone steady, warm and easy in their body, a person who loves good food and can sit with you in silence for an hour. They give you safety. You give them depth and a passion that makes them feel truly seen. Together you can build a bond that lasts for decades.',
+      'Calm people win your heart, and your Taurus Descendant explains why. Your heart tends to settle on someone steady, warm and easy in their body, a person who loves good food and can sit with you in silence for an hour. They give you safety. You give them depth and a passion that makes them feel truly seen. The bond you build can last for decades.',
       'Over the years, your love deepens instead of fading. You keep the secrets your partner tells you, stand by them in a crisis and grow closer through every hard season. For you, desire follows trust, and once trust is solid, the bond holds a heat that surprises people who only know your cool outer face.',
     ],
     career: [
-      'Job interviews with a Scorpio rising feel serious in a good way. You come across as focused, capable and hard to rattle. You thrive in work that asks for depth and nerve: surgery, forensics, psychology, crisis work, insurance, detective work, research, finance and any role where a secret has to stay a secret.',
+      'Job interviews with a Scorpio rising feel serious in a good way. You come across as focused, capable and hard to rattle. Work that asks for depth and nerve suits you: surgery, forensics, psychology, crisis work, insurance, detective work, research, finance and any role where a secret has to stay a secret.',
       'You work best when you can go deep and stay in charge of your own process. Managers learn they can hand you the sensitive file and forget about it. Your chart ruler, Mars, shows where your drive works best. A Mars in the 10th house can bring a powerful public career. A Mars in the 8th house thrives in finance, research or healing.',
     ],
     money: [
@@ -62,7 +62,7 @@ export const SCORPIO_RISING: PlacementCopy = {
     },
     love: [
       'A hurt Scorpio rising may turn suspicious in love. You might check a partner\'s phone, read meaning into every late reply or push them away before they can leave you. Jealousy can flare fast. You may hold back warmth to protect yourself, which only makes the distance grow.',
-      'The Taurus Descendant can draw you to partners who are stubborn or possessive, and long power struggles may follow. The way through is honesty about fear. Saying "I worry you will leave, and I need to hear that you are staying" opens a door that silence keeps shut. A steady partner can hold your intensity once you let them see it.',
+      'Two fixed signs face each other across your chart, so a Taurus partner who is stubborn or possessive can lock horns with you for years. Honesty about fear breaks the deadlock. Saying "I worry you will leave, and I need to hear that you are staying" opens a door that silence keeps shut. A steady partner can hold your intensity once you let them see it.',
     ],
     career: [
       'Office politics can bring out a harder side. You may treat every meeting like a chess match and every friendly coworker like a possible spy. A boss who once embarrassed you can stay on your private list for a decade. Your intensity may scare colleagues off, leaving you alone even when your work is excellent.',
@@ -85,7 +85,7 @@ export const SCORPIO_RISING: PlacementCopy = {
     'Try a little openness as an experiment. Once a week, tell someone a small true thing you would normally keep to yourself, like a worry about work or a song that makes you cry. Watch what happens. Most people lean in closer, and your world gets warmer one honest moment at a time.',
     'Read your two rulers. Mars, the traditional ruler, shows how you take action, so check its sign and house first. Pluto, the modern co ruler, moves slowly and shows where life keeps asking you to rebuild. A Mars in Libra fights with words. A Mars in Capricorn fights with patience and planning.',
     'Let your Taurus Descendant slow you down. Time in a garden, a long meal with someone you love, a massage or a nap in the sun all teach your body that safety is real. Partners with a calm, steady nature help your nervous system unclench after years on guard.',
-    'Care for the parts of the body Scorpio rules, the reproductive organs and the systems that clear out waste. Regular checkups, plenty of water and honest talks with your doctor matter. Your body recovers well, often better than people expect, when you stop hiding what hurts.',
+    'The parts of the body Scorpio rules, the reproductive organs and the systems that clear out waste, ask for steady attention. Regular checkups, plenty of water and honest talks with your doctor matter. Your body recovers well, often better than people expect, when you stop hiding what hurts.',
   ],
   faq: [
     {
@@ -98,11 +98,11 @@ export const SCORPIO_RISING: PlacementCopy = {
     },
     {
       q: 'How does Scorpio rising work with my Sun sign?',
-      a: 'Scorpio rising adds depth and privacy to any Sun. A Gemini Sun with Scorpio rising looks serious and guarded at first, then turns out chatty and playful. A Leo Sun gets a mysterious front over a warm heart. A water Sun deepens the feeling. The rising is the gate, and the Sun is the house behind it.',
+      a: 'Picture Scorpio rising as a heavy gate and your Sun as the house behind it. A Gemini Sun behind that gate turns out chatty and playful once someone gets through. A Leo Sun hides a warm, generous heart. Cancer and Pisces Suns pull the feelings even deeper. Few people pass the gate quickly, and the ones who do find the whole house.',
     },
     {
       q: 'Who is Scorpio rising attracted to?',
-      a: 'With a Taurus Descendant, you are often drawn to calm, sensual, loyal people who feel solid and safe. They bring comfort and patience, and you bring depth and passion. Earth signs often feel grounding, and water signs understand you. The best match is steady enough to earn your trust and keep it.',
+      a: 'Taurus on the Descendant draws you to calm, sensual, loyal people who feel solid and safe. They bring comfort and patience, and you bring depth and passion. Earth signs often feel grounding, and water signs understand you. The best match is steady enough to earn your trust and keep it.',
     },
     {
       q: 'Is the ruler of Scorpio rising Mars or Pluto?',
