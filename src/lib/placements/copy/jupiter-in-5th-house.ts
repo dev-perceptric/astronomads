@@ -12,7 +12,7 @@ export const JUPITER_IN_5TH_HOUSE: PlacementCopy = {
   },
   description: [
     'In astrology, Jupiter stands for growth, generosity and faith. It points to the part of life where things expand easily and where you find meaning. It also points to where you overdo it, since Jupiter rarely knows when to stop. Because Jupiter spends about a year in each sign, you share its sign with a whole wave of people. The house, set by your birth time, is what makes it yours.',
-    'The 5th house is the house of joy. It covers romance and dating, children, creative work, hobbies, sports, parties, games and risk taking of every kind. It is the part of life you do because it makes your heart race. It is a succedent house, and its natural sign is Leo, the sign of the heart and the stage. Ancient astrologers named it Good Fortune, and Venus has her joy here.',
+    'Joy lives in the 5th house. It covers romance and dating, children, creative work, hobbies, sports, parties, games and risk taking of every kind. It is the part of life you do because it makes your heart race. It is a succedent house, and its natural sign is Leo, the sign of the heart and the stage. Ancient astrologers named it Good Fortune, and Venus has her joy here.',
     'Jupiter loves this house. A planet of plenty in the house of pleasure tends to bring warm luck with love, art and kids. Life feels generous when you play. The catch is that Jupiter can turn fun into excess: one more round, one more fling, one more bet. When joy stays joyful, this is one of the happiest places in the chart for Jupiter.',
   ],
   quote: 'Jupiter in the 5th house treats every Saturday like a holiday and every crush like a sunrise.',
@@ -89,7 +89,7 @@ export const JUPITER_IN_5TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Jupiter in the 5th house mean?',
-      a: 'Your Jupiter was in the fifth house on the day you were born, the house of joy, romance, children and creativity. You tend to find luck through play, art, dating and kids. Life feels generous when you follow your delight. The lesson is to keep fun healthy instead of letting it turn into excess.',
+      a: 'Your Jupiter was in the fifth house on the day you were born, the house of joy, romance, children and creativity. Play, art, dating and kids are where your luck shows up. Life feels generous when you follow your delight. The lesson is to keep fun healthy instead of letting it turn into excess.',
     },
     {
       q: 'Does Jupiter in the 5th house mean many children?',

@@ -12,10 +12,10 @@ export const JUPITER_IN_8TH_HOUSE: PlacementCopy = {
   },
   description: [
     'Astrologers have long called Jupiter the greater benefic, the most generous planet in the chart. It marks where life tends to give extra, and also where you can overreach. It needs about twelve years to circle the Sun, so it lingers in each sign for about a year, and everyone born in that year shares the sign. The house is the personal part. It comes from your birth time and place, and it shows which part of life Jupiter blesses.',
-    'The 8th house is the house of what we share and what we lose. It covers joint money, loans, debt, taxes, insurance and inheritance. It also covers sex, deep intimacy, death, grief and the big changes that turn us into someone new. It is a succedent house, and its natural sign is Scorpio. Old astrologers saw it as a hard house, the gate of endings, yet it is also where great renewal begins.',
+    'The 8th house holds what we share and what we lose. It covers joint money, loans, debt, taxes, insurance and inheritance. It also covers sex, deep intimacy, death, grief and the big changes that turn us into someone new. It is a succedent house, and its natural sign is Scorpio. Old astrologers saw it as a hard house, the gate of endings, yet it is also where great renewal begins.',
     'Jupiter brings faith and plenty to this deep place. Money from others, through a partner, a loan, a grant or an inheritance, tends to come your way. Crises often turn out better than feared. You may also feel a pull toward the hidden side of life: psychology, healing, old mysteries or simply the truth beneath the surface. The risk is too much: too much debt, too much intensity, too much faith that someone else will cover the bill.',
   ],
-  quote: 'Jupiter in the 8th house walks into the dark with a lantern and comes back with treasure.',
+  quote: 'Jupiter in the 8th house carries a lantern into the dark and comes back with treasure.',
   best: {
     overview: [
       'The gift here is a deep kind of courage. When life falls apart, you hold together. You can sit with a grieving friend, drive to the hospital at 3 a.m., or face a hard truth about yourself, and come out wiser. People sense that the deep end holds no terror for you.',
@@ -89,7 +89,7 @@ export const JUPITER_IN_8TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Jupiter in the 8th house mean?',
-      a: "Your Jupiter is in the eighth house, the house of shared money, intimacy, death and deep change. You tend to find luck through other people's resources and growth through life's hardest moments. You are often calm in a crisis. The lesson is to handle debt and intensity with care.",
+      a: "Your Jupiter is in the eighth house, the house of shared money, intimacy, death and deep change. Help tends to arrive through other people's resources, and growth through life's hardest moments. You are often calm in a crisis. The lesson is to handle debt and intensity with care.",
     },
     {
       q: 'Does Jupiter in the 8th house mean an inheritance?',

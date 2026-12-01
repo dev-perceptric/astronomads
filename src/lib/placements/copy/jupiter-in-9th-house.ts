@@ -15,7 +15,7 @@ export const JUPITER_IN_9TH_HOUSE: PlacementCopy = {
     'The 9th house is the house of the far horizon. It covers long trips, foreign places, universities, religion, philosophy, law, publishing and teaching. It is the part of life where you look past your own street to the whole world, and past daily facts to big truths. It is a cadent house, and its natural sign is Sagittarius. Old astrologers called it the house of God, and the Sun has its joy here.',
     'Sagittarius is ruled by Jupiter, so in the 9th house Jupiter is at home. It acts freely and with full strength. That makes this one of the luckiest places for Jupiter in the chart, especially for anything linked to learning, travel, faith or law. The catch is that a planet at home can get comfortable. Big beliefs can harden, and the love of the horizon can turn into a habit of never staying put.',
   ],
-  quote: 'Jupiter in the 9th house keeps one bag packed by the door and one big question in its pocket.',
+  quote: 'One bag packed by the door, one big question in the pocket: that is Jupiter in the 9th house.',
   best: {
     overview: [
       'At its best, Jupiter in the 9th house makes life an adventure of the mind and the map. You learn fast, travel well and talk easily with people from other backgrounds. A night train, a foreign grocery store, a lecture on a subject you knew nothing about: these thrill you. You come home from every trip a little bigger inside.',

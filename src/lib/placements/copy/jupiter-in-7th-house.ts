@@ -89,7 +89,7 @@ export const JUPITER_IN_7TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Jupiter in the 7th house mean?',
-      a: 'At your birth, Jupiter was in the seventh house, the house of partners, marriage and contracts. You tend to find luck through other people: a generous spouse, a helpful business partner, good clients. You bring warmth and fairness to every one to one bond. The lesson is to grow yourself as well as your partnerships.',
+      a: 'At your birth, Jupiter was in the seventh house, the house of partners, marriage and contracts. Other people are your lucky charm: a generous spouse, a helpful business partner, good clients. You bring warmth and fairness to every one to one bond. The lesson is to grow yourself as well as your partnerships.',
     },
     {
       q: 'Does Jupiter in the 7th house mean a happy marriage?',

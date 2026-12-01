@@ -11,7 +11,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
     strained: ['escapism', 'drifting', 'weak boundaries', 'vague finances', 'martyrdom', 'avoidance', 'rose colored glasses', 'being taken advantage of'],
   },
   description: [
-    "The Part of Fortune is a point every chart has, though few people know where theirs sits. It comes from the Ascendant and the two lights. Born in daytime, you count the Moon minus the Sun forward from the Ascendant. Born at night, you count the Sun minus the Moon. Astrologers in the ancient world linked it to the body and to fortune in a broad sense, and many today read it as the doorway to ease and wellbeing.",
+    "Every chart has a Part of Fortune, though few people know where theirs sits. It comes from the Ascendant and the two lights. Born in daytime, you count the Moon minus the Sun forward from the Ascendant. Born at night, you count the Sun minus the Moon. Astrologers in the ancient world linked it with physical health and with luck in a broad sense, and many today read it as the doorway to ease and wellbeing.",
     "Pisces is the twelfth and last sign, a mutable water sign. Its traditional ruler is Jupiter, and modern astrologers add Neptune. It closes the winter, when snow melts into streams and the old year dissolves before spring. Pisces is the sign of compassion, imagination, dreams, faith and letting go. Its symbol is two fish swimming in opposite directions, tied together by a cord.",
     "With your fortune in Pisces, ease flows through surrender and care. Luck tends to come when you trust your intuition and leave room for rest. Jupiter, the traditional ruler, is the planet of blessings, which often makes this a gentle and generous spot. Neptune adds a dreamy, spiritual layer. Both planets in your chart help explain how your luck moves and where it likes to pool.",
   ],
@@ -33,7 +33,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
       "Shared spiritual life can bind you to a partner. Meditating together, walking by the ocean, going to services or making art side by side can make love feel lucky and sacred. A relationship with a sense of something larger than you both tends to last through hard seasons.",
     ],
     career: [
-      "Your work luck favors care and imagination. Nursing, counseling, therapy, music, film, painting, photography, ministry, charity work and anything near water can suit you. You often do best in roles where you help people heal or feel something deeply.",
+      "Your work luck favors care and imagination. Nursing, counseling, therapy, music, film, painting, photography, ministry, charity work and anything near water can suit you. Roles where you help people heal or feel something deeply tend to bring out your best.",
       "Creative work can be especially lucky for you. A song written on a sleepless night or a photo that captures a feeling may open doors you never expected. Your imagination is a resource others pay for, so treat it with respect and give it time.",
     ],
     money: [
@@ -45,13 +45,13 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
       "You feel well when you feel connected to something larger. Prayer, meditation, nature or art can give you that sense of oneness. In those moments, worries shrink and luck feels close enough to touch.",
     ],
     actions: [
-      "You act from compassion. You help without being asked and give without keeping score. That gentle way of moving through the world earns deep loyalty from the people you touch.",
+      "You act from compassion. You help without being asked and give without keeping score. That gentle way of moving through the world earns deep loyalty from the people you touch. Stray cats and lost tourists seem to find you wherever you go.",
       "You also know how to go with the flow. When plans change, you adapt with grace instead of fighting. That flexibility lets you slip through closing doors and find chances others miss in the chaos.",
     ],
   },
   strained: {
     overview: [
-      "When this placement is under pressure, letting go can turn into drifting. You may put off bills or wait for a rescue that never comes. Luck fades when going with the flow means floating with no direction at all.",
+      "When this placement is under pressure, letting go can turn into drifting. You may put off bills or wait for a rescue that never comes. Mail piles up on the table, and the longer it sits, the scarier it feels to open. Luck fades when going with the flow means floating with no direction at all.",
       "Escape can also become a habit. Too much screen time, too much sleep, too much wine or too much daydreaming can blur the line between rest and avoidance. You may also give so much to others that you have nothing left for yourself.",
     ],
     lines: {
@@ -68,11 +68,11 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
       "Set a few clear goals and write them down. Find a manager or mentor who values your gifts. Your fortune grows when your imagination has a shape and a deadline.",
     ],
     money: [
-      "Money strain often comes from vagueness. You may avoid looking at your bank account, or lend money you never see again. Debt can grow in the fog while you look the other way.",
+      "Money strain often comes from vagueness. You may avoid looking at your bank account, or lend money you never see again. Debt can grow in the fog while you look the other way. Some people with this placement pay a stranger's bill and then skip their own.",
       "Bring your money into the light, gently. Look at your account once a week, maybe with a cup of tea and soft music. Set clear limits on lending. Your luck works best when your generous heart has a budget.",
     ],
     feelings: [
-      "On a heavy day, you may feel like you are underwater. Other people's moods soak into you, and you can lose track of what is yours. Sadness can arrive without a clear reason.",
+      "On a heavy day, you may feel like you are underwater. Other people's moods soak into you, and you can lose track of what is yours. Sadness can arrive without a clear reason. A sad film or a friend's bad news can stay with you for days, as if it happened to you.",
       "Rest, then reconnect with your body. A walk by water or some gentle stretching can bring you back to shore. Sharing your feelings with someone steady helps too.",
     ],
     actions: [
@@ -97,11 +97,15 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'What does Part of Fortune in Pisces mean for health?',
-      a: "Since the Part of Fortune is tied to the body, this placement suggests that rest, water and calm are key to your health. Swimming, baths, plenty of sleep and time in nature can restore you. Watch for escapist habits, which can wear down the body that holds your luck.",
+      a: "Old astrologers read this point as a marker of the body, so in Pisces it suggests that rest, water and calm are key to your health. Swimming, baths, plenty of sleep and time in nature can restore you. Watch for escapist habits, which can wear down the body that holds your luck.",
+    },
+    {
+      q: 'What does Part of Fortune in Pisces mean in love?',
+      a: "Love often feels lucky when it is tender and kind. A partner who is gentle with your feelings and shares a sense of wonder suits you best, whether that wonder comes from faith, art or long walks by the sea. Watch for a habit of rescuing partners. Love works best for you as an equal exchange of care.",
     },
     {
       q: 'How do I calculate my Part of Fortune by hand?',
-      a: "Convert your Ascendant, Sun and Moon to degrees from 0 Aries, counting 30 degrees per sign. For a day birth, add the Moon to the Ascendant and subtract the Sun. For a night birth, add the Sun and subtract the Moon. If the result goes past 360 or below zero, adjust by 360.",
+      a: "Turn your Ascendant, Sun and Moon into degrees counted from 0 Aries, with 30 degrees for each sign. Born by day? Take the Ascendant plus the Moon, then minus the Sun. Born by night? Take the Ascendant plus the Sun, then minus the Moon. If the total runs past 360 or drops below zero, add or remove 360 to bring it back into the circle.",
     },
     {
       q: 'What if my Sun is in Virgo and my Part of Fortune is in Pisces?',

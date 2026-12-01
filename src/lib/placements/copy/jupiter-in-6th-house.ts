@@ -5,17 +5,17 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
   house: 6,
   essence: 'Grace in the daily grind: luck through good work, helpful habits, kind coworkers and a body that bounces back.',
   intro:
-    'Jupiter in the 6th house brings the planet of plenty into the ordinary hours of the day. People with this placement often find meaning in work done well: a clean spreadsheet, a patient helped, a dog walked at sunrise. Coworkers like them, and jobs tend to come their way. Kids in your grade share your Jupiter sign, because the planet spends about a year in each one, but the house depends on your birth time. In the 6th, growth hides inside routine, and small habits add up to big luck.',
+    'With Jupiter in the 6th house, good fortune moves into the ordinary hours of the day. People with this placement often find meaning in work done well: a clean spreadsheet, a patient helped, a dog walked at sunrise. Coworkers like them, and jobs tend to come their way. Kids in your grade share your Jupiter sign, because the planet spends about a year in each one, but the house depends on your birth time. In the 6th, growth hides inside routine, and small habits add up to big luck.',
   keywords: {
     best: ['meaningful work', 'helpful habits', 'good coworkers', 'quick recovery', 'service with heart', 'love of animals', 'job luck', 'steady improvement'],
     strained: ['overwork', 'saying yes to every task', 'health excess', 'fussing over details', 'burnout', 'martyr mode', 'a cabinet of supplements', 'rigid routines'],
   },
   description: [
     'Jupiter, the largest planet, rules growth. It shows where you are lucky, where you find faith and where you tend to stretch past your limits. It takes about twelve years to travel the zodiac, so it spends roughly a year in each sign. That makes the sign a shared feature of your birth year. The house is set by your birth time, and it tells you where in your life Jupiter actually lands.',
-    'The 6th house is the house of daily life. It covers your job and your tasks, your health and your habits, the coworkers you see every day, the pets you care for and the service you give. It is a cadent house, a place of skill and adjustment. Its natural sign is Virgo. Tradition named it a house of Bad Fortune, a place of toil and illness, and gave it to Mars as his joy.',
+    'Daily life belongs to the 6th house. It covers your job and your tasks, your health and your habits, the coworkers you see every day, the pets you care for and the service you give. It is a cadent house, a place of skill and adjustment. Its natural sign is Virgo. Tradition named it a house of Bad Fortune, a place of toil and illness, and gave it to Mars as his joy.',
     'Jupiter in such a working house can feel like a big guest in a small kitchen. Tradition also finds Jupiter uneasy in Virgo, the natural sign of this house, because Jupiter loves the wide view and Virgo loves the fine print. Yet this mix holds a real gift. Jupiter softens the grind, brings helpers and good jobs, and helps the body heal. It turns duty into a source of meaning.',
   ],
-  quote: 'Jupiter in the 6th house finds something sacred in a well folded towel and a job done right.',
+  quote: 'A well folded towel and a job done right feel sacred to Jupiter in the 6th house.',
   best: {
     overview: [
       'Work feels worth doing when this Jupiter is at its best. You find meaning in the small tasks most people rush through. A well kept garden, a tidy inbox, a recipe followed with care: these give you a sense of purpose. You tend to improve whatever system you touch.',

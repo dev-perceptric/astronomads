@@ -12,10 +12,10 @@ export const JUPITER_IN_11TH_HOUSE: PlacementCopy = {
   },
   description: [
     'The planet Jupiter speaks of growth and good faith. It shows where life tends to be generous to you, where you look for meaning and where you may take on too much. It needs about twelve years to circle the zodiac, so it spends roughly a year in each sign, and everyone born that year shares its sign. The house comes from your birth time. It is the personal piece, and it shows where the planet does its good work.',
-    'The 11th house is the house of friends and hopes. It covers friendships, groups, clubs, networks, online communities, social causes and the dreams you hold for your future. It also covers the rewards of your work, the money and support that come from your career. It is a succedent house, and its natural sign is Aquarius. Its old name is the house of the Good Spirit.',
+    'Friends and hopes fill the 11th house. It covers friendships, groups, clubs, networks, online communities, social causes and the dreams you hold for your future. It also covers the rewards of your work, the money and support that come from your career. It is a succedent house, and its natural sign is Aquarius. Its old name is the house of the Good Spirit.',
     'Each planet had a house where it was said to rejoice, and Jupiter rejoices here. The planet of good fortune in the house of the Good Spirit is one of the happiest matches in the chart. Friends help you, groups lift you and hopes tend to grow into real plans. The lesson is that a big circle can also be a thin one. Jupiter loves more, and more friends and more causes can mean less depth with each.',
   ],
-  quote: 'Jupiter in the 11th house turns a wish into a plan by telling it to the right friend.',
+  quote: 'Tell the right friend your wish, and Jupiter in the 11th house helps it grow into a plan.',
   best: {
     overview: [
       'At its best, Jupiter in the 11th house surrounds you with good people. You make friends easily and keep them for years. Your birthday party fills the room with people from every part of your life. Friends from school, work, the gym and online all know your name, and many of them would drop everything to help you.',
@@ -89,7 +89,7 @@ export const JUPITER_IN_11TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Jupiter in the 11th house mean?',
-      a: 'Your Jupiter landed in the eleventh house, the house of friends, groups and hopes. Tradition calls this house the joy of Jupiter, so it is one of its happiest places. You tend to find luck through friends, networks and causes. The lesson is to keep depth inside a wide circle.',
+      a: 'Your Jupiter landed in the eleventh house, the house of friends, groups and hopes. Tradition calls this house the joy of Jupiter, so it is one of its happiest places. Friends, networks and causes bring you luck. The lesson is to keep depth inside a wide circle.',
     },
     {
       q: 'Why is the 11th house the joy of Jupiter?',

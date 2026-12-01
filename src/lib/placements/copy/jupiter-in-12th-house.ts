@@ -5,7 +5,7 @@ export const JUPITER_IN_12TH_HOUSE: PlacementCopy = {
   house: 12,
   essence: 'A hidden helper: luck that works behind the scenes, a deep inner faith, and a gift for healing in private places.',
   intro:
-    'Jupiter in the 12th house puts the planet of plenty in the most hidden room of the chart. People with this placement often have a sense of being looked after. A stranger shows up with jumper cables at midnight. A bad situation turns out fine for reasons nobody can explain. They tend to be kind in private ways, giving without a name and helping where few people look. Its sign lasts about a year, so a whole cohort shares it. The house is personal, and this one says your luck works out of sight.',
+    'Jupiter in the 12th house tucks the great giver of the zodiac into the most hidden room of the chart. People with this placement often have a sense of being looked after. A stranger shows up with jumper cables at midnight. A bad situation turns out fine for reasons nobody can explain. They tend to be kind in private ways, giving without a name and helping where few people look. Its sign lasts about a year, so a whole cohort shares it. The house is personal, and this one says your luck works out of sight.',
   keywords: {
     best: ['a guardian angel feeling', 'deep faith', 'private generosity', 'healing gifts', 'rich dreams', 'compassion', 'peace in solitude', 'rescue at the right time'],
     strained: ['escapism', 'hiding from life', 'excess behind closed doors', 'martyrdom', 'secret spending', 'too much sleep', 'blind spots', 'self undoing'],

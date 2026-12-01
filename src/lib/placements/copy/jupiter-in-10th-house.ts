@@ -5,7 +5,7 @@ export const JUPITER_IN_10TH_HOUSE: PlacementCopy = {
   house: 10,
   essence: 'Luck at the top of the chart: a career that grows, a good name, helpful mentors and a public life that opens doors.',
   intro:
-    'Jupiter in the 10th house puts the planet of growth at the highest point of your chart, in full public view. People with this placement often rise. Mentors take an interest, bosses notice good work, and a reputation for fairness or generosity travels ahead of them. Their name tends to open doors. Its sign is a group badge, shared with everyone born within the same twelve months or so. Only the house is personal, and this one says your luck grows where the world can see you.',
+    'Jupiter in the 10th house lifts the planet of growth to the highest point of your chart, in full public view. People with this placement often rise. Mentors take an interest, bosses notice good work, and a reputation for fairness or generosity travels ahead of them. Their name tends to open doors. Its sign is a group badge, shared with everyone born within the same twelve months or so. Only the house is personal, and this one says your luck grows where the world can see you.',
   keywords: {
     best: ['career growth', 'a good name', 'helpful mentors', 'natural authority', 'public generosity', 'big goals', 'recognition', 'leading with ethics'],
     strained: ['overreach', 'arrogance', 'image over substance', 'workaholism', 'public overpromising', 'chasing status', 'a hard fall', 'living for applause'],
@@ -89,7 +89,7 @@ export const JUPITER_IN_10TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Jupiter in the 10th house mean?',
-      a: 'It means Jupiter was at the top of your chart when you were born, in the house of career, status and reputation. You tend to find luck through work and public life, with helpful mentors and a good name. Success often comes with time. The lesson is to stay humble and pair luck with steady effort.',
+      a: 'It means Jupiter was at the top of your chart when you were born, in the house of career, status and reputation. Work and public life are where your luck grows, with helpful mentors and a good name. Success often comes with time. The lesson is to stay humble and pair luck with steady effort.',
     },
     {
       q: 'Does Jupiter in the 10th house mean fame?',
