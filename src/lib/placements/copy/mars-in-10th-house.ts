@@ -61,7 +61,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
     },
     love: [
       'In love, a stressed 10th house Mars may put work first every time. Missed dinners, canceled plans and constant phone checks can leave a partner feeling like an afterthought. It may also bring its competitive edge home, needing to be the more successful one in the relationship.',
-      'The way back is to schedule love like a meeting that matters. Protect date nights, put the phone in a drawer and celebrate a partner\'s wins as eagerly as its own. A partner who feels like a teammate, instead of a rival or a fan, keeps this Mars grounded through every career storm.',
+      'Try scheduling love like a meeting that matters. Protect date nights, put the phone in a drawer and celebrate a partner\'s wins as eagerly as its own. A partner who feels like a teammate, instead of a rival or a fan, keeps this Mars grounded through every career storm.',
     ],
     career: [
       'At work, this Mars can turn every boss into an enemy. It may resent being told what to do, argue openly with managers or quit in a blaze of anger. Over time, it can even become the harsh boss it once hated, without noticing the change.',
@@ -77,11 +77,11 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
     ],
     actions: [
       'Under strain, this Mars may act on impulse in public, sending a heated email to the whole office or posting a rant about a rival. It may also take on too much, saying yes to every project to look strong, until the quality of all its work starts to slip.',
-      'Pausing before any public reaction, and learning to hand off work, protect its reputation and its health. Sleeping on a big decision is one of the most powerful career moves this Mars can make.',
+      'Pausing before any public reaction, and learning to hand off work, protect its reputation and its health. Sleeping on a big decision is one of the most powerful career moves this Mars can make. The heated reply that felt brave at midnight usually looks very different over breakfast.',
     ],
   },
   growth: [
-    'The growth path for Mars in the 10th house is leading with heart as well as drive. Your ambition is a gift. Pair it with respect for the people who help you climb, and the view from the top will feel far better when you get there.',
+    'Lead with heart as well as drive. Your ambition is a gift. Pair it with respect for the people who help you climb, and the view from the top will feel far better when you get there.',
     'Make peace with authority, whether that means a parent, a boss or the harsh critic in your own head. When you stop fighting every authority on reflex, you become a better one yourself, and people start to follow you by choice.',
     'Build a life outside work. Hobbies, friends and love keep you grounded, and they give your career a deeper purpose. A Saturday spent on a trail or at a friend\'s barbecue can do more for your next big decision than another weekend at the desk.',
     'Define success in your own words. What do you want to be known for when you retire? Let that answer guide your climb, so you chase the summit that matters to you instead of every rung that happens to be in front of you.',

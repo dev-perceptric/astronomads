@@ -61,7 +61,7 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
     },
     love: [
       'In love, a stressed 11th house Mars may give more energy to friends or causes than to its partner. It may also drag friends into couple fights, or compete with a partner for status in the group. The partner ends up feeling like one more member of the crowd instead of the person who matters most.',
-      'The way back is to set clear time for the relationship, keep couple matters private and include the partner in group life as a true teammate. A weekly night with no friends, no meetings and no group chat can restore a lot of closeness.',
+      'Clear time set aside for the relationship helps, along with keeping couple matters private and treating the partner as a true teammate in group life. A weekly night with no friends, no meetings and no group chat can restore a lot of closeness.',
     ],
     career: [
       'At work, this Mars may clash with leaders it sees as unfair, stir up rebellion or fight with teammates over direction. Its passion can harden into stubbornness, and it can end up leading a small revolt that costs it the job it actually liked.',
@@ -76,14 +76,14 @@ export const MARS_IN_11TH_HOUSE: PlacementCopy = {
       'Reconnecting with a few close friends helps restore its faith. So does breaking a huge hope into small, doable steps. A single good afternoon with people it trusts can remind this Mars why it fell in love with the group in the first place.',
     ],
     actions: [
-      'Under strain, this Mars may cut off friends suddenly, quit groups in anger or start new causes without finishing old ones. A trail of half built projects and burned friendships can follow it from city to city.',
-      'Pausing before leaving a group, and talking openly about the problem first, often saves friendships worth keeping. One honest conversation over coffee can fix what a dramatic exit would break for good.',
+      'Under strain, this Mars may cut off friends suddenly, quit groups in anger or start new causes without finishing old ones. A trail of half built projects and burned friendships can follow it from city to city. Each fresh start feels exciting, and each one ends the same way when the old pattern comes along for the ride.',
+      'Pausing before leaving a group, and talking openly about the problem first, often saves friendships worth keeping. One honest conversation over coffee can fix what a dramatic exit would break for good. Friends who have seen you at your worst and stayed are rare, so give them the chance to talk it through.',
     ],
   },
   growth: [
-    'The growth path for Mars in the 11th house is leading the group without needing to control it. Share the planning, welcome other ideas and let others lead sometimes. A team that feels ownership works harder for the shared goal, and you get to rest now and then.',
+    'A wise 11th house Mars leads the group without needing to control it. Share the planning, welcome other ideas and let others lead sometimes. A team that feels ownership works harder for the shared goal, and you get to rest now and then.',
     'Pick causes with care. Choose one or two that matter most and give them steady energy for years, instead of burning out on many at once. Long, patient effort is how groups actually change a town, a school or a law.',
-    'Protect your friendships. Talk through conflicts early, before they spread through the group, and keep money between friends clear and written down. A friendship that survives an honest disagreement usually grows stronger for it.',
+    'Protect your friendships. Talk through conflicts early, before they spread through the group, and keep money between friends clear and written down. A friendship that survives an honest disagreement usually grows stronger for it, and the whole group learns that conflict can be safe.',
     'Keep your hopes in motion. Break big dreams into small steps and celebrate each one with your crew, whether that means pizza after the cleanup or a toast when the fundraiser hits its goal. Shared joy refuels this Mars for the next push.',
   ],
   faq: [

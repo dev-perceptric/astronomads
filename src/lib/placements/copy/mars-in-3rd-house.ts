@@ -81,7 +81,7 @@ export const MARS_IN_3RD_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 3rd house is learning to fight with ideas instead of people. Debate the argument, never the person. Ask one real question before you answer. That small shift turns your quick mind from a weapon into a gift that others seek out when they need a clear head.',
+    'Your biggest step with a 3rd house Mars is learning to fight with ideas instead of people. Debate the argument, never the person. Ask one real question before you answer. That small shift turns your quick mind from a weapon into a gift that others seek out when they need a clear head.',
     'Give your mind hard problems to chew on. Classes, languages, puzzles, writing projects or a debate club give all that mental fire a worthy target. A busy, challenged mind has far less time to pick fights in the comments section late at night.',
     'Move your body to calm your brain. Walking, running or cycling through your neighborhood helps you think clearly and burns off nervous energy. Many people with this placement do their best thinking on foot, so a daily walk can double as a planning meeting with yourself.',
     'Make peace with your siblings, or with the sibling story inside you. Early rivalry often shaped how this Mars argues. Seeing that pattern clearly, and choosing a kinder one, can soften fights in every part of life, from the office to the dinner table.',

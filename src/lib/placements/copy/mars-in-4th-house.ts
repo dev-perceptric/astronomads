@@ -81,7 +81,7 @@ export const MARS_IN_4TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 4th house begins with your roots. Look honestly at how anger worked in the home you grew up in. Who yelled, who went silent, who kept the peace? Seeing that pattern clearly lets you choose your own way instead of repeating it on autopilot with the people you love now.',
+    'Healing for a 4th house Mars begins with your roots. Look honestly at how anger worked in the home you grew up in. Who yelled, who went silent, who kept the peace? Seeing that pattern clearly lets you choose your own way instead of repeating it on autopilot with the people you love now.',
     'Make your home a place for healthy heat. Cook something hard, build something with your hands, or wrestle with the kids or the dog on the living room rug. A home full of good energy leaves far less room for bad moods to settle in the corners.',
     'Protect the border between work and home. A short walk or a workout between the two lets you leave the day\'s frustrations outside. Your family gets your warmth instead of your leftovers, and you get a home that actually restores you.',
     'Over time, this Mars can become the strong root of a whole family. It is the one people call when something breaks, when someone needs a place to stay, when the holidays need a host. That role suits it well, as long as it remembers to rest under its own roof too.',

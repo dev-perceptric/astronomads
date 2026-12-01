@@ -81,7 +81,7 @@ export const MARS_IN_9TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 9th house is pairing conviction with curiosity. Hold your beliefs firmly, and hold your questions just as firmly. The strongest minds can change, and changing your view after a fair fight is a win, never a loss.',
+    'Pair conviction with curiosity. Hold your beliefs firmly, and hold your questions just as firmly. The strongest minds can change, and changing your view after a fair fight is a win, never a loss.',
     'Feed your need for adventure on purpose. Plan trips, take courses and read widely. A steady diet of growth keeps restlessness from turning into recklessness, and it gives you something to look forward to on the dull Tuesdays.',
     'Fight for causes with care. Choose a few that matter most, learn the facts and work alongside others. Lasting change grows from steady effort far more than from one heated speech, and this Mars has the stamina for the long haul when it paces itself.',
     'Teach what you know. Sharing your hard won wisdom, whether in a classroom, on a trail or over coffee with a younger friend, gives your fire a purpose that outlasts any single argument. Students, younger coworkers and curious kids all gain from a guide who has actually walked the road and still gets excited about it.',

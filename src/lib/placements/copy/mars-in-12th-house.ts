@@ -11,7 +11,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
     strained: ['buried anger', 'passive aggression', 'self sabotage', 'secret desires', 'low energy', 'fear of conflict', 'hidden rivals', 'silent burnout'],
   },
   description: [
-    'Mars is the planet of action, appetite and anger. It shows how you go after what you want, how you compete and how you defend yourself. In most houses, Mars is easy to spot. It speaks up, pushes forward and leaves marks on the world. The 12th house is the one place where it tends to move out of sight.',
+    'Mars stands for action, appetite and anger. It shows how you go after what you want, how you compete and how you defend yourself. In most houses, Mars is easy to spot. It speaks up, pushes forward and leaves marks on the world. The 12th house is the one place where it tends to move out of sight.',
     'The 12th house covers solitude, rest, retreat, the hidden, the unconscious, endings, hospitals and spiritual life. It is the house of the closed door, the dream you half remember, the prayer said alone and the long walk with no destination. It is a cadent house. Pisces is its natural sign, and by tradition Saturn has its joy here.',
     'Old astrologers called the 12th the house of hidden enemies and self undoing, and they pictured Mars here as a fighter with its hands tied. Modern readings are gentler. In practice, Mars in the 12th house often works best in private, for a cause, or in service to people the world forgets. Anger may be hard to show, and it can turn inward as guilt, fatigue or a tight jaw. Bringing that fire into the open, kindly and early, is the big work.',
   ],
@@ -61,27 +61,27 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
     },
     love: [
       'In love, a stressed 12th house Mars may avoid conflict until it boils over, or show anger through coldness and distance instead of words. Secret crushes or affairs can tempt it when real needs go unspoken at home for too long.',
-      'The way back is honesty in small doses. Naming a frustration early, even clumsily, keeps resentment from building. A partner who makes it safe to speak helps this Mars bring both its desire and its anger into the light, where they can actually be met.',
+      'Honesty in small doses brings it back. Naming a frustration early, even clumsily, keeps resentment from building. A partner who makes it safe to speak helps this Mars bring both its desire and its anger into the light, where they can actually be met.',
     ],
     career: [
       'At work, this Mars may do the hardest work without credit, then burn out without a word to anyone. It may also get caught in office politics it never saw coming, because it was too busy working to watch the room.',
       'Speaking up for its own contributions and keeping clear records protect it. Asking for help before exhaustion sets in keeps it going. A short weekly note to a manager about what got done can change how its hidden effort is seen.',
     ],
     money: [
-      'With money, strain can show as hidden spending, secret debts or giving away more than it can afford. It may avoid opening bank statements, hoping the problem will fade if it stays unseen.',
-      'Regular check ins with its finances, ideally with a trusted helper, bring things into the open. Clear limits on giving keep its generosity healthy, and a simple monthly review takes away much of the dread.',
+      'With money, strain can show as hidden spending, secret debts or giving away more than it can afford. It may avoid opening bank statements, hoping the problem will fade if it stays unseen. Meanwhile late fees pile up in the dark, and the worry grows heavier than the actual numbers.',
+      'Regular check ins with its finances, ideally with a trusted helper, bring things into the open. Clear limits on giving keep its generosity healthy, and a simple monthly review takes away much of the dread. Facing the numbers is a small act of courage that pays off every single month.',
     ],
     feelings: [
       'When it hurts, this Mars can feel tired, sad and stuck without knowing why. Buried anger may show up as anxiety, restless nights or a heavy body that drags through the day. It may blame itself for feelings that actually point to a real problem.',
-      'Therapy, journaling and movement help bring feelings to the surface. Naming anger, even just to yourself in a notebook, often brings a surprising rush of energy, as if a door has opened in a stuffy room.',
+      'Therapy, journaling and movement help bring feelings to the surface. Naming anger, even just to yourself in a notebook, often brings a surprising rush of energy, as if a door has opened in a stuffy room. Once the anger has a name, it can turn into action, like a boundary set or a hard talk finally had.',
     ],
     actions: [
       'Under strain, this Mars may withdraw, sleep too much or escape through drinking, screens or daydreams. It may also lash out suddenly after holding in anger for months, shocking the people who thought it never got mad.',
-      'Regular outlets for energy, such as daily exercise and honest talk with someone safe, prevent these sudden storms. A heavy bag in the garage has saved more than one friendship for people with this placement.',
+      'Regular outlets for energy, such as daily exercise and honest talk with someone safe, prevent these sudden storms. A heavy bag in the garage has saved more than one friendship for people with this placement. Steady release beats one big explosion every time.',
     ],
   },
   growth: [
-    'The growth path for Mars in the 12th house is bringing your fire into daylight. Practice naming what you want and what angers you, in small and safe steps. Start with a friend you trust, then a partner, then a boss. Each honest word builds strength you can feel.',
+    'Bring your fire into daylight. Practice naming what you want and what angers you, in small and safe steps. Start with a friend you trust, then a partner, then a boss. Each honest word builds strength you can feel.',
     'Give your body a private outlet. Swimming, running alone, a punching bag in the basement or a daily yoga practice lets energy move without an audience. A body that gets to burn off heat in private has much less of it to bury.',
     'Serve with limits. Your compassion is a real gift, and so is your health. Rest when you are tired, say no when you are full and accept help when it is offered. The people you care for need you around for the long haul.',
     'Use your inner life as a resource. Dreams, meditation, prayer and creative work give this Mars a hidden source of courage. Write down the dreams, keep the practice going and trust the strength that grows in the dark. It has carried you further than you know.',

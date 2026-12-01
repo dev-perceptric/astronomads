@@ -81,7 +81,7 @@ export const MARS_IN_5TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 5th house is learning that joy is a practice, and it lasts longer than a thrill. Build fun into every week on purpose, such as a standing game night or a creative hour on Sunday. Steady play keeps you from chasing reckless highs when life gets dull.',
+    'Joy is a practice, and it lasts longer than a thrill. That is the core lesson for a 5th house Mars. Build fun into every week on purpose, such as a standing game night or a creative hour on Sunday. Steady play keeps you from chasing reckless highs when life gets dull.',
     'Give your creative fire a real target. Pick one project, train for it, and show it to people. Finishing a song, a painting or a stand up set gives this Mars a lasting kind of pride that a quick win at the poker table never matches.',
     'Play fair and lose well. Shake hands after the match, cheer for the friend who beat you and laugh at your own mistakes. People will want to play with you for years, and a long line of friends who love your company is the real prize here.',
     'If you have kids or work with them, let them lead the game sometimes. Your energy is a gift to them, and so is your trust in their way of having fun. Their joy can remind you why you started playing in the first place, long before anyone kept score.',

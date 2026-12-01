@@ -81,7 +81,7 @@ export const MARS_IN_7TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 7th house is owning your own fire. Notice when you hand your anger or your drive to a partner, letting them be the brave one or the angry one. Take that energy back and use it yourself, and your partnerships will stop feeling like a mirror you keep fighting with.',
+    'Owning your own fire changes everything for a 7th house Mars. Notice when you hand your anger or your drive to a partner, letting them be the brave one or the angry one. Take that energy back and use it yourself, and your partnerships will stop feeling like a mirror you keep fighting with.',
     'Learn to fight fair. Set rules with your partner: no name calling, one topic at a time, and a break when voices rise. Healthy conflict can make your bond stronger, since every fair fight teaches you both something new about what the other person needs.',
     'Channel competition into shared goals. Train for a race together, start a project together, or team up against a problem instead of against each other. Two strong people on the same side are very hard to beat.',
     'Choose partners who are strong and kind. Heat matters to this Mars, and so does respect. Someone who can match your energy while treating you well gives your fire a home where it can grow warm instead of wild.',

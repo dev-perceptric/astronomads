@@ -33,7 +33,7 @@ export const SATURN_IN_11TH_HOUSE: PlacementCopy = {
       "Your partner may be older, or may come from a different social world. Either way, you value their mind and their character. Over the years, the friendship at the heart of your love keeps growing stronger, and the two of you become the couple other couples lean on.",
     ],
     career: [
-      "At work, Saturn in the 11th house does well in roles tied to groups and causes. Nonprofit work, community organizing, association leadership, technology, science and team management all suit it. You build networks slowly and keep them strong with regular, honest contact.",
+      "Roles tied to groups and causes bring out the best in Saturn in the 11th house. Nonprofit work, community organizing, association leadership, technology, science and team management all suit it. You build networks slowly and keep them strong with regular, honest contact.",
       "This placement can also bring income through steady work and connections. Over time, the people you have helped and the groups you have served open doors for you. A friend from twenty years ago may become your business partner or the one who recommends you for your dream job.",
     ],
     money: [

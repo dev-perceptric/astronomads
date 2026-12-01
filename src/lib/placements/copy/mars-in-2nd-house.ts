@@ -81,7 +81,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 2nd house starts with separating worth from wealth. Your value as a person was there before your first paycheck, and it stays after your last one. Money is a tool for your life, and you get to decide what it is for. Write that purpose down and let it steer your hustle.',
+    'Start by pulling your worth apart from your wealth. Your value as a person was there before your first paycheck, and it stays after your last one. Money is a tool for your life, and you get to decide what it is for. Write that purpose down and let it steer your hustle.',
     'Give your drive a long term target. A savings goal with a date on it, a skill you plan to master by next summer, or a small business you build on weekends turns restless wanting into something real. This Mars loves a clear finish line and a way to track the distance left.',
     'Work your body as well as your bank account. Strength training, a long walk after work or a weekend spent digging in the garden burns off stress that otherwise turns into money fights. A tired, happy body spends less in anger and sleeps better through the slow months.',
     'Practice generosity on purpose, too. Pay for a friend\'s coffee, lend the ladder, give to a cause you believe in. Sharing by choice teaches this Mars that it is safe, and that feeling of safety is the ground its best earning grows from.',

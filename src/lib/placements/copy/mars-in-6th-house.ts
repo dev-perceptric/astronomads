@@ -81,7 +81,7 @@ export const MARS_IN_6TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 6th house starts with honoring its joy. This is where Mars loves to be, so give it good work. Choose a job or a daily practice that uses your strength and skill, and let it be hard in a healthy way, the kind of hard that leaves you proud instead of broken.',
+    'Start by honoring the joy of this placement. The 6th house is where Mars loves to be, so give it good work. Choose a job or a daily practice that uses your strength and skill, and let it be hard in a healthy way, the kind of hard that leaves you proud instead of broken.',
     'Build rest into the routine. Schedule recovery days the way you schedule workouts. Sleep, stretching and slow walks are part of training, and they keep this hard working Mars going for decades instead of a few blazing years. Put the rest day on the calendar in ink, and guard it like a shift you were paid to work.',
     'Let others help. Hand off tasks, trust coworkers and accept that a job done differently is still a job done. Sharing the load protects your health, and it turns you from the person who does everything into the person who helps everyone do their best.',
     'Use your energy for service that matters to you. Volunteering at an animal shelter, coaching a beginner running group or helping a neighbor rebuild a fence lets this Mars feel deeply alive. Its work feels best when it lifts someone else as well.',

@@ -61,7 +61,7 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
     },
     love: [
       'In love, a stressed 8th house Mars may confuse intensity with love. It can be drawn to dramatic, unstable relationships, or try to control a partner through jealousy, guilt or withholding affection. Trust issues can poison even a good bond, until the partner feels watched instead of wanted.',
-      'The way back is honesty. Naming fears out loud, setting clear boundaries and working through old wounds with a therapist all help. A partner who feels safe brings out the warmth in this Mars, and that warmth is far stronger than its suspicion once it gets room to breathe.',
+      'Honesty is the road home. Naming fears out loud, setting clear boundaries and working through old wounds with a therapist all help. A partner who feels safe brings out the warmth in this Mars, and that warmth is far stronger than its suspicion once it gets room to breathe.',
     ],
     career: [
       'At work, this Mars may get pulled into power games, office politics or risky deals with other people\'s money. It may keep secrets that later blow up, or clash with authority over who controls a budget. Its talent for strategy can slide into scheming when it feels threatened.',
@@ -81,7 +81,7 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars in the 8th house is learning to share power. Real intimacy, in love or in money, means trust on both sides. Practice small acts of letting go: ask for help, let a partner make a big choice, share the passwords to the joint account.',
+    'Sharing power is the great skill an 8th house Mars has to build. Real intimacy, in love or in money, means trust on both sides. Practice small acts of letting go: ask for help, let a partner make a big choice, share the passwords to the joint account.',
     'Give your intensity a worthy home. Therapy, research, crisis volunteering, endurance sport or a spiritual practice that goes deep can all channel this Mars into growth. A life with enough depth leaves less hunger for drama. Pick one deep pursuit and stay with it long enough to get truly good, since mastery feeds this Mars better than any rush.',
     'Clean up money matters. Pay down debt with a plan, keep shared finances open and get wills and agreements in place while everyone is calm. Clear money lowers the stakes in every relationship and frees this Mars to love without keeping one hand on the purse.',
     'Honor endings. This Mars is built for transformation. When a chapter is over, close it on purpose, with a letter, a ritual or a clean conversation. Each ending, handled with courage, makes room for a stronger and freer version of you.',

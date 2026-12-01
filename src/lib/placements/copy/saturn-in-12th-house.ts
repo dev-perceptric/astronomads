@@ -33,7 +33,7 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
       "Over time, love becomes a safe harbor for both of you. You may share a spiritual practice, a love of nature or simple evenings in silence. The bond grows deep in the still places, where words matter less than presence.",
     ],
     career: [
-      "At work, Saturn in the 12th house does well away from the spotlight. Research, writing, hospital work, hospice care, prison outreach, archives, libraries, film editing and spiritual leadership all suit it. You can work alone for long stretches and keep high standards with nobody checking.",
+      "Careers away from the spotlight suit Saturn in the 12th house. Research, writing, hospital work, hospice care, prison outreach, archives, libraries, film editing and spiritual leadership all suit it. You can work alone for long stretches and keep high standards with nobody checking.",
       "This placement also brings strength in hard places. You can work calmly where others feel uneasy, like an emergency room at night or a care home on a holiday weekend. Your steady presence helps people in their weakest moments, and that work gives you deep meaning.",
     ],
     money: [
@@ -64,7 +64,7 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
       "Share one hidden worry with your partner. Let them help. You deserve support as much as anyone. Closeness grows when you let someone into your private world, even one room at a time.",
     ],
     career: [
-      "Behind the scenes can turn into a hiding place. You may work hard without credit, or fear stepping into view. You might let others take the spotlight for your work. Some people with this placement feel stuck in roles that drain them, like long night shifts with no rest.",
+      "Working behind the scenes can turn into a hiding place. You may work hard without credit, or fear stepping into view. You might let others take the spotlight for your work. Some people with this placement feel stuck in roles that drain them, like long night shifts with no rest.",
       "Ask for credit when it is due. Take small steps into visibility, like presenting one finding at a meeting. Make sure your work has limits and rest. Saturn here deserves recognition for its steady effort.",
     ],
     money: [
@@ -89,7 +89,7 @@ export const SATURN_IN_12TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Saturn in the 12th house mean?',
-      a: 'Saturn was placed in the house of solitude, the hidden and spiritual life when you were born. You may carry private fears or feel most at ease alone. This is Saturn\'s house of joy, and over time it often brings strong inner discipline, spiritual depth and skill in behind the scenes work.',
+      a: 'This placement puts Saturn in the house of solitude, the hidden and spiritual life. You may carry private fears or feel most at ease alone. This is Saturn\'s house of joy, and over time it often brings strong inner discipline, spiritual depth and skill in behind the scenes work.',
     },
     {
       q: 'Why is the 12th house Saturn\'s joy?',

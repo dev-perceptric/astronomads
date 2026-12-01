@@ -61,7 +61,7 @@ export const URANUS_IN_2ND_HOUSE: PlacementCopy = {
     },
     love: [
       "In love, strain can show up as money fights. You may spend shared savings on a sudden idea without asking, or refuse to plan a budget together because it feels like a cage. A partner who values steady security may start to feel anxious around your swings, and the tension leaks into everything else.",
-      "The fix is a plain agreement made on a calm day. Decide on a sum each person can spend freely, no questions asked, and a sum that stays untouched. That way your freedom has its own lane, and your partner can relax. Many couples with this placement find that clear rules give them more room, never less.",
+      "The fix is a plain agreement made on a calm day. Decide on a sum each person can spend freely, no questions asked, and a sum that stays untouched. That way your freedom has its own lane, and your partner can relax. Many couples with this placement find that clear rules end up giving them more room.",
     ],
     career: [
       "At work, this side of the placement may walk away from steady income too fast. A dull week at the office can push you to quit before the next thing is ready. Gaps between jobs stretch longer than planned, and the stress follows you into every interview.",

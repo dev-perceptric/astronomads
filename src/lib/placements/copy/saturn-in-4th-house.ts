@@ -89,7 +89,7 @@ export const SATURN_IN_4TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does Saturn in the 4th house mean?',
-      a: 'Saturn was in the house of home and family when you arrived. Early home life may have felt strict, lonely or heavy with duty. Your lesson is to build security from the inside out. Over time, this placement often creates strong roots, a lasting home and a peaceful later life.',
+      a: 'Your chart put Saturn in the house of home and family. Early home life may have felt strict, lonely or heavy with duty. Your lesson is to build security from the inside out. Over time, this placement often creates strong roots, a lasting home and a peaceful later life.',
     },
     {
       q: 'Does Saturn in the 4th house mean a bad childhood?',
