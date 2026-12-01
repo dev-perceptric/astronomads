@@ -51,7 +51,7 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the scales of Mercury in Libra can get stuck in the middle. It weighs every option so carefully that it never chooses. It asks five friends for advice, then asks five more. Simple decisions, like what to order for lunch, can turn into long debates in its head. Big decisions can stall for months.',
+      'The scales of a stressed Libra Mercury can get stuck in the middle. It weighs every option so carefully that it never chooses. It asks five friends for advice, then asks five more. Simple decisions, like what to order for lunch, can turn into long debates in its head. Big decisions can stall for months.',
       'This placement can also avoid conflict at any cost. It may say yes when it means no, or soften a message so much that the real point gets lost. Over time, unspoken feelings pile up and turn sour. The way back is learning that a kind no is still kind.',
     ],
     lines: {
@@ -81,10 +81,10 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
     ],
   },
   growth: [
-    "The growth path for Mercury in Libra is finding its own voice. Before asking others, ask yourself what you think. Write it down. Then gather opinions if you want. Your view counts as much as anyone's, and the world needs your fair, careful judgment.",
+    "Mercury in Libra grows by finding its own voice. Before asking others, ask yourself what you think. Write it down. Then gather opinions if you want. Your view counts as much as anyone's, and the world needs your fair, careful judgment.",
     'Study works best with a partner. A study buddy or a group discussion helps this mind think out loud and weigh ideas. Make your notes beautiful, too. Neat pages and a pen you love really help this placement enjoy learning, and enjoyment keeps it coming back.',
     'Practice gentle honesty. Start with small truths, like saying you prefer a different restaurant. Then build up to bigger ones. Kindness and honesty can live together, and you have a rare talent for saying hard things softly. People often thank you later for the truth you shared, because of the care you wrapped around it.',
-    'Finally, make decisions on a timer. Give yourself a set time to weigh options, then choose and move on. Trust that you can adjust later. Mercury in Libra has a wonderful gift for fairness, and it shines when it ends with a clear, confident choice.',
+    'Make decisions on a timer. Give yourself a set time to weigh options, then choose and move on. Trust that you can adjust later. Mercury in Libra has a wonderful gift for fairness, and it shines when it ends with a clear, confident choice.',
   ],
   faq: [
     {
@@ -97,7 +97,7 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Libra work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Libra your Sun is in Virgo, Libra or Scorpio. A Virgo Sun gets a softer, more diplomatic voice for its sharp mind. A Libra Sun doubles the charm and the love of balance. A Scorpio Sun pairs deep, intense feelings with a smooth, polite way of speaking that keeps others at ease.',
+      a: 'Since Mercury hugs the Sun, a Libra Mercury pairs with a Virgo, Libra or Scorpio Sun. A Virgo Sun gets a softer, more diplomatic voice for its sharp mind. With both in Libra, charm and a love of balance run through everything you say. A Scorpio Sun pairs deep, intense feelings with a smooth, polite way of speaking that keeps others at ease.',
     },
     {
       q: 'Is Mercury in Libra good in relationships?',

@@ -85,7 +85,7 @@ export const MERCURY_IN_CANCER: PlacementCopy = {
     "The growth path for Mercury in Cancer is saying the feeling out loud. Practice simple sentences like 'I feel hurt' and 'Can we talk about earlier?' The more often you say what you feel, the less often you need to hint, and the more people can meet you where you are.",
     'Study in a place that feels safe and warm. A favorite mug and a calm corner make learning easier. Link new facts to stories and to people you know. This placement remembers what it cares about, so find the human side of any subject, even math or chemistry, and the facts will stay.',
     'Check your stories against the facts. When a text feels cold, ask yourself what else it could mean. A friend who replied with one word might simply be driving or tired. Giving people the benefit of the doubt saves a lot of heartache and keeps your energy for the people who need it.',
-    'Finally, honor your memory without living in it. Keep a box of favorite letters and photos, and visit it when you want. Then come back to today. Your gift for remembering makes you the heart of many families and friend groups, and it shines brightest when it celebrates the present too.',
+    'Honor your memory without living in it. Keep a box of favorite letters and photos, and visit it when you want. Then come back to today. Your gift for remembering makes you the heart of many families and friend groups, and it shines brightest when it celebrates the present too.',
   ],
   faq: [
     {
@@ -98,7 +98,7 @@ export const MERCURY_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Cancer work with my Sun sign?',
-      a: 'Mercury stays near the Sun, so with Mercury in Cancer your Sun is in Gemini, Cancer or Leo. A Gemini Sun gets a softer, more caring voice behind its quick mind. A Cancer Sun doubles the emotional depth and memory. A Leo Sun pairs a bold spirit with a tender way of speaking that makes its big heart easy to see.',
+      a: 'With Mercury in Cancer, your Sun sits in Gemini, Cancer or Leo, because the two travel close together. A Gemini Sun gets a softer, more caring voice behind its quick mind. Sun and Mercury together in Cancer give deep feeling and a memory like a scrapbook. A Leo Sun pairs a bold spirit with a tender way of speaking that makes its big heart easy to see.',
     },
     {
       q: 'How does Mercury in Cancer text?',

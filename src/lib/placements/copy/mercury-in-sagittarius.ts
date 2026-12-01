@@ -18,7 +18,7 @@ export const MERCURY_IN_SAGITTARIUS: PlacementCopy = {
   quote: 'Mercury in Sagittarius aims its words at the truth and lets them fly.',
   best: {
     overview: [
-      'At its best, Mercury in Sagittarius makes ideas feel exciting. It connects a news story to a scene from history, then asks what it all means for how we live. Talking with it feels like opening a window in a stuffy room. People leave a conversation with a Sagittarius Mercury feeling that the world is bigger and more interesting than they thought.',
+      'In full flight, Mercury in Sagittarius makes ideas feel exciting. It connects a news story to a scene from history, then asks what it all means for how we live. Talking with it feels like opening a window in a stuffy room. People leave a conversation with a Sagittarius Mercury feeling that the world is bigger and more interesting than they thought.',
       'This placement is honest in a refreshing way. It says what it believes and rarely pretends. Ask its opinion of your plan and you will get the truth, often with a joke attached. That candor can be a real gift for friends who are tired of polite answers that lead nowhere.',
       'It is also a natural teacher and storyteller. It can explain a hard subject with a funny story from its last trip. It loves to share what it knows, and it learns best by exploring, whether that means a semester abroad or a long road trip with a stack of audiobooks.',
     ],
@@ -82,7 +82,7 @@ export const MERCURY_IN_SAGITTARIUS: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury in Sagittarius is honoring the details. Pick one small habit, like double checking dates or reading the last page of every contract. Your big ideas deserve a solid foundation, and details are the bricks that hold the whole house up.',
+    'Details are where Mercury in Sagittarius has the most to gain. Pick one small habit, like double checking dates or reading the last page of every contract. Your big ideas deserve a solid foundation, and details are the bricks that hold the whole house up.',
     'Study through exploration. Learn a language before a trip and teach others what you discover. Link facts to a bigger meaning, and they will stay with you. Short, focused review sessions help with the details that bore you, so keep them brief and frequent.',
     'Practice kind honesty. Before speaking a hard truth, ask whether it helps the person in front of you. Choose your timing. Add warmth. Your honesty is one of your best qualities, and care makes it even more powerful. People can hear almost anything from someone who clearly cares about them.',
     'Finally, stay curious instead of certain. Ask people about their beliefs and listen to the answers. Read books that challenge your views. Mercury in Sagittarius is at its best as a lifelong student of the world, always ready to learn something that changes its mind.',
@@ -98,7 +98,7 @@ export const MERCURY_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Sagittarius work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Sagittarius your Sun is in Scorpio, Sagittarius or Capricorn. A Scorpio Sun gets a lighter, more open voice for its deep feelings. A Sagittarius Sun doubles the honesty and the wanderlust. A Capricorn Sun pairs a serious, practical nature with a mind that thinks big and loves a good laugh.',
+      a: 'Your Sun will be in Scorpio, Sagittarius or Capricorn, because Mercury never wanders far from it. A Scorpio Sun gets a lighter, more open voice for its deep feelings. A Sagittarius Sun doubles the honesty and the wanderlust. A Capricorn Sun pairs a serious, practical nature with a mind that thinks big and loves a good laugh.',
     },
     {
       q: 'Is Mercury in Sagittarius blunt?',

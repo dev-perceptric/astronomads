@@ -18,7 +18,7 @@ export const MERCURY_IN_VIRGO: PlacementCopy = {
   quote: 'Mercury in Virgo sees the one loose thread and knows exactly how to fix it.',
   best: {
     overview: [
-      'At its best, Mercury in Virgo is the most useful friend you could ask for. It reads the lease before you sign and finds the hidden fee. It helps you plan a move with a checklist so complete that nothing gets lost. It gives honest feedback with the goal of helping, and its notes make your work better every time.',
+      'Mercury in Virgo can be the most useful friend you could ask for. It reads the lease before you sign and finds the hidden fee. It helps you plan a move with a checklist so complete that nothing gets lost. It gives honest feedback with the goal of helping, and its notes make your work better every time.',
       'This placement learns by method. It likes step by step guides, color coded notes and a clear system for every subject. It breaks a big topic into small parts and masters each one in turn. Teachers love it because it asks precise questions, and classmates borrow its notes because they are the best in the room.',
       'Mercury in Virgo also has a gift for problem solving. When the printer jams or the schedule falls apart, it calmly finds the cause and fixes it. It enjoys the puzzle. Few things feel better to this mind than turning a mess into something that runs smoothly, then writing down how it did it so the fix lasts.',
     ],
@@ -82,10 +82,10 @@ export const MERCURY_IN_VIRGO: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury in Virgo is kindness, starting with itself. Notice the inner critic and answer it the way you would answer a friend. Celebrate what went right before listing what went wrong. Your mind is precise enough to see your strengths, too, if you point it that way.',
+    'Kindness, starting inside its own head, is the big lesson for Mercury in Virgo. Notice the inner critic and answer it the way you would answer a friend. Celebrate what went right before listing what went wrong. Your mind is precise enough to see your strengths, too, if you point it that way.',
     'Study the way you already love: with structure. Break big subjects into small chunks and review them in short sessions. Leave room for curiosity, though. Reading something just for fun, with no notes and no highlighter, keeps learning joyful and reminds you why you liked it.',
     'When giving feedback, lead with what works. Then offer one or two specific ideas, and stop there. People take advice better in small doses, and your help will land as the gift it is meant to be instead of a list of faults.',
-    'Finally, give your worries a time and a place. Set ten minutes a day to write them down and plan for them. Outside that window, gently set them aside. Mercury in Virgo has a mind built for solving problems, and it works best when it is calm and well rested.',
+    'Give your worries a time and a place. Set ten minutes a day to write them down and plan for them. Outside that window, gently set them aside. Mercury in Virgo has a mind built for solving problems, and it works best when it is calm and well rested.',
   ],
   faq: [
     {

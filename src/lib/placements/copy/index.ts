@@ -127,6 +127,7 @@ import { SCORPIO_RISING } from './scorpio-rising';
 import { SAGITTARIUS_RISING } from './sagittarius-rising';
 import { CAPRICORN_RISING } from './capricorn-rising';
 import { AQUARIUS_RISING } from './aquarius-rising';
+import { PISCES_RISING } from './pisces-rising';
 import { ARIES_MIDHEAVEN } from './aries-midheaven';
 import { TAURUS_MIDHEAVEN } from './taurus-midheaven';
 import { GEMINI_MIDHEAVEN } from './gemini-midheaven';
@@ -147,6 +148,7 @@ import { PART_OF_FORTUNE_IN_LEO } from './part-of-fortune-in-leo';
 import { PART_OF_FORTUNE_IN_VIRGO } from './part-of-fortune-in-virgo';
 import { PART_OF_FORTUNE_IN_LIBRA } from './part-of-fortune-in-libra';
 import { PART_OF_FORTUNE_IN_SCORPIO } from './part-of-fortune-in-scorpio';
+import { PART_OF_FORTUNE_IN_SAGITTARIUS } from './part-of-fortune-in-sagittarius';
 import { LILITH_IN_ARIES } from './lilith-in-aries';
 import { LILITH_IN_TAURUS } from './lilith-in-taurus';
 import { LILITH_IN_GEMINI } from './lilith-in-gemini';
@@ -158,6 +160,7 @@ import { LILITH_IN_SCORPIO } from './lilith-in-scorpio';
 import { LILITH_IN_SAGITTARIUS } from './lilith-in-sagittarius';
 import { LILITH_IN_CAPRICORN } from './lilith-in-capricorn';
 import { LILITH_IN_AQUARIUS } from './lilith-in-aquarius';
+import { LILITH_IN_PISCES } from './lilith-in-pisces';
 import { SUN_IN_1ST_HOUSE } from './sun-in-1st-house';
 import { SUN_IN_2ND_HOUSE } from './sun-in-2nd-house';
 import { SUN_IN_3RD_HOUSE } from './sun-in-3rd-house';
@@ -198,6 +201,7 @@ import { VENUS_IN_5TH_HOUSE } from './venus-in-5th-house';
 import { VENUS_IN_6TH_HOUSE } from './venus-in-6th-house';
 import { VENUS_IN_7TH_HOUSE } from './venus-in-7th-house';
 import { VENUS_IN_8TH_HOUSE } from './venus-in-8th-house';
+import { VENUS_IN_9TH_HOUSE } from './venus-in-9th-house';
 import { MARS_IN_1ST_HOUSE } from './mars-in-1st-house';
 import { MARS_IN_2ND_HOUSE } from './mars-in-2nd-house';
 import { MARS_IN_3RD_HOUSE } from './mars-in-3rd-house';
@@ -362,6 +366,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'sagittarius-rising': SAGITTARIUS_RISING,
   'capricorn-rising': CAPRICORN_RISING,
   'aquarius-rising': AQUARIUS_RISING,
+  'pisces-rising': PISCES_RISING,
   'aries-midheaven': ARIES_MIDHEAVEN,
   'taurus-midheaven': TAURUS_MIDHEAVEN,
   'gemini-midheaven': GEMINI_MIDHEAVEN,
@@ -382,6 +387,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'part-of-fortune-in-virgo': PART_OF_FORTUNE_IN_VIRGO,
   'part-of-fortune-in-libra': PART_OF_FORTUNE_IN_LIBRA,
   'part-of-fortune-in-scorpio': PART_OF_FORTUNE_IN_SCORPIO,
+  'part-of-fortune-in-sagittarius': PART_OF_FORTUNE_IN_SAGITTARIUS,
   'lilith-in-aries': LILITH_IN_ARIES,
   'lilith-in-taurus': LILITH_IN_TAURUS,
   'lilith-in-gemini': LILITH_IN_GEMINI,
@@ -393,6 +399,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'lilith-in-sagittarius': LILITH_IN_SAGITTARIUS,
   'lilith-in-capricorn': LILITH_IN_CAPRICORN,
   'lilith-in-aquarius': LILITH_IN_AQUARIUS,
+  'lilith-in-pisces': LILITH_IN_PISCES,
   'sun-in-1st-house': SUN_IN_1ST_HOUSE,
   'sun-in-2nd-house': SUN_IN_2ND_HOUSE,
   'sun-in-3rd-house': SUN_IN_3RD_HOUSE,
@@ -433,6 +440,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'venus-in-6th-house': VENUS_IN_6TH_HOUSE,
   'venus-in-7th-house': VENUS_IN_7TH_HOUSE,
   'venus-in-8th-house': VENUS_IN_8TH_HOUSE,
+  'venus-in-9th-house': VENUS_IN_9TH_HOUSE,
   'mars-in-1st-house': MARS_IN_1ST_HOUSE,
   'mars-in-2nd-house': MARS_IN_2ND_HOUSE,
   'mars-in-3rd-house': MARS_IN_3RD_HOUSE,

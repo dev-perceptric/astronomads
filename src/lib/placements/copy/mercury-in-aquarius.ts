@@ -18,7 +18,7 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
   quote: 'Mercury in Aquarius asks why the rule exists, then dreams up a better one.',
   best: {
     overview: [
-      'At its best, Mercury in Aquarius solves problems in ways nobody else would think of. It looks at an old problem from a new angle and finds a clever shortcut or a whole new system. It is comfortable with being different, and that freedom lets its mind go places others are afraid to go.',
+      'Working well, Mercury in Aquarius solves problems in ways nobody else would think of. It looks at an old problem from a new angle and finds a clever shortcut or a whole new system. It is comfortable with being different, and that freedom lets its mind go places others are afraid to go.',
       'This placement is fair and open minded. It judges ideas on their merit instead of on who said them. It talks to the janitor and the company owner the same way. Its friendships cross every kind of line, and it learns from all of them. People feel respected around a Mercury in Aquarius because it treats everyone as an equal.',
       'It is also a natural futurist. It reads about new science and imagines how the world could change. Friends ask it about new gadgets and big trends. It often sees where things are heading years before they arrive, and it is rarely surprised when the rest of the world catches up.',
     ],
@@ -85,12 +85,12 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
     'The growth path for Mercury in Aquarius is bringing heart to its brilliant head. Notice when you reach for logic to avoid a feeling. Pause, and name the feeling instead. Your ideas become far more powerful when people feel cared for by the person sharing them.',
     'Study the way your mind loves: with freedom. Pick projects that interest you and join groups that share your passion. Question what you learn, then test it. Experiments and friendly debates help facts stick far better than memorizing a list.',
     'Practice staying open even after you have made up your mind. Ask someone with a different view to explain it, and really listen. Changing your mind when the facts change is the most scientific thing a thinker can do.',
-    'Finally, find your people. A club, a forum, a cause or a team of fellow thinkers gives Mercury in Aquarius a home for its ideas. Among people who get it, its warmth comes out naturally, and its gifts help change the world one idea at a time.',
+    'Find your people. A club, a forum, a cause or a team of fellow thinkers gives Mercury in Aquarius a home for its ideas. Among people who get it, its warmth comes out naturally, and its gifts help change the world one idea at a time.',
   ],
   faq: [
     {
       q: 'What does Mercury in Aquarius mean?',
-      a: 'It means Mercury was in Aquarius when you were born. Your mind is original and future minded. You question rules and talk to everyone as an equal. Your challenge is warmth, since logic can crowd out feelings, and staying open after you have made up your mind.',
+      a: 'Mercury was passing through Aquarius on the day you were born. Your mind is original and future minded. You question rules and talk to everyone as an equal. Your challenge is warmth, since logic can crowd out feelings, and staying open after you have made up your mind.',
     },
     {
       q: 'Is Mercury in Aquarius smart?',
@@ -98,7 +98,7 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Aquarius work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Aquarius your Sun is in Capricorn, Aquarius or Pisces. A Capricorn Sun gets an inventive mind that brings fresh ideas to its plans. An Aquarius Sun doubles the originality and independence. A Pisces Sun pairs a dreamy, feeling nature with clear, logical thinking that helps it share its visions.',
+      a: 'Mercury rides close to the Sun, so an Aquarius Mercury goes with a Capricorn, Aquarius or Pisces Sun. A Capricorn Sun gets an inventive mind that brings fresh ideas to its plans. When both sit in Aquarius, originality and independence shape your whole style. A Pisces Sun pairs a dreamy, feeling nature with clear, logical thinking that helps it share its visions.',
     },
     {
       q: 'Is Mercury in Aquarius stubborn?',

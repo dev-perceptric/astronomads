@@ -18,7 +18,7 @@ export const MERCURY_IN_GEMINI: PlacementCopy = {
   quote: 'For Mercury in Gemini, every answer is the start of a better question.',
   best: {
     overview: [
-      "At its best, this placement is the friend who knows a little about everything and is happy to share. Ask about a strange bird in the yard and they have a fact. Ask about a new phone and they have a review. They are excellent company at a party because they can chat with the shy cousin and the loud uncle alike, and both walk away feeling clever.",
+      "On a good day, this placement is the friend who knows a little about everything and is happy to share. Ask about a strange bird in the yard and they have a fact. Ask about a new phone and they have a review. They are excellent company at a party because they can chat with the shy cousin and the loud uncle alike, and both walk away feeling clever.",
       'Mercury in Gemini learns faster than almost any other Mercury. It can pick up the basics of a new language in the weeks before a trip, or learn a card game by watching a single round. It loves a crash course. Variety helps it learn, so jumping between subjects can actually keep it sharp instead of wearing it out.',
       "This mind can also see both sides of nearly any issue. In a debate it can argue one view, then switch and argue the other just as well. That makes it a strong mediator, a good reporter and a fair friend who can explain your partner's point of view when you are too upset to see it yourself.",
     ],
@@ -82,7 +82,7 @@ export const MERCURY_IN_GEMINI: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury in Gemini is depth. Pick one subject each season to go deep on. Read a whole book about it instead of fifty short posts. Notice how good it feels to truly master something, and let that feeling compete with the quick thrill of the new.',
+    'Depth is the next level for Mercury in Gemini. Pick one subject each season to go deep on. Read a whole book about it instead of fifty short posts. Notice how good it feels to truly master something, and let that feeling compete with the quick thrill of the new.',
     'Study with variety, on purpose. Switch subjects every forty minutes and teach what you learn to a friend. Use videos one day and flashcards the next. This placement learns best when it stays interested, so plan for change instead of fighting it, and you will cover more ground than you expect.',
     'Protect your sleep and your quiet time. Set an hour each night when the phone goes on the charger in another room. Keep a notebook by the bed for the ideas that arrive late. A rested Gemini Mercury is sharper and far less anxious, and its wit comes out kinder.',
     'In talks that matter, slow down and say what you mean. Skip the joke when someone shares something painful. Listen for the feeling under the words. Your gift with language is huge, and it grows even stronger when it carries real care along with clever ideas.',

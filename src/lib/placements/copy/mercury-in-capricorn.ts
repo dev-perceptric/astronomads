@@ -18,7 +18,7 @@ export const MERCURY_IN_CAPRICORN: PlacementCopy = {
   quote: 'Mercury in Capricorn says less than most people, and means all of it.',
   best: {
     overview: [
-      'At its best, Mercury in Capricorn is the steady voice of reason. When a group panics, it calmly asks what the real problem is and what the first step should be. Its advice is practical and proven. Friends call it when they need a plan more than a pep talk, and they hang up feeling like the mountain just got smaller.',
+      'Healthy and rested, Mercury in Capricorn is the steady voice of reason. When a group panics, it calmly asks what the real problem is and what the first step should be. Its advice is practical and proven. Friends call it when they need a plan more than a pep talk, and they hang up feeling like the mountain just got smaller.',
       'This placement learns with purpose. It wants to know how a skill will help it reach a goal, and once it knows, it commits fully. It studies with a timer and follows a plan, building mastery through steady effort. It respects teachers who know their stuff and often becomes the expert itself in time.',
       'Mercury in Capricorn also has a sharp, dry wit. It can deliver a deadpan line in a tense meeting that makes everyone laugh. Its humor is clever and understated, often about the absurd side of rules and adult life. People who think it is all business are often surprised by how funny it is once they get to know it.',
     ],
@@ -51,7 +51,7 @@ export const MERCURY_IN_CAPRICORN: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, the serious mind of Mercury in Capricorn turns gloomy. It expects the worst and plans for failure. It may shoot down new ideas with 'that will never work' before giving them a chance. Its realism can harden into pessimism that drains the energy from a room.",
+      "When life presses hard, the serious mind of Mercury in Capricorn turns gloomy. It expects the worst and plans for failure. It may shoot down new ideas with 'that will never work' before giving them a chance. Its realism can harden into pessimism that drains the energy from a room.",
       'This placement can also sound cold. It may answer an emotional moment with a practical fix or a curt reply. It may judge itself harshly, never satisfied with its progress. The way back is warmth, toward others and toward itself.',
     ],
     lines: {
@@ -81,15 +81,15 @@ export const MERCURY_IN_CAPRICORN: PlacementCopy = {
     ],
   },
   growth: [
-    "The growth path for Mercury in Capricorn is balancing realism with hope. Before shooting down an idea, ask what would need to be true for it to work. Practice saying 'maybe' before you say 'no.' Your sound judgment becomes even stronger when it is open to surprise.",
+    "For Mercury in Capricorn, the work is balancing realism with hope. Before shooting down an idea, ask what would need to be true for it to work. Practice saying 'maybe' before you say 'no.' Your sound judgment becomes even stronger when it is open to surprise.",
     'Study with structure and a clear goal. Set milestones and reward yourself for reaching them. Find a mentor whose skill you admire and ask how they got there. This placement learns deeply when it sees how knowledge will pay off down the road.',
     'Let warmth into your words. Add a kind sentence to a short email, and tell loved ones what you appreciate about them. Your words carry weight, so a little warmth from you goes a very long way. People remember the rare compliment from a serious person.',
-    'Finally, schedule rest like any other goal. Block time for hobbies and for doing nothing at all. Mercury in Capricorn thinks best when it is rested, and its long climb is easier with a few good views along the way.',
+    'Schedule rest like any other goal. Block time for hobbies and for doing nothing at all. Mercury in Capricorn thinks best when it is rested, and its long climb is easier with a few good views along the way.',
   ],
   faq: [
     {
       q: 'What does Mercury in Capricorn mean?',
-      a: 'It means Mercury was in Capricorn when you were born. You think in a practical, strategic way and speak with few wasted words. You plan for the long term and respect expertise. You have a dry wit that surprises people. Your challenge is pessimism and a tone that can sound colder than you mean.',
+      a: 'At your birth, Mercury was moving through Capricorn. You think in a practical, strategic way and speak with few wasted words. You plan for the long term and respect expertise. You have a dry wit that surprises people. Your challenge is pessimism and a tone that can sound colder than you mean.',
     },
     {
       q: 'Is Mercury in Capricorn a good placement?',

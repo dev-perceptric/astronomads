@@ -51,7 +51,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mercury in Leo can turn every conversation toward itself. A friend shares news and it jumps in with a bigger story. It may talk over others or need the last word. Its love of an audience can make listening feel like a chore, and people may leave feeling unheard and a little tired.',
+      'On a bad day, Mercury in Leo can turn every conversation toward itself. A friend shares news and it jumps in with a bigger story. It may talk over others or need the last word. Its love of an audience can make listening feel like a chore, and people may leave feeling unheard and a little tired.',
       "Pride is the other trap. When criticized, this placement can feel deeply wounded and react with drama or anger. It may cling to a wrong opinion because admitting the mistake feels like losing face. The way back is remembering that the bravest thing a lion can say is 'I was wrong.'",
     ],
     lines: {
@@ -81,7 +81,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury in Leo is listening as well as it speaks. In each conversation, try asking two questions before sharing your own story. Notice the details others share and bring them up later. People will feel seen by you, and that is a kind of spotlight you can give away.',
+    'A Leo Mercury grows most by listening as well as it speaks. In each conversation, try asking two questions before sharing your own story. Notice the details others share and bring them up later. People will feel seen by you, and that is a kind of spotlight you can give away.',
     'Study works best when it feels like a performance or a creative project. Teach the material to a friend or film a short video explaining it. Praise and rewards help, so set small prizes for finishing each chapter, and tell someone you trust about your progress.',
     "Practice taking feedback like a pro. Say 'thank you, let me think about that' and decide later what to keep. Every great performer has a director. Treating criticism as coaching turns it from an attack into a tool that makes your work shine brighter.",
     'Finally, use your voice for others. Speak up for people who get overlooked, and tell friends what you admire about them. Mercury in Leo has a rare power to make people feel valued with words, and the more it shares that light, the brighter it shines.',
@@ -89,7 +89,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
   faq: [
     {
       q: 'What does Mercury in Leo mean?',
-      a: 'It means Mercury was in Leo when you were born. You think and speak with warmth and flair. You are a natural storyteller who loves to share ideas, and praise helps you learn. Your challenge is handling criticism and leaving room for others to speak. Your Mercury sign shapes your voice alongside your Sun and rising signs.',
+      a: 'Your Mercury, the planet of thought and speech, sat in Leo at the moment of your birth. You think and speak with warmth and flair. You are a natural storyteller who loves to share ideas, and praise helps you learn. Your challenge is handling criticism and leaving room for others to speak. Your Mercury sign shapes your voice alongside your Sun and rising signs.',
     },
     {
       q: 'Is Mercury in Leo arrogant?',
@@ -97,7 +97,7 @@ export const MERCURY_IN_LEO: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Leo work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Leo your Sun is in Cancer, Leo or Virgo. A Cancer Sun gets a bolder, more expressive voice for its tender heart. A Leo Sun doubles the fire, giving a true performer. A Virgo Sun pairs a careful, modest nature with a confident way of speaking that surprises people.',
+      a: 'Mercury and the Sun are never more than one sign apart, so a Leo Mercury comes with a Cancer, Leo or Virgo Sun. A Cancer Sun gets a bolder, more expressive voice for its tender heart. A Leo Sun and a Leo Mercury together make a born performer. A Virgo Sun pairs a careful, modest nature with a confident way of speaking that surprises people.',
     },
     {
       q: 'What is Mercury in Leo like in love?',

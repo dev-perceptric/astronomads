@@ -85,7 +85,7 @@ export const MERCURY_IN_SCORPIO: PlacementCopy = {
     'The growth path for Mercury in Scorpio is trust, practiced in small steps. Share one private thought with a safe person each week. Give the benefit of the doubt once before investigating. Each time trust is honored, the mind relaxes a little more, and the world starts to feel less like a puzzle full of traps.',
     'Study by going deep. Pick fewer subjects and master them fully. Long reads and research projects suit this mind far better than quick summaries. It remembers what fascinates it, so find the mystery or the hidden story inside any topic, even tax law or cell biology.',
     'Use your words to heal instead of to hurt. Your insight can name what others feel and help them face it. Before a cutting remark, ask whether it will help or only wound. Your honesty is a gift when it comes with care, and people will seek you out for it.',
-    'Finally, give the intensity a home. Mystery novels, true crime podcasts, psychology books, chess or a deep research hobby let Mercury in Scorpio dig for fun. When its hunger for depth is fed, it has less need to dig into the people it loves.',
+    'Give the intensity a home. Mystery novels, true crime podcasts, psychology books, chess or a deep research hobby let Mercury in Scorpio dig for fun. When its hunger for depth is fed, it has less need to dig into the people it loves.',
   ],
   faq: [
     {
@@ -98,7 +98,7 @@ export const MERCURY_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Scorpio work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Scorpio your Sun is in Libra, Scorpio or Sagittarius. A Libra Sun gets a deeper, more probing mind behind its charm. A Scorpio Sun doubles the intensity and focus. A Sagittarius Sun pairs an open, adventurous spirit with a mind that wants to get to the bottom of every question.',
+      a: 'Mercury stays close to the Sun, so with Mercury in Scorpio your Sun is in Libra, Scorpio or Sagittarius. A Libra Sun gets a deeper, more probing mind behind its charm. Sun and Mercury both in Scorpio make an intense, focused investigator. A Sagittarius Sun pairs an open, adventurous spirit with a mind that wants to get to the bottom of every question.',
     },
     {
       q: 'What is Mercury in Scorpio like in a relationship?',

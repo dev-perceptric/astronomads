@@ -51,7 +51,7 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the steadiness of Mercury in Taurus hardens into stubbornness. It decides what it thinks and then stops listening. New facts bounce off. It may repeat the same point in the same words, as if saying it again will settle the matter. Friends can feel like they are talking to a closed door with a polite smile painted on it.',
+      'When stress builds, the steadiness of Mercury in Taurus hardens into stubbornness. It decides what it thinks and then stops listening. New facts bounce off. It may repeat the same point in the same words, as if saying it again will settle the matter. Friends can feel like they are talking to a closed door with a polite smile painted on it.',
       'This placement can also resist change long after change is needed. It sticks with the old phone, the old software or the old plan because learning something new feels like a hassle. Under stress it may tune out completely, nodding along while its mind stays somewhere comfortable. The way back is curiosity, practiced in small doses.',
     ],
     lines: {
@@ -81,10 +81,10 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury in Taurus is staying curious. Try one new idea each week, even if you end up rejecting it. Read an article from a viewpoint you disagree with. Ask a younger coworker to show you a shortcut. Each small stretch keeps the mind flexible while its solid core stays intact.',
+    'Curiosity keeps Mercury in Taurus young. Try one new idea each week, even if you end up rejecting it. Read an article from a viewpoint you disagree with. Ask a younger coworker to show you a shortcut. Each small stretch keeps the mind flexible while its solid core stays intact.',
     'Study the way your body likes. Use the same desk and the same playlist each session so the routine does half the work. Write notes by hand and revisit them often. This placement learns through repetition, so plan for several short reviews spread over weeks instead of one long cram the night before.',
     "In arguments, name your need for time out loud. Say, 'I hear you, and I need a day to think.' Then return when you said you would. That turns slowness into a strength, because your answer will be fair and well considered, and people will learn that it is worth the wait.",
-    'Finally, let your senses feed your mind. Take a walk before a big decision. Cook while you think through a problem. Put on soft music while you write. Mercury in Taurus thinks best in a body that feels good, and a calm body gives it the clear, practical answers it is known for.',
+    'Let your senses feed your mind. Take a walk before a big decision. Cook while you think through a problem. Put on soft music while you write. Mercury in Taurus thinks best in a body that feels good, and a calm body gives it the clear, practical answers it is known for.',
   ],
   faq: [
     {
@@ -97,7 +97,7 @@ export const MERCURY_IN_TAURUS: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Taurus work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Taurus your Sun is in Aries, Taurus or Gemini. An Aries Sun gets a calmer, more patient mind that balances its fire. A Taurus Sun doubles the steadiness, giving a very grounded thinker. A Gemini Sun gets a curious spirit with a slower, deeper way of speaking, which helps it focus.',
+      a: 'Your Sun has to be in Aries, Taurus or Gemini, since Mercury never strays far from it. An Aries Sun gets a calmer, more patient mind that balances its fire. A Taurus Sun with a Taurus Mercury is about as grounded as a thinker gets. A Gemini Sun gets a curious spirit with a slower, deeper way of speaking, which helps it focus.',
     },
     {
       q: 'What is Mercury in Taurus like when texting?',

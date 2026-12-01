@@ -51,7 +51,7 @@ export const MERCURY_IN_PISCES: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the dreamy mind of Mercury in Pisces turns foggy. It loses track of time and forgets appointments. Instructions blur. It may read a page three times and remember none of it. The concrete world feels slippery and hard to hold.',
+      'When it is tired or stressed, the dreamy mind of Mercury in Pisces turns foggy. It loses track of time and forgets appointments. Instructions blur. It may read a page three times and remember none of it. The concrete world feels slippery and hard to hold.',
       "This placement can also avoid hard conversations. It may tell small white lies to keep the peace, or vanish when a talk gets tense. It may also absorb other people's opinions so fully that it loses track of its own.",
       'Overwhelm is a common trap. Too much noise or emotion can flood this sensitive mind. The way back is gentle structure: simple routines that give the dreamer a safe shore to return to. A crowded mall or a news app full of disasters can leave it drained for days.',
     ],
@@ -82,15 +82,15 @@ export const MERCURY_IN_PISCES: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury in Pisces is building a bridge between the dream and the day. Keep a notebook for ideas and a calendar for tasks. Give each a home. Your imagination is a gift, and a little structure lets it reach the world.',
+    'Mercury in Pisces does its best work once it builds a bridge between the dream and the day. Keep a notebook for ideas and a calendar for tasks. Give each a home. Your imagination is a gift, and a little structure lets it reach the world.',
     'Study through pictures and music. Draw diagrams and make up little songs to remember facts. Study in short sessions, and review often. This mind learns deeply when the subject touches its heart, so look for the human story in every lesson.',
     'Practice clear speech. Before a hard talk, write down the main point in one sentence. Say it gently, then stop. Clear words are a form of kindness, because they help others understand you. If you tend to soften a message until it disappears, read it back and ask whether a stranger would know what you want.',
-    'Finally, protect your sensitive mind. Limit the news and spend time alone to recharge. Mercury in Pisces soaks up the world, so give it calm places to rest, and its intuition and creativity will flow freely. Headphones on a busy train or a warm bath after a crowded party can work wonders.',
+    'Protect your sensitive mind. Limit the news and spend time alone to recharge. Mercury in Pisces soaks up the world, so give it calm places to rest, and its intuition and creativity will flow freely. Headphones on a busy train or a warm bath after a crowded party can work wonders.',
   ],
   faq: [
     {
       q: 'What does Mercury in Pisces mean?',
-      a: 'It means Mercury was in Pisces when you were born. You think in images and feelings and have strong intuition. You are creative and good at understanding people. Your challenge is the practical side of life, such as details and deadlines, and saying hard things clearly.',
+      a: 'On the day you were born, Mercury was in Pisces. You think in images and feelings and have strong intuition. You are creative and good at understanding people. Your challenge is the practical side of life, such as details and deadlines, and saying hard things clearly.',
     },
     {
       q: 'Is Mercury in Pisces bad?',
@@ -98,7 +98,7 @@ export const MERCURY_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'How does Mercury in Pisces work with my Sun sign?',
-      a: 'Mercury stays close to the Sun, so with Mercury in Pisces your Sun is in Aquarius, Pisces or Aries. An Aquarius Sun gets a softer, more intuitive mind to balance its logic. A Pisces Sun doubles the dreaminess and compassion. An Aries Sun pairs bold, direct energy with a gentle, imaginative way of thinking that tempers its fire.',
+      a: 'Mercury stays close to the Sun, so with Mercury in Pisces your Sun is in Aquarius, Pisces or Aries. An Aquarius Sun gets a softer, more intuitive mind to balance its logic. With the Sun in Pisces too, the dreaminess and compassion run deep. An Aries Sun pairs bold, direct energy with a gentle, imaginative way of thinking that tempers its fire.',
     },
     {
       q: 'Why is Mercury in fall in Pisces?',

@@ -85,7 +85,7 @@ export const MERCURY_IN_ARIES: PlacementCopy = {
     "The main skill for Mercury in Aries is the pause. It can be short. A few seconds is enough. Count to five before answering in a heated talk. Read a text twice before sending it. Ask, 'Is there anything else?' before offering a fix. These tiny breaks keep the honesty and drop the sting, and people start to seek out your advice even more.",
     'Study works best in short sprints. Set a timer for twenty minutes, work hard, then move for five. Turn learning into a game with points or a race against the clock. Flashcards, quizzes and practice tests suit this mind far more than rereading notes for hours. Saying answers out loud while pacing can help facts stick, too.',
     'Listening is a skill this placement can train like a sport. Try repeating back what the other person said before giving your view. It feels slow at first. Yet it wins more arguments than speed ever did, because people soften when they feel heard, and then they are ready to hear you.',
-    'Finally, give the fast mind a healthy outlet. Debate clubs, improv classes, quick strategy games, trivia nights and friendly sports talk all let Mercury in Aries spar for fun. When it gets enough good challenge, it has less need to pick fights in daily life, and its sharp wit becomes something friends look forward to.',
+    'Give the fast mind a healthy outlet, too. Debate clubs, improv classes, quick strategy games, trivia nights and friendly sports talk all let Mercury in Aries spar for fun. When it gets enough good challenge, it has less need to pick fights in daily life, and its sharp wit becomes something friends look forward to.',
   ],
   faq: [
     {
