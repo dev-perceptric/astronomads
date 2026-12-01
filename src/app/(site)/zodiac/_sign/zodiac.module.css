@@ -94,11 +94,11 @@
 .toc a[aria-current] { color: var(--foreground); border-left-color: var(--foreground); }
 .article { max-width: 720px; min-width: 0; }
 .articleTitle { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -0.02em; margin: 0 0 24px; scroll-margin-top: 100px; }
-.intro { font-family: var(--serif); font-size: clamp(22px, 2.2vw, 27px); line-height: 1.35; margin: 0 0 22px; }
+.intro { font-family: var(--serif); font-size: clamp(20px, 1.9vw, 23px); line-height: 1.55; letter-spacing: -0.01em; margin: 0 0 22px; }
 .keywords { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; padding: 0; }
 .keywords li { font-size: 12px; letter-spacing: 0.02em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--rule); }
-.sectionTitle { font-family: var(--serif); font-weight: 400; font-size: clamp(28px, 3vw, 36px); line-height: 1.1; margin: 48px 0 16px; scroll-margin-top: 100px; }
-.para { font-family: var(--serif); font-size: 21px; line-height: 1.55; letter-spacing: -0.005em; margin: 0 0 20px; }
+.sectionTitle { font-family: var(--serif); font-weight: 650; font-size: clamp(26px, 2.6vw, 32px); line-height: 1.2; letter-spacing: -0.02em; margin: 52px 0 16px; scroll-margin-top: 100px; }
+.para { font-family: var(--serif); font-size: 18.5px; line-height: 1.75; letter-spacing: -0.006em; margin: 0 0 22px; color: color-mix(in srgb, currentColor 88%, transparent); }
 .quote { margin: 44px 0 8px; padding: 28px 0 28px 28px; border-left: 2px solid var(--sign); display: flex; flex-direction: column; gap: 14px; }
 .quote p { font-family: var(--serif); font-size: clamp(26px, 3vw, 36px); line-height: 1.2; margin: 0; }
 
@@ -174,7 +174,7 @@
 .faqItem summary::after { content: '+'; position: absolute; right: 4px; top: 18px; font-family: var(--mono); font-size: 24px; color: var(--muted-foreground); transition: transform 0.2s; }
 .faqItem[open] summary::after { transform: rotate(45deg); }
 .faqItem summary:focus-visible { outline: 2px solid var(--astral); outline-offset: 2px; }
-.faqItem p { font-family: var(--serif); font-size: 20px; line-height: 1.55; margin: 0 0 24px; max-width: 64ch; }
+.faqItem p { font-family: var(--serif); font-size: 18px; line-height: 1.7; margin: 0 0 24px; max-width: 64ch; }
 
 /* All signs */
 .prevNext { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 40px; flex-wrap: wrap; }

@@ -101,7 +101,7 @@ export const MOON_SCORPIO: PlacementCopy = {
     },
     {
       q: 'How do I know if my Moon is in Scorpio?',
-      a: 'You need your birth date, and ideally your birth time and place, because the Moon changes sign about every two and a half days. Check above with your own birth details, or use the free Moon sign calculator.',
+      a: 'You need your birth date, and ideally your birth time and place, because the Moon changes sign about every two and a half days. A birth chart made from your birth details shows your Moon sign right away.',
     },
     {
       q: 'Is a Scorpio Moon jealous?',

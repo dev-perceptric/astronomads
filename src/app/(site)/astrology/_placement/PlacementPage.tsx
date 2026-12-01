@@ -15,14 +15,12 @@ import { PRODUCTS, price } from '@/lib/reports/products';
 import { SIGN_FACTS } from '@/lib/zodiac/signs';
 import Toc from '../../zodiac/_sign/Toc';
 import z from '../../zodiac/_sign/zodiac.module.css';
-import Checker from './Checker';
-import NextVisits from './NextVisits';
 import s from './placement.module.css';
 
 /*
  * One page per placement ("Moon in Scorpio"), each in its own plain folder (astrology/moon-in-scorpio),
- * laid out like a tarot card meaning page: keywords, description, the placement at its best and under
- * strain (each with love, career, money, feelings and actions), a cheat sheet and quick navigation.
+ * written as a blog article laid out like a tarot card meaning page: keywords, description, the placement at
+ * its best and under strain (each with love, career, money, feelings and actions), a cheat sheet and quick navigation.
  */
 
 const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
@@ -40,7 +38,7 @@ export function placementMetadata(slug: string): Metadata {
   const p = parts(slug);
   if (!p) return {};
   const title = `${p.title} Meaning: Love, Career, Strengths and Challenges`;
-  const description = `${p.title}: ${p.copy.essence} What it means at its best and under strain, in love, work and money, with famous people and dates.`;
+  const description = `${p.title}: ${p.copy.essence} What it means at its best and under strain, in love, work and money, with famous people.`;
   return {
     title: { absolute: `${title} · Astronomads` },
     description,
@@ -106,12 +104,10 @@ export default function PlacementPage({ slug }: { slug: string }) {
   const toc = [
     { id: 'keywords', title: `${title} keywords` },
     { id: 'description', title: `${title} description` },
-    { id: 'check', title: `Is your ${body.name} in ${sign.name}?` },
     { id: 'best', title: `${title} at its best` },
     { id: 'strained', title: `${title} under strain` },
     { id: 'growth', title: `Working with ${title}` },
     { id: 'cheat-sheet', title: `${title} cheat sheet` },
-    { id: 'dates', title: `When is the ${body.name} in ${sign.name}?` },
     ...(famous.length ? [{ id: 'famous', title: `Famous people with ${title}` }] : []),
     { id: 'faq', title: 'Questions' },
   ];
@@ -246,14 +242,6 @@ export default function PlacementPage({ slug }: { slug: string }) {
               </p>
             ))}
 
-            <div id="check" className={`${s.promo} ${s.promoLight}`} style={{ scrollMarginTop: 100 }}>
-              <p className="nm-label">Your chart</p>
-              <h2 className={s.promoTitle}>
-                Is your {body.name} in {sign.name}?
-              </h2>
-              <Checker body={body.key} sign={sign.index} bodyName={body.name} written={SIGNS.map((sg) => Boolean(PLACEMENT_COPY[`${body.key}-in-${sg.key}`]))} />
-            </div>
-
             <h2 id="best" className={z.sectionTitle}>
               {title} at its best
             </h2>
@@ -268,11 +256,11 @@ export default function PlacementPage({ slug }: { slug: string }) {
               <p className="nm-label">Go deeper</p>
               <p className={s.promoTitle}>Your whole chart, in one long read</p>
               <p className={s.promoText}>
-                The {PRODUCTS.portrait.name} explains every planet, point and aspect in your own chart, {body.name} included. Preview yours free.
+                The {PRODUCTS.portrait.name} explains every planet, point and aspect in your own chart, {body.name} included.
               </p>
               <div className={s.promoRow}>
                 <Link href="/reports/portrait" className="nm-btn nm-btn-primary">
-                  Preview yours · {price(PRODUCTS.portrait)}
+                  Get yours · {price(PRODUCTS.portrait)}
                 </Link>
                 <Link href="/services/astrology" className="nm-btn nm-btn-glass">
                   Ask an astrologer
@@ -343,13 +331,6 @@ export default function PlacementPage({ slug }: { slug: string }) {
               </dl>
             </div>
 
-            <h2 id="dates" className={z.sectionTitle}>
-              When is the {body.name} in {sign.name}?
-            </h2>
-            <p className={z.para}>
-              The {body.name} spends {STAY[body.key]} in each sign. These are its next visits to {sign.name}, worked out from the live sky (times in UTC).
-            </p>
-            <NextVisits body={body.key} sign={sign.index} bodyName={body.name} />
           </article>
         </div>
       </section>
