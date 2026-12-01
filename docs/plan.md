@@ -24,6 +24,7 @@
 | Support (`/support`): common questions and a contact form to the support inbox | Built (needs the mailbox) |
 | Reader payouts through Stripe Connect (Accounts v2, Express Dashboard, destination charges, `PLATFORM_FEE_PERCENT`) | Built (needs Connect turned on in Stripe) |
 | Reviews and ratings, live chat by the minute | Next |
+| Placement pages (`/astrology/<planet>-in-<sign>`), laid out like a tarot card meaning page, with the `/astrology` hub; first page: Moon in Scorpio | Built (119 more planet in sign pages to write, see `docs/content-plan.md`) |
 | Astrocartography map | Next |
 | Sign and Learn pages for SEO | Next |
 | Celebrity charts | After the birth time data is settled |
@@ -87,5 +88,9 @@ No new server. Stripe charges the platform for Connect when we set the readers' 
 | **Change to the monthly total** | **~$60** (~$64 to $77 in all) | **~$900** (~$910 to $950 in all) |
 
 These costs grow only with readers who earn that month, so the platform fee covers them as long as each reader takes a few bookings.
+
+### Added by placement pages
+
+Static pages, so no new server cost: $0 a month at Beta and at Growth. Writing them is a one-time Claude cost of about $0.16 a page on Claude Opus 5.5, or $0.08 through the Batch API (Anthropic price list; see `docs/content-plan.md`): about $19 for all 120 planet in sign pages. Keyword volumes from DataForSEO cost about $0.27 a refresh.
 
 Optional: Astro-Databank SADBY5, about $16 a month spread over 5 years. Domain renewal about $10 to $15 a year.

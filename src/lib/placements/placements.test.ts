@@ -1,0 +1,65 @@
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { describe, expect, it } from 'vitest';
+import { PLACEMENT_COPY } from './copy';
+import { dignity } from './facts';
+import { famousWith } from './famous';
+import type { PlacementCopy, SideCopy } from './types';
+
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
+const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
+
+function allText(c: PlacementCopy): string[] {
+  const side = (x: SideCopy) => [...x.overview, x.lines.love, x.lines.career, x.lines.money, ...x.love, ...x.career, ...x.money, ...x.feelings, ...x.actions];
+  return [c.essence, c.intro, c.quote, ...c.keywords.best, ...c.keywords.strained, ...c.description, ...side(c.best), ...side(c.strained), ...c.growth, ...c.faq.flatMap((q) => [q.q, q.a])];
+}
+
+describe('placement pages', () => {
+  const entries = Object.entries(PLACEMENT_COPY);
+  it('has at least one written page', () => expect(entries.length).toBeGreaterThan(0));
+
+  for (const [slug, c] of entries) {
+    describe(slug, () => {
+      it('matches its slug and has a page folder', () => {
+        expect(slug).toBe(`${c.body}-in-${c.sign}`);
+        expect(existsSync(path.join(process.cwd(), 'src/app/(site)/astrology', slug, 'page.tsx'))).toBe(true);
+      });
+      it('follows the copy rules', () => {
+        for (const t of allText(c)) expect(breaksRules(t), t).toBe(false);
+      });
+      it('is long and complete', () => {
+        expect(words(allText(c).join(' '))).toBeGreaterThan(1800);
+        expect(c.keywords.best.length).toBeGreaterThanOrEqual(6);
+        expect(c.keywords.strained.length).toBeGreaterThanOrEqual(6);
+        expect(c.faq.length).toBeGreaterThanOrEqual(4);
+        for (const side of [c.best, c.strained]) for (const k of ['overview', 'love', 'career', 'money', 'feelings', 'actions'] as const) expect(side[k].length, k).toBeGreaterThan(0);
+      });
+    });
+  }
+});
+
+describe('dignity', () => {
+  it('knows the classic table', () => {
+    expect(dignity('moon', 7)).toBe('fall');
+    expect(dignity('moon', 1)).toBe('exaltation');
+    expect(dignity('venus', 0)).toBe('detriment');
+    expect(dignity('mars', 7)).toBe('rulership');
+    expect(dignity('saturn', 0)).toBe('fall');
+    expect(dignity('sun', 6)).toBe('fall');
+    expect(dignity('mercury', 11)).toBe('detriment');
+    expect(dignity('jupiter', 1)).toBe('peregrine');
+  });
+});
+
+describe('famous people', () => {
+  it('files people only under a sign their planet held all day', () => {
+    const list = famousWith('moon', 7, 50);
+    expect(list.length).toBeGreaterThan(5);
+    for (const p of list) expect(Math.floor(p.lon / 30)).toBe(7);
+    for (const p of famousWith('mercury', 2, 50)) {
+      const inSign = p.lon - 60;
+      expect(inSign).toBeGreaterThanOrEqual(2.2);
+      expect(30 - inSign).toBeGreaterThanOrEqual(2.2);
+    }
+  });
+});
