@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { BodyKey } from '@/lib/astro/constants';
 
-export type FamousWith = { name: string; occupation: string; date: string; lon: number; wiki: string };
+export type FamousWith = { name: string; occupation: string; date: string; lon: number; wiki: string; slug: string };
 
 /** How far each body can move in a day, in degrees: people born that close to a sign edge are left out. */
 const DAILY: Record<BodyKey, number> = { sun: 1.05, moon: 0, mercury: 2.2, venus: 1.3, mars: 0.8, jupiter: 0.25, saturn: 0.15, uranus: 0.07, neptune: 0.04, pluto: 0.04 };
@@ -31,7 +31,7 @@ export function famousWith(body: BodyKey, sign: number, limit = 12): FamousWith[
       const inSign = lon - sign * 30;
       if (inSign < DAILY[body] || 30 - inSign < DAILY[body]) continue;
     }
-    out.push({ name: String(p[at('name')]), occupation: String(p[at('occupation')]), date: String(p[at('date')]), lon, wiki: `https://en.wikipedia.org/wiki/${p[at('wiki')]}` });
+    out.push({ name: String(p[at('name')]), occupation: String(p[at('occupation')]), date: String(p[at('date')]), lon, wiki: `https://en.wikipedia.org/wiki/${p[at('wiki')]}`, slug: String(p[at('wiki')]) });
     if (out.length >= limit) break;
   }
   return out;

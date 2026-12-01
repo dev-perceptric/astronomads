@@ -9,6 +9,7 @@ import { POINT_INFO } from '@/lib/astro/interpretations';
 import { pointColor } from '@/lib/astro/points';
 import { DIGNITY_TEXT, STAY, dignity } from '@/lib/placements/facts';
 import { famousWith } from '@/lib/placements/famous';
+import FACES from '@/data/faces.json';
 import { PLACEMENT_COPY } from '@/lib/placements/copy';
 import type { SideCopy } from '@/lib/placements/types';
 import { PRODUCTS, price } from '@/lib/reports/products';
@@ -228,27 +229,33 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <h2 id="keywords" className={z.sectionTitle}>
               {title} keywords
             </h2>
-            <div className={s.kw}>
-              <div className={`${s.kwCol} ${v.flip}`} data-reveal>
-                <p className={s.kwLabel}>
-                  <span style={{ background: 'var(--asp-ease)' }} /> At its best
-                </p>
-                <ul className={`${s.kwList} ${v.chips}`}>
-                  {copy.keywords.best.map((k) => (
-                    <li key={k}>{k}</li>
-                  ))}
-                </ul>
-              </div>
-              <div className={`${s.kwCol} ${v.flip}`} data-reveal>
-                <p className={s.kwLabel}>
-                  <span style={{ background: 'var(--asp-hard)' }} /> Under strain
-                </p>
-                <ul className={`${s.kwList} ${v.chips}`}>
-                  {copy.keywords.strained.map((k) => (
-                    <li key={k}>{k}</li>
-                  ))}
-                </ul>
-              </div>
+            <div className={s.deck} style={{ ['--el' as string]: color }}>
+              {(['best', 'strained'] as const).map((side) => (
+                <figure key={side} className={`${s.tarot} ${side === 'strained' ? s.reversed : ''}`} data-reveal>
+                  <span className={s.tarotPhoto} style={{ backgroundImage: `url(/plates/${sign.element}.webp)` }} aria-hidden="true" />
+                  <span className={s.tarotTint} aria-hidden="true" />
+                  <span className={s.tarotSheen} aria-hidden="true" />
+                  <span className={s.tarotTape} aria-hidden="true" />
+                  <span className={s.tarotInner}>
+                    <span className={s.tarotLabel}>{side === 'best' ? 'At its best' : 'Under strain'}</span>
+                    <span className={s.tarotSigil} aria-hidden="true">
+                      <Glyph3D name={body.key} size={46} color={pointColor(body.key)} ground="dark" />
+                      <span className={s.tarotDot} />
+                      <Glyph name={sign.key as SignKey} size={42} color={`color-mix(in oklch, ${color}, white 45%)`} weight={1.6} />
+                    </span>
+                    <ul className={s.tarotWords}>
+                      {copy.keywords[side].map((k, i) => (
+                        <li key={k} style={{ transitionDelay: `${0.9 + i * 0.09}s` }}>
+                          {k}
+                        </li>
+                      ))}
+                    </ul>
+                    <span className={s.tarotFoot}>
+                      {side === 'best' ? 'Upright' : 'Reversed'} · {title}
+                    </span>
+                  </span>
+                </figure>
+              ))}
             </div>
             <p className={s.dignity}>
               {body.name} in {sign.name}: {DIGNITY_TEXT[dig]} The {body.name} stays in each sign for {STAY[body.key]}.
@@ -368,21 +375,45 @@ export default function PlacementPage({ slug }: { slug: string }) {
           <p className="nm-label">Famous people</p>
           <h2 className="nm-title">Famous people with {title}</h2>
           <ol className={z.famousGrid}>
-            {famous.map((x, i) => (
-              <li key={x.name} className={z.person}>
-                <span className={z.rank}>{String(i + 1).padStart(2, '0')}</span>
-                <a href={x.wiki} target="_blank" rel="noreferrer" className={z.personName}>
-                  {x.name}
-                </a>
-                <span className={z.personMeta}>{x.occupation}</span>
-                <span className={z.personMeta}>
-                  Born {new Date(`${x.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} · {body.name} about {Math.floor(x.lon % 30)}° {sign.name}
-                </span>
-              </li>
-            ))}
+            {famous.map((x, i) => {
+              const face = (FACES as Record<string, { file: string; artist: string; license: string; source: string }>)[x.slug];
+              return (
+                <li key={x.name} className={`${z.person} ${s.face} ${v.reveal}`} data-reveal style={{ transitionDelay: `${(i % 4) * 0.08}s` }}>
+                  <span className={z.rank}>{String(i + 1).padStart(2, '0')}</span>
+                  <span className={s.portrait} style={{ ['--tilt' as string]: `${((i * 37) % 9) - 4}deg` }}>
+                    {face ? (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img src={face.file} alt={x.name} width={88} height={88} loading="lazy" />
+                    ) : (
+                      <span className={s.initials} aria-hidden="true">
+                        {x.name
+                          .split(/\s+/)
+                          .slice(0, 2)
+                          .map((w) => w[0])
+                          .join('')}
+                      </span>
+                    )}
+                  </span>
+                  <span className={s.faceText}>
+                    <a href={x.wiki} target="_blank" rel="noreferrer" className={z.personName}>
+                      {x.name}
+                    </a>
+                    <span className={z.personMeta}>{x.occupation}</span>
+                    <span className={z.personMeta}>
+                      Born {new Date(`${x.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} · {body.name} about {Math.floor(x.lon % 30)}° {sign.name}
+                    </span>
+                    {face && (
+                      <a href={face.source} target="_blank" rel="noreferrer" className={s.photoCredit}>
+                        Photo: {face.artist.length > 48 ? `${face.artist.slice(0, 46)}…` : face.artist}, {face.license}
+                      </a>
+                    )}
+                  </span>
+                </li>
+              );
+            })}
           </ol>
           <p className={z.credit}>
-            Famous people from Pantheon by Datawheel (CC BY-SA 4.0), positions by Astronomads. Only people whose {body.name} stayed in {sign.name} for their whole birth day are listed, since most birth times are unknown.
+            Famous people from Pantheon by Datawheel (CC BY-SA 4.0), positions by Astronomads. Portraits from Wikimedia Commons under the licenses shown, cropped and turned black and white. Only people whose {body.name} stayed in {sign.name} for their whole birth day are listed, since most birth times are unknown.
           </p>
         </section>
       )}
