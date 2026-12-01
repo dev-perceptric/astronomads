@@ -255,6 +255,7 @@ import { URANUS_IN_2ND_HOUSE } from './uranus-in-2nd-house';
 import { URANUS_IN_3RD_HOUSE } from './uranus-in-3rd-house';
 import { URANUS_IN_4TH_HOUSE } from './uranus-in-4th-house';
 import { URANUS_IN_5TH_HOUSE } from './uranus-in-5th-house';
+import { URANUS_IN_6TH_HOUSE } from './uranus-in-6th-house';
 import { NEPTUNE_IN_1ST_HOUSE } from './neptune-in-1st-house';
 import { NEPTUNE_IN_2ND_HOUSE } from './neptune-in-2nd-house';
 import { NEPTUNE_IN_3RD_HOUSE } from './neptune-in-3rd-house';
@@ -532,6 +533,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'uranus-in-3rd-house': URANUS_IN_3RD_HOUSE,
   'uranus-in-4th-house': URANUS_IN_4TH_HOUSE,
   'uranus-in-5th-house': URANUS_IN_5TH_HOUSE,
+  'uranus-in-6th-house': URANUS_IN_6TH_HOUSE,
   'neptune-in-1st-house': NEPTUNE_IN_1ST_HOUSE,
   'neptune-in-2nd-house': NEPTUNE_IN_2ND_HOUSE,
   'neptune-in-3rd-house': NEPTUNE_IN_3RD_HOUSE,
