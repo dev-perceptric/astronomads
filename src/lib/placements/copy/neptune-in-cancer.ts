@@ -45,7 +45,7 @@ export const NEPTUNE_IN_CANCER: PlacementCopy = {
       'Healthy, that depth becomes empathy. They understand pain without needing an explanation, and their comfort feels sincere. Home is their refuge, and a slow night in with soft lamps and a favorite meal can restore them fully.',
     ],
     actions: [
-      'Protecting and providing come first. It cooks the big meal, plans the holiday and checks in on everyone who seems down. It shows up with a casserole after a funeral and balloons after a birth.',
+      'Protecting and providing come first. This placement cooks the big meal, plans the holiday and checks in on everyone who seems down. It shows up with a casserole after a funeral and balloons after a birth.',
       'It also builds traditions. A Sunday dinner, a family song, a yearly trip to the same lake: these small rituals give people a sense of belonging, and this Neptune keeps them going year after year with great faith.',
     ],
   },
@@ -68,7 +68,7 @@ export const NEPTUNE_IN_CANCER: PlacementCopy = {
       'Healthy boundaries help. Leave work at work by setting a time to close the laptop. Remember that coworkers can be dear without being family. When feedback comes, treat it as a note about the task, separate from your worth.',
     ],
     money: [
-      'Family bailouts can repeat over and over, with loans that never come back. It may spend on keepsakes or on comfort for others while ignoring its own needs. Guilt can drive money choices more than sense does.',
+      'Family bailouts can repeat over and over, with loans that never come back. This placement may also spend on keepsakes or on comfort for others while ignoring its own needs. Guilt can drive money choices more than sense does.',
       'A clear rule protects the heart. Decide ahead of time how much you can give each year, and stick to it. Keep a savings account just for you. Saying "I love you, and my budget is full this month" is still a loving act.',
     ],
     feelings: [

@@ -37,7 +37,7 @@ export const NEPTUNE_IN_LEO: PlacementCopy = {
       'This placement can also lead with warmth. It makes a good creative director, coach or event planner, because it knows how to make people feel special. With Neptune in the 5th, 10th or 1st house, the call to create and to be seen can shape a whole career.',
     ],
     money: [
-      'Joy is where the money goes. It buys theater tickets for a friend, pays for a child\'s music lessons or helps fund a local art show. Money is a way to make life bigger and brighter for everyone around it.',
+      'Joy is where the money goes. This placement buys theater tickets for a friend, pays for a child\'s music lessons or helps fund a local art show. Money is a way to make life bigger and brighter for everyone around it.',
       'When it is wise, this placement also invests in its own talent. Classes, good tools and time to create are worth the cost to it, and that spending often pays back in work it loves. A budget line labeled "fun" keeps the generosity flowing without trouble.',
     ],
     feelings: [
@@ -45,7 +45,7 @@ export const NEPTUNE_IN_LEO: PlacementCopy = {
       'Many keep a childlike wonder all their lives. A sunset can still stop them in their tracks. A good movie can make them cry. Their hearts stay open, and that openness keeps them young.',
     ],
     actions: [
-      'Leading with heart is its style. It steps up to give the toast, organizes the talent show and cheers loudest at the finish line. It takes creative risks and shows others that being seen is safe.',
+      'Leading with heart is the style of this placement. It steps up to give the toast, organizes the talent show and cheers loudest at the finish line. It takes creative risks and shows others that being seen is safe.',
       'It also protects the young and the shy. People with Neptune in Leo often teach, coach or mentor, giving kids and newcomers the confidence they need. Their faith in others is a gift that lasts long after the lesson ends.',
     ],
   },
@@ -72,7 +72,7 @@ export const NEPTUNE_IN_LEO: PlacementCopy = {
       'A clear budget keeps the fun going. Decide how much is for joy each month, and enjoy it fully. Ask whether a purchase is for you or for an audience. Save for creative dreams with a plan and a timeline.',
     ],
     feelings: [
-      'Feeling invisible is the deepest hurt here. Hurt pride may turn into sulking or bragging. Some people with Neptune in Leo swing between feeling like a star and feeling like a fraud, with little in between.',
+      'Feeling invisible is the deepest hurt here. Bruised pride may turn into sulking or bragging. Some people with Neptune in Leo swing between feeling like a star and feeling like a fraud, with little in between.',
       'Self kindness helps. Write down one thing you did well today and one thing you enjoyed. Spend time with people who love you without the show. Play for no audience at all: dance in your room, or draw in a notebook nobody sees.',
     ],
     actions: [

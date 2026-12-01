@@ -18,7 +18,7 @@ export const NEPTUNE_IN_VIRGO: PlacementCopy = {
   quote: 'Neptune in Virgo prays with its hands, one mended sock at a time.',
   best: {
     overview: [
-      'Faith turns into service with this placement. A person with this placement brings soup to a sick friend, volunteers at the food bank every Tuesday and fixes the wobbly table at the community center without being asked. Their kindness is practical and steady. They believe that small, careful acts can heal the world.',
+      'Faith turns into service with this placement. A person with Neptune in Virgo brings soup to a sick friend, volunteers at the food bank every Tuesday and fixes the wobbly table at the community center without being asked. Their kindness is practical and steady. They believe that small, careful acts can heal the world.',
       'This placement has a gift for healing. It is drawn to health, nutrition, herbs and the ways the body and mind work together. Many people with Neptune in Virgo sense what someone needs to feel better: a glass of water, a walk around the block, a kind word or simply a clean room.',
       'They also find the sacred in craft. Sewing a perfect seam, editing a sentence until it sings or tending a row of basil can feel like a form of prayer. For them, doing a job well is a way to honor something bigger than themselves.',
     ],
@@ -45,7 +45,7 @@ export const NEPTUNE_IN_VIRGO: PlacementCopy = {
       'In calm times they carry a humble faith. They trust that small efforts add up, and they find peace in doing their part without needing praise. A clean kitchen at the end of a long day can feel like a small blessing.',
     ],
     actions: [
-      'Steady work is its signature. It makes the list, follows the steps and checks the work twice. It is the person who reads the instructions, measures the flour and gets it right the first time.',
+      'Steady work is the signature of this placement. It makes the list, follows the steps and checks the work twice. It is the person who reads the instructions, measures the flour and gets it right the first time.',
       'It also serves without fuss. People with Neptune in Virgo show up early to set out chairs and stay late to sweep the floor. They do the jobs nobody wants, and they do them with care.',
     ],
   },
@@ -60,7 +60,7 @@ export const NEPTUNE_IN_VIRGO: PlacementCopy = {
       money: 'Money worry, penny pinching and spending driven by health fears.',
     },
     love: [
-      'Fixing a partner can become a project. It sees what could be better and says so, often. It may also choose partners who need saving, playing nurse to someone who never gets well. Love can start to feel like a second job.',
+      'Fixing a partner can become a project. This placement sees what could be better and says so, often. It may also choose partners who need saving, playing nurse to someone who never gets well. Love can start to feel like a second job.',
       'Let love be imperfect. Notice what your partner does well and say it out loud. Let some things slide. Ask for care in return, and accept it when it comes, even if it arrives a little clumsy.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const NEPTUNE_IN_VIRGO: PlacementCopy = {
       'Clear limits help. Set a time to stop each day. Ask for help when tasks pile up. Remember that your worth is far more than your output.',
     ],
     money: [
-      'Money worry can run all day, counting every penny and feeling poor even when there is enough. Some people spend heavily on supplements, cures or cleaning gear, driven by fear. Others give money to anyone in need and leave nothing for themselves.',
+      'Money worry can run all day, with every penny counted and a sense of being poor even when there is enough. Some people spend heavily on supplements, cures or cleaning gear, driven by fear. Others give money to anyone in need and leave nothing for themselves.',
       'A clear plan calms the worry. Make a simple budget and review it once a month instead of every day. Check health purchases with a trusted doctor. Pay yourself first, before you help anyone else.',
     ],
     feelings: [

@@ -18,7 +18,7 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
   quote: 'Neptune in Gemini hears poetry in the static between two radio stations.',
   best: {
     overview: [
-      'Words that reach the heart are the first gift of Neptune in Gemini. They can explain a hard idea with a picture everyone gets, or write a birthday card that makes someone cry in a good way. Their mind floats from topic to topic, picking up odd facts like shells on a beach, and then strings them together into something surprising.',
+      'Words that reach the heart are the first gift of Neptune in Gemini. People with this placement can explain a hard idea with a picture everyone gets, or write a birthday card that makes someone cry in a good way. Their mind floats from topic to topic, picking up odd facts like shells on a beach, and then strings them together into something surprising.',
       'This placement is curious about the unseen. It asks big questions in small ways: What do dreams mean? Why do some songs make us homesick? How do whales talk to each other? Many people with Neptune in Gemini love myths, riddles, foreign languages and the strange coincidences that make a good story.',
       'They also build bridges. A person with this placement can translate between two friends who are fighting, two cultures that misread each other, or a doctor and a scared patient. They sense what someone means under what they say, and they find the words to carry it across.',
     ],
@@ -60,7 +60,7 @@ export const NEPTUNE_IN_GEMINI: PlacementCopy = {
       money: 'Signing without reading, forgotten bills and talking yourself into a deal.',
     },
     love: [
-      'Romance can drift up into the head. It can fall for a pen pal it has never met, or build a whole romance out of text messages that mean less than it hopes. Mixed signals flow both ways: it might say one thing, feel another and leave a partner confused.',
+      'Romance can drift up into the head. This placement can fall for a pen pal it has never met, or build a whole romance out of text messages that mean less than it hopes. Mixed signals flow both ways: it might say one thing, feel another and leave a partner confused.',
       'Clear words fix a lot. Say what you want in a full sentence. Ask what your partner means instead of guessing from an emoji. Meet in person, spend time in silence together and notice how you feel when no one is talking.',
     ],
     career: [

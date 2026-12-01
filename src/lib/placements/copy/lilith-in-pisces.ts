@@ -33,25 +33,25 @@ export const LILITH_IN_PISCES: PlacementCopy = {
       'The best partner offers both romance and steadiness. An owned Pisces Lilith needs someone who honors its sensitivity, respects its alone time and helps keep life grounded. In return it gives a love that is gentle, forgiving and deeply devoted, the kind of love that remembers your dreams and helps you chase them.',
     ],
     career: [
-      'Work that heals or inspires suits this Lilith. Music, painting, film, photography, poetry, dance, nursing, therapy, chaplaincy, hospice, addiction recovery, marine work and charity are all good fits. It thrives where compassion and imagination are valued over cold numbers, and it brings soul to any project it touches.',
-      "Owned Pisces Lilith sets limits at work so it can keep giving. It knows how easily it absorbs other people's stress, so it protects its energy with breaks and clear hours. It brings calm and kindness to any team, and people often confide in it during their hardest weeks.",
+      'Work that heals or inspires suits this Lilith. Music, painting, film, photography, poetry, dance, nursing, therapy, chaplaincy, hospice, addiction recovery, marine work and charity are all good fits. It thrives where compassion and imagination are valued over cold numbers, and it brings soul to any project it touches. Even a plain office feels warmer with it there.',
+      "Owned Pisces Lilith sets limits at work so it can keep giving. It knows how easily it absorbs other people's stress, so it protects its energy with breaks and clear hours. It brings calm and kindness to any team, and people often confide in it during their hardest weeks. It listens well and keeps what it hears.",
     ],
     money: [
-      'Money can feel slippery for this placement. Owned, it builds a simple, gentle structure: automatic savings, a basic budget, a trusted advisor. It accepts that numbers bore it and finds tools that do the dull work, so its mind stays free for the things it loves.',
-      'It is generous, often giving to people in need or to causes it cares about. When owned, that giving fits a plan. It may earn from creative gifts, healing work or spiritual teaching, and it learns to charge fairly for its time instead of giving everything away for free.',
+      'Money can feel slippery for this placement. Owned, it builds a simple, gentle structure: automatic savings, a basic budget, a trusted advisor. It accepts that numbers bore it and finds tools that do the dull work, so its mind stays free for the things it loves. A calm money system is a kind of self care for this Lilith.',
+      'It is generous, often giving to people in need or to causes it cares about. When owned, that giving fits a plan. It may earn from creative gifts, healing work or spiritual teaching, and it learns to charge fairly for its time instead of giving everything away for free. Fair pay keeps its gifts flowing.',
     ],
     feelings: [
-      "The inner sea of an owned Pisces Lilith is wide and deep, with calm stretches and the odd storm. It lets feelings come and go like tides. Tears are frequent and healthy. It has learned that it can feel someone else's pain without carrying it home in its pockets.",
+      "The inner sea of an owned Pisces Lilith is wide and deep, with calm stretches and the odd storm. It lets feelings come and go like tides. Tears are frequent and healthy. It has learned that it can feel someone else's pain without carrying it home in its pockets. That skill took practice, and it changed everything.",
       'There is a strong sense of connection to something larger. Even in hard times, this Lilith feels held by life, whether through faith, nature or art. That feeling gives it a gentle strength that outlasts many tougher looking people, and it often surprises those who mistook its softness for weakness.',
     ],
     actions: [
-      'Owned Lilith in Pisces acts with compassion. It sits with the lonely neighbor, volunteers at the shelter, gives a stranger its own scarf on a cold night. It often helps behind the scenes, without needing credit. Its kindness is a steady stream more than a flood.',
-      "It also acts on its creative and spiritual pull. It makes time for art, prayer, music or long walks by water. These practices are its way of staying whole, and it guards them as carefully as a doctor's appointment, even when a busy week argues otherwise.",
+      'Owned Lilith in Pisces acts with compassion. It sits with the lonely neighbor, volunteers at the shelter, gives a stranger its own scarf on a cold night. It often helps behind the scenes, without needing credit. Its kindness is a steady stream more than a flood, which means it can keep going for years without running dry.',
+      "It also acts on its creative and spiritual pull. It makes time for art, prayer, music or long walks by water. These practices are its way of staying whole, and it guards them as carefully as a doctor's appointment, even when a busy week argues otherwise. Skipping them makes everything else harder.",
     ],
   },
   strained: {
     overview: [
-      'Under strain, Lilith in Pisces drifts. It may escape into daydreams, screens, sleep, alcohol or other substances to avoid painful feelings. Boundaries blur. It may feel everyone\'s emotions and lose track of its own. Life can feel foggy, as if it is happening to someone else behind thick glass.',
+      'Under strain, Lilith in Pisces drifts. It may escape into daydreams, screens, sleep, alcohol or other substances to avoid painful feelings. Boundaries blur. It may feel everyone\'s emotions and lose track of its own. Life can feel foggy, as if it is happening to someone else behind thick glass. Days slide by without a clear shape.',
       'This side can also slide into a rescuer or victim role. It may give endlessly to people who take advantage, then feel used and helpless. It may feel that life is unfair and that nothing can change. Underneath is often old shame about being sensitive, and a belief that softness makes it weak.',
     ],
     lines: {
@@ -69,21 +69,21 @@ export const LILITH_IN_PISCES: PlacementCopy = {
     ],
     money: [
       'With money, strain often looks like avoidance: unopened bills, no idea of the balance, lending to anyone who asks. Money can slip through its fingers on small comforts or on helping others far beyond its means. Debt may build slowly in the fog until a letter arrives that it can no longer ignore.',
-      'Open one bill a day. Set up automatic payments so the basics get covered. Ask a trusted friend to sit with you while you look at the numbers. Small, kind steps bring money out of the fog without overwhelming the gentle Pisces nervous system.',
+      'Open one bill a day. Set up automatic payments so the basics get covered. Ask a trusted friend to sit with you while you look at the numbers. Small, kind steps bring money out of the fog without overwhelming the gentle Pisces nervous system. Light a candle and play soft music while you do it, if that helps the task feel kinder.',
     ],
     feelings: [
       "From the inside, strained Pisces Lilith feels like being lost at sea. There may be sadness with no clear cause, a sense of being swamped by the world's pain, or numbness after too much feeling. Shame says you are too fragile for this life, and that voice can be very loud at night.",
       'You are far from too fragile. You simply need more rest and more protection than some people. Time alone by water, a calm room, music, prayer or a good cry can help. If sadness lasts for weeks, please reach out to a doctor or therapist, since support is a form of care.',
     ],
     actions: [
-      'Under pressure, this Lilith may disappear: canceling plans, sleeping all day, ignoring calls, numbing out with another episode or another drink. It may also act as a martyr, sacrificing its needs so loudly that others feel guilty and confused about what it really wants.',
-      'Choose one small grounding act each day: a walk, a meal cooked from scratch, a shower with the lights on, a call to a friend. Small acts on solid ground bring you back to shore. Over time, the shore starts to feel like a place you want to be.',
+      'Under pressure, this Lilith may disappear: canceling plans, sleeping all day, ignoring calls, numbing out with another episode or another drink. It may also act as a martyr, sacrificing its needs so loudly that others feel guilty and confused about what it really wants. Both moves are cries for care that never get said out loud. Saying them is the brave part.',
+      'Choose one small grounding act each day: a walk, a meal cooked from scratch, a shower with the lights on, a call to a friend. Small acts on solid ground bring you back to shore. Over time, the shore starts to feel like a place you want to be. The sea will still be there when you return to it.',
     ],
   },
   growth: [
     'The first step for Lilith in Pisces is honoring your sensitivity as a strength. Your ability to feel deeply is rare and valuable. Stop apologizing for tears. Find people and places that welcome your softness, and step back from those that mock it. You deserve rooms where you can exhale.',
-    "Next, build gentle boundaries. Decide how much time and energy you can give each week, and protect the rest. Practice the sentence 'I care about you, and this is as much as I can give today.' Boundaries let you keep giving without disappearing, and they make your kindness last.",
-    'Give your inner world a daily home. Keep a dream journal by the bed. Make art with no goal. Meditate, pray or sit by water. When your spiritual and creative needs are fed on purpose, you feel less pull to escape in ways that hurt you later.',
+    "Next, build gentle boundaries. Decide how much time and energy you can give each week, and protect the rest. Practice the sentence 'I care about you, and this is as much as I can give today.' Boundaries let you keep giving without disappearing, and they make your kindness last. Love with limits is still love.",
+    'Give your inner world a daily home. Keep a dream journal by the bed. Make art with no goal. Meditate, pray or sit by water. When your spiritual and creative needs are fed on purpose, you feel less pull to escape in ways that hurt you later. Your inner world is a place to visit with care, and to return from refreshed.',
     'Last, stay grounded in your body. Eat regular meals, sleep at set times, move every day. Water needs a riverbank to flow well. With a steady base under you, your dreams can turn into art you finish, healing you can offer, and love that holds up on an ordinary Tuesday.',
   ],
   faq: [

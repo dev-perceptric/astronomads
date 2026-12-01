@@ -28,7 +28,7 @@ export const NEPTUNE_IN_TAURUS: PlacementCopy = {
       money: 'Money as a tool for care, shared with an open hand and a steady plan.',
     },
     love: [
-      'The bond this placement dreams of feels like a warm bath at the end of a cold day. It is drawn to calm, steady people with kind hands and an easy laugh. Romance is physical here: a back rub, a shared meal, a long Sunday nap with the windows open. Touch says what words often miss.',
+      'The bond this placement dreams of feels like a warm bath at the end of a cold day. Neptune in Taurus is drawn to calm, steady people with kind hands and an easy laugh. Romance is physical here: a back rub, a shared meal, a long Sunday nap with the windows open. Touch says what words often miss.',
       'This placement can be deeply faithful. Once it has chosen someone, it tends to stay, and it shows love by tending: feeding a partner, keeping the house warm, remembering exactly how they like their tea. It finds beauty in a long relationship that others might call boring. To this Neptune, the tenth year of morning coffee together is a small miracle.',
       'Neptune\'s aspects to Venus and the Moon in your chart show how much of this softness enters your love life. A close tie to Venus can make you an old fashioned romantic who leaves love notes on the grocery list. A link to the Moon may bring a deep need for a shared home that feels peaceful.',
     ],
@@ -60,7 +60,7 @@ export const NEPTUNE_IN_TAURUS: PlacementCopy = {
       money: 'Fuzzy budgets, comfort spending and easy money promises.',
     },
     love: [
-      'Comfort and closeness can get mixed up here. It may stay with a partner because the routine feels safe, even when the warmth has gone. Or it may try to buy love with gifts and big dinners, hoping things will say what feelings never get to say out loud.',
+      'Comfort and closeness can get mixed up here. This placement may stay with a partner because the routine feels safe, even when the warmth has gone. Or it may try to buy love with gifts and big dinners, hoping things will say what feelings never get to say out loud.',
       'The fix starts with honest talk about what each person needs. Ask your partner, "Do you feel close to me lately?" and listen to the answer. Small changes help: a new walk, a new recipe, a weekend somewhere unfamiliar. Love stays alive for this Neptune when comfort and growth share the same table.',
     ],
     career: [

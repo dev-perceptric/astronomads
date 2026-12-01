@@ -28,7 +28,7 @@ export const NEPTUNE_IN_ARIES: PlacementCopy = {
       money: 'Money spent on a bold dream, backed by hope and fast action.',
     },
     love: [
-      'Romance with this placement comes with a racing pulse. It falls for bravery: the person who speaks up at the meeting, who jumps into the cold lake first, who tells the truth when it costs them. Attraction can strike in a single glance, and the feeling of being swept off your feet is part of the joy. The love story this placement wants has a spark at the start and an adventure in the middle.',
+      'Romance with this placement comes with a racing pulse. Neptune in Aries falls for bravery: the person who speaks up at the meeting, who jumps into the cold lake first, who tells the truth when it costs them. Attraction can strike in a single glance, and the feeling of being swept off your feet is part of the joy. The love story this placement wants has a spark at the start and an adventure in the middle.',
       'Once it bonds, this Neptune becomes a partner\'s champion. It sees the hero inside the person it loves, sometimes before they see it themselves, and it says so out loud. A partner with a shaky dream finds someone who buys the paint, clears out the garage and stands in the front row on opening night.',
       'How strongly this shows in your own love life depends on Neptune\'s links to your Venus, Mars and Moon. A tie to Mars can make desire feel almost holy, a mix of passion and devotion. A tie to Venus adds tenderness and a taste for romance with a dash of daring, like a first date that ends with a drive to watch the sunrise.',
     ],

@@ -182,6 +182,7 @@ import { MOON_IN_8TH_HOUSE } from './moon-in-8th-house';
 import { MOON_IN_9TH_HOUSE } from './moon-in-9th-house';
 import { MOON_IN_10TH_HOUSE } from './moon-in-10th-house';
 import { MOON_IN_11TH_HOUSE } from './moon-in-11th-house';
+import { MOON_IN_12TH_HOUSE } from './moon-in-12th-house';
 import { MERCURY_IN_1ST_HOUSE } from './mercury-in-1st-house';
 import { MERCURY_IN_2ND_HOUSE } from './mercury-in-2nd-house';
 import { MERCURY_IN_3RD_HOUSE } from './mercury-in-3rd-house';
@@ -233,6 +234,7 @@ import { SATURN_IN_8TH_HOUSE } from './saturn-in-8th-house';
 import { SATURN_IN_9TH_HOUSE } from './saturn-in-9th-house';
 import { SATURN_IN_10TH_HOUSE } from './saturn-in-10th-house';
 import { SATURN_IN_11TH_HOUSE } from './saturn-in-11th-house';
+import { URANUS_IN_1ST_HOUSE } from './uranus-in-1st-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -421,6 +423,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'moon-in-9th-house': MOON_IN_9TH_HOUSE,
   'moon-in-10th-house': MOON_IN_10TH_HOUSE,
   'moon-in-11th-house': MOON_IN_11TH_HOUSE,
+  'moon-in-12th-house': MOON_IN_12TH_HOUSE,
   'mercury-in-1st-house': MERCURY_IN_1ST_HOUSE,
   'mercury-in-2nd-house': MERCURY_IN_2ND_HOUSE,
   'mercury-in-3rd-house': MERCURY_IN_3RD_HOUSE,
@@ -472,4 +475,5 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'saturn-in-9th-house': SATURN_IN_9TH_HOUSE,
   'saturn-in-10th-house': SATURN_IN_10TH_HOUSE,
   'saturn-in-11th-house': SATURN_IN_11TH_HOUSE,
+  'uranus-in-1st-house': URANUS_IN_1ST_HOUSE,
 };
