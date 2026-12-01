@@ -17,7 +17,7 @@ function allText(c: PlacementCopy): string[] {
 /** Every copy file in the folder, so a new page is checked even before the index is rebuilt. */
 const copyDir = path.join(process.cwd(), 'src/lib/placements/copy');
 const FILES: Record<string, Record<string, PlacementCopy>> = {};
-for (const f of readdirSync(copyDir).filter((x) => /^[a-z]+-[a-z]+\.ts$/.test(x))) FILES[f] = (await import(`./copy/${f.replace(/\.ts$/, '')}`)) as Record<string, PlacementCopy>;
+for (const f of readdirSync(copyDir).filter((x) => /^[a-z]+-[a-z]+\.ts$/.test(x))) FILES[f] = (await import(/* @vite-ignore */ `./copy/${f.replace(/\.ts$/, '')}`)) as Record<string, PlacementCopy>;
 
 describe('placement pages', () => {
   const entries = Object.values(FILES).map((mod) => Object.values(mod)[0]).map((c) => [`${c.body}-in-${c.sign}`, c] as const);
