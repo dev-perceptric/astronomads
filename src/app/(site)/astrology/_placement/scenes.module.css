@@ -7,8 +7,19 @@
 .plate svg { width: 100%; height: 100%; display: block; }
 .plate text { font-family: var(--mono); }
 
+/* Photograph layer */
+.photo { opacity: 0.62; animation: drift-photo 40s ease-in-out infinite alternate; transform-origin: center; }
+@keyframes drift-photo { from { transform: scale(1.04) translate(-6px, 0); } to { transform: scale(1.1) translate(6px, -4px); } }
+.tint { fill: var(--el); mix-blend-mode: color; opacity: 0.85; }
+
+/* Library art */
+.hero { filter: drop-shadow(0 0 14px color-mix(in srgb, var(--gold) 45%, transparent)) drop-shadow(0 6px 10px rgba(0, 0, 0, 0.6)); animation: hero-in 1.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@keyframes hero-in { from { opacity: 0; transform: translateY(14px); } }
+.prop { filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.55)); }
+.lanternIcon { animation: flicker 1.1s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+
 /* Sky */
-.dust circle { fill: var(--marble); }
+.dust circle { fill: var(--marble); opacity: 0.6; }
 .stars circle { fill: var(--marble); opacity: 0.35; animation: twinkle 4.5s ease-in-out infinite; }
 @keyframes twinkle { 50% { opacity: 0.95; } }
 .spark { fill: var(--gold); transform-box: fill-box; transform-origin: center; animation: sparkle 3.6s ease-in-out infinite; }
