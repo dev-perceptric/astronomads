@@ -28,7 +28,7 @@ export const CANCER_RISING: PlacementCopy = {
       money: 'Careful saving, a love of property, and a nest egg that grows steadily.',
     },
     love: [
-      'Romance begins with small tests for Cancer rising. You test the water with small gestures, like a shared snack or a check in text after a long day. If those land well, you open up a little more. Once you feel safe, you love with your whole self, and your partner becomes part of your family almost overnight.',
+      'Romance begins with little experiments for Cancer rising. You test the water with a shared snack or a check in text after a long day. If those land well, you open up a little more. Once you feel safe, you love with your whole self, and your partner becomes part of your family almost overnight.',
       'Capricorn on the Descendant pulls you toward partners who seem steady and capable. Often the one who catches you is older or further along in their career, a person who has a plan and keeps their word. They give you structure. You give them softness and the chance to rest and be looked after for once. Together you can build a home that lasts.',
       'Anniversaries never slip past a Cancer rising, and the photo albums are always up to date. You show love through food and steady presence. Partners of Cancer risings often say they feel cared for in ways they never knew they needed, like a warm towel waiting after a cold swim in the sea.',
     ],
@@ -61,7 +61,7 @@ export const CANCER_RISING: PlacementCopy = {
       money: 'Saving out of fear, spending out of feeling, and trouble letting go of things.',
     },
     love: [
-      'Clinging and withdrawing can trade places in a single week when a Cancer rising feels unsure of love. You might hint at what you need and then feel hurt when a partner misses the hint. Old wounds from family can play out with a lover, and you may push them away just to check whether they come back.',
+      'Clinging and withdrawing can trade places in a single week when a Cancer rising feels unsure of love. You might hint at what you need and then feel hurt when a partner misses the hint. Old wounds from family can play out with a lover, and you may push a partner away just to check whether they come back.',
       'You may notice a pattern of falling for people who seem cold or married to their jobs. That is your Capricorn Descendant at its hardest, and it leaves you lonely. Name the need out loud, as in "I need a hug and ten minutes of your full attention." A good partner will gladly give it, and you can stop waiting for them to guess.',
     ],
     career: [
