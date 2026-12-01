@@ -51,7 +51,7 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Pluto in Pisces can blur into escape. When life feels too harsh, these people may drift into fantasy or numbing habits that dull the pain. The softness that heals others can leave them without walls of their own, open to every storm that passes.",
+      "The reversed side of Pluto in Pisces blurs into escape. When life feels too harsh, these people may drift into fantasy or numbing habits that dull the pain. The softness that heals others can leave them without walls of their own, open to every storm that passes.",
       "They may also lose themselves in other people's problems, giving until they are empty. Martyrdom can set in, along with a feeling of being a victim of life. Recovery comes from building gentle boundaries and remembering that their own needs matter as much as anyone's. A cup has to be filled before it can pour.",
     ],
     lines: {

@@ -42,7 +42,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       'Inside, this Mars has a rich inner life. Dreams can be vivid, often full of chases, battles or long journeys through strange buildings. Its intuition is sharp, and it often senses tension in a room before anyone else notices a thing.',
-      'Solitude restores it. Time alone in nature, in a still room or on a long solo walk lets it recharge and sort through its feelings. Without that time, it can feel drained and foggy, as if its battery is being used by something it cannot quite name.',
+      'Solitude restores it. Time alone in nature, in a still room or on a long solo walk lets it recharge and sort through its feelings. Without that time, it can feel drained and foggy, as if its battery is being used by something it can barely name.',
     ],
     actions: [
       'In action, this Mars prefers to train alone. Swimming laps at dawn, long solo runs, yoga, tai chi, martial arts forms and hikes without company suit it best. These workouts double as moving meditation, clearing the mind while they strengthen the body.',

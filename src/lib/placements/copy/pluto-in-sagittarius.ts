@@ -51,7 +51,7 @@ export const PLUTO_IN_SAGITTARIUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Pluto in Sagittarius can turn its search for truth into a fight about truth. These people may become so sure they are right that they stop listening. A belief that once freed them can harden into a cage, and they may preach it to anyone within earshot, at dinner or in the comments.",
+      "On a bad day, the search for truth turns into a fight about truth. These people may become so sure they are right that they stop listening. A belief that once freed them can harden into a cage, and they may preach it to anyone within earshot, at dinner or in the comments.",
       "Restlessness can also take over. A stressed Pluto in Sagittarius may run from commitment or chase one online rabbit hole after another, staying up until 3 a.m. reading about a theory that falls apart by morning. Growth comes back when they slow down long enough to let one truth sink in instead of racing to the next.",
     ],
     lines: {

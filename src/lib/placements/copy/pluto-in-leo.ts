@@ -51,7 +51,7 @@ export const PLUTO_IN_LEO: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Pluto in Leo can turn the need to be seen into a hunger that never fills. These people may crave praise so badly that they bend the truth or put others down to stay in the spotlight. A sharp word about their work can feel like an attack on their whole being, and they may strike back hard.",
+      "The need to be seen can sour into a hunger that never fills. These people may crave praise so badly that they bend the truth or put others down to stay in the spotlight. A sharp word about their work can feel like an attack on their whole being, and they may strike back hard.",
       "Fear of being forgotten can also grow strong, especially with age. A Pluto in Leo person under stress may fight hard against getting older or against being replaced at work. The answer lies in finding a worth that stands on its own, with or without applause, and remembering that a warm heart outshines any spotlight.",
     ],
     lines: {

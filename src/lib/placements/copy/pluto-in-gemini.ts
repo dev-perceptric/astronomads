@@ -51,7 +51,7 @@ export const PLUTO_IN_GEMINI: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Pluto in Gemini turns its sharp mind against people. Words become weapons, like a rumor spread at the corner store or a half truth told to win an argument. The same talent that could explain the world starts to twist it. These people can be so clever that they talk themselves into things they know are wrong.",
+      "A sharp mind can turn against people when Pluto in Gemini is under pressure. Words become weapons, like a rumor spread at the corner store or a half truth told to win an argument. The same talent that could explain the world starts to twist it. These people can be so clever that they talk themselves into things they know are wrong.",
       "The mind itself can also become a trap. These people may replay one conversation all night, or jump from plan to plan without finishing any. Information piles up while wisdom thins out. Peace returns once they slow the mind enough to hear what the heart has been saying all along under the noise.",
     ],
     lines: {

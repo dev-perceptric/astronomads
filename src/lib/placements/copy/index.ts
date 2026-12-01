@@ -210,6 +210,7 @@ import { VENUS_IN_7TH_HOUSE } from './venus-in-7th-house';
 import { VENUS_IN_8TH_HOUSE } from './venus-in-8th-house';
 import { VENUS_IN_9TH_HOUSE } from './venus-in-9th-house';
 import { VENUS_IN_10TH_HOUSE } from './venus-in-10th-house';
+import { VENUS_IN_11TH_HOUSE } from './venus-in-11th-house';
 import { MARS_IN_1ST_HOUSE } from './mars-in-1st-house';
 import { MARS_IN_2ND_HOUSE } from './mars-in-2nd-house';
 import { MARS_IN_3RD_HOUSE } from './mars-in-3rd-house';
@@ -466,6 +467,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'venus-in-8th-house': VENUS_IN_8TH_HOUSE,
   'venus-in-9th-house': VENUS_IN_9TH_HOUSE,
   'venus-in-10th-house': VENUS_IN_10TH_HOUSE,
+  'venus-in-11th-house': VENUS_IN_11TH_HOUSE,
   'mars-in-1st-house': MARS_IN_1ST_HOUSE,
   'mars-in-2nd-house': MARS_IN_2ND_HOUSE,
   'mars-in-3rd-house': MARS_IN_3RD_HOUSE,
