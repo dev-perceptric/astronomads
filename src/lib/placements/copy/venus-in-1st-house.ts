@@ -52,7 +52,7 @@ export const VENUS_IN_1ST_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the charm of Venus in the 1st house can turn into a need to be liked by everyone. You may smile through things that bother you and agree to plans you dread. You can hide a bad mood so well that nobody knows you are struggling. Over time, the pleasant face becomes a mask, and the real you gets lonely behind it.',
-      'This Venus can also lean too hard on looks. If your sense of worth rides on the mirror, a bad skin week or a few gray hairs can shake you more than they should. Some people with this placement spend an hour fixing a photo before posting it, or feel invisible on days they skip makeup. The way back starts with remembering that warmth was always your real draw.',
+      'Looks can also carry too much weight. If your sense of worth rides on the mirror, a bad skin week or a few gray hairs can shake you more than they should. Some people with this placement spend an hour fixing a photo before posting it, or feel invisible on days they skip makeup. Remember that warmth was always your real draw.',
     ],
     lines: {
       love: 'Choosing partners who admire you over partners who know you.',
@@ -82,7 +82,7 @@ export const VENUS_IN_1ST_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 1st house is learning that you are lovable on the days you feel plain. Try a week of small tests: leave the house without your usual polish, share an honest opinion in a meeting, post a photo with no filter, let a friend see you sad. Each time, notice that people stay. That proof builds a steadier kind of self love than any compliment can.',
+    'Your biggest lesson is learning that you are lovable on the days you feel plain. Try a week of small tests: leave the house without your usual polish, share an honest opinion in a meeting, post a photo with no filter, let a friend see you sad. Each time, notice that people stay. That proof builds a steadier kind of self love than any compliment can.',
     'Your charm is a real tool, so use it on purpose. Put it toward causes and people that matter to you. Introduce the shy new hire to the boss. Use your warmth to calm a tense family dinner. Charm in service of others feels much better than charm in service of being liked.',
     'Keep a few relationships where you can drop the act completely. One or two friends who knew you before you found your style, or a partner who loves your bed head, act as an anchor. With them you rest, and rest keeps your public warmth from wearing thin.',
     'Finally, treat your body as a friend instead of a project. Dress for pleasure more than for approval. Choose colors and fabrics because they feel good on your skin. When this Venus learns to enjoy its own reflection without grading it, the glow other people see becomes something you feel too.',

@@ -98,11 +98,11 @@ export const CAPRICORN_RISING: PlacementCopy = {
     },
     {
       q: 'How does Capricorn rising work with my Sun sign?',
-      a: 'Capricorn rising is the strong frame around the picture of your Sun. A Sagittarius Sun in that frame looks reserved until a wild love of adventure breaks out. A Pisces Sun keeps a dreamy heart behind a practical face. Taurus and Virgo Suns double the drive. The frame shows first, and the colors inside reveal themselves over time.',
+      a: 'Capricorn rising is the strong frame around the picture of your Sun. A Sagittarius Sun in that frame looks reserved until a wild love of adventure breaks out. A Pisces Sun keeps a dreamy heart behind a practical face. Add a Taurus or Virgo Sun and the drive becomes hard to stop. The frame shows first, and the colors inside reveal themselves over time.',
     },
     {
       q: 'Who is Capricorn rising attracted to?',
-      a: 'Your Descendant is in Cancer, so you are often drawn to warm, caring, family minded people who make life feel like home. They bring tenderness and comfort, and you bring stability. Water and earth signs often feel natural. The best match values loyalty and helps you relax and feel loved.',
+      a: 'Warm, caring, family minded people who make life feel like home tend to win you, since your Descendant sits in Cancer. They bring tenderness and comfort, and you bring stability. Water and earth signs often feel natural. The best match values loyalty and helps you relax and feel loved.',
     },
     {
       q: 'Why do Capricorn risings seem cold?',

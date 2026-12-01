@@ -52,7 +52,7 @@ export const VENUS_IN_11TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the wide circle of Venus in the 11th house can become a way to avoid closeness. You may have many friends and few people who truly know you. Social life can turn into a busy calendar that leaves little room for deep connection or rest. You can feel lonely in a full room.',
-      'This Venus can also bend too much to the group. Peer pressure, fear of missing out or worry about being liked can pull you away from your own values. The way back is choosing a few close bonds and honoring your own voice inside any group.',
+      'Some people with this placement bend too much to the group. Peer pressure, fear of missing out or worry about being liked can pull you away from your own values. A few close bonds, and your own voice inside any group, bring you back.',
     ],
     lines: {
       love: 'Staying in the friend zone, avoiding closeness, and keeping love cool.',
@@ -62,7 +62,7 @@ export const VENUS_IN_11TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 11th house may keep partners at the distance of friendship. You enjoy the company and the fun, yet pull back when things get too intimate. Some people with this placement stay in a friend zone for years, afraid that romance might ruin a good thing.',
       'Friends can also crowd a relationship. You may spend more time with your group than with your partner, or let friends\' opinions decide who you date. Love inside a friend group can get complicated, with old flames and shared circles making breakups messy.',
-      'The way back is making space for one on one time. Plan dates without the group. Share private feelings that you would never post online. Let one person see the side of you that the crowd never sees. Closeness can grow alongside a wide social life.',
+      'Make space for one on one time. Plan dates without the group. Share private feelings that you would never post online. Let one person see the side of you that the crowd never sees. Closeness can grow alongside a wide social life.',
     ],
     career: [
       'At work, this Venus can spread itself too thin, joining every committee and helping every friend. It may also get caught in office cliques, or let friendship blur professional lines. Working with friends can be wonderful and also tricky when money or credit is involved.',
@@ -85,7 +85,7 @@ export const VENUS_IN_11TH_HOUSE: PlacementCopy = {
     'The growth path for Venus in the 11th house is balancing a wide circle with deep bonds. Keep your many friendships, and also invest in a few people who know you fully. Long dinners and yearly trips with your closest friends give your heart roots. Depth makes the wide circle feel safer too.',
     'Let love grow from friendship on purpose. If you feel a spark with a friend, take a small, honest step toward it. Many of the best relationships for this placement begin with years of trust. Courage turns a good friendship into a great love.',
     'Turn hopes into plans. Write down the future you want, then share it with friends who can help. Join or start a group working toward that goal. Your dreams gain power when you add steps and people to them. Small actions, repeated with friends, can change a whole neighborhood.',
-    'Finally, stay true to your own values inside every group. Speak up, and leave circles that pull you away from yourself. When your friendships match who you truly are, they become the deepest source of joy in this placement.',
+    'Stay true to your own values inside every group. Speak up, and leave circles that pull you away from yourself. When your friendships match who you truly are, they become the deepest source of joy in this placement.',
   ],
   faq: [
     {

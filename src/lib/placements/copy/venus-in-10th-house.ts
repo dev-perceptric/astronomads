@@ -52,7 +52,7 @@ export const VENUS_IN_10TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, Venus in the 10th house can care too much about how things look. Image can start to matter more than substance. You might choose a job for its title, a partner for their status or an outfit for the impression it makes, and then feel empty inside the life you built.',
-      'This Venus can also fear public failure. A bad review or office gossip can feel crushing. You might people please the boss or avoid risks that could make you look foolish. The way back is grounding your worth in who you are, apart from your title.',
+      'Public failure is the other big fear. A bad review or office gossip can feel crushing. You might people please the boss or avoid risks that could make you look foolish. The way back is grounding your worth in who you are, apart from your title.',
     ],
     lines: {
       love: 'Choosing partners for status, or keeping love behind a polished front.',
@@ -62,7 +62,7 @@ export const VENUS_IN_10TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 10th house may choose partners who look good on paper. Status, money or an impressive job can blind you to whether the person is truly kind. Some people with this placement stay in a relationship for the sake of appearances long after the love has faded.',
       'Work can also crowd out love. Late meetings and business trips may leave little time for a partner. Or love and work may tangle, as with a romance with a boss that puts both careers at risk. Keeping up a perfect public image as a couple can be exhausting when private life is struggling.',
-      'The way back is choosing love for its heart. Ask how a partner makes you feel when nobody is watching. Protect time for the relationship the way you protect your work calendar. A partner who loves you on your worst work day is worth far more than a partner who simply looks impressive.',
+      'Choose love for its heart. Ask how a partner makes you feel when nobody is watching. Protect time for the relationship the way you protect your work calendar. A partner who loves you on your worst work day is worth far more than a partner who simply looks impressive.',
     ],
     career: [
       'At work, this Venus may rely on charm to cover gaps in skill. It can also become a people pleaser with authority, agreeing with the boss to stay in favor. Some people with this placement chase titles or prestige jobs that clash with their values. Office politics can eat up energy meant for real work.',
@@ -82,7 +82,7 @@ export const VENUS_IN_10TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 10th house is building a public life that matches your inner values. Ask what you want to be known for, beyond looks or titles. Choose work that expresses that, and let your charm serve something you believe in. Then the applause feels earned and lasting.',
+    'Build a public life that matches your inner values. Ask what you want to be known for, beyond looks or titles. Choose work that expresses that, and let your charm serve something you believe in. Then the applause feels earned and lasting.',
     'Keep love and work in healthy balance. Plan time with your partner as carefully as you plan your career. Share your goals with them, and support theirs. A relationship that has room for two ambitions grows stronger as both people rise.',
     'Develop real skill behind the shine. Find a mentor and do the unseen work that makes the public moments possible. Talent backed by grace is hard to beat, and it gives you a confidence that no review can shake. Your best work happens long before anyone sees it.',
     'Finally, use your public role to lift beauty and kindness in the world. Support young artists or bring more fairness to your field. When your reputation is used for good, it becomes a legacy, and that is the deepest success this Venus can know.',

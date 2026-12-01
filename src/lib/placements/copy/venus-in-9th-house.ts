@@ -52,7 +52,7 @@ export const VENUS_IN_9TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the love of horizons in Venus in the 9th house can turn into restlessness. The grass always looks greener in another country, another job or another relationship. You may struggle to commit, always wondering if something better waits over the next hill. Home can start to feel small, even when it is full of love.',
-      'This Venus can also become preachy or snobbish. Your love of culture and ideas may slide into judging people with simpler tastes or different beliefs. You might lecture a partner instead of listening. The way back is remembering that wisdom includes humility, and that beauty lives in ordinary places too.',
+      'A preachy or snobbish streak can show up too. Your love of culture and ideas may slide into judging people with simpler tastes or different beliefs. You might lecture a partner instead of listening. Wisdom includes humility, and beauty lives in ordinary places too.',
     ],
     lines: {
       love: 'Restless love, idealizing someone far away, and fear of settling down.',
@@ -62,7 +62,7 @@ export const VENUS_IN_9TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 9th house may fall for the fantasy more than the person. A holiday romance can feel like destiny, and a long distance partner can seem perfect from far away. Then real life arrives, and the shine fades. You might also keep one foot out the door, afraid that commitment means giving up the world.',
       'Beliefs can also become a battleground. You may try to convert a partner to your views, or feel let down when they find your big ideas boring. Different cultures and faiths can enrich a bond, yet they need open, patient talk to work.',
-      'The way back is bringing adventure home. Explore your own town together, and learn a new skill side by side. Treat your partner as a whole country worth exploring, full of places you have yet to see. Commitment can be the greatest adventure of all.',
+      'Try bringing adventure home instead. Explore your own town together, and learn a new skill side by side. Treat your partner as a whole country worth exploring, full of places you have yet to see. Commitment can be the greatest adventure of all.',
     ],
     career: [
       'At work, this Venus can dream big and deliver small. You may start a degree or a book and lose interest halfway. Some people with this placement feel above ordinary work, which can make bosses and coworkers pull away.',
@@ -82,10 +82,10 @@ export const VENUS_IN_9TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 9th house is finding meaning where you stand. Practice seeing your own street with a traveler\'s eyes. Try a new bakery or visit the local museum you have skipped for years. Wonder is a habit, and you can carry it anywhere.',
+    'Start by finding meaning where you stand. Practice seeing your own street with a traveler\'s eyes. Try a new bakery or visit the local museum you have skipped for years. Wonder is a habit, and you can carry it anywhere.',
     'Share your learning with humility. Teach, write or mentor, and stay curious about what others can teach you. The wisest people with this placement listen as much as they speak, and they hold their beliefs with an open hand. That openness keeps their love life kind too.',
     'Build a relationship that has room for both roots and wings. Plan trips together, and plan slow seasons at home too. Talk openly about beliefs and dreams. A partner who shares your hunger for growth makes the perfect fellow traveler.',
-    'Finally, save for the adventures that matter most. A clear travel fund lets you say yes to the big trip without guilt. When this Venus explores with a plan and a full heart, the world becomes a lifelong love affair, and you come home each time with stories worth sharing.',
+    'Save for the adventures that matter most. A clear travel fund lets you say yes to the big trip without guilt. When this Venus explores with a plan and a full heart, the world becomes a lifelong love affair, and you come home each time with stories worth sharing.',
   ],
   faq: [
     {

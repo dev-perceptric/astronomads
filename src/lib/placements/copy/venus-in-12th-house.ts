@@ -52,7 +52,7 @@ export const VENUS_IN_12TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the hidden heart of Venus in the 12th house can turn love into a secret or a sacrifice. You might fall for people who are unavailable, or give so much that nothing is left for you. Love can start to feel like longing more than joy.',
-      'This Venus can also escape into fantasy. Daydreams, screens, shopping or drinking can become ways to avoid hard feelings. The real world may seem harsh next to the beauty you imagine. The way back is bringing your gentle heart into daylight, one honest step at a time.',
+      'Fantasy offers another exit. Daydreams, screens, shopping or drinking can become ways to avoid hard feelings. The real world may seem harsh next to the beauty you imagine. Bring your gentle heart into daylight, one honest step at a time.',
     ],
     lines: {
       love: 'Secret affairs, unrequited longing, and loving people who need saving.',
@@ -62,7 +62,7 @@ export const VENUS_IN_12TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 12th house may be drawn to secret or impossible relationships. A crush on someone taken or a love affair kept hidden can feel deeply romantic and leave you lonely. The hidden part can feel exciting and safe at the same time.',
       'You may also try to rescue partners. Someone struggling with addiction, grief or chaos can pull at your compassion, and you may stay far too long, hoping your love will heal them. Self sacrifice can feel noble while it slowly wears you down.',
-      'The way back is choosing love that can live in daylight. Ask whether you could introduce this person to your friends and family. Look for a partner who gives back as much care as you offer. You deserve a love that you can share openly and proudly.',
+      'Look for love that can live in daylight. Ask whether you could introduce this person to your friends and family. Look for a partner who gives back as much care as you offer. You deserve a love that you can share openly and proudly.',
     ],
     career: [
       'At work, this Venus can hide its talents too well. You may let others take credit or avoid showing your art out of fear. In caring jobs, burnout can creep in when you give endlessly without rest or support. Some people with this placement feel invisible at work and slowly lose heart.',
@@ -82,7 +82,7 @@ export const VENUS_IN_12TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 12th house is letting love be seen. Tell the people you care about how you feel, even if your voice shakes. Share your art with a few trusted friends. Love grows stronger when it steps out from behind the curtain, and you may be surprised by how warmly people respond.',
+    'Let love be seen. Tell the people you care about how you feel, even if your voice shakes. Share your art with a few trusted friends. Love grows stronger when it steps out from behind the curtain, and you may be surprised by how warmly people respond.',
     'Balance giving with receiving. Notice when you always play the helper, and let others care for you in return. Choose partners and friends who give back. Compassion is a gift, and it lasts longer when it includes compassion for yourself.',
     'Build healthy rituals of retreat. Solitude is good medicine for this Venus, so plan it on purpose, with a weekly evening alone or a morning practice of prayer or meditation. When rest is chosen instead of used as an escape, it restores you instead of isolating you.',
     'Finally, use your tender heart to serve. Volunteer at a shelter or make art that comforts people. Your kindness has real power in the world, and few people can sit with pain the way you can. When that gift flows freely and wisely, this placement becomes one of the most beautiful in the chart.',

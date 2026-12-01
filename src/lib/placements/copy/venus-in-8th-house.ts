@@ -52,7 +52,7 @@ export const VENUS_IN_8TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the depth of Venus in the 8th house can turn into control. Intimacy feels risky, so you may try to manage it: watching a partner closely, holding back affection, or using money or sex to keep the upper hand. Jealousy can flare even when nothing is wrong.',
-      'This Venus can also get caught in intensity. Calm love may feel boring, so you might drift toward dramatic, painful bonds. Secrets can pile up, about money, feelings or the past. The way back is learning that safety and passion can live in the same relationship.',
+      'Intensity itself can become a habit. Calm love may feel boring, so you might drift toward dramatic, painful bonds. Secrets can pile up, about money, feelings or the past. Safety and passion can live in the same relationship, and learning that changes everything.',
     ],
     lines: {
       love: 'Jealousy, power struggles, and testing a partner\'s loyalty.',
@@ -62,7 +62,7 @@ export const VENUS_IN_8TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 8th house can swing between craving closeness and fearing it. You may want to merge completely, then pull away when you feel exposed. Jealousy can show up as checking a partner\'s phone or asking too many questions about their past.',
       'Power can creep into the bedroom and the bank account. Affection might be given as a reward and taken away as a punishment. Old wounds around betrayal can make you test a partner again and again, until even a loyal person feels worn out.',
-      'The way back is honest talk about fear. "I feel scared when you go silent" opens a door that cold distance keeps shut. Build trust in small steps, and let a steady partner prove themselves over time. Therapy can also help untangle old hurts so they stop shaping new love.',
+      'Honest talk about fear is the cure. "I feel scared when you go silent" opens a door that cold distance keeps shut. Build trust in small steps, and let a steady partner prove themselves over time. Therapy can also help untangle old hurts so they stop shaping new love.',
     ],
     career: [
       'At work, this Venus can slip into secrecy and power games. You may hold back information to stay in control, or suspect hidden plans in coworkers who mean well. Money conflicts at work, like disputes over commissions or shared credit, can hit you hard.',
@@ -82,7 +82,7 @@ export const VENUS_IN_8TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 8th house is learning that real intimacy grows from trust, never from control. Share a little more each time. Let your partner see your fears and your hopes. Notice how the bond deepens when you stop guarding it and start sharing it.',
+    'Real intimacy grows from trust, never from control. Share a little more each time. Let your partner see your fears and your hopes. Notice how the bond deepens when you stop guarding it and start sharing it.',
     'Make money a shared, open topic. Sit down with a partner each month to review accounts and goals. Clear finances remove a big source of hidden tension, and they let your gift for building shared wealth shine. Trust in money and trust in love tend to grow together.',
     'Honor endings. When a relationship, job or chapter closes, mark it. Light a candle or write a goodbye letter you never send. This Venus is gifted at rebirth, and each ending you face with grace makes room for deeper love.',
     'Finally, find a safe place for your intensity. A long friendship where nothing is off limits, a counselor you trust, or a craft that asks for total focus, like restoring old furniture or learning a hard instrument, can carry the weight. When your depth has a healthy outlet, you become a healer for others and a deeply loving partner.',

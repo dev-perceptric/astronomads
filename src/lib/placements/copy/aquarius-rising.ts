@@ -98,7 +98,7 @@ export const AQUARIUS_RISING: PlacementCopy = {
     },
     {
       q: 'How does Aquarius rising work with my Sun sign?',
-      a: 'Aquarius rising gives any Sun an unusual first look. Behind it, a Cancer Sun turns out to be deeply caring, and a Taurus Sun keeps a steady, earthy core under the quirks. Gemini and Libra Suns double the ideas. People notice the original Aquarius front right away and learn about your Sun once they become friends.',
+      a: 'Aquarius rising gives any Sun an unusual first look. Behind it, a Cancer Sun turns out to be deeply caring, and a Taurus Sun keeps a steady, earthy core under the quirks. A Gemini or Libra Sun makes the ideas pour out twice as fast. People notice the original Aquarius front right away and learn about your Sun once they become friends.',
     },
     {
       q: 'Who is Aquarius rising attracted to?',

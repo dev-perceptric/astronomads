@@ -52,7 +52,7 @@ export const VENUS_IN_3RD_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the sweet talk of Venus in the 3rd house can slide into flattery. You may tell people what they want to hear to keep things pleasant, and lose track of what you actually think. Gossip can become a way to bond, which feels fun in the moment and leaves a sour taste later.',
-      'This Venus can also scatter. Too many chats and too many crushes leave little room for anything real. Feelings get lost in a stream of light talk, and hard conversations get pushed off with a joke. The way back is slowing down and letting a few words carry real weight.',
+      'Attention can scatter too. Too many chats and too many crushes leave little room for anything real. Feelings get lost in a stream of light talk, and hard conversations get pushed off with a joke. Slowing down lets a few words carry real weight again.',
     ],
     lines: {
       love: 'Mixed messages, endless texting, and charm that avoids the real talk.',
@@ -62,7 +62,7 @@ export const VENUS_IN_3RD_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 3rd house can live in the text thread. Flirting feels safe on a screen, yet it can stop the bond from growing in real life. You might keep several conversations going at once, enjoying the attention and avoiding the choice.',
       'This Venus may also use charm to dodge depth. When a partner wants to talk about feelings, you change the subject or say something sweet that smooths the moment without solving anything. Over time, a partner can feel like they only ever get your surface.',
-      'The way back is saying the plain thing. "I feel hurt" or "I like you a lot" carries more weight than a clever line. Put the phone face down on dates. Choose one person and give them your full attention, and watch how much deeper the talk can go when it has room.',
+      'Saying the plain thing helps most. "I feel hurt" or "I like you a lot" carries more weight than a clever line. Put the phone face down on dates. Choose one person and give them your full attention, and watch how much deeper the talk can go when it has room.',
     ],
     career: [
       'At work, this Venus can talk a good game and struggle with follow through. Ideas pile up in meetings and stall in the inbox. You may also take on too many small tasks because each one seems fun, then drop the ones that turn boring.',
@@ -82,10 +82,10 @@ export const VENUS_IN_3RD_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 3rd house is matching sweet words with steady actions. Let your yes mean yes. When you say you will call, call. People already enjoy your company, and when they can also count on you, your circle grows deeper and kinder. Reliability turns a pleasant chat partner into a lifelong friend.',
+    'Match sweet words with steady actions. Let your yes mean yes. When you say you will call, call. People already enjoy your company, and when they can also count on you, your circle grows deeper and kinder. Reliability turns a pleasant chat partner into a lifelong friend.',
     'Use your gift with words on purpose. Write the letter to the friend you miss. Start the newsletter for your street. Teach a child to read. Words that build something last much longer than words that only please, and they give this Venus a sense of real meaning.',
     'Practice the hard conversation in small steps. Write it first if you need to. Begin with "I want to tell you something real." Your natural grace will carry the message, and the relationship will grow stronger for it. Most people feel relieved when you finally say the thing you have been circling.',
-    'Finally, protect your attention. Choose a few voices you truly want in your daily mind, and mute the rest. A calm, focused Venus in the 3rd house can still enjoy every chat at the bus stop, with plenty of energy left for the people who matter most.',
+    'Protect your attention as well. Choose a few voices you truly want in your daily mind, and mute the rest. A calm, focused Venus in the 3rd house can still enjoy every chat at the bus stop, with plenty of energy left for the people who matter most.',
   ],
   faq: [
     {

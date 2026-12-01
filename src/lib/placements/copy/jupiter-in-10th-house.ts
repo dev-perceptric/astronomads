@@ -42,10 +42,10 @@ export const JUPITER_IN_10TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       'Purpose pulls at you. You want your life to add up to something. Feeling useful in the world, and being seen for it, gives you deep satisfaction.',
-      'You also feel a warm pride in what you achieve. A diploma on the wall or a thank you note from a client fills you with a sense that the effort was worth it.',
+      'You also feel a warm pride in what you achieve. A diploma on the wall or a thank you note from a client fills you with a sense that the effort was worth it. Those moments are fuel, and you store them up for the long climbs.',
     ],
     actions: [
-      'You aim high. You apply for the big job, run for the board, pitch the bold idea. You take the long view, and you are willing to climb slowly if the summit is worth it.',
+      'You aim high. You apply for the big job, run for the board, pitch the bold idea. You take the long view, and you are willing to climb slowly if the summit is worth it. A five year plan taped inside a closet door is a very 10th house Jupiter thing to own.',
       'You also act in public with generosity. You give back to your field, sponsor young talent and speak up for good causes. People see you as a leader because you treat leadership as a way to serve.',
     ],
   },
@@ -73,7 +73,7 @@ export const JUPITER_IN_10TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       'On hard days, this Jupiter can feel like a failure even when doing well. You compare yourself to people further up the ladder and feel small. A career setback can shake your sense of worth deeply.',
-      'Remember that you are more than your job. Spend time with people who love you for who you are. Your worth stays steady, whatever the title on your business card says.',
+      'Remember that you are more than your job. Spend time with people who love you for who you are. Your worth stays steady, whatever the title on your business card says. Ask a friend what they value in you, and notice how little of it is about work.',
     ],
     actions: [
       'Pressure can push you to overwork to stay on top, or to bend your values to get ahead. You might also lecture others from your position of authority instead of listening to them.',
@@ -82,7 +82,7 @@ export const JUPITER_IN_10TH_HOUSE: PlacementCopy = {
   },
   growth: [
     'Pair ambition with service. Aim high, and let your climb lift other people too. Leaders with this placement are remembered for what they gave as much as for what they won.',
-    'Balance faith with effort. Jupiter brings openings, and steady hard work turns them into lasting success. Treat every open door as an invitation to prepare, then walk through.',
+    'Balance faith with effort. Jupiter brings openings, and steady hard work turns them into lasting success. Treat every open door as an invitation to prepare, then walk through. Luck tends to find the person who is already practicing.',
     'Mentor someone. Pass along what you have learned and open a door for a young person who reminds you of yourself. Jupiter in the 10th house tends to bring mentors your way, and it rewards you for becoming one.',
     'Protect your private life as well. Keep some evenings, friends and passions that have nothing to do with work. A full life outside the office makes your public life more joyful and much easier to keep going.',
   ],

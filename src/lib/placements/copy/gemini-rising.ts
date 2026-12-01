@@ -51,7 +51,7 @@ export const GEMINI_RISING: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Curiosity scatters when Gemini rising is stressed. You start ten things and finishes none of them. The phone becomes a trap, with forty tabs open and a thumb that keeps scrolling. Your nervous system runs hot, and you may feel tired and wired at the same time, lying awake while your thoughts keep buzzing.',
+      'Curiosity scatters when Gemini rising is stressed. You start ten things and finish none of them. The phone becomes a trap, with forty tabs open and a thumb that keeps scrolling. Your nervous system runs hot, and you may feel tired and wired at the same time, lying awake while your thoughts keep buzzing.',
       'The quick talk that charms people can also cover up what you feel. You may make a joke when someone needs comfort, or change the subject the moment things get real. Friends may feel they know a hundred facts about you and very little about your heart. Shallow breathing, tense shoulders and restless hands often show up when you are stressed.',
       'Slowing the input is the cure. Turn off notifications, pick one project for the week and write your feelings down by hand. Paper slows the mind to the speed of the pen, and that is often exactly the pace you need to hear yourself again.',
     ],
@@ -98,7 +98,7 @@ export const GEMINI_RISING: PlacementCopy = {
     },
     {
       q: 'How does Gemini rising work with my Sun sign?',
-      a: 'Your Sun is the story, and Gemini rising is the cover of the book: bright, busy and full of words. Capricorn Suns with this rising seem chatty and light until the ambition shows. Pisces Suns hide deep feeling behind quick jokes. Libra and Aquarius Suns double the wit. Readers who stay past the cover find the real plot.',
+      a: 'Your Sun is the story, and Gemini rising is the cover of the book: bright, busy and full of words. Capricorn Suns with this rising seem chatty and light until the ambition shows. Pisces Suns hide deep feeling behind quick jokes. With a Libra or Aquarius Sun, the wit doubles. Readers who stay past the cover find the real plot.',
     },
     {
       q: 'Who is Gemini rising attracted to?',

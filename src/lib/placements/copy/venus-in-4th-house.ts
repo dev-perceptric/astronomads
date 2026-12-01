@@ -52,7 +52,7 @@ export const VENUS_IN_4TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, Venus in the 4th house can retreat too far into the nest. Home becomes a place to hide from the world, and invitations go unanswered. You may stop taking risks in love or work because staying in feels safer. The comfort is real, yet a life with no doors open can slowly shrink.',
-      'This Venus can also stay tied to the past. You might measure every partner against a parent, or keep peace in the family at any cost, swallowing your own needs to avoid a scene at a holiday dinner. Old family patterns can repeat in your own home unless you notice them. The way back begins with gentle honesty about what your roots gave you and what they cost.',
+      'The past can keep a tight hold as well. You might measure every partner against a parent, or keep peace in the family at any cost, swallowing your own needs to avoid a scene at a holiday dinner. Old family patterns can repeat in your own home unless you notice them. The way back begins with gentle honesty about what your roots gave you and what they cost.',
     ],
     lines: {
       love: 'Hiding from love at home, or blending a partner into old family patterns.',
@@ -62,7 +62,7 @@ export const VENUS_IN_4TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 4th house may want closeness so badly that it smothers. You might push to move in too fast, or try to mother a partner who wants an equal. On the other side, you may keep love out entirely, preferring the safety of your own space to the risk of letting someone in.',
       'Family can also crowd a relationship. A parent\'s opinion might matter more than your partner\'s, or you might spend every holiday with your relatives without asking what your partner wants. Old wounds from childhood can show up as fear that a partner will leave or let you down the way someone once did.',
-      'The way through is building a home that belongs to both of you. Talk about traditions and choose which ones to keep. Set kind limits with family. Let your partner see the scared child under the caretaker, and let them care for you in return. A home grows sturdier when love flows both ways.',
+      'Build a home that belongs to both of you. Talk about traditions and choose which ones to keep. Set kind limits with family. Let your partner see the scared child under the caretaker, and let them care for you in return. A home grows sturdier when love flows both ways.',
     ],
     career: [
       'At work, this Venus can play it too safe. You might turn down a promotion because it means moving away, or stay in a job close to family long after it stops feeding you. Family duties can also eat into work time until your own goals fade.',
@@ -82,7 +82,7 @@ export const VENUS_IN_4TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 4th house is turning home into a launch pad. Your nest is a gift, and it works best when it sends you out into the world rested and ready. Plan regular outings, trips and new friendships. Then come home and enjoy how much sweeter the couch feels.',
+    'Think of home as a launch pad. Your nest is a gift, and it works best when it sends you out into the world rested and ready. Plan regular outings, trips and new friendships. Then come home and enjoy how much sweeter the couch feels.',
     'Make peace with your roots. Write down what your family gave you that you want to keep, and what you want to leave behind. You can love your people and still choose a different way. That choice is a kind of homemaking too, the kind that happens inside.',
     'Share your gift for comfort widely. Host a neighbor or cook for a friend with a new baby. A home that welcomes others becomes richer, and your circle of belonging grows bigger than blood. Many people with this placement find their deepest joy in giving others the home feeling they once needed.',
     'Finally, invest in later life. This placement often brings peace and comfort in the later years, and you can help it along. Save for a home you love and keep old friendships warm. The person you will be at eighty will thank you for every evening you spend tending what matters now.',

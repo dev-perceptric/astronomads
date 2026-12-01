@@ -52,7 +52,7 @@ export const VENUS_IN_5TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the joy of Venus in the 5th house can turn into a hunger for excitement. The thrill of the new becomes the main event, and anything steady starts to feel dull. You may chase romance for the rush, lose interest once the chase ends, and wonder why love never seems to last.',
-      'This Venus can also need applause too much. If nobody notices your work or your outfit, it can sting more than it should. Drama can creep in, both in love and in friendship, as a way to keep things feeling intense. The way back is finding joy in the small, ordinary days too.',
+      'This Venus can also need applause too much. If nobody notices your work or your outfit, it can sting more than it should. Drama can creep in, both in love and in friendship, as a way to keep things feeling intense. Learning to enjoy the small, ordinary days brings balance back.',
     ],
     lines: {
       love: 'Chasing the spark, getting bored, and turning love into a stage play.',
@@ -62,7 +62,7 @@ export const VENUS_IN_5TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 5th house can fall for the idea of romance more than the person. Grand gestures feel like proof of love, so a partner who shows care in small, steady ways may get overlooked. You might also leave when the honeymoon phase ends, sure that the fading spark means something is wrong.',
       'This Venus may also stir up drama to feel alive. A flirtation to make a partner notice or a fight that ends in a big makeup keeps the story exciting and leaves everyone tired. Comparing your love life to movies or to other couples online can make a good bond look dull.',
-      'The way back is learning to love the middle of the story. Notice the small sweet moments, like your partner warming your side of the bed or a shared joke at breakfast. Keep play alive with new hobbies together, so excitement grows inside the relationship. Real romance includes the ordinary days.',
+      'Healing here means learning to love the middle of the story. Notice the small sweet moments, like your partner warming your side of the bed or a shared joke at breakfast. Keep play alive with new hobbies together, so excitement grows inside the relationship. Real romance includes the ordinary days.',
     ],
     career: [
       'At work, this Venus can lose steam once the exciting start is over. You may begin many creative projects and finish few. Without praise, motivation can drop, and criticism can feel like a personal attack. Some people with this placement avoid steady jobs because they fear a dull routine, then struggle with uneven income.',
@@ -82,10 +82,10 @@ export const VENUS_IN_5TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 5th house is learning that steady love can still be fun. Plan date nights with the same care you gave first dates. Try new hobbies as a couple. Laugh often. Joy that grows inside commitment is richer than any first spark, and this Venus is gifted at creating it.',
+    'Steady love can still be fun, and proving that is the main task here. Plan date nights with the same care you gave first dates. Try new hobbies as a couple. Laugh often. Joy that grows inside commitment is richer than any first spark, and this Venus is gifted at creating it.',
     'Make creativity a daily habit instead of a mood. Ten minutes of drawing, writing or music each morning keeps your heart open and your skills growing. Share your work when it is ready, and keep some just for you. Both kinds of making feed this placement in different ways.',
     'Spend time with children or with your own inner child. Build a blanket fort with a niece or take a silly class just for the fun of it. Play is medicine for this Venus, and it keeps your sense of wonder alive through the hard seasons of life. Adults forget how to play. You can remind them, and remind yourself.',
-    'Finally, give your joy away. Cheer the loudest at a friend\'s show, or throw a party for someone who never gets one. When you use your gift to make others shine, the applause you once needed becomes something you give, and that feels even better.',
+    'Give your joy away. Cheer the loudest at a friend\'s show, or throw a party for someone who never gets one. When you use your gift to make others shine, the applause you once needed becomes something you give, and that feels even better.',
   ],
   faq: [
     {

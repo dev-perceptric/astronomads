@@ -52,7 +52,7 @@ export const VENUS_IN_7TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, Venus in the 7th house can lose itself in others. You may shape your tastes, plans and even your opinions to fit a partner. Being single can feel scary, so you might jump from one relationship to the next without a pause. The deep need for partnership can turn into a fear of being alone.',
-      'This Venus can also avoid conflict at all costs. You smile and agree to keep the peace, then feel resentful later. Hard truths stay unsaid. Over time, the harmony on the surface hides a lot of tension underneath. The way back starts with knowing what you want before you ask what anyone else wants.',
+      'Conflict becomes something to dodge at all costs. You smile and agree to keep the peace, then feel resentful later. Hard truths stay unsaid. Over time, the harmony on the surface hides a lot of tension underneath. Start by knowing what you want before you ask what anyone else wants.',
     ],
     lines: {
       love: 'Losing yourself in a partner, settling, and fearing time alone.',
@@ -85,7 +85,7 @@ export const VENUS_IN_7TH_HOUSE: PlacementCopy = {
     'The growth path for Venus in the 7th house is becoming a whole person who chooses partnership instead of needing it. Spend regular time on your own interests, and make some decisions without asking anyone. Then love becomes a meeting of two full lives, which is the kind of bond this Venus truly wants.',
     'Use your gift for fairness out loud. Speak up when something is unbalanced, even in your own relationship. Fairness that includes your needs is still fairness. Partners respect someone who knows their worth, and the bond grows more honest and more stable.',
     'Choose partners with care. Look for kindness and shared values over charm alone. Watch how someone treats people who can do nothing for them. A good partner for this Venus is someone who gives as much as they receive. They make your life lighter, and you do the same for them.',
-    'Finally, share your talent for harmony with the wider world. Mediate, counsel, or simply be the friend who helps two people make up after a fight. When your skill at relating serves others, it brings deep meaning, and it reminds you that love comes in many forms beyond romance.',
+    'Share your talent for harmony with the wider world. Mediate, counsel, or simply be the friend who helps two people make up after a fight. When your skill at relating serves others, it brings deep meaning, and it reminds you that love comes in many forms beyond romance.',
   ],
   faq: [
     {

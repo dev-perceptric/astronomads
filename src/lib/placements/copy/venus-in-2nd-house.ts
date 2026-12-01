@@ -52,7 +52,7 @@ export const VENUS_IN_2ND_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, Venus in the 2nd house can hold on too tightly. Things start to stand in for feelings. You might buy something new every time you feel low, or refuse to throw out a broken lamp because letting go feels like a loss. Self worth can get tied to net worth, so a bad month at work feels like a verdict on who you are.',
-      'Comfort can also turn into a rut. The same couch, the same takeout, the same show and the same route home feel pleasant and safe, then slowly dull. This Venus may resist change even when change would make life better, simply because the known feels more secure. The way back is small doses of newness, chosen on your own terms.',
+      'Comfort can also turn into a rut. The same couch, the same takeout, the same show and the same route home feel pleasant and safe, then slowly dull. This Venus may resist change even when change would make life better, simply because the known feels more secure. Small doses of newness, chosen on your own terms, loosen it.',
     ],
     lines: {
       love: 'Possessive love, gifts in place of words, and fear of losing what you have.',
@@ -85,7 +85,7 @@ export const VENUS_IN_2ND_HOUSE: PlacementCopy = {
     'The growth path for Venus in the 2nd house is knowing your worth from the inside. Write down five qualities that make you a good friend, things no market can price. Read the list when money is tight. Your value was never a number, even though you happen to be good with numbers.',
     'Use your gift for comfort on purpose. Make your home a place that restores you, and share it. Host the supper club. Teach a friend to bake bread. When pleasure is shared, it multiplies, and you avoid the trap of keeping beauty locked away for yourself.',
     'Build money habits that serve joy as well as safety. An automatic savings transfer and a yearly check on what you charge for your work keep this Venus calm and growing. Money becomes a tool for the life you love instead of a wall against the world.',
-    'Finally, practice letting go a little. Seasons change and things wear out. When you can hold your life with an open hand, you enjoy it more, because you stop bracing for the loss. That ease is the richest thing this placement can own.',
+    'Practice letting go a little, too. Seasons change and things wear out. When you can hold your life with an open hand, you enjoy it more, because you stop bracing for the loss. That ease is the richest thing this placement can own.',
   ],
   faq: [
     {

@@ -52,7 +52,7 @@ export const VENUS_IN_6TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'Under strain, the helpful heart of Venus in the 6th house can slide into overgiving. You take on every extra task and cover every shift until you feel tired and unseen. Love can start to feel like a list of chores, and you may wonder if anyone would care for you the way you care for them.',
-      'This Venus can also pick at flaws. The eye for detail that makes your work so good can turn on your partner, your body or yourself. Small imperfections start to feel like big problems. The way back is remembering that love grows in kindness, and that good enough is often truly good.',
+      'Then there is the habit of picking at flaws. The eye for detail that makes your work so good can turn on your partner, your body or yourself. Small imperfections start to feel like big problems. Love grows in kindness, and good enough is often truly good.',
     ],
     lines: {
       love: 'Overgiving, criticism, and love that starts to feel like a job.',
@@ -62,7 +62,7 @@ export const VENUS_IN_6TH_HOUSE: PlacementCopy = {
     love: [
       'In love, a stressed Venus in the 6th house can become the caretaker who never rests. You do everything for your partner and then feel resentful when they fail to notice. Or you may slip into a parent role, reminding them about the dentist and the bills, which drains the romance from the bond.',
       'Criticism can also creep in. You notice the wet towel on the floor and the way they chew. Each small complaint feels fair in the moment, yet together they can make a partner feel watched. On the other side, you may stay with someone who needs fixing, hoping your care will change them.',
-      'The way back is asking for help out loud and letting small things go. Say "I need you to take this one" instead of doing it with a sigh. Let your partner care for you too, even if they fold the towels wrong. Love grows when both people get to give.',
+      'Ask for help out loud, and let small things go. Say "I need you to take this one" instead of doing it with a sigh. Let your partner care for you too, even if they fold the towels wrong. Love grows when both people get to give.',
     ],
     career: [
       'At work, this Venus can burn out from saying yes too often. You may become the person everyone relies on and nobody thanks. Some people with this placement stay in a low paying job for years because they love their coworkers, or get tangled in an office romance that makes daily work awkward.',
@@ -82,7 +82,7 @@ export const VENUS_IN_6TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    'The growth path for Venus in the 6th house is learning to receive. Let a coworker cover for you. Let your partner make dinner, even if it is simple. Say a plain thank you instead of brushing it off. Each time you accept help, you teach the people around you how to love you back.',
+    'Receiving is the skill to practice. Let a coworker cover for you. Let your partner make dinner, even if it is simple. Say a plain thank you instead of brushing it off. Each time you accept help, you teach the people around you how to love you back.',
     'Make your daily life beautiful on purpose. Put flowers on your desk and choose a lovely mug for your morning tea. When routine is pleasant, work feels lighter and your mood stays steady. This is one of the simplest and strongest tools this placement has.',
     'Choose work that respects your care. Look for teams that thank people and pay fairly, and for tasks that let you use your eye for detail. Your best job is one where helping others feels like a joy and leaves you with energy at the end of the day.',
     'Finally, treat your body with the same love you give others. Gentle exercise, good sleep and regular checkups are acts of self love. Spend time with animals, who love you simply for being there. Their easy affection is a daily reminder that you deserve care just as you are.',

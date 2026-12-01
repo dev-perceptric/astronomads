@@ -42,10 +42,10 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       'A rhythm to the day calms this Jupiter. A morning routine and a clear to do list make you feel safe. Crossing items off a list gives you a real lift.',
-      "You also feel good when you help. Fixing a friend's bike or walking a neighbor's dog gives you a sense of meaning that runs deep.",
+      "You also feel good when you help. Fixing a friend's bike or walking a neighbor's dog gives you a sense of meaning that runs deep. On days when you help no one, something feels missing, even if you got a lot done.",
     ],
     actions: [
-      'You are a worker at heart. You show up early, finish what you start and leave things better than you found them. You notice what needs doing and do it without being asked.',
+      'You are a worker at heart. You show up early, finish what you start and leave things better than you found them. You notice what needs doing and do it without being asked. Your desk, your truck or your kitchen station tends to be the one others borrow, because everything is where it should be.',
       'You also take care of living things. Pets, plants and people all do well under your care. Many people with Jupiter here have a rescue animal or two, and a windowsill full of herbs.',
     ],
   },
@@ -69,11 +69,11 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     ],
     money: [
       'Health fads can eat your budget: a new diet plan every month, pricey gym gear, supplements that promise miracles. It can also mean working long hours in a job that pays less than you are worth, out of loyalty or habit.',
-      'Choose a few health habits that are simple and proven, and drop the rest. Look at your pay with fresh eyes. If you do great work, ask for a fair raise or look for a job that rewards you.',
+      'Choose a few health habits that are simple and proven, and drop the rest. A sturdy pair of walking shoes and a regular bedtime beat most pricey programs. Look at your pay with fresh eyes. If you do great work, ask for a fair raise or look for a job that rewards you.',
     ],
     feelings: [
       "Overload makes this Jupiter anxious. Small problems at work loom large. You may lie awake thinking about tomorrow's tasks, or feel guilty when you rest.",
-      'Give yourself permission to stop. A short nap, a walk with no goal, a day off with no list. Rest is part of good work, and your body knows it.',
+      'Give yourself permission to stop. A short nap, a walk with no goal, a day off with no list. Rest is part of good work, and your body knows it. Many people with this placement find that their best ideas arrive on the day they finally take off.',
     ],
     actions: [
       "Stress can make you fuss over details until the bigger point is lost. You redo tasks and correct other people's small mistakes. Your routines can become rigid, and a change in plans can throw you off for days.",
