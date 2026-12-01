@@ -13,9 +13,13 @@ import { PLACEMENT_COPY } from '@/lib/placements/copy';
 import type { SideCopy } from '@/lib/placements/types';
 import { PRODUCTS, price } from '@/lib/reports/products';
 import { SIGN_FACTS } from '@/lib/zodiac/signs';
+import Constellation from '../../zodiac/_sign/Constellation';
 import Toc from '../../zodiac/_sign/Toc';
 import z from '../../zodiac/_sign/zodiac.module.css';
+import Motion from './Motion';
 import s from './placement.module.css';
+import { LineIcon, OrbitWheel, Scene, type SceneKind } from './Scenes';
+import v from './scenes.module.css';
 
 /*
  * One page per placement ("Moon in Scorpio"), each in its own plain folder (astrology/moon-in-scorpio),
@@ -48,7 +52,9 @@ export function placementMetadata(slug: string): Metadata {
   };
 }
 
-function Side({ id, label, title, side }: { id: string; label: string; title: string; side: SideCopy }) {
+type Theme = Parameters<typeof Scene>[0]['theme'];
+
+function Side({ id, label, title, side, theme, strained = false }: { id: string; label: string; title: string; side: SideCopy; theme: Theme; strained?: boolean }) {
   const subs: [string, string, string[]][] = [
     ['love', `${label} love meaning`, side.love],
     ['career', `${label} career meaning`, side.career],
@@ -63,25 +69,29 @@ function Side({ id, label, title, side }: { id: string; label: string; title: st
           {p}
         </p>
       ))}
-      <ul className={s.lines}>
+      <ul className={`${s.lines} ${v.reveal}`} data-reveal style={{ ['--el' as string]: theme.color }}>
         <li>
+          <LineIcon kind="love" />
           <strong>Love</strong>
           {side.lines.love}
         </li>
         <li>
+          <LineIcon kind="career" />
           <strong>Career</strong>
           {side.lines.career}
         </li>
         <li>
+          <LineIcon kind="money" />
           <strong>Money</strong>
           {side.lines.money}
         </li>
       </ul>
       {subs.map(([key, heading, paras]) => (
-        <div key={key}>
+        <div key={key} className={v.reveal} data-reveal>
           <h3 id={`${id}-${key}`} className={s.sub}>
             {heading}
           </h3>
+          <Scene kind={key as SceneKind} theme={theme} strained={strained} label={heading} />
           {paras.map((p, i) => (
             <p key={i} className={z.para}>
               {p}
@@ -101,6 +111,15 @@ export default function PlacementPage({ slug }: { slug: string }) {
   const dig = dignity(body.key, sign.index);
   const famous = famousWith(body.key, sign.index);
   const site = process.env.SITE_URL || 'https://astronomads.com';
+  // Lighter versions of the element and planet colors, so they glow on the night plates.
+  const theme: Theme = {
+    body: body.key,
+    sign: sign.key as SignKey,
+    element: sign.element,
+    color,
+    elLight: `color-mix(in oklch, ${color}, white 38%)`,
+    pcLight: `color-mix(in oklch, ${pointColor(body.key)}, white 12%)`,
+  };
   const toc = [
     { id: 'keywords', title: `${title} keywords` },
     { id: 'description', title: `${title} description` },
@@ -137,6 +156,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
 
   return (
     <>
+      <Motion />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
 
       {/* Hero */}
@@ -155,10 +175,11 @@ export default function PlacementPage({ slug }: { slug: string }) {
               <p className={s.essence}>{copy.essence}</p>
               <p className={s.byline}>By Astronomads · Updated {UPDATED}</p>
             </div>
-            <div className={s.art} aria-hidden="true">
-              <Glyph3D name={body.key} size={120} color={pointColor(body.key)} ground="dark" />
-              <span className={s.plus}>in</span>
-              <Glyph name={sign.key as SignKey} size={120} color={color} weight={1.4} />
+            <div className={s.heroArt} aria-hidden="true">
+              <Constellation sign={sign.key as SignKey} color={color} name={sign.name} />
+              <span className={s.heroBody}>
+                <Glyph3D name={body.key} size={96} color={pointColor(body.key)} ground="dark" />
+              </span>
             </div>
           </div>
           <dl className={z.facts}>
@@ -208,21 +229,21 @@ export default function PlacementPage({ slug }: { slug: string }) {
               {title} keywords
             </h2>
             <div className={s.kw}>
-              <div className={s.kwCol}>
+              <div className={`${s.kwCol} ${v.flip}`} data-reveal>
                 <p className={s.kwLabel}>
                   <span style={{ background: 'var(--asp-ease)' }} /> At its best
                 </p>
-                <ul className={s.kwList}>
+                <ul className={`${s.kwList} ${v.chips}`}>
                   {copy.keywords.best.map((k) => (
                     <li key={k}>{k}</li>
                   ))}
                 </ul>
               </div>
-              <div className={s.kwCol}>
+              <div className={`${s.kwCol} ${v.flip}`} data-reveal>
                 <p className={s.kwLabel}>
                   <span style={{ background: 'var(--asp-hard)' }} /> Under strain
                 </p>
-                <ul className={s.kwList}>
+                <ul className={`${s.kwList} ${v.chips}`}>
                   {copy.keywords.strained.map((k) => (
                     <li key={k}>{k}</li>
                   ))}
@@ -236,8 +257,11 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <h2 id="description" className={z.sectionTitle}>
               {title} description
             </h2>
+            <div data-reveal className={v.reveal}>
+              <OrbitWheel theme={theme} signIndex={sign.index} />
+            </div>
             {copy.description.map((x, i) => (
-              <p key={i} className={z.para}>
+              <p key={i} className={`${z.para} ${v.reveal}`} data-reveal>
                 {x}
               </p>
             ))}
@@ -245,9 +269,9 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <h2 id="best" className={z.sectionTitle}>
               {title} at its best
             </h2>
-            <Side id="best" label={`${title}`} title={title} side={copy.best} />
+            <Side id="best" label={`${title}`} title={title} side={copy.best} theme={theme} />
 
-            <blockquote className={z.quote}>
+            <blockquote className={`${z.quote} ${v.reveal}`} data-reveal>
               <Glyph name={sign.key as SignKey} size={26} color={color} weight={1.8} />
               <p>{copy.quote}</p>
             </blockquote>
@@ -271,13 +295,14 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <h2 id="strained" className={z.sectionTitle}>
               {title} under strain
             </h2>
-            <Side id="strained" label={`Strained ${title}`} title={`Strained ${title}`} side={copy.strained} />
+            <Side id="strained" label={`Strained ${title}`} title={`Strained ${title}`} side={copy.strained} theme={theme} strained />
 
             <h2 id="growth" className={z.sectionTitle}>
               Working with {title}
             </h2>
+            <Scene kind="growth" theme={theme} label={`Working with ${title}`} />
             {copy.growth.map((x, i) => (
-              <p key={i} className={z.para}>
+              <p key={i} className={`${z.para} ${v.reveal}`} data-reveal>
                 {x}
               </p>
             ))}
@@ -285,7 +310,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <h2 id="cheat-sheet" className={z.sectionTitle}>
               {title} cheat sheet
             </h2>
-            <div className={s.sheet}>
+            <div className={`${s.sheet} ${v.card} ${v.reveal}`} data-reveal>
               <div className={s.sheetArt}>
                 <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                   <Glyph3D name={body.key} size={56} color={pointColor(body.key)} ground="dark" />
@@ -331,6 +356,9 @@ export default function PlacementPage({ slug }: { slug: string }) {
               </dl>
             </div>
 
+            <p className={z.credit}>
+              Pictures: collage cutouts of public domain objects from The Met Open Access collection (CC0) and photographs by NASA (Galileo, the Solar Dynamics Observatory and the International Space Station crews).
+            </p>
           </article>
         </div>
       </section>
