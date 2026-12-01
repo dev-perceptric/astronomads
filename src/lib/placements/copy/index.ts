@@ -256,23 +256,58 @@ import { URANUS_IN_3RD_HOUSE } from './uranus-in-3rd-house';
 import { URANUS_IN_4TH_HOUSE } from './uranus-in-4th-house';
 import { URANUS_IN_5TH_HOUSE } from './uranus-in-5th-house';
 import { URANUS_IN_6TH_HOUSE } from './uranus-in-6th-house';
+import { URANUS_IN_7TH_HOUSE } from './uranus-in-7th-house';
+import { URANUS_IN_8TH_HOUSE } from './uranus-in-8th-house';
+import { URANUS_IN_9TH_HOUSE } from './uranus-in-9th-house';
+import { URANUS_IN_10TH_HOUSE } from './uranus-in-10th-house';
+import { URANUS_IN_11TH_HOUSE } from './uranus-in-11th-house';
+import { URANUS_IN_12TH_HOUSE } from './uranus-in-12th-house';
 import { NEPTUNE_IN_1ST_HOUSE } from './neptune-in-1st-house';
 import { NEPTUNE_IN_2ND_HOUSE } from './neptune-in-2nd-house';
 import { NEPTUNE_IN_3RD_HOUSE } from './neptune-in-3rd-house';
 import { NEPTUNE_IN_4TH_HOUSE } from './neptune-in-4th-house';
+import { NEPTUNE_IN_5TH_HOUSE } from './neptune-in-5th-house';
+import { NEPTUNE_IN_6TH_HOUSE } from './neptune-in-6th-house';
+import { NEPTUNE_IN_7TH_HOUSE } from './neptune-in-7th-house';
+import { NEPTUNE_IN_8TH_HOUSE } from './neptune-in-8th-house';
+import { NEPTUNE_IN_9TH_HOUSE } from './neptune-in-9th-house';
+import { NEPTUNE_IN_10TH_HOUSE } from './neptune-in-10th-house';
+import { NEPTUNE_IN_11TH_HOUSE } from './neptune-in-11th-house';
+import { NEPTUNE_IN_12TH_HOUSE } from './neptune-in-12th-house';
 import { PLUTO_IN_1ST_HOUSE } from './pluto-in-1st-house';
 import { PLUTO_IN_2ND_HOUSE } from './pluto-in-2nd-house';
 import { PLUTO_IN_3RD_HOUSE } from './pluto-in-3rd-house';
 import { PLUTO_IN_4TH_HOUSE } from './pluto-in-4th-house';
+import { PLUTO_IN_5TH_HOUSE } from './pluto-in-5th-house';
+import { PLUTO_IN_6TH_HOUSE } from './pluto-in-6th-house';
+import { PLUTO_IN_7TH_HOUSE } from './pluto-in-7th-house';
+import { PLUTO_IN_8TH_HOUSE } from './pluto-in-8th-house';
+import { PLUTO_IN_9TH_HOUSE } from './pluto-in-9th-house';
+import { PLUTO_IN_10TH_HOUSE } from './pluto-in-10th-house';
+import { PLUTO_IN_11TH_HOUSE } from './pluto-in-11th-house';
+import { PLUTO_IN_12TH_HOUSE } from './pluto-in-12th-house';
 import { PART_OF_FORTUNE_IN_1ST_HOUSE } from './part-of-fortune-in-1st-house';
 import { PART_OF_FORTUNE_IN_2ND_HOUSE } from './part-of-fortune-in-2nd-house';
 import { PART_OF_FORTUNE_IN_3RD_HOUSE } from './part-of-fortune-in-3rd-house';
 import { PART_OF_FORTUNE_IN_4TH_HOUSE } from './part-of-fortune-in-4th-house';
 import { PART_OF_FORTUNE_IN_5TH_HOUSE } from './part-of-fortune-in-5th-house';
 import { PART_OF_FORTUNE_IN_6TH_HOUSE } from './part-of-fortune-in-6th-house';
+import { PART_OF_FORTUNE_IN_7TH_HOUSE } from './part-of-fortune-in-7th-house';
+import { PART_OF_FORTUNE_IN_8TH_HOUSE } from './part-of-fortune-in-8th-house';
+import { PART_OF_FORTUNE_IN_9TH_HOUSE } from './part-of-fortune-in-9th-house';
+import { PART_OF_FORTUNE_IN_10TH_HOUSE } from './part-of-fortune-in-10th-house';
+import { PART_OF_FORTUNE_IN_11TH_HOUSE } from './part-of-fortune-in-11th-house';
+import { PART_OF_FORTUNE_IN_12TH_HOUSE } from './part-of-fortune-in-12th-house';
 import { LILITH_IN_1ST_HOUSE } from './lilith-in-1st-house';
 import { LILITH_IN_2ND_HOUSE } from './lilith-in-2nd-house';
 import { LILITH_IN_3RD_HOUSE } from './lilith-in-3rd-house';
+import { LILITH_IN_4TH_HOUSE } from './lilith-in-4th-house';
+import { LILITH_IN_5TH_HOUSE } from './lilith-in-5th-house';
+import { LILITH_IN_6TH_HOUSE } from './lilith-in-6th-house';
+import { LILITH_IN_7TH_HOUSE } from './lilith-in-7th-house';
+import { LILITH_IN_8TH_HOUSE } from './lilith-in-8th-house';
+import { LILITH_IN_9TH_HOUSE } from './lilith-in-9th-house';
+import { LILITH_IN_10TH_HOUSE } from './lilith-in-10th-house';
 import type { PlacementCopy } from '../types';
 
 /** Placements whose page is written, by slug ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). Made by scripts/placement-pages.mjs. */
@@ -535,21 +570,56 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'uranus-in-4th-house': URANUS_IN_4TH_HOUSE,
   'uranus-in-5th-house': URANUS_IN_5TH_HOUSE,
   'uranus-in-6th-house': URANUS_IN_6TH_HOUSE,
+  'uranus-in-7th-house': URANUS_IN_7TH_HOUSE,
+  'uranus-in-8th-house': URANUS_IN_8TH_HOUSE,
+  'uranus-in-9th-house': URANUS_IN_9TH_HOUSE,
+  'uranus-in-10th-house': URANUS_IN_10TH_HOUSE,
+  'uranus-in-11th-house': URANUS_IN_11TH_HOUSE,
+  'uranus-in-12th-house': URANUS_IN_12TH_HOUSE,
   'neptune-in-1st-house': NEPTUNE_IN_1ST_HOUSE,
   'neptune-in-2nd-house': NEPTUNE_IN_2ND_HOUSE,
   'neptune-in-3rd-house': NEPTUNE_IN_3RD_HOUSE,
   'neptune-in-4th-house': NEPTUNE_IN_4TH_HOUSE,
+  'neptune-in-5th-house': NEPTUNE_IN_5TH_HOUSE,
+  'neptune-in-6th-house': NEPTUNE_IN_6TH_HOUSE,
+  'neptune-in-7th-house': NEPTUNE_IN_7TH_HOUSE,
+  'neptune-in-8th-house': NEPTUNE_IN_8TH_HOUSE,
+  'neptune-in-9th-house': NEPTUNE_IN_9TH_HOUSE,
+  'neptune-in-10th-house': NEPTUNE_IN_10TH_HOUSE,
+  'neptune-in-11th-house': NEPTUNE_IN_11TH_HOUSE,
+  'neptune-in-12th-house': NEPTUNE_IN_12TH_HOUSE,
   'pluto-in-1st-house': PLUTO_IN_1ST_HOUSE,
   'pluto-in-2nd-house': PLUTO_IN_2ND_HOUSE,
   'pluto-in-3rd-house': PLUTO_IN_3RD_HOUSE,
   'pluto-in-4th-house': PLUTO_IN_4TH_HOUSE,
+  'pluto-in-5th-house': PLUTO_IN_5TH_HOUSE,
+  'pluto-in-6th-house': PLUTO_IN_6TH_HOUSE,
+  'pluto-in-7th-house': PLUTO_IN_7TH_HOUSE,
+  'pluto-in-8th-house': PLUTO_IN_8TH_HOUSE,
+  'pluto-in-9th-house': PLUTO_IN_9TH_HOUSE,
+  'pluto-in-10th-house': PLUTO_IN_10TH_HOUSE,
+  'pluto-in-11th-house': PLUTO_IN_11TH_HOUSE,
+  'pluto-in-12th-house': PLUTO_IN_12TH_HOUSE,
   'part-of-fortune-in-1st-house': PART_OF_FORTUNE_IN_1ST_HOUSE,
   'part-of-fortune-in-2nd-house': PART_OF_FORTUNE_IN_2ND_HOUSE,
   'part-of-fortune-in-3rd-house': PART_OF_FORTUNE_IN_3RD_HOUSE,
   'part-of-fortune-in-4th-house': PART_OF_FORTUNE_IN_4TH_HOUSE,
   'part-of-fortune-in-5th-house': PART_OF_FORTUNE_IN_5TH_HOUSE,
   'part-of-fortune-in-6th-house': PART_OF_FORTUNE_IN_6TH_HOUSE,
+  'part-of-fortune-in-7th-house': PART_OF_FORTUNE_IN_7TH_HOUSE,
+  'part-of-fortune-in-8th-house': PART_OF_FORTUNE_IN_8TH_HOUSE,
+  'part-of-fortune-in-9th-house': PART_OF_FORTUNE_IN_9TH_HOUSE,
+  'part-of-fortune-in-10th-house': PART_OF_FORTUNE_IN_10TH_HOUSE,
+  'part-of-fortune-in-11th-house': PART_OF_FORTUNE_IN_11TH_HOUSE,
+  'part-of-fortune-in-12th-house': PART_OF_FORTUNE_IN_12TH_HOUSE,
   'lilith-in-1st-house': LILITH_IN_1ST_HOUSE,
   'lilith-in-2nd-house': LILITH_IN_2ND_HOUSE,
   'lilith-in-3rd-house': LILITH_IN_3RD_HOUSE,
+  'lilith-in-4th-house': LILITH_IN_4TH_HOUSE,
+  'lilith-in-5th-house': LILITH_IN_5TH_HOUSE,
+  'lilith-in-6th-house': LILITH_IN_6TH_HOUSE,
+  'lilith-in-7th-house': LILITH_IN_7TH_HOUSE,
+  'lilith-in-8th-house': LILITH_IN_8TH_HOUSE,
+  'lilith-in-9th-house': LILITH_IN_9TH_HOUSE,
+  'lilith-in-10th-house': LILITH_IN_10TH_HOUSE,
 };

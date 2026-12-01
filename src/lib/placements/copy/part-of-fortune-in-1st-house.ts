@@ -41,12 +41,12 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
       "Spending on yourself can be a wise investment here, within reason. Good shoes for your feet, a gym pass you actually use, a checkup you have been putting off: money spent on your body and health tends to come back to you as energy and confidence. Those two things often turn into more income later.",
     ],
     feelings: [
-      "Inside, you feel best when you feel like yourself. A sense of being at home in your own skin is your version of wealth. On good days you wake up, look in the mirror and recognize the person there. That simple feeling of being lined up with yourself carries you through a lot.",
-      "You also feel lucky when you start fresh. A new notebook, a clean desk, the first day of a month or a trip can lift your mood more than it lifts most people's. You recharge by beginning things, so a small new start each week keeps your spirit bright.",
+      "Your happiest state is simply feeling like yourself. A sense of being at home in your own skin is your version of wealth. On good days you wake up, look in the mirror and recognize the person there. That simple feeling of being lined up with yourself carries you through a lot.",
+      "Fresh starts give you a lift too. A new notebook, a clean desk, the first day of a month or a trip can lift your mood more than it lifts most people's. You recharge by beginning things, so a small new start each week keeps your spirit bright.",
     ],
     actions: [
-      "In action, this placement moves first. You raise your hand, say hello, and sign up before the list fills. Your luck often comes from the simple act of being early and being visible. When others hang back, you step in, and that habit keeps putting you in the right place.",
-      "You also care for your body in practical ways when things go well. You stretch in the morning, drink water, and take the stairs because it feels good. These small acts may look minor from the outside, yet for you they are the daily ritual that keeps your fortune flowing.",
+      "Day to day, this placement moves first. You raise your hand, say hello, and sign up before the list fills. Your luck often comes from the simple act of being early and being visible. When others hang back, you step in, and that habit keeps putting you in the right place.",
+      "When things go well, you care for your body in practical ways. You stretch in the morning, drink water, and take the stairs because it feels good. These small acts may look minor from the outside, yet for you they are the daily ritual that keeps your fortune flowing.",
     ],
   },
   strained: {
@@ -60,7 +60,7 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
       money: 'Spending on image while basic needs go unmet.',
     },
     love: [
-      "In love, strain shows up as a performance. You may play the cool one, the fun one or the easy one, and then feel lonely because your partner fell for a role. Or you may focus so much on how you come across that you forget to notice the other person. Dates turn into auditions, and auditions are tiring.",
+      "A strained 1st house Fortune can turn dating into a performance. You may play the cool one, the fun one or the easy one, and then feel lonely because your partner fell for a role. Or you may focus so much on how you come across that you forget to notice the other person. Dates turn into auditions, and auditions are tiring.",
       "The way back is to drop the act one small piece at a time. Say what you actually want for dinner. Show up once without the full outfit. Tell a partner about the thing that makes you nervous. Each honest moment brings your luck back, because your fortune is tied to your real face.",
     ],
     career: [
@@ -72,11 +72,11 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
       "A simple fix helps. Before any big purchase, ask whether it will help your body feel better next month or only help others see you a certain way. Money spent on the first kind tends to come back. Money spent on the second kind rarely does.",
     ],
     feelings: [
-      "When you feel off, you may feel like a stranger to yourself. Your reflection looks wrong, your clothes feel wrong, and your energy feels flat. Moods can swing with how your body feels, so a bad night of sleep can look like a bad life.",
+      "On a low day, you may feel like a stranger to yourself. Your reflection looks wrong, your clothes feel wrong, and your energy feels flat. Moods can swing with how your body feels, so a bad night of sleep can look like a bad life.",
       "Treat those dips as body signals before you treat them as life verdicts. Eat a real meal, go outside, take a shower, sleep. Your sense of self usually comes back once your body gets what it needs.",
     ],
     actions: [
-      "Under strain, you may start a dozen things and finish none, chasing the rush of a fresh start. New gym, new diet, new look, new plan, all in one month. The energy fades, and you feel worse than before.",
+      "A restless streak can make you start a dozen things and finish none, chasing the rush of a fresh start. New gym, new diet, new look, new plan, all in one month. The energy fades, and you feel worse than before.",
       "Pick one small new start and give it six weeks. A short daily walk counts. Finishing one thing restores a kind of self trust that ten exciting starts can never give you.",
     ],
   },
@@ -84,12 +84,12 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
     "Your first task is to treat your body as the home of your luck. That means boring care done often: sleep at regular hours, water within reach, food that leaves you steady, and movement you enjoy enough to repeat. You may be surprised how much your outer luck tracks your inner energy. When the body is cared for, chances seem to find you.",
     "Practice being seen on purpose. If you tend to hide, set a small weekly goal, like speaking first in one conversation or posting one honest photo. If you tend to perform, set the opposite goal, like one conversation where you ask more questions than you answer. Both moves bring you back to a self that feels real, and real is where your Fortune lives.",
     "Look at the ruler of your rising sign and the sign your Part of Fortune sits in. The planet that rules that sign tells you more about how your luck likes to arrive. If it is strong in your chart, your fortune tends to come easily. If it faces hard aspects, your fortune may come later, after you learn its lessons.",
-    "Finally, use beginnings well. Since you were likely born near a New Moon, the New Moon each month can be a good time to start a habit, ask for something or make a change. Mark it on your calendar. A small personal ritual on those days, like writing one wish on paper, can help you tune into the fresh start energy your chart loves.",
+    "Use beginnings well. Since you were likely born near a New Moon, the New Moon each month can be a good time to start a habit, ask for something or make a change. Mark it on your calendar. A small personal ritual on those days, like writing one wish on paper, can help you tune into the fresh start energy your chart loves.",
   ],
   faq: [
     {
       q: 'What does the Part of Fortune in the 1st house mean?',
-      a: 'It means your luck and wellbeing flow through your own self: your body, your presence and the way you start things. You tend to have good fortune when you show up in person and act as yourself. Caring for your health and trusting your own read are the keys to feeling well with this placement.',
+      a: 'Your luck and wellbeing flow through your own self: your body, your presence and the way you start things. You tend to have good fortune when you show up in person and act as yourself. Caring for your health and trusting your own read are the keys to feeling well with this placement.',
     },
     {
       q: 'Is the Part of Fortune in the 1st house lucky?',

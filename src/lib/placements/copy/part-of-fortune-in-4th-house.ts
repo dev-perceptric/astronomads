@@ -34,19 +34,19 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     ],
     career: [
       "Your luck at work often sits close to home. Real estate, interior design, building, food, hospitality, childcare, elder care, gardening, history and family businesses can suit this placement. So can working from home, where you have more control over your space and your rhythm.",
-      "You also bring a homelike feel to any workplace. Coworkers trust you because you make them feel safe. You remember birthdays, bring soup when someone is sick and keep a drawer full of snacks. That care builds loyalty, and loyalty often becomes opportunity over time.",
+      "Any workplace feels more like home once you arrive. Coworkers trust you because you make them feel safe. You remember birthdays, bring soup when someone is sick and keep a drawer full of snacks. That care builds loyalty, and loyalty often becomes opportunity over time.",
     ],
     money: [
       "Property is a common channel of fortune for this placement. Owning a home, land or even a small rental unit can bring you both security and growth. Many people with Fortune in the 4th house feel a deep calm once they own the roof over their head, and that calm spreads into the rest of life.",
       "Family money can also play a part, through help from parents, an inheritance or a shared family business. Treat these gifts with care. Your fortune grows when you use family resources to build something lasting for the next generation too.",
     ],
     feelings: [
-      "Inside, you feel well when you feel safe and rooted. A home that smells like your favorite soap, a pile of blankets on a rainy evening, a family photo on the fridge: these give your heart a steady base. You may need more time alone at home than most people, and that is a healthy need.",
+      "Deep down, safety and roots are what settle you. A home that smells like your favorite soap, a pile of blankets on a rainy evening, a family photo on the fridge: these give your heart a steady base. You may need more time alone at home than most people, and that is a healthy need.",
       "Memories nourish you. You like to look through old albums, visit your hometown or retell stories from childhood. Knowing where you come from helps you feel whole and grounded in the present.",
     ],
     actions: [
       "You show your good fortune by making places feel good. You paint the walls, hang the curtains, plant the herbs on the window sill. Within a week of moving, your new place feels lived in and loved.",
-      "You also protect your people. You call your mother on Sundays, check in on the neighbor who lives alone and keep the family group chat alive. Small acts of care keep your inner world strong, and your outer luck follows.",
+      "Protecting your people is second nature. You call your mother on Sundays, check in on the neighbor who lives alone and keep the family group chat alive. Small acts of care keep your inner world strong, and your outer luck follows.",
     ],
   },
   strained: {
@@ -68,15 +68,15 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
       "Small risks help. Take one course outside your comfort zone. Visit a coworking space once a week. Talk honestly with family about what you want. Your roots are there to feed you as you grow.",
     ],
     money: [
-      "Money strain here often ties to the home. A mortgage that is too big, a house you keep for sentimental reasons even when it costs too much, or fights over a family inheritance can drain you. Some people with this placement also lend money to family again and again with no plan for getting it back.",
+      "Home is usually where money trouble starts for this placement. A mortgage that is too big, a house you keep for sentimental reasons even when it costs too much, or fights over a family inheritance can drain you. Some people with this placement also lend money to family again and again with no plan for getting it back.",
       "Set clear terms. Write down family loans. Review whether a property still serves you or only serves a memory. Your fortune likes homes that feed you, so a home that only costs you deserves a second look.",
     ],
     feelings: [
-      "When things feel off, your mood can sink like a stone. Old memories rise up, and you may feel homesick even in your own home. Change can feel scary, and you might cling to habits that no longer fit.",
+      "On heavy days, your mood can sink like a stone. Old memories rise up, and you may feel homesick even in your own home. Change can feel scary, and you might cling to habits that no longer fit.",
       "Tend your inner home first. Clean one room, light a candle, call someone who knew you as a child. Honoring the past while choosing the present helps you feel at home again.",
     ],
     actions: [
-      "Under strain, you may move house again and again, hoping a new address will fix an inner restlessness. Or you may do the opposite and refuse to change anything at all.",
+      "A restless 4th house Fortune may move house again and again, hoping a new address will fix an inner ache. Or you may do the opposite and refuse to change anything at all.",
       "Before you move or redecorate, ask what you are really looking for. Often the answer is a feeling of safety. Building that feeling inside, through rest and care, makes any home feel lucky.",
     ],
   },
@@ -84,12 +84,12 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     "Make your home a place that restores you. You do well with a space that matches your body and your mood, so pay attention to light, smell, sound and comfort. A good mattress, a reading chair and a plant that does well on the sill can do more for your fortune than a big purchase elsewhere.",
     "Look at your roots with kind, honest eyes. Ask older relatives for family stories. Learn where your people came from. If family history holds pain, consider working through it with a therapist or support group. Healing the foundation clears the way for luck to rise.",
     "Build for the long term. Since your fortune grows with age, small steps made now pay back later. Start a home fund, learn basic repair skills, or plant a tree you will sit under in twenty years. Patience is one of your quiet strengths.",
-    "Finally, find the planet that rules the sign of your Part of Fortune and see where it sits in your chart. It shows how your home luck likes to work. If it sits in the 10th, your career may fund your home. If it sits in the 7th, a partner may help build it.",
+    "Find the planet that rules the sign of your Part of Fortune and see where it sits in your chart. It shows how your home luck likes to work. If it sits in the 10th, your career may fund your home. If it sits in the 7th, a partner may help build it.",
   ],
   faq: [
     {
       q: 'What does the Part of Fortune in the 4th house mean?',
-      a: 'It means your luck and wellbeing flow through home, family, roots and private life. You feel best when you have a safe base and close family ties, whether those are birth family or chosen family. Property and the later years of life are often areas of good fortune.',
+      a: 'It ties your luck and wellbeing to home, family, roots and private life. You feel best when you have a safe base and close family ties, whether those are birth family or chosen family. Property and the later years of life are often areas of good fortune.',
     },
     {
       q: 'Is the Part of Fortune in the 4th house good for buying a house?',

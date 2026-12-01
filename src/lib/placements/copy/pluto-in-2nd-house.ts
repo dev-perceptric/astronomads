@@ -18,7 +18,7 @@ export const PLUTO_IN_2ND_HOUSE: PlacementCopy = {
   quote: 'Pluto in the 2nd house learns that the safest money is the skill nobody can take from you.',
   best: {
     overview: [
-      "At its best, Pluto in the 2nd house is a master of resources. You can see value where others see junk. A scratched dresser at a yard sale becomes a $400 piece after a weekend of sanding. A side skill becomes a business. You know how to make a little go a long way, and you know when to hold and when to let go.",
+      "Pluto in the 2nd house, working well, is a master of resources. You can see value where others see junk. A scratched dresser at a yard sale becomes a $400 piece after a weekend of sanding. A side skill becomes a business. You know how to make a little go a long way, and you know when to hold and when to let go.",
       "This placement also gives deep, clear values. You know what matters to you, and you rarely trade it away for comfort. You might turn down a high paying job that asks you to bend your ethics, or spend your savings on something that truly counts, like a parent's care. Your choices with money reveal your character, and people trust you for it.",
       "Most of all, you can rebuild. Many people with Pluto here face at least one money crisis, such as a layoff or a breakup that splits the assets. They come through it with a sharper eye and a calmer heart. Once you have rebuilt from near zero, the fear of losing loses its grip, and you start to make bold, smart choices.",
     ],
@@ -51,7 +51,7 @@ export const PLUTO_IN_2ND_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Pluto in the 2nd house can tie self worth so tightly to money that a bad month feels like a verdict on you as a person. Fear of loss may drive you to hoard cash, cling to things or grip a job you hate because it feels safe. The more you grip, the more anxious you feel, and the cycle feeds itself.",
+      "When fear takes over, Pluto in the 2nd house can tie self worth so tightly to money that a bad month feels like a verdict on you as a person. Fear of loss may drive you to hoard cash, cling to things or grip a job you hate because it feels safe. The more you grip, the more anxious you feel, and the cycle feeds itself.",
       "Money can also become a tool for power. You might use it to keep control in a relationship, keep score of who paid for what, or feel superior to people who earn less. Some people with this placement swing between feast and famine, earning big and then losing it in a burst of risk. The root is usually an old fear of having nothing.",
     ],
     lines: {
@@ -61,7 +61,7 @@ export const PLUTO_IN_2ND_HOUSE: PlacementCopy = {
     },
     love: [
       "In love, a stressed Pluto in the 2nd house may treat a partner a little like a possession. You might feel threatened when they spend time with others or keep their own bank account. You might use money to win arguments, pay for things to stay in charge, or hold back gifts when you feel hurt. Partners can start to feel owned instead of loved.",
-      "The way back starts with seeing a partner as their own person with their own worth. Talk openly about money. Agree on what is shared and what is private. Notice when a gift comes with strings, and give one without any. Each time you let go a little, the bond gets stronger.",
+      "Repair begins when you see a partner as their own person with their own worth. Talk openly about money. Agree on what is shared and what is private. Notice when a gift comes with strings, and give one without any. Each time you let go a little, the bond gets stronger.",
     ],
     career: [
       "At work, strain can keep you stuck in a job you dislike because it feels safe. You may fear that leaving means losing everything. Or you may fight hard over pay, feeling that any slight on your salary is a slight on your worth. Both reactions come from the same place: a sense that money and value are the same thing.",
@@ -81,10 +81,10 @@ export const PLUTO_IN_2ND_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "Growth for Pluto in the 2nd house begins with separating worth from wealth. Write a list of what makes you valuable that has nothing to do with money: your loyalty, your humor, the way you fix things. Read it on the hard days. Your bank balance will rise and fall. Your worth stays.",
+    "Separate worth from wealth first. Write a list of what makes you valuable that has nothing to do with money: your loyalty, your humor, the way you fix things. Read it on the hard days. Your bank balance will rise and fall. Your worth stays.",
     "Build a safety net on purpose. Three to six months of expenses in a separate account can calm a nervous system that has lived through loss. Once that cushion exists, you can make braver choices about work and investing, and fear stops driving the car.",
     "Practice letting go in small, regular ways. Give away one thing a week. Give to a cause you care about. Pay for a friend's coffee without keeping score. Each small release teaches your body that you can lose something and still be fine.",
-    "Finally, invest in your talents. Take the class, buy the good tools, and start charging for the skill you have been giving away for free. Pluto in the 2nd house finds its deepest wealth when you mine your own gifts and bring them up into the light.",
+    "Invest in your talents, too. Take the class, buy the good tools, and start charging for the skill you have been giving away for free. Pluto in the 2nd house finds its deepest wealth when you mine your own gifts and bring them up into the light.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const PLUTO_IN_2ND_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if my Pluto is near the cusp of the 3rd house?',
-      a: 'Then it can color the 3rd house as well, the house of talk, learning and daily thinking. You may earn through words, teaching or research, or your money lessons may come through siblings or neighbors. A planet within a few degrees of the next cusp often blends the topics of both houses.',
+      a: 'Then it can color the 3rd house as well, the house of talk, learning and daily thinking. You may earn through words, teaching or research, or your money lessons may come through siblings or neighbors. Astrologers often read a planet that close to a cusp as belonging a little to both houses.',
     },
     {
       q: 'How do I know if I have Pluto in the 2nd house?',

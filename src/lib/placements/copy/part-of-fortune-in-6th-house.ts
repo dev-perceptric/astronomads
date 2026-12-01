@@ -34,19 +34,19 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     ],
     career: [
       "Work is a natural home for your fortune. Medicine, nursing, nutrition, fitness, veterinary care, skilled trades, administration, editing, quality control and any job that needs care and precision can suit you. You tend to shine in roles where you can see the results of each day's effort.",
-      "You also do well with coworkers who share your work ethic. A good team can feel like a second family. Many people with this placement find their luckiest breaks through a supervisor who noticed their steady effort and gave them a chance to grow. Keep doing good work, and the right people tend to notice.",
+      "Coworkers who share your work ethic bring out your best. A good team can feel like a second family. Many people with this placement find their luckiest breaks through a supervisor who noticed their steady effort and gave them a chance to grow. Keep doing good work, and the right people tend to notice.",
     ],
     money: [
       "Money for you often comes through regular income and careful habits. A steady paycheck, a monthly budget and a habit of saving small amounts can build real security. You may prefer the calm of a reliable job to the stress of risky ventures.",
       "Spending on health is often wise for this placement. Good food, a gym pass you use, a quality pair of work shoes or a visit to a physical therapist can pay back in energy and fewer sick days. Your body is your main tool, so investing in it is investing in your fortune.",
     ],
     feelings: [
-      "Inside, you feel best when life feels in order. A clean kitchen, a planned week, a to do list with every item crossed off: these give you a deep sense of calm. Chaos can make you anxious, so routine is a kind of comfort for you.",
+      "Order calms you. A clean kitchen, a planned week, a to do list with every item crossed off: these give you a deep sense of calm. Chaos can make you anxious, so routine is a kind of comfort for you.",
       "Animals can bring you a lot of joy too. Many people with this placement feel a special peace around pets. Walking a dog, brushing a cat or feeding backyard birds can ground you after a stressful day.",
     ],
     actions: [
-      "In action, you are practical and steady. You make lists, follow through and improve things bit by bit. You may rarely be the loudest person in the room, yet you are often the one who gets it done.",
-      "You also take care of your body with small daily choices. You stretch, eat vegetables, take breaks and go to bed on time. These quiet routines keep your luck flowing and your energy strong.",
+      "You work in a practical, steady way. You make lists, follow through and improve things bit by bit. You may rarely be the loudest person in the room, yet you are often the one who gets it done.",
+      "Small daily choices keep your body cared for. You stretch, eat vegetables, take breaks and go to bed on time. These quiet routines keep your luck flowing and your energy strong.",
     ],
   },
   strained: {
@@ -68,15 +68,15 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
       "Set limits on your hours and protect your breaks. Speak up when the workload is unfair. Look for a role that values your skills. Your luck depends on work that sustains you, so a job that burns you out is costing more than it pays.",
     ],
     money: [
-      "Money strain can mean working long hours for low pay, or spending on health fads and supplements out of fear instead of need. Some people with this placement undercharge for services because they feel guilty asking for more.",
+      "The money trap here is working long hours for low pay, or spending on health fads and supplements out of fear instead of need. Some people with this placement undercharge for services because they feel guilty asking for more.",
       "Track your hours and your pay. Look at what your skills are worth. Spend on health care that a professional recommends, and skip the miracle products that promise everything in a bottle. Ask for a fair rate once a year, the same way you would remind a friend to.",
     ],
     feelings: [
-      "When you feel off, anxiety can build in your body. Tight shoulders, an upset stomach or restless sleep may be signs that stress has moved in. You may feel like nothing you do is enough.",
+      "Worry tends to land in your body first. Tight shoulders, an upset stomach or restless sleep may be signs that stress has moved in. You may feel like nothing you do is enough.",
       "Slow down and check in with your body. Breathe deeply, take a short walk, drink water. Give yourself credit for what you did today instead of listing what you missed.",
     ],
     actions: [
-      "Under strain, you may become rigid or fussy. You may redo other people's work, cling to routines that no longer help or pick at small mistakes. This can push people away and make you feel alone.",
+      "Pushed too far, you may become rigid or fussy. You may redo other people's work, cling to routines that no longer help or pick at small mistakes. This can push people away and make you feel alone.",
       "Loosen your grip a little. Let a task be done well enough. Try a new route to work or a new recipe. Small changes keep your habits alive instead of stiff.",
     ],
   },
@@ -84,12 +84,12 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     "Build a daily routine that serves your body first. Fixed times for sleep, meals and movement can do wonders for your mood and your luck. Start small: one healthy habit at a time, kept for a month, before adding another. Your fortune grows from steady, kind effort.",
     "Choose work that feeds you. Look for roles that use your skills, respect your limits and give you a sense of progress. If your current job drains you, plan a change step by step. Update your resume, take a course, talk to people in fields you admire.",
     "Make rest part of the routine. With Mars in his joy here, you have plenty of drive, and drive needs recovery. Schedule days off, take real lunch breaks and leave your work phone in a drawer at night. Rest is how you keep your luck renewable.",
-    "Finally, consider a pet or a regular volunteer role if you lack one. Caring for an animal or helping at a shelter can bring structure, joy and a gentle sense of purpose. Look at the ruler of your Part of Fortune's sign too. Its house shows where your daily efforts tend to pay off most.",
+    "Consider a pet or a regular volunteer role if you lack one. Caring for an animal or helping at a shelter can bring structure, joy and a gentle sense of purpose. Look at the ruler of your Part of Fortune's sign too. Its house shows where your daily efforts tend to pay off most.",
   ],
   faq: [
     {
       q: 'What does the Part of Fortune in the 6th house mean?',
-      a: 'It means your luck and wellbeing grow through daily work, health, habits, service and pets. You tend to feel best when your routine supports your body and your work feels useful. Rewards often come through steady effort rather than sudden luck.',
+      a: 'Here your luck and wellbeing grow through daily work, health, habits, service and pets. You tend to feel best when your routine supports your body and your work feels useful. Rewards often come through steady effort rather than sudden luck.',
     },
     {
       q: 'Is the Part of Fortune in the 6th house bad?',
@@ -108,8 +108,8 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
       a: 'Jobs that use skill, care and routine suit it well. Health care, nursing, nutrition, fitness, veterinary work, skilled trades, administration, quality control, editing and many service roles fit. You do best where each day brings clear tasks and visible results.',
     },
     {
-      q: 'What if my Part of Fortune is close to the 7th house?',
-      a: 'If your Part of Fortune is in the last few degrees of the 6th house, near the Descendant, it also colors partners and one to one bonds. You may find luck through a work partner, a business contract or a spouse who shares your daily routine.',
+      q: 'What happens when the Part of Fortune sits right before the Descendant?',
+      a: 'It starts to work through the 7th house as well. A Part of Fortune in the last few degrees of the 6th house colors partners and one to one bonds. You may find luck through a work partner, a business contract or a spouse who shares your daily routine.',
     },
   ],
 };

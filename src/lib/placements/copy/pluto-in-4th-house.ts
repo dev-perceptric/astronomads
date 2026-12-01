@@ -18,7 +18,7 @@ export const PLUTO_IN_4TH_HOUSE: PlacementCopy = {
   quote: 'Pluto in the 4th house tears the old house down to the studs and builds a home where everyone can breathe.',
   best: {
     overview: [
-      "At its best, Pluto in the 4th house turns a hard family story into a source of strength. You look at the patterns you grew up with, the yelling or the silence or the drinking, and you choose differently. People with this placement are often the first in their family to go to therapy, set clear limits or speak openly about the past. The children around you feel the change.",
+      "The gift of Pluto in the 4th house is turning a hard family story into a source of strength. You look at the patterns you grew up with, the yelling or the silence or the drinking, and you choose differently. People with this placement are often the first in their family to go to therapy, set clear limits or speak openly about the past. The children around you feel the change.",
       "Your home becomes a true sanctuary. You know how to make a place that feels safe and private. It might be a small apartment with heavy curtains and a reading nook, or a big old house you renovated by hand. Either way, it holds you. Friends often come to your place when their own lives fall apart.",
       "You also have deep emotional roots. You can stay strong in a crisis because your sense of self runs far below the surface. Losses that would knock others flat leave you shaken and still standing. That steadiness comes from having faced the hardest things close to home.",
     ],
@@ -51,7 +51,7 @@ export const PLUTO_IN_4TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "Under strain, Pluto in the 4th house can keep old family wounds alive. You may carry a parent's anger or fear without knowing it, repeating patterns you swore you would never repeat. Family secrets can sit like a weight in the basement of your mind. The past feels close, and some days it seems to run the house.",
+      "The hard side of Pluto in the 4th house is that old family wounds can stay alive. You may carry a parent's anger or fear without knowing it, repeating patterns you swore you would never repeat. Family secrets can sit like a weight in the basement of your mind. The past feels close, and some days it seems to run the house.",
       "Home itself can become a battleground. You might try to control everything under your roof, from the dishes to who comes over. Or home may never feel safe, and you move again and again looking for a place that finally feels right. Both come from the same deep need for safety, and both can heal.",
     ],
     lines: {
@@ -61,7 +61,7 @@ export const PLUTO_IN_4TH_HOUSE: PlacementCopy = {
     },
     love: [
       "In love, a stressed Pluto in the 4th house may bring the old family drama into a new relationship. You might pick fights that feel like the ones your parents had, or expect a partner to hurt you the way a parent did. You may also try to control the home, making a partner feel like a guest in their own house.",
-      "The way back is to notice when the past is talking. Ask yourself, 'Is this about my partner, or about my childhood?' Share your family story with your partner so they can understand your reactions. Making home rules together, instead of alone, helps both of you feel at home.",
+      "Start by noticing when the past is talking. Ask yourself, 'Is this about my partner, or about my childhood?' Share your family story with your partner so they can understand your reactions. Making home rules together, instead of alone, helps both of you feel at home.",
     ],
     career: [
       "At work, strain can show up as family pressure that pulls you away from your own path. You might stay in a family business you dislike out of guilt, or turn down a move because a parent needs you. Or work may become a way to avoid going home at all.",
@@ -81,10 +81,10 @@ export const PLUTO_IN_4TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "Growth for Pluto in the 4th house starts with knowing your family story. Ask older relatives about the past. Look at photos. Draw a family tree and notice the patterns, like who left, who stayed, and who never talked about what happened. Seeing the pattern clearly is the first step to changing it.",
+    "Learn your family story first. Ask older relatives about the past. Look at photos. Draw a family tree and notice the patterns, like who left, who stayed, and who never talked about what happened. Seeing the pattern clearly is the first step to changing it.",
     "Make your home truly yours. Paint a wall a color you love. Get rid of the furniture that holds bad memories. Create one corner that is only for rest. A home that reflects who you are now helps you feel rooted in the present instead of the past.",
     "Get support for the deep work. Therapy, a support group or a trusted mentor can help you sort out what you inherited. Many people with this placement do some of their most important growth in their 30s and 40s, when they finally face what they carried from childhood.",
-    "Finally, become the ancestor you wish you had. Think about what you want to pass on to the next generation, whether that means your own children or the young people in your life. Small habits like regular dinners and warm traditions build a new family story that lasts.",
+    "Become the ancestor you wish you had. Think about what you want to pass on to the next generation, whether that means your own children or the young people in your life. Small habits like regular dinners and warm traditions build a new family story that lasts.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const PLUTO_IN_4TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if my Pluto is close to the 5th house cusp?',
-      a: 'Then Pluto can also color the 5th house of romance, creativity and children. Your family themes may show up in how you parent or in what you create. A planet within a few degrees of the next house cusp often blends both houses, so the 5th house page is worth reading too.',
+      a: 'Then Pluto can also color the 5th house of romance, creativity and children. Your family themes may show up in how you parent or in what you create. Cusps are soft edges in practice, so the 5th house page is worth reading too.',
     },
     {
       q: 'How do I find my 4th house?',

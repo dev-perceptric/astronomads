@@ -18,7 +18,7 @@ export const PLUTO_IN_3RD_HOUSE: PlacementCopy = {
   quote: 'Pluto in the 3rd house hears the sentence under the sentence, and it says out loud what others only think.',
   best: {
     overview: [
-      "At its best, Pluto in the 3rd house has a mind like a good detective. You notice the small detail that breaks a case open. You read a contract and spot the clause everyone missed. When something puzzles you, you keep at it until it makes sense, even if that takes all weekend and forty browser tabs.",
+      "On a good day, Pluto in the 3rd house has a mind like a good detective. You notice the small detail that breaks a case open. You read a contract and spot the clause everyone missed. When something puzzles you, you keep at it until it makes sense, even if that takes all weekend and forty browser tabs.",
       "Your words have real power. You can write an email that turns a bad situation around, or give a short speech that changes how a room feels about a plan. You say what you mean. People may find you blunt at times, yet they come back to you when they need the truth instead of a pleasant story.",
       "Learning can transform your life with this placement. A class you take at 40, a book that changes your view or a new language picked up after a move can open a whole new chapter. You keep learning for life, and the things you study deeply tend to become part of who you are.",
     ],
@@ -61,7 +61,7 @@ export const PLUTO_IN_3RD_HOUSE: PlacementCopy = {
     },
     love: [
       "In love, a stressed Pluto in the 3rd house can read too much into every message. A short reply feels like a sign of trouble. A partner's casual comment gets turned over and over. You may question them like a detective, and they may start to feel accused. In fights, you can say the one thing that cuts deepest.",
-      "The way back is to say what you feel in plain words before it builds. Ask instead of assume. 'When you text short, I get worried. Are we okay?' is a small sentence that saves many big fights. Agree with your partner on a pause word for when arguments get too hot.",
+      "Say what you feel in plain words before it builds. Ask instead of assume. 'When you text short, I get worried. Are we okay?' is a small sentence that saves many big fights. Agree with your partner on a pause word for when arguments get too hot.",
     ],
     career: [
       "At work, strain can show as a need to win every debate. You may dig in on an idea long after it stops mattering, or pick apart a coworker's work in a way that feels like an attack. You might also obsess over small details and miss deadlines because nothing ever feels finished.",
@@ -81,10 +81,10 @@ export const PLUTO_IN_3RD_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "Growth for Pluto in the 3rd house starts with giving your mind good work. A hard subject, a research project or a book series that goes deep keeps your thinking busy in healthy ways. A mind with something worthy to chew on spends less time chewing on worries.",
+    "Give your mind good work, because an idle Pluto in the 3rd house turns on itself. A hard subject, a research project or a book series that goes deep keeps your thinking busy in healthy ways. A mind with something worthy to chew on spends less time chewing on worries.",
     "Learn to speak with both truth and care. Before you say something sharp, ask whether it will help. You can still be honest. You can choose words that open a door instead of slamming it. That skill makes your voice even more powerful.",
     "Heal the old family talk. If you grew up with secrets or cruel words, a therapist, a support group or an honest talk with a sibling can change the pattern. Many people with this placement become the one who breaks a family habit of silence.",
-    "Finally, rest your mind on purpose. Set a time each night when the phone goes in another room. Try a walk without headphones. Give your thoughts space to settle, and notice how much clearer they feel the next day.",
+    "Rest your mind on purpose. Set a time each night when the phone goes in another room. Try a walk without headphones. Give your thoughts space to settle, and notice how much clearer they feel the next day.",
   ],
   faq: [
     {
@@ -105,7 +105,7 @@ export const PLUTO_IN_3RD_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if Pluto is near the cusp of my 4th house?',
-      a: 'Then it may color your home and family life as well as your mind. Family secrets, a powerful parent or a big move during childhood may stand out. A planet within a few degrees of the next house cusp often shares both houses, so read the 4th house page too.',
+      a: 'Then it may color your home and family life as well as your mind. Family secrets, a powerful parent or a big move during childhood may stand out. Many astrologers allow a few degrees of overlap at each cusp, so read the 4th house page too.',
     },
     {
       q: 'Do I need my birth time to know my Pluto house?',

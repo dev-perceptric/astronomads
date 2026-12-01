@@ -37,16 +37,16 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
       "You also do well when you can bring your own personality to the job. A teacher who sings, a sales rep who makes clients laugh, a nurse who decorates the ward for every holiday: these are 5th house Fortune people at work. Let your spark show. It is often the reason people hire you and remember you.",
     ],
     money: [
-      "With money, your fortune often comes through talent and pleasure. Selling art, teaching a craft, performing, or running a business tied to fun, like a party supply shop or a dance studio, can bring in income. You may also enjoy small investments that feel like a game, as long as you play with money you can afford to lose.",
+      "Talent and pleasure are your money makers. Selling art, teaching a craft, performing, or running a business tied to fun, like a party supply shop or a dance studio, can bring in income. You may also enjoy small investments that feel like a game, as long as you play with money you can afford to lose.",
       "You tend to feel richest when you spend on experiences. A concert ticket, a weekend at the beach or art supplies can bring more lasting happiness than a new gadget. Spending on joy, with a sensible limit, can actually refill your energy and help you earn more later.",
     ],
     feelings: [
-      "Inside, you feel well when your heart feels warm and open. Laughter, music and play lift your mood quickly. You may notice that a single hour of doing something you love can undo a whole day of stress.",
-      "You also need to feel seen and appreciated. A kind word about your cooking or a compliment on your outfit means a lot. When people notice your light, it grows brighter, and your sense of wellbeing follows.",
+      "Your heart works like a weather vane: when it feels warm and open, the rest of you follows. Laughter, music and play lift your mood quickly. You may notice that a single hour of doing something you love can undo a whole day of stress.",
+      "Being seen and appreciated matters to you. A kind word about your cooking or a compliment on your outfit means a lot. When people notice your light, it grows brighter, and your sense of wellbeing follows.",
     ],
     actions: [
       "You act from the heart. You throw the surprise party, pick up the paintbrush, join the community theater. You say yes to fun and invite others along. Your generosity with time and attention makes people feel special.",
-      "You also take chances. You enter contests, share your work online, and try new hobbies with gusto. Even when a risk fails, you usually find a funny story in it and move on to the next idea.",
+      "Chances tempt you, and you take them. You enter contests, share your work online, and try new hobbies with gusto. Even when a risk fails, you usually find a funny story in it and move on to the next idea.",
     ],
   },
   strained: {
@@ -64,7 +64,7 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
       "Look for the joy in the ordinary. A slow Sunday breakfast or a walk around the block can hold as much romance as a fancy night out. Give love time to grow past the first bloom, and let your partner have a turn in the spotlight.",
     ],
     career: [
-      "At work, strain can show up as a hunger for recognition that makes steady effort hard. You may wait for a big break instead of doing the daily practice. Or you may abandon a creative project when the first draft looks messy.",
+      "On the job, a hunger for recognition can make steady effort hard. You may wait for a big break instead of doing the daily practice. Or you may abandon a creative project when the first draft looks messy.",
       "Make art on a schedule, even if it is only twenty minutes a day. Share it with a small, kind audience first. Progress, more than praise, is what brings your fortune back.",
     ],
     money: [
@@ -72,11 +72,11 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
       "Set a fun budget and stick to it. Keep risky bets small and rare. Put creative income into savings first. Pleasure is part of your fortune, and it works best with a limit.",
     ],
     feelings: [
-      "When things feel off, life can seem gray and flat. You may feel bored, unseen or stuck. The joy that usually comes so easily can vanish, and you may wonder where your spark went.",
+      "In a dry spell, life can seem gray and flat. You may feel bored, unseen or stuck. The joy that usually comes so easily can vanish, and you may wonder where your spark went.",
       "Go back to simple play. Color with a child, put on a song you loved at sixteen, cook something just for fun. Small pleasures without pressure can rekindle the bigger flame.",
     ],
     actions: [
-      "Under strain, you may act for effect. Big gestures, showy purchases or risky stunts can be a way to grab attention. Afterward, you may feel empty or embarrassed.",
+      "A stressed 5th house Fortune may act for effect. Big gestures, showy purchases or risky stunts can be a way to grab attention. Afterward, you may feel empty or embarrassed.",
       "Ask whether you are doing something for joy or for an audience. If it is for joy, go ahead. If it is for applause, pause and find a quieter way to feel good about yourself.",
     ],
   },
@@ -84,12 +84,12 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
     "Schedule joy like you schedule work. Put a weekly fun night on your calendar and protect it. It might be a dance class, a game night, a painting session or a long bath with music. For you, play is part of staying healthy and lucky, so treat it as seriously as a doctor's appointment.",
     "Create something regularly. It can be clumsy, and it never needs to be shown. Doodle, write, bake, garden, build. The act of making things connects you to your fortune. Over time, you may find that one of these hobbies grows into something bigger.",
     "Take smart risks. Your luck likes bold moves, as long as they are sized right. Before a big bet, financial or romantic, ask what you can afford to lose. Then go for it with a full heart. That blend of courage and good sense is your sweet spot.",
-    "Finally, look at Venus and the Sun in your chart. Venus rejoices in the 5th house, and the Sun rules Leo, the 5th house's natural sign. Their signs and houses can show you more about what brings you pleasure and where your creative luck likes to play.",
+    "Venus and the Sun hold more clues. Venus rejoices in the 5th house, and the Sun rules Leo, the 5th house's natural sign. Their signs and houses can show you more about what brings you pleasure and where your creative luck likes to play.",
   ],
   faq: [
     {
       q: 'What does the Part of Fortune in the 5th house mean?',
-      a: 'It means your luck and wellbeing flow through joy, romance, children, creativity and play. You feel best when you do things for the love of them. Creative projects, flirting, time with kids and healthy risks tend to bring good fortune and a light, happy heart.',
+      a: 'It points to joy, romance, children, creativity and play as the places where your luck and wellbeing flow. You feel best when you do things for the love of them. Creative projects, flirting, time with kids and healthy risks tend to bring good fortune and a light, happy heart.',
     },
     {
       q: 'Is the Part of Fortune in the 5th house lucky?',
@@ -108,7 +108,7 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
       a: 'The Part of Fortune is measured from your Ascendant, which moves through every sign in about a day. Even a small change in time can move it into a new house. Use the time on your birth certificate or hospital record for the best result.',
     },
     {
-      q: 'What if my Part of Fortune is near the 6th house cusp?',
+      q: 'How does the 6th house cusp affect a late 5th house Part of Fortune?',
       a: 'A Part of Fortune in the last few degrees of the 5th house also touches the 6th, the house of daily work and health. You may find luck by turning a hobby into a job, or by keeping your body well through fun exercise like dance or sports.',
     },
   ],
