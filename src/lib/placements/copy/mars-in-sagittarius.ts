@@ -33,11 +33,11 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
       'Once committed, a Sagittarius Mars needs room to breathe. It may want its own trips and its own friends, and it stays loyal when it feels free. A partner who trusts it and shares its love of growth makes for a bond that keeps expanding over the years.',
     ],
     career: [
-      'At work, Mars in Sagittarius wants meaning and motion. It thrives in teaching, coaching, travel and tourism, law, publishing, journalism, outdoor education, international business, sports, sales and anything that lets it share a big idea with a crowd.',
+      'Meaning and motion are what this Mars wants from work. It thrives in teaching, coaching, travel and tourism, law, publishing, journalism, outdoor education, international business, sports, sales and anything that lets it share a big idea with a crowd.',
       'This Mars is a natural motivator. It inspires a team with a vision and keeps spirits high when the work gets hard. It does best with a boss who trusts it to find its own way to the goal.',
     ],
     money: [
-      'With money, Mars in Sagittarius thinks big. It is often willing to take a risk on a move abroad or an idea that others think is too bold. Its optimism can pay off handsomely when the bet is a smart one.',
+      'Money plans tend to be big ones here. It is often willing to take a risk on a move abroad or an idea that others think is too bold. Its optimism can pay off handsomely when the bet is a smart one.',
       'It also earns well through teaching, writing, speaking or selling things it believes in. Money is a tool for freedom to this Mars, and it spends most happily on experiences, like a used kayak or a language course before a big trip.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
       'Anger tends to come fast and leave fast. It often flares when this Mars feels its freedom is threatened or when it sees something unfair. Once it says its piece, it usually wants to laugh and move on.',
     ],
     actions: [
-      'In action, Mars in Sagittarius heads outdoors. It loves hiking, trail running, skiing, horseback riding, surfing, archery and anything that gets it moving under a big sky. A long run in a new city is one of its favorite ways to explore.',
+      'Give this Mars a trail and it is happy. It loves hiking, trail running, skiing, horseback riding, surfing, archery and anything that gets it moving under a big sky. A long run in a new city is one of its favorite ways to explore.',
       'It also acts by spreading ideas. It gives the talk at the library or organizes the class trip that changes how a group of kids sees the world. For this Mars, opening someone\'s mind is as satisfying as any physical win.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Mars in Sagittarius can run away. When life feels too small or a commitment feels too tight, it may book a one way ticket or simply vanish for a while. Freedom becomes an escape instead of a gift.',
+      'The reversed side of this Mars is the urge to run. When life feels too small or a commitment feels too tight, it may book a one way ticket or simply vanish for a while. Freedom becomes an escape instead of a gift.',
       'Its honesty can also turn blunt or preachy. It may tell people exactly what is wrong with their choices and assume its view is the only right one. In an argument, it can climb onto a soapbox and lecture instead of listening.',
       'This Mars may also overpromise. It says yes to everything in a burst of excitement and then falls behind, leaving a trail of half kept promises and friends who stop counting on it.',
     ],
@@ -61,16 +61,16 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
       money: 'Risky bets, overspending on trips and trusting luck too much.',
     },
     love: [
-      'In love, a stressed Sagittarius Mars may fear being tied down. It may keep one foot out the door and dodge any talk of labels. Its blunt words can also sting a partner who needs gentler care.',
-      'The fix is honest talk about freedom. "I need some time on my own each week, and I still want us" is a sentence that can save a relationship. A partner who gives space, and a Sagittarius Mars that chooses to stay, can build trust that feels like freedom.',
+      'Fear of being tied down can creep into love. It may keep one foot out the door and dodge any talk of labels. Its blunt words can also sting a partner who needs gentler care.',
+      'Talking openly about freedom helps. "I need some time on my own each week, and I still want us" is a sentence that can save a relationship. A partner who gives space, and a Sagittarius Mars that chooses to stay, can build trust that feels like freedom.',
       'Its bluntness needs care too. A comment like "that shirt makes you look tired" may feel like simple honesty to this Mars and land like a slap. Before speaking a hard truth to a partner, it helps to ask whether the words will help them grow or just let off steam. Kind truth is still truth, and it lands far better.',
     ],
     career: [
-      'At work, this side may get bored with details and skip the boring parts. It may clash with rules it thinks are silly or with bosses who micromanage. It can also start big projects and lose interest once the excitement fades.',
+      'Details bore this side, and it may skip the dull parts of a job. It may clash with rules it thinks are silly or with bosses who micromanage. It can also start big projects and lose interest once the excitement fades.',
       'Pairing up with a detail minded partner helps. So does breaking a big vision into smaller goals with clear deadlines. This Mars does great things when it learns to finish what it starts.',
     ],
     money: [
-      'With money, strain can show as overconfidence. It may invest on a hunch or put a month in Portugal on a credit card with no plan to pay it off. A belief that things will always work out can lead to debt.',
+      'Overconfidence is the money trap. It may invest on a hunch or put a month in Portugal on a credit card with no plan to pay it off. A belief that things will always work out can lead to debt.',
       'A simple rule helps: save before you spend on adventure. A travel fund that grows each month lets this Mars roam without regret.',
     ],
     feelings: [
@@ -78,7 +78,7 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
       'Getting outside helps right away. Even a new route home can bring back a sense of space. So can learning something new, such as a few phrases in a language it hopes to use one day. The mind needs a horizon as much as the legs do.',
     ],
     actions: [
-      'Under strain, this Mars may take reckless physical risks, like skiing off trail or driving too fast on an open road. It may also act before thinking, saying yes to a plan without checking the details.',
+      'Stress can push this Mars into reckless physical risks, like skiing off trail or driving too fast on an open road. It may also act before thinking, saying yes to a plan without checking the details.',
       'A short pause before each big leap helps. Asking "is this an adventure or an escape?" can turn a reckless move into a wise one.',
     ],
   },

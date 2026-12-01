@@ -28,7 +28,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       money: 'Disciplined saving, smart investing and wealth that grows with time.',
     },
     love: [
-      'In love, Mars in Capricorn takes its time. It may seem formal on a first date, asking thoughtful questions and keeping its own feelings close. It wants to know if you are serious before it lets its guard down. That patience is a sign of respect, since it plans to stick around.',
+      'Courtship runs slow with this Mars. It may seem formal on a first date, asking thoughtful questions and keeping its own feelings close. It wants to know if you are serious before it lets its guard down. That patience is a sign of respect, since it plans to stick around.',
       'Behind closed doors, this Mars is often surprisingly passionate. Its earthy desire is strong and steady, with real stamina. It grows more relaxed and playful as trust builds. Many people with this placement find that their love life gets better with each passing year, the way a good leather jacket softens with wear.',
       'Once committed, a Capricorn Mars is a rock. It shows love by building a stable life, from paying the mortgage on time to keeping every promise it makes. It wants a partner with goals of their own, someone it can respect and climb beside.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'This Mars earns respect through results. It meets deadlines and takes the blame when a plan fails. Bosses notice, and over time a Capricorn Mars often ends up running the place.',
     ],
     money: [
-      'With money, Mars in Capricorn is disciplined and strategic. It sticks to a budget and invests for the long run. It rarely gambles and prefers steady, proven paths to wealth, such as property or a business built brick by brick.',
+      'Discipline shapes every money choice here. It sticks to a budget and invests for the long run. It rarely gambles and prefers steady, proven paths to wealth, such as property or a business built brick by brick.',
       'It is also driven to earn. Security and status both matter to this Mars, and it will work hard for them. Over a lifetime, its patience often adds up to real wealth.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'Anger runs cool for this placement. It rarely shouts. Instead, it goes still and serious, and it may hold back warmth until the problem is solved. It prefers to handle conflict with logic and clear consequences.',
     ],
     actions: [
-      'In action, Mars in Capricorn sticks to a routine. It enjoys workouts with a clear plan and measurable progress, such as a sixteen week marathon block or a strength program with the weights logged in a notebook. Hill climbs and rucking with a loaded pack suit it too.',
+      'Routine is where this Mars gets its power. It enjoys workouts with a clear plan and measurable progress, such as a sixteen week marathon block or a strength program with the weights logged in a notebook. Hill climbs and rucking with a loaded pack suit it too.',
       'It also acts by building structures. It writes the business plan that turns a hobby into a company. For this Mars, a good system is a form of strength, and it takes pride in every one it builds.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Mars in Capricorn can become all work and no play. It may define its worth by its job title and push so hard that friends drift away. Rest feels like weakness, and it may feel guilty for taking a single day off.',
+      'Pressure can turn Mars in Capricorn into all work and no play. It may define its worth by its job title and push so hard that friends drift away. Rest feels like weakness, and it may feel guilty for taking a single day off.',
       'Its control can also turn cold. It may shut down feelings and become distant and harsh. In conflict, it may freeze people out instead of talking. A hunger for status can lead it to step on others on the way up, telling itself that it is just business.',
       'Pessimism can creep in as well. A Capricorn Mars under pressure may expect the worst, plan for every disaster and forget to enjoy the view from the ledge it has already reached. The climb starts to feel endless, and each new peak just reveals a taller one behind it.',
     ],
@@ -61,23 +61,23 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       money: 'Money as a measure of worth, stinginess or status spending.',
     },
     love: [
-      'In love, a stressed Capricorn Mars may put work ahead of a partner. It cancels the dinner, brings the laptop to bed and answers emails during a movie. It may hold back affection and seem cold, even when it cares deeply. Partners can feel like they are always second to the job.',
+      'Work can crowd out love when this Mars is stressed. It cancels the dinner, brings the laptop to bed and answers emails during a movie. It may hold back affection and seem cold, even when it cares deeply. Partners can feel like they are always second to the job.',
       'The fix is to schedule love the way it schedules work. A weekly date night that never gets cancelled can do more than any grand gesture. A Capricorn Mars that makes time for tenderness finds that love fuels its climb instead of slowing it down.',
     ],
     career: [
-      'At work, this side can lead to burnout or ruthless behavior. It may refuse help and treat coworkers as tools for its own goals. It can also be harsh on anyone who falls short of its standards.',
+      'Burnout and ruthlessness are the twin work risks. It may refuse help and treat coworkers as tools for its own goals. It can also be harsh on anyone who falls short of its standards.',
       'Learning to delegate, and to value people as much as results, makes this Mars a great leader. Rest is part of any long climb, and the best climbers know when to make camp.',
     ],
     money: [
-      'With money, strain can show as stinginess or using money as a measure of worth. It may refuse to spend on joy or judge others by their income. It may also chase status symbols, like a watch it can barely afford, to prove it has made it.',
+      'Stinginess can creep in, along with using money as a measure of worth. It may refuse to spend on joy or judge others by their income. It may also chase status symbols, like a watch it can barely afford, to prove it has made it.',
       'Setting aside money for fun and generosity helps. So does asking "what is this money for?" Security matters, and so does enjoying the life it pays for.',
     ],
     feelings: [
-      'When stressed, Mars in Capricorn may bottle up feelings and push on. It can feel heavy and gloomy, as if the weight of the world rests on its shoulders. Anger may build inside with no outlet.',
+      'Bottling it up and pushing on is the default under stress. It can feel heavy and gloomy, as if the weight of the world rests on its shoulders. Anger may build inside with no outlet.',
       'Talking to someone it trusts helps. So does hard physical work, like splitting firewood, which gives the tension somewhere to go.',
     ],
     actions: [
-      'Under strain, this Mars may become rigid, following rules even when they no longer make sense. It may also push its body too hard, ignoring a sore knee for months to hit a goal, until the knee makes the decision for it.',
+      'Rules can harden under stress, and this Mars may follow them even when they no longer make sense. It may also push its body too hard, ignoring a sore knee for months to hit a goal, until the knee makes the decision for it.',
       'Building in rest and play is the cure. A lazy Sunday with board games and no alarm reminds this Mars that life is more than the climb.',
     ],
   },

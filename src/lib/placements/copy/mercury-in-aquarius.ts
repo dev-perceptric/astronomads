@@ -53,7 +53,7 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
     overview: [
       'Under strain, the logic of Mercury in Aquarius turns cold. It may treat feelings as problems to solve, or brush them off as irrational. A friend shares a heartbreak and gets an analysis instead of a hug. The mind floats above the moment, watching instead of feeling.',
       'This placement can also become stubborn and contrary. It may argue the opposite side just to be different, or refuse to change its mind once it has reasoned its way to a view. Being right can start to matter more than being kind.',
-      'It may also feel like an outsider, misunderstood and alone with its ideas. The way back is connection: letting people in, feelings and all, even when it feels clumsy.',
+      'It may also feel like an outsider, misunderstood and alone with its ideas. The way back is connection: letting people in, feelings and all, even when it feels clumsy. Some of that loneliness comes from being early to ideas the world takes years to accept. Sharing its thoughts with even one person who truly listens can ease it a great deal.',
     ],
     lines: {
       love: 'Detachment in hard moments and a need to win every debate.',
@@ -62,19 +62,19 @@ export const MERCURY_IN_AQUARIUS: PlacementCopy = {
     },
     love: [
       "In love, a strained Aquarius Mercury may pull away when things get emotional. It may go cool and distant during a fight, or pick apart a partner's feelings like a science project. It may also need so much freedom that a partner feels shut out. Under stress, it can treat a relationship like a debate it needs to win.",
-      "Staying present helps. When a partner shares a feeling, try simply saying 'That sounds hard' before offering any thoughts. Showing your own feelings, even awkwardly, builds the closeness that logic alone never can.",
+      "Staying present helps. When a partner shares a feeling, try simply saying 'That sounds hard' before offering any thoughts. Showing your own feelings, even awkwardly, builds the closeness that logic alone never can. Partners rarely need a solution in the first five minutes. They need to know you are with them.",
     ],
     career: [
-      'At work, the strained side can clash with authority. It may push back on every rule or argue with a boss in public. It may also dismiss ideas that come from others, which can leave coworkers feeling small.',
-      'Choosing battles helps. Some rules really are silly, and some are there for good reasons. Asking why a rule exists before fighting it builds respect and often reveals a smarter path to change.',
+      'At work, the strained side can clash with authority. It may push back on every rule or argue with a boss in public. It may also dismiss ideas that come from others, which can leave coworkers feeling small. A boss may start to see its sharp mind as a problem instead of a gift.',
+      'Choosing battles helps. Some rules really are silly, and some are there for good reasons. Asking why a rule exists before fighting it builds respect and often reveals a smarter path to change. A rebel who knows when to cooperate gets far more done than one who fights everything.',
     ],
     money: [
       "With money, the strained side can chase the next big thing. It may pour savings into an untested tech idea or a friend's startup without checking the details. It may also ignore boring basics like an emergency fund, because they feel too ordinary to bother with.",
-      'Keeping a solid base, like savings and insurance, frees it to experiment with a small slice of money. Then its love of new ideas can grow its wealth instead of risking it all on one bright hunch.',
+      'Keeping a solid base, like savings and insurance, frees it to experiment with a small slice of money. Then its love of new ideas can grow its wealth instead of risking it all on one bright hunch. Boring money habits are the launch pad for exciting ones.',
     ],
     feelings: [
       'Inside, the strained side feels detached and lonely. It may feel nobody understands it, or that it is watching life through a pane of glass. It may push emotions down, then feel strangely numb and far away from the people around it.',
-      'Reconnecting with the body and with close friends helps. A long walk or a hug from someone who gets it can bring it back to earth. Feelings are data too, and this mind loves data.',
+      'Reconnecting with the body and with close friends helps. A long walk or a hug from someone who gets it can bring it back to earth. Feelings are data too, and this mind loves data. Paying attention to a feeling the way it would study a puzzle can turn numbness back into warmth.',
     ],
     actions: [
       'In action, a strained Aquarius Mercury may rebel for its own sake. It breaks a rule just to prove it can, or chooses the odd option to stand out. It may also start big projects for causes and lose interest when the work turns routine.',

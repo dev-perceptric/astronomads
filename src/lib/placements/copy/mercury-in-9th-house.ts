@@ -41,7 +41,7 @@ export const MERCURY_IN_9TH_HOUSE: PlacementCopy = {
       "You may earn through expertise, such as teaching, writing, consulting abroad or working in law or publishing. Income can come from more than one country, or from students far away who find you online.",
     ],
     feelings: [
-      "Inside, you feel most alive when your mind is stretching. A strange city or a deep question gives you a sense of wonder and freedom.",
+      "Inside, you feel most alive when your mind is stretching. A strange city or a deep question gives you a sense of wonder and freedom. You can feel that same lift in a library aisle or during a documentary late at night, a sense that the world is bigger than your worries.",
       "You also feel a need for meaning. Facts alone leave you hungry. You want to know what they add up to and how they shape a good life.",
     ],
     actions: [
@@ -73,11 +73,11 @@ export const MERCURY_IN_9TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "When it hurts, this Mercury feels trapped. A routine life with no new input can feel like a cage. You may grow cynical or restless and start doubting everything.",
-      "Small doses of newness help, such as a museum visit or a talk with someone from another place. Wonder can be found close to home.",
+      "Small doses of newness help, such as a museum visit or a talk with someone from another place. Wonder can be found close to home. Try a new route to work, or ask an older neighbor what the town was like fifty years ago.",
     ],
     actions: [
-      "Under strain you may make big promises, take off on a trip to escape a problem or argue about beliefs to feel right.",
-      "Pause and ask what you are seeking. Sometimes the answer is rest, or a simple walk with a friend.",
+      "Under strain you may make big promises, take off on a trip to escape a problem or argue about beliefs to feel right. A hard week at work can send you scrolling flight deals at midnight. Escape feels like freedom for a while, and the problem is still waiting when you land.",
+      "Pause and ask what you are seeking. Sometimes the answer is rest, or a simple walk with a friend. A short journal entry about what feels stuck often shows you that the change you want can start right where you are, on an ordinary Tuesday.",
     ],
   },
   growth: [

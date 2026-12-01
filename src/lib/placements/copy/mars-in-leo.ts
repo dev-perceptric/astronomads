@@ -33,11 +33,11 @@ export const MARS_IN_LEO: PlacementCopy = {
       'Once committed, a Leo Mars is fiercely loyal. It shows up to your events, cheers the loudest and defends your name in any room. In return, it needs to feel valued and chosen. Small signs of respect, like asking its opinion or praising its effort, go a long way.',
     ],
     career: [
-      'At work, Mars in Leo wants to lead or create. It shines in performing arts, teaching, coaching, event planning, fashion, design, marketing, politics at the local level and running its own business. It does best when it can put its personal stamp on the result.',
+      'Leading or creating, ideally both, is what this Mars wants from a job. It shines in performing arts, teaching, coaching, event planning, fashion, design, marketing, politics at the local level and running its own business. It does best when it can put its personal stamp on the result.',
       'This Mars motivates people. It gives pep talks, celebrates wins and makes the team feel like part of something special. When the boss gives credit where it is due, a Leo Mars will work late and give its best, because it takes pride in a job well done.',
     ],
     money: [
-      'With money, Mars in Leo earns through confidence and talent. It is often good at selling itself, asking for a fair price and turning a creative skill into income. Performing, teaching or running a brand can all pay well for this placement.',
+      'Confidence and talent are its best earners. It is often good at selling itself, asking for a fair price and turning a creative skill into income. Performing, teaching or running a brand can all pay well for this placement.',
       'It loves to spend on people it cares about. A big dinner for friends or a special gift for a partner brings it real joy. A savings plan with room for generosity keeps that warm heart from emptying the wallet.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_LEO: PlacementCopy = {
       'Anger usually starts with hurt pride. If this Mars feels disrespected or overlooked, the heat rises fast. Once it feels seen and heard again, the anger often melts as quickly as it came.',
     ],
     actions: [
-      'In action, Mars in Leo likes to be noticed. It enjoys workouts with music, an audience or a team: dance classes, cheerleading, martial arts with belts to earn, team sports, or a gym where people know its name. A crowd at the finish line can make it run faster.',
+      'This Mars moves best when someone is watching. It enjoys workouts with music, an audience or a team: dance classes, cheerleading, martial arts with belts to earn, team sports, or a gym where people know its name. A crowd at the finish line can make it run faster.',
       'It also acts with generosity. It organizes the fundraiser, throws the surprise party and buys the round. For this Mars, doing something big and kind for others is one of the best uses of its energy.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the pride of Mars in Leo can turn into ego. It may need credit for every win and struggle to share the stage. If someone else gets the praise, it may sulk or make a scene to win back attention.',
+      'Pride has a shadow, and under stress it becomes ego. It may need credit for every win and struggle to share the stage. If someone else gets the praise, it may sulk or make a scene to win back attention.',
       'Its temper can also get dramatic. A small slight may lead to a long speech or a grand exit from the group chat. Once it takes a stand, pride can make it very hard to back down, even when it knows it was wrong. Saying "I made a mistake" may feel like losing.',
       'This Mars can also get bossy. It may assume its way is best and run over quieter people who have good ideas too.',
     ],
@@ -61,15 +61,15 @@ export const MARS_IN_LEO: PlacementCopy = {
       money: 'Showy spending, buying status and gifts that strain the budget.',
     },
     love: [
-      'In love, a stressed Leo Mars can need constant attention. It may feel neglected if a partner spends time on work or friends, and it can pick fights to get noticed. Jealousy often grows from a fear of being less important.',
-      'The fix is honesty. Saying "I need to feel special to you right now" works far better than a dramatic scene. A partner who offers warmth and praise, and a Leo Mars that offers the same in return, can keep the bond bright.',
+      'A stressed Leo Mars can need constant attention from a partner. It may feel neglected if a partner spends time on work or friends, and it can pick fights to get noticed. Jealousy often grows from a fear of being less important.',
+      'Plain words help. Saying "I need to feel special to you right now" works far better than a dramatic scene. A partner who offers warmth and praise, and a Leo Mars that offers the same in return, can keep the bond bright.',
     ],
     career: [
-      'At work, this side can clash with other strong personalities. It may compete for the spotlight, take credit for group work or struggle under a boss who gives no praise. Being overlooked for a promotion can feel like a personal insult.',
+      'Two lions in one office rarely get along, and this side can clash with other strong personalities. It may compete for the spotlight, take credit for group work or struggle under a boss who gives no praise. Being overlooked for a promotion can feel like a personal insult.',
       'Learning to share credit pays off. When this Mars lifts others up, they follow it gladly, and its leadership grows stronger. A mentor or coach who gives honest feedback with warmth helps a lot.',
     ],
     money: [
-      'With money, strain can show as spending to impress. Designer labels, expensive nights out or a car beyond the budget may feel like proof of worth. The bills that follow can sting.',
+      'Spending to impress is the money trap here. Designer labels, expensive nights out or a car beyond the budget may feel like proof of worth. The bills that follow can sting.',
       'A simple question helps: "Am I buying this for me, or for an audience?" Spending on real joy beats spending on image. A set monthly fun budget lets this Mars stay generous with friends without a money hangover at the end of the month.',
     ],
     feelings: [
@@ -77,7 +77,7 @@ export const MARS_IN_LEO: PlacementCopy = {
       'Telling a trusted friend the truth helps. So does creating something, like a song, a painting or a story, that lets the feeling out in a way that feels proud instead of weak.',
     ],
     actions: [
-      'Under strain, this Mars can act for show. It may take on a risky stunt to prove itself or start a fight to save face. It may also refuse help, wanting to be the hero who does it all alone.',
+      'Stress can push this Mars to act for show. It may take on a risky stunt to prove itself or start a fight to save face. It may also refuse help, wanting to be the hero who does it all alone.',
       'Remember that real strength includes asking for help and admitting when you are wrong. A Leo Mars that can apologize with grace earns more respect than any show of force.',
     ],
   },

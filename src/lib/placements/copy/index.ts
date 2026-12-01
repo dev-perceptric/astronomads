@@ -152,6 +152,7 @@ import { SUN_IN_3RD_HOUSE } from './sun-in-3rd-house';
 import { SUN_IN_4TH_HOUSE } from './sun-in-4th-house';
 import { SUN_IN_5TH_HOUSE } from './sun-in-5th-house';
 import { SUN_IN_6TH_HOUSE } from './sun-in-6th-house';
+import { SUN_IN_7TH_HOUSE } from './sun-in-7th-house';
 import { MOON_IN_1ST_HOUSE } from './moon-in-1st-house';
 import { MOON_IN_2ND_HOUSE } from './moon-in-2nd-house';
 import { MOON_IN_3RD_HOUSE } from './moon-in-3rd-house';
@@ -360,6 +361,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'sun-in-4th-house': SUN_IN_4TH_HOUSE,
   'sun-in-5th-house': SUN_IN_5TH_HOUSE,
   'sun-in-6th-house': SUN_IN_6TH_HOUSE,
+  'sun-in-7th-house': SUN_IN_7TH_HOUSE,
   'moon-in-1st-house': MOON_IN_1ST_HOUSE,
   'moon-in-2nd-house': MOON_IN_2ND_HOUSE,
   'moon-in-3rd-house': MOON_IN_3RD_HOUSE,

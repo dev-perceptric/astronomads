@@ -28,7 +28,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       money: 'Careful budgets, smart savings and a sharp eye for value.',
     },
     love: [
-      'In love, Mars in Virgo can be shy at first. It may watch, plan and wait for the right moment before it makes a move. When it does, the move is often thoughtful, like a coffee handed over made exactly the way you mentioned once, weeks ago, in passing.',
+      'Shyness often comes first with this Mars. It may watch, plan and wait for the right moment before it makes a move. When it does, the move is often thoughtful, like a coffee handed over made exactly the way you mentioned once, weeks ago, in passing.',
       'Desire grows through attention here. People with this Mars tend to be observant lovers. They notice what makes a partner sigh, remember it and get better at it over time. Cleanliness and comfort matter, and a calm, private setting helps them relax. Once they feel safe, they can be surprisingly passionate and generous.',
       'A Virgo Mars shows commitment through daily acts. It fixes the squeaky door before you even ask and remembers your dentist appointment. It wants a partner who notices these small gifts and gives some back. Big romantic speeches matter less to it than steady, reliable care.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       'This Mars is often the backbone of a team. It catches errors before they cost money, builds better systems and keeps projects on track. Bosses who value precision find it priceless. Given clear standards and room to improve the process, it can become a true master of its field.',
     ],
     money: [
-      'With money, Mars in Virgo is careful and smart. It tracks spending, compares prices and finds the best deal. A budget spreadsheet with color codes may be one of its favorite tools. It saves steadily and avoids debt where it can.',
+      'Few people read a bank statement as closely as a Virgo Mars. It tracks spending, compares prices and finds the best deal. A budget spreadsheet with color codes may be one of its favorite tools. It saves steadily and avoids debt where it can.',
       'It also earns well through skill. Freelance editing, bookkeeping, repair work or a specialized trade can pay well for this placement, especially once its reputation for quality spreads by word of mouth.',
     ],
     feelings: [
@@ -45,7 +45,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       'Anger often starts as a sense that something is wrong or unfair. This Mars notices flaws quickly, and when people ignore a problem it has pointed out, frustration builds. It tends to process anger through analysis, thinking it through before it speaks.',
     ],
     actions: [
-      'In action, Mars in Virgo likes routine and progress it can measure. It enjoys workouts with good form and clear goals, such as a twelve week running plan with every split logged, or Pilates with a teacher who corrects the angle of a wrist. It loves seeing small gains add up.',
+      'Routine and measurable progress keep this Mars going. It enjoys workouts with good form and clear goals, such as a twelve week running plan with every split logged, or Pilates with a teacher who corrects the angle of a wrist. It loves seeing small gains add up.',
       'It also acts by improving systems. It writes the guide for new staff that nobody asked for and everyone ends up using. Each fix makes life a little smoother for everyone, and that is how this Mars likes to make its mark.',
     ],
   },
@@ -60,15 +60,15 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       money: 'Money anxiety, extreme penny pinching or freezing on big choices.',
     },
     love: [
-      'In love, a stressed Virgo Mars can pick at a partner. Small habits become big problems, and it may offer more correction than affection. It can also hold back sexually when it feels anxious, self conscious or overly critical of its own body.',
-      'The fix is to balance every critique with real praise and to say what it feels instead of what is wrong. "I love when we cook together" opens more doors than "you left the stove on again." A partner who reassures, and a Virgo Mars that relaxes its standards at home, can build a warm and easy bond.',
+      'A stressed Virgo Mars can start picking at a partner over a cup left by the sink or a towel folded the wrong way. It may offer more correction than affection. It can also hold back sexually when it feels anxious, self conscious or overly critical of its own body.',
+      'A good rule is to pair every critique with real praise, and to say what it feels instead of what is wrong. "I love when we cook together" opens more doors than "you left the stove on again." A partner who reassures, and a Virgo Mars that relaxes its standards at home, can build a warm and easy bond.',
     ],
     career: [
-      'At work, this side can lead to burnout. It may take on too much, refuse to delegate and stay late fixing what others could have handled. It can also clash with coworkers who seem careless, turning small mistakes into big conflicts.',
+      'Burnout is the big work risk. It may take on too much, refuse to delegate and stay late fixing what others could have handled. It can also clash with coworkers who seem careless, turning small mistakes into big conflicts.',
       'Setting clear work hours helps. So does learning that "good enough" is sometimes the right goal. A Virgo Mars that saves its high standards for the tasks that truly need them has far more energy left for the rest of life.',
     ],
     money: [
-      'With money, strain can show as anxiety. This Mars may check its bank account many times a day or refuse to spend on anything, even things that would make life better. It can also freeze on big money decisions, researching for months.',
+      'Money worries can take over. This Mars may check its bank account many times a day or refuse to spend on anything, even things that would make life better. It can also freeze on big money decisions, researching for months.',
       'A simple rule helps: set a budget, include room for joy, and trust it. Making one money decision a week, even a small one, builds confidence and breaks the freeze.',
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       'Gentle routines help, like a walk at the same hour each day and a fixed bedtime. When this Mars feels in control of small things, the big worries lose some of their grip.',
     ],
     actions: [
-      'Under strain, this Mars may stall on details, endlessly tweaking instead of finishing. Or it may throw itself into busywork, cleaning and organizing to avoid a harder task it fears.',
+      'This Mars may stall on details under stress, tweaking forever instead of finishing. Or it may throw itself into busywork, cleaning and organizing to avoid a harder task it fears.',
       'Setting a time limit for each task breaks the cycle. When the timer ends, the work goes out the door, finished or close to it. Done is often better than perfect, and this Mars learns that with practice.',
     ],
   },

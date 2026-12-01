@@ -33,11 +33,11 @@ export const MARS_IN_ARIES: PlacementCopy = {
       'Fights with an Aries Mars partner tend to be loud and short. Voices may rise and a door may close a little too hard, then ten minutes later this Mars is back in the room asking if you want tacos. At their best they fight fair, own their part, and respect a partner who stands up to them instead of folding.',
     ],
     career: [
-      'At work, Mars in Aries shines at the start of things. It loves the blank page, the new client and the launch day. It thrives in roles with speed and some danger, such as firefighting, emergency medicine, police work, the armed forces, sports, sales, surgery or building a company from nothing. Give it a clear goal and a deadline and it will run through walls to hit it.',
+      'Day one of anything is where this Mars shines. It loves the blank page, the new client and the launch day. It thrives in roles with speed and some danger, such as firefighting, emergency medicine, police work, the armed forces, sports, sales, surgery or building a company from nothing. Give it a clear goal and a deadline and it will run through walls to hit it.',
       'It also makes a natural pioneer. People with this placement often become the first in their family to try a path, or the first on a team to say the plan needs to change. They lead by doing, and their courage gives others permission to be brave. Smart bosses learn to point an Aries Mars at a problem and step aside.',
     ],
     money: [
-      'With money, Mars in Aries earns with energy. It does well with commission, bonuses, freelance gigs and any setup where effort pays off fast. When it wants something, it goes out and makes the money for it, and it is rarely shy about asking for a raise.',
+      'Money follows effort for this placement. It does well with commission, bonuses, freelance gigs and any setup where effort pays off fast. When it wants something, it goes out and makes the money for it, and it is rarely shy about asking for a raise.',
       'This Mars also bounces back from money mistakes. A bad bet or a lost job hurts, and then it starts hustling the next morning. That resilience lets it take smart risks that more careful people avoid, such as opening a side business or moving across the country for a better role.',
     ],
     feelings: [
@@ -45,7 +45,7 @@ export const MARS_IN_ARIES: PlacementCopy = {
       'Anger arrives fast for this placement, often as heat in the face or a tight jaw. It also leaves fast. Many people with Mars in Aries are surprised to find that others are still upset an hour after a fight they themselves have already forgotten.',
     ],
     actions: [
-      'In action, Mars in Aries moves first. It signs up, raises its hand and books the ticket. It loves workouts that are fast and fierce: sprints, boxing, martial arts, interval training or a race with a clear finish line. Competition brings out its best, even when the only rival is its own last time on the stopwatch.',
+      'Mars in Aries moves first. It signs up and books the ticket before anyone else has checked a calendar. It loves workouts that are fast and fierce: sprints, boxing, martial arts, interval training or a race with a clear finish line. Competition brings out its best, even when the only rival is its own last time on the stopwatch.',
       'This Mars also stands up for others. It is the one who tells the bully to back off, calls out the rude customer, or steps between a friend and trouble on a dark street. Courage is the way it shows love in action.',
     ],
   },
@@ -61,15 +61,15 @@ export const MARS_IN_ARIES: PlacementCopy = {
       money: 'Impulse buys, risky bets and spending to chase a rush.',
     },
     love: [
-      'In love, a stressed Aries Mars can lose interest once the chase is over. The pursuit was thrilling, and the slow work of daily life feels flat by comparison. It may pick a fight just to feel something, or push for a big decision before a partner is ready. The partner can end up feeling rushed and run over, left to sweep up after the storm.',
+      'Once the chase is over, a stressed Aries Mars can lose interest. The pursuit was thrilling, and the slow work of daily life feels flat by comparison. It may pick a fight just to feel something, or push for a big decision before a partner is ready. The partner can end up feeling rushed and run over, left to sweep up after the storm.',
       'The repair is simple to say and hard to do: slow down. Counting to ten helps. So does a lap around the block before a hard talk, or asking "what do you need?" before offering a fix. A partner who watches this Mars cool off and come back with a real apology learns to trust the heat.',
     ],
     career: [
-      'At work, this side can clash with authority. Mars in Aries hates being told to wait, and it may argue with a boss in front of the whole team or quit in a blaze and regret it a week later. It can also start strong and fade, leaving others to finish what it began.',
+      'Bosses tend to feel this side first. Mars in Aries hates being told to wait, and it may argue with a boss in front of the whole team or quit in a blaze and regret it a week later. It can also start strong and fade, leaving others to finish what it began.',
       'The fix is to pair the spark with structure. A trusted coworker who loves details, a written plan broken into small wins, and a rule to sleep on any big decision help this Mars turn bursts of effort into real results.',
     ],
     money: [
-      'With money, strain looks like impulse. A new bike, a last minute flight, a hot tip from a friend: the buy feels great for a day. Some people with this placement spend to burn off anger or boredom, and the bills arrive a month later.',
+      'Impulse is the money trap here. A new bike, a last minute flight, a hot tip from a friend: the buy feels great for a day. Some people with this placement spend to burn off anger or boredom, and the bills arrive a month later.',
       'A waiting rule works well here. Put anything over a set amount in the cart and wait two days. If the want is still there, buy it with a clear head. Automatic savings help too, because money this Mars never sees stays safe from a sudden whim.',
     ],
     feelings: [
@@ -77,7 +77,7 @@ export const MARS_IN_ARIES: PlacementCopy = {
       'Learning to name the softer feeling under the heat changes everything. "I am angry" may really mean "I felt left out" or "I am scared I failed." Saying the second sentence out loud lets the fire cool on its own.',
     ],
     actions: [
-      'Under strain, this Mars can take reckless risks: driving too fast, skipping the warm up, picking a fight with someone twice its size. It may get hurt more often than most, from kitchen burns to sprained ankles after a pickup game played too hard.',
+      'The body often pays for this side. A stressed Aries Mars may take reckless risks: driving too fast, skipping the warm up, picking a fight with someone twice its size. It may get hurt more often than most, from kitchen burns to sprained ankles after a pickup game played too hard.',
       'Building in a pause is the cure. A warm up before the workout and a breath before the reply keep the courage and drop the damage. Each small pause is a choice this Mars makes for its future self.',
     ],
   },

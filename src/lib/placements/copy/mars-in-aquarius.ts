@@ -33,11 +33,11 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       'Once committed, an Aquarius Mars needs a long leash. It wants its own friends and its own projects, and it stays loyal when it feels free to be itself. It shows love by treating a partner as a true teammate and a best friend.',
     ],
     career: [
-      'At work, Mars in Aquarius shines where new ideas matter. Technology, engineering, science, research, aviation, social media, nonprofit work, activism, urban planning and startups all suit it. It likes jobs where it can tear up the old way of doing things and test a new one.',
+      'Workplaces that prize new ideas bring out its best. Technology, engineering, science, research, aviation, social media, nonprofit work, activism, urban planning and startups all suit it. It likes jobs where it can tear up the old way of doing things and test a new one.',
       'This Mars works well in teams with a shared mission. It brings original solutions and pushes a group to think past the obvious. It does best with freedom to work its own way and a boss who values results over rules.',
     ],
     money: [
-      'With money, Mars in Aquarius often earns in unusual ways. Freelance tech work, a crowdfunded project, a video channel about a niche hobby or a clever invention can all bring in income. It is often early to spot a trend.',
+      'Income often arrives by odd routes for this Mars. Freelance tech work, a crowdfunded project, a video channel about a niche hobby or a clever invention can all bring in income. It is often early to spot a trend.',
       'It also cares about what its money does in the world. It may prefer to invest in companies that match its values or give a share of its income to causes it supports.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       'Anger tends to come through the mind. It may feel calm and detached, then deliver a sharp, logical takedown of an argument. It gets angriest about unfairness, especially when it hurts a group or someone too weak to fight back.',
     ],
     actions: [
-      'In action, Mars in Aquarius likes the unusual. It may enjoy bouldering at a climbing gym, ultimate frisbee, roller derby, parkour, or a fitness tracker game that turns workouts into points. Group runs with a quirky club appeal to it too.',
+      'The odd sport wins every time with this Mars. It may enjoy bouldering at a climbing gym, ultimate frisbee, roller derby, parkour, or a fitness tracker game that turns workouts into points. Group runs with a quirky club appeal to it too.',
       'It also acts by organizing. It builds the free website for the animal shelter down the road, or it throws the potluck where two strangers meet and start a business together. For this Mars, connecting people is a powerful act.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Mars in Aquarius can rebel just to rebel. It may push against every rule, even the sensible ones, and turn down good advice simply because someone else gave it. Being different becomes more important than being right.',
+      'A stressed Aquarius Mars can rebel just to rebel. It may push against every rule, even the sensible ones, and turn down good advice simply because someone else gave it. Being different becomes more important than being right.',
       'It can also go cold. When feelings run high, it may step back and treat emotions as puzzles to solve. Partners and friends may feel it is distant or aloof. Its convictions can harden into stubbornness, and it may refuse to change its mind even when the facts say it should.',
       'There can also be a gap between its ideals and its daily life. This Mars may fight hard for strangers online and then forget a close friend\'s birthday, or argue about fairness for all while the dishes pile up for a roommate to do. Loving humanity is easier, some days, than loving the one person in the next room.',
     ],
@@ -61,23 +61,23 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       money: 'Unpredictable income, risky tech bets or neglecting the basics.',
     },
     love: [
-      'In love, a stressed Aquarius Mars may pull away when things get too intimate. It may need so much space that a partner feels shut out, or treat emotional talks like debates to win. It can also seem more interested in a cause than in the person beside it.',
-      'The way back is to let feelings in. Saying "I feel close to you and that scares me a little" opens a door that logic keeps shut. A partner who respects its freedom, and an Aquarius Mars that chooses closeness, can build a bond that is both free and deep.',
+      'Closeness can start to feel like a cage, and this Mars may pull away when things get too intimate. It may need so much space that a partner feels shut out, or treat emotional talks like debates to win. It can also seem more interested in a cause than in the person beside it.',
+      'Letting a feeling in, even a small one, changes the pattern. Saying "I feel close to you and that scares me a little" opens a door that logic keeps shut. A partner who respects its freedom, and an Aquarius Mars that chooses closeness, can build a bond that is both free and deep.',
     ],
     career: [
-      'At work, this side can clash with bosses and rules. It may refuse to follow procedures it finds pointless or argue on principle over small things. Its effort can also be erratic, bursting with energy one week and checked out the next.',
+      'Bosses and rules are the usual sparring partners here. It may refuse to follow procedures it finds pointless or argue on principle over small things. Its effort can also be erratic, bursting with energy one week and checked out the next.',
       'Finding work with a mission it believes in helps a lot. So does choosing a few battles worth fighting and letting the small rules slide.',
     ],
     money: [
-      'With money, strain can show as instability. Income may come in bursts, and basic bills may get forgotten while it chases the next big idea. Risky tech investments may also tempt it.',
+      'Money can turn unstable. Income may come in bursts, and basic bills may get forgotten while it chases the next big idea. Risky tech investments may also tempt it.',
       'Automating the basics, like rent and savings, frees this Mars to experiment without putting its security at risk.',
     ],
     feelings: [
-      'When stressed, Mars in Aquarius may feel restless and disconnected. It may cut itself off from feelings and from people, living in its head. Sudden bursts of irritation can surprise those around it.',
+      'Stress leaves this Mars restless and cut off. It may cut itself off from feelings and from people, living in its head. Sudden bursts of irritation can surprise those around it.',
       'Moving the body helps it reconnect. So does spending time with a trusted friend who lets it be odd without judgment.',
     ],
     actions: [
-      'Under strain, this Mars may act suddenly and unpredictably, quitting a job or ending a relationship without warning. It may also start many projects with excitement and drop them when the novelty fades.',
+      'Out of nowhere, this Mars may quit a job or end a relationship without warning. It may also start many projects with excitement and drop them when the novelty fades.',
       'Pausing to ask "is this a real change or just a reaction?" helps it act with purpose instead of impulse.',
     ],
   },

@@ -33,11 +33,11 @@ export const MARS_IN_GEMINI: PlacementCopy = {
       'A Gemini Mars partner fights by talking it out, sometimes for hours. It wants to understand every side and may play devil\'s advocate just to test an idea. When it feels heard, it lets go fast and moves on to the next topic, often with a joke that clears the air.',
     ],
     career: [
-      'At work, Mars in Gemini thrives where speed and words meet. Journalism, marketing, sales, teaching, podcasting, translation, coding, event planning and customer support are all good fits. It likes jobs where no two days look the same and where it can juggle several projects at once.',
+      'Jobs where speed and words meet suit this Mars best. Journalism, marketing, sales, teaching, podcasting, translation, coding, event planning and customer support are all good fits. It likes jobs where no two days look the same and where it can juggle several projects at once.',
       'This Mars also makes a skilled negotiator and networker. It knows someone in every department, hears the news first and can explain a complex idea to anyone. Give it a variety of tasks, a fast pace and permission to ask questions, and it outperforms people with far more experience.',
     ],
     money: [
-      'With money, Mars in Gemini likes more than one source. A day job, a weekend gig, an online shop and a bit of tutoring might all run at once. It is quick to spot a deal and good at talking prices down.',
+      'One paycheck rarely feels like enough to a Gemini Mars. A day job, a weekend gig, an online shop and a bit of tutoring might all run at once. It is quick to spot a deal and good at talking prices down.',
       'Its gift is turning skills and contacts into cash. A chat at a party can become a freelance contract by Friday. Keeping a simple spreadsheet of all those streams helps it see what truly pays.',
     ],
     feelings: [
@@ -45,7 +45,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
       'Anger shows up as a sharp thought before it becomes a feeling. This Mars often knows exactly what it wants to say in a fight, sometimes too well. Once it says it, the anger usually drains away, and it is ready to chat about something else.',
     ],
     actions: [
-      'In action, Mars in Gemini needs variety. It gets bored with the same workout every day, so it does best mixing things up: tennis on Monday, a climbing gym on Wednesday, a dance class on Friday, a bike ride with a podcast on Sunday. Sports with fast hands and quick reactions suit it well.',
+      'Variety keeps this Mars moving. It gets bored with the same workout every day, so it does best mixing things up: tennis on Monday, a climbing gym on Wednesday, a dance class on Friday, a bike ride with a podcast on Sunday. Sports with fast hands and quick reactions suit it well.',
       'It also acts through communication. It writes the complaint letter, starts the petition, calls the radio show. For this Mars, a well aimed sentence is a real form of action, and it can move a crowd with one.',
     ],
   },
@@ -60,23 +60,23 @@ export const MARS_IN_GEMINI: PlacementCopy = {
       money: 'Money spread thin, impulse gadgets and schemes that never take off.',
     },
     love: [
-      'In love, a stressed Gemini Mars can send mixed signals. It may text all day and then vanish for a week, or flirt with three people because it wants to keep its options open. When feelings get heavy, it can talk around them instead of through them, using clever words as a shield.',
-      'The fix is to say the simple thing. "I like you and I am nervous" carries more weight than a page of witty texts. A partner who welcomes honest talk, and a Gemini Mars that slows down to listen, can build a bond that has both spark and depth.',
+      'Mixed signals are the classic trouble here. It may text all day and then vanish for a week, or flirt with three people because it wants to keep its options open. When feelings get heavy, it can talk around them instead of through them, using clever words as a shield.',
+      'Saying the simple thing helps most. "I like you and I am nervous" carries more weight than a page of witty texts. A partner who welcomes honest talk, and a Gemini Mars that slows down to listen, can build a bond that has both spark and depth.',
     ],
     career: [
-      'At work, this side shows up as missed deadlines and unfinished tasks. It can overcommit, say yes to every project, and then fall behind on all of them. It may also get drawn into office gossip that comes back to bite.',
+      'Missed deadlines tell the story at work. It can overcommit, say yes to every project, and then fall behind on all of them. It may also get drawn into office gossip that comes back to bite.',
       'A written list with one top priority each day helps a lot. So does a rule to finish one task before opening the next. This Mars has huge talent, and focus is the tool that turns it into results.',
     ],
     money: [
-      'With money, strain can look like a dozen small leaks. Apps, subscriptions, gadgets and books it never reads add up fast. Get rich quick ideas may also tempt it, especially ones pitched by a smooth talker.',
+      'Money tends to leak out in a dozen small ways. Apps, subscriptions, gadgets and books it never reads add up fast. Get rich quick ideas may also tempt it, especially ones pitched by a smooth talker.',
       'Reviewing subscriptions every three months and sticking to one or two side projects at a time keeps the cash flow healthy.',
     ],
     feelings: [
-      'When stressed, Mars in Gemini gets nervous and wired. Its thoughts race, sleep gets thin, and it may scroll for hours without feeling any better. Small worries multiply when it has too much input and too little movement.',
+      'Stress makes this Mars nervous and wired. Its thoughts race, sleep gets thin, and it may scroll for hours without feeling any better. Small worries multiply when it has too much input and too little movement.',
       'Writing the thoughts down helps them settle. So does a brisk walk without the phone. Giving the mind one thing to focus on, like a crossword or a short run, calms the storm.',
     ],
     actions: [
-      'Under strain, this Mars may talk instead of act. It plans and discusses and researches, yet the first real step keeps getting pushed to tomorrow. Or it may jump between so many actions that none of them land.',
+      'Talk can replace action here. It plans and discusses and researches, yet the first real step keeps getting pushed to tomorrow. Or it may jump between so many actions that none of them land.',
       'Picking the smallest real step and doing it today breaks the spell. One sent email beats ten drafted ones, and each finished action builds the momentum this Mars needs.',
     ],
   },

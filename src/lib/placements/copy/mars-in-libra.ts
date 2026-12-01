@@ -33,11 +33,11 @@ export const MARS_IN_LIBRA: PlacementCopy = {
       'Once committed, a Libra Mars is a devoted partner. It thinks in terms of "we" and makes plans that work for both people. It fights fair, listens to both sides and is often the first to suggest a compromise after an argument.',
     ],
     career: [
-      'At work, Mars in Libra shines in roles that need people skills and a sense of balance. Law, mediation, human resources, diplomacy, sales, design, fashion, art dealing, event and wedding planning, and public relations all suit it. It is often the person who calms a heated meeting and gets a deal over the line.',
+      'Roles that need people skills and a sense of balance bring out the best in this Mars. Law, mediation, human resources, diplomacy, sales, design, fashion, art dealing, event and wedding planning, and public relations all suit it. It is often the person who calms a heated meeting and gets a deal over the line.',
       'This Mars works best with a partner or a team. It sharpens its ideas by talking them through and often does its best work in a duo. Bosses value its ability to win over difficult clients and smooth tension between departments.',
     ],
     money: [
-      'With money, Mars in Libra often earns through partnerships, charm and good taste. Business partnerships, client work and roles in beauty, design or the arts can all pay well for it. It has an eye for quality and knows how to present things beautifully.',
+      'Partnerships and good taste are the best earners for this Mars. Business partnerships, client work and roles in beauty, design or the arts can all pay well for it. It has an eye for quality and knows how to present things beautifully.',
       'It tends to believe in fairness with shared money. Splitting costs evenly and talking through every big purchase with a partner feel natural to it. A shared budget that both people help build suits it well.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_LIBRA: PlacementCopy = {
       'Anger can be confusing for this placement. It may feel angry and talk itself out of the feeling, wondering whether it is being fair. It often needs time to sort out what it truly feels before it can say it out loud.',
     ],
     actions: [
-      'In action, Mars in Libra likes to move with a partner. It enjoys ballroom or salsa dancing, doubles tennis, partner yoga, fencing, or a running buddy who keeps it on pace. Graceful sports that reward form and timing suit it more than brute force.',
+      'Exercise is better in pairs for a Libra Mars. It enjoys ballroom or salsa dancing, doubles tennis, partner yoga, fencing, or a running buddy who keeps it on pace. Graceful sports that reward form and timing suit it more than brute force.',
       'It also acts by bringing people together. It hosts the dinner where two feuding friends finally make peace, or sets up the meeting that gets a stuck project moving again. For this Mars, building bridges is real action.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Mars in Libra can freeze in indecision. It weighs every option so carefully that it never picks one. Simple choices, like which restaurant or which job offer, can turn into weeks of agony. Others may grow tired of waiting, and the chance may pass.',
+      'The scales can jam. Under pressure, Mars in Libra may freeze in indecision. It weighs every option so carefully that it never picks one. Simple choices, like which restaurant or which job offer, can turn into weeks of agony. Others may grow tired of waiting, and the chance may pass.',
       'Its anger can also go underground. Instead of saying "I am upset," it smiles and agrees, then builds a quiet store of resentment. That resentment may come out sideways as sarcasm, or as a long list of old wrongs during a fight that seemed to be about something small. It may also push others to fight its battles for it.',
     ],
     lines: {
@@ -64,19 +64,19 @@ export const MARS_IN_LIBRA: PlacementCopy = {
       'The way back starts with small honesty. "I would actually prefer the other place tonight" is a tiny sentence, and saying it builds the muscle for bigger truths. A partner who welcomes disagreement helps a Libra Mars learn that conflict can be safe.',
     ],
     career: [
-      'At work, this side may dodge tough calls and wait for someone else to decide. It may also agree to too much to avoid letting anyone down, then feel trapped.',
+      'This side may dodge tough calls at work and wait for someone else to decide. It may also agree to too much to avoid letting anyone down, then feel trapped.',
       'Practicing quick decisions on small things helps. So does a simple rule: if the choice is fair to everyone, including yourself, it is good enough. A Libra Mars that trusts its own sense of balance can lead with real strength.',
     ],
     money: [
-      'With money, strain can show as spending on beauty and comfort to soothe stress, or as letting a partner make all the money choices to avoid conflict. It may also accept deals that favor the other side because it wants to be liked.',
+      'Money strain often looks like spending on beauty and comfort to soothe stress, or letting a partner make all the money choices to avoid conflict. It may also accept deals that favor the other side because it wants to be liked.',
       'Clear agreements in writing help. So does checking in with yourself before a deal: "Is this fair to me too?"',
     ],
     feelings: [
-      'When stressed, Mars in Libra can feel torn in two. It sees every side so clearly that its own wants get lost. It may feel anxious and unsettled, especially when people around it are in conflict.',
+      'Stress can leave this Mars feeling torn in two. It sees every side so clearly that its own wants get lost. It may feel anxious and unsettled, especially when people around it are in conflict.',
       'Time alone helps it hear its own voice. A journal page that starts "What I really want is..." can bring its feelings back into focus. So can a long walk with the phone left at home.',
     ],
     actions: [
-      'Under strain, this Mars may stall, waiting for others to move first. Or it may act through someone else, hinting and nudging until another person does the hard thing for it.',
+      'Stalling is the usual pattern, as this Mars waits for others to move first. Or it may act through someone else, hinting and nudging until another person does the hard thing for it.',
       'Taking one direct action a day breaks the pattern. It can be small, such as sending the email or making the call. Each direct act teaches this Mars that it can stand on its own two feet.',
     ],
   },

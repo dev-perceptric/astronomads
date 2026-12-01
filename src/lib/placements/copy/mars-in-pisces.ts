@@ -28,7 +28,7 @@ export const MARS_IN_PISCES: PlacementCopy = {
       money: 'Earns through creativity and care, gives freely and trusts the tide.',
     },
     love: [
-      'In love, Mars in Pisces is a true romantic. It falls for the poetry of a person: the way they hum while they cook, the sadness behind a joke. It may make a playlist that tells the whole story of your first month together, track by track.',
+      'Romance is the native tongue of this Mars. It falls for the poetry of a person: the way they hum while they cook, the sadness behind a joke. It may make a playlist that tells the whole story of your first month together, track by track.',
       'Desire here is soulful and imaginative. For this Mars, physical closeness is a way to merge with another person, body and spirit. It is often a tender, giving lover with a rich fantasy life, and it tunes in to a partner\'s mood almost by instinct. A slow album and a bath for two can set the scene beautifully.',
       'Once committed, a Pisces Mars is devoted and forgiving. It will give a partner second chances and sit beside them through the darkest hours. It needs a partner who is gentle with its feelings and who helps it stay grounded.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_PISCES: PlacementCopy = {
       'This Mars brings empathy and imagination to any team. It senses how people feel and can smooth over conflict with kindness. Given a mission it believes in and a flexible schedule, it can produce work of great beauty and depth.',
     ],
     money: [
-      'With money, Mars in Pisces often earns through creative or caring work. Selling art, teaching music, offering healing sessions or working for a cause it loves can all bring income.',
+      'Creative or caring work tends to bring in the money here. Selling art, teaching music, offering healing sessions or working for a cause it loves can all bring income.',
       'It tends to be generous, sometimes more than its budget allows. It may give money to a friend in need without a second thought. A simple system, such as automatic transfers to savings, helps it stay secure while it follows its heart.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_PISCES: PlacementCopy = {
       'Anger is often hard for this placement to feel directly. It may feel sad or tired instead, and only later realize it was angry. When anger does surface, it can come with tears or a sudden rush of words.',
     ],
     actions: [
-      'In action, Mars in Pisces moves with flow. It loves swimming, surfing, dance, yoga, tai chi and any workout set to music. A long swim in open water or a dance class with a great playlist can leave it feeling renewed in body and spirit.',
+      'Flow is the key to how this Mars moves. It loves swimming, surfing, dance, yoga, tai chi and any workout set to music. A long swim in open water or a dance class with a great playlist can leave it feeling renewed in body and spirit.',
       'It also acts through kindness. It answers the phone at 2 a.m. when a friend is in tears, or slips a twenty to the cashier for the stranger whose card was declined. For this Mars, compassion is a real form of action.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Mars in Pisces can drift. It may lose direction, put off hard tasks and escape into screens, sleep, daydreams or substances. Goals blur, and it may wonder where the months went.',
+      'When life gets heavy, Mars in Pisces can drift. It may lose direction, put off hard tasks and escape into screens, sleep, daydreams or substances. Goals blur, and it may wonder where the months went.',
       'It can also avoid conflict at any cost. Instead of saying it is angry, it may go silent or play the victim. Over time, unspoken anger can turn into resentment or sadness. It may also give so much to others that it has nothing left for itself, feeling like a martyr.',
       'Boundaries can blur as well. A Pisces Mars under pressure may take on a friend\'s crisis as if it were its own, staying up night after night on the phone until its own work and health start to slide. Helping turns into rescuing, and rescuing slowly drains the well it draws from.',
     ],
@@ -62,14 +62,14 @@ export const MARS_IN_PISCES: PlacementCopy = {
     },
     love: [
       'In love, a stressed Pisces Mars may idealize a partner and ignore red flags. It may give far too much and stay far too long in a relationship that hurts. It can also avoid hard talks, hoping problems will fade on their own.',
-      'The way back starts with clear boundaries. Saying "I need this to change" is an act of love, for the partner and for itself. A partner who respects its softness, and a Pisces Mars that learns to speak up, can build a bond that is both tender and strong.',
+      'Clear limits are the first step back. Saying "I need this to change" is an act of love, for the partner and for itself. A partner who respects its softness, and a Pisces Mars that learns to speak up, can build a bond that is both tender and strong.',
     ],
     career: [
-      'At work, this side may struggle with deadlines and structure. It may drift between projects or burn out from soaking up everyone\'s stress.',
+      'Deadlines and structure can feel like a cage to this side. It may drift between projects or burn out from soaking up everyone\'s stress.',
       'A simple routine and clear priorities help a great deal. So does choosing work that feels meaningful, since this Mars runs on purpose more than on pressure.',
     ],
     money: [
-      'With money, strain can show as fuzziness. Bills may sit unopened on the counter while money slips away to anyone with a sad story. It may also spend to soothe its feelings.',
+      'Fuzziness is the money problem here. Bills may sit unopened on the counter while money slips away to anyone with a sad story. It may also spend to soothe its feelings.',
       'A trusted friend or advisor can help. So can a few simple rules, like checking the bank account each Sunday and waiting a day before lending money.',
     ],
     feelings: [
@@ -77,7 +77,7 @@ export const MARS_IN_PISCES: PlacementCopy = {
       'Time alone near water helps. So does creative work, music, prayer or meditation. Cleaning out the emotional sponge each day keeps this Mars clear.',
     ],
     actions: [
-      'Under strain, this Mars may act indirectly, saying yes and then letting the task sink out of sight, or undermining its own goals out of fear. It may also run from hard situations instead of facing them.',
+      'A stressed Pisces Mars may act indirectly, saying yes and then letting the task sink out of sight, or undermining its own goals out of fear. It may also run from hard situations instead of facing them.',
       'Small, clear steps help. Writing down one goal for the day and doing it builds confidence. Each finished task teaches this Mars that it can shape its own life. A sticky note on the bathroom mirror with the one thing that matters today keeps the goal in sight when the fog rolls in.',
     ],
   },

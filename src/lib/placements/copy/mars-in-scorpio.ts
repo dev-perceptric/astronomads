@@ -28,7 +28,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       money: 'Strategic investing, private reserves and a talent for shared resources.',
     },
     love: [
-      'In love, Mars in Scorpio is magnetic. It may say very little at first, yet a single long look across a crowded bar can say plenty. When it finally moves, the intent is clear. It skips the weather and the weekend plans and asks what you are afraid of, and somehow you answer.',
+      'Magnetic is the word people use most for this Mars in love. It may say very little at first, yet a single long look across a crowded bar can say plenty. When it finally moves, the intent is clear. It skips the weather and the weekend plans and asks what you are afraid of, and somehow you answer.',
       'Desire here is intense and deeply emotional. For this Mars, sex is a way to merge with someone and to share power in equal parts. It is often fearless in bed and open to exploring, as long as trust runs deep. Physical closeness without emotional closeness tends to leave it hollow by morning.',
       'Once committed, a Scorpio Mars is fiercely loyal. It will defend a partner against anyone and carry their secrets to the grave. It expects the same loyalty back, and a single betrayal can be very hard for it to forgive.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'This Mars is a formidable strategist. Like a chess player, it sees the trap four moves before it springs. It can work alone for long hours on a single problem, and its focus can carry a project through the hardest stretch.',
     ],
     money: [
-      'With money, Mars in Scorpio is strategic. It likes to grow wealth through smart investments, property or managing shared resources. It often has savings that few people know about, and it feels safest with a hidden reserve.',
+      'Money is a long game to Mars in Scorpio. It likes to grow wealth through smart investments, property or managing shared resources. It often has savings that few people know about, and it feels safest with a hidden reserve.',
       'It is also skilled with other people\'s money. Loans, inheritances, business partnerships and joint accounts are areas where this Mars can shine, as long as it keeps everything honest and clear.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'Anger runs deep and cold for this placement. It may look calm on the surface while the anger burns underneath. It tends to remember a wrong for a long time, and it needs a real resolution before it can let go.',
     ],
     actions: [
-      'In action, Mars in Scorpio prefers intensity. It enjoys workouts that push its limits, such as Muay Thai, rounds on a heavy bag, open water swims or weight training alone with headphones on. It likes to test its own endurance and see how far it can go.',
+      'Intensity is the point for this Mars. It enjoys workouts that push its limits, such as Muay Thai, rounds on a heavy bag, open water swims or weight training alone with headphones on. It likes to test its own endurance and see how far it can go.',
       'It also acts with strategy. It gathers what it needs to know, then strikes at the right moment. When it protects someone it loves, it can be fearless and relentless.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the power of Mars in Scorpio can turn toward control. It may try to manage a partner\'s schedule or keep tabs on a rival through social media. Trust becomes rare, and it may assume the worst about people before they have done anything.',
+      'Power under pressure can curdle into control. It may try to manage a partner\'s schedule or keep tabs on a rival through social media. Trust becomes rare, and it may assume the worst about people before they have done anything.',
       'Its cold anger can also turn into revenge. A Scorpio Mars that feels betrayed may plot a payback or hold a grudge for decades. Obsession can take over too, fixing on an ex or an old wound and circling it for years. The intensity that makes it strong can also burn it from the inside.',
       'Secrecy can harden into a habit as well. This Mars may keep even small facts about its day locked away, simply because sharing feels risky. People close to it can end up feeling like guests in a house they thought they shared, and that distance is often the very thing it fears most.',
     ],
@@ -62,14 +62,14 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
     },
     love: [
       'In love, a stressed Scorpio Mars can become jealous and possessive. It may scroll through a partner\'s phone while they shower, or set up a small test to see if they pass. It may also hold back affection as a way to keep the upper hand.',
-      'The way back is through honest words about fear. "I feel scared of losing you" is far stronger than a secret test. A partner who stays steady and open, and a Scorpio Mars that chooses trust, can build a bond that few couples ever reach.',
+      'Naming the fear out loud breaks the spell. "I feel scared of losing you" is far stronger than a secret test. A partner who stays steady and open, and a Scorpio Mars that chooses trust, can build a bond that few couples ever reach.',
     ],
     career: [
-      'At work, this side may slip into power games. It may hoard information to stay needed, or wage a silent war with a coworker that lasts for years. It may also refuse to trust a team and try to carry everything alone.',
+      'Office politics can become a battlefield for this side. It may hoard information to stay needed, or wage a silent war with a coworker that lasts for years. It may also refuse to trust a team and try to carry everything alone.',
       'Choosing a few trusted allies and working in the open helps a great deal. A Scorpio Mars that uses its strategic mind for the good of the team earns real respect and loyalty.',
     ],
     money: [
-      'With money, strain can show as secrecy or control. A hidden credit card, or money used to keep a partner dependent, are warning signs. It may also bet everything on a single risky move.',
+      'Secrecy is the money red flag here. A hidden credit card, or money used to keep a partner dependent, are warning signs. It may also bet everything on a single risky move.',
       'Openness about shared money brings this side back into balance. A joint spreadsheet that both partners can open at any time takes the secrecy out of the system.',
     ],
     feelings: [
@@ -77,7 +77,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'Hard physical effort helps release it, and so does a good counselor. This Mars heals when it lets the feeling move through instead of burying it deeper.',
     ],
     actions: [
-      'Under strain, this Mars may act in secret or take extreme risks just to feel alive, like driving too fast on an empty road at night. It may also push itself so hard in the gym or at work that it burns out completely and needs weeks to recover.',
+      'A stressed Scorpio Mars may act in secret or take extreme risks just to feel alive, like driving too fast on an empty road at night. It may also push itself so hard in the gym or at work that it burns out completely and needs weeks to recover.',
       'Pausing before a big move and asking "will this heal or harm?" turns a dangerous impulse into a wise choice. A Scorpio Mars that chooses healing over revenge becomes very powerful indeed.',
     ],
   },

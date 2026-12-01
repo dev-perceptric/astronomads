@@ -41,7 +41,7 @@ export const MERCURY_IN_8TH_HOUSE: PlacementCopy = {
       "You think long term and like to understand where money goes. Many people with this placement do well with investing once they research it. Inheritance, a partner's income or a settlement may play a part in your finances at some point.",
     ],
     feelings: [
-      "Inside, your mind runs deep and private. You think through feelings slowly and fully, often long before you speak about them.",
+      "Inside, your mind runs deep and private. You think through feelings slowly and fully, often long before you speak about them. A friend may only learn months later that you were sorting through something big, because you like to understand a feeling all the way before you name it out loud.",
       "You feel most at ease when you know the whole truth. Even painful facts feel better to you than vague comfort. Understanding a hard thing is how you heal from it.",
     ],
     actions: [
@@ -72,12 +72,12 @@ export const MERCURY_IN_8TH_HOUSE: PlacementCopy = {
       "Look at the numbers once a week, together if you share money. Get help from a financial planner for big choices. Honesty about money brings real relief.",
     ],
     feelings: [
-      "When it hurts, this Mercury sinks. Dark thoughts can feel like truth, and you may brood on old wounds or on fears about loss.",
+      "When it hurts, this Mercury sinks. Dark thoughts can feel like truth, and you may brood on old wounds or on fears about loss. Late at night, a single worry about money or health can grow into a full story with a sad ending.",
       "Talk to someone trained to listen, such as a therapist. Writing out the darkest thought and then a kinder reply under it can help the thought lose its grip.",
     ],
     actions: [
-      "Under strain you may keep secrets, dig into other people's lives or say the cutting thing in an argument just to win.",
-      "Pause before you strike. Ask what you truly need, such as honesty or reassurance, and ask for it in plain words.",
+      "Under strain you may keep secrets, dig into other people's lives or say the cutting thing in an argument just to win. You might also test a friend by holding back a piece of news to see whether they hear it elsewhere. Afterward the guilt can sit with you for days.",
+      "Pause before you strike. Ask what you truly need, such as honesty or reassurance, and ask for it in plain words. Then wait an hour before you send the angry text. Most of the time, the calmer version you write later says what you meant with far less damage.",
     ],
   },
   growth: [

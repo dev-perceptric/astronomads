@@ -28,7 +28,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
       money: 'Saves for a rainy day, builds a nest egg and guards the family budget.',
     },
     love: [
-      'In love, Mars in Cancer rarely makes a loud first move. It might show interest by cooking for you, remembering your favorite song, or texting to check that you got home safe. It wants to feel the other person out before it risks its heart, and it often waits for clear signs that the feeling is mutual.',
+      'A loud first move is rare for this Mars. It might show interest by cooking for you, remembering your favorite song, or texting to check that you got home safe. It wants to feel the other person out before it risks its heart, and it often waits for clear signs that the feeling is mutual.',
       'Desire here is deeply tied to emotion. Physical closeness feels best when trust is strong, and once that trust is in place, this Mars can be passionate, sensual and very giving. A cozy room, a slow evening at home and a partner who whispers the right words matter more than any wild adventure.',
       'Once committed, a Cancer Mars treats a partner like family. It defends them fiercely, plans for the future and builds a home that feels like a shelter. It needs a partner who values loyalty and who will say "I am here" when the waves come in.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
       'This Mars builds loyal teams. It looks after coworkers, remembers their kids\' names and notices when someone is struggling. Its leadership is warm and protective, and people often work harder for a Cancer Mars because they feel cared for.',
     ],
     money: [
-      'With money, Mars in Cancer is a careful saver. It likes a stocked pantry, a full emergency fund and a home that feels secure. It will push hard to earn when its family needs it, and it is often good at stretching a budget a long way.',
+      'Saving comes naturally to Mars in Cancer. It likes a stocked pantry, a full emergency fund and a home that feels secure. It will push hard to earn when its family needs it, and it is often good at stretching a budget a long way.',
       'Property and home tend to be strong areas for this placement. Buying a house, fixing up an old one or renting out a room can all turn its protective instincts into wealth over time.',
     ],
     feelings: [
@@ -45,13 +45,13 @@ export const MARS_IN_CANCER: PlacementCopy = {
       'Anger is often mixed with hurt for this placement. A harsh word from a loved one stings more than it would for many people, and the hurt can turn into a sharp reaction to protect the soft spot underneath.',
     ],
     actions: [
-      'In action, Mars in Cancer moves sideways toward its goal. It may circle a problem for a while, check how people feel, and then strike at the right moment. That indirect path can look slow, yet it often avoids fights that a more direct Mars would walk right into.',
+      'Like the crab, this Mars moves sideways toward its goal. It may circle a problem for a while, check how people feel, and then strike at the right moment. That indirect path can look slow, yet it often avoids fights that a more direct Mars would walk right into.',
       'It loves exercise near water or at home. Swimming, paddleboarding, long walks on the beach, a yoga routine in the living room or a bike ride with the kids suit this Mars far better than a crowded gym full of strangers.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Mars in Cancer can go sideways in the wrong way. Instead of saying it is angry, it may sigh loudly, slam the cupboard doors or answer "I am fine" in a voice that means the opposite. Passive aggression becomes its main weapon because direct conflict feels too risky.',
+      'Stress sends this Mars sideways in the wrong way. Instead of saying it is angry, it may sigh loudly, slam the cupboard doors or answer "I am fine" in a voice that means the opposite. Passive aggression becomes its main weapon because direct conflict feels too risky.',
       'Moods can also drive the bus. When this Mars feels hurt or unsafe, its energy drops, and it may pull into its shell for days. It can hold onto old wounds for years, bringing up a fight from last spring in the middle of a new one. Guilt trips may replace honest requests, and the people around it end up guessing what is wrong.',
     ],
     lines: {
@@ -64,11 +64,11 @@ export const MARS_IN_CANCER: PlacementCopy = {
       'The way back is to name the feeling in plain words. "I felt left out when you made plans without me" opens a door that sulking keeps shut. A partner who responds with care, and a Cancer Mars that trusts enough to speak, can turn small hurts into real closeness.',
     ],
     career: [
-      'At work, this side can take criticism very personally. A small note from a boss may feel like an attack, and the hurt may show up as a drop in effort or a cold shoulder in the break room.',
+      'Criticism lands hard on this side. A small note from a boss may feel like an attack, and the hurt may show up as a drop in effort or a cold shoulder in the break room.',
       'It helps to separate the work from the self. Asking "what is the useful part of this feedback?" before reacting gives this Mars a chance to protect its feelings and still grow.',
     ],
     money: [
-      'With money, strain can show as fear. Some people with this Mars save so hard they forget to live, while others spend on comfort, food or gifts when they feel low. Money can also become a way to keep loved ones close or in debt to them.',
+      'Fear tends to run the money side under stress. Some people with this Mars save so hard they forget to live, while others spend on comfort, food or gifts when they feel low. Money can also become a way to keep loved ones close or in debt to them.',
       'A plan with clear goals for saving and a set amount for treats brings balance. Talking openly about family money, even when it feels awkward, prevents old resentments.',
     ],
     feelings: [
@@ -76,7 +76,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
       'Gentle care helps the feeling pass: a warm shower, a favorite meal, a talk with a trusted friend or a walk by the water. Once the heart feels safer, the energy usually comes back.',
     ],
     actions: [
-      'Under strain, this Mars may avoid action altogether, hiding at home and putting off hard tasks. Or it may lash out suddenly at the person closest to it, often over something small, because the real hurt felt too big to name.',
+      'The shell gets thick under stress. This Mars may avoid action altogether, hiding at home and putting off hard tasks. Or it may lash out suddenly at the person closest to it, often over something small, because the real hurt felt too big to name.',
       'Small, kind steps help most. Finish one chore before lunch, or set one clear limit with a relative who keeps overstepping. Each small win teaches this Mars that it can stand up for itself and still be loved.',
     ],
   },

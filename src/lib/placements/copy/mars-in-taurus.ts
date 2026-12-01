@@ -28,7 +28,7 @@ export const MARS_IN_TAURUS: PlacementCopy = {
       money: 'Earns patiently, saves well and grows wealth over the long run.',
     },
     love: [
-      'In love, Mars in Taurus rarely rushes. It may watch someone for weeks before it makes a move, and the move is often simple: an invitation to dinner, a hand on the small of the back, a question asked while looking straight in the eyes. Once it wants you, it is patient and persistent, like water wearing down stone.',
+      'Romance with this Mars never hurries. It may watch someone for weeks before it makes a move, and the move is often simple: an invitation to dinner, a hand on the small of the back, a question asked while looking straight in the eyes. Once it wants you, it is patient and persistent, like water wearing down stone.',
       'Desire runs through the senses here. Touch, taste, scent and sound all matter. Clean sheets, a good meal, a slow song and time with nowhere to be are the ingredients of romance for this Mars. People with this placement often make attentive, unhurried lovers who enjoy the whole evening, start to finish.',
       'Once committed, a Taurus Mars is very steady. It shows love with acts of care: fixing the leaky tap, cooking your favorite stew, rubbing your feet after a long shift. It wants a partner who values loyalty, enjoys simple pleasures and stays put. Mind games puzzle and annoy it.',
     ],
@@ -37,7 +37,7 @@ export const MARS_IN_TAURUS: PlacementCopy = {
       'This Mars rarely burns out because it paces itself. It may look slow in the first month and still be going strong in the tenth, long after faster starters have flamed out. Employers learn that once a Taurus Mars commits to a job, they can stop worrying about it.',
     ],
     money: [
-      'With money, Mars in Taurus is driven and careful. It likes to earn, and it likes to see the numbers grow. It will work extra shifts for a down payment and stick to a savings plan for years. Owning things, especially land, a home or quality tools, gives this Mars a deep sense of safety.',
+      'Few placements are as patient with a paycheck as Mars in Taurus. It likes to earn, and it likes to see the numbers grow. It will work extra shifts for a down payment and stick to a savings plan for years. Owning things, especially land, a home or quality tools, gives this Mars a deep sense of safety.',
       'It is also good at spotting value. It would rather pay for one well made coat than five cheap ones, and it often has an eye for things that keep or gain worth over time.',
     ],
     feelings: [
@@ -45,7 +45,7 @@ export const MARS_IN_TAURUS: PlacementCopy = {
       'Anger is slow for this placement. It can absorb a lot of small irritations without saying a word. That patience is real, though it has a limit, and the people close to a Taurus Mars learn to notice the signs: a jaw that sets, a voice that goes flat, a long pause before the answer.',
     ],
     actions: [
-      'In action, Mars in Taurus picks a steady rhythm and keeps it. It enjoys workouts that build strength over time: lifting weights, long hikes, rowing, yoga holds, dancing to a strong beat, or digging a garden bed by hand. It loves to feel its own power in the muscles.',
+      'Once Mars in Taurus finds a steady rhythm, it keeps it for years. It enjoys workouts that build strength over time: lifting weights, long hikes, rowing, yoga holds, dancing to a strong beat, or digging a garden bed by hand. It loves to feel its own power in the muscles.',
       'It also protects what it loves with quiet force. Mess with its family, home or land and you meet a wall. This Mars rarely throws the first punch, yet it holds its ground like a boulder in a stream.',
     ],
   },
@@ -60,23 +60,23 @@ export const MARS_IN_TAURUS: PlacementCopy = {
       money: 'Clinging to things, overspending on comfort, or fear of any risk.',
     },
     love: [
-      'In love, a stressed Taurus Mars can turn possessive. It may treat a partner as something it owns, get jealous of time spent with friends, or feel threatened by change of any kind. It can also go silent and immovable in a fight, waiting for the other person to give in first.',
-      'The way back starts with saying the need out loud. "I feel unsure when plans change at the last minute" lands far better than a week of sulking. A partner who offers steady reassurance, and a Taurus Mars that offers the same freedom it wants for itself, can turn this pattern around.',
+      'Love can turn possessive when this Mars feels unsure. It may treat a partner as something it owns, get jealous of time spent with friends, or feel threatened by change of any kind. It can also go silent and immovable in a fight, waiting for the other person to give in first.',
+      'Saying the need out loud is the first step back. "I feel unsure when plans change at the last minute" lands far better than a week of sulking. A partner who offers steady reassurance, and a Taurus Mars that offers the same freedom it wants for itself, can turn this pattern around.',
     ],
     career: [
-      'At work, this side can resist new systems, new software and new bosses. It may keep doing a task the old way long after the team has moved on, or refuse to rush even when a deadline truly needs it.',
+      'Change at the office is hard on this side. It may resist a new manager or a new filing system for months. It may keep doing a task the old way long after the team has moved on, or refuse to rush even when a deadline truly needs it.',
       'Breaking change into small, concrete steps helps. So does asking for the reason behind a new plan, because a Taurus Mars that understands the "why" can put its full weight behind the change.',
     ],
     money: [
-      'With money, strain can show as hoarding or as comfort spending. Some people with this Mars cling to every dollar and refuse a smart risk. Others reach for food, clothes or nice things when life feels hard, and the bills pile up out of sight.',
+      'Hoarding and comfort spending are the two money traps here. Some people with this Mars cling to every dollar and refuse a smart risk. Others reach for food, clothes or nice things when life feels hard, and the bills pile up out of sight.',
       'A clear budget with room for one real treat a week balances the scales. Pleasure is part of this Mars, and planning for it beats sneaking it.',
     ],
     feelings: [
-      'When hurt, Mars in Taurus tends to hold the feeling in the body. Tension settles in the neck, jaw and shoulders. It may eat its stress, sleep too much, or simply stop moving for a while.',
+      'Hurt lives in the body for this Mars. Tension settles in the neck, jaw and shoulders. It may eat its stress, sleep too much, or simply stop moving for a while.',
       'Gentle movement helps this anger shift. A walk in the park, a long stretch, kneading bread dough or a hot bath gives the body a way to let go of what the mouth has kept inside.',
     ],
     actions: [
-      'Under strain, this Mars can go into passive resistance: saying yes and then never doing it, dragging its feet, or simply refusing to engage. When it finally does act, it can act with force that is out of scale with the moment.',
+      'Passive resistance is its favorite weapon under stress: saying yes and then never doing it, dragging its feet, or simply refusing to engage. When it finally does act, it can act with force that is out of scale with the moment.',
       'Speaking up early is the cure. Small, calm complaints while the problem is still small keep the pressure from building to a blast. A Taurus Mars that says "that bothers me" on day one rarely needs to roar on day ninety.',
     ],
   },
