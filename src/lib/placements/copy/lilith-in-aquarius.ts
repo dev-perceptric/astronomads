@@ -42,7 +42,7 @@ export const LILITH_IN_AQUARIUS: PlacementCopy = {
     ],
     feelings: [
       'Emotionally, an owned Aquarius Lilith is clear and calm, like a cold winter night full of stars. It thinks before it feels, and it has learned that both are valuable. Owned, it lets feelings in instead of explaining them away, and it shares them with the people it trusts most.',
-      'You belong to yourself. Even when you feel out of step with the crowd, you know who you are. That steadiness makes you a calm presence in a crisis, the one who can think clearly while others panic. People lean on that calm more than you may realize.',
+      'You belong to yourself, and that is a deep kind of home. Even when you feel out of step with the crowd, you know who you are. That steadiness makes you a calm presence in a crisis, the one who can think clearly while others panic. People lean on that calm more than you may realize.',
     ],
     actions: [
       'This Lilith acts on its ideals. It volunteers, organizes, signs up, speaks out. It may start a community garden, run a free coding class at the library, or build an online space for people who feel alone. Its actions often help many people at once, which is how it likes to work.',
@@ -51,7 +51,7 @@ export const LILITH_IN_AQUARIUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      'Wounded, Lilith in Aquarius pulls away. It may retreat into its head, analyze feelings instead of feeling them, or keep everyone at a polite distance. Closeness can feel like a trap. It may tell itself it needs nobody, and believe it for years, while loneliness grows in the background.',
+      'Wounded, Lilith in Aquarius pulls away to a safe distance. It may retreat into its head, analyze feelings instead of feeling them, or keep everyone at a polite distance. Closeness can feel like a trap. It may tell itself it needs nobody, and believe it for years, while loneliness grows in the background.',
       'The other strained pattern is rebellion for its own sake. This Lilith may reject every rule, every group and every tradition, even the ones that would help it. It may feel superior to the crowd and mock people who fit in. Underneath both patterns is an old hurt: being rejected for being different, and deciding to reject first.',
     ],
     lines: {
@@ -81,7 +81,7 @@ export const LILITH_IN_AQUARIUS: PlacementCopy = {
     ],
   },
   growth: [
-    'Begin by treating your difference as a gift. Make a list of the things that make you unusual. Next to each one, write how it helps you or others. Your strangeness is often your greatest strength, and seeing it on paper can change how you carry it.',
+    'Begin by treating your difference as a gift instead of a flaw. Make a list of the things that make you unusual. Next to each one, write how it helps you or others. Your strangeness is often your greatest strength, and seeing it on paper can change how you carry it.',
     'Next, practice feeling. Notice emotions in your body before you explain them. Journal about feelings instead of ideas. Let a trusted friend see you sad or scared. The heart is as brilliant as the mind once you let it speak, and it often knows things the mind misses. Give it a vote.',
     'Build your community. Join or start a group around something you love. Show up regularly, even when you feel awkward. Aquarius Lilith heals in circles of people who accept each other fully, and it often becomes the glue that holds those circles together. Belonging, for this Lilith, is something you help build with your own hands.',
     'Last, use your vision for good. You see the future others miss. Pick one cause and give it steady effort over years. Change takes time, and your patient, original work can help shape a kinder world for the next odd kid eating lunch in the library. That kid deserves a world built with people like you in mind.',

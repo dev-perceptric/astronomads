@@ -95,7 +95,7 @@ export const SCORPIO_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What careers are good for a Scorpio Midheaven?',
-      a: 'Psychology, therapy, surgery, emergency medicine, hospice care, research, investigation, forensic science, investigative journalism, banking, investing, insurance and tax work all fit well. Look for careers with real stakes, deep focus and the chance to change things at the root.',
+      a: 'Psychology, therapy, surgery, emergency medicine, hospice care, research, investigation, forensic science, investigative journalism, banking, investing, insurance and tax work all fit well. Look for careers with real stakes, deep focus and the chance to change things at the root. Work that only skims the surface tends to bore you fast.',
     },
     {
       q: 'What does a Taurus IC mean?',

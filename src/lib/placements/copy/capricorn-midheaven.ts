@@ -95,7 +95,7 @@ export const CAPRICORN_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What jobs are good for a Capricorn Midheaven?',
-      a: 'Management, business ownership, finance, banking, accounting, government, public service, law, engineering, architecture, construction and long established professions all fit. Look for careers with clear ranks, real responsibility and a long future, where steady effort leads to authority.',
+      a: 'Management, business ownership, finance, banking, accounting, government, public service, law, engineering, architecture, construction and long established professions all fit. Look for careers with clear ranks, real responsibility and a long future, where steady effort leads to authority. Many people with this placement end up leading the very field they entered at the bottom.',
     },
     {
       q: 'What does a Cancer IC mean?',

@@ -81,7 +81,7 @@ export const LILITH_IN_SAGITTARIUS: PlacementCopy = {
     ],
   },
   growth: [
-    'Honor your need for freedom without letting it run your life. Build regular adventures into your year: a trip, a class, a new trail each month. When freedom has a planned place on the calendar, you feel less need to escape everything else.',
+    'Honor your need for freedom without letting it run your whole life. Freedom is a need, and needs can be planned for. Build regular adventures into your year: a trip, a class, a new trail each month. When freedom has a planned place on the calendar, you feel less need to escape everything else.',
     'Make peace with your faith story. Write about what you were taught and what you believe now. You can keep the parts that still feel true and let go of the rest. Many with this placement find a spiritual home that fits only after years of searching, and that slow pace is perfectly fine.',
     'Soften your truth telling. Before you share an honest opinion, ask if it is needed and if it is kind. Truth with care heals, while truth used as a weapon pushes people away. Your words carry weight, so use them well, and laugh at yourself often. Humility makes your honesty easier to hear.',
     'Last, practice staying. Choose one commitment, such as a relationship, a project or a place, and stay with it through a hard season. You may find that depth is its own kind of adventure, and that freedom can live inside a promise you made with your eyes open. Roots and wings can grow together.',

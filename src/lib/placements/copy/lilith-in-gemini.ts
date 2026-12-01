@@ -81,7 +81,7 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
     ],
   },
   growth: [
-    'Find one safe place to speak freely, and start there. A journal, a trusted friend, a writing group or a therapist will do. Somewhere your words land without punishment. Once your voice feels safe, it stops needing to come out sideways. A voice that feels heard grows calm.',
+    'Find one safe place to speak freely, and start there, even if it is only a notebook. A journal, a trusted friend, a writing group or a therapist will do. Somewhere your words land without punishment. Once your voice feels safe, it stops needing to come out sideways. A voice that feels heard grows calm.',
     'Learn to slow your speech in hard moments. Before you say the clever thing, take one breath and ask if it is kind and true. You keep all your wit. You simply choose when to use it, and people start to trust your humor because it never draws blood. That trust is worth more than any laugh.',
     'Feed the mind on purpose. Take a class, learn a language, read outside your usual shelf. A fed mind is a calmer mind, and curiosity used well heals a lot of the shame that came from being told to stop asking. Teach what you learn to someone else, too. Explaining an idea to a friend makes it truly yours.',
     'Last, finish things. Pick one story to write, one course to complete, one conversation to have all the way through. Finishing teaches your wild Gemini self that it can go deep as well as wide, and that depth is a kind of freedom too. Celebrate each finish with something small and fun.',

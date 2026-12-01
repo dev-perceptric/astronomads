@@ -81,7 +81,7 @@ export const LILITH_IN_CAPRICORN: PlacementCopy = {
     ],
   },
   growth: [
-    'Own your ambition without shame. Write down what you want to build, achieve or become. Say it out loud to someone you trust. Wanting success is healthy, and naming it lets you pursue it with a clear head instead of a guilty one.',
+    'Own your ambition without shame. Ambition is energy, and energy can build good things. Write down what you want to build, achieve or become. Say it out loud to someone you trust. Wanting success is healthy, and naming it lets you pursue it with a clear head instead of a guilty one.',
     'Next, heal your relationship with authority. Look at the stern parent, teacher or boss in your story. What did they teach you, and what did they take? You can keep the discipline and drop the harshness. You can become the fair authority you wish you had at fourteen. That begins with how you speak to yourself.',
     'Make rest part of the plan. Schedule time off the way you schedule meetings. Take the vacation. Sleep in on Sunday. A goat that never rests eventually slips on the rocks, and rest is what lets you keep climbing for decades instead of years. Your best work will come from a rested body.',
     'Last, let your heart into your climb. Choose goals that mean something to you, beyond status. Bring people along. Mentor someone younger. Owned Capricorn Lilith builds legacies, and the best legacies are made of strength and warmth in equal parts. Years from now, people will remember how you treated them on the way up, long after they forget your title.',

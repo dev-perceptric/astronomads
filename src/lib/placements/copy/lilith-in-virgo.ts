@@ -81,7 +81,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     ],
   },
   growth: [
-    'Catch the inner critic in the act. When you hear it, write down what it says. Then write a reply as if you were talking to a good friend who made the same mistake. Over time, the kind voice gets louder and the harsh one runs out of breath.',
+    'Catch the inner critic in the act, the moment it starts talking. When you hear it, write down what it says. Then write a reply as if you were talking to a good friend who made the same mistake. Over time, the kind voice gets louder and the harsh one runs out of breath.',
     'Next, reclaim your body as your own. Move it for pleasure instead of punishment. Eat what feels good instead of only what the rules allow. If old shame about sex or bodies runs deep, a body positive therapist or a good book on the subject can help you rewrite those rules.',
     'Set limits on service. Choose who you help and how much. Saying no to one request each week trains the Virgo Lilith that its time belongs to it. The help you do give will feel lighter and more loving, and the people you help will feel the difference. Resentment fades once giving is a choice again.',
     'Last, honor your craft. Pick one skill you love and give it real time: baking bread, sewing, coding, gardening. Mastery done for joy instead of fear is where this Lilith becomes truly free, a maiden who belongs to herself and to her own good work. Let the work be play sometimes, and let it be unfinished when you want to stop.',

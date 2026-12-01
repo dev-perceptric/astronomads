@@ -42,7 +42,7 @@ export const LILITH_IN_SCORPIO: PlacementCopy = {
     ],
     feelings: [
       'Owned Scorpio Lilith carries an inner world that is rich and deep, like a lake with cold, clear water far down. Strong feelings come and stay, and you have stopped being afraid of them. You can feel rage, grief or desire at full strength and still choose what to do with it. That choice is where your power lives.',
-      'Having survived gives you a solid sense of self. You trust your gut. You know you can lose almost anything and rebuild. That knowledge brings a calm that people can sense, even when you say very little. Strangers sometimes tell you their secrets within minutes, and you understand why.',
+      'Having survived gives you a solid, hard won sense of self. You trust your gut. You know you can lose almost anything and rebuild. That knowledge brings a calm that people can sense, even when you say very little. Strangers sometimes tell you their secrets within minutes, and you understand why.',
     ],
     actions: [
       'In daily life, owned Lilith in Scorpio acts with focus. When it decides to do something, it commits all the way. It digs into research, sticks with therapy through the hard months, finishes the project others dropped. Half measures hold little interest for it, and it would rather skip a task than do it badly.',
