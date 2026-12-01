@@ -30,22 +30,22 @@ export const PLUTO_IN_AQUARIUS: PlacementCopy = {
     love: [
       "In love, Pluto in Aquarius starts with friendship. These people bond over shared ideas and causes more than candlelit dinners. They want a partner who is also a best friend, someone who respects their freedom and their strange interests. A first date might be a march for a cause, or a late night spent fixing a bug in some code together.",
       "They value equality in relationships. A Pluto in Aquarius partner wants both people to grow, and they often reject old rules about who does what. Love, for them, can look different from the usual script, and they are happy to write their own version line by line with the person they choose.",
-      "Over time, love deepens these people by inviting them to feel as well as think. A partner who gently draws out emotions teaches them that closeness is as powerful as freedom. That lesson can turn a cool mind into a warm heart, and it often arrives slowly, through years of small shared moments.",
+      "A lasting bond invites them to feel as well as think. A partner who gently draws out emotions teaches them that closeness is as powerful as freedom. That lesson can turn a cool mind into a warm heart, and it often arrives slowly, through years of small shared moments.",
     ],
     career: [
       "At work, this generation is likely to thrive in fields that link people and ideas. Science, technology, social work, research, community organizing and green energy all suit them. They want jobs that make the world better, and many will invent jobs that have no name yet.",
       "They also work well in teams without strict ladders. A Pluto in Aquarius worker shines in flat groups where every voice counts. They can spot a better system and help a whole team switch to it, mostly by showing instead of telling, until the old way simply fades out.",
     ],
     money: [
-      "With money, Pluto in Aquarius may think in new ways. Shared ownership, group savings, income from new technology and community projects may appeal to them more than old style wealth. They see money as a tool for freedom and for the common good, a means more than an end.",
+      "Money gets a fresh look from Pluto in Aquarius. Shared ownership, group savings, income from new technology and community projects may appeal to them more than old style wealth. They see money as a tool for freedom and for the common good, a means more than an end.",
       "Many will likely earn through ideas and networks. A Pluto in Aquarius person might build an online platform or join a worker owned cooperative. Their money grows best when it helps others too, and they feel uneasy about wealth that comes at someone else's cost.",
     ],
     feelings: [
-      "Inside, Pluto in Aquarius may feel a strong pull toward the future. These people often think about big questions, like what is fair and what comes next. They feel most alive when they are part of something bigger than themselves, like a team chasing a shared dream.",
+      "The future pulls hard on the inner life of Pluto in Aquarius. These people often think about big questions, like what is fair and what comes next. They feel most alive when they are part of something bigger than themselves, like a team chasing a shared dream.",
       "They may also feel a little different from others. That sense of being an outsider can be a gift, giving them fresh eyes and the courage to stand apart. Finding their people, the ones who share their odd passions, feels like coming home.",
     ],
     actions: [
-      "In action, these people organize. They start clubs and build tools that help groups work together. They are often the ones who bring strangers into the same room, or the same chat, for a shared goal, and then step back to let the group run itself.",
+      "Organizing comes as naturally to them as breathing. They start clubs and build tools that help groups work together. They are often the ones who bring strangers into the same room, or the same chat, for a shared goal, and then step back to let the group run itself.",
       "They also break rules that no longer make sense. A Pluto in Aquarius person might push for a new way of doing things at school or work, armed with facts and a clear plan. Their rebellion has a purpose, and they usually show up with a better idea instead of only a complaint.",
     ],
   },
@@ -60,23 +60,23 @@ export const PLUTO_IN_AQUARIUS: PlacementCopy = {
       money: 'Risky bets on new tech, or ideals that ignore practical needs.',
     },
     love: [
-      "In love, a strained Pluto in Aquarius may keep a partner at arm's length. They can treat feelings like a puzzle to solve, or pull away when things get too close. Freedom becomes a wall instead of a gift, and a partner may feel like a roommate with good opinions.",
+      "Under pressure, Pluto in Aquarius may keep a partner at arm's length. They can treat feelings like a puzzle to solve, or pull away when things get too close. Freedom becomes a wall instead of a gift, and a partner may feel like a roommate with good opinions.",
       "Small steps toward closeness help. Sharing one honest feeling, or staying in the room during a hard talk instead of leaving to cool off, builds trust. A partner who respects their need for space makes it far easier for them to come closer on their own.",
     ],
     career: [
-      "At work, strain looks like rebellion without direction. These people may fight every rule or push big changes without thinking them through. Cold logic can make coworkers feel unseen, and good ideas get rejected because of how they were delivered.",
-      "Pairing ideas with patience helps a great deal. Building support step by step, and listening to people who disagree, turns a rebel into a leader. The best changes stick when the whole group feels part of them.",
+      "Rebellion without direction is the work shadow here. These people may fight every rule or push big changes without thinking them through. Cold logic can make coworkers feel unseen, and good ideas get rejected because of how they were delivered.",
+      "Pairing ideas with patience changes everything. Building support step by step, and listening to people who disagree, turns a rebel into a leader. The best changes stick when the whole group feels part of them.",
     ],
     money: [
-      "Money strain can show as risky bets on new tech or bold schemes. Some may ignore practical needs, like rent or savings, in favor of big ideals. Others may distrust every money system around them and struggle to plan at all.",
+      "Risky bets on new tech or bold schemes can drain the account. Some may ignore practical needs, like rent or savings, in favor of big ideals. Others may distrust every money system around them and struggle to plan at all.",
       "A simple plan that covers the basics, with room for causes they care about, keeps things steady. Ideals work best when the bills are paid. A future that helps everyone still starts with a kitchen that has food in it.",
     ],
     feelings: [
-      "When it hurts, this placement may detach. These people might retreat into screens, or tell themselves the hurt is no big deal. The feeling goes underground, where it can grow into loneliness that is hard to name.",
+      "Detaching is how this placement handles hurt. These people might retreat into screens, or tell themselves the hurt is no big deal. The feeling goes underground, where it can grow into loneliness that is hard to name.",
       "Reconnecting with the body and with close friends helps. A real hug or a long talk face to face brings feelings back into the light. Even a short walk with a friend, phones in pockets, can melt a week of distance.",
     ],
     actions: [
-      "Under strain, Pluto in Aquarius may act from the crowd instead of the heart. They can go along with group anger, or cut off anyone who disagrees. The drive for fairness can turn into its own kind of harshness, cold and certain.",
+      "In a tense season, Pluto in Aquarius may act from the crowd instead of the heart. They can go along with group anger, or cut off anyone who disagrees. The drive for fairness can turn into its own kind of harshness, cold and certain.",
       "Stepping away from the screen before joining any pile on helps them find their own view. Their best actions come from a clear head joined to a warm heart, and from remembering that the person on the other side is a person too.",
     ],
   },
@@ -84,7 +84,7 @@ export const PLUTO_IN_AQUARIUS: PlacementCopy = {
     "The real work for Pluto in Aquarius is joining head and heart. Ideas matter, and so do feelings. These people grow when they let themselves feel as deeply as they think, and when they treat each person as more than a face in a crowd. A cause becomes richer when it is full of names.",
     "Time away from screens is healthy for this placement. Muddy hands in a garden and face to face friendships keep them grounded in the real world. A childhood with plenty of trees and fewer screens will likely serve them well for life.",
     "Finding their people matters too. These people thrive when they belong to groups that share their values. A good club or a worthy cause gives their power a healthy channel, and it reminds them that belonging and freedom can live together.",
-    "Finally, this generation may help the world learn to share power fairly. By using technology and teamwork for the common good, they could build systems that work for many more people. The starlings at dusk turn as one because each bird watches the few beside it, and that is a fine model for this placement.",
+    "This generation may also help the world learn to share power fairly. By using technology and teamwork for the common good, they could build systems that work for many more people. The starlings at dusk turn as one because each bird watches the few beside it, and that is a fine model for this placement.",
   ],
   faq: [
     {

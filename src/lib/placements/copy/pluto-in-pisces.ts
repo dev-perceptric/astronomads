@@ -20,7 +20,7 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
     overview: [
       "Its finest form is compassion with real strength behind it. People with Pluto in Pisces will likely feel the pain of others deeply, and they will have the courage to stay with it. They may become the nurse who holds a stranger's hand at 3 a.m., or the friend who listens to the same heartbreak story for the tenth time without a sigh.",
       "This placement also carries the power of imagination. A Pluto in Pisces mind can dream up worlds, songs and images that move people to tears or to change. Art, for them, is a way to heal, and a way to show people what lies beneath the surface of ordinary days. A single painting or melody from them might comfort someone they never meet.",
-      "The house holding Pluto shows where this softness and strength meet. In the 12th, it points to a rich inner life and maybe a calling to care for the hidden or forgotten. In the 5th, it pours into art and children. A Pluto close to the Moon adds sensitivity, while a Pluto near the Sun can give a person a strong sense of spiritual purpose.",
+      "Softness and strength meet in whatever house holds Pluto. In the 12th, it points to a rich inner life and maybe a calling to care for the hidden or forgotten. In the 5th, it pours into art and children. A Pluto close to the Moon adds sensitivity, while a Pluto near the Sun can give a person a strong sense of spiritual purpose.",
     ],
     lines: {
       love: 'Tender, selfless love that sees and forgives the whole person.',
@@ -30,22 +30,22 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
     love: [
       "In love, Pluto in Pisces seeks a soul bond. These people want to merge with a partner, to feel understood without words. A shared look across a crowded room, or a song that both of them love, can feel like a promise. Romance for them sits very close to the sacred.",
       "They love generously and forgive easily. A Pluto in Pisces partner sees the best in the person they love, even on that person's worst days. They can be deeply kind, offering comfort that feels like a warm bath after a long walk home in the rain.",
-      "Love also changes them by teaching them where they end and another person begins. A healthy partnership helps a Pluto in Pisces heart keep its own shape while still flowing toward someone else. That balance turns their tenderness into lasting strength, the kind that holds a family together through grief.",
+      "Partnership teaches them where they end and another person begins. A healthy partnership helps a Pluto in Pisces heart keep its own shape while still flowing toward someone else. That balance turns their tenderness into lasting strength, the kind that holds a family together through grief.",
     ],
     career: [
       "At work, these people will likely shine in fields that call for empathy and imagination. Medicine, nursing, music, film, therapy, social work, spiritual work and marine science could all suit them. They bring a sense of meaning to their work, and they want it to help someone.",
       "They also have a gift for reaching people on a deep level. A Pluto in Pisces filmmaker can make a story that changes how millions feel about something. A Pluto in Pisces counselor can sense the pain behind a client's words and meet it with care before the client has found the words themselves.",
     ],
     money: [
-      "With money, Pluto in Pisces tends to give freely. These people may feel uneasy holding more than they need while others go without. They might send money to a friend in trouble before paying their own bills, simply because the friend's need felt louder.",
+      "Open hands describe how Pluto in Pisces treats money. These people may feel uneasy holding more than they need while others go without. They might send money to a friend in trouble before paying their own bills, simply because the friend's need felt louder.",
       "Their income often flows from art or healing. A Pluto in Pisces person may earn best by doing work they find meaningful, even if it pays less at first. Over time, their talent and care can draw real support, and a small loyal following can grow into a living.",
     ],
     feelings: [
-      "Inside, Pluto in Pisces feels like the ocean, vast and always moving. These people pick up the mood in a room the moment they walk in. They notice the sadness behind a smile and the beauty in a puddle that reflects the streetlights. That openness is a great gift.",
+      "The inner world of Pluto in Pisces is an ocean, vast and always moving. These people pick up the mood in a room the moment they walk in. They notice the sadness behind a smile and the beauty in a puddle that reflects the streetlights. That openness is a great gift.",
       "They also carry a strong spiritual sense. Many will feel connected to something larger, through faith, nature, music or dreams. That connection gives them comfort in hard times, a feeling that they are held even when they feel alone.",
     ],
     actions: [
-      "In action, these people help. They show up when someone is hurting, often without being asked. They may sit with a sick neighbor through a long afternoon, or simply arrive with a cup of tea and a listening ear when the world feels too heavy.",
+      "Helping is their first instinct. They show up when someone is hurting, often without being asked. They may sit with a sick neighbor through a long afternoon, or simply arrive with a cup of tea and a listening ear when the world feels too heavy.",
       "They also create. A Pluto in Pisces person may paint, write, sing or dance as a way of working through feelings and sharing them. Their art often speaks for people who have no voice, and it can carry a whole community through a season of loss.",
     ],
   },
@@ -60,23 +60,23 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
       money: 'Money slipping away, giving too much or avoiding the numbers.',
     },
     love: [
-      "In love, a strained Pluto in Pisces may fall for an idea instead of a person. They can stay with a partner who hurts them, hoping to save them, or ignore warning signs because the dream feels so real. Disappointment can hit hard when the dream finally fades.",
+      "Falling for an idea instead of a person is the love trap of a strained Pluto in Pisces. They can stay with a partner who hurts them, hoping to save them, or ignore warning signs because the dream feels so real. Disappointment can hit hard when the dream finally fades.",
       "Seeing clearly is the medicine. Asking trusted friends for honest views, and watching actions more than words, helps them choose love that is real. Kindness to themselves matters as much as kindness to a partner, and the right partner will want them to have both.",
     ],
     career: [
-      "At work, strain looks like drifting. These people may struggle to choose a path, or burn out from caring too much. They can also be used by people who see their kindness as weakness, taking on extra shifts and favors that nobody ever repays.",
+      "Drifting is the career danger. These people may struggle to choose a path, or burn out from caring too much. They can also be used by people who see their kindness as weakness, taking on extra shifts and favors that nobody ever repays.",
       "Simple structure helps. A daily schedule and clear limits on how much they give can turn their dreams into steady work. One practical friend, the kind who asks about deadlines, can be worth more than any planner app.",
     ],
     money: [
-      "Money strain can show as avoidance. Some with this placement may avoid opening their bank app for weeks, or lend money they never see again. Money can slip through their fingers like water through a sieve, and they may only notice when it is gone.",
-      "A simple, automatic plan helps a great deal. Setting up savings that happen on their own, and checking in with money once a week, keeps things steady without stress. The less willpower the plan needs, the better it works for this placement.",
+      "Avoidance is the money habit to watch. Some with this placement may avoid opening their bank app for weeks, or lend money they never see again. Money can slip through their fingers like water through a sieve, and they may only notice when it is gone.",
+      "A simple, automatic plan saves the day. Setting up savings that happen on their own, and checking in with money once a week, keeps things steady without stress. The less willpower the plan needs, the better it works for this placement.",
     ],
     feelings: [
-      "When it hurts, this placement can sink. These people may feel overwhelmed by sadness, their own and the world's, until it is hard to get out of bed. Fear and confusion can mix into a heavy fog that hides every road out.",
+      "Sorrow can pull this placement under. These people may feel overwhelmed by sadness, their own and the world's, until it is hard to get out of bed. Fear and confusion can mix into a heavy fog that hides every road out.",
       "Gentle grounding helps. Time near water, a walk on solid earth, music and rest can slowly lift the fog. So can a trusted person who helps them sort their own feelings from everyone else's, like separating threads in a tangled ball of yarn.",
     ],
     actions: [
-      "Under strain, Pluto in Pisces may drift instead of choose. These people might let others decide for them, or slip away when a hard talk looms. Escape can feel safer than facing a problem, even when the problem keeps growing in their absence.",
+      "When life gets heavy, Pluto in Pisces may drift instead of choose. These people might let others decide for them, or slip away when a hard talk looms. Escape can feel safer than facing a problem, even when the problem keeps growing in their absence.",
       "Small, clear choices help. Picking one task and finishing it, or saying one honest no, builds a sense of their own power. Each choice is a stepping stone across the water, and enough of them make a path.",
     ],
   },
@@ -84,7 +84,7 @@ export const PLUTO_IN_PISCES: PlacementCopy = {
     "For Pluto in Pisces, the deepest work is learning to keep their shape inside the flow. Compassion grows stronger when it has a riverbank to run between. These people thrive when they learn to say no kindly, and to rest before they are empty instead of after.",
     "Creative and spiritual practice keeps this placement healthy. Music, art, prayer, meditation or time by the sea gives their deep feelings a place to go. These practices turn sensitivity into strength, and they help the person tell the difference between their own feelings and the ones they absorbed from others.",
     "Grounding matters too. Regular sleep and simple meals keep them in their bodies and out of the fog. A solid daily rhythm works like an anchor for a boat in deep water: it lets them feel the waves without being carried off by them.",
-    "Finally, this generation may help the world remember the power of kindness. By turning their deep empathy into healing work and art, they could soften hard edges in society and help many people feel less alone. In a loud age, their gentleness may turn out to be the strongest force in the room.",
+    "Above all, this generation may help the world remember the power of kindness. By turning their deep empathy into healing work and art, they could soften hard edges in society and help many people feel less alone. In a loud age, their gentleness may turn out to be the strongest force in the room.",
   ],
   faq: [
     {

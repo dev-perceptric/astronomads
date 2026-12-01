@@ -30,7 +30,7 @@ export const MOON_IN_2ND_HOUSE: PlacementCopy = {
     love: [
       "In love, you show care through the senses. You cook your partner's favorite meal, buy the soft blanket they mentioned once, and remember which flowers they like. A back rub after a long shift says more than a speech. You want love that you can feel in your hands and see in the way a home is kept.",
       'You also need a partner who respects your need for security. Someone who pays their share, keeps their word about money and helps build a shared nest makes you feel deeply safe. Grand romance matters less to you than steady presence. The partner who shows up every Thursday with groceries wins your heart.',
-      'Over time, you build a relationship the way you build savings: slowly and with care. You are loyal and patient, and you value what lasts. A partner who joins you in small rituals, like Saturday pancakes or a walk after dinner, finds in you a home that only grows richer with the years.',
+      'You build a relationship the way you build savings: slowly and with care. You are loyal and patient, and you value what lasts. A partner who joins you in small rituals, like Saturday pancakes or a walk after dinner, finds in you a home that only grows richer with the years.',
     ],
     career: [
       'At work, you do well in roles that turn care into something lasting. Banking, bookkeeping, real estate, catering, farming, floristry, interior styling and handmade goods all suit this Moon. You understand what people need to feel comfortable, and you know how to price it fairly so everyone walks away content.',

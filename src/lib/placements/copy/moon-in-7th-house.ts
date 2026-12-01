@@ -30,7 +30,7 @@ export const MOON_IN_7TH_HOUSE: PlacementCopy = {
     love: [
       'In love, you are made for partnership. You enjoy the small rituals of a shared life: two coffee cups on the counter, a shared playlist, the inside jokes that build over years. Commitment feels comforting to you, and many people with this placement long for marriage or a lasting bond.',
       'You need a partner who is emotionally present. Someone who checks in, shares their feelings and lets you care for them helps you feel secure. You also blossom when your partner nurtures you back, making you soup when you are sick or holding your hand in the waiting room.',
-      'Over time, you learn that the best partnership leaves room for two whole people. When you keep your own friends, hobbies and opinions, your love grows richer. A partner who supports that balance finds in you a loyal, tender companion for life.',
+      'With experience, you learn that the best partnership leaves room for two whole people. When you keep your own friends, hobbies and opinions, your love grows richer. A partner who supports that balance finds in you a loyal, tender companion for life.',
     ],
     career: [
       'At work, you do best in roles built on one to one connection. Counseling, therapy, mediation, coaching, sales, law, talent management, wedding planning and client services all fit. You understand what people need, and you help them feel heard.',
@@ -93,7 +93,7 @@ export const MOON_IN_7TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is the Moon in the 7th house good for marriage?',
-      a: 'It often marks someone who values marriage and lasting partnership. You are tender, loyal and attentive to a partner. The challenge is leaning too much on a partner for emotional balance. With healthy limits and a life of your own, this placement can support a deeply caring marriage.',
+      a: 'It often marks someone who values marriage and lasting partnership. You are tender, loyal and attentive to a partner. The risk is leaning too much on a partner for emotional balance. With healthy limits and a life of your own, this placement can support a deeply caring marriage.',
     },
     {
       q: 'What kind of partner does a 7th house Moon attract?',

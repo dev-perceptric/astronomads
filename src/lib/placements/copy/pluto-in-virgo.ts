@@ -34,18 +34,18 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
     ],
     career: [
       "At work, Pluto in Virgo excels wherever skill and care matter. Medicine, nursing, research, engineering, accounting, editing, carpentry and nutrition all suit this generation. They often master a craft so fully that others call them first when something goes wrong, and they rarely let that trust down.",
-      "These people also have a gift for fixing systems. Give them a messy office or a broken process, and they will map it, find the weak spots and build something better. They may never be the loudest person in the meeting, yet the whole place runs smoother because of them, and everyone feels it the week they go on vacation.",
+      "Broken systems are their favorite puzzle. Give them a messy office or a broken process, and they will map it, find the weak spots and build something better. They may never be the loudest person in the meeting, yet the whole place runs smoother because of them, and everyone feels it the week they go on vacation.",
     ],
     money: [
-      "With money, Pluto in Virgo is careful and smart. These people tend to track spending closely and save steadily. A well kept budget gives them real peace of mind, the way a tidy toolbox does. They distrust flashy get rich ideas and prefer slow, sure growth they can follow on paper.",
+      "Careful and smart describes how Pluto in Virgo treats a paycheck. These people tend to track spending closely and save steadily. A well kept budget gives them real peace of mind, the way a tidy toolbox does. They distrust flashy get rich ideas and prefer slow, sure growth they can follow on paper.",
       "Many earn through skill more than luck. A Pluto in Virgo person might build a good income by becoming the best tax preparer in town or the one electrician everyone trusts. Their money grows from the value they add, one job done well at a time, and word of mouth does the rest.",
     ],
     feelings: [
-      "Inside, Pluto in Virgo feels a steady urge to make things better. When life is in order, these people feel calm and capable, and a clean kitchen or a finished project can bring a deep sense of peace. They also feel real tenderness for anything fragile, from a sick pet to a struggling coworker.",
+      "A steady urge to make things better hums under everything Pluto in Virgo feels. When life is in order, these people feel calm and capable, and a clean kitchen or a finished project can bring a deep sense of peace. They also feel real tenderness for anything fragile, from a sick pet to a struggling coworker.",
       "They often process feelings through doing. Sorting a closet or weeding a garden can help them think through a hard emotion, since their hands help their hearts. A long afternoon of useful work can leave them lighter than an hour of talk ever would.",
     ],
     actions: [
-      "In action, these people serve and improve. They volunteer at the clinic on weekends or fix the neighbor's fence without being asked. They see a need and meet it, often before anyone else has noticed the need exists.",
+      "Serving and improving fill most of their days. They volunteer at the clinic on weekends or fix the neighbor's fence without being asked. They see a need and meet it, often before anyone else has noticed the need exists.",
       "They also build healthy habits. Many in this generation took up running or cooking from scratch long before it was common. Their steady routines become a source of strength in hard times, a set of rails to hold on to when everything else shakes.",
     ],
   },
@@ -60,23 +60,23 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
       money: 'Money worry, penny pinching and fear of any risk.',
     },
     love: [
-      "In love, a strained Pluto in Virgo can slip into criticism. They may point out every flaw in a partner, from how they load the dishwasher to how they spend on lunch. They mean to help, yet the partner hears only judgment, and the home starts to feel like an inspection.",
+      "Criticism is the trap a stressed Pluto in Virgo falls into with a partner. They may point out every flaw in a partner, from how they load the dishwasher to how they spend on lunch. They mean to help, yet the partner hears only judgment, and the home starts to feel like an inspection.",
       "Better is to lead with praise. Naming one thing a partner did well each day changes the tone of a home. Asking 'Do you want help, or do you want me to listen?' also saves many arguments. This placement often forgets how much a simple thank you can carry.",
     ],
     career: [
-      "At work, strain shows as workaholism and burnout. These people may take on too much because they trust no one else to do it right. They can also get lost in small details and miss the big picture, polishing one report while three deadlines slip.",
+      "Workaholism and burnout mark the hard years at work. These people may take on too much because they trust no one else to do it right. They can also get lost in small details and miss the big picture, polishing one report while three deadlines slip.",
       "Learning to hand tasks off is a big step. Giving a job to someone else, and accepting a result that is good enough, frees them to rest. Burnout often eases once they see that the office keeps running when they take a day off.",
     ],
     money: [
-      "Money strain often looks like worry. Some with this placement pinch every penny, afraid to spend even on comfort or joy. Others check the budget again and again, as if the numbers might change when they look away.",
+      "Worry sits at the center of money trouble here. Some with this placement pinch every penny, afraid to spend even on comfort or joy. Others check the budget again and again, as if the numbers might change when they look away.",
       "A simple plan, with savings on autopilot and a little set aside for fun, eases the anxiety. Money becomes a tool again instead of a source of fear. Spending on something purely pleasant, once in a while, is also good practice for this placement.",
     ],
     feelings: [
-      "When it hurts, this placement turns on itself. These people may replay a mistake for days, blaming themselves harshly for something others forgot by lunch. Anxiety can show up in the body, through stomach trouble or poor sleep.",
+      "In a bad stretch, Pluto in Virgo turns its sharp eye on itself. These people may replay a mistake for days, blaming themselves harshly for something others forgot by lunch. Anxiety can show up in the body, through stomach trouble or poor sleep.",
       "Gentle routines help. A warm bath or a few minutes of slow breathing can calm both mind and body. Talking to themselves the way they would talk to a good friend softens the inner critic, one kind sentence at a time.",
     ],
     actions: [
-      "Under strain, Pluto in Virgo acts through control. These people may make strict rules for themselves and others, then feel anxious when anyone breaks them. They can redo other people's work instead of trusting them, which leaves everyone tired and a little resentful.",
+      "Control is the stress response of this placement. These people may make strict rules for themselves and others, then feel anxious when anyone breaks them. They can redo other people's work instead of trusting them, which leaves everyone tired and a little resentful.",
       "Letting go of one small rule, or letting someone else load the dishwasher their own way, can be a real step. Imperfection, they slowly learn, is a part of life and often a part of love. People given room to do things their own way tend to rise to that trust, and the home or office grows warmer for it.",
     ],
   },
@@ -84,7 +84,7 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
     "For Pluto in Virgo, the big lesson is that worth lives in who you are, with what you do as a bonus on top. These people grow when they learn to rest without guilt and accept praise without arguing. A day off is part of a healthy life, and it makes their work better too.",
     "Healthy habits help this placement thrive. Good food, steady exercise and enough sleep keep the body calm and the mind clear. Many people with Pluto in Virgo find that caring for the body is also a way to care for the soul. A morning walk can do as much for their mood as any conversation.",
     "Service brings meaning. Volunteering at a food bank or teaching a younger worker a skill gives their drive to improve a healthy outlet. When their work helps others, the inner critic often goes silent, and they remember why they cared about getting things right in the first place.",
-    "Finally, self compassion is the real medicine. Writing down a few things done well each day, or saying 'that is good enough' out loud, slowly retrains the mind. Over months and years, the red pen softens into a gentle pencil that marks what to keep as often as what to fix.",
+    "Self compassion is the real medicine. Writing down a few things done well each day, or saying 'that is good enough' out loud, slowly retrains the mind. Over months and years, the red pen softens into a gentle pencil that marks what to keep as often as what to fix.",
   ],
   faq: [
     {

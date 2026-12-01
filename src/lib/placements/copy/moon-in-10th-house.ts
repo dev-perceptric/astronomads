@@ -30,7 +30,7 @@ export const MOON_IN_10TH_HOUSE: PlacementCopy = {
     love: [
       'In love, you want a partner who respects your work and your goals. Someone who listens when you talk about a hard day at the office, cheers your promotion and helps you rest when you need it makes you feel deeply safe. You may also want a partner whose life you feel proud to share in public.',
       'Balancing love and work is a big theme for you. Your career can claim a lot of your heart, so you need a partner who understands that your work matters. You also need to remember that your partner wants your presence as much as your success.',
-      'Over time, the best relationships for you become a team. You build a life where both careers, or both kinds of contribution, are valued. Date nights, shared goals and a home that offers refuge from public pressure keep your bond strong.',
+      'The best relationships for you become a team. You build a life where both careers, or both kinds of contribution, are valued. Date nights, shared goals and a home that offers refuge from public pressure keep your bond strong.',
     ],
     career: [
       'At work, you shine where caring meets leadership. Public service, nursing management, school leadership, hospitality, restaurant ownership, real estate, food brands, social work, family business and any role that faces the public all suit this Moon. You can make a large organization feel personal.',
@@ -93,7 +93,7 @@ export const MOON_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is the Moon in the 10th house good for career?',
-      a: 'It can be very good. The 10th house is an angular house, so the Moon here is strong and visible. It favors careers that serve or care for the public, and it gives a warm, trusted reputation. The challenge is tying your worth to your work. With balance, it supports a meaningful career.',
+      a: 'It can be very good. The 10th house is an angular house, so the Moon here is strong and visible. It favors careers that serve or care for the public, and it gives a warm, trusted reputation. The trap is tying your worth to your work. With balance, it supports a meaningful career.',
     },
     {
       q: 'Do people with a 10th house Moon become famous?',

@@ -30,22 +30,22 @@ export const PLUTO_IN_SCORPIO: PlacementCopy = {
     love: [
       "In love, Pluto in Scorpio wants everything or nothing. These people seek a partner they can trust with their darkest thoughts and their wildest wants. Casual dating can feel hollow to them, like eating cotton candy for dinner. A night spent talking until sunrise about fears and dreams feels like real romance.",
       "Their loyalty is deep and lasting. Once a Pluto in Scorpio person commits, they will stand by a partner through illness and family storms. Desire and trust are tightly bound for them, so the closer they feel, the stronger the passion grows over the years. Long marriages can get hotter with time here, which surprises their friends.",
-      "Love also changes them at the root. A partner who accepts their shadows, and shows their own in return, helps them heal wounds they may have carried since childhood. In that safe bond, the intensity that once felt dangerous becomes a source of deep joy and play.",
+      "The right partner can rebuild them from the inside. A partner who accepts their shadows, and shows their own in return, helps them heal wounds they may have carried since childhood. In that safe bond, the intensity that once felt dangerous becomes a source of deep joy and play.",
     ],
     career: [
       "At work, these people do well where others fear to look. Psychology, research, medicine, forensics, finance, crisis work and investigative writing all suit them. They stay calm in an emergency and dig until they find the root of a problem, even when everyone else has settled for the easy answer.",
       "They are also skilled at handling change. A Pluto in Scorpio worker can help a company through a hard restructure or guide a client through a life crisis. They understand that things sometimes have to fall apart before they get better, and they stay steady while it happens.",
     ],
     money: [
-      "With money, Pluto in Scorpio thinks deep and long. These people often have a talent for investments, shared accounts, insurance and inheritances. They like to know exactly where their money is and what it is doing, and they plan years ahead, sometimes decades.",
+      "Pluto in Scorpio thinks deep and long about money. These people often have a talent for investments, shared accounts, insurance and inheritances. They like to know exactly where their money is and what it is doing, and they plan years ahead, sometimes decades.",
       "Privacy matters here. Many with this placement keep a savings cushion that few people know about. That private reserve gives them a deep sense of safety, and it lets them take bold steps when the moment is right, such as leaving a bad job or buying into a business they believe in.",
     ],
     feelings: [
-      "Inside, Pluto in Scorpio feels like a deep lake. The surface may be still, while powerful currents move underneath. These people feel strongly and keep much of it private, sharing only with those who have earned trust over years instead of weeks.",
+      "Picture a deep lake to understand this placement's inner world. The surface may be still, while powerful currents move underneath. These people feel strongly and keep much of it private, sharing only with those who have earned trust over years instead of weeks.",
       "When they feel safe, they are funny and tender in ways only a few people ever see. Their humor can be dark and sharp, and their softness can be startling. Being let into that inner world is a real gift, and they guard the door with care.",
     ],
     actions: [
-      "In action, these people commit fully. When something matters, they go all in, whether it is a cause or a friendship. They do the hard thing that others avoid, like sitting with a dying friend through the long night or confronting a bully head on.",
+      "Half measures bore these people. When something matters, they go all in, whether it is a cause or a friendship. They do the hard thing that others avoid, like sitting with a dying friend through the long night or confronting a bully head on.",
       "They also protect what they love with real force. A Pluto in Scorpio parent will move mountains for a child, and a Pluto in Scorpio friend will keep your secret to the grave. Their loyalty shows in deeds far more than in speeches.",
     ],
   },
@@ -60,23 +60,23 @@ export const PLUTO_IN_SCORPIO: PlacementCopy = {
       money: 'Money as a tool of control, or hidden debts and secrets.',
     },
     love: [
-      "In love, a strained Pluto in Scorpio can grip too tight. They may check a partner's phone, or pull away first to avoid being left. The fear of betrayal can create the very distance they dread, and a partner who did nothing wrong starts to feel accused.",
+      "Romance can bring out the tightest grip of a strained Pluto in Scorpio. They may check a partner's phone, or pull away first to avoid being left. The fear of betrayal can create the very distance they dread, and a partner who did nothing wrong starts to feel accused.",
       "Healing comes through honest words about fear. Saying 'I feel afraid you will leave' takes enormous courage for this placement, and it almost always brings a partner closer. Trust grows when fears are spoken instead of acted out in silence and suspicion.",
     ],
     career: [
-      "At work, strain shows as power struggles. These people may hoard information or fight hard for control of a project. They can hold onto a grudge against a boss long after the problem has passed, and that grudge can tint every meeting like a stain.",
-      "A few trusted allies, and clear agreements about roles, help a great deal. So does pouring that intensity into the work itself instead of into office politics. A Pluto in Scorpio worker who stops guarding territory often finds people hand them more power freely.",
+      "Power struggles are the classic workplace trap. These people may hoard information or fight hard for control of a project. They can hold onto a grudge against a boss long after the problem has passed, and that grudge can tint every meeting like a stain.",
+      "A few trusted allies, and clear agreements about roles, lower the stakes. So does pouring that intensity into the work itself instead of into office politics. A Pluto in Scorpio worker who stops guarding territory often finds people hand them more power freely.",
     ],
     money: [
-      "Money strain can look like secrecy or control. Some with this placement hide debts from a partner or use money to keep the upper hand. Others take big financial risks just to feel something strongly, betting money they need for rent.",
+      "Secrecy and control creep into money matters when this placement feels unsafe. Some with this placement hide debts from a partner or use money to keep the upper hand. Others take big financial risks just to feel something strongly, betting money they need for rent.",
       "Open money talks, even when they feel uncomfortable, bring things back into balance. A shared budget that both partners can see builds trust in more ways than one. So does a rule that any purchase over a set amount gets talked about first.",
     ],
     feelings: [
-      "When it hurts, this placement feels pain as if it will last forever. These people may replay an old betrayal for weeks, and the pain often stays hidden until it becomes too heavy to carry alone. Dark moods can settle in like fog over a harbor.",
+      "Pain, for Pluto in Scorpio, feels as if it will last forever. These people may replay an old betrayal for weeks, and the pain often stays hidden until it becomes too heavy to carry alone. Dark moods can settle in like fog over a harbor.",
       "Therapy or a deep talk with a trusted friend gives the pain somewhere to go. This generation, more than most, has made therapy normal, and it serves them well. Feelings that get spoken and moved through the body lose much of their sting.",
     ],
     actions: [
-      "Under strain, Pluto in Scorpio may act in secret or seek revenge for an old wound. They might cut people off without warning, or take risks that put their health in danger. The drive to feel something real can tip into a drive to feel something extreme.",
+      "Revenge for an old wound can tempt this placement, and so can acting in secret. They might cut people off without warning, or take risks that put their health in danger. The drive to feel something real can tip into a drive to feel something extreme.",
       "A simple test helps. Before acting on a hurt, they can ask whether they will be glad of the choice a year from now. Most of the time, that question alone cools the fire enough to choose well, and it keeps bridges standing that they may want to cross later.",
     ],
   },
@@ -84,7 +84,7 @@ export const PLUTO_IN_SCORPIO: PlacementCopy = {
     "Healing for Pluto in Scorpio starts with trust in small doses. These people do well to hand one secret to one safe person, then watch what happens. Each time the trust is kept, the armor gets a little lighter. Over the years, they find that being known is far less dangerous than they feared.",
     "Letting go is the other big lesson. Holding every hurt forever is like carrying a backpack full of stones up a hill. Some people with this placement find relief in simple acts of closure, such as returning an old partner's sweater or hiking a favorite trail on the anniversary of a loss. Each one lightens the pack.",
     "Their intensity also needs a job. A long research project, a recovery group, a martial art or a novel written over five years can soak up the deep drive that might otherwise turn into obsession. Give this power a mountain to climb, and it stops digging holes.",
-    "Finally, this generation has a gift to give the world: the courage to talk about hard things. By speaking openly about mental health and grief, they make it easier for everyone else to heal. A Pluto in Scorpio person who shares their own story, at the right moment, can give a stranger the strength to survive the night.",
+    "This generation also has a gift to give the world: the courage to talk about hard things. By speaking openly about mental health and grief, they make it easier for everyone else to heal. A Pluto in Scorpio person who shares their own story, at the right moment, can give a stranger the strength to survive the night.",
   ],
   faq: [
     {

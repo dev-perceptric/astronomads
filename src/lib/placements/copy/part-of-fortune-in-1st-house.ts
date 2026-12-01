@@ -61,7 +61,7 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
     },
     love: [
       "In love, strain shows up as a performance. You may play the cool one, the fun one or the easy one, and then feel lonely because your partner fell for a role. Or you may focus so much on how you come across that you forget to notice the other person. Dates turn into auditions, and auditions are tiring.",
-      "The way back is to drop the act one small piece at a time. Say what you actually want for dinner. Show up once without the full outfit. Tell a partner about the thing that makes you nervous. Each honest moment brings your luck back, because your fortune depends on your real face, never on a mask.",
+      "The way back is to drop the act one small piece at a time. Say what you actually want for dinner. Show up once without the full outfit. Tell a partner about the thing that makes you nervous. Each honest moment brings your luck back, because your fortune is tied to your real face.",
     ],
     career: [
       "At work, a strained 1st house Fortune can wait to be noticed. You may do great work in silence and feel bitter when someone louder gets the credit. Or you may swing the other way and push your personal brand so hard that coworkers stop trusting you.",

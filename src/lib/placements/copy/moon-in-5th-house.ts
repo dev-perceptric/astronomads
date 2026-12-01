@@ -93,7 +93,7 @@ export const MOON_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is the Moon in the 5th house good for love?',
-      a: 'It is a warm, romantic placement. You love with your whole heart, enjoy courtship and keep the fun alive in long relationships. The challenge is a hunger for drama or constant attention. With a partner who loves to play and a clear voice about your needs, it can be a joyful match.',
+      a: 'It is a warm, romantic placement. You love with your whole heart, enjoy courtship and keep the fun alive in long relationships. Watch for a hunger for drama or constant attention. With a partner who loves to play and a clear voice about your needs, it can be a joyful match.',
     },
     {
       q: 'Does a 5th house Moon mean I will have children?',
@@ -101,7 +101,7 @@ export const MOON_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What careers suit a Moon in the 5th house?',
-      a: 'Creative and playful work suits it best: art, music, acting, game design, event planning, teaching young children, coaching youth sports and working in toy or entertainment fields. Any job that lets you bring heart and fun to your daily tasks keeps this Moon content.',
+      a: 'Creative and playful work suits it best: art, music, acting, game design, event planning, teaching young children, coaching youth sports and working in toy or entertainment fields. If a job lets you bring heart and fun to your daily tasks, this Moon stays happy.',
     },
     {
       q: 'How can I tell if my Moon is in the 5th house?',

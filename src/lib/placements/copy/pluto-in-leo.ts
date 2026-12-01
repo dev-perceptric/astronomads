@@ -30,29 +30,29 @@ export const PLUTO_IN_LEO: PlacementCopy = {
     love: [
       "In love, Pluto in Leo loves out loud. These people want romance with a capital R, like flowers on an ordinary Tuesday or a slow dance in the kitchen while dinner burns. They give their whole heart, and they want a partner who is proud to be seen with them on a Saturday night.",
       "Loyalty matters deeply here. A Pluto in Leo partner who feels truly admired will stand by the person they love for a lifetime. They treat love like a stage they share, where each person gets a turn in the spotlight and each person claps for the other.",
-      "Over the years, love changes these people by teaching them to give attention as freely as they want it. A long marriage often turns a Pluto in Leo heart from performer into audience, cheering a partner's wins as loudly as their own. That shift is one of the most beautiful things this placement can do.",
+      "Marriage and friendship teach these people to give attention as freely as they want it. A long marriage often turns a Pluto in Leo heart from performer into audience, cheering a partner's wins as loudly as their own. That shift is one of the most beautiful things this placement can do.",
     ],
     career: [
       "At work, Pluto in Leo shines where creativity and leadership meet. Acting, music, teaching, design, sales, coaching and running a business all fit them well. They bring energy and heart to whatever they do, and they want their work to carry their personal stamp, like a signature in the corner of a painting.",
       "This placement also has a gift for inspiring teams. A Pluto in Leo manager can make each worker feel like the star of their own small part. When they lead with generosity, people work harder for them than for any rule book, and loyalty runs both ways.",
     ],
     money: [
-      "With money, Pluto in Leo likes to enjoy it and share it. These people spend on beauty, celebrations, their children and trips that make memories. They take pride in earning well, and they often see money as a fair reward for creative effort and long hours.",
+      "Money, to Pluto in Leo, is for enjoying and sharing. These people spend on beauty, celebrations, their children and trips that make memories. They take pride in earning well, and they often see money as a fair reward for creative effort and long hours.",
       "At its best, this placement uses money to create. Funding a child's music lessons or backing a friend's first art show feels more worthwhile to them than any stock tip. They like to see their money turn into something alive, something they can point to and say, 'I helped make that happen.'",
     ],
     feelings: [
-      "Inside, Pluto in Leo feels a strong, steady fire. These people want to matter, and when they feel valued, they glow. Joy comes easily to them in good times, and a compliment can carry them for days. They also feel the joys of others deeply, and a grandchild's school play can bring them to happy tears.",
+      "A strong, steady fire burns at the center of Pluto in Leo. These people want to matter, and when they feel valued, they glow. Joy comes easily to them in good times, and a compliment can carry them for days. They also feel the joys of others deeply, and a grandchild's school play can bring them to happy tears.",
       "They also have deep pride. That pride can be a backbone, keeping them upright through hard years. It lets them face failure with dignity and get back on stage after a bad night, chin up, ready to try again.",
     ],
     actions: [
-      "In action, these people lead and create. They organize the reunion and give the speech at the wedding without being asked. They like to make things happen, and they like to do it in a way people remember for years, with a toast or a song or a surprise.",
+      "Give these people a party to plan or a team to rally, and they come alive. They organize the reunion and give the speech at the wedding without being asked. They like to make things happen, and they like to do it in a way people remember for years, with a toast or a song or a surprise.",
       "Their generosity shows in deeds, too. A Pluto in Leo person might pay for a friend's dinner without a word, or spend a whole summer coaching a children's ball team. They give big, and they give from the heart, rarely keeping track of what comes back.",
     ],
   },
   strained: {
     overview: [
       "Under strain, Pluto in Leo can turn the need to be seen into a hunger that never fills. These people may crave praise so badly that they bend the truth or put others down to stay in the spotlight. A sharp word about their work can feel like an attack on their whole being, and they may strike back hard.",
-      "Fear of being forgotten can also grow strong, especially with age. A Pluto in Leo person under stress may fight hard against getting older or against being replaced at work. The way back is finding a worth that stands on its own, with or without applause, and remembering that a warm heart outshines any spotlight.",
+      "Fear of being forgotten can also grow strong, especially with age. A Pluto in Leo person under stress may fight hard against getting older or against being replaced at work. The answer lies in finding a worth that stands on its own, with or without applause, and remembering that a warm heart outshines any spotlight.",
     ],
     lines: {
       love: "Drama, jealousy and a need to be the center of a partner's world.",
@@ -60,28 +60,28 @@ export const PLUTO_IN_LEO: PlacementCopy = {
       money: 'Spending to impress, and pride that hides money trouble.',
     },
     love: [
-      "In love, strain shows as drama. A Pluto in Leo partner who feels ignored may stage a scene to get attention, or flirt with someone else to feel desired. Jealousy can flare when a partner's attention drifts to work or even to the children. The hurt underneath is simple: they feel invisible.",
-      "The way back is asking for attention directly. 'I need you to notice me tonight' is honest and simple. A partner who hears that clearly can give what is needed without the fireworks, and the Pluto in Leo heart learns that asking is far less costly than staging.",
+      "Drama is the warning sign in love. A Pluto in Leo partner who feels ignored may stage a scene to get attention, or flirt with someone else to feel desired. Jealousy can flare when a partner's attention drifts to work or even to the children. The hurt underneath is simple: they feel invisible.",
+      "Asking for attention directly works far better. 'I need you to notice me tonight' is honest and simple. A partner who hears that clearly can give what is needed without the fireworks, and the Pluto in Leo heart learns that asking is far less costly than staging.",
     ],
     career: [
-      "At work, a strained Pluto in Leo may clash with anyone who threatens their status. They can take credit for team wins or sulk when someone else gets praise. Pride can stop them from asking for help even when they badly need it, and small problems grow large in silence.",
+      "On a hard day at the office, Pluto in Leo may clash with anyone who threatens their status. They can take credit for team wins or sulk when someone else gets praise. Pride can stop them from asking for help even when they badly need it, and small problems grow large in silence.",
       "Sharing the spotlight on purpose helps. Praising a coworker in front of the boss, or mentoring a younger worker, turns their need to shine into a light for others. People remember a generous leader far longer than a brilliant one.",
     ],
     money: [
-      "Money strain often looks like spending to impress. A big car or a lavish party can drain savings when the real goal is to feel admired. Some with this placement hide money trouble out of pride, letting bills pile up instead of admitting they need a hand.",
-      "A simple budget with room for fun, and an honest talk with a partner about money, helps a great deal. Pride softens when it learns that being open about struggles makes people respect you more. Most friends would rather help than be impressed.",
+      "Spending to impress is where the money goes wrong. A big car or a lavish party can drain savings when the real goal is to feel admired. Some with this placement hide money trouble out of pride, letting bills pile up instead of admitting they need a hand.",
+      "A simple budget with room for fun, and an honest talk with a partner about money, keeps the show on the road. Pride softens when it learns that being open about struggles makes people respect you more. Most friends would rather help than be impressed.",
     ],
     feelings: [
-      "When hurt, this placement feels crushed. Wounded pride can turn into a long sulk or a hot temper. These people may feel unloved when they are simply unnoticed for a moment, and that small gap can feel like a cold wind.",
+      "A bruised ego can leave this placement feeling crushed. Wounded pride can turn into a long sulk or a hot temper. These people may feel unloved when they are simply unnoticed for a moment, and that small gap can feel like a cold wind.",
       "Doing something creative helps lift the mood. Singing, writing, cooking a show stopping meal or playing with a child reconnects them to joy. Their light returns when they make something, because making reminds them that their worth lives inside them.",
     ],
     actions: [
-      "Under strain, Pluto in Leo may act to win attention at any cost. They might start a fight just to play the hero, or refuse to admit a mistake long after everyone can see it. Saving face can matter more to them than solving the problem.",
-      "The fix is humility in small doses. Saying 'I was wrong' once a week, or letting someone else tell the story at dinner, builds a strength that needs no audience. Oddly, people tend to admire them more for it.",
+      "At its lowest, Pluto in Leo may chase attention at any cost. They might start a fight just to play the hero, or refuse to admit a mistake long after everyone can see it. Saving face can matter more to them than solving the problem.",
+      "Small doses of humility work wonders. Saying 'I was wrong' once a week, or letting someone else tell the story at dinner, builds a strength that needs no audience. Oddly, people tend to admire them more for it.",
     ],
   },
   growth: [
-    "The growth path for Pluto in Leo is learning that real power comes from the heart, and that it shines brightest when it lights up others. These people grow when they move from 'look at me' to 'look at what we made together.' That shift turns a performer into a leader, and a leader into someone people love.",
+    "Real power comes from the heart, and it shines brightest when it lights up others. These people grow when they move from 'look at me' to 'look at what we made together.' That shift turns a performer into a leader, and a leader into someone people love.",
     "Creativity is medicine for this placement. A daily habit of making something, even a sketch on a napkin or a song sung in the car, keeps their fire healthy. When the fire has a creative outlet, it stops burning for applause and starts burning for the work itself.",
     "Aging well is a special lesson for this generation. Many have learned, or are learning, that their light can change form without going out. Mentoring and grandparenting give them a new stage, one where their warmth matters as much as ever. A grandparent who teaches a child to bake or to paint passes on far more than a skill.",
     "For younger family members, a parent or grandparent with Pluto in Leo can be easier to understand through this lens. Their need for recognition often hides a deep wish to have made a difference. Telling them how they did, in plain words and with specific memories, can mean more to them than any gift in a box.",

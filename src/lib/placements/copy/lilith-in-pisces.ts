@@ -81,7 +81,7 @@ export const LILITH_IN_PISCES: PlacementCopy = {
     ],
   },
   growth: [
-    'Your sensitivity is a strength, so start treating it like one today. Your ability to feel deeply is rare and valuable. Stop apologizing for tears. Find people and places that welcome your softness, and step back from those that mock it. You deserve rooms where you can exhale.',
+    'Your sensitivity is a strength, so start treating it like one today, in small ways. Your ability to feel deeply is rare and valuable. Stop apologizing for tears. Find people and places that welcome your softness, and step back from those that mock it. You deserve rooms where you can exhale.',
     "Next, build gentle boundaries. Decide how much time and energy you can give each week, and protect the rest. Practice the sentence 'I care about you, and this is as much as I can give today.' Boundaries let you keep giving without disappearing, and they make your kindness last. Love with limits is still love.",
     'Give your inner world a daily home. Keep a dream journal by the bed. Make art with no goal. Meditate, pray or sit by water. When your spiritual and creative needs are fed on purpose, you feel less pull to escape in ways that hurt you later. Your inner world is a place to visit with care, and to return from refreshed.',
     'Last, stay grounded in your body. Eat regular meals, sleep at set times, move every day. Water needs a riverbank to flow well. With a steady base under you, your dreams can turn into art you finish, healing you can offer, and love that holds up on an ordinary Tuesday.',

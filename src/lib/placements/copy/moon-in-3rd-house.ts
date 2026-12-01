@@ -28,9 +28,9 @@ export const MOON_IN_3RD_HOUSE: PlacementCopy = {
       money: 'Income from several small streams, with spending on books, classes and staying in touch.',
     },
     love: [
-      'In love, conversation is your love language. The night you stayed up talking until the birds started singing may be the night you fell. You need a partner who answers your texts, asks about your day and tells you about theirs. Emotional closeness, for you, grows one conversation at a time.',
+      'In love, conversation is your love language. The night you stayed up talking until the birds started singing may be the night you fell. A partner who answers your texts, asks about your day and tells you about theirs is gold to you. Emotional closeness, for you, grows one conversation at a time.',
       "You flirt with words: a clever joke, a long letter, a playlist with a note tucked inside. Silence from a partner can unsettle you, while a simple 'thinking of you' message can carry you through a whole afternoon. You love a partner who is curious about the world and likes to share what they learn.",
-      'Over time, the best relationships for you feel like a friendship that never runs out of things to say. Short trips together keep the bond fresh: a drive with the windows down, a weekly walk to the farmers market, a ferry ride on a free Saturday. You build intimacy through the little daily updates that others might skip.',
+      'The bonds that last for you feel like a friendship that never runs out of things to say. Short trips together keep the bond fresh: a drive with the windows down, a weekly walk to the farmers market, a ferry ride on a free Saturday. You build intimacy through the little daily updates that others might skip.',
     ],
     career: [
       'At work, your gift is communication with heart. Writers, teachers, journalists, editors, speech therapists, translators, podcasters and customer care leads with this Moon can make people feel understood. You know how to explain something hard in a way that feels kind and clear.',

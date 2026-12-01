@@ -30,22 +30,22 @@ export const PLUTO_IN_CAPRICORN: PlacementCopy = {
     love: [
       "In love, Pluto in Capricorn takes its time. These people want a partner they can build a real life with, someone reliable and serious about the future. Early dates might feel careful or even a little formal. Once they trust someone, though, their loyalty is as solid as the granite in a courthouse step.",
       "They show love through commitment and effort. A Pluto in Capricorn partner might map out a five year plan for the two of you, then actually follow it, month by month. Their romance lives in the follow through, in bills paid on time and a home that slowly takes shape around two people.",
-      "Over time, love softens these people. A partner who brings play and silliness into their lives teaches them that some things are meant to be enjoyed instead of achieved. That lesson can change a Pluto in Capricorn heart at the root, and it often arrives through a partner who laughs at their color coded calendar.",
+      "Warmth wears down their edges with time. A partner who brings play and silliness into their lives teaches them that some things are meant to be enjoyed instead of achieved. That lesson can change a Pluto in Capricorn heart at the root, and it often arrives through a partner who laughs at their color coded calendar.",
     ],
     career: [
       "At work, this generation is likely to excel in roles that build and repair. Engineering, government, finance, construction, management, law and environmental planning all suit them. They think in decades and plan for the long haul, which makes them valuable in any field that needs to last.",
-      "They also have a gift for reforming broken systems. Having grown up as old structures failed, many will want to build new ones that work better and treat people fairly. A Pluto in Capricorn worker can climb the ladder and then fix the ladder for everyone who comes after.",
+      "Repairing what failed may become this generation's calling. Having grown up as old structures failed, many will want to build new ones that work better and treat people fairly. A Pluto in Capricorn worker can climb the ladder and then fix the ladder for everyone who comes after.",
     ],
     money: [
-      "With money, Pluto in Capricorn tends to be careful and smart. Many in this generation grew up hearing about crashes and debt, so they learn early to save and plan. A teen with this placement might open a savings account before most friends know what interest means.",
+      "Pluto in Capricorn handles money like a long hike, with a steady pace and eyes on the ridge. Many in this generation grew up hearing about crashes and debt, so they learn early to save and plan. A teen with this placement might open a savings account before most friends know what interest means.",
       "They build wealth slowly and steadily. Long term investing and owning property appeal to them more than any quick win. Their money power is patience, small steady steps that add up to real security, and they rarely mind waiting for the payoff.",
     ],
     feelings: [
-      "Inside, Pluto in Capricorn often feels a deep sense of duty. These people may seem older than their years, calm and serious even as children. Under that steady surface, they care deeply about doing things right and about the people who depend on them.",
+      "A deep sense of duty sits at the core of this placement. These people may seem older than their years, calm and serious even as children. Under that steady surface, they care deeply about doing things right and about the people who depend on them.",
       "They feel safest when life has structure. A clear plan and a steady daily routine give them peace. Reaching a hard goal, like finishing a long project or passing a tough exam, brings them deep and lasting satisfaction that no shortcut could match.",
     ],
     actions: [
-      "In action, these people work steadily toward their goals. They set deadlines and keep going when others give up. Slow progress rarely discourages them, since they know mountains get climbed one step at a time, and they would rather arrive late than never.",
+      "Steady work toward a goal is their signature. They set deadlines and keep going when others give up. Slow progress rarely discourages them, since they know mountains get climbed one step at a time, and they would rather arrive late than never.",
       "They also take charge when needed. A Pluto in Capricorn person might step up to care for a younger sibling or lead a team long before anyone asks. They carry weight without complaint, and others lean on them more than they realize.",
     ],
   },
@@ -60,23 +60,23 @@ export const PLUTO_IN_CAPRICORN: PlacementCopy = {
       money: 'Fear driven saving, stinginess or spending for status.',
     },
     love: [
-      "In love, a strained Pluto in Capricorn may keep feelings locked away. They can treat a relationship like a project to manage, or hold back affection until a partner earns it. Some choose partners for status instead of warmth, then wonder why the house feels cold.",
+      "Locked away feelings are the risk when Pluto in Capricorn feels pressure in love. They can treat a relationship like a project to manage, or hold back affection until a partner earns it. Some choose partners for status instead of warmth, then wonder why the house feels cold.",
       "Opening up slowly helps. Sharing one real feeling at a time, and letting a partner see the tired, unsure side, builds a deeper bond than any perfect plan. Love grows when it is allowed to be a little messy, like a kitchen after a good dinner party.",
     ],
     career: [
-      "At work, strain looks like workaholism. These people may skip sleep and fun to climb faster. They can also turn cold or ruthless when ambition takes over, seeing coworkers as rivals instead of allies, and the climb gets lonely near the top.",
-      "Building rest into the schedule, and measuring success by more than title or pay, helps a great deal. The most lasting careers belong to people who also know how to stop for the night and come back fresh.",
+      "The career shadow is simple: too many hours. These people may skip sleep and fun to climb faster. They can also turn cold or ruthless when ambition takes over, seeing coworkers as rivals instead of allies, and the climb gets lonely near the top.",
+      "Building rest into the schedule, and measuring success by more than title or pay, protects the long climb. The most lasting careers belong to people who also know how to stop for the night and come back fresh.",
     ],
     money: [
-      "Money strain can show as fear. Some with this placement save so hard they forget to live, while others spend on status symbols to prove they made it. Either way, money becomes a measure of worth instead of a means to a good life.",
+      "Fear can creep into the bank account too. Some with this placement save so hard they forget to live, while others spend on status symbols to prove they made it. Either way, money becomes a measure of worth instead of a means to a good life.",
       "A plan that includes joy helps. Setting aside a little for fun, and remembering that a bank balance says nothing about a person's heart, eases the pressure. Money then becomes a tool for a good life instead of a scorecard.",
     ],
     feelings: [
-      "When it hurts, this placement goes cold. These people may shut down and bury themselves in work. They can look strong from the outside while feeling lonely and worn out inside, like a building with a solid face and empty rooms.",
+      "Pain makes Pluto in Capricorn go cold and hard. These people may shut down and bury themselves in work. They can look strong from the outside while feeling lonely and worn out inside, like a building with a solid face and empty rooms.",
       "Letting someone in is the cure. A trusted friend or a counselor who listens without judging gives the heavy feelings somewhere to land. For this placement, asking for help is its own kind of strength, and maybe the hardest one to learn.",
     ],
     actions: [
-      "Under strain, Pluto in Capricorn may try to control everything. They can push others hard and refuse help, since doing it all alone feels safer. Their need for order can harden into rigidity, and small changes start to feel like threats.",
+      "Pressure can push Pluto in Capricorn to control everything. They can push others hard and refuse help, since doing it all alone feels safer. Their need for order can harden into rigidity, and small changes start to feel like threats.",
       "Loosening the grip, even a little, helps. Letting a plan change, or taking an unplanned day off, reminds them that the world keeps turning without their constant effort. The tower still stands when the builder takes a nap.",
     ],
   },
@@ -84,7 +84,7 @@ export const PLUTO_IN_CAPRICORN: PlacementCopy = {
     "The lifelong lesson for Pluto in Capricorn is that a summit means little if you reach it alone and exhausted. These people grow when they learn to enjoy the climb itself, the view halfway up and the friend on the next ledge. A good life is built of ordinary days as much as big wins.",
     "Play is medicine for this placement. Sports, music, games and time in nature give them a break from pressure and remind them that life holds more than work. Adults raising these kids do them a real favor by cheering a silly drawing as loudly as a report card.",
     "Hope matters too. This generation has seen hard things, and some may feel the future looks bleak. Focusing on what they can build, one small step at a time, turns worry into action. Every wall they help rebuild is proof that broken things can be made whole again.",
-    "Finally, these people can become the wise builders of a new era. By using their patience and grit to create fairer systems, they turn the cracks of their childhood into the foundation of something better. The world they inherit may be shaky, and they are just the ones to steady it.",
+    "In time, these people can become the wise builders of a new era. By using their patience and grit to create fairer systems, they turn the cracks of their childhood into the foundation of something better. The world they inherit may be shaky, and they are just the ones to steady it.",
   ],
   faq: [
     {

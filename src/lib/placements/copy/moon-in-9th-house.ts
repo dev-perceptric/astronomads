@@ -30,7 +30,7 @@ export const MOON_IN_9TH_HOUSE: PlacementCopy = {
     love: [
       'In love, you want a partner who widens your world. A dinner of food you have never tried, a long talk about what you each believe, a weekend in a town neither of you has seen: these fill your heart. You fall for minds as much as faces.',
       'You need freedom inside a relationship. A partner who cheers on your travels and classes, and joins some of them, makes you feel deeply safe. You may be drawn to someone from a different culture or background, and learning their world becomes part of how you love them.',
-      'Over time, shared values become the glue of your bond. You want to build a life around beliefs you both hold, such as kindness, honesty, a faith or a sense of adventure. A partner who grows with you, in mind and heart, finds in you a loyal and generous companion.',
+      'In the long run, shared values become the glue of your bond. You want to build a life around beliefs you both hold, such as kindness, honesty, a faith or a sense of adventure. A partner who grows with you, in mind and heart, finds in you a loyal and generous companion.',
     ],
     career: [
       'At work, you thrive where ideas and people meet. College teaching, travel writing, publishing, law, religious work, tour guiding, international business, translation and study abroad advising all suit this Moon. You inspire others because you care about what you teach.',
@@ -93,7 +93,7 @@ export const MOON_IN_9TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is the Moon in the 9th house good?',
-      a: 'It is often a hopeful placement, giving an open heart, a love of learning and comfort with other cultures. The challenge is restlessness and a habit of escaping when feelings get heavy. With a steady base at home and goals full of meaning, it can be a very rich placement.',
+      a: 'It is often a hopeful placement, giving an open heart, a love of learning and comfort with other cultures. Its harder side is restlessness and a habit of escaping when feelings get heavy. With a steady base at home and goals full of meaning, it can be a very rich placement.',
     },
     {
       q: 'Will a 9th house Moon live abroad?',
@@ -101,7 +101,7 @@ export const MOON_IN_9TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What jobs suit a 9th house Moon?',
-      a: 'Work that widens minds suits it best: college teaching, travel, publishing, law, religious work, translation, international business, tour guiding and study abroad advising. Any job that lets you keep learning and connect with people from other places keeps this Moon content.',
+      a: 'Work that widens minds suits it best: college teaching, travel, publishing, law, religious work, translation, international business, tour guiding and study abroad advising. Pick work that keeps you learning and puts you in touch with people from other places.',
     },
     {
       q: 'How can I find out which house holds my Moon?',

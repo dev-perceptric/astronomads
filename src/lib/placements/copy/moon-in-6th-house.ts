@@ -30,7 +30,7 @@ export const MOON_IN_6TH_HOUSE: PlacementCopy = {
     love: [
       "In love, you show care through small acts of service. You remember your partner's allergy, pick up their prescription, fold their laundry and leave a note about the leftover soup. To you, love is a verb, and it lives in the details of shared daily life.",
       "You need a partner who notices and values that care. A simple 'thank you for handling that' means more to you than roses. You also feel close when your daily rhythms fit: cooking dinner side by side, walking the dog together, splitting the chores in a fair way.",
-      'Over time, you build a relationship that runs smoothly because both people pitch in. You are loyal and dependable, and you show up when your partner is sick or stressed. A partner who cares for you in return, even in small ways, makes you feel truly at home.',
+      'Year by year, you build a relationship that runs smoothly because both people pitch in. You are loyal and dependable, and you show up when your partner is sick or stressed. A partner who cares for you in return, even in small ways, makes you feel truly at home.',
     ],
     career: [
       'At work, you shine in roles where care meets skill. Nursing, physical therapy, nutrition, veterinary work, food service, office management, social work and personal assistance all suit this Moon. You take pride in doing a job well, and people trust you with the details others miss.',
@@ -97,7 +97,7 @@ export const MOON_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What jobs are good for a 6th house Moon?',
-      a: 'Caring and practical work suits it well: nursing, physical therapy, nutrition, veterinary work, food service, social work, personal assistance and office management. Any role where you can help people day to day in a skilled way keeps this Moon content.',
+      a: 'Caring and practical work suits it well: nursing, physical therapy, nutrition, veterinary work, food service, social work, personal assistance and office management. A role where you help people day to day with real skill feels right to this Moon.',
     },
     {
       q: 'Why do pets matter so much to a 6th house Moon?',

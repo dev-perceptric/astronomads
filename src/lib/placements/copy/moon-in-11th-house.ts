@@ -29,8 +29,8 @@ export const MOON_IN_11TH_HOUSE: PlacementCopy = {
     },
     love: [
       'In love, friendship comes first. You often fall for someone you have known as a friend, or meet a partner through your social circle. You want a partner who feels like your best friend, someone you can laugh with, talk to about anything and share your dreams with.',
-      'You need a partner who welcomes your friends and supports your place in your groups. A partner who joins your trivia team or helps at your volunteer events makes you feel truly loved. Closeness grows for you when your romantic life and your social life fit together.',
-      'Over time, you build a relationship around shared hopes. You dream about the future together, set big goals and support each other as you grow. A partner who shares your values and your vision of a better world finds in you a loyal and caring companion.',
+      'It matters that a partner welcomes your friends and supports your place in your groups. A partner who joins your trivia team or helps at your volunteer events makes you feel truly loved. Closeness grows for you when your romantic life and your social life fit together.',
+      'Your strongest relationships are built around shared hopes. You dream about the future together, set big goals and support each other as you grow. A partner who shares your values and your vision of a better world finds in you a loyal and caring companion.',
     ],
     career: [
       'At work, you shine in team settings and mission driven roles. Nonprofits, community organizing, social work, public health, online communities, membership groups, event planning, human resources and advocacy all suit this Moon. You care about the people you work with and the cause you serve.',
@@ -93,7 +93,7 @@ export const MOON_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is the Moon in the 11th house good?',
-      a: 'It is often a supportive placement. The 11th house is the joy of Jupiter and a house of good fortune, and the Moon here brings warm friendships, community spirit and help from networks. The challenge is leaning too much on friends or feeling lonely in a crowd. With balance, it brings a rich social life.',
+      a: 'It is often a supportive placement. The 11th house is the joy of Jupiter and a house of good fortune, and the Moon here brings warm friendships, community spirit and help from networks. On the hard side, you may lean too much on friends or feel lonely in a crowd. With balance, it brings a rich social life.',
     },
     {
       q: 'Why are friends so important to an 11th house Moon?',
@@ -101,7 +101,7 @@ export const MOON_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What careers suit an 11th house Moon?',
-      a: 'Work with teams and causes suits it well: nonprofits, community organizing, social work, public health, advocacy, human resources, online communities and event planning. Any job where you can care for a group or work toward a shared goal keeps this Moon content.',
+      a: 'Work with teams and causes suits it well: nonprofits, community organizing, social work, public health, advocacy, human resources, online communities and event planning. Caring for a group, or working toward a goal you share with others, gives this Moon a sense of home at work.',
     },
     {
       q: 'How do I find the house my Moon falls in?',

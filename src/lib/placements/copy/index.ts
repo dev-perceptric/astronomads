@@ -9,6 +9,7 @@ import { SUN_IN_SCORPIO } from './sun-in-scorpio';
 import { SUN_IN_SAGITTARIUS } from './sun-in-sagittarius';
 import { SUN_IN_CAPRICORN } from './sun-in-capricorn';
 import { SUN_IN_AQUARIUS } from './sun-in-aquarius';
+import { SUN_IN_PISCES } from './sun-in-pisces';
 import { MOON_IN_ARIES } from './moon-in-aries';
 import { MOON_IN_TAURUS } from './moon-in-taurus';
 import { MOON_IN_GEMINI } from './moon-in-gemini';
@@ -246,6 +247,7 @@ import { SATURN_IN_11TH_HOUSE } from './saturn-in-11th-house';
 import { SATURN_IN_12TH_HOUSE } from './saturn-in-12th-house';
 import { URANUS_IN_1ST_HOUSE } from './uranus-in-1st-house';
 import { URANUS_IN_2ND_HOUSE } from './uranus-in-2nd-house';
+import { NEPTUNE_IN_1ST_HOUSE } from './neptune-in-1st-house';
 import { PART_OF_FORTUNE_IN_1ST_HOUSE } from './part-of-fortune-in-1st-house';
 import type { PlacementCopy } from '../types';
 
@@ -262,6 +264,7 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'sun-in-sagittarius': SUN_IN_SAGITTARIUS,
   'sun-in-capricorn': SUN_IN_CAPRICORN,
   'sun-in-aquarius': SUN_IN_AQUARIUS,
+  'sun-in-pisces': SUN_IN_PISCES,
   'moon-in-aries': MOON_IN_ARIES,
   'moon-in-taurus': MOON_IN_TAURUS,
   'moon-in-gemini': MOON_IN_GEMINI,
@@ -499,5 +502,6 @@ export const PLACEMENT_COPY: Record<string, PlacementCopy> = {
   'saturn-in-12th-house': SATURN_IN_12TH_HOUSE,
   'uranus-in-1st-house': URANUS_IN_1ST_HOUSE,
   'uranus-in-2nd-house': URANUS_IN_2ND_HOUSE,
+  'neptune-in-1st-house': NEPTUNE_IN_1ST_HOUSE,
   'part-of-fortune-in-1st-house': PART_OF_FORTUNE_IN_1ST_HOUSE,
 };

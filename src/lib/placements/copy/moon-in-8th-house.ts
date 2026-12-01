@@ -30,7 +30,7 @@ export const MOON_IN_8TH_HOUSE: PlacementCopy = {
     love: [
       'In love, you want to merge. Surface dating leaves you cold, while a talk in a parked car that turns into midnight confessions can hook your heart. You long for a partner who will let you see everything, the scars and the strange dreams included, and who wants to see you the same way.',
       'Physical intimacy and emotional safety are closely linked for you. When you trust someone, closeness feels healing and powerful. When you are unsure, you hold back. A partner who is patient, honest and steady earns access to a heart that is fiercely loyal.',
-      'Over time, your relationships often pass through deep changes: moves, losses, health scares, money shifts. Each crisis you survive as a team binds you more tightly. You understand that real love includes the hard chapters, and you stay for them.',
+      'Your relationships often pass through deep changes: moves, losses, health scares, money shifts. Each crisis you survive as a team binds you more tightly. You understand that real love includes the hard chapters, and you stay for them.',
     ],
     career: [
       'At work, you thrive where depth and trust are needed. Therapy, social work, hospice care, funeral services, intensive care nursing, forensic work, research, financial planning, insurance, tax work and estate law all suit this Moon. You can handle sensitive matters and keep a confidence for decades.',

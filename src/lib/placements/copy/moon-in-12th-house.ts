@@ -30,7 +30,7 @@ export const MOON_IN_12TH_HOUSE: PlacementCopy = {
     love: [
       'In love, you give with an open heart. You sense what your partner needs before they ask, and you offer care without keeping score. A partner may feel that you understand them on a level that is hard to put into words.',
       'You need a partner who respects your need for alone time. A person who lets you disappear into a novel or a long bath without taking it personally makes you feel deeply safe. You also need gentle encouragement to share your feelings, since you tend to keep them tucked away.',
-      'Over time, the best relationships for you feel like a sanctuary. Soft evenings, shared silence, a walk by the water at dusk: these build closeness for you. A partner who gives you room to be private and still invites you to open up finds a devoted, tender companion.',
+      'The best relationships for you feel like a sanctuary. Soft evenings, shared silence, a walk by the water at dusk: these build closeness for you. A partner who gives you room to be private and still invites you to open up finds a devoted, tender companion.',
     ],
     career: [
       'At work, you shine in roles that care for people behind the scenes or in hidden places. Hospitals, hospice, mental health services, care homes, shelters, prisons, research labs, archives, museums and spiritual work all suit this Moon. You can bring comfort to people the world forgets.',
@@ -105,7 +105,7 @@ export const MOON_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What jobs suit a Moon in the 12th house?',
-      a: 'Work behind the scenes or in places of care suits it well: hospitals, hospice, mental health, care homes, shelters, research, archives, museums, spiritual work and creative fields like writing, music and art. Any role where you can help from the background or create in solitude keeps this Moon content.',
+      a: 'Work behind the scenes or in places of care suits it well: hospitals, hospice, mental health, care homes, shelters, research, archives, museums, spiritual work and creative fields like writing, music and art. Helping from the background or creating in solitude lets this Moon do its finest work.',
     },
     {
       q: 'How can I tell if my Moon is in the 12th house?',
