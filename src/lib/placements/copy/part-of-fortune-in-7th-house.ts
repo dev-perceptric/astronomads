@@ -3,7 +3,7 @@ import type { PlacementCopy } from '../types';
 export const PART_OF_FORTUNE_IN_7TH_HOUSE: PlacementCopy = {
   point: 'fortune',
   house: 7,
-  essence: 'Luck that arrives as a duet: partners, clients and fair agreements bring your best breaks and your deepest ease.',
+  essence: 'Luck that arrives as a duet: partners and fair agreements bring your best breaks and your deepest ease.',
   intro:
     "The Part of Fortune in the 7th house hands your luck to the person across the table. Good things tend to come through someone else: a spouse, a business partner, a client who becomes a friend, even a rival who pushes you to grow. People with this placement often find that their life changed course the day they met one particular person. They feel well when they have a true partner in life. Two names on a lease or a tennis doubles win can make them feel like the luckiest person alive.",
   keywords: {
@@ -18,23 +18,23 @@ export const PART_OF_FORTUNE_IN_7TH_HOUSE: PlacementCopy = {
   quote: 'Your luck often walks in wearing someone else\'s shoes.',
   best: {
     overview: [
-      "On a good day, this placement draws helpful people the way a campfire on a cold beach draws a crowd. Clients refer friends to you. A coworker becomes your best business partner. Your spouse spots the job listing you would have missed. Your gift is the ability to meet people halfway and make them want to work with you.",
+      "On a good day, this placement draws helpful people the way a campfire on a cold beach draws a crowd. Clients refer friends to you. A coworker becomes your best business partner. Your gift is the ability to meet people halfway and make them want to work with you.",
       "You have a fine sense of fairness, and people trust it. In a fight between friends, you are the one who can see both sides. In a negotiation over a used car, you get a good price without leaving the seller feeling cheated. That balance wins you allies who come back again and again.",
       "This placement also loves a team. You often do your best work with one other person beside you, like a pair of dancers who know each other's next step. Solo projects may feel heavy, while the same task done with a partner feels light and lucky.",
     ],
     lines: {
       love: 'Marriage and long term partnership are major sources of luck and joy.',
-      career: 'Business partners, clients and collaborators open the best doors.',
+      career: 'Business partners and loyal clients open the best doors.',
       money: 'Shared ventures, contracts and a partner\'s support bring gains.',
     },
     love: [
-      "Love is one of the clearest channels of fortune for you. Many people with this placement find that a committed partner improves their life in practical ways: more stability, better health, wider horizons. You may feel a real sense of luck when you look across the breakfast table and see your person there.",
+      "Love is one of the clearest channels of fortune for you. Many people with this placement find that a committed partner improves their life in practical ways, from more stability to wider horizons. You may feel a real sense of luck when you look across the breakfast table and see your person there.",
       "You enjoy the art of partnership. You notice what your partner needs, you compromise without losing yourself and you like to make your home and your social life a shared project. Date nights where you plan the evening together, a calendar you both update, even a joint playlist can feel like small rituals of good luck.",
       "You may meet important partners through work, mutual friends or formal settings like weddings and conferences. First meetings can feel fated, like recognizing an old friend. Trust that sense, then give the bond time to prove itself through fair, steady behavior on both sides.",
     ],
     career: [
       "At work, your luck often rides on partnerships. Law, mediation, counseling, consulting, agency work, sales, design, wedding planning, human resources and any job built around clients can suit you. You may do your best in a business run by two people where each one brings a different strength.",
-      "Contracts tend to go well for you when you read them carefully and negotiate in good faith. Many people with this placement can point to one agreement that changed their career. Keep your word, keep your records clean and choose partners whose values match yours.",
+      "Contracts tend to go well for you when you read them carefully and negotiate in good faith. Many people with this placement can point to one agreement that changed their career. Keep your records clean and choose partners whose values match yours.",
     ],
     money: [
       "Money often comes to you through others: a spouse's income, a business partner's capital, a client's steady orders or a joint venture. Pooling resources with the right person can double your comfort. Many couples with this placement do well once they combine their efforts and plan together.",
@@ -42,7 +42,7 @@ export const PART_OF_FORTUNE_IN_7TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Your mood rises and falls with your closest bond. If you and your partner are in sync, the rest of life seems to fall into place. A long talk at the end of the day can restore your mood more than time alone.",
-      "Fairness itself is soothing to you. Harmony around you, at home, at work and among friends, brings a deep sense of peace. You may find beauty and calm in art, music or a well designed room that feels balanced.",
+      "Fairness itself is soothing to you. Harmony around you, at home and at work, brings a deep sense of peace. You may find beauty and calm in art, music or a well designed room that feels balanced.",
     ],
     actions: [
       "Reaching out is your first move. You invite people to collaborate, send the email to propose a partnership and show up to meet new contacts. You know that two heads often solve problems faster than one.",
@@ -61,7 +61,7 @@ export const PART_OF_FORTUNE_IN_7TH_HOUSE: PlacementCopy = {
     },
     love: [
       "Love goes wrong for you when you shape yourself around a partner until you forget your own wants. You might pick a restaurant only after checking what they like, or skip your friends to keep them happy. Over time you may feel invisible inside your own relationship.",
-      "Keep one part of life that is all yours, like a hobby, a friendship or a weekly walk alone. Say what you want in plain words, even about small things like the movie. A healthy bond has room for two whole people.",
+      "Keep one part of life that is all yours, like a hobby or a weekly walk alone. Say what you want in plain words, even about small things like the movie. A healthy bond has room for two whole people.",
     ],
     career: [
       "Professional trouble tends to arrive as bad partnerships or contracts that favor the other side. You might depend on one big client, or work with a partner who takes more than they give. Disputes can turn into long, costly battles.",
@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_7TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Loneliness can hit hard in your low seasons. You may feel incomplete without a partner, or anxious when a friend seems upset with you. Conflict can feel like a threat to your whole world.",
-      "Practice being your own good company. Take yourself to dinner, finish a project alone, sit with your thoughts. The more whole you feel alone, the better your partnerships become.",
+      "Practice being your own good company. Take yourself to dinner or finish a project alone. The more whole you feel alone, the better your partnerships become.",
     ],
     actions: [
       "When tension rises, you may avoid hard talks, agree too quickly or blame your partner for your unhappiness. You might also swing the other way and pick fights to test whether people will stay.",
@@ -82,7 +82,7 @@ export const PART_OF_FORTUNE_IN_7TH_HOUSE: PlacementCopy = {
   },
   growth: [
     "Choose your partners with care. Since so much of your luck comes through others, the people you bind yourself to matter a lot. Look for partners who keep their word, respect your needs and bring out your best. Give new bonds time before you sign anything big.",
-    "Keep your own center. Strong partnership needs two strong people. Protect your friendships, hobbies and savings. Make some decisions alone, and notice how good it feels to trust your own judgment.",
+    "Keep your own center. Strong partnership needs two strong people. Protect your friendships and your savings. Make some decisions alone, and notice how good it feels to trust your own judgment.",
     "Learn the craft of fair agreements. Take a short course on negotiation or contracts. Practice asking for what you want calmly. The better you get at making fair deals, the more good fortune your 7th house can bring you.",
     "Study the ruler of the sign on your Descendant and the ruler of your Part of Fortune's sign. Their condition in your chart can show what kind of partners bring you luck and how. A strong Venus, for example, often points to harmony in love and business alike.",
   ],

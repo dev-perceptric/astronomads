@@ -5,13 +5,13 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
   house: 4,
   essence: 'Luck that starts at the kitchen table: home, family roots and a private nest are where your wellbeing grows.',
   intro:
-    "The Part of Fortune in the 4th house hides your luck behind your own front door. Your best days often begin and end at home. A warm kitchen, a porch light left on, a family recipe passed down in faded ink: these give you a kind of wealth that a paycheck alone can never match. People with this placement feel well when they have a place that is truly theirs. Once the roots are set, good fortune seems to grow up from them like a tree.",
+    "The Part of Fortune in the 4th house hides your luck behind your own front door. Your best days often begin and end at home. A warm kitchen and a family recipe passed down in faded ink give you a kind of wealth that a paycheck alone can never match. People with this placement feel well when they have a place that is truly theirs. Once the roots are set, good fortune seems to grow up from them like a tree.",
   keywords: {
     best: ['a safe home', 'family support', 'deep roots', 'property luck', 'inner calm', 'loyal care', 'ancestral gifts', 'a private retreat'],
     strained: ['clinging to the past', 'family guilt', 'homesickness', 'hiding at home', 'moodiness', 'overprotecting', 'stuck in old roles', 'restless moving'],
   },
   description: [
-    "The Part of Fortune is a point built from the Sun, the Moon and the Ascendant. Day births add the Moon and subtract the Sun from the Ascendant. Night births do the reverse. Ancient astrologers saw it as a sign of the body and of what life hands you by chance: health, comfort and worldly goods. Modern readers use it to find the area of life where things go smoothly and where you feel most like yourself when you follow your natural bent.",
+    "The Part of Fortune is a point built from the Sun, the Moon and the Ascendant. Day births add the Moon and subtract the Sun from the Ascendant. Night births do the reverse. Ancient astrologers saw it as a sign of the body and of what life hands you by chance: health and worldly goods. Modern readers use it to find the area of life where things go smoothly and where you feel most like yourself when you follow your natural bent.",
     "The 4th house sits at the very bottom of the chart, at the point called the IC. It rules home, family, roots, land, one of your parents and your private life. Old texts also tie it to the end of things, including the last part of life. It is an angular house, so planets here act with strength, though often out of public view. Its natural sign is Cancer, the sign of the shell, the nest and the memory of where you came from.",
     "Put Fortune here and your wellbeing grows from below, like water in a deep well. The Part of Fortune falls in the 4th when the Sun and Moon are roughly a quarter of the sky apart, so many people with this placement were born near a half Moon. That middle phase brings a builder's luck. Your fortune tends to rise as you lay foundations: a home, a family, a sense of belonging. Many people with this placement find that life gets better as they get older, as the roots go deeper.",
   ],
@@ -23,9 +23,9 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
       "This placement also blooms with age. The 4th house rules the later chapters of life, and many people with Fortune here say that their forties, fifties and beyond feel richer than their twenties. Things you plant early, like a savings habit or a garden or a family bond, tend to pay back with interest.",
     ],
     lines: {
-      love: 'Love that feels like home: steady, nurturing and built to last.',
+      love: 'Love that feels like home: steady and built to last.',
       career: 'Work from home, in real estate, care, food or family business.',
-      money: 'Property, land and family resources bring lasting security.',
+      money: 'Property and family resources bring lasting security.',
     },
     love: [
       "Your heart opens to people who feel like home. A great date for you might be cooking pasta in your small apartment, playing cards and laughing too loud. You tend to trust partners who invite you into their world early: meeting their family, seeing their messy bedroom, hearing the stories behind the photos on the wall.",
@@ -38,14 +38,14 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     ],
     money: [
       "Property is a common channel of fortune for this placement. Owning a home, land or even a small rental unit can bring you both security and growth. Many people with Fortune in the 4th house feel a deep calm once they own the roof over their head, and that calm spreads into the rest of life.",
-      "Family money can also play a part, through help from parents, an inheritance or a shared family business. Treat these gifts with care. Your fortune grows when you use family resources to build something lasting for the next generation too.",
+      "Family money can also play a part, through help from parents or an inheritance. Treat these gifts with care. Your fortune grows when you use family resources to build something lasting for the next generation too.",
     ],
     feelings: [
       "Deep down, safety and roots are what settle you. A home that smells like your favorite soap, a pile of blankets on a rainy evening, a family photo on the fridge: these give your heart a steady base. You may need more time alone at home than most people, and that is a healthy need.",
       "Memories nourish you. You like to look through old albums, visit your hometown or retell stories from childhood. Knowing where you come from helps you feel whole and grounded in the present.",
     ],
     actions: [
-      "You show your good fortune by making places feel good. You paint the walls, hang the curtains, plant the herbs on the window sill. Within a week of moving, your new place feels lived in and loved.",
+      "You show your good fortune by making places feel good. You paint the walls and plant herbs on the window sill. Within a week of moving, your new place feels lived in and loved.",
       "Protecting your people is second nature. You call your mother on Sundays, check in on the neighbor who lives alone and keep the family group chat alive. Small acts of care keep your inner world strong, and your outer luck follows.",
     ],
   },
@@ -56,7 +56,7 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     ],
     lines: {
       love: 'Treating a partner like a parent, or staying in a nest that no longer fits.',
-      career: 'Clinging to safe work, fear of leaving home, or family pressure.',
+      career: 'Clinging to safe work, or bending to family pressure.',
       money: 'Holding onto property out of fear, or family money tangles.',
     },
     love: [
@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "On heavy days, your mood can sink like a stone. Old memories rise up, and you may feel homesick even in your own home. Change can feel scary, and you might cling to habits that no longer fit.",
-      "Tend your inner home first. Clean one room, light a candle, call someone who knew you as a child. Honoring the past while choosing the present helps you feel at home again.",
+      "Tend your inner home first. Clean one room, then call someone who knew you as a child. Honoring the past while choosing the present helps you feel at home again.",
     ],
     actions: [
       "A restless 4th house Fortune may move house again and again, hoping a new address will fix an inner ache. Or you may do the opposite and refuse to change anything at all.",

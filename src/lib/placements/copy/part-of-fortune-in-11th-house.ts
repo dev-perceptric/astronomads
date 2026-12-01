@@ -18,9 +18,9 @@ export const PART_OF_FORTUNE_IN_11TH_HOUSE: PlacementCopy = {
   quote: 'Your fortune keeps company; it rarely shows up without friends.',
   best: {
     overview: [
-      "At full strength, this placement surrounds you with people who want you to win. A friend passes your name to a hiring manager. A neighbor in your book club knows a landlord with an empty flat. A former classmate invests in your idea. Your network is your safety net and your engine, and it keeps growing.",
+      "At full strength, this placement surrounds you with people who want you to win. A friend passes your name to a hiring manager. A neighbor in your book club knows a landlord with an empty flat. Your network is your safety net and your engine, and it keeps growing.",
       "You also have a gift for bringing people together. You start the group chat, organize the reunion and introduce friends who end up working together. People trust you as a connector, and that role brings its own luck. Good things tend to flow toward the person who keeps the circle alive.",
-      "Hope is part of your wellbeing. You like to dream about the future, set big goals and work with others to reach them. Causes that matter to you, like a community garden, a local school or a climate project, give you energy and meaning. When your hopes are shared, they feel lighter and more possible.",
+      "Hope is part of your wellbeing. You like to dream about the future, set big goals and work with others to reach them. Causes that matter to you, like a community garden or a climate project, give you energy and meaning. When your hopes are shared, they feel lighter and more possible.",
     ],
     lines: {
       love: 'Love that grows from friendship and fits into your wider circle.',
@@ -28,13 +28,13 @@ export const PART_OF_FORTUNE_IN_11TH_HOUSE: PlacementCopy = {
       money: 'Income from work grows through contacts, teams and good timing.',
     },
     love: [
-      "In love, friendship comes first. Many people with this placement fall for someone they have known for years, or meet partners through friends, clubs or causes. A partner who gets along with your crew and shares your dreams feels like a lucky match.",
+      "In love, friendship comes first. Many people with this placement fall for someone they have known for years, or meet partners through friends or causes. A partner who gets along with your crew and shares your dreams feels like a lucky match.",
       "You need a relationship that leaves room for friends and freedom. A couple that hosts game nights, volunteers together or travels with a group of pals tends to stay happy. You feel loved when your partner supports your social life instead of competing with it.",
       "You also value a partner who believes in the future with you. Planning a life together, with shared goals like a house, a business or a family, makes the bond feel full of hope. You do best with someone who sees you as both a lover and a teammate.",
     ],
     career: [
       "Teams and networks feed your career. Nonprofits, technology, community organizing, social media, event planning, human resources, research groups and any job built on collaboration can suit you. You often do your best work in a group with a shared mission.",
-      "Contacts matter a lot. Many people with Fortune in the 11th house find jobs, clients and partners through friends of friends. Professional groups, alumni networks and online communities can be lucky places for you. Keep in touch with people, and help them when you can.",
+      "Contacts matter a lot. Many people with Fortune in the 11th house find jobs, clients and partners through friends of friends. Professional groups and alumni networks can be lucky places for you. Keep in touch with people, and help them when you can.",
     ],
     money: [
       "Money tends to arrive through work and the people around it. Raises, bonuses, referrals and profit sharing may all play a part. The 11th house is traditionally the house of income from work, so your career often pays well when your network is strong.",
@@ -45,8 +45,8 @@ export const PART_OF_FORTUNE_IN_11TH_HOUSE: PlacementCopy = {
       "Something to look forward to keeps you going. A trip with friends, a big goal or a community event on the calendar can carry you through a dull week. Hope is a daily vitamin for you.",
     ],
     actions: [
-      "Your habit is to rally people and build. You host gatherings, join clubs and sign up for causes. You share opportunities with friends and invite people to join your projects. When you hear of a job that fits someone you know, you send it to them within the hour.",
-      "Giving freely is part of who you are. You lend your time, your skills and your contacts. You help a friend paint the new apartment or spend a Saturday fixing the website for a local charity. That generosity builds goodwill, and goodwill often turns into luck when you need it most.",
+      "Your habit is to rally people and build. You host gatherings and sign up for causes. You share opportunities with friends and invite people to join your projects. When you hear of a job that fits someone you know, you send it to them within the hour.",
+      "Giving freely is part of who you are. You lend your time and your contacts. You help a friend paint the new apartment or spend a Saturday fixing the website for a local charity. That generosity builds goodwill, and goodwill often turns into luck when you need it most.",
     ],
   },
   strained: {
@@ -57,7 +57,7 @@ export const PART_OF_FORTUNE_IN_11TH_HOUSE: PlacementCopy = {
     lines: {
       love: 'A partner who feels more like a friend, or friends who compete with love.',
       career: 'Group drama, unclear roles or relying too much on contacts.',
-      money: 'Lending to friends, group ventures gone wrong or scattered income.',
+      money: 'Lending to friends, or group ventures gone wrong.',
     },
     love: [
       "Trouble in love often starts with a blurry line between friend and partner. You may keep a lover at arm's length, or feel torn between your partner and your friends. Some people with this placement stay in the friend zone for years, afraid to risk the friendship.",
@@ -89,7 +89,7 @@ export const PART_OF_FORTUNE_IN_11TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: 'What does the Part of Fortune in the 11th house mean?',
-      a: 'It means good fortune reaches you through friends, groups, networks, hopes and causes. Good fortune often comes through people you know, and through the friends of those people. You feel best when you belong to a community and have shared goals to work toward, such as a cause, a club or a team project.',
+      a: 'It means good fortune reaches you through friends, groups, networks, hopes and causes. Good fortune often comes through people you know, and through the friends of those people. You feel best when you belong to a community and have shared goals to work toward, such as a cause or a team project.',
     },
     {
       q: 'Is the Part of Fortune in the 11th house lucky?',

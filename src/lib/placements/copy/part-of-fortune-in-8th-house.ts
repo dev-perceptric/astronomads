@@ -11,8 +11,8 @@ export const PART_OF_FORTUNE_IN_8TH_HOUSE: PlacementCopy = {
     strained: ['debt', 'secrecy', 'control over money', 'jealousy', 'fear of loss', 'dependence', 'power struggles', 'clinging to the past'],
   },
   description: [
-    "The Part of Fortune is a calculated point. For a day chart, measure from the Sun to the Moon and lay that same distance out from the Ascendant. For a night chart, measure from the Moon to the Sun instead. Ancient astrologers read it as the body's fortune: health, prosperity and the luck that comes through circumstance. In a modern reading it shows where things come to you more easily and where you feel well when you stop fighting your own nature.",
-    "The 8th house rules shared money, debt, intimacy, sex, death, inheritance and deep change. It is a succedent house and sits in a blind spot from the Ascendant, so some Greek writers called it the idle place, a house where planets struggle to act in plain view. Its natural sign is Scorpio, the sign of depth, bonds and renewal. In modern astrology the 8th is where we merge with others, share risk and learn to let go.",
+    "The Part of Fortune is a calculated point. For a day chart, measure from the Sun to the Moon and lay that same distance out from the Ascendant. For a night chart, measure from the Moon to the Sun instead. Ancient astrologers read it as the body's fortune, from health to prosperity. In a modern reading it shows where things come to you more easily and where you feel well when you stop fighting your own nature.",
+    "The 8th house rules shared money, debt, intimacy, sex, death, inheritance and deep change. It is a succedent house and sits in a blind spot from the Ascendant, so some Greek writers called it the idle place, a house where planets struggle to act in plain view. Its natural sign is Scorpio, the sign of depth and renewal. In modern astrology the 8th is where we merge with others, share risk and learn to let go.",
     "Put the Part of Fortune here and your sense of ease lives in deep water. Old texts saw this as a harder spot for luck, since the 8th was linked to loss and to other people's goods. In practice it often means fortune that comes through partners, investments, inheritance or the skill of handling other people's money. It also means wellbeing that grows after change. Like a compost bin turning scraps into rich soil, you have a gift for turning endings into new growth.",
   ],
   quote: 'Some of your best luck will come wrapped in an ending.',
@@ -20,7 +20,7 @@ export const PART_OF_FORTUNE_IN_8TH_HOUSE: PlacementCopy = {
     overview: [
       "In its best light, this placement knows how to pool resources and make them grow. You might buy a house with a partner, invest with a friend's advice or inherit a small sum and turn it into something larger. Shared money tends to work well for you when trust is strong and terms are clear.",
       "You are also brave in hard times. When a friend loses a parent or a job, you know what to say and when to say nothing. Crises that scare others leave you calm and focused. That steadiness can become a strength in your work and a gift to the people you love.",
-      "Intimacy is a source of deep wellbeing. You feel most alive in bonds where both people can be fully honest, including about money, fears and desire. Once you trust someone, your luck seems to grow with theirs, as if you share one pot of fortune.",
+      "Intimacy is a source of deep wellbeing. You feel most alive in bonds where both people can be fully honest, including about money and desire. Once you trust someone, your luck seems to grow with theirs, as if you share one pot of fortune.",
     ],
     lines: {
       love: 'Deep trust, strong passion and partners who share what they have.',
@@ -29,12 +29,12 @@ export const PART_OF_FORTUNE_IN_8TH_HOUSE: PlacementCopy = {
     },
     love: [
       "Depth is what you want from a lover. Casual dating may leave you cold, while a bond that grows over late night talks and shared secrets warms you through. You tend to be lucky in partners who are honest and willing to be vulnerable.",
-      "Physical closeness matters a great deal here. When trust is strong, intimacy becomes a source of joy, healing and renewal. Many people with this placement find that their love life improves as they get more honest about what they want, both in bed and in life.",
-      "A partner may also bring material benefits, such as a shared home, a higher income or family wealth. You do best when you treat these gifts with respect and keep money talk open. A couple that reviews its joint budget over a glass of wine each month is living this placement well.",
+      "Physical closeness matters a great deal here. When trust is strong, intimacy becomes a source of healing and joy. Many people with this placement find that their love life improves as they get more honest about what they want, both in bed and in life.",
+      "A partner may also bring material benefits, such as a shared home or family wealth. You do best when you treat these gifts with respect and keep money talk open. A couple that reviews its joint budget over a glass of wine each month is living this placement well.",
     ],
     career: [
       "Other people's money and other people's crises are where your work luck often lies. Banking, investing, insurance, tax work, estate planning, accounting, debt counseling, research, psychology, hospice care, surgery and detective work can all suit you. You do well in jobs where trust and discretion matter.",
-      "You may also gain through a company's shared resources, like stock options, profit sharing or a pension plan. Some people with this placement build careers helping people through change, such as divorce lawyers, grief counselors or funeral directors. You can sit with hard truths, and others pay for that skill.",
+      "You may also gain through a company's shared resources, like stock options, profit sharing or a pension plan. Some people with this placement build careers helping people through change, such as grief counselors or funeral directors. You can sit with hard truths, and others pay for that skill.",
     ],
     money: [
       "Money luck tends to arrive through channels outside your own paycheck: investments, royalties, insurance payouts, a partner's income, a loan used wisely or an inheritance. You may have a sharp eye for what an asset is truly worth, like the old desk at an estate sale that turns out to be valuable.",
@@ -83,7 +83,7 @@ export const PART_OF_FORTUNE_IN_8TH_HOUSE: PlacementCopy = {
   growth: [
     "Get clear about shared money. Learn how loans, interest, insurance and investments work. Make a will, even a simple one. Talk with your partner about money before it becomes a fight. This knowledge turns a hard house into a source of steady luck.",
     "Practice letting go. Every year, perhaps on your birthday or at the turn of the year, take stock of what you are holding onto that no longer serves you: possessions, debts, grudges, relationships. Write the list down. Releasing what is finished frees energy for what is coming, and your chart rewards that kind of clean ending.",
-    "Build trust with care. Since your fortune often flows through others, choose partners, investors and advisors who are honest and steady. Start small, watch how they handle trust, then deepen the bond.",
+    "Build trust with care. Since your fortune often flows through others, choose partners and advisors who are honest and steady. Start small, watch how they handle trust, then deepen the bond.",
     "Mars and Pluto, the rulers of Scorpio, deserve a look in your chart, along with the ruler of your Part of Fortune's sign. Their condition can show how you handle change and shared power. Deep work, like therapy or a meaningful ritual, can help you use this placement's strength well.",
   ],
   faq: [
@@ -105,7 +105,7 @@ export const PART_OF_FORTUNE_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can a late 8th house Part of Fortune also act in the 9th?',
-      a: 'Yes. Within a few degrees of the 9th cusp, a late 8th house Part of Fortune also colors travel, study and faith. You may find luck through a partner from abroad, research, publishing or a belief system that helps you face change.',
+      a: 'Yes. Within a few degrees of the 9th cusp, a late 8th house Part of Fortune also colors travel, study, faith and publishing. You may find luck through a partner from abroad, research, publishing or a belief system that helps you face change.',
     },
   ],
 };

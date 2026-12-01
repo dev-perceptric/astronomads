@@ -12,7 +12,7 @@ export const PART_OF_FORTUNE_IN_9TH_HOUSE: PlacementCopy = {
   },
   description: [
     "Your Part of Fortune is a point your chart derives from the Sun, the Moon and the Ascendant. In daytime births the formula is Ascendant plus Moon minus Sun. In nighttime births the Sun and Moon switch. Astrologers in the ancient Mediterranean read it as the fortune of the body: health, goods and the luck of circumstance. Today it points to the part of life where you feel most at ease and where things flow when you follow your true nature.",
-    "The 9th house covers travel, higher study, faith, philosophy, law and publishing. It is a cadent house, a place of learning and seeking. Its natural sign is Sagittarius, the archer aiming at a far target. In the old system of joys, the Sun rejoices here. Some Greek texts called the 9th the God, a house of oracles, dreams and wisdom. It is the part of the chart that asks what life means and how far you are willing to go to find out.",
+    "The 9th house covers travel, higher study, faith, philosophy, law and publishing. It is a cadent house, a place of learning and seeking. Its natural sign is Sagittarius, the archer aiming at a far target. In the old system of joys, the Sun rejoices here. Some Greek texts called the 9th the God, a house of oracles and dreams. It is the part of the chart that asks what life means and how far you are willing to go to find out.",
     "With Fortune in the house of the Sun's joy, your wellbeing grows in the light of understanding. You feel lucky when you are learning, exploring or sharing what you believe. Long trips, foreign cultures, teachers and spiritual practice tend to bring breaks you could never find at home. The Sun's joy adds warmth and confidence. When you speak from what you truly believe, people listen, and doors open across borders.",
   ],
   quote: 'Every border you cross leaves a little more room in your life for good luck.',
@@ -45,8 +45,8 @@ export const PART_OF_FORTUNE_IN_9TH_HOUSE: PlacementCopy = {
       "Open skies set you free. A long hike, a view from a hilltop or a night of stargazing can calm your mind and remind you how big the world is. Space and distance help you think clearly.",
     ],
     actions: [
-      "Exploring is how you move through life. You book the trip, sign up for the course, read the book everyone said was too hard. You ask big questions and look for answers in many places, from a temple in another country to the philosophy shelf at a used bookstore.",
-      "Sharing what you find comes next. You recommend books, teach friends what you learned and tell stories from your travels. That generous spirit spreads your luck to others and brings it back to you.",
+      "Exploring is how you move through life. You book the trip and read the book everyone said was too hard. You ask big questions and look for answers in many places, from a temple in another country to the philosophy shelf at a used bookstore.",
+      "Sharing what you find comes next. You recommend books and tell stories from your travels. That generous spirit spreads your luck to others and brings it back to you.",
     ],
   },
   strained: {
@@ -61,7 +61,7 @@ export const PART_OF_FORTUNE_IN_9TH_HOUSE: PlacementCopy = {
     },
     love: [
       "Restlessness is the main love trouble here. You might chase partners who feel exotic, then lose interest when daily life sets in. Or you may lecture a partner about how they should live, which pushes them away.",
-      "Find adventure in the ordinary. Explore your own town with your partner, take a cooking class together or read the same book. Listen to their beliefs with curiosity, the way you would listen to a stranger on a long trip.",
+      "Find adventure in the ordinary. Explore your own town with your partner or take a cooking class together. Listen to their beliefs with curiosity, the way you would listen to a stranger on a long trip.",
     ],
     career: [
       "Your working life can fill up with big dreams and little follow through. You may collect degrees and certificates without putting them to use, or jump from one grand plan to the next. Coworkers may tire of hearing about the book you will write someday or the company you will start overseas.",
@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_9TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "In a rut, you may feel trapped and bored. Daily life can seem small, and you may long for escape. Doubt can also creep in, leaving you without a sense of meaning.",
-      "Reconnect with what you believe. Read something that inspires you, sit in nature or talk with a wise friend. Meaning often returns when you look for it close to home.",
+      "Reconnect with what you believe. Read something that inspires you or talk with a wise friend. Meaning often returns when you look for it close to home.",
     ],
     actions: [
       "The urge to run can take over. You book a trip on a whim, quit a job without a plan or drop a friendship over a difference in views. You may also cling to one big truth and use it to judge everyone around you, which can leave you lonely on a very tall soapbox.",
@@ -81,8 +81,8 @@ export const PART_OF_FORTUNE_IN_9TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "Keep learning on purpose. Pick a subject or a skill each year and go deep. Take a class, find a mentor or join a study group. Learning with structure brings more luck than reading at random. Keep a notebook of what you learn, so you can see your own growth on the page when you doubt it.",
-    "Travel with intention. Choose trips that teach you something: a language course abroad, a volunteer stint, a pilgrimage walk. Even short trips can count. A day in a nearby town with a different culture can widen your view.",
+    "Keep learning on purpose. Pick a subject or a skill each year and go deep. Take a class or find a mentor. Learning with structure brings more luck than reading at random. Keep a notebook of what you learn, so you can see your own growth on the page when you doubt it.",
+    "Travel with intention. Choose trips that teach you something: a language course abroad or a pilgrimage walk. Even short trips can count. A day in a nearby town with a different culture can widen your view.",
     "Share your wisdom. Teach, write, mentor or speak about what you know. With the Sun in its joy here, your light grows when you let others see it. Start small, like a blog post or a workshop at the library.",
     "Jupiter, the ruler of Sagittarius, holds more of the story, and so do the Sun and the ruler of your Part of Fortune's sign. Their signs and houses can show where your search for meaning brings the most luck.",
   ],

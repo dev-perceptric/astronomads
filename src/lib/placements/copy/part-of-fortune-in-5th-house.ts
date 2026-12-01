@@ -12,7 +12,7 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
   },
   description: [
     "The Part of Fortune is a sensitive point found by adding and subtracting three parts of your chart. In a day chart it equals the Ascendant plus the Moon minus the Sun. In a night chart it equals the Ascendant plus the Sun minus the Moon. Long ago it stood for the body and for the goods that life sends your way. Now most astrologers read it as the area where you feel content and where luck flows when you stop forcing and follow what feels natural.",
-    "The 5th house covers joy, romance, dating, children, creativity, play and risk. It is a succedent house, a place where life grows and multiplies. Its natural sign is Leo, the sign of the heart and the stage. In the old Greek system the 5th house had a name: Good Fortune. It is also where Venus has her joy, so love, beauty and pleasure feel at home here. Few houses are more cheerful.",
+    "The 5th house covers joy, romance, dating, children, creativity, play and risk. It is a succedent house, a place where life grows and multiplies. Its natural sign is Leo, the sign of the heart and the stage. In the old Greek system the 5th house had a name: Good Fortune. It is also where Venus has her joy, so love and pleasure feel at home here. Few houses are more cheerful.",
     "Put the Part of Fortune in the house named Good Fortune and you get a doubled message about delight. Your sense of wellbeing comes from doing things for the love of them. Painting, cooking a feast, coaching a kids' team, flirting, playing music badly with friends: all of these can be lucky acts for you. The more you allow pleasure and play, the more life seems to reward you.",
   ],
   quote: 'Your luck grows every time you do something just because it makes you happy.',
@@ -45,8 +45,8 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
       "Being seen and appreciated matters to you. A kind word about your cooking or a compliment on your outfit means a lot. When people notice your light, it grows brighter, and your sense of wellbeing follows.",
     ],
     actions: [
-      "You act from the heart. You throw the surprise party, pick up the paintbrush, join the community theater. You say yes to fun and invite others along. Your generosity with time and attention makes people feel special.",
-      "Chances tempt you, and you take them. You enter contests, share your work online, and try new hobbies with gusto. Even when a risk fails, you usually find a funny story in it and move on to the next idea.",
+      "You act from the heart. You throw the surprise party and join the community theater. You say yes to fun and invite others along. Your generosity with time and attention makes people feel special.",
+      "Chances tempt you, and you take them. You enter contests and try new hobbies with gusto. Even when a risk fails, you usually find a funny story in it and move on to the next idea.",
     ],
   },
   strained: {
@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "In a dry spell, life can seem gray and flat. You may feel bored, unseen or stuck. The joy that usually comes so easily can vanish, and you may wonder where your spark went.",
-      "Go back to simple play. Color with a child, put on a song you loved at sixteen, cook something just for fun. Small pleasures without pressure can rekindle the bigger flame.",
+      "Go back to simple play. Color with a child or put on a song you loved at sixteen. Small pleasures without pressure can rekindle the bigger flame.",
     ],
     actions: [
       "A stressed 5th house Fortune may act for effect. Big gestures, showy purchases or risky stunts can be a way to grab attention. Afterward, you may feel empty or embarrassed.",
@@ -101,7 +101,7 @@ export const PART_OF_FORTUNE_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can the Part of Fortune in the 5th house mean luck with gambling?',
-      a: 'The 5th house rules risk, so some people do have lucky streaks. Still, luck here works best with play, creativity and love. Gambling can drain this placement if it becomes a habit. Keep bets small, rare and for fun, and look for joy that costs less.',
+      a: 'The 5th house rules risk, so some people do have lucky streaks. Still, luck here works best with play and love. Gambling can drain this placement if it becomes a habit. Keep bets small, rare and for fun, and look for joy that costs less.',
     },
     {
       q: 'Why do I need my birth time to know my Part of Fortune house?',

@@ -18,7 +18,7 @@ export const PART_OF_FORTUNE_IN_10TH_HOUSE: PlacementCopy = {
   quote: 'Your luck has a job title, and it grows each time you earn the next one.',
   best: {
     overview: [
-      "With this placement in good shape, career breaks seem to find you. A boss recommends you for the opening upstairs. A client tells ten others about your work. You land the role you wanted even though three people with longer resumes applied. Your effort tends to be noticed, and your timing is often good.",
+      "With this placement in good shape, career breaks seem to find you. A boss recommends you for the opening upstairs. You land the role you wanted even though three people with longer resumes applied. Your effort tends to be noticed, and your timing is often good.",
       "You also carry natural authority. People look to you in a crisis, ask you to lead the committee or trust you to speak for the group. You may never ask for the spotlight, yet it often finds you, and you handle it with poise. Over time, a strong reputation becomes one of your greatest assets.",
       "Purpose feeds your wellbeing. When you know what you are building and why, you wake up with energy. A clear goal, like opening your own clinic or earning a license, can give your whole life shape. Achievement, for you, is a source of real joy and steady calm.",
     ],
@@ -45,13 +45,13 @@ export const PART_OF_FORTUNE_IN_10TH_HOUSE: PlacementCopy = {
       "A clear plan calms you. A wall calendar with milestones circled in red can do more for your mood than a spa day. When you can see the next step on the path, you feel safe and lucky, and the climb itself becomes a pleasure.",
     ],
     actions: [
-      "Climbing is what you do. You set goals, work hard and keep going when others give up. You take responsibility, meet deadlines and keep your word. Over time, this discipline builds a reputation that opens doors.",
-      "Leading by example comes naturally. You show up early, stay focused and handle setbacks with grace. When a project fails, you own your part and start again on Monday. People notice, and your example often inspires coworkers, children and friends to aim higher.",
+      "Climbing is what you do. You set goals and keep going when others give up. You meet deadlines and keep your word. Over time, this discipline builds a reputation that opens doors.",
+      "Leading by example comes naturally. You show up early and handle setbacks with grace. When a project fails, you own your part and start again on Monday. People notice, and your example often inspires coworkers and children to aim higher.",
     ],
   },
   strained: {
     overview: [
-      "When it goes wrong, the 10th house Fortune can mistake status for happiness. You may chase titles, salaries or praise and still feel empty at the top. Work can swallow your life, leaving little time for rest, love or play. When your worth depends on your job, any setback feels like a disaster.",
+      "When it goes wrong, the 10th house Fortune can mistake status for happiness. You may chase titles, salaries or praise and still feel empty at the top. Work can swallow your life, leaving little time for love or play. When your worth depends on your job, any setback feels like a disaster.",
       "Pressure from a parent or from public opinion can also weigh on you. You may follow a career path to please your family or to look good, and feel lost inside it. Fear of failure might stop you from taking the risks that would bring real fulfillment.",
     ],
     lines: {
@@ -68,7 +68,7 @@ export const PART_OF_FORTUNE_IN_10TH_HOUSE: PlacementCopy = {
       "Check whether your career reflects your values or someone else's. Talk with a career coach or a trusted mentor. Try a small test before a big leap, like a weekend class in the field you dream about. Sometimes a step sideways leads to a bigger step up later.",
     ],
     money: [
-      "Keeping up appearances can drain your money. A big house, a luxury car or designer clothes bought to signal success can drain your savings. You may also panic when income dips, because money feels tied to your identity.",
+      "Keeping up appearances can drain your money. A luxury car or designer clothes bought to signal success can drain your savings. You may also panic when income dips, because money feels tied to your identity.",
       "Spend on what supports your real goals, like a course that adds a skill or a suit for the interview that matters. Build an emergency fund so a career change feels less scary. Six months of costs in the bank can turn a frightening leap into a calm step. Remind yourself that your worth is bigger than your paycheck.",
     ],
     feelings: [
@@ -81,9 +81,9 @@ export const PART_OF_FORTUNE_IN_10TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "Define success in your own words. Write down what a good career and a good life look like for you, apart from what parents, peers or social media say. Use that list to guide your choices. Your fortune grows when your path matches your values.",
+    "Define success in your own words. Write down what a good career and a good life look like for you, apart from what parents or peers say. Use that list to guide your choices. Your fortune grows when your path matches your values.",
     "Invest in mentors and in mentoring. Seek out people a few steps ahead of you and learn from them. Later, offer the same help to someone starting out. These ties create a cycle of good fortune that lasts for decades.",
-    "Balance your climb with rest. Schedule vacations, protect your weekends and keep hobbies that have nothing to do with work. A rested mind makes better decisions, and better decisions protect your good name.",
+    "Balance your climb with rest. Protect your weekends and keep hobbies that have nothing to do with work. A rested mind makes better decisions, and better decisions protect your good name.",
     "Turn to Saturn, the ruler of Capricorn, along with the ruler of your Midheaven sign and the ruler of your Part of Fortune's sign. Their placements show how your career luck works and what lessons come with it. A well placed ruler often means early breaks. A tested ruler often means success that arrives later and lasts longer.",
   ],
   faq: [
@@ -105,7 +105,7 @@ export const PART_OF_FORTUNE_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Does a Part of Fortune near the 11th house cusp count for both houses?',
-      a: 'Often it does. Within a few degrees of the 11th cusp, a 10th house Part of Fortune also colors friends, groups and hopes. Your career luck may come through networks, professional groups or a cause you believe in. Friends you make at work may turn into some of your luckiest contacts.',
+      a: 'Often it does. Within a few degrees of the 11th cusp, a 10th house Part of Fortune also colors friends and the groups you join. Your career luck may come through networks, professional groups or a cause you believe in. Friends you make at work may turn into some of your luckiest contacts.',
     },
   ],
 };

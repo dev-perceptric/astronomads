@@ -5,7 +5,7 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
   house: 1,
   essence: 'Luck that lives in your own skin: you feel well and things go right when you show up as yourself, in person.',
   intro:
-    "The Part of Fortune in the 1st house puts your luck right next to your rising sign. You are the lucky charm. Good things tend to happen when you walk in, speak up and let people see your real face. Hiding behind a screen name or a stand in drains this placement fast. People with this Part of Fortune feel best when their body feels good and their days start on their own terms. A brisk walk before work or a haircut that finally fits can change the whole week.",
+    "The Part of Fortune in the 1st house puts your luck right next to your rising sign. You are the lucky charm. Good things tend to happen when you walk in and let people see your real face. Hiding behind a screen name or a stand in drains this placement fast. People with this Part of Fortune feel best when their body feels good and their days start on their own terms. A brisk walk before work or a haircut that finally fits can change the whole week.",
   keywords: {
     best: ['personal presence', 'good health', 'lucky first moves', 'self reliance', 'quick wit', 'an open face', 'fresh starts', 'body confidence'],
     strained: ['self absorption', 'vanity', 'neglecting the body', 'waiting to be noticed', 'restless starts', 'all about me', 'moodiness', 'acting the part'],
@@ -28,8 +28,8 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
       money: 'Money flows from your personal effort and your own name.',
     },
     love: [
-      "In love, the Part of Fortune in the 1st house rewards showing up as you are. You tend to attract good partners when you stop trying to match a type and wear the jacket you love, laugh the way you laugh and say the odd thing that pops into your head. The right person notices that ease. Dating apps work better for you with honest photos and a bio that sounds like your actual voice.",
-      "You feel happiest with a partner who likes you in your own body. A partner who compliments your sweatpants as much as your best outfit gives you a deep sense of comfort. You also need room to stay yourself inside a couple. Solo hobbies, a morning run alone, a night out with your own friends: these keep your sense of self strong, and a strong self is where your luck in love begins.",
+      "In love, the Part of Fortune in the 1st house rewards showing up as you are. You tend to attract good partners when you stop trying to match a type and wear the jacket you love and say the odd thing that pops into your head. The right person notices that ease. Dating apps work better for you with honest photos and a bio that sounds like your actual voice.",
+      "You feel happiest with a partner who likes you in your own body. A partner who compliments your sweatpants as much as your best outfit gives you a deep sense of comfort. You also need room to stay yourself inside a couple. A morning run alone or a night out with your own friends: these keep your sense of self strong, and a strong self is where your luck in love begins.",
       "First meetings matter a lot with this placement. Many people with Fortune here can remember the exact moment they met a long term partner, because something sparked on sight. Trust those first impressions. They tend to be right more often than your later doubts. A gut feeling on a first date is information worth keeping.",
     ],
     career: [
@@ -72,7 +72,7 @@ export const PART_OF_FORTUNE_IN_1ST_HOUSE: PlacementCopy = {
       "A simple fix helps. Before any big purchase, ask whether it will help your body feel better next month or only help others see you a certain way. Money spent on the first kind tends to come back. Money spent on the second kind rarely does.",
     ],
     feelings: [
-      "On a low day, you may feel like a stranger to yourself. Your reflection looks wrong, your clothes feel wrong, and your energy feels flat. Moods can swing with how your body feels, so a bad night of sleep can look like a bad life.",
+      "On a low day, you may feel like a stranger to yourself. Your reflection looks wrong and your energy feels flat. Moods can swing with how your body feels, so a bad night of sleep can look like a bad life.",
       "Treat those dips as body signals before you treat them as life verdicts. Eat a real meal, go outside, take a shower, sleep. Your sense of self usually comes back once your body gets what it needs.",
     ],
     actions: [

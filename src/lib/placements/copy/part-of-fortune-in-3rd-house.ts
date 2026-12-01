@@ -12,13 +12,13 @@ export const PART_OF_FORTUNE_IN_3RD_HOUSE: PlacementCopy = {
   },
   description: [
     "The Part of Fortune is found by math. In a day chart, it sits as far from the Ascendant as the Moon sits from the Sun. In a night chart, the Sun and Moon swap roles. Greek speaking astrologers called it the Lot of the Moon as well as the Lot of Fortune, and they linked it to the body, health and the gifts that come to you through chance. In a modern chart it shows where ease and contentment flow when you live in tune with your nature.",
-    "The 3rd house covers talk, learning and the daily mind. It rules siblings, cousins and neighbors, short trips, local errands, messages and early school. It is a cadent house, a place of movement, study and change. Its natural sign is Gemini. In the old system of planetary joys, the Moon rejoices here. Some early writers called the 3rd house the Goddess, a place tied to the Moon, to worship and to the rituals of everyday life.",
-    "Put Fortune here and a lunar point lands in the Moon's own favorite room. That is a happy match. Your luck tends to come through the moving parts of life: words, people nearby and small daily rounds. You feel well when your mind is busy in a good way, learning and sharing. The more you talk and move through your own neighborhood, the more chances you seem to find.",
+    "The 3rd house covers talk, learning and the daily mind. It rules siblings, cousins and neighbors, short trips, local errands, messages and early school. It is a cadent house, a place of movement and study. Its natural sign is Gemini. In the old system of planetary joys, the Moon rejoices here. Some early writers called the 3rd house the Goddess, a place tied to the Moon, to worship and to the rituals of everyday life.",
+    "Put Fortune here and a lunar point lands in the Moon's own favorite room. That is a happy match. Your luck tends to come through the moving parts of life, like words and the people on your street. You feel well when your mind is busy in a good way, learning and sharing. The more you talk and move through your own neighborhood, the more chances you seem to find.",
   ],
   quote: 'The best news of your life will probably arrive in a casual conversation.',
   best: {
     overview: [
-      "At its best, the Part of Fortune in the 3rd house turns everyday talk into opportunity. You hear about the job opening from the woman at the dog park. You find your apartment because your brother's friend was moving out. You meet a business partner in the line at the post office. Small talk works for you in a way it rarely works for others.",
+      "At its best, the Part of Fortune in the 3rd house turns everyday talk into opportunity. You hear about the job opening from the woman at the dog park. You find your apartment because your brother's friend was moving out. Small talk works for you in a way it rarely works for others.",
       "Your mind is a source of joy. You feel good when you learn something new, even something small like how bees talk to each other or why bread rises. Books, podcasts, workshops and long chats with clever friends all feed your sense of wellbeing. A library card might be one of the luckiest things you own.",
       "You also do well close to home. Your fortune likes your own block, your own town and the people who live near you. Shopkeepers know your name. Neighbors water your plants. That web of local ties gives you a safety net and a steady stream of good surprises.",
     ],
@@ -45,19 +45,19 @@ export const PART_OF_FORTUNE_IN_3RD_HOUSE: PlacementCopy = {
       "Motion helps as well. A short drive with music on, a bike ride to the market or a train trip to the next town can refresh your mood. Changing scenery, even a little, helps your spirit breathe.",
     ],
     actions: [
-      "Your instinct is to connect. You send the message, ask the question, share the link. You keep people in the loop and often act as a bridge between friends, family members or coworkers.",
+      "Your instinct is to connect. You send the message and share the link. You keep people in the loop and often act as a bridge between friends, family members or coworkers.",
       "Learning, for you, happens by doing. You pick up a skill by trying it, asking around and watching a video at midnight. That restless curiosity keeps you growing and keeps new doors opening.",
     ],
   },
   strained: {
     overview: [
-      "The hard side of a 3rd house Fortune is a busy mind that turns noisy. Too many tabs open, too many group chats, too many half read books on the nightstand. Your luck depends on clear communication, so mental clutter can make you miss the very chances you are best at spotting.",
+      "The hard side of a 3rd house Fortune is a busy mind that turns noisy. Too many tabs open, too many half read books on the nightstand. Your luck depends on clear communication, so mental clutter can make you miss the very chances you are best at spotting.",
       "Words can also turn sharp. Gossip, sarcasm or a habit of saying the first thing that comes to mind can hurt your local ties. Sibling rivalries may flare up. When the web of everyday relationships frays, you feel unlucky, even if nothing big has gone wrong.",
     ],
     lines: {
       love: 'Mixed messages, endless texting with no real closeness, or talking past each other.',
-      career: 'Scattered focus, too many small tasks, and unfinished projects.',
-      money: 'Small leaks: impulse buys, subscriptions you forgot, and bad tips.',
+      career: 'Scattered focus and a pile of unfinished projects.',
+      money: 'Small leaks: impulse buys and subscriptions you forgot.',
     },
     love: [
       "Romance can stall at all talk and no depth. You may chat with a crush for weeks without ever meeting, or fill a relationship with jokes so that serious feelings never come up. Mixed signals and texting misunderstandings can cause drama.",
@@ -97,7 +97,7 @@ export const PART_OF_FORTUNE_IN_3RD_HOUSE: PlacementCopy = {
     },
     {
       q: 'Does the Part of Fortune in the 3rd house say anything about siblings?',
-      a: 'It can point to siblings, cousins or close neighbors who bring you luck, advice or support. A brother or sister might help you find a job or a home. If sibling ties are strained, working on them can restore a sense of ease in your daily life.',
+      a: 'It can point to siblings, cousins or close neighbors who bring you luck or advice. A brother or sister might help you find a job or a home. If sibling ties are strained, working on them can restore a sense of ease in your daily life.',
     },
     {
       q: 'How do I know which house my Part of Fortune is in?',

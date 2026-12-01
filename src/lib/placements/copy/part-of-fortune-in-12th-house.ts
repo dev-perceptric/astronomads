@@ -11,21 +11,21 @@ export const PART_OF_FORTUNE_IN_12TH_HOUSE: PlacementCopy = {
     strained: ['isolation', 'escapism', 'self sabotage', 'secret worries', 'hidden spending', 'exhaustion', 'feeling invisible', 'martyrdom'],
   },
   description: [
-    "Your chart finds the Part of Fortune with a short sum. In a day birth, it is the Ascendant plus the Moon minus the Sun. In a night birth, the Ascendant plus the Sun minus the Moon. The ancient Greek astrologers read it as the body's lot: health, goods and the luck of circumstance. In a modern reading it marks where life flows without force and where you feel content when you live in harmony with your nature.",
+    "Your chart finds the Part of Fortune with a short sum. In a day birth, it is the Ascendant plus the Moon minus the Sun. In a night birth, the Ascendant plus the Sun minus the Moon. The ancient Greek astrologers read it as the body's lot: health and the luck of circumstance. In a modern reading it marks where life flows without force and where you feel content when you live in harmony with your nature.",
     "The 12th house rules solitude, the hidden, rest, retreat, the unconscious, endings, hospitals and spiritual life. It is a cadent house and sits just above the Ascendant, out of its sight. Its natural sign is Pisces, the sign of the ocean and of dreams. The old Greek name for this house was the Bad Spirit, a place of loss and confinement. Yet Saturn, the planet of discipline and solitude, has his joy here, the way a monk finds peace in a bare cell.",
-    "Put Fortune in this hidden room and luck turns inward. Like the 1st house, this placement means the Sun and Moon sat close together at birth, so most people with it were born near a New Moon, on the dark edge of the cycle. Your wellbeing comes through rest, reflection and the unseen. Saturn's joy adds a gift for structure in private: a daily practice, a quiet routine, work done far from the crowd. Done well, it gives a deep, steady peace that public success alone could never give.",
+    "Put Fortune in this hidden room and luck turns inward. Like the 1st house, this placement means the Sun and Moon sat close together at birth, so most people with it were born near a New Moon, on the dark edge of the cycle. Your wellbeing comes through rest and the unseen. Saturn's joy adds a gift for structure in private: a daily practice, a quiet routine, work done far from the crowd. Done well, it gives a deep, steady peace that public success alone could never give.",
   ],
   quote: 'Your luck does its best work while you sleep, so let yourself rest.',
   best: {
     overview: [
-      "When this placement is healthy, help seems to arrive from nowhere. A bill gets paid by an anonymous gift. A nurse goes out of her way for you in the hospital. A stranger returns your lost wallet with every card still inside. People with Fortune in the 12th house often say they feel watched over, as if a guardian angel walks a step behind them.",
+      "When this placement is healthy, help seems to arrive from nowhere. A nurse goes out of her way for you in the hospital. A stranger returns your lost wallet with every card still inside. People with Fortune in the 12th house often say they feel watched over, as if a guardian angel walks a step behind them.",
       "Solitude is your recharge. You may love a night alone with a book, a solo hike or a weekend retreat. Time away from noise lets your mind settle and your body heal. You often come back from these breaks with fresh ideas and a clearer heart, like a lake after the wind dies down.",
-      "Your inner life is rich. Dreams, intuition and creative visions often guide you well. Many people with this placement keep a dream journal, practice meditation or pray. When you trust these inner signals, your outer life tends to fall into place.",
+      "Your inner life is rich. Dreams and intuition often guide you well. Many people with this placement keep a dream journal, practice meditation or pray. When you trust these inner signals, your outer life tends to fall into place.",
     ],
     lines: {
       love: 'A tender, private love that heals and asks for little show.',
       career: 'Behind the scenes work, healing, art, research or spiritual roles.',
-      money: 'Unexpected help, private savings and gains from hidden work.',
+      money: 'Unexpected help and gains from hidden work.',
     },
     love: [
       "Tenderness and privacy matter most in your love life. You may prefer a quiet dinner at home to a big night out, and a partner who can sit in comfortable silence with you. Love feels lucky when it gives you room to rest and be yourself.",
@@ -72,11 +72,11 @@ export const PART_OF_FORTUNE_IN_12TH_HOUSE: PlacementCopy = {
       "Face your finances in a calm moment, with a cup of tea and a notebook. List every account and debt. Ask a trusted advisor for help, and be wary of any offer that sounds too good or asks you to keep it secret. Light chases away fear, and the numbers are usually smaller than the dread.",
     ],
     feelings: [
-      "At low tide, you may feel lost, sad or overwhelmed by feelings that have no name. Exhaustion can build, and you may want to sleep for days. You might soak up other people's moods like a sponge, coming home from a crowded store drained and unsure why.",
-      "Seek gentle support. Talk to a therapist, a spiritual guide or a trusted friend. Rest, yes, but also get outside, move your body and see the sun. Balance retreat with return. A short swim, a walk by water or an hour in a garden can rinse off a mood that sleep alone fails to shift.",
+      "At low tide, you may feel lost or overwhelmed by feelings that have no name. Exhaustion can build, and you may want to sleep for days. You might soak up other people's moods like a sponge, coming home from a crowded store drained and unsure why.",
+      "Seek gentle support. Talk to a therapist or a trusted friend. Rest, yes, but also get outside and see the sun. Balance retreat with return. A short swim, a walk by water or an hour in a garden can rinse off a mood that sleep alone fails to shift.",
     ],
     actions: [
-      "The pull to hide can win. You may procrastinate or numb yourself. You might cancel plans, ignore messages and let tasks pile up. A glass of wine becomes three, or one episode becomes a whole season at 3 a.m. The escape feels kind in the moment and leaves you more tired by morning.",
+      "The pull to hide can win. You may procrastinate or numb yourself. You might cancel plans and let tasks pile up. A glass of wine becomes three, or one episode becomes a whole season at 3 a.m. The escape feels kind in the moment and leaves you more tired by morning.",
       "Take one small step back into the world each day. Reply to one message. Take one short walk in daylight. Open the curtains before you check your phone. Small acts of return rebuild your trust in life, and they remind you that a retreat works best with a door you walk back out of.",
     ],
   },

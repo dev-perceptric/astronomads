@@ -41,17 +41,17 @@ export const PART_OF_FORTUNE_IN_2ND_HOUSE: PlacementCopy = {
       "Your money luck also comes through your own goods. Things you make, things you own and things you take care of tend to grow in value. A well kept car, a garden that feeds you, a craft you sell at markets: your fortune likes things that last.",
     ],
     feelings: [
-      "Your deepest calm comes when life feels secure. Bills paid, fridge stocked, keys on the hook: that sense of order brings a deep peace. It is less about being rich and more about knowing that you can take care of yourself.",
+      "Your deepest calm comes when life feels secure. Bills paid and the fridge stocked: that sense of order brings a deep peace. It is less about being rich and more about knowing that you can take care of yourself.",
       "The senses are a direct line to your joy. The smell of fresh coffee, warm sun on your back or a favorite sweater can lift your mood fast. These simple pleasures remind you that you already have enough.",
     ],
     actions: [
-      "Your way of moving through life is to build. You save a little each payday, learn one more skill, fix one more thing around the house. You rarely rush, and you rarely quit. That steady effort is how your fortune grows.",
-      "Care for what you own comes naturally. You oil the hinges, mend the hem, back up the files. This care keeps your resources working for you, and it gives you a calm pride that lasts.",
+      "Your way of moving through life is to build. You save a little each payday and fix one more thing around the house. You rarely rush, and you rarely quit. That steady effort is how your fortune grows.",
+      "Care for what you own comes naturally. You oil the hinges and back up the files. This care keeps your resources working for you, and it gives you a calm pride that lasts.",
     ],
   },
   strained: {
     overview: [
-      "When fear takes over, a 2nd house Fortune can turn comfort into a cage. Fear of losing what you have may lead you to hold on too tightly. You might keep every receipt, every old phone, every jar of buttons, and still feel poor. Money can start to feel like the only proof that you are safe or worthy.",
+      "When fear takes over, a 2nd house Fortune can turn comfort into a cage. Fear of losing what you have may lead you to hold on too tightly. You might keep every receipt and every old phone, and still feel poor. Money can start to feel like the only proof that you are safe or worthy.",
       "Another form of strain is the opposite pull. You may spend to soothe a bad mood, buying snacks, gadgets or clothes to fill a feeling that money can never fill. Low self worth often sits under both patterns. When you doubt your value, you either clutch your resources or throw them away, and neither one brings the ease your chart promises.",
     ],
     lines: {
@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_2ND_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "In a slump, everything can seem scarce. Time, money, love and energy all feel like they might run out. You may become stubborn and slow to change, even when change would help.",
-      "Ground yourself through the body. Cook a simple meal, walk barefoot on grass, or sort one drawer. Small acts of care remind you that you have more than you think. Some people with this placement keep a short list of what they already own and love, and read it on the hard days.",
+      "Ground yourself through the body. Cook a simple meal or sort one drawer. Small acts of care remind you that you have more than you think. Some people with this placement keep a short list of what they already own and love, and read it on the hard days.",
     ],
     actions: [
       "Stress can make you freeze. You put off a choice for so long that the chance slips away. Or you cling to an old routine because it feels safe, long after it stops serving you.",

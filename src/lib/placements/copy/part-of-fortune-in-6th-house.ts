@@ -12,23 +12,23 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
   },
   description: [
     "The Part of Fortune comes from a simple sum. For a day birth, add the Moon to the Ascendant and subtract the Sun. For a night birth, add the Sun and subtract the Moon. Hellenistic astrologers treated it as a marker of the body and its health, along with the luck that comes through circumstance. In modern charts it marks the part of life where you feel most at ease and where good things flow when you live in step with your body and nature.",
-    "The 6th house rules daily work, health, habits, service, pets and coworkers. It is a cadent house, a place of adjustment, effort and fixing what is broken. Its natural sign is Virgo, the sign of skill, care and useful detail. The old Greek name for this house was Bad Fortune, because it was linked to illness and toil. Yet the same tradition gives Mars his joy here. Hard work and sweat feel right in this room, and Mars turns effort into strength.",
+    "The 6th house rules daily work, health, habits, service, pets and coworkers. It is a cadent house, a place of effort and fixing what is broken. Its natural sign is Virgo, the sign of skill and useful detail. The old Greek name for this house was Bad Fortune, because it was linked to illness and toil. Yet the same tradition gives Mars his joy here. Hard work and sweat feel right in this room, and Mars turns effort into strength.",
     "So what happens when Fortune lands in a house once called Bad Fortune? In practice, it reads as luck that needs tending. You may have fewer easy windfalls, and more rewards that come from showing up. Your body is a big part of the story. When you care for it with good habits, you feel lucky. When you neglect it, your fortune dims. Mars in his joy adds a bonus: you have the drive to make the routine work.",
   ],
   quote: 'Your fortune is hiding in your daily routine, waiting for you to show up again tomorrow.',
   best: {
     overview: [
       "Working well, this placement makes you the person who keeps things running. You notice what needs fixing and fix it. You show up early, help the new hire and know where the spare printer ink is. People trust you, and that trust turns into steady work, good references and a reputation for being solid.",
-      "Health can be one of your blessings when you look after it. Many people with Fortune in the 6th house feel a strong link between body and mood. A morning walk, a glass of water, a good night's sleep: when these line up, you feel calm and capable. Over time, simple habits can give you a deep, lasting vitality.",
-      "You also find joy in being useful. Helping a friend move, fixing a neighbor's bike or organizing a messy closet can give you a lift that a party never does. Service is part of your wellbeing. When you use your skills to make life easier for others, you feel lucky to be you.",
+      "Health can be one of your blessings when you look after it. Many people with Fortune in the 6th house feel a strong link between body and mood. A morning walk and a good night's sleep: when these line up, you feel calm and capable. Over time, simple habits can give you a deep, lasting vitality.",
+      "You also find joy in being useful. Helping a friend move or organizing a messy closet can give you a lift that a party never does. Service is part of your wellbeing. When you use your skills to make life easier for others, you feel lucky to be you.",
     ],
     lines: {
       love: 'Love shown through daily care, shared chores and practical help.',
       career: 'Skilled work, health care, service roles and jobs with clear tasks.',
-      money: 'Steady pay, careful budgets and rewards for reliable effort.',
+      money: 'Steady pay and rewards for reliable effort.',
     },
     love: [
-      "Your heart speaks through acts of service. You make the coffee, warm up the car on cold mornings, remember the dentist appointment. You also feel loved when a partner does the same for you. Grand gestures matter less than the steady proof that someone has your back.",
+      "Your heart speaks through acts of service. You make the coffee and warm up the car on cold mornings. You also feel loved when a partner does the same for you. Grand gestures matter less than the steady proof that someone has your back.",
       "You may meet partners through work, the gym, a volunteer project or even at the vet. Shared routines bring people together. A couple that walks the dog together every evening or takes turns cooking on weeknights is living out this placement at its best.",
       "Health matters in love too. You do well with a partner who supports your habits, whether that means running together, cooking healthy meals or simply respecting your early bedtime. When your relationship helps your body feel good, it feels lucky.",
     ],
@@ -42,7 +42,7 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Order calms you. A clean kitchen, a planned week, a to do list with every item crossed off: these give you a deep sense of calm. Chaos can make you anxious, so routine is a kind of comfort for you.",
-      "Animals can bring you a lot of joy too. Many people with this placement feel a special peace around pets. Walking a dog, brushing a cat or feeding backyard birds can ground you after a stressful day.",
+      "Animals can bring you a lot of joy too. Many people with this placement feel a special peace around pets. Walking a dog or feeding backyard birds can ground you after a stressful day.",
     ],
     actions: [
       "You work in a practical, steady way. You make lists, follow through and improve things bit by bit. You may rarely be the loudest person in the room, yet you are often the one who gets it done.",
@@ -56,7 +56,7 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     ],
     lines: {
       love: 'Turning love into a chore list, or caring for others while ignoring yourself.',
-      career: 'Overwork, burnout, and resentment toward coworkers or bosses.',
+      career: 'Overwork and resentment toward coworkers or bosses.',
       money: 'Working harder for less, or spending on worry instead of real care.',
     },
     love: [
@@ -73,7 +73,7 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Worry tends to land in your body first. Tight shoulders, an upset stomach or restless sleep may be signs that stress has moved in. You may feel like nothing you do is enough.",
-      "Slow down and check in with your body. Breathe deeply, take a short walk, drink water. Give yourself credit for what you did today instead of listing what you missed.",
+      "Slow down and check in with your body. Breathe deeply and take a short walk. Give yourself credit for what you did today instead of listing what you missed.",
     ],
     actions: [
       "Pushed too far, you may become rigid or fussy. You may redo other people's work, cling to routines that no longer help or pick at small mistakes. This can push people away and make you feel alone.",
@@ -105,7 +105,7 @@ export const PART_OF_FORTUNE_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What jobs suit the Part of Fortune in the 6th house?',
-      a: 'Jobs that use skill, care and routine suit it well. Health care, nursing, nutrition, fitness, veterinary work, skilled trades, administration, quality control, editing and many service roles fit. You do best where each day brings clear tasks and visible results.',
+      a: 'Jobs that use skill and routine suit it well. Health care, nursing, nutrition, fitness, veterinary work, skilled trades, administration, quality control, editing and many service roles fit. You do best where each day brings clear tasks and visible results.',
     },
     {
       q: 'What happens when the Part of Fortune sits right before the Descendant?',
