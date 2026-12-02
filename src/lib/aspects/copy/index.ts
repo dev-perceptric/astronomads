@@ -730,6 +730,7 @@ import { SYNASTRY_MERCURY_QUINTILE_MARS } from './synastry-mercury-quintile-mars
 import { SYNASTRY_MERCURY_BIQUINTILE_MARS } from './synastry-mercury-biquintile-mars';
 import { SYNASTRY_MERCURY_CONJUNCT_JUPITER } from './synastry-mercury-conjunct-jupiter';
 import { SYNASTRY_MERCURY_SEXTILE_JUPITER } from './synastry-mercury-sextile-jupiter';
+import { SYNASTRY_MERCURY_SQUARE_JUPITER } from './synastry-mercury-square-jupiter';
 import { SYNASTRY_MERCURY_CONJUNCT_SATURN } from './synastry-mercury-conjunct-saturn';
 import { SYNASTRY_MERCURY_SEXTILE_SATURN } from './synastry-mercury-sextile-saturn';
 import { SYNASTRY_MERCURY_SQUARE_SATURN } from './synastry-mercury-square-saturn';
@@ -1632,6 +1633,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-biquintile-mars': SYNASTRY_MERCURY_BIQUINTILE_MARS,
   'synastry-mercury-conjunct-jupiter': SYNASTRY_MERCURY_CONJUNCT_JUPITER,
   'synastry-mercury-sextile-jupiter': SYNASTRY_MERCURY_SEXTILE_JUPITER,
+  'synastry-mercury-square-jupiter': SYNASTRY_MERCURY_SQUARE_JUPITER,
   'synastry-mercury-conjunct-saturn': SYNASTRY_MERCURY_CONJUNCT_SATURN,
   'synastry-mercury-sextile-saturn': SYNASTRY_MERCURY_SEXTILE_SATURN,
   'synastry-mercury-square-saturn': SYNASTRY_MERCURY_SQUARE_SATURN,

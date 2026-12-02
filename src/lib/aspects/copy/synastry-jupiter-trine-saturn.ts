@@ -51,7 +51,7 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
       'You also grow wiser in their company. Watching the Saturn person handle problems with patience teaches you to slow down without losing heart. Your generosity finds better targets. Over time, people start to see you as someone with good judgment, and you notice it too. That reputation feels earned, and it feels good.',
     ],
     forB: [
-      'If you are the Saturn person, they arrive like sunlight on a cold morning. Your caution feels respected, and your hard work feels worthwhile. Around them, you trust that things can go well. You may find yourself saying yes to a trip or a new friend you would have turned down before.',
+      'If you are the Saturn person, the Jupiter person arrives like sunlight on a cold morning. Your caution feels respected, and your hard work feels worthwhile. Around them, you trust that things can go well. You may find yourself saying yes to a trip or a new friend you would have turned down before.',
       'You also feel your gifts are put to good use. Your patience and planning help the Jupiter person reach real goals, and they thank you for it. That gratitude softens the heavy feelings you often carry alone. With them, responsibility feels like teamwork, and your life feels both safe and full.',
     ],
   },

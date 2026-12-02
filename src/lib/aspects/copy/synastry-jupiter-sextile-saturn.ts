@@ -86,7 +86,7 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
       'Ask directly for what you need. Tell the Saturn person you want their help with one specific plan. Give them a role that suits them, like setting the budget or the timeline. Most Saturn people light up when asked for their skills, and the partnership starts working again.',
     ],
     forB: [
-      'The Saturn person, under strain, mostly feels overlooked. You offer help, and the Jupiter person waves it off or forgets. You start to feel like the boring one, useful only for paying bills. That stings, and you may pull back into your work, where effort at least gets noticed.',
+      'Under strain, you, the Saturn person, mostly feel overlooked. You offer help, and the Jupiter person waves it off or forgets. You start to feel like the boring one, useful only for paying bills. That stings, and you may pull back into your work, where effort at least gets noticed.',
       'Offer one piece of help at a time, warmly, and to share a hope of your own. The Jupiter person loves a dream, even a careful one. Telling them about a goal you have kept to yourself, like a trip or a craft, invites their faith into your life and brings you closer.',
     ],
   },

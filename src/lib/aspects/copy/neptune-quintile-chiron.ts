@@ -65,7 +65,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, you may use crafted gestures in place of hard conversations. A beautiful card or a lovely dinner can say "sorry" without ever naming what went wrong. Partners enjoy the gestures and may still feel that something is missing. Plain words sometimes reach places that art misses.',
       'You might also treat a partner\'s pain like a piece of work. You see how it could be shaped and offer suggestions before they feel heard. Your insight is real, and the timing can sting. Let them finish the story before you try to edit it.',
-      'Some people with this quintile hide their creative side from partners for fear of judgment. The poems stay in a locked file. Sharing even one piece can bring a couple closer, because it shows a partner where your heart really lives.',
+      'Some people with this quintile hide their creative side from partners for fear of judgment. The poems stay in a locked file. Sharing even one piece can bring a couple closer, because it shows a partner where your heart really lives. Most partners treasure that glimpse far more than you expect.',
     ],
     career: [
       'At work, the talent may stay a side project. You might hold a steady job and keep your healing art for weekends, then stop making it at all when life gets busy. Years pass. The longing to make something meaningful lingers, like a song you can almost remember.',
@@ -73,20 +73,20 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, you may give your work away. A friend asks for a song for a memorial, and you write it for free. A charity asks for a painting to auction, and you donate three. Generosity is lovely, and it can also leave your craft unpaid for years.',
-      'Decide in advance how much free work you will do each year. Charge fairly for the rest, and keep a simple price list on hand. When you treat your craft as a real skill, others treat it that way too, and income follows.',
+      'Decide in advance how much free work you will do each year. Charge fairly for the rest, and keep a simple price list on hand. When you treat your craft as a real skill, others treat it that way too, and income follows. A craft that pays its own way also gets more of your time.',
     ],
     feelings: [
       'Inside, the strain can feel like a hunger for meaning with no outlet. You sense you have something to give and feel stuck about how. Or you make work and feel it never captures the pain well enough. Either way, frustration builds, and it can sour into self doubt.',
-      'Be patient with the gift. Quintiles take time. Make something small and imperfect this week and let it be enough. Share it with one trusted person. Each small finished piece loosens the grip of perfectionism and lets the talent breathe.',
+      'Be patient with the gift. Quintiles take time. Make something small and imperfect this week and let it be enough. Share it with one trusted person. Each small finished piece loosens the grip of perfectionism and lets the talent breathe. Done beats perfect, and done is how a style gets built.',
     ],
     actions: [
       'In action, you may start many creative healing projects and finish few. A half written memoir sits next to a half built website for a support group. Each one fades when the early excitement wears off. The gift stays scattered across a dozen folders on your laptop.',
-      'Pick one project and give it a deadline. Tell a friend about it so you feel gently accountable. Break it into small steps, such as one page a day or one verse a week. Finishing builds the talent faster than starting ever will.',
+      'Pick one project and give it a deadline. Tell a friend about it so you feel gently accountable. Break it into small steps, such as one page a day or one verse a week. Finishing builds the talent faster than starting ever will. The second finished piece always comes easier than the first.',
     ],
   },
   growth: [
     'The main lesson of Neptune quintile Chiron is to practice. Choose one form that feels natural, such as writing or pottery, and make it a habit. Show up even when it feels dull. The talent grows in the doing, the way a runner builds stamina one ordinary morning at a time.',
-    'Next, let your pain be raw material. You can make art about hurt without reliving every detail. Use symbols, colors and stories that hold the feeling at a safe distance. A painting of a stormy sea can carry grief without showing the hospital room.',
+    'Next, let your pain be raw material. You can make art about hurt without reliving every detail. Use symbols, colors and stories that hold the feeling at a safe distance. A painting of a stormy sea can carry grief without showing the hospital room. Distance gives you room to work, and it gives viewers room to feel.',
     'Finally, share the work. Your craft is meant to help others, and it can only do that when people see it. Start small, perhaps with a close friend or a local group. Each time someone says, "That helped me," the old wound feels a little more purposeful.',
   ],
   faq: [
