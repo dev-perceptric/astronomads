@@ -3,7 +3,10 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { api, useAccount } from '@/lib/account';
+import { SIGNS } from '@/lib/astro/constants';
 import { FORMATS, KINDS, MAX_PRICE, MIN_PRICE, type Reader, type ReaderKind, type SessionFormat } from '@/lib/services/readers';
+import { initials, ReaderCard } from '../../_market/ReaderParts';
+import rd from '../../_market/readers.module.css';
 import m from '../../_market/market.module.css';
 import Payouts from './Payouts';
 
@@ -22,7 +25,29 @@ const STATUS: Record<string, string> = {
   rejected: 'Not approved',
 };
 
-const blank = { kind: 'tarot' as ReaderKind, name: '', headline: '', bio: '', specialties: '', languages: 'English', formats: ['video', 'written'] as SessionFormat[], years: '', price: '', minutes: '30' };
+const blank = { kind: 'tarot' as ReaderKind, name: '', headline: '', bio: '', specialties: '', languages: 'English', formats: ['video', 'written'] as SessionFormat[], years: '', price: '', minutes: '30', sign: '' };
+
+/** Shrinks a chosen photo to a 4:5 portrait, 600 pixels wide, as WebP. */
+function toPortrait(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const w = 600;
+      const h = 750;
+      const c = document.createElement('canvas');
+      c.width = w;
+      c.height = h;
+      const scale = Math.max(w / img.width, h / img.height);
+      const dw = img.width * scale;
+      const dh = img.height * scale;
+      c.getContext('2d')!.drawImage(img, (w - dw) / 2, (h - dh) / 2.6, dw, dh);
+      URL.revokeObjectURL(img.src);
+      resolve(c.toDataURL('image/webp', 0.82));
+    };
+    img.onerror = () => reject(new Error('unreadable'));
+    img.src = URL.createObjectURL(file);
+  });
+}
 
 /** Apply to read on Astronomads, or edit your reader profile and see your bookings. */
 export default function JoinView() {
@@ -33,6 +58,8 @@ export default function JoinView() {
   const [saved, setSaved] = useState('');
   const [busy, setBusy] = useState(false);
   const [payouts, setPayouts] = useState<PayoutState>('none');
+  const [photo, setPhoto] = useState<string | null>(null);
+  const [photoNote, setPhotoNote] = useState('');
 
   const load = () =>
     api<Mine>('/api/readers/me').then((r) => {
@@ -52,7 +79,9 @@ export default function JoinView() {
           years: String(x.years),
           price: String(x.price / 100),
           minutes: String(x.minutes),
+          sign: x.sign === null ? '' : String(x.sign),
         });
+      if (x?.photo) setPhoto(`/api/readers/photo?mine=1&t=${Date.now()}`);
     });
 
   useEffect(() => {
@@ -62,6 +91,25 @@ export default function JoinView() {
   const set = (k: keyof typeof form) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => setForm((f) => ({ ...f, [k]: e.target.value }));
   const toggle = (f: SessionFormat) => setForm((x) => ({ ...x, formats: x.formats.includes(f) ? x.formats.filter((y) => y !== f) : [...x.formats, f] }));
 
+  const savePhoto = async (data: string | null) => {
+    const res = await api('/api/readers/photo', 'POST', { photo: data });
+    setPhotoNote(res.ok ? (data ? 'Photo saved.' : 'Photo removed.') : res.error);
+  };
+
+  const pickPhoto = async (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const data = await toPortrait(file);
+      setPhoto(data);
+      setPhotoNote(mine?.reader ? 'Saving…' : 'Your photo saves with your application.');
+      if (mine?.reader) await savePhoto(data);
+    } catch {
+      setPhotoNote('That file could not be read. Try a JPG or PNG.');
+    }
+  };
+
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
     setBusy(true);
@@ -70,6 +118,7 @@ export default function JoinView() {
     const r = await api<{ created: boolean }>('/api/readers/me', 'POST', form);
     setBusy(false);
     if (!r.ok) return setError(r.error);
+    if (r.data.created && photo?.startsWith('data:')) await savePhoto(photo);
     setSaved(r.data.created ? 'Thank you. We review every application and email you when your profile is live.' : 'Saved.');
     load();
   };
@@ -114,6 +163,23 @@ export default function JoinView() {
     );
 
   const r = mine?.reader;
+  const list = (s: string) => s.split(',').map((x) => x.trim()).filter(Boolean);
+  const preview: Reader = {
+    slug: r?.slug ?? 'preview',
+    kind: form.kind,
+    name: form.name || 'Your name',
+    headline: form.headline || 'Your one line about you shows here.',
+    bio: form.bio,
+    specialties: list(form.specialties).length ? list(form.specialties) : ['Your specialties'],
+    languages: list(form.languages),
+    formats: form.formats.length ? form.formats : ['video'],
+    years: Number(form.years) || 0,
+    price: Math.round((Number(form.price) || 0) * 100),
+    minutes: Number(form.minutes) || 30,
+    sign: form.sign === '' ? null : Number(form.sign),
+    photo: false,
+    founding: true,
+  };
   const live = r?.status === 'approved' && payouts === 'ready';
   return (
     <>
@@ -136,6 +202,42 @@ export default function JoinView() {
             <div className="field">
               <label htmlFor="j-name">Name clients will see</label>
               <input id="j-name" className="input" value={form.name} onChange={set('name')} maxLength={60} required />
+            </div>
+            <div className="field">
+              <label htmlFor="j-photo">Portrait</label>
+              <div className={rd.photoPick}>
+                <span className={rd.photoThumb}>
+                  {photo ? (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={photo} alt="" />
+                  ) : (
+                    initials(form.name || 'You')
+                  )}
+                </span>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'flex-start' }}>
+                  <label className="nm-btn nm-btn-outline" style={{ cursor: 'pointer' }}>
+                    {photo ? 'Change photo' : 'Add a photo'}
+                    <input id="j-photo" type="file" accept="image/jpeg,image/png,image/webp" onChange={pickPhoto} style={{ position: 'absolute', width: 1, height: 1, opacity: 0 }} />
+                  </label>
+                  {photo && mine?.reader && (
+                    <button type="button" className={m.remove} onClick={() => { setPhoto(null); savePhoto(null); }}>
+                      Remove photo
+                    </button>
+                  )}
+                </div>
+              </div>
+              <p className={m.hint}>{photoNote || 'A clear, warm photo of your face. Clients book people they can see.'}</p>
+            </div>
+            <div className="field">
+              <label htmlFor="j-sign">Your Sun sign (optional)</label>
+              <select id="j-sign" className="input" value={form.sign} onChange={set('sign')} style={{ maxWidth: 260 }}>
+                <option value="">Leave it off</option>
+                {SIGNS.map((s, i) => (
+                  <option key={s.key} value={i}>
+                    {s.name}
+                  </option>
+                ))}
+              </select>
             </div>
             <div className="field">
               <label htmlFor="j-head">One line about you</label>
@@ -173,6 +275,11 @@ export default function JoinView() {
               <div className="field">
                 <label htmlFor="j-price">Price per reading (USD)</label>
                 <input id="j-price" className="input" type="number" inputMode="decimal" min={MIN_PRICE / 100} max={MAX_PRICE / 100} step="1" value={form.price} onChange={set('price')} required />
+                {Number(form.price) > 0 && (
+                  <p className={rd.keepLine}>
+                    You keep <strong>${(Math.floor(Number(form.price) * (100 - (mine?.feePercent ?? 20))) / 100).toFixed(2)}</strong> of each booking
+                  </p>
+                )}
               </div>
               <div className="field">
                 <label htmlFor="j-min">Session length</label>
@@ -204,6 +311,10 @@ export default function JoinView() {
             </button>
           </form>
           <aside className={m.side}>
+            <div className={rd.previewWrap}>
+              <p className="nm-label">How clients see you</p>
+              <ReaderCard href={false} reader={preview} photoSrc={photo ?? undefined} />
+            </div>
             {r ? (
               <>
                 <p className="nm-label">Status</p>

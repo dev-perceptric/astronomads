@@ -164,6 +164,9 @@ const MIGRATIONS: { sql: string; ignore?: string }[] = [
   { sql: 'ALTER TABLE readers ADD COLUMN stripe_account VARCHAR(64) NULL UNIQUE', ignore: 'ER_DUP_FIELDNAME' },
   { sql: 'ALTER TABLE readers ADD COLUMN payouts_ready TINYINT(1) NOT NULL DEFAULT 0', ignore: 'ER_DUP_FIELDNAME' },
   { sql: 'ALTER TABLE bookings ADD COLUMN fee INT UNSIGNED NULL', ignore: 'ER_DUP_FIELDNAME' },
+  // Reader portraits and Sun signs.
+  { sql: 'ALTER TABLE readers ADD COLUMN photo MEDIUMTEXT NULL', ignore: 'ER_DUP_FIELDNAME' },
+  { sql: 'ALTER TABLE readers ADD COLUMN sign TINYINT NULL', ignore: 'ER_DUP_FIELDNAME' },
   // Written reports: options such as the forecast month.
   { sql: 'ALTER TABLE orders ADD COLUMN params TEXT NULL', ignore: 'ER_DUP_FIELDNAME' },
 ];

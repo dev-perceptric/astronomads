@@ -34,9 +34,40 @@ export type Reader = {
   years: number;
   price: number;
   minutes: number;
+  /** The reader's own Sun sign (0 Aries to 11 Pisces), shown on their card when they add it. */
+  sign: number | null;
+  /** Has a portrait, served at /api/readers/photo?r=<slug>. */
+  photo: boolean;
+  /** One of the readers who joined in the first months. */
+  founding: boolean;
 };
 
-export type ReaderInput = Omit<Reader, 'slug'>;
+export type ReaderInput = Omit<Reader, 'slug' | 'photo' | 'founding'>;
+
+/** What people come with: each topic finds readers whose specialties, headline or bio use its words. */
+export const TOPICS: { key: string; label: string; words: string[] }[] = [
+  { key: 'love', label: 'Love', words: ['love', 'relationship', 'romance', 'partner', 'dating', 'marriage', 'soulmate', 'heart', 'compatib', 'synastry', 'breakup', 'couple'] },
+  { key: 'career', label: 'Work and money', words: ['career', 'work', 'job', 'money', 'business', 'calling', 'purpose', 'finance', 'vocation'] },
+  { key: 'decision', label: 'A big decision', words: ['decision', 'choice', 'crossroad', 'clarity', 'guidance', 'direction', 'yes or no', 'question'] },
+  { key: 'chart', label: 'My birth chart', words: ['birth chart', 'natal', 'chart', 'rising', 'placements', 'houses'] },
+  { key: 'year', label: 'The year ahead', words: ['year', 'forecast', 'transit', 'solar return', 'timing', 'progression', 'future'] },
+  { key: 'healing', label: 'Healing and growth', words: ['healing', 'growth', 'spiritual', 'shadow', 'grief', 'self', 'karmic', 'past life', 'chakra'] },
+];
+export const matchesTopic = (r: Reader, topic: string) => {
+  const t = TOPICS.find((x) => x.key === topic);
+  if (!t) return true;
+  const hay = [...r.specialties, r.headline, r.bio].join(' ').toLowerCase();
+  return t.words.some((w) => hay.includes(w));
+};
+
+/** Largest portrait we keep, as a data address (the browser shrinks it to 600 pixels first). */
+export const MAX_PHOTO = 300_000;
+export function parsePhoto(v: unknown): { ok: true; value: string | null } | { ok: false; error: string } {
+  if (v === null || v === '') return { ok: true, value: null };
+  if (typeof v !== 'string' || !/^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(v)) return { ok: false, error: 'Choose a photo in JPG, PNG or WebP.' };
+  if (v.length > MAX_PHOTO) return { ok: false, error: 'That photo is too large. Try a smaller one.' };
+  return { ok: true, value: v };
+}
 
 const text = (v: unknown, max: number) => (typeof v === 'string' ? v.trim().replace(/\s+/g, ' ').slice(0, max) : '');
 const list = (v: unknown, maxItems: number, maxLen: number) =>
@@ -69,7 +100,9 @@ export function parseReader(b: Record<string, unknown>): { ok: true; value: Read
   if (price < MIN_PRICE || price > MAX_PRICE) return { ok: false, error: `Set a price from $${MIN_PRICE / 100} to $${MAX_PRICE / 100}.` };
   const minutes = Number(b.minutes);
   if (![20, 30, 45, 60, 90].includes(minutes)) return { ok: false, error: 'Choose a session length.' };
-  return { ok: true, value: { kind, name, headline, bio, specialties, languages, formats: [...new Set(formats)], years, price, minutes } };
+  const signNum = b.sign === null || b.sign === '' || b.sign === undefined ? null : Number(b.sign);
+  const sign = signNum !== null && Number.isInteger(signNum) && signNum >= 0 && signNum < 12 ? signNum : null;
+  return { ok: true, value: { kind, name, headline, bio, specialties, languages, formats: [...new Set(formats)], years, price, minutes, sign } };
 }
 
 /** A safe address name for a reader: their name in lowercase with dashes, plus a short suffix. */

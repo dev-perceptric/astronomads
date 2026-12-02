@@ -26,9 +26,14 @@ type ReaderRow = {
   created_at: string;
   stripe_account: string | null;
   payouts_ready: number;
+  sign: number | null;
+  has_photo: number;
 };
 
-const COLS = 'id, user_id, slug, kind, name, headline, bio, specialties, languages, formats, years, price, minutes, status, created_at, stripe_account, payouts_ready';
+/** Readers who joined before this date carry the Founding reader badge. */
+const FOUNDING_UNTIL = '2027-07-01';
+
+const COLS = 'id, user_id, slug, kind, name, headline, bio, specialties, languages, formats, years, price, minutes, status, created_at, stripe_account, payouts_ready, sign, photo IS NOT NULL AS has_photo';
 
 const toReader = (r: ReaderRow): Reader => ({
   slug: r.slug,
@@ -42,7 +47,29 @@ const toReader = (r: ReaderRow): Reader => ({
   years: r.years,
   price: r.price,
   minutes: r.minutes,
+  sign: r.sign ?? null,
+  photo: Boolean(r.has_photo),
+  founding: r.created_at < FOUNDING_UNTIL,
 });
+
+/** A live reader's portrait, as a data address. */
+export async function readerPhoto(slug: string): Promise<string | null> {
+  if (!/^[a-z0-9-]{3,64}$/.test(slug)) return null;
+  const rows = await query<{ photo: string | null }[]>("SELECT photo FROM readers WHERE slug = ? AND status = 'approved'", [slug]);
+  return rows[0]?.photo ?? null;
+}
+
+/** The signed-in reader's own portrait (any status), for their profile preview. */
+export async function myPhoto(userId: number): Promise<string | null> {
+  const rows = await query<{ photo: string | null }[]>('SELECT photo FROM readers WHERE user_id = ?', [userId]);
+  return rows[0]?.photo ?? null;
+}
+
+/** Saves or removes the reader's portrait. False when they have no profile yet. */
+export async function setMyPhoto(userId: number, photo: string | null): Promise<boolean> {
+  const res = await query<{ affectedRows: number }>('UPDATE readers SET photo = ? WHERE user_id = ?', [photo, userId]);
+  return res.affectedRows > 0;
+}
 
 /** Admins are listed by email in ADMIN_EMAILS (comma separated). */
 export const isAdmin = (email: string | undefined | null) =>
@@ -89,14 +116,14 @@ export const setPayoutsReady = (userId: number, ready: boolean) => query('UPDATE
  * an approved reader's edits go live at once, and an admin can pause them at any time.
  */
 export async function saveReader(userId: number, email: string, r: ReaderInput): Promise<{ created: boolean; slug: string }> {
-  const values = [r.kind, r.name, r.headline, r.bio, JSON.stringify(r.specialties), JSON.stringify(r.languages), r.formats.join(','), r.years, r.price, r.minutes];
+  const values = [r.kind, r.name, r.headline, r.bio, JSON.stringify(r.specialties), JSON.stringify(r.languages), r.formats.join(','), r.years, r.price, r.minutes, r.sign];
   const had = await query<{ slug: string }[]>('SELECT slug FROM readers WHERE user_id = ?', [userId]);
   if (had[0]) {
-    await query('UPDATE readers SET kind = ?, name = ?, headline = ?, bio = ?, specialties = ?, languages = ?, formats = ?, years = ?, price = ?, minutes = ? WHERE user_id = ?', [...values, userId]);
+    await query('UPDATE readers SET kind = ?, name = ?, headline = ?, bio = ?, specialties = ?, languages = ?, formats = ?, years = ?, price = ?, minutes = ?, sign = ? WHERE user_id = ?', [...values, userId]);
     return { created: false, slug: had[0].slug };
   }
   const slug = slugFor(r.name, randomBytes(3).toString('hex'));
-  await query('INSERT INTO readers (kind, name, headline, bio, specialties, languages, formats, years, price, minutes, user_id, slug) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [...values, userId, slug]);
+  await query('INSERT INTO readers (kind, name, headline, bio, specialties, languages, formats, years, price, minutes, sign, user_id, slug) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [...values, userId, slug]);
   await trySend({
     to: supportInbox(),
     subject: `New ${KINDS[r.kind].title.toLowerCase()} application: ${r.name}`,
@@ -110,7 +137,7 @@ export type AdminReader = Reader & { id: number; email: string; status: ReaderSt
 
 export async function allReaders(): Promise<AdminReader[]> {
   const rows = await query<(ReaderRow & { email: string })[]>(
-    `SELECT r.id, r.user_id, r.slug, r.kind, r.name, r.headline, r.bio, r.specialties, r.languages, r.formats, r.years, r.price, r.minutes, r.status, r.created_at, r.stripe_account, r.payouts_ready, u.email
+    `SELECT r.id, r.user_id, r.slug, r.kind, r.name, r.headline, r.bio, r.specialties, r.languages, r.formats, r.years, r.price, r.minutes, r.status, r.created_at, r.stripe_account, r.payouts_ready, r.sign, r.photo IS NOT NULL AS has_photo, u.email
      FROM readers r JOIN users u ON u.id = r.user_id ORDER BY FIELD(r.status, 'pending', 'approved', 'paused', 'rejected'), r.id DESC LIMIT 1000`,
   );
   return rows.map((r) => ({ ...toReader(r), id: r.id, email: r.email, status: r.status, createdAt: r.created_at, payoutsReady: Boolean(r.payouts_ready) }));

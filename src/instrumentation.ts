@@ -1,12 +1,10 @@
 /**
- * Runs once when the server starts. Starts the report worker on a timer, so paid reports are written and
- * delivered without an outside cron job. Only on the Node server, only when the writer and database are set up.
+ * Runs once when the server starts. On the Node server it starts the report worker on a timer, so paid
+ * reports are written and delivered without an outside cron job. The import sits inside the runtime check
+ * so the database code never reaches the edge bundle.
  */
 export async function register() {
-  if (process.env.NEXT_RUNTIME !== 'nodejs') return;
-  if (!process.env.ANTHROPIC_API_KEY) return;
-  const { runReportWorker } = await import('./lib/server/reportJobs');
-  const every = Number(process.env.REPORT_WORKER_MINUTES || 5) * 60_000;
-  setTimeout(() => void runReportWorker(), 30_000);
-  setInterval(() => void runReportWorker(), every).unref();
+  if (process.env.NEXT_RUNTIME === 'nodejs') {
+    await import('./instrumentation-node');
+  }
 }

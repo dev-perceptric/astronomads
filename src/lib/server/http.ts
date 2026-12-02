@@ -12,14 +12,14 @@ export const clientIp = (req: NextRequest) => req.headers.get('x-forwarded-for')
  * Guards every request that changes something: the database must be set up, the request must come
  * from our own pages (Origin check against cross-site forms), and the body must be small JSON.
  */
-export async function readBody(req: NextRequest, o: { needsDb?: boolean } = {}): Promise<{ ok: true; body: Record<string, unknown> } | { ok: false; res: NextResponse }> {
+export async function readBody(req: NextRequest, o: { needsDb?: boolean; max?: number } = {}): Promise<{ ok: true; body: Record<string, unknown> } | { ok: false; res: NextResponse }> {
   if (o.needsDb !== false && !dbConfigured()) return { ok: false, res: fail('Accounts are not set up on this server yet.', 503) };
   const origin = req.headers.get('origin');
   const host = req.headers.get('x-forwarded-host') || req.headers.get('host');
   if (origin && host && new URL(origin).host !== host) return { ok: false, res: fail('Request blocked.', 403) };
   if (!req.headers.get('content-type')?.includes('application/json')) return { ok: false, res: fail('Send JSON.', 415) };
   const text = await req.text();
-  if (text.length > 10_000) return { ok: false, res: fail('Request too large.', 413) };
+  if (text.length > (o.max ?? 10_000)) return { ok: false, res: fail('Request too large.', 413) };
   try {
     const body = text ? JSON.parse(text) : {};
     return typeof body === 'object' && body !== null ? { ok: true, body } : { ok: false, res: fail('Send a JSON object.', 400) };
