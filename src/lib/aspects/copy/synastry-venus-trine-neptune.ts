@@ -118,7 +118,7 @@ export const SYNASTRY_VENUS_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Can this trine show up between friends or family?',
-      a: 'Often. It suits close friends, siblings and parents with children. In those bonds it shows as gentle care and a sense that the other person understands your inner world. It also makes a fine base for creative partnerships of any kind.',
+      a: 'Often. It suits close friends and parents with children. In those bonds it shows as gentle care and a sense that the other person understands your inner world. It also makes a fine base for creative partnerships of any kind.',
     },
     {
       q: 'Why does our relationship feel easy but a little flat?',

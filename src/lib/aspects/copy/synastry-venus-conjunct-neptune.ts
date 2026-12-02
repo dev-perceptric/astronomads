@@ -48,7 +48,7 @@ export const SYNASTRY_VENUS_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Venus person, this contact feels like being seen through loving eyes. You feel more graceful near the Neptune person, as if their gaze softens every flaw you worry about. Your taste gets praised and your small gifts get noticed. Many Venus people say they felt more creative in this relationship than they had in years.',
-      'You may also feel invited into a larger world. The Neptune person shows you a kind of music, faith or art you never tried, and you find your heart has more room than you knew. Love starts to feel generous. It becomes less like a trade of favors and more like a gift you get to keep giving.',
+      'You may also feel invited into a larger world. The Neptune person shows you a kind of music or faith you never tried, and you find your heart has more room than you knew. Love starts to feel generous. It becomes less like a trade of favors and more like a gift you get to keep giving.',
     ],
     forB: [
       'For the Neptune person, the Venus person can feel like an answer to a long prayer. Your daydreams about love suddenly have a real laugh and a real way of holding a coffee cup. That can bring deep joy, along with a wish to give everything you have to make this one person happy.',
@@ -86,7 +86,7 @@ export const SYNASTRY_VENUS_CONJUNCT_NEPTUNE: AspectCopy = {
       'Your best move is to trust what happens over what gets said. Notice patterns across weeks, and speak about them in plain words. Ask for small, concrete actions, like a call at a set time. You deserve love that holds up in daylight, and asking for it is an act of care for both of you.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like waking from a lovely dream into a room you barely recognize. The Venus person has needs you somehow missed, and their disappointment stings. You may want to escape into work, music or a screen. Guilt can make you vague, and vagueness makes everything worse.',
+      'For the Neptune person, strain can feel like waking from a lovely dream into a room you barely recognize. The Venus person has needs you somehow missed, and their disappointment stings. You may want to escape into work or a screen. Guilt can make you vague, and vagueness makes everything worse.',
       'Courage with the truth helps you most. Say what you can give and where your limits sit, even when it breaks the spell for a moment. Keep small promises. When the Venus person sees you show up as your ordinary self, their trust grows, and the love you offer starts to feel safe to lean on.',
     ],
   },

@@ -114,7 +114,7 @@ export const SYNASTRY_VENUS_QUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Can this aspect show up between friends or family?',
-      a: 'Yes. It suits creative friendships, parents and children who share a craft, and working partnerships. Any bond where two people make something lovely together can show it. It often explains why some friends feel like natural collaborators from day one.',
+      a: 'Yes. It suits creative friends, and parents and children who share a craft. Any bond where two people make something lovely together can show it. It often explains why some friends feel like natural collaborators from day one.',
     },
     {
       q: 'Is Venus quintile Neptune a sign of a soulmate?',
