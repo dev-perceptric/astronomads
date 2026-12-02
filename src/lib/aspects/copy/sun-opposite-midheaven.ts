@@ -85,7 +85,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "Growth here means letting home and career feed each other. Look for work that uses what you love in private, like teaching cooking classes or designing homes. When your public role draws from your roots, the seesaw starts to work like a bridge.",
+    "Growth here means letting home and career feed each other. Look for work that uses what you love in private, like teaching cooking classes or designing homes. When your public role draws from your roots, the seesaw starts to work like a bridge. A grandmother's pickle recipe can become a small brand, and a love of old photos can become a career in archives.",
     "Claim your own ambition. Notice when you hand the spotlight to someone else out of habit. Set one public goal that is yours alone, and tell the people at home about it. A family that loves you will want to see you shine outside the house as well as inside it.",
     "Finally, honor your roots and choose your branches. You can carry family values into the world without carrying every family rule. Keep the recipes and the warmth. Let go of the scripts that keep you small. Your Sun at the base of the chart gives you strength for a life that reaches as high as it reaches deep.",
   ],
