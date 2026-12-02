@@ -136,7 +136,7 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Do we need birth times to check it?',
-      a: "For the Moon side, it helps a great deal. With only a 4 degree orb and a Moon that covers about 13 degrees a day, a few hours can make or break the contact. Uranus crawls along, so a birth date settles that side. Until the Moon person's hour is known, call it a maybe.",
+      a: "It helps a great deal on the Moon side. With only a 4 degree orb and a Moon that covers about 13 degrees a day, a few hours can make or break the contact. Uranus crawls along, so a birth date settles that side. Until the Moon person's hour is known, call it a maybe.",
     },
     {
       q: 'Why does it feel like nothing is happening between us?',
