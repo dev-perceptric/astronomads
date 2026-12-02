@@ -13,16 +13,16 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     strained: ['on again, off again', 'sudden breakups', 'provoking for a reaction', 'clashing tastes', 'jealousy about freedom', 'thrills over trust', 'promises that shift', 'restless boredom'],
   },
   description: [
-    "Venus is the planet of love, pleasure and taste. In a birth chart it shows how a person shows affection and what they need to feel valued. Uranus is the planet of sudden change. It spends about seven years in each sign, marking a whole age group, and in each chart it shows where a person refuses the usual script. When one person's Venus meets another's Uranus, the question becomes how much change a love can hold.",
+    "Venus describes how a person loves: the affection they give, the pleasures they chase and what they need to feel valued. Uranus is the planet of sudden change. It spends about seven years in each sign, marking a whole age group, and in each chart it shows where a person refuses the usual script. When one person's Venus meets another's Uranus, the question becomes how much change a love can hold.",
     "A square is an angle of 90 degrees, counted within 6 degrees on our charts. It usually links signs of the same mode, such as two cardinal signs, which want different things in the same way. The square is the aspect of friction. It works like two gears that catch: noisy and hot, and able to drive a whole machine when they finally mesh. Squares rarely stay quiet in synastry. They ask for action.",
     "Between two people, Venus square Uranus feels like loving someone who keeps moving the furniture. The Venus person reaches for closeness and gets a surprise instead: a sudden plan, a change of mind, a need for space right when they wanted a hug. The Uranus person feels the Venus person's wish for comfort and senses walls going up around them. Both are drawn in, and both are poked in tender places.",
-    "In a single birth chart, the Astronomads engine finds Venus square Uranus in about 6.7 in 100 people born from 1900 to 2025, a little more often than the conjunction, since there are two square angles. A cross chart match is in that same range. Within 2 degrees, the push and pull can feel almost physical. Toward the 6 degree edge it becomes a habit of small surprises and small frictions.",
-    "Like every aspect, this one carries both developed and undeveloped traits, and most pairs show some of each, often in the same week. One Friday they have a thrilling spur of the moment night out. By Tuesday they are fighting about whether a plan was ever really a plan. The mix shifts with age, stress, the people around them and the effort both people put in. Undeveloped is a starting point, never a verdict.",
+    "Squares come in pairs on the circle, one at 90 degrees on either side, so this contact turns up a little more often than the conjunction. Across births from 1900 to 2025, the Astronomads engine finds it in roughly 6.7 charts out of 100, with a similar chance of a square between two people's charts. Within 2 degrees, the push and pull can feel almost physical. Toward the 6 degree edge it becomes a habit of small surprises and small frictions.",
+    "Every pair with this square carries two sets of traits, developed and undeveloped, and most show both inside a single week. One Friday they have a thrilling spur of the moment night out. By Tuesday they are fighting about whether a plan was ever really a plan. Age, stress, the people around them and the work both put in keep moving the balance. The undeveloped pattern is where many pairs begin, and nothing in it is final.",
   ],
   quote: "Their Uranus pushes against your Venus at a hard angle, and the push either knocks you over or teaches you to dance.",
   best: {
     overview: [
-      "When this contact is developed, the friction turns into a kind of energy both people use. Picture two people renovating an old flat together. The Venus person wants to keep the original tiles. The Uranus person wants to knock down a wall and put in a giant round window. After a loud week, they keep the tiles, take down half the wall and end up with a room both of them adore.",
+      "Once developed, the friction turns into fuel both people can use. Picture two people renovating an old flat together. The Venus person wants to keep the original tiles. The Uranus person wants to knock down a wall and put in a giant round window. After a loud week, they keep the tiles, take down half the wall and end up with a room both of them adore.",
       "The developed square keeps both people honest. The Uranus person says what they need, even when it is awkward, such as more nights alone or a different kind of commitment. The Venus person learns to name their own needs clearly instead of hoping they will be guessed. Because the pressure never fully leaves, the two keep talking, and their bond grows more precise over time.",
       "This pair also tends to break old family patterns together. A Venus person raised in a home where love meant silence and dinner at six might learn, through this bond, that love can include arguing well and eating at midnight. The Uranus person, who may have bolted from every past relationship, learns that staying through friction can feel freeing. The square asks more of them, and it gives more back.",
     ],
@@ -33,11 +33,11 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     },
     attraction: [
       "The pull is sudden and hard to explain. Two people meet in a crowded tattoo parlor waiting room, both nervous, and argue about whether a tiny moon or a giant dragon is the bolder choice. By the time their names are called, they have traded numbers. The Venus person feels a jolt of interest that surprises them. The Uranus person feels drawn and a little alarmed at how fast it happened.",
-      "Romance with this square rarely settles into a pattern. Just when the Venus person gets used to Sunday brunch, the Uranus person suggests brunch on a rooftop at dawn. Just when the Uranus person expects a calm evening, the Venus person shows up in a bold new outfit they bought on impulse. Each keeps the other guessing. Couples of any gender trade these roles, and the guessing keeps the charge alive.",
+      "Romance with this square rarely settles into a pattern. Just when the Venus person gets used to Sunday brunch, the Uranus person suggests brunch on a rooftop at dawn. Just when the Uranus person expects a calm evening, the Venus person shows up in a bold new outfit they bought on impulse. Each keeps the other guessing. Either partner, of any gender, can be the one springing the surprise, and the guessing keeps the charge alive.",
       "Desire runs high because there is always a little tension in the air. A developed pair learns to use that tension as play instead of a threat. They might take turns planning a surprise night where the other has no say, then compare notes over breakfast. The square wants change, and a pair that feeds it on purpose keeps the attraction fresh for years.",
     ],
     friendship: [
-      "As friends, these two challenge each other in the best way. Picture two roommates who argue every winter about the thermostat, one wanting a cozy 22 degrees and the other wanting the windows open. By their second year they have bought a weird heated blanket with two zones, and the debate has become a running joke. Small frictions turn into shared inventions.",
+      "Friendship under this square means challenging each other in the best way. Picture two roommates who argue every winter about the thermostat, one wanting a cozy 22 degrees and the other wanting the windows open. By their second year they have bought a weird heated blanket with two zones, and the debate has become a running joke. Small frictions turn into shared inventions.",
       "The friendship works because both people are honest. The Uranus friend will say the new haircut looks like a helmet, and the Venus friend will say the Uranus friend's latest business idea needs a better name. Each sting is followed by real help. Over time, both trust the other's opinion more than anyone else's, because they know it is never just flattery.",
       "Between siblings or cousins, a developed square might look like two people who drove each other mad as teenagers and became close allies as adults. The Venus sibling taught the Uranus sibling how to keep friends. The Uranus sibling taught the Venus sibling how to break rules that needed breaking. Family dinners still get loud, but the noise has a warmth under it now.",
     ],
@@ -52,19 +52,19 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
       "Later in life, the square often softens into a deep respect. The Venus person, now older, values the Uranus person's refusal to grow stale. The Uranus person values the Venus person's loyalty through every change. They may still argue about which color to paint the shed, yet both know the argument is part of how they love each other.",
     ],
     forA: [
-      "For the Venus person, this bond feels like being shaken awake. Their ideas about love, taste and comfort keep getting tested. A Venus person who always pictured a white wedding might end up getting married in a forest with a dog as ring bearer, and loving every minute. The contact pushes them to find out what they truly value, instead of what they were taught to want.",
+      "The Venus person gets shaken awake by this bond. Their ideas about love, taste and comfort keep getting tested. A Venus person who always pictured a white wedding might end up getting married in a forest with a dog as ring bearer, and loving every minute. The contact pushes them to find out what they truly value, instead of what they were taught to want.",
       "The Venus person also learns to ask clearly. With a Uranus partner, hints rarely work. A developed Venus person stops waiting for the partner to guess that they want flowers on their birthday and simply says it. To their surprise, the Uranus person is happy to oblige, often with a strange twist, such as a single sunflower taller than the front door.",
       "Over time, the Venus person grows sturdier. They no longer panic when plans change at the last minute. They learn to keep their own life rich, with friends, hobbies and routines, so the Uranus partner's sudden shifts feel less like an earthquake. That steadiness makes them more attractive to the Uranus person, too. A Venus person in their forties often says they finally enjoy the surprises they used to dread.",
     ],
     forB: [
-      "For the Uranus person, this bond feels like being held without being caught. They usually expect love to come with rules they will end up breaking. This Venus person, once developed, offers love that bends. When the Uranus person needs a month to focus on a big project, the Venus person says okay and asks to see it when it is done. That trust surprises them every time.",
+      "The Uranus person discovers what it means to be held without being caught. They usually expect love to come with rules they will end up breaking. This Venus person, once developed, offers love that bends. When the Uranus person needs a month to focus on a big project, the Venus person says okay and asks to see it when it is done. That trust surprises them every time.",
       "The Uranus person also learns that friction can be a form of closeness. In past relationships they may have left at the first sign of trouble. Here, the fights feel worth staying for, because each one ends with a fairer deal. A Uranus person might say after a year: 'This is the first relationship where I fought for us instead of just leaving.'",
-      "The Venus person helps the Uranus person bring beauty into their sharp ideas. The Uranus person might want to live in a converted shipping container, and the Venus person makes it warm with rugs, plants and soft light. The Uranus person sees their vision become something lovely, and their pride in the shared home becomes a reason to stay.",
+      "Sharp ideas pick up some beauty along the way. The Uranus person might want to live in a converted shipping container, and the Venus person makes it warm with rugs, plants and soft light. The Uranus person sees their vision become something lovely, and their pride in the shared home becomes a reason to stay.",
     ],
   },
   strained: {
     overview: [
-      "When this contact is undeveloped, the friction burns instead of driving anything. The pair might break up and get back together several times in a year. One person announces they need space, the other feels abandoned, and then a late night message pulls them back. The highs are thrilling. The lows feel like being dropped from a height, again and again.",
+      "Left undeveloped, the friction burns instead of driving anything. The pair might break up and get back together several times in a year. One person announces they need space, the other feels abandoned, and then a late night message pulls them back. The highs are thrilling. The lows feel like being dropped from a height, again and again.",
       "The undeveloped square can make love feel like a contest. The Venus person tries to win steadiness and attention. The Uranus person tries to win freedom and room to change. Each sees the other's needs as a threat. Small choices, like where to spend a holiday or whether to post a photo of the couple online, become battles over who gets to define the relationship.",
       "Stress makes the pattern louder. A job loss, a move or a family crisis can push the Uranus person to bolt and the Venus person to cling. The pair may wonder why they keep coming back to each other when it hurts this much. The pull is real, and it can be a sign of growth waiting to happen. Undeveloped is never the end of the story.",
     ],
@@ -74,12 +74,12 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
       conflict: 'Breakups that feel final until the next late night message.',
     },
     attraction: [
-      "The undeveloped attraction often runs on instability. Two people meet at a friend's housewarming, fall hard in a week, and break up in a month after one cancels a planned trip with no warning. Three weeks later, they run into each other at a corner shop and the spark lights again. Each round feels new. Each round also wears a little more trust away.",
+      "Instability becomes the fuel. Two people meet at a friend's housewarming, fall hard in a week, and break up in a month after one cancels a planned trip with no warning. Three weeks later, they run into each other at a corner shop and the spark lights again. Each round feels new. Each round also wears a little more trust away.",
       "The Venus person may fall for the Uranus person precisely because they seem impossible to pin down, then feel hurt when that turns out to be true. The Uranus person may enjoy being adored but feel trapped when the adoring person starts to make plans. Each wants something the other finds hard to give, yet both keep reaching.",
       "Sometimes desire itself becomes tied to drama. The pair feels most attracted to each other right after a fight or a near breakup. Calm stretches feel flat. One or both may start a small conflict just to feel the charge again. The relationship becomes a loop of chaos and relief that leaves both people tired.",
     ],
     friendship: [
-      "As friends, the undeveloped pair can be fun and draining at once. The Uranus friend cancels plans at the last minute because a better idea came up. The Venus friend smiles, says it is fine and then feels stung for days. After a few of these, the Venus friend stops inviting the Uranus friend to anything that matters, and the friendship thins out.",
+      "An undeveloped square between friends can be fun and draining at once. The Uranus friend cancels plans at the last minute because a better idea came up. The Venus friend smiles, says it is fine and then feels stung for days. After a few of these, the Venus friend stops inviting the Uranus friend to anything that matters, and the friendship thins out.",
       "Taste can become a battlefield. The Venus friend helps the Uranus friend pick an outfit for a big event, and the Uranus friend shows up in something completely different just to make a point. The Venus friend feels mocked. The Uranus friend feels controlled. Both take it personally, and a small choice becomes a story each tells about the other.",
       "In families, an undeveloped square might show as a parent and teen locked in a long battle over freedom. The parent's Venus wants a close, cozy family. The teen's Uranus wants out of every rule. Each fight over curfew or clothes becomes a fight about love. With time and patience, this often turns into respect, but the teenage years can be rough.",
     ],
@@ -91,15 +91,15 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     longRun: [
       "Commitment can feel like a constant negotiation in the undeveloped form. The Venus person wants to talk about moving in or getting married. The Uranus person changes the subject, or agrees one week and backs out the next. After a few years, the Venus person may feel like they have spent more time waiting than living, and resentment grows.",
       "Living together can bring the friction into every room. The Uranus person rearranges the furniture at two in the morning. The Venus person hides the new lamp they bought because they know the partner will mock it. Small choices about the home become symbols of a bigger fight about whose life it really is. Neither feels fully at home.",
-      "Over many years, an undeveloped square can settle into a cold truce. The fights stop, but so does the warmth. The pair lives side by side, each guarding their own territory. Sometimes this ends in a sudden split, often triggered by a big change like an empty nest or a move. Sometimes it opens into a second chance when one person finally says what they have been holding back.",
+      "A long undeveloped square can freeze into a cold truce. The fights stop, but so does the warmth. The pair lives side by side, each guarding their own territory. Sometimes this ends in a sudden split, often triggered by a big change like an empty nest or a move. Sometimes it opens into a second chance when one person finally says what they have been holding back.",
     ],
     forA: [
-      "For the undeveloped Venus person, this bond can feel like loving someone who keeps leaving the room. They make plans and watch them dissolve. They buy concert tickets and find out the partner signed up for a sailing course the same weekend. They start to doubt their own worth and wonder if they are asking for too much, when they are asking for something quite ordinary.",
+      "An undeveloped Venus person can feel they love someone who keeps leaving the room. They make plans and watch them dissolve. They buy concert tickets and find out the partner signed up for a sailing course the same weekend. They start to doubt their own worth and wonder if they are asking for too much, when they are asking for something quite ordinary.",
       "The Venus person may try to hold on tighter. They check the partner's phone, ask where they are, or plan every weekend in advance to leave no room for surprises. This only makes the Uranus person pull away more. One Venus person caught themselves refreshing a map app to see where their partner was at eleven at night, and felt ashamed. The Venus person ends up in the role they least wanted: the one who chases.",
       "Some Venus people react by shutting down. They stop showing affection, act cool and pretend they feel nothing. At a friend's birthday they might stand across the room from the partner all night, laughing a little too loudly. This is often a way to protect themselves from more hurt. Underneath, they still want closeness. The path forward starts when they can say what they need without either chasing or hiding.",
     ],
     forB: [
-      "For the undeveloped Uranus person, this bond can feel like a cage being built around them, one kind gesture at a time. Every 'shall we plan the holidays' or 'where are you tonight' sounds like a lock clicking shut. They react by pulling away, often suddenly, even when part of them wants to stay. A Uranus person might accept a work trip they were planning to refuse, just because the Venus person mentioned a wedding in the same month.",
+      "The undeveloped Uranus person can feel a cage going up around them, one kind gesture at a time. Every 'shall we plan the holidays' or 'where are you tonight' sounds like a lock clicking shut. They react by pulling away, often suddenly, even when part of them wants to stay. A Uranus person might accept a work trip they were planning to refuse, just because the Venus person mentioned a wedding in the same month.",
       "The Uranus person may test the Venus person's love by pushing limits. They show up late, change plans, or say shocking things, half hoping the Venus person will stay anyway. When the Venus person gets upset, the Uranus person takes it as proof that love always comes with conditions. They may leave to protect their freedom and then miss the warmth terribly.",
       "Underneath the restlessness, the undeveloped Uranus person often fears being truly known and then rejected. Leaving first feels safer. The path forward is learning that honest talk about needs, even the strange ones, can keep a relationship alive. A Venus person who stays calm through one honest confession can change the Uranus person's whole idea of love.",
     ],
@@ -125,7 +125,7 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'How common is Venus square Uranus?',
-      a: "In a single birth chart, the Astronomads engine finds Venus square Uranus in about 6.7 in 100 people born from 1900 to 2025. Between two people's charts, the chance of a match is in that same range. It is a little more common than the conjunction because there are two square angles on the circle.",
+      a: "Fairly common. Nearly 7 people in 100 born between 1900 and 2025 have it natally, according to the Astronomads engine, and the odds for a pair of charts sit close to that. There are two square angles on the circle, which is why it shows up a little more often than the conjunction.",
     },
     {
       q: 'Why do we keep breaking up and getting back together?',
@@ -133,11 +133,11 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels it more, the Venus person or the Uranus person?',
-      a: "Both feel it in different ways. The Venus person often feels unsettled, like plans and promises keep shifting. The Uranus person often feels pressured, like love comes with walls. Gender plays no part. If the square runs both ways, each person plays both roles at different times.",
+      a: "Both feel it in different ways. The Venus person often feels unsettled, like plans and promises keep shifting. The Uranus person often feels pressured, like love comes with walls. Gender has no say in who gets which role. If the square runs both ways, each person plays both roles at different times.",
     },
     {
-      q: 'We see both the exciting side and the painful side. Is that normal?',
-      a: "Yes. The same aspect carries both developed and undeveloped traits. Most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict, and every honest talk moves the balance.",
+      q: 'Our bond thrills us one week and wounds us the next. Is something wrong?',
+      a: "Yes. One aspect brings two sets of traits, developed and undeveloped, and most pairs live with some of each, often swinging between them in a single week. Age, stress, the people around you and the work you both do all shift the balance. The undeveloped side shows where you begin, never where you must end, and every honest talk moves the needle.",
     },
     {
       q: 'Can this square work in a friendship or at work?',
@@ -153,7 +153,7 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'How exact does it need to be, and do we need birth times?',
-      a: "On our charts the square counts within 6 degrees, and closer means stronger. Birth dates alone usually show it, since Uranus barely moves in a day. An exact birth time helps only when Venus sits near the edge of the orb or at the end of a sign.",
+      a: "On our charts the square counts within 6 degrees, and closer means stronger. Birth dates alone usually show it, since Uranus barely moves in a day. Times matter mostly when Venus hovers near the 6 degree line or the cusp of a sign.",
     },
   ],
 };

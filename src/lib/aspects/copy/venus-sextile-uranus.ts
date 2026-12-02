@@ -53,7 +53,7 @@ export const VENUS_SEXTILE_URANUS: AspectCopy = {
     ],
     actions: [
       'In action, you say yes to good chances more often than most. A coworker has a spare ticket to a jazz club on a Tuesday, and you go. A neighbor needs help painting a mural on the corner shop, and you turn up with your own brush. These small yeses add up to a full and surprising life that others sometimes envy without knowing how simple the method was.',
-      'You move with flexible steps. When a plan stops working, you try a new route without drama. A runner with sore knees switches to wild swimming, joins a group that meets at dawn, and ends up loving the cold. That ease keeps you moving forward while others stand arguing with the detour sign.',
+      'You move with flexible steps. When a plan stops working, you try a new route without drama. A runner with sore knees switches to wild swimming, joins a group that meets at dawn, and ends up loving the cold. That ease keeps you moving forward while others stand arguing with the detour sign. Over a lifetime, these small pivots add up to a body of experience that makes you good company at any table.',
       'You also open doors for others. You hear of a job and send it to the friend it suits. You introduce two people at a party who end up starting a business together. Venus and Uranus in a sextile make you a natural connector. The more doors you hold open for others, the more seem to open for you, often from directions you never expected.',
     ],
   },

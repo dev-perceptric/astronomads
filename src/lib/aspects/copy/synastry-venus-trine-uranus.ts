@@ -13,16 +13,16 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     strained: ['taking ease for granted', 'cool distance', 'drifting apart', 'avoiding depth', 'easy come, easy go', 'too much space', 'shallow novelty', 'unspoken needs'],
   },
   description: [
-    "Venus is the planet of love and beauty. In a birth chart it shows what a person finds attractive, how they flirt and what makes them feel cared for. Uranus is the planet of change and originality. It moves slowly, about seven years in each sign, so it belongs partly to a generation, and in each chart it marks where a person insists on doing things their own way. In synastry, Venus and Uranus together show how love and freedom meet.",
+    "In any chart, Venus marks what a person finds attractive, how they flirt and what makes them feel cared for. Uranus is the planet of change and originality. It moves slowly, about seven years in each sign, so it belongs partly to a generation, and in each chart it marks where a person insists on doing things their own way. In synastry, Venus and Uranus together show how love and freedom meet.",
     "A trine is an angle of 120 degrees, a third of the circle, counted within 6 degrees on our charts. It usually joins two signs of the same element, such as two water signs, which speak the same basic language. The trine is the aspect of flow. Talent and ease pass back and forth with little effort. Like a river that runs downhill on its own, it needs no pushing, though it can carve a deeper channel when someone guides it.",
     "Between two people, Venus trine Uranus feels like a love that already knows how to give space. The Venus person finds the Uranus person charming in their quirks: the strange collection of antique keys, the habit of reading three books at once. The Uranus person feels the Venus person's affection as an open hand, never a grip. Both feel free and both feel liked, which is a rare combination.",
-    "In a single birth chart, the Astronomads engine finds Venus trine Uranus in about 6.6 in 100 people born from 1900 to 2025. A cross chart match is in the same range, since two trine angles sit on the circle. Within 2 degrees, the flow can feel almost effortless from the first conversation. Near the 6 degree edge, it shows more as a background ease that makes the hard moments easier to get through.",
-    "Like every aspect, this trine carries a developed side and an undeveloped side, and most pairs show some of each, often in the same week. On Thursday they cook a strange new recipe together and laugh through the mess. By Sunday they have drifted into separate rooms without a word, each assuming the other is fine. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.",
+    "Trines also come in pairs on the circle. Counted over every birth from 1900 to 2025, Venus trine Uranus shows up in about 6.6 charts in 100 on the Astronomads engine, and pairs of charts trine each other at a similar rate. Within 2 degrees, the flow can feel almost effortless from the first conversation. Near the 6 degree edge, it shows more as a background ease that makes the hard moments easier to get through.",
+    "This trine has a developed face and an undeveloped face, and nearly every pair wears both, sometimes in the same week. On Thursday they cook a strange new recipe together and laugh through the mess. By Sunday they have drifted into separate rooms without a word, each assuming the other is fine. The blend changes with age, stress, the company they keep and the effort they make. Undeveloped describes a starting place, never a sentence.",
   ],
   quote: "Their Uranus and your Venus run downhill together, and the river they make is cool, clear and always a little surprising.",
   best: {
     overview: [
-      "When this contact is developed, the relationship feels easy and alive at the same time. Picture two people stuck on a train delayed for four hours. Instead of grumbling, they invent a game guessing the life stories of other passengers, share a bag of oranges and swap numbers when the train finally moves. The delay becomes the start of something neither expected.",
+      "A developed trine makes the relationship feel easy and alive at the same time. Picture two people stuck on a train delayed for four hours. Instead of grumbling, they invent a game guessing the life stories of other passengers, share a bag of oranges and swap numbers when the train finally moves. The delay becomes the start of something neither expected.",
       "The developed trine lets both people grow without fear. The Venus person tries new things because the Uranus person makes change feel safe and fun. The Uranus person shares their oddest ideas because the Venus person greets them with curiosity. Over months, both become braver versions of themselves. The relationship feels like a place to explore instead of a place to hide.",
       "There is also a natural respect for space. These two can spend a whole afternoon in the same room, one sketching and one tinkering with an old radio, without feeling lonely or ignored. When one wants a weekend away with friends, the other feels genuinely happy for them. The trust is easy, and that ease is the core gift of the aspect.",
     ],
@@ -33,11 +33,11 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     },
     attraction: [
       "The attraction often begins as friendship. Two people meet in an online language exchange, practicing Spanish with each other every Tuesday. After a few months, the chats run longer, then turn into video calls, then into a plan to meet in person. The pull feels natural, like it was always there and only needed time to show itself.",
-      "Romance is relaxed and quirky. A date might be a visit to a board game café where they invent new rules for an old game, or a night at an open mic where one of them reads a terrible poem on purpose. The Uranus person brings the surprise, and the Venus person makes it lovely. Couples of any gender swap these roles freely, and the swapping keeps things light.",
+      "Romance is relaxed and quirky. A date might be a visit to a board game café where they invent new rules for an old game, or a night at an open mic where one of them reads a terrible poem on purpose. The Uranus person brings the surprise, and the Venus person makes it lovely. In some couples the roles flip every other week, whatever their genders, and the flipping keeps things light.",
       "Desire flows easily, with room for experiment. Because the trust is high, both feel safe trying new things in bed or in how they show love. A tight orb makes the attraction instant and electric. A wider one lets it build over time, often surprising both people with how deep it runs once they finally notice it.",
     ],
     friendship: [
-      "As friends, these two are easy company and good influences. Picture two neighbors who start chatting over the fence and end up building a small free library on the corner together. The Uranus friend designs it with a solar light inside, and the Venus friend paints it with flowers. Soon the whole street is swapping books, and the two friends are the reason.",
+      "These two make easy company and good influences on each other. Picture two neighbors who start chatting over the fence and end up building a small free library on the corner together. The Uranus friend designs it with a solar light inside, and the Venus friend paints it with flowers. Soon the whole street is swapping books, and the two friends are the reason.",
       "The friendship is honest and free of games. The Uranus friend tells the Venus friend the truth about a bad date, and the Venus friend helps the Uranus friend pick a gift for their mother that they will actually like. Each person helps the other in small ways that add up over years. They rarely compete. They simply enjoy watching each other thrive.",
       "In families, a developed trine might link a father's Venus to his daughter's Uranus. He loves her wild ideas and helps her build an electric guitar from a kit when she is fourteen. Years later, when she moves across the country to start a band, he is the first to drive her and her amplifier to the new flat. Their bond feels like a friendship as much as a family tie.",
     ],
@@ -52,19 +52,19 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       "Later in life, many developed pairs with this contact keep the spark through shared curiosity. They might take up beekeeping in their sixties or move to a new country after retiring. The Uranus person keeps suggesting new adventures, and the Venus person keeps making those adventures feel like home. The bond stays fresh because both keep growing.",
     ],
     forA: [
-      "For the Venus person, this bond feels like a fresh breeze that never turns cold. They find their taste expanding in easy, natural ways. A Venus person who once dressed only in neutral tones might find themselves wearing a bright scarf the Uranus person found at a thrift shop, and loving it. Change feels like play instead of pressure.",
+      "The Venus person finds their taste growing with almost no effort. They find their taste expanding in easy, natural ways. A Venus person who once dressed only in neutral tones might find themselves wearing a bright scarf the Uranus person found at a thrift shop, and loving it. Change feels like play instead of pressure.",
       "The Venus person also feels loved without being smothered. The Uranus person rarely makes demands and enjoys seeing the Venus person do their own thing. When the Venus person takes a weekend workshop on mural painting, the Uranus person asks to see every photo and hangs the first sketch on the fridge. That support makes the Venus person feel deeply valued.",
-      "Many Venus people say this relationship helped them relax about love. They stop worrying about being enough and start enjoying the connection as it is. A Venus person who once spent a whole evening rewriting a single text before sending it now sends a silly voice note and forgets about it. They learn that affection can be light and still be real, a lesson that shapes how they love in every later bond.",
+      "Love itself starts to feel less tense for the Venus person. They stop worrying about being enough and start enjoying the connection as it is. A Venus person who once spent a whole evening rewriting a single text before sending it now sends a silly voice note and forgets about it. They learn that affection can be light and still be real, a lesson that shapes how they love in every later bond.",
     ],
     forB: [
-      "For the Uranus person, the Venus person feels like a place where their strangeness is welcome. They may have spent years feeling too odd for love. This Venus person enjoys their late night theories about the universe and their habit of naming houseplants after old scientists. The Uranus person finally feels liked for who they are.",
+      "With this Venus person, the Uranus person finally has a place where their strangeness is welcome. They may have spent years feeling too odd for love. This Venus person enjoys their late night theories about the universe and their habit of naming houseplants after old scientists. The Uranus person finally feels liked for who they are.",
       "The Venus person also helps the Uranus person enjoy life more. Uranus people can live in their heads, chasing the next idea. The Venus person draws them into the pleasures of the moment: a slow breakfast, a swim in a cold lake, a dance in the kitchen. The Uranus person learns that beauty and comfort can feed their creativity instead of slowing it down.",
-      "Over time, the Uranus person grows more comfortable with closeness. Their fear that love will trap them fades, because this love never tries to. A Uranus person who kept a separate flat for three years might one day hand back the keys and move in without anyone asking them to. The ease of the trine makes steps like that feel natural, almost like their own idea all along.",
+      "Closeness gets easier for the Uranus person year by year. Their fear that love will trap them fades, because this love never tries to. A Uranus person who kept a separate flat for three years might one day hand back the keys and move in without anyone asking them to. The ease of the trine makes steps like that feel natural, almost like their own idea all along.",
     ],
   },
   strained: {
     overview: [
-      "When this contact is undeveloped, the ease becomes a kind of drift. The two people like each other and enjoy the freedom, yet they rarely go deeper. They might date for a year without ever meeting each other's families or talking about the future. The bond feels pleasant but thin, like a beautiful painting that stays on the surface.",
+      "Undeveloped, the ease turns into drift. The two people like each other and enjoy the freedom, yet they rarely go deeper. They might date for a year without ever meeting each other's families or talking about the future. The bond feels pleasant but thin, like a beautiful painting that stays on the surface.",
       "The undeveloped trine can also lead to too much space. Each person respects the other's freedom so much that they forget to show up. Weeks pass with only a few texts. When they do meet, it feels lovely, yet neither reaches out when they need support. One day they realize they have been living parallel lives.",
       "Stress can make the drift worse. A busy job or a family crisis pulls one person away, and the other gives them space because that is what the bond always did. Yet sometimes space is the wrong answer. The pair may need to learn that leaning in during hard times is part of love too. The good news is that the flow is still there, ready to be used.",
     ],
@@ -74,12 +74,12 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       conflict: 'Problems left unspoken because the bond seems fine.',
     },
     attraction: [
-      "The undeveloped attraction often stays in the friend zone for too long. Two people who meet at a beach volleyball league enjoy each other's company every week for a whole summer. Both feel the spark. Neither acts on it, because the friendship feels so easy and they fear spoiling it. By autumn, one of them has started dating someone else.",
+      "Undeveloped, the pull can sit in the friend zone for far too long. Two people who meet at a beach volleyball league enjoy each other's company every week for a whole summer. Both feel the spark. Neither acts on it, because the friendship feels so easy and they fear spoiling it. By autumn, one of them has started dating someone else.",
       "In a couple, the spark can fade into comfort. The Uranus person stops leaving odd little gifts on the pillow, and the Venus person stops lighting candles at dinner. They still like each other, yet romance slips into routine without anyone noticing. A tight orb makes this less likely, while a wider one makes the drift easier to miss until a friend asks when they last went out alone together.",
       "Sometimes the Venus person is drawn to the Uranus person's freedom and only half trusts it. They enjoy the open bond yet wish in secret for more commitment. When a cousin gets engaged, the Venus person smiles through the toast and goes home feeling hollow. The Uranus person senses nothing wrong because the Venus person keeps it to themselves. The gap between what each wants grows wider in silence.",
     ],
     friendship: [
-      "As friends, the undeveloped pair may drift apart without a fight. They used to see each other every weekend, but life gets busy and neither reaches out. Each assumes the other is fine. Years later, they bump into each other at a farmers market and realize how much they missed the friendship. The warmth returns instantly, which proves it was always there.",
+      "Friends with an undeveloped trine may drift apart without a single fight. They used to see each other every weekend, but life gets busy and neither reaches out. Each assumes the other is fine. Years later, they bump into each other at a farmers market and realize how much they missed the friendship. The warmth returns instantly, which proves it was always there.",
       "The friendship can also stay on the surface. They talk about ideas, books and plans, yet rarely about feelings. When the Venus friend goes through a hard breakup, the Uranus friend sends a funny meme instead of calling. It is kind, but it misses the moment. The Venus friend feels a little alone, even with a good friend nearby.",
       "In families, an undeveloped trine might look like a parent and adult child who get along well but rarely talk about anything real. Holiday visits are pleasant, full of jokes and news, yet neither shares their worries. A single honest conversation, like a long walk where one asks how the other is really doing, can open a deeper door.",
     ],
@@ -89,18 +89,18 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       "The fix is often simple. One person needs to say what they feel in plain words. 'I miss you even when you are here' or 'I want more of your time' gives the other a clear chance to respond. Most Uranus partners in this contact are relieved to hear it, because they genuinely want the Venus person to be happy.",
     ],
     longRun: [
-      "Over many years, an undeveloped trine can settle into a comfortable but distant partnership. The couple shares a home, splits bills fairly and rarely fights. On a Saturday, one is out cycling with a club while the other repots plants on the balcony, and they text each other photos instead of joining in. Friends see a calm couple. The couple themselves may feel a faint loneliness that has no clear name.",
+      "Decades of an undeveloped trine can produce a comfortable but distant partnership. The couple shares a home, splits bills fairly and rarely fights. On a Saturday, one is out cycling with a club while the other repots plants on the balcony, and they text each other photos instead of joining in. Friends see a calm couple. The couple themselves may feel a faint loneliness that has no clear name.",
       "Living together may expose how little they share. The Uranus person has a workshop in the garage, the Venus person has a book club on Thursdays, and they meet mostly in the kitchen. Neither minds the space, yet neither remembers the last time they did something new together. The flow is still there, just unused.",
       "A turning point can deepen the bond or loosen it further. A job offer in another city is a common one. The undeveloped pair treats it as a practical question and decides by spreadsheet, each guarding their own freedom. A pair that wakes the trine up treats it as an adventure they could share, and some of them move together and find the old ease was waiting for them in the new place.",
     ],
     forA: [
-      "For the undeveloped Venus person, this bond can feel loving but a little distant. They enjoy the freedom at first, then start to wish the Uranus person would show more need for them. They might stay home on a Friday hoping for a call that never comes, then see a photo online of the partner at a friend's barbecue. They wonder if the partner even notices when they are gone.",
-      "The Venus person may also hide their needs to keep things easy. They act relaxed about plans, say they are fine with space and never ask for more. When the partner asks what they want for their birthday, they say anything is fine, then feel let down by a gadget they never wanted. Inside, they feel hungry for closeness. Over time, that hunger can turn into resentment or a wandering eye.",
+      "To the undeveloped Venus person, the bond feels loving and a little far away. They enjoy the freedom at first, then start to wish the Uranus person would show more need for them. They might stay home on a Friday hoping for a call that never comes, then see a photo online of the partner at a friend's barbecue. They wonder if the partner even notices when they are gone.",
+      "The Venus person's needs go into hiding to keep things easy. They act relaxed about plans, say they are fine with space and never ask for more. When the partner asks what they want for their birthday, they say anything is fine, then feel let down by a gadget they never wanted. Inside, they feel hungry for closeness. Over time, that hunger can turn into resentment or a wandering eye.",
       "Sometimes the Venus person takes the ease for granted. They enjoy the Uranus person's freedom and forget to return the gift of curiosity. The partner spends a month building a telescope, and the Venus person never once steps outside to look through it. The Uranus person feels liked yet only half seen. Both have a part to play in waking the bond up, and a single evening of real interest can start it.",
     ],
     forB: [
-      "For the undeveloped Uranus person, the bond feels so easy that they forget to tend it. They assume the Venus person is happy because there are no complaints. They pour their energy into a startup idea or a weekend league and come home to a partner who has grown distant. One evening they find the Venus person has rearranged the whole living room alone, and they realize they were never asked.",
-      "The Uranus person may also use the freedom of the trine to avoid deep feeling. When the Venus person wants to talk about the future or share a worry about a parent's health, the Uranus person jokes or reaches for a new topic. They value the lightness of the bond and fear that heavy talk will ruin it. The Venus person learns to keep those talks for other friends, and the bond grows thinner.",
+      "The undeveloped Uranus person finds the bond so easy that they forget to tend it. They assume the Venus person is happy because there are no complaints. They pour their energy into a startup idea or a weekend league and come home to a partner who has grown distant. One evening they find the Venus person has rearranged the whole living room alone, and they realize they were never asked.",
+      "The freedom of the trine can become a place to hide from deep feeling. When the Venus person wants to talk about the future or share a worry about a parent's health, the Uranus person jokes or reaches for a new topic. They value the lightness of the bond and fear that heavy talk will ruin it. The Venus person learns to keep those talks for other friends, and the bond grows thinner.",
       "Underneath, the undeveloped Uranus person may wonder if they are capable of deep love. The ease of this bond feels good, yet they hold part of themselves back. Learning to lean in, to share a fear or ask for comfort, often brings the bond to a new level and surprises them with how free it still feels.",
     ],
   },
@@ -125,7 +125,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'How common is Venus trine Uranus?',
-      a: "In a single birth chart, the Astronomads engine finds Venus trine Uranus in about 6.6 in 100 people born from 1900 to 2025. Between two people's charts the chance of a match is in that same range, so it is a fairly common, friendly contact that shows up in several bonds over a lifetime.",
+      a: "Fairly common for a contact this pleasant. Roughly 6.6 in 100 people born from 1900 to 2025 have it in their own chart, by the Astronomads engine, and two charts line up this way at about the same rate. Most people meet it in several bonds over a lifetime.",
     },
     {
       q: 'Does this trine mean we will stay together?',
@@ -133,18 +133,18 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what in Venus trine Uranus?',
-      a: "The Venus person usually feels their world opening up in a gentle, exciting way. The Uranus person usually feels accepted and free to be themselves. Gender plays no part in who feels which side. If the contact runs both ways, both people feel the ease and the spark.",
+      a: "Most Venus people describe their world opening up in a gentle, exciting way. Most Uranus people describe feeling accepted and free to be themselves. This holds for any gender. If the contact runs both ways, both people feel the ease and the spark.",
     },
     {
       q: 'Why does our relationship feel so easy and yet sometimes distant?',
-      a: "That is the double edge of this trine. The ease means few fights and lots of freedom. The risk is that too much space can turn into distance. The same aspect carries both developed and undeveloped traits, and most pairs show some of each. Regular check ins and shared adventures keep the ease from drifting into silence.",
+      a: "That is the double edge of this trine. The ease means few fights and lots of freedom. The risk is that too much space can turn into distance. This one trine holds both developed and undeveloped traits, and most pairs feel each in turn, sometimes within days. Age, stress, the friends around you and your own effort shift the mix, and the undeveloped side is only where you start. Regular check ins and shared adventures keep the ease from drifting into silence.",
     },
     {
       q: 'Is this contact good for friends, family and work?',
       a: "Very good. Friends with this trine enjoy easy, honest company and often try new things together. In families, it shows as a relative who loves the other's quirks. At work, it suits creative teams where one person brings fresh ideas and the other makes them appealing.",
     },
     {
-      q: 'How does it affect money?',
+      q: 'Is Venus trine Uranus good for money between partners?',
       a: "Money tends to flow toward experiences and clever purchases. The pair might save for a trip or invest in something unusual, like a tiny cabin or a new gadget. The developed version plans these together. The undeveloped version may let each person spend separately without talking, which can lead to surprises.",
     },
     {
@@ -153,7 +153,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'How close must the trine be, and do birth times matter?',
-      a: "On our charts, the trine counts within 6 degrees, and tighter means stronger. Uranus moves very slowly and Venus about one degree a day, so birth dates alone usually show it. An exact birth time helps only when Venus sits near the edge of the orb or the end of a sign.",
+      a: "On our charts, the trine counts within 6 degrees, and tighter means stronger. Uranus moves very slowly and Venus about one degree a day, so birth dates alone usually show it. A known birth hour settles the close calls, when Venus sits near the outer edge or the end of a sign.",
     },
   ],
 };
