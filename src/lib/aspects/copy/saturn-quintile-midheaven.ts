@@ -22,7 +22,7 @@ export const SATURN_QUINTILE_MIDHEAVEN: AspectCopy = {
     overview: [
       'At its best, Saturn quintile Midheaven turns order into an art. You see a confused process at work and spot the clean version hiding inside it. Then you build it, step by step, with care. The result works better and often looks better too, like a kitchen where every tool hangs exactly where the cook\'s hand reaches for it.',
       'This aspect gives you style within limits. Rules make many people feel cramped. You tend to find freedom inside them, the way a poet finds a fresh image inside a strict rhyme scheme. Hand you a tight budget and a short deadline, and you may produce your best work, because the limits sharpen every choice you make.',
-      'Your career can carry a clear signature. People come to know your way of doing things, whether it is the layout of a report or the way a garden path curves around an old tree. Over time, that signature becomes your reputation. Others ask for you by name because your work has a shape they recognize and a quality they trust.',
+      'Your career can carry a clear signature. People come to know how you work, whether it is the layout of a report or the way a garden path curves around an old tree. Over time, that signature becomes your reputation. Others ask for you by name because your work has a shape they recognize and a quality they trust.',
     ],
     lines: {
       love: 'A thoughtful partner who builds love with care and lasting rituals.',
@@ -35,7 +35,7 @@ export const SATURN_QUINTILE_MIDHEAVEN: AspectCopy = {
       'Making things is often how you show love. A photo album put together over a year, or a dinner timed so every dish lands hot at once, can say more than words. Partners learn to read your affection in the details. The more they notice, the more freely you give, and the bond grows richer each season.',
     ],
     career: [
-      'At work, Saturn quintile Midheaven fits careers where structure is the craft. Architecture, editing, typography, composing, stage management, urban planning and landscape work all reward it. You enjoy fitting parts together so the whole holds. An editor with this aspect might shape a loose manuscript into a book that reads as if it was always meant to be that way.',
+      'At work, Saturn quintile Midheaven fits careers where structure is the craft. Architecture, editing, typography, composing, stage management, urban planning and landscape work all reward it. You enjoy fitting parts together so the whole holds. An editor with this aspect might shape a loose manuscript into a book that reads as if no other shape was ever possible.',
       'This talent often needs time and training to show. You may start in a plain role and only later discover that you have a gift for systems. Once you see it, practice it on purpose. Take on the projects that need organizing. Your skill grows with each one, and so does your name in your field.',
     ],
     money: [
@@ -44,7 +44,7 @@ export const SATURN_QUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'Inside, this quintile can feel like deep satisfaction when things fit. A neatly finished project or a shelf that sits perfectly level can give you a glow that lasts all evening. You find calm in order. That calm is a resource you can return to whenever life feels chaotic or loud.',
-      'You may also feel a strong private pride in your craft. You know the hours you put in and the small choices that made the work strong. Outside praise is nice, though your own standard matters more. When you meet it, you feel at peace with your work and with yourself, at least until the next project calls.',
+      'A strong private pride in your craft often runs underneath. You know the hours you put in and the small choices that made the work strong. Outside praise is nice, though your own standard matters more. When you meet it, you feel at peace with your work and with yourself, at least until the next project calls.',
     ],
     actions: [
       'In action, you work like a craftsperson. You plan, test, adjust and refine. You enjoy the process as much as the result. If you build a website for a friend\'s shop, you might redo the menu three times until it flows perfectly. That care shows, and people feel it even when they have no words for it.',
@@ -63,7 +63,7 @@ export const SATURN_QUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Undercharging for skill, or holding a launch until it feels perfect.',
     },
     love: [
-      'In love, strain can show as too much structure. You plan every date and arrange every holiday, and your partner may feel no space is left for surprise. The love is real. The control can crowd it. Leave one evening a week unplanned and see what happens when you follow the moment.',
+      'Too much structure can creep into love. You plan every date and arrange every holiday, and your partner may feel no space is left for surprise. The love is real. The control can crowd it. Leave one evening a week unplanned and see what happens when you follow the moment.',
       'High standards can also spill onto a partner. You might notice how they fold towels or pack the car and feel the urge to fix it. Small corrections add up. Try letting things be done another way. A home where two styles live side by side has more warmth than one perfect system.',
       'You might also hide feelings behind careful words. Saturn likes control, and the quintile likes form, so raw emotion can feel clumsy to you. Your partner wants the unpolished version too. Say the simple thing, even if it comes out awkward. "I missed you today" needs no editing at all.',
     ],
@@ -93,11 +93,11 @@ export const SATURN_QUINTILE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn quintile Midheaven mean in a birth chart?',
-      a: 'Your Midheaven and Saturn were about 72 degrees apart at the moment of birth, within 2 degrees of exact. Quintiles show talent that grows through practice. Here the talent is a feel for structure, timing and form in your public work. You can shape systems, schedules or designs that work well and carry your own style.',
+      a: 'Your Midheaven and Saturn formed a 72 degree angle at your birth, give or take 2 degrees. Quintiles show talent that grows through practice. Here the talent is a feel for structure, timing and form in your public work. You can shape systems, schedules or designs that work well and carry your own style.',
     },
     {
       q: 'Why does a quintile to the Midheaven need such an exact birth time?',
-      a: 'The Midheaven turns through all twelve signs in a day, so it covers 2 degrees in roughly eight minutes of clock time. With an orb of only 2 degrees, a clock ten minutes off can make this quintile appear or vanish. Saturn, by contrast, holds nearly still. A time recorded at the hospital is the best basis for reading it.',
+      a: 'The Midheaven sweeps the whole zodiac in a day, so it covers 2 degrees in roughly eight minutes of clock time. With an orb of only 2 degrees, a clock ten minutes off can make this quintile appear or vanish. Saturn, by contrast, holds nearly still. A time recorded at the hospital is the best basis for reading it.',
     },
     {
       q: 'What is a quintile in astrology?',

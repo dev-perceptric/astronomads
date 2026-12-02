@@ -48,7 +48,7 @@ export const SYNASTRY_MERCURY_SEXTILE_SATURN: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, this contact feels like having a sounding board that never gets tired. You can float an idea, and the Saturn person will turn it over and hand it back improved. You feel smarter in their company. Your plans start to stick, which may surprise you if you are used to dropping projects halfway.',
-      'You also feel respected. The Saturn person treats your quick thinking as a skill, and they rely on it. When they ask you to handle the phone call or draft the email, you know they trust you. That trust makes you more careful, and you rise to meet it.',
+      'You also feel respected. The Saturn person treats your quick thinking as a skill, and they rely on it. When they ask you to handle the phone call or draft the email, you know they trust you. That trust makes you more careful, and you rise to meet it, one finished task at a time.',
     ],
     forB: [
       'For the Saturn person, the Mercury person brings ease to tasks that usually feel heavy. Paperwork goes faster with them chatting beside you. Hard talks feel lighter because they find words you struggle to reach. You may notice you worry less around them, since they keep the mood moving and the options open.',
@@ -120,7 +120,7 @@ export const SYNASTRY_MERCURY_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'Do we need exact birth times?',
-      a: 'Usually, birth dates are enough. Saturn moves slowly, and Mercury moves about a degree or two a day, so the date places both planets closely. With a tight 4 degree orb, a time can help if the aspect sits near the edge. It also matters if Mercury was close to changing signs that day.',
+      a: 'In most cases the dates will do. Saturn crawls along, and Mercury covers about a degree or two a day, so the date places both planets closely. With a tight 4 degree orb, a time can help if the aspect sits near the edge. It also matters if Mercury was close to changing signs that day.',
     },
     {
       q: 'Why does this contact feel so mild?',

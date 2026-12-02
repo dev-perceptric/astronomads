@@ -221,6 +221,7 @@ import { MERCURY_SEXTILE_CHIRON } from './mercury-sextile-chiron';
 import { MERCURY_SQUARE_CHIRON } from './mercury-square-chiron';
 import { MERCURY_TRINE_CHIRON } from './mercury-trine-chiron';
 import { MERCURY_OPPOSITE_CHIRON } from './mercury-opposite-chiron';
+import { MERCURY_QUINTILE_CHIRON } from './mercury-quintile-chiron';
 import { MERCURY_CONJUNCT_ASCENDANT } from './mercury-conjunct-ascendant';
 import { MERCURY_SEXTILE_ASCENDANT } from './mercury-sextile-ascendant';
 import { MERCURY_SQUARE_ASCENDANT } from './mercury-square-ascendant';
@@ -988,6 +989,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-square-chiron': MERCURY_SQUARE_CHIRON,
   'mercury-trine-chiron': MERCURY_TRINE_CHIRON,
   'mercury-opposite-chiron': MERCURY_OPPOSITE_CHIRON,
+  'mercury-quintile-chiron': MERCURY_QUINTILE_CHIRON,
   'mercury-conjunct-ascendant': MERCURY_CONJUNCT_ASCENDANT,
   'mercury-sextile-ascendant': MERCURY_SEXTILE_ASCENDANT,
   'mercury-square-ascendant': MERCURY_SQUARE_ASCENDANT,
