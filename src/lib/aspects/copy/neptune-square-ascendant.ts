@@ -13,7 +13,7 @@ export const NEPTUNE_SQUARE_ASCENDANT: AspectCopy = {
     strained: ['mixed signals', 'shaky self image', 'promises that slip', 'escape when stressed', 'feeling misjudged', 'foggy goals', 'blurred boundaries', 'saying what others want'],
   },
   description: [
-    'Neptune is the planet of dreams, faith, art and illusion. It dissolves things. It can wash away pride and leave compassion, or wash away a plan and leave confusion. Neptune is slow, crossing one sign in about fourteen years, so it marks whole generations. Its angle to a fast point like the Ascendant shows how that big, dreamy tide touches one single life.',
+    'Neptune stands for dreams, faith, art and illusion. It dissolves things. It can wash away pride and leave compassion, or wash away a plan and leave confusion. Neptune is slow, crossing one sign in about fourteen years, so it marks whole generations. Its angle to a fast point like the Ascendant shows how that big, dreamy tide touches one single life.',
     'The Ascendant is the sign and degree rising in the east when you were born. It colors your body, your style and the way you open any new chapter. A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees. Squares usually link signs of one mode, which share a pace of action yet clash in style and element.',
     'With Neptune square your Ascendant, Neptune often sits near the top of the chart, in the 10th house of career, or near the bottom, in the 4th house of home and roots. So the dreamy planet presses on your front step from the side. Your public role or your family story may feel hard to pin down, and that blur shakes your sense of how to stand in the world. The work is to steady it yourself.',
   ],
@@ -80,12 +80,12 @@ export const NEPTUNE_SQUARE_ASCENDANT: AspectCopy = {
       'Some people with this square carry old confusion from childhood. If Neptune is in the 4th house, family life may have held secrets, or a parent who was there in body and gone in spirit. Talking about those years with a counselor or a trusted friend can bring clarity and real relief, often faster than you expect.',
     ],
     actions: [
-      'In action, strain can show as broken promises. You say you will help a friend move, then wake up that Saturday unable to face it. You mean every promise when you make it. The trouble is that you agree in the glow of the moment and forget to check your own limits first.',
+      'Broken promises are the most common sign of strain in what you do. You say you will help a friend move, then wake up that Saturday unable to face it. You mean every promise when you make it. The trouble is that you agree in the glow of the moment and forget to check your own limits first.',
       'You may also act on hunches without checking the facts. A feeling that a friend is upset with you can lead to a week of avoiding them, when they were only tired. Ask before you act. A short text like "are we good?" can clear up days of worry in a minute.',
     ],
   },
   growth: [
-    'The main lesson for Neptune square Ascendant is to close the gap between inside and outside. Practice matching your words to your feelings. When you feel tired, say "I am tired." When you feel happy, let it show on your face. Each match makes your picture clearer to others and to yourself.',
+    'Your first task with this square is to close the gap between inside and outside. Practice matching your words to your feelings. When you feel tired, say "I am tired." When you feel happy, let it show on your face. Each match makes your picture clearer to others and to yourself.',
     'Build structure around your dreams. Write goals down with dates. Keep a calendar and check it every morning. Ask for written agreements at work and at home when something matters. Neptune softens lines, so you draw them on purpose. It may feel stiff at first, then it starts to feel like freedom.',
     'Give the friction a creative outlet. Write about the times you felt misread. Paint the feeling of being lost in your own life. Many artists with this square make their best work from exactly these themes, and the act of making it helps the picture settle. What once confused you becomes your voice.',
     'Care for your body with steady habits. Sleep, water, meals at regular times and a limit on alcohol all help a sensitive system stay clear. When you feel the pull to escape, take a walk and ask what the feeling wants. Usually it points to a need you can meet in a better way.',
@@ -100,11 +100,11 @@ export const NEPTUNE_SQUARE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Neptune square Ascendant mean in a birth chart?',
-      a: 'It means Neptune and your rising degree were about 90 degrees apart at your birth, within 6 degrees of exact. Your dreamy, sensitive side rubs against the way you present yourself. People may misread you, and you may question who you are. That friction pushes you to build a clear, honest sense of self over time.',
+      a: 'At your birth, Neptune stood about 90 degrees from your rising degree, within 6 degrees of exact. Your dreamy, sensitive side rubs against the way you present yourself. People may misread you, and you may question who you are. That friction pushes you to build a clear, honest sense of self over time.',
     },
     {
       q: 'Do I need an exact birth time for Neptune square Ascendant?',
-      a: 'Yes. The Ascendant shifts by about one degree every four minutes on average, so a birth time that is off by thirty minutes can move it far enough to add or remove this square. The house Neptune falls in also depends on the birth time. Check a birth certificate or hospital record before reading too much into it.',
+      a: 'Yes. The Ascendant shifts by about one degree every four minutes on average, so a clock reading thirty minutes off can move it far enough to add or remove this square. The house Neptune falls in also depends on the birth time. Check a birth certificate or hospital record before reading too much into it.',
     },
     {
       q: 'Is Neptune square Ascendant a bad aspect?',

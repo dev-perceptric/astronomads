@@ -13,7 +13,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
     strained: ['coasting on charm', 'avoiding hard edges', 'too trusting', 'drifting goals', 'rose tinted view', 'talent left idle', 'graceful escapes', 'letting others steer'],
   },
   description: [
-    'Neptune is the planet of dreams, faith, art and illusion. It melts the line between you and the world around you. That melting can feel like being one with the music at a concert, or like being lost in a crowd. Neptune spends about fourteen years in each sign, so a whole generation shares its sign. The houses and angles it touches make it personal.',
+    'In astrology, Neptune carries dreams, faith, art and illusion. It melts the line between you and the world around you. That melting can feel like being one with the music at a concert, or like being lost in a crowd. Neptune spends about fourteen years in each sign, so a whole generation shares its sign. The houses and angles it touches make it personal.',
     'The Ascendant is the degree rising on the eastern horizon at your birth. It is the face of your chart: your body, your manner and the way you step into new places. A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees. Trines usually join signs of one element, so the two points share a natural style.',
     'With Neptune trine your Ascendant, the dreamer in you and the self you show work like a pair of dancers who never step on each other\'s feet. Neptune often sits in the 5th house of play and romance, or in the 9th house of faith, travel and learning. Either way, your imagination flows into how you move and greet people, and others feel at ease around you.',
   ],
@@ -30,7 +30,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
       money: 'Money tends to arrive through talent and good will more than hard bargaining.',
     },
     love: [
-      'In love, you are a natural romantic. Candlelit dinners and slow dances in the kitchen come easily to you. With Neptune in the 5th house, dating can feel like play, full of laughter and small adventures. You make a partner feel like the lead in a sweet film, and they want to stay in the story with you.',
+      'Romance is second nature to you. Candlelit dinners and slow dances in the kitchen feel like home ground. With Neptune in the 5th house, dating can feel like play, full of laughter and small adventures. You make a partner feel like the lead in a sweet film, and they want to stay in the story with you.',
       'You also tend to forgive with grace. A small fight melts away after a hug and a cup of cocoa. You rarely hold grudges, and that makes you easy to live with. Partners feel they can relax around you, since you take their quirks as part of the charm instead of a list of flaws to fix.',
       'If Neptune sits in your 9th house, love may come through travel, faith or study. You might meet a partner at a language class or on a long train ride through the mountains. Shared beliefs and big ideas bind you. Long talks about meaning keep the romance alive long after the first sparks settle.',
     ],
@@ -47,7 +47,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
       'You may also feel close to something larger than yourself. Prayer, meditation, a starry sky or a great piece of music can fill you with peace. That feeling often guides your choices. You tend to follow what feels right in your heart, and it often turns out better than any careful plan would have.',
     ],
     actions: [
-      'In action, you move with an easy rhythm. You might glide across a dance floor or swim long laps without counting them. Your body knows how to flow, and it shows in the way you walk into a room. People often describe you as graceful, even on days you feel clumsy inside.',
+      'Your body keeps an easy rhythm. You might glide across a dance floor or swim long laps without counting them. Your body knows how to flow, and it shows in the way you walk into a room. People often describe you as graceful, even on days you feel clumsy inside.',
       'You also tend to act on gentle hunches. You might call a friend just as they were thinking of you, or take a detour and find the perfect little cafe. Following those small nudges serves you well. They are part of your gift, and they tend to grow stronger the more you listen.',
     ],
   },
@@ -63,7 +63,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
       money: 'Trusting the wrong person, or letting bills pile up while you dream.',
     },
     love: [
-      'In love, the trouble often comes from wanting everything to stay sweet. You may avoid hard talks about money or the future because they spoil the mood. The romance stays lovely on the surface while real problems grow underneath. One day the pile of unsaid things is too big to ignore, and it all spills out at once.',
+      'Love goes wrong here mostly from wanting everything to stay sweet. You may avoid hard talks about money or the future because they spoil the mood. The romance stays lovely on the surface while real problems grow underneath. One day the pile of unsaid things is too big to ignore, and it all spills out at once.',
       'You may also fall for a fantasy. A partner may look like a perfect match in the glow of the first months, and you may skip past the signs that they are a poor fit. Friends who see clearly can help here. Listen when they ask gentle questions about the person you love.',
       'The way back is to welcome a little friction. Practice saying "that hurt" or "I need us to talk about this" while the problem is still small. Your gentle style keeps these talks kind. Love built on honest moments is stronger than love built on a perfect surface, and it feels far more restful in the end.',
     ],
@@ -76,16 +76,16 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
       'Keep money simple and steady. Set up automatic savings so your good intentions turn into real dollars. Read every contract before you sign, even when it feels rude to take the time. Clear habits let your easy nature stay easy, since you will have fewer surprises waiting in the mail each week.',
     ],
     feelings: [
-      'Inside, strain can feel like a sleepy Sunday that never ends. Life is fine, yet nothing pulls you forward. You may spend evenings lost in shows or daydreams and feel vaguely unsatisfied by bedtime. The ease that makes you calm can also make you passive, waiting for life to happen to you.',
+      'Under strain, your inner life can feel like a sleepy Sunday that never ends. Life is fine, yet nothing pulls you forward. You may spend evenings lost in shows or daydreams and feel vaguely unsatisfied by bedtime. The ease that makes you calm can also make you passive, waiting for life to happen to you.',
       'You may also escape hard feelings instead of facing them. A sad moment gets covered with a movie or a snack, and the feeling never gets heard. Feelings that never get heard tend to come back louder. Sitting with them for ten minutes, perhaps with a journal open on your lap, can bring real relief.',
     ],
     actions: [
-      'In action, strain can show as a gift that waits for the perfect moment. You plan to write the novel when life calms down, or start painting once you have a proper studio. The perfect moment rarely comes. Starting small, in a messy corner of the kitchen, is the real way forward for you.',
+      'Strain in action often means a gift waiting for the perfect moment. You plan to write the novel when life calms down, or start painting once you have a proper studio. The perfect moment rarely comes. Starting small, in a messy corner of the kitchen, is the real way forward for you.',
       'You may also let others take the lead and then feel left out of the choice. Friends pick the restaurant and the movie, and you go along. It feels easy. Over time you may lose touch with your own wishes. Speak up for one choice each week, and enjoy the small thrill of being heard.',
     ],
   },
   growth: [
-    'The main lesson for Neptune trine Ascendant is to use your grace on purpose. Choose one gift, such as singing or massage, and give it real practice. Book lessons. Set a weekly time. Talent flows best when it has a channel to run through, and steady effort is what digs that channel deep enough to last.',
+    'Use your grace on purpose. That is the heart of working with Neptune trine Ascendant. Choose one gift, such as singing or massage, and give it real practice. Book lessons. Set a weekly time. Talent flows best when it has a channel to run through, and steady effort is what digs that channel deep enough to last.',
     'Welcome a little friction. Practice small, honest disagreements with people you trust. Tell a friend you would rather see a different movie. Tell a partner when something stings. Each time you do, you learn that clear words can keep love safe, and your gentle grace gains a spine to stand on.',
     'Keep one foot on solid ground. Check facts before big decisions and ask a practical friend for a second opinion. Your trust in life is a gift. Paired with a bit of care, it becomes a steady strength that carries you and the people who lean on you through any rough patch.',
   ],
@@ -96,7 +96,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
     'In water signs, the trine runs deep and tender. Neptune feels at home in water, so empathy and intuition flow freely. Picture Cancer rising with Neptune in Scorpio, for someone born in the late 1950s or the 1960s: a caring face that makes others open up, perhaps a midwife who calms a nervous parent with one look. Feelings guide your choices well. The risk is carrying too much of other people\'s pain and needing long stretches of rest to recover.',
   ],
   outOfSign:
-    'Sometimes the trine forms across a sign line. Picture the Ascendant at 29 degrees of Libra and Neptune at 2 degrees of Pisces, about 123 degrees apart and inside our 6 degree orb. Air and water rarely share a style, so this trine is real and still flows, though less smoothly than one inside a single element. It mixes a poised Libra face with a deep Pisces imagination. Picture a young dancer who greets the crowd with polished calm, then melts into a tearful solo once the music starts.',
+    'A trine can also form by degree between signs of two different elements. Take Libra rising at 29 degrees and Neptune at 2 degrees of Pisces: they sit 123 degrees apart, well inside the 6 degree orb. Air and water rarely share a style, so this trine is real and still flows, though less smoothly than one inside a single element. It mixes a poised Libra face with a deep Pisces imagination. Picture a young dancer who greets the crowd with polished calm, then melts into a tearful solo once the music starts.',
   faq: [
     {
       q: 'What does Neptune trine Ascendant mean in a birth chart?',

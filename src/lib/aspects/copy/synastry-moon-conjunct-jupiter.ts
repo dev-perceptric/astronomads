@@ -26,7 +26,7 @@ export const SYNASTRY_MOON_CONJUNCT_JUPITER: AspectCopy = {
     ],
     lines: {
       attraction: 'A warm welcome that turns into a lasting glow.',
-      friendship: 'Big laughs, generous plans and a door that stays open.',
+      friendship: 'Big laughs and a door that stays open.',
       conflict: 'Hurts that shrink fast once someone puts the kettle on.',
     },
     attraction: [
@@ -74,7 +74,7 @@ export const SYNASTRY_MOON_CONJUNCT_JUPITER: AspectCopy = {
       'Inside a couple, the friendship side can tilt into a parent and child setup. The Jupiter person becomes the one who fixes and reassures, and the Moon person becomes the one who needs. It feels cozy for a while. Then the Moon person feels small, or the Jupiter person feels tired. Trading roles now and then helps both feel like equals again.',
     ],
     conflict: [
-      'The classic fight goes like this. The Moon person shares a hurt. The Jupiter person answers with a bright side, a lesson or a story about how it all works out. The Moon person hears that their pain is too much, and goes cold or gets louder. The Jupiter person feels their kindness rejected and grows preachy or hurt in turn.',
+      'The classic fight goes like this. The Moon person shares a hurt. The Jupiter person answers with a bright side or a story about how it all works out. The Moon person hears that their pain is too much, and goes cold or gets louder. The Jupiter person feels their kindness rejected and grows preachy or hurt in turn.',
       'A simple question can prevent most of these rounds: do you want comfort, advice or space? The Jupiter person can ask it out loud. The Moon person can answer honestly, even when the answer is space. When the Moon person feels heard first, they usually welcome Jupiter\'s hope ten minutes later.',
     ],
     longRun: [
@@ -93,7 +93,7 @@ export const SYNASTRY_MOON_CONJUNCT_JUPITER: AspectCopy = {
   growth: [
     'The growth path for Moon conjunct Jupiter is matching the size of the help to the size of the need. Some days call for a feast. Most call for a cup of tea and fifteen minutes of real listening. The pair grow strong when both learn to tell the difference, and when the Jupiter person trusts that small comfort still counts.',
     'Share hope in both directions. The Jupiter person can ask for comfort on their own bad days, and the Moon person can learn to offer faith as well as feeling. Over time the roles soften, and each becomes a source of warmth for the other. That balance keeps the bond from sliding into teacher and student.',
-    'Turn the warmth outward too. Couples and friends with this contact make great hosts, coaches and volunteers. Cooking for a neighbor after surgery or fostering a puppy gives all that generosity a place to go. The home stays full of life without turning into a crowd the pair never chose.',
+    'Turn the warmth outward too. Couples and friends with this contact make great hosts and coaches. Cooking for a neighbor after surgery or fostering a puppy gives all that generosity a place to go. The home stays full of life without turning into a crowd the pair never chose.',
   ],
   bySign: [
     'In Aries, your Moon and their Jupiter meet in a sign of quick sparks. Feelings flare and fade fast, and the Jupiter person cheers the Moon person on with real fire. One pair might sign up for a charity run the morning after a breakup, and by the finish line the hurt has turned to laughter. Comfort here looks like action. The risk is impatience: the Moon person may need to sit with a feeling a little longer than Jupiter wants to wait.',
@@ -114,7 +114,7 @@ export const SYNASTRY_MOON_CONJUNCT_JUPITER: AspectCopy = {
   faq: [
     {
       q: 'Is Moon conjunct Jupiter in synastry a good sign?',
-      a: 'For warmth and comfort, it is one of the kindest contacts two charts can share. It points to generosity, hope and a strong sense of home together. On its own it says less about desire or long term follow through, so look at Venus and Saturn contacts too. Its main risk is excess, which shows up as too much food, too much spending or too much help.',
+      a: 'For warmth and comfort, it is one of the kindest contacts two charts can share. It points to generosity and a strong sense of home together. On its own it says less about desire or long term follow through, so look at Venus and Saturn contacts too. Its main risk is excess, which shows up as too much food or too much help.',
     },
     {
       q: 'Does it matter whose Moon and whose Jupiter?',
@@ -130,7 +130,7 @@ export const SYNASTRY_MOON_CONJUNCT_JUPITER: AspectCopy = {
     },
     {
       q: 'Why do we overeat or overspend when we are together?',
-      a: 'Jupiter expands what it touches, and the Moon is tied to comfort, food and home. Put them together and comfort tends to grow past what is healthy. It helps to give that generous energy other outlets, such as cooking for friends or saving for a shared goal, so the pleasure stays and the excess fades.',
+      a: 'Jupiter expands what it touches, and the Moon is tied to comfort and home. Put them together and comfort tends to grow past what is healthy. It helps to give that generous energy other outlets, such as cooking for friends or saving for a shared goal, so the pleasure stays and the excess fades.',
     },
     {
       q: 'Does Moon conjunct Jupiter mean we are meant to be together?',

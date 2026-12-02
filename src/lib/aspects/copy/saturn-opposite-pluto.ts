@@ -36,7 +36,7 @@ export const SATURN_OPPOSITE_PLUTO: AspectCopy = {
     ],
     career: [
       'At work, Saturn opposite Pluto suits roles that stand between two forces. Mediation, labor law, diplomacy and human resources all need people who can hold tension without breaking. You can calm a heated meeting by naming what each side needs. Leaders learn to send you into the hardest talks, and you come out with a deal.',
-      'You also understand how institutions change. You see where the old structure is strong and where pressure is building under it. That makes you good at reform from inside. A city planner with this aspect might guide a neighborhood through redevelopment while protecting the families who already live there.',
+      'You also understand how institutions change. You see where the old structure is strong and where pressure is building under it. That makes you good at reform from inside. A city planner with this aspect might guide a neighborhood through redevelopment while protecting the families who already live there and the corner shops they love.',
     ],
     money: [
       'With money, this opposition often moves in cycles. You build for a few years, then a change arrives, such as a move or a business shift, and you rebuild. Over time, you learn to see these turns coming. You keep your savings flexible and avoid putting everything in one place.',
@@ -86,7 +86,7 @@ export const SATURN_OPPOSITE_PLUTO: AspectCopy = {
   },
   growth: [
     'The main lesson of Saturn opposite Pluto is finding the middle. Total control fails over time, and so does total upheaval. Try naming both sides of a choice out loud: what you want to keep and what you want to change. Then look for the path that honors both. More often than you expect, that path exists.',
-    'Take back what you have projected. When a partner or boss seems all controlling, ask where you hold control yourself. When someone seems reckless, ask where you crave a break. This kind of honest look can end old battles and free a great deal of energy for better things.',
+    'Take back what you have projected. When a partner or boss seems all controlling, ask where you hold control yourself. When someone seems reckless, ask where you crave a break. This kind of honest look can end old battles and free a great deal of energy for better things, like the work you keep putting off.',
     'As a generation, people with this opposition were born between the old order and new power. They often make good bridges. Use that gift. Join the committee that brings both sides of a town together, or help a family heal an old split. Your skill at holding tension can bring peace where others see only war.',
   ],
   bySign: [

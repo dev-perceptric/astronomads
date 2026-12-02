@@ -7,13 +7,13 @@ export const NEPTUNE_QUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'A rare gift for shaping mood and image: the way you present yourself becomes an art you refine over many years.',
   intro:
-    'Neptune quintile Ascendant links the planet of dreams to your rising degree at 72 degrees, one fifth of the circle. Quintiles are aspects of talent, the kind that turns into a signature style once you practice it. Here the talent is atmosphere. You know how a soft light or a tone of voice can change the feeling of a moment, and you can put that knowledge to work on yourself and on the spaces around you. It may start as a hobby, like styling friends for a dance. With practice, it can become a craft people recognize at a glance.',
+    'Neptune quintile Ascendant sets the planet of dreams 72 degrees from your rising degree, one fifth of the circle. Quintiles are aspects of talent, the kind that turns into a signature style once you practice it. Here the talent is atmosphere. You know how a soft light or a tone of voice can change the feeling of a moment, and you can put that knowledge to work on yourself and on the spaces around you. It may start as a hobby, like styling friends for a dance. With practice, it can become a craft people recognize at a glance.',
   keywords: {
     best: ['signature style', 'eye for atmosphere', 'stage presence', 'skill with image', 'playful imagination', 'mood maker', 'artful self expression', 'practiced intuition'],
     strained: ['gift left as a quirk', 'mask over the self', 'fussing over image', 'waiting for the muse', 'style over substance', 'fear of being seen trying', 'creative restlessness', 'charm used to hide'],
   },
   description: [
-    'Neptune is the planet of dreams, faith, art and illusion. It is the part of us that loves a movie so much we forget the theater around us. Neptune makes things glow and blend. In art, that power is a treasure. It lets a painter suggest a whole storm with a few brush strokes, and lets a singer fill a hall with one long held note.',
+    'Think of Neptune as the part of us that loves a movie so much we forget the theater around us. It rules dreams, faith, art and illusion. Neptune makes things glow and blend. In art, that power is a treasure. It lets a painter suggest a whole storm with a few brush strokes, and lets a singer fill a hall with one long held note.',
     'The Ascendant is the degree rising in the east when you were born. It shapes your body, your presence and the first impression you make. A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts within 2 degrees, so it is tight and personal. Fifth harmonic aspects point to skill and style, talents that grow when you work at them.',
     'With Neptune quintile your Ascendant, imagination and self presentation share a creative link. You may have a gift for costume, makeup, lighting, photography, performance or interior design. The gift often hides at first. It shows up when you dress a friend for an interview and they get the job, or when you rearrange a room and guests suddenly stay longer. Practice turns that knack into mastery.',
   ],
@@ -63,7 +63,7 @@ export const NEPTUNE_QUINTILE_ASCENDANT: AspectCopy = {
       money: 'Spending on image and gear that never turns into paid work.',
     },
     love: [
-      'In love, strain can look like performing for a partner. You show your best angles and hide the messy parts. It works for a while. Then the effort wears you out, and you feel lonely inside the relationship because no one has met the real you behind the lovely scenes you set.',
+      'With a partner, strain can turn love into a performance. You show your best angles and hide the messy parts. It works for a while. Then the effort wears you out, and you feel lonely inside the relationship because no one has met the real you behind the lovely scenes you set.',
       'You may also fall for the look of a person more than the person. Someone who fits a lovely image can catch your heart before you know their values. When the image fades, there may be little left between you. Get to know people in plain light, at the grocery store and on a bad day.',
       'The way back is to let love be a little unstyled. Invite a partner over without cleaning first. Share a song you wrote that still has rough edges. The closeness that grows from those moments is worth more than any perfect scene, and it will make your art truer too.',
     ],
@@ -76,16 +76,16 @@ export const NEPTUNE_QUINTILE_ASCENDANT: AspectCopy = {
       'Try a simple rule: let the craft pay for its own upgrades. Use the money from your first paid shoot to buy the next lens. Keep your day job until the creative income is steady. That patience protects you and lets the talent grow at its natural speed, without the weight of debt.',
     ],
     feelings: [
-      'Inside, strain can feel like a fear of being seen trying. You may want to sing or paint, yet the thought of an audience watching you learn feels too exposed. So you wait until you can be perfect. That day keeps moving further away, and the longing stays with you year after year.',
+      'Deep down, the strain is often a fear of being seen trying. You may want to sing or paint, yet the thought of an audience watching you learn feels too exposed. So you wait until you can be perfect. That day keeps moving further away, and the longing stays with you year after year.',
       'You may also feel unsure which face is your real one. If you change your look and style often, you can lose track of the person underneath. Spend time alone without an audience. Notice what you choose when no one is watching. That person is the root of your style.',
     ],
     actions: [
-      'In action, strain can show as starting creative projects with great vision and dropping them when the hard technical part arrives. You love imagining the short film. You dislike learning the editing software. The quintile asks you to love both, since real skill lives in the dull parts too, the hours nobody sees.',
+      'Creative projects may start with great vision and stall the day the hard technical part arrives. You love imagining the short film. You dislike learning the editing software. The quintile asks you to love both, since real skill lives in the dull parts too, the hours nobody sees.',
       'You may also use your talent to smooth over problems instead of facing them. A beautiful dinner party can cover a rift between friends for one night. The rift is still there in the morning. Use your gift for mood alongside honest talk, and both will work far better than either alone.',
     ],
   },
   growth: [
-    'The main lesson for Neptune quintile Ascendant is to practice. Pick one craft tied to image or mood, such as photography or stage makeup, and give it steady hours each week. Keep a folder of your work and look back every few months. You will see a style forming, one that only you could make.',
+    'Practice is the whole secret of Neptune quintile Ascendant. Pick one craft tied to image or mood, such as photography or stage makeup, and give it steady hours each week. Keep a folder of your work and look back every few months. You will see a style forming, one that only you could make.',
     'Study the masters, then make your own way. Copy a lighting setup from a favorite film, or recreate an old fashion photo. Then change one thing. Over time those small changes add up to a signature. The fifth harmonic rewards the patient student who keeps playing while learning, long after the first rush fades.',
     'Let the real you show through the art. Put something of your own life into each piece, whether a color from your childhood home or a song your grandmother sang. Work that holds a true story touches people deeply. It also keeps your style from turning into a mask you hide behind.',
     'Share your work early and often. Show friends, or enter it in a local fair. Feedback sharpens skill faster than private polishing. Each time you let people see your work in progress, the fear of being seen shrinks a little, and the talent grows into something you are proud to sign.',
@@ -93,11 +93,11 @@ export const NEPTUNE_QUINTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Neptune quintile Ascendant mean in a birth chart?',
-      a: 'It means Neptune and your rising degree were about 72 degrees apart at your birth, within 2 degrees of exact. This fifth harmonic aspect points to a creative talent for mood, image and presence. You may have a gift for styling, photography, performance or design. It grows strongest through steady practice over many years.',
+      a: 'Neptune sat about 72 degrees from your rising degree when you were born, within 2 degrees of exact. This fifth harmonic aspect points to a creative talent for mood, image and presence. You may have a gift for styling, photography, performance or design. It grows strongest through steady practice over many years.',
     },
     {
       q: 'Do I need an exact birth time for Neptune quintile Ascendant?',
-      a: 'Yes, very much. The quintile uses a tight 2 degree orb, and the Ascendant moves about one degree every four minutes on average. A birth time that is off by only ten minutes can make this aspect appear or vanish. A recorded time from a birth certificate or hospital file is the safest source.',
+      a: 'Yes, very much. The quintile uses a tight 2 degree orb, and the Ascendant moves about one degree every four minutes on average. Ten minutes of error is enough to make this aspect appear or vanish. A recorded time from a birth certificate or hospital file is the safest source.',
     },
     {
       q: 'What is a quintile in astrology?',

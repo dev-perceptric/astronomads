@@ -13,7 +13,7 @@ export const NEPTUNE_OPPOSITE_ASCENDANT: AspectCopy = {
     strained: ['idealizing partners', 'rescuer habits', 'drawn to the unavailable', 'losing yourself in love', 'vague contracts', 'blind spots about people', 'disappointment in others', 'giving more than you get'],
   },
   description: [
-    'Neptune is the planet of dreams, faith, art and illusion. It brings a longing for something perfect and just out of reach. It also brings deep compassion, the kind that forgives what others find hard to forgive. Neptune crosses a sign in about fourteen years, so it marks a generation. Where it sits in your chart shows where you are asked to dream and to let go.',
+    'Neptune, the planet of dreams, faith, art and illusion, brings a longing for something perfect and just out of reach. It also brings deep compassion, the kind that forgives what others find hard to forgive. Neptune crosses a sign in about fourteen years, so it marks a generation. Where it sits in your chart shows where you are asked to dream and to let go.',
     'The Ascendant is the degree rising in the east at your birth, and it stands for you: your body, your manner and how you start things. Right across from it sits the Descendant, the point of partners, close friends and open rivals. An opposition is an angle of 180 degrees, two points facing each other across the circle. On our charts it counts within 7 degrees.',
     'With Neptune opposite your Ascendant, Neptune sits near your Descendant, usually in the 7th house of partners or the 6th house of daily work and health. So the dreamy planet lives in the space of the other person. You may see others through a soft, golden light. Partners may seem magical at first, then puzzling. Learning to love the real person under that light is the big work of this aspect.',
   ],
@@ -76,16 +76,16 @@ export const NEPTUNE_OPPOSITE_ASCENDANT: AspectCopy = {
       'Keep money talks regular and calm. Sit down with a partner once a month and look at the numbers together. Keep some savings in your own name, and get any loan in writing, even with family. Clear books keep love from turning into resentment, and they let generosity stay a joy.',
     ],
     feelings: [
-      'Inside, the strain can feel like loneliness inside a relationship. You may be with someone and still feel unseen, because they love the version of you that fits their own dream. Or you may feel lost when a partner leaves, as if part of you walked out the door with them.',
+      'The hardest inner feeling here is loneliness inside a relationship. You may be with someone and still feel unseen, because they love the version of you that fits their own dream. Or you may feel lost when a partner leaves, as if part of you walked out the door with them.',
       'Some people with this opposition also feel guilt when they put themselves first. Saying no to a partner can feel cruel. Yet your own needs matter as much as theirs. Talking with a counselor about patterns in love can help you see the cycle and change it gently, one choice at a time.',
     ],
     actions: [
-      'In action, strain can show as waiting for others to act. You may put off a job change until a partner is ready, then wait again for the next good moment. Their timing becomes your timing. Months pass, and your own plans gather dust in a corner of the garage.',
+      'On the action side, you may wait for others to move first. You may put off a job change until a partner is ready, then wait again for the next good moment. Their timing becomes your timing. Months pass, and your own plans gather dust in a corner of the garage.',
       'You may also avoid open conflict, even with people who wrong you. Rivals can work against you in hidden ways while you assume the best. Pay attention to what people do, and let actions speak louder than kind words. A clear eye is a form of self respect, and it keeps your kindness safe.',
     ],
   },
   growth: [
-    'The main lesson for Neptune opposite Ascendant is to see people as they are and love them anyway. Practice noticing the gap between hope and fact. When a partner promises something, watch what happens next. Love that survives clear sight is the deepest kind there is, and it feels steadier than any dream.',
+    'This opposition asks you to see people as they are and love them anyway. Practice noticing the gap between hope and fact. When a partner promises something, watch what happens next. Love that survives clear sight is the deepest kind there is, and it feels steadier than any dream.',
     'Build a strong self on your own side of the chart. Keep your own friends and your own money, even in a close marriage. Spend a few hours a week doing something only for you, like a pottery class or a long solo hike. The stronger your side, the healthier the bond becomes.',
     'Choose partners who dream with you and also show up. Look for people who keep their word in small things, like calling when they said they would. Kindness plus follow through is the mix you need. You deserve the same devotion you give so freely to everyone else, and the right person will be glad to give it.',
     'Use your gift for others on purpose. Train as a counselor or volunteer at a hospice. Give your compassion a clear role with clear limits, and leave it at the door when the shift ends. Then your talent for seeing souls helps many people over the years without draining you dry.',
@@ -99,7 +99,7 @@ export const NEPTUNE_OPPOSITE_ASCENDANT: AspectCopy = {
     'On the Virgo and Pisces axis, Virgo wants order and useful work, while Pisces wants surrender and boundless compassion. Neptune rules Pisces, so this axis is its natural home. For people born between 2011 and 2026 with Virgo rising and Neptune in Pisces, a neat, careful face may be drawn to partners who are artistic or lost. Picture a tidy young medic who falls for a musician who forgets every appointment. The work is to help without trying to fix, and to let some mess be fine.',
   ],
   outOfSign:
-    'Now and then the opposition forms across a sign line. Picture the Ascendant at 29 degrees of Gemini and Neptune at 3 degrees of Capricorn, about 184 degrees apart and inside our 7 degree orb. The two signs share no natural axis, so this opposition is real yet a little less tidy. It mixes a chatty, curious Gemini face with a Capricorn dream of a serious, steady partner. Picture a young podcaster who keeps falling for reserved older people with careers and full calendars.',
+    'The opposition can also slip across a sign line. Say the Ascendant sits at 29 degrees of Gemini and Neptune at 3 degrees of Capricorn: they are 184 degrees apart, inside our 7 degree orb. The two signs share no natural axis, so this opposition is real yet a little less tidy. It mixes a chatty, curious Gemini face with a Capricorn dream of a serious, steady partner. Picture a young podcaster who keeps falling for reserved older people with careers and full calendars.',
   faq: [
     {
       q: 'What does Neptune opposite Ascendant mean in a birth chart?',
@@ -107,7 +107,7 @@ export const NEPTUNE_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Neptune opposite Ascendant?',
-      a: 'Yes. The Ascendant and the Descendant across from it move about one degree every four minutes on average. A birth time that is off by half an hour can shift them enough to add or remove this opposition, and it can move Neptune between the 6th and 7th houses. Use a recorded birth time when you can.',
+      a: 'Yes. The Ascendant and the Descendant across from it move about one degree every four minutes on average. Half an hour of error in the birth time can shift them enough to add or remove this opposition, and it can move Neptune between the 6th and 7th houses. Use a recorded birth time when you can.',
     },
     {
       q: 'Is Neptune opposite Ascendant bad for marriage?',

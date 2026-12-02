@@ -92,7 +92,7 @@ export const SYNASTRY_MOON_TRINE_NEPTUNE: AspectCopy = {
   },
   growth: [
     'The growth path for Moon trine Neptune is adding a little purpose to the flow. The ease here is a real gift. Use it to talk honestly and to dream boldly, and to back each other in growing. The river is kind, yet it goes where you steer.',
-    'Make dreams concrete. Pick one shared wish, such as a vegetable garden or a trip to see the northern lights, and set small steps with dates. The trine makes planning together pleasant. The dates make sure the dream arrives.',
+    'Make dreams concrete. Pick one shared wish, such as a vegetable garden or a trip to see the northern lights, and set small steps with dates. Open a jar for spare coins, or circle a month on the calendar. The trine makes planning together pleasant. The dates make sure the dream arrives instead of floating off downstream.',
     'Keep an eye on soft escapes. Rest is good. Too much rest, or shared habits like heavy drinking, can dull the bond. Choose things that leave you both more awake, such as swimming in a cold lake or singing loudly in the car. Then the peace you share will feel bright and awake.',
   ],
   bySign: [

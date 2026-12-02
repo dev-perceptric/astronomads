@@ -13,7 +13,7 @@ export const NEPTUNE_SEXTILE_ASCENDANT: AspectCopy = {
     strained: ['gift left on the shelf', 'waiting for inspiration', 'small white lies', 'vague replies', 'drifting attention', 'friends who lean too hard', 'hinting over asking', 'daydreams over plans'],
   },
   description: [
-    'Neptune is the planet of dreams, faith, art and illusion. It works through feeling and image more than logic. It can make a song bring tears, or make a stranger feel like family. It can also smudge the facts. Neptune moves so slowly that people born across many years share its sign, so its house and its aspects to fast points carry the personal story.',
+    'Neptune rules dreams, faith, art and illusion. It works through feeling and image more than logic. It can make a song bring tears, or make a stranger feel like family. It can also smudge the facts. Neptune moves so slowly that people born across many years share its sign, so its house and its aspects to fast points carry the personal story.',
     'The Ascendant is the degree rising in the east at your birth. It shows your first impressions, your body language and the way you start things. A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. Sextiles usually link friendly elements, fire with air or earth with water, and they offer help that grows when you act on it.',
     'With Neptune sextile your Ascendant, the dreamer in you stands one step to the side of your front door, ready to lend a hand. Neptune often sits in the 3rd house here, coloring the way you talk and write, or in the 11th, coloring your friendships and hopes. Either way, your imagination supports the person you show the world. It feels like a friend leaning in with a good idea at the right moment.',
   ],
@@ -80,12 +80,12 @@ export const NEPTUNE_SEXTILE_ASCENDANT: AspectCopy = {
       'Some people with this sextile slip into escape more than they realize. An hour of scrolling becomes three. A novel becomes a way to avoid a phone call. This is far from a crisis. It is a hint that your imagination wants a real outlet, one where it can build instead of hide.',
     ],
     actions: [
-      'In action, strain can show as starting many small things and finishing few. You buy the watercolor set and join the community choir in the same month. Each one fades when it gets hard. The closets fill with good intentions, and a small voice starts to say you never finish anything.',
+      'Day to day, the strain looks like starting many small things and finishing few. You buy the watercolor set and join the community choir in the same month. Each one fades when it gets hard. The closets fill with good intentions, and a small voice starts to say you never finish anything.',
       'You may also say yes to plans to keep things pleasant, then show up late or tired. People sense the half yes. Try giving a full yes or a kind no. That small honesty frees up energy for the few things you really want to do, and you will do them far better.',
     ],
   },
   growth: [
-    'The main lesson for Neptune sextile Ascendant is to treat your gift as something you practice. Pick one creative or caring skill and give it a set time each week. A Tuesday night pottery class or a Saturday shift at an animal shelter both work. The habit turns a soft talent into a strong one.',
+    'Neptune sextile Ascendant asks you to treat your gift as something you practice. Pick one creative or caring skill and give it a set time each week. A Tuesday night pottery class or a Saturday shift at an animal shelter both work. The habit turns a soft talent into a strong one.',
     'Use your network on purpose. Write down five people who have helped you or praised your work. Reach out to one each month with a note or a coffee invite. Neptune likes connection, and the sextile rewards it. Many of your best chances will come through friends and neighbors who already like you.',
     'Practice saying plain words. Once a day, swap a hint for a clear sentence: "I would like to go to the lake this weekend," or "I can finish that by Friday." Your gentle voice keeps clear words warm. People will trust you more, and you will feel more like yourself each time you speak up.',
   ],
@@ -98,7 +98,7 @@ export const NEPTUNE_SEXTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Neptune sextile Ascendant mean in a birth chart?',
-      a: 'It means Neptune and your rising degree were about 60 degrees apart at your birth, within 4 degrees of exact. Your imagination and intuition support the way you meet people. You tend to come across as warm and gentle, and creative chances often arrive through friends or through the way you speak and write. It pays off most when you use it on purpose.',
+      a: 'Your chart shows Neptune about 60 degrees from your rising degree, within 4 degrees of exact. Your imagination and intuition support the way you meet people. You tend to come across as warm and gentle, and creative chances often arrive through friends or through the way you speak and write. It pays off most when you use it on purpose.',
     },
     {
       q: 'Do I need an exact birth time for Neptune sextile Ascendant?',
