@@ -7,13 +7,13 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: 'A shared knack for clever invention: together these two make things with a style all their own, and practice makes the knack grow.',
   intro:
-    "Mercury quintile Uranus in synastry links one person's Mercury to the other person's Uranus at 72 degrees, one fifth of the circle. Mercury is the working mind: words, wit, and the skill of the hands. Uranus is the flash of invention that shows up out of nowhere. A quintile is a talent aspect, and talent here means a knack that grows when it gets used. These two can build a style of thinking and making that belongs only to them. It hides at first. It shows up the day they start working on something together.",
+    "Mercury quintile Uranus in synastry links one person's Mercury to the other person's Uranus at 72 degrees, one fifth of the circle. Mercury is the working mind: words, wit, and the skill of the hands. Uranus is invention arriving out of nowhere. A quintile is a talent aspect, and talent here means a knack that grows when it gets used. These two can build a style of thinking and making that belongs only to them. It hides at first. It shows up the day they start working on something together.",
   keywords: {
     best: ['inventive craft', 'a private style', 'playful skill', 'clever solutions', 'making things together', 'wit with a signature', 'practice that pays', 'odd ideas made real'],
     strained: ['cleverness for show', 'talent left unused', 'competing for the best line', 'mocking the ordinary', 'perfectionist sparring', 'restless tinkering', 'a gift taken lightly', 'odd for its own sake'],
   },
   description: [
-    "Mercury is the planet of the busy mind and the busy hands. It covers speech and writing, and also the deft fingers of someone who can rewire a lamp, braid hair or fold a paper crane in ten seconds. It moves quickly and stays close to the Sun. Between two people, Mercury shows the texture of their talk and the way they solve small problems side by side, from a jammed zipper to a tangled seating plan for a party.",
+    "Mercury is the planet of the busy mind and the busy hands. It covers speech and writing, and also the deft fingers of someone who can rewire a lamp, braid hair or fold a paper crane in ten seconds. Being close to the Sun, it moves fast. In a pair, it shows the texture of their talk and the way they solve small problems side by side, from a jammed zipper to a tangled seating plan for a party.",
     "Uranus is the planet of the sudden idea and the broken mold. It brings invention, independence and a love of the new for its own sake. It spends about seven years in each sign, so its sign is shared by everyone born in a span of years, and its house and contacts make it personal. When another person's Mercury reaches it at a creative angle, that Uranus finds a voice and a pair of hands to work through.",
     "A quintile is an angle of 72 degrees. On our charts it counts within 2 degrees, so it has to be close to count. It belongs to the fifth harmonic, a family of angles that astrologers tie to creative skill, style and play. Its nature is talent built through practice. A quintile rarely makes noise. It works like a piano in the corner of a rented flat: easy to walk past for months, lovely the moment someone sits down and plays.",
     "With Mercury quintile Uranus, the knack is inventive thinking. Picture two roommates the week before a costume party, broke and short on time. The Uranus roommate says they should go as a pair of traffic lights that actually blink. The Mercury roommate figures out the batteries, the wiring and the cardboard. By Friday the costumes work, and strangers at the party ask how they did it. Neither could have built it alone. That is the quintile showing up.",
@@ -47,7 +47,7 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
       "Making up often involves making something. One partner leaves a small sculpture of folded receipts on the other's pillow. A friend sends a handmade comic retelling the argument with both of them as cartoon animals. These gestures say sorry in the pair's own language. They also remind both people that the talent they share is bigger than any single fight.",
     ],
     longRun: [
-      "Over the years, this quintile can grow into a shared body of work. Some pairs build a business around their knack, like a small design studio or a shop that sells odd handmade clocks. Others keep it as a lifelong hobby, filling a house with things they made together. Either way, the bond has a visible record: objects, stories, projects that both can point to with pride.",
+      "Over the years, this quintile can grow into a shared body of work. Some pairs build a business around their knack, like a small design studio or a shop that sells odd handmade clocks. Others keep it as a lifelong hobby, filling a house with things they made together. Whichever path they pick, the bond leaves a visible record: objects, stories, projects that both can point to with pride.",
       "Commitment deepens through creation. Each finished project adds to a shared history, and the pair start to see themselves as a team with a style. Long term partners with this contact often describe the bond as a collaboration as much as a romance. Planning a wedding, renovating a kitchen or raising a child becomes another chance to apply their inventive touch.",
       "In later decades the knack often turns toward teaching. A retired pair might run a weekend class on making automata, little wooden machines that move with a crank, and delight in seeing others catch the spark. The quintile that began as play becomes a gift to other people. Both partners feel their shared skill will outlast them, carried on in the hands of their students.",
     ],
@@ -91,17 +91,17 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
     longRun: [
       "Over the years, an undeveloped quintile can leave a sense of waste. The pair know they could make something remarkable, and they never do. Picture a couple in their fifties, browsing a craft fair, pointing at a stall of odd handmade lamps and saying, 'We talked about doing that twenty years ago.' The regret is gentle, and it lingers.",
       "Restless tinkering is another pattern. The pair start project after project, each abandoned as soon as the clever phase ends. The house fills with half built things: a loom missing its shuttle, a boat frame in the garage, a stack of unsent zines. The talent is there, but the follow through never arrives, and both feel a low hum of frustration they rarely name.",
-      "What helps is choosing one project and seeing it through, however small. Give it a deadline and a public moment, like a gift for someone or a stall at a local market. Finished work feeds the quintile. Each completed project builds both skill and trust, and over time the pair learn that their shared knack can make things that last.",
+      "Choose one project and see it through, however small. Give it a deadline and a public moment, like a gift for someone or a stall at a local market. Finished work feeds the quintile. Each completed project builds both skill and trust, and over time the pair learn that their shared knack can make things that last.",
     ],
     forA: [
       "For the Mercury person, the undeveloped quintile can feel like being cast as the critic. The Uranus person brings wild premises, and you find yourself pointing out every flaw. You mean to help. It lands as a wet blanket. Picture yourself listing four problems with their idea for a rooftop scavenger hunt before they finish describing it, and watching their shoulders drop.",
       "You may also feel your own creativity shrink. Around a person with endless ideas, your skill at making things work can start to feel dull, a supporting role. You might stop offering your own premises, sure they will seem ordinary next to theirs. The talent you share starts to feel lopsided, all ideas on one side and all labor on the other.",
-      "Changing the pattern means saying yes before you say how. Let the Uranus person's idea breathe for a full minute before you mention any problem. Then offer one fix rather than five flaws. Bring your own odd premise to the table now and then, even if it feels plain. The quintile works best when both people play both roles, and your ideas count as much as theirs.",
+      "Say yes before you say how. Let the Uranus person's idea breathe for a full minute before you mention any problem. Then offer one fix rather than five flaws. Bring your own odd premise to the table now and then, even if it feels plain. The quintile works best when both people play both roles, and your ideas count as much as theirs.",
     ],
     forB: [
       "For the Uranus person, the undeveloped quintile can feel like sharing ideas with a judge. You bring a strange premise, and the Mercury person dissects it before it has a chance to grow. The playfulness drains out. You might start keeping ideas to yourself, or sharing them only in finished form, which leaves the Mercury person feeling shut out of the fun.",
       "You may also slide into showing off. Wanting to impress the Mercury person, you push your ideas further and further into the odd, until they become strange for strangeness's sake. Picture yourself proposing a dinner party where every dish is blue, mostly to see the reaction. The cleverness becomes a performance, and the actual making never happens.",
-      "Changing the pattern means inviting the Mercury person in early. Share rough ideas, with the warning that they are rough. Ask for help with the how instead of approval for the what. Finish something together, even something small, like a hand bound notebook of shared jokes. The quintile rewards collaboration, and finishing one project together does more than a hundred brilliant pitches.",
+      "Invite the Mercury person in early. Share rough ideas, with the warning that they are rough. Ask for help with the how instead of approval for the what. Finish something together, even something small, like a hand bound notebook of shared jokes. The quintile rewards collaboration, and finishing one project together does more than a hundred brilliant pitches.",
     ],
   },
   growth: [
@@ -130,18 +130,18 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'How does it show in love?',
-      a: "Often through things made for each other: playlists with hidden messages, handmade maps, odd surprises built with care. Attraction grows from admiring the other person's skill. The developed couple keep making things together and stay curious. The undeveloped couple turn the shared wit into a contest. Practice and kindness tip the balance toward the first.",
+      a: "Often through things made for each other: playlists with hidden messages, handmade maps, odd surprises built with care. Attraction grows from admiring the other person's skill. Couples who practice together stay curious. Couples who skip the practice turn the shared wit into a contest. Practice and kindness tip the balance toward the first.",
     },
     {
       q: 'Can it help at work or with money?',
-      a: "Yes, especially in creative or technical fields. Two coworkers with this quintile can make a strong design or problem solving pair. Some couples turn the knack into a side business selling things they make together. With shared money, the gift shows up as clever ways to save or earn, like fixing instead of buying. The pair still need a plain budget, since cleverness alone pays no bills.",
+      a: "Yes, especially in creative or technical fields. Two coworkers with this quintile can make a strong design or problem solving pair. Some couples turn the knack into a side business selling things they make together. Where money is shared, the gift shows up as clever ways to save or earn, like fixing instead of buying. The pair still need a plain budget, since cleverness alone pays no bills.",
     },
     {
       q: 'Does it fade with age?',
       a: "A quintile tends to grow with age rather than fade, because it builds through practice. Young pairs may use it mostly for play. Pairs who keep making things together often find their shared skill deepens year by year. Many say their best collaborations came long after the first spark, once they had learned each other's craft.",
     },
     {
-      q: 'We see both the clever and the competitive sides. Is that normal?',
+      q: 'We see both the clever and the competitive sides. What should we make of it?',
       a: "Yes. The same quintile carries both developed and undeveloped traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With a quintile, effort counts for more than usual, so a single finished project can shift the balance.",
     },
     {

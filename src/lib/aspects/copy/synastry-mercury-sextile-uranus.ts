@@ -91,7 +91,7 @@ export const SYNASTRY_MERCURY_SEXTILE_URANUS: AspectCopy = {
     longRun: [
       "Ten or twenty years on, the danger is a comfortable rut. The pair live well enough, but life feels smaller than it could be. One pair always meant to learn to sail, and twenty years later they still talk about it on the porch every summer. The sextile kept the talk pleasant. It never got the push it needed to become something more.",
       "Restlessness can creep in for the Uranus person. They may start projects alone or seek new friends who share their wilder side. The Mercury person may feel left behind or confused. Neither did anything wrong. The bond simply stopped growing, and Uranus, more than most planets, needs growth to feel alive.",
-      "What helps is making room for one new thing each year. A shared class, a trip to a place neither has seen, a home project with an odd twist. The Mercury person can plan it, and the Uranus person can pick it. A small yearly ritual like this keeps the sextile active and turns a quiet rut back into a road that leads somewhere.",
+      "One new thing each year makes a real difference. A shared class, a trip to a place neither has seen, a home project with an odd twist. The Mercury person can plan it, and the Uranus person can pick it. A small yearly ritual like this keeps the sextile active and turns a quiet rut back into a road that leads somewhere.",
     ],
     forA: [
       "For the Mercury person, the undeveloped sextile can feel like a missed connection. You sense the Uranus person has interesting ideas, but you never quite catch them. You might feel too busy, too tired or too unsure to follow up. Picture yourself at a party, half listening to the Uranus person describe a wild plan while you check the time.",
