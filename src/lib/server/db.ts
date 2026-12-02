@@ -137,6 +137,22 @@ const SCHEMA = [
     INDEX (email),
     FOREIGN KEY (reader_id) REFERENCES readers(id) ON DELETE CASCADE
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4`,
+  `CREATE TABLE IF NOT EXISTS report_jobs (
+    order_token VARCHAR(64) PRIMARY KEY,
+    status VARCHAR(12) NOT NULL DEFAULT 'queued',
+    batch_id VARCHAR(80) NULL,
+    brief MEDIUMTEXT NULL,
+    draft MEDIUMTEXT NULL,
+    report MEDIUMTEXT NULL,
+    issues TEXT NULL,
+    attempts TINYINT UNSIGNED NOT NULL DEFAULT 0,
+    tokens_in INT UNSIGNED NOT NULL DEFAULT 0,
+    tokens_out INT UNSIGNED NOT NULL DEFAULT 0,
+    due_at DATETIME NOT NULL,
+    updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    delivered_at DATETIME NULL,
+    INDEX (status)
+  ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4`,
 ];
 
 /** Changes to tables made before these columns existed. Each one is safe to run again. */
@@ -148,6 +164,8 @@ const MIGRATIONS: { sql: string; ignore?: string }[] = [
   { sql: 'ALTER TABLE readers ADD COLUMN stripe_account VARCHAR(64) NULL UNIQUE', ignore: 'ER_DUP_FIELDNAME' },
   { sql: 'ALTER TABLE readers ADD COLUMN payouts_ready TINYINT(1) NOT NULL DEFAULT 0', ignore: 'ER_DUP_FIELDNAME' },
   { sql: 'ALTER TABLE bookings ADD COLUMN fee INT UNSIGNED NULL', ignore: 'ER_DUP_FIELDNAME' },
+  // Written reports: options such as the forecast month.
+  { sql: 'ALTER TABLE orders ADD COLUMN params TEXT NULL', ignore: 'ER_DUP_FIELDNAME' },
 ];
 
 /** Creates the tables on first use, once per server process. */

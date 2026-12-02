@@ -1,13 +1,12 @@
 import type { NextRequest } from 'next/server';
 import { dbConfigured } from '@/lib/server/db';
-import { siteUrl } from '@/lib/server/google';
 import { currentUser, fail, json, serverError } from '@/lib/server/http';
-import { mailConfigured, sendReportEmail } from '@/lib/server/mail';
 import { loadOrder, ordersFor } from '@/lib/server/orders';
-import { PRODUCTS } from '@/lib/reports/products';
+import { jobFor, startJob } from '@/lib/server/reportJobs';
 
 /**
- * ?token=...  one order, checked with Stripe if still pending (the token is the secret link).
+ * ?token=...  one order, checked with Stripe if still pending (the token is the secret link), with its
+ *             written reading once it is ready.
  * ?mine=1     the signed-in person's paid reports.
  */
 export async function GET(req: NextRequest) {
@@ -22,11 +21,15 @@ export async function GET(req: NextRequest) {
     const loaded = await loadOrder(p.get('token') ?? '');
     if (!loaded) return fail('This report link isn’t valid.', 404);
     const { order, justPaid } = loaded;
-    if (justPaid && order.email && mailConfigured()) {
-      // The link is the receipt; a mail hiccup must never block the report itself.
-      sendReportEmail(order.email, PRODUCTS[order.product].name, `${siteUrl()}/reports/view?order=${order.token}`).catch((e) => console.error('[reports] email failed', e));
+    // The first time a payment is seen, the writing starts and the buyer gets one email.
+    if (justPaid) await startJob(order);
+    let job = order.status === 'paid' ? await jobFor(order.token) : null;
+    // A paid order from the last week with no job yet (the first attempt failed): open it now.
+    if (order.status === 'paid' && !job && order.paidAt && Date.now() - new Date(`${order.paidAt.replace(' ', 'T')}Z`).getTime() < 7 * 86400_000) {
+      await startJob(order);
+      job = await jobFor(order.token);
     }
-    return json({ order });
+    return json({ order, job });
   } catch (e) {
     return serverError(e);
   }

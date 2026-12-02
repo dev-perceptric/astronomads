@@ -2,12 +2,12 @@
 
 import { useEffect, useState } from 'react';
 import { api, profileBody, useAccount } from '@/lib/account';
-import { PRODUCTS, price, type ProductKey } from '@/lib/reports/products';
+import { DELIVERY_HOURS, PRODUCTS, price, type ProductKey } from '@/lib/reports/products';
 import type { BirthProfile } from '@/lib/profile';
 import s from './reports.module.css';
 
 /** Price, what's inside, an email field when signed out, and the button to Stripe's checkout. */
-export default function BuyPanel({ product, people, back, includes }: { product: ProductKey; people: BirthProfile[]; back: string; includes: string[] }) {
+export default function BuyPanel({ product, people, back, includes, extra }: { product: ProductKey; people: BirthProfile[]; back: string; includes: string[]; extra?: Record<string, string> }) {
   const p = PRODUCTS[product];
   const account = useAccount();
   const [onSale, setOnSale] = useState<boolean | null>(null);
@@ -22,7 +22,7 @@ export default function BuyPanel({ product, people, back, includes }: { product:
   const buy = async () => {
     setBusy(true);
     setError('');
-    const r = await api<{ url: string }>('/api/checkout', 'POST', { product, people: people.map(profileBody), email: account.status === 'in' ? undefined : email, back });
+    const r = await api<{ url: string }>('/api/checkout', 'POST', { ...extra, product, people: people.map(profileBody), email: account.status === 'in' ? undefined : email, back });
     if (!r.ok || !r.data.url) {
       setBusy(false);
       return setError(r.ok ? 'Checkout could not start. Try again.' : r.error);
@@ -57,7 +57,7 @@ export default function BuyPanel({ product, people, back, includes }: { product:
           <button className={`nm-btn nm-btn-primary ${s.buyBtn}`} onClick={buy} disabled={busy || onSale === null}>
             {busy ? 'Opening checkout…' : `Get it for ${price(p)}`}
           </button>
-          <p className={s.fine}>Secure payment by Stripe. Yours to keep as a page and a PDF, with the link sent to your email.</p>
+          <p className={s.fine}>Secure payment by Stripe. Your chart data opens right away, and your reading is written for you and sent to your email within {DELIVERY_HOURS} hours. Yours to keep as a page and a PDF.</p>
         </>
       )}
     </aside>

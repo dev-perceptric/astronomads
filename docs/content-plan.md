@@ -112,3 +112,14 @@ Aspect pages (December 2026): 1,022 pages (637 natal, 385 synastry, 19 of them s
 Deeper rewrite (December 2026): every placement, aspect, sign, sign pair, tool guide and Learn article rewritten to the new standard (over 3,500 words for placement and aspect pages, developed and undeveloped in place of strain), 1,449 pages in 222 writer agents. Each agent reads its pages and writes about twice as many words as the first run, so about $2 to $3.50 per agent, roughly $450 to $780 one time (check: the exact bill is in the Anthropic console). The pages stay static, so the monthly bill stays the same.
 
 Monthly running cost does not change: $0 at Beta and at Growth, beyond the hosting already in `docs/plan.md`. Every page still needs a human read before it goes live, and `src/lib/placements/placements.test.ts` checks the copy rules and length.
+
+## Written reports (December 2026)
+
+Every paid report is written for the buyer by Claude Opus 5.5 (writer pass, editor pass, up to two fix passes) through the Message Batches API at half price, from the computed chart data. Per report, at $2 in and $10 out per million tokens in a batch (check): a typical 6,000 to 9,000 word report reads about 15,000 tokens and writes about 23,000 (with thinking) in each of the two passes, about $0.55; the longest (Grand Horoscope, 15,000 words) about $0.90; a fix pass adds $0.20 to $0.40; a report written directly near its deadline costs twice as much. Call it $0.50 to $1.50 per report (check).
+
+The bill grows with orders, never with visits. Assuming 0.2% of visits buy a report (check):
+- Beta, 50k visits a month: about 100 reports, $50 to $150 a month in Claude tokens, against about $3,000 in sales at a $30 average.
+- Growth, 2M visits a month: about 4,000 reports, $2,000 to $6,000 a month, against about $120,000 in sales.
+Stripe's fee (2.9% + $0.30 per sale, check) comes on top. Servers stay the same: the worker runs inside the Node app.
+
+The 14 samples at `/reports/sample` were written once by the same prompts, about $40 to $80 one time (check).

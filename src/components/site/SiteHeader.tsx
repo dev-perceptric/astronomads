@@ -10,7 +10,7 @@ import { moonPhase, positionsAt } from '@/lib/astro/chart';
 import { ELEMENT_COLORS, SIGNS, bodyByKey } from '@/lib/astro/constants';
 import { stations } from '@/lib/astro/timing';
 import { signOut, useAccount } from '@/lib/account';
-import { PRODUCTS, price } from '@/lib/reports/products';
+import { PRODUCTS, price, reportHref } from '@/lib/reports/products';
 import { KINDS } from '@/lib/services/readers';
 import { useCart } from '@/lib/shop/cart';
 import { DECKS, money } from '@/lib/shop/catalog';
@@ -192,7 +192,7 @@ export default function SiteHeader() {
               )}
               <p className="nm-mega-label">Astrology readings</p>
               {Object.values(PRODUCTS).map((p) => (
-                <Link key={p.key} href={`/reports/${p.key}`}>
+                <Link key={p.key} href={reportHref(p.key)}>
                   {p.name} · {price(p)}
                 </Link>
               ))}
@@ -351,8 +351,10 @@ function ShopPanel() {
           <Link href="/shop#decks">All decks</Link>
         </div>
       </div>
-      {Object.values(PRODUCTS).map((p) => (
-        <Link key={p.key} href={`/reports/${p.key}`} className="nm-mega-product">
+      {Object.values(PRODUCTS)
+        .filter((p) => p.key === 'portrait' || p.key === 'synastry')
+        .map((p) => (
+        <Link key={p.key} href={reportHref(p.key)} className="nm-mega-product">
           <span className="nm-mega-label">Astrology reading · {p.people === 1 ? 'One person' : 'Two people'}</span>
           <span className="nm-mega-product-name">{p.name}</span>
           <span className="nm-mega-line">{p.tagline}</span>
@@ -368,6 +370,11 @@ function ShopPanel() {
           <li>
             <Link href="/shop" className="nm-mega-item">
               <span className="nm-mega-name">The whole shop</span>
+            </Link>
+          </li>
+          <li>
+            <Link href="/reports" className="nm-mega-item">
+              <span className="nm-mega-name">All {Object.keys(PRODUCTS).length} reports</span>
             </Link>
           </li>
           <li>

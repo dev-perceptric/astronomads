@@ -24,17 +24,29 @@ export async function sendResetEmail(to: string, link: string): Promise<void> {
   });
 }
 
-/** The link to a paid report, sent once when the payment is confirmed. */
-export async function sendReportEmail(to: string, name: string, link: string): Promise<void> {
+const send = async (o: { to: string; subject: string; text: string; html: string }) => {
   const port = Number(process.env.SMTP_PORT || 465);
   const transport = nodemailer.createTransport({ host: process.env.SMTP_HOST, port, secure: port === 465, auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS } });
-  const from = process.env.MAIL_FROM || `Astronomads <${process.env.SMTP_USER}>`;
-  await transport.sendMail({
-    from,
+  await transport.sendMail({ from: process.env.MAIL_FROM || `Astronomads <${process.env.SMTP_USER}>`, ...o });
+};
+
+/** Sent once when the payment is confirmed: the written reading follows within 48 hours. */
+export async function sendOrderReceived(to: string, name: string, link: string, due: string): Promise<void> {
+  await send({
+    to,
+    subject: `We are writing your ${name}`,
+    text: `Thank you for your order. Your ${name} is being written for you now, from your own chart, and arrives by email by ${due}.\n\nYour chart and its data are already open at this link:\n${link}\n\nKeep the link: your written reading appears there too.`,
+    html: `<p>Thank you for your order. Your ${name} is being written for you now, from your own chart, and arrives by email by ${due}.</p><p><a href="${link}">Open your chart</a> (its data is ready now; your written reading appears on the same page).</p>`,
+  });
+}
+
+/** Sent when the written reading is finished. */
+export async function sendReportReady(to: string, name: string, link: string): Promise<void> {
+  await send({
     to,
     subject: `Your ${name} is ready`,
-    text: `Thank you for your order. Your ${name} is ready:\n${link}\n\nKeep this link: it opens your report any time, and you can save it as a PDF from the page.`,
-    html: `<p>Thank you for your order. Your ${name} is ready.</p><p><a href="${link}">Open your report</a></p><p>Keep this link: it opens your report any time, and you can save it as a PDF from the page.</p>`,
+    text: `Your ${name} is written and ready to read:\n${link}\n\nKeep this link: it opens your report any time, and you can save it as a PDF from the page.`,
+    html: `<p>Your ${name} is written and ready to read.</p><p><a href="${link}">Open your report</a></p><p>Keep this link: it opens your report any time, and you can save it as a PDF from the page.</p>`,
   });
 }
 

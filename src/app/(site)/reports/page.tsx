@@ -7,6 +7,7 @@ import { Glyph3D } from '@/components/Glyph3D';
 import type { GlyphName } from '@/components/Glyph';
 import { ELEMENT_COLORS } from '@/lib/astro/constants';
 import { CATALOG, GROUPS, money, salePrice, type CatalogItem } from '@/lib/reports/catalog';
+import { reportHref } from '@/lib/reports/products';
 import SkyNow, { type FamousPick } from './_doc/SkyNow';
 import s from './_doc/reports.module.css';
 import st from './_doc/store.module.css';
@@ -38,7 +39,7 @@ function famousPicks(): FamousPick[] {
 }
 
 function Card({ c }: { c: CatalogItem }) {
-  const href = c.live ? `/reports/${c.key}` : `/reports/sample?r=${c.key}`;
+  const href = c.live ? reportHref(c.key) : `/reports/sample?r=${c.key}`;
   return (
     <div className={st.card}>
       <Link href={href} className={st.art} style={{ ['--tint' as string]: ELEMENT_COLORS[c.element] }} aria-label={c.name}>
@@ -69,7 +70,7 @@ function Card({ c }: { c: CatalogItem }) {
             See a sample
           </Link>
           {c.live && (
-            <Link href={`/reports/${c.key}`} className="nm-btn nm-btn-primary">
+            <Link href={reportHref(c.key)} className="nm-btn nm-btn-primary">
               Get yours
             </Link>
           )}
@@ -97,7 +98,7 @@ export default function ReportsPage() {
             <div className={st.intro}>
               <p>Each report is worked out from the moment and place you were born, with Placidus houses and the true lunar node. The words are our own, written for real life: love, work, money, family and the choices in front of you.</p>
               <p>Every chart carries strengths and harder edges. The reports describe both and show what helps, because a chart describes tendencies and you decide what to do with them.</p>
-              <p>Once you pay, your report opens right away in your browser and stays in your account. You can save it as a PDF.</p>
+              <p>Every report is written for you, from your own chart, by our writer and editor working in the house voice, then checked against your chart data. Your chart data opens the moment you pay, and your written reading reaches your inbox within 48 hours. It stays in your account, and you can save it as a PDF.</p>
             </div>
             {GROUPS.map((g, i) => {
               const items = CATALOG.filter((c) => c.group === g);
