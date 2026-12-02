@@ -60,7 +60,7 @@ export const JUPITER_TRINE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'Undeveloped, the ease turns into coasting. Things come so smoothly that you never build the habits that would carry you when they stop. A talented web designer gets clients through word of mouth for years and never puts together a proper portfolio. When a few big clients leave in the same season, she has nothing to show new ones and no idea how to find them.',
-      'Luck gets taken for granted. You assume the right job, the right partner or the right apartment will turn up because it always has. Sometimes it does. Sometimes the lucky break arrives and you are too unprepared to use it. The aspect still works, but the results stay small because nobody did the groundwork.',
+      'Luck gets taken for granted. You assume the right job, the right partner or the right apartment will turn up because it always has. Sometimes it does. Sometimes the lucky break arrives and you are too unprepared to use it. The aspect still works, but the results stay small because nobody did the groundwork. A dream job offer is worth far less to someone who never updated the portfolio it asks to see.',
       'A trine generation can treat new tools and freedoms as normal without asking what they cost or who built them. On a personal level, the fix is gentle and steady: choose one gift and work at it, notice your luck and thank it, and prepare a little for the day the easy flow slows down. That day comes for everyone eventually.',
     ],
     lines: {
@@ -86,7 +86,7 @@ export const JUPITER_TRINE_URANUS: AspectCopy = {
     feelings: [
       'A little flatness is the inner tone of the undeveloped trine. Life is pleasant, but it lacks urgency. You may notice a vague restlessness without knowing what you want. On a Sunday evening, scrolling through photos of friends who built businesses or wrote books, you feel a pang. You had the talent too. You simply never felt pushed to use it.',
       'Luck running out can shake you badly. After years of things working, a run of bad breaks can feel unfair and confusing. A job ends, a relationship cools, a move falls through, all in one season. The undeveloped trine has few tools for hard times because it rarely needed them, and the first real setback can feel bigger than it is.',
-      'The basics bore you. Practice, routine and repetition seem dull compared to the fun of quick learning. That boredom keeps you at the beginner stage in many areas. Learning to find interest in the slow, middle stage of a skill is often the key that turns this trine from pleasant to powerful.',
+      'The basics bore you. Practice, routine and repetition seem dull compared to the fun of quick learning. That boredom keeps you at the beginner stage in many areas. Learning to find interest in the slow, middle stage of a skill is often the key that turns this trine from pleasant to powerful. Ten more minutes on the scale you already know, played a little cleaner, is where that shift begins.',
     ],
     actions: [
       'The easy path is the default. You pick the class with the lightest workload, the job with the shortest commute, the plan that asks least of you. None of these choices is wrong on its own. Added up over years, they keep you from discovering how far your talents could actually go. One harder choice a year, made on purpose, is often enough to change the direction of a decade.',
