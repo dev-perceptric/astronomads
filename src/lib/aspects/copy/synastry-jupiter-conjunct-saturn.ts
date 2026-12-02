@@ -71,7 +71,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_SATURN: AspectCopy = {
     ],
     friendship: [
       'Advice between friends can turn into a lecture. The Saturn friend sees the risk in every plan and says so, again and again. The Jupiter friend stops sharing plans at all. Or the reverse happens: the Jupiter friend keeps cheering a shaky idea, and the Saturn friend feels like the only adult at the table. One simple question helps: do you want my help or my cheers today?',
-      'In families, the strain can echo old stories. A strict uncle and a hopeful niece may replay a scene both have watched before. Holidays turn tense when college plans or a new job come up at the table. Shared tasks soften it. Painting a fence together, with no talk of the future, can repair more than a long speech.',
+      'Family strain can echo old stories. A strict uncle and a hopeful niece may replay a scene both have watched before. Holidays turn tense when college plans or a new job come up at the table. Shared tasks soften it. Painting a fence together, with no talk of the future, can repair more than a long speech.',
     ],
     conflict: [
       'Fights here tend to repeat. The topic changes, from a vacation to a car to a career move, yet the shape stays the same. Jupiter says go. Saturn says stop. Each round adds weight, because both remember the last time they were right. Soon the argument is about who gets to decide, and the actual car fades from view.',

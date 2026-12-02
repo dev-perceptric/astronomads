@@ -13,7 +13,7 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
     strained: ['stop and go timing', 'feeling blocked', 'feeling reckless', 'nagging and rebellion', 'money battles', 'gloom versus hype', 'power struggles over rules', 'resentment that piles up'],
   },
   description: [
-    'Jupiter is your appetite for more life. In a chart it marks where you trust, where you stretch and where you sometimes overdo it. It takes a year to pass through a sign. Saturn is your sense of what things really cost. It marks fear, duty and the skills you master by sticking with them, and it lingers about two and a half years in a sign. In one person, these two take turns. Across two people, each can end up holding one side of the argument.',
+    'Think of Jupiter as your appetite for more life. In a chart it marks where you trust, where you stretch and where you sometimes overdo it. It takes a year to pass through a sign. Saturn is your sense of what things really cost. It marks fear, duty and the skills you master by sticking with them, and it lingers about two and a half years in a sign. In one person, these two take turns. Across two people, each can end up holding one side of the argument.',
     'A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees. Squares usually join signs of the same mode, cardinal, fixed or mutable, which want the same kind of thing in clashing ways. The square is the aspect of friction. It pushes for action because sitting still feels too uncomfortable. In the sky, Jupiter squares Saturn twice in each 20 year cycle, and about 7 in 100 people carry this square in their own birth chart.',
     'Across two charts, the square turns into a running debate about speed and safety. The Jupiter person hears every caution as a no. The Saturn person hears every idea as a risk. Think of bread dough. It only turns into good bread after a lot of pushing and folding, and the pushing is the point. Two people born years apart feel this square as their own, and a link to a Sun, Moon or Venus makes it louder still.',
   ],
@@ -31,7 +31,7 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
     },
     attraction: [
       'Attraction under this square has an edge. The Jupiter person finds the Saturn person\'s seriousness a little thrilling, like a locked door worth opening. The Saturn person finds the Jupiter person\'s boldness both scary and magnetic. Early dates may include a debate, maybe about whether to order half the menu or split one dish. Both leave annoyed and curious, and both want a rematch.',
-      'Romance grows when each person respects the other\'s role. The Saturn person shows love by holding firm when it matters, such as refusing to let the Jupiter person sign a lease that would sink them. The Jupiter person shows love by pulling the Saturn person out of the house for an unplanned drive to the coast. Couples of any gender with this square often say their partner makes them braver and wiser at once.',
+      'Romance grows when each person respects the other\'s role. The Saturn person shows love by holding firm when it matters, such as refusing to let the Jupiter person sign a lease that would sink them. The Jupiter person shows love by pulling the Saturn person out of the house for an unplanned drive to the coast. Partners of every gender with this square often say their partner makes them braver and wiser at once.',
       'Desire can run hot and cold with the timing of daily life. When one person wants to celebrate, the other may want to rest. Learning each other\'s rhythm takes work. Once they find it, the closeness carries real heat, the kind that comes from two strong wills choosing each other again and again.',
     ],
     friendship: [
@@ -39,7 +39,7 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
       'In families, the square often shows up between a parent and a grown child, or between siblings with different views on risk. A mother with Saturn square her daughter\'s Jupiter may push back hard on a plan to travel for a year after school. The talks get tense. If they stay at the table, the daughter often leaves with a better budget and her mother\'s blessing.',
     ],
     conflict: [
-      'Fights are a regular part of this contact, and they can be useful. The trick is to fight about the plan instead of the person. When the Jupiter person says the idea is great and the Saturn person says it will fail, both are guessing. Bringing facts to the table, like real prices and real dates, turns the fight into problem solving.',
+      'Fights are a regular part of this contact, and they can be useful. The trick is to aim the fight at the plan and leave the person out of it. When the Jupiter person says the idea is great and the Saturn person says it will fail, both are guessing. Bringing facts to the table, like real prices and real dates, turns the fight into problem solving.',
       'Making up comes through small proofs. The Saturn person admits a hope came true. The Jupiter person admits a warning was right. Keeping score in a fond way can even help, such as a jar where each person drops a coin when the other was right. When the jar fills, they spend it on something fun together.',
     ],
     longRun: [
@@ -71,7 +71,7 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
     ],
     friendship: [
       'Between friends, the square can sour into criticism and bragging. The Jupiter friend talks up every new plan. The Saturn friend shoots each one down, sometimes with a smirk. Soon the Jupiter friend shares only with others, and the Saturn friend feels left out. The friendship thins, though both still value it under the friction.',
-      'In families, old rules can turn into old battles. A grandfather with strict views on money may clash with a grandson who wants to invest in something new. Each visit becomes a lecture or a sulk. Finding one shared project, like fixing up an old truck, gives both a way to be together without the debate.',
+      'Old family rules can turn into old battles. A grandfather with strict views on money may clash with a grandson who wants to invest in something new. Each visit becomes a lecture or a sulk. Finding one shared project, like fixing up an old truck, gives both a way to be together without the debate.',
     ],
     conflict: [
       'Fights under strain often circle money and rules. One wants to spend, and the other wants to save. One wants to bend a rule, and the other wants to enforce it. The same fight comes back every few months, a little louder each time. Both start keeping lists of the other\'s mistakes, which turns the home into a courtroom.',
@@ -83,7 +83,7 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
     ],
     forA: [
       'On the Jupiter side, a hard patch feels like running into a wall every time you get excited. You may start keeping plans secret or making big moves alone, which only proves the Saturn person\'s fears. Part of you feels small around them, and you hate that, because you came into this bond feeling large.',
-      'Slow down on purpose before you pitch a plan. Do some homework first: the costs, the risks and a backup option. Then share it as a question instead of a demand. The Saturn person relaxes when they see you have thought it through, and their help becomes a gift again.',
+      'Slow down on purpose before you pitch a plan. Do some homework first: the costs, the risks and a backup option. Then share it as an open question, and leave room for their answer. The Saturn person relaxes when they see you have thought it through, and their help becomes a gift again.',
     ],
     forB: [
       'On the Saturn side, a hard patch feels like being the bad guy in someone else\'s story. You see the risks clearly and say so, and you get called a killjoy for it. You may tighten your grip on money and rules, which only makes the Jupiter person rebel harder. It can feel lonely to be the careful one.',

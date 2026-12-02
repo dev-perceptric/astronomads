@@ -31,7 +31,7 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
     },
     attraction: [
       'Attraction starts gently with this sextile. There may be no thunderclap at the first meeting, just a growing sense that this person makes life work better. The Jupiter person enjoys the Saturn person\'s calm and the way they keep their word. The Saturn person enjoys the Jupiter person\'s ease. Over a few months, comfort turns into real desire.',
-      'Romance shows through useful gifts and shared plans. The Saturn person might fix the Jupiter person\'s wobbly bike before a weekend ride. The Jupiter person might book a surprise night at a cabin the Saturn person once mentioned in passing. Each gesture says I was listening. For couples of any gender, that feeling of being heard is the heart of the charm.',
+      'Romance shows through useful gifts and shared plans. The Saturn person might fix the Jupiter person\'s wobbly bike before a weekend ride. The Jupiter person might book a surprise night at a cabin the Saturn person once mentioned in passing. Each gesture says I was listening. Whatever the genders involved, that feeling of being heard is the heart of the charm.',
       'Physical closeness feels relaxed and trusting. Neither person has much to prove. Saturn adds patience, and Jupiter adds warmth and play. A slow Sunday morning can feel more romantic to this pair than a big night out. The sextile asks only that they keep making time, because easy closeness can drift when life fills up.',
     ],
     friendship: [
@@ -71,10 +71,10 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
     ],
     friendship: [
       'Between friends, help can go sideways. The Saturn friend offers advice once, sees it ignored, and stops offering. The Jupiter friend shares a dream, gets a lukewarm answer, and stops sharing. Each feels a bit let down and assumes the other has lost interest. A direct question clears it up fast: would you like my help with this?',
-      'In families, the gap can look like missed chances between generations. A father with Saturn on his son\'s Jupiter might hold back business advice he has gathered over decades, waiting to be asked. The son might never ask, assuming his dad would disapprove. Opening the door costs only a phone call, and it can change both of their lives.',
+      'Across generations, the gap can look like missed chances. A father with Saturn on his son\'s Jupiter might hold back business advice he has gathered over decades, waiting to be asked. The son might never ask, assuming his dad would disapprove. Opening the door costs only a phone call, and it can change both of their lives.',
     ],
     conflict: [
-      'Fights under this contact are rarely loud. They show up as small gripes that build. The Jupiter person sighs at the Saturn person\'s budget spreadsheet. The Saturn person rolls their eyes at another impulse buy. Neither says much. Over months, the gripes turn into a cool distance that is harder to fix than a single big fight.',
+      'Quarrels with this sextile are rarely loud. They show up as small gripes that build. The Jupiter person sighs at the Saturn person\'s budget spreadsheet. The Saturn person rolls their eyes at another impulse buy. Neither says much. Over months, the gripes turn into a cool distance that is harder to fix than a single big fight.',
       'The cure is to speak up early and keep it practical. Name the small thing while it is still small. Then offer a fix: a monthly fun fund for the Jupiter person, a savings goal the Saturn person can track. The sextile responds fast to honest effort. A few clear words can bring the old ease right back.',
     ],
     longRun: [
@@ -83,7 +83,7 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
     ],
     forA: [
       'Talking into a pillow: that is how strain feels to the Jupiter person. You share a hope and get a nod, nothing more. You may decide the Saturn person finds your ideas silly, and start looking elsewhere for encouragement. That can leave the relationship feeling flat and safe in a way you find dull.',
-      'Ask directly for what you need. Tell the Saturn person you want their help with one specific plan. Give them a role that suits them, like setting the budget or the timeline. Most Saturn people light up when asked for their skills, and the partnership starts working again.',
+      'Ask directly for what you need, in clear and warm words. Tell the Saturn person you want their help with one specific plan. Give them a role that suits them, like setting the budget or the timeline. Most Saturn people light up when asked for their skills, and the partnership starts working again.',
     ],
     forB: [
       'Under strain, you, the Saturn person, mostly feel overlooked. You offer help, and the Jupiter person waves it off or forgets. You start to feel like the boring one, useful only for paying bills. That stings, and you may pull back into your work, where effort at least gets noticed.',

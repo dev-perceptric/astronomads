@@ -31,7 +31,7 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
     },
     attraction: [
       'Here the draw feels steady and sure. There may be fireworks from other contacts, yet this trine adds something rarer: the sense that the two simply fit. The Jupiter person relaxes in the Saturn person\'s company. The Saturn person feels lighter around the Jupiter person. Many couples with this contact say they knew early that this one would last.',
-      'Romance shows through shared values. Both people tend to agree on what matters, from how to treat a waiter to how much to save each month. A date might be a long hike with a picnic at the top, planned by one and enjoyed by both. For couples of any gender, this agreement on the basics makes love feel safe.',
+      'Romance shows through shared values. Both people tend to agree on what matters, from how to treat a waiter to how much to save each month. A date might be a long hike with a picnic at the top, planned by one and enjoyed by both. Whoever the two lovers are, this agreement on the basics makes love feel safe.',
       'Physical closeness grows deeper with time. Saturn brings loyalty and patience, and Jupiter brings warmth and generosity. Nothing feels rushed. The pair can enjoy a slow evening, a long talk in bed or a lazy morning with coffee. The trine turns comfort into a kind of intimacy that many people only find after decades.',
     ],
     friendship: [
@@ -66,16 +66,16 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
       conflict: 'Hard talks avoided until they finally spill over.',
     },
     attraction: [
-      'Sameness creeps in. Date nights become the same restaurant and the same order. The Jupiter person misses adventure, and the Saturn person misses feeling pursued. Neither says much, because the relationship feels fine. Fine can slowly turn into flat. Desire needs some novelty, even for this steady pair.',
+      'Sameness creeps in over the years. Date nights become the same restaurant and the same order. The Jupiter person misses adventure, and the Saturn person misses feeling pursued. Neither says much, because the relationship feels fine. Fine can slowly turn into flat. Desire needs some novelty, even for this steady pair.',
       'The fix is easy to start and easy to forget. Plan one new thing each month, such as a cooking class or a weekend in a town neither has seen. Let the Jupiter person pick and the Saturn person plan. Small doses of newness wake up the warmth that the trine keeps safe under the surface.',
     ],
     friendship: [
       'A friendship under this trine can become a bubble. Two friends agree on everything and rarely meet new people. They give each other the same advice they have given for years. It feels cozy, yet neither grows much. A friend who adds a new voice to the mix can shake things up in a good way.',
-      'In families, the ease can turn into shared blind spots. A grandmother and grandson with this contact might both believe the family business will run itself forever. Neither checks the books closely, since both trust the old way. A fresh look from outside, or one honest talk about the future, can save a lot of trouble.',
+      'Family ties with this trine can share blind spots. A grandmother and grandson with this contact might both believe the family business will run itself forever. Neither checks the books closely, since both trust the old way. A fresh look from outside, or one honest talk about the future, can save a lot of trouble.',
     ],
     conflict: [
-      'Fights under strain are rare, and that is part of the problem. The pair avoid conflict so well that real issues never get aired. Then, one day, a small thing triggers a big reaction. The Saturn person lists years of silent grievances. The Jupiter person feels blindsided. Both wonder how they missed it.',
-      'Check in on purpose. Once a month, ask each other what is working and what is bothering you. Keep it short and kind. The trine makes these talks easier than they would be for most pairs, so use that gift. Small honest moments keep the big blowups away.',
+      'Real fights are rare, and that is part of the problem. The pair avoid conflict so well that real issues never get aired. Then, one day, a small thing triggers a big reaction. The Saturn person lists years of silent grievances. The Jupiter person feels blindsided. Both wonder how they missed it.',
+      'Check in on purpose, even when all seems well. Once a month, ask each other what is working and what is bothering you. Keep it short and kind. The trine makes these talks easier than they would be for most pairs, so use that gift. Small honest moments keep the big blowups away.',
     ],
     longRun: [
       'By the twenty year mark, the risk is a life that feels safe and small. The pair may have stayed in the same town, the same jobs and the same habits, while their dreams slipped away. The Jupiter person may feel restless. The Saturn person may feel content, then guilty when they notice the other\'s unease.',
@@ -87,11 +87,11 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
     ],
     forB: [
       'As the Saturn person, you feel comfortable and slightly stuck in a stale season. You like the routine, yet you sense the Jupiter person drifting. You may tighten your hold on what works, which makes them feel more restless. Part of you worries that change will undo everything the two of you built.',
-      'Support one change at a time. Pick a new adventure you can plan with care, so it feels safe to you and fresh to them. Your planning skills make their dreams real. When you lead the change, you stay in charge of the pace, and both of you grow.',
+      'Support one change at a time, and choose it together. Pick a new adventure you can plan with care, so it feels safe to you and fresh to them. Your planning skills make their dreams real. When you lead the change, you stay in charge of the pace, and both of you grow.',
     ],
   },
   growth: [
-    'Use the gift on purpose. The ease is real, and it can carry the pair a long way. It works best when the two keep setting new goals, so the smoothness has somewhere to go. A trine that gets used becomes a lifelong strength.',
+    'Use the gift on purpose, the way a good cook uses a sharp knife every day. The ease is real, and it can carry the pair a long way. It works best when the two keep setting new goals, so the smoothness has somewhere to go. A trine that gets used becomes a lifelong strength.',
     'Look at your birth years as well. If you were born close together, you both carry this trine inside, so balance between hope and caution may come naturally to both of you. You may share a calm, practical outlook on life. If you were born years apart, the trine belongs to the two of you, and it can be the backbone of your bond.',
     'Keep a little challenge in the mix. Learn something hard together, like a new language or a new sport. Take turns leading. The trine gives you a safe base, and growth gives you a reason to leave it now and then. That balance keeps the bond fresh and strong for decades.',
   ],

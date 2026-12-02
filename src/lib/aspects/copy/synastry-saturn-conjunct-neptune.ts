@@ -5,7 +5,7 @@ export const SYNASTRY_SATURN_CONJUNCT_NEPTUNE: AspectCopy = {
   a: 'saturn',
   aspect: 'conjunction',
   b: 'neptune',
-  essence: "One person's sense of duty sits right on the other person's dreams, and the two fuse into a bond that can build a vision or smother it.",
+  essence: "One person's sense of duty lands on the other's dreams, fusing into a bond that can build a vision or smother it.",
   intro:
     "Saturn conjunct Neptune in synastry means one person's Saturn sits at nearly the same degree as the other person's Neptune. Saturn is the part of us that plans, waits and keeps promises. Neptune is the part that longs, imagines and believes in something larger. Joined across two charts, they make a bond with a serious, dreamy tone. Both planets move slowly, so peers born in the same year or two can share this contact. It grows personal when it touches a Moon, a Venus or an angle, or when the two were born years apart.",
   keywords: {

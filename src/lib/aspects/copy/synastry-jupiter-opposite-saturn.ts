@@ -71,11 +71,11 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
     ],
     friendship: [
       'Friends on opposite ends can fall into constant debate. Every choice becomes a test of who is right about life. The Jupiter friend thinks the Saturn friend is wasting their youth. The Saturn friend thinks the Jupiter friend is wasting their money. The friendship can wear thin under the judging, even when the care is real.',
-      'In families, the gap can split a household into two camps. One parent says yes to every school trip, and the other says no to most. The children learn to ask the softer parent. Agreeing on a shared rule, discussed in private and backed in public, ends the camp war fast.',
+      'At home, the gap can split a household into two camps. One parent says yes to every school trip, and the other says no to most. The children learn to ask the softer parent. Agreeing on a shared rule, discussed in private and backed in public, ends the camp war fast.',
     ],
     conflict: [
-      'Fights under strain often feel like a standoff. The Jupiter person pushes for a big purchase or a move. The Saturn person digs in. Each one feels the other is the obstacle. The longer it lasts, the more each one exaggerates their own side to balance the other, and the gap only widens.',
-      'Try switching seats. For one conversation, the Jupiter person argues for caution and the Saturn person argues for the risk. It feels odd, yet it reveals how much each person already understands the other side. From there, a real compromise that honors both ends is usually close at hand.',
+      'A bad fight here feels like a standoff. The Jupiter person pushes for a big purchase or a move. The Saturn person digs in. Each one feels the other is the obstacle. The longer it lasts, the more each one exaggerates their own side to balance the other, and the gap only widens.',
+      'Try switching seats for an evening. For one conversation, the Jupiter person argues for caution and the Saturn person argues for the risk. It feels odd, yet it reveals how much each person already understands the other side. From there, a real compromise that honors both ends is usually close at hand.',
     ],
     longRun: [
       'Late in a long bond, the danger is two people living parallel lives. The Jupiter person takes trips alone. The Saturn person stays home and works. Each feels the other has chosen a different life. The house stays standing, yet the warmth drains out of it, and both feel lonely in the same quiet rooms.',
@@ -83,7 +83,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
     ],
     forA: [
       'When the rope pulls tight, you may feel, as the Jupiter person, that you live with a warden. Every hope meets a list of reasons why it will fail. You may start to rebel, spending more or planning more just to prove you can. Part of you knows this only feeds the conflict, and that makes you feel stuck.',
-      'Own your own caution. Admit the parts of the plan that worry you before the Saturn person points them out. That small act of honesty disarms them. They feel less need to play the critic, and you get to keep your hope with firmer footing beneath it.',
+      'Own your own caution, out loud and early. Admit the parts of the plan that worry you before the Saturn person points them out. That small act of honesty disarms them. They feel less need to play the critic, and you get to keep your hope with firmer footing beneath it.',
     ],
     forB: [
       'When the rope pulls tight on the Saturn side, you feel like you are holding back a flood alone. Every plan the Jupiter person brings feels like another risk to your security. You may grow more rigid to balance them out, then feel heavy and unloved in that role. Part of you longs to be the carefree one for once.',
@@ -91,7 +91,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'Everything here comes back to meeting in the middle. Each person holds a real truth about life. Hope matters, and so do limits. The pair grow when they stop treating their views as enemies and start treating them as two halves of good judgment. Neither half works well alone.',
+    'Everything here comes back to meeting in the middle of the rope. Each person holds a real truth about life. Hope matters, and so do limits. The pair grow when they stop treating their views as enemies and start treating them as two halves of good judgment. Neither half works well alone.',
     'Check how far apart you were born. If the two of you were born close together, you both carry this opposition inside, and each of you may lean toward one end and project the other. Then your fights are a shared lesson. If you were born years apart, the opposition belongs to your pair, and it can be one of your best tools for balance.',
     'Practice switching roles. Once in a while, let the Saturn person plan the adventure and the Jupiter person manage the budget. Each one learns the other\'s burden. The more you both stand in the middle, the less the rope needs to pull, and the stronger the tent stands in any weather.',
   ],

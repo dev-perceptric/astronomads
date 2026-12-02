@@ -13,7 +13,7 @@ export const SYNASTRY_JUPITER_QUINTILE_SATURN: AspectCopy = {
     strained: ['perfectionism', 'talent left unpracticed', 'rigid rules for art', 'competing over craft', 'judging each other\'s work', 'big ideas left unfinished', 'style over warmth', 'pressure to perform'],
   },
   description: [
-    'Jupiter is the planet of expansion. It shows what you hope for, what you believe and how you grow. It spends about a year in each sign. Saturn is the planet of form. It shows where you work hard, what you master and how you shape raw effort into something solid. It spends about two and a half years in each sign. Jupiter is the open page. Saturn is the grammar that turns the page into a story.',
+    'In any chart, Jupiter stands for expansion. It shows what you hope for, what you believe and how you grow. It spends about a year in each sign. Saturn is the planet of form. It shows where you work hard, what you master and how you shape raw effort into something solid. It spends about two and a half years in each sign. Jupiter is the open page. Saturn is the grammar that turns the page into a story.',
     'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, a family of aspects that astrologers link with creativity, skill and personal style. On our charts it counts only within 2 degrees, so it is easy to miss. Quintiles rarely force themselves on you. They reward attention and practice. Jupiter and Saturn hold a quintile for only a few months at a stretch, and about 3 in 100 people carry one in their own chart.',
     'Across two charts, the quintile turns hope and structure into a craft. The Jupiter person brings the wide idea. The Saturn person knows how to give it shape, rules and a finish. Think of a sonnet. It has a strict form of fourteen lines, and inside that form, a poet can say something huge. These two can make that kind of work together. When the pair were born years apart, or when the quintile links to a personal planet, the talent stands out even more.',
   ],
@@ -31,7 +31,7 @@ export const SYNASTRY_JUPITER_QUINTILE_SATURN: AspectCopy = {
     },
     attraction: [
       'Admiration usually comes first. The Jupiter person notices how skillfully the Saturn person handles their work, whether it is carpentry or a cello. The Saturn person notices the Jupiter person\'s wide imagination and easy confidence. Each sees a talent in the other that they respect. Attraction grows from that respect, slow and sure.',
-      'Romance takes a creative form. The Saturn person might build a bookshelf by hand for the Jupiter person\'s growing library. The Jupiter person might write a funny, heartfelt toast for the Saturn person\'s work anniversary. Couples of any gender with this contact often show love through things they make for each other. Each gift shows care and craft.',
+      'Romance takes a creative form. The Saturn person might build a bookshelf by hand for the Jupiter person\'s growing library. The Jupiter person might write a funny, heartfelt toast for the Saturn person\'s work anniversary. Lovers of any gender with this contact often show affection through things they make for each other. Each gift shows care and craft.',
       'Closeness deepens as the two practice being together. Like any skill, intimacy improves with attention. The Saturn person learns to open up, and the Jupiter person learns to stay focused. Over the years, they develop a private language of looks and jokes that no one else fully understands. That language is its own kind of art.',
     ],
     friendship: [
@@ -71,10 +71,10 @@ export const SYNASTRY_JUPITER_QUINTILE_SATURN: AspectCopy = {
     ],
     friendship: [
       'Shared craft can become a rivalry between friends. Two friends who once built things together start competing over who has better taste or more skill. Each feels the other is showing off. The friendship cools, and the shared projects stop. An honest talk about the rivalry, with a good laugh, often clears the air.',
-      'In families, a teacher and student bond can turn stiff. A parent with high standards may push a child too hard in music lessons, and the child may quit to escape the pressure. Lowering expectations for a while, and playing together for fun, can rekindle the shared love of the craft.',
+      'A teacher and student bond in a family can turn stiff. A parent with high standards may push a child too hard in music lessons, and the child may quit to escape the pressure. Lowering expectations for a while, and playing together for fun, can rekindle the shared love of the craft.',
     ],
     conflict: [
-      'Fights under strain often stall projects. The two argue about the right way to do something for so long that the thing never gets done. The Jupiter person wants to experiment. The Saturn person wants a plan approved in advance. The half built shed in the yard becomes a monument to the standoff.',
+      'The worst fights here stall projects. The two argue about the right way to do something for so long that the thing never gets done. The Jupiter person wants to experiment. The Saturn person wants a plan approved in advance. The half built shed in the yard becomes a monument to the standoff.',
       'Split the work instead. Let the Jupiter person own the design and the Saturn person own the build, with clear handoffs. Agree to try the Jupiter person\'s idea once, then refine it with the Saturn person\'s method. Taking turns brings the collaboration back, and the shed finally gets its roof.',
     ],
     longRun: [
@@ -83,11 +83,11 @@ export const SYNASTRY_JUPITER_QUINTILE_SATURN: AspectCopy = {
     ],
     forA: [
       'As the Jupiter person, your sore spot here is having your ideas picked apart. You bring something exciting, and the Saturn person sees only the flaws. You may stop sharing, or rush ahead without them, which leads to sloppy results. Part of you wonders if your vision is good enough for them.',
-      'Invite their skill early. Ask the Saturn person to help shape the idea before it is finished, so they feel part of it. Show them you value their precision. When they feel included, their critique turns into craftsmanship, and your vision gets the polish it deserves.',
+      'Invite their skill early, while the idea is still a rough sketch. Ask the Saturn person to help shape the idea before it is finished, so they feel part of it. Show them you value their precision. When they feel included, their critique turns into craftsmanship, and your vision gets the polish it deserves.',
     ],
     forB: [
       'As the Saturn person, you hate watching good material go to waste, and strain shows you plenty of it. The Jupiter person starts project after project and finishes few. You may grow critical, then feel guilty for it. Part of you worries that your standards push them away, and part of you refuses to lower them.',
-      'Praise the vision first. Tell the Jupiter person what excites you about their idea before you offer fixes. Pick one project to support fully, from start to finish. Your skill shines brightest when it serves a dream you believe in, and their gratitude will surprise you.',
+      'Praise the vision first, and mean every word of it. Tell the Jupiter person what excites you about their idea before you offer fixes. Pick one project to support fully, from start to finish. Your skill shines brightest when it serves a dream you believe in, and their gratitude will surprise you.',
     ],
   },
   growth: [

@@ -127,7 +127,7 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
     },
     {
       q: 'How can we stop the same fight from coming back?',
-      a: 'Notice the pattern: details against meaning, or promises against proof. Name it with a little humor, like "Here we go again, facts versus faith." Then agree on one small change each. Over time the fight loses its sting, and you may even laugh when it starts to warm up.',
+      a: 'Notice the pattern: details against meaning, or promises against proof. Name it with a little humor, like "Here we go again, facts versus faith." Then agree on one small change each. Over time the fight loses its sting, and you may even laugh together when it starts to warm up again.',
     },
   ],
 };
