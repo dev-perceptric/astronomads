@@ -2,7 +2,7 @@
 """
 Portraits for the famous people on placement pages, only where the photo is free to reuse.
 
-For every written placement in a sign (src/lib/placements/copy/<planet>-in-<sign>.ts, and lilith-in-<sign>.ts)
+For every written placement in a sign, and every natal aspect page (via scripts/aspect-famous.mjs), (src/lib/placements/copy/<planet>-in-<sign>.ts, and lilith-in-<sign>.ts)
 this finds the people the page lists (same rules as famousWith and famousLilith: noon positions from
 public/data/celebs.json or mean Lilith from the birth date, only people whose point held the sign all day,
 most famous first, 12 per page), looks up each person's main Wikipedia image, and keeps it
@@ -121,7 +121,11 @@ def main():
     manifest_path = os.path.join(ROOT, 'src/data/faces.json')
     fresh = '--all' in sys.argv
     manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) and not fresh else {}
-    need = {w: n for w, n in people_needed().items() if w not in manifest}
+    wanted = people_needed()
+    # Natal aspect pages list famous people too (scripts/aspect-famous.mjs, same rule as famousWithAspect).
+    import subprocess
+    wanted.update(json.loads(subprocess.run(['node', os.path.join(ROOT, 'scripts/aspect-famous.mjs')], capture_output=True, text=True, check=True).stdout or '{}'))
+    need = {w: n for w, n in wanted.items() if w not in manifest}
     print(len(need), 'people to look up')
     titles = list(need)
     page_image = {}
