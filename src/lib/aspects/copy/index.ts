@@ -234,6 +234,7 @@ import { MERCURY_SEXTILE_NORTH_NODE } from './mercury-sextile-north-node';
 import { MERCURY_SQUARE_NORTH_NODE } from './mercury-square-north-node';
 import { MERCURY_TRINE_NORTH_NODE } from './mercury-trine-north-node';
 import { MERCURY_OPPOSITE_NORTH_NODE } from './mercury-opposite-north-node';
+import { MERCURY_QUINTILE_NORTH_NODE } from './mercury-quintile-north-node';
 import { MERCURY_CONJUNCT_ASCENDANT } from './mercury-conjunct-ascendant';
 import { MERCURY_SEXTILE_ASCENDANT } from './mercury-sextile-ascendant';
 import { MERCURY_SQUARE_ASCENDANT } from './mercury-square-ascendant';
@@ -508,6 +509,7 @@ import { NEPTUNE_BIQUINTILE_PLUTO } from './neptune-biquintile-pluto';
 import { NEPTUNE_CONJUNCT_CHIRON } from './neptune-conjunct-chiron';
 import { NEPTUNE_SEXTILE_CHIRON } from './neptune-sextile-chiron';
 import { NEPTUNE_SQUARE_CHIRON } from './neptune-square-chiron';
+import { NEPTUNE_TRINE_CHIRON } from './neptune-trine-chiron';
 import { NEPTUNE_CONJUNCT_ASCENDANT } from './neptune-conjunct-ascendant';
 import { NEPTUNE_SEXTILE_ASCENDANT } from './neptune-sextile-ascendant';
 import { NEPTUNE_SQUARE_ASCENDANT } from './neptune-square-ascendant';
@@ -816,6 +818,7 @@ import { SYNASTRY_JUPITER_SEXTILE_SATURN } from './synastry-jupiter-sextile-satu
 import { SYNASTRY_JUPITER_SQUARE_SATURN } from './synastry-jupiter-square-saturn';
 import { SYNASTRY_JUPITER_TRINE_SATURN } from './synastry-jupiter-trine-saturn';
 import { SYNASTRY_JUPITER_OPPOSITE_SATURN } from './synastry-jupiter-opposite-saturn';
+import { SYNASTRY_JUPITER_QUINTILE_SATURN } from './synastry-jupiter-quintile-saturn';
 import { SYNASTRY_JUPITER_CONJUNCT_NEPTUNE } from './synastry-jupiter-conjunct-neptune';
 import { SYNASTRY_JUPITER_CONJUNCT_PLUTO } from './synastry-jupiter-conjunct-pluto';
 import { SYNASTRY_JUPITER_SEXTILE_PLUTO } from './synastry-jupiter-sextile-pluto';
@@ -1097,6 +1100,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-square-north-node': MERCURY_SQUARE_NORTH_NODE,
   'mercury-trine-north-node': MERCURY_TRINE_NORTH_NODE,
   'mercury-opposite-north-node': MERCURY_OPPOSITE_NORTH_NODE,
+  'mercury-quintile-north-node': MERCURY_QUINTILE_NORTH_NODE,
   'mercury-conjunct-ascendant': MERCURY_CONJUNCT_ASCENDANT,
   'mercury-sextile-ascendant': MERCURY_SEXTILE_ASCENDANT,
   'mercury-square-ascendant': MERCURY_SQUARE_ASCENDANT,
@@ -1371,6 +1375,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-conjunct-chiron': NEPTUNE_CONJUNCT_CHIRON,
   'neptune-sextile-chiron': NEPTUNE_SEXTILE_CHIRON,
   'neptune-square-chiron': NEPTUNE_SQUARE_CHIRON,
+  'neptune-trine-chiron': NEPTUNE_TRINE_CHIRON,
   'neptune-conjunct-ascendant': NEPTUNE_CONJUNCT_ASCENDANT,
   'neptune-sextile-ascendant': NEPTUNE_SEXTILE_ASCENDANT,
   'neptune-square-ascendant': NEPTUNE_SQUARE_ASCENDANT,
@@ -1679,6 +1684,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-jupiter-square-saturn': SYNASTRY_JUPITER_SQUARE_SATURN,
   'synastry-jupiter-trine-saturn': SYNASTRY_JUPITER_TRINE_SATURN,
   'synastry-jupiter-opposite-saturn': SYNASTRY_JUPITER_OPPOSITE_SATURN,
+  'synastry-jupiter-quintile-saturn': SYNASTRY_JUPITER_QUINTILE_SATURN,
   'synastry-jupiter-conjunct-neptune': SYNASTRY_JUPITER_CONJUNCT_NEPTUNE,
   'synastry-jupiter-conjunct-pluto': SYNASTRY_JUPITER_CONJUNCT_PLUTO,
   'synastry-jupiter-sextile-pluto': SYNASTRY_JUPITER_SEXTILE_PLUTO,
