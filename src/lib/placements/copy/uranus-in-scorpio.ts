@@ -32,7 +32,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     love: [
       "In love, a developed Uranus in Scorpio wants the real person, scars included. On a third date, a man tells a woman about his debt and his divorce before dessert. She expected small talk and gets the truth. To his surprise she thanks him, and then tells him about her own messy year. People with this placement trust partners who can hear the worst and stay at the table, and they offer the same strength back.",
       "Desire is a topic they can talk about. They ask what a partner wants in bed in plain words, and they say what they want too, without embarrassment. A long married couple decides at fifty to try a weekend course on intimacy, and they laugh the whole drive there. This openness keeps passion alive long after the first rush fades, because nothing important is left unsaid for years.",
-      "Check your Moon, Venus and Mars for contacts with Uranus. A Venus link can bring sudden, magnetic attractions to people others warn you about. A Moon link brings feelings that arrive like weather, fast and total. A Mars link brings a strong sex drive and a short fuse that honesty keeps safe. With Uranus in the 8th house, sex, trust and shared money are where your biggest awakenings happen, often through one partner who changes everything.",
+      "Your Moon, Venus and Mars tell the private version of this story. A Venus link can bring sudden, magnetic attractions to people others warn you about. A Moon link brings feelings that arrive like weather, fast and total. A Mars link brings a strong sex drive and a short fuse that honesty keeps safe. With Uranus in the 8th house, sex, trust and shared money are where your biggest awakenings happen, often through one partner who changes everything.",
       "The love life of this generation often goes through a reckoning in midlife. Around the time Uranus opposes its own place, near age 42, many people with Uranus in Scorpio faced what they had hidden from themselves about love. Some left, some stayed and rebuilt, and some came out about who they really desired. Those who did the work tend to describe their later relationships as the most honest of their lives.",
     ],
     career: [
@@ -75,7 +75,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     career: [
       "At work, the undeveloped side shows as power struggles. It may clash with a boss it sees as weak or dishonest, and the clash turns personal. A project manager leaks a damning email to the whole team instead of raising it through the right channel. He was right about the problem, and he still loses the job, because the way he exposed it made him the story.",
       "It can burn bridges in one move. An angry resignation letter, copied to everyone, feels like freedom for an hour and costs years of references. Others in this group hold onto secrets at work, such as a mistake they hid, until it explodes at the worst time. In the 10th house this can mean a public fall; in the 6th, a slow poisoning of the daily atmosphere.",
-      "Write the angry email, then save it as a draft and wait two days before deciding. Find one mentor outside your company who can hear the full story. When something truly is wrong, use the formal route and keep records. Many people with this placement find, with time, that their gift for spotting problems is a real asset once they learn to raise them calmly and in the right place.",
+      "Write the angry email, then save it as a draft and wait two days before deciding. Find one mentor outside your company who can hear the full story. When something truly is wrong, use the formal route and keep records. The same eye that once got you fired can make you the most trusted person in the building, once the problems you spot arrive calmly, on paper, at the right desk.",
     ],
     money: [
       "With money, the undeveloped side tends to hide. A secret credit card, a loan a partner never heard about, a gambling app deleted every morning and reinstalled every night. A woman finds a stack of unopened statements in her husband's desk drawer while looking for a stamp, and the shock of the secret hurts more than the number at the bottom of the page.",
@@ -115,7 +115,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'How does Uranus in Scorpio work with my Sun sign or rising sign?',
-      a: "With a water Sun, like Cancer or Pisces, this Uranus deepens your feelings and your intuition. With an earth Sun it can shake up a steady life in sudden ways. A Taurus Sun or Taurus rising sits opposite it and may feel a pull between comfort and upheaval. Scorpio rising puts Uranus near your Ascendant if the degrees are close, giving you an intense, unusual presence.",
+      a: "Your Sun is who you are becoming; this Uranus is the shock that speeds it up. Cancer and Pisces Suns feel it as sharper intuition. Taurus Suns, opposite Scorpio, often live with a tug between comfort and upheaval, and a Taurus rising can attract partners who bring that upheaval in. If you have Scorpio rising and Uranus sits close to the Ascendant, people read you as intense and hard to predict.",
     },
     {
       q: 'What does Uranus in Scorpio mean in the 8th house?',
