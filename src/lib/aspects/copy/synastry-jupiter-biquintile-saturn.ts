@@ -93,7 +93,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_SATURN: AspectCopy = {
   growth: [
     'The growth path for Jupiter bi-quintile Saturn is patience with the gift itself. This aspect rarely dazzles in the first months. It reveals itself over seasons and years. Pairs who stay curious about each other, and keep building small things together, often find a rare talent waiting for them in midlife and beyond.',
     'Remember the generation. Jupiter and Saturn hold this angle for only a few months at a stretch, so friends born close together may share it in their own charts. Then the gift feels familiar, like a shared way of seeing. If you were born years apart, the bi-quintile is yours alone as a pair, and it deserves your attention.',
-    'Keep a record. Write down the projects you finish and the advice that proved right. Read it every few years. The list will show you what the bi-quintile does best: turn two very different people into a team that grows wiser and stronger together over time.',
+    'Keep a record. Write down the projects you finish and the advice that proved right, with the date beside each one. Read it every few years, maybe on an anniversary. The list will show you what the bi-quintile does best: turn two very different people into a team that grows wiser and stronger together over time.',
   ],
   faq: [
     {

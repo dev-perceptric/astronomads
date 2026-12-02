@@ -30,7 +30,7 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
       conflict: "Misunderstandings that teach you both to speak with care.",
     },
     attraction: [
-      "Attraction with this square often feels like a riddle. The Mercury person cannot quite figure out the Neptune person, and that mystery draws them in. The Neptune person feels both stirred and unsettled by the Mercury person's sharp questions. There is a sense of chasing something just out of reach. That can be exciting, as long as both stay honest about what they actually feel.",
+      "Attraction with this square often feels like a riddle. The Mercury person keeps failing to figure out the Neptune person, and that mystery draws them in. The Neptune person feels both stirred and unsettled by the Mercury person's sharp questions. There is a sense of chasing something just out of reach. That can be exciting, as long as both stay honest about what they actually feel.",
       "Romance improves when the pair say things straight. Flirting through hints rarely works here, since hints land wrong. A clear compliment, like I loved the way you talked about your sister tonight, works far better than a cryptic text. Once both learn this, the romance grows warm and steady, with a playful spark from the difference between them.",
       "Desire can carry a dreamy, uncertain edge. The Neptune person may cast the Mercury person as a perfect lover in their head, and the Mercury person may over analyze every signal. Honest talk about what each one wants, said out loud and kindly, turns that fog into real closeness. This pair often find the most intimacy right after clearing up a misunderstanding.",
     ],
@@ -74,11 +74,11 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
       "The fix is simple and takes practice. Say what is private. Confirm plans in writing. Ask how did you mean that before reacting. Friends who do this can rebuild trust quickly, because the warmth between them was there all along under the static.",
     ],
     conflict: [
-      "Fights often turn into battles over memory. The Mercury person insists they said Tuesday. The Neptune person remembers Thursday. Both are sure. The fight goes in circles, and the real issue, maybe feeling left out, gets lost. Each walks away feeling crazy or unheard.",
+      "Fights often turn into battles over memory. The Mercury person insists they said Tuesday. The Neptune person remembers Thursday. Both are sure. The fight goes in circles, and the real issue, maybe feeling left out, gets lost. Each walks away doubting their own mind, or feeling unheard.",
       "A good rule is to stop arguing about the past and talk about the feeling. Instead of you said Tuesday, try I felt let down when we missed each other. Then fix the system, maybe with a shared calendar. Moving from blame to a plan turns this square's fights into chances to grow closer.",
     ],
     longRun: [
-      "Years in, the risk is a slow build up of distrust. Money, health or big plans can suffer if neither person trusts the other's words. One may take over all the planning and feel burdened. The other may feel like a child who cannot be trusted. Resentment grows in the gaps.",
+      "Years in, the risk is a slow build up of distrust. Money, health or big plans can suffer if neither person trusts the other's words. One may take over all the planning and feel burdened. The other may feel like a child who needs watching. Resentment grows in the gaps.",
       "What helps is shared tools and shared grace. Keep important facts in writing. Split tasks so each person owns their part. Forgive the small slips. And keep making time for the dreamy talks that drew you together. Couples who balance structure with tenderness can turn this hard angle into a deep bond.",
     ],
     forA: [

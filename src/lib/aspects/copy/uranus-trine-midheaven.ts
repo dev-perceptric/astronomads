@@ -21,7 +21,7 @@ export const URANUS_TRINE_MIDHEAVEN: AspectCopy = {
   best: {
     overview: [
       'At its best, this trine lets you change with grace. You can shift roles, learn new tools or move into a fresh field without a crisis. A librarian with this aspect might glide into running the digital archive, then into teaching others how to use it, each step feeling like the next natural one.',
-      'You are also trusted with the new. When a company wants to try something bold, you are often the one asked to lead it. People sense that you can bring change without breaking things. That earns you a reputation as both creative and steady, a rare pairing.',
+      'You are also trusted with the new. When a company wants to try something bold, you are often the one asked to lead it. People sense that you can bring change without breaking things. That earns you a reputation as both creative and steady, a rare pairing. When a new manager arrives with big plans, they often find you first, because word gets around that you make new things work.',
       'Your originality tends to fit the times. Ideas that would seem odd from someone else seem timely from you. You have a feel for what people are ready to accept. That timing helps your work land well, from a new product to a new way of teaching a class.',
     ],
     lines: {
@@ -44,7 +44,7 @@ export const URANUS_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'Inside, this trine often feels like calm openness. Change interests you more than it scares you. You can face a new boss or a new city with a kind of cheerful curiosity. That attitude helps you sleep well in times that keep others up at night.',
-      'You may also feel a steady sense of being free. Even in a structured job, you find small ways to be yourself, like how you decorate your desk or the side project you run on Fridays. Those touches keep your spirit light.',
+      'You may also feel a steady sense of being free. Even in a structured job, you find small ways to be yourself, like how you decorate your desk or the side project you run on Fridays. Those touches keep your spirit light. You seldom feel the need to fight for freedom, because you carry a piece of it with you wherever you work.',
     ],
     actions: [
       'In action, you tend to move with the tide. You sense when it is time to try something new and do it without much drama. A shop owner might add online orders just as customers start wanting them, making the switch feel easy for everyone.',
@@ -68,7 +68,7 @@ export const URANUS_TRINE_MIDHEAVEN: AspectCopy = {
       'The way back is to bring the same curiosity you bring to work into your love life. Ask your partner a fresh question each week. Plan something new together. Love grows when two people keep finding new sides of each other.',
     ],
     career: [
-      'At work, the trouble is often coasting. You do well enough with little strain, so you never test how far you could go. A friend with less talent who works harder may pass you by.',
+      'At work, the trouble is often coasting. You do well enough with little strain, so you never test how far you could go. A friend with less talent who works harder may pass you by. You might stay ten years in a role you outgrew after three, simply because nothing pushed you out. Comfort can be a soft trap, and a trine rarely sounds an alarm.',
       'You may also skip the dull parts of mastery. New ideas excite you, while practice and paperwork bore you. Yet even the best ideas need careful work to stick. Pair your spark with a habit of finishing, and the trine becomes a true engine.',
     ],
     money: [
@@ -80,7 +80,7 @@ export const URANUS_TRINE_MIDHEAVEN: AspectCopy = {
       'You might also feel a little detached. Since change rarely hurts you, you may miss the moment it hurts others. Listening closely to a coworker who feels lost in a change can turn your calm into real help.',
     ],
     actions: [
-      'In action, the strain looks like taking the easy road. You pick the project that comes naturally over the one that would stretch you. The result is a solid career that never quite reaches its peak.',
+      'In action, the strain looks like taking the easy road. You pick the project that comes naturally over the one that would stretch you. You might keep tweaking the same website for years instead of building the shop you sketched on a napkin. The result is a solid career that never quite reaches its peak.',
       'Give yourself a stretch goal each year. Learn one skill that feels hard. Take on one project that scares you a little. The trine gives you the flow. A bit of effort gives that flow a direction.',
     ],
   },

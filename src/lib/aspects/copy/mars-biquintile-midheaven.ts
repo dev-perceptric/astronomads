@@ -53,7 +53,7 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of this bi-quintile often shows first, as a feeling of being out of step in early life. Friends land good jobs while you drift between odd roles. Your talent is there, though it has yet to find its shape. You may feel behind, or wonder if you missed your chance. That worry is common with this aspect, and it usually fades with time.',
+      'Trouble with this bi-quintile often comes first, as a feeling of being out of step in early life. Friends land good jobs while you drift between odd roles. Your talent is there, though it has yet to find its shape. You may feel behind, or wonder if you missed your chance. That worry is common with this aspect, and it usually fades with time.',
       'Your methods can also be misread. Because you act at odd angles, others may see your choices as strange or careless. A boss might question why you spend time on a side task, then later see that it saved the project. Until the results show, you may feel unseen, and explaining your reasons ahead of time can feel like pushing a boulder uphill.',
       'Some people with this aspect grow bitter about slow recognition. They watch others get credit for simpler work, and anger builds. Left unused, that anger turns sour. The way through is to keep sharpening the skill and to trust that the bi-quintile pays late, sometimes very late. The people who keep going are the ones who collect.',
     ],
