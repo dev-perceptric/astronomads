@@ -125,14 +125,14 @@ export const SYNASTRY_MARS_TRINE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Mars trine Jupiter between two people?',
-      a: 'In single birth charts, between 5 and 6 in 100 people are born with Mars trine Jupiter. Between two charts the odds are similar, so roughly 1 pair in 18 has it. That makes it common enough that you likely share it with a friend or relative, and the closer the orb, the more you will feel it.',
+      a: 'Between 5 and 6 of every 100 people have Mars trine Jupiter in their own chart. Two people\'s charts form it at about the same rate, roughly 1 pair in 18. So it is ordinary in number and special in feel. That old friend you can travel with for two weeks without a single fight may well be your trine.',
     },
     {
       q: 'Why does this bond feel almost too easy?',
       a: 'That is the nature of a trine. It links signs that share a temperament, so the two people move in step without trying. The ease is real and lovely. It can also make the pair lazy, since nothing pushes them to grow. Adding a shared goal or a little friction keeps the trine from going stale.',
     },
     {
-      q: 'Does it matter who has Mars and who has Jupiter?',
+      q: 'Does the trine feel different for each of us?',
       a: 'Mostly in the flavor. Your Mars on their Jupiter tends to leave you feeling lucky and backed. Their Jupiter, meeting your Mars, tends to feel its hopes come true in real life. Gender has no bearing on who plays which part. Some pairs find the trine both ways, and then the luck seems to bounce back and forth between them.',
     },
     {
@@ -152,12 +152,12 @@ export const SYNASTRY_MARS_TRINE_JUPITER: AspectCopy = {
       a: 'It tends to settle. Early on it shows as fun and adventure. Later it becomes a steady warmth and a habit of generosity. The ease stays, though it may need fresh goals to keep it lively. Many long term couples with this trine say the bond only gets kinder with time.',
     },
     {
-      q: 'We see both the developed and undeveloped sides of this trine. Is that unusual?',
-      a: 'It is very common. The same trine carries both sets of traits, and most pairs show some of each, often in the same week: a great team effort one day, a lazy overspend the next. The balance shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'We are a great team and we also enable each other. Which one is the trine?',
+      a: 'Both are. Each trine holds a developed and an undeveloped set of traits, and most pairs live some of each, often in one week: a great team effort Tuesday, a lazy overspend Saturday. The mix changes with age, stress, the friends around you and the effort you put in. The undeveloped half is a starting point, never a verdict.',
     },
     {
       q: 'Do we need exact birth times for this aspect?',
-      a: 'Usually no. Mars and Jupiter move slowly enough that birth dates alone place them closely. With a 6 degree orb, a birth time matters mainly when the angle sits near the edge of the orb or one planet is about to change sign.',
+      a: 'Seldom. A trine counts from 114 to 126 degrees on our charts, a generous window. Jupiter hardly moves in a day and Mars covers less than a degree, so two birth dates settle almost every case. Save the hunt for birth certificates for a pair right on the edge, or a planet changing sign that day.',
     },
   ],
 };

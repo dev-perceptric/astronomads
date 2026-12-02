@@ -122,14 +122,14 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Mars quintile Jupiter between two people?',
-      a: 'In single birth charts, about 3 in 100 people are born with Mars quintile Jupiter. Between two charts the odds are in a similar range, so roughly 1 pair in 35 shares it. With such a tight orb, it is rare enough to feel special when you find it, and worth using on purpose.',
+      a: 'Uncommon. About 3 in 100 people have Mars quintile Jupiter inside their own chart, and between two people the share is close to that, roughly 1 pair in 35. The tight 2 degree orb keeps it scarce. Finding it with a friend or partner is a nudge to start the shared project you keep talking about.',
     },
     {
       q: 'What kinds of activities suit this pair?',
       a: 'Anything that mixes daring with vision. Improv, music, climbing, cooking for a crowd, building things, teaching and small creative businesses all suit them. The best fit is a craft with room to grow, where they can take bold risks in a playful way and get a little better each time.',
     },
     {
-      q: 'Does it matter who has Mars and who has Jupiter?',
+      q: 'In our creative partnership, who usually does what?',
       a: 'In a creative duo, roles matter. Think of the Mars person as the one who hits the stage first and lands the timing, and the Jupiter person as the one who sees the whole show and keeps the mood up. Who is a man or a woman has nothing to do with it. Pairs who carry the quintile both ways swap those jobs from night to night.',
     },
     {
@@ -141,12 +141,12 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
       a: 'Yes, if the pair practice. Quintiles reward repetition, so the talent tends to deepen with years of shared work. Many pairs find it blooms in middle age, once they have had time to build their craft. Without practice, it can fade into the background.',
     },
     {
-      q: 'We see both the developed and undeveloped sides of this quintile. Is that normal?',
-      a: 'Yes. The same quintile carries both sets of traits, and most pairs show some of each, sometimes in the same week: a great creative session one day, a showing off contest the next. The mix shifts with age, stress, the people around you and the practice you put in. Undeveloped is a starting point, never a verdict on the bond.',
+      q: 'We make great things together and also show off to each other. Is that the same aspect?',
+      a: 'It is. One quintile carries a developed and an undeveloped set of traits, and most duos live a mix, sometimes in one week: a brilliant jam session Friday, a contest to steal the spotlight Sunday. The mix moves with age, stress, the people in the room and how much you practice. Undeveloped only means untrained, never a judgment on the bond.',
     },
     {
       q: 'Do we need exact birth times?',
-      a: 'Usually no. Both planets move slowly, so birth dates place them closely. With a tight 2 degree orb, though, a birth time can matter when the angle sits near the edge. If you have birth times, use them for the most exact reading.',
+      a: 'Often a date is enough, though this is one aspect where a time can tip the answer. The window runs from 70 to 74 degrees. Mars covers up to about three quarters of a degree a day, so a pair sitting near 70 or 74 may find the quintile there or gone depending on the hour of birth.',
     },
   ],
 };

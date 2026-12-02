@@ -124,14 +124,14 @@ export const SYNASTRY_MARS_SQUARE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Mars square Jupiter between two people?',
-      a: 'In single birth charts, about 7 in 100 people are born with Mars square Jupiter, which makes it one of the more common Mars and Jupiter angles. Between two charts the odds are similar, so roughly 1 pair in 15 shares it. Chances are good you have this contact with someone in your life right now.',
+      a: 'Common. Our engine finds Mars square Jupiter in about 7 of every 100 birth charts, the most frequent of the Mars and Jupiter angles. Between two people the rate is similar, around 1 pair in 15. Think of the coworker who always challenges your plans in meetings: there is a decent chance this is the contact you share.',
     },
     {
       q: 'What do these two usually argue about?',
       a: 'Timing and size, mostly. Beliefs, money and how fast to move all come up often. The Mars person wants to act, and the Jupiter person wants a bigger picture or a better reason. Most fights boil down to now versus more, and once a pair sees that pattern, the fights get easier to settle.',
     },
     {
-      q: 'Does it matter who has Mars and who has Jupiter?',
+      q: 'Who feels dared and who feels rushed?',
       a: 'It does. Whoever owns the Mars tends to feel dared, and on bad days judged, by the other person\'s ideas. Whoever owns the Jupiter tends to feel hurried along by the other\'s drive. Either side can belong to anyone of any gender. A double square, with each Mars on the other\'s Jupiter, hands both people both jobs.',
     },
     {
@@ -151,12 +151,12 @@ export const SYNASTRY_MARS_SQUARE_JUPITER: AspectCopy = {
       a: 'It usually mellows. Young pairs with this contact clash loudly and often. With time, most learn to argue with less heat and more humor, and the square turns into a habit of challenging each other to grow. The push never fully disappears, and most long term couples would miss it if it did.',
     },
     {
-      q: 'We see both the developed and undeveloped sides of this square. What does that mean?',
-      a: 'It means you are normal. The same square carries both sets of traits, and most pairs live some of each, often in the same week: a sharp, useful debate on Monday, a fight about pride on Thursday. The balance shifts with age, stress, the people around you and the effort you both make. Undeveloped is where you start, never where you must stay.',
+      q: 'Our arguments sometimes help and sometimes wreck the day. How can both be true?',
+      a: 'A square carries a developed and an undeveloped set of traits in the same package, and most pairs live some of each, often within a week: a sharp, useful debate Monday, a pride fight Thursday. Age changes the ratio. So do stress, the people around you and the effort you both put in. Undeveloped is where you start, never where you must stay.',
     },
     {
       q: 'How close does the square need to be, and do we need birth times?',
-      a: 'On our charts it counts within 6 degrees, and the tighter it is, the stronger the pull. Birth dates alone are usually enough, since both planets move slowly. A birth time matters only when the angle sits near the edge of the orb or one planet is about to change sign.',
+      a: 'Between 84 and 96 degrees counts as a square on our charts, and the nearer to 90, the harder the push. Birth dates are almost always enough, because Jupiter shifts only a few minutes of arc a day and Mars under a degree. A time helps mainly for a pair near the edges of that range.',
     },
   ],
 };

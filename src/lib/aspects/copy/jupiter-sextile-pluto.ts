@@ -61,7 +61,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
     overview: [
       "The undeveloped side of this sextile is waste more than trouble. Doors open, and you walk past them. A friend offers an introduction, and you never send the email. A course you wanted is half price for a week, and the week slips by. Because nothing forces you, nothing happens. Years later you notice how many chances came your way and how few you took.",
       "There can also be a habit of using connections without giving back. You call the friend in power when you need a favor and forget to call when they need one. Or you trade favors in ways that slowly give you a hold over people. A neighbor who lends his truck every weekend might start to feel he can ask for anything in return. The ease of the sextile can turn power into a game of who owes whom.",
-      "Under the drift there is often a comfort habit. Life feels good enough, so reaching for more seems pointless. Or there is a fear that real power would change you, so you keep yourself small. Both are human. The way back is simple, though it takes effort: pick one open door each month and walk through it, even if it is only a phone call.",
+      "Often a comfort habit sits beneath the drift. Life feels good enough, so reaching for more seems pointless. Or there is a fear that real power would change you, so you keep yourself small. Both are human. The way back is simple, though it takes effort: pick one open door each month and walk through it, even if it is only a phone call.",
     ],
     lines: {
       love: 'Comfortable love that skips the deep talks it needs.',
@@ -74,7 +74,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
       "Small power games can creep in, played gently. You keep a little distance so you never feel exposed, or you use favors to keep a partner close. These moves feel safe and slowly drain the warmth. The way back is to name one need out loud each week, something small like wanting more time together on Sunday mornings, and see how it lands.",
     ],
     career: [
-      "On the job, the undeveloped side lets good chances slip. Your boss asks who wants to lead the new project, and you look down at your coffee. A recruiter calls, and you mean to call back. You know you could do more, and you tell yourself you will start next quarter. Meanwhile, people with less skill and more nerve take the roles you wanted.",
+      "Good chances slip past the undeveloped side at work. Your boss asks who wants to lead the new project, and you look down at your coffee. A recruiter calls, and you mean to call back. You know you could do more, and you tell yourself you will start next quarter. Meanwhile, people with less skill and more nerve take the roles you wanted.",
       "Some people with this aspect lean on connections in place of effort. They get the job through an uncle and coast. Others learn to work the system so well that they forget to do the work itself. A sales rep might win accounts through long lunches and golf, then fail to deliver what he promised, burning trust that took years to build.",
       "Office politics can tempt you too. You see where power sits and use that knowledge to stay safe instead of to build something. Gossip becomes a tool. The fix is to aim your sharp eye at the work itself. Pick one problem nobody has solved and offer to dig into it. The same skill that reads people can read a broken process and repair it.",
     ],
@@ -95,7 +95,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    "The main work with Jupiter sextile Pluto is to act on what shows up. For one month, keep a list of every opening that comes your way: a tip, an offer, an invitation, a free class. At the end of the month, pick two and follow through. Then start a new list. The sextile hands out chances freely, and this plain habit turns them into results.",
+    "Acting on what shows up is the whole art of Jupiter sextile Pluto. For one month, keep a list of every opening that comes your way: a tip, an offer, an invitation, a free class. At the end of the month, pick two and follow through. Then start a new list. The sextile hands out chances freely, and this plain habit turns them into results.",
     "Learn how power works in the places you care about. Find out who decides the budget at your job, who runs the parent group at your child's school, who owns the buildings on your street. Knowing this is the Pluto half of the gift. Using that knowledge to help is the Jupiter half. A tenant who learns the city's housing rules can get heat fixed for a whole building.",
     "Give back in clear, fair ways. When someone helps you, help them in return and say thank you in writing. When you help others, do it without strings. This keeps your network healthy and your conscience clean. Over the years, a person who handles favors well becomes the hub that many good chances pass through on their way to someone.",
     "Go deeper into one thing. The sextile can spread you thin across many easy chances. Pick one subject, skill or cause and stay with it long enough to master it. A gardener who studies soil for five years knows more than one who tries every new plant at the nursery. Depth is where the power of Pluto lives, and Jupiter rewards it with growth that lasts.",
@@ -106,7 +106,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
     "In earth and water signs, the sextile links feeling with practical skill. One planet senses what lies beneath, the other builds something solid from it. Windows came in 1984 and 1992, with Pluto in Scorpio and Jupiter in Capricorn and then Virgo, and again in 2017 and 2018, with Jupiter in Scorpio and Pluto in Capricorn. A person with it might notice that older neighbors need meals and start a delivery service that grows into a care agency. The undeveloped form gets cozy and stays put.",
   ],
   outOfSign:
-    "An out of sign sextile forms when the planets sit about 60 degrees apart by degree but in signs that usually square each other. In late 2022, Jupiter in the first degrees of Aries reached toward Pluto in the last degrees of Capricorn, a fire sign and an earth sign. The help is real, with grit in it: Aries wants to move now, and Capricorn wants a plan first. A child born then might start a business at fifteen and then spend years learning to run it properly.",
+    "Out of sign sextiles happen too: the planets sit about 60 degrees apart by degree but in signs that usually square each other. In late 2022, Jupiter in the first degrees of Aries reached toward Pluto in the last degrees of Capricorn, a fire sign and an earth sign. The help is real, with grit in it: Aries wants to move now, and Capricorn wants a plan first. A child born then might start a business at fifteen and then spend years learning to run it properly.",
   faq: [
     {
       q: 'What does Jupiter sextile Pluto mean in a birth chart?',

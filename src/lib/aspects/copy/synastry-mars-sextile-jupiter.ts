@@ -123,14 +123,14 @@ export const SYNASTRY_MARS_SEXTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Mars sextile Jupiter between two people?',
-      a: 'In single birth charts, about 5 in 100 people are born with Mars sextile Jupiter. Between two charts the odds land in the same range, so roughly 1 pair in 20 has it. You will likely find it somewhere among your friends or coworkers, and in a tight orb it can shape a bond more than its gentle nature suggests.',
+      a: 'Fairly common. Our engine counts Mars sextile Jupiter in about 5 of every 100 birth charts, and two people\'s charts meet this way at close to the same rate, roughly 1 pair in 20. Odds are you share it with someone in your contacts list. Within a degree, it shapes a bond more than its gentle reputation suggests.',
     },
     {
       q: 'How is the sextile different from the trine?',
       a: 'Both are easy aspects. A trine flows on its own, like a talent you were born with. A sextile is more like an invitation. It hands you the chance, and you decide whether to take it. Many couples find the sextile more rewarding for exactly that reason, since their effort makes the results feel earned.',
     },
     {
-      q: 'Does it matter who has Mars and who has Jupiter?',
+      q: 'Who opens the doors and who walks through them?',
       a: 'Yes. The Mars person tends to receive chances and act on them, while the Jupiter person tends to spot openings and give advice. Men, women and everyone else can hold either side. With the contact running both ways, each person scouts some days and acts on others, and the help tends to feel very balanced.',
     },
     {
@@ -146,12 +146,12 @@ export const SYNASTRY_MARS_SEXTILE_JUPITER: AspectCopy = {
       a: 'Only if the pair stop using it. The chances keep coming as long as both people stay curious. Many couples find it grows stronger with time, since they learn exactly what kind of help the other wants. Later in life it often turns outward, as the pair start handing opportunities to friends and family.',
     },
     {
-      q: 'We see both the developed and undeveloped sides in our bond. Is that normal?',
-      a: 'Yes, very. The same sextile holds both sets of traits, and most pairs show some of each, sometimes in the same week. You might jump on one tip and ignore three others. The balance shifts with age, stress, the people around you and the effort you both make. Undeveloped is a place to start from, never a judgment on the bond.',
+      q: 'We grab some chances and let others rot. Does that mean the sextile is weak?',
+      a: 'It means you are living both sides of it. The same sextile holds a developed and an undeveloped set of traits, and most pairs show some of each, sometimes in one week: one tip jumped on, three ignored. The balance moves with age, stress, the people around you and the effort you both make. Undeveloped is a place to start from, never a judgment on the bond.',
     },
     {
       q: 'Do we need exact birth times?',
-      a: 'Usually no. Mars and Jupiter move slowly enough that birth dates alone place them within a degree or so. With a 4 degree orb, a birth time helps only when the angle sits right at the edge of the orb, or when one planet is about to change sign on the day of birth.',
+      a: 'Rarely. Jupiter crawls and Mars moves less than a degree a day, so two birth dates pin the angle to within a degree or so. The sextile counts from 56 to 64 degrees on our charts. Only a pair sitting right at one of those edges, or with a planet changing sign on a birthday, needs times to be sure.',
     },
   ],
 };
