@@ -68,6 +68,33 @@ Never pages (`kind: 'never'`) are short (500 to 900 words): `essence`, `intro`, 
 astronomy, in plain words), `instead` (3 or 4 paragraphs: the aspect that does form between these two, the
 synastry version, the transit, and what people often mean when they search this), and `faq` (4 or 5).
 
+## By sign, element, modality and axis
+
+Natal and synastry pages read the aspect through the signs it links. Each entry is one paragraph of 60 to 100
+words (the test needs at least 40), in this exact order (`signGroups` and `houseGroups` in `src/lib/aspects/meta.ts`):
+
+| Aspect | `bySign` | `byHouse` (natal only, pairs without Ascendant or Midheaven) |
+|---|---|---|
+| Conjunction | 12 signs, Aries to Pisces: "Venus conjunct Mars in Aries" | 12 houses, 1st to 12th |
+| Trine | 4 elements: fire, earth, air, water | none |
+| Sextile | 2 element pairs: fire and air, earth and water | none |
+| Square | 3 modes: cardinal, fixed, mutable | none |
+| Opposition | 6 axes: Aries and Libra, Taurus and Scorpio, Gemini and Sagittarius, Cancer and Capricorn, Leo and Aquarius, Virgo and Pisces | 6 house axes: 1st and 7th, 2nd and 8th, 3rd and 9th, 4th and 10th, 5th and 11th, 6th and 12th |
+| Quintile, bi-quintile | none | none |
+
+Every aspect with `bySign` also takes `outOfSign`: one paragraph on the aspect formed by degree across the usual
+sign line (a trine between Leo at 29° and Capricorn at 1°, for one), and how it reads: real, a little less smooth,
+mixing the two signs it actually touches.
+
+Make each entry specific to the pair and the signs: what the element, mode, axis, sign or house adds to this
+aspect between these two points, with one concrete example. Synastry entries speak of the two people ("your Venus
+in fire, their Mars in fire"). For axes, say what each end of the axis pulls toward.
+
+```ts
+  bySign: ['In fire signs ...', 'In earth signs ...', 'In air signs ...', 'In water signs ...'],   // a trine
+  outOfSign: '...',
+```
+
 ## Length
 
 Natal and synastry pages: over 1,800 words in all (the test counts every field). Aim for 2,000 to 2,400.

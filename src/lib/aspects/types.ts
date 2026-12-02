@@ -25,6 +25,20 @@ export type SynastrySide = {
   forB: string[];
 };
 
+/**
+ * The aspect read through the signs it links (see signGroups and houseGroups in meta.ts), one paragraph each,
+ * 60 to 100 words, in the order meta.ts gives: conjunction 12 signs (Aries first), trine 4 elements (fire, earth,
+ * air, water), sextile 2 element pairs (fire and air, earth and water), square 3 modes (cardinal, fixed, mutable),
+ * opposition 6 axes (Aries and Libra first). Quintiles and bi-quintiles have none.
+ */
+type Groups = {
+  bySign?: string[];
+  /** Natal conjunctions by house (12) and oppositions by house axis (6, 1st and 7th first), for pairs without the angles */
+  byHouse?: string[];
+  /** One paragraph on the aspect formed out of sign, for every aspect that has sign groups */
+  outOfSign?: string;
+};
+
 type Base = {
   a: AspPoint;
   b: AspPoint;
@@ -36,7 +50,8 @@ type Base = {
   faq: { q: string; a: string }[];
 };
 
-export type NatalAspectCopy = Base & {
+export type NatalAspectCopy = Base &
+  Groups & {
   kind: 'natal';
   keywords: { best: string[]; strained: string[] };
   /** What each point does, what the aspect does, and how they meet */
@@ -47,7 +62,8 @@ export type NatalAspectCopy = Base & {
   growth: string[];
 };
 
-export type SynastryAspectCopy = Base & {
+export type SynastryAspectCopy = Base &
+  Groups & {
   kind: 'synastry';
   keywords: { best: string[]; strained: string[] };
   description: string[];

@@ -5,7 +5,7 @@ import STATS from '@/data/aspect-stats.json';
 import { trueNode } from '@/lib/astro/chart';
 import type { SideCopy } from '@/lib/placements/types';
 import { ASPECT_COPY } from './copy';
-import { aspPoint, aspectSlug, pairs } from './meta';
+import { aspPoint, aspectSlug, hasOutOfSign, houseGroups, pairs, signGroups } from './meta';
 import { aspectCopySlug, type AspectCopy, type SynastrySide } from './types';
 
 const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
@@ -17,7 +17,7 @@ function allText(c: AspectCopy): string[] {
   const natal = (x: SideCopy) => [...x.overview, x.lines.love, x.lines.career, x.lines.money, ...x.love, ...x.career, ...x.money, ...x.feelings, ...x.actions];
   const syn = (x: SynastrySide) => [...x.overview, x.lines.attraction, x.lines.friendship, x.lines.conflict, ...x.attraction, ...x.friendship, ...x.conflict, ...x.longRun, ...x.forA, ...x.forB];
   const sides = c.kind === 'natal' ? [...natal(c.best), ...natal(c.strained)] : [...syn(c.best), ...syn(c.strained)];
-  return [...base, c.quote, ...c.keywords.best, ...c.keywords.strained, ...c.description, ...sides, ...c.growth];
+  return [...base, c.quote, ...c.keywords.best, ...c.keywords.strained, ...c.description, ...sides, ...c.growth, ...(c.bySign ?? []), ...(c.byHouse ?? []), ...(c.outOfSign ? [c.outOfSign] : [])];
 }
 
 /** Every copy file in the folder. ASPECTS=venus-trine-mars,synastry-venus npx vitest run src/lib/aspects checks only those. */
@@ -63,6 +63,15 @@ describe('aspect pages', () => {
         expect(c.faq.length).toBeGreaterThanOrEqual(4);
         const keys = c.kind === 'natal' ? (['overview', 'love', 'career', 'money', 'feelings', 'actions'] as const) : (['overview', 'attraction', 'friendship', 'conflict', 'longRun', 'forA', 'forB'] as const);
         for (const side of [c.best, c.strained]) for (const k of keys) expect((side as unknown as Record<string, string[]>)[k].length, k).toBeGreaterThan(0);
+      });
+      it('reads the aspect by sign, element, modality or axis', () => {
+        if (c.kind === 'never') return;
+        const sg = signGroups(c.aspect);
+        const hg = houseGroups(c.kind, c.a, c.b, c.aspect);
+        expect(c.bySign?.length ?? 0, 'bySign').toBe(sg?.groups.length ?? 0);
+        expect(c.byHouse?.length ?? 0, 'byHouse').toBe(hg?.groups.length ?? 0);
+        expect(Boolean(c.outOfSign), 'outOfSign').toBe(hasOutOfSign(c.aspect));
+        for (const t of [...(c.bySign ?? []), ...(c.byHouse ?? [])]) expect(words(t), t).toBeGreaterThanOrEqual(40);
       });
     });
   }

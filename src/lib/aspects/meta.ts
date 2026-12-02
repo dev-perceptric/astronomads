@@ -81,3 +81,59 @@ export const separation = (x: number, y: number) => {
 
 /** How far a separation is from an aspect's exact angle, in degrees (within orb when this is at most the orb). */
 export const offBy = (sep: number, aspect: AspName) => Math.abs(sep - aspMeta(aspect).angle);
+
+/**
+ * The aspect read through the signs it links. Trines join signs of one element, sextiles join fire with air or
+ * earth with water, squares join signs of one mode, oppositions join the two ends of an axis, and conjunctions sit
+ * in one sign (and one house). Quintiles and bi-quintiles follow no sign pattern, so they have no groups.
+ * Signs are 0 (Aries) to 11 (Pisces).
+ */
+export type SignGroup = { key: string; title: string; signs: number[] };
+const SIGN_NAMES = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces'];
+const list = (xs: number[]) => xs.map((i) => SIGN_NAMES[i]).join(', ');
+
+export function signGroups(aspect: AspName): { heading: string; groups: SignGroup[] } | null {
+  switch (aspect) {
+    case 'conjunction':
+      return { heading: 'by sign', groups: SIGN_NAMES.map((n, i) => ({ key: n.toLowerCase(), title: `In ${n}`, signs: [i] })) };
+    case 'trine':
+      return {
+        heading: 'by element',
+        groups: (['fire', 'earth', 'air', 'water'] as const).map((e, k) => ({ key: e, title: `${e[0].toUpperCase() + e.slice(1)} trine: ${list([k, k + 4, k + 8])}`, signs: [k, k + 4, k + 8] })),
+      };
+    case 'sextile':
+      return {
+        heading: 'by element',
+        groups: [
+          { key: 'fire-air', title: 'Fire and air', signs: [0, 2, 4, 6, 8, 10] },
+          { key: 'earth-water', title: 'Earth and water', signs: [1, 3, 5, 7, 9, 11] },
+        ],
+      };
+    case 'square':
+      return {
+        heading: 'by modality',
+        groups: (['cardinal', 'fixed', 'mutable'] as const).map((mo, k) => ({ key: mo, title: `${mo[0].toUpperCase() + mo.slice(1)} square: ${list([k, k + 3, k + 6, k + 9])}`, signs: [k, k + 3, k + 6, k + 9] })),
+      };
+    case 'opposition':
+      return { heading: 'by axis', groups: [0, 1, 2, 3, 4, 5].map((k) => ({ key: `${SIGN_NAMES[k]}-${SIGN_NAMES[k + 6]}`.toLowerCase(), title: `${SIGN_NAMES[k]} and ${SIGN_NAMES[k + 6]}`, signs: [k, k + 6] })) };
+    default:
+      return null;
+  }
+}
+
+export type HouseGroup = { key: string; title: string; houses: number[] };
+const ORD = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8th', '9th', '10th', '11th', '12th'];
+
+/**
+ * Conjunctions by house and oppositions by house axis, for natal pages only, and only for pairs without the
+ * Ascendant or Midheaven (those sit on house cusps themselves). Houses are 1 to 12.
+ */
+export function houseGroups(kind: AspKind, a: AspPoint, b: AspPoint, aspect: AspName): { heading: string; groups: HouseGroup[] } | null {
+  if (kind !== 'natal' || [a, b].some((x) => x === 'asc' || x === 'mc')) return null;
+  if (aspect === 'conjunction') return { heading: 'by house', groups: ORD.map((o, i) => ({ key: o, title: `In the ${o} house`, houses: [i + 1] })) };
+  if (aspect === 'opposition') return { heading: 'by house axis', groups: [0, 1, 2, 3, 4, 5].map((k) => ({ key: `${ORD[k]}-${ORD[k + 6]}`, title: `${ORD[k]} and ${ORD[k + 6]} houses`, houses: [k + 1, k + 7] })) };
+  return null;
+}
+
+/** Aspects that can also form out of sign (by degree, across the usual sign line), which pages explain in a note. */
+export const hasOutOfSign = (aspect: AspName) => signGroups(aspect) !== null;

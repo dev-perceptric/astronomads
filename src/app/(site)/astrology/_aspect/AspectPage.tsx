@@ -8,7 +8,7 @@ import FACES from '@/data/faces.json';
 import STATS from '@/data/aspect-stats.json';
 import { ASPECT_COPY } from '@/lib/aspects/copy';
 import { canListFamous, famousWithAspect } from '@/lib/aspects/famous';
-import { ASPS, ASP_POINTS, aspMeta, aspPoint, aspectSlug, aspectTitle, type AspKind, type AspPoint } from '@/lib/aspects/meta';
+import { ASPS, ASP_POINTS, aspMeta, aspPoint, aspectSlug, aspectTitle, houseGroups, signGroups, type AspKind, type AspPoint } from '@/lib/aspects/meta';
 import type { AspectCopy, SynastrySide } from '@/lib/aspects/types';
 import type { SideCopy } from '@/lib/placements/types';
 import { PRODUCTS, price } from '@/lib/reports/products';
@@ -20,6 +20,7 @@ import { LineIcon, Scene, type SceneKind, type Theme } from '../_placement/Scene
 import v from '../_placement/scenes.module.css';
 import a from './aspect.module.css';
 import AspectDial from './AspectDial';
+import { GROUP_LEAD, HouseGroups, SignGroups } from './AspectGroups';
 
 /*
  * One page per aspect ("Venus Trine Mars", "Venus Trine Mars in Synastry"), each in its own plain folder, laid
@@ -237,6 +238,8 @@ export default function AspectPage({ slug }: { slug: string }) {
       ? `Astronomads counts a ${m.name.toLowerCase()} between two charts when one person's ${A.name} and the other's ${B.name} sit ${m.angle}° apart, give or take ${m.orb}°. It works the same way round: your ${B.name} to their ${A.name} tells the other half of the story.`
       : `Astronomads counts a ${m.name.toLowerCase()} when the ${A.name} and ${B.name} sit ${m.angle}° apart, give or take ${m.orb}°. The closer to exact, the louder it speaks.`;
 
+  const sg = never ? null : signGroups(copy.aspect);
+  const hg = never ? null : houseGroups(kind, copy.a, copy.b, copy.aspect);
   const toc = never
     ? [
         { id: 'why', title: `Why ${title} never forms` },
@@ -246,6 +249,8 @@ export default function AspectPage({ slug }: { slug: string }) {
     : [
         { id: 'keywords', title: `${title} keywords` },
         { id: 'description', title: `${title} description` },
+        ...(sg && copy.bySign?.length ? [{ id: 'by-sign', title: `${title} ${sg.heading}` }] : []),
+        ...(hg && copy.byHouse?.length ? [{ id: 'by-house', title: `${title} ${hg.heading}` }] : []),
         { id: 'best', title: `${title} at its best` },
         { id: 'strained', title: `${title} under strain` },
         { id: 'growth', title: `Working with ${title}` },
@@ -374,6 +379,31 @@ export default function AspectPage({ slug }: { slug: string }) {
                   <AspectDial kind={kind} a={copy.a} b={copy.b} aspect={copy.aspect} variant="detail" />
                 </div>
                 <Paras items={copy.description} reveal />
+
+                {sg && copy.bySign?.length === sg.groups.length && (
+                  <>
+                    <h2 id="by-sign" className={z.sectionTitle}>
+                      {title} {sg.heading}
+                    </h2>
+                    <p className={a.groupLead}>{GROUP_LEAD[m.key]}</p>
+                    <SignGroups m={m} groups={sg.groups} texts={copy.bySign} />
+                    {copy.outOfSign && (
+                      <div className={`${a.outOfSign} ${v.reveal}`} data-reveal style={{ ['--asp' as string]: m.color }}>
+                        <h3>Out of sign</h3>
+                        <p>{copy.outOfSign}</p>
+                      </div>
+                    )}
+                  </>
+                )}
+                {hg && copy.byHouse?.length === hg.groups.length && (
+                  <>
+                    <h2 id="by-house" className={z.sectionTitle}>
+                      {title} {hg.heading}
+                    </h2>
+                    <p className={a.groupLead}>{GROUP_LEAD[`${m.key}-house`]}</p>
+                    <HouseGroups m={m} groups={hg.groups} texts={copy.byHouse} />
+                  </>
+                )}
 
                 <h2 id="best" className={z.sectionTitle}>
                   {title} at its best
