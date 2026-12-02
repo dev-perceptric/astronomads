@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
     "Mercury is the planet of the mind at work. It reads, lists, compares and explains. It is the part of you that wants to know exactly what happened, in what order, and who said it. Neptune is the planet of the deep sea and the dream. It is the part of you that senses, forgives, imagines and lets go. In daily life, most of us use Mercury for errands and Neptune for music, prayer or a long stare out a rainy window.",
     "An opposition is an angle of 180 degrees, two points facing each other across the circle, counted within 7 degrees on our charts. Its nature is polarity: a pull between two ends, often seen in other people. It usually links signs that sit across from each other and share a theme from opposite sides, like Virgo and Pisces, which both care about service, one through order and the other through compassion.",
     "Between two people, Mercury opposite Neptune puts the clear mind on one side of the table and the dreaming mind on the other. The Mercury person wants specifics. The Neptune person offers impressions. Each half is true, and each half alone is incomplete. Oppositions also work like mirrors: the Mercury person may scold the Neptune person for being vague while hiding their own fuzzy fears, and the Neptune person may call the Mercury person cold while hiding their own wish for clear answers.",
-    "This page reads the opposition in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Saturday where one person's facts and the other's feeling come together into a wise choice, then a Monday where both dig in at their own end and refuse to budge. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "Read the two halves of this page, developed and undeveloped, as two ends of the same rope. One aspect carries both sets of traits, and most pairs live some of each, often in the same week: a Saturday where facts and feeling come together into a wise choice, then a Monday where both dig in at their own end and refuse to budge. The pull toward one end or the other changes with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict.",
     "A tight orb, inside two degrees, makes the pull strong and the mirror sharp. A wide orb, near seven degrees, feels more like a gentle difference in style. Either way, the work of this opposition is the same: walk toward the middle. The Mercury person learns to trust feeling a little more. The Neptune person learns to trust plain words a little more. Where they meet, both see more than they could alone.",
   ],
   quote: "You ask for the facts, they hand you a dream, and between the two of you a whole truth takes shape.",
@@ -57,16 +57,16 @@ export const SYNASTRY_MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
       "Give your own gift generously. You help the Neptune person turn a dream into steps, you remember the dates, you ask the clear question when everyone else is lost in mood. You offer it as care, and the Neptune person feels it as care. Your clear mind becomes the half of the truth they have been missing.",
     ],
     forB: [
-      "For the developed Neptune person, this opposition teaches you that plain words can be tender. A church musician who plays by feeling might learn from her Mercury partner to write down the order of hymns and why she chose them. The congregation starts to understand her choices, and she feels more seen than ever. Her music loses no magic for being explained.",
+      "From the Neptune end, a developed opposition teaches you that plain words can be tender. A church musician who plays by feeling might learn from her Mercury partner to write down the order of hymns and why she chose them. The congregation starts to understand her choices, and she feels more seen than ever. Her music loses no magic for being explained.",
       "You also learn to claim your own sharp mind. Near the Mercury person, you find you can be specific, ask direct questions and hold a clear position. These parts were always in you. You just let the other person carry them. Claiming them makes you feel stronger and less dependent on others to make sense of things. The first time you read a lease line by line before signing, you may feel a surprising rush of pride.",
       "Give your gift with confidence. You sense the mood in a room, the worry behind a friend's joke, the dream inside a dull plan. You name those things plainly, and the Mercury person learns to rely on them. Your intuition becomes the half of the truth they never knew they needed, and you stop apologizing for the way your mind works.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, this opposition is a tug of war over every conversation. One person wants a clear answer, the other gives a feeling, and both pull harder. A couple try to decide on a holiday. The Mercury partner asks, \"Beach or mountains?\" The Neptune partner says, \"Somewhere that feels like a fresh start.\" The Mercury partner asks again. The Neptune partner goes silent. Nobody books anything.",
+      "Undeveloped, this opposition turns every conversation into a tug of war. One person wants a clear answer, the other gives a feeling, and both pull harder. A couple try to decide on a holiday. The Mercury partner asks, \"Beach or mountains?\" The Neptune partner says, \"Somewhere that feels like a fresh start.\" The Mercury partner asks again. The Neptune partner goes silent. Nobody books anything.",
       "The undeveloped opposition also runs on projection. The Mercury person sees the Neptune person as flaky and dishonest, without noticing their own fuzzy spots. The Neptune person sees the Mercury person as cold and controlling, without noticing their own wish for control. Each blames the other for a trait they share. Over time, both get pushed to the extreme of their own end.",
-      "A tight orb and stress pull the rope tighter. A shared goal that needs both views slackens it. The undeveloped form often shows early in a bond, when the difference feels like a threat instead of a gift. The way back is to walk toward the middle, one small step at a time, and to treat the other person's way of thinking as a second set of eyes.",
+      "A tight orb and stress pull the rope tighter. A shared goal that needs both views slackens it. The undeveloped form often shows early in a bond, when the difference feels like a threat instead of a gift. Healing it means walking toward the middle, one small step at a time, and to treat the other person's way of thinking as a second set of eyes.",
     ],
     lines: {
       attraction: "Falling for the opposite and then fighting the very thing that drew you in.",
@@ -94,7 +94,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
       "One rule turns this around: every big choice needs both views. The Mercury partner brings the facts. The Neptune partner brings the feeling. Neither decides alone. It sounds simple, and it changes everything, because each person finally feels their half matters. Couples who adopt this rule often make better choices than either would make alone, and they argue less on the way there.",
     ],
     forA: [
-      "For the undeveloped Mercury person, this opposition can feel like talking to fog. You ask clear questions and get impressions. You make clear plans and the Neptune person drifts off them. You start to feel like the only one who cares about reality, and that role is heavy. Some Mercury people grow sharp and sarcastic, and then dislike who they are becoming.",
+      "Talking to fog: that is how the undeveloped opposition often feels from the Mercury end. You ask clear questions and get impressions. You make clear plans and the Neptune person drifts off them. You start to feel like the only one who cares about reality, and that role is heavy. Some Mercury people grow sharp and sarcastic, and then dislike who they are becoming.",
       "You may also project. The Neptune person's vagueness may stir your own fear of uncertainty, and instead of facing that fear, you blame them for it. Every time they say \"maybe,\" you hear chaos. Underneath, part of you longs to let go a little and trust the flow, and that part feels threatened by how easily the Neptune person does it.",
       "The road home starts with one step toward the middle. Ask the Neptune person what they sense, and listen without arguing, even when it sounds odd. Notice your own fuzzy spots and admit them. Say, \"I feel calmer when we have a plan, and I know I can be rigid.\" Small admissions like that invite the Neptune person to meet you halfway, and they often do so faster than you expect.",
     ],
@@ -127,7 +127,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury opposite Neptune?',
-      a: "Inside one birth chart, Mercury opposite Neptune shows up in about 4 in 100 people on our engine. Between two charts the odds are similar. Because Neptune moves so slowly, your Mercury may oppose the Neptune of many people born in the same few years. What makes one such bond stand out is the rest of your two charts.",
+      a: "Within a single birth chart, Mercury opposite Neptune shows up in about 4 in 100 people on our engine. For two charts the odds are close to that. Neptune moves so slowly that your Mercury may oppose the Neptune of many people born in the same few years. What makes one such bond stand out is the rest of your two charts.",
     },
     {
       q: 'Why does my partner seem so vague, or so cold?',
@@ -139,7 +139,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We feel both the balance and the tug of war. Which is it?',
-      a: "Both. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Every step toward the middle tips the balance.",
+      a: "Both, and that fits an opposition. The balance and the tug of war are two ends of one aspect, and most pairs swing between them, often in the same week. Age, stress, the people around you and the effort you put in decide where the swing settles. Undeveloped is a starting point, never a verdict. Every step toward the middle tips the balance.",
     },
     {
       q: 'How does it show at work and with money?',

@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
     "Mercury is the part of a chart that names things. It reads, asks, sorts and replies. It shows how a person explains a recipe, argues about a film or learns a new app. Neptune works the other way. It blurs names and edges so that something larger can come through, such as a melody, a feeling of faith or a sudden picture in the mind. One planet sharpens and the other softens, and most people lean toward one more than the other.",
     "A sextile is an angle of 60 degrees, one sixth of the circle, counted within 4 degrees on our charts. It usually links signs that get along: fire with air, or earth with water. Its nature is opportunity. It brings easy help that pays off when you use it, and only then. Think of a neighbor who owns every tool you could need and will gladly lend them, as long as you walk over and knock.",
     "Between two people, Mercury sextile Neptune makes the clear mind and the dreaming mind good neighbors. The Mercury person picks up ideas and images from time with the Neptune person. The Neptune person finds that vague longings start to look like plans after the Mercury person asks a few smart questions. The flow is mild. Its real worth shows when the pair pick something to build, whether a garden, a wedding toast or a small online shop, and put the gift to work.",
-    "This page reads the sextile in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Monday where one quick chat turns a stuck idea into a plan, then a Thursday where both of them let a good idea slide because neither wanted to start. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "You will meet the sextile here in two forms, developed and undeveloped, and they belong to one aspect. A single pair carries both sets of traits. Picture a Monday where one quick chat turns a stuck idea into a plan, then a Thursday where both let a good idea slide because neither wanted to start. That is normal: most pairs show some of each, often in the same week. The mix tilts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     "Because a sextile is soft, its undeveloped side rarely looks dramatic. It looks like a pleasant bond that never quite gets used. Two people who could have written a book together trade memes instead. A couple who could have planned a lovely life keep saying \"we should\" and leave it there. The good news is that a sextile wakes up fast. One shared project is often enough.",
   ],
   quote: "They hand you a picture, you hand back a sentence, and suddenly the thing you both wanted has a name.",
@@ -64,9 +64,9 @@ export const SYNASTRY_MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this sextile is a gift left in its wrapping. The two people like each other and talk easily, yet nothing much comes of it. They share ideas over drinks and forget them by morning. A couple who once dreamed of starting a weekend market stall still mention it every spring, ten years later. Neither is to blame. The opening simply waited, and nobody walked through it.",
+      "An undeveloped sextile is a gift left in its wrapping. The two people like each other and talk easily, yet nothing much comes of it. They share ideas over drinks and forget them by morning. A couple who once dreamed of starting a weekend market stall still mention it every spring, ten years later. Neither is to blame. The opening simply waited, and nobody walked through it.",
       "The undeveloped sextile also leans toward polite vagueness. Because the bond is pleasant, neither person wants to risk it with hard truths. The Neptune person says \"sure, sounds fun\" to plans they dread. The Mercury person keeps conversations light to avoid a mood. The talk stays nice and shallow, like a pond on a warm day, pleasant to wade in and too shallow to swim.",
-      "Distance and busy lives mute it. Two people with this contact who see each other only at holidays may barely notice it. A shared project or a tight orb, inside a degree, turns it up. Then the chance is right there, almost asking to be used. The way back from the undeveloped form is simple: pick one thing to make together and keep showing up for it.",
+      "Distance and busy lives mute it. Two people with this contact who see each other only at holidays may barely notice it. A shared project or a tight orb, inside a degree, turns it up. Then the chance is right there, almost asking to be used. Waking it up takes one plain choice: pick one thing to make together and keep showing up for it.",
     ],
     lines: {
       attraction: "A pleasant flirtation that never quite becomes anything more.",
@@ -99,7 +99,7 @@ export const SYNASTRY_MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
       "Ask for the gift directly. \"I am stuck on this decision. What does your gut say?\" Then listen to the answer as data, even if it arrives as a picture or a feeling. You will often find it fills the exact gap your logic missed. The more you ask, the more the sextile gives, and the less you carry every choice alone.",
     ],
     forB: [
-      "For the undeveloped Neptune person, this contact can feel easy and a little lonely. The Mercury person is kind and fun, yet you sense they skim the surface of what you share. You mention a dream, and they nod and move on. You stop mentioning dreams. The bond stays pleasant, and you keep the deeper part of yourself somewhere else.",
+      "Easy and a little lonely: that is the undeveloped sextile from the Neptune side. The Mercury person is kind and fun, yet you sense they skim the surface of what you share. You mention a dream, and they nod and move on. You stop mentioning dreams. The bond stays pleasant, and you keep the deeper part of yourself somewhere else.",
       "You may also lean on vague words to keep the peace. You say yes to a dinner you dread, or tell the Mercury person their idea is great when it worries you. In the moment it feels like kindness. Over time it teaches the Mercury person that your yes means very little, and that makes it harder for them to help you when you really need it.",
       "Bring one real dream and ask for one real kind of help. \"I want to apply for that art residency. Will you help me write the letter?\" A clear request lets the Mercury person show up for you. Once they do, the sextile starts working, and you may be surprised how much easier your dreams feel with them on your side.",
     ],
@@ -123,7 +123,7 @@ export const SYNASTRY_MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury sextile Neptune?',
-      a: "Inside one birth chart, Mercury sextile Neptune shows up in about 4 in 100 people on our engine. Between two charts the odds are similar. Because Neptune moves so slowly, your Mercury may sextile the Neptune of many people born within a few years of each other. What makes one such bond stand out is the rest of the two charts and how much the pair use it.",
+      a: "Our engine finds Mercury sextile Neptune inside about 4 in 100 birth charts. Between two people the odds are about the same. Neptune crawls, so your Mercury may sextile the Neptune of many people born within a few years of each other. What makes one such bond stand out is the rest of the two charts and how much the pair use it.",
     },
     {
       q: 'How do we make the most of this aspect?',
@@ -135,7 +135,7 @@ export const SYNASTRY_MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We feel both the easy help and the missed chances. Is that normal?',
-      a: "Very normal. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict. With a sextile, one shared project can shift the balance fast.",
+      a: "Very normal. One aspect holds both the easy help and the missed chances, and most pairs show a bit of each, often in the same week. Age, stress, the people around you and the effort you both put in all tilt the mix. Undeveloped is a starting point, never a verdict. With a sextile, one shared project can shift the balance fast.",
     },
     {
       q: 'Can this sextile cause misunderstandings?',

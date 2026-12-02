@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
     "Mercury is the planet of thought and speech. It shows how a person reads a menu, tells a joke, handles a form or explains why they are late. Neptune is the planet of mist and music. It shows where a person dreams, prays, imagines or longs to escape. Most of us find these two hard to hold together. One wants clear lines and the other wants to wash them away.",
     "A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. It usually joins signs of the same element: fire with fire, earth with earth, air with air, water with water. Its nature is flow: natural talent and ease, sometimes taken for granted. Where a trine sits, things work without much effort. That is lovely, and it also means a trine rarely pushes anyone to grow.",
     "Between two people, Mercury trine Neptune lets the clear mind and the dreaming mind meet without friction. The Mercury person finds their words grow softer and more vivid near the Neptune person. The Neptune person finds their feelings make sense when spoken to the Mercury person. Talk becomes a warm bath. A tight orb, inside two degrees, makes the ease almost spooky. A wide orb, near six degrees, feels more like a shared taste in books and a gentle tone.",
-    "This page reads the trine in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Sunday walk where they finally talk through a hard choice with total ease, then a Wednesday where both drift through dinner on autopilot and miss a worry the other was carrying. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "Ease has two sides, and this page calls them developed and undeveloped. Both live in the same aspect, and the same pair carries both sets of traits. A couple might have a Sunday walk where they talk through a hard choice with total calm, then a Wednesday where both drift through dinner and miss a worry the other was carrying. Most pairs show some of each, often in the same week, and the mix moves with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.",
     "Because a trine is gentle, its undeveloped side looks like comfort more than trouble. The pair float. They assume they understand each other and stop checking. They share a dreamy escape, a show or a hobby or a glass of wine, and skip the dull talks about money and plans. Nothing feels wrong, and that is the trap. The way forward is to point the ease at something real.",
   ],
   quote: "With them, even silence sounds like a conversation you both understand.",
@@ -52,7 +52,7 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
       "Ask an old trine couple what held them together, and many will say talk. A pair in their eighties might sit on a porch most evenings, saying very little, and both feel full. When they do speak, it is often about memories, and each one fills in the details the other forgot. The developed trine ends up as a shared memory, kept warm by decades of easy talk.",
     ],
     forA: [
-      "For the developed Mercury person, this trine feels like your mind found a softer, wider room. A high school math teacher might notice her lessons getting more vivid after a summer with her Neptune partner, because she started explaining equations as stories. Students who used to glaze over now lean in. The Neptune person adds color to your words without making them any less true.",
+      "Your mind, as the Mercury person, seems to find a softer, wider room in a developed trine. A high school math teacher might notice her lessons getting more vivid after a summer with her Neptune partner, because she started explaining equations as stories. Students who used to glaze over now lean in. The Neptune person adds color to your words without making them any less true.",
       "You also feel calm near the Neptune person. Your busy mind, which usually runs lists all day, slows down and rests. You may find yourself sitting in silence with them and feeling no need to fill it. That rest is rare for a Mercury person. A long drive home with the Neptune person, radio off, can leave you clearer than a week of vacation, and it recharges you for everything else in your life.",
       "Keeping the gift honest is your job too. You notice when the Neptune person floats past a hard truth, and you gently bring it back. You do it with the same warm tone the bond is known for, so it lands as care instead of criticism. That small act keeps the trine from drifting into sweet fog and lets you both trust the ease.",
     ],
@@ -64,9 +64,9 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this trine is a lovely drift that goes nowhere in particular. The pair talk for hours and decide nothing. They dream about a trip to Portugal every winter and never book it. They feel close and yet know less about each other's real worries than they think. The ease is real. It just never got pointed at anything that matters.",
+      "Left undeveloped, this trine is a lovely drift that goes nowhere in particular. The pair talk for hours and decide nothing. They dream about a trip to Portugal every winter and never book it. They feel close and yet know less about each other's real worries than they think. The ease is real. It just never got pointed at anything that matters.",
       "The undeveloped trine also leans toward sweet vagueness. Each assumes the other understands, so neither checks. The Mercury partner thinks the Neptune partner is happy at work, because they never complain. The Neptune partner thinks the Mercury partner is fine with their spending, because they never ask. Both assumptions turn out wrong at the worst moment, usually in a crisis.",
-      "A tight orb and lots of shared free time deepen the drift. Outside structure eases it, like a job, kids or a friend who asks hard questions. The undeveloped trine is common early in a bond and again in comfortable middle years, when life is stable and nothing forces the pair to grow. The way back is gentle and clear: use the ease on purpose.",
+      "A tight orb and lots of shared free time deepen the drift. Outside structure eases it, like a job, kids or a friend who asks hard questions. The undeveloped trine is common early in a bond and again in comfortable middle years, when life is stable and nothing forces the pair to grow. Turning it around is gentle work: use the ease on purpose.",
     ],
     lines: {
       attraction: "A soft, sweet romance that floats along without ever quite landing.",
@@ -99,7 +99,7 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
       "Bring your sharp mind into the soft space, kindly. Ask the questions you would ask anyone else. \"How much will this cost?\" \"What worries you about it?\" The Neptune person will often welcome them, because they trust your tone. Using your clarity here makes the bond stronger, and it lets you be fully yourself in it.",
     ],
     forB: [
-      "For the undeveloped Neptune person, this trine can feel like a lovely place to hide. The Mercury person understands you so well that you never have to push yourself to be clear. You drift. You let them guess. You assume they know what you need. Sometimes they do. Sometimes they miss it entirely, and you feel hurt over something you never said.",
+      "A lovely place to hide is what the undeveloped trine can become for the Neptune person. The Mercury person understands you so well that you never have to push yourself to be clear. You drift. You let them guess. You assume they know what you need. Sometimes they do. Sometimes they miss it entirely, and you feel hurt over something you never said.",
       "You may also use the bond as an escape from hard parts of life. Talking with the Mercury person feels so good that it becomes a way to avoid the job, the family call or the bill. The talk is real comfort, and it also keeps you from moving. Many Neptune people only notice this pattern when the Mercury person is away for a while.",
       "Say one clear thing at a time. \"I need help with the tax forms this weekend.\" \"I am unhappy at work and I want to talk about it.\" Plain words like these use the trust you share to get real help. The Mercury person will often be glad to give it, and you will feel steadier once you stop drifting.",
     ],
@@ -125,7 +125,7 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury trine Neptune?',
-      a: "Inside one birth chart, Mercury trine Neptune shows up in about 7 in 100 people on our engine. Between two charts the odds are similar. Because Neptune moves so slowly, your Mercury may trine the Neptune of many people born in the same few years. What makes one such bond stand out is the rest of the charts and how the pair use it.",
+      a: "About 7 in 100 people have Mercury trine Neptune in their own birth chart, by our engine's count. Between two charts the odds are similar. Because Neptune moves so slowly, your Mercury may trine the Neptune of many people born in the same few years. What makes one such bond stand out is the rest of the charts and how the pair use it.",
     },
     {
       q: 'How does it show in love?',
@@ -137,7 +137,7 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We have the easy closeness and also the drifting. Which is it?',
-      a: "Both. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. For a trine, small acts of intention shift the balance fast.",
+      a: "Both. The easy closeness and the drifting are two sides of one trine, and most pairs show some of each, often in the same week. How they balance shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. For a trine, small acts of intention shift the balance fast.",
     },
     {
       q: 'Does Mercury trine Neptune fade over time?',

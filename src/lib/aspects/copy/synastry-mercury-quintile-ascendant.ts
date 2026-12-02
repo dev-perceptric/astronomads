@@ -33,7 +33,7 @@ export const SYNASTRY_MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction with this quintile often starts with wit. At an improv class, two strangers are paired for a scene. The Mercury person invents a character for the Ascendant person on the spot, a nervous astronaut who loves soup, and the Ascendant person plays it so well the class roars. Afterward, they get coffee and keep the bit going. The spark comes from making something funny together.",
-      "Romance keeps a playful, inventive tone. The Mercury person gives gifts that show they really see the Ascendant person's style: a pin shaped like the bird the Ascendant person always doodles, a playlist named after the way they walk. The Ascendant person feels understood in a creative way, and they answer with their own small, stylish surprises. Couples of any gender with this quintile often have a love story full of clever details.",
+      "Romance keeps a playful, inventive tone. The Mercury person gives gifts that show they really see the Ascendant person's style: a pin shaped like the bird the Ascendant person always doodles, a playlist named after the way they walk. The Ascendant person feels understood in a creative way, and they answer with their own small, stylish surprises. Lovers with this quintile, whoever they are, tend to have a love story full of clever details.",
       "Physical closeness can grow from shared play. The pair might dance badly in a kitchen, invent a secret handshake or dress up for a costume party in matching themes. The Ascendant person's body becomes part of the game, and the Mercury person's words keep the game going. That blend of play and presence makes their closeness feel light and warm.",
     ],
     friendship: [
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       "In its undeveloped form, this quintile often lies dormant. The pair feel a spark of creative fit but never act on it. Two coworkers trade witty comments about each other's outfits every day for years and never make anything together. The talent sits unused, like a guitar in a closet. They both sense something more is possible, but they never test it.",
       "Undeveloped, the wit can also turn sharp. The Mercury person uses their clever eye for the Ascendant person's style to tease instead of to create. 'Nice shoes, did you lose a bet?' Each joke is funny, and each one stings a little. The Ascendant person laughs along but starts to feel like the butt of a running gag.",
-      "The tight orb of 2 degrees means this aspect can be subtle, and a lack of practice makes it fade into the background. Busy lives, shyness or fear of looking silly can keep the talent hidden. The good news is that a single shared project can wake it up quickly.",
+      "The tight orb of 2 degrees means this aspect can be subtle, and a lack of practice makes it fade into the background. Busy lives, shyness or fear of looking silly can keep the talent hidden. One shared project, even a small one, can wake it up quickly.",
     ],
     lines: {
       attraction: "Witty sparks that never turn into anything real.",
@@ -96,7 +96,7 @@ export const SYNASTRY_MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     forA: [
       "For the undeveloped Mercury person, this quintile can feel like an itch to be clever. They see the Ascendant person's style and feel an urge to comment. Some comments are brilliant, some are hurtful, and in the moment the Mercury person may miss the difference. At a cousin's graduation, they whisper a joke about the Ascendant person's tie that gets a laugh and a wince at the same time.",
       "The Mercury person may also lose interest in projects once the idea is formed. The fun for them was the spark, and the work feels dull by comparison. They leave the Ascendant person holding half finished plans, like a sketchbook of shop window designs with only the first page inked. Learning to see a project through, even when the excitement fades, turns their talent into real results.",
-      "Underneath, the undeveloped Mercury person may use wit to keep distance. Being clever about someone is safer than being close to them. A good question for them is, 'What would I say if jokes were off the table?' The answer often holds the warmth the Ascendant person has been waiting for.",
+      "Wit can also be a shield. The undeveloped Mercury person may use it to keep distance. Being clever about someone is safer than being close to them. Try this private test: picture the joke gone, then say whatever is left. That plain line often holds the warmth the Ascendant person has been waiting for.",
     ],
     forB: [
       "For the undeveloped Ascendant person, this quintile can feel like being a character in someone else's comedy. The Mercury person's jokes about their style get laughs, but the Ascendant person starts to feel like a prop. They may change their look to avoid comments or stop showing up to events where the Mercury person will be.",

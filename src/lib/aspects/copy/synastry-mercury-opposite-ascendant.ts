@@ -33,7 +33,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction with this opposition often starts with contrast. At a salsa class, the teacher pairs two strangers. The Ascendant person dances with loose, wild steps. The Mercury person counts the beats out loud and keeps steering them back to the pattern. They laugh, stumble and argue about who leads. By the end of the hour, they move well together, and both feel a spark born from the push and pull.",
-      "Romance keeps some of that playful tug. The Mercury person enjoys making a case, and the Ascendant person enjoys answering it with their whole manner, a raised brow, a shrug, a grin. Couples of any gender find this back and forth a kind of flirting. A long dinner where they argue about the best city to live in can feel more romantic than any candlelit silence.",
+      "Romance keeps some of that playful tug. The Mercury person enjoys making a case, and the Ascendant person enjoys answering it with their whole manner, a raised brow, a shrug, a grin. For many pairs, two women, two men or any mix, this back and forth is the flirting. A long dinner where they argue about the best city to live in can feel more romantic than any candlelit silence.",
       "Desire grows when each one feels truly heard by the other. The Mercury person's words reach the Ascendant person on the line of partnership, so they feel like an invitation to be a pair. A text that says, 'I thought about what you said all day, and you were partly right,' can melt the Ascendant person more than any compliment about looks.",
     ],
     friendship: [
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_ASCENDANT: AspectCopy = {
     overview: [
       "In its undeveloped form, this opposition turns talk into a contest. Every choice becomes a debate, and every debate has a winner and a loser. At a family reunion, two cousins with this contact argue about where to sit, what to eat and whose turn it is to host next year. Everyone else rolls their eyes. Neither cousin can let a point go.",
       "Undeveloped, the pair may also project onto each other. The Ascendant person sees the Mercury person as cold and picky, the way they secretly fear they could be. The Mercury person sees the Ascendant person as reckless, the way they wish they could be. Each blames the other for traits they refuse to own. The talks grow sharp and personal.",
-      "A tight orb makes it louder, and so does stress. When money is short or a big choice looms, the pair dig into their corners. Fixed signs on the axis may hold a standoff for weeks. The good news is that this tension is visible and easy to name, and once named, it often turns back into a useful partnership.",
+      "A tight orb makes it louder, and so does stress. When money is short or a big choice looms, the pair dig into their corners. Fixed signs on the axis may hold a standoff for weeks. This tension is at least easy to see. Once someone names it, it often turns back into a useful partnership.",
     ],
     lines: {
       attraction: "A spark that keeps sliding into a power struggle.",
@@ -96,7 +96,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_ASCENDANT: AspectCopy = {
     forA: [
       "For the undeveloped Mercury person, this opposition can feel like constant frustration. The Ascendant person keeps acting without thinking, and the Mercury person keeps having to clean up or warn them. They start to feel like a parent or a nag. They may wonder why the Ascendant person never listens, without seeing how often they speak in a lecturing tone.",
       "The Mercury person may also need to be right. Winning the debate feels important, even when the stakes are small. A partner who argues for twenty minutes about the best route to a restaurant, and wins, may lose something bigger: the Ascendant person's trust that they will be met with respect.",
-      "Underneath, the Mercury person may envy the Ascendant person's ease. They wish they could act as freely, with as little worry. Instead of saying so, they criticize. A useful question for them is, 'What do I admire about how they move through the world?' Saying the answer out loud can soften the whole bond.",
+      "Envy can hide in the debate too. The Mercury person may secretly wish for the Ascendant person's ease. They wish they could act as freely, with as little worry. Instead of saying so, they criticize. Naming what they admire about how the Ascendant person moves through the world, out loud and at dinner, can soften the whole bond.",
     ],
     forB: [
       "For the undeveloped Ascendant person, this opposition can feel like being under constant review. Every move they make gets questioned. They pick a restaurant, and the Mercury person asks why. They buy a coat, and the Mercury person mentions the price. They start to feel that nothing they do is good enough.",

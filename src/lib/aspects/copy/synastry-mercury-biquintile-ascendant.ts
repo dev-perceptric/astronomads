@@ -33,7 +33,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction with this bi-quintile can be slow and surprising. Two people who knew each other for years as acquaintances suddenly see each other differently. At a friend's fortieth birthday, the Mercury person says, 'You have changed. You carry yourself like someone who finally stopped apologizing.' The Ascendant person feels a jolt. Someone noticed. The romance that follows feels like it was waiting for both of them to be ready.",
-      "Romance with this contact often grows through careful attention to change. The Mercury person notices how the Ascendant person's style and manner evolve and names each step. 'You stand straighter since you started that job.' The Ascendant person feels witnessed in their growth. Couples of any gender with this bi-quintile often describe their love as a partnership that helped both of them become more themselves.",
+      "Romance with this contact often grows through careful attention to change. The Mercury person notices how the Ascendant person's style and manner evolve and names each step. 'You stand straighter since you started that job.' The Ascendant person feels witnessed in their growth. Partners with this bi-quintile often describe their love as the thing that helped both of them become more themselves.",
       "Physical closeness can deepen with the years. The Mercury person learns the Ascendant person's body slowly and remembers each detail. A partner of twenty years might still notice the small scar on the Ascendant person's hand and ask about it with tenderness, as if seeing it new. That patient attention makes closeness feel deep and safe.",
     ],
     friendship: [
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       "In its undeveloped form, this bi-quintile can make the Mercury person's words feel odd or out of place. They say something about the Ascendant person that seems off, a little too strange or too early. At a work dinner, a colleague says, 'You will be running this place one day, you have the walk.' The Ascendant person feels awkward and unsure how to respond.",
       "Undeveloped, the gift may also stay hidden for a long time. The pair sense something special and struggle to name it. They drift apart before the talent has a chance to show. Years later, one of them remembers a remark the other made and realizes how true it was. By then, the chance to build on it together may be gone.",
-      "The tight orb of 2 degrees means this aspect can be subtle, and a lack of patience makes it easy to miss. Fast lives, short attention and the wish for quick answers can keep this slow gift from showing. The good news is that keeping notes, letters or memories can preserve the gift until the time is right.",
+      "The tight orb of 2 degrees means this aspect can be subtle, and a lack of patience makes it easy to miss. Fast lives, short attention and the wish for quick answers can keep this slow gift from showing. Notes, letters and saved voice messages can keep the gift safe until its time comes.",
     ],
     lines: {
       attraction: "A spark that feels strange before it feels right.",
@@ -96,7 +96,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_ASCENDANT: AspectCopy = {
     forA: [
       "For the undeveloped Mercury person, this bi-quintile can feel lonely. They see the Ascendant person's potential clearly and fail to make them see it. Their words fall flat or get rejected. An older brother who keeps telling his sister she would shine on a stage gets an eye roll every holiday. After a while he stops sharing what he sees, which leaves the gift unused.",
       "The Mercury person may also be too subtle. They hint and suggest instead of saying things plainly. They leave a book about public speaking on the coffee table and expect the Ascendant person to get the message. The book gathers dust. They assume the Ascendant person will understand, but the message gets lost. Learning to say important things simply and directly helps the gift land.",
-      "Underneath, the Mercury person may need to be right. They want the Ascendant person to admit that their old words were true. That need can make them push or remind too often. Letting go of credit, and trusting that the words will land when they land, makes the bond lighter.",
+      "Pride can creep in as well. The Mercury person may need to be right. They want the Ascendant person to admit that their old words were true. That need can make them push or remind too often. Letting go of credit, and trusting that the words will land when they land, makes the bond lighter.",
     ],
     forB: [
       "For the undeveloped Ascendant person, this bi-quintile can feel like being told who to be by someone who overlooks who they are now. The Mercury person's vision of their future feels like pressure. A nephew told every summer that he has 'a lawyer's face' may pick art school partly out of spite. They may resist just to prove the Mercury person wrong.",

@@ -33,7 +33,7 @@ export const SYNASTRY_MERCURY_TRINE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction with this trine often starts with laughter. At a karaoke night, the Mercury person cheers for the Ascendant person's off key song and then jokes about it in a way that makes them feel like a star. The Ascendant person grins and sings again. The spark is easy and warm, built on the sense that this person gets them.",
-      "Romance keeps that light touch. Dates tend to involve games, walks, new places and long talks over dessert. The Mercury person enjoys describing the Ascendant person in playful terms: 'You walk like you own the street, and I love it.' The Ascendant person blushes and stands a little taller. Couples of any gender with this trine often describe their love as fun first.",
+      "Romance keeps that light touch. Dates tend to involve games, walks, new places and long talks over dessert. The Mercury person enjoys describing the Ascendant person in playful terms: 'You walk like you own the street, and I love it.' The Ascendant person blushes and stands a little taller. Ask a couple with this trine how they are doing, and the first word is often fun.",
       "Physical closeness grows naturally from this ease. The Ascendant person feels relaxed in their body around the Mercury person, which makes touch feel safe and simple. The Mercury person enjoys the Ascendant person's natural grace. A couple might spend a whole lazy Sunday on a blanket by a lake, talking and dozing, and call it one of their best days.",
     ],
     friendship: [
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_TRINE_ASCENDANT: AspectCopy = {
     overview: [
       "In its undeveloped form, this trine stays pleasant but shallow. The talk flows, but it never goes anywhere hard. Two friends meet for brunch every month for five years and always talk about the same things: work gossip, shows, weekend plans. Neither knows what the other is really worried about. The ease that brought them together keeps them from going deeper.",
       "The undeveloped trine can also lead to taking each other for granted. Because the bond is so easy, neither person puts in much effort. The Mercury person stops asking real questions. The Ascendant person stops sharing news. The friendship coasts until one day it feels thin. Nothing went wrong. It just was never tended.",
-      "A wide orb or very busy lives can make this side louder. Trines ask for little, so they can be the first thing to slide when life gets full. The good news is that a single honest talk can bring the depth back fast. The ease is still there, ready to carry a deeper conversation the moment someone starts one.",
+      "A wide orb or very busy lives can make this side louder. Trines ask for little, so they can be the first thing to slide when life gets full. A single honest talk can bring the depth back fast. The ease is still there, ready to carry a deeper conversation the moment someone starts one.",
     ],
     lines: {
       attraction: "A sweet spark that never gets past small talk.",
@@ -96,7 +96,7 @@ export const SYNASTRY_MERCURY_TRINE_ASCENDANT: AspectCopy = {
     forA: [
       "For the undeveloped Mercury person, this trine can feel too easy. They know they can make the Ascendant person laugh, so they stop trying anything else. Their talk becomes a routine of familiar jokes. They may miss the moment the Ascendant person wants more, because the surface still looks fine. At a picnic, the Ascendant person mentions a sick parent, and the Mercury person answers with a pun about potato salad.",
       "The Mercury person may also assume they understand the Ascendant person completely. They stop asking questions because they think they know the answers. A partner might plan a birthday dinner at the Ascendant person's old favorite restaurant, unaware that their tastes have changed since then. Small mistakes like that come from coasting.",
-      "Underneath, the undeveloped Mercury person may fear that going deep will spoil the ease. They keep things light to protect the bond. A good question for them is, 'What do I really want to know about this person?' Asking it out loud often brings an answer that makes the bond feel new again.",
+      "Some fear sits behind the jokes. The undeveloped Mercury person may worry that going deep will spoil the ease. They keep things light to protect the bond. If they list three things they still wonder about the Ascendant person and ask one over breakfast, the answer often makes the bond feel new again.",
     ],
     forB: [
       "For the undeveloped Ascendant person, this trine can feel pleasant but limiting. They feel comfortable around the Mercury person, but they rarely feel challenged or deeply seen. After a whole afternoon at a street fair, a friend might walk home happy and still realize they never mentioned the breakup that is filling their head.",

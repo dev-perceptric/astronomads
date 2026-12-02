@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
     "Mercury is the planet of everyday thought. It notices, labels and reports. It is the voice that reads the instructions, checks the time and says, \"Wait, which street?\" Neptune is the planet of the ocean and the dream. It dissolves edges and lets feeling, faith and fantasy flow in. In one chart these two are already an odd match. Across two charts, at a hard angle, the gap between them becomes something two people have to work out with each other.",
     "A square is an angle of 90 degrees, one quarter of the circle, counted within 6 degrees on our charts. Its nature is friction: pressure that drives growth and action. It usually links signs of the same mode that want different things, like Gemini and Pisces, which both bend and change, yet one through talk and the other through feeling. A square refuses to settle for easy. It keeps rubbing until something shifts.",
     "Between two people, Mercury square Neptune makes communication the place where the rub happens. The Mercury person says something clear and the Neptune person hears a mood. The Neptune person says something soft and the Mercury person hears a fact, or nothing at all. Each walks away sure the other was unclear. A tight orb, within a degree or two, makes this loud and frequent. A wide orb, near six degrees, shows up mostly under stress or fatigue.",
-    "This page reads the square in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Wednesday where a careful talk clears up a month of confusion, then a Saturday spent arguing over who said the dinner was at seven. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "Every square has a developed form and an undeveloped form, and this one is no exception. The same pair carries both sets of traits, often in the same week: a Wednesday where a careful talk clears up a month of confusion, then a Saturday spent arguing over who said dinner was at seven. Most pairs show some of each. Which side leads depends on age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     "The square is often hardest early in a bond and easier after a few years of practice. Pairs who stick with it build habits most couples never need to think about: repeating plans, asking what a message meant, writing things down. Those habits feel awkward at first. Over time they turn into a kind of skill, and many pairs with this square end up trusting each other's words more than couples who never had to try.",
   ],
   quote: "You say left, they hear a song about leaving, and somehow the two of you still find the road.",
@@ -57,14 +57,14 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
       "Some humility comes with the territory. You find out that your memory is sometimes wrong too, and that \"I am sure you said Tuesday\" is a guess dressed as a fact. Admitting that once in a while does wonders. The Neptune person feels less alone in the confusion, and the two of you start solving it as a team instead of as rivals.",
     ],
     forB: [
-      "For the developed Neptune person, this contact is a lesson in putting edges on your dreams. A dancer who talks in images, saying a piece should feel like a storm clearing, learns from her Mercury partner to add, \"so the tempo picks up, then drops off at the end.\" Her dream loses none of its magic. It simply becomes something others can follow, and that makes it real.",
+      "On the Neptune side, the developed square is a lesson in putting edges on your dreams. A dancer who talks in images, saying a piece should feel like a storm clearing, learns from her Mercury partner to add, \"so the tempo picks up, then drops off at the end.\" Her dream loses none of its magic. It simply becomes something others can follow, and that makes it real.",
       "You also learn to trust your own clarity. Near the Mercury person, you might first feel slow or fuzzy. With practice you find that you can be specific when it matters, and that being specific makes you feel stronger. Saying \"I need Friday off\" instead of \"maybe I could take a break sometime\" is a small change that feels huge the first time you do it.",
       "Offer your own gift with pride. You notice things the Mercury person misses, like a mood in a room or a hidden worry in a friend's voice. When you name those things plainly, the Mercury person starts to rely on your read. Your intuition becomes a trusted part of the partnership, and the friction between you turns into a pair of eyes that sees the whole picture.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, this square is a steady stream of crossed wires. One person says the party starts at eight, the other arrives at nine, and both feel let down. A short text reads as cold. A long one reads as a lecture. Over months the pair start to feel like they speak two languages with only a few shared words, and each blames the other for the gaps.",
+      "Crossed wires are the daily weather of an undeveloped square. One person says the party starts at eight, the other arrives at nine, and both feel let down. A short text reads as cold. A long one reads as a lecture. Over months the pair start to feel like they speak two languages with only a few shared words, and each blames the other for the gaps.",
       "The undeveloped square also breeds small doubts. The Mercury person notices that the Neptune person's story about last weekend shifts a little each time it is told, and starts to wonder what else shifts. The Neptune person notices the Mercury person checking details and feels watched. Neither is truly lying or truly spying. Both are reacting to a fog that neither knows how to clear yet.",
       "Tight orbs, stress and short nights all crank this square up. New parents with this square often hit their roughest patch in the first year of the baby, when everyone is tired and every plan matters. Time, patience and a few written systems calm it down. The undeveloped form is common in the early stage of a bond, and many pairs grow out of it with practice.",
     ],
@@ -94,7 +94,7 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
       "What helps most is a fresh start with systems both people agree to. A shared calendar both actually open. A monthly money talk with real numbers. A rule that any big decision gets written down before it counts. Couples who adopt these tools often say the relief is enormous, because the fog was never about love. It was about the lack of a clear common record.",
     ],
     forA: [
-      "For the undeveloped Mercury person, this square can feel like trying to hold water. You ask a simple question and get a story. You make a clear plan and the Neptune person drifts off it. You may start to feel like the only adult in the room, and that role is lonely and tiring. Some Mercury people become sharp and controlling, and then hate how they sound.",
+      "Trying to hold water in your hands comes close to how the undeveloped square feels to the Mercury person. You ask a simple question and get a story. You make a clear plan and the Neptune person drifts off it. You may start to feel like the only adult in the room, and that role is lonely and tiring. Some Mercury people become sharp and controlling, and then hate how they sound.",
       "You may also start doubting yourself. After hearing \"that is never what you said\" enough times, you wonder if your memory is slipping. Or you start keeping notes on your phone of every agreement, half as a tool and half as evidence. That habit can help, as long as it stays a tool. When it turns into a weapon, the Neptune person feels it right away.",
       "Swap pressure for curiosity. Ask \"what did that mean to you?\" before \"why did you do that?\" Share the notes as a team helper, never as proof. And say out loud what you need: \"I feel calmer when plans are written down.\" That kind of honesty invites help instead of defense, and it gives the Neptune person a clear way to show they care.",
     ],
@@ -124,7 +124,7 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury square Neptune?',
-      a: "Inside one birth chart, Mercury square Neptune shows up in about 7 in 100 people on our engine, one of the more common Mercury and Neptune contacts. Between two charts the odds are similar. Because Neptune moves so slowly, your Mercury may square the Neptune of many people born in the same few years. The rest of your two charts decides how loud it feels.",
+      a: "Mercury square Neptune is one of the more common Mercury and Neptune contacts: on our engine it appears in about 7 in 100 birth charts. Between two people the odds are similar. With Neptune moving so slowly, your Mercury may square the Neptune of many people born in the same few years. The rest of your two charts decides how loud it feels.",
     },
     {
       q: 'Does this square mean my partner is lying to me?',
@@ -136,7 +136,7 @@ export const SYNASTRY_MERCURY_SQUARE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We have both the hard won clarity and the crossed wires. Which is the real us?',
-      a: "Both are real. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Each clear habit you build tips the balance a little further.",
+      a: "Both are real. A square is one aspect with two faces, and the same pair carries both sets of traits; most people see some of each, often in the same week. Which face shows more depends on age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Each clear habit you build tips the balance a little further.",
     },
     {
       q: 'Does Mercury square Neptune get easier with time?',

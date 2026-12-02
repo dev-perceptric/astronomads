@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     "Mercury is the planet of the everyday mind. It handles speech, letters, learning and the small trades of talk that fill a day. It is the friend who remembers your coffee order and the voice that reads a map aloud. Neptune is the planet of the deep and the dreamy. It handles longing, music, faith and the sense that some things are too large for words. Where Neptune is strong, people feel more than they can say.",
     "A bi-quintile is an angle of 144 degrees, two fifths of the circle, counted within 2 degrees on our charts. Its nature is talent: a subtler fifth harmonic gift, often showing later in life. Where a quintile shows skill that grows with steady practice, a bi-quintile shows a gift that ripens slowly, sometimes over decades. It is less like a tool you pick up and more like a tree whose fruit takes years to come in.",
     "Between two people, Mercury bi-quintile Neptune gives their talk a hidden layer. The Mercury person says something simple, and the Neptune person carries it for years before its full sense lands. The Neptune person says something dreamy and odd, and the Mercury person only understands it when life catches up with the words. The pair may barely notice the link at first. Over a long friendship or marriage, it becomes one of the richest threads between them.",
-    "This page reads the bi-quintile in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Thursday where an old saying between them suddenly makes perfect sense, then a Saturday where one person's hint goes right past the other. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "A slow gift still has two sides. This page calls them developed and undeveloped, and they grow from one aspect: the same pair carries both sets of traits. In a single week there may be a Thursday where an old saying between them suddenly makes perfect sense and a Saturday where one person's hint sails past the other. Most pairs show some of each. Age shifts the mix more here than with most aspects, and stress, the people around you and effort shift it too. Undeveloped is a starting point, never a verdict.",
     "Because the gift is slow, its undeveloped side is often impatience or neglect. Young pairs may miss the layered meaning entirely, or feel the other is speaking in riddles. Busy pairs may never pause long enough for the words to ripen. The developed side asks for time, attention and a little faith that what you say to each other now may matter more later than either of you can see.",
   ],
   quote: "The things you said to each other years ago keep opening, like letters you only now understand.",
@@ -57,14 +57,14 @@ export const SYNASTRY_MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
       "Trusting timing comes slowly. You stop pushing for quick answers from the Neptune person on deep questions. Instead you ask, then wait. Often the answer arrives weeks later, fuller and truer than anything you could have pulled out of them in the moment. Learning that patience is one of the softer gifts this contact brings.",
     ],
     forB: [
-      "For the developed Neptune person, this bi-quintile feels like your hints are finally heard. A florist who thinks in the old meanings of flowers might find that her Mercury partner actually looks them up. When she leaves a sprig of rosemary on his desk, he knows it means remembrance and calls his grandmother that evening. Being understood at that depth, slowly, over years, feels like coming home.",
+      "Being heard at last, hints and all, is what the developed bi-quintile gives the Neptune person. A florist who thinks in the old meanings of flowers might find that her Mercury partner actually looks them up. When she leaves a sprig of rosemary on his desk, he knows it means remembrance and calls his grandmother that evening. Being understood at that depth, slowly, over years, feels like coming home.",
       "You also find that the Mercury person's plain words carry seeds for your dreams. Something they said in passing, maybe about how they love your handwriting, comes back to you years later and starts a new creative project. Their ordinary sentences end up feeding your imagination for a long time. You learn to save their words the way some people save shells.",
       "Saying a few things plainly is your side of the work. You find that some of your hints are too faint, so you add a clear sentence: \"This matters to me, and here is why.\" That small change lets the Mercury person catch more of what you mean the first time, and the layered talk between you grows richer instead of more confusing.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, this bi-quintile is a gift left unopened. The pair talk in ordinary ways and miss the layers. A man's partner says something odd and beautiful about the moon over the highway, and he answers, \"Did you remember to buy gas?\" The moment passes. Years later he may think of it and feel a pang, sensing he missed something that was offered to him.",
+      "A bi-quintile left undeveloped is a letter nobody opens. The pair talk in ordinary ways and miss the layers. A man's partner says something odd and beautiful about the moon over the highway, and he answers, \"Did you remember to buy gas?\" The moment passes. Years later he may think of it and feel a pang, sensing he missed something that was offered to him.",
       "The undeveloped bi-quintile also breeds hints that go nowhere. The Neptune person speaks in images and half sentences, hoping the Mercury person will catch the meaning. The Mercury person waits for a plain request that never comes. Both feel half understood. Over time, the Neptune person may stop offering their deeper thoughts, and the Mercury person may never know what they lost.",
       "Youth and hurry make it worse. Young pairs and busy pairs rarely give their words time to ripen. Slowing down helps, and so do notebooks and a habit of coming back to old conversations. The undeveloped form often turns developed in the second half of life, when the pair finally have the time and patience to hear what they have been saying all along.",
     ],
@@ -94,7 +94,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
       "Starting late still counts. It is never too late for this aspect, which tends to ripen in the second half of life anyway. A couple can begin a habit of slow talks, rereading old letters or keeping a shared journal. Many find that the layered meaning was there all along, waiting for them to slow down enough to hear it.",
     ],
     forA: [
-      "For the undeveloped Mercury person, this bi-quintile can feel like a radio tuned a hair off the station. The Neptune person says things that seem vague or odd, and you skip past them to the practical part. A comment about how the house feels sad lately gets a reply about the furnace filter. Later you sense you missed something and feel a little foolish. Or you never notice, and the Neptune person stops trying.",
+      "On the Mercury side, the undeveloped bi-quintile is like a radio tuned a hair off the station. The Neptune person says things that seem vague or odd, and you skip past them to the practical part. A comment about how the house feels sad lately gets a reply about the furnace filter. Later you sense you missed something and feel a little foolish. Or you never notice, and the Neptune person stops trying.",
       "Impatience is the other snag. You want answers now, and the Neptune person needs time to find the words. In your twenties and thirties, with jobs and kids and a full calendar, that gap can feel unbearable. Your push for speed makes them retreat into hints, and the layered talk that could enrich your life stays out of reach, filed under things you will get to someday.",
       "Slow listening is a skill, and you can learn it. When the Neptune person says something strange, jot it in your phone and ask about it on the weekend. Give their words a few days before you decide what they mean. Many Mercury people keep a short list like this for a year and are stunned at how much of it turned out to be true.",
     ],
@@ -117,7 +117,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury bi-quintile Neptune?',
-      a: "Inside one birth chart, Mercury bi-quintile Neptune shows up in about 2 in 100 people on our engine. Between two charts the odds are similar. Because the orb is only 2 degrees, it is rarer than the big aspects. Neptune moves so slowly that your Mercury may form it with many people born in the same year or so.",
+      a: "Mercury bi-quintile Neptune is uncommon: its orb is only 2 degrees, and our engine finds it in about 2 in 100 birth charts. Between two charts the odds are similar. Since Neptune moves so slowly, your Mercury may form it with many people born in the same year or so.",
     },
     {
       q: 'Is Mercury bi-quintile Neptune a good aspect?',
@@ -129,7 +129,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We feel both the deep understanding and the missed signals. Which is it?',
-      a: "Both. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Slowing down and asking gentle questions moves the balance.",
+      a: "Both. Deep understanding and missed signals sprout from the same bi-quintile, and most pairs feel some of each, often in the same week. The balance shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Slowing down and asking gentle questions moves the balance.",
     },
     {
       q: 'How does it show in love, at work and with money?',

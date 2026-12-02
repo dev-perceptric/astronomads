@@ -33,7 +33,7 @@ export const SYNASTRY_MERCURY_SQUARE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction with a developed square often starts with a challenge. At a trivia night, the Mercury person disputes the Ascendant person's answer about a capital city, loudly and with a grin. The Ascendant person digs in. They look it up together, and the Ascendant person was right. The Mercury person laughs and buys the next round. Something about being argued with, then respected, makes the spark catch.",
-      "The romance keeps some edge. The Mercury person teases, the Ascendant person fires back, and both enjoy the game. When it works, it feels like being taken seriously. A partner who says, 'That outfit is trying too hard, wear the green one,' and is right, earns a certain kind of trust. Couples of any gender with this square tend to like a partner who can hold their own.",
+      "The romance keeps some edge. The Mercury person teases, the Ascendant person fires back, and both enjoy the game. When it works, it feels like being taken seriously. A partner who says, 'That outfit is trying too hard, wear the green one,' and is right, earns a certain kind of trust. Whatever the genders involved, people with this square tend to like a partner who can hold their own.",
       "Physical closeness can come after an argument that clears the air. The tension builds, words get said, and once the issue is solved both feel closer than before. The Ascendant person's body relaxes when they feel truly heard. Many pairs with this contact find that their best evenings follow a frank talk, as if the honesty opened a door that politeness kept shut.",
     ],
     friendship: [
@@ -96,7 +96,7 @@ export const SYNASTRY_MERCURY_SQUARE_ASCENDANT: AspectCopy = {
     forA: [
       "For the undeveloped Mercury person, this square feels like walking on eggshells. Every remark seems to land badly. They make a passing comment, and the Ascendant person goes cold. They start to feel unable to say anything right. A Mercury person in this spot might stop talking altogether, which only adds distance.",
       "The Mercury person may also have a habit of judging first and asking later. They see the Ascendant person's slouch and decide it means laziness. They see a quiet face and decide it means disinterest. These quick reads are often wrong, and acting on them causes hurt. Asking, 'Are you okay?' before deciding what the face means would save a lot of grief.",
-      "Underneath, the Mercury person often feels misunderstood too. They meant to help or to joke, and it came out sounding harsh. They wish the Ascendant person could hear the love behind the words. Learning to say the love part out loud, first, before the note, changes how the rest of the sentence lands.",
+      "The Mercury person often feels misunderstood too. They meant to help or to joke, and it came out sounding harsh. They wish the Ascendant person could hear the love behind the words. Learning to say the love part out loud, first, before the note, changes how the rest of the sentence lands.",
     ],
     forB: [
       "For the undeveloped Ascendant person, this square feels like being misjudged by someone who should know better. They walk into a room, and the Mercury person reads them wrong. A friend arrives tired after a long shift, and the Mercury friend says, 'Why are you in a mood?' The Ascendant friend feels unseen and annoyed.",

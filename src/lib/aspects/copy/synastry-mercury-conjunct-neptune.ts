@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
     "Mercury is the messenger in a birth chart. It shows how you learn, how you speak and how fast your mind hops from one idea to the next. It also runs the small business of a day: the grocery list, the text that says you are running late, the joke you save for dinner. Neptune is the planet of the sea and the mist. It rules dreams, music and faith, and the wish to melt into something larger than yourself.",
     "A conjunction joins two points at nearly the same spot in the zodiac, within 8 degrees on our charts. It is the aspect of fusion: the two act as one, for better and worse. In synastry the points belong to two different people, so one person's way of thinking lands right on top of the other person's way of dreaming. Neptune stays in one sign for about fourteen years, while Mercury moves fast, so the Mercury person's exact degree decides how tight the contact is.",
     "When these two fuse, the edge between a thought and a dream goes soft. The Mercury person speaks, and the Neptune person hears music under the words. The Neptune person hints at something, and the Mercury person puts it into a clean sentence. Picture a drop of ink in a glass of water. The lines blur, and the color spreads everywhere. A tight contact, inside two degrees, feels uncanny. A wide one, near eight degrees, feels more like a shared taste in songs and stories.",
-    "This page reads the contact in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Tuesday night of talk so close it feels like telepathy, then a Friday where nobody can remember who agreed to book the table. The mix shifts with age, with stress, with the people around the two of you and with the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "Two names run through this page: developed and undeveloped. They are two faces of one aspect, and the same pair carries both sets of traits. Most couples and friends show some of each, often in the same week: a Tuesday night of talk so close it feels like telepathy, then a Friday where nobody can remember who agreed to book the table. Age moves the mix. So do stress, the people around the two of you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     "The developed form is a pair who dream out loud and still keep their word. The undeveloped form is a pair who dream out loud and let the details drown. The difference is rarely love or intent. It is usually a few small habits, like saying plans back to each other and writing down the things that carry a date. Those habits cost little, and they let the fusion stay sweet for years.",
   ],
   quote: "You start the sentence, they finish it, and neither of you is sure whose idea it was.",
@@ -64,9 +64,9 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, the same blending turns into fog. Each person hears what they hope to hear. The Mercury person says \"maybe we could go away this summer,\" and the Neptune person starts picking curtains for a beach rental. In August one of them is hurt and the other is baffled. Neither meant harm. The words drifted, and each filled the gap with a private wish.",
+      "Undeveloped, the same blending turns into fog. Each person hears what they hope to hear. The Mercury person says \"maybe we could go away this summer,\" and the Neptune person starts picking curtains for a beach rental. In August one of them is hurt and the other is baffled. Neither meant harm. The words drifted, and each filled the gap with a private wish.",
       "The undeveloped conjunction also invites small untruths. The Neptune person may soften bad news until it means something else. The Mercury person may say whatever keeps the evening sweet, even when it bends the facts. A friend says the gift was perfect, then returns it. These little bends pile up, and trust starts to feel slippery, like a wet stone underfoot.",
-      "A tight orb turns the fog up, and so does a hard season: a new baby, a job loss, a move. Tired minds blur more. Any habit of plain speech turns it down. The way back is simple and needs repeating: say what you mean in short words, about the things that carry weight, and say it kindly. Most pairs find the fog thins faster than they expected.",
+      "A tight orb turns the fog up, and so does a hard season: a new baby, a job loss, a move. Tired minds blur more. Any habit of plain speech turns it down. Repair here is simple and needs repeating: say what you mean in short words, about the things that carry weight, and say it kindly. Most pairs find the fog thins faster than they expected.",
     ],
     lines: {
       attraction: "Falling for the person in your head and losing sight of the one in the room.",
@@ -94,7 +94,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
       "A few firm anchors, kept with care, turn this around. A monthly money talk at the same café. A shared calendar both people actually open. The question \"did we agree on this, or did we just like the idea?\" asked without blame. Couples who build these habits often find they trust each other more and dream more freely, because the ground under the dream feels solid again.",
     ],
     forA: [
-      "For the undeveloped Mercury person, this contact can feel like losing your footing. You were sure you said Thursday, and the Neptune person heard Friday. You start doubting your own memory, or you get pulled into a cloud of feelings when you only wanted a simple yes or no. For a mind that likes tidy facts, months of this can be exhausting.",
+      "Losing your footing is how the undeveloped form often feels on the Mercury side. You were sure you said Thursday, and the Neptune person heard Friday. You start doubting your own memory, or you get pulled into a cloud of feelings when you only wanted a simple yes or no. For a mind that likes tidy facts, months of this can be exhausting.",
       "Some Mercury people react by going cold and exact, turning every chat into a cross examination. That pushes the Neptune person further into the mist. Others give up and let the haze take over, until they struggle to recall the last decision they made on their own. Both moves come from the same tired place, and both are common in the first year or two of a bond.",
       "Be gently exact. Repeat plans back in a warm voice. Put dates and amounts in writing and keep the feelings in person. Ask direct questions without heat, like \"what do you need from me tonight?\" Wanting clarity is fair. Your clear mind is a gift in this bond, as long as you hand it over with patience.",
     ],
@@ -133,7 +133,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury conjunct Neptune?',
-      a: "Inside one birth chart, Mercury conjunct Neptune shows up in about 5 in 100 people on our engine. Between two charts the odds are close to that, since it depends on where one fast planet falls against one slow one. Because Neptune barely moves, your Mercury may land on the Neptune of many people born in the same year or two. What makes one of those bonds special is the rest of the chart.",
+      a: "Inside one birth chart, Mercury conjunct Neptune turns up in about 5 in 100 people on our engine. Across two charts the chance runs close to that, since it hangs on where one fast planet lands against one slow one. Neptune barely moves, so your Mercury may sit on the Neptune of many people born in the same year or two. What makes one of those bonds special is the rest of the chart.",
     },
     {
       q: 'Does this contact mean someone will lie?',
@@ -145,7 +145,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We have both the dreamy closeness and the confusion. Which side is ours?',
-      a: "Both are yours. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort the two of you put in. Undeveloped is a starting point, never a verdict. A few habits of plain speech move most couples toward the developed side within months.",
+      a: "Both are yours. The fog and the closeness grow from one root, and the same aspect carries both sets of traits. Most pairs live some of each, often in the same week, and the balance moves with age, stress, the people around you and the effort the two of you put in. Undeveloped is a starting point, never a verdict. A few habits of plain speech move most couples toward the developed side within months.",
     },
     {
       q: 'How does it show at work or with money?',

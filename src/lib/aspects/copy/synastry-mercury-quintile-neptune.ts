@@ -16,7 +16,7 @@ export const SYNASTRY_MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
     "Mercury is the craftsman of the mind. It picks the word, shapes the sentence, finds the rhyme and checks the spelling. Every chart has a Mercury, and it shows how a person likes to learn and tell. Neptune is the source of the dream. It rules melody, mood and the images that rise when you close your eyes. A strong Neptune hears a song in the hum of a fridge and sees a whole life story in an empty chair.",
     "A quintile is an angle of 72 degrees, found by splitting the circle into five. On our charts it counts within 2 degrees, so it has to be close. Its nature is talent: a fifth harmonic aspect of creative skill and style, built through practice. Quintiles show up in what people make more than in how they feel. They are like a good set of hands. You only find out how good once you start to use them.",
     "In synastry, a quintile from Mercury to Neptune gives two people a creative channel between words and dreams. The Mercury person supplies the craft, and the Neptune person supplies the vision. On day one they may barely notice. After many evenings of trading stories, swapping lines or inventing games, they find they have a style that belongs to both and neither, as recognizable as a family recipe two cooks adjusted for years until it tasted right.",
-    "This page reads the quintile in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most pairs show some of each, often in the same week: a Tuesday where a shared idea clicks into something lovely, then a Sunday where they bicker over whose line was better and give up. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict.",
+    "Like any talent, this one comes in a developed form and an undeveloped form, and they sit inside the same aspect. A pair carries both sets of traits. One week can hold a Tuesday where a shared idea clicks into something lovely and a Sunday where they bicker over whose line was better and give up. Most pairs show some of each. Practice tips the balance, and so do age, stress and the people around you. Undeveloped is a starting point, never a verdict.",
     "The undeveloped side of a quintile is usually unused talent, or talent pointed the wrong way. A pair with a gift for story can drift into a shared fantasy that shuts the world out, or use charm and spin to dodge plain truths. Or they can simply never try. Because quintiles grow by practice, the developed side is something two people build on purpose, project by project, often over many years.",
   ],
   quote: "Alone, you each had half a song. Together, after a hundred tries, you have one worth singing.",
@@ -52,7 +52,7 @@ export const SYNASTRY_MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
       "Later in life, many developed quintile pairs find their skill has become a gift to others. A retired couple who spent thirty years writing silly plays for family holidays might start volunteering at a youth theater, writing scripts for the kids. The talent they built in their own living room now reaches dozens of children. That is the long payoff of a quintile used with care.",
     ],
     forA: [
-      "For the developed Mercury person, this contact feels like finding a muse who also respects your craft. A civil engineer who spends all day on precise reports might find that her Neptune partner fills her head with images she never had before. She starts writing short stories on the train. They are sharp and well built, like her bridges, and they have a strangeness that comes straight from the bond.",
+      "Finding a muse who also respects your craft is the Mercury person's reward here. A civil engineer who spends all day on precise reports might find that her Neptune partner fills her head with images she never had before. She starts writing short stories on the train. They are sharp and well built, like her bridges, and they have a strangeness that comes straight from the bond.",
       "You also enjoy using your skill. Your gift for shaping words and ideas gives the Neptune person's dreams a form others can enjoy. You feel proud when a shared project comes together and you can see your craft in every line. Over time you value your talent more, because someone you love depends on it and delights in what you make with it.",
       "Patience comes with practice. You find that the best work comes after the third or fourth draft, and that the Neptune person's strangest ideas often turn out to be the best ones once you give them a frame. Instead of trimming every odd image, you learn to ask, \"What if we built the whole piece around that?\" That one question opens the shared voice wide.",
     ],
@@ -64,9 +64,9 @@ export const SYNASTRY_MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, the trouble with this quintile is often silence. The talent is there, and nobody uses it. Two people once wrote funny poems on napkins at every diner they visited. Then work got busy, a baby came, and the napkins stopped. Years later one of them finds an old napkin in a coat pocket and feels a pang of loss, unsure what exactly went missing.",
+      "With an undeveloped quintile, the trouble is often silence. The talent is there, and nobody uses it. Two people once wrote funny poems on napkins at every diner they visited. Then work got busy, a baby came, and the napkins stopped. Years later one of them finds an old napkin in a coat pocket and feels a pang of loss, unsure what exactly went missing.",
       "The undeveloped quintile can also point the gift the wrong way. The pair's skill with words and mood becomes spin: smoothing over problems with a charming story, telling friends a lovelier version of their life than the real one, or talking each other into plans that sound beautiful and lack a base. The talent works, and it works on the truth instead of for it.",
-      "Some pairs also hide in their own invented world. Their private jokes and stories grow so rich that outsiders feel locked out, and the pair start preferring their shared fantasy to ordinary life. The way back is to put the gift to honest, open use: make something real together and share it with people beyond the two of you. A story read aloud to friends, or a song played at a family dinner, opens the door of the private world and lets fresh air in.",
+      "Some pairs also hide in their own invented world. Their private jokes and stories grow so rich that outsiders feel locked out, and the pair start preferring their shared fantasy to ordinary life. Putting the gift to honest, open use breaks the spell: make something real together and share it with people beyond the two of you. A story read aloud to friends, or a song played at a family dinner, opens the door of the private world and lets fresh air in.",
     ],
     lines: {
       attraction: "A romance that lives in clever words and stories more than in daily life.",
@@ -99,7 +99,7 @@ export const SYNASTRY_MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
       "To reclaim the gift, start with one small piece and let the Neptune person lead the vision while you only polish. Hold back your red pen until the end. Praise one thing you love before you suggest one change. This simple shift often brings back the joy of making together, and the old spark returns with it. Some Mercury people find that holding back is its own craft, and a hard one worth learning.",
     ],
     forB: [
-      "For the undeveloped Neptune person, this quintile can feel like a dream you set aside. You remember the thrill of making things with the Mercury person, and you miss how alive your imagination felt. Now the visions stay in your head, unshared. You may feel a low sadness, as if part of your inner world has gone dark. The notebook by the bed fills with ideas that nobody else will ever read.",
+      "An unused quintile can feel, on the Neptune side, like a dream you set aside. You remember the thrill of making things with the Mercury person, and you miss how alive your imagination felt. Now the visions stay in your head, unshared. You may feel a low sadness, as if part of your inner world has gone dark. The notebook by the bed fills with ideas that nobody else will ever read.",
       "You may also feel overrun by the Mercury person's edits. They polish your ideas so hard that you no longer see yourself in the result. Rather than speak up, you drift away from shared projects, and the talent between you fades. Or you swing the other way and refuse every suggestion, which keeps the work from growing. Both moves protect your dream and starve it at the same time.",
       "To bring the gift back, share one vision and say plainly what kind of help you want. \"I want help with the words, and I want the mood to stay mine.\" Clear terms let the Mercury person support you without taking over. Once you feel respected, the creative flow often returns as strong as ever, and the Mercury person usually feels relieved to know exactly how to help.",
     ],
@@ -117,7 +117,7 @@ export const SYNASTRY_MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Mercury quintile Neptune?',
-      a: "Inside one birth chart, Mercury quintile Neptune shows up in about 2 in 100 people on our engine. Between two charts the odds are similar. Because the orb is only 2 degrees, it is rarer than the big aspects. Neptune moves so slowly that your Mercury may quintile the Neptune of many people born in the same year or so.",
+      a: "It is fairly rare. With an orb of only 2 degrees, Mercury quintile Neptune appears in about 2 in 100 birth charts on our engine, and between two people the odds are similar. Neptune moves so slowly that your Mercury may quintile the Neptune of many people born in the same year or so, which is why the rest of the chart matters.",
     },
     {
       q: 'Is Mercury quintile Neptune good or bad?',
@@ -129,7 +129,7 @@ export const SYNASTRY_MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'We feel both the creative spark and the rivalry. Is that normal?',
-      a: "Very. The developed and undeveloped traits belong to the same aspect, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Sharing credit and practicing often moves the balance.",
+      a: "Very. Talent and rivalry often travel together, and both live in this one aspect; most pairs show some of each, often in the same week. Age, stress, the people around you and the effort you put in all move the mix. Undeveloped is a starting point, never a verdict. Sharing credit and practicing often moves the balance.",
     },
     {
       q: 'How does it show in love, at work and with money?',
