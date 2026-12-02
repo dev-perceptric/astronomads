@@ -88,7 +88,7 @@ export const SATURN_IN_TAURUS: PlacementCopy = {
     ],
     actions: [
       'For two years, an undeveloped Saturn in Taurus has said they will clear out the garage. Every weekend something else comes first. When a friend offers to help, they turn it down, then feel annoyed that nothing changes. This placement can get stuck in inertia, where the effort of starting feels heavier than the problem itself. It is rarely laziness. It is fear that once something moves, it might never settle back into place again.',
-      'Saturn in the 1st house can show this as a heavy, slow way of moving through the day; in the 3rd as putting off the hard phone call. A square from Mars adds bursts of stubborn anger when pushed. A good Jupiter aspect brings helpers who make the first step easier. What looks like procrastination can stretch into a life that feels frozen, and it can also lift fast once one big thing finally shifts.',
+      'Saturn in the 1st house can show this as a heavy, slow way of moving through the day; in the 3rd as putting off the hard phone call. A square from Mars adds bursts of stubborn anger when pushed. Jupiter, well placed, sends helpers who make the first step easier. What looks like procrastination can stretch into a life that feels frozen, and it can also lift fast once one big thing finally shifts.',
       'Big jobs shrink when they get cut into four. One shelf of the garage. One drawer of old papers. Music on, a thirty minute timer, and a firm stop when it rings. Saturn in Taurus moves best in small, physical steps like these. Each finished piece proves that change can be gentle, and the second piece always looks smaller than the first one did.',
     ],
   },
