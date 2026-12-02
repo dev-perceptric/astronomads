@@ -13,9 +13,9 @@ export const MERCURY_QUINTILE_CHIRON: AspectCopy = {
     strained: ['talent left in a drawer', 'cleverness as a shield', 'perfectionist drafts', 'joking past the pain', 'waiting for inspiration', 'private genius', 'style over feeling', 'giving up too early'],
   },
   description: [
-    'Mercury is the mind at work: reading, writing, talking, sorting and solving. It is also the planet of hands and skill, the part of you that learns a craft by doing. Chiron is a small body between Saturn and Uranus with an orbit of about 50 years. Its name comes from a centaur of myth who taught music and medicine to young heroes while carrying a wound of his own. In a chart, Chiron marks an old ache and the healing know how that grows from it.',
+    'Mercury is the mind at work: reading, writing, talking, sorting and solving. It is also the planet of hands and skill, the part of you that learns a craft by doing. Chiron is a small body between Saturn and Uranus with an orbit of about 50 years. Its name belongs to a mythic centaur who taught music and medicine to young heroes while carrying a wound of his own. On a birth chart, it points to an old ache and the healing know how that grows from it.',
     'A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Astrologers link the number five to human skill and creative style, the way a person puts their own stamp on things. Quintiles are less about luck and more about talent you build. They often show up as a hobby that turns serious, or a knack people praise once you have worked at it for years.',
-    'With Mercury quintile Chiron, your mind has a special way of handling pain. You can turn a hard experience into something with shape: a story, a poem, a funny bit or a clever teaching method. The old hurt becomes raw material, like clay. Many people with this aspect discover the gift in their twenties or thirties, often by accident, when something they wrote or said about a rough time helped a stranger. From there, practice makes it shine.',
+    'With Mercury quintile Chiron, your mind has a special way of handling pain. You can turn a hard experience into something with shape: a story, a poem, a funny bit or a clever teaching method. The old hurt becomes raw material, like clay. The gift often turns up in the twenties or thirties, usually by accident, when something they wrote or said about a rough time helped a stranger. From there, practice makes it shine.',
   ],
   quote: 'With Mercury quintile Chiron, the old crack fills with gold, one carefully chosen word at a time.',
   best: {
@@ -27,10 +27,10 @@ export const MERCURY_QUINTILE_CHIRON: AspectCopy = {
     lines: {
       love: 'Playful, clever talk that heals, and love letters that say exactly the right thing.',
       career: 'Writing, comedy, songwriting, teaching design and any craft that turns hurt into help.',
-      money: 'Earns through a developed creative skill, often slowly and then all at once.',
+      money: 'Income grows from a developed creative skill, often slowly and then all at once.',
     },
     love: [
-      'In love, you bring wit and care in equal parts. You can make a partner laugh on the worst day of their year. You know how to tease without wounding, because you know exactly where the sore spots are. A silly nickname or an inside joke from you can feel like a warm hand on the back.',
+      'In love, you bring wit and care in equal parts. You can make a partner laugh on the worst day of their year. You know how to tease without wounding, because you know exactly where the sore spots are. A silly nickname or an inside joke from you can land like a warm hand on the back.',
       'You may also be a gifted writer of love notes. A card from you is something a partner keeps. You find the words for feelings they could never name. Some people with this quintile write a poem for every anniversary, and over decades those poems become a family treasure.',
       'When conflict comes, your creativity helps. You might suggest writing letters to each other when talking gets too hot. Or you find a funny way to break the tension, which makes room for the real talk. You treat the relationship like a craft too, something you keep improving with care.',
     ],
@@ -48,13 +48,13 @@ export const MERCURY_QUINTILE_CHIRON: AspectCopy = {
     ],
     actions: [
       'In action, you practice. Many people with this aspect keep notebooks full of drafts and half finished jokes. They rewrite. They test their work on friends. A songwriter with this quintile might play the same chorus a hundred times until it says exactly what she means. The talent is real, and so is the work behind it.',
-      'You also share your craft with others. You might run a workshop on writing about trauma, or post short videos explaining a tricky topic in a funny way. Teaching your method spreads the healing. Explaining how you do it also deepens your own grasp of the gift.',
+      'You also share your craft with others. You might lead a workshop on writing about trauma, or post short videos explaining a tricky topic in a funny way. Teaching your method spreads the healing. Explaining how you do it also deepens your own grasp of the gift.',
     ],
   },
   strained: {
     overview: [
       'Under strain, the quintile can stay locked in a drawer. You have the gift, yet you never develop it. The poems sit unfinished. The book idea stays an idea. Quintiles need practice to come alive, and without it, the talent can feel like a nagging itch, a sense that you were meant to make something and never did.',
-      'Cleverness can also turn into a shield. You are so good with words that you can joke your way past any hard feeling. People laugh, and the real pain stays hidden. You might be the funniest person at the party and the loneliest on the drive home. The craft that could heal you becomes a way to keep everyone, including you, at a safe distance from the hurt.',
+      'Cleverness can also turn into a shield. Words come so easily that you can joke your way past any hard feeling. People laugh, and the real pain stays hidden. You might be the funniest person at the party and the loneliest on the drive home. The craft that could heal you becomes a way to keep everyone, including you, at a safe distance from the hurt.',
       'Perfectionism can also block the way. Because you sense how good the work could be, early drafts feel unbearable. You toss them before anyone sees. The way through is to accept clumsy beginnings as part of the craft, the way a potter accepts the lopsided bowls that come before the lovely ones.',
     ],
     lines: {
@@ -63,7 +63,7 @@ export const MERCURY_QUINTILE_CHIRON: AspectCopy = {
       money: 'Waiting for the big break and skipping the slow, steady practice that brings it.',
     },
     love: [
-      'In love, humor can become a wall. A partner tries to talk about something serious, and you make a joke. It works for a moment. Over time, they may feel they can never reach the real you. The laughter that drew them in starts to feel like a closed door.',
+      'In love, humor can become a wall. A partner tries to talk about something serious, and you make a joke. It works for a moment. Little by little, they may feel they can never reach the real you. The laughter that drew them in starts to feel like a closed door.',
       'You may also use clever words to win arguments in place of solving them. You know exactly what to say to make your point sting. It feels good in the moment and costs a lot later. Your gift is meant to heal, and using it as a weapon leaves you both hurt.',
       'The way back is to slow down and say the plain thing. Skip the punchline. Say "I am scared" or "that hurt me." Your partner will likely be moved by the simple words, coming from someone who usually dresses everything up. Plain speech is a craft too, maybe the hardest one.',
     ],
@@ -76,7 +76,7 @@ export const MERCURY_QUINTILE_CHIRON: AspectCopy = {
       'You may also undervalue your creative work. Because it came from pain, charging for it can feel strange. Yet people pay gladly for words that help them heal. Price your workshop or your book fairly. Your craft took years to build, and it deserves a fair return.',
     ],
     feelings: [
-      'Inside, the strain can feel like a gap between what you could make and what you have made. That gap can turn into shame. You compare yourself to people who wrote the book you meant to write. Be gentle. The talent stays with you, and it is never too late to start practicing.',
+      'Inside, the strain can feel like the distance between what you could make and what you have made. That distance can turn into shame. You compare yourself to people who wrote the book you meant to write. Be gentle. The talent stays with you, and it is never too late to start practicing.',
       'You may also intellectualize your pain, turning it into clever ideas without feeling it. You can write a brilliant essay about grief and still never cry. Let the feeling come first sometimes, messy and wordless. The craft works best when it has real emotion to shape.',
     ],
     actions: [
@@ -113,7 +113,7 @@ export const MERCURY_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Mercury quintile Chiron?',
-      a: 'Usually no. Mercury tends to move a degree or more each day, and the orb is 2 degrees, so the aspect lasts a few days around your birth. Your birth date is usually enough. Near the edge of the orb, an exact time can confirm whether it counts.',
+      a: 'Usually no. Mercury tends to move a degree or more each day, and the orb is 2 degrees, so the aspect lasts a few days around your birth. The date alone settles it in most cases. Near the edge of the orb, an exact time can confirm whether it counts.',
     },
   ],
 };

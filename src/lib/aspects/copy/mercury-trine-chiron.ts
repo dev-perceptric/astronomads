@@ -86,7 +86,7 @@ export const MERCURY_TRINE_CHIRON: AspectCopy = {
   },
   growth: [
     'Mercury trine Chiron grows best when you treat your gift as a craft. Take a course in counseling, or train as a crisis line volunteer. Even a single weekend class can sharpen what you already do by instinct. Structure turns natural warmth into skill you can rely on in a real emergency.',
-    'Let others help you too. Practice saying how you really feel when someone asks. Pick one person this month and tell them something you have kept to yourself. Your own wounds deserve the same gentle words you give so freely to others.',
+    'Let others help you too. Practice saying how you really feel when someone asks. Pick one person this month and tell them something you have kept to yourself. Let them return the favor, even when it feels awkward. Your own wounds deserve the same gentle words you give so freely to others.',
     'Write it down. Many people with this trine have a book or a blog in them. Your knack for putting pain into clear words could help strangers you will never meet. Start with one page about one hard memory and the lesson inside it, and see where it goes.',
   ],
   bySign: [

@@ -97,7 +97,7 @@ export const SATURN_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Why does a quintile to the Midheaven need such an exact birth time?',
-      a: 'The Midheaven sweeps the whole zodiac in a day, so it covers 2 degrees in roughly eight minutes of clock time. With an orb of only 2 degrees, a clock ten minutes off can make this quintile appear or vanish. Saturn, by contrast, holds nearly still. A time recorded at the hospital is the best basis for reading it.',
+      a: 'The Midheaven makes a full circle of the signs each day, so it covers 2 degrees in roughly eight minutes of clock time. With an orb of only 2 degrees, a clock ten minutes off can make this quintile appear or vanish. Saturn, by contrast, holds nearly still. A time recorded at the hospital is the best basis for reading it.',
     },
     {
       q: 'What is a quintile in astrology?',

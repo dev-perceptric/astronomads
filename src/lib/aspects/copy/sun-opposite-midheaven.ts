@@ -118,7 +118,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Does Sun opposite Midheaven mean a small career?",
-      a: "Many people with this aspect build strong, lasting careers. They tend to rise later and build from a private base, often in fields tied to home, land, family or care. The career may look modest early on. Over decades, the deep roots often support a wide and respected public life.",
+      a: "Rarely. Many people with this aspect build strong, lasting careers. They tend to rise later and build from a private base, often in fields tied to home, land, family or care. The career may look modest early on. Over decades, the deep roots often support a wide and respected public life.",
     },
     {
       q: "Is the Sun in the 3rd or the 4th house with this aspect?",
