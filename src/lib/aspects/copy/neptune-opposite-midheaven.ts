@@ -33,7 +33,7 @@ export const NEPTUNE_OPPOSITE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       "In love, the developed opposition wants a partner who shares your dream of home. Two people might spend years turning a drafty farmhouse into a warm place full of plants, books and a long wooden table that seats twelve. Building that nest together becomes one of the deepest bonds you know. Home is where your love feels most real, and the work of making it is part of the romance.",
-      "You bring tenderness and a feel for atmosphere to a relationship. You notice when a partner needs quiet, and you know how to make the house feel safe after a bad day. A partner might come home to candles, soft rain sounds from the speaker and a bowl of their favorite noodles waiting on the stove. Your love feels like a harbor in heavy weather.",
+      "You bring tenderness and a feel for atmosphere to a relationship. You notice when a partner needs quiet, and you know how to make the house feel safe after a bad day. After a brutal day, your partner opens the door to candles, soft rain sounds from the speaker and a bowl of noodles waiting on the stove. Your love feels like a harbor in heavy weather.",
       "Oppositions often show through partners, and here a partner may carry the public drive while you hold the home, or the other way round. In the developed version, the trade feels fair and chosen. One person climbs at work while the other keeps the house warm, and both honor what the other gives. Over the years you may swap roles, and the bond stays balanced because you talk openly about it.",
     ],
     career: [
@@ -69,7 +69,7 @@ export const NEPTUNE_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'Money poured into a dream house or into rescuing relatives.',
     },
     love: [
-      "In love, the undeveloped opposition can idealize home life. You may picture a perfect family and feel crushed when real life brings dirty dishes and arguments about the heating bill. A partner can never match the dream you carry from childhood. The way through is to love the home you actually have, with its creaky floors and imperfect people, instead of the one in your head.",
+      "In love, the undeveloped opposition can idealize home life. You may picture a perfect family and feel crushed when real life brings dirty dishes and arguments about the heating bill. A partner can never match the dream you carry from childhood. Healing starts when you love the home you actually have, with its creaky floors and imperfect people, instead of the one in your head.",
       "You may also expect a partner to carry the public world for you. While they go out and earn, you stay safely inside, and at first this feels comfortable. Over time, it can create imbalance and resentment on both sides. A partner may feel weighed down while you feel small. Taking back a piece of the public load, even part time work or a regular volunteer shift, restores the balance.",
       "Family patterns can spill into romance. If a parent was hard to reach, you may choose partners who also drift away, then try to win them over as you once tried with your parent. The pattern feels familiar and painful at once. Noticing it is the first step. A counselor or a long honest talk with a trusted friend can help you see the old story and write a new one.",
     ],

@@ -90,7 +90,7 @@ export const URANUS_SQUARE_MIDHEAVEN: AspectCopy = {
     actions: [
       "In action, the undeveloped square acts on impulse. A bad meeting ends, and an hour later you have drafted your resignation and posted a cryptic message online. The speed feels like freedom. The morning after often feels like regret. Building in a pause, even a single night of sleep, gives your wiser self a chance to weigh in before your reflex does. Draft the letter if you must, then leave it in the drafts folder until breakfast.",
       "Defiance can run on autopilot. You resist a new policy without reading it, or argue against a change simply because your manager suggested it. A warehouse lead might reject a new scheduling system on day one and spend six months fighting a tool that actually helps. Read the thing first. Then decide whether it deserves your energy, and save your fire for the fights that change something.",
-      "You may also quit in ways that burn the ground. Sending an angry farewell email to the whole company, telling the client exactly what you think, walking out mid shift. These moments feel righteous and then cost you references for years. A clean, polite exit keeps your reputation intact, and your reputation is exactly what the Midheaven stands for.",
+      "You may also quit in ways that burn the ground. Sending an angry farewell email to the whole company, telling the client exactly what you think, walking out mid shift. These moments feel righteous and then cost you references for years. A clean, polite exit keeps your reputation intact, and your reputation is exactly what the Midheaven stands for. Ten years on, nobody remembers why you left, only how.",
     ],
   },
   growth: [

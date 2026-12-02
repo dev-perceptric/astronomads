@@ -135,6 +135,10 @@ export const NEPTUNE_QUINTILE_MIDHEAVEN: AspectCopy = {
       a: 'Usually, yes. Quintiles grow through practice, so the talent often deepens with each year of effort. Many people with this aspect do their finest work in middle age or later, once their skill has caught up with their vision.',
     },
     {
+      q: 'How is Neptune quintile Midheaven different from Neptune trine Midheaven?',
+      a: 'A trine gives an easy flow between imagination and career that can work without much effort. The quintile gives a narrower, more specific talent, a particular touch or style, that stays faint until you train it. Think of the trine as a warm current and the quintile as a tool that sharpens each time you use it.',
+    },
+    {
       q: 'I see both the developed and undeveloped sides of this quintile in myself. Is that normal?',
       a: 'Yes. The same quintile carries both sets of traits. Most people show some of each, often in the same week: deep in practice one evening and waiting for the muse the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
