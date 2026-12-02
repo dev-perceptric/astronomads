@@ -20,6 +20,7 @@ import { SUN_TRINE_SATURN } from './sun-trine-saturn';
 import { SUN_OPPOSITE_SATURN } from './sun-opposite-saturn';
 import { SUN_QUINTILE_SATURN } from './sun-quintile-saturn';
 import { SUN_BIQUINTILE_SATURN } from './sun-biquintile-saturn';
+import { SUN_CONJUNCT_URANUS } from './sun-conjunct-uranus';
 import { SUN_CONJUNCT_PLUTO } from './sun-conjunct-pluto';
 import { SUN_SEXTILE_PLUTO } from './sun-sextile-pluto';
 import { SUN_SQUARE_PLUTO } from './sun-square-pluto';
@@ -312,6 +313,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-opposite-saturn': SUN_OPPOSITE_SATURN,
   'sun-quintile-saturn': SUN_QUINTILE_SATURN,
   'sun-biquintile-saturn': SUN_BIQUINTILE_SATURN,
+  'sun-conjunct-uranus': SUN_CONJUNCT_URANUS,
   'sun-conjunct-pluto': SUN_CONJUNCT_PLUTO,
   'sun-sextile-pluto': SUN_SEXTILE_PLUTO,
   'sun-square-pluto': SUN_SQUARE_PLUTO,
