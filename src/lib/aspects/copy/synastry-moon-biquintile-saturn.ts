@@ -84,7 +84,7 @@ export const SYNASTRY_MOON_BIQUINTILE_SATURN: AspectCopy = {
       "Small, steady contact keeps the door open. A postcard from every trip, a call on the same date each year, a standing lunch on the older friend's birthday: any one of these will do. The bi-quintile tends to show its worth later in life, so a friendship that seems faded at forty can turn into a lifeline at sixty, as long as neither lets the thread snap.",
     ],
     conflict: [
-      "Timing is the hinge of most undeveloped bi-quintile rows. Say the Moon person feels hurt at being left off a family guest list. They want to talk about it that evening. The Saturn person wants to think first, and finally raises it on Sunday, calm and ready. By then the Moon person has buried the hurt and shrugs it off. The issue goes unsettled, and a thin layer of coolness settles over the week.",
+      "Most undeveloped bi-quintile rows hinge on timing. Say the Moon person feels hurt at being left off a family guest list. They want to talk about it that evening. The Saturn person wants to think first, and finally raises it on Sunday, calm and ready. By then the Moon person has buried the hurt and shrugs it off. The issue goes unsettled, and a thin layer of coolness settles over the week.",
       "Repair can miss its mark too. After a fight about a forgotten anniversary, the Saturn person might apologize by booking the boiler service the Moon person mentioned months ago. To the Saturn person, it shows they were listening all along. To the Moon person, it looks like a chore dressed up as an apology. Both feel their effort went unseen, and both retreat a little further.",
       "A shared rule about timing helps enormously. Many pairs settle on a day: any hurt gets raised within twenty four hours, and gets at least a short hearing then, even if the full talk waits. The Saturn person practices offering a few warm words right away. The Moon person practices allowing the deeper talk to come later. The bi-quintile's patience then works for them instead of against them.",
     ],
@@ -117,7 +117,7 @@ export const SYNASTRY_MOON_BIQUINTILE_SATURN: AspectCopy = {
     },
     {
       q: 'How common is Moon bi-quintile Saturn between two people?',
-      a: 'Our engine finds Moon bi-quintile Saturn in about 2.2 in 100 birth charts, and the odds for one direction between two people are similar. Since a couple has two chances, roughly 1 pair in 23 has it one way or the other. It is rare and easy to overlook.',
+      a: 'It is rare. In single birth charts our engine finds it about 2.2 times in 100, and the chance for two people runs close to that in each direction. Counting both ways round, about 1 pair in 23 shares it. With an orb of only 2 degrees, it is also easy to overlook.',
     },
     {
       q: 'How is the bi-quintile different from the quintile?',

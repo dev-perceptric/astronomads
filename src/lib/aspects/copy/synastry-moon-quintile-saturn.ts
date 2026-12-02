@@ -117,7 +117,7 @@ export const SYNASTRY_MOON_QUINTILE_SATURN: AspectCopy = {
     },
     {
       q: 'How common is Moon quintile Saturn between two people?',
-      a: 'Our engine finds Moon quintile Saturn in about 2.2 in 100 birth charts, and the odds for one direction between two people are similar. Since a couple has two chances, roughly 1 pair in 23 has it one way or the other. It is a fairly rare and specific link.',
+      a: 'Fairly rare. About 2.2 in 100 birth charts hold Moon quintile Saturn on our engine, and the chance for one direction between two people is about the same. Because either person can hold the Moon, roughly 1 pair in 23 has it, which makes it a specific and somewhat special link.',
     },
     {
       q: 'Is a quintile as strong as a trine or a square?',

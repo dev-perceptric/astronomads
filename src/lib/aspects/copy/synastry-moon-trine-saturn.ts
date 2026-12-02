@@ -125,7 +125,7 @@ export const SYNASTRY_MOON_TRINE_SATURN: AspectCopy = {
     },
     {
       q: 'How common is Moon trine Saturn between two people?',
-      a: 'Our engine finds Moon trine Saturn in about 6.7 in 100 birth charts, and the odds for one direction between two people are similar. Since a couple has two chances, your Moon to their Saturn or theirs to yours, roughly 1 pair in 8 has it one way or the other.',
+      a: 'Quite common, as Saturn contacts go. About 6.7 in 100 birth charts hold Moon trine Saturn on our engine. Between two people the chance for each direction is similar, so with your Moon to their Saturn and theirs to yours both counted, roughly 1 pair in 8 has it.',
     },
     {
       q: 'How is the trine different from the conjunction?',

@@ -99,7 +99,7 @@ export const SUN_SQUARE_MARS: AspectCopy = {
     "Learn your early signs. Maybe your jaw tightens, your voice gets fast or your hands go cold. Write down three signals that mean you are about to flare. When you notice them, take a break, even just to fill a glass of water. Catching the spark early is much easier than putting out the fire.",
     "Pick your fights on purpose. Once a week, look at the clashes you had and sort them: worth it, or wasteful. Keep the worthy ones, like standing up for a bullied coworker. Let the wasteful ones go next time, like the stranger who cut in line. Over a season, your energy gathers behind the battles that matter.",
     "Work on authority with care. If clashes with bosses keep following you, notice the pattern and talk it through with someone you trust. Often it traces back to an early figure, a strict father or a harsh coach. Seeing that link leaves the feeling in place, yet it shrinks it, and you start to respond to the person in front of you instead of the one in your past.",
-    "Last, honor what you have survived. This square often brings a hard early life, and the strength you built is real. Telling your story to a younger person who is still fighting, coaching a team or mentoring a new hire can turn old pain into a gift. Many people with this aspect find their deepest peace when they help someone else win.",
+    "Honor what you have survived. This square often brings a hard early life, and the strength you built is real. Telling your story to a younger person who is still fighting, coaching a team or mentoring a new hire can turn old pain into a gift. Many people with this aspect find their deepest peace when they help someone else win.",
   ],
   faq: [
     {

@@ -99,7 +99,7 @@ export const SUN_SEXTILE_MARS: AspectCopy = {
     "Give your drive a finish line. Sextiles open doors, and they also open too many doors at once. Pick one project and set a date: the shop goes live on the first of the month, the race is in October. Tell one friend the date. A public finish line turns gentle energy into steady progress.",
     "Practice small, clean conflict. Once a week, say one thing you might usually swallow, kindly and early: 'I would like to pick the restaurant this time', or 'That deadline is tight for me'. This keeps anger from going underground and teaches your body that pushing back is safe. Fair fighting is one of the best gifts of this aspect.",
     "Find people who move. The sextile catches energy from the people around it. Join a running group, a makers' space or a team at work that ships things. When you sit near doers, their pace becomes yours. When you sit near people who only talk, the sextile can doze off with them.",
-    "Last, notice the season of life you are in. Many people with this aspect find their drive grows stronger with each decade, because each chance taken leads to a bigger one. If you feel you missed your early chances, start where you are. This aspect has no expiry date. It responds to the first step at any age.",
+    "Notice the season of life you are in. Many people with this aspect find their drive grows stronger with each decade, because each chance taken leads to a bigger one. If you feel you missed your early chances, start where you are. This aspect has no expiry date. It responds to the first step at any age.",
   ],
   faq: [
     {

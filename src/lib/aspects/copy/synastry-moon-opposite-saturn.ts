@@ -127,7 +127,7 @@ export const SYNASTRY_MOON_OPPOSITE_SATURN: AspectCopy = {
     },
     {
       q: 'How common is Moon opposite Saturn between two people?',
-      a: 'Our engine finds Moon opposite Saturn in about 3.9 in 100 birth charts, and the odds for one direction between two people are similar. Since a couple has two chances, your Moon opposite their Saturn or theirs opposite yours, roughly 1 pair in 13 has it one way or the other.',
+      a: 'A little less common than the square or trine. Our engine finds Moon opposite Saturn in about 3.9 in 100 birth charts, and the chance for one direction between two people is close to that. Add the reverse direction and roughly 1 pair in 13 has it.',
     },
     {
       q: 'Why do we keep falling into the same roles?',
