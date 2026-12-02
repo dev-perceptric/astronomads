@@ -76,7 +76,7 @@ export const MARS_SEXTILE_ASCENDANT: AspectCopy = {
       'Another trap is waiting for a big break when a small step would do. You may dream of starting a business someday while ignoring a chance to sell your baked goods at the market this month. Small sales teach you more than big plans. Start where you are, with what you have, this week.',
     ],
     feelings: [
-      'Inside, strain can feel like a low hum of restlessness. You have energy, yet you feel unsure where to put it. Scrolling or pacing the kitchen can soak up the drive without giving anything back. A short burst of real effort, like ten minutes of push ups or a brisk lap around the block, clears the fog fast.',
+      'On the inside, the strain is a low hum of restlessness. You have energy, yet you feel unsure where to put it. Scrolling or pacing the kitchen can soak up the drive without giving anything back. A short burst of real effort, like ten minutes of push ups or a brisk lap around the block, clears the fog fast.',
       'You may also feel guilty about saying no. Because helping comes so easily, turning someone down feels selfish. That guilt can lead to resentment, which then spills out as snapping at the people you love. Saying no kindly is a skill. Practice on small requests first, and notice how little anyone minds.',
     ],
     actions: [
@@ -99,11 +99,11 @@ export const MARS_SEXTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Mars sextile Ascendant mean?',
-      a: 'It means Mars sat about 60 degrees from your rising degree at birth, within 4 degrees. Your drive and your outward manner support each other. You come across as active and approachable, and you find energy easy to use when a chance appears. The houses involved, usually the 3rd or the 11th, show where it works best.',
+      a: 'At your birth, Mars and your rising degree were about 60 degrees apart, give or take 4 degrees. Your drive and your outward manner support each other. You come across as active and approachable, and you find energy easy to use when a chance appears. The houses involved, usually the 3rd or the 11th, show where it works best.',
     },
     {
       q: 'Do I need my birth time to know if I have Mars sextile Ascendant?',
-      a: 'Yes, an exact one. The Ascendant shifts by about a degree every four minutes, and the orb for a sextile is only 4 degrees. A birth time off by twenty minutes could add or remove this aspect. A birth certificate or hospital record gives the best time to use, far better than a family memory of "around dinner."',
+      a: 'Yes, an exact one. The rising degree slides forward roughly a degree every four minutes, and the orb for a sextile is only 4 degrees. Twenty minutes either way could add or remove this aspect. The time written on your birth record beats a family memory of "around dinner" every time.',
     },
     {
       q: 'Is Mars sextile Ascendant a strong aspect?',

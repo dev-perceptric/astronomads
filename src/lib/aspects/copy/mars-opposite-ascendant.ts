@@ -35,7 +35,7 @@ export const MARS_OPPOSITE_ASCENDANT: AspectCopy = {
       'You also grow through partnership. A good partner pushes you to try things you would skip on your own, such as a cross country move or a first marathon run side by side. You return the favor, cheering them on with real force. Together you become a team that gets things done.',
     ],
     career: [
-      'At work, this aspect does best in one to one roles. Lawyers, salespeople, agents, personal trainers, couples counselors and coaches all work across from another person, and that is where your Mars wakes up. You read the other side well. You know when to push and when to give a little, and deals tend to close in your favor.',
+      'Your career thrives in one to one roles. Lawyers, salespeople, agents, personal trainers, couples counselors and coaches all work across from another person, and that is where your Mars wakes up. You read the other side well. You sense the moment to press and the moment to give a little, and deals tend to close in your favor.',
       'Competition can also fuel you. A rival at work may be the best thing that happens to your career, because they push you to sharpen your skills. Many people with this aspect do their finest work when someone is chasing them. A business partner with a strong drive can also help you build more than you would alone.',
     ],
     money: [
@@ -44,7 +44,7 @@ export const MARS_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     feelings: [
       'Inside, this opposition can feel like a calm surface with a strong current under it. You may think of yourself as gentle, even shy, yet a sense of injustice can bring out a surprising fire. When a friend is treated badly, you feel it in your chest. That fire is yours. It was always there, waiting for a reason.',
-      'You often feel most like yourself when you are with someone. Alone, your energy may drift. With a partner, a coach or a good opponent, it focuses. Knowing this helps. You can set up your life with workout buddies, study partners and a close friend who checks in on your goals each week.',
+      'Company brings you into focus. Alone, your energy may drift like a boat with no one at the oars. With a partner, a coach or a good opponent, it focuses. Knowing this helps. You can set up your life with workout buddies, study partners and a close friend who checks in on your goals each week.',
     ],
     actions: [
       'In action, you respond well to a challenge. A friend bets you will never finish the hike by noon, and suddenly you are on the trail at dawn. Other people spark your motion. That is a strength when you choose your sparks well, and it makes team sports, dance and partner work feel natural to you.',
@@ -76,16 +76,16 @@ export const MARS_OPPOSITE_ASCENDANT: AspectCopy = {
       'You might also give up your fair share to keep the peace. In a divorce or a business split, you may sign away more than you should because the fight feels unbearable. Bring in a lawyer or a calm friend who will fight for you. You deserve the same strong advocate you are for others.',
     ],
     feelings: [
-      'Inside, strain can feel like a sense that other people are always pushing you. You may feel run over or invisible, and angry without knowing why. Often, the anger is yours, swallowed for years and now looking for a way out. Naming it, even to yourself, can bring relief. "I am angry about this" is a powerful sentence.',
-      'You may also feel guilty about your own desires. Wanting something strongly can seem selfish, so you hand the choice to someone else. Over time that can leave you feeling empty, as if your life belongs to other people. Start small. Choose the restaurant this week, and notice how good it feels to want out loud.',
+      'Inside, you may sense that other people are always pushing you. You may feel run over or invisible, and angry without knowing why. Often, the anger is yours, swallowed for years and now looking for a way out. Naming it, even to yourself, can bring relief. "I am angry about this" is a powerful sentence.',
+      'Guilt can gather around your own desires too. Wanting something strongly can seem selfish, so you hand the choice to someone else. Over time that can leave you feeling empty, as if your life belongs to other people. Start small. Choose the restaurant this week, and notice how good it feels to want out loud.',
     ],
     actions: [
-      'In action, strain can look like waiting for someone else to make the move. You hold back until a partner or friend pushes you, then resent being pushed. That loop wastes energy. Try making one decision a day without asking anyone, even something small like which trail to hike or what to cook for dinner.',
+      'When this aspect is strained, you may wait for someone else to make the first move. You hold back until a partner or friend pushes you, then resent being pushed. That loop wastes energy. Try making one decision a day without asking anyone, even something small like which trail to hike or what to cook for dinner.',
       'You might also seek out fights as a way to feel your own strength. An online argument with a stranger or a feud with a neighbor gives you a jolt of energy. It rarely leaves you better off. Choose a fair fight instead, such as a sparring class or a chess club. Those contests build you up.',
     ],
   },
   growth: [
-    'The main lesson of Mars opposite Ascendant is to claim your own fire. When you notice anger in others, ask whether some of it lives in you too. When you admire a bold friend, ask what part of that boldness you could practice. Your Mars is real. It only sits across the room, waiting for you to walk over.',
+    'Mars opposite Ascendant asks you, above all, to claim your own fire. When you notice anger in others, ask whether some of it lives in you too. When you admire a bold friend, ask what part of that boldness you could practice. Your Mars is real. It only sits across the room, waiting for you to walk over.',
     'Choose partners with care. Look for people who have fire and also fight fair. A good partner pushes you to grow without pushing you down. Watch how someone handles a flat tire or a rude stranger. That shows you how they will handle conflict with you, long before the first real fight.',
     'Use one to one contests to build strength. Tennis, fencing, boxing, chess and debate all give your Mars a fair rival. You learn to read an opponent, hold your ground and shake hands afterward. Those lessons carry straight into your relationships, where they make fights shorter and cleaner. Pick one and play it every week.',
     'Finally, practice saying what you want before anyone asks. Start with small things. Name the movie or the plan for Saturday. Each time, you show your partner and yourself that your desires matter. Over time, your calm surface and your strong current become one steady flow, and the people around you stop carrying your fire for you.',
@@ -99,15 +99,15 @@ export const MARS_OPPOSITE_ASCENDANT: AspectCopy = {
     'On the Virgo and Pisces axis, the pull is between order and surrender. With Virgo rising and Mars in Pisces, you look precise and careful, while partners act on feeling and mood. With Pisces rising and Mars in Virgo, you seem dreamy, and partners push with sharp critiques and tidy plans. A typical fight is over a messy kitchen or a missed appointment. The gift is a bond where care and practical help meet.',
   ],
   outOfSign:
-    'Sometimes the opposition forms by degree while the signs miss by one. Picture an Ascendant at 2 Leo with Mars at 28 Capricorn, 176 degrees apart. Leo and Capricorn are fire and earth, signs with little in common, yet the polarity is real. Mars here often sits just before the Descendant, in the 6th house, so the pull shows up with coworkers as well as partners. You might shine in the spotlight while a strict, driven colleague keeps pushing you to work harder.',
+    'Now and then the opposition counts by degree, though the signs miss by one. Picture an Ascendant at 2 Leo with Mars at 28 Capricorn, 176 degrees apart. Leo and Capricorn are fire and earth, signs with little in common, yet the polarity is real. Mars here often sits just before the Descendant, in the 6th house, so the pull shows up with coworkers as well as partners. You might shine in the spotlight while a strict, driven colleague keeps pushing you to work harder.',
   faq: [
     {
       q: 'What does Mars opposite Ascendant mean?',
-      a: 'It means Mars sat about 180 degrees from your rising degree at birth, within 7 degrees. That puts Mars on or near your Descendant, the point of partners and rivals. Your drive often shows up through other people. You may attract bold partners and do your best work one to one.',
+      a: 'At the moment you were born, Mars stood roughly 180 degrees from your rising degree, within 7 degrees. That puts Mars on or near your Descendant, the point of partners and rivals. Your drive often shows up through other people. You may attract bold partners and do your best work one to one.',
     },
     {
       q: 'Why is a birth time needed for Mars opposite Ascendant?',
-      a: 'The Ascendant and Descendant move about one degree every four minutes. A birth time that is off by half an hour can shift them around seven degrees, which is the full orb for this aspect. An exact time from a birth certificate or hospital record is the only way to confirm that Mars sits on your partner point.',
+      a: 'The Ascendant and the Descendant always sit exactly across from each other, and both slide forward about a degree every four minutes. Thirty minutes of error can eat the whole 7 degree orb. Only an exact recorded time can show whether Mars truly sits on your partner point or just near it.',
     },
     {
       q: 'Does Mars opposite Ascendant mean angry partners?',

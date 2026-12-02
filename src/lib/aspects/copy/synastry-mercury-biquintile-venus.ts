@@ -91,34 +91,34 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury bi-quintile Venus is patience with a purpose. This gift unfolds slowly, so give it time and small chances to show itself. Try creative projects together now and then, even if early results feel clumsy. Each attempt teaches the pair more about how their minds and tastes fit.',
+    'Patience with a purpose is the heart of growth here. This gift unfolds slowly, so give it time and small chances to show itself. Try creative projects together now and then, even if early results feel clumsy. Each attempt teaches the pair more about how their minds and tastes fit.',
     'Pay attention to what grows with age. Many pairs with this contact find their best work together arrives after years of shared life. Keep notes, letters and sketches. Look back at them now and then to see how far you have come. The record itself becomes a source of joy and a reminder of the gift.',
     'Welcome the odd fit. This angle is offbeat by nature, so the talent may show up in unusual places, like a shared knack for naming pets or writing funny rhymes for family birthdays. Honor those small gifts. They are the seeds of something larger, and they make the relationship feel one of a kind.',
   ],
   faq: [
     {
-      q: 'What does Mercury bi-quintile Venus mean in synastry?',
-      a: 'It means one person\'s Mercury and the other person\'s Venus sit 144 degrees apart, within 2 degrees. Astrologers link this fifth harmonic angle with subtle talent that shows up over time. Between two people, it often points to a creative fit between words and beauty that the pair discover slowly and value deeply.',
+      q: 'How does Mercury bi-quintile Venus work between two people?',
+      a: 'One person\'s Mercury and the other person\'s Venus sit 144 degrees apart, within 2 degrees. This fifth harmonic angle points to a subtle talent that shows itself over time. In a couple or a friendship, it often means a shared knack for making things lovely and clear, which the pair uncover slowly and value deeply.',
     },
     {
-      q: 'Why can this happen in synastry when it never forms in one chart?',
-      a: 'In one birth chart, Mercury and Venus always sit within about 74 degrees of each other, because both stay near the Sun in the sky. A 144 degree angle is far outside that range. Between two people, the planets can sit anywhere, so one person\'s Mercury can form a bi-quintile with the other person\'s Venus.',
+      q: 'Can Mercury bi-quintile Venus appear in one birth chart?',
+      a: 'No. Mercury and Venus both stay near the Sun in our sky, so in a single chart the gap between them tops out at about 74 degrees. A bi-quintile needs 144. It forms only between two charts, where the planets of two different birthdays can land anywhere on the circle.',
     },
     {
       q: 'How is a bi-quintile different from a quintile?',
-      a: 'Both belong to the fifth harmonic family of talent aspects. The quintile, at 72 degrees, tends to show its gift sooner and more clearly. The bi-quintile, at 144 degrees, is subtler and slower. Its talent often appears later in the relationship, sometimes in a form neither person saw coming.',
+      a: 'Both come from dividing the circle by five. The quintile, at 72 degrees, tends to show its gift sooner and more clearly. The bi-quintile, at 144 degrees, is subtler and slower. Its talent often appears later in the relationship, sometimes in a form neither person saw coming.',
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person tends to bring odd, original ideas and the words for them. The Venus person tends to bring refined taste and a sense of beauty. Gender plays no part. If the contact runs both ways, the pair swap roles over time, and their shared style grows richer.',
+      a: 'Yes. The Mercury person tends to bring odd, original ideas and the words for them. The Venus person tends to bring refined taste and a sense of beauty. Gender makes no difference. With the contact running both ways, the two trade roles as the years go by, and their shared style grows richer.',
     },
     {
       q: 'We just met. Will we feel this right away?',
       a: 'Maybe only a little. The bi-quintile tends to reveal itself over time. Early on you may simply feel a curious, slightly offbeat interest in each other. Give it seasons. Many pairs find the creative bond appears after shared experiences, sometimes years down the road.',
     },
     {
-      q: 'Do we need birth times?',
-      a: 'A birth time helps, since the orb is only 2 degrees and Mercury can move almost 2 degrees in a single day. Birth dates often show the contact well enough, yet an exact time confirms it when the angle sits near the edge of the orb.',
+      q: 'How exact do our birth details need to be?',
+      a: 'Birth times help here. The orb is only 2 degrees, and Mercury can cover almost that much in a single day. A birth date may show the angle well enough, yet only birth times can settle a near miss at the edge of the orb.',
     },
   ],
 };

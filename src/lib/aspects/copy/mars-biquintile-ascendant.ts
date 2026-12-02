@@ -97,7 +97,7 @@ export const MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Mars bi-quintile Ascendant?',
-      a: 'Yes. The orb is only 2 degrees, and the Ascendant moves about one degree every four minutes. A birth time off by ten minutes can add or remove this aspect. Use a recorded time from a birth certificate or hospital record if you have one, and treat a guessed time with caution.',
+      a: 'Yes. A 2 degree orb is narrow, and the whole window spans only about sixteen minutes of clock time on an average day. If your birth time came from memory or was rounded to the hour, this aspect is a guess. A hospital record or a baby book with a written time is the best source.',
     },
     {
       q: 'Why do bi-quintile gifts show later in life?',

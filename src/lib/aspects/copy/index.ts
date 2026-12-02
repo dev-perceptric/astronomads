@@ -445,6 +445,7 @@ import { SYNASTRY_MOON_QUINTILE_SATURN } from './synastry-moon-quintile-saturn';
 import { SYNASTRY_MOON_BIQUINTILE_SATURN } from './synastry-moon-biquintile-saturn';
 import { SYNASTRY_MOON_CONJUNCT_URANUS } from './synastry-moon-conjunct-uranus';
 import { SYNASTRY_MOON_SEXTILE_URANUS } from './synastry-moon-sextile-uranus';
+import { SYNASTRY_MOON_SQUARE_URANUS } from './synastry-moon-square-uranus';
 import { SYNASTRY_MOON_CONJUNCT_NEPTUNE } from './synastry-moon-conjunct-neptune';
 import { SYNASTRY_MOON_SEXTILE_NEPTUNE } from './synastry-moon-sextile-neptune';
 import { SYNASTRY_MOON_SQUARE_NEPTUNE } from './synastry-moon-square-neptune';
@@ -1031,6 +1032,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-moon-biquintile-saturn': SYNASTRY_MOON_BIQUINTILE_SATURN,
   'synastry-moon-conjunct-uranus': SYNASTRY_MOON_CONJUNCT_URANUS,
   'synastry-moon-sextile-uranus': SYNASTRY_MOON_SEXTILE_URANUS,
+  'synastry-moon-square-uranus': SYNASTRY_MOON_SQUARE_URANUS,
   'synastry-moon-conjunct-neptune': SYNASTRY_MOON_CONJUNCT_NEPTUNE,
   'synastry-moon-sextile-neptune': SYNASTRY_MOON_SEXTILE_NEPTUNE,
   'synastry-moon-square-neptune': SYNASTRY_MOON_SQUARE_NEPTUNE,

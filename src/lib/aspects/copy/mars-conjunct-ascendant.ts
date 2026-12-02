@@ -76,7 +76,7 @@ export const MARS_CONJUNCT_ASCENDANT: AspectCopy = {
       'A simple rule helps a lot: wait one night before any purchase over a set amount. Your energy will still be there in the morning, and so will the deal if it is real. Put savings on autopilot so the money leaves your account before you see it. That way your boldness goes into earning, where it shines.',
     ],
     feelings: [
-      'Inside, strain can feel like restlessness with no outlet. On days stuck at a desk or in a waiting room, the energy turns inward and buzzes. You may feel irritable without knowing why. Sleep can suffer too, since a body full of unspent fuel has trouble settling at night. The fix is often as simple as a hard walk after dinner.',
+      'A strained day feels like restlessness with no outlet. On days stuck at a desk or in a waiting room, the energy turns inward and buzzes. You may feel irritable without knowing why. Sleep can suffer too, since a body full of unspent fuel has trouble settling at night. The fix is often as simple as a hard walk after dinner.',
       'There can also be a fear of seeming weak. You might push through pain, refuse help or hide tears because you see yourself as the strong one. That role gets heavy. Letting a friend carry the other end of the couch for once, in the literal or the emotional sense, can bring a relief you never knew you needed.',
     ],
     actions: [

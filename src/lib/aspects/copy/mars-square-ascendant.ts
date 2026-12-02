@@ -7,14 +7,14 @@ export const MARS_SQUARE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Mars presses on your rising degree from the top or bottom of the chart, and that friction turns raw drive into hard won strength.',
   intro:
-    'Mars square Ascendant sets the planet of drive at a right angle to the degree that was rising when you were born. The Ascendant is your body and the way you come across. Mars is your will to act. At 90 degrees they grind against each other, like a car revving with the handbrake still on. You may feel pushed to prove yourself at work or at home, and your temper can surprise even you. Over time, that pressure builds real grit. This aspect needs an exact birth time to confirm.',
+    'Mars square Ascendant sets the planet of drive at a right angle to your rising degree. The Ascendant is your body and the way you come across. Mars is your will to act. At 90 degrees they grind against each other, like a car revving with the handbrake still on. You may feel pushed to prove yourself at work or at home, and your temper can surprise even you. Over time, that pressure builds real grit. This aspect needs an exact birth time to confirm.',
   keywords: {
     best: ['grit under pressure', 'drive to prove yourself', 'tough when it counts', 'builder energy', 'standing your ground', 'ambition with muscle', 'learning by doing', 'courage earned the hard way'],
     strained: ['tension in the body', 'clashing with authority', 'temper at home', 'feeling blocked', 'pushing too hard', 'arguments over control', 'proving and proving', 'burnout after the sprint'],
   },
   description: [
     'Mars is the fighter in your chart. It holds your anger, your hunger to win and the raw power of your body. It decides whether you charge at a problem or circle it first. Ancient astrologers feared Mars for its heat. Modern ones see it as the part of you that defends your borders and chases what you want with your whole weight.',
-    'The Ascendant is the degree rising on the eastern horizon at your birth. It colors your looks, your reflexes and the first impression you leave. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares usually link signs of one mode that want different things. They bring friction, and friction is what makes a match catch fire.',
+    'The Ascendant is the degree that was climbing over the eastern horizon when you arrived. It colors your looks, your reflexes and the first impression you leave. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares usually link signs of one mode that want different things. They bring friction, and friction is what makes a match catch fire.',
     'When Mars squares the Ascendant, it usually sits near the top of the chart, close to the Midheaven, or near the bottom, close to the IC. Near the top, your drive pours into career and public life. Near the bottom, it pours into home and family. Mars also squares the Descendant, so partners feel the pressure too. The result is a person who seldom gets to coast on a first impression and earns a place through effort.',
   ],
   quote: 'Mars square Ascendant works like a whetstone: the scraping hurts, and the edge it leaves is real.',
@@ -76,11 +76,11 @@ export const MARS_SQUARE_ASCENDANT: AspectCopy = {
       'Some people with this square also struggle with money tied to family or home. With Mars near the IC, repairs and moving costs may eat into savings. A leaking roof always seems to arrive in the same month as a car repair. Build a small emergency fund first. It turns crises into problems you can handle.',
     ],
     feelings: [
-      'Inside, strain can feel like constant pressure with no release. You may lie awake replaying an argument, thinking of what you should have said. The body stays on alert. Over time, that tension can show up as headaches, a clenched jaw or trouble sleeping. Your nervous system needs regular signals that the fight is over.',
+      'The inner strain is pressure with no release valve. You may lie awake replaying an argument, thinking of what you should have said. The body stays on alert. Over time, that tension can show up as headaches, a clenched jaw or trouble sleeping. Your nervous system needs regular signals that the fight is over.',
       'There may also be a deep fear of being weak or stuck. That fear keeps you pushing, even when stepping back would be wiser. Try naming it. Saying "I feel trapped right now" to a friend can drain half its power. Feelings shrink when they are spoken out loud, especially to someone who listens.',
     ],
     actions: [
-      'In action, strain can look like forcing things. You push the stuck drawer until it breaks, or push a deal until the other side walks away. Force works sometimes. Often a lighter touch works better, like jiggling the drawer or giving the buyer a day to think. Learning when to ease off is the skill this square teaches.',
+      'Strained action often means forcing things. You push the stuck drawer until it breaks, or push a deal until the other side walks away. Force works sometimes. Often a lighter touch works better, like jiggling the drawer or giving the buyer a day to think. Learning when to ease off is the skill this square teaches.',
       'You might also take risks with your body. Lifting too much or playing through an injury can feel like strength in the moment. Later it costs you weeks of healing. Your toughness is real. Use it to stay in the game for years, rather than to win one afternoon and sit out the season.',
     ],
   },
@@ -100,11 +100,11 @@ export const MARS_SQUARE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Mars square Ascendant mean?',
-      a: 'It means Mars sat about 90 degrees from your rising degree at birth, within 6 degrees. Your drive and your outward self push against each other. That friction can bring temper and tension, and it also builds grit and ambition. Mars usually sits near the top or bottom of the chart with this aspect, linking it to career or home.',
+      a: 'Mars and your rising degree formed a right angle at your birth, within 6 degrees of exact. Your drive and your outward self push against each other. That friction can bring temper and tension, and it also builds grit and ambition. Mars usually sits near the top or bottom of the chart with this aspect, linking it to career or home.',
     },
     {
       q: 'Why does an exact birth time matter for Mars square Ascendant?',
-      a: 'The Ascendant moves fast, about one degree every four minutes. A time that is off by half an hour can shift it by around seven degrees, enough to move Mars in or out of this square. It can also change whether Mars sits near the Midheaven or the IC. Use a recorded birth time if you can.',
+      a: 'The sky turns a full circle in a day, so the rising degree races ahead at roughly fifteen degrees an hour. Even a small error in the clock time can move Mars in or out of this square. It also changes how close Mars sits to the Midheaven or the IC, which shapes how the square plays out. A recorded time is the safest base.',
     },
     {
       q: 'Is Mars square Ascendant a bad aspect?',

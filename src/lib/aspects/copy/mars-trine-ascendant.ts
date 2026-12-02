@@ -7,7 +7,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Mars flows toward your rising degree at an easy angle, so action feels natural and your body seems to know the next move.',
   intro:
-    'Mars trine Ascendant links the planet of drive to your rising degree at 120 degrees, one of the easiest angles in astrology. The Ascendant is your body and your way of meeting life. Mars is your energy and nerve. In a trine, the two move like a cyclist with the wind at their back. You tend to act with confidence and grace, and people see you as capable without seeming pushy. The risk is coasting on a gift you never had to fight for. Confirming this trine needs an exact birth time.',
+    'Mars trine Ascendant joins the planet of drive and your rising degree at 120 degrees, one of the easiest angles in astrology. The Ascendant is your body and your way of meeting life. Mars is your energy and nerve. In a trine, the two move like a cyclist with the wind at their back. You tend to act with confidence and grace, and people see you as capable without seeming pushy. The risk is coasting on a gift you never had to fight for. Confirming this trine needs an exact birth time.',
   keywords: {
     best: ['natural confidence', 'easy athletic grace', 'courage without bluster', 'good timing', 'healthy energy', 'playful competition', 'leading by example', 'adventurous spirit'],
     strained: ['coasting on talent', 'overconfidence', 'skipping practice', 'reckless fun', 'preaching your views', 'impatience with strugglers', 'energy left idle', 'risk for the thrill'],
@@ -47,13 +47,13 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
       'Anger tends to move through you cleanly. You feel it and say it, and then it passes, often within the hour. Holding grudges feels like a waste of energy. Your mood lifts with movement, so a swim or a long walk can reset a bad day. You know how to look after your own spirit.',
     ],
     actions: [
-      'In action, you move with good timing. You know when to push and when to wait. A trine gives you an instinct for the right moment, like a surfer who can tell which wave to ride. You rarely waste energy on bad bets, because your body seems to sense them before your mind does.',
+      'Your timing in action is good. You know when to push and when to wait. A trine gives you an instinct for the right moment, like a surfer who can tell which wave to ride. You rarely waste energy on bad bets, because your body seems to sense them before your mind does.',
       'Adventure calls you. Many people with this aspect love road trips, hiking, camping or any plan that ends somewhere new. You can pack a bag in ten minutes and enjoy the drive as much as the stop. That cheerful, restless drive makes you a great travel partner and a fun friend on any weekend.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trouble with Mars trine Ascendant is that it rarely forces you to grow. Things come easily, so you may never learn to push through when they get hard. The talent sits there like a fast car kept in the garage. You know it could go far, yet you never take it on the highway.',
+      'The weak spot of Mars trine Ascendant is that it rarely forces you to grow. Things come easily, so you may never learn to push through when they get hard. The talent sits there like a fast car kept in the garage. You know it could go far, yet you never take it on the highway.',
       'Overconfidence is the other risk. Because you usually land on your feet, you may stop checking the ground. You might skip the safety lesson before rock climbing or bet more than you should on a sure thing. The trine makes you feel lucky, and luck has limits that only show up when it runs out.',
       'You may also lose patience with people who struggle. If something comes easily to you, it can be hard to see why it takes others longer. That can make you seem careless or smug, even when you mean well. The way back is to remember that ease is a gift, and to share it gently.',
     ],
@@ -76,11 +76,11 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
       'You might also spend freely on thrills. A last minute flight or new climbing gear feels worth it in the moment. Over a year, those treats can drain savings. A simple fix helps. Put a set amount aside for adventures each month, and plan the big trips far enough ahead to save for them.',
     ],
     feelings: [
-      'Inside, strain can feel like restless boredom. When life is calm and nothing tests you, the energy goes flat. You may seek out drama or risk to feel alive again. A wild weekend or a needless argument gives a jolt, then leaves you worse off. Better to find a healthy challenge that truly stretches you.',
+      'Boredom is the inner strain of this trine. When life is calm and nothing tests you, the energy goes flat. You may seek out drama or risk to feel alive again. A wild weekend or a needless argument gives a jolt, then leaves you worse off. Better to find a healthy challenge that truly stretches you.',
       'Some people with this trine also feel shaken when things finally get hard. Because they rarely had to fight, a real setback can hit them harder than expected. That is normal. Treat the first big struggle as training. You have more strength than you think, and the setback is where you find it.',
     ],
     actions: [
-      'In action, strain can look like skipping the boring steps. You jump into a project without reading the instructions and end up with a bookshelf that leans. You trust your instincts, and usually they serve you. Sometimes, though, the manual exists for a reason. Slowing down for five minutes can save an afternoon of fixing.',
+      'The strained version of this trine skips the boring steps. You jump into a project without reading the instructions and end up with a bookshelf that leans. You trust your instincts, and usually they serve you. Sometimes, though, the manual exists for a reason. Slowing down for five minutes can save an afternoon of fixing.',
       'You might also take physical risks for fun. Diving off a high rock or racing a friend on a wet road can seem like a good idea when you feel strong. The trine protects you often, yet it is no promise. Choose thrills that come with a helmet and a plan, and keep the fun going for years.',
     ],
   },
@@ -97,7 +97,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
     'In water signs, the trine joins Cancer, Scorpio or Pisces, and the drive runs on feeling. You act when something touches your heart. You might sense that a friend needs backup before they ask, and show up at the door with takeout and a plan. Mars in Scorpio is strong here, while Mars in Cancer is softer. The risk is moodiness, since energy rises and falls with the tide of your emotions.',
   ],
   outOfSign:
-    'Sometimes Mars trines the Ascendant by degree from signs of two different elements. Picture an Ascendant at 27 Sagittarius with Mars at 1 Virgo, 116 degrees apart. The angle counts, yet Sagittarius is fire and Virgo is earth, and those signs usually square each other. This out of sign trine still flows, though with a little more effort. You might meet the world as a free spirit while working with a careful hand, like planning a backpacking trip down to the last spare sock.',
+    'Sometimes Mars trines the Ascendant by degree from signs of two different elements. Picture an Ascendant at 27 Sagittarius with Mars at 1 Virgo, 116 degrees apart. The aspect holds, even though Sagittarius is fire and Virgo is earth, and those signs usually square each other. This out of sign trine still flows, though with a little more effort. You might meet the world as a free spirit while working with a careful hand, like planning a backpacking trip down to the last spare sock.',
   faq: [
     {
       q: 'What does Mars trine Ascendant mean in a birth chart?',
@@ -105,7 +105,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Mars trine Ascendant?',
-      a: 'Yes. The Ascendant moves about one degree every four minutes, so even a small error in birth time changes it. A time that is off by half an hour can move the Ascendant several degrees and take this trine in or out of orb. Use the time from a birth certificate or hospital record when you can.',
+      a: 'Yes. Births are often logged to the nearest five or ten minutes, and every four minutes moves the Ascendant about a degree. Half an hour of error can push this trine out of its 6 degree orb or pull it in. If your family remembers only "morning," treat the aspect as a maybe until you find a written time.',
     },
     {
       q: 'Is Mars trine Ascendant a lucky aspect?',
@@ -121,7 +121,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How does Mars trine Ascendant affect love?',
-      a: 'It usually makes romance playful and easy. You flirt with confidence and handle rejection well. Since Mars sextiles your Descendant, partners tend to enjoy your energy. The main thing to watch is losing interest once the fun phase ends. Love grows deeper when you bring the same spark to the calmer years.',
+      a: 'It usually makes romance playful and easy. You flirt with confidence and handle rejection well. Since Mars sextiles your Descendant, partners tend to enjoy your energy. Watch for a dip in interest once the fun phase ends. Love grows deeper when you bring the same spark to the calmer years.',
     },
   ],
 };

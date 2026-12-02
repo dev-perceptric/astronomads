@@ -7,14 +7,14 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Mars meets your rising degree at a creative angle, giving your actions a style and skill that sharpen with every hour of practice.',
   intro:
-    'Mars quintile Ascendant links the planet of drive to your rising degree at 72 degrees, one fifth of the circle. Quintiles are aspects of talent and style, and this one puts the talent in how you move and act. You may have a signature way of doing things, like a drummer with a fill no one else plays. The gift is real, and it grows mostly through practice. Few people notice it at first, sometimes including you. Because the orb is tight, this aspect needs an exact birth time to confirm.',
+    'In Mars quintile Ascendant, the planet of drive stands 72 degrees from your rising degree, one fifth of the circle. Quintiles are aspects of talent and style, and this one puts the talent in how you move and act. You may have a signature way of doing things, like a drummer with a fill no one else plays. The gift is real, and it grows mostly through practice. Few people notice it at first, sometimes including you. Because the orb is so tight, only an exact birth time can confirm it.',
   keywords: {
     best: ['action with style', 'skilled hands', 'a signature move', 'clever strategy', 'grace under pressure', 'craft through practice', 'playful competition', 'inventive courage'],
     strained: ['showing off', 'perfectionism', 'style over substance', 'winning at any cost', 'talent left unpracticed', 'frustration with slow progress', 'overtraining', 'cold competitiveness'],
   },
   description: [
     'Mars is your drive in motion. It shows how you chase goals, how you compete and what you do when someone blocks your way. It rules muscles, reflexes, tools and the sharp edge of any blade. In a chart, Mars answers the question of how you act. Its sign and house show the style, and its aspects show what that style connects to.',
-    'The Ascendant is the degree rising on the eastern horizon at your birth. It shapes your body, your manner and your first move in any new setting. A quintile is an angle of 72 degrees, one fifth of the circle, counted within 2 degrees on our charts. It belongs to the fifth harmonic, a family of aspects linked to creativity and personal style. Quintiles reward effort. They hint at a skill you can build into something rare.',
+    'The Ascendant is the point of the zodiac that was coming up over the eastern horizon as you were born. It shapes your body, your manner and your first move in any new setting. A quintile is an angle of 72 degrees, one fifth of the circle, counted within 2 degrees on our charts. It belongs to the fifth harmonic, a family of aspects linked to creativity and personal style. Quintiles reward effort. They hint at a skill you can build into something rare.',
     'When Mars quintiles the Ascendant, your drive and your way of meeting the world share a creative bond. Action becomes something you can shape and refine, like an artist with a brush. Mars often sits near the 3rd or 4th house, or near the 10th or 11th, though the house matters less than the link. The result is a talent for doing things with flair, from a perfect free throw to a clean, swift repair.',
   ],
   quote: 'Mars quintile Ascendant turns a simple motion into a signature, as long as you keep signing your name.',
@@ -39,12 +39,12 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
       'You also tend to bring clever tactics to competitive fields. In sales, sport or strategy games, you look for the smart angle over the brute push. A coach might notice that you read the field differently, spotting openings others miss. That kind of insight can lift you into roles that reward creative problem solving under pressure.',
     ],
     money: [
-      'With money, this aspect rewards skill that took years to build. You may earn more as your craft improves, charging higher rates for work that carries your mark. A custom bike frame or a portrait done in your style can command a premium. The key is patience while the skill grows, and faith that it will pay.',
+      'Money follows skill with this aspect, and the skill takes years to build. You may earn more as your craft improves, charging higher rates for work that carries your mark. A custom bike frame or a portrait done in your style can command a premium. The key is patience while the skill grows, and faith that it will pay.',
       'You might also earn through teaching what you do well. Many people with this quintile become sought after coaches and instructors once their own skill matures. A weekend welding workshop or a private lesson in climbing technique can become steady income. Your talent multiplies when you pass it on to others who want to learn.',
     ],
     feelings: [
       'Inside, this quintile often feels like a small private thrill when a move lands exactly right. The perfect pass or the joke timed to the second can light you up for a whole day. You chase that feeling, and the chase drives you to practice. Joy and skill feed each other in a steady loop that keeps you coming back.',
-      'You may also feel a strong need to express yourself through action. Words alone can feel flat. Moving, making or performing is how you say who you are. On a bad day, an hour in the workshop or on the dance floor brings you back to yourself faster than any long talk could.',
+      'Action is also how you express yourself. Words alone can feel flat, like a song with the drums taken out. Moving, making or performing is how you say who you are. On a bad day, an hour in the workshop or on the dance floor brings you back to yourself faster than any long talk could.',
     ],
     actions: [
       'In action, you look for the elegant solution. Faced with a stuck jar, you tap the lid on the counter instead of straining. Faced with a hard problem at work, you find the shortcut that saves a week. People call it clever. You call it paying attention to how things move, which is a habit you built over years.',
@@ -72,15 +72,15 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
       'Overwork is a risk too. When a skill matters to you, you may train or practice past the point of health. Dancers, athletes and craftspeople with this aspect sometimes get hurt from repeating a motion too often. Build rest into your training plan. A rested body learns faster than a worn one, and it lasts longer.',
     ],
     money: [
-      'With money, strain can mean underpricing your talent. Because the skill feels natural to you now, you may forget how long it took to build. You charge too little and resent it later. Look at what others charge for similar work, then add a little for your style. Clients will pay for what they value.',
+      'The money trap here is underpricing your talent. Because the skill feels natural to you now, you may forget how long it took to build. You charge too little and resent it later. Look at what others charge for similar work, then add a little for your style. Clients will pay for what they value.',
       'You might also spend on gear in place of practice. The new guitar or the better skateboard promises to make you better. Tools help, yet skill lives in your hands. Before you buy, practice with what you have for another month. If the old gear truly holds you back after that, then upgrade with a clear conscience.',
     ],
     feelings: [
-      'Inside, strain can feel like frustration when progress stalls. You know you have a gift, so a plateau feels personal. You might quit a sport or a craft right before a breakthrough. Plateaus are normal in every skill. Keep showing up through the flat stretch, and the next jump usually comes when you least expect it.',
+      'Frustration is what strain feels like when progress stalls. You know you have a gift, so a plateau feels personal. You might quit a sport or a craft right before a breakthrough. Plateaus are normal in every skill. Keep showing up through the flat stretch, and the next jump usually comes when you least expect it.',
       'You may also feel a need to prove your skill to others. Praise feels great, and its absence can sting. Over time, that can make practice feel like a test. Try returning to the fun of it. Play a game just for the joy, or make something no one will ever see. That resets your love for the craft.',
     ],
     actions: [
-      'In action, strain can look like using skill to dominate. You win the argument with a clever twist, then realize you hurt someone. You beat a friend at a game so badly they never want to play again. Your talent is a tool. Use it to build and to share, and save the sharp edge for when it is truly needed.',
+      'Skill can also turn into a way to dominate. You win the argument with a clever twist, then realize you hurt someone. You beat a friend at a game so badly they never want to play again. Your talent is a tool. Use it to build and to share, and save the sharp edge for when it is truly needed.',
       'You might also take risks to show off a move. Trying a new trick on the half pipe in front of friends, without a helmet, can end in a cast. Skill grows best step by step, in safe settings first. Save the audience for when the move is solid, and protect the body that does the work.',
     ],
   },
@@ -93,11 +93,11 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Mars quintile Ascendant mean?',
-      a: 'It means Mars sat about 72 degrees from your rising degree at birth, within 2 degrees. Quintiles are aspects of talent and style. This one links your drive to your outward self in a creative way, often showing as skill in movement, craft or strategy. The gift grows with practice.',
+      a: 'Mars was about 72 degrees from your rising degree when you were born, a fifth of the circle, within a 2 degree orb. Quintiles are aspects of talent and style. This one links your drive to your outward self in a creative way, often showing as skill in movement, craft or strategy. The gift grows with practice.',
     },
     {
       q: 'Why does Mars quintile Ascendant need an exact birth time?',
-      a: 'The orb for a quintile is only 2 degrees, and the Ascendant moves about one degree every four minutes. A birth time off by just ten minutes can make or break this aspect. Use a time from a birth certificate or hospital record. A rounded or remembered time is too loose to rely on here.',
+      a: 'With an orb of just 2 degrees, this aspect lives inside a window of about sixteen minutes of birth time. Ten minutes either way can make it appear or vanish. A time copied from a birth certificate is worth tracking down before you read much into a quintile. A rounded time is too loose to trust.',
     },
     {
       q: 'Is a quintile a major aspect?',
