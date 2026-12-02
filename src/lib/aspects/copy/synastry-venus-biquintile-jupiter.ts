@@ -95,7 +95,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_JUPITER: AspectCopy = {
     ],
     forA: [
       "If your Venus is the undeveloped one in this pair, you might feel a vague fondness that never quite satisfies. You like the Jupiter person, yet you are unsure where the bond is going. Their tastes puzzle you, and you may wonder if you are truly compatible. You might hold back, waiting for a clearer sign. Friends ask what the two of you are, and you honestly have no answer yet.",
-      "You may also feel misunderstood. You show the Jupiter person the faded linen curtains you spent a month hunting for, and they ask why you did not just buy new ones. You laugh it off, then stop showing them things. Over time the bond loses some of its warmth, and you start to believe your taste is too unusual for anyone to truly get.",
+      "You may also feel misunderstood. You show the Jupiter person the faded linen curtains you spent a month hunting for, and they ask why you skipped the shop with the new ones. You laugh it off, then stop showing them things. Over time the bond loses some of its warmth, and you start to believe your taste is too unusual for anyone to truly get.",
       "Stay curious, and stay a while. Share your odd tastes with pride and ask about theirs. Try one strange new thing together, like a weekend learning to weave seats for old chairs or a trip to a lighthouse museum. What looks odd at first is often exactly where this pairing keeps its treasure. Give it time to show, and give yourself credit for staying.",
     ],
     forB: [
