@@ -55,7 +55,7 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'The hard side of Venus bi-quintile North Node is doubting a gift that takes time to show. When your talent ripens slowly, it is easy to believe you have none. You may watch others shine early and decide you missed your chance. The bi-quintile asks for faith in a longer timeline.',
       'Impatience is another strain. You may sense a creative gift and want it fully formed right away. When your first attempts fall short, you may drop the effort. Yet this aspect rewards those who stay with something for years. The breakthrough often comes long after most people would have quit.',
-      'Some people with this aspect hide their talent out of modesty. They play down their eye for beauty or their gift for love, sure that it is too small to matter. Subtle gifts are still gifts. Letting them be seen is part of the growth this aspect asks for.',
+      'Modesty can hide the talent too. You may play down your eye for beauty or your gift for love, sure that it is too small to matter. Subtle gifts are still gifts. Letting them be seen is part of the growth this aspect asks for.',
     ],
     lines: {
       love: 'Feeling behind in love, or doubting that the best years still lie ahead.',
@@ -63,7 +63,7 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       money: 'Impatience with slow gains, and real value overlooked until late.',
     },
     love: [
-      'In love, the strain can feel like being behind. Friends marry, settle and seem to know what they want, while you are still learning. That comparison can sting. Your path in love may simply run on a later clock. Many people with this aspect meet their best match after 40.',
+      'In love, you may feel behind. Friends marry, settle and seem to know what they want, while you are still learning. That comparison can sting. Your path in love may simply run on a later clock. Many people with this aspect meet their best match after 40.',
       'You may also hold back in love out of doubt. Because your gifts are subtle, you might think you have little to offer. A partner may see more in you than you see in yourself. Let them tell you. Then believe at least half of it.',
       'Regret can creep in too. You may look back at loves you let slip and wish you had known then what you know now. That wisdom is real, and it serves you today. Use it in the relationships you have, and let the past teach you without holding you.',
     ],
@@ -76,16 +76,16 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also overlook the value of what you know. Years of refined taste are worth something, yet you might give advice away for free or price your work too low. Ask what a professional would charge for your knowledge, and start charging closer to that.',
     ],
     feelings: [
-      'Inside, the strain can feel like a gentle ache of "too late." You may sense a talent and feel sure the window has closed. For this aspect, the window often opens later than for most. Many people start their most creative work after 50. Your time may be just arriving.',
+      'There may be a gentle ache of "too late." You may sense a talent and feel sure the window has closed. For this aspect, the window often opens later than for most. Many people start their most creative work after 50. Your time may be just arriving.',
       'There can also be frustration with your own slowness. You see the beauty you want to create, yet the skill takes years. Treat the slowness as part of the gift. Slow fruit ripens sweeter. The patience you build becomes part of what makes your work special.',
     ],
     actions: [
-      'In action, you may wait so long for the right moment that it passes. Preparation is good. Endless preparation is a kind of hiding. Set a date to share your work or start your project, and keep it even if you feel unready.',
+      'Timing can slip away while you wait for the right moment. Preparation is good. Endless preparation is a kind of hiding. Set a date to share your work or start your project, and keep it even if you feel unready.',
       'You may also drop practice when life gets busy. A creative habit set aside for years can feel hard to restart. Begin again with something tiny, like five minutes of sketching after dinner. The talent waits for you, and it often returns faster than you expect.',
     ],
   },
   growth: [
-    'The main work with Venus bi-quintile North Node is to trust a long timeline. Keep a small creative practice alive through every season of life, even when it seems to lead nowhere. Fill a sketchbook or tend a window box of herbs. The gift is ripening, and one day you will see it clearly.',
+    'Trust a long timeline. Keep a small creative practice alive through every season of life, even when it seems to lead nowhere. Fill a sketchbook or tend a window box of herbs. The gift is ripening, and one day you will see it clearly.',
     'Blend the old and the new. Look at the skills you have always had and ask how they might serve the growth you seek. A lifelong knitter might teach online. A natural host might open a small guesthouse. Your past and your future sit closer together than they look.',
     'Share what you know as you learn it. Teaching, mentoring or simply showing friends how you see beauty helps the talent grow. Others will thank you, and their thanks may help you finally believe in a gift you have carried all along.',
   ],

@@ -65,7 +65,7 @@ export const VENUS_QUINTILE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, the strain can show as staging romance. You plan the perfect date and feel let down when real life gets messy. The candles drip, the rain starts, your partner yawns. Let the imperfect moments in. Often they become the stories you love most years later.',
       'You may also hide behind creative gestures. A beautiful card can say "I love you" while you avoid saying "I am hurt." Gestures matter, and so do plain words. Practice saying the simple thing out loud, even when a gift would feel easier.',
-      'Some people with this quintile judge partners by taste. A partner with a different style may seem less worthy, even when their heart is good. Look past the shoes and the playlist. Shared values matter more than shared taste, and a different eye can teach you a lot.',
+      'Taste can turn into a test for partners. A partner with a different style may seem less worthy, even when their heart is good. Look past the shoes and the playlist. Shared values matter more than shared taste, and a different eye can teach you a lot.',
     ],
     career: [
       'At work, the risk is waiting for the perfect moment to start. You plan the shop and the website, and keep planning. Meanwhile, others with less talent and more nerve build their names. Start before you feel ready. Post the first piece, rough edges and all.',
@@ -76,16 +76,16 @@ export const VENUS_QUINTILE_NORTH_NODE: AspectCopy = {
       'You might also undervalue creative work. Because making things feels like play, charging for it can feel strange. Yet skill takes years to build. Price your work for the time and practice behind it, and remember that buyers pay for your eye as well as the object.',
     ],
     feelings: [
-      'Inside, the strain can feel like restless frustration. You sense a talent in you, yet it seems blocked. Days pass without making anything, and the itch grows. That itch is a message. Answer it with even ten minutes of making, and the frustration often eases.',
+      'A restless frustration builds when the talent sits unused. You sense the gift in you, yet it seems blocked. Days pass without making anything, and the itch grows. That itch is a message. Answer it with even ten minutes of making, and the frustration often eases.',
       'There may also be a fear of being judged for your taste. Showing what you love can feel exposing. You might keep your art or your style hidden to avoid critics. Share with a small, kind audience first. Their warmth can give you the courage to share more widely.',
     ],
     actions: [
-      'In action, you may wait for inspiration to strike. Some days it does. Many days it stays away. People with this aspect grow fastest when they set a time to make things whether they feel inspired or flat. The muse tends to show up for those who show up first.',
+      'Waiting for inspiration is the classic stall. Some days it arrives. Many days it stays away. People with this aspect grow fastest when they set a time to make things whether they feel inspired or flat. The muse tends to show up for those who show up first.',
       'You can also scatter your talent across too many crafts. Pottery this month, calligraphy the next. Variety feeds the eye, yet mastery needs focus. Pick one craft to deepen for a year, and let the others stay as light play on the side.',
     ],
   },
   growth: [
-    'The main work with Venus quintile North Node is to treat your taste as a craft and practice it on purpose. Set aside time each week to make something lovely. Keep the pieces, even the bad ones. Over a year you will see your signature form, and with it, a clearer sense of where you are heading.',
+    'Treat your taste as a craft and practice it on purpose. Set aside time each week to make something lovely. Keep the pieces, even the bad ones. Over a year you will see your signature form, and with it, a clearer sense of where you are heading.',
     'Learn from makers you admire. Take a class, find a mentor or study an old master at a museum. Quintiles grow through skill, and skill grows through good teachers. Ask questions. Copy techniques until you can bend them into your own style.',
     'Share your gift. Offer to style a friend\'s first apartment or design a flyer for a local cause. Each project trains your eye and connects you with people who may shape your future. Beauty given freely often comes back as opportunity.',
   ],
@@ -111,7 +111,7 @@ export const VENUS_QUINTILE_NORTH_NODE: AspectCopy = {
       a: 'A 72 degree angle links signs in an uneven way, so quintiles share no single element or mode. We read them through the two points and the craft they suggest. The signs of Venus and the North Node still color the talent, and you can read those on their own pages.',
     },
     {
-      q: 'Do I need my birth time for this aspect?',
+      q: 'Does the hour of birth matter for a quintile?',
       a: 'A birth date is usually enough. With a tight 2 degree orb, though, the hour of birth can decide an aspect that sits near the edge. The houses need an exact birth time and place. They show where the creative gift is most likely to appear in your life.',
     },
   ],

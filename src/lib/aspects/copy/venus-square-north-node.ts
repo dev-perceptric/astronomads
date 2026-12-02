@@ -76,7 +76,7 @@ export const VENUS_SQUARE_NORTH_NODE: AspectCopy = {
       'Self worth can wobble with your balance. When money runs tight, you may feel less lovable, and when it flows, you may feel too proud. The number in the account tells only part of your story. Track your money, and keep a separate list of good things you did this month that cost nothing at all.',
     ],
     feelings: [
-      'Inside, the strain can feel like being pulled by two strong hands. You want to stay and you want to go. You want closeness and you want freedom. That tension can wear you out. Name both wants out loud to a friend or a journal. Once they are said, they often find a way to share space.',
+      'Emotionally, the strain is like being pulled by two strong hands. You want to stay and you want to go. You want closeness and you want freedom. That tension can wear you out. Name both wants out loud to a friend or a journal. Once they are said, they often find a way to share space.',
       'There may also be old guilt about wanting good things. Maybe pleasure felt selfish in your family, or love came with strings. Those old rules can make joy feel risky. The square asks you to rewrite them. Start small, with a walk through a pretty park that you take for no reason at all.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const VENUS_SQUARE_NORTH_NODE: AspectCopy = {
     ],
   },
   growth: [
-    'The main work with Venus square North Node is to find the steps you skipped and take them without shame. Ask yourself which part of love or money you never learned. Maybe you never learned to receive, or to keep a budget. Pick one and treat it like a class. Steady practice turns the corner into a strength.',
+    'Start by finding the steps you skipped and taking them without shame. Ask yourself which part of love or money you never learned. Maybe you never learned to receive, or to keep a budget. Pick one and treat it like a class. Steady practice turns the corner into a strength.',
     'Look for balance points in place of winners. When the old pull and the new pull argue, look for a choice that honors both. You might keep the family house and rent half of it to fund an art studio in the garage. Squares reward creative answers, and you are better at finding them than you think.',
     'Let friction be a signal, and stay kind to yourself while you answer it. When something rubs, it points at growth. Take a breath, name the pull, and take one small step. Over the years, the tension turns into wisdom, and others start coming to you for help at their own crossroads.',
   ],
@@ -118,8 +118,8 @@ export const VENUS_SQUARE_NORTH_NODE: AspectCopy = {
       a: 'It often does, because Venus rules what you value. Money lessons may come the hard way, such as overspending early or learning to ask for fair pay. Those lessons build lasting skill. A simple budget with room for treats helps calm the swing between saving and spending.',
     },
     {
-      q: 'Do I need my birth time for this aspect?',
-      a: 'A birth date is usually enough for the aspect, since Venus and the nodes stay in range for days. The houses need an exact time and place of birth. They show where the friction lands, such as at home, at work or among friends.',
+      q: 'Where does the friction of Venus square North Node show up most?',
+      a: 'The houses tell you, and they need an exact time and place of birth. Venus in the 4th puts the tug at home, while Venus in the 10th puts it in your career. Without a birth time, the signs and the mode of the square still say a lot.',
     },
   ],
 };

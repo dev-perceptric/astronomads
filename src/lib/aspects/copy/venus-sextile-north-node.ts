@@ -47,7 +47,7 @@ export const VENUS_SEXTILE_NORTH_NODE: AspectCopy = {
       'There is also a sense of being gently pointed somewhere. You may notice that the things you enjoy keep tugging you toward one field or one place. Maybe every vacation ends with you daydreaming about life near the sea. Those tugs are worth writing down. They tend to add up to a direction.',
     ],
     actions: [
-      'In action, you move forward through small, friendly steps. You send the thank you note. You bring cookies to the new office. You ask the speaker one question after the talk. None of it looks dramatic. Over a year, those steps open a surprising number of doors, and you walk through more of them than you expect.',
+      'Your actions tend to come as small, friendly steps. You send the thank you note. You bring cookies to the new office. You ask the speaker one question after the talk. None of it looks dramatic. Over a year, those steps open a surprising number of doors, and you walk through more of them than you expect.',
       'You also make teams run smoother. When a group project stalls, you are the one who suggests lunch together and gets everyone talking again. That kind of action is easy to overlook. People remember it later, when they decide who to invite to the next big thing.',
     ],
   },
@@ -55,7 +55,7 @@ export const VENUS_SEXTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'The hard side of Venus sextile North Node is that its chances are easy to miss. A sextile offers and never pushes. You may hear about the perfect class, think "how lovely," and forget to sign up. Months later the friend who did sign up is teaching it. The gift is real, and it waits on your yes.',
       'Comfort is the other pull. Venus trines the South Node, so the familiar feels warm and close. Old friends, old songs and the same booth at the same diner every Friday all feel so good that growth starts to seem optional. Comfort is lovely in its place. The trouble starts when it fills every spare evening.',
-      'Some people with this aspect lean on being liked. They get along with everyone, which keeps life smooth, and they avoid any choice that might cause a frown. Being liked opens doors, yet some doors need a firm knock. Learning to ask clearly for what you want turns a pleasant life into a growing one.',
+      'Being liked can turn into a crutch. You get along with everyone, which keeps life smooth, and you avoid any choice that might cause a frown. Being liked opens doors, yet some doors need a firm knock. Learning to ask clearly for what you want turns a pleasant life into a growing one.',
     ],
     lines: {
       love: 'Staying in safe, pleasant love that never asks either person to stretch.',
@@ -65,7 +65,7 @@ export const VENUS_SEXTILE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, the strain can look like settling into ease. A relationship feels nice, so you skip the harder talks about the future. Years go by in a pleasant loop of takeout and TV. Both of you may sense that the love could be bigger. A shared goal, like learning to sail, can wake it up again.',
       'You may also let good partners slip away by being too casual. Someone kind shows real interest, and you answer their texts a day late because you assume there will be time. Opportunity in love has a window. If someone matters, tell them sooner. Plain words from you carry a lot of weight.',
-      'Some people with this sextile drift back to old flames. The South Node trine makes the past feel warm, and a message from an ex can seem like fate. Before you answer, ask whether the old love helps you grow or simply feels familiar. Your honest answer usually tells you what to do.',
+      'Old flames have a way of calling back. The South Node trine makes the past feel warm, and a message from an ex can seem like fate. Before you answer, ask whether the old love helps you grow or simply feels familiar. Your honest answer usually tells you what to do.',
     ],
     career: [
       'At work, the risk is a big network with thin follow through. You collect business cards and promise to call, then let the weeks slide. People still like you. They simply stop thinking of you first. One habit helps a lot: after any good meeting, send one line within two days.',
@@ -76,11 +76,11 @@ export const VENUS_SEXTILE_NORTH_NODE: AspectCopy = {
       'You might also pass on good money chances because they feel like a bother. A friend offers you a share in a small venture, or you think about renting out the spare room, and the paperwork never gets done. Pick one offer a year to take seriously. Fill in the forms. See what grows.',
     ],
     feelings: [
-      'Inside, the strain can feel like mild restlessness. Life is pleasant, yet you sense a door you keep walking past. You may feel a pang when friends share news of new jobs or new cities. Use that pang as information. It points at the chance you have been leaving on the doorstep.',
+      'Some evenings bring a mild restlessness. Life is pleasant, yet you sense a door you keep walking past. You may feel a pang when friends share news of new jobs or new cities. Use that pang as information. It points at the chance you have been leaving on the doorstep.',
       'Some people feel guilty for wanting more when life is already good. Venus likes harmony and may worry that change will upset someone. Growth seldom costs you the love around you. Often the people close to you are waiting to cheer, and they feel relieved when you finally move.',
     ],
     actions: [
-      'In action, you may wait for a perfect sign. The class looks good, so you wait for a friend to join. The trip sounds great, so you wait for a better price. Waiting feels sensible. With this aspect, the better move is to act at about eighty percent sure and adjust as you go.',
+      'The habit to watch is waiting for a perfect sign. The class looks good, so you wait for a friend to join. The trip sounds great, so you wait for a better price. Waiting feels sensible. With this aspect, the better move is to act at about eighty percent sure and adjust as you go.',
       'You may also start things with a burst of charm and then let them sit. The garden gets planted and never weeded. The language app gets a two week streak and then silence. Pick fewer things and finish them. One project carried all the way through beats ten left at the starting line.',
     ],
   },
@@ -117,8 +117,8 @@ export const VENUS_SEXTILE_NORTH_NODE: AspectCopy = {
       a: 'A trine flows on its own, like a current. A sextile is lighter and asks for a little effort, like a door you have to push. With the sextile, chances arrive often but wait for you to act. With the trine, growth through love tends to happen more naturally, and the risk is taking it for granted.',
     },
     {
-      q: 'Do I need a birth time for this aspect?',
-      a: 'A birth date is usually enough for the aspect, since Venus and the nodes stay in range for days. The houses the two points fall in need an exact time and place of birth. Those houses show which parts of life, such as work or friends, bring the openings.',
+      q: 'Where in my life do the openings come from?',
+      a: 'The houses of Venus and the North Node answer that, and houses need an exact birth time and place. Venus in the 11th, for one, brings chances through friends and clubs, while a North Node in the 10th points them toward career. With only a birth date, read the signs.',
     },
   ],
 };

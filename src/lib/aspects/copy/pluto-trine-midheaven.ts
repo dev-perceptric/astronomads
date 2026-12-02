@@ -48,7 +48,7 @@ export const PLUTO_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       "In action, you move with steady power. You rarely rush. You study a problem, decide what matters and then work at it until it gives. A homeowner with this aspect might spend a summer digging out a flooded basement by hand, and finish with a better drainage system than the house ever had.",
-      "You also lead without much force. People follow your example because it works. You set the pace by showing up early and staying focused. In a crisis, your calm voice carries more weight than a louder one, and people remember how you sounded long after the trouble has passed.",
+      "You also lead without much force. People follow your example because it works, and because you ask nothing of them that you skip yourself. You set the pace by showing up early and staying focused. In a crisis, your calm voice carries more weight than a louder one, and people remember how you sounded long after the trouble has passed.",
     ],
   },
   strained: {

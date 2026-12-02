@@ -47,7 +47,7 @@ export const VENUS_TRINE_NORTH_NODE: AspectCopy = {
       'You also find peace in beauty. A walk under autumn trees or a favorite album can reset your mood fast. Those small moments are more than treats for you. They put you back in touch with the direction you are meant to go, like checking a compass on a long hike.',
     ],
     actions: [
-      'In action, you move forward by following what pleases you. You say yes to the trip, take up the guitar again, invite the new neighbors for dinner. Your steps look relaxed, yet they are often the right ones. Others sometimes wonder how you make growth look so easy. Part of the answer is this trine.',
+      'You tend to act by following what pleases you. You say yes to the trip, take up the guitar again, invite the new neighbors for dinner. Your steps look relaxed, yet they are often the right ones. Others sometimes wonder how you make growth look so easy. Part of the answer is this trine.',
       'You also bring harmony to groups in motion. When a team or a family faces a change, you help it go smoothly. You might be the one who turns a stressful move into a packing evening with tacos and old records. Your ease spreads, and people feel braver around you.',
     ],
   },
@@ -65,7 +65,7 @@ export const VENUS_TRINE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, the strain often looks like a relationship that is pleasant and stuck. You get along, you rarely fight, and little changes from one year to the next. That calm can hide a slow drift apart. Plan something new together every season, like a weekend in a city neither of you knows. Shared newness keeps the trine working for both of you.',
       'You may also avoid hard talks because things feel fine. A small worry about money or family gets brushed aside to keep the evening nice. Over time those worries stack up. Bring them up while they are still light. Your gift for ease will help the talk go well.',
-      'Some people with this trine expect love to be easy and leave when it gets hard. They have had smooth romances before, so friction feels like proof of a wrong match. Sometimes it is. Often it is simply the next lesson. Stay a little longer through the first real storm and see what grows.',
+      'Expecting love to stay easy is another trap. After a few smooth romances, friction can feel like proof of a wrong match, and leaving looks simple. Sometimes it is a wrong match. Often it is simply the next lesson. Stay a little longer through the first real storm and see what grows.',
     ],
     career: [
       'At work, talent can coast. You may get by on charm and good taste without building deeper skills. The first years go well. Then someone with less flair and more training moves ahead. Pick one area to study seriously, with a course or a mentor, and let the flow carry the effort further.',
@@ -76,16 +76,16 @@ export const VENUS_TRINE_NORTH_NODE: AspectCopy = {
       'You may also undercharge because money talk feels awkward. Since earning comes easily, you might feel guilty asking for more. Fair pay supports your growth. Look at what others charge, raise your price a little, and watch how little pushback you meet.',
     ],
     feelings: [
-      'Inside, the strain can feel like a vague sense that something is missing. Life is good, yet you wonder whether you are using what you have. That feeling is a nudge from the North Node. It asks you to take the next step, even while the current one feels comfortable.',
+      'A vague sense that something is missing can creep in. Life is good, yet you wonder whether you are using what you have. That feeling is a nudge from the North Node. It asks you to take the next step, even while the current one feels comfortable.',
       'You may also go easy on yourself in ways that hold you back. When a goal gets hard, you tell yourself it was probably the wrong goal. Sometimes it was. Sometimes it was simply hard. Learn to tell the difference by asking whether you still want the result. If you do, keep going.',
     ],
     actions: [
-      'In action, you may wait for the current to carry you. You expect the right job or partner to show up, because good things often have. Some of them will. Others need a nudge. Send the application. Make the call. Mixing effort with the flow makes the trine stronger.',
+      'One habit to watch is waiting for the current to carry you. You expect the right job or partner to show up, because good things often have. Some of them will. Others need a nudge. Send the application. Make the call. Mixing effort with the flow makes the trine stronger.',
       'You can also start many pleasant projects and finish few. Each one feels lovely at first, then fades when it asks for real work. Choose one project a year to finish completely, from first sketch to final coat of paint. The pride of finishing is a different pleasure, and it lasts longer.',
     ],
   },
   growth: [
-    'The main work with Venus trine North Node is to use the flow on purpose. Notice what you enjoy and ask where it is leading. Then take one active step in that direction each month. A love of travel might become a language class. A love of design might become a small portfolio. Steer the canoe, and the current does the rest.',
+    'Steering is the skill this trine asks for. Notice what you enjoy and ask where it is leading. Then take one active step in that direction each month. A love of travel might become a language class. A love of design might become a small portfolio. Steer the canoe, and the current does the rest.',
     'Add a little challenge to your ease. Pick one area where you have coasted and give it real practice. Learn the theory behind the songs you play by ear, or sign up for the hard course. The trine makes the effort feel lighter than you expect, and the results last.',
     'Share the gift. Your easy growth can help others who find change hard. Invite a friend to your class or mentor a younger coworker. Watching someone else bloom through something you love often shows you the next step on your own road.',
   ],
@@ -119,8 +119,8 @@ export const VENUS_TRINE_NORTH_NODE: AspectCopy = {
       a: 'Use the flow on purpose. Notice what you enjoy and take one active step toward where it leads each month. Add a bit of challenge, like a hard course or a stretch project. Share the gift by bringing others along, which often shows you your own next step.',
     },
     {
-      q: 'Do I need my birth time for this aspect?',
-      a: 'A birth date is usually enough for the aspect itself. The houses Venus and the North Node fall in need an exact birth time and place. Those houses show which parts of life, such as home or career, carry the flow most strongly.',
+      q: 'Does the house placement matter for Venus trine North Node?',
+      a: 'Yes, and it needs an exact birth time and place. The houses Venus and the North Node fall in show which parts of life carry the flow most strongly. Venus in the 5th, for one, sends the current through romance and play. A birth date alone gives the aspect and the element.',
     },
   ],
 };

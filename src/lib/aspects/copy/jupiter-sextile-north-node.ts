@@ -87,7 +87,7 @@ export const JUPITER_SEXTILE_NORTH_NODE: AspectCopy = {
   growth: [
     'Answer the door: that is the core lesson of Jupiter sextile North Node. Opportunities will keep coming in small sizes. Your job is to notice them and take the useful ones. Keep a notebook of offers and ideas that point toward your North Node, and act on one each week.',
     'Use your old gifts as a bridge. The trine to the South Node means past skills stay strong. Ask how a talent you already have could serve the new direction. A retired teacher might start tutoring online and find a whole new circle of students in another country.',
-    'Finally, pass chances along. Recommend a friend for a job, or tell a neighbor about the free clinic. A sextile works like a web of small favors strung between people. The thicker that web gets, the more often it catches you when you slip.',
+    'Finally, pass chances along. Recommend a friend for a job, or tell a neighbor about the free clinic. A sextile works like a web of small favors strung between people. The thicker that web gets, the more often it catches you when you slip. Most of the best chances in your life will come through it.',
   ],
   bySign: [
     'With Jupiter and the North Node in fire and air, one in each, the sextile runs on ideas and nerve. Fire supplies the courage to try, and air supplies the talk and the contacts. Chances arrive through conversation, like a chat in a bookshop. You might hear about a travel writing contest from a friend, enter on a dare and win a trip. Jupiter in Sagittarius, its own sign, makes this stronger still. The trick is follow through, since fire and air can both lose interest fast.',

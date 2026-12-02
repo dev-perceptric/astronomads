@@ -68,7 +68,7 @@ export const VENUS_OPPOSITE_NORTH_NODE: AspectCopy = {
       'Partners who carry your North Node can feel annoying at first. Their directness or their independence may rub you the wrong way. Before you judge them, look at what they have that you need. The friction is often the lesson, and they may turn out to be your best teacher.',
     ],
     career: [
-      'At work, the strain can look like coasting on old skills. You do the job well because it comes easily, yet you never stretch. Years pass in the same pleasant role. Meanwhile, part of you knows there is more. Take one class or project a year that uses a new muscle, even if it feels clumsy.',
+      'At work, coasting on old skills is the common trap. You do the job well because it comes easily, yet you never stretch. Years pass in the same pleasant role. Meanwhile, part of you knows there is more. Take one class or project a year that uses a new muscle, even if it feels clumsy.',
       'You may also avoid conflict at work to keep things nice. That can mean letting others take credit or saying yes to every request. Practice one small act of self respect each week, like asking for a deadline you can meet. People respect you more when you show a little steel.',
     ],
     money: [
@@ -76,8 +76,8 @@ export const VENUS_OPPOSITE_NORTH_NODE: AspectCopy = {
       'You may also rely on others for money in old ways, such as a partner who pays or family who helps. That support can be kind. It can also keep you from building your own path. Try earning something on your own, even a little, through a skill you are still learning.',
     ],
     feelings: [
-      'Inside, the strain can feel like a soft fear of the unknown. New places and new ways of loving make you uneasy. You may cling to the familiar even when it no longer fits. Name the fear and take one small step anyway. Each step makes the unknown a little more like home.',
-      'Some people with this aspect feel a strong pull toward the past. Old songs, old photos and old loves can stir a deep longing. A little nostalgia is sweet. Too much can make the present feel thin. Put the photo album away for a while and plan something you have never done before.',
+      'Underneath it all may sit a soft fear of the unknown. New places and new ways of loving make you uneasy. You may cling to the familiar even when it no longer fits. Name the fear and take one small step anyway. Each step makes the unknown a little more like home.',
+      'Nostalgia can pull hard. Old songs, old photos and old loves can stir a deep longing. A little nostalgia is sweet. Too much can make the present feel thin. Put the photo album away for a while and plan something you have never done before.',
     ],
     actions: [
       'In action, you may choose the pleasant option over the growing one. You pick the same vacation spot and the same diner with the same friends. Those choices feel good. Still, growth needs some newness. Once a month, choose something you have never tried, even if it seems a little odd.',
@@ -85,7 +85,7 @@ export const VENUS_OPPOSITE_NORTH_NODE: AspectCopy = {
     ],
   },
   growth: [
-    'The main work with Venus opposite North Node is to treat charm as a base and step forward from there. Your grace is a gift. Use it to make the new feel welcoming, for yourself and others. Then lean toward the qualities of your North Node sign and house, a little more each year.',
+    'Treat charm as a base and step forward from there. Your grace is a gift. Use it to make the new feel welcoming, for yourself and others. Then lean toward the qualities of your North Node sign and house, a little more each year.',
     'Learn from the people who stretch you. When someone has a trait you find hard to like, ask whether it belongs to your growth. Spend time with them on purpose. Copy one small thing they do. You may find a new strength sitting right next to your old one.',
     'Check your comforts now and then. Ask which ones still feed you and which ones keep you stuck. Keep the first kind with gratitude. Let a few of the second kind go, one at a time, to make room for something new.',
     'Remember that the South Node gift stays yours. Moving toward the North Node never erases your grace. It gives that grace somewhere new to shine. The fullest version of this aspect is a person who carries old warmth into new rooms and leaves each one a little lovelier.',
@@ -130,8 +130,8 @@ export const VENUS_OPPOSITE_NORTH_NODE: AspectCopy = {
       a: 'Look at the sign and house of your North Node and pick one small habit that fits it. If it sits in Aries, practice asking for what you want. If it sits in the 10th house, take one public step toward a goal. Use your Venus warmth to make each step feel friendly.',
     },
     {
-      q: 'Do I need my birth time for this aspect?',
-      a: 'A birth date is usually enough for the aspect itself, since Venus and the nodes stay in range for days. The houses need an exact birth time and place. They show which areas of life hold the old comfort and which hold the new growth.',
+      q: 'Why do the houses matter for Venus opposite North Node?',
+      a: 'The house axis shows which area of life holds the old comfort and which holds the new growth, such as home against career. Houses need an exact birth time and place. A birth date alone gives you the aspect and the signs, which still tell a lot.',
     },
   ],
 };
