@@ -17,7 +17,7 @@ export const JUPITER_SEXTILE_URANUS: AspectCopy = {
     'A sextile is 60 degrees between two planets, within 4 degrees on our charts. It is the aspect of opportunity. The two planets sit in signs that get along, usually fire with air or earth with water, and they help each other with little fuss. Unlike the trine, which flows by itself, the sextile works like a door left on the latch. The chance is there, the hinge is oiled, and you still have to turn the handle. That one step makes all the difference.',
     'Slow planets make slow aspects, so a sextile window takes in every baby born across those weeks or months. The pair formed it in 1985 and 1986, in 1999, in 2008, in 2012 and 2013, in 2022, and again in the summer of 2026. As a generation, these groups often treat a new tool as a side entrance into an old field: a camera phone becomes a film career, a free website becomes a shop. The personal story lives in the houses involved and in links to your Sun, Moon or angles.',
     'A library volunteer notices a flyer for a free evening class on building websites. She almost walks past. Then a friend texts, asking if anyone wants to go, and she says yes. Six months later she has rebuilt the library booking system and a nearby school has asked her to do theirs. Nothing about that was forced. The chance was small and friendly. She simply took it, and the sextile turned one evening into a new line of work.',
-    'One person holds both a developed and an undeveloped version of this sextile. Most people show some of each, often in the same week: they jump at one offer and let the next one go stale in the inbox. The mix shifts with age, with stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. This page shows both sides so you can see which habit is running your week.',
+    'This sextile comes with two sets of traits, and nearly everyone shows a bit of both. In a single week you might jump at one offer and let the next go stale in your inbox. Which side leads depends on your age, your stress level, the company you keep and how much effort you give it, and that balance keeps moving through life. Think of undeveloped as where you start, never as a final grade or a verdict. The sections below show both sides so you can see which habit is running your week.',
   ],
   quote: 'Jupiter sextile Uranus opens the side door; the luck belongs to the one who walks through it.',
   best: {
@@ -49,18 +49,18 @@ export const JUPITER_SEXTILE_URANUS: AspectCopy = {
     feelings: [
       'A light, steady optimism is the inner weather of the developed sextile. You expect that help will turn up when you need it, and it often does. When a flight gets canceled, you feel annoyed for a moment, then you wonder who you might meet in the airport. A dental hygienist can finish a dull, draining Friday and still head home looking forward to Monday, because someone new might sit in her chair with a story worth hearing.',
       'Change rarely rattles you. While others dread a new system or a move, you mostly feel curious. That calm helps the people around you. A friend who is scared of starting at a new school might call you, and you remind them of three good things that could happen there. Your own mood stays steady because you trust that the future holds openings as well as risks.',
-      'Developed, this curiosity has a gentle rhythm. You do your best when you leave room in your week for small surprises: an unplanned coffee, a walk down a new street, an hour with a strange book. Those gaps let the sextile do its work. When your calendar is packed tight, the chances still knock, but you are too busy to hear them, and the developed version notices that and clears some space.',
+      'There is a gentle rhythm to this curiosity. You do your best when you leave room in your week for small surprises: an unplanned coffee, a walk down a new street, an hour with a strange book. Those gaps let the sextile do its work. When your calendar is packed tight, the chances still knock, but you are too busy to hear them, and the developed version notices that and clears some space.',
     ],
     actions: [
       'Answering the knock is the whole art of this aspect. A stranger sends you an email about a project and you reply the same day. A neighbor mentions a community garden needs help and you show up on Saturday with gloves. These moves are small, but they keep the door open. People with this aspect often say their best breaks came from saying yes to a second invitation they almost ignored.',
       'Connecting people is a favorite move. At a birthday party, you notice that a friend who builds furniture should meet another friend who just opened a café. You introduce them, and three months later the café has new tables. The sextile helps you see links between people and ideas, and the developed version actually makes the introduction instead of only thinking about it.',
-      'The developed sextile tends to follow through on small steps. You sign up for the course and you go to the second class. You start the side project and you post the first version. Over time, these steps form a record of things you tried and things that worked. That record becomes your confidence, and it lets you take slightly bigger chances each year without feeling reckless.',
+      'Small steps get followed through. You sign up for the course and you go to the second class. You start the side project and you post the first version. Over time, these steps form a record of things you tried and things that worked. That record becomes your confidence, and it lets you take slightly bigger chances each year without feeling reckless.',
     ],
   },
   strained: {
     overview: [
       'In its undeveloped form, the sextile still brings the knocks, and nobody gets up to answer. Picture a warehouse supervisor who sees a post about a training program that would double his pay. He saves it, meaning to apply. The deadline passes while he is busy. A year later a coworker who did apply is now his boss. The opportunity was real and gentle. The sextile simply asks for a step, and the step never came.',
-      'The undeveloped sextile can also dabble. You try many new things lightly and finish few of them. Each one is interesting for a week. Because the aspect makes change feel easy, you may assume the next opening will be just as easy to catch, so you let this one go. Over time, the pile of half tried things grows and the sense of real progress shrinks.',
+      'Dabbling is the other risk. You try many new things lightly and finish few of them. Each one is interesting for a week. Because the aspect makes change feel easy, you may assume the next opening will be just as easy to catch, so you let this one go. Over time, the pile of half tried things grows and the sense of real progress shrinks.',
       'A whole generation can drift with whatever is new without asking whether it helps. A group raised on easy openings can confuse being early with being wise. On a personal level, the fix is simple and a little humbling: treat a small chance as worth your full attention. The sextile is generous, but it is quiet, and its gifts tend to wait for you only so long.',
     ],
     lines: {
@@ -91,7 +91,7 @@ export const JUPITER_SEXTILE_URANUS: AspectCopy = {
     actions: [
       'Open browser tabs pile up. You have twelve saved articles on learning Spanish, three free trials you forgot to cancel and a bookmarked course that would change your work. Each tab was a real chance at one point. Without a next step attached, they simply pile up and slowly drain your attention and your sense of momentum.',
       'Every trend gets a light try and nothing more. A new app, a new diet, a new way to invest: you try them all for a few days. None of them gets enough time to show what it could do. Friends start to see you as someone always onto the next thing, without much to show from the last one. The developed shift starts with choosing one trend and giving it a full season.',
-      'The undeveloped sextile also makes easy promises. You tell a friend you will help with their website, mean it completely and then forget. The promise felt so light that it slid off your mind. The fix is to treat small promises as real ones: write them down, put a date beside them and keep fewer of them, so the ones you make get done.',
+      'Easy promises slip out too. You tell a friend you will help with their website, mean it completely and then forget. The promise felt so light that it slid off your mind. The fix is to treat small promises as real ones: write them down, put a date beside them and keep fewer of them, so the ones you make get done.',
     ],
   },
   growth: [
@@ -114,8 +114,8 @@ export const JUPITER_SEXTILE_URANUS: AspectCopy = {
       a: 'It is a helpful aspect. It brings openings and an easy relationship with change. The only risk is letting those chances pass. People who answer the knock tend to get a lot from it. People who wait for life to push them may barely notice it is there.',
     },
     {
-      q: 'Can I show both the developed and undeveloped sides?',
-      a: 'Yes, and almost everyone does. The same sextile carries both sets of traits, and most people show some of each, often in the same week: they jump at one chance and let another slide. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do I see both sides of this sextile in myself?',
+      a: 'Because the same sextile carries both sets of traits, and nearly everyone shows some of each. You might answer one invitation within the hour and let another sit for a month. The balance changes with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and small habits like fast replies move it.',
     },
     {
       q: 'How does Jupiter sextile Uranus show in love?',

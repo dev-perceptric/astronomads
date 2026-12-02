@@ -17,7 +17,7 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     'A square is a 90 degree angle between two planets, within 6 degrees on our charts. It is the aspect of friction. The planets sit in signs that share a mode, both cardinal, both fixed or both mutable, but differ in element, so they push in the same rhythm while wanting different things. A square rarely settles into comfort. It keeps asking for action. That pressure can feel uncomfortable, yet it is also what gets things built.',
     'Slow movers make long windows, and every child born inside one of these square windows carries it. Recent windows include 1965 and 1966, 1972 and 1973, 1979, 1986 and 1987, 1992 and 1993, 2000, 2006 and 2007, 2013 and 2014, and the turn of 2021. As a generation, these groups often feel impatient with the systems they inherit and keen to rebuild them. The personal side lives in the houses involved and in links to your Sun, Moon, Venus, Mars and angles.',
     'An apprentice electrician keeps suggesting smarter wiring layouts to a boss who likes the old way. Each suggestion gets a shrug. The friction builds for two years. He studies at night, takes small side jobs to test his ideas and, at thirty, opens his own firm doing exactly what he once pitched. That is the square at work: the pressure between more and different that, once aimed, turns into a business, a reform or a better method.',
-    'Both a developed and an undeveloped square live in the same person. Most people show some of each, often in the same week: a brave push for a better system at work, then a reckless bet on the weekend. The mix shifts with age, with stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. This page shows both sides so you can see which one is steering.',
+    'Inside each person with this square sit both versions, developed and undeveloped. A brave push for a better system at work on Tuesday can sit right beside a reckless bet on Saturday. Stress tips the scale one way, good friends and steady effort tip it the other, and the years change the weights too. Most people show some of each. No one is stuck with the undeveloped form: it is a starting point, never a verdict, and the rest of this page shows the friction from each side.',
   ],
   quote: 'Jupiter square Uranus never lets a stuck thing stay stuck for long.',
   best: {
@@ -39,7 +39,7 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     career: [
       'Fixing what others accept is the career signature. Fed up with a slow ordering process, a pharmacy technician builds a cleaner order form on her lunch breaks. When it cuts waiting times in half, the manager rolls it out to every branch. Her impatience became a tool. That is the pattern: friction in, improvement out.',
       'Fields that are being shaken up, or that need shaking, suit you: public health, education reform, energy, tech, journalism, small business. Bosses value your fresh eyes, though they may find you hard to manage at first. The developed version learns to bring a solution along with every complaint. That one habit turns you from the person who rocks the boat into the person who builds a better one.',
-      'A 10th house planet can make a career move in jolts, with big changes every few years. In the 6th, you keep reinventing your daily methods. A tight orb sharpens the drive. A wider one, near 6 degrees, gives the same urge in a softer form. Over time, the developed square finds a cause big enough to absorb its restlessness, and that cause can carry a whole career.',
+      'Put a planet in the 10th house and a career may move in jolts, with big changes every few years. In the 6th, you keep reinventing your daily methods. A tight orb sharpens the drive. A wider one, near 6 degrees, gives the same urge in a softer form. Over time, the developed square finds a cause big enough to absorb its restlessness, and that cause can carry a whole career.',
     ],
     money: [
       'Early money mistakes become teachers for the developed square. Many people with this aspect take a bad hit in their twenties: a bet on a friend\'s business, a stock bought on hype. The developed version studies the loss and builds rules. A freelance sound engineer might decide never to put more than a set amount into any one risky idea, and keep a separate safe account that he leaves alone.',
@@ -49,18 +49,18 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     feelings: [
       'A motor that keeps running is how many people describe this square from the inside. You may notice it as a jiggling knee in long meetings or a mind that plans while you wash dishes. Developed, you have learned to give that motor a job. A morning run, a project at the workbench, a hard puzzle: these let the energy out before it turns into irritation with the people around you.',
       'Fairness and freedom matter to you in a gut level way. When a rule seems silly or a system seems unjust, you feel it in your gut. The developed square turns that feeling into clear action, like writing a letter, joining a campaign or changing your own habits first. A hotel housekeeper bothered by the piles of tiny unused soaps might start collecting them for a shelter, and soon the whole staff joins in.',
-      'Developed, you can feel restless and calm at once. You accept that some part of you will always want the next thing, and you stop treating it as a problem. That acceptance lets you enjoy what you have while you work toward what you want. Friends often notice the shift in your thirties or forties, when the edge softens and the drive stays.',
+      'Restless and calm can live in you at the same time. You accept that some part of you will always want the next thing, and you stop treating it as a problem. That acceptance lets you enjoy what you have while you work toward what you want. Friends often notice the shift in your thirties or forties, when the edge softens and the drive stays.',
     ],
     actions: [
       'Bursts are your natural rhythm. You can produce a lot under pressure, especially when a deadline or a crisis gives your energy a clear target. The history student who ignores an essay for two weeks and then writes a brilliant draft in one long night is a classic case. Developed, you plan around this rhythm, building in check points so the burst lands in time.',
       'Speaking up comes with the territory. At a residents\' meeting about a noisy building project, you are the one who asks the developer for a written schedule and gets it. You are willing to be unpopular for a moment if it helps the group in the end. Over time, people start coming to you when they need someone brave enough to raise a hard point.',
-      'The developed square learns to finish. You may still start many things, but you pick a few to carry all the way through. A good trick for this aspect is to set a firm end date for any experiment, then decide at that point whether to stop or go deeper. That turns your restlessness into a series of clear tests, each one with an answer at the end.',
+      'Finishing is a learned skill for this square. You may still start many things, but you pick a few to carry all the way through. A good trick for this aspect is to set a firm end date for any experiment, then decide at that point whether to stop or go deeper. That turns your restlessness into a series of clear tests, each one with an answer at the end.',
     ],
   },
   strained: {
     overview: [
       'Left undeveloped, the friction runs without a target. You feel impatient with every limit and rebel against rules simply because they are rules. A junior accountant argues with a manager about a minor expenses rule in front of the whole team, wins the point and loses the manager\'s trust. The urge to break things came before any plan to build something better.',
-      'The undeveloped square also overpromises. Jupiter inflates the plan and Uranus wants it done in a new way, right now. You might tell a client the project will be ready in two weeks with a whole new feature set, then spend six weeks scrambling. People begin to discount your promises. That hurts, because the ideas behind them are often good.',
+      'Overpromising is the second trap. Jupiter inflates the plan and Uranus wants it done in a new way, right now. You might tell a client the project will be ready in two weeks with a whole new feature set, then spend six weeks scrambling. People begin to discount your promises. That hurts, because the ideas behind them are often good.',
       'Whole age groups can fall into restless dissent with no follow through: tearing down an old system and walking away before the new one works. On a personal level, the repair starts with noticing the itch before acting on it. The energy itself is valuable. It simply needs a direction, a pace and an honest look at what it costs the people nearby.',
     ],
     lines: {
@@ -76,7 +76,7 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     career: [
       'Authority is the usual sparring partner on the job. A new boss arrives with a few changes, and instead of testing them you resist all of them. You might send a sharp email late at night that you regret by morning. Over time you get a reputation as clever but hard to work with, and promotions go to calmer people with fewer ideas.',
       'Changing course mid stream is the other habit. Halfway through a big project, a better idea appears and you want to switch. Sometimes you are right. More often, the switch means starting over and missing the deadline. Colleagues learn to brace themselves when you say you have had a thought. The pattern can repeat across whole careers, with three or four fresh starts that never quite add up.',
-      'Planets in the 10th or 6th house can let these clashes shape a whole working life. Jobs end suddenly. Plans flip. Each Jupiter return, about every 12 years, can stir the urge to burn it all down and start fresh. The developed shift begins when you learn to argue for change from inside, with patience and allies, before walking out the door.',
+      'Whole working lives can bend around these clashes when the 10th or 6th house is involved. Jobs end suddenly. Plans flip. Each Jupiter return, about every 12 years, can stir the urge to burn it all down and start fresh. The developed shift begins when you learn to argue for change from inside, with patience and allies, before walking out the door.',
     ],
     money: [
       'The big bet is the undeveloped square\'s favorite money move. You might put a whole bonus into a new coin because a friend swears it will triple. Some bets win, which only feeds the habit. Others wipe out months of savings. The thrill of the risk becomes part of the reward, and you start making choices for the rush more than for the result.',
@@ -91,7 +91,7 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     actions: [
       'Big bangs at the start and stalls in the middle are the pattern. You join a gym, go every day for a week, then drop it for a new sport. You start a renovation and leave the bathroom half tiled for a year. The energy at the start is huge, but it runs out once the novelty fades and the slow work begins.',
       'Arguing to win is another habit. A friend makes a passing comment about politics at a picnic, and you spend an hour pressing your point. You might be right, but the picnic is ruined. The square loves a fight because it feels like movement. The undeveloped version forgets that some battles cost more than they gain.',
-      'The undeveloped square can scatter its energy across too many fronts. Three side projects, two causes, a new hobby and a move, all at once. None gets enough attention to work, and each small failure feeds the itch to start something else. The developed shift starts by choosing one thing to push and letting the others wait, even when every one of them feels urgent. A sticky note on the mirror naming the one thing can help more than it sounds.',
+      'Energy scattered across too many fronts is the third pattern. Three side projects, two causes, a new hobby and a move, all at once. None gets enough attention to work, and each small failure feeds the itch to start something else. The developed shift starts by choosing one thing to push and letting the others wait, even when every one of them feels urgent. A sticky note on the mirror naming the one thing can help more than it sounds.',
     ],
   },
   growth: [
@@ -115,8 +115,8 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
       a: 'It is a challenging aspect, but challenge is where growth comes from. The square gives drive, courage and a knack for fixing systems. The risk is restless rebellion and risky choices. People who give the energy a clear target tend to get a lot from it.',
     },
     {
-      q: 'Can I show both the developed and undeveloped sides?',
-      a: 'Yes, and most people do. The same square carries both sets of traits, and many people show some of each in the same week: a smart reform at work, then an impulsive purchase or a needless fight. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Is it normal to show both the developed and undeveloped square?',
+      a: 'Very normal. The same square carries both sets of traits, and most people show some of each, sometimes on the same day: a smart fix at work in the morning, a needless fight at dinner. Age, stress, the people around you and the effort you put in all shift the mix. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How does Jupiter square Uranus show in love?',

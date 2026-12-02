@@ -49,12 +49,12 @@ export const JUPITER_CONJUNCT_URANUS: AspectCopy = {
     feelings: [
       'A steady hum of possibility runs under the surface of your days. Even on a gray Tuesday, part of you expects something good and strange to come around the corner. That belief helps you recover from loss faster than most. When a lease falls through, you feel the sting, then you start wondering which better place is now free to find you.',
       'You feel most alive while learning. A new city, a night class in welding or a book on deep sea creatures can lift your mood for weeks. After a hard week of night shifts, a midwife might spend Saturday building a small robot with her niece and feel more rested than any nap could make her. Curiosity is your medicine, and you know to take it.',
-      'Developed, your emotional life also includes calm. You learn that the hum of possibility can stay on in the background without demanding action every hour. You can enjoy a quiet evening at home and still trust that change will arrive when it is ready. That trust is a form of faith, and it lets you rest in the present while staying open to whatever comes.',
+      'Calm belongs here too. You learn that the hum of possibility can stay on in the background without demanding action every hour. You can enjoy a quiet evening at home and still trust that change will arrive when it is ready. That trust is a form of faith, and it lets you rest in the present while staying open to whatever comes.',
     ],
     actions: [
       'Idea to first step can take you one evening. You want to learn to sail, so you sign up for the harbor club taster day before you have finished reading about knots. Doing teaches you faster than planning ever could, and the developed version knows how to learn on the water without sinking the boat. You try, you adjust and you try again by Sunday.',
       'Groups benefit from your nerve. In one apartment block, a tenant set up a shared tool shelf in the laundry room of an apartment block, and two years later the building ran a whole repair night every month. Your first step gives other people permission to take theirs. You rarely wait for a committee, but you do invite people in once the thing is running.',
-      'The developed conjunction finishes things. Over time you learn to carry an idea through the dull middle, the part where the excitement fades and the paperwork arrives. You might keep a short list of projects on the fridge and only add a new one when an old one ships. That habit turns your bursts of invention into a body of work people can point to.',
+      'Finishing is the skill that matures last. Over time you learn to carry an idea through the dull middle, the part where the excitement fades and the paperwork arrives. You might keep a short list of projects on the fridge and only add a new one when an old one ships. That habit turns your bursts of invention into a body of work people can point to.',
     ],
   },
   strained: {
@@ -91,7 +91,7 @@ export const JUPITER_CONJUNCT_URANUS: AspectCopy = {
     actions: [
       'Moving before looking is the habit. You repaint the kitchen at midnight in a color you saw in a magazine, then hate it by daylight. You book a flight on a whim and forget to ask for the time off. The energy is generous and brave, but it skips the step where you check the ground before landing.',
       'Rebellion for the thrill of it creeps in too. A rule appears and you break it, partly because it is a rule. At a family wedding, you might give a toast that pokes fun at every tradition in the room. Some of that is healthy. Some of it pushes away people who would have backed your real causes if you had chosen your fights.',
-      'The undeveloped conjunction rarely finishes. The garage holds a kayak used once, a pottery wheel and the parts of a bicycle you meant to rebuild. Each object marks a burst of faith that ran out before the dull middle. The way through is to treat finishing as its own adventure, a new skill to learn, and to give it the same excitement you give to starting.',
+      'Unfinished projects collect like driftwood. The spare room holds a kayak used once, a pottery wheel and the parts of a bicycle you meant to rebuild. Each object marks a burst of faith that ran out before the dull middle. The way through is to treat finishing as its own adventure, a new skill to learn, and to give it the same excitement you give to starting.',
     ],
   },
   growth: [
@@ -118,7 +118,7 @@ export const JUPITER_CONJUNCT_URANUS: AspectCopy = {
       a: 'It is neither. It is a strong mix of hope and disruption. Developed, it gives timing, invention and luck through change. Undeveloped, it gives restlessness and a habit of quitting. Most people meet both, and the effort you put into finishing what you start decides which side grows.',
     },
     {
-      q: 'Can I show both the developed and undeveloped sides?',
+      q: 'Can I have both the developed and undeveloped traits of this conjunction?',
       a: 'Yes, and most people do. The same conjunction carries both sets of traits, and they often show up in the same week: a smart early move at work, then an impulsive purchase on the weekend. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and every person can grow toward the developed side.',
     },
     {

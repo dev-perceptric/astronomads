@@ -17,7 +17,7 @@ export const JUPITER_OPPOSITE_URANUS: AspectCopy = {
     'An opposition is 180 degrees between two planets, within 7 degrees on our charts. It is the aspect of polarity. The two planets stare at each other from opposite signs, and each one sharpens the other by contrast. An opposition rarely feels like inner friction alone. More often it plays out through other people: partners, bosses, friends and rivals who seem to carry one end of the seesaw while you carry the other. Learning to own both ends is the work.',
     'Each opposition window stays open for weeks or months, so a whole cluster of births shares it. Since 1900 those windows came in 1906 and 1907, 1920 and 1921, 1933 and 1934, 1948, 1962 and 1963, 1975 and 1976, 1989 and 1990, 2003 and 2004, and 2016 and 2017. As a generation, these groups often feel a pull between the institutions they inherit and the freedom they crave. The personal side lives in the houses the planets occupy and in their links to your Sun, Moon, Venus, Mars and angles.',
     'A law clerk spends her weekdays in a careful firm and her Saturdays with her best friend, a street painter who never knows where next month\'s rent is coming from. Every Saturday they argue about whether she should quit. Every Monday she goes back. One day she realizes she is really arguing with herself. Soon after, she starts doing free legal work for artists on Fridays, and the seesaw finally finds a resting point. That is the opposition in plain clothes.',
-    'A developed and an undeveloped opposition can live in one person at the same time. Most people show some of each, often in the same week: a fair, balanced choice at work, then a dramatic swing at home. The mix shifts with age, with stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. This page shows both ends so you can see where the seesaw is level and where it is slamming.',
+    'Nobody lives only at one end of this opposition. The developed and undeveloped traits belong to the same aspect, and most people show some of each, sometimes in a single week: a fair, balanced choice at work, then a dramatic swing at home. Age, stress, the people close to you and the effort you make all shift the mix over time. Undeveloped describes a starting place, never a verdict. The sides below show where the seesaw sits level and where it slams.',
   ],
   quote: 'Jupiter opposite Uranus keeps asking you to build a life wide enough for both your roots and your wings.',
   best: {
@@ -49,18 +49,18 @@ export const JUPITER_OPPOSITE_URANUS: AspectCopy = {
     feelings: [
       'Balance, for you, is something you keep finding again. Some days the urge to settle down is strong. Other days you want to sell everything and move abroad. Developed, you treat both moods as messages to read, and you decide what to do with them. On a long drive home, you might notice the pull to just keep driving, smile at it and still take the right exit, while making a note to plan a real trip.',
       'People who live very differently from you earn your deep respect. A friend who stayed in their hometown and a friend who never stays anywhere both make sense to you. That respect keeps you from judging, and it makes people feel comfortable sharing their struggles with you. Your own inner seesaw becomes a source of empathy.',
-      'Developed, you feel less torn as the years go by. The two ends stop feeling like enemies and start feeling like two parts of one life. Many people with this aspect describe a moment, often in their thirties, when they stop asking which life they should live and start asking how to fit both into one week. That question tends to bring peace.',
+      'The years tend to ease the tearing. The two ends stop feeling like enemies and start feeling like two parts of one life. Many people with this aspect describe a moment, often in their thirties, when they stop asking which life they should live and start asking how to fit both into one week. That question tends to bring peace.',
     ],
     actions: [
       'Seasons are how the developed opposition moves. You might spend two years building a business with steady effort, then take a planned break to travel or learn something new. A paramedic could work intense shifts for half the year and spend the other half teaching first aid in remote towns. The rhythm lets both ends of the seesaw get their turn.',
       'Go between is a role that finds you. At a family gathering where the old guard and the young cousins are arguing about how to run the family farm, you are the one who suggests a test: one field farmed the old way, one the new way, then compare the harvest. That kind of practical fairness makes you a natural problem solver.',
-      'The developed opposition keeps its promises while staying free. You learn to commit to fewer things and see them through, so the commitments feel chosen and less like cages. When you do leave something, you leave cleanly, with notice and care. That habit builds trust, and trust gives you more freedom than any sudden exit ever could.',
+      'Promises kept, freedom intact: that balance is learned. You learn to commit to fewer things and see them through, so the commitments feel chosen and less like cages. When you do leave something, you leave cleanly, with notice and care. That habit builds trust, and trust gives you more freedom than any sudden exit ever could.',
     ],
   },
   strained: {
     overview: [
       'Undeveloped, the seesaw slams back and forth. You might spend a year building a stable life, then throw it all over in one month for something new, then miss the old life and try to rebuild it. A restaurant manager could buy a house, quit to travel, come home broke and take the same kind of job again, all within three years. Each swing feels right in the moment.',
-      'The undeveloped opposition also blames others for the chaos. If you lean toward stability, you may keep attracting reckless people and wonder why life feels so unstable. If you lean toward freedom, you may keep meeting controlling people and feel trapped. The pattern is real, but the source is inside. The people around you are carrying the end of the seesaw you have yet to claim.',
+      'Blame often lands on other people. If you lean toward stability, you may keep attracting reckless people and wonder why life feels so unstable. If you lean toward freedom, you may keep meeting controlling people and feel trapped. The pattern is real, but the source is inside. The people around you are carrying the end of the seesaw you have yet to claim.',
       'Whole cohorts can lurch between big systems and sudden revolt, with little middle ground. On a personal level, the repair begins when you notice that both ends belong to you. Once you stop waiting for someone else to settle you down or set you free, the swings start to shrink, and the seesaw can rest.',
     ],
     lines: {
@@ -91,7 +91,7 @@ export const JUPITER_OPPOSITE_URANUS: AspectCopy = {
     actions: [
       'Flip flopping is the visible sign. You sign a lease for a year, then want out in month three. You commit to a training course, then quit for a new idea, then go back and start again. Others start to wonder which version of you they will meet next week. The energy behind each move is real, but the moves cancel each other out.',
       'Helpers can become targets. A mentor offers advice and you push back on principle. A friend tries to steady you and you feel controlled. Later you realize the help was kind and the rebellion was a reflex. The undeveloped opposition can mistake support for a cage, and it sometimes pushes away the very people who would back its boldest plans.',
-      'The undeveloped opposition sometimes lives two lives at once. A steady weekday self and a wild weekend self that barely know each other. That split can hold for a while, but it tends to break at some point, often painfully. The developed shift is bringing the two selves into the same room and letting them talk, perhaps by inviting the weekend friends to a weekday dinner and seeing who you are when both groups are at the table.',
+      'Some people with this aspect live two lives at once. A steady weekday self and a wild weekend self that barely know each other. That split can hold for a while, but it tends to break at some point, often painfully. The developed shift is bringing the two selves into the same room and letting them talk, perhaps by inviting the weekend friends to a weekday dinner and seeing who you are when both groups are at the table.',
     ],
   },
   growth: [
@@ -114,8 +114,8 @@ export const JUPITER_OPPOSITE_URANUS: AspectCopy = {
       a: 'It is a challenging aspect, but it brings a valuable skill: seeing both sides and bridging them. The risk is swinging between extremes or blaming others for the chaos. People who learn to hold both ends often become wise mediators and fair leaders.',
     },
     {
-      q: 'Can I show both the developed and undeveloped sides?',
-      a: 'Yes, and most people do. The same opposition carries both sets of traits, and many people show some of each in the same week: a balanced decision at work, then a sudden swing at home. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'What if I recognize both the developed and undeveloped traits in myself?',
+      a: 'That is how this aspect usually works. The same opposition carries both sets of traits, and most people show some of each, often in the same week. You might mediate a family dispute beautifully on Sunday and storm out of a job on Wednesday. The balance moves with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How does Jupiter opposite Uranus show in love?',
