@@ -31,8 +31,8 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     },
     love: [
       'In love, you heal by being near. A partner with an anxious streak may sleep better beside you. You read moods with little effort and respond with a soft word or a hand on the back. Love with you feels like a calm harbor after a week of rough water.',
-      'You also forgive without keeping score. When a partner says something hurtful, you see the old wound behind it and let it pass. That grace keeps small fights small. It also invites a partner to soften, because they feel accepted even at their worst.',
-      'Romance often has a dreamy, artistic flavor. You may write songs for a lover, or plan a slow evening of candles and old records. Shared beauty bonds you. The best partners for you love that softness and add a little backbone of their own.',
+      'You also forgive without keeping score. When a partner says something hurtful, you see the old wound behind it and let it pass. That grace keeps small fights small. It also invites a partner to soften, because they feel accepted even at their worst. Many couples with one trine partner say the home simply feels softer.',
+      'Romance often has a dreamy, artistic flavor. You may write songs for a lover, or plan a slow evening of candles and old records. Shared beauty bonds you. The best partners for you love that softness and add a little backbone of their own, like planning the budget while you plan the music.',
     ],
     career: [
       'At work, your healing touch shows up under any job title. A hairdresser with this trine may hear more secrets than a priest. A barista may become the bright spot in a lonely regular\'s morning. People sense your care and open up, often within minutes of meeting you.',
@@ -48,7 +48,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     ],
     actions: [
       'In action, you move with an easy rhythm. You help where you can, without fuss. You might fold laundry for an exhausted friend while chatting about nothing much, and leave them feeling cared for. Your actions say, "You are safe here," long before your words do.',
-      'Creative action flows too. Painting, swimming or playing guitar can feel like breathing. These things restore you and often help others. A playlist you made for yourself might end up comforting a whole group of friends after a loss.',
+      'Creative action flows too. Painting, swimming or playing guitar can feel like breathing. These things restore you and often help others. A playlist you made for yourself might end up comforting a whole group of friends after a loss. Your private medicine has a way of turning public.',
     ],
   },
   strained: {
@@ -65,11 +65,11 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     love: [
       'In love, you may smooth over problems that need facing. Your calm can turn into avoidance. A partner who wants a real talk may feel brushed aside by your gentle "it will be fine." Over time, small issues pile up under the surface like silt in a slow river.',
       'You might also attract people who lean on your comfort without giving much back. Because healing is easy for you, you give it freely. Some partners take it like tap water. Notice when you feel drained after time together. That is a signal to ask for care in return.',
-      'There can be a dreamy distance too. You may love the idea of a partner more than the person, or drift into fantasy when real love gets dull. Bring yourself back with simple presence: eat dinner without phones and listen fully when they talk.',
+      'There can be a dreamy distance too. You may love the idea of a partner more than the person, or drift into fantasy when real love gets dull. Bring yourself back with simple presence: eat dinner without phones and listen fully when they talk. Presence is the one gift a dream lover can never give.',
     ],
     career: [
       'At work, a natural gift can make you skip training. You may serve as the office listener for years and never study counseling. Or you sing beautifully in the shower and nowhere else. Talent with no practice stays small. Taking one course can show you how far the gift could go.',
-      'You might also drift between gentle jobs without building toward anything. Each one feels nice enough. A clear long term aim helps. Ask what kind of healing you most want to offer, then pick one step this season that moves you toward it.',
+      'You might also drift between gentle jobs without building toward anything. Each one feels nice enough. A clear long term aim helps. Ask what kind of healing you most want to offer, then pick one step this season that moves you toward it. A single workshop can change the direction of a whole decade.',
     ],
     money: [
       'With money, you may undercharge or give your gift away. A friend asks for a massage or a song at their wedding, and you say yes for free. Kindness is lovely. Yet if you never charge, the gift stays a hobby and you stay tired and short on cash.',

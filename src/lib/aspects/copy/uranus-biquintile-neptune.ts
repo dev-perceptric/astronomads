@@ -13,7 +13,7 @@ export const URANUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     strained: ['gift unnoticed', 'waiting too long', 'odd ideas kept hidden', 'drifting talent', 'feeling out of step', 'vague restlessness', 'second guessing', 'stuck in old forms'],
   },
   description: [
-    'Uranus is the flash of insight, the part of you that suddenly sees a thing from a new angle. It loves invention and freedom. Neptune is the deep water of imagination, the part that dreams, believes and longs for beauty. Both are slow, distant planets. Their angles first describe a whole age group, and only later, through houses and personal planets, describe you.',
+    'Uranus is the flash of insight, the part of you that suddenly sees a thing from a new angle. It loves invention and freedom. Neptune is the deep water of imagination, the part that dreams and longs for beauty. Both are slow, distant planets. Their angles first describe a whole age group, and only later, through houses and personal planets, describe you.',
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. On our charts it counts within 2 degrees of exact. It belongs to the same family as the quintile, built by dividing the circle by five. Many astrologers see this family as a mark of skill and personal style. The bi-quintile is the shy cousin. Its talent works below the surface and often shows itself late.',
     'With Uranus bi-quintile Neptune, insight and imagination need time to find each other. Think of someone grinding a telescope mirror by hand. For months it looks like nothing but glass and grit. Then one clear night the stars come into focus. People with this aspect often build their gift the same way, slowly, until a late season reveals how far they can see.',
   ],

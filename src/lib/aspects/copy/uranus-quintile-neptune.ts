@@ -13,7 +13,7 @@ export const URANUS_QUINTILE_NEPTUNE: AspectCopy = {
     strained: ['talent kept in a drawer', 'style over substance', 'perfect or nothing', 'tricks without heart', 'restless dabbling', 'fooling yourself', 'waiting for the muse', 'doubting the gift'],
   },
   description: [
-    'Uranus is the planet of surprise. It brings the twist at the end of the story, the new gadget and the urge to do things your own way. Neptune is the planet of illusion and longing. It brings music, film, faith and the soft glow that makes something feel bigger than it is. Both move slowly, so the angles between them belong to groups of people born in the same years.',
+    'Uranus is the planet of surprise. It brings the twist at the end of the story, the new gadget and the urge to do things your own way. Neptune is the planet of illusion and longing. It brings the glow of a cinema screen, the kind that makes something feel bigger than it is. Both move slowly, so the angles between them belong to groups of people born in the same years.',
     'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Quintiles come from dividing the circle by five, the number of the hand and of making things. Cut an apple across its middle and you find a five pointed star of seeds. Quintiles work like that: a hidden pattern of skill, waiting to be found and polished.',
     'When Uranus and Neptune form a quintile, surprise and illusion team up as a craft. Think of a stage magician. The shock of the reveal is Uranus, the dreamlike spell is Neptune, and the years of practice in front of a mirror are the quintile. People with this aspect often have a knack for making something strange feel beautiful, as long as they put in the hours.',
   ],
@@ -100,11 +100,11 @@ export const URANUS_QUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Why are quintiles called talent aspects?',
-      a: 'Quintiles divide the circle by five. Many astrologers link the number five with making, style and skill of the hands. These aspects rarely bring easy luck. They mark gifts that grow when used, often in creative or unusual work.',
+      a: 'Quintiles divide the circle by five. Many astrologers link the number five with making and with skill of the hands. These aspects rarely bring easy luck. They mark gifts that grow when used, often in creative or unusual work.',
     },
     {
       q: 'Does Uranus quintile Neptune make you an artist?',
-      a: 'It gives a knack, and many people with it enjoy art, music, film or design. It can also show in science, teaching or any job where fresh ideas help people. Whether it becomes art depends on practice and on the rest of your chart.',
+      a: 'It gives a knack, and many people with it enjoy art, music, film or design. It can also show in science, or in any job where fresh ideas help people. Whether it becomes art depends on practice and on the rest of your chart.',
     },
     {
       q: 'Will Uranus quintile Neptune happen again soon?',

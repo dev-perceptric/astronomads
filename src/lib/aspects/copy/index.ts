@@ -490,6 +490,7 @@ import { URANUS_TRINE_PLUTO } from './uranus-trine-pluto';
 import { URANUS_OPPOSITE_PLUTO } from './uranus-opposite-pluto';
 import { URANUS_QUINTILE_PLUTO } from './uranus-quintile-pluto';
 import { URANUS_BIQUINTILE_PLUTO } from './uranus-biquintile-pluto';
+import { URANUS_CONJUNCT_CHIRON } from './uranus-conjunct-chiron';
 import { URANUS_CONJUNCT_ASCENDANT } from './uranus-conjunct-ascendant';
 import { URANUS_SEXTILE_ASCENDANT } from './uranus-sextile-ascendant';
 import { URANUS_SQUARE_ASCENDANT } from './uranus-square-ascendant';
@@ -1356,6 +1357,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'uranus-opposite-pluto': URANUS_OPPOSITE_PLUTO,
   'uranus-quintile-pluto': URANUS_QUINTILE_PLUTO,
   'uranus-biquintile-pluto': URANUS_BIQUINTILE_PLUTO,
+  'uranus-conjunct-chiron': URANUS_CONJUNCT_CHIRON,
   'uranus-conjunct-ascendant': URANUS_CONJUNCT_ASCENDANT,
   'uranus-sextile-ascendant': URANUS_SEXTILE_ASCENDANT,
   'uranus-square-ascendant': URANUS_SQUARE_ASCENDANT,

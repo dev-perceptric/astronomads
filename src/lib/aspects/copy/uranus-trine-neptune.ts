@@ -13,7 +13,7 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     strained: ['gift left idle', 'drifting with the times', 'comfortable dreaming', 'passive idealism', 'leaving change to others', 'vague plans', 'too easygoing', 'missed timing'],
   },
   description: [
-    'Uranus is the inventor of the chart, the part that tinkers with how things work and wants to be free of old habits. Neptune is the dreamer, the part that longs for beauty, peace and a sense of the sacred. Uranus takes about 84 years to circle the zodiac and Neptune about 165. Their angles shape the mood of whole generations before they shape any one life.',
+    'Uranus is the inventor of the chart, the part that tinkers with how things work and wants to be free of old habits. Neptune is the dreamer, the part that longs for beauty and a sense of the sacred. Uranus takes about 84 years to circle the zodiac and Neptune about 165. Their angles shape the mood of whole generations before they shape any one life.',
     'A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees of exact. Trines usually join signs of the same element, so both planets share a basic style. The tone is flow. The two help each other without being asked, like a following wind behind a sailboat. The risk is that ease can make you forget the wind is there at all.',
     'With Uranus and Neptune in a trine, new ideas carry a dreamy grace, and dreams find modern forms. A person with it might picture a new kind of garden and also know the cheap gadget that keeps it watered. The 1936 to 1946 group grew up through hard years of war and rationing, and many of them still carried an easy faith that the future could be kinder.',
   ],
@@ -47,7 +47,7 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
       'Vivid dreams and easy intuition often come with it. An answer to a question can float up while you wash dishes or watch the rain. You learn to trust these hints. They rarely shout, and they often turn out right. Keep a small notebook by the bed, and read it back once a month to see how often you knew.',
     ],
     actions: [
-      'In action, you move with a smooth rhythm. You rarely force change. You nudge things along, one small improvement at a time, until the whole picture looks different. A garden, a club or a family can transform under your care without anyone feeling pushed. Years later, people look back and wonder when it all changed.',
+      'In action, you move with a smooth rhythm. You rarely force change. You nudge things along, one small improvement at a time, until the whole picture looks different. A garden or a whole family can transform under your care without anyone feeling pushed. Years later, people look back and wonder when it all changed.',
       'You also inspire others to try new things. Your calm makes big changes feel less scary. You might be the one who gets an anxious friend onto a first flight, chatting the whole way about the shapes of the clouds. People feel braver next to you.',
     ],
   },

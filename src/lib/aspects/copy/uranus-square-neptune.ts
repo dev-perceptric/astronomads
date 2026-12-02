@@ -80,14 +80,14 @@ export const URANUS_SQUARE_NEPTUNE: AspectCopy = {
       'You may also carry old disappointment. Promises from childhood or youth that never came true can sit like stones in the chest. Naming them helps. Talking with a counselor or an old friend about what you hoped for, and what happened, can lift a weight you have carried for decades.',
     ],
     actions: [
-      'In action, the strain shows as rebellion without a plan. You may quit, move or cut ties on impulse, then wonder why. Sudden moves feel like freedom in the moment. Later they can look like running from the slow, hard work of change. Before a big move, sleep on it for three nights and talk it over with one calm friend.',
+      'In action, the strain shows as rebellion without a plan. You may quit or cut ties on impulse, then wonder why. Sudden moves feel like freedom in the moment. Later they can look like running from the slow, hard work of change. Before a big move, sleep on it for three nights and talk it over with one calm friend.',
       'Escape can follow the shock. After a big letdown, you might lose yourself in drinking or endless shows. These numb the friction without using it. A better outlet is physical, like a hard swim or a long bike ride, where the jumpy energy has somewhere to go.',
     ],
   },
   growth: [
     'The main lesson of Uranus square Neptune is to test dreams without killing them. When a new ideal grabs you, ask one practical question: what would it look like on a Tuesday? If the answer still excites you, go ahead. If it falls apart, you learned something cheaply.',
     'Give your restlessness a target. Pick one cause or one craft and stay with it for at least a year. The friction will push you to quit at times. Stay anyway, and you will watch the square turn from noise into power. Think of a potter whose first hundred bowls wobble, and whose next hundred sing.',
-    'Care for your nerves. Water, sleep and time outdoors matter more for you than for most. A daily habit of stillness, even five minutes of slow breathing, helps you hear what you truly believe beneath the static. Swimming, a warm bath or rain on the window can settle you faster than talk. Treat rest as part of the work.',
+    'Care for your nerves. Sleep and time near water matter more for you than for most. A daily habit of stillness, even five minutes of slow breathing, helps you hear what you truly believe beneath the static. Swimming, a warm bath or rain on the window can settle you faster than talk. Treat rest as part of the work.',
     'In love, allow people to be both flawed and precious. Each time a partner disappoints you, look for one thing about them that is still good and true. This practice heals the swing between idealizing and rejecting. It turns the square into a source of deep, clear eyed love.',
   ],
   bySign: [
@@ -108,7 +108,7 @@ export const URANUS_SQUARE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Is Uranus square Neptune bad?',
-      a: 'It brings tension, and tension can feel hard. It also drives growth. Many people with this square become reformers, artists or healers because the friction pushes them to act. The challenge is to use the pressure for change, and to rest when your nerves run hot.',
+      a: 'It brings tension, and tension can feel hard. It also drives growth. Many people with this square become reformers or healers because the friction pushes them to act. The challenge is to use the pressure for change, and to rest when your nerves run hot.',
     },
     {
       q: 'Why does a whole generation share Uranus square Neptune?',
@@ -120,7 +120,7 @@ export const URANUS_SQUARE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'What helps with Uranus square Neptune?',
-      a: 'Steady routines, time near water and honest friends help a lot. So does picking one cause or craft and sticking with it. Writing down your ideals and testing them in small ways keeps the dreams honest. Rest after big pushes, because your nerves need time to recover.',
+      a: 'Steady routines and honest friends help a lot. So does picking one cause or craft and sticking with it. Writing down your ideals and testing them in small ways keeps the dreams honest. Rest after big pushes, because your nerves need time to recover.',
     },
   ],
 };

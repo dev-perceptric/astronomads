@@ -73,14 +73,14 @@ export const NEPTUNE_SQUARE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, the square can tempt you toward quick fixes. A crypto tip from a cousin or a pricey course that promises freedom can look like rescue. When it fails, you feel foolish and hide the loss. That shame makes the next mistake more likely, because you stop asking for advice.',
-      'Slow down every money choice that promises a miracle. Wait three days. Ask someone you trust who has no stake in it. Keep a plain savings account that grows a little every month. Boring money is often the most healing money of all.',
+      'Slow down every money choice that promises a miracle. Wait three days. Ask someone you trust who has no stake in it. Keep a plain savings account that grows a little every month. Boring money is often the most healing money of all. Watching a small balance grow can soothe an old fear better than any big win.',
     ],
     feelings: [
       'Inside, the strain can feel like a spiritual ache. You may doubt everything you once believed, or feel that nothing will ever truly help. Some days are heavy with a vague guilt. Other days bring a flash of hope that fades by evening. The swings wear you out.',
       'Be gentle with that ache. It comes from caring deeply and being let down. Talk about it with someone who will listen without rushing to fix it. Journaling helps too. Writing the old hope and the old letdown side by side often shows a pattern you can finally change.',
     ],
     actions: [
-      'In action, you may hop from one solution to the next. A new diet one month, a new teacher the next. Then you drop it and feel worse. The square wants steady effort, and constant restarts drain the very energy that steady effort needs.',
+      'In action, you may hop from one solution to the next. A new diet one month, a new teacher the next. Then you drop it and feel worse. The square wants steady effort, and constant restarts drain the very energy that steady effort needs. Choose one path and give it a full season before you judge it.',
       'You might also freeze when the pressure builds. You let calls go to voicemail and put off the scan. That avoidance usually makes the fear grow. Pick the smallest real step, such as opening the email, and do it now. Then rest. Then do the next one.',
     ],
   },

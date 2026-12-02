@@ -21,7 +21,7 @@ export const URANUS_SEXTILE_NEPTUNE: AspectCopy = {
   best: {
     overview: [
       'At its best, this sextile gives you good timing with new ideas. You notice the right chance at the right moment and you take it. A flyer for a night class on a cafe wall catches your eye, and two years later that class has changed your work. Small openings tend to grow under your care.',
-      'The 1964 to 1969 group, with Uranus in Virgo and Neptune in Scorpio, often turned this gift toward healing and fixing things. Many of them brought fresh methods into care work, therapy and research. The new group of the 2020s may turn it toward food, money and the way people talk, since their Uranus sits in Taurus or Gemini.',
+      'The 1964 to 1969 group, with Uranus in Virgo and Neptune in Scorpio, often turned this gift toward healing and fixing things. Many of them brought fresh methods into care work and therapy. The new group of the 2020s may turn it toward money and the way people talk, since their Uranus sits in Taurus or Gemini.',
       'In your own chart, the sextile gains weight when it touches a personal planet or sits in a busy house. Someone with Venus close by may design clothes that feel both new and gentle. Someone with the Moon involved may comfort friends with odd and wonderful ideas. Without those links, it works as a calm hum in the background.',
     ],
     lines: {

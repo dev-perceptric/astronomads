@@ -15,7 +15,7 @@ export const URANUS_OPPOSITE_NEPTUNE: AspectCopy = {
   description: [
     'Uranus is the planet of the sudden turn. It rules freedom, science, rebels and the spark that changes a life overnight. Neptune is the planet of the deep. It rules dreams, faith, art and the wish to belong to something whole. Uranus takes about 84 years to go around the zodiac and Neptune about 165, so each angle between them lasts for years and belongs to a whole age group.',
     'An opposition is an angle of 180 degrees, half the circle. On our charts it counts within 7 degrees of exact. Oppositions usually join signs straight across the wheel, such as Cancer and Capricorn. The tone is polarity. The two planets face each other like two ends of a seesaw, and the work is finding the balance point. Often one end shows up in your own life and the other in someone close to you.',
-    'With Uranus opposite Neptune, the wish to break free faces the wish to dissolve into a dream. One part of you wants a clean break from the past. Another longs for home, faith or a perfect union. The 1903 to 1913 group lived this out on a world stage, as Uranus crossed Capricorn opposite Neptune in Cancer. As children they saw empires fall and homelands change shape, and many spent their lives looking for a place to belong.',
+    'With Uranus opposite Neptune, the wish to break free faces the wish to dissolve into a dream. One part of you wants a clean break from the past. Another longs for home or a perfect union. The 1903 to 1913 group lived this out on a world stage, as Uranus crossed Capricorn opposite Neptune in Cancer. As children they saw empires fall and homelands change shape, and many spent their lives looking for a place to belong.',
   ],
   quote: 'With Uranus opposite Neptune, the rebel and the dreamer sit across the table, and both of them belong to you.',
   best: {
@@ -87,7 +87,7 @@ export const URANUS_OPPOSITE_NEPTUNE: AspectCopy = {
   growth: [
     'The main lesson of Uranus opposite Neptune is to own both ends. Write two lists: what freedom means to you, and what belonging means to you. Then look for one choice this month that honors both, like a solo trip that ends at a family reunion.',
     'Watch what you see in others. When someone seems too wild or too dreamy, ask what that trait would look like in a healthy dose in your own life. Taking back a little of that energy makes your relationships calmer and makes you more whole.',
-    'Use your gift as a bridge. Families, workplaces and towns need people who understand both the rebels and the dreamers. Your patience and range can help groups find common ground. That work can become the most satisfying part of your life. A tense town meeting, or a family wedding full of old feuds, can use someone who speaks both languages.',
+    'Use your gift as a bridge. Families and towns need people who understand both the rebels and the dreamers. Your patience and range can help groups find common ground. That work can become the most satisfying part of your life. A tense town meeting, or a family wedding full of old feuds, can use someone who speaks both languages.',
   ],
   bySign: [
     'On the Aries and Libra axis, the opposition pulls between going it alone and finding perfect harmony with others. Aries wants bold action, and Libra dreams of peace and partnership. This axis held the opposition around 1048 and gets it again around 2764. Someone born under it might fight hard for their own path, then long to be part of a loving team. The work would be learning to stand alone and stand beside someone at once.',
@@ -126,7 +126,7 @@ export const URANUS_OPPOSITE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How do I read Uranus opposite Neptune in an ancestor\'s chart?',
-      a: 'Look first at the houses, if you know the birth time, then at any personal planets the two touch. Those show where the pull lived in that person\'s life. Family stories about sudden moves, lost homelands or strong faith often echo this aspect for the 1903 to 1913 group.',
+      a: 'Look first at the houses, if you know the birth time, then at any personal planets the two touch. Those show where the pull lived in that person\'s life. Family stories about sudden moves or lost homelands often echo this aspect for the 1903 to 1913 group.',
     },
     {
       q: 'How is the opposition different from the conjunction?',
