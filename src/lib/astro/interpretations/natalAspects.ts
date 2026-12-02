@@ -215,7 +215,7 @@ export const NATAL_ASPECT: Record<string, Record<Harmony, string>> = {
   'saturn-pluto': {
     blend: "Your sense of duty fuses with deep inner strength, and you may carry a serious, determined approach to life. You can endure a lot, so make sure you also make room for rest and play.",
     ease: "Your discipline and your power work as a team, letting you rebuild and reform with patience. Long efforts that need persistence, like restoring an old house or leading a big change at work, suit you well.",
-    tension: "Your need for control and your sense of duty can press hard against each other, making some years feel heavy. Breaking big burdens into small, shared tasks helps you carry them with less strain.",
+    tension: "Your need for control and your sense of duty can press hard against each other, making some years feel heavy. Breaking big burdens into small, shared tasks makes them lighter to carry.",
   },
   'uranus-neptune': {
     blend: "You belong to a generation that blends new technology with big dreams, and you carry that mix in how you picture the future. Your own way of living it might be a creative project that joins digital tools with heart.",

@@ -423,7 +423,7 @@ export function Scene({ kind, theme, strained = false, label, section }: { kind:
         )}
  <rect x="0" y={H - 64} width={W} height="64" fill={`url(#${id}-scrim)`} />
         <Label x={34} y={H - 28} rot={-2} text={theme.title} />
-        <Label x={W - 34} y={H - 26} rot={1.5} anchor="end" text={`${strained ? 'Under strain' : 'At its best'} · ${section ?? SECTION_LABEL[kind]}`} />
+        <Label x={W - 34} y={H - 26} rot={1.5} anchor="end" text={`${strained ? 'Undeveloped' : 'Developed'} · ${section ?? SECTION_LABEL[kind]}`} />
       </svg>
     </figure>
   );
