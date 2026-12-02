@@ -90,7 +90,7 @@ export const SUN_CONJUNCT_CHIRON: AspectCopy = {
     actions: [
       `In action, the undeveloped side often looks like freezing at the edge of what you want. An application for art school has sat in your email drafts for two years. You open it on Sunday nights, change one sentence, and close it again. Doing something badly in front of others feels unbearable. The old hurt speaks up right at the moment of reaching.`,
       `Sometimes you go the other way and push past every warning sign. You run the half marathon on a foot that has hurt for a month, because quitting feels like proof you were always weak. You stay in a harsh job for years to show you can take it. Real strength also includes knowing when to stop, and that lesson often arrives slowly for this aspect.`,
-      `The way back is small and daily. Take one honest pause each evening, ask what you need, and take one step toward it before bed. Send the application on a weekday morning, before the doubt wakes up. Book the physical therapist. Small actions repeated over months rebuild trust in yourself faster than one big brave moment ever could.`,
+      `Repair here happens in small daily doses. Take one honest pause each evening, ask what you need, and take one step toward it before bed. Send the application on a weekday morning, before the doubt wakes up. Book the physical therapist. Small actions repeated over months rebuild trust in yourself faster than one big brave moment ever could.`,
     ],
   },
   growth: [

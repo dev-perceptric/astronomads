@@ -70,7 +70,7 @@ export const SUN_SEXTILE_CHIRON: AspectCopy = {
     love: [
       `In love, you may keep everything pleasant and nothing deep. A partner asks about your childhood on a long walk, and you steer the talk to weekend plans. Months pass this way. She feels close to the fun version of you and far from the rest. You may tell yourself the past is behind you. It still shapes how you react when she gets upset, and she can sense it.`,
       `You might also wait for love to do all the work. You like someone at your running club for a year and never suggest coffee. You tell a friend the timing is off. The sextile hands you chances in love as well, and the undeveloped side lets them pass because reaching out could mean being turned down. Old rejection makes new rejection feel huge.`,
-      `The way back is to share one real thing in a calm moment. "I get quiet when people raise their voices. It comes from home." Say it while washing dishes together, where eye contact is easy to skip. Then let your partner respond. Most will be kind. Each small truth builds the deeper bond this aspect is capable of, and you get to stop performing ease.`,
+      `Try sharing one real thing in a calm moment. "I get quiet when people raise their voices. It comes from home." Say it while washing dishes together, where eye contact is easy to skip. Then let your partner respond. Most will be kind. Each small truth builds the deeper bond this aspect is capable of, and you get to stop performing ease.`,
     ],
     career: [
       `At work, you may let offers slip by. A manager suggests you apply for the leadership program and even offers to write a reference. You thank her warmly. The deadline comes and goes while the form sits in a browser tab. Later you tell yourself you were too busy. The truth is that stepping forward felt like inviting judgment, and the old hurt still flinches at that.`,
@@ -80,7 +80,7 @@ export const SUN_SEXTILE_CHIRON: AspectCopy = {
     money: [
       `With money, the undeveloped side can pay for healing and skip the healing part. A meditation app charges your card every month for fourteen months, and you opened it twice. A shelf holds workbooks with only the first chapter filled in. Each purchase felt like progress at checkout. Gentle aspects make it easy to confuse buying a tool with using one.`,
       `You may also turn down paid chances. A friend asks you to run a workshop for her staff about handling stress, and offers a fair fee. You say, "Oh, I am hardly an expert," and suggest someone else. Your own history is exactly what qualifies you. Turning it down keeps the old hurt in charge of your worth and keeps money out of your hands.`,
-      `The way back is to pick one thing you already paid for and use it fully. Finish the workbook. Cancel the subscriptions you skip. Then say yes to the next paid chance that matches your story, even if your voice shakes when you quote a price. The sextile pays well once you start cashing the checks it hands you.`,
+      `Start with one thing you already paid for, and use it fully. Finish the workbook. Cancel the subscriptions you skip. Then say yes to the next paid chance that matches your story, even if your voice shakes when you quote a price. The sextile pays well once you start cashing the checks it hands you.`,
     ],
     feelings: [
       `Inside, the undeveloped side can feel like a mild fog over an old bruise. You rarely feel overwhelmed. Then a song from your childhood plays in the supermarket, and your eyes fill so fast you leave your cart in the cereal aisle. The feeling surprises you, because you thought that hurt was handled. It was only set aside, waiting for a little attention.`,
@@ -90,7 +90,7 @@ export const SUN_SEXTILE_CHIRON: AspectCopy = {
     actions: [
       `In action, the undeveloped side starts things and leaves them half done. A man writes three chapters of a memoir about growing up in foster care. The writing is good. A friend who reads it cries. Then a busy month comes, and the file stays closed for two years. Each time he thinks of it, he feels a small sting of guilt and opens something else instead.`,
       `You may wait for the perfect moment to act. You will join the support group once work calms down. You will call your sister about the old fight after the holidays. The perfect moment rarely arrives. Meanwhile, the chance the sextile offered slips into next year. Waiting feels safe and reasonable, and it is often the old hurt protecting itself.`,
-      `The way back is a small, fixed date. Pick one half finished thing and give it twenty minutes on Saturday morning. Book the first meeting before you feel ready. Tell one friend what you plan to do so they can ask about it. The sextile responds fast to action. Even a tiny step tends to bring the next chance closer.`,
+      `A small, fixed date breaks the spell. Pick one half finished thing and give it twenty minutes on Saturday morning. Book the first meeting before you feel ready. Tell one friend what you plan to do so they can ask about it. The sextile responds fast to action. Even a tiny step tends to bring the next chance closer.`,
     ],
   },
   growth: [

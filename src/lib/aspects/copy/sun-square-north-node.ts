@@ -23,7 +23,7 @@ export const SUN_SQUARE_NORTH_NODE: AspectCopy = {
     overview: [
       'When this square is developed, you become deeply resourceful. You learn early that life seldom hands you a smooth road, so you build your own tools. Picture a woman whose car breaks down on a back road at dusk. She has already watched a video on changing a tire, and she has it done before the tow truck would have even left town. People with this aspect often become the one others call in a crisis.',
       'The friction gives you drive. A missing skill nags at you until you master it. Someone who froze during every school presentation may end up teaching public speaking at a community college, because the gap bothered them enough to close it for good. Your strongest skills often grow out of your old weak spots, and that gives your confidence a solid floor that luck alone could never build.',
-      'You also have a feel for timing. Because your Sun sits at a turning point between the nodes, you sense when something needs to change. You may be the one at the family meeting who says, "We should sell the house this year," and you are often right. A tight orb sharpens this sense. A wider one still gives it, though you may only trust it after a few experiences prove it right.',
+      'You also have a feel for timing. Because your Sun sits at a turning point between the nodes, you sense when something needs to change. You may be the one at a family dinner who says, "We should sell the house this year," and you are often right. A tight orb sharpens this sense. A wider one still gives it, though you may only trust it after a few experiences prove it right.',
     ],
     lines: {
       love: 'Love that teaches you a missing lesson and grows stronger for it.',

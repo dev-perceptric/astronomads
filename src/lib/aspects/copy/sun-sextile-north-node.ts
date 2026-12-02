@@ -88,7 +88,7 @@ export const SUN_SEXTILE_NORTH_NODE: AspectCopy = {
       'Some people with this aspect also carry a low fear of change, hidden under a calm face. They tell themselves they are content, and partly they are. Underneath, a part of them wants more. Naming that wish out loud to one trusted friend can be enough to start moving again.',
     ],
     actions: [
-      'In action, the undeveloped sextile says "maybe" and drifts. You sign up for the pottery course and miss the first class, then feel too far behind to go to the second. Picture an application sitting in a drafts folder for three months, finished except for one paragraph. The aspect gave you the chance. The final click is yours.',
+      'In action, the undeveloped sextile says "maybe" and drifts. You sign up for the watercolor course and miss the first class, then feel too far behind to go to the second. Picture an application sitting in a drafts folder for three months, finished except for one paragraph. The aspect gave you the chance. The final click is yours.',
       'You might also repeat old patterns because they feel safe. You take the same kind of job, date the same kind of person, spend the same kind of holiday. The South Node habit is strong, and the sextile toward growth is gentle. Without a little push from you, the old pattern wins most days.',
       'The fix is to act within a day. When a good chance appears, take one small step before bedtime: send the email, make the call, put the date in your calendar. Speed matters with sextiles. The longer you wait, the more the comfortable habit talks you out of it.',
     ],

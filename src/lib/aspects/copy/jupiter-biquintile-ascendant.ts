@@ -7,7 +7,7 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Jupiter reaches your rising sign at a subtle angle of talent: a gift for wise, generous presence that ripens and deepens with the years.',
   intro:
-    'Jupiter bi-quintile Ascendant is a rare, quiet aspect with a slow fuse. It joins the planet of wisdom and faith to the way you meet the world, through an angle astrologers tie to hidden talent. The gift here is perspective: a calm, generous way of seeing that makes people seek you out when life gets confusing. It rarely shows in youth. It gathers with experience, like rings in a tree, and many people only notice it after forty. This page shows what the gift looks like, why it ripens late and how to help it along.',
+    'Jupiter bi-quintile Ascendant is a rare, quiet aspect with a slow fuse. It joins the planet of wisdom and faith to the way you meet the world, through an angle astrologers tie to hidden talent. The gift here is perspective: a calm, generous way of seeing that makes people seek you out when life gets confusing. It rarely shows in youth. It gathers with experience, like rings in a tree, and many people only notice it after forty. The sections below cover what the gift looks like, why it ripens late and how to help it along.',
   keywords: {
     best: ['wisdom that ripens', 'a calm wide view', 'counsel people seek', 'grace after loss', 'late blooming gifts', 'humor with depth', 'generous perspective', 'a steadying presence'],
     strained: ['impatience with the slow gift', 'hidden talent', 'unasked advice', 'cynical detachment', 'bitterness about timing', 'aloof old soul', 'risky leaps in midlife', 'doubting your own voice'],
@@ -24,7 +24,7 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       'In its developed form, this bi-quintile makes you a steadying presence. For twenty six years, a ferry captain has made the same crossing. Passengers who are scared of rough water often drift toward the wheelhouse to talk with him. He tells them about the worst storm he ever crossed, how the boat creaked and held, and they go back to their seats calmer. He never set out to comfort anyone. Decades of watching the sea did it.',
       'The gift often grows out of experience you would never have chosen. A divorce, an illness, a business that failed. Many people with this aspect look back and see that their wisest years started right after their hardest ones. Jupiter brings meaning. The bi-quintile, set at its subtle angle, turns hard years into a calm, wide view that others can lean on.',
-      'At a near perfect 144 degrees, the gift tends to surface sooner and more clearly. Toward the 2 degree edge, it may stay hidden until a friend points it out. Signs shape the voice: fire gives warmth and humor, earth gives patience, air gives clear words, water gives deep empathy. In every case the developed form shares its view gently, when asked, and keeps learning.',
+      'At a near perfect 144 degrees, the gift tends to surface sooner and more clearly. Toward the 2 degree edge, it may stay hidden until a friend points it out. Signs shape the voice: fire gives warmth and humor, earth gives patience, air gives clear words, water gives deep empathy. The developed form, in any sign, shares its view gently, when asked, and keeps learning.',
     ],
     lines: {
       love: 'A love that deepens with time, held together by patience and shared meaning.',
@@ -42,8 +42,8 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
       'With Jupiter in the 5th, the talent may show through creative work that matures with age: a novel finished at sixty, a painting style that finally clicks in midlife. With Jupiter in the 8th, it may show through crisis work: hospital chaplain, grief counselor, insurance adjuster who treats families gently after a fire. Either way, time turns the job into a calling.',
     ],
     money: [
-      'Patience is the money gift here. You tend to make sound decisions because you can see past this year\'s panic. A beekeeper selling honey at farmers markets slowly buys more hives each spring, never borrowing, and by sixty owns a modest business that pays for itself. She never got rich fast. She also never lost what she built.',
-      'With Jupiter in the 8th, shared money often plays a role: an inheritance, a spouse\'s pension, a family business. The developed bi-quintile handles these with care and fairness. The eldest son might settle his parents\' estate among four siblings so gently that the family still gathers every summer. Wisdom with shared money is a rare and valuable skill.',
+      'Patience is the money gift here. You tend to make sound decisions because you can see past this year\'s panic. A beekeeper selling honey at farmers markets slowly buys more hives each spring, never borrowing, and by sixty owns a modest business that pays for itself. She never got rich fast. She also never lost what she built, through three bad harvests and one wet decade.',
+      'With Jupiter in the 8th, shared money often plays a role: an inheritance, a spouse\'s pension, a family business. The developed bi-quintile handles these with care and fairness. The eldest son might settle his parents\' estate among four siblings so gently that the family still gathers every summer. Wisdom with shared money is a rare and valuable skill, and families remember who had it.',
       'Later years often bring generous giving, done with thought. Instead of handing money to every cause, you pick one or two and stay with them for decades. A retired engineer might fund a single scholarship at a small college and meet each winner for lunch. The giving carries his wisdom along with his money, and several of those students still send him a card every December.',
     ],
     feelings: [
@@ -53,13 +53,13 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     actions: [
       'When the developed bi-quintile acts, it acts with timing. You wait until the moment is right, then move clearly. Say a crossing guard notices that one corner is always dangerous. She spends months gathering facts, then speaks at a single city meeting. Her calm, clear words get a new stop sign installed by spring. She makes no speech about it afterward. She just smiles at the corner every morning as the children cross.',
-      'You also tend to mentor through doing. You invite a younger coworker to shadow you, let a neighbor\'s kid help in the garden, show a new parent how you swaddle a baby. A pottery teacher might guide students mostly by working beside them, saying very little, and still be remembered as the teacher who changed how they saw everything.',
+      'Mentoring, for you, happens mostly through doing. You invite a younger coworker to shadow you, let a neighbor\'s kid help in the garden, show a new parent how you swaddle a baby. A pottery teacher might guide students mostly by working beside them, saying very little, and still be remembered as the teacher who changed how they saw everything, clay included.',
       'With age, the developed form often takes on one meaningful project that uses everything it has learned. A widower might start a grief support group in the church basement. A retired home care aide might write a short guide for families caring for parents at home. These projects tend to grow slowly and last long, which is the bi-quintile\'s signature.',
     ],
   },
   strained: {
     overview: [
-      'Left undeveloped, this bi-quintile feels like a gift that never arrives. You sense you have something to offer and you cannot see what it is. A woman of thirty might watch friends with flashier talents race ahead, feeling stuck and ordinary. The gift is there. It simply needs more years and more reflection than she has given it yet.',
+      'Left undeveloped, this bi-quintile feels like a gift that never arrives. You sense you have something to offer and you cannot see what it is. A woman of thirty might watch friends with flashier talents race ahead, feeling stuck and ordinary. The gift is there. It simply needs more years and more reflection than she has given it yet, and a little faith in the slow clock.',
       'Impatience can make it worse. Because the talent works slowly, you may give up on it, or try to force it into a faster shape. Someone might quit a counseling program at twenty three because he feels too young to help anyone, then wonder at fifty what would have happened if he had stayed. Timing is part of this aspect. Starting early still helps.',
       'A cool distance is the other undeveloped shape. You see the big picture so clearly that you stand back from the messy middle. People feel judged or kept at arm\'s length. A wide orb can make the gift harder to reach, and stress can push you further into detachment. A retired professor who answers every family question with a lecture may wonder why the grandkids drift off. Warmth is the missing piece, and it can be practiced.',
     ],
@@ -69,7 +69,7 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
       money: 'Risky leaps when patience runs out, or tangles with shared money.',
     },
     love: [
-      'Distance can creep into love. You see your partner\'s patterns so clearly that you comment on them instead of sharing them. Imagine a husband explaining to his wife, with calm authority, why she always fights with her sister. He is right. She feels studied rather than loved. Wisdom in love needs to come with a hand on the shoulder.',
+      'Distance can creep into love. You see your partner\'s patterns so clearly that you comment on them instead of sharing them. Imagine a husband explaining to his wife, with calm authority, why she always fights with her sister. He is right. She feels studied rather than loved. Wisdom in love needs to come with a hand on the shoulder and a cup of tea.',
       'Impatience can also hurt romance. Because the bi-quintile ripens slowly, you may feel your love life should be further along than it is. A bride of twenty four might rush to the altar to feel settled, choosing someone who fits the plan more than her heart. The gift grows better with time. So does the judgment about who to love.',
       'Old soul aloofness can keep love away. You might feel that most people your age are shallow, and keep romance at bay because of it. That can leave you lonely for years. Try meeting people where they are. Even a silly first date at a mini golf course can show you depth hiding behind a laugh. The person who seems shallow at the first hole may say something wise by the ninth.',
     ],
@@ -124,7 +124,7 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How does it show in love?',
-      a: 'It tends to bring love that deepens with time, held together by patience and shared meaning. The undeveloped side can hold a partner at a wise distance, or rush into commitment out of impatience. Many people with it find their best relationships in their forties or later.',
+      a: 'It tends to bring love that deepens with time, held together by patience and shared meaning. The undeveloped side can hold a partner at a wise distance, or rush into commitment out of impatience. Plenty find their best relationships in their forties or later.',
     },
     {
       q: 'What about career and money?',

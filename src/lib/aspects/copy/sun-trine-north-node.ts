@@ -51,8 +51,8 @@ export const SUN_TRINE_NORTH_NODE: AspectCopy = {
       'This trust tends to deepen with age. Each time life moves you somewhere good, the belief grows stronger. By the later years, many people with this aspect have a deep peace about their path. They can look back and see how the threads joined, and that view makes the road ahead feel less scary.',
     ],
     actions: [
-      'In action, the developed trine moves with grace. You seldom force things. You find the natural next step and take it. Picture a woman who wants to write a cookbook. Instead of a big plan, she posts one family recipe a week on a simple blog. Two years later a small publisher reaches out. The path appeared because she kept walking.',
-      'You also know how to use momentum. When things start moving, you keep them moving with steady effort. You might go for a short run every morning for a year, never pushing hard, and end up running a full marathon almost by accident. The trine rewards gentle, consistent action far more than bursts of force.',
+      'In action, the developed trine moves with grace. You seldom force things. You find the natural next step and take it. Picture a woman who wants to make films. Instead of a big plan, she shoots one short scene each weekend on her phone and shares it with friends. Two years later a local festival asks to screen her work. The path appeared because she kept walking.',
+      'You also know how to use momentum. When things start moving, you keep them moving with steady effort. You might walk the dog a slightly longer loop each morning for a year, never pushing hard, and end up hiking a mountain trail almost by accident. The trine rewards gentle, consistent action far more than bursts of force.',
       'The developed trine also knows when to add a little challenge. Ease can turn into a rut if you never stretch. So you sign up for the harder class now and then, or take the project with a real risk in it. That small push keeps the flow from turning into a puddle, and it keeps your growth fresh.',
     ],
   },

@@ -53,7 +53,7 @@ export const JUPITER_TRINE_ASCENDANT: AspectCopy = {
     ],
     actions: [
       'New things come easily to the developed trine. A dance class, a trip abroad, a volunteer shift: you show up relaxed to all of it. A retired machinist might take up watercolor at seventy and have a painting in a local show by seventy two. You learn fast because you are unafraid to look silly, and that same lack of fear makes beginners around you braver too.',
-      'You also lead by being at ease. When a group gets tense, you crack a joke, suggest a break or offer to drive. A camp counselor can calm a homesick ten year old with one story about her own first night at camp. Your actions lower the temperature, and people feel safe trying new things around you.',
+      'You also lead by being at ease. When a group gets tense, you crack a joke, suggest a break or offer to drive. A camp counselor can calm a homesick ten year old with one story about her own first night at camp. Your actions lower the temperature, and people feel safe trying new things around you, even the ones who usually hang back.',
       'Your body tends to enjoy movement that feels like play: swimming in a lake, a bike ride with friends, dancing at a wedding until the band packs up. Developed, you build that joy into a regular habit, so the ease lasts. A trine works best with a little steady use, and your body is one of the first places it shows.',
     ],
   },
@@ -71,7 +71,7 @@ export const JUPITER_TRINE_ASCENDANT: AspectCopy = {
     love: [
       'The undeveloped trine keeps romance fun and avoids the hard talks. Picture a man who is a delight on dates and a vanishing act when his partner needs to discuss money or moving in. He changes the subject with a joke. Over time she feels alone with every serious question. Ease is lovely. Love also needs someone to stay in the room when it gets heavy.',
       'Expecting love to be effortless all the time is a close cousin. When a relationship hits a rough patch, the undeveloped trine wonders if it was ever right. A person might leave three good relationships in a row at the first real conflict, sure the next one will flow better. The pattern repeats until the work gets done. The fourth time, the developed move is to stay through the argument, sleep on it and come back to the table at breakfast. Most rough patches pass, and the bond on the other side is deeper.',
-      'With Jupiter in the 5th, there can be a playful streak that slides into flirting or gambling on romance. With Jupiter in the 9th, there can be a pull toward faraway love that never quite lands. In either case, the way back is choosing presence. Put the phone away at dinner. Plan the boring errands together. Depth grows from ordinary days shared on purpose.',
+      'With Jupiter in the 5th, there can be a playful streak that slides into flirting or gambling on romance. With Jupiter in the 9th, there can be a pull toward faraway love that never quite lands. In either case, the answer is choosing presence. Put the phone away at dinner. Plan the boring errands together. Depth grows from ordinary days shared on purpose.',
     ],
     career: [
       'Charm does the heavy lifting at work in the undeveloped form. You give a great interview, get the job and then do the minimum, because people like you anyway. A sales rep might hit targets easily for years, skip every training and then fall behind when the market changes. Natural ease gets you in the door. Skill keeps you there when the easy years end.',
@@ -84,14 +84,14 @@ export const JUPITER_TRINE_ASCENDANT: AspectCopy = {
       'A little structure fixes most of it. Pay yourself first, a fixed share of each check into savings, before any fun spending. Set a monthly limit for treats and enjoy every cent of it. Check your accounts once a week. The trine will still bring good timing and lucky breaks. With a base under them, those breaks can finally build something lasting.',
     ],
     feelings: [
-      'A vague restlessness can sit under the calm surface. Life is pleasant, yet you sense you are capable of more. A man in his thirties might feel a pang every time he sees an old friend\'s book in a shop window. He had ideas too. The pang is Jupiter asking for effort, and it is worth listening to.',
+      'A vague restlessness can sit under the calm surface. Life is pleasant, yet you sense you are capable of more. A man in his thirties might feel a pang every time he sees an old friend\'s book in a shop window. He had ideas too. The pang is Jupiter asking for effort, and it is worth listening to. Write down the idea it points at before the feeling fades.',
       'Brushing off hard feelings with optimism is a related reflex. When something hurts, you tell yourself it is fine, and move on before feeling it. That works for small things. Bigger losses need time. Under stress, this habit can leave grief or anger stuck. Let yourself have a bad day now and then. It makes the good ones more real.',
       'Guilt about your own ease can show up too, especially around friends who struggle more. You play down your luck or hide good news. That guilt helps no one. The developed answer is to use the ease to help others: share a contact, mentor someone, offer your calm in a crisis. The trine was never meant to be kept to yourself.',
     ],
     actions: [
       'The undeveloped trine starts many things and practices few of them. You buy the guitar, learn three chords and let it gather dust in the corner. You join a gym in January and forget the password by March. Because you pick things up fast, the slow middle of learning feels dull. That middle is where the real skill lives. Pick one hobby and promise it ninety days before you judge whether you like it.',
       'The easy exit is tempting in hard moments. A friend asks for help moving on a rainy Saturday and you suddenly remember other plans. A team project gets tough and you let the most driven member carry it. People notice, even if they like you. Showing up for the hard parts is how trust is built. Next time the dull, wet, heavy job comes up, be the first to say you will bring the gloves. People remember that far longer than they remember your jokes.',
-      'Your body may grow soft from too much comfort. Long evenings on the couch, rich meals, skipped walks. Jupiter enlarges and the Ascendant is the body. The way back is gentle and steady: a short daily walk, cooking at home a few nights a week, an active hobby you enjoy. The trine responds quickly. A little effort goes a long way here.',
+      'Your body may grow soft from too much comfort. Long evenings on the couch, rich meals, skipped walks. Jupiter enlarges and the Ascendant is the body. Getting back on track is gentle and steady: a short daily walk, cooking at home a few nights a week, an active hobby you enjoy. The trine responds quickly. A little effort goes a long way here.',
     ],
   },
   growth: [
@@ -107,7 +107,7 @@ export const JUPITER_TRINE_ASCENDANT: AspectCopy = {
     'In water signs, the trine is warm and caring. Cancer rising with Jupiter in Scorpio or Pisces brings a gentle, open manner that draws people close. Nervous parents may ask for one particular midwife by name, because her calm makes a long night feel safe. Generous compassion is the strength. Soaking up everyone\'s feelings and forgetting to rest and refill your own cup is the weakness.',
   ],
   outOfSign:
-    'An out of sign trine forms by degree between signs of different elements. Say your Ascendant is at 29 degrees of Leo and Jupiter at 2 degrees of Capricorn, 123 degrees apart, within orb. Fire meets earth, so the flow is real and a little less smooth. You may have Leo warmth in your manner with a practical, careful Jupiter behind it. Picture someone who charms the room at a fundraiser and then checks the budget twice before the night is over.',
+    'An out of sign trine forms by degree between signs of different elements. Imagine a Leo Ascendant at 29 degrees with Jupiter at 2 degrees of Capricorn, 123 degrees apart and within orb. Fire meets earth, so the flow is real and a little less smooth. You may have Leo warmth in your manner with a practical, careful Jupiter behind it. Picture someone who charms the room at a fundraiser and then checks the budget twice before the night is over.',
   faq: [
     {
       q: 'What does Jupiter trine Ascendant mean in a birth chart?',
@@ -115,7 +115,7 @@ export const JUPITER_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Jupiter trine Ascendant make you lucky?',
-      a: 'Many people with it feel lucky, and others see them that way. Part of the luck is attitude: you expect good things and act like it, which invites them. The trine works best when you pair it with effort. Left alone, it can turn into coasting.',
+      a: 'Most who have it feel lucky, and others see them that way. Part of the luck is attitude: you expect good things and act like it, which invites them. The trine works best when you pair it with effort. Left alone, it can turn into coasting.',
     },
     {
       q: 'Is this aspect good or bad?',

@@ -85,18 +85,18 @@ export const SUN_OPPOSITE_NORTH_NODE: AspectCopy = {
     feelings: [
       'Inside, the undeveloped opposition can feel like comfort that has turned into a cage. Life is familiar, and the familiar is starting to feel small. Picture someone driving the same route to work for the twelfth year, singing along to the same songs, and suddenly wondering if this is all there is.',
       'You may also feel irritated by people who show North Node qualities. The free spirit who annoys you, the bossy coworker, the friend who always shares too much: these people often carry what you need to learn. The irritation is a clue. It points to the part of yourself you have kept locked away.',
-      'Some people with this aspect feel a mild guilt about wanting more. They have so many gifts already. Why reach for something else? That guilt can hold you back. Wanting to grow is part of your nature, and the North Node is where that growth lives.',
+      'Some people with this aspect feel a mild guilt about wanting more. They have so many gifts already. Why reach for something else? Picture a skilled nurse who longs to study art and keeps telling herself it would be selfish. That guilt can hold you back. Wanting to grow is part of your nature, and the North Node is where that growth lives.',
     ],
     actions: [
       'In action, the undeveloped opposition repeats old moves. When faced with a new problem, you use the same old tool, even if it fits poorly. Picture a woman who handles every conflict by working harder. When her marriage struggles, she takes on extra shifts. The problem was never about effort, so the extra effort only makes things worse.',
-      'You may also blame the mirror. When people push back, you may see them as the problem instead of asking what they are showing you. Oppositions often play out through other people, and the undeveloped side tends to fight them instead of learning from them.',
+      'You may also blame the mirror. When people push back, you may see them as the problem instead of asking what they are showing you. A man complains every week that his business partner is too cautious, when that caution has saved the company twice. Oppositions often play out through other people, and the undeveloped side tends to fight them instead of learning from them.',
       'The fix is to pause before reacting. When someone frustrates you, ask what quality they have that you lack. Then try a little of it. A person who always takes charge might let someone else lead one meeting. That small act of reaching across can change a pattern that has held for years.',
     ],
   },
   growth: [
     'The main lesson of Sun opposite North Node is balance. Your South Node gifts are real and valuable. Keep using them, and keep reaching for the North Node side too. Picture a seesaw in a playground. It works best when it keeps moving, with weight shifting back and forth. Your growth lives in that motion.',
     'Learn from the people who frustrate you. They often carry your North Node qualities. Instead of pushing them away, watch what they do well. A self reliant person might learn from a friend who asks for help easily. A cautious person might learn from a bold coworker. Let them teach you.',
-    'Share your old gifts. Your South Node skills can help others, and sharing them makes room for new growth. Teach what comes easily. Mentor someone just starting out. When you give your old strengths away, they turn into a bridge toward the North Node instead of a wall.',
+    'Share your old gifts. Your South Node skills can help others, and sharing them makes room for new growth. Teach what comes easily. Mentor someone just starting out. A retired chef who teaches knife skills at a youth center may find herself learning patience from the kids. When you give your old strengths away, they turn into a bridge toward the North Node instead of a wall.',
     'Watch the eclipses. Since you were born in an eclipse season, eclipses often stir this aspect. Use eclipse months to check in: where am I leaning too hard on the old? Where can I reach across? Many people with this aspect find that their biggest steps forward come in those months.',
   ],
   bySign: [
@@ -116,7 +116,7 @@ export const SUN_OPPOSITE_NORTH_NODE: AspectCopy = {
     'On the 6th and 12th house axis, the pull runs between daily work and inner life. With the Sun in the 6th, you shine through routines and service, and growth asks you to rest and reflect in the 12th. With the Sun in the 12th, you know solitude and dreams, and growth asks for daily structure in the 6th. Picture a tireless office manager taking a week alone at a lake cabin with no phone signal and coming back clear headed.',
   ],
   outOfSign:
-    'An opposition can also form by degree across a sign line. Picture the Sun at 1 degree of Leo and the North Node at 27 degrees of Capricorn. They sit 176 degrees apart, inside the orb, yet Leo and Capricorn are no natural pair. Your Sun still rests on the South Node by degree, at 27 degrees of Cancer, just across the line. The pull is real, a little less smooth, and it mixes the signs it actually touches. Here old Cancer caretaking meets a Leo Sun, and growth points to Capricorn duty, like a family cook who grows by managing a restaurant.',
+    'An opposition can form by degree across a sign line. Picture the Sun at 1 degree of Leo and the North Node at 27 degrees of Capricorn. They sit 176 degrees apart, inside the orb, though Leo and Capricorn are no natural pair. Your Sun still rests on the South Node, at 27 degrees of Cancer, just across the line. The pull is real, a little less smooth, and it mixes the signs it touches. Old Cancer caretaking meets a Leo Sun, and growth points to Capricorn duty, like a family cook who grows by managing a restaurant.',
   faq: [
     {
       q: 'What does Sun opposite North Node mean in a birth chart?',
