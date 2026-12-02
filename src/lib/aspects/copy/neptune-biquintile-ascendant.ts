@@ -53,7 +53,7 @@ export const NEPTUNE_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of this aspect is that the gift can go unseen for a long time, even by you. In youth you may feel out of step with friends who seem sure of their paths. You daydream through classes and wonder what you are meant to do. That waiting can feel like failure, though it is often the slow start of a real talent.',
+      'The shadow of this aspect is that the gift can go unseen for a long time, even by you. In youth you may feel out of step with friends who seem sure of their paths. You daydream through classes and wonder what you are meant to do. That waiting can feel like failure, though it is often the slow start of a real talent.',
       'Another strain is taking in other people\'s pain. Your calm presence draws people who need comfort, and you may give it freely until you feel hollow. With no clear limits, the gift that helps others can wear you down. Rest and solitude are part of the work, far from a luxury you have to earn.',
       'You may also doubt your own intuition because it works so softly. A hunch arrives, and you talk yourself out of it. Later you learn it was right. The fix is to keep a simple record of your hunches and how they turn out. Over time, the record teaches you to trust the voice inside.',
     ],

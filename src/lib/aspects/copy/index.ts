@@ -65,6 +65,7 @@ import { SUN_CONJUNCT_ASCENDANT } from './sun-conjunct-ascendant';
 import { SUN_SEXTILE_ASCENDANT } from './sun-sextile-ascendant';
 import { SUN_SQUARE_ASCENDANT } from './sun-square-ascendant';
 import { SUN_TRINE_ASCENDANT } from './sun-trine-ascendant';
+import { SUN_OPPOSITE_ASCENDANT } from './sun-opposite-ascendant';
 import { MOON_CONJUNCT_MERCURY } from './moon-conjunct-mercury';
 import { MOON_SEXTILE_MERCURY } from './moon-sextile-mercury';
 import { MOON_SQUARE_MERCURY } from './moon-square-mercury';
@@ -175,6 +176,7 @@ import { MERCURY_SQUARE_NEPTUNE } from './mercury-square-neptune';
 import { MERCURY_TRINE_NEPTUNE } from './mercury-trine-neptune';
 import { MERCURY_OPPOSITE_NEPTUNE } from './mercury-opposite-neptune';
 import { MERCURY_QUINTILE_NEPTUNE } from './mercury-quintile-neptune';
+import { MERCURY_BIQUINTILE_NEPTUNE } from './mercury-biquintile-neptune';
 import { MERCURY_CONJUNCT_PLUTO } from './mercury-conjunct-pluto';
 import { MERCURY_SEXTILE_PLUTO } from './mercury-sextile-pluto';
 import { MERCURY_SQUARE_PLUTO } from './mercury-square-pluto';
@@ -360,6 +362,7 @@ import { SYNASTRY_SUN_CONJUNCT_NEPTUNE } from './synastry-sun-conjunct-neptune';
 import { SYNASTRY_SUN_SEXTILE_NEPTUNE } from './synastry-sun-sextile-neptune';
 import { SYNASTRY_SUN_SQUARE_NEPTUNE } from './synastry-sun-square-neptune';
 import { SYNASTRY_SUN_TRINE_NEPTUNE } from './synastry-sun-trine-neptune';
+import { SYNASTRY_SUN_OPPOSITE_NEPTUNE } from './synastry-sun-opposite-neptune';
 import { SYNASTRY_SUN_CONJUNCT_PLUTO } from './synastry-sun-conjunct-pluto';
 import { SYNASTRY_SUN_SEXTILE_PLUTO } from './synastry-sun-sextile-pluto';
 import { SYNASTRY_SUN_SQUARE_PLUTO } from './synastry-sun-square-pluto';
@@ -413,6 +416,7 @@ import { SYNASTRY_MOON_CONJUNCT_NEPTUNE } from './synastry-moon-conjunct-neptune
 import { SYNASTRY_MOON_SEXTILE_NEPTUNE } from './synastry-moon-sextile-neptune';
 import { SYNASTRY_MOON_SQUARE_NEPTUNE } from './synastry-moon-square-neptune';
 import { SYNASTRY_MOON_TRINE_NEPTUNE } from './synastry-moon-trine-neptune';
+import { SYNASTRY_MOON_OPPOSITE_NEPTUNE } from './synastry-moon-opposite-neptune';
 import { SYNASTRY_MOON_CONJUNCT_PLUTO } from './synastry-moon-conjunct-pluto';
 import { SYNASTRY_MOON_SEXTILE_PLUTO } from './synastry-moon-sextile-pluto';
 import { SYNASTRY_MOON_SQUARE_PLUTO } from './synastry-moon-square-pluto';
@@ -604,6 +608,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-sextile-ascendant': SUN_SEXTILE_ASCENDANT,
   'sun-square-ascendant': SUN_SQUARE_ASCENDANT,
   'sun-trine-ascendant': SUN_TRINE_ASCENDANT,
+  'sun-opposite-ascendant': SUN_OPPOSITE_ASCENDANT,
   'moon-conjunct-mercury': MOON_CONJUNCT_MERCURY,
   'moon-sextile-mercury': MOON_SEXTILE_MERCURY,
   'moon-square-mercury': MOON_SQUARE_MERCURY,
@@ -714,6 +719,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-trine-neptune': MERCURY_TRINE_NEPTUNE,
   'mercury-opposite-neptune': MERCURY_OPPOSITE_NEPTUNE,
   'mercury-quintile-neptune': MERCURY_QUINTILE_NEPTUNE,
+  'mercury-biquintile-neptune': MERCURY_BIQUINTILE_NEPTUNE,
   'mercury-conjunct-pluto': MERCURY_CONJUNCT_PLUTO,
   'mercury-sextile-pluto': MERCURY_SEXTILE_PLUTO,
   'mercury-square-pluto': MERCURY_SQUARE_PLUTO,
@@ -899,6 +905,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-sextile-neptune': SYNASTRY_SUN_SEXTILE_NEPTUNE,
   'synastry-sun-square-neptune': SYNASTRY_SUN_SQUARE_NEPTUNE,
   'synastry-sun-trine-neptune': SYNASTRY_SUN_TRINE_NEPTUNE,
+  'synastry-sun-opposite-neptune': SYNASTRY_SUN_OPPOSITE_NEPTUNE,
   'synastry-sun-conjunct-pluto': SYNASTRY_SUN_CONJUNCT_PLUTO,
   'synastry-sun-sextile-pluto': SYNASTRY_SUN_SEXTILE_PLUTO,
   'synastry-sun-square-pluto': SYNASTRY_SUN_SQUARE_PLUTO,
@@ -952,6 +959,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-moon-sextile-neptune': SYNASTRY_MOON_SEXTILE_NEPTUNE,
   'synastry-moon-square-neptune': SYNASTRY_MOON_SQUARE_NEPTUNE,
   'synastry-moon-trine-neptune': SYNASTRY_MOON_TRINE_NEPTUNE,
+  'synastry-moon-opposite-neptune': SYNASTRY_MOON_OPPOSITE_NEPTUNE,
   'synastry-moon-conjunct-pluto': SYNASTRY_MOON_CONJUNCT_PLUTO,
   'synastry-moon-sextile-pluto': SYNASTRY_MOON_SEXTILE_PLUTO,
   'synastry-moon-square-pluto': SYNASTRY_MOON_SQUARE_PLUTO,

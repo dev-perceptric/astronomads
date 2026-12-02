@@ -68,7 +68,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
       'The way back is to welcome a little friction. Practice saying "that hurt" or "I need us to talk about this" while the problem is still small. Your gentle style keeps these talks kind. Love built on honest moments is stronger than love built on a perfect surface, and it feels far more restful in the end.',
     ],
     career: [
-      'At work, natural talent can turn into a crutch. You may skip practice because things come easily, and later find that people with less gift and more effort have passed you. A singer who never learns to read music, for one, may stall the moment the work gets technical and the charm stops carrying the day.',
+      'Talent that comes this easily can turn into a crutch at work. You may skip practice because things come easily, and later find that people with less gift and more effort have passed you. A singer who never learns to read music, for one, may stall the moment the work gets technical and the charm stops carrying the day.',
       'You may also drift between dreams. One year it is photography, the next it is yoga teaching. Each path starts well and fades when it needs real grind. Pick one direction and commit to it for a set time, like two years. The flow of this trine works best when it has a riverbed to follow.',
     ],
     money: [

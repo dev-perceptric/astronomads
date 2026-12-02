@@ -80,7 +80,7 @@ export const NEPTUNE_QUINTILE_ASCENDANT: AspectCopy = {
       'You may also feel unsure which face is your real one. If you change your look and style often, you can lose track of the person underneath. Spend time alone without an audience. Notice what you choose when no one is watching. That person is the root of your style.',
     ],
     actions: [
-      'Creative projects may start with great vision and stall the day the hard technical part arrives. You love imagining the short film. You dislike learning the editing software. The quintile asks you to love both, since real skill lives in the dull parts too, the hours nobody sees.',
+      'Creative projects may start with great vision and then stall on the very day the hard technical part arrives. You love imagining the short film. You dislike learning the editing software. The quintile asks you to love both, since real skill lives in the dull parts too, the hours nobody sees.',
       'You may also use your talent to smooth over problems instead of facing them. A beautiful dinner party can cover a rift between friends for one night. The rift is still there in the morning. Use your gift for mood alongside honest talk, and both will work far better than either alone.',
     ],
   },

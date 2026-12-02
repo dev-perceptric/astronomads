@@ -68,7 +68,7 @@ export const SATURN_BIQUINTILE_PLUTO: AspectCopy = {
       'You might also stay too long in a bond out of fear of endings. You know loss so well that you would rather keep a tired relationship than face another goodbye. A good test is to picture yourself ten years on. If the picture feels heavy, the bond may need either deep renewal or a kind ending.',
     ],
     career: [
-      'At work, you may feel behind for years. Classmates get promoted fast while you build slowly. It can feel like failure. Yet many people with this aspect overtake their peers in midlife, once their depth becomes clear. Keep building. Your timeline is longer, and the payoff is often larger.',
+      'At work, you may feel behind for years. Classmates get promoted fast while you build slowly. It can feel like failure. Yet many people with this aspect overtake their peers in midlife, once their depth becomes clear. Keep building. Your timeline is longer, and the payoff is often larger and steadier.',
       'You may also hold on to old methods. Tradition matters to you, and that is a strength, yet it can turn rigid. If you insist the old way is always best, younger colleagues may tune you out. Keep what works, and stay curious about new tools. A craft survives by changing a little in every generation.',
     ],
     money: [

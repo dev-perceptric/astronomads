@@ -85,7 +85,7 @@ export const NEPTUNE_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'This opposition asks you to see people as they are and love them anyway. Practice noticing the gap between hope and fact. When a partner promises something, watch what happens next. Love that survives clear sight is the deepest kind there is, and it feels steadier than any dream.',
+    'This opposition asks you to see people as they are and love them anyway. Practice noticing the gap between hope and fact. When a partner promises something, watch what happens over the next few weeks. Love that survives clear sight is the deepest kind there is, and it feels steadier than any dream.',
     'Build a strong self on your own side of the chart. Keep your own friends and your own money, even in a close marriage. Spend a few hours a week doing something only for you, like a pottery class or a long solo hike. The stronger your side, the healthier the bond becomes.',
     'Choose partners who dream with you and also show up. Look for people who keep their word in small things, like calling when they said they would. Kindness plus follow through is the mix you need. You deserve the same devotion you give so freely to everyone else, and the right person will be glad to give it.',
     'Use your gift for others on purpose. Train as a counselor or volunteer at a hospice. Give your compassion a clear role with clear limits, and leave it at the door when the shift ends. Then your talent for seeing souls helps many people over the years without draining you dry.',
