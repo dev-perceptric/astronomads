@@ -30,12 +30,12 @@ export const NEPTUNE_CONJUNCT_MIDHEAVEN: AspectCopy = {
       money: 'Income that follows a calling, kept safe with clear records and an honest adviser.',
     },
     love: [
-      "In love, you want a partner who knows the private you as well as the public picture. People may fall for the image first, the calm counselor or the musician under stage lights. The one who stays is the one who also loves you in old sweatpants on a rainy Sunday. When you find that person, you feel seen in a way that public praise can never match.",
+      "As a lover, you want a partner who knows the private you as well as the public picture. People may fall for the image first, the calm counselor or the musician under stage lights. The one who stays is the one who also loves you in old sweatpants on a rainy Sunday. When you find that person, you feel seen in a way that public praise can never match.",
       "You bring romance and tenderness to a relationship. A partner might find a poem tucked into a lunch bag, or a playlist named after the date you met. You notice moods before anyone says a word. When your partner comes home drained, you dim the lights and put the kettle on before they reach the couch. That intuition makes your home feel like a harbor after a storm.",
       "Many couples with this aspect share a sense of purpose. Maybe you both volunteer at an animal shelter on Saturdays, or you run a small dance school together. Work and love blend easily for you, and a partner who shares your ideals feels like a gift. Respect for each other's dreams keeps the bond fresh over the years, long after the first glow fades.",
     ],
     career: [
-      "At work, you shine where imagination meets public life. Film, music, theater, photography and fashion all reward your feel for mood and image. Nursing and counseling reward your compassion instead. Some people with this aspect work with water itself, in marine biology, shipping or a seaside hotel. Others work with things that change how people feel, from perfume to medicine.",
+      "Your career shines where imagination meets public life. Film, music, theater, photography and fashion all reward your feel for mood and image. Nursing and counseling reward your compassion instead. Some people with this aspect work with water itself, in marine biology, shipping or a seaside hotel. Others work with things that change how people feel, from perfume to medicine.",
       "You often lead by inspiring people more than by giving orders. A team follows you because you describe a picture of what could be, and they want to see it too. A charity director with this aspect might raise more money with one honest story than a rival raises with a stack of charts. When people feel their work matters, they give their best, and you know how to help them feel it.",
     ],
     money: [
@@ -43,11 +43,11 @@ export const NEPTUNE_CONJUNCT_MIDHEAVEN: AspectCopy = {
       "Generosity runs strong, and it can bring money back in odd ways. A favor done for free leads to a paid project years later. A donation to a local theater turns into a job offer. The best results come when you pair this soft luck with firm records. A good bookkeeper is a fine friend for this aspect. Let someone with sharp eyes watch the numbers while you follow the dream.",
     ],
     feelings: [
-      "Inside, this conjunction can feel like faint music playing behind the day. You sense that your life belongs to something larger than a paycheck. That feeling keeps you going through dull office hours, because the dream stays alive under the paperwork. On a long commute, you might stare out the train window and picture the studio or the clinic you hope to open someday.",
+      "Privately, this conjunction can feel like faint music playing behind the day. You sense that your life belongs to something larger than a paycheck. That feeling keeps you going through dull office hours, because the dream stays alive under the paperwork. On a long commute, you might stare out the train window and picture the studio or the clinic you hope to open someday.",
       "You also feel other people's moods deeply, including the mood of a crowd. You can walk into a meeting and know before anyone speaks that the news is bad. This sensitivity helps you read the public. It also means you need time alone to drain off what you soak up. A walk by water, or a bath with the door locked, resets you faster than almost anything else.",
     ],
     actions: [
-      "In action, you move by feel. Plans form in pictures first and steps later. You might wake from a dream about a bakery with blue shutters, sketch it before breakfast and open a savings account that same week. Your best moves often follow a hunch you could never fully explain, and the logic shows up behind it a few months later.",
+      "You move by feel. Plans form in pictures first and steps later. You might wake from a dream about a bakery with blue shutters, sketch it before breakfast and open a savings account that same week. Your best moves often follow a hunch you could never fully explain, and the logic shows up behind it a few months later.",
       "You also act on behalf of others with real courage. When someone is treated unfairly at work, you speak up for them, softly and firmly. You may organize a collection for a coworker whose house flooded, or stay late to help a new hire who feels lost. Your actions carry kindness into public spaces, and people remember it long after they forget the meeting agenda.",
     ],
   },
@@ -63,24 +63,24 @@ export const NEPTUNE_CONJUNCT_MIDHEAVEN: AspectCopy = {
       money: 'Unclear deals and trust handed to the wrong adviser.',
     },
     love: [
-      "In love, the strain often starts with projection running both ways. You may fall for someone's potential, the person they could be if they only got their life in order. Or a partner may fall for your public image and feel let down when they meet the tired, ordinary you at home. Either way, love rests on a picture, and pictures fade in the sun.",
+      "Romantic trouble often starts with projection running both ways. You may fall for someone's potential, the person they could be if they only got their life in order. Or a partner may fall for your public image and feel let down when they meet the tired, ordinary you at home. Either way, love rests on a picture, and pictures fade in the sun.",
       "Work can also swallow love. When your career feels like a calling, it can claim evenings and holidays. A partner may feel they compete with your patients, your band or your cause. You might miss an anniversary dinner because a client was in crisis. The way back is to treat your relationship as part of the calling, with time set aside that no emergency gets to touch.",
       "Some people with this aspect rescue partners the way they rescue strangers at work. You may stay with someone who drinks too much because you believe your love will heal them. That hope is kind, and it can drain you dry. Love works better between two people who each carry their own weight. Ask for what you need, and notice who gives it back.",
     ],
     career: [
-      "At work, Neptune can blur the facts. You may trust a handshake deal that never gets honored, or accept a role with a grand title and no clear duties. A recruiter promises growth, and two years later you are still answering phones at the front desk. Read every contract twice. Ask what success looks like, and get the answer in writing. Clear terms are your best friend.",
+      "On the job, Neptune can blur the facts. You may trust a handshake deal that never gets honored, or accept a role with a grand title and no clear duties. A recruiter promises growth, and two years later you are still answering phones at the front desk. Read every contract twice. Ask what success looks like, and get the answer in writing. Clear terms are your best friend.",
       "Your reputation can also take on a life of its own. A misread email might spread through the office until people believe a version of you that never existed. Or you may feel invisible, as if your work dissolves into the team while others take the credit. Keep a simple record of what you finish and share your wins with your boss each month. Let your results speak in plain numbers.",
     ],
     money: [
-      "With money, the strain is often fog around value. You may work for free too long, because asking to be paid feels unkind. You may lend money to a friend with a sad story and never see it again. Some people with this aspect fall for get rich schemes that promise easy wealth through a dream. If an offer sounds magical, sleep on it for a week and ask someone blunt.",
+      "Money troubles here often begin as fog around value. You may work for free too long, because asking to be paid feels unkind. You may lend money to a friend with a sad story and never see it again. Some people with this aspect fall for get rich schemes that promise easy wealth through a dream. If an offer sounds magical, sleep on it for a week and ask someone blunt.",
       "Taxes and paperwork can also slip away from you. Receipts end up in a shoebox, and official letters sit unopened on the counter. Then a late fee arrives and feels like a punishment from the sky. A simple system helps: one folder for every paper and one afternoon each month to sort it. Treat the dull money tasks like brushing your teeth, small and steady and never skipped.",
     ],
     feelings: [
-      "Inside, this aspect can feel like losing the outline of yourself. You play so many roles in public that you forget who you are when the stage goes dark. After a long day of being what others need, you might sit in your parked car for twenty minutes, too empty to go inside. That emptiness is a signal to come home to yourself.",
+      "Some days this aspect feels like losing the outline of yourself. You play so many roles in public that you forget who you are when the stage goes dark. After a long day of being what others need, you might sit in your parked car for twenty minutes, too empty to go inside. That emptiness is a signal to come home to yourself.",
       "Disappointment can hit hard too. When a job you idealized turns out ordinary, or a boss you admired lets you down, the fall feels huge. Some people with this aspect reach for escape through too much wine or endless hours of scrolling. Kinder escapes work better. Music, prayer, swimming or a sketchbook give the same relief without the cost the next morning.",
     ],
     actions: [
-      "In action, strain shows up as drift. You wait for a sign before you move, and the sign keeps getting delayed. Applications sit half finished in a browser tab. The perfect moment never arrives. Meanwhile someone with half your talent and twice your nerve takes the job you wanted. Small steps break the spell: send one email today, and another tomorrow.",
+      "Drift is the usual sign of strain in what you do. You wait for a sign before you move, and the sign keeps getting delayed. Applications sit half finished in a browser tab. The perfect moment never arrives. Meanwhile someone with half your talent and twice your nerve takes the job you wanted. Small steps break the spell: send one email today, and another tomorrow.",
       "You may also dodge direct conflict at work. When you mean no, you say maybe, and then you disappear. When a false story about you spreads, you hope it fades on its own. Over time this leaves you with duties you never wanted and a name shaped by others. Practice one clear sentence: 'I can help with this part, and someone else needs to take that part.'",
     ],
   },
