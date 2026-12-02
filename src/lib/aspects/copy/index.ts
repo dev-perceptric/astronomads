@@ -741,6 +741,7 @@ import { SYNASTRY_MERCURY_CONJUNCT_JUPITER } from './synastry-mercury-conjunct-j
 import { SYNASTRY_MERCURY_SEXTILE_JUPITER } from './synastry-mercury-sextile-jupiter';
 import { SYNASTRY_MERCURY_SQUARE_JUPITER } from './synastry-mercury-square-jupiter';
 import { SYNASTRY_MERCURY_TRINE_JUPITER } from './synastry-mercury-trine-jupiter';
+import { SYNASTRY_MERCURY_OPPOSITE_JUPITER } from './synastry-mercury-opposite-jupiter';
 import { SYNASTRY_MERCURY_CONJUNCT_SATURN } from './synastry-mercury-conjunct-saturn';
 import { SYNASTRY_MERCURY_SEXTILE_SATURN } from './synastry-mercury-sextile-saturn';
 import { SYNASTRY_MERCURY_SQUARE_SATURN } from './synastry-mercury-square-saturn';
@@ -885,6 +886,7 @@ import { SYNASTRY_JUPITER_QUINTILE_ASCENDANT } from './synastry-jupiter-quintile
 import { SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT } from './synastry-jupiter-biquintile-ascendant';
 import { SYNASTRY_SATURN_CONJUNCT_URANUS } from './synastry-saturn-conjunct-uranus';
 import { SYNASTRY_SATURN_CONJUNCT_NEPTUNE } from './synastry-saturn-conjunct-neptune';
+import { SYNASTRY_SATURN_SEXTILE_NEPTUNE } from './synastry-saturn-sextile-neptune';
 import { SYNASTRY_SATURN_CONJUNCT_PLUTO } from './synastry-saturn-conjunct-pluto';
 import { SYNASTRY_SATURN_SEXTILE_PLUTO } from './synastry-saturn-sextile-pluto';
 import { SYNASTRY_SATURN_SQUARE_PLUTO } from './synastry-saturn-square-pluto';
@@ -1663,6 +1665,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-sextile-jupiter': SYNASTRY_MERCURY_SEXTILE_JUPITER,
   'synastry-mercury-square-jupiter': SYNASTRY_MERCURY_SQUARE_JUPITER,
   'synastry-mercury-trine-jupiter': SYNASTRY_MERCURY_TRINE_JUPITER,
+  'synastry-mercury-opposite-jupiter': SYNASTRY_MERCURY_OPPOSITE_JUPITER,
   'synastry-mercury-conjunct-saturn': SYNASTRY_MERCURY_CONJUNCT_SATURN,
   'synastry-mercury-sextile-saturn': SYNASTRY_MERCURY_SEXTILE_SATURN,
   'synastry-mercury-square-saturn': SYNASTRY_MERCURY_SQUARE_SATURN,
@@ -1807,6 +1810,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-jupiter-biquintile-ascendant': SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT,
   'synastry-saturn-conjunct-uranus': SYNASTRY_SATURN_CONJUNCT_URANUS,
   'synastry-saturn-conjunct-neptune': SYNASTRY_SATURN_CONJUNCT_NEPTUNE,
+  'synastry-saturn-sextile-neptune': SYNASTRY_SATURN_SEXTILE_NEPTUNE,
   'synastry-saturn-conjunct-pluto': SYNASTRY_SATURN_CONJUNCT_PLUTO,
   'synastry-saturn-sextile-pluto': SYNASTRY_SATURN_SEXTILE_PLUTO,
   'synastry-saturn-square-pluto': SYNASTRY_SATURN_SQUARE_PLUTO,
