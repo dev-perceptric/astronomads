@@ -7,7 +7,7 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: 'Your sense of self meets its wild side in other people: partners and friends bring the surprises that wake you up.',
   intro:
-    'Sun opposite Uranus puts your core self across the sky from the planet of surprise. On the day you were born, Uranus rose as the Sun set and shone at its brightest of the year. In a chart, that means a pull between two ends: your wish to shine as yourself and a force for change that often arrives through other people. Partners and sudden events play the rebel, so you get to see that rebel from the outside first. About 4 in 100 people are born with it. The lesson is learning that the free spirit you keep meeting is partly you.',
+    'Sun opposite Uranus puts your core self across the sky from the planet of surprise. Around the day you were born, Uranus rose as the Sun set and shone near its brightest of the year. In a chart, that means a pull between two ends: your wish to shine as yourself and a force for change that often arrives through other people. Partners and sudden events play the rebel, so you get to see that rebel from the outside first. About 4 in 100 people are born with it. The lesson is learning that the free spirit you keep meeting is partly you.',
   keywords: {
     best: ['awake to others', 'fair minded freedom', 'drawn to originals', 'quick to see both sides', 'brave partnerships', 'growth through surprise', 'independent equals', 'electric presence'],
     strained: ['on and off bonds', 'attracting chaos', 'blaming others for change', 'tug of war with partners', 'defiance under pressure', 'nervous tension', 'sudden splits', 'fear of being held'],

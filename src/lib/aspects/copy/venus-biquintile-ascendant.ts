@@ -5,7 +5,7 @@ export const VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
   a: 'venus',
   aspect: 'biquintile',
   b: 'asc',
-  essence: 'Venus reaches your rising degree by a long, subtle angle, giving a grace that ripens slowly and often blooms in the second half of life.',
+  essence: 'Venus reaches your rising degree by a long, subtle angle, giving a grace that ripens slowly and often blooms later in life.',
   intro:
     'Venus bi-quintile Ascendant links the planet of love and beauty to your rising degree by an angle of 144 degrees, two fifths of the circle. Like the quintile, it is a talent aspect. Its gift works more out of sight, like a pear tree that takes years to bear and then fills the yard with fruit. Many people with it feel awkward or plain when young and grow more at ease, and more lovely, with each decade. Because its orb is tiny, it needs an exact birth time.',
   keywords: {
