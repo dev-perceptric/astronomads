@@ -147,6 +147,7 @@ import { PLUTO_SQUARE_ASCENDANT } from './pluto-square-ascendant';
 import { PLUTO_TRINE_ASCENDANT } from './pluto-trine-ascendant';
 import { PLUTO_OPPOSITE_ASCENDANT } from './pluto-opposite-ascendant';
 import { PLUTO_QUINTILE_ASCENDANT } from './pluto-quintile-ascendant';
+import { PLUTO_BIQUINTILE_ASCENDANT } from './pluto-biquintile-ascendant';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -434,6 +435,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-trine-ascendant': PLUTO_TRINE_ASCENDANT,
   'pluto-opposite-ascendant': PLUTO_OPPOSITE_ASCENDANT,
   'pluto-quintile-ascendant': PLUTO_QUINTILE_ASCENDANT,
+  'pluto-biquintile-ascendant': PLUTO_BIQUINTILE_ASCENDANT,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,

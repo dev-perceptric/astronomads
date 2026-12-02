@@ -48,7 +48,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Venus person, this contact feels like being slowly understood. At first, you may wonder whether the Neptune person truly sees you. Over time, you find that they see your heart more clearly than anyone else does. That understanding feels like a gift you earned together, through years of small moments.',
-      'You may also find your sense of beauty deepening. The Neptune person shows you the beauty in sadness and in silence. Your taste matures past what is pretty into what is moving. Your love becomes more generous and more patient, and you like the person you are becoming.',
+      'You may also find your sense of beauty deepening. The Neptune person shows you the beauty in sadness and in silence, like an empty beach in winter. Your taste matures past what is pretty into what is moving. Your love becomes more generous and more patient, and you like the person you are becoming.',
     ],
     forB: [
       'For the Neptune person, the Venus person feels like a slow answer to a long longing. You may realize years in that this person is the love you dreamed about as a teenager, only kinder and more real. That discovery feels humbling and joyful, like finding a letter you forgot you wrote.',
