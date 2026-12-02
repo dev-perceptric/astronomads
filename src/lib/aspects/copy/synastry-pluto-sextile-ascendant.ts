@@ -59,7 +59,7 @@ export const SYNASTRY_PLUTO_SEXTILE_ASCENDANT: AspectCopy = {
     forB: [
       "If yours is the rising degree, the Pluto person can feel like a coach you never hired. You mention, half joking, that you wish you had the nerve to cut your hair short, and a week later they send a photo of a style that would suit your face. You go for it. On the walk home from the barber you catch your reflection in a shop window and stand a little straighter.",
       "Around this person you start to take up more room. You speak up in group chats, wear colors you used to avoid, and stop shrinking when someone important enters the room. Each change is your own choice, and the Pluto person just made it feel possible. Friends may notice before you do, saying you seem steadier or more sure of yourself lately.",
-      "Asking outright is your next step. Instead of hoping the Pluto person will notice, you text them a question: how do I handle this boss, what should I wear to this interview. The answers come fast and sharp. Asking turns a passive gift into an active one, and the sextile pays off far more often.",
+      "Asking outright is your next step, and it feels awkward only the first two or three times. Instead of hoping the Pluto person will notice, you text them a question: how do I handle this boss, what should I wear to this interview. The answers come fast and sharp. Asking turns a passive gift into an active one, and the sextile pays off far more often.",
     ],
   },
   strained: {

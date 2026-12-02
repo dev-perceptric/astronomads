@@ -90,7 +90,7 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Given enough years, the undeveloped trine leaves a couple cozy and stuck. Their routines run like a clock, and neither one has tried anything new in a decade. The Ascendant partner may sit at a high school reunion and listen to classmates talk about bold moves, and wonder who they might have become. The Pluto partner may feel a restlessness at night that they cannot name.",
-      "Build growth into the routine itself. A yearly trip somewhere new, a class taken together, a project that stretches both people, like learning Italian or joining a hiking club. These keep the trine flowing forward instead of pooling in one spot. Moving water stays fresh, and so does an easy bond that keeps moving.",
+      "Build growth into the routine itself, the same way you build in the weekly grocery run. A yearly trip somewhere new, a class taken together, a project that stretches both people, like learning Italian or joining a hiking club. These keep the trine flowing forward instead of pooling in one spot. Moving water stays fresh, and so does an easy bond that keeps moving.",
       "Hard years tempt this pair to hide in comfort instead of facing a problem together. A health scare might get handled with jokes and takeout instead of a real talk about fear. Pairs who use the trine's ease to have hard talks gently come through stronger. Pairs who use it to dodge those talks often find the problems waiting later, larger than before.",
     ],
     forA: [
@@ -149,7 +149,7 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Pluto trine Ascendant fade with age?',
-      a: "The contact stays, and it often deepens. Early in a bond it may feel like playful romance or adventure. In the middle years it shows as steady teamwork. Late in life it often becomes deep companionship. What can fade is the effort, so pairs who keep choosing each other on purpose tend to feel this trine more strongly as time goes on.",
+      a: "No, the aspect itself tends to grow richer. What changes is its costume: flirting and road trips, then teamwork through jobs and children, then the easy company of two people who can sit in a waiting room for an hour and feel fine. The one thing that can fade is effort. Pairs who keep choosing each other on purpose often feel this trine more as time passes.",
     },
     {
       q: 'We see both developed and undeveloped sides. Is that normal?',

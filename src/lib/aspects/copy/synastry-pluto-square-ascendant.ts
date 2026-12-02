@@ -95,12 +95,12 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "As the undeveloped Pluto person, you may feel you are watching someone make the same mistake over and over. You see a better path for their career or their home, and they keep turning it down. Standing in their cramped rental, you might count the water stains on the ceiling and feel your jaw tighten. That frustration can harden into control, and guilt or money start to look like useful tools.",
-      "Respect their right to choose. Say what you see once, clearly, with one reason. Then step back and let the decision sit with them, even when you would choose otherwise. Holding back after you have spoken takes more strength than pushing. It also keeps your word valuable, so that when you do speak, they listen.",
+      "Respect their right to choose, even when the choice is a lease you would never sign. Say what you see once, clearly, with one reason. Then step back and let the decision sit with them, even when you would choose otherwise. Holding back after you have spoken takes more strength than pushing. It also keeps your word valuable, so that when you do speak, they listen.",
       "Turn some of your intensity toward your own goals for a season. Take on a hard project at work, train for something, fix up your own space. When your own life feels solid, you have far less need to fix someone else's. The Ascendant person usually notices the change within weeks, and many start asking for your advice instead of dodging it.",
     ],
     forB: [
       "On the undeveloped Ascendant side, the Pluto person can feel like a wall you keep walking into. Every plan seems to need their sign off, and every choice meets a raised eyebrow. You might sign a lease on a Friday afternoon and tell them on Sunday, just to skip the debate. Hiding decisions feels easier in the moment, and it leaves you feeling small afterward.",
-      "Hold your ground without turning to stone. Say what you want plainly and calmly, and repeat it as often as needed. You can lose an argument and still keep your say over your own life. Those are two different things. Learning to tell them apart takes the panic out of fights with the Pluto person.",
+      "Hold your ground without turning to stone. When they question your new job for the third time at Sunday lunch, say what you want plainly and calmly, and repeat it as often as needed. You can lose an argument and still keep your say over your own life. Those are two different things. Learning to tell them apart takes the panic out of fights with the Pluto person.",
       "Notice the moments when the Pluto person is right, and say so out loud. If they warned you about a car with a bad gearbox and the gearbox died, admit it with a laugh. Giving credit lowers the temperature between you. It also makes your refusals carry real weight on the days you truly disagree, because they know you are fair.",
     ],
   },
@@ -144,7 +144,7 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Pluto square Ascendant fade with age?',
-      a: "The contact stays, but it often mellows. Early in a bond, the friction can feel constant. Years in, many pairs learn each other's limits and fight less. The square may also shift focus with life stages, from career while building, to home once family needs grow. Skills learned early carry over.",
+      a: "The angle stays in both charts for life, yet the heat usually drops. Pairs learn where the other's limits sit, and the same argument that once lasted a weekend shrinks to ten minutes. The pressure may also move house, from career fights to home and family fights, as life changes around the pair. The skills built in the first rounds carry straight over.",
     },
     {
       q: 'We see both developed and undeveloped sides. Is that normal?',
