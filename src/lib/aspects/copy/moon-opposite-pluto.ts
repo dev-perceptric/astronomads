@@ -75,7 +75,7 @@ export const MOON_OPPOSITE_PLUTO: AspectCopy = {
     career: [
       'At work, the undeveloped opposition can clash with powerful people. A controlling manager feels like a parent all over again, and you either fight hard or give in and resent it. A sales rep with this aspect might quit three jobs in five years, each time because of a boss who "tried to run my life," without noticing that the bosses all share one trait.',
       'You may also feel at the mercy of office politics. Others seem to hold the power, make the rules and decide your fate. That belief can keep you passive, waiting to be noticed, then bitter when you are passed over. The undeveloped opposition hands its own authority to whoever looks strongest in the room.',
-      'The fix is to take back small pieces of power on purpose. Ask for the raise instead of waiting. Raise a concern early instead of swallowing it. Find a mentor who models healthy authority. Each act builds the inner muscle that tells you that you, too, hold one end of the rope at work.',
+      'Power comes back in small pieces, taken on purpose. Ask for the raise instead of waiting. Raise a concern early instead of swallowing it. Find a mentor who models healthy authority. Each act builds the inner muscle that tells you that you, too, hold one end of the rope at work.',
     ],
     money: [
       'With money, the undeveloped opposition turns shared finances into a battleground. One partner may control every dollar while the other feels dependent and small, or both fight over who earns, who spends and who decides. A couple might go a year without talking openly about money, each secretly keeping score, until one big purchase sets off a fight that lasts a week.',
@@ -85,12 +85,12 @@ export const MOON_OPPOSITE_PLUTO: AspectCopy = {
     feelings: [
       'Inside, the undeveloped opposition can feel like living at the mercy of other people\'s moods. When someone close to you is upset, your whole day turns. A partner\'s silence at breakfast can wreck your focus until lunch. You may feel that your feelings are always reactions to someone else, with little room to know what you feel on your own.',
       'You may also swing between extremes. One week you want total closeness; the next you need everyone to back off. Friends and partners struggle to know where they stand, and so do you. The swings come from a deep fear of being swallowed or left, and they ease as you build a steadier sense of who you are apart from others.',
-      'Help usually comes through relationships that feel safe and steady. A good therapist, a long friendship or a calm partner gives you a place to practice being close without losing yourself. Over time, your inner weather grows less dependent on other people\'s storms. You start to feel your own feelings first.',
+      'Safe, steady relationships are the medicine here. A good therapist, a long friendship or a calm partner gives you a place to practice being close without losing yourself. Over time, your inner weather grows less dependent on other people\'s storms. You start to feel your own feelings first.',
     ],
     actions: [
       'In action, the undeveloped opposition often reacts instead of choosing. You wait for others to move, then respond, often strongly. A man might sit through months of a partner\'s cold distance, saying nothing, then end the relationship in one furious night. The choice came late and all at once, driven by the other person\'s moves instead of his own clear wish.',
       'You may also try to control others in order to feel safe. Telling a partner who they can see, or managing a grown child\'s life, can feel like care. From outside it looks like a grip. The urge comes from fear, and it pushes away the very people you want close.',
-      'The way forward is to act from your own center. Decide what you want before you see what others do. Say it early and plainly. Practice small, steady boundaries, like leaving a party when you are ready instead of when your partner is. Each one teaches you that you can move on your own terms.',
+      'Acting from your own center changes the game. Decide what you want before you see what others do. Say it early and plainly. Practice small, steady boundaries, like leaving a party when you are ready instead of when your partner is. Each one teaches you that you can move on your own terms.',
     ],
   },
   growth: [

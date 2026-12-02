@@ -90,7 +90,7 @@ export const MOON_SEXTILE_PLUTO: AspectCopy = {
     actions: [
       'In action, the undeveloped sextile drifts. You know what needs to change and keep waiting for the right moment, which rarely arrives on its own. There is a gym bag that has ridden in the trunk for a year, or a half finished application open in a browser tab since spring. The ability to act is there. The first step keeps getting pushed to next week.',
       'You may also help everyone else make their changes while yours wait. You drive a friend to her first therapy session and sit in the lot, thinking about the appointment you cancelled. Helping others feels safer than looking at yourself. It is real kindness, and it can also be a way to stay busy enough to dodge your own depths.',
-      'The way forward is to pick one change and give it a date. Write it on the calendar the way you would a dentist visit. Tell one person, so the plan lives outside your head. The sextile needs only a little push to start rolling, and once it rolls, the momentum surprises you. Many people find that one finished change makes the next three come easier.',
+      'Pick one change and give it a date. Write it on the calendar the way you would a dentist visit. Tell one person, so the plan lives outside your head. The sextile needs only a little push to start rolling, and once it rolls, the momentum surprises you. Many people find that one finished change makes the next three come easier.',
     ],
   },
   growth: [

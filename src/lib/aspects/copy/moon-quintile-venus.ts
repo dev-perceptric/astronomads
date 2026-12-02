@@ -103,10 +103,6 @@ export const MOON_QUINTILE_VENUS: AspectCopy = {
   ],
   faq: [
     {
-      q: "What is the difference between Moon quintile Venus and Moon trine Venus?",
-      a: "A trine brings natural ease with love and comfort that works almost by itself. A quintile brings a specific skill: turning feelings into beautiful form. The trine is like being born into a warm family. The quintile is like being born with an ear for music. One gives ease, the other gives a craft, and the craft only grows with practice.",
-    },
-    {
       q: "How common is Moon quintile Venus?",
       a: "About 2 in 100 people are born with the Moon quintile Venus within 2 degrees. The Moon makes this angle to Venus twice a month, and each window lasts only about eight hours. That makes it fairly rare, and an exact birth time matters a lot for confirming it.",
     },
@@ -137,6 +133,10 @@ export const MOON_QUINTILE_VENUS: AspectCopy = {
     {
       q: "Why do some charts leave out quintiles?",
       a: "Quintiles are minor aspects, so many chart programs skip them or hide them by default. They are tight, counting only within 2 degrees on our charts, and they act more like skills than like loud life events. That is why they are easy to miss, and why finding one in your chart can explain a talent you always had.",
+    },
+    {
+      q: "What is the difference between Moon quintile Venus and Moon trine Venus?",
+      a: "A trine brings natural ease with love and comfort that works almost by itself. A quintile brings a specific skill: turning feelings into beautiful form. The trine is like being born into a warm family. The quintile is like being born with an ear for music. One gives ease, the other gives a craft, and the craft only grows with practice.",
     },
     {
       q: "Do I need my birth time for Moon quintile Venus?",

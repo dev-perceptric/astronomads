@@ -60,7 +60,7 @@ export const MOON_BIQUINTILE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       'The undeveloped side of Moon bi-quintile Pluto often shows as waiting. You sense you have something to offer and keep waiting to feel ready. Years pass. A woman might say for two decades that someday she will volunteer at a hospice, or write down her mother\'s stories, and keep putting it off until the chance slips away. The gift is real. It needs a decision to wake it.',
-      'Another undeveloped habit is envy of early bloomers. Watching friends succeed in their twenties while you still feel unformed can be painful. You may compare yourself constantly and decide you missed your chance. That belief can harden into bitterness or resignation, keeping you from noticing that your talent simply runs on a slower clock.',
+      'Another undeveloped habit is envy of early bloomers. Watching friends succeed in their twenties while you still feel unformed can be painful. You may compare yourself constantly and decide you missed your chance. That belief can harden into bitterness or resignation, keeping you from noticing that your talent simply runs on a slower clock. A man scrolling past a classmate\'s book launch at midnight may close the app feeling like a failure, when his own gift has barely had the seasons it needs.',
       'Some people with this aspect also get stuck in the past. Nostalgia turns heavy. They replay old losses, keep rooms unchanged for years or dig up family secrets that might be better left alone. Depth with memory is a gift. Living inside the past can keep the new growth from ever taking root.',
     ],
     lines: {

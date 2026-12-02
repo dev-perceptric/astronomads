@@ -94,7 +94,7 @@ export const SYNASTRY_MOON_BIQUINTILE_PLUTO: AspectCopy = {
       "The long run asks for patience and attention. Notice the moments when the bond helped, even if they were rare. Talk about them. Give the gift room to grow, and avoid judging the bond only by how easy it feels. Many pairs who stay curious find the second half of their story richer than the first.",
     ],
     forA: [
-      "The Pluto person stirs you at odd times. The Pluto person seems to touch a deep feeling right when you least expect it, and you hover, unsure whether to lean in or pull away. That uncertainty can feel unsettling. A single comment in the car about your father can leave you thinking for days.",
+      "The Pluto person stirs you at odd times. They seem to touch a deep feeling right when you least expect it, and you hover, unsure whether to lean in or pull away. That uncertainty can feel unsettling. A single comment in the car about your father can leave you thinking for days.",
       "You may also feel misunderstood. The Pluto person seems to sense something about you, yet what they say lands slightly off, like a coat one size wrong. You may give up trying to explain yourself and decide the bond is simply strange. After a few tries, you stop telling them about your week in any detail, and they sense the silence without knowing its cause.",
       "Patience and curiosity carry you through this. Ask what the Pluto person means when their words land oddly. Notice the moments when they helped, even long after. Trust your own pace for change. Over time, the bond may come into focus in a way that surprises you. Keep a short note on your phone of the times they got it right; the list may grow longer than you expect.",
     ],

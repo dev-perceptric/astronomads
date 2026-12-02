@@ -126,7 +126,7 @@ export const VENUS_OPPOSITE_PLUTO: AspectCopy = {
     },
     {
       q: "How common is Venus opposite Pluto?",
-      a: "About 4 in 100 people have it. In births from 1900 to 2025, Venus and Pluto sat opposite each other within our 7 degree orb about 3.6 percent of the time. It is the least common of the major Venus and Pluto aspects, partly because Venus stays close to the sun.",
+      a: "About 4 in 100 people have it. In births from 1900 to 2025, Venus and Pluto sat opposite each other within our 7 degree orb about 3.6 percent of the time. It is the least common of the major Venus and Pluto aspects, because an opposition can form only one way, with the two planets straight across from each other.",
     },
     {
       q: "Is Venus opposite Pluto bad?",

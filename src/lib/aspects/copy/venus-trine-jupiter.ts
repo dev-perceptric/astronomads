@@ -54,7 +54,7 @@ export const VENUS_TRINE_JUPITER: AspectCopy = {
     actions: [
       'Making things easy for others is how this trine acts. A woman organizing a neighborhood yard sale books the date, makes cheerful signs and sets out free lemonade. Thirty families join, and the street raises enough money to fix the playground. She did the work with a smile and made everyone feel welcome, so it never felt like work to anyone.',
       'You also act on good instincts. When something feels right, you move toward it, and your instincts are often good because they are shaped by goodwill. A man feels drawn to volunteer at an animal shelter on Saturdays. He meets his future wife walking a nervous beagle there. The trine pointed him gently, and he went. Following a warm pull, even when it seems unrelated to your goals, is one of the smartest moves this aspect knows.',
-      'Once a month, choose one natural gift you have, such as your charm, your eye for beauty or your patience, and stretch it a little further than usual. Teach a friend to cook. Enter a design contest. Ask for a raise. Ease is a starting point, and each small stretch turns it into a real skill.',
+      'Once a month, choose one natural gift you have, such as your charm, your eye for beauty or your patience, and stretch it a little further than usual. Teach a friend to cook. Enter a design contest. Ask for a raise. Ease is a starting point, and each small stretch turns it into a real skill. The stretch should feel a little scary and a little fun at the same time.',
     ],
   },
   strained: {
@@ -90,7 +90,7 @@ export const VENUS_TRINE_JUPITER: AspectCopy = {
     ],
     actions: [
       'Plans get made, and then the weeks drift past. A woman says every spring that she will finally take a painting class. She has a natural eye and friends who love her sketches. Each spring passes. The gift waits patiently, and the years slip by. Signing up in January and paying in full, so the class is already bought before spring arrives, is the trick that finally works for her.',
-      'Struggle of any kind gets pushed to next week. A new skill, a hard workout or a tough conversation gets pushed back again and again. The trine prefers smooth roads. Yet the smooth road can circle back to where it started. Choosing one hard thing a month, and doing it with your natural grace, can break the cycle. Even a single cold swim in a lake can remind you what you are capable of.',
+      'Struggle of any kind gets pushed to next week. A new skill, a hard workout or a tough conversation waits on the list for months. The trine prefers smooth roads. Yet the smooth road can circle back to where it started. Choosing one hard thing a month, and doing it with your natural grace, can break the cycle. Even a single cold swim in a lake can remind you what you are capable of.',
       'Relying on others to do the heavy lifting is another undeveloped habit. Because people like you, they often step in to help. A friend plans the trip, a partner pays the bills and a coworker covers the deadline. That help is a gift. Over time, though, it can leave you less capable than you could be. Taking back one task on purpose builds both skill and confidence.',
     ],
   },

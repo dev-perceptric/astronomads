@@ -54,12 +54,12 @@ export const VENUS_SEXTILE_JUPITER: AspectCopy = {
     actions: [
       'Follow through is what makes this sextile work. You write the thank you note, send the link you promised and show up at the event you said you might attend. A guest at a wedding tells the florist she would love to help with arrangements sometime. Most people say that and forget. She emails the next morning, and by June she is working weddings on weekends.',
       'You also make it easy for others to help you. When you ask for something, you make the ask clear and kind, and you say thank you in a way that sticks. People remember helping you as a pleasure. That memory makes them likely to help again, and to mention you to others. Your actions build a loop of goodwill that keeps turning.',
-      'A practical move suits this aspect well. Keep a short list on your phone called "doors." Each time someone offers you a chance, even a small one, write it down with a date. Once a week, look at the list and act on one item. The habit sounds simple, and it turns a pleasant sextile into a working tool you can count on.',
+      'Keep a short list on your phone called "doors." Each time someone offers you a chance, even a small one, write it down with a date. Once a week, look at the list and act on one item. The habit sounds simple, and it turns a pleasant sextile into a working tool you can count on. After a year, the list itself reads like a map of how your life grew.',
     ],
   },
   strained: {
     overview: [
-      'The undeveloped side of Venus sextile Jupiter is the chance that slips by. The doors still open, but you stay in your chair. An old classmate messages a man about an opening at her company. He means to reply, the message sinks under a pile of newer ones, and three weeks later she writes that the job was filled. Nothing went wrong, exactly. Nothing happened at all.',
+      'Chances slip by when this sextile goes undeveloped. The doors still open, but you stay in your chair. An old classmate messages a man about an opening at her company. He means to reply, the message sinks under a pile of newer ones, and three weeks later she writes that the job was filled. Nothing went wrong, exactly. Nothing happened at all.',
       'Another undeveloped habit is waiting to be asked. Because good things often come your way, you may get used to them arriving without effort. You hope a friend will plan the trip, a boss will offer the raise, a crush will make the first move. Sometimes they do. Often they wait for you, and the pleasant stalemate drifts on for months.',
       'Comfort can also dull the sextile. When life is fine, the extra effort to grow feels unnecessary. Someone might live in an apartment they half like for six years because moving seems like a hassle. Their life is pleasant, and it could be richer. The undeveloped sextile tends to show most during easy seasons, and less when life gives you a reason to push.',
     ],
