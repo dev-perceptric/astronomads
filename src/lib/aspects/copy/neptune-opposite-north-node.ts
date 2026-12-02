@@ -75,7 +75,7 @@ export const NEPTUNE_OPPOSITE_NORTH_NODE: AspectCopy = {
     ],
     career: [
       "Jobs that ask little can hold you for years. A man with a real gift for music works in a warehouse because it lets him daydream, and he has stayed for fifteen years. He tells himself he will start teaching lessons once things settle down. The comfort is real. So is the cost. When a neighbor's kid asks him for guitar lessons one spring, he says yes, and within a year he has nine students and a reason to leave.",
-      "Burnout is the other risk at work. A social worker with this aspect takes on every hard case, skips lunch and answers calls at midnight. After three years she is so tired she leaves the field. The South Node gift of compassion needs the North Node gift of limits. Without them, the gift empties you.",
+      "Burnout is the other risk at work. A social worker with this aspect takes on every hard case, skips lunch and answers calls at midnight. After three years she is so tired she leaves the field. The South Node gift of compassion needs the North Node gift of limits. Without them, the gift empties you. Two years later, rested and with a firm caseload limit, she goes back, and this time she stays.",
       "There can be a fear of plain tasks. Budgets, schedules and emails feel heavy, almost painful, so you avoid them. Important things slip. A writer misses a grant deadline because the forms felt overwhelming. The fix is to break plain tasks into tiny steps and pair them with something pleasant, like doing paperwork at a café with music in your ears.",
     ],
     money: [

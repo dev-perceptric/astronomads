@@ -12,11 +12,11 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     strained: [`offers left unopened`, `talk without action`, `polite drift`, `vague promises`, `chances let slide`, `comfort over effort`, `loose money habits`, `someday thinking`],
   },
   description: [
-    `Jupiter is growth, faith and good fortune. In a chart it shows where you reach for more and what you believe will turn out well. It spends about a year in each sign. Neptune spends about fourteen years in a sign and rules imagination, compassion, music and the longing for something beyond daily life. Jupiter wants to widen your world. Neptune wants to soften its edges and fill it with meaning.`,
-    `A sextile is an angle of 60 degrees, a sixth of the circle. It usually links signs that get along: fire with air, earth with water. Astrologers call it the aspect of opportunity, because it brings easy help that only pays off when someone uses it. On our charts it counts within 4 degrees. In single birth charts, about 5 in 100 people are born with Jupiter sextile Neptune. Two people born within a year or two of each other often mirror the aspect they each carry, so between friends of the same age it can be a shared generational note.`,
+    `Jupiter is growth, faith and good fortune. In a chart it shows where you reach for more and what you believe will turn out well. Its trip through one sign lasts roughly a year. Neptune lingers about fourteen years in each sign and rules imagination, compassion, music and the longing for something beyond daily life. Jupiter wants to widen your world. Neptune wants to soften its edges and fill it with meaning.`,
+    `A sextile is an angle of 60 degrees, a sixth of the circle. It usually links signs that get along: fire with air, earth with water. Astrologers call it the aspect of opportunity, because it brings easy help that only pays off when someone uses it. We count it when the gap is within 4 degrees of exact. Our engine finds it in about 5 of every 100 single birth charts. Two people born within a year or two of each other often mirror the aspect they each carry, so between friends of the same age it can be a shared generational note.`,
     `Picture a gate in a garden wall, unlatched and swinging a little in the wind. That is this sextile. The Jupiter person keeps nudging the gate open, saying "you could do that," "you should apply," "I know someone." The Neptune person keeps showing what lies on the other side: a painting, a calling, a way to help that only they could have imagined. Neither forces the other through. The gate just waits.`,
     `The same sextile carries two sets of traits. When it is developed, the pair use the open gate: the tip becomes an application, the dream becomes a weekend workshop, the shared kindness becomes a fundraiser. When it is undeveloped, they admire the gate and never walk through. Most pairs show some of each, often in the same week. One Monday they send in the form together; by Friday they have let another offer sit unread in the inbox.`,
-    `The mix shifts with age, with stress, with the friends and family around the pair and with the effort they put in. A busy season of new babies or long shifts can make every chance feel like one more chore. A calmer year can turn the same chances into a stream of good things. Undeveloped is a starting point, never a verdict. The gate stays where it is, ready whenever the two decide to use it.`,
+    `Which side wins in a given month depends on age, stress, the friends and family around the pair and the effort they put in. A busy season of new babies or long shifts can make every chance feel like one more chore. A calmer year can turn the same chances into a stream of good things. Undeveloped is a starting point, never a verdict. The gate stays where it is, ready whenever the two decide to use it.`,
   ],
   quote: `Your Jupiter keeps the gate open. Their Neptune knows what is growing on the other side.`,
   best: {
@@ -32,7 +32,7 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     },
     attraction: [
       `The attraction often starts as admiration. The Jupiter person notices the Neptune person's soft, imaginative way of seeing things, the way they describe a sunset as "the color of peach juice on a white shirt." The Neptune person notices the Jupiter person's warmth and how they make plans sound fun. Over a few weeks, admiration turns into looking forward to every chance meeting at the bus stop.`,
-      `Romance here grows through shared chances. One partner finds a cheap last minute deal on a cottage by a lake; the other packs a sketchbook and a bag of oranges. Neither planned a grand gesture, yet the weekend becomes a story they tell for years. Couples of any gender with this sextile tend to say yes to small adventures, and those small yeses build the romance more than any big night.`,
+      `Romance here grows through shared chances. One partner finds a cheap last minute deal on a cottage by a lake; the other packs a sketchbook and a bag of oranges. Neither planned a grand gesture, yet the weekend becomes a story they tell for years. Whatever their genders, couples with this sextile tend to say yes to small adventures, and those small yeses build the romance more than any big night.`,
       `Desire under this contact is warm and unhurried. It grows from feeling encouraged and understood. The Jupiter person makes the Neptune person feel bigger and braver; the Neptune person makes the Jupiter person feel tender and seen. Physical closeness becomes a soft place to rest after a long week. A practical move: plan one simple date a month where one of you brings an idea and the other brings a surprise.`,
     ],
     friendship: [
@@ -48,7 +48,7 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     longRun: [
       `Over the years, this sextile gives a couple a steady stream of small blessings. One finds the job listing; the other knows how to write a cover letter that sounds human. One spots the house for sale; the other sees how the attic could become a studio. Their life together grows through a hundred well used chances rather than one lucky break.`,
       `The contact supports shared values without making them heavy. Many pairs with this tie give to causes together, support each other's creative work and keep a home that feels calm and open to friends. Their long kitchen table fills with neighbors who stop by for soup and stay to talk about their dreams. The couple barely notice they are building a small community around them.`,
-      `Commitment holds best when this sextile sits beside firmer contacts, such as Saturn to the Sun or a strong Moon link. The sextile adds sweetness and luck; the firmer contacts carry the weight of bills and in laws. Early on, the pair may take the ease for granted. Years in, they often look back and see how many doors they opened for each other, one small push at a time.`,
+      `The bond lasts longest when this sextile sits beside firmer contacts, such as Saturn to the Sun or a strong Moon link. The sextile adds sweetness and luck; the firmer contacts carry the weight of bills and in laws. Early on, the pair may take the ease for granted. Years in, they often look back and see how many doors they opened for each other, one small push at a time.`,
     ],
     forA: [
       `As the Jupiter person, you feel useful in the best way. Around the Neptune person, your faith has a clear target. You see their gift, you know someone who could help, and you love making that call. At a friend's dinner party, you mention the Neptune person's paintings to a café owner, then watch their face when the café asks for six canvases.`,
@@ -65,7 +65,7 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     overview: [
       `When this sextile is undeveloped, the gate stays open and nobody walks through. Two people talk about the art show, the trip or the shared side business for months. Each conversation feels warm and full of promise. Then nothing happens. One pair have discussed opening a secondhand bookshop every autumn for six years, and still have no list of costs, no location and no name.`,
       `The ease that makes this sextile lovely can also make it lazy. Because the help is gentle, it rarely forces action. The Jupiter person offers a contact, and the Neptune person means to call. The Neptune person shares an idea, and the Jupiter person means to follow up. Good intentions pile up like unread letters on a hall table. The relationship feels pleasant, yet thinner than it could be.`,
-      `This side grows louder when both people are tired, busy or comfortable. A long stretch of easy routine can lull them into skipping chances. It grows softer when one makes a habit of turning every idea into one next step. The gate is still there. Walking through it once is often enough to remind both what this contact can do.`,
+      `Tired, busy or overly comfortable seasons turn up the volume on this side. A long stretch of easy routine can lull them into skipping chances. It grows softer when one makes a habit of turning every idea into one next step. The gate is still there. Walking through it once is often enough to remind both what this contact can do.`,
     ],
     lines: {
       attraction: `Sweet feelings that drift for lack of a real step forward.`,
@@ -83,14 +83,14 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
       `There is also a risk of agreeing too easily. Because neither likes conflict, they nod along to plans one of them secretly dislikes. The Neptune friend says yes to a hiking trip while dreading the climb. The Jupiter friend says yes to a silent retreat while craving noise. Honest preference, said kindly, turns polite drift into plans both enjoy.`,
     ],
     conflict: [
-      `Fights in this undeveloped form often never happen out loud. Instead, small issues get brushed aside with a smile. The Jupiter person shrugs off a hurt feeling with "it is fine." The Neptune person slips into a quiet mood and waits to be asked. Weeks later, both feel distant without knowing why. Two people sit at a café table, each sure the other is upset, neither saying a word, both stirring cold coffee.`,
+      `Here, the fights often never happen out loud. Instead, small issues get brushed aside with a smile. The Jupiter person shrugs off a hurt feeling with "it is fine." The Neptune person slips into a quiet mood and waits to be asked. Weeks later, both feel distant without knowing why. Two people sit at a café table, each sure the other is upset, neither saying a word, both stirring cold coffee.`,
       `Vagueness is the main trap. The Neptune person may hint rather than ask. The Jupiter person may promise to change in broad terms, "I will be more present," without saying how. Without details, nothing shifts. A better move is to name one concrete thing, such as "please text if you will be late," and check in on it a week later.`,
       `This pair also do well with a simple repair ritual. After a disagreement, each says one thing they appreciate about the other and one thing they will try. It sounds small, almost silly, yet it keeps the sextile's warmth from covering up real needs. Over time, the two learn that a small honest talk keeps the gate swinging smoothly.`,
     ],
     longRun: [
       `Years in, the undeveloped sextile can leave a couple with a long list of things they meant to do. The trip to see the old family town. The shared garden. The charity they wanted to start. Each item made sense; none got a start date. At some point one partner looks at the list and feels a wave of regret.`,
       `Comfort can also replace growth. The pair settle into routines that feel safe and easy, and stop reaching for anything new. Neither pushes the other, because the sextile is polite by nature. Life becomes pleasant and a little flat. A few honest questions, such as "what do we want our next five years to hold?", can bring the spark back.`,
-      `The way forward is to treat chances as appointments. When one partner mentions an idea, the other asks, "what is the first step, and when?" Write it on the calendar. Even one small project a season, finished together, brings back the sense of luck and shared purpose that this contact offers so freely.`,
+      `Treating chances as appointments is the fix. When one partner mentions an idea, the other asks, "what is the first step, and when?" Write it on the calendar. Even one small project a season, finished together, brings back the sense of luck and shared purpose that this contact offers so freely.`,
     ],
     forA: [
       `As the Jupiter person in the undeveloped version, you may feel your offers go nowhere. You suggest the class, the contact, the trip, and the Neptune person smiles and drifts. It stings a little, and you may stop offering. Or you may push harder, turning gentle help into pressure, and wonder why the Neptune person seems to shrink.`,
@@ -104,10 +104,10 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    `The growth path for this sextile is turning offers into action. Every time one of you suggests something, the other asks a simple question: what is the first step? Write it down with a date. The sextile brings the chances; you supply the follow through. Over a year, a dozen small steps add up to a life that feels full of quiet luck.`,
+    `Turning offers into action is the whole lesson of this sextile. Every time one of you suggests something, the other asks a simple question: what is the first step? Write it down with a date. The sextile brings the chances; you supply the follow through. Over a year, a dozen small steps add up to a life that feels full of quiet luck.`,
     `Pick a shared outlet for your joint kindness and creativity. Some pairs run a little free library on their street; others make holiday cards for the local nursing home every December. The outlet turns this contact's good intentions into real results and gives the two of you a sense of shared purpose beyond romance or friendship.`,
     `Practice honest asking. The Neptune person can try one clear request a week; the Jupiter person can try one specific offer a week instead of broad encouragement. "Can you look over my resume Thursday night?" and "I will drive you to the audition at nine" do more than a hundred "you got this" messages. Clear words help the gentle sextile land.`,
-    `Remember that this aspect belongs partly to your birth years. If you were born close in time, many of your peers share it, so look at whether it touches your personal planets or angles to see why it feels special. If you were born years apart, it is a rarer tie and worth using well. Either way, the developed side is a habit you can grow at any age.`,
+    `Keep the generation in mind too. Friends born within a year or two of each other often share this sextile with half their class, so check whether it lands on a personal planet or an angle before calling it fate. Between people born a decade or more apart, it is a rarer tie and worth using well. Either way, the developed side is a habit you can grow at any age.`,
   ],
   bySign: [
     `In fire and air, the sextile is lively and talkative. Your Jupiter in a fire sign might meet their Neptune in an air sign, or the other way round. Neptune was in Libra from 1942 to 1957 and Aquarius from 1998 to 2012, and in fire with Sagittarius from 1970 to 1984 and Aries from 2025 to 2039. Ideas flow fast here. A pair might start a podcast about kindness over a weekend, record six episodes and find a small but loyal audience within a month.`,
@@ -121,7 +121,7 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: `How common is Jupiter sextile Neptune?`,
-      a: `In single birth charts, about 5 in 100 people are born with Jupiter sextile Neptune, from our engine's count. Between two charts it depends on birth years. Two people born a year or two apart often mirror what they each carry in their own charts, so the tie may be shared by a whole group of friends of the same age.`,
+      a: `About 5 in 100 people carry Jupiter sextile Neptune in their own birth chart, by our engine's count. Between two charts it depends on birth years. Two people born a year or two apart often mirror what they each carry in their own charts, so the tie may be shared by a whole group of friends of the same age.`,
     },
     {
       q: `How does this contact show up in love?`,
@@ -137,7 +137,7 @@ export const SYNASTRY_JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: `What if we show both the developed and undeveloped sides?`,
-      a: `That is normal. The same sextile carries both sets of traits, and most pairs show some of each, often in the same week. You might sign up for a class together on Sunday and ignore a great offer by Wednesday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `That is normal. The same sextile carries both sets of traits, and most pairs show some of each, often in the same week. You might sign up for a class together on Sunday and ignore a great offer by Wednesday. How the two sides balance moves with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `Does this aspect fade over time?`,

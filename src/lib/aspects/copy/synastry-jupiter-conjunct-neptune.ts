@@ -131,7 +131,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_NEPTUNE: AspectCopy = {
     },
     {
       q: `How common is Jupiter conjunct Neptune?`,
-      a: `In single birth charts, about 5 in 100 people are born with Jupiter conjunct Neptune, according to our engine. Between two charts the odds depend on birth years. Because Neptune moves so slowly, two people born within a year or two of each other usually mirror whatever Jupiter and Neptune were doing in their own birth charts. Between people born years apart, it takes the right gap in age to line up.`,
+      a: `Across all the births our engine has checked, roughly 5 in 100 people carry Jupiter conjunct Neptune in their own chart. Between two charts the odds depend on birth years. Because Neptune moves so slowly, two people born within a year or two of each other usually mirror whatever Jupiter and Neptune were doing in their own birth charts. Between people born years apart, it takes the right gap in age to line up.`,
     },
     {
       q: `We were born the same year. Does this contact still mean something?`,

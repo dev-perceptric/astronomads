@@ -84,7 +84,7 @@ export const NEPTUNE_SEXTILE_NORTH_NODE: AspectCopy = {
     ],
     feelings: [
       "A soft fog of maybes settles over the mind. A man lying awake at 1 a.m. replays a conversation where an old teacher said he should apply to art school. He never did. Now he wonders what might have been, and the thought makes him sad and still. The feeling is gentle and sticky, more like a damp blanket than a storm.",
-      "Daydreams can stand in for real hope. Picturing a life by the sea feels nearly as good as planning one, so the planning never starts. Daydreams are lovely, and they are Neptune's native language. The undeveloped side lets them replace action. The developed side uses them as a sketch, then picks up a pencil and draws one real line.",
+      "Daydreams can stand in for real hope. Picturing a life by the sea feels nearly as good as planning one, so the planning never starts. Daydreams are lovely, and they are Neptune's native language. The undeveloped side lets them replace action. The developed side uses them as a sketch, then picks up a pencil and draws one real line. For a dream of the sea, that line might be a single weekend booked at a cheap motel on the coast.",
       "Low moods may come from a sense of missed chances. When this happens, look at what is in front of you this week. Almost always, there is a fresh door: a friend's invitation, a class sign up, a neighbor asking for help. Answering just one of them lifts the fog faster than any amount of thinking about the past. A widower who finally accepted his sister's offer of a Sunday drawing class said the first hour felt awkward and the second felt like air.",
     ],
     actions: [
