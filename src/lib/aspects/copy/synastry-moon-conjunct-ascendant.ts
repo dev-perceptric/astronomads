@@ -13,7 +13,7 @@ export const SYNASTRY_MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     strained: ['moods worn on the skin', 'feeling watched', 'blurred edges', 'care that turns into control', 'taking every look personally', 'fussing over looks', 'one mood for two people', 'hiding behind a calm face'],
   },
   description: [
-    'The Moon is the private self. It holds your moods, your oldest memories of being cared for and the small habits that settle you, like the mug you reach for on a bad morning. The Ascendant is the degree rising on the eastern horizon when you were born. It shapes your body, your face and your walk, and the first impression you make on strangers. Think of a house at night. The Moon is the lamp in the kitchen window. The Ascendant is the front porch and the color of the door.',
+    'The Moon is the private self. It holds your moods, your oldest memories of being cared for and the small habits that settle you, like the mug you reach for on a bad morning. The Ascendant is the degree rising on the eastern horizon when you were born. It shapes your body and your walk, and the first impression you make on strangers. Think of a house at night. The Moon is the lamp in the kitchen window. The Ascendant is the front porch and the color of the door.',
     'A conjunction puts two points at nearly the same degree, within 8 degrees on our charts. In synastry it fuses a part of one person with a part of the other, so the two pieces start to act as one. With the Ascendant, the contact lands on the body and the first impression, the most visible place in a chart. The rising degree moves about one degree every four minutes, and the Moon about half a degree an hour, so this contact depends on exact times for both people.',
     'When one person\'s Moon sits on the other person\'s Ascendant, the Moon person\'s emotional radar locks onto the Ascendant person\'s face and manner. The way that person stands in a doorway is the very thing that calms the Moon person. In return, the Ascendant person feels the Moon person\'s moods close to their skin. Picture two strangers on a long train, where one offers half a sandwich before names. That ease is the signature. A Moon a few degrees above the rising degree sits in the Ascendant person\'s 12th house and feels more private. A Moon just past it sits in the 1st house and shows in daily life.',
   ],
@@ -47,7 +47,7 @@ export const SYNASTRY_MOON_CONJUNCT_ASCENDANT: AspectCopy = {
       'Years in, many pairs start to move alike. They finish each other\'s gestures and lean the same way on a couch. Aging bodies meet tenderness here. When one gets sick, the other turns into a natural nurse with soup and a cool cloth. Commitment feels like family. Parents and grown children with this contact often stay close long after the kids leave home.',
     ],
     forA: [
-      'For the Moon person, the Ascendant person is a resting place for your eyes. Their posture, their voice and the way they laugh make your inner weather settle. You feel safe enough to show needs you usually hide, like being worn out or a little scared. Simply having them across the table on a hard day can turn the evening around.',
+      'For the Moon person, the Ascendant person is a resting place for your eyes. Their voice and the way they laugh make your inner weather settle. You feel safe enough to show needs you usually hide, like being worn out or a little scared. Simply having them across the table on a hard day can turn the evening around.',
       'You also feel useful in a deep way. Caring for them seems obvious, because you can read what they need from across a room. Your feelings find a shape around a real person, and your nurturing side comes alive whatever your gender. Many Moon people say this bond taught them how much tenderness they had stored up.',
     ],
     forB: [
@@ -135,7 +135,7 @@ export const SYNASTRY_MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Moon conjunct Ascendant a sign of a lasting relationship?',
-      a: 'It gives a strong base of comfort and familiarity, which helps any long bond. Lasting also depends on trust, shared goals and how the pair handle money and stress. Saturn contacts add staying power, and Venus contacts add affection. This conjunction makes the home feel warm. Keeping it warm takes two people who keep choosing each other.',
+      a: 'It gives a strong base of comfort and familiarity, which helps any long bond. Lasting also depends on trust and on how the pair handle money and stress. Saturn contacts add staying power, and Venus contacts add affection. This conjunction makes the home feel warm. Keeping it warm takes two people who keep choosing each other.',
     },
   ],
 };

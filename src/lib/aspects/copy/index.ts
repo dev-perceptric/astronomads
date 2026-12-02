@@ -177,6 +177,7 @@ import { VENUS_CONJUNCT_CHIRON } from './venus-conjunct-chiron';
 import { VENUS_SEXTILE_CHIRON } from './venus-sextile-chiron';
 import { VENUS_SQUARE_CHIRON } from './venus-square-chiron';
 import { VENUS_TRINE_CHIRON } from './venus-trine-chiron';
+import { VENUS_OPPOSITE_CHIRON } from './venus-opposite-chiron';
 import { VENUS_CONJUNCT_ASCENDANT } from './venus-conjunct-ascendant';
 import { VENUS_SEXTILE_ASCENDANT } from './venus-sextile-ascendant';
 import { VENUS_SQUARE_ASCENDANT } from './venus-square-ascendant';
@@ -589,6 +590,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-sextile-chiron': VENUS_SEXTILE_CHIRON,
   'venus-square-chiron': VENUS_SQUARE_CHIRON,
   'venus-trine-chiron': VENUS_TRINE_CHIRON,
+  'venus-opposite-chiron': VENUS_OPPOSITE_CHIRON,
   'venus-conjunct-ascendant': VENUS_CONJUNCT_ASCENDANT,
   'venus-sextile-ascendant': VENUS_SEXTILE_ASCENDANT,
   'venus-square-ascendant': VENUS_SQUARE_ASCENDANT,

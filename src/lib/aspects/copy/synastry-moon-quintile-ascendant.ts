@@ -7,7 +7,7 @@ export const SYNASTRY_MOON_QUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'One person\'s Moon sits a fifth of the circle from the other person\'s rising degree: a shared knack for turning feelings into style.',
   intro:
-    'Moon quintile Ascendant in synastry means one person\'s Moon sits about 72 degrees from the other person\'s rising degree, one fifth of the circle. The Moon holds feelings and needs. The Ascendant holds the face, body and style a person shows the world. A quintile is a talent aspect, and its knack grows with practice. Here the knack is turning the Moon person\'s feelings into something the Ascendant person can wear, say or show. Pairs with it often build a style all their own, in the way they host a party or tell a story as a team.',
+    'Moon quintile Ascendant in synastry means one person\'s Moon sits about 72 degrees from the other person\'s rising degree, one fifth of the circle. The Moon holds feelings and needs. The Ascendant holds the face and style a person shows the world. A quintile is a talent aspect, and its knack grows with practice. Here the knack is turning the Moon person\'s feelings into something the Ascendant person can wear, say or show. Pairs with it often build a style all their own, in the way they host a party or tell a story as a team.',
   keywords: {
     best: ['a shared knack', 'creative comfort', 'style with heart', 'playful invention', 'a signature touch', 'skill built together', 'expressive warmth', 'inside jokes that grow'],
     strained: ['talent left idle', 'style over substance', 'performing closeness', 'perfectionism', 'shaping the other\'s image', 'creative rivalry', 'gifts gone unnoticed', 'tired of the act'],
@@ -102,7 +102,7 @@ export const SYNASTRY_MOON_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Moon quintile Ascendant important in synastry?',
-      a: 'It is a subtle contact, so it rarely defines a relationship alone. It adds a creative bond between one person\'s feelings and the other person\'s style. Pairs who make things together, host together or perform together often feel it strongly. Pairs who never try anything creative may barely notice it.',
+      a: 'It is a subtle contact, so it rarely defines a relationship alone. It adds a creative bond between one person\'s feelings and the other person\'s style. Pairs who make things or host parties together often feel it strongly. Pairs who never try anything creative may barely notice it.',
     },
     {
       q: 'Do we need both birth times?',

@@ -112,7 +112,7 @@ export const MERCURY_BIQUINTILE_PLUTO: AspectCopy = {
     },
     {
       q: 'How can I use Mercury bi-quintile Pluto?',
-      a: 'Write or teach what life has shown you. Keep a journal, and put your hardest experiences into stories that help others. Be patient with yourself. This aspect rewards people who keep showing up, and its best work often arrives after you stop expecting it.',
+      a: 'Write or teach what life has shown you. Keep a journal, and put your hardest experiences into stories that help others. A local writing class or a mentoring program is a good first step. Be patient with yourself. This aspect rewards people who keep showing up, and its best work often arrives after you stop expecting it.',
     },
   ],
 };

@@ -13,7 +13,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     strained: ['seesaw moods', 'leaning too hard', 'projection', 'me against us', 'feeling eclipsed', 'tug of war over needs', 'one carries all the feeling', 'lost in the pair'],
   },
   description: [
-    'The Moon is your inner tide. It rises and falls with your needs and moods, and it shapes what you reach for when you want comfort. The Ascendant is the degree rising in the east at your birth. It shows your body, your manner and the way you step forward into a new place. Directly across from it sits the Descendant, the setting point, which shows what you look for in a partner.',
+    'The Moon is your inner tide. It rises and falls with your needs and moods, and it shapes what you reach for when you want comfort. The Ascendant is the degree rising in the east at your birth. It shows your body and the way you step forward into a new place. Directly across from it sits the Descendant, the setting point, which shows what you look for in a partner.',
     'An opposition is an angle of 180 degrees, half the circle, counted within 7 degrees on our charts. It links opposite signs, which share a theme seen from two sides. Its nature is polarity: a pull between two ends, often felt through another person. Think of two kids on a seesaw. Each one needs the other\'s weight to get off the ground. Because the Ascendant and Descendant both come from the clock, this contact needs exact birth times for both people.',
     'Here is a picture of this contact. At the moment the Ascendant person was born, the degree of the Moon person\'s Moon was setting in the west. It lands on the Ascendant person\'s Descendant, the point of partners. A Moon just short of that point sits in their 6th house of daily care and routine. A Moon just past it sits in the 7th house of committed partnership. Think of business partners where one greets every customer at the door while the other senses the mood of the staff.',
   ],
@@ -52,7 +52,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     forB: [
       'For the Ascendant person, the Moon person feels like the other half of the picture. They bring the feelings you tend to leave unspoken, and they sense moods you miss. With them you feel complete in a way that surprises you, as if a window opened in a room you thought had none.',
-      'You also learn from them. Their way of sensing needs teaches you to look beneath the surface of the people around you. Over time you grow into a more caring partner, friend and coworker. The Moon person may never know how much of your kindness you learned at their side.',
+      'You also learn from them. Their way of sensing needs teaches you to look beneath the surface of the people around you. Over time you grow into a more caring partner and friend, at home and at work. The Moon person may never know how much of your kindness you learned at their side.',
     ],
   },
   strained: {
@@ -108,7 +108,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Moon opposite Ascendant a sign of marriage?',
-      a: 'It is one of the classic partnership contacts, since the Moon lands on the Ascendant person\'s Descendant, the point of partners. Many married couples have it. On its own it shows a strong pull and a sense of fitting together. Lasting love also depends on trust, respect and the rest of both charts.',
+      a: 'It is one of the classic partnership contacts, since the Moon lands on the Ascendant person\'s Descendant, the point of partners. Many married couples have it. On its own it shows a strong pull and a sense of fitting together. Lasting love also depends on trust and on the rest of both charts.',
     },
     {
       q: 'Do both people need exact birth times?',
@@ -116,7 +116,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What changes if the Moon falls in the 6th or the 7th house?',
-      a: 'A Moon just short of the Descendant falls in the Ascendant person\'s 6th house, where care shows through daily help, health and shared routines. A Moon just past it falls in the 7th, where the bond feels like a formal partnership with a strong sense of us. Both count as the same opposition.',
+      a: 'A Moon just short of the Descendant falls in the Ascendant person\'s 6th house, where care shows through daily help and shared routines. A Moon just past it falls in the 7th, where the bond feels like a formal partnership with a strong sense of us. Both count as the same opposition.',
     },
     {
       q: 'Why do we always seem to play opposite roles?',

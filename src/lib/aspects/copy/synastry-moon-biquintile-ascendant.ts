@@ -93,7 +93,7 @@ export const SYNASTRY_MOON_BIQUINTILE_ASCENDANT: AspectCopy = {
   growth: [
     'The growth path for Moon bi-quintile Ascendant is patience paired with attention. The gift here shows up slowly, so the main work is staying in the bond long enough, and paying close enough attention, to see it arrive. Rushing it tends to make it hide. Trust that something good is growing, even in the seasons when you see little of it.',
     'Look back on purpose. Every few years, sit down together and name what each of you has learned from the other. The Moon person might say, you taught me to stand tall when I want to hide. The Ascendant person might say, you taught me how to take care of my body. These talks show the gift in plain words.',
-    'Then let the skill flow outward. Pairs with this contact often become a steady presence for family, friends and neighbors in hard times. Bringing a meal to a new parent, sitting with a sick friend, helping a nephew through a rough year: using the gift for others makes it stronger between the two of you as well.',
+    'Then let the skill flow outward. Pairs with this contact often become a steady presence for the people around them in hard times. Bringing a meal to a new parent, sitting with a sick friend, helping a nephew through a rough year: using the gift for others makes it stronger between the two of you as well.',
   ],
   faq: [
     {
@@ -110,7 +110,7 @@ export const SYNASTRY_MOON_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why does this contact show up later in life?',
-      a: 'The bi-quintile works through subtle skill, and subtle skills need time and experience to surface. With the Moon and the Ascendant, the gift is caring for another person\'s body and bearing with real finesse. Most people only learn that through years of watching, trying and adjusting.',
+      a: 'The bi-quintile works through subtle skill, and subtle skills need time and experience to surface. With the Moon and the Ascendant, the gift is caring for another person\'s body and bearing with real finesse. Most people only learn that through years of watching and adjusting.',
     },
     {
       q: 'Can friends or family have Moon bi-quintile Ascendant?',

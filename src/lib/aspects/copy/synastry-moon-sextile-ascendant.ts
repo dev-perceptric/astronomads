@@ -71,7 +71,7 @@ export const SYNASTRY_MOON_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       'A strained friendship stays at the level of small talk. The Moon person\'s real feelings never come up, and the Ascendant person stays in social mode, all jokes and quick news. Both enjoy the time, yet both go home a little hungry. One honest question per visit can change the tone.',
-      'With the Moon in the 11th house, the pair may only see each other in groups. Birthdays, team dinners and big holiday parties fill the calendar, and one on one time never happens. Planning a single coffee for just the two of them can turn a friendly acquaintance into a real friend.',
+      'With the Moon in the 11th house, the pair may only see each other in groups. Team dinners and big holiday parties fill the calendar, and one on one time never happens. Planning a single coffee for just the two of them can turn a friendly acquaintance into a real friend.',
     ],
     conflict: [
       'The danger here is avoidance. Both like the pleasant mood, so both swallow complaints. Resentment builds in silence until a small thing, like a borrowed jacket returned with a stain, sets off a reaction far bigger than the jacket. The other person is left confused about where the heat came from.',
@@ -112,7 +112,7 @@ export const SYNASTRY_MOON_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Which house does the Moon fall in?',
-      a: 'Usually the 3rd or the 11th house of the Ascendant person. A Moon sixty degrees past the rising degree tends to sit in the 3rd, where the bond runs on talk, errands and daily contact. A Moon sixty degrees before the rising degree tends to sit in the 11th, where it runs through friends, groups and shared hopes.',
+      a: 'Usually the 3rd or the 11th house of the Ascendant person. A Moon sixty degrees past the rising degree tends to sit in the 3rd, where the bond runs on talk and daily contact. A Moon sixty degrees before the rising degree tends to sit in the 11th, where it runs through friends and shared hopes.',
     },
     {
       q: 'Is this contact romantic or only friendly?',

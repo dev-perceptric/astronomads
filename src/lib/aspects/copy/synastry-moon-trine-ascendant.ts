@@ -13,9 +13,9 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     strained: ['coasting', 'taken for granted', 'fun over depth', 'dodging hard talks', 'lazy routines', 'unspoken needs', 'growing stale', 'ease mistaken for closeness'],
   },
   description: [
-    'The Moon is the feeling self. It holds whatever puts you at ease, like the smell of rain on hot pavement or falling asleep to a ball game on the radio. The Ascendant is the degree rising in the east when you were born. It shapes the way you present yourself: your gestures, your energy and the first chapter of you that other people get to read.',
+    'The Moon is the feeling self. It holds whatever puts you at ease, like the smell of rain on hot pavement or falling asleep to a ball game on the radio. The Ascendant is the degree rising in the east when you were born. It shapes the way you present yourself, from your gestures to the first chapter of you that other people get to read.',
     'A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. It usually links signs of the same element, so both points share a basic style. Its nature is flow. Picture a canoe moving with the current, where steering matters more than paddling. Trines bring talent and ease, and people sometimes take them for granted. Because the rising degree moves so fast, this contact needs exact birth times for both people.',
-    'When one person\'s Moon trines the other person\'s Ascendant, the Moon person\'s needs and the Ascendant person\'s style speak the same element. A Moon 120 degrees past the rising degree tends to land in the Ascendant person\'s 5th house of play, romance and children. A Moon 120 degrees before it tends to land in the 9th house of travel, learning and big ideas. The first is the friend you build a snow fort with at forty. The second is the partner you go abroad with and come home closer to.',
+    'When one person\'s Moon trines the other person\'s Ascendant, the Moon person\'s needs and the Ascendant person\'s style speak the same element. A Moon 120 degrees past the rising degree tends to land in the Ascendant person\'s 5th house of play, romance and children. A Moon 120 degrees before it tends to land in the 9th house of travel and big ideas. The first is the friend you build a snow fort with at forty. The second is the partner you go abroad with and come home closer to.',
   ],
   quote: 'Being near them asks nothing of you, and somehow that is exactly what you needed.',
   best: {
@@ -93,7 +93,7 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
   growth: [
     'The growth path for Moon trine Ascendant is using the gift on purpose. The ease is a talent, and talents fade without practice. Treat the bond like a garden that grows well in good soil and still needs someone to water it in a dry summer. Ease is where this pair starts. What they grow from it is up to them.',
     'Add depth on a regular basis. Set aside one real talk each week, with phones away and a walk or a long dinner as the setting. Share one worry and one hope. The trine makes these talks gentle, and the habit keeps the ease from turning into distance. Over a year, those small talks add up to a deep knowledge of each other.',
-    'Add adventure as well. New places, new skills and shared creative projects feed this contact like nothing else. With the Moon in the 5th house, make something together. With the Moon in the 9th, go somewhere together. Then say thank you often, for the small daily ease that this pair could easily forget is rare.',
+    'Add adventure as well. New places and shared creative projects feed this contact like nothing else. With the Moon in the 5th house, make something together. With the Moon in the 9th, go somewhere together. Then say thank you often, for the small daily ease that this pair could easily forget is rare.',
   ],
   bySign: [
     'In fire, your Moon in Aries, Leo or Sagittarius trines their rising degree in another fire sign. The flow runs hot and cheerful. The Moon person feels lit up by the Ascendant person\'s bold, warm manner, and the Ascendant person loves an audience who cheers them on. This pair might decide at midnight to drive to the coast and watch the sunrise from the hood of the car. The risk is burning out on excitement and skipping the slower feelings.',
@@ -106,7 +106,7 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Moon trine Ascendant a good sign in synastry?',
-      a: 'Yes. It shows natural ease between one person\'s feelings and the other person\'s manner. It suits friendship, family and romance alike, and it often brings a lot of laughter. Like any trine, it works best when the pair use it on purpose instead of letting it run in the background.',
+      a: 'Yes. It shows natural ease between one person\'s feelings and the other person\'s manner. It suits friendship as well as romance, and it often brings a lot of laughter. Like any trine, it works best when the pair use it on purpose instead of letting it run in the background.',
     },
     {
       q: 'Why do we need exact birth times for this one?',
@@ -114,7 +114,7 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Which house does the Moon fall in?',
-      a: 'Usually the 5th or the 9th house of the Ascendant person. A Moon 120 degrees past the rising degree tends to sit in the 5th, where the bond turns playful, romantic and creative. A Moon 120 degrees before the rising degree tends to sit in the 9th, where the bond grows through travel, study and shared beliefs.',
+      a: 'Usually the 5th or the 9th house of the Ascendant person. A Moon 120 degrees past the rising degree tends to sit in the 5th, where the bond turns playful and romantic. A Moon 120 degrees before the rising degree tends to sit in the 9th, where the bond grows through travel and study.',
     },
     {
       q: 'Can a contact be too easy?',
@@ -126,7 +126,7 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is this contact enough to build a relationship on?',
-      a: 'It gives a lovely base of comfort and fun. A lasting bond also needs shared values, trust and a way to handle stress together. Saturn contacts can add commitment, and Venus or Mars contacts can add spark. Moon trine Ascendant makes the days pleasant. The two people make the years strong.',
+      a: 'It gives a lovely base of comfort and fun. A lasting bond also needs trust and a shared way to handle stress. Saturn contacts can add commitment, and Venus or Mars contacts can add spark. Moon trine Ascendant makes the days pleasant. The two people make the years strong.',
     },
   ],
 };
