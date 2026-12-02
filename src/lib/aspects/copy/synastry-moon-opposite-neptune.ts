@@ -52,7 +52,7 @@ export const SYNASTRY_MOON_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     forB: [
       'For the Neptune person, the Moon person feels like a campfire seen across a dark field. Your dreams usually wander. With the Moon person, they find a way home. Their warmth and care give you something real to hold, and you feel more present in your own life than you have in years.',
-      'You may also pick up their steady habits, like regular meals and early nights, and find your dreams grow stronger for it. A rested dreamer dreams better. Through the Moon person, you learn that caring for your body and your home can be a kind of devotion too.',
+      'You may also pick up their steady habits, like regular meals and early nights, and find your dreams grow stronger for it. A rested dreamer dreams better. Through the Moon person, you learn that caring for your body and your home can be a kind of devotion too. The dream and the nest start to share one house.',
     ],
   },
   strained: {
@@ -79,14 +79,14 @@ export const SYNASTRY_MOON_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     longRun: [
       'Years in, the risk is that each partner slowly gives up their own dreams or needs. The Moon person may stop asking for steadiness because asking feels useless. The Neptune person may stop dreaming because dreams lead to arguments. Both shrink a little. The relationship survives, yet loses its spark of wonder.',
-      'What helps is rebuilding the balance on purpose. Make a list together of the needs and dreams each person has set aside. Pick one from each list and bring it back this year. A home that holds both comfort and wonder is possible here, and well worth the effort.',
+      'What helps is rebuilding the balance on purpose. Make a list together of the needs and dreams each person has set aside. Pick one from each list and bring it back this year. A home that holds both comfort and wonder is possible here, and well worth the effort. Start with the smallest item on each list.',
     ],
     forA: [
       'For the Moon person, strain feels like reaching across a gap that never closes. You give and give, hoping the Neptune person will finally be fully present. Some days they seem miles away, even in the same room. You may start to feel needy, or blame yourself for wanting so much.',
       'Your best move is to take back some of the longing you placed on them. Ask what part of the dream you could build yourself, such as a creative hobby or a spiritual practice of your own. Then ask the Neptune person for one clear, small thing. The more of your longing you meet yourself, the lighter your requests become.',
     ],
     forB: [
-      'For the Neptune person, strain feels like being asked to fill a shape that never quite fits you. The Moon person wants you steady and present, and you feel guilty each time you drift. You may escape more, through daydreams or a drink, which only widens the gap.',
+      'For the Neptune person, strain feels like being asked to fill a shape that never quite fits you. The Moon person wants you steady and present, and you feel guilty each time you drift. You may escape more, through daydreams or a drink, which only widens the gap. Each escape leaves a little more guilt behind.',
       'Your path back is owning your need for space while showing up for the basics. Tell the Moon person when you need time alone, and when you will return. Keep the small promises that matter most to them. The steadier you are in small ways, the more freedom you will both feel in large ones.',
     ],
   },

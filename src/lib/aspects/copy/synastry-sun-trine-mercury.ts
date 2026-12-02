@@ -115,7 +115,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     },
     {
       q: 'Why can this trine form between two people when it never forms in one chart?',
-      a: 'In one birth chart, Mercury always sits within about 28 degrees of the Sun, so a 120 degree angle is impossible. Two separate charts have no such rule. Your Sun can sit anywhere compared with another person\'s Mercury, which is why this trine appears only between people.',
+      a: 'Think of Mercury as a dog on a short leash, always within about 28 degrees of the Sun in any one sky. A 120 degree gap is far past the end of that leash. Your birth sky and another person\'s are separate skies, so your Sun and their Mercury can sit any distance apart, trines included.',
     },
     {
       q: 'Is Sun trine Mercury good for business partners?',

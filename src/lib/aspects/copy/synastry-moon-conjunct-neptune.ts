@@ -83,11 +83,11 @@ export const SYNASTRY_MOON_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Moon person, strain can feel like leaning on a cloud. The Neptune person seems so caring, yet when you need them most they forget, or show up late with a lovely excuse. You may start to doubt your own feelings and wonder if you ask for too much.',
-      'Your best move is to trust your gut and name your needs in plain words. Ask for small promises, then notice which ones are kept. Your feelings are real information. Keep friends nearby who see the relationship from the outside, and let their view help clear the fog.',
+      'Your best move is to trust your gut and name your needs in plain words. Ask for small promises, then notice which ones are kept. Your feelings are real information. Keep friends nearby who see the relationship from the outside, and let their view help clear the fog. One honest outside voice can steady a whole season.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like drowning in someone else\'s feelings. You sense every mood of the Moon person and feel responsible for each one. Saying no feels cruel, so you say yes, then vanish into a book or a bottle to recover. Guilt follows close behind.',
-      'Your path back is boundaries, kindly drawn. You can love the Moon person and still let them feel their own sadness. Take time alone to refill, and say so out loud before you go. Being honest about your limits is a deeper kind of compassion than endless giving.',
+      'For the Neptune person, strain can feel like drowning in someone else\'s feelings. You sense every mood of the Moon person and feel responsible for each one. Saying no feels cruel, so you say yes, then vanish into a book or a bottle to recover. Guilt follows close behind. Then the cycle starts again the next day.',
+      'Your path back is boundaries, kindly drawn. You can love the Moon person and still let them feel their own sadness. Take time alone to refill, and say so out loud before you go. Being honest about your limits is a deeper kind of compassion than endless giving. The Moon person may even thank you for it.',
     ],
   },
   growth: [

@@ -48,16 +48,16 @@ export const SYNASTRY_MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Moon person, this aspect feels like being cared for more deeply as the years pass. At first the Neptune person seemed simply kind. Over time, you realize they understand your feelings on a level few people ever reach. You feel safe to grieve and to grow old in their company.',
-      'You may also discover, later in life, your own gift for comfort. Watching the Neptune person bring peace into hard moments, you learn how to do it too. Friends begin to call you when they are hurting. The gift you received becomes a gift you give.',
+      'You may also discover, later in life, your own gift for comfort. Watching the Neptune person bring peace into hard moments, you learn how to do it too. Friends begin to call you when they are hurting. The gift you received becomes a gift you give. It may be the most lasting thing you two share.',
     ],
     forB: [
       'For the Neptune person, the Moon person becomes the place where your compassion finds its truest home. Your gentle, dreamy nature is met with deep appreciation. Over years, you see your care take effect, because the Moon person grows calmer and stronger with your help. That brings you a sense of purpose.',
-      'You may also find your spiritual or creative side deepens through the bond. The Moon person\'s feelings give your compassion something real to work with. Perhaps you begin to paint or pray in later years, moved by what you have lived through together. Your gift ripens alongside theirs.',
+      'You may also find your spiritual or creative side deepens through the bond. The Moon person\'s feelings give your compassion something real to work with. Perhaps you begin to paint or pray in later years, moved by what you have lived through together. Your gift ripens alongside theirs. Two slow trees planted near each other tend to lean together.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trouble with this aspect is timing. The gift takes years to bloom, and some pairs part before it does. They feel a soft connection with nothing dramatic about it, and they move on. Only later, sometimes much later, do they realize how rare the bond was.',
+      'Under strain, the trouble with this aspect is timing. The gift takes years to bloom, and some pairs part before it does. They feel a soft connection with nothing dramatic about it, and they move on. Only later, sometimes much later, do they realize how rare the bond was. Some find their way back to each other years on.',
       'In other pairs, the gift appears only during a crisis. They are wonderful together at a hospital bedside, yet distant on an ordinary Tuesday. Sadness becomes the glue. The way back is to find ways to share the gift in good times too, such as tending a garden or traveling to beautiful places together.',
     ],
     lines: {
@@ -71,7 +71,7 @@ export const SYNASTRY_MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       'Between friends, the strain is a bond that only switches on in emergencies. The friends rush to help each other through a crisis, then fade from each other\'s lives once it passes. A birthday goes unmarked, yet a funeral brings them both to the front row. Each may feel used, or forgotten when times are good.',
-      'Keeping the friendship alive in calm times takes intention. A monthly walk or a regular letter keeps the bond warm. Then, when the next crisis comes, the help feels like part of a whole friendship instead of a rescue mission.',
+      'Keeping the friendship alive in calm times takes intention. A monthly walk or a regular letter keeps the bond warm. Then, when the next crisis comes, the help feels like part of a whole friendship instead of a rescue mission. Call on a plain Wednesday with no news at all, just to hear their voice and trade a joke.',
     ],
     conflict: [
       'Conflict under strain can hide behind patience. Both people may put up with problems for years, telling themselves the bond is too gentle for a fight. The Moon person stores hurts. The Neptune person dissolves them into vague forgiveness without truly facing them. Old resentments can sit untouched for decades.',
@@ -79,11 +79,11 @@ export const SYNASTRY_MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     longRun: [
       'Years in, the risk is lopsided caring. One partner may become the permanent caretaker while the other leans. This can happen after an illness or simply through habit. The caretaker grows tired, and the one being cared for may feel guilty. The gift of comfort turns into a burden for one person.',
-      'What helps is sharing the role of comforter. Each partner can take turns being the one who soothes and the one who rests. Bringing in outside help, from friends to professionals, also protects the bond. The bi-quintile works best when both people give and receive.',
+      'What helps is sharing the role of comforter. Each partner can take turns being the one who soothes and the one who rests. Bringing in outside help, from friends to professionals, also protects the bond. The bi-quintile works best when both people give and receive. Comfort that flows both ways keeps flowing for decades.',
     ],
     forA: [
       'For the Moon person, strain can feel like your deepest needs are met only when things go wrong. The Neptune person seems most present when you are sick or sad. On good days they drift into their own world. You may start to feel you must be in pain to be fully seen.',
-      'Your best move is to ask for closeness in happy times. Invite the Neptune person into your joys as well as your sorrows. Share good news with them first. Plan a celebration together. The gift can bloom in sunlight as well as shade, once you make room for it.',
+      'Your best move is to ask for closeness in happy times. Invite the Neptune person into your joys as well as your sorrows. Share good news with them first. Plan a celebration together. The gift can bloom in sunlight as well as shade, once you make room for it. Joy shared is part of the gift too.',
     ],
     forB: [
       'For the Neptune person, strain can feel like your compassion is wanted only in emergencies. You give endlessly during hard times, then feel invisible when life is calm. Or you feel stuck as the permanent caretaker, with little room for your own dreams. Resentment can build beneath your gentle surface.',
@@ -91,10 +91,10 @@ export const SYNASTRY_MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Moon bi-quintile Neptune is patience. This aspect is a slow gift. It may take years, a few hard seasons and some honest talks before it fully shows. Stay curious about each other, and notice the small ways you already comfort one another.',
-    'Bring the gift into good times. Make beauty together when life is easy: plant a garden, or travel to a place with clear night skies and lie on the grass counting satellites. Practicing the gift in calm weather makes it stronger for the storms.',
-    'Share the work of comfort. Take turns caring and being cared for. Keep friends and helpers close so neither partner carries everything. Watch for the moment when one of you grows tired, and trade places before tiredness turns into resentment. A gift shared fairly lasts far longer.',
-    'Look back now and then. Once a year, perhaps on an anniversary, talk about how you helped each other through the past twelve months. Many pairs with this aspect are surprised by how much grace they have already shown. Naming it helps the gift keep growing.',
+    'The growth path for Moon bi-quintile Neptune is patience. This aspect is a slow gift. It may take years, a few hard seasons and some honest talks before it fully shows. Stay curious about each other, and notice the small ways you already comfort one another. Those small ways are the first green shoots.',
+    'Bring the gift into good times. Make beauty together when life is easy: plant a garden, or travel to a place with clear night skies and lie on the grass counting satellites. Practicing the gift in calm weather makes it stronger for the storms. Joyful memories become the stores you draw on later, when the weather turns.',
+    'Share the work of comfort. Take turns caring and being cared for. Keep friends and helpers close so neither partner carries everything. Watch for the moment when one of you grows tired, and trade places before tiredness turns into resentment. A gift shared fairly lasts far longer. So does the love that carries it.',
+    'Look back now and then. Once a year, perhaps on an anniversary, talk about how you helped each other through the past twelve months. Many pairs with this aspect are surprised by how much grace they have already shown. Naming it helps the gift keep growing. Write the list down and keep it somewhere safe.',
   ],
   faq: [
     {

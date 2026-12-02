@@ -48,11 +48,11 @@ export const SYNASTRY_MOON_SQUARE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Moon person, the best of this square feels like learning to trust slowly and wisely. At first the Neptune person can seem hard to read. Over time you learn their rhythm and see the love beneath the haze. You grow more secure, because more of your security now comes from inside you.',
-      'You also gain a gift for compassion. Sharing life with someone who drifts teaches you patience and a softer heart. You learn that people can love you deeply and still forget the milk. Holding both truths at once makes you a kinder friend to everyone around you.',
+      'You also gain a gift for compassion. Sharing life with someone who drifts teaches you patience and a softer heart. You learn that people can love you deeply and still forget the milk. Holding both truths at once makes you a kinder friend to everyone around you. Your patience becomes a strength others lean on.',
     ],
     forB: [
-      'For the Neptune person, this square at its best teaches you that love can be steady. The Moon person\'s clear needs give you something concrete to offer. Each time you keep a promise, you feel more solid inside, as if your dreams are finally growing roots.',
-      'You also feel deeply moved by the Moon person\'s feelings. Their tears stir your compassion, and their joy feels like sunlight on your face. Showing care through action, such as fixing the dripping tap they mentioned last week, makes your tenderness easy for them to see and trust.',
+      'For the Neptune person, this square at its best teaches you that love can be steady. The Moon person\'s clear needs give you something concrete to offer. Each time you keep a promise, you feel more solid inside, as if your dreams are finally growing roots. Being counted on starts to feel like a gift instead of a weight.',
+      'You also feel deeply moved by the Moon person\'s feelings. Their tears stir your compassion, and their joy feels like sunlight on your face. Showing care through action, such as fixing the dripping tap they mentioned last week, makes your tenderness easy for them to see and trust. Small deeds speak loudest to the Moon.',
     ],
   },
   strained: {
@@ -70,7 +70,7 @@ export const SYNASTRY_MOON_SQUARE_NEPTUNE: AspectCopy = {
       'The Neptune person may face the reverse problem. They may imagine the Moon person as someone who will make them whole, then feel trapped once the Moon person\'s real needs appear. Some pull away and dream of someone else. Seeing each other as two whole, imperfect people breaks the spell and lets real love begin.',
     ],
     friendship: [
-      'Between friends, this square can show up as a string of broken plans. The Neptune friend says yes to the birthday dinner, then forgets or cancels at the last minute. The Moon friend feels hurt and starts keeping score. After a while, the friendship feels heavy with unspoken disappointment.',
+      'Between friends, this square can show up as a string of broken plans. The Neptune friend says yes to the birthday dinner, then forgets or cancels at the last minute. The Moon friend feels hurt and starts keeping score. After a while, the friendship feels heavy with unspoken disappointment. Neither wants to lose the other, so neither says a word.',
       'One friend may also become the other\'s rescuer. The Neptune friend lends money they need for rent, or the Moon friend spends every evening on the phone calming the Neptune friend\'s latest crisis. Helping is kind. Constant rescuing drains both. Gentle limits, like one long call a week, keep the friendship healthy.',
     ],
     conflict: [
@@ -82,7 +82,7 @@ export const SYNASTRY_MOON_SQUARE_NEPTUNE: AspectCopy = {
       'What helps is a fresh start built on small, kept promises. The Neptune person can pick one promise a week and keep it no matter what. The Moon person can notice it and say thank you. A couples counselor can help too, since this square responds well to a calm third person who helps each side hear the other.',
     ],
     forA: [
-      'For the Moon person, strain feels like loving a mirage. You see the warmth, reach for it, and find air. You may feel needy or foolish for wanting more certainty. You might even start to doubt your own memory of what was said, which can be frightening.',
+      'For the Moon person, strain feels like loving a mirage. You see the warmth, reach for it, and find air. You may feel needy or foolish for wanting more certainty. You might even start to doubt your own memory of what was said, which can be frightening. That fear deserves care and a clear head.',
       'Your best move is to trust your feelings and write things down. Keep a simple note of plans and promises, without anger, just as a record. Lean on friends who make you feel steady. Then ask yourself honestly whether the person in front of you can meet your needs with time and effort, or whether you are waiting on a dream.',
     ],
     forB: [
@@ -92,8 +92,8 @@ export const SYNASTRY_MOON_SQUARE_NEPTUNE: AspectCopy = {
   },
   growth: [
     'The growth path for Moon square Neptune is learning to love with open eyes. Both people start with a picture of each other. The square keeps showing them where the picture is wrong. Each time they let go of a fantasy and choose the real person, the bond gets stronger.',
-    'Clarity is the main tool. Say plans out loud and write them down. Ask direct questions and give direct answers. When in doubt, check instead of guessing. It may feel unromantic, yet clarity lets the Moon person relax and lets the Neptune person\'s softness shine without suspicion.',
-    'Give Neptune a healthy outlet. Painting, music, prayer, meditation or service all give this planet somewhere to pour its longing. A couple who paints together on Sundays, or a parent and child who volunteer at an animal shelter, will feel the square\'s energy turn from confusion into something beautiful.',
+    'Clarity is the main tool. Say plans out loud and write them down. Ask direct questions and give direct answers. When in doubt, check instead of guessing. It may feel unromantic, yet clarity lets the Moon person relax and lets the Neptune person\'s softness shine without suspicion. Clear days make dreamy nights feel safe.',
+    'Give Neptune a healthy outlet. Painting, music, prayer, meditation or service all give this planet somewhere to pour its longing. A couple who paints together on Sundays, or a parent and child who volunteer at an animal shelter, will feel the square\'s energy turn from confusion into something beautiful. The longing finds a home, and the relationship breathes easier.',
     'Be gentle about each other\'s escapes and honest about them. Everyone needs rest, whether it is a long bath or an hour with a novel. When rest becomes hiding, say so with kindness and without a lecture. This square can grow into a deep, compassionate partnership, built by two people who chose truth over fantasy again and again.',
   ],
   bySign: [

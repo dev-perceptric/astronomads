@@ -51,13 +51,13 @@ export const SYNASTRY_MOON_QUINTILE_NEPTUNE: AspectCopy = {
       'You also discover your own creative voice. The Neptune person encourages you to put feelings into a form, whether a recipe or a scrapbook. With practice, you realize you have a gift for making people feel at home through beauty. That gift becomes yours to keep, with or without them in the room.',
     ],
     forB: [
-      'For the Neptune person, the Moon person feels like the perfect audience and the perfect partner. Your dreams finally have someone to land on. The Moon person tells you, honestly and warmly, which ideas touch them. That feedback helps your imagination grow skilled instead of scattered.',
+      'For the Neptune person, the Moon person feels like the perfect audience and the perfect partner. Your dreams finally have someone to land on. The Moon person tells you, honestly and warmly, which ideas touch them. That feedback helps your imagination grow skilled instead of scattered. You start finishing what you begin, which is new for you.',
       'You also feel your work become more human. The Moon person keeps you close to real feelings, so your art and dreams carry warmth. You find that your best ideas come from noticing what comforts the Moon person, like the exact tune that settles them after a hard day. Your craft deepens through caring.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the gift can turn into a performance. The pair may grow so skilled at creating beautiful moments that they use beauty to hide real problems. A perfect holiday dinner can cover a month of unspoken tension. Guests see the magic. The couple feels the strain behind it.',
+      'Under strain, the gift can turn into a performance. The pair may grow so skilled at creating beautiful moments that they use beauty to hide real problems. A perfect holiday dinner can cover a month of unspoken tension. Guests see the magic. The couple feels the strain behind it. Beauty becomes a curtain instead of a window.',
       'The gift can also be left unused. Life gets busy, and the projects that once tied the pair together slip away. The Moon person misses the creative closeness. The Neptune person feels their dreams have no one to land on. The way back is to pick up the tools again, even for a small project on a free evening.',
     ],
     lines: {
@@ -71,11 +71,11 @@ export const SYNASTRY_MOON_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       'Between friends, the risk is big ideas that never get started. The pair dream of opening a coffee shop with live music, or making a short film. They plan it in detail over many lunches, then life gets in the way. Years later, the unfinished dream sits between them like a sigh.',
-      'Friends can also compare talents. One may feel the other\'s work gets more praise. A small jealousy can creep into a partnership built on shared making. Talking openly about credit and roles, and cheering each other\'s progress, keeps the creative bond generous.',
+      'Friends can also compare talents. One may feel the other\'s work gets more praise. A small jealousy can creep into a partnership built on shared making. Talking openly about credit and roles, and cheering each other\'s progress, keeps the creative bond generous. Put both names on everything you make together, in letters of the same size.',
     ],
     conflict: [
       'Fights under strain may get dressed up. Instead of saying "I am hurt," the Moon person might post a sad song online. Instead of apologizing, the Neptune person might create an elaborate gift and skip the hard conversation. The creativity becomes a way to dodge the hurt instead of healing it.',
-      'The repair is to let words come first and craft come second. Say the hard thing simply. Then, if you like, make something together to mark the repair, like planting a tree in the yard after a big fight. The gesture means more when it follows honest words.',
+      'The repair is to let words come first and craft come second. Say the hard thing simply. Then, if you like, make something together to mark the repair, like planting a tree in the yard after a big fight. The gesture means more when it follows honest words. The tree grows, and so does the trust.',
     ],
     longRun: [
       'Years in, the risk is that the shared craft fades behind bills and chores. The couple still love each other, yet the playful, creative spark feels like a memory. One partner may start pouring their creativity into other people or projects, which can feel like a loss to the other.',
@@ -86,14 +86,14 @@ export const SYNASTRY_MOON_QUINTILE_NEPTUNE: AspectCopy = {
       'Your best move is to say which feelings are private and which you are happy to share. Ask for comfort in simple forms when you need it, like a hug or a long listen. Your feelings are yours first. When you guard them gently, the creative bond becomes safer and richer.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like your gifts are valued only when they please. The Moon person enjoys your creations, yet seems distant when you share a dream that has no practical use. You may stop offering your imagination, and part of you goes dim.',
+      'For the Neptune person, strain can feel like your gifts are valued only when they please. The Moon person enjoys your creations, yet seems distant when you share a dream that has no practical use. You may stop offering your imagination, and part of you goes dim. The Moon person may never guess what they lost.',
       'Your path back is to ask for real interest in your inner world, and to give real interest in theirs. Share a dream, and ask the Moon person what it stirs in them. Also check that your art is serving the relationship, instead of replacing honest talk. A balanced craft feeds both of you.',
     ],
   },
   growth: [
-    'The growth path for Moon quintile Neptune is practice. This contact is a seed of shared talent. It grows when the two keep making things together, however small. Cook, sing, plant, decorate, tell stories at bedtime. Each project polishes the skill a little more.',
-    'Keep honesty at the center of the craft. Beauty works best when it carries the truth. Before making a gesture, ask yourself what you really feel, and whether you have said it. When the words and the art match, both people feel truly met.',
-    'Share the gift outward. Pairs with this quintile can bring comfort to others through their style, by hosting gentle gatherings or making art for a children\'s ward. Giving the talent away keeps it fresh and reminds the pair why it matters.',
+    'The growth path for Moon quintile Neptune is practice. This contact is a seed of shared talent. It grows when the two keep making things together, however small. Cook, sing, plant, decorate, tell stories at bedtime. Each project polishes the skill a little more. Skip perfection. Finished and warm beats flawless and abandoned.',
+    'Keep honesty at the center of the craft. Beauty works best when it carries the truth. Before making a gesture, ask yourself what you really feel, and whether you have said it. When the words and the art match, both people feel truly met. A plain card that says the true thing is worth ten pretty ones that dodge it.',
+    'Share the gift outward. Pairs with this quintile can bring comfort to others through their style, by hosting gentle gatherings or making art for a children\'s ward. Giving the talent away keeps it fresh and reminds the pair why it matters. A stranger comforted by your work can renew the bond between you in a single afternoon.',
     'Be patient with the craft. Quintiles reward steady hours. The first year may show only hints, like a perfect birthday surprise or a song that fits a moment. Ten years in, the same two people may be known around town for something they built together. Keep showing up at the workbench, and the talent will keep surprising you.',
   ],
   faq: [

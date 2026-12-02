@@ -47,11 +47,11 @@ export const SYNASTRY_MOON_TRINE_NEPTUNE: AspectCopy = {
       'Commitment grows best when the pair add some structure to the flow. Saturn contacts in their charts can help with budgets and long plans. With that support, this trine becomes the soft heart of a long life together. Picture two gray heads bent over the same crossword on a Sunday, humming along to the radio, perfectly at ease.',
     ],
     forA: [
-      'For the Moon person, this contact feels like rest. Around the Neptune person, your guard comes down without effort. You feel understood and accepted, moods and all. The worries that buzz in your head soften when they are near, as if someone opened a window in a stuffy room.',
+      'For the Moon person, this contact feels like rest. Around the Neptune person, your guard comes down without effort. You feel understood and accepted, moods and all. The worries that buzz in your head soften when they are near, as if someone opened a window in a stuffy room. Sleep comes easier on nights spent near them.',
       'You may also find your creative or spiritual side waking up. The Neptune person sees beauty in your feelings and encourages you to express them, in a journal or a flower bed. You start to see your sensitivity as a gift. That shift can change how you treat yourself for years.',
     ],
     forB: [
-      'For the Neptune person, the Moon person feels like a gentle shore. Your dreams and moods tend to wash about. With the Moon person, they come to rest. This person welcomes your imagination and your soft heart without trying to fix or change you. You feel at peace.',
+      'For the Neptune person, the Moon person feels like a gentle shore. Your dreams and moods tend to wash about. With the Moon person, they come to rest. This person welcomes your imagination and your soft heart without trying to fix or change you. You feel at peace. For a restless dreamer, that is a rare and precious thing.',
       'You also find caring for the Moon person natural and joyful. Your compassion flows toward them without draining you. You notice what they need and give it easily, from a warm bath drawn after a hard day to a long listen on the stairs. Their thanks makes you feel useful and loved, a rare comfort for a dreamer.',
     ],
   },
@@ -67,11 +67,11 @@ export const SYNASTRY_MOON_TRINE_NEPTUNE: AspectCopy = {
     },
     attraction: [
       'In romance, the strain often shows as a loss of spark. Things are so comfortable that passion fades into routine. Date nights turn into couch nights. The pair still love each other deeply, yet one may begin to miss the thrill of the early days and wonder where it went.',
-      'The fix is gentle novelty. Plan a trip somewhere new, or recreate your first date down to the restaurant and the song. Neptune loves a dreamy setting, so give it one on purpose. Small adventures stir the water and remind both people why they fell for each other.',
+      'The fix is gentle novelty. Plan a trip somewhere new, or recreate your first date down to the restaurant and the song. Neptune loves a dreamy setting, so give it one on purpose. Small adventures stir the water and remind both people why they fell for each other. The current picks up again.',
     ],
     friendship: [
-      'Between friends, this trine can hide needs. Because things are so easy, neither friend wants to bring up a problem, such as feeling left out of a wedding party. The hurt sits unspoken for years. The friendship stays warm on the surface, yet loses some of its depth.',
-      'Friends may also drift into shared escapes. A weekly wine night can slide into twice a week. A shared love of fantasy novels can become a way to hide from real life together. Noticing these patterns, with humor instead of blame, helps the friendship stay a source of strength.',
+      'Between friends, this trine can hide needs. Because things are so easy, neither friend wants to bring up a problem, such as feeling left out of a wedding party. The hurt sits unspoken for years. The friendship stays warm on the surface, yet loses some of its depth. One honest lunch could bring it all back.',
+      'Friends may also drift into shared escapes. A weekly wine night can slide into twice a week. A shared love of fantasy novels can become a way to hide from real life together. Noticing these patterns, with humor instead of blame, helps the friendship stay a source of strength. Laughing at yourselves helps more than you might think.',
     ],
     conflict: [
       'Conflict under strain looks like no conflict at all. Both people value peace so much that they swallow complaints. The Moon person hides hurt feelings, and the Neptune person glosses over problems with a dreamy smile. On the surface, all is calm. Underneath, small resentments gather like silt on a riverbed.',
@@ -91,7 +91,7 @@ export const SYNASTRY_MOON_TRINE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Moon trine Neptune is adding a little purpose to the flow. The ease here is a real gift. Use it to talk honestly and to dream boldly, and to back each other in growing. The river is kind, yet it goes where you steer.',
+    'The growth path for Moon trine Neptune is adding a little purpose to the flow. The ease here is a real gift. Use it to talk honestly and to dream boldly, and to back each other in growing. The river is kind, yet it goes where you steer. Pick up the oars now and then.',
     'Make dreams concrete. Pick one shared wish, such as a vegetable garden or a trip to see the northern lights, and set small steps with dates. Open a jar for spare coins, or circle a month on the calendar. The trine makes planning together pleasant. The dates make sure the dream arrives instead of floating off downstream.',
     'Keep an eye on soft escapes. Rest is good. Too much rest, or shared habits like heavy drinking, can dull the bond. Choose things that leave you both more awake, such as swimming in a cold lake or singing loudly in the car. Then the peace you share will feel bright and awake.',
   ],

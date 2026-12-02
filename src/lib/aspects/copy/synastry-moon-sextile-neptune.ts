@@ -48,16 +48,16 @@ export const SYNASTRY_MOON_SEXTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Moon person, this contact feels like having someone who makes your worries smaller. You share a fear about a new job, and the Neptune person paints a picture of you thriving there. You feel hopeful and calm in their company, as though they reached over and turned the volume of your worries down.',
-      'You also find that your feelings inspire them, and that feels good. Your moods and memories become the seeds of their songs, or of simple kind acts. Over time you may notice you trust your own heart more, because someone keeps treating it as worth listening to.',
+      'You also find that your feelings inspire them, and that feels good. Your moods and memories become the seeds of their songs, or of simple kind acts. Over time you may notice you trust your own heart more, because someone keeps treating it as worth listening to. That trust spills over into the rest of your life.',
     ],
     forB: [
       'For the Neptune person, the Moon person feels like a friendly lamp in a window. Your dreams and moods usually wander. With the Moon person, they find a welcome. This person takes your ideas seriously and helps you see how they might fit into everyday life, such as turning a vague wish to help others into a monthly shift at a food bank.',
-      'You also find it easy to care for the Moon person without losing yourself. Your compassion flows to them naturally, and you still keep your own shape. That balance is a relief. You can give without draining, and receive warmth without feeling you owe a debt.',
+      'You also find it easy to care for the Moon person without losing yourself. Your compassion flows to them naturally, and you still keep your own shape. That balance is a relief. You can give without draining, and receive warmth without feeling you owe a debt. Few bonds let a dreamer rest this easily.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trouble with this sextile is mostly what goes unused. The two feel so pleasant together that they never push the bond deeper. Months pass in easy chats and shared shows, and neither says the big, scary thing. The door stays ajar, and nobody walks through it.',
+      'Under strain, the trouble with this sextile is mostly what goes unused. The two feel so pleasant together that they never push the bond deeper. Months pass in easy chats and shared shows, and neither says the big, scary thing. The door stays ajar, and nobody walks through it. Both wonder, privately, why the bond feels thinner than it should.',
       'There can also be small slips into haze. A white lie to spare feelings, or a plan that keeps sliding to next month. None of it is dramatic. Added up over a year, though, these slips can leave both people feeling a little lost with each other. The fix is to choose the opening again, on purpose, with one honest sentence.',
     ],
     lines: {
@@ -70,7 +70,7 @@ export const SYNASTRY_MOON_SEXTILE_NEPTUNE: AspectCopy = {
       'For couples already together, the risk is letting romance go soft in the wrong way. Evenings become a blur of screens and snacks, and touch becomes routine. The way back is simple: plan one evening a week that feeds the dream side of the bond, like stargazing from the roof or reading poems aloud by lamplight.',
     ],
     friendship: [
-      'Friends under a strained sextile can drift. The friendship stays warm, yet neither reaches out first, so calls grow rare. Each assumes the other is busy. One text, sent on a whim, can bring the old ease back at once. This friendship rewards whoever makes the first move.',
+      'Friends under a strained sextile can drift. The friendship stays warm, yet neither reaches out first, so calls grow rare. Each assumes the other is busy. One text, sent on a whim, can bring the old ease back at once. This friendship rewards whoever makes the first move. Be the one who sends it.',
       'Small fibs can creep in too. One friend says they loved the gift that went straight into a drawer. The other agrees to a trip they have no wish to take. These soft untruths protect the peace for a while. Gentle honesty protects it far longer, and it makes the next gift a better one.',
     ],
     conflict: [
@@ -78,16 +78,16 @@ export const SYNASTRY_MOON_SEXTILE_NEPTUNE: AspectCopy = {
       'The way back is to use the sextile\'s gift for timing. Choose a calm moment, sit side by side, and name one worry at a time. "I felt hurt when you canceled on Saturday" is enough. The Neptune person can answer with the compassion that comes easily to them. Spoken kindly, almost any worry shrinks.',
     ],
     longRun: [
-      'Years in, the danger is a bond that stays nice and never grows deep. The house is peaceful and the routines are pleasant, yet one partner may feel a vague hunger for more. Without real talk, that hunger can turn into daydreams of other lives.',
-      'The cure is renewal. Learn something new together, such as a language for a trip you have always wanted to take. Write each other letters on your anniversary. Ask big questions over dinner, like "What dream have you never told me?" The sextile thrives on fresh fuel.',
+      'Years in, the danger is a bond that stays nice and never grows deep. The house is peaceful and the routines are pleasant, yet one partner may feel a vague hunger for more. Without real talk, that hunger can turn into daydreams of other lives. Nothing is wrong, exactly, and yet something is missing.',
+      'The cure is renewal. Learn something new together, such as a language for a trip you have always wanted to take. Write each other letters on your anniversary. Ask big questions over dinner, like "What dream have you never told me?" The sextile thrives on fresh fuel. Feed it, and it glows again.',
     ],
     forA: [
       'For the Moon person, strain can feel like being soothed when you wanted to be heard. You share a real problem, and the Neptune person answers with a lovely picture that skips the hard part. You feel comforted for an hour, then the worry returns. You may wonder if they truly grasp what you need.',
-      'Your best move is to say plainly what kind of help you want. "I need you to listen" or "I need a plan, please" gives the Neptune person a clear target. They usually rise to it gladly. Clear requests turn the sextile\'s easy help into real help.',
+      'Your best move is to say plainly what kind of help you want. "I need you to listen" or "I need a plan, please" gives the Neptune person a clear target. They usually rise to it gladly. Clear requests turn the sextile\'s easy help into real help. Practice saying it before the next hard day comes.',
     ],
     forB: [
       'For the Neptune person, strain can feel like your gifts are going unnoticed. You offer comfort and ideas, and the Moon person nods and moves on. Or you sense their mood and guess at what they need, only to guess wrong. You may start holding back your dreams, sure they will float away unused.',
-      'Your path back is to give your ideas a little more shape. Instead of "we should go away sometime," try "what about the coast in May?" Ask the Moon person how they feel instead of guessing. Small steps from dream to plan help the Moon person meet you halfway.',
+      'Your path back is to give your ideas a little more shape. Instead of "we should go away sometime," try "what about the coast in May?" Ask the Moon person how they feel instead of guessing. Small steps from dream to plan help the Moon person meet you halfway. Dreams with dates attached feel safe to them.',
     ],
   },
   growth: [

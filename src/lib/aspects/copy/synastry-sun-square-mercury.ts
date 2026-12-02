@@ -115,7 +115,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
     },
     {
       q: 'Why can this square form in synastry if it never forms in a birth chart?',
-      a: 'Within one chart, Mercury stays within about 28 degrees of the Sun, so a 90 degree angle is impossible. Two charts have no such tie. One person\'s Sun can sit anywhere compared with another person\'s Mercury, so Sun square Mercury is a contact that exists only between people.',
+      a: 'Seen from Earth, Mercury never wanders more than about 28 degrees from the Sun, so one sky can never hold them 90 degrees apart. Two people are born under two different skies, though, and their planets land wherever they land. That freedom lets a square form across charts, and only there.',
     },
     {
       q: 'Can friends and family have this aspect?',
