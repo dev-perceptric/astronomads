@@ -44,7 +44,7 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     ],
     feelings: [
       'Inside, the trine feels like a calm faith in the future. You trust that things tend to work out, and that trust helps you rest. When bad news arrives, you feel it, and then you look for what might grow from it. Hope comes back to you faster than it does for many.',
-      'You may also have vivid dreams and easy intuition. An answer to a question can float up while you wash dishes or watch the rain. You learn to trust these hints. They rarely shout, and they often turn out right. Keep a small notebook by the bed, and read it back once a month to see how often you knew.',
+      'Vivid dreams and easy intuition often come with it. An answer to a question can float up while you wash dishes or watch the rain. You learn to trust these hints. They rarely shout, and they often turn out right. Keep a small notebook by the bed, and read it back once a month to see how often you knew.',
     ],
     actions: [
       'In action, you move with a smooth rhythm. You rarely force change. You nudge things along, one small improvement at a time, until the whole picture looks different. A garden, a club or a family can transform under your care without anyone feeling pushed. Years later, people look back and wonder when it all changed.',
@@ -54,7 +54,7 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
   strained: {
     overview: [
       'The hard side of this trine is that ease can turn into drift. Change and dreams flow so smoothly that you may let them carry you anywhere. Years pass with good intentions and few clear choices. The current is real, though it has no plan of its own.',
-      'You may also leave the hard work of change to others. You agree with the new idea, you cheer from the sidelines, and someone else does the marching or the building. That comfort can make the gift feel smaller than it is. Picking up an oar now and then makes a big difference.',
+      'Another trap is leaving the hard work of change to others. You agree with the new idea, you cheer from the sidelines, and someone else does the marching or the building. That comfort can make the gift feel smaller than it is. Picking up an oar now and then makes a big difference.',
       'Trines rarely force growth, so this one can sit unused for decades. Like a sailboat left at the dock on a perfect windy day, the potential stays tied up. Nobody is to blame for that. The invitation is simply to use what came easily, on purpose.',
     ],
     lines: {
@@ -64,16 +64,16 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     love: [
       'In love, the strain often looks like drift. Things feel fine, so you stop paying attention. Date nights fade and talks turn practical. One day you realize you and your partner live like kind roommates. The fix is simple and needs a decision: plan something new together this month.',
-      'You may also avoid hard talks. Because you dislike friction, you let small problems float by, hoping they will dissolve. Some do. Others sink and gather weight. Speaking up early, even gently, keeps the easy flow honest. Try a weekly check in over tea, where each of you names one small thing that bugged you.',
+      'Hard talks can get dodged too. Because you dislike friction, you let small problems float by, hoping they will dissolve. Some do. Others sink and gather weight. Speaking up early, even gently, keeps the easy flow honest. Try a weekly check in over tea, where each of you names one small thing that bugged you.',
       'Some people with this trine picture love as calm and dreamy, then feel lost when a partner needs a firm answer. Love sometimes asks for a clear yes or no. You can give it kindly. That clarity makes your easy warmth feel safe as well as sweet.',
     ],
     career: [
       'At work, talent can turn into coasting. Ideas come easily, so you may skip the boring steps that turn them into results. A coworker with fewer ideas and more follow through might take your concept and run with it. The trine rewards those who finish.',
-      'You may also drift between jobs without a clear aim, always finding something pleasant enough. Over time, the lack of direction can feel empty. Choose one craft and go deep. The ease you feel in many fields can become mastery in one. Ten years in one field can make you the person everyone calls.',
+      'Some people with this trine drift between jobs without a clear aim, always finding something pleasant enough. Over time, the lack of direction can feel empty. Choose one craft and go deep. The ease you feel in many fields can become mastery in one. Ten years in one field can make you the person everyone calls.',
     ],
     money: [
       'With money, the trine under strain can mean too much trust that things will work out. You skip the budget and the retirement plan because life has usually been kind. Then a surprise bill arrives. A little structure protects the calm you enjoy. Set up an automatic transfer to savings, so the plan runs even while you daydream.',
-      'You may also drift with money fads, trying each new app or scheme because it seems fun and easy. Most of them do little harm. A few can drain your savings. Keep your wild money small and your steady money boring. A jar for experiments and a separate account for the rent works well.',
+      'Money fads can carry you along too, and you try each new app or scheme because it seems fun and easy. Most of them do little harm. A few can drain your savings. Keep your wild money small and your steady money boring. A jar for experiments and a separate account for the rent works well.',
     ],
     feelings: [
       'Inside, the strain can feel like a vague contentment that hides a longing. Life is fine, yet you wonder what you could have built. Daydreams fill the gap with pleasant pictures. Turning one of them into a plan, however small, can bring a new spark.',
@@ -81,7 +81,7 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     ],
     actions: [
       'In action, strain shows as waiting for the right moment. You plan to start the project when things calm down, or when the weather turns. The right moment keeps moving further off. With this trine, almost any moment works once you begin. Start on a rainy Tuesday and see how fast the wind picks up.',
-      'You may also follow the crowd too easily. A new trend comes along and you glide into it without asking whether it fits you. Pause now and then to check your own compass. The trine gives you grace, and you get to choose the direction.',
+      'Following the crowd is another easy slip. A new trend comes along and you glide into it without asking whether it fits you. Pause now and then to check your own compass. The trine gives you grace, and you get to choose the direction.',
     ],
   },
   growth: [
@@ -90,13 +90,13 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     'Share your calm with people who struggle with change. Many around you find new times frightening. You can be the bridge, the person who says, "Let me show you," and makes the future feel kind. That gift may be the truest use of this generational trine.',
   ],
   bySign: [
-    'In fire signs, this trine would burn bright and bold, turning new ideas into daring acts of faith. It last formed this way in the 1500s and 1700s, with Uranus and Neptune in Leo and Aries, and it returns around the 2790s in Leo and Sagittarius. Fire gives courage. Picture an explorer who sails off to test a dream map and comes back with a new trade route. The risk would be rushing in on faith alone.',
+    'In fire signs, this trine would burn bright and bold, turning new ideas into daring acts of faith. It last formed this way in the 1500s and 1700s, with Uranus and Neptune in Leo and Aries, and it returns around the 2790s in Leo and Sagittarius. Fire gives courage. Imagine an explorer who sails off to test a dream map and comes back with a new trade route. The risk would be rushing in on faith alone.',
     'In earth signs, the trine turns practical and steady. From 1936 to 1942, Uranus in Taurus trined Neptune in Virgo, and the group born then often brings calm skill to making things work. Earth asks dreams to prove themselves with results. Picture a farmer who tests a new seed on one field, then shares the harvest with the whole valley. The group born from 1877 to 1885 had it this way too, and the next arrives around 2049.',
     'In air signs, the trine moves into ideas and talk. From late 1942 to early 1946, Uranus in Gemini trined Neptune in Libra. This group often blends clever thinking with a gentle sense of fairness. Air spreads dreams through words. Picture a radio host who uses a late night show to bring lonely listeners together. The next air trine, Libra to Gemini, arrives in the 2050s. The risk is staying in the head and talking more than doing.',
-    'In water signs, the trine would run deep and tender, linking sudden insight with strong feeling. It last formed this way from the 1200s to the 1400s, with Uranus and Neptune in Cancer and Pisces, and it returns around the 2450s in Cancer and Scorpio. Water heals. Picture a nurse who finds a new way to calm frightened children, simply by trusting a hunch. The risk would be getting lost in moods and waiting for feelings to decide.',
+    'In water signs, the trine would run deep and tender, linking sudden insight with strong feeling. It last formed this way from the 1200s to the 1400s, with Uranus and Neptune in Cancer and Pisces, and it returns around the 2450s in Cancer and Scorpio. Water heals. Think of a dentist who finds a new way to calm frightened kids, simply by trusting a hunch. The risk would be getting lost in moods and waiting for feelings to decide.',
   ],
   outOfSign:
-    'An out of sign trine forms when the planets sit about 120 degrees apart by degree but in signs of two different elements. This happened on and off from 1941 to 1943, when Uranus sat in the first degrees of Gemini while Neptune held the last degrees of Virgo. Gemini is air and Virgo is earth, so the trine was real and a little less smooth. It mixes Gemini curiosity with Virgo care for detail. Picture someone who writes a clear, friendly manual for a confusing new machine.',
+    'An out of sign trine forms when the planets sit about 120 degrees apart by degree but in signs of two different elements. This happened on and off from 1941 to 1943, when Uranus sat in the first degrees of Gemini while Neptune held the last degrees of Virgo. Gemini is air and Virgo is earth, so the trine was real and a little less smooth. It mixes Gemini curiosity with Virgo care for detail. Someone born then might write a clear, friendly manual for a confusing new machine.',
   faq: [
     {
       q: 'What does Uranus trine Neptune mean in a birth chart?',

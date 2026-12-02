@@ -7,7 +7,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'You have a knack for bold, clever moves that carry you toward your growth, and practice turns that knack into a craft.',
   intro:
-    'In Mars quintile North Node, your drive and your direction of growth sit 72 degrees apart, one fifth of the circle. Quintiles point to talent with a personal style. Here the talent is in how you act: you find inventive, well timed moves that push your life forward. It works a bit like a jazz drummer\'s fills, which sound free and grew out of years of practice. The gift sharpens with use. About 1 in 40 people are born with this aspect.',
+    'In Mars quintile North Node, your drive and your direction of growth sit 72 degrees apart, one fifth of the circle. Quintiles point to talent with a personal style. Here the talent is in how you act: you find inventive, well timed moves that push your life forward. It works a bit like a jazz drummer\'s fills, which sound free and grew out of years of practice. The gift sharpens with use. One person in about 40 carries it.',
   keywords: {
     best: ['clever courage', 'a signature move', 'strategy with flair', 'skill under pressure', 'inventive effort', 'growth through craft', 'style in action', 'practice that pays'],
     strained: ['cleverness for its own sake', 'technique over purpose', 'showing off', 'perfect plans, no moves', 'tricks in a fight', 'impatient practice', 'raw talent left raw', 'skill aimed backward'],

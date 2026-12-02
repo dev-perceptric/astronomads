@@ -36,7 +36,7 @@ export const URANUS_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, this quintile shines in crafts that blend new tech with imagination. Sound design, visual effects, animation, game art, stage lighting and even magic shows all use it. You find tricks others miss. With practice, your work develops a signature that clients can spot from across the room.',
-      'You also bring fresh vision to ordinary jobs. A teacher with this aspect might turn a dull lesson into a puzzle game. A nurse might invent a gentle way to explain a scary procedure with drawings. Your talent makes daily work feel lighter for everyone around you.',
+      'You also bring fresh vision to ordinary jobs. A teacher with this aspect might turn a dull lesson into a puzzle game. A vet might invent a gentle way to explain a scary surgery to a worried owner with drawings. Your talent makes daily work feel lighter for everyone around you.',
     ],
     money: [
       'With money, your style can become your income. A unique skill, polished over years, is hard to copy, and people pay for it. You might earn from commissions or a small online shop of your designs. The more you practice, the more your work is worth, and the more clients find you by word of mouth.',

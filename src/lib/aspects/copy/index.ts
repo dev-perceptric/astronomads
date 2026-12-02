@@ -520,6 +520,7 @@ import { NEPTUNE_SQUARE_MIDHEAVEN } from './neptune-square-midheaven';
 import { NEPTUNE_TRINE_MIDHEAVEN } from './neptune-trine-midheaven';
 import { NEPTUNE_OPPOSITE_MIDHEAVEN } from './neptune-opposite-midheaven';
 import { NEPTUNE_QUINTILE_MIDHEAVEN } from './neptune-quintile-midheaven';
+import { NEPTUNE_BIQUINTILE_MIDHEAVEN } from './neptune-biquintile-midheaven';
 import { PLUTO_CONJUNCT_CHIRON } from './pluto-conjunct-chiron';
 import { PLUTO_SEXTILE_CHIRON } from './pluto-sextile-chiron';
 import { PLUTO_SQUARE_CHIRON } from './pluto-square-chiron';
@@ -708,6 +709,7 @@ import { SYNASTRY_MERCURY_TRINE_SATURN } from './synastry-mercury-trine-saturn';
 import { SYNASTRY_MERCURY_OPPOSITE_SATURN } from './synastry-mercury-opposite-saturn';
 import { SYNASTRY_MERCURY_QUINTILE_SATURN } from './synastry-mercury-quintile-saturn';
 import { SYNASTRY_MERCURY_BIQUINTILE_SATURN } from './synastry-mercury-biquintile-saturn';
+import { SYNASTRY_MERCURY_CONJUNCT_NEPTUNE } from './synastry-mercury-conjunct-neptune';
 import { SYNASTRY_MERCURY_CONJUNCT_PLUTO } from './synastry-mercury-conjunct-pluto';
 import { SYNASTRY_MERCURY_SEXTILE_PLUTO } from './synastry-mercury-sextile-pluto';
 import { SYNASTRY_MERCURY_SQUARE_PLUTO } from './synastry-mercury-square-pluto';
@@ -1377,6 +1379,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-trine-midheaven': NEPTUNE_TRINE_MIDHEAVEN,
   'neptune-opposite-midheaven': NEPTUNE_OPPOSITE_MIDHEAVEN,
   'neptune-quintile-midheaven': NEPTUNE_QUINTILE_MIDHEAVEN,
+  'neptune-biquintile-midheaven': NEPTUNE_BIQUINTILE_MIDHEAVEN,
   'pluto-conjunct-chiron': PLUTO_CONJUNCT_CHIRON,
   'pluto-sextile-chiron': PLUTO_SEXTILE_CHIRON,
   'pluto-square-chiron': PLUTO_SQUARE_CHIRON,
@@ -1565,6 +1568,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-opposite-saturn': SYNASTRY_MERCURY_OPPOSITE_SATURN,
   'synastry-mercury-quintile-saturn': SYNASTRY_MERCURY_QUINTILE_SATURN,
   'synastry-mercury-biquintile-saturn': SYNASTRY_MERCURY_BIQUINTILE_SATURN,
+  'synastry-mercury-conjunct-neptune': SYNASTRY_MERCURY_CONJUNCT_NEPTUNE,
   'synastry-mercury-conjunct-pluto': SYNASTRY_MERCURY_CONJUNCT_PLUTO,
   'synastry-mercury-sextile-pluto': SYNASTRY_MERCURY_SEXTILE_PLUTO,
   'synastry-mercury-square-pluto': SYNASTRY_MERCURY_SQUARE_PLUTO,

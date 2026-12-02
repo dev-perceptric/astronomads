@@ -80,7 +80,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also feel lonely in your way of doing things. Few people seem to understand your approach. That can make you hide your talent or give it up, and both choices leave you lonelier. Look for even one person who gets it, such as a teacher or an old friend. Being seen helps the gift grow, the way a plant leans toward a window.',
     ],
     actions: [
-      'Rare moves that come too late are the action trap here. You think and plan for so long that the chance passes. Or you act only in private, never letting the world see what you can do. Try small public steps, like sharing a project with a few friends.',
+      'Rare moves that come too late are the action trap here, a little like buying the concert ticket after the show sold out. You think and plan for so long that the chance passes. Or you act only in private, never letting the world see what you can do. Try small public steps, like sharing a project with a few friends.',
       'Being odd for its own sake is another trap. You choose the strange path because it feels like yours, even when the simple path would serve growth better. Ask whether the unusual move truly helps your future or simply sets you apart. Sometimes the plain road is the brave one, and the odd angle can wait for a better use.',
     ],
   },

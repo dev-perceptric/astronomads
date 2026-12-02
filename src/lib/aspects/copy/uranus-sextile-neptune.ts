@@ -64,12 +64,12 @@ export const URANUS_SEXTILE_NEPTUNE: AspectCopy = {
     },
     love: [
       'In love, you may wait for a sign. You like someone for months and never say so, hoping fate will arrange the moment. Meanwhile they move to another city. The sextile hands you openings, like an invite to their birthday or a spare ticket to a show. Use them.',
-      'You may also drift into comfort. A long relationship can settle into the same dinners and the same shows. You feel content, though a little dull. Small changes would bring the spark back, and you know what they are. The work is suggesting them out loud.',
+      'Comfort can also turn into drift. A long relationship can settle into the same dinners and the same shows. You feel content, though a little dull. Small changes would bring the spark back, and you know what they are. The work is suggesting them out loud.',
       'Some people with this aspect keep their dreams private, even from a partner. They picture a new life by the sea and never mention it. Then years pass and the partner hears of it for the first time during an argument. Share the dream early. A partner can help you build it, or at least cheer you on.',
     ],
     career: [
       'At work, the strain often looks like ideas that never leave your desk. You see how to fix a broken process and keep it to yourself, because speaking up feels like a fuss. Then someone bolder pitches the same idea and gets the credit. Your thoughts deserve a slot in the meeting.',
-      'You may also settle for a job that feels fine. It pays the bills, and the dream of something kinder or newer stays on the back burner. That can last a decade. One evening class, or one coffee with someone in the field you love, can light it again.',
+      'Settling is the other career risk, in a job that feels fine. It pays the bills, and the dream of something kinder or newer stays on the back burner. That can last a decade. One evening class, or one coffee with someone in the field you love, can light it again.',
     ],
     money: [
       'With money, the trouble is usually idle chances. You hear about a smart way to save and mean to look into it. Months later, the money still sits in an account that pays almost nothing. Small steps could add up, and the sextile asks you to take them.',
@@ -91,7 +91,7 @@ export const URANUS_SEXTILE_NEPTUNE: AspectCopy = {
   ],
   bySign: [
     'In fire and air signs, the sextile turns bright and talkative. The newest group has it this way, with Uranus in Gemini and Neptune in Aries for part of 2025 and then on and off from spring 2026 to mid 2029. Air spreads ideas fast, and fire wants to act on a dream at once. Picture a ten year old who films a short video about a lost dog and has the whole street searching by dinner. The risk is rushing past the chance to think things through.',
-    'In earth and water signs, the sextile grows slow and caring. The 1964 to 1969 group has Uranus in Virgo and Neptune in Scorpio, and most babies born from late 2023 to early 2026 have Uranus in Taurus and Neptune in Pisces. Earth wants results you can touch, and water wants them to heal. Picture a nurse who designs a warmer hospital gown after watching patients shiver. The risk is caution, holding a good idea until the moment passes.',
+    'In earth and water signs, the sextile grows slow and caring. The 1964 to 1969 group has Uranus in Virgo and Neptune in Scorpio, and most babies born from late 2023 to early 2026 have Uranus in Taurus and Neptune in Pisces. Earth wants results you can touch, and water wants them to heal. Think of a care worker who designs a warmer hospital gown after watching patients shiver. The risk is caution, holding a good idea until the moment passes.',
   ],
   outOfSign:
     'An out of sign sextile forms when the planets sit 60 degrees apart by degree but in signs that usually make another angle. In the first half of 1969, Uranus edged into the first degree of Libra while Neptune held the late twenties of Scorpio. Those are neighboring signs, yet the sextile still counted. Early 2026 brought another, with Uranus in late Taurus and Neptune in early Aries. These versions are real and a little less smooth. Read them through the signs they touch, such as a Libra eye for fairness paired with Scorpio depth.',

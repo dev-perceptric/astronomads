@@ -40,7 +40,7 @@ export const MARS_QUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'With money, Mars quintile Midheaven tends to pay when your skill becomes your brand. A personal trainer known for one special method can charge more than a dozen general trainers. A carpenter famous for a certain joint may have a waiting list a year long. Your earning power rises with the polish on your craft.',
-      'You may also earn by teaching your method. Workshops or coaching let you sell what you have learned the hard way. People will pay to learn the move you invented. The more clearly you name and package your style, the more it can earn while you sleep.',
+      'You may also earn by teaching your method. Workshops or coaching let you sell what you have learned the hard way. People will pay to learn the move you invented. The more clearly you name and package your style, the more it can earn while you sleep. A short video series on your method can reach people in towns you will never visit.',
     ],
     feelings: [
       'Inside, this aspect often feels like a private pride in craft. You know when you have done something well, even if no one saw it. A clean weld or a perfect pitch gives you deep satisfaction. That inner standard keeps you growing long after others would have stopped, and it rarely depends on praise.',
@@ -53,7 +53,7 @@ export const MARS_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mars quintile Midheaven can turn cleverness into a weapon. You may win arguments with sharp wit and leave people feeling small. You might outmaneuver a coworker in a way that impresses the boss and costs you a friend. The talent is real. Its aim may need adjusting.',
+      'Under strain, Mars quintile Midheaven can turn cleverness into a weapon. You may win arguments with sharp wit and leave people feeling small. You might outmaneuver a coworker in a way that impresses the boss and costs you a friend. The talent is real. Its aim may need adjusting, so that it lands on problems more often than on people.',
       'Style can also run ahead of substance. You may care so much about how a thing is done that you lose track of whether it gets done. A beautiful presentation that misses the deadline still misses the deadline. Quintiles love the craft, and sometimes they love it more than the result.',
       'Some people with this aspect hide their gift. They practice in private and never show their work, afraid it falls short of perfect. The skill grows while nobody sees it, so the career stays smaller than it could be. A quintile wants an audience eventually, because that is how a skill turns into a reputation.',
     ],
@@ -63,25 +63,25 @@ export const MARS_QUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'A brilliant skill underpaid because it never went on show.',
     },
     love: [
-      'In love, the playful edge can turn competitive. A game night ends in a sulk. A chat about a movie turns into a contest you need to win. Your partner may feel they are always being tested. What started as fun becomes a little tiring for both of you.',
+      'In love, the playful edge can turn competitive. A game night ends in a sulk. A chat about a movie turns into a contest you need to win. Your partner may feel they are always being tested. What started as fun becomes a little tiring for both of you, and the laughter gets thinner each time.',
       'You may also hold a partner to your own high standards. Because you put so much care into your craft, you may notice every flaw in how they load the car or fold the towels. Small corrections add up. Over time, they can feel like a constant performance review at home.',
-      'The way back is to let love be a place without scores. Try things where nobody wins, like cooking a new dish together on a Sunday. Notice when you are about to correct, and give a compliment instead. Your partner will relax, and so will you.',
+      'The way back is to let love be a place without scores. Try things where nobody wins, like cooking a new dish together on a Sunday. Notice when you are about to correct, and give a compliment instead. Your partner will relax, and so will you. Home can be the one place where your skill gets a rest.',
     ],
     career: [
       'At work, the strain can look like office games. You may enjoy the strategy of workplace politics a little too much, playing people against each other or holding back facts to win. It works for a while. Then trust drains away, and a reputation for skill turns into a reputation for scheming.',
-      'Perfectionism is another trap. You may rewrite a report six times, or redo a weld that was already sound. Deadlines slip and bosses get frustrated. Try setting a "good enough" line before you start, and stop when you reach it. The extra polish can wait for the next version.',
+      'Perfectionism is another trap. You may rewrite a report six times, or redo a weld that was already sound. Deadlines slip and bosses get frustrated. Try setting a "good enough" line before you start, and stop when you reach it. The extra polish can wait for the next version, when you will see the work with fresh eyes.',
     ],
     money: [
       'With money, the strain can be a skill that stays underpaid. You may be brilliant at your craft and still charge too little, because naming your price feels like bragging. Or you may spend so long perfecting your work that your hourly rate drops to almost nothing. Talent without a price tag stays a hobby.',
-      'Do the math once. Count the hours behind a project and divide your fee by them. If the number shocks you, raise your price or trim the polish. Look at what others charge for similar skill. People with this aspect are often worth far more than they ask.',
+      'Do the math once. Count the hours behind a project and divide your fee by them. If the number shocks you, raise your price or trim the polish. Look at what others charge for similar skill. People with this aspect are often worth far more than they ask, and clients rarely blink at a fair raise.',
     ],
     feelings: [
-      'Inside, the strain can feel like restlessness when work lacks craft. A dull job with no room for style can make you irritable and flat. You might feel like a racehorse pulling a milk cart. That frustration is a sign that your talent needs a better outlet.',
-      'There can also be a harsh inner critic. You see the gap between what you made and what you pictured, and it stings. That gap drives growth, and it can also steal joy. Learn to celebrate progress as well as perfection, and mark the small wins on the way.',
+      'Inside, the strain can feel like restlessness when work lacks craft. A dull job with no room for style can make you irritable and flat. You might feel like a racehorse pulling a milk cart. That frustration is a sign that your talent needs a better outlet, at work or in a serious hobby on the side.',
+      'There can also be a harsh inner critic. You see the gap between what you made and what you pictured, and it stings. That gap drives growth, and it can also steal joy. Learn to celebrate progress as well as perfection, and mark the small wins on the way. A list of what you learned each month helps.',
     ],
     actions: [
-      'In action, the strain looks like overthinking. You plan the perfect move for so long that the moment passes. Or you choose a flashy approach when a plain one would work better. The urge to be clever can slow you down and tire out the people waiting on you.',
-      'Remember that some tasks only need to be done. Save your style for the work that matters most. For the rest, take the plain path and move on. That leaves more energy for the craft you love, and it keeps your career moving between your best moments.',
+      'In action, the strain looks like overthinking. You plan the perfect move for so long that the moment passes. Or you choose a flashy approach when a plain one would work better. The urge to be clever can slow you down and tire out the people waiting on you. A quick, solid move often beats a perfect one that comes too late.',
+      'Remember that some tasks only need to be done. Save your style for the work that matters most. For the rest, take the plain path and move on. That leaves more energy for the craft you love, and it keeps your career moving between your best moments. Your style will mean more when it is saved for the work that deserves it.',
     ],
   },
   growth: [
