@@ -20,7 +20,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
   quote: 'Your luck swims in when you stop thrashing and start to float.',
   best: {
     overview: [
-      "When this placement is developed, your intuition works like a compass. A woman feels a sudden urge to visit an elderly aunt she has gone years without seeing, and she goes on a whim one rainy Saturday. Over tea, the aunt mentions that the clinic down the road needs someone with her exact training. Three weeks later she starts the job she still loves. People with this fortune often find that following a soft inner pull leads them right where they need to be.",
+      "As this placement matures into its developed form, your intuition starts to work like a compass. A woman feels a sudden urge to visit an elderly aunt she has gone years without seeing, and she goes on a whim one rainy Saturday. Over tea, the aunt mentions that the clinic down the road needs someone with her exact training. Three weeks later she starts the job she still loves. People with this fortune often find that following a soft inner pull leads them right where they need to be.",
       "Rest is where your luck gathers. A man stuck on a problem at work for two days gives up, lies down for a twenty minute nap and wakes with the answer clear in his mind. Your best ideas often come in the shower, on a long walk or just before sleep. When you force things, they jam. When you loosen your grip, life tends to fill the space with something better than you could have planned.",
       "Kindness flows back to you. You help people without keeping score: a meal for a sick neighbor, a long call with a friend in crisis, a few coins and a smile for someone on the street. Over the years, that goodwill returns in surprising forms, like a stranger who offers help at the exact moment you need it. With age, the developed version of this placement grows wiser and calmer, a soft harbor for the people around you.",
     ],
@@ -59,7 +59,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
     overview: [
       "In its undeveloped form, the urge to flow turns into drifting. You may let life happen to you instead of shaping it, waiting for a sign that never quite arrives. A man spends five years in a job he dislikes, sure that something better will turn up on its own. Nothing does, because he never applies anywhere. Your luck fades when you confuse trust with passivity. Water needs a channel to reach the sea.",
       "Weak boundaries make it worse. You feel other people's pain so strongly that you may give away your time, money and energy until nothing is left. You might rescue friends who never change, or take on everyone's problems as your own. It comes from a beautiful place, a real wish to help. But without limits, your kindness drains you, and the luck that flows through care starts to dry up.",
-      "The undeveloped side also escapes. When life feels too harsh, you may reach for something that softens it: a few drinks every night, hours of shows, endless scrolling or daydreams that replace action. Escape brings relief for a while. Over time it can wear down the body and the life that hold your fortune. The way back starts with one gentle step toward the real thing you have been avoiding.",
+      "The undeveloped side also escapes. When life feels too harsh, you may reach for something that softens it: a few drinks every night, hours of shows, endless scrolling or daydreams that replace action. Escape brings relief for a while. Over time it can wear down the body and the life that hold your fortune. Change can begin with one gentle step toward the real thing you have been avoiding.",
     ],
     lines: {
       love: 'Rescuing partners and seeing them through rose colored glasses.',
@@ -69,7 +69,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
     love: [
       "Rose colored glasses cloud undeveloped love first. You may fall for who someone could be instead of who they are, ignoring clear warning signs. A woman pays her partner's rent for the third month in a row while he \"finds himself,\" sure that her love will help him bloom. Months turn into years. You may stay far too long, hoping, forgiving, and slowly losing yourself.",
       "Rescuing pulls at you too. You may be drawn to partners who are hurting, lost or struggling with addiction, feeling that your care can heal them. Sometimes it does. Often the relationship becomes one sided, with you giving and them taking. You might also lose your own identity, taking on your partner's moods, tastes and problems until you forget what you need. Love starts to feel like a slow drowning.",
-      "The way back is to see clearly and love wisely. Ask a trusted friend what they see in your relationship, and listen. Notice whether your partner gives care back, in their own way. Keep one area of life that is fully yours: a hobby, a friendship, a savings account. One painful rescue in your youth often teaches more than any advice, and the partners you choose afterward tend to be far healthier.",
+      "Clear sight is the cure. Ask a trusted friend what they see in your relationship, and listen. Notice whether your partner gives care back, in their own way. Keep one area of life that is fully yours: a hobby, a friendship, a savings account. One painful rescue in your youth often teaches more than any advice, and the partners you choose afterward tend to be far healthier.",
     ],
     career: [
       "Work in its undeveloped form can drift without direction. You may move from job to job, never quite sure what you want, waiting for a calling to strike. Or you stay in work that drains you because change feels overwhelming. A talented painter spends ten years in a call center, telling herself she will start painting seriously next year. Each year slips by. Your gifts are real, but they need a channel.",
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
     feelings: [
       "The undeveloped side absorbs everyone's feelings like a sponge. You come home from a tense family visit carrying your mother's worry, your brother's anger and your father's sadness, unable to tell which feelings are yours. Watching the news can leave you shaken for days. This deep sensitivity is a gift, but without boundaries it leaves you overwhelmed and exhausted, unsure where you end and others begin.",
       "Numbing is often how you cope. At three in the morning, you are still watching one more episode or pouring one more glass of wine, trying to soften a feeling too big to face. The relief fades by morning, leaving you tired and foggy. Over time, these habits can grow into patterns that hurt your health. The feelings you avoid wait patiently, and they grow heavier the longer they are pushed down.",
-      "Find healthy ways to let feelings flow through you. Swim, paint, cry, write, pray or sing. After time with others, take a few minutes alone to ask, \"What am I feeling, and is it mine?\" Stress, crowds and too little sleep make the undeveloped side louder. Water, music, rest and one friend who understands your sensitivity make it softer. Your deep heart needs a safe shore to rest on.",
+      "Find healthy ways to let feelings flow through you. Swim, paint, cry, write, pray or sing. After time with others, take a few minutes alone to ask, \"What am I feeling, and is it mine?\" Crowded weeks and short nights turn the sponge into a flood. Water, music and one friend who understands your sensitivity wring it out again. Your deep heart needs a safe shore to rest on.",
     ],
     actions: [
       "Avoidance is the habit to watch. When something feels hard, you may simply drift away from it: ignore the email, miss the appointment, let the problem grow. You might say yes to a plan and then vanish when the day comes, too overwhelmed to explain. Friends and colleagues start to feel unsure whether they can count on you, and your luck, which needs connection, begins to fade.",
@@ -129,7 +129,7 @@ export const PART_OF_FORTUNE_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'What if I have Virgo rising and Part of Fortune in Pisces?',
-      a: "Then your Part of Fortune sits opposite your Ascendant, which means you were born near a full Moon. In whole sign houses it falls in your 7th house of partners. Your careful, practical nature finds its luck through a gentle, imaginative partner who helps you rest and trust life more. Close bonds built on kindness tend to pay off for you.",
+      a: "A Moon near full at your birth is what sets up this pair, since a wide gap between the lights throws the point to the far side of the chart. In whole sign terms that is your 7th house, the house of partners. You meet the world with care and order; your luck softens you through a dreamy, kind partner who teaches you to rest.",
     },
     {
       q: 'What if my Sun is in Virgo and my Part of Fortune is in Pisces?',
