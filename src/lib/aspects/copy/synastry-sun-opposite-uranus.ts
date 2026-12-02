@@ -14,7 +14,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
   },
   description: [
     'The Sun marks a person\'s core purpose. It is the part that wants to be seen and to matter. Through it, the Sun person feels any planet from another chart as a comment on who they are. An opposing planet feels like a voice from across the room, calling attention to what the Sun person leaves out.',
-    'Uranus stands for the break from the expected. Spending about seven years in each sign, it ties a person to the restless mood of their age group. Its exact degree is still personal and points to where someone needs to be free at any cost. Uranus looks at the rules and wants to try the opposite.',
+    'Uranus stands for the break from the expected. Lingering in each sign for about seven years, it ties a person to the restless mood of their age group. Its exact degree is still personal and points to where someone needs to be free at any cost. Uranus looks at the rules and wants to try the opposite.',
     'An opposition is 180 degrees, half the circle, with an orb of 7 degrees on our charts. It usually links signs across from each other, such as Leo and Aquarius, which share a theme and come at it from two ends. Oppositions bring polarity. Here, the Sun person\'s wish for a stable, shining self faces the Uranus person\'s need for freedom. Each sees in the other what they lack, and that is where the magnetism comes from.',
   ],
   quote: 'Across the chart, your Sun sees their Uranus and thinks, I could never live like that. Then you wonder what it would feel like.',
@@ -32,11 +32,11 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     attraction: [
       'The first pull is often the pull of opposites. The Sun person might be the reliable one at work, the one with a five year plan. The Uranus person shows up with a nose ring and a story about hitchhiking through the mountains. The Sun person is shocked, then curious. The Uranus person is charmed by the Sun person\'s certainty.',
       'Romance has the rhythm of a waltz, one stepping forward as the other steps back. The Sun person moves closer. The Uranus person needs a beat of space. Then the Uranus person returns, and the Sun person plays it cool. Couples of every kind feel this sway. When both enjoy the rhythm instead of fearing it, it can feel thrilling.',
-      'Desire often grows with distance. A weekend apart can make the reunion feel electric, and long distance love sometimes works surprisingly well here. Up close, the pair find each other endlessly interesting, as if each one knows a country the other has only seen in pictures.',
+      'Desire often grows with distance. A weekend apart can make the reunion feel electric, and long distance love sometimes works surprisingly well here. Up close, the pair find each other endlessly interesting, as if each one knows a country the other has only seen in pictures. Time apart gives each of them room to miss the other\'s strangeness.',
     ],
     friendship: [
       'Friends with this opposition learn a great deal from each other. The Sun friend might take a steady job and buy a house. The Uranus friend might live in a different city every year. Over long phone calls, each gets a window into the other\'s life. They help each other see that there is more than one way to live well.',
-      'Inside a couple, the friendship works because neither one tries to copy the other. They are different, and they like it that way. Each brings stories from a separate world. A parent and child with this aspect might seem like opposites at the dinner table, yet the child learns courage from the parent and the parent learns to loosen up.',
+      'As lovers, they stay friends because neither one tries to copy the other. They are different, and they like it that way. Each brings stories from a separate world. A grandparent and grandchild with this aspect might look like opposites at the dinner table, yet the child learns courage from the elder and the elder learns to loosen up.',
     ],
     conflict: [
       'Arguments often come from the polarity itself. The Sun person wants recognition and a clear plan. The Uranus person wants freedom and the right to change their mind. A fight about where to spend a holiday can turn into a fight about who they each are. Yet these clashes, handled well, teach both people to see the other side.',
@@ -58,7 +58,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'On the hard side, the polarity becomes a constant push and pull. The Sun person wants closeness and a clear commitment. The Uranus person feels the walls closing in and steps back. The Sun person reads that as rejection and pushes harder, or pulls away in pride. The pair swing back and forth like a pendulum that never comes to rest.',
-      'Projection can make it worse. Each person blames the other for the part of themselves they deny. The Sun person calls the Uranus person flaky, while ignoring their own wish for freedom. The Uranus person calls the Sun person controlling, while hiding their own wish for stability. The way back starts when each owns their side of the seesaw.',
+      'Projection can make it worse. Each person blames the other for the part of themselves they deny. The Sun person calls the Uranus person flaky, while ignoring their own wish for freedom. The Uranus person calls the Sun person controlling, while hiding their own wish for stability. Things improve when each owns their side of the seesaw.',
     ],
     lines: {
       attraction: 'A pendulum swing between chasing and fleeing.',
@@ -72,7 +72,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     ],
     friendship: [
       'Friends with this opposition can grow so different that they lose touch. The Sun friend settles into a career and a family. The Uranus friend moves abroad and changes careers twice. Each one starts to judge the other\'s choices. A visit every year or so, with open curiosity, keeps the friendship alive across the gap.',
-      'Inside a couple, the friendship can turn into a debate about how to live. Every choice, from a new couch to a vacation, becomes a vote on whose way is right. Agreeing that both ways have value takes the heat out. Taking turns choosing, and enjoying the other\'s choice, rebuilds the fun.',
+      'For lovers, the friendship can turn into a debate about how to live. Every choice, from a new couch to a vacation, becomes a vote on whose way is right. Agreeing that both ways have value takes the heat out. Taking turns choosing, and enjoying the other\'s choice, rebuilds the fun.',
     ],
     conflict: [
       'Fights under strain become about identity. The Sun person feels their very self is under attack. The Uranus person feels their freedom is being taken away. Neither one can back down without feeling erased. Voices rise and doors close, while the original issue, maybe a missed dinner, is long forgotten.',
@@ -92,7 +92,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'The heart of this opposition is learning from the person across the room. The Sun person grows by letting in some of the Uranus person\'s freedom. The Uranus person grows by taking on some of the Sun person\'s steady warmth. When each owns the quality they see in the other, the pull turns into partnership.',
+    'The heart of this opposition is learning from the person across the room. The Sun person can let in some of the Uranus person\'s freedom. The Uranus person can take on some of the Sun person\'s steady warmth. When each owns the quality they see in the other, the pull turns into partnership.',
     'Make space a planned part of the relationship. Agree on time apart and time together, and treat both as healthy. A pair who spend Fridays with their own friends and Saturdays with each other may find that the balance keeps both happy for years. Planned space feels like a gift instead of a threat.',
     'Talk about the polarity out loud. Name who tends to chase and who tends to flee. Laugh about it when you can. Couples who see the pattern as a shared dance, instead of a battle, can step through it gracefully. Each swing of the pendulum then brings them a little closer to the center.',
   ],
@@ -125,7 +125,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'Does this aspect need birth times?',
-      a: 'Seldom. Uranus moves so slowly that a birth date places it within a fraction of a degree, and a date fixes the Sun closely enough for a 7 degree orb. Birth times matter if you want to see which houses the opposition falls across.',
+      a: 'Seldom. Uranus inches along at well under a tenth of a degree a day, so a birth date fixes it, and a date fixes the Sun closely enough for a 7 degree orb. Birth times matter if you want to see which houses the opposition falls across.',
     },
   ],
 };

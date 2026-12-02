@@ -13,7 +13,7 @@ export const SATURN_SQUARE_URANUS: AspectCopy = {
     strained: ['stop and go', 'clashing with authority', 'sudden blowups', 'fear of being boxed in', 'tension in the body', 'rebel without a plan', 'rigid, then reckless', 'burning bridges'],
   },
   description: [
-    'Saturn is the keeper of form. It likes ladders, contracts, deadlines and walls that keep the weather out. It teaches through limits and delay, and those lessons grow into skill. Uranus is the spark that jumps the gap. It brings shocks, inventions and a need to live by your own lights. Where Saturn says wait your turn, Uranus asks why there is a line at all. Both have a point. Saturn knows that freedom with no floor collapses. Uranus knows that a floor with no doors turns into a cell.',
+    'Saturn is the keeper of form. It likes ladders, contracts, deadlines and walls that keep the weather out. It teaches through limits and delay, and those lessons grow into skill. Uranus is the spark that jumps the gap. It brings shocks and a need to live by your own lights. Where Saturn says wait your turn, Uranus asks why there is a line at all. Both have a point. Saturn knows that freedom with no floor collapses. Uranus knows that a floor with no doors turns into a cell.',
     'A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees of exact. Squares usually join signs of the same mode, which share a way of acting and so collide head on. The nature of a square is friction: pressure that drives growth and action. Saturn and Uranus square each other twice in each 45 year cycle. The waxing square comes about a decade after they meet, and the waning square about a decade before they meet again.',
     'Put these two at a right angle and you get a lot of pressure. Think of two plates of the earth\'s crust pushing into each other. For years nothing seems to happen. Then a quake hits, and ages later a range of mountains stands where flat land used to be. Your life can work like that, with long stretches of holding still under rules you dislike and then a sudden break. The gift is what gets built after the break. Many people with this square end up designing the systems that once hemmed them in.',
   ],
@@ -65,10 +65,10 @@ export const SATURN_SQUARE_URANUS: AspectCopy = {
     love: [
       'In love, the strain can look like a constant tug of war. You want the commitment, and then the commitment feels like a cage. You may pick a fight right after a big step forward, like the week after moving in together. The fight is really about fear, the fear of losing yourself inside someone else\'s life.',
       'Some people with this square choose partners who play one side of the tension for them. You might be the rebel with a very strict partner, or the strict one with a partner who disappears for days. The fights then seem to be about the other person, while the real push and pull lives in you.',
-      'Healing starts with naming the squeeze before it becomes a storm. Try saying "I feel boxed in this week, can we change something small?" A partner can work with that. Sudden exits and slammed doors are much harder to repair. Over time, honest small talks replace the big blowups.',
+      'Healing starts with naming the squeeze before it becomes a storm. Try saying "I feel boxed in this week, can we change something small?" A partner can work with that. Sudden exits and slammed doors are much harder to repair. Over time, honest small talks replace the big blowups, and the home feels calmer.',
     ],
     career: [
-      'At work, this square under strain can mean a pattern of quitting. You start a job with high hopes, run into its rules, push back, and leave after a year or two. Each exit feels justified. Over a decade, the pattern can cost you seniority, good references and money you would have earned by staying.',
+      'At work, this square under strain can mean a pattern of quitting. You start a job with high hopes, run into its rules, push back, and leave after a year or two. Each exit feels justified. Over a decade, the pattern can cost you seniority and money you would have earned by staying.',
       'You may also battle bosses in ways that hurt you. Being right is less useful than being heard, and a sharp email at midnight rarely wins the point. Pick your fights. Bring a plan with every complaint. When you show you can fix the problem, people start handing you the power to change it.',
     ],
     money: [
@@ -85,7 +85,7 @@ export const SATURN_SQUARE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'Start from this: with Saturn square Uranus, pressure is fuel. Each time you feel squeezed, ask what needs to change and what needs to stay. Write both lists. Then change one thing on the first list this month. Small, planned shifts drain off the pressure that would otherwise blow.',
+    'Start from this: with Saturn square Uranus, pressure is fuel. Each time you feel squeezed, ask what needs to change and what needs to stay. Write both lists. Then change one thing on the first list this month. Small, planned shifts drain off the pressure that would otherwise blow, like a valve on a boiler.',
     'Learn the rules before you break them. Most of the time, people with this square win more by knowing a system inside out than by fighting it from outside. A tenant who reads the whole lease and the local housing law gets much further with a landlord than one who shouts in the hallway.',
     'Give yourself room in your calendar and in your relationships. Build a weekly block of time that belongs to nobody but you. Agree with a partner on what freedom looks like for each of you. These small structures, chosen freely, take the edge off Saturn and give Uranus a safe place to play.',
     'Finally, look back at the walls you have already climbed. Each one made you stronger and taught you something about building better walls. The pressure in this square rarely goes away for good, and you would miss it if it did. With practice, it becomes the engine of your best and most lasting work, the kind other people lean on for years.',

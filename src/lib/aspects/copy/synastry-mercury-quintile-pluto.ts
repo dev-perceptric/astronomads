@@ -47,7 +47,7 @@ export const SYNASTRY_MERCURY_QUINTILE_PLUTO: AspectCopy = {
       'Commitment holds as long as the craft stays alive. Pairs who keep practicing their shared skill, through a hobby or a job, find the bond stays fresh. Those who let it lapse may feel a vague hole where something used to be. Coming back to the shared work usually brings the spark right back, often within a week or two.',
     ],
     forA: [
-      'For the Mercury person, this contact feels like finding a creative partner who sees what you miss. Your words get richer when the Pluto person adds their depth. You start writing or speaking with more weight and more nerve. The projects you make together come out better than anything you would make alone, and you know it.',
+      'For the Mercury person, the Pluto person can seem like the creative partner you always hoped to find, one who sees what you miss. Your words get richer when the Pluto person adds their depth. You start writing or speaking with more weight and more nerve. The projects you make together come out better than anything you would make alone, and you know it.',
       'You also enjoy the challenge. The Pluto person pushes you to find the deeper angle, and practice makes you better at it. Over time, you develop a sharper ear for what lies beneath other people\'s words. That skill serves you everywhere, from a job interview to a hard talk with a sister.',
     ],
     forB: [
@@ -71,7 +71,7 @@ export const SYNASTRY_MERCURY_QUINTILE_PLUTO: AspectCopy = {
     ],
     friendship: [
       'Between friends, rivalry can creep in. Both pride themselves on reading people, and one may start trying to prove they see more. A friendly debate about a mutual friend turns into a contest. Or one shows off an insight about the other in front of a group, which stings far more than either expected.',
-      'Agree to use the gift as a team. Share credit for every good insight. Keep each other\'s secrets out of the game entirely. When the rivalry is set aside, the friendship returns to its best: two curious minds working on the same mystery, each glad the other is there.',
+      'Agree to use the gift as a team. Share credit for every good insight. Keep each other\'s secrets out of the game entirely. When the rivalry is set aside, the friendship returns to its best: two curious minds working on the same mystery, each glad the other is there. The case gets solved faster, too, when nobody is keeping score.',
     ],
     conflict: [
       'Fights under strain can turn clever and cold. The Mercury person may twist words to win. The Pluto person may press on a known weak spot to land a blow. Both are skilled, so fights get sharp fast. Each walks away feeling outsmarted and hurt, and neither remembers what the fight was first about.',
@@ -92,7 +92,7 @@ export const SYNASTRY_MERCURY_QUINTILE_PLUTO: AspectCopy = {
   },
   growth: [
     'Practice is the heart of Mercury quintile Pluto. This contact gives a shared talent for finding and telling hidden truths, and it grows only with use. Choose a craft that fits, like writing or research, and work at it together on a schedule. The more you practice, the more the gift shows itself, often in ways neither of you expected.',
-    'Keep the play honest. Clever minds can turn games against each other. Agree that your skill is for the team and never a weapon. Share credit freely, especially in public, and keep each other\'s private stories far from your shared work unless both of you say yes.',
+    'Keep the play honest. Clever minds can turn games against each other. Agree that your skill is for the team and never a weapon. Share credit freely, especially in public, and keep each other\'s private stories far from your shared work unless both of you say yes. If a joke or a trap ever lands wrong, stop and name it on the spot.',
     'Let the talent mature. Quintile gifts often grow over many years. A pair who start out swapping theories about a television mystery might, a decade later, publish a book of local legends or teach a workshop on how to interview people. Patience turns a knack into a lasting craft that others come to admire.',
     'Notice where your knack shows up first. For some pairs it is puzzles, and for others it is helping friends untangle a mess. Follow that thread and give it a regular place in your week. The fifth harmonic likes a home, a specific craft to live in, and once you find it, practice stops feeling like work.',
   ],
@@ -111,7 +111,7 @@ export const SYNASTRY_MERCURY_QUINTILE_PLUTO: AspectCopy = {
     },
     {
       q: 'Does it matter whose Mercury and whose Pluto?',
-      a: 'Yes. The Mercury person usually brings the words and the playful surface. The Pluto person usually brings the depth and the hidden layer. Gender plays no part. If the contact runs both ways, the two take turns writing the clue and hiding the answer.',
+      a: 'Yes. The Mercury person usually brings the words and the playful surface. The Pluto person usually brings the depth and the hidden layer. Anyone can hold either side. If the contact runs both ways, the two take turns writing the clue and hiding the answer.',
     },
     {
       q: 'How do we find out if we have this aspect?',

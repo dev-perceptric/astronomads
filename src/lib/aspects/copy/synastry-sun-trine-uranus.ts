@@ -40,7 +40,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     ],
     conflict: [
       'Real fights are rare here, and mild when they happen. When a problem comes up, the pair often solve it with a creative idea instead of a long argument. If both want the spare room, one might suggest turning it into a shared studio with two desks. The Sun person feels heard. The Uranus person feels free.',
-      'Grudges rarely last with this pair. The Uranus person shares the honest view, and the Sun person can hear it without feeling attacked. A quick hug or a silly joke often ends the tension. The trust between them makes it easy to forgive and move on, sometimes within minutes.',
+      'Grudges rarely last more than an evening with this pair. The Uranus person shares the honest view, and the Sun person can hear it without feeling attacked. A quick hug or a silly joke often ends the tension. The trust between them makes it easy to forgive and move on, sometimes within minutes.',
     ],
     longRun: [
       'Time is kind to this trine, which keeps the relationship fresh with little effort. The pair tend to grow in the same direction, even when they take separate paths. They might change careers in the same year, or move abroad on a whim and settle in with ease. Life together feels like an ongoing experiment that both enjoy.',
@@ -88,7 +88,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     ],
     forB: [
       'On the Uranus side, trouble looks like comfort turning into boredom. Everything is fine, and fine starts to feel flat. You crave new sparks and may look for them elsewhere. You may barely notice you are pulling away until the Sun person says something, and by then they have felt it for a while.',
-      'Bring the sparks home, where they started. Share your new ideas with the Sun person first. Invite them into your latest passion. Plan a surprise that fits their heart. You will find the Sun person eager to join, and the relationship will feel fresh again without losing its ease.',
+      'Bring the sparks home, where they started. Share your new ideas with the Sun person first. Invite them into your latest passion. Plan a surprise that fits their heart, even a small one. You will find the Sun person eager to join, and the relationship will feel fresh again without losing its ease.',
     ],
   },
   growth: [

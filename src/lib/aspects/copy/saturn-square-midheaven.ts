@@ -96,7 +96,7 @@ export const SATURN_SQUARE_MIDHEAVEN: AspectCopy = {
     'In mutable signs, the square shows up as scattered pressure. Mutable signs adapt, so the friction comes as constant change: new bosses, shifting duties, a career that keeps changing shape. You may doubt which path is truly yours. A person with Saturn in Virgo square a Gemini Midheaven might bounce between sales jobs and teaching before finding a lasting home as a technical writer, where care with words finally pays. Saturn here asks you to commit to one direction long enough to see results.',
   ],
   outOfSign:
-    'Now and then Saturn squares the Midheaven by degree from signs of two different modes. Take Saturn at 29 degrees of Aries with the Midheaven at 2 degrees of Leo. They sit 93 degrees apart, inside the 6 degree orb, yet Aries is cardinal and Leo is fixed. The friction is real, though it tends to feel less locked in. Read it through both signs. Here an urge to start new things might rub against a wish for one proud public role, like an actor who keeps founding theater groups when the real goal is a lasting stage.',
+    'Now and then Saturn squares the Midheaven by degree from signs of two different modes. Take Saturn at 29 degrees of Aries with the Midheaven at 2 degrees of Leo. The gap is 93 degrees, well within the 6 degree orb, even though Aries is cardinal and Leo is fixed. The friction is real, though it tends to feel less locked in. Let both signs speak. Here an urge to start new things might rub against a wish for one proud public role, like an actor who keeps founding theater groups when the real goal is a lasting stage.',
   faq: [
     {
       q: 'What does Saturn square Midheaven mean in a birth chart?',

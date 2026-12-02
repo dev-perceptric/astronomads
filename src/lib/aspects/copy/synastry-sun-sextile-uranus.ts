@@ -52,7 +52,7 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
     ],
     forB: [
       'If you hold the Uranus, the Sun person is a warm audience for your ideas. You toss out a strange plan, and they say, sure, let\'s go. That rare response makes you feel valued. Your restless mind finds a partner who can build on your sparks without trying to tame them or slow them down.',
-      'Staying comes easily too. The Sun person rarely makes you feel caged. They give you room, and they cheer when you come back with news. Over time you may notice yourself making plans further ahead than usual, because life with them feels like a place that welcomes change.',
+      'Staying comes easily too. The Sun person rarely makes you feel caged, even on your most restless days. They give you room, and they cheer when you come back with news. Over time you may notice yourself making plans further ahead than usual, because life with them feels like a place that welcomes change.',
     ],
   },
   strained: {

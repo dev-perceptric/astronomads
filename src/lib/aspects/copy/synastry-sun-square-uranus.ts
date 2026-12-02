@@ -59,7 +59,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     overview: [
       'Under strain, this square turns into a constant tug of war. The Sun person plans, the Uranus person wrecks the plan, and both feel wronged. A birthday dinner gets skipped for a last minute concert. A promised move falls through. The Sun person starts to feel unimportant, and the Uranus person feels judged for being who they are.',
       'Pride and rebellion feed each other. The more the Sun person demands, the more the Uranus person resists. The more the Uranus person resists, the harder the Sun person pushes. Soon the fight is about control, and the original issue gets lost. Some pairs break up and get back together again and again, each time hoping for a different ending.',
-      'The way back starts by spotting the loop. Neither person is trying to hurt the other. One needs to feel steady and seen. The other needs to feel free and trusted. When both name those needs and choose one small promise to keep each week, the tug of war can loosen into a working tension.',
+      'Getting out starts with spotting the loop. Neither person is trying to hurt the other. One needs to feel steady and seen. The other needs to feel free and trusted. When both name those needs and choose one small promise to keep each week, the tug of war can loosen into a working tension.',
     ],
     lines: {
       attraction: 'Hot and cold swings that leave both people dizzy.',
@@ -93,7 +93,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'Growth here means using friction on purpose. The Sun person grows by letting their identity bend without breaking. The Uranus person grows by turning rebellion into steady change. Both win when they stop fighting each other and start pushing together against something outside, like a stale job or a dull town.',
+    'Growth here means using friction on purpose. For the Sun person, that means letting their identity bend without breaking. For the Uranus person, it means turning rebellion into steady change. Both win when they stop fighting each other and start pushing together against something outside, like a stale job or a dull town.',
     'Set clear rules for fights. Pause when voices rise, and come back within a day. Keep threats of leaving out of every argument. Rules like these feel unromantic, yet they let the spark stay hot without burning the house down. Many couples with this square say a few simple rules saved them.',
     'Once a year, look back at what the friction pushed you to try. Maybe a new city, maybe a braver job. Most pairs find a long list. Seen this way, the square stops looking like a problem and starts looking like a coach who never lets either of you coast.',
   ],

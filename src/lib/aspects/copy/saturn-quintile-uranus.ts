@@ -14,8 +14,8 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
   },
   description: [
     'Saturn gives form. It is the frame of a house, the grammar of a language and the scales a pianist plays every morning. It also carries limits and the slow reward of practice. Uranus gives the spark that breaks a pattern open. It is the strange chord, the sudden shortcut and the invention that seems to come from nowhere. On its own, Saturn can grow stiff, and Uranus can grow scattered. Each one needs what the other has.',
-    'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Quintiles belong to the fifth harmonic, which astrologers link with talent, style and the urge to make things. They seldom show up as big events. They show up as skills, the kind that grow when you work at them. Saturn and Uranus form a quintile twice in each 45 year cycle, and each pass lasts only months.',
-    'With these two in a quintile, structure and surprise become a craft. Think of origami. You start with one plain square of paper. The rules are strict: no cuts, no glue, only folds. Inside those rules, a skilled folder makes a crane, a frog or a rose that almost seems to breathe. That is the style of this aspect. You find fresh results by working inside firm limits, and you get better each year you practice.',
+    'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Quintiles belong to the fifth harmonic, which astrologers link with talent and the urge to make things. They seldom show up as big events. They show up as skills, the kind that grow when you work at them. Saturn and Uranus form a quintile twice in each 45 year cycle, and each pass lasts only months.',
+    'With these two in a quintile, structure and surprise become a craft. Think of origami. You start with one plain square of paper. The rules are strict: no cuts, no glue, only folds. Inside those rules, a skilled folder makes a crane or a rose that almost seems to breathe. That is the style of this aspect. You find fresh results by working inside firm limits, and you get better each year you practice.',
   ],
   quote: 'With Saturn quintile Uranus, the rules are the paper and the surprise lives in the fold.',
   best: {
@@ -39,7 +39,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
       'You may also become known for a method of your own. Over the years, you might develop a way of training new staff or filing records that others copy. Someone with this quintile in a small bakery might design a prep schedule so efficient that it becomes the template for every branch. Your style becomes part of the place.',
     ],
     money: [
-      'With money, this quintile favors smart systems. You may enjoy designing a budget the way others enjoy a crossword. Automatic transfers, clear categories and a few clever rules let your money grow while you think about other things. One person with this aspect might set up an app that rounds every purchase up and saves the change, then forget about it until the balance surprises them.',
+      'With money, this quintile favors smart systems. You may enjoy designing a budget the way others enjoy a crossword. Automatic transfers and a few clever rules let your money grow while you think about other things. One person with this aspect might set up an app that rounds every purchase up and saves the change, then forget about it until the balance surprises them.',
       'You may also earn through your designs. People with this quintile often make money from systems they build once and use many times, like a template they sell online, a board game they design or a method they teach. The early work is slow. Once the system runs, it pays you back again and again.',
     ],
     feelings: [
@@ -100,7 +100,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'What is a quintile in astrology?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with talent, creativity and personal style. Quintiles are minor aspects, so many charts leave them out. They tend to show as skills you build over time more than as events that happen to you.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with talent and personal style. Quintiles are minor aspects, so many charts leave them out. They tend to show as skills you build over time more than as events that happen to you.',
     },
     {
       q: 'Is Saturn quintile Uranus a generational aspect?',
