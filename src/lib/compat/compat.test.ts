@@ -11,7 +11,7 @@ import { MODE_THEMES } from '../astro/relate';
 import { PAIRS_WRITTEN } from './pairs';
 import type { PairCopy } from './types';
 
-const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b|\bcannot\b/i.test(t);
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bnot\b|n't\b|\bcannot\b/i.test(t);
 const words = (t: string) => t.trim().split(/\s+/).length;
 const strings = (v: unknown): string[] => (typeof v === 'string' ? [v] : Array.isArray(v) ? v.flatMap(strings) : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : []);
 const ORDER = ['aries', 'taurus', 'gemini', 'cancer', 'leo', 'virgo', 'libra', 'scorpio', 'sagittarius', 'capricorn', 'aquarius', 'pisces'];
@@ -36,7 +36,7 @@ describe('sign pair pages', () => {
       expect(PAIR.strengths.length, p).toBeGreaterThanOrEqual(4);
       expect(PAIR.challenges.length, p).toBeGreaterThanOrEqual(3);
       expect(PAIR.faq.length, p).toBeGreaterThanOrEqual(5);
-      expect(words(strings(PAIR).join(' ')), p).toBeGreaterThan(1400);
+      expect(words(strings(PAIR).join(" ")), p).toBeGreaterThan(3200);
       for (const t of strings(PAIR)) {
         expect(breaksRules(t), `${p}: ${t}`).toBe(false);
         if (words(t) > 30) {

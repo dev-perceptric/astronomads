@@ -6,7 +6,7 @@ import { SECTION_TITLES, sectionTitle } from './copy/types';
 import { famousBySign } from './famous';
 import { SIGN_FACTS, relation } from './signs';
 
-const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bnot\b|n't\b/i.test(t);
 
 describe('sign pages', () => {
   it('has facts for all 12 signs with opposites that point back', () => {
@@ -32,6 +32,7 @@ describe('sign pages', () => {
       for (const t of all) expect(breaksRules(t), `${key}: ${t}`).toBe(false);
       expect(Object.keys(copy!.matches)).toHaveLength(12);
       expect(copy!.sections.length).toBeGreaterThanOrEqual(6);
+      expect(all.join(' ').split(/\s+/).filter(Boolean).length, `${key}: length`).toBeGreaterThan(4500);
       // Every heading carries the sign's name, for search.
       for (const sec of copy!.sections) {
         expect(sec.title ?? SECTION_TITLES[sec.id], `${key}: ${sec.id} needs a heading`).toBeTruthy();

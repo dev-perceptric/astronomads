@@ -25,7 +25,7 @@ import { GROUP_LEAD, HouseGroups, SignGroups } from './AspectGroups';
 /*
  * One page per aspect ("Venus Trine Mars", "Venus Trine Mars in Synastry"), each in its own plain folder, laid
  * out like the placement pages: keywords on tarot cards, a description with the aspect drawn on a dial, the aspect
- * at its best and under strain, working with it, a cheat sheet, famous people born with it, questions and quick
+ * developed and undeveloped, working with it, a cheat sheet, famous people born with it, questions and quick
  * links. Aspects that can never form in one chart get a short page that says why.
  */
 
@@ -251,8 +251,8 @@ export default function AspectPage({ slug }: { slug: string }) {
         { id: 'description', title: `${title} description` },
         ...(sg && copy.bySign?.length ? [{ id: 'by-sign', title: `${title} ${sg.heading}` }] : []),
         ...(hg && copy.byHouse?.length ? [{ id: 'by-house', title: `${title} ${hg.heading}` }] : []),
-        { id: 'best', title: `${title} at its best` },
-        { id: 'strained', title: `${title} under strain` },
+        { id: 'developed', title: `Developed ${title}` },
+        { id: 'undeveloped', title: `Undeveloped ${title}` },
         { id: 'growth', title: `Working with ${title}` },
         { id: 'cheat-sheet', title: `${title} cheat sheet` },
         ...(famous.length ? [{ id: 'famous', title: `Famous people with ${title}` }] : []),
@@ -350,7 +350,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                       <span className={s.tarotSheen} aria-hidden="true" />
                       <span className={s.tarotTape} aria-hidden="true" />
                       <span className={s.tarotInner}>
-                        <span className={s.tarotLabel}>{side === 'best' ? 'At its best' : 'Under strain'}</span>
+                        <span className={s.tarotLabel}>{side === 'best' ? 'Developed' : 'Undeveloped'}</span>
                         <span className={s.tarotSigil} aria-hidden="true">
                           <Glyph3D name={A.key} size={40} color={A.color} ground="dark" />
                           <Glyph name={m.glyph} size={30} color={`color-mix(in oklch, ${m.color}, white 35%)`} weight={1.8} />
@@ -371,6 +371,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                   ))}
                 </div>
                 <p className={s.dignity}>{note}</p>
+                <p className={s.dignity}>Developed and undeveloped are two ends of the same aspect. Most people show traits from both cards, sometimes in the same week, and the mix shifts with age, stress and effort.</p>
 
                 <h2 id="description" className={z.sectionTitle}>
                   {title} description
@@ -405,10 +406,10 @@ export default function AspectPage({ slug }: { slug: string }) {
                   </>
                 )}
 
-                <h2 id="best" className={z.sectionTitle}>
-                  {title} at its best
+                <h2 id="developed" className={z.sectionTitle}>
+                  Developed {title}
                 </h2>
-                {copy.kind === 'natal' ? <NatalSide id="best" title={title} side={copy.best} theme={theme} /> : <SynSide id="best" title={title} side={copy.best} theme={theme} A={A.name} B={B.name} />}
+                {copy.kind === 'natal' ? <NatalSide id="developed" title={`Developed ${title}`} side={copy.best} theme={theme} /> : <SynSide id="developed" title={`Developed ${title}`} side={copy.best} theme={theme} A={A.name} B={B.name} />}
 
                 <blockquote className={z.quote}>
                   <Glyph name={m.glyph} size={26} color={m.color} weight={1.8} />
@@ -433,13 +434,13 @@ export default function AspectPage({ slug }: { slug: string }) {
                   </div>
                 </div>
 
-                <h2 id="strained" className={z.sectionTitle}>
-                  {title} under strain
+                <h2 id="undeveloped" className={z.sectionTitle}>
+                  Undeveloped {title}
                 </h2>
                 {copy.kind === 'natal' ? (
-                  <NatalSide id="strained" title={`Strained ${title}`} side={copy.strained} theme={theme} strained />
+                  <NatalSide id="undeveloped" title={`Undeveloped ${title}`} side={copy.strained} theme={theme} strained />
                 ) : (
-                  <SynSide id="strained" title={`Strained ${title}`} side={copy.strained} theme={theme} A={A.name} B={B.name} strained />
+                  <SynSide id="undeveloped" title={`Undeveloped ${title}`} side={copy.strained} theme={theme} A={A.name} B={B.name} strained />
                 )}
 
                 <h2 id="growth" className={z.sectionTitle}>
@@ -476,11 +477,11 @@ export default function AspectPage({ slug }: { slug: string }) {
                       </dd>
                     </div>
                     <div>
-                      <dt>At its best</dt>
+                      <dt>Developed</dt>
                       <dd>{copy.keywords.best.slice(0, 3).join(', ')}</dd>
                     </div>
                     <div>
-                      <dt>Under strain</dt>
+                      <dt>Undeveloped</dt>
                       <dd>{copy.keywords.strained.slice(0, 3).join(', ')}</dd>
                     </div>
                     <div>

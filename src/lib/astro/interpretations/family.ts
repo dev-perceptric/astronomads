@@ -50,7 +50,7 @@ export const FAMILY_CONTACT: Record<string, Record<Harmony, string>> = {
   "sun-pluto": {
     blend: "This bond runs deep, and one of you may have a strong, lasting effect on how the other grows. Your generations meet here with real intensity. Give your child private spaces of their own, like a drawer or a journal, and respect them fully.",
     ease: "You and your child can help each other through hard seasons, and trust can grow very strong over time. When your child faces a big change, like a new school, share a story of a time you grew through something difficult yourself.",
-    tension: "Power struggles can surface here, and part of the strain comes from the gap between your generations. When a standoff begins, offer your child two acceptable choices and let them pick, so both of you keep your dignity.",
+    tension: "Power struggles can surface here, and part of the friction comes from the gap between your generations. When a standoff begins, offer your child two acceptable choices and let them pick, so both of you keep your dignity.",
   },
   "moon-moon": {
     blend: "You and your child feel things in a very similar way, so you often sense each other's mood before a word is spoken. Keep a cozy comfort ritual for rough days, like warm cocoa and a blanket on the couch, that either of you can ask for.",
@@ -200,7 +200,7 @@ export const FAMILY_CONTACT: Record<string, Record<Harmony, string>> = {
   "mars-pluto": {
     blend: "Strong wills and deep drive meet here, and your bond can feel intense across the generations. Give your child big, safe challenges, like building a model or training for a race, where their strength can shine.",
     ease: "You and your child can push each other to grow stronger, and determination runs high in this bond. When your child faces a tough goal, like a hard test, share a story of your own persistence and help them make a plan.",
-    tension: "Power struggles can arise easily, and part of the strain comes from the gap between your generations. When conflict starts, take a break before anyone says hurtful words, and later solve the problem together with calm voices.",
+    tension: "Power struggles can arise easily, and part of the friction comes from the gap between your generations. When conflict starts, take a break before anyone says hurtful words, and later solve the problem together with calm voices.",
   },
   "jupiter-jupiter": {
     blend: "You and your child share similar hopes and beliefs, and your outlooks on life may line up well. Talk about the values that matter in your family, and let your child add their own ideas to a family motto you hang on the wall.",

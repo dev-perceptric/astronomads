@@ -30,31 +30,44 @@ export const SUN_IN_ARIES: PlacementCopy = {
   sign: 'aries',
   essence: '...',          // one line, under 25 words, for the hero and search results
   intro: '...',            // one paragraph, 70 to 110 words
-  keywords: { best: [8 short lowercase phrases], strained: [8 short lowercase phrases] },
-  description: ['...', '...', '...'],   // 3 paragraphs: what the point does, what the sign or house is, how they meet
+  keywords: { best: [8 short lowercase phrases], strained: [8 short lowercase phrases] },  // best = developed, strained = undeveloped
+  description: [4 or 5 paragraphs],   // what the point does, what the sign or house is, how they meet, and that one person shows both sides
   quote: '...',            // one line, a pull quote
   best: {
-    overview: [3 paragraphs],
+    overview: [3 or 4 paragraphs],
     lines: { love: '...', career: '...', money: '...' },   // one short line each, like a tarot card's
-    love: [3 paragraphs], career: [2 paragraphs], money: [2 paragraphs],
-    feelings: [2 paragraphs], actions: [2 paragraphs],
+    love: [3 or 4 paragraphs], career: [3 paragraphs], money: [3 paragraphs],
+    feelings: [3 paragraphs], actions: [3 paragraphs],
   },
-  strained: { same shape as best },
-  growth: [3 or 4 paragraphs of practical advice],
-  faq: [5 or 6 { q, a }],
+  strained: { same shape as best },  // the undeveloped side (the field keeps its old name; the word never appears in the copy)
+  growth: [4 or 5 paragraphs of practical steps from the undeveloped side toward the developed one],
+  faq: [8 to 10 { q, a }],
 };
 ```
 
 ## Length
 
-Over 1,800 words in all (the test counts every field). Aim for 2,000 to 2,400. Paragraphs run 50 to 110 words.
+Over 3,500 words in all (the test counts every field). Aim for 3,800 to 4,500. Paragraphs run 60 to 120 words.
+Every section on each side (overview, love, career, money, feelings, actions) has at least 3 paragraphs, every
+paragraph in them at least 45 words, and the page has at least 8 questions. The test checks all of it.
+
+## Detail
+
+More detail means more that a reader can picture and use, never padding. In each section:
+
+- One everyday scene: a person at a specific moment (a first date, a pay review, a group chat, a Sunday with
+  family) and what this placement makes them say or do there.
+- What changes it: the dignity, an aspect from Saturn or Jupiter, the house it falls in (for signs) or the sign
+  on the cusp (for houses), and how that shifts the picture.
+- How it moves through a life: how it tends to show at 20, at 35 and at 50.
+- One practical move the reader can try this week.
 
 ## Copy rules (the test fails a page that breaks the first four)
 
 1. Never the word "not", and no contractions ending in n't (don't, can't, won't, isn't, doesn't, aren't, wasn't).
    Say it the positive way: "stays", "skips", "avoids", "has trouble", "rarely", "without", "instead of", "never".
 2. No em dashes or en dashes. Use commas, colons or a new sentence. Avoid hyphens too: write "long term", "all or nothing".
-3. Never the word "quietly".
+3. Never the words "quietly" or "strain" (also "strained", "strains").
 4. Name no real people. Famous people are listed by the page from birth data.
 5. No "X, not Y" or "not X but Y" shapes (rule 1 already blocks most). No stacking of items in threes as a habit:
    vary lists (two, four, five items) or give one concrete example instead.
@@ -65,7 +78,15 @@ Over 1,800 words in all (the test counts every field). Aim for 2,000 to 2,400. P
    "testament", "in today's world", "it's important to note". No closing summaries that repeat the page.
 8. Every page is different. Do not reuse paragraphs or sentence frames from other pages; each sign and house
    gets its own images and examples.
-9. Under strain is the reversed card: honest about the hard side, never cruel, and always with a way back.
+9. The undeveloped side is the reversed card: honest about the hard side, never cruel, and always with a way back.
+
+## Developed and undeveloped
+
+The two sides of every page are "developed" and "undeveloped". Use those words in the copy ("when this placement
+is developed", "in its undeveloped form"); never "strain", "at its best" or "under strain". Say plainly, in the
+description and in one question, that the same placement carries both sets of traits: most people show some of
+each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they
+put in. Undeveloped is a starting point, never a verdict.
 10. Plain ASCII apostrophes and quotes are fine inside the strings (escape ' as \' in single quoted strings, or
     use double quotes for strings that contain apostrophes).
 
@@ -100,10 +121,10 @@ signs include one question on how this planet works with the person's Sun sign o
   and love fit together, what partner supports your path.
 - **Part of Fortune**: a calculated point (day births: Ascendant + Moon − Sun; night births: Ascendant + Sun − Moon)
   showing where wellbeing, ease, luck and material comfort flow when you follow the body and the natural path.
-  Under strain: chasing luck in the wrong places, ignoring what makes you feel well, hoarding.
+  Undeveloped: chasing luck in the wrong places, ignoring what makes you feel well, hoarding.
 - **Lilith (Black Moon Lilith)**: the mean lunar apogee, the far point of the Moon's orbit. The wild, untamed,
   rejected or exiled self; anger at being controlled; raw desire; shame and taboo; what you refuse to give up.
-  At its best: owned power, honesty about desire, fierce independence. Under strain: shame, rage, being pushed
+  Developed: owned power, honesty about desire, fierce independence. Undeveloped: shame, rage, being pushed
   out, or pushing others out. Keep it grounded and respectful, no shock value.
 
 ## Dignities (planets in signs only)

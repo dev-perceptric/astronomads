@@ -32,17 +32,17 @@ export const VENUS_TRINE_MARS: AspectCopy = {
   a: 'venus', aspect: 'trine', b: 'mars',
   essence: '...',          // one line, under 25 words
   intro: '...',            // one paragraph, 70 to 110 words
-  keywords: { best: [8 short lowercase phrases], strained: [8 short lowercase phrases] },
-  description: [3 paragraphs],   // what each point does, what the aspect does, how they meet
+  keywords: { best: [8 short lowercase phrases], strained: [8 short lowercase phrases] },  // best = developed, strained = undeveloped
+  description: [4 or 5 paragraphs],   // what each point does, what the aspect does, how they meet, and that one person shows both sides
   quote: '...',
-  best: {                  // natal: the same shape as placement pages
-    overview: [3 paragraphs],
+  best: {                  // the developed side. Natal: the same shape as placement pages
+    overview: [3 or 4 paragraphs],
     lines: { love: '...', career: '...', money: '...' },
-    love: [3 paragraphs], career: [2], money: [2], feelings: [2], actions: [2],
+    love: [3 or 4 paragraphs], career: [3], money: [3], feelings: [3], actions: [3],
   },
-  strained: { same shape },
-  growth: [3 or 4 paragraphs],
-  faq: [5 or 6 { q, a }],
+  strained: { same shape },  // the undeveloped side (the field keeps its old name; the word never appears in the copy)
+  growth: [4 or 5 paragraphs],  // concrete steps that move the undeveloped side toward the developed one
+  faq: [8 to 10 { q, a }],
 };
 ```
 
@@ -50,23 +50,23 @@ Synastry pages (`kind: 'synastry'`) use couple sections on each side:
 
 ```ts
   best: {
-    overview: [3 paragraphs],
+    overview: [3 or 4 paragraphs],
     lines: { attraction: '...', friendship: '...', conflict: '...' },
-    attraction: [3 paragraphs],   // chemistry, romance, desire
-    friendship: [2],              // talk, fun, being friends
-    conflict: [2],                // how they fight and make up
-    longRun: [2],                 // living together, commitment, years in
-    forA: [2],                    // how it feels for the person whose planet comes first ("the Venus person")
-    forB: [2],                    // how it feels for the person whose planet comes second ("the Mars person")
+    attraction: [3 or 4 paragraphs],   // chemistry, romance, desire
+    friendship: [3],              // talk, fun, being friends
+    conflict: [3],                // how they fight and make up
+    longRun: [3],                 // living together, commitment, years in
+    forA: [3],                    // how it feels for the person whose planet comes first ("the Venus person")
+    forB: [3],                    // how it feels for the person whose planet comes second ("the Mars person")
   },
 ```
 
 Write synastry for any two people: couples of any gender, and friends or family where it fits. Call them
 "the Venus person" and "the Mars person", or "your Venus, their Mars".
 
-Never pages (`kind: 'never'`) are short (500 to 900 words): `essence`, `intro`, `why` (2 or 3 paragraphs on the
-astronomy, in plain words), `instead` (3 or 4 paragraphs: the aspect that does form between these two, the
-synastry version, the transit, and what people often mean when they search this), and `faq` (4 or 5).
+Never pages (`kind: 'never'`) are shorter (1,100 to 1,500 words): `essence`, `intro`, `why` (3 or 4 paragraphs on the
+astronomy, in plain words, with the real numbers), `instead` (4 or 5 paragraphs: the aspect that does form between these two, the
+synastry version, the transit, and what people often mean when they search this), and `faq` (6 to 8).
 
 ## By sign, element, modality and axis
 
@@ -97,22 +97,46 @@ in fire, their Mars in fire"). For axes, say what each end of the axis pulls tow
 
 ## Length
 
-Natal and synastry pages: over 1,800 words in all (the test counts every field). Aim for 2,000 to 2,400.
-Paragraphs run 50 to 110 words.
+Natal and synastry pages: over 3,500 words in all (the test counts every field). Aim for 3,800 to 4,500.
+Paragraphs run 60 to 120 words. Every section on each side has at least 3 paragraphs (overview, love, career,
+money, feelings, actions; or overview, attraction, friendship, conflict, long run and each person), every paragraph
+in them at least 45 words, and at least 8 questions. The test checks all of it.
+
+## Detail
+
+More detail means more that a reader can picture and use, never padding. In each section:
+
+- One everyday scene: a person at a specific moment (a Sunday phone call, a pay review, the second year of a
+  lease, a group chat after a fight) and what this aspect makes them say or do there.
+- What changes it: the signs, houses or a tight orb that make it louder, and what a wide orb feels like.
+- How it moves through a life: how it tends to show at 20, at 35 and at 50, or early and late in a bond.
+- One practical move the reader can try this week.
+
+The questions answer what people really search: how common it is (from the table below only), whether it is
+good or bad, how it shows in love, at work and with money, whether it fades with age, and what it means if the
+person sees both sides in themselves.
 
 ## Copy rules (the test fails a page that breaks the first four)
 
 1. Never the word "not", and no contractions ending in n't. Say it the positive way.
 2. No em dashes or en dashes. Use commas, colons or a new sentence. Avoid hyphens too (write "long term"),
    except the aspect name "bi-quintile".
-3. Never the word "quietly".
+3. Never the words "quietly" or "strain" (also "strained", "strains").
 4. Name no real people.
 5. No "X, not Y" shapes. No stacking of items in threes as a habit: vary list lengths or give one example.
 6. Plain words at a 9th grade reading level, short sentences, warm and direct, concrete everyday examples.
 7. None of these: "delve", "tapestry", "journey", "navigate", "unlock", "embrace", "realm", "vibrant",
    "testament", "in today's world", "it's important to note". No closing summary that repeats the page.
 8. Every page is different. Fresh images, examples and sentence shapes on each one.
-9. Under strain is honest and kind, with a way back.
+9. The undeveloped side is honest and kind, with a way back.
+
+## Developed and undeveloped
+
+The two sides of every page are "developed" and "undeveloped". Use those words in the copy ("when this aspect is
+developed", "the undeveloped Venus person", "in its undeveloped form"); never "strain", "at its best" or
+"under strain". Say plainly, in the description and in one question, that the same aspect carries both sets of traits:
+most people show some of each, often in the same week, and the mix shifts with age, stress, the people around
+them and the effort they put in. Undeveloped is a starting point, never a verdict.
 
 ## The aspects
 

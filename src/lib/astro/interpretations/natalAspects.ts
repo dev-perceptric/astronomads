@@ -230,7 +230,7 @@ export const NATAL_ASPECT: Record<string, Record<Harmony, string>> = {
   'neptune-pluto': {
     blend: "You share with your generation a deep pull toward new beliefs and ideals, and you may feel it as a personal search for meaning. Exploring big questions through reading, art or faith can give your life a strong center.",
     ease: "Your generation carries a long, gentle link between dreams and deep change, and in you it may show as trust in renewal. You may find that hard endings often lead you toward a more meaningful path.",
-    tension: "Your generation lives with a strain between old ideals and deep change, and you may feel that pull as you shape your beliefs. Talking with people of other ages about what they believe can help you find your own clear view.",
+    tension: "Your generation lives with a pull between old ideals and deep change, and you may feel that pull as you shape your beliefs. Talking with people of other ages about what they believe can help you find your own clear view.",
   },
 };
 

@@ -8,7 +8,7 @@ import { ASPECT_COPY } from './copy';
 import { aspPoint, aspectSlug, hasOutOfSign, houseGroups, pairs, signGroups } from './meta';
 import { aspectCopySlug, type AspectCopy, type SynastrySide } from './types';
 
-const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bat (its|their) best\b|\bnot\b|n't\b/i.test(t);
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 
 function allText(c: AspectCopy): string[] {
@@ -51,18 +51,31 @@ describe('aspect pages', () => {
       it('is long and complete', () => {
         const n = words(allText(c).join(' '));
         if (c.kind === 'never') {
-          expect(n).toBeGreaterThan(450);
-          expect(c.why.length).toBeGreaterThan(0);
-          expect(c.instead.length).toBeGreaterThan(0);
-          expect(c.faq.length).toBeGreaterThanOrEqual(3);
+          expect(n).toBeGreaterThan(1100);
+          expect(c.why.length).toBeGreaterThanOrEqual(3);
+          expect(c.instead.length).toBeGreaterThanOrEqual(4);
+          expect(c.faq.length).toBeGreaterThanOrEqual(6);
           return;
         }
-        expect(n).toBeGreaterThan(1800);
+        expect(n).toBeGreaterThan(3500);
         expect(c.keywords.best.length).toBeGreaterThanOrEqual(6);
         expect(c.keywords.strained.length).toBeGreaterThanOrEqual(6);
-        expect(c.faq.length).toBeGreaterThanOrEqual(4);
+        expect(c.faq.length).toBeGreaterThanOrEqual(8);
+        expect(c.description.length).toBeGreaterThanOrEqual(4);
+        expect(c.growth.length).toBeGreaterThanOrEqual(4);
         const keys = c.kind === 'natal' ? (['overview', 'love', 'career', 'money', 'feelings', 'actions'] as const) : (['overview', 'attraction', 'friendship', 'conflict', 'longRun', 'forA', 'forB'] as const);
-        for (const side of [c.best, c.strained]) for (const k of keys) expect((side as unknown as Record<string, string[]>)[k].length, k).toBeGreaterThan(0);
+        for (const side of [c.best, c.strained])
+          for (const k of keys) {
+            const paras = (side as unknown as Record<string, string[]>)[k];
+            expect(paras.length, k).toBeGreaterThanOrEqual(3);
+            for (const t of paras) expect(words(t), `${k}: ${t}`).toBeGreaterThanOrEqual(45);
+          }
+      });
+      it('speaks of developed and undeveloped sides', () => {
+        if (c.kind === 'never') return;
+        const text = allText(c).join(' ');
+        expect(/\bundeveloped\b/i.test(text), 'undeveloped').toBe(true);
+        expect(/\bdeveloped\b/i.test(text.replace(/undeveloped/gi, '')), 'developed').toBe(true);
       });
       it('reads the aspect by sign, element, modality or axis', () => {
         if (c.kind === 'never') return;

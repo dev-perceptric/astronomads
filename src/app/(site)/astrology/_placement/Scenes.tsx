@@ -8,7 +8,7 @@ import v from './scenes.module.css';
 /*
  * Collage plates for placement pages: the element's NASA photograph as the backdrop, cutout stickers of
  * public domain objects on top (The Met, CC0), the planet as its NASA photograph or a vinyl decal of its
- * symbol, and the sign (or the house number) as a vinyl decal. "Under strain" plates add clouds, rain and
+ * symbol, and the sign (or the house number) as a vinyl decal. "Undeveloped" plates add clouds, rain and
  * lightning. Plain SVG and CSS; motion stops under prefers-reduced-motion.
  */
 

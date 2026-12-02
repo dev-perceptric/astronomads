@@ -7,7 +7,7 @@ import { famousWith } from './famous';
 import { famousLilith } from './famous';
 import { placementSlug, type PlacementCopy, type SideCopy } from './types';
 
-const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bat (its|their) best\b|\bnot\b|n't\b/i.test(t);
 const words = (t: string) => t.split(/\s+/).filter(Boolean).length;
 
 function allText(c: PlacementCopy): string[] {
@@ -48,11 +48,22 @@ describe('placement pages', () => {
         for (const t of allText(c)) expect(/\b(Obama|Beyonc|Einstein|Taylor Swift|Kardashian|Madonna)\b/.test(t), t).toBe(false);
       });
       it('is long and complete', () => {
-        expect(words(allText(c).join(' '))).toBeGreaterThan(1800);
+        expect(words(allText(c).join(' '))).toBeGreaterThan(3500);
         expect(c.keywords.best.length).toBeGreaterThanOrEqual(6);
         expect(c.keywords.strained.length).toBeGreaterThanOrEqual(6);
-        expect(c.faq.length).toBeGreaterThanOrEqual(4);
-        for (const side of [c.best, c.strained]) for (const k of ['overview', 'love', 'career', 'money', 'feelings', 'actions'] as const) expect(side[k].length, k).toBeGreaterThan(0);
+        expect(c.faq.length).toBeGreaterThanOrEqual(8);
+        expect(c.description.length).toBeGreaterThanOrEqual(4);
+        expect(c.growth.length).toBeGreaterThanOrEqual(4);
+        for (const side of [c.best, c.strained])
+          for (const k of ['overview', 'love', 'career', 'money', 'feelings', 'actions'] as const) {
+            expect(side[k].length, k).toBeGreaterThanOrEqual(3);
+            for (const t of side[k]) expect(words(t), `${k}: ${t}`).toBeGreaterThanOrEqual(45);
+          }
+      });
+      it('speaks of developed and undeveloped sides', () => {
+        const text = allText(c).join(' ');
+        expect(/\bundeveloped\b/i.test(text), 'undeveloped').toBe(true);
+        expect(/\bdeveloped\b/i.test(text.replace(/undeveloped/gi, '')), 'developed').toBe(true);
       });
     });
   }

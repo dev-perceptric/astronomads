@@ -117,7 +117,7 @@ export const SCORPIO: SignCopy = {
     {
       id: 'wellbeing',
       paras: [
-        'In traditional astrology Scorpio rules the reproductive organs, a link to the sign\'s themes of birth, renewal and close bonds. Scorpio people often hold stress inside, so the strain of a hard week can show up in their body before they admit it in words.',
+        'In traditional astrology Scorpio rules the reproductive organs, a link to the sign\'s themes of birth, renewal and close bonds. Scorpio people often hold stress inside, so the weight of a hard week can show up in their body before they admit it in words.',
         'Habits that release pent up feeling tend to help: swimming, long walks at dusk, lifting weights, journaling or an honest talk with someone they trust. Regular sleep and time alone to recharge matter too. This is general wellbeing, and anyone with a health question should see a doctor, Scorpio included.',
       ],
     },

@@ -8,7 +8,7 @@ import { TOOLS } from './registry';
 import type { ToolGuide } from './types';
 
 /** Copy rules from the brand voice: no dashes, no "quietly", no "not" or "n't". */
-const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b|\bcannot\b/i.test(t);
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bnot\b|n't\b|\bcannot\b/i.test(t);
 const words = (t: string) => t.trim().split(/\s+/).length;
 /** Every string inside a value, however deep. */
 const strings = (v: unknown): string[] => (typeof v === 'string' ? [v] : Array.isArray(v) ? v.flatMap(strings) : v && typeof v === 'object' ? Object.values(v).flatMap(strings) : []);
@@ -33,7 +33,7 @@ describe('tools', () => {
       for (const t of strings(GUIDE)) expect(breaksRules(t), `${slug}: ${t}`).toBe(false);
       expect(GUIDE.sections.length, slug).toBeGreaterThanOrEqual(8);
       expect(GUIDE.faq.length, slug).toBeGreaterThanOrEqual(8);
-      expect(words(strings({ s: GUIDE.sections, f: GUIDE.faq }).join(' ')), slug).toBeGreaterThan(1800);
+      expect(words(strings({ s: GUIDE.sections, f: GUIDE.faq }).join(' ')), slug).toBeGreaterThan(3500);
       expect(new Set(GUIDE.sections.map((x) => x.id)).size).toBe(GUIDE.sections.length);
       expect(GUIDE.description.length, slug).toBeLessThanOrEqual(170);
     }

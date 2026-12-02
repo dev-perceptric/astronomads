@@ -8,7 +8,7 @@ import { TRANSIT_SLOW } from './transitsSlow';
 
 const KEYS = BODIES.map((b) => b.key);
 const TONES = ['blend', 'ease', 'tension'] as const;
-const breaks = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
+const breaks = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bnot\b|n't\b/i.test(t);
 const ok = (t: string | undefined, minWords: number) => {
   expect(t, 'missing').toBeTruthy();
   expect(t!.split(/\s+/).length).toBeGreaterThanOrEqual(minWords);

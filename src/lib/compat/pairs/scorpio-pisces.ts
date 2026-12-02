@@ -41,7 +41,7 @@ export const PAIR: PairCopy = {
       id: 'work',
       paras: [
         "At work, this pair blends intuition with focus. Pisces has creative vision and an instinct for what people need, and Scorpio has the drive to turn that vision into results. In a design studio or a hospital, the two can make an excellent team. Pisces connects with clients and colleagues, while Scorpio handles strategy and protects the project from risks that others overlook.",
-        "Scorpio is a fixed sign and likes clear plans and deep focus. Pisces is mutable and adapts easily, changing course when new ideas arrive. That mix works well when Scorpio sets the structure and Pisces adds flexibility. It strains when deadlines slip, since Pisces may drift and Scorpio may tighten control. A shared calendar and regular check ins keep both of you on track.",
+        "Scorpio is a fixed sign and likes clear plans and deep focus. Pisces is mutable and adapts easily, changing course when new ideas arrive. That mix works well when Scorpio sets the structure and Pisces adds flexibility. It wobbles when deadlines slip, since Pisces may drift and Scorpio may tighten control. A shared calendar and regular check ins keep both of you on track.",
         "Both signs absorb the moods of a workplace, so stress spreads fast between them. Agree to protect each other's energy. Scorpio can shield Pisces from office politics, and Pisces can remind Scorpio to rest and see the bigger picture. With those habits, the two of you can build a creative business or a caring team with real heart that people love to join.",
       ],
     },

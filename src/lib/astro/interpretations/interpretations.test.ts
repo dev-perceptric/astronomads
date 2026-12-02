@@ -6,7 +6,7 @@ import { ANGLE_ASPECT, IN_HOUSE, IN_SIGN, NODE_ANGLE, NODE_CONTACT, POINT_INFO, 
 const POINTS: PointKey[] = [...BODIES.map((b) => b.key), 'nnode', 'snode', 'asc', 'mc'];
 const words = (t: string) => t.trim().split(/\s+/).length;
 /** Copy rules from the brand voice: no dashes, no "quietly", no "not X, Y" turns. */
-const breaksRules = (t: string) => /[—–]|\bquietly\b|\bnot\b|n't\b/i.test(t);
+const breaksRules = (t: string) => /[—–]|\bquietly\b|\bstrain(s|ed|ing)?\b|\bnot\b|n't\b/i.test(t);
 
 describe('interpretations', () => {
   it('has a meaning for every point', () => {

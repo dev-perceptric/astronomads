@@ -25,7 +25,7 @@ import v from './scenes.module.css';
 /*
  * One page per placement ("Moon in Scorpio", "Leo Rising", "Venus in the 7th House"), each in its own plain folder (astrology/moon-in-scorpio),
  * written as a blog article laid out like a tarot card meaning page: keywords, description, the placement at
- * its best and under strain (each with love, career, money, feelings and actions), a cheat sheet and quick navigation.
+ * developed and undeveloped sides (each with love, career, money, feelings and actions), a cheat sheet and quick navigation.
  */
 
 const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
@@ -59,7 +59,7 @@ export function placementMetadata(slug: string): Metadata {
   const p = parts(slug);
   if (!p) return {};
   const title = `${p.title} Meaning: Love, Career, Strengths and Challenges`;
-  const description = `${p.title}: ${p.copy.essence} What it means at its best and under strain, in love, work and money.`;
+  const description = `${p.title}: ${p.copy.essence} What it means developed and undeveloped, in love, work and money.`;
   return {
     title: { absolute: `${title} · Astronomads` },
     description,
@@ -179,8 +179,8 @@ export default function PlacementPage({ slug }: { slug: string }) {
   const toc = [
     { id: 'keywords', title: `${title} keywords` },
     { id: 'description', title: `${title} description` },
-    { id: 'best', title: `${title} at its best` },
-    { id: 'strained', title: `${title} under strain` },
+    { id: 'developed', title: `Developed ${title}` },
+    { id: 'undeveloped', title: `Undeveloped ${title}` },
     { id: 'growth', title: `Working with ${title}` },
     { id: 'cheat-sheet', title: `${title} cheat sheet` },
     ...(famous.length ? [{ id: 'famous', title: `Famous people with ${title}` }] : []),
@@ -275,7 +275,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
                   <span className={s.tarotSheen} aria-hidden="true" />
                   <span className={s.tarotTape} aria-hidden="true" />
                   <span className={s.tarotInner}>
-                    <span className={s.tarotLabel}>{side === 'best' ? 'At its best' : 'Under strain'}</span>
+                    <span className={s.tarotLabel}>{side === 'best' ? 'Developed' : 'Undeveloped'}</span>
                     <span className={s.tarotSigil} aria-hidden="true">
                       <Glyph3D name={point.key} size={46} color={point.color} ground="dark" />
                       <span className={s.tarotDot} />
@@ -300,6 +300,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
               ))}
             </div>
             <p className={s.dignity}>{note}</p>
+            <p className={s.dignity}>Developed and undeveloped are two ends of the same placement. Most people show traits from both cards, sometimes in the same week, and the mix shifts with age, stress and effort.</p>
 
             <h2 id="description" className={z.sectionTitle}>
               {title} description
@@ -313,10 +314,10 @@ export default function PlacementPage({ slug }: { slug: string }) {
               </p>
             ))}
 
-            <h2 id="best" className={z.sectionTitle}>
-              {title} at its best
+            <h2 id="developed" className={z.sectionTitle}>
+              Developed {title}
             </h2>
-            <Side id="best" label={`${title}`} title={title} side={copy.best} theme={theme} />
+            <Side id="developed" label={`Developed ${title}`} title={`Developed ${title}`} side={copy.best} theme={theme} />
 
             <blockquote className={z.quote}>
               {sign ? <Glyph name={sign.key as SignKey} size={26} color={color} weight={1.8} /> : <Glyph3D name={point.key} size={26} color={point.color} />}
@@ -339,10 +340,10 @@ export default function PlacementPage({ slug }: { slug: string }) {
               </div>
             </div>
 
-            <h2 id="strained" className={z.sectionTitle}>
-              {title} under strain
+            <h2 id="undeveloped" className={z.sectionTitle}>
+              Undeveloped {title}
             </h2>
-            <Side id="strained" label={`Strained ${title}`} title={`Strained ${title}`} side={copy.strained} theme={theme} strained />
+            <Side id="undeveloped" label={`Undeveloped ${title}`} title={`Undeveloped ${title}`} side={copy.strained} theme={theme} strained />
 
             <h2 id="growth" className={z.sectionTitle}>
               Working with {title}
@@ -375,11 +376,11 @@ export default function PlacementPage({ slug }: { slug: string }) {
                   <dd>{sign ? sign.keywords.slice(0, 3).join(', ') : cap(house!.area)}</dd>
                 </div>
                 <div>
-                  <dt>At its best</dt>
+                  <dt>Developed</dt>
                   <dd>{copy.keywords.best.slice(0, 3).join(', ')}</dd>
                 </div>
                 <div>
-                  <dt>Under strain</dt>
+                  <dt>Undeveloped</dt>
                   <dd>{copy.keywords.strained.slice(0, 3).join(', ')}</dd>
                 </div>
                 <div>
