@@ -989,6 +989,7 @@ import { SYNASTRY_URANUS_SQUARE_PLUTO } from './synastry-uranus-square-pluto';
 import { SYNASTRY_URANUS_TRINE_PLUTO } from './synastry-uranus-trine-pluto';
 import { SYNASTRY_URANUS_OPPOSITE_PLUTO } from './synastry-uranus-opposite-pluto';
 import { SYNASTRY_URANUS_QUINTILE_PLUTO } from './synastry-uranus-quintile-pluto';
+import { SYNASTRY_URANUS_BIQUINTILE_PLUTO } from './synastry-uranus-biquintile-pluto';
 import { SYNASTRY_URANUS_CONJUNCT_ASCENDANT } from './synastry-uranus-conjunct-ascendant';
 import { SYNASTRY_URANUS_SEXTILE_ASCENDANT } from './synastry-uranus-sextile-ascendant';
 import { SYNASTRY_URANUS_SQUARE_ASCENDANT } from './synastry-uranus-square-ascendant';
@@ -2009,6 +2010,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-uranus-trine-pluto': SYNASTRY_URANUS_TRINE_PLUTO,
   'synastry-uranus-opposite-pluto': SYNASTRY_URANUS_OPPOSITE_PLUTO,
   'synastry-uranus-quintile-pluto': SYNASTRY_URANUS_QUINTILE_PLUTO,
+  'synastry-uranus-biquintile-pluto': SYNASTRY_URANUS_BIQUINTILE_PLUTO,
   'synastry-uranus-conjunct-ascendant': SYNASTRY_URANUS_CONJUNCT_ASCENDANT,
   'synastry-uranus-sextile-ascendant': SYNASTRY_URANUS_SEXTILE_ASCENDANT,
   'synastry-uranus-square-ascendant': SYNASTRY_URANUS_SQUARE_ASCENDANT,

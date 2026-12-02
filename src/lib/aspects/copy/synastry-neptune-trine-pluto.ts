@@ -108,7 +108,7 @@ export const SYNASTRY_NEPTUNE_TRINE_PLUTO: AspectCopy = {
   faq: [
     {
       q: "Why does this trine show up between parents and children so often?",
-      a: "In our era, Neptune reaches a point 120 degrees ahead of Pluto's place about 25 to 35 years later. That is the usual gap between a parent and a child. So many families carry this trine, with the parent holding Pluto and the child holding Neptune.",
+      a: "In our era, a child born about 25 to 35 years after a parent often has Neptune about 120 degrees ahead of that parent's Pluto. That is the usual gap between a parent and a child. So many families carry this trine, with the parent holding Pluto and the child holding Neptune.",
     },
     {
       q: "Is Neptune trine Pluto a good aspect for a couple?",
@@ -124,7 +124,7 @@ export const SYNASTRY_NEPTUNE_TRINE_PLUTO: AspectCopy = {
     },
     {
       q: "Can an aspect this easy cause problems?",
-      a: "Yes, through drift. The pair may avoid hard talks, or let one person hold quiet power for years. Adding small doses of honest friction, such as regular check ins and shared goals, keeps the trine healthy.",
+      a: "Yes, through drift. The pair may avoid hard talks, or let one person hold power for years without naming it. Adding small doses of honest friction, such as regular check ins and shared goals, keeps the trine healthy.",
     },
     {
       q: "Which person feels this trine more?",
