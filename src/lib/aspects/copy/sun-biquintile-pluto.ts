@@ -36,7 +36,7 @@ export const SUN_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     career: [
       'At work, this aspect often blooms late. You may spend your twenties in jobs that feel like warm ups. Then, somewhere in your thirties or forties, you find work that uses everything you have learned. A former accountant with this bi-quintile might become a grief counselor at forty five and discover that every past job was training for it.',
-      'Fields that reward depth and lived wisdom suit you well, such as counseling, teaching, writing, mentoring and hospice care. Your strength is the trust people feel in you. They sense that you have been where they are, and that you came out the other side with something worth sharing.',
+      'Fields that reward depth and lived wisdom suit you well, such as counseling, teaching, writing, mentoring and hospice care. Even a weekend role, like leading a support group at the library, can light it up. Your strength is the trust people feel in you. They sense that you have been where they are, and that you came out the other side with something worth sharing.',
     ],
     money: [
       'With money, Sun bi-quintile Pluto tends to build wealth slowly. Early years may be lean or bumpy. Over time, your skill and judgment grow, and so does your income. A person with this aspect might take decades to build a reputation, then find that clients seek them out and pay well for their depth.',

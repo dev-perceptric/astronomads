@@ -30,7 +30,7 @@ export const SYNASTRY_MARS_CONJUNCT_ASCENDANT: AspectCopy = {
       conflict: 'Fast, direct arguments that clear the air in minutes.',
     },
     attraction: [
-      'The attraction here starts in the body. The Mars person notices the Ascendant person\'s walk, or the way they push hair out of their eyes. The Ascendant person feels watched in a way that is thrilling. People with this contact often remember the exact moment they met, down to the shirt the other one wore and the song playing in the background.',
+      'The attraction here starts in the body. The Mars person notices the Ascendant person\'s walk, or the way they push hair out of their eyes. The Ascendant person feels watched in a way that is thrilling. People with this contact often remember the exact moment they met, down to the shirt the other one wore.',
       'Desire tends to move fast. The Mars person is rarely shy here, because the Ascendant person seems to invite action just by standing there. A first date might be a climbing gym or a long bike ride along the river. The Ascendant person likes being met with that much energy, and often finds they match it step for step.',
       'Over time, the physical side stays strong. Touch feels natural and frequent, like a hand on the small of the back or a long hug at the airport gate. The Ascendant person feels more at home in their own body when the Mars person is near. Any gender can hold either role, and both often feel bolder, in bed and out of it.',
     ],
@@ -40,7 +40,7 @@ export const SYNASTRY_MARS_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     conflict: [
       'Arguments come quickly with Mars on the Ascendant, because the Mars person reacts to what they see. A tone of voice or a slammed cupboard sets them off, and they say so. The Ascendant person feels the heat directly and tends to answer in kind. The good news is that these fights are short. Nobody stews for days.',
-      'Making up is physical too. A walk around the block or a shared plate of fries can reset the mood. The best habit is to name the trigger once things cool: "When you raised your voice, I felt pushed." Saying it plainly keeps the same spark from lighting the same fight twice, and it teaches both people what the other needs.',
+      'Making up is physical too. A walk around the block or a shared plate of fries can reset the mood. The best habit is to name the trigger once things cool: "When you raised your voice, I felt pushed." Saying it plainly keeps the same spark from lighting the same fight twice.',
     ],
     longRun: [
       'Years in, this contact keeps a couple moving. They are the pair who still take the kayak out on cold mornings and start a new project every spring. The Mars person keeps nudging the Ascendant person to stay active and visible. The Ascendant person keeps giving the Mars person something to aim for. That loop holds energy in the home.',
