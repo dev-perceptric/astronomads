@@ -22,7 +22,7 @@ export const SYNASTRY_JUPITER_TRINE_URANUS: AspectCopy = {
     overview: [
       "At its best, this trine feels like ease. The Uranus person suggests a radical change, like working remotely from a mountain town, and the Jupiter person simply says, sounds good, let us look at houses. The plan works out. Luck seems to follow them, and the changes they make together tend to land softly.",
       "This contact brings out the relaxed side of Uranus and the inventive side of Jupiter. The Uranus person feels accepted enough to stop fighting for freedom. The Jupiter person feels inspired enough to grow in new directions. Neither person tries to control the other, and both feel more themselves.",
-      "Friends often envy how easily this pair adapt. A job loss becomes a chance to start fresh. A move becomes an adventure. The bond itself stays light and generous, giving each person space to explore and a warm place to return.",
+      "Friends often envy how easily this pair adapt. A job loss becomes a chance to start fresh. A move becomes an adventure. The bond itself stays light and generous, giving each person space to explore and a warm place to return. Even a flooded basement turns into a reason to redesign the whole ground floor.",
     ],
     lines: {
       attraction: "An easy, joyful pull that feels like freedom shared.",
@@ -40,19 +40,19 @@ export const SYNASTRY_JUPITER_TRINE_URANUS: AspectCopy = {
     ],
     conflict: [
       "Fights with this contact tend to be mild and short. The pair rarely hold grudges. When they disagree, they often find a fresh solution quickly, since both are open to new ideas. A clash about money might end with a creative budget neither had thought of.",
-      "Making up is simple. A shared laugh or a spontaneous outing usually clears the air. The habit worth building is saying hard things out loud, so small issues get settled before they grow.",
+      "Making up is simple. A shared laugh, a silly voice or a spontaneous drive to the coast usually clears the air within the hour. The habit worth building is saying hard things out loud, so small issues get settled before they grow.",
     ],
     longRun: [
-      "Over the years, this pair keep evolving together with little friction. They may change homes, jobs and hobbies many times, and each change feels like a natural step. The relationship stays lively without feeling unstable.",
+      "Over the years, this pair keep evolving together with little friction. They may change homes, jobs and hobbies many times, and each change feels like a natural step. The relationship stays lively without feeling unstable. A couple might live on a boat for two years, then buy a farmhouse, and both moves feel like their own idea.",
       "Commitment here grows from freedom. These two stay because they keep choosing each other, year after year. They give each other space, and that space keeps the bond strong. A couple might spend one summer apart on separate trips and come home closer than before. Steadier contacts elsewhere, like Moon to Moon, help them grow roots alongside the wings.",
     ],
     forA: [
       "For the Jupiter person, this contact feels like a breath of fresh air. The Uranus person shows you new ways to grow, and you take to them easily. Your faith in life gets a modern twist. You may find yourself trying things you once thought were only for others.",
-      "You also enjoy being the steady, generous one. The Uranus person values your support and your wide view. Your yes means a lot. You feel useful and inspired at once.",
+      "You also enjoy being the steady, generous one. The Uranus person values your support and your wide view. Your yes means a lot to someone who hears no so often. When they call with a strange plan, like building a sauna out of an old grain bin, you are the first person they think of. You feel useful and inspired at once.",
     ],
     forB: [
-      "For the Uranus person, the Jupiter person feels like open sky. You can be as different as you like, and they smile. Your ideas get support without lectures. You feel free and accepted together, which is rare for you.",
-      "You also find that change can bring good fortune. With the Jupiter person, your sudden shifts tend to land well. You learn to trust your instincts more, because they keep working out.",
+      "For the Uranus person, the Jupiter person feels like open sky. You can be as different as you like, and they smile. Your ideas get support without lectures. You feel free and accepted together, which is rare for you, and your guard drops a little each month.",
+      "You also find that change can bring good fortune. With the Jupiter person, your sudden shifts tend to land well. You learn to trust your instincts more, because they keep working out. A hunch to switch fields at thirty five, which friends called reckless, turns into the best decision of your working life.",
     ],
   },
   strained: {

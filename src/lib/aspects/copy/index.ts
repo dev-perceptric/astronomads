@@ -626,9 +626,13 @@ import { NORTH_NODE_SEXTILE_MIDHEAVEN } from './north-node-sextile-midheaven';
 import { NORTH_NODE_SQUARE_MIDHEAVEN } from './north-node-square-midheaven';
 import { NORTH_NODE_TRINE_MIDHEAVEN } from './north-node-trine-midheaven';
 import { NORTH_NODE_OPPOSITE_MIDHEAVEN } from './north-node-opposite-midheaven';
+import { NORTH_NODE_QUINTILE_MIDHEAVEN } from './north-node-quintile-midheaven';
+import { NORTH_NODE_BIQUINTILE_MIDHEAVEN } from './north-node-biquintile-midheaven';
 import { ASCENDANT_CONJUNCT_MIDHEAVEN } from './ascendant-conjunct-midheaven';
 import { ASCENDANT_SEXTILE_MIDHEAVEN } from './ascendant-sextile-midheaven';
 import { ASCENDANT_SQUARE_MIDHEAVEN } from './ascendant-square-midheaven';
+import { ASCENDANT_TRINE_MIDHEAVEN } from './ascendant-trine-midheaven';
+import { ASCENDANT_OPPOSITE_MIDHEAVEN } from './ascendant-opposite-midheaven';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -922,6 +926,7 @@ import { SYNASTRY_JUPITER_SQUARE_URANUS } from './synastry-jupiter-square-uranus
 import { SYNASTRY_JUPITER_TRINE_URANUS } from './synastry-jupiter-trine-uranus';
 import { SYNASTRY_JUPITER_OPPOSITE_URANUS } from './synastry-jupiter-opposite-uranus';
 import { SYNASTRY_JUPITER_QUINTILE_URANUS } from './synastry-jupiter-quintile-uranus';
+import { SYNASTRY_JUPITER_BIQUINTILE_URANUS } from './synastry-jupiter-biquintile-uranus';
 import { SYNASTRY_JUPITER_CONJUNCT_NEPTUNE } from './synastry-jupiter-conjunct-neptune';
 import { SYNASTRY_JUPITER_SEXTILE_NEPTUNE } from './synastry-jupiter-sextile-neptune';
 import { SYNASTRY_JUPITER_SQUARE_NEPTUNE } from './synastry-jupiter-square-neptune';
@@ -983,6 +988,7 @@ import { SYNASTRY_URANUS_SEXTILE_PLUTO } from './synastry-uranus-sextile-pluto';
 import { SYNASTRY_URANUS_SQUARE_PLUTO } from './synastry-uranus-square-pluto';
 import { SYNASTRY_URANUS_TRINE_PLUTO } from './synastry-uranus-trine-pluto';
 import { SYNASTRY_URANUS_OPPOSITE_PLUTO } from './synastry-uranus-opposite-pluto';
+import { SYNASTRY_URANUS_QUINTILE_PLUTO } from './synastry-uranus-quintile-pluto';
 import { SYNASTRY_URANUS_CONJUNCT_ASCENDANT } from './synastry-uranus-conjunct-ascendant';
 import { SYNASTRY_URANUS_SEXTILE_ASCENDANT } from './synastry-uranus-sextile-ascendant';
 import { SYNASTRY_URANUS_SQUARE_ASCENDANT } from './synastry-uranus-square-ascendant';
@@ -993,6 +999,7 @@ import { SYNASTRY_URANUS_BIQUINTILE_ASCENDANT } from './synastry-uranus-biquinti
 import { SYNASTRY_NEPTUNE_CONJUNCT_PLUTO } from './synastry-neptune-conjunct-pluto';
 import { SYNASTRY_NEPTUNE_SEXTILE_PLUTO } from './synastry-neptune-sextile-pluto';
 import { SYNASTRY_NEPTUNE_SQUARE_PLUTO } from './synastry-neptune-square-pluto';
+import { SYNASTRY_NEPTUNE_TRINE_PLUTO } from './synastry-neptune-trine-pluto';
 import { SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT } from './synastry-neptune-conjunct-ascendant';
 import { SYNASTRY_NEPTUNE_SEXTILE_ASCENDANT } from './synastry-neptune-sextile-ascendant';
 import { SYNASTRY_NEPTUNE_SQUARE_ASCENDANT } from './synastry-neptune-square-ascendant';
@@ -1639,9 +1646,13 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'north-node-square-midheaven': NORTH_NODE_SQUARE_MIDHEAVEN,
   'north-node-trine-midheaven': NORTH_NODE_TRINE_MIDHEAVEN,
   'north-node-opposite-midheaven': NORTH_NODE_OPPOSITE_MIDHEAVEN,
+  'north-node-quintile-midheaven': NORTH_NODE_QUINTILE_MIDHEAVEN,
+  'north-node-biquintile-midheaven': NORTH_NODE_BIQUINTILE_MIDHEAVEN,
   'ascendant-conjunct-midheaven': ASCENDANT_CONJUNCT_MIDHEAVEN,
   'ascendant-sextile-midheaven': ASCENDANT_SEXTILE_MIDHEAVEN,
   'ascendant-square-midheaven': ASCENDANT_SQUARE_MIDHEAVEN,
+  'ascendant-trine-midheaven': ASCENDANT_TRINE_MIDHEAVEN,
+  'ascendant-opposite-midheaven': ASCENDANT_OPPOSITE_MIDHEAVEN,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
@@ -1935,6 +1946,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-jupiter-trine-uranus': SYNASTRY_JUPITER_TRINE_URANUS,
   'synastry-jupiter-opposite-uranus': SYNASTRY_JUPITER_OPPOSITE_URANUS,
   'synastry-jupiter-quintile-uranus': SYNASTRY_JUPITER_QUINTILE_URANUS,
+  'synastry-jupiter-biquintile-uranus': SYNASTRY_JUPITER_BIQUINTILE_URANUS,
   'synastry-jupiter-conjunct-neptune': SYNASTRY_JUPITER_CONJUNCT_NEPTUNE,
   'synastry-jupiter-sextile-neptune': SYNASTRY_JUPITER_SEXTILE_NEPTUNE,
   'synastry-jupiter-square-neptune': SYNASTRY_JUPITER_SQUARE_NEPTUNE,
@@ -1996,6 +2008,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-uranus-square-pluto': SYNASTRY_URANUS_SQUARE_PLUTO,
   'synastry-uranus-trine-pluto': SYNASTRY_URANUS_TRINE_PLUTO,
   'synastry-uranus-opposite-pluto': SYNASTRY_URANUS_OPPOSITE_PLUTO,
+  'synastry-uranus-quintile-pluto': SYNASTRY_URANUS_QUINTILE_PLUTO,
   'synastry-uranus-conjunct-ascendant': SYNASTRY_URANUS_CONJUNCT_ASCENDANT,
   'synastry-uranus-sextile-ascendant': SYNASTRY_URANUS_SEXTILE_ASCENDANT,
   'synastry-uranus-square-ascendant': SYNASTRY_URANUS_SQUARE_ASCENDANT,
@@ -2006,6 +2019,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-neptune-conjunct-pluto': SYNASTRY_NEPTUNE_CONJUNCT_PLUTO,
   'synastry-neptune-sextile-pluto': SYNASTRY_NEPTUNE_SEXTILE_PLUTO,
   'synastry-neptune-square-pluto': SYNASTRY_NEPTUNE_SQUARE_PLUTO,
+  'synastry-neptune-trine-pluto': SYNASTRY_NEPTUNE_TRINE_PLUTO,
   'synastry-neptune-conjunct-ascendant': SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT,
   'synastry-neptune-sextile-ascendant': SYNASTRY_NEPTUNE_SEXTILE_ASCENDANT,
   'synastry-neptune-square-ascendant': SYNASTRY_NEPTUNE_SQUARE_ASCENDANT,

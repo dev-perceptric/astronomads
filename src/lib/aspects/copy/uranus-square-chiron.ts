@@ -77,7 +77,7 @@ export const URANUS_SQUARE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, the strain feels like a nervous system on high alert. You flinch at change, even good change, because change once brought pain. At the same time, sameness makes you restless. Living between those two pressures can be tiring. Some days you feel raw for no clear reason at all.',
-      'You may also distrust help. Therapists, doctors and well meaning friends can feel like one more system that might fail you. You test them hard. That caution has roots, and it deserves respect. It also keeps good help at arm\'s length longer than you need, and the wound waits for you.',
+      'You may also distrust help. Doctors and well meaning friends can feel like one more system that might fail you. You test them hard. That caution has roots, and it deserves respect. It also keeps good help at arm\'s length longer than you need, and the wound waits for you.',
     ],
     actions: [
       'Burning things down is the square at its worst. You cut off a friend or move across the country after one bad night. Change feels like relief for a week. Then the old feeling catches up, and you are in a new place with the same ache, unpacking boxes alone.',

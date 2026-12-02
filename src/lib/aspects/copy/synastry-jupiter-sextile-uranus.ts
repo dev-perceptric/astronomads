@@ -86,7 +86,7 @@ export const SYNASTRY_JUPITER_SEXTILE_URANUS: AspectCopy = {
       "Your best move is to act on one idea yourself and invite them along. Lead by doing. Your enthusiasm is strong, and when you put it into motion, the Uranus person often follows. Small wins rebuild trust in the bond.",
     ],
     forB: [
-      "For the Uranus person, strain feels like your ideas get a nod and then disappear. The Jupiter person agrees with everything but helps with little. You may feel unseen, or you may stop sharing, since nothing comes of it.",
+      "For the Uranus person, strain feels like your ideas get a nod and then disappear. The Jupiter person agrees with everything but helps with little. You may feel unseen, or you may stop sharing, since nothing comes of it. A great idea for a weekend market stall dies in a text thread with a thumbs up and no follow up.",
       "Your best move is to ask for one concrete thing. Instead of tossing out ten ideas, pick one and say what kind of help you want. The Jupiter person loves to give when the request is clear. You both get to see the idea come alive.",
     ],
   },

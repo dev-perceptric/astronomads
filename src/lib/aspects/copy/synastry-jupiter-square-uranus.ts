@@ -43,15 +43,15 @@ export const SYNASTRY_JUPITER_SQUARE_URANUS: AspectCopy = {
       "Making up usually takes a change on top of an apology. They might rearrange the household, set a new rule about money or agree to a trial period for a big move. The fight becomes fuel for an upgrade. A good habit is taking a short break before deciding, so the change is wise as well as bold.",
     ],
     longRun: [
-      "Over the years, this pair rarely stays still. They might rebuild their lives several times, each time a little wiser. The friction that once caused fights becomes a shared engine for growth. Many such couples say they never got bored, even after decades.",
+      "Over the years, this pair rarely stays still. They might rebuild their lives several times, each time a little wiser. The friction that once caused fights becomes a shared engine for growth. Many such couples say they never got bored, even after decades. One pair might run a bakery in their thirties, sail around the coast in their forties and teach pottery in their fifties.",
       "Commitment here means agreeing to keep changing together. The bond holds when both accept that the other will always challenge them. Steadier contacts elsewhere, such as Moon to Venus or Saturn to the Sun, help the pair rest between shake ups and feel at home with each other.",
     ],
     forA: [
       "For the Jupiter person, this contact feels like having your beliefs tested in the best way. The Uranus person asks why, and you have to find a better answer. Your faith grows deeper and wiser. You may end up teaching something you only learned because they pushed you.",
-      "You also discover your own wild streak. Around the Uranus person, you take bigger risks and try bolder plans. You might start a business you once called too strange. The friction wakes up a sense of adventure you forgot you had.",
+      "You also discover your own wild streak. Around the Uranus person, you take bigger risks and try bolder plans. You might start a business you once called too strange. The friction wakes up a sense of adventure you forgot you had, and you start to enjoy the wobble.",
     ],
     forB: [
-      "For the Uranus person, the Jupiter person feels like a worthy opponent. Your urge to break rules meets someone with real conviction. You have to explain your ideas, and in doing so you make them clearer. Your rebellion gains a purpose.",
+      "For the Uranus person, the Jupiter person feels like a worthy opponent. Your urge to break rules meets someone with real conviction. You have to explain your ideas, and in doing so you make them clearer. Your rebellion gains a purpose. Arguing with them is like sharpening a knife on a stone: it stings a little, and you come away with a cleaner edge.",
       "You also find that someone believes in your future even when you argue. The Jupiter person may push back, but they still back you. That mix gives you courage. You start to see that freedom can grow inside a bond instead of only outside it.",
     ],
   },
@@ -74,20 +74,20 @@ export const SYNASTRY_JUPITER_SQUARE_URANUS: AspectCopy = {
       "Shared plans can blow up too. They might start a band, then split over the sound. Or they plan a trip and fight about the route until one cancels. Agreeing on roles before starting, and keeping the stakes small at first, keeps the friendship safe.",
     ],
     conflict: [
-      "Fights under strain can escalate fast. The Jupiter person says you always do this, and the Uranus person says you never listen. Then someone walks out. The door slam becomes the ending of every argument, and nothing gets solved.",
+      "Fights under strain can escalate fast. The Jupiter person says you always do this, and the Uranus person says you never listen. Then someone walks out. The door slam becomes the ending of every argument, and nothing gets solved. Over months, both start to brace for the next blowup, and small talk at breakfast turns careful.",
       "The fix starts with a rule: no exits during a fight unless both agree to a break with a set time to return. The Jupiter person can practice asking questions instead of giving answers. The Uranus person can practice saying what they need before the urge to run takes over.",
     ],
     longRun: [
-      "Years in, the risk is exhaustion. Constant change can leave both people tired and unsure of each other. Money may run thin from risky bets. Children may feel the instability. One person might finally choose a calmer life with someone else.",
+      "Years in, the risk is exhaustion. Constant change can leave both people tired and unsure of each other. Money may run thin from risky bets. Children may feel the instability. One person might finally choose a calmer life with someone else, simply to rest.",
       "What helps is building one area of life that stays steady, like a regular Friday dinner or a savings account nobody touches. That anchor lets the pair keep their spark for change without losing their footing. Counseling can help them learn to argue without burning the house down.",
     ],
     forA: [
-      "For the Jupiter person, strain feels like your best plans keep getting sabotaged. You offer faith and vision, and the Uranus person seems to throw it back. You may feel unappreciated or start preaching louder to be heard.",
-      "Your best move is to hold your vision more loosely. Ask the Uranus person what they would change, and mean it. Let the plan bend. Your faith grows stronger when it can handle a surprise.",
+      "For the Jupiter person, strain feels like your best plans keep getting sabotaged. You offer faith and vision, and the Uranus person seems to throw it back. You may feel unappreciated or start preaching louder to be heard. A trip you planned for months gets swapped for a last minute idea, and the hurt lingers.",
+      "Your best move is to hold your vision more loosely. Ask the Uranus person what they would change, and mean it. Let the plan bend. Your faith grows stronger when it can handle a surprise. Try leaving one blank day in every plan you make together, a day the Uranus person gets to fill however they like.",
     ],
     forB: [
-      "For the Uranus person, strain feels like being lectured. The Jupiter person's certainty can feel like a cage, and you may break away just to breathe. Then you feel guilty or misunderstood.",
-      "Your best move is to say what feels confining before you bolt. Offer an alternative instead of a flat refusal. When the Jupiter person hears your reason, they often adjust. You keep your freedom and keep the bond.",
+      "For the Uranus person, strain feels like being lectured. The Jupiter person's certainty can feel like a cage, and you may break away just to breathe. Then you feel guilty or misunderstood. You may wonder why someone who backs you so warmly can also feel so heavy, and the mixed feeling makes you restless.",
+      "Your best move is to say what feels confining before you bolt. Offer an alternative instead of a flat refusal. When the Jupiter person hears your reason, they often adjust. You keep your freedom and keep the bond. A short text that says I need a day to think does more good than a sudden silence that lasts a week.",
     ],
   },
   growth: [

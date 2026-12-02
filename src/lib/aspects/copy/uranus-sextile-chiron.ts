@@ -13,7 +13,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
     strained: ['missed chances', 'waiting to be rescued', 'big talk about change', 'scattered help', 'shrugging off hurt', 'too cool to ask', 'half finished fixes', 'drifting past the door'],
   },
   description: [
-    'Uranus stands for the new and the sudden. It shows where you break routine, try the untested and feel most free. Chiron is a small body with a long, oval orbit that takes about 50 years to circle the Sun. It points to a tender spot you have carried for a long time, and to the wisdom that grows around it, the way a tree grows thick bark around an old cut.',
+    'Uranus stands for the new and the sudden. It shows where you break routine and feel most free. Chiron is a small body with a long, oval orbit that takes about 50 years to circle the Sun. It points to a tender spot you have carried for a long time, and to the wisdom that grows around it, the way a tree grows thick bark around an old cut.',
     'A sextile is an angle of 60 degrees, one sixth of the circle, counted within 4 degrees on our charts. It usually links signs of friendly elements: fire with air, or earth with water. The tone is helpful and light. Think of a neighbor who leaves a ladder by the fence for you. It is useful and kind, and also easy to ignore. Sextiles reward the people who act on them.',
     'With Uranus and Chiron in a sextile, change keeps offering a hand to healing. You heal best by trying something new, and new things go better when you bring your own history along. The two points cooperate. Life tends to drop small chances in your path, like a flyer for a support group pinned up at the laundromat. Each one is an offer. Taking it is your part.',
   ],
@@ -81,7 +81,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
     ],
     actions: [
       'In action, strain looks like starting and scattering. You try yoga for a week, then switch to journaling. Each one might help with time. Spread this thin, neither gets the chance. Pick the one you liked best and give it a full season before you judge it. Depth is where this sextile pays out.',
-      'You might also wait for perfect timing. The right moment to call the support line or try the new therapy keeps sliding to next month. Sextiles reward action more than readiness. Set a date, tell a friend and go, even if you feel only half ready on the day. Readiness tends to show up after you start.',
+      'You might also wait for perfect timing. The right moment to call the support line or try the new therapy keeps sliding to next month. Sextiles reward action more than readiness. Set a date with a friend and go, even if you feel only half ready on the day. Readiness tends to show up after you start.',
     ],
   },
   growth: [
@@ -98,7 +98,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
   faq: [
     {
       q: 'What does Uranus sextile Chiron mean in a birth chart?',
-      a: 'Your chart shows Uranus and Chiron roughly 60 degrees apart, no more than 4 degrees from exact. Change and healing work together. You tend to heal through new people, new tools and fresh ideas, and chances to do so show up often. The gift grows when you act on those chances.',
+      a: 'Your chart shows Uranus and Chiron roughly 60 degrees apart, no more than 4 degrees from exact. Change and healing work together. You tend to heal through new people and fresh ideas, and chances to do so show up often. The gift grows when you act on those chances.',
     },
     {
       q: 'Is Uranus sextile Chiron a generational aspect?',

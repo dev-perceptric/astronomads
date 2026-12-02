@@ -13,7 +13,7 @@ export const URANUS_TRINE_CHIRON: AspectCopy = {
     strained: ['taking the gift for granted', 'breezing past pain', 'helping everyone but yourself', 'cool distance', 'skipping the deep work', 'restless comfort', 'shrugging off feelings', 'talent left on the shelf'],
   },
   description: [
-    'Uranus is the awakener. It shows where you crave freedom, where surprises tend to strike and where you think in ways others find unusual. Chiron is a small body that swings between the orbits of Saturn and Uranus on a loop of about 50 years. In astrology it marks an early ache and the hard won wisdom that grows from it, the kind that lets you help others who carry the same ache.',
+    'Uranus is the awakener. It shows where you crave freedom and where you think in ways others find unusual. Chiron is a small body that swings between the orbits of Saturn and Uranus on a loop of about 50 years. In astrology it marks an early ache and the hard won wisdom that grows from it, the kind that lets you help others who carry the same ache.',
     'A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees of exact. Trines usually join signs of one element, so the two points share a basic nature. The result is flow. Energy moves between them like water down a gentle slope, and the talent it brings can feel so normal that you forget you have it.',
     'With Uranus trine Chiron, change and healing are on speaking terms. A move or a new job tends to shake loose an old hurt in a good way. You also find your oddness easier to carry than most people do. The things that once made you feel different become, without much fuss, the things that make you useful to others when life turns strange.',
   ],
@@ -69,7 +69,7 @@ export const URANUS_TRINE_CHIRON: AspectCopy = {
     ],
     career: [
       'At work, the strain can mean being everyone\'s helper and nobody\'s leader. You fix every crisis and calm every coworker, yet your own goals never get a turn. A manager may love having you around and never think to promote you. A talent for helping is real. It also needs a direction.',
-      'You might also coast. Unusual problems come easily to you, so you skip the training that would turn your gift into a career. A friend with less talent and more drive ends up running the clinic you dreamed about. Pick a skill, study it properly and let others see your plans.',
+      'You might also coast. Unusual problems come easily to you, so you skip the training that would turn your gift into a career. A friend with less talent and more drive ends up running the clinic you dreamed about. Pick a skill and study it properly. Let others see your plans.',
     ],
     money: [
       'With money, the strain is too much calm. Since surprises usually work out, you may skip the budget and trust the next gig to cover things. Then two lean months land back to back. Small leaks, like forgotten subscriptions, can drain more than you think when nobody is watching. Calm is lovely until the rent is due.',

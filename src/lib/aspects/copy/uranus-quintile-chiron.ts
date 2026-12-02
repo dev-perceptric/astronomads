@@ -13,8 +13,8 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
     strained: ['cleverness as a shield', 'gimmicks over substance', 'talent left unpracticed', 'clever and cold', 'restless tinkering', 'joking past pain', 'style without depth', 'fear of looking odd'],
   },
   description: [
-    'Uranus is the inventor of the zodiac. It sparks new ideas, quick leaps and the wish to do things your own way. Chiron is a small body on a long, tilted loop between Saturn and Uranus, taking about 50 years to go round. It shows a hurt you carried early, and a way of helping that grows from it. Put simply, Uranus brings the spark and Chiron brings a reason to use it.',
-    'A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts only within 2 degrees, so it is tight and specific. The fifth harmonic is linked with craft, style and the hand that makes things. Think of five fingers working together. Quintiles rarely show up as raw luck. They show up as a talent that sharpens each time you use it.',
+    'Uranus is the inventor of the zodiac. It sparks new ideas and the wish to do things your own way. Chiron is a small body on a long, tilted loop between Saturn and Uranus, taking about 50 years to go round. It shows a hurt you carried early, and a way of helping that grows from it. Put simply, Uranus brings the spark and Chiron brings a reason to use it.',
+    'A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts only within 2 degrees, so it is tight and specific. The fifth harmonic is linked with craft and the hand that makes things. Think of five fingers working together. Quintiles rarely show up as raw luck. They show up as a talent that sharpens each time you use it.',
     'With Uranus quintile Chiron, the craft is inventive healing. You find unusual ways to ease pain, often with humor or a clever twist. Maybe you make up a song to get a scared child through a blood test. Maybe you reshape a crutch handle in your garage so it stops hurting your wrist. The talent starts small and personal, then grows into something others recognize as yours.',
   ],
   quote: 'With Uranus quintile Chiron, the cure comes with your fingerprints on it.',
@@ -47,7 +47,7 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
       'You also feel joy when you craft something that helps. Fixing a problem in a clever way lights you up. That spark of pride is healthy. It reminds you that the old hurt has turned into a source of skill, and skill is something nobody can take away from you.',
     ],
     actions: [
-      'You tinker. You try one approach, adjust it and try again. A friend struggling with sleep might get a homemade playlist, and a week later a better one with your notes tucked inside. You enjoy refining. Each round makes the fix a little more yours, and a little more useful to the next person.',
+      'You tinker. You try one approach, then adjust it. A friend struggling with sleep might get a homemade playlist, and a week later a better one with your notes tucked inside. You enjoy refining. Each round makes the fix a little more yours, and a little more useful to the next person.',
       'You also teach by showing. Instead of long lectures, you demonstrate, often with humor. People learn your tricks and pass them on. Over time, little bits of your style spread through your circle like a family recipe shared across a neighborhood. Someday a stranger may use your trick without knowing where it came from.',
     ],
   },
@@ -97,7 +97,7 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'What is a quintile in astrology?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of a circle. It belongs to the fifth harmonic, which astrologers link with talent, craft and personal style. We count it within 2 degrees of exact. Quintiles are subtler than the major aspects and show up most when you work at them.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of a circle. It belongs to the fifth harmonic, which astrologers link with talent and personal style. We count it within 2 degrees of exact. Quintiles are subtler than the major aspects and show up most when you work at them.',
     },
     {
       q: 'Is Uranus quintile Chiron a generational aspect?',

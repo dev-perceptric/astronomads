@@ -48,11 +48,11 @@ export const SYNASTRY_JUPITER_OPPOSITE_URANUS: AspectCopy = {
     ],
     forA: [
       "For the Jupiter person, this contact feels like your world getting bigger in an unexpected direction. The Uranus person shows you that freedom and faith can live together. Your beliefs get tested, and they grow more honest. You may find yourself defending a new idea you once dismissed.",
-      "You also feel needed. The Uranus person leans on your sense of meaning when their own life feels chaotic. Your wisdom has an eager student, even when they argue. That role brings out your best: generous, patient and open.",
+      "You also feel needed. The Uranus person leans on your sense of meaning when their own life feels chaotic. Your wisdom has an eager student, even when they argue. That role brings out your best: generous, patient and open. You may even find yourself explaining an old tradition with fresh words, because they asked why.",
     ],
     forB: [
       "For the Uranus person, the Jupiter person feels like a warm hearth you never knew you wanted. You can roam and still return to someone who believes in you. Your restlessness finds a purpose. You may join a cause or a community you once avoided.",
-      "You also feel seen for your gifts. The Jupiter person admires your nerve and your fresh ideas. Your oddness becomes an asset in their eyes. That acceptance helps you trust the bond and stay longer than you planned.",
+      "You also feel seen for your gifts. The Jupiter person admires your nerve and your fresh ideas. Your oddness becomes an asset in their eyes. That acceptance helps you trust the bond and stay longer than you planned. For once, the thing that made you an outsider is the thing someone loves most about you.",
     ],
   },
   strained: {
@@ -70,11 +70,11 @@ export const SYNASTRY_JUPITER_OPPOSITE_URANUS: AspectCopy = {
       "Grand gestures from the Jupiter person may make the Uranus person run. Sudden distance from the Uranus person may make the Jupiter person cling. Breaking the cycle takes patience, small steady promises and a shared agreement about how much freedom the bond can hold.",
     ],
     friendship: [
-      "As friends, the debates can turn bitter. Each person digs into their own side. Mutual friends feel forced to choose. A friendship that once stretched both minds can shrink into a feud about who is right.",
+      "As friends, the debates can turn bitter. Each person digs into their own side. Mutual friends feel forced to choose. A friendship that once stretched both minds can shrink into a feud about who is right. Group dinners grow tense, and a host starts seating them at opposite ends of the table.",
       "Trust can also wobble. The Uranus friend may drop plans at the last minute, and the Jupiter friend may lecture about it. Each feels judged. Agreeing to disagree on the big topics, and keeping promises on the small ones, can save the friendship.",
     ],
     conflict: [
-      "Fights under strain become a stalemate. The Jupiter person argues from principle, and the Uranus person argues from freedom. Neither budges. The same fight returns again and again, wearing grooves in the relationship.",
+      "Fights under strain become a stalemate. The Jupiter person argues from principle, and the Uranus person argues from freedom. Neither budges. The same fight returns again and again, wearing grooves in the relationship. A talk about where to spend the holidays turns into a talk about what life is for, and nobody sleeps well.",
       "The fix is to stop trying to win. Each person states what they need in one sentence, then repeats back what they heard from the other. Often the Jupiter person needs to feel the bond matters, and the Uranus person needs to feel free inside it. Both can be true at once.",
     ],
     longRun: [
@@ -82,11 +82,11 @@ export const SYNASTRY_JUPITER_OPPOSITE_URANUS: AspectCopy = {
       "What helps is a shared ritual that honors both ends. A yearly trip where the Uranus person picks a wild place and the Jupiter person adds a meaningful tradition can remind them why they chose each other. Counseling can help them hear each other again.",
     ],
     forA: [
-      "For the Jupiter person, strain feels like your faith is under attack. The Uranus person seems to reject everything you value. You may feel hurt, then dig in harder, which only drives them away.",
+      "For the Jupiter person, strain feels like your faith is under attack. The Uranus person seems to reject everything you value. You may feel hurt, then dig in harder, which only drives them away. It can feel as though the person you love keeps laughing at the things that hold your life together.",
       "Your best move is to get curious. Ask what they are rebelling against and what they hope to find. You may discover that their freedom and your faith want the same thing in the end: a life that feels true.",
     ],
     forB: [
-      "For the Uranus person, strain feels like being judged for who you are. The Jupiter person's beliefs can feel like a cage. You may bolt to protect yourself, then miss the warmth you left behind.",
+      "For the Uranus person, strain feels like being judged for who you are. The Jupiter person's beliefs can feel like a cage. You may bolt to protect yourself, then miss the warmth you left behind. The pattern can leave you feeling like a guest who always stands near the door.",
       "Your best move is to stay in the room a little longer. Explain what you need before you go. Offer a small promise you can keep. The Jupiter person often softens when they see you are trying to meet them halfway.",
     ],
   },
