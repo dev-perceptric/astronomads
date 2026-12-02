@@ -26,11 +26,11 @@ export const MARS_OPPOSITE_PLUTO: AspectCopy = {
     ],
     lines: {
       love: 'Intense, honest partnerships between two equals with strong wills.',
-      career: 'A gift for negotiation, competition and turning rivals into allies.',
-      money: 'Strength in shared money, contracts and partnerships.',
+      career: 'A gift for negotiation and for turning rivals into allies.',
+      money: 'Strength in shared money and partnerships.',
     },
     love: [
-      'Romance draws you toward people with depth and power. Bland partners rarely hold your interest. When two strong people meet as equals, the bond can be electric and lasting. You both push, both give and both grow. A couple with this pattern might argue fiercely about politics over dinner and feel closer by dessert.',
+      'Romance draws you toward people with depth and power. Bland partners rarely hold your interest. When two strong people meet as equals, the bond can be electric and lasting. You both push, and you both grow. A couple with this pattern might argue fiercely about politics over dinner and feel closer by dessert.',
       'Desire tends to be strong and deeply felt. Sex can feel like an exchange of power that leaves both people changed. With trust, that intensity becomes a source of deep closeness. Partners often feel truly seen by you, including the parts they keep hidden from everyone else. Being known that well can feel scary at first and freeing later.',
       'You also bring loyalty to love. Once committed, you stand by your partner through storms that would scatter other couples. If someone threatens your relationship, you face it head on. Over the years, a partner learns that you will fight for the bond, and that sense of safety lets them open up even more.',
     ],
@@ -53,14 +53,14 @@ export const MARS_OPPOSITE_PLUTO: AspectCopy = {
   },
   strained: {
     overview: [
-      'Out of balance, this opposition breeds a habit of seeing power as something other people hold. You may feel that the boss, the partner or the system always has the upper hand. That can lead to constant fights or to giving up too soon. Either way, you lose touch with your own strength.',
+      'Out of balance, this opposition breeds a habit of seeing power as something other people hold. You may feel that the boss or the system always has the upper hand. That can lead to constant fights or to giving up too soon. Either way, you lose touch with your own strength.',
       'You may also attract controlling people again and again. A string of jealous partners or bullying bosses can feel like bad luck. Often it is a pattern. Some part of you knows this kind of energy from early life and keeps finding it. Seeing the pattern is the first step out of it.',
       'Some people with this opposition take the other role and become the controlling one. They push hard so they never feel pushed. Neither role feels good for long. The way forward is learning to share power, which takes trust and practice on both sides of the table. Small wins count, like letting a partner pick the vacation and enjoying it.',
     ],
     lines: {
       love: 'Power struggles with partners and a pull toward controlling people.',
       career: 'Rivalries that eat energy and battles with authority that repeat.',
-      money: 'Fights over shared money, debts or contracts.',
+      money: 'Fights over shared money and debts.',
     },
     love: [
       'In love, strain often shows as a tug of war. Every decision becomes a contest: where to eat, whose friends to see, how to spend the weekend. Neither person wants to give in, because giving in feels like losing. Over time, the fights wear down the love underneath.',
@@ -92,7 +92,7 @@ export const MARS_OPPOSITE_PLUTO: AspectCopy = {
   ],
   bySign: [
     'Across Aries and Libra, the opposition pulls between doing it your way and keeping the peace. Aries wants to charge ahead alone, and Libra wants fairness and partnership. Many people born from 1971 to 1984 have Pluto in Libra opposite Mars in Aries. A person with this version might fight hard for their own plans while drawing partners who seem to block them at every step. The task is learning to lead and cooperate in the same breath.',
-    'Across Taurus and Scorpio, the opposition pulls between holding on and letting go. Taurus wants security and comfort, and Scorpio wants depth and change. Many people born from 1983 to 1995 have Pluto in Scorpio opposite Mars in Taurus, where Mars moves slowly and digs in. Money, possessions and intimacy become the battleground. A couple with this pattern might fight bitterly over who keeps a shared house. The task is knowing when to keep and when to release.',
+    'Across Taurus and Scorpio, the opposition pulls between holding on and letting go. Taurus wants security and comfort, and Scorpio wants depth and change. Many people born from 1983 to 1995 have Pluto in Scorpio opposite Mars in Taurus, where Mars moves slowly and digs in. Money and intimacy become the battleground. A couple with this pattern might fight bitterly over who keeps a shared house. The task is knowing when to keep and when to release.',
     'Across Gemini and Sagittarius, the opposition pulls between facts and beliefs. Gemini wants to ask questions and gather details, and Sagittarius wants big truths. Many people born from 1995 to 2008 have Pluto in Sagittarius opposite Mars in Gemini. Arguments can turn intense, and words can become weapons. A person with this version might debate strangers online deep into the night. The task is learning to listen as fiercely as you speak.',
     'Across Cancer and Capricorn, the opposition pulls between home and ambition. Cancer wants to protect family, and Capricorn wants status and control. People born from 2008 to 2024 with Pluto in Capricorn and Mars in Cancer carry this version, as did many born from 1913 to 1939 with the signs reversed. A person with it might feel torn between caring for a sick parent and chasing a big job. The task is building a life with room for both.',
     'Across Leo and Aquarius, the opposition pulls between personal glory and the needs of the group. Leo wants to shine, and Aquarius wants fairness for everyone. Many born from 1937 to 1958 have Pluto in Leo opposite Mars in Aquarius, and the reverse returns with Pluto in Aquarius from 2023. A person with this version might lead a protest and then clash with the group over who gets the credit. The task is sharing the stage gracefully.',
@@ -101,9 +101,9 @@ export const MARS_OPPOSITE_PLUTO: AspectCopy = {
   byHouse: [
     'Across the 1st and 7th houses, the opposition plays out between self and partner. One planet sits in your identity, the other in your closest relationships. You may feel you meet your match in every partner, for good and for ill. A person with this placement might marry someone just as strong willed and spend years learning to share the steering wheel. The task is being fully yourself while making real room for another.',
     'Across the 2nd and 8th houses, the opposition is about what is yours and what is shared. Money, property and intimacy are charged topics. A person with this placement might earn their own money fiercely and then fight a partner over joint debts. An inheritance or a divorce can bring big battles. The task is building a sense of worth that stands on its own, so shared money stops feeling like a threat.',
-    'Across the 3rd and 9th houses, the opposition lives in words and beliefs. You may argue fiercely with siblings, neighbors or teachers about what is true. Local life and far horizons pull against each other. A person with this placement might leave their hometown for college and clash with family over new ideas every holiday. The task is respecting the small daily facts and the big picture alike.',
+    'Across the 3rd and 9th houses, the opposition lives in words and beliefs. You may argue fiercely with siblings or teachers about what is true. Local life and far horizons pull against each other. A person with this placement might leave their hometown for college and clash with family over new ideas every holiday. The task is respecting the small daily facts and the big picture alike.',
     'Across the 4th and 10th houses, the opposition pulls between home and career. One end sits in family and roots, the other in public life and status. A person with this placement might fight hard for a promotion while tension grows at home, or feel a parent\'s ambition pressing on every choice. The task is building a career that honors your roots and a home that backs your goals.',
-    'Across the 5th and 11th houses, the opposition sets personal joy against the group. Romance, creativity and children pull against friends, causes and teams. A person with this placement might pour years into a band, then clash with bandmates over whose songs get played. The task is letting your own spark shine while still serving the larger circle you belong to.',
+    'Across the 5th and 11th houses, the opposition sets personal joy against the group. Romance and children pull against friends and causes. A person with this placement might pour years into a band, then clash with bandmates over whose songs get played. The task is letting your own spark shine while still serving the larger circle you belong to.',
     'Across the 6th and 12th houses, the opposition pulls between daily work and hidden life. One end wants order and effort, the other wants rest and retreat. A person with this placement might work long hospital shifts and then struggle to switch off at night, with old fears rising in dreams. Health can suffer from pushing too hard. The task is balancing hard work with real rest and inner care.',
   ],
   outOfSign:
@@ -115,7 +115,7 @@ export const MARS_OPPOSITE_PLUTO: AspectCopy = {
     },
     {
       q: 'Does Mars opposite Pluto attract controlling partners?',
-      a: 'It can. Many people with this aspect notice a pattern of intense or controlling partners, bosses or rivals. Astrologers often read this as meeting your own power through others. As you claim your strength directly, the pattern tends to fade, and you start to attract equals instead of opponents.',
+      a: 'It can. Many people with this aspect notice a pattern of intense or controlling partners and bosses. Astrologers often read this as meeting your own power through others. As you claim your strength directly, the pattern tends to fade, and you start to attract equals instead of opponents.',
     },
     {
       q: 'How common is Mars opposite Pluto?',
@@ -127,7 +127,7 @@ export const MARS_OPPOSITE_PLUTO: AspectCopy = {
     },
     {
       q: 'What is the difference between the opposition and the square?',
-      a: 'The square feels more like inner friction, a restless push against blocks and rules. The opposition shows up more through other people, as rivals, partners or authority figures who seem to hold the power. The square asks you to steer your own force. The opposition asks you to own your strength and share it fairly.',
+      a: 'The square feels more like inner friction, a restless push against blocks and rules. The opposition shows up more through other people, as rivals or authority figures who seem to hold the power. The square asks you to steer your own force. The opposition asks you to own your strength and share it fairly.',
     },
     {
       q: 'Do I need my birth time for Mars opposite Pluto?',

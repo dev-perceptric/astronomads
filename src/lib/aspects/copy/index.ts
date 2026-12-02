@@ -10,6 +10,7 @@ import { SUN_CONJUNCT_MARS } from './sun-conjunct-mars';
 import { SUN_SEXTILE_MARS } from './sun-sextile-mars';
 import { SUN_SQUARE_MARS } from './sun-square-mars';
 import { SUN_TRINE_MARS } from './sun-trine-mars';
+import { SUN_OPPOSITE_MARS } from './sun-opposite-mars';
 import { SUN_CONJUNCT_SATURN } from './sun-conjunct-saturn';
 import { SUN_SEXTILE_SATURN } from './sun-sextile-saturn';
 import { SUN_SQUARE_SATURN } from './sun-square-saturn';
@@ -232,6 +233,7 @@ import { SYNASTRY_VENUS_CONJUNCT_NEPTUNE } from './synastry-venus-conjunct-neptu
 import { SYNASTRY_VENUS_SEXTILE_NEPTUNE } from './synastry-venus-sextile-neptune';
 import { SYNASTRY_VENUS_SQUARE_NEPTUNE } from './synastry-venus-square-neptune';
 import { SYNASTRY_VENUS_TRINE_NEPTUNE } from './synastry-venus-trine-neptune';
+import { SYNASTRY_VENUS_OPPOSITE_NEPTUNE } from './synastry-venus-opposite-neptune';
 import { SYNASTRY_VENUS_CONJUNCT_PLUTO } from './synastry-venus-conjunct-pluto';
 import { SYNASTRY_VENUS_SEXTILE_PLUTO } from './synastry-venus-sextile-pluto';
 import { SYNASTRY_VENUS_SQUARE_PLUTO } from './synastry-venus-square-pluto';
@@ -283,6 +285,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-sextile-mars': SUN_SEXTILE_MARS,
   'sun-square-mars': SUN_SQUARE_MARS,
   'sun-trine-mars': SUN_TRINE_MARS,
+  'sun-opposite-mars': SUN_OPPOSITE_MARS,
   'sun-conjunct-saturn': SUN_CONJUNCT_SATURN,
   'sun-sextile-saturn': SUN_SEXTILE_SATURN,
   'sun-square-saturn': SUN_SQUARE_SATURN,
@@ -505,6 +508,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-venus-sextile-neptune': SYNASTRY_VENUS_SEXTILE_NEPTUNE,
   'synastry-venus-square-neptune': SYNASTRY_VENUS_SQUARE_NEPTUNE,
   'synastry-venus-trine-neptune': SYNASTRY_VENUS_TRINE_NEPTUNE,
+  'synastry-venus-opposite-neptune': SYNASTRY_VENUS_OPPOSITE_NEPTUNE,
   'synastry-venus-conjunct-pluto': SYNASTRY_VENUS_CONJUNCT_PLUTO,
   'synastry-venus-sextile-pluto': SYNASTRY_VENUS_SEXTILE_PLUTO,
   'synastry-venus-square-pluto': SYNASTRY_VENUS_SQUARE_PLUTO,

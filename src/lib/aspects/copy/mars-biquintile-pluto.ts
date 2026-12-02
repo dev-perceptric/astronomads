@@ -15,7 +15,7 @@ export const MARS_BIQUINTILE_PLUTO: AspectCopy = {
   description: [
     'Mars is how you act and assert yourself. It shapes your drive, your anger, your courage and your sex drive. Pluto is the planet of deep power and transformation. It moves so slowly that its sign marks a whole generation. Its aspects to fast planets like Mars are what make its force personal, part of how you get out of bed and face each day.',
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. It belongs to the fifth harmonic family, along with the quintile. On our charts it counts within 2 degrees, so it is tight and fairly rare. Astrologers link it with talent that is unusual, a little off the beaten path and slow to mature. Many people notice their bi-quintile gifts only in their thirties or forties, sometimes later still.',
-    'With Mars bi-quintile Pluto, the talent lies in turning hard experience into a working skill. Pressure, loss and conflict teach you, and over time you gain a rare command of them. A person with this aspect might have a rough early life, then become a gifted crisis counselor in midlife, able to sit calmly with people on their worst night. The strength was there all along. Time gave it a shape.',
+    'With Mars bi-quintile Pluto, the talent lies in turning hard experience into a working skill. Pressure and loss teach you, and over time you gain a rare command of them. A person with this aspect might have a rough early life, then become a gifted crisis counselor in midlife, able to sit calmly with people on their worst night. The strength was there all along. Time gave it a shape.',
   ],
   quote: 'With Mars bi-quintile Pluto, the hardest years become the workshop where your rarest strength is made.',
   best: {
@@ -35,7 +35,7 @@ export const MARS_BIQUINTILE_PLUTO: AspectCopy = {
       'Desire for you has depth and subtlety. You notice what lies under a partner\'s words, the tired voice or the half finished sentence. With time and trust, intimacy becomes a place of real discovery. Partners often say that being with you helped them become more fully themselves, and that they only saw it looking back.',
     ],
     career: [
-      'Work with this aspect tends to circle around crisis, change and recovery. Counseling, physical therapy, rescue work, restoration and turnaround jobs all fit. You often grow into these roles later, after life has trained you. A former firefighter with this aspect might become a skilled trauma therapist for other first responders.',
+      'Work with this aspect tends to circle around crisis and recovery. Counseling, physical therapy, rescue work, restoration and turnaround jobs all fit. You often grow into these roles later, after life has trained you. A former firefighter with this aspect might become a skilled trauma therapist for other first responders.',
       'Your skill often looks unusual. You may solve problems in ways others never thought to try. A mechanic with this aspect might find a strange but perfect fix for an old engine that stumped three other shops. Over the years, people come to you for exactly those odd, hard cases nobody else wants.',
     ],
     money: [
@@ -86,13 +86,13 @@ export const MARS_BIQUINTILE_PLUTO: AspectCopy = {
   },
   growth: [
     'Be patient with your own gift. Trust that strength is building, even on the days it feels far away. Keep a journal of the hard times you came through and what each one taught you. Over the years it becomes a record of your growing power, and a comfort on bad nights.',
-    'Turn your experience into service. The hard things you survived can help others survive theirs. Train as a mentor, a volunteer counselor or a coach. Your calm in a crisis was earned the slow way, and the people who need it will feel the difference the moment you walk in.',
-    'Find a practice that grows with you. A martial art, a craft or a demanding hobby can become a lifelong partner for this aspect. Each year adds a little skill. By later life, you may hold a mastery few others reach, and a deep pleasure in how far you have come.',
+    'Turn your experience into service. The hard things you survived can help others survive theirs. Train as a mentor or a volunteer counselor. Your calm in a crisis was earned the slow way, and the people who need it will feel the difference the moment you walk in.',
+    'Find a practice that grows with you. A martial art or a demanding craft can become a lifelong partner for this aspect. Each year adds a little skill. By later life, you may hold a mastery few others reach, and a deep pleasure in how far you have come.',
   ],
   faq: [
     {
       q: 'What does Mars bi-quintile Pluto mean in a birth chart?',
-      a: 'It means Mars and Pluto were about 144 degrees apart when you were born, within 2 degrees of exact. Astrologers read it as a subtle talent for working with pressure, crisis and renewal. The gift often matures slowly and becomes clear in midlife, after experience has shaped it into a real skill.',
+      a: 'It means Mars and Pluto were about 144 degrees apart when you were born, within 2 degrees of exact. Astrologers read it as a subtle talent for working with pressure and renewal. The gift often matures slowly and becomes clear in midlife, after experience has shaped it into a real skill.',
     },
     {
       q: 'What is a bi-quintile?',

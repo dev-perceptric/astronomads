@@ -13,9 +13,9 @@ export const MARS_SQUARE_PLUTO: AspectCopy = {
     strained: ['explosive temper', 'power struggles', 'win at any cost', 'feeling blocked', 'buried rage', 'pushing too hard', 'testing every rule', 'dread of being controlled'],
   },
   description: [
-    'Mars carries your will to act: drive, courage, temper, sex drive and the way you compete. Pluto works deeper. It is the slow outer planet of power, survival and change that goes all the way to the root. It stays in one sign for many years, so its sign marks a generation. When it touches a personal planet like Mars, that big generational force lands in one person\'s daily life.',
+    'Mars carries your will to act: drive, courage, temper, sex drive and the way you compete. Pluto works deeper. It is the slow outer planet of power and of change that goes all the way to the root. It stays in one sign for many years, so its sign marks a generation. When it touches a personal planet like Mars, that big generational force lands in one person\'s daily life.',
     'A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees. Squares usually link signs of the same mode, such as two cardinal signs, which share a style of acting and still want different things. The result is friction. A square pushes you to act, because sitting still with the tension feels unbearable. Much of what people achieve in life grows out of their squares.',
-    'With Mars square Pluto, the urge to act keeps running into deep resistance. Sometimes the resistance is outside you: a strict parent, a rival, a system that seems rigged. Sometimes it lives inside, as a fear of your own anger. Either way, you learn to push. A teenager with this square might spend three years fighting a school rule they think is unfair, and win the change in their final term.',
+    'With Mars square Pluto, the urge to act keeps running into deep resistance. Sometimes the resistance is outside you, like a strict parent or a system that seems rigged. Sometimes it lives inside, as a fear of your own anger. Either way, you learn to push. A teenager with this square might spend three years fighting a school rule they think is unfair, and win the change in their final term.',
   ],
   quote: 'With Mars square Pluto, every wall you meet becomes a lesson in how strong you really are.',
   best: {
@@ -54,8 +54,8 @@ export const MARS_SQUARE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       'Under strain, the temper can feel bigger than you. Anger may build for weeks, then burst out over something small, like a slow driver or a cold dinner. Afterward you may feel ashamed and confused about where it came from. The source is usually older and deeper than the spark that set it off.',
-      'Power struggles can shape a lot of life with this square. You may feel blocked at every turn by bosses, partners or rules. Some of that is real. Some comes from a habit of seeing every limit as an attack. When everything becomes a fight, you burn energy on battles that never needed fighting.',
-      'Some people with this aspect turn the force inward. They push their bodies too far, take reckless risks or punish themselves harshly for mistakes. This too is anger with nowhere to go. The good news is that the same strength that makes the square hard can make healing deep and lasting once it begins.',
+      'Power struggles can shape a lot of life with this square. You may feel blocked at every turn by bosses or rules. Some of that is real. Some comes from a habit of seeing every limit as an attack. When everything becomes a fight, you burn energy on battles that never needed fighting.',
+      'Some people with this aspect turn the force inward. They push their bodies too far or punish themselves harshly for mistakes. This too is anger with nowhere to go. The good news is that the same strength that makes the square hard can make healing deep and lasting once it begins.',
     ],
     lines: {
       love: 'Passion that slides into power struggles and fights that cut deep.',
@@ -64,7 +64,7 @@ export const MARS_SQUARE_PLUTO: AspectCopy = {
     },
     love: [
       'In love, strain can show up as fights that go too far. Small disagreements turn into battles over who is right. You may say things in anger that leave real scars. A partner might start to walk on eggshells around your moods. That fear wears away the closeness you both want so badly.',
-      'Jealousy and control can grow here too. If you once felt powerless, you may try to manage a partner\'s time, friends or money to feel safe. It never brings the safety you seek. A better path is building trust on purpose, and asking for reassurance with words when the fear rises.',
+      'Jealousy and control can grow here too. If you once felt powerless, you may try to manage a partner\'s time or money to feel safe. It never brings the safety you seek. A better path is building trust on purpose, and asking for reassurance with words when the fear rises.',
       'Some people with this square pick partners who control them, repeating an old pattern from childhood. Others swing between being the one who dominates and the one who gets crushed. Breaking that cycle often takes help from a good counselor. It is worth every hour, because on the far side lies passion without fear.',
     ],
     career: [
@@ -80,7 +80,7 @@ export const MARS_SQUARE_PLUTO: AspectCopy = {
       'Some people with this square fear their own anger so much that they bury it entirely. They seem calm and nice, then get sick or sink into a gray mood. If that sounds familiar, anger may be the missing piece. Learning to feel it safely, through hard exercise or honest journaling, can bring your energy back.',
     ],
     actions: [
-      'In action, strain can mean pushing too hard. You may train through pain, drive too fast or start fights you could have stepped around. The urge to prove you are strong can override good sense. A friend with this aspect might insist on carrying a heavy couch alone and throw out their back for a month.',
+      'In action, strain can mean pushing too hard. You may train through pain or start fights you could have stepped around. The urge to prove you are strong can override good sense. A friend with this aspect might insist on carrying a heavy couch alone and throw out their back for a month.',
       'There can also be a pull toward all out war over small things. A neighbor\'s fence two inches over the line becomes a year long feud. Ask yourself what you are really fighting. Often the answer is an old hurt wearing a new costume. Naming it can take the heat out of the present battle.',
     ],
   },
@@ -100,7 +100,7 @@ export const MARS_SQUARE_PLUTO: AspectCopy = {
   faq: [
     {
       q: 'What does Mars square Pluto mean in a birth chart?',
-      a: 'It means Mars and Pluto were about 90 degrees apart when you were born, within 6 degrees of exact. Your drive and your deepest sense of power push against each other. That can bring a strong temper and frequent power struggles. It also builds unusual grit, courage and the ability to overcome hard odds over time.',
+      a: 'It means Mars and Pluto were about 90 degrees apart when you were born, within 6 degrees of exact. Your drive and your deepest sense of power push against each other. That can bring a strong temper and frequent power struggles. It also builds unusual grit and the ability to overcome hard odds over time.',
     },
     {
       q: 'Does Mars square Pluto mean I have anger issues?',
@@ -112,7 +112,7 @@ export const MARS_SQUARE_PLUTO: AspectCopy = {
     },
     {
       q: 'Can Mars square Pluto be a positive aspect?',
-      a: 'Yes. Squares push people to grow, and this one can build extraordinary strength. Many people with it become skilled fighters for fairness, tireless workers or leaders in a crisis. The struggles it brings often turn into the stories they are proudest of. The key is learning to aim the force instead of letting it aim you.',
+      a: 'Yes. Squares push people to grow, and this one can build extraordinary strength. Many people with it become skilled fighters for fairness or steady leaders in a crisis. The struggles it brings often turn into the stories they are proudest of. The key is learning to aim the force instead of letting it aim you.',
     },
     {
       q: 'How is Mars square Pluto different from Mars opposite Pluto?',

@@ -13,15 +13,15 @@ export const MARS_QUINTILE_PLUTO: AspectCopy = {
     strained: ['talent left untrained', 'mind games', 'cold calculation', 'obsessive practice', 'clever over kind', 'secret scheming', 'cruel wit', 'power as a puzzle'],
   },
   description: [
-    'Mars is your drive and your nerve. It shows how you chase goals, how you compete and how you handle anger. Pluto is the slow, deep planet of power, survival and transformation. Its sign marks a generation, since it lingers in each sign for many years. When Pluto links to Mars, that deep force becomes part of how one person acts on an ordinary afternoon.',
-    'A quintile is an angle of 72 degrees. It comes from dividing the circle by five, which is why astrologers call it a fifth harmonic aspect. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Quintiles are linked with talent, style and creative skill. A trine hands you ease. A quintile hands you a knack that asks for training, and it often shows up as a hobby that slowly turns into an art.',
+    'Mars is your drive and your nerve. It shows how you chase goals, how you compete and how you handle anger. Pluto is the slow, deep planet of power and survival. Its sign marks a generation, since it lingers in each sign for many years. When Pluto links to Mars, that deep force becomes part of how one person acts on an ordinary afternoon.',
+    'A quintile is an angle of 72 degrees. It comes from dividing the circle by five, which is why astrologers call it a fifth harmonic aspect. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Quintiles are linked with talent and personal style. A trine hands you ease. A quintile hands you a knack that asks for training, and it often shows up as a hobby that slowly turns into an art.',
     'With Mars quintile Pluto, the talent lies in using power well. You have a feel for force: when to push and when to wait. A person with this aspect might take up fencing in college and become known for reading an opponent\'s next move a split second early. The gift is real from the start. Practice is what makes it shine, and practice is where people with this quintile tend to find their deepest satisfaction.',
   ],
   quote: 'With Mars quintile Pluto, strength becomes a craft, and every hard moment is a chance to practice it.',
   best: {
     overview: [
       'Trained and used, Mars quintile Pluto gives you a skill with intensity that looks almost like art. You know how to handle pressure, and you can make it work for you. A chef with this aspect might run a packed kitchen on a Saturday night like a conductor in front of an orchestra, calm and exact while every pot boils.',
-      'You also think in moves and countermoves. You see the hidden options in a situation and plan for them. Chess, poker and hard negotiations may fascinate you. A person with this quintile might plan a surprise party for months, tracking every detail so the guest of honor never suspects a thing until the lights come on.',
+      'You also think in moves and countermoves. You see the hidden options in a situation and plan for them. Chess and poker may fascinate you, along with any hard bargain. A person with this quintile might plan a surprise party for months, tracking every detail so the guest of honor never suspects a thing until the lights come on.',
       'There is a creative side to this talent. You can turn dark or heavy themes into something meaningful. Many people with this aspect are drawn to stories about power and survival. A writer with this quintile might craft a thriller so tight that readers stay up until three in the morning to reach the last page.',
     ],
     lines: {
@@ -92,11 +92,11 @@ export const MARS_QUINTILE_PLUTO: AspectCopy = {
   faq: [
     {
       q: 'What does Mars quintile Pluto mean in a birth chart?',
-      a: 'It means Mars and Pluto were about 72 degrees apart when you were born, within 2 degrees of exact. Astrologers read it as a talent for using force with skill: strategy, timing and the ability to turn intense energy into crafted results. Like other quintiles, it grows strongest through practice and creative use.',
+      a: 'It means Mars and Pluto were about 72 degrees apart when you were born, within 2 degrees of exact. Astrologers read it as a talent for using force with skill: strategy, and the ability to turn intense energy into crafted results. Like other quintiles, it grows strongest through practice and creative use.',
     },
     {
       q: 'What is a quintile aspect?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of the 360 degree circle. It belongs to the fifth harmonic, a family of aspects linked with talent, style and creative skill. Quintiles are subtle compared with squares or trines. They often show up as a special knack that sharpens with training.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of the 360 degree circle. It belongs to the fifth harmonic, a family of aspects linked with creative skill. Quintiles are subtle compared with squares or trines. They often show up as a special knack that sharpens with training.',
     },
     {
       q: 'How common is Mars quintile Pluto?',

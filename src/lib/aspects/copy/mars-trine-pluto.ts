@@ -13,7 +13,7 @@ export const MARS_TRINE_PLUTO: AspectCopy = {
     strained: ['strength taken for granted', 'unaware of impact', 'cruise control', 'hidden pride', 'impatience with weakness', 'power without purpose', 'skipping hard growth', 'intimidating others'],
   },
   description: [
-    'Mars is the part of you that moves. It holds desire, nerve and temper, and it shapes the way you chase what you want. Pluto is the dark, slow planet at the far edge of the old solar system map, linked with power, survival and deep renewal. It spends many years in each sign, so its sign marks a generation. Mars, which usually spends about two months in a sign, gives the aspect a personal stamp.',
+    'Mars is the part of you that moves. It holds desire and nerve, and it shapes the way you chase what you want. Pluto is the dark, slow planet at the far edge of the old solar system map, linked with power and deep renewal. It spends many years in each sign, so its sign marks a generation. Mars, which usually spends about two months in a sign, gives the aspect a personal stamp.',
     'A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees. Trines usually join signs of one element, so the two planets share a basic nature and cooperate. The gift is flow: a talent that runs so smoothly you may forget it is there, the way a good swimmer forgets they are holding their breath.',
     'With Mars trine Pluto, your daily drive has open access to a deep store of strength. You can push hard without straining, and you bounce back fast. Mars and Pluto both rule Scorpio, so they speak a shared language, and here they speak it in harmony. A person with this trine might spend a weekend helping a friend move house, then show up fresh for work on Monday while everyone else limps in sore.',
   ],
@@ -100,7 +100,7 @@ export const MARS_TRINE_PLUTO: AspectCopy = {
   faq: [
     {
       q: 'What does Mars trine Pluto mean in a birth chart?',
-      a: 'It means Mars and Pluto were about 120 degrees apart when you were born, within 6 degrees of exact. Your drive and your deep reserves of power work together smoothly. You tend to have strong stamina, fast recovery and calm under pressure. The signs and houses involved show where that strength shows up most.',
+      a: 'It means Mars and Pluto were about 120 degrees apart when you were born, within 6 degrees of exact. Your drive and your deep reserves of power work together smoothly. You tend to have strong stamina and calm under pressure. The signs and houses involved show where that strength shows up most.',
     },
     {
       q: 'Is Mars trine Pluto a lucky aspect?',
