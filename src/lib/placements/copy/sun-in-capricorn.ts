@@ -88,7 +88,7 @@ export const SUN_IN_CAPRICORN: PlacementCopy = {
     ],
     actions: [
       "In action, the undeveloped Capricorn can turn rigid. A chore chart goes up on the fridge that nobody else asked for, and the sulking starts when the family ignores it. Another Capricorn refuses a neighbor's offer to help shovel snow because accepting help feels like failing. Rules and plans become walls. The more life changes, the harder this Sun holds to the old way, and others start to feel judged.",
-      "Saturn pressing on the Sun makes any change feel dangerous. A Mars in a fixed sign adds stubbornness. A Jupiter square can swing them into big, rash moves to prove themselves. Acting out of fear of disappointing others can harden into clinging to control, and the work of a lifetime is learning to bend and finding that flexibility makes them stronger.",
+      "Saturn pressing on the Sun makes any change feel dangerous. A Mars in a fixed sign adds stubbornness. A Jupiter square can swing them into big, rash moves to prove themselves. Underneath sits a fear of disappointing others. Learning to bend is the work of a lifetime here, and the reward is finding that flexibility makes them stronger.",
       "Undeveloped Capricorns often think they must carry everything alone. The neighbor with the snow shovel comes back after the next storm, and this time the answer is yes. Two people clear the driveway in half the time, and afterward there is coffee in the kitchen and a real conversation. Accepting help builds bonds and frees energy, and it shows that strength includes knowing when to let others lift with you.",
     ],
   },

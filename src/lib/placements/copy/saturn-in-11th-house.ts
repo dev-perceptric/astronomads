@@ -40,7 +40,7 @@ export const SATURN_IN_11TH_HOUSE: PlacementCopy = {
     ],
     money: [
       "Five friends put in a hundred dollars each month, and each month one of them takes the pot. You keep the record in a small notebook, and nobody has ever missed a payment. Or you are the treasurer of the hiking club, with books balanced to the cent. Saturn in the 11th house handles group money with care and honesty. Your own income tends to grow through allies, referrals and a steady name in your field.",
-      "Money through friends, networks or group ventures comes easier when Jupiter makes a helpful aspect. Capricorn on Saturn turns you into a careful saver for long dreams. Early on, money for your hopes can feel very far away, a number on a sticky note with no plan behind it. As your network pays off, income from your work tends to rise. Many people with this placement end up funding a cause they care about, or retiring on savings built one steady step at a time.",
+      "Money through friends, networks or group ventures comes easier when Jupiter makes a helpful aspect. Capricorn on Saturn turns you into a careful saver for long dreams. Early on, money for your hopes can feel very far away, a number on a sticky note with no plan behind it. As your network pays off, income from your work tends to rise. Some end up funding a cause they care about, and others retire on savings built one steady step at a time.",
       "Developed, this Saturn turns hopes into budgets. A dream to open a studio, fund a charity or travel with old friends gets a number and a monthly amount. One simple sum makes it real: the price of the hope, divided by the months until you want it, moved each payday into its own pot. You watch that pot grow on your banking app, and a hope with a plan starts to feel very different from a wish.",
     ],
     feelings: [
@@ -96,7 +96,7 @@ export const SATURN_IN_11TH_HOUSE: PlacementCopy = {
     "Join groups slowly. Start with one built around something you love, like a hobby, a cause or a skill. Show up regularly and let trust grow. Over time, you may find yourself leading it, because you are the one who stays. Groups that start small and grow steady suit this placement far better than big, loud crowds. Give any new group a season before you decide whether it fits.",
     "Turn hopes into plans. Write down what you hope for in five, ten and twenty years. Give each hope a first step and a rough budget. Saturn here tends to make dreams come true late, and that is fine, because they come true through steady work instead of luck. Each year, on your birthday or the first day of the year, check your list and see how far you have come. Cross off what no longer fits.",
     "Let others carry some weight. Ask friends for help, let teammates do their part and accept kindness without paying it back right away. Giving and receiving both build bonds. If you always carry the group, you never let others show up for you, and that keeps you lonely even in a crowd. Next time someone offers to help, say yes before you can talk yourself out of it.",
-    "Treat each Saturn milestone as a friendship checkup. At your first Saturn return, close to your 29th birthday, notice which friends grow with you and which fall away. At the opposition that follows, check whether your hopes still fit. The second return can bring deep satisfaction with the circle you built. At each stage, thank the friends who stayed. Their loyalty is the reward Saturn was building toward all along, and saying so out loud keeps the bond strong.",
+    "Treat each Saturn milestone as a friendship checkup. When Saturn first comes home, in the year or so around your 29th birthday, notice which friends grow with you and which fall away. When it reaches the far side of your chart, check whether your hopes still fit. Much later, Saturn's second homecoming can bring deep satisfaction with the circle you built. At each stage, thank the friends who stayed. Their loyalty is the reward Saturn was building toward all along, and saying so out loud keeps the bond strong.",
   ],
   faq: [
     {
@@ -113,7 +113,7 @@ export const SATURN_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Does Saturn in the 11th house affect income?',
-      a: 'Traditional astrology linked the 11th house with income from your work and help from allies. Saturn here can mean slow early income that grows steadily over time, often through a respected role or a loyal network. Many people with this placement earn more in midlife and beyond, as their reputation and connections build.',
+      a: 'Traditional astrology linked the 11th house with income from your work and help from allies. Saturn here can mean slow early income that grows steadily over time, often through a respected role or a loyal network. Earnings often rise in midlife and beyond, as reputation and connections build.',
     },
     {
       q: 'Can one person have both sides of Saturn in the 11th house?',
@@ -129,7 +129,7 @@ export const SATURN_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What does the Saturn return bring with Saturn in the 11th house?',
-      a: 'About 29 and a half years after your birth, transiting Saturn returns to its birth place among friends and hopes. Friendships come up for review. Some fade, some deepen, and new ones may form around your real goals. You may join a group that shapes the next decades of your life. Choose your people and your future on purpose in these years.',
+      a: 'Transiting Saturn needs roughly 29 and a half years to come back to its birth place among friends and hopes. Friendships come up for review. Some fade, some deepen, and new ones may form around your real goals. You may join a group that shapes the next decades of your life. Choose your people and your future on purpose in these years.',
     },
     {
       q: 'Why do I need a birth time to see Saturn in the 11th house?',
