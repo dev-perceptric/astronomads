@@ -7,7 +7,7 @@ export const SUN_TRINE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'Your sense of self rides easily on imagination. Kindness and art come naturally to you, like floating to a born swimmer.',
   intro:
-    'Sun trine Neptune joins your core self to the planet of dreams through a smooth angle of 120 degrees. The link is easy. Imagination and compassion feel like part of a normal day instead of something you have to reach for. People with this aspect often draw or comfort others with a grace they barely notice in themselves. About 7 in 100 people have it. Like most trines, it does its best work once you stop taking it for granted and give it something real to do.',
+    'Sun trine Neptune sets your core self and the planet of imagination a third of the circle apart, at a smooth 120 degrees. The link is easy. Imagination and compassion feel like part of a normal day instead of something you have to reach for. People with this aspect often draw or comfort others with a grace they barely notice in themselves. About 7 in 100 people have it. Like most trines, it does its best work once you stop taking it for granted and give it something real to do.',
   keywords: {
     best: ['natural grace', 'easy compassion', 'creative flow', 'trust in life', 'soothing presence', 'gentle intuition', 'art by ear', 'calm faith'],
     strained: ['gifts taken for granted', 'drifting along', 'dodging conflict', 'pleasant daydreams', 'low ambition', 'soft on limits', 'avoiding hard facts', 'waiting for life to happen'],
@@ -47,7 +47,7 @@ export const SUN_TRINE_NEPTUNE: AspectCopy = {
       'You often feel connected to something larger, whether you call it nature, God, art or simply life. A sunset can feel like a message meant for you. Music can feel like prayer. That sense of connection gives you a deep, steady comfort that others may envy, and it helps you comfort them in turn when they need it.',
     ],
     actions: [
-      'In action, you move with the current instead of against it. You sense when to push and when to wait, and you rarely force things. A person with this trine might find the perfect apartment because they took a different street home on a whim and spotted the sign in a window. Your hunches tend to land you in the right place.',
+      'In action, you go with the current instead of against it. You sense when to push and when to wait, and you rarely force things. A person with this trine might find the perfect apartment because they took a different street home on a whim and spotted the sign in a window. Your hunches tend to land you in the right place.',
       'You also help others easily. Caring for a sick friend comes to you as naturally as breathing. You might spend an afternoon walking dogs at the animal shelter and come home full of joy instead of tired. Helping fills your cup, and that makes you a steady source of kindness for everyone around you.',
     ],
   },
@@ -68,7 +68,7 @@ export const SUN_TRINE_NEPTUNE: AspectCopy = {
       'Brave honesty in small doses changes this. Once a week, share one thing you usually keep to yourself, a wish or a worry. Ask your partner to do the same over a slow breakfast. These small talks keep the flow real, and they deepen a bond that might otherwise float along on the surface for years.',
     ],
     career: [
-      'At work, the main strain is underusing your gift. Things come easily, so you may never learn the habits of hard practice. A coworker with less talent who simply shows up every day can pass you by. Your natural ear for music or eye for color needs training and repetition before it can carry a career.',
+      'At work, the danger is underusing your gift. Things come easily, so you may never learn the habits of hard practice. A coworker with less talent who simply shows up every day can pass you by. Your natural ear for music or eye for color needs training and repetition before it can carry a career.',
       'You may also avoid the business side of creative work. Prices and self promotion feel crude, so you leave them for later. The result can be beautiful work that few people ever see. A friend who enjoys the business side can help. So can a simple weekly hour set aside just for invoices and the website.',
     ],
     money: [
@@ -108,7 +108,7 @@ export const SUN_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Is Sun trine Neptune spiritual?',
-      a: 'It often brings a calm, easy sense of faith or connection. Some people find it through religion. Others find it walking on a beach at dawn or in the middle of a song. The trine makes these feelings come naturally, and they become a source of comfort when life gets hard.',
+      a: 'Many people with this trine feel a calm, easy sense of faith or connection. Some find it through religion. Others find it walking on a beach at dawn or in the middle of a song. The trine makes these feelings come naturally, and they become a source of comfort when life gets hard.',
     },
     {
       q: 'What is the difference between Sun trine Neptune and Sun conjunct Neptune?',
@@ -122,5 +122,5 @@ export const SUN_TRINE_NEPTUNE: AspectCopy = {
     'In water signs, the trine runs deepest. Water is the element of Neptune, which rules Pisces, so feeling and imagination blend almost without effort. A Pisces Sun with Neptune in Scorpio, or a Cancer Sun with Neptune in Pisces, might sense a friend\'s grief from one word in a text. Compassion runs huge here. The strain is soaking up every mood nearby, so rest and clear limits become essential.',
   ],
   outOfSign:
-    'An out of sign trine forms by degree between signs of different elements. Picture the Sun at 27 degrees Pisces and Neptune at 1 degree Sagittarius. They sit 116 degrees apart, inside the orb, though Pisces is water and Sagittarius is fire, two signs that normally square each other. The trine still flows, just with a rougher texture. A tender, porous self meets a dream of faith and far places. A person like this might spend a year teaching music at a village school overseas and come home changed.',
+    'An out of sign trine forms by degree between signs of different elements. Picture the Sun at 27 degrees Pisces and Neptune at 1 degree Sagittarius. They sit 116 degrees apart, inside the orb, though Pisces is water and Sagittarius is fire, two signs that usually sit at a square. The trine still flows, just with a rougher texture. A tender, porous self meets a dream of faith and far places. A person like this might spend a year teaching music at a village school overseas and come home changed.',
 };

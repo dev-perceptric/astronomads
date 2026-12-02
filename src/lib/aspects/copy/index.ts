@@ -408,6 +408,7 @@ import { SYNASTRY_PLUTO_CONJUNCT_ASCENDANT } from './synastry-pluto-conjunct-asc
 import { SYNASTRY_PLUTO_SEXTILE_ASCENDANT } from './synastry-pluto-sextile-ascendant';
 import { SYNASTRY_PLUTO_SQUARE_ASCENDANT } from './synastry-pluto-square-ascendant';
 import { SYNASTRY_PLUTO_TRINE_ASCENDANT } from './synastry-pluto-trine-ascendant';
+import { SYNASTRY_PLUTO_OPPOSITE_ASCENDANT } from './synastry-pluto-opposite-ascendant';
 import type { AspectCopy } from '../types';
 
 /** Aspects whose page is written, by slug ("venus-trine-mars", "synastry-venus-trine-mars"). Made by scripts/aspect-pages.mjs. */
@@ -822,4 +823,5 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-pluto-sextile-ascendant': SYNASTRY_PLUTO_SEXTILE_ASCENDANT,
   'synastry-pluto-square-ascendant': SYNASTRY_PLUTO_SQUARE_ASCENDANT,
   'synastry-pluto-trine-ascendant': SYNASTRY_PLUTO_TRINE_ASCENDANT,
+  'synastry-pluto-opposite-ascendant': SYNASTRY_PLUTO_OPPOSITE_ASCENDANT,
 };

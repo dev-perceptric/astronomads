@@ -7,13 +7,13 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'A subtle gift of imagination ripens slowly in you. Given time and care, it turns lived experience into art and gentle wisdom.',
   intro:
-    'Sun bi-quintile Neptune links your core self to the planet of dreams at 144 degrees, two fifths of the circle. Bi-quintiles are fine grained talents that often bloom later in life. This one gives a feel for the hidden meaning in ordinary things and a slow growing skill at showing it. It might surface at forty as a love of drawing birds, or at sixty as a gift for writing letters that make people cry. About 2 in 100 people have it. Patience is part of the gift.',
+    'Sun bi-quintile Neptune places the Sun and Neptune 144 degrees apart, two fifths of the circle. Bi-quintiles are fine grained talents that often bloom later in life. This one gives a feel for the hidden meaning in ordinary things and a slow growing skill at showing it. It might surface at forty as a love of drawing birds, or at sixty as a gift for writing letters that make people cry. About 2 in 100 people have it. Patience is part of the gift.',
   keywords: {
     best: ['late blooming art', 'wisdom from experience', 'subtle intuition', 'healing through craft', 'gentle depth', 'seeing hidden patterns', 'compassion that ripens', 'grace with age'],
     strained: ['doubting a slow gift', 'feeling behind', 'unused sensitivity', 'regret for lost time', 'drifting without form', 'comparing yourself to prodigies', 'hiding the gift', 'escape in place of craft'],
   },
   description: [
-    'The Sun is the heart of your chart. It shows the self you grow into and the purpose that makes you feel alive. It also stands for early role models, often a father. Neptune, far out at the edge of the planets, rules imagination, compassion, music and faith. It also governs fog and escape. Its gifts are soft, and they often take time to come clear, the way a shape in the mist sharpens as you walk toward it.',
+    'The Sun is the engine of your chart. It holds the self you are slowly becoming and the purpose that makes you feel alive. It also stands for early role models, often a father. Neptune, far out at the edge of the planets, rules imagination, compassion, music and faith. It also governs fog and escape. Its gifts are soft, and they often take time to come clear, the way a shape in the mist sharpens as you walk toward it.',
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Like the quintile, it belongs to the fifth harmonic, which astrologers link with creative talent and personal style. On our charts it counts within 2 degrees. Bi-quintiles are often described as subtler than quintiles, a talent that works under the surface and tends to show itself later, once experience has given it something to say.',
     'With the Sun bi-quintile Neptune, your will and your imagination meet at an odd, artful angle. The gift is a slow sense of the meaning beneath ordinary things, and a growing ability to show it to others. The Sun forms this angle with Neptune twice a year, for about four days each time. It is rare, and it often waits for the right season of life to open.',
   ],
@@ -26,7 +26,7 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     lines: {
       love: 'Love that deepens with time, full of wordless understanding.',
-      career: 'Creative or healing work that often begins or flowers in midlife.',
+      career: 'Art or care work that often begins or flowers in midlife.',
       money: 'Income from a late found craft or wisdom earned through living.',
     },
     love: [
@@ -36,7 +36,7 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, the bi-quintile favors careers where depth and subtlety matter. Therapists, translators, memoir writers, music teachers, art therapists and documentary makers all draw on this kind of gift. Your best work may come in your fifties or later, when life has handed you enough material to work with and enough patience to shape it.',
-      'You also have a talent for seeing what others miss. An editor with this aspect might find the one sentence buried in a draft that holds the whole book together. A teacher might sense the hidden gift in a struggling student and coax it out over a school year. That eye for the hidden is rare and valuable.',
+      'You also see what others miss. An editor with this aspect might find the one sentence buried in a draft that holds the whole book together. A teacher might sense the hidden gift in a struggling student and coax it out over a school year. That eye for the hidden is rare and valuable.',
     ],
     money: [
       'With money, the bi-quintile often pays later. A craft you took up for fun might become a second income in midlife. A grandparent who has sewn quilts for the family for decades might start selling patterns online at 55 and find a loyal following within a year. Patience and long practice turn into steady, modest income.',
@@ -47,7 +47,7 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
       'You often sense hidden patterns in dreams and in the turns of your own story. Looking back, you can see how an old loss led to a new love, or how a closed door opened a better path. That long view brings deep peace, and it lets you sit with hard seasons without panic.',
     ],
     actions: [
-      'In action, you move slowly and with care. You rarely rush. When a creative idea comes, you might let it sit for months before you act on it, and when you do, it comes out rich and full. A person with this aspect might write a single novel over ten years, and it turns out to be the book of their life.',
+      'In action, you take your time and work with care. You rarely rush. When a creative idea comes, you might let it sit for months before you act on it, and when you do, it comes out rich and full. A person with this aspect might write a single novel over ten years, and it turns out to be the book of their life.',
       'You also help others with patience. You know that healing takes time. You might sit with a friend through a long depression, showing up week after week without pressure or advice. That steady, gentle presence can change a life, and the friend may only understand it years later.',
     ],
   },
@@ -68,7 +68,7 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
       'Small acts of sharing are the remedy. Tell your partner one dream you have never spoken aloud. Show them a poem you wrote years ago and hid in a book. Let them into the deep places, one room at a time, and notice how the house feels warmer with two people in it.',
     ],
     career: [
-      'At work, the main strain is feeling it is too late. You may sense a creative calling and tell yourself you missed the window. So you stay in a job that fits like an old coat, and the gift waits by the door. The truth is that this aspect is built for late starts.',
+      'At work, the trouble is a belief that it is too late. You may sense a creative calling and tell yourself you missed the window. So you stay in a job that fits like an old coat, and the gift waits by the door. The truth is that this aspect is built for late starts.',
       'You may also compare yourself to young prodigies and feel slow. The bi-quintile works on a different clock. It ripens with life experience, and a late start is often the right start for this gift. Take the class. Begin the project. Your timing belongs to you, and nobody else gets a vote.',
     ],
     money: [
@@ -92,7 +92,7 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
   faq: [
     {
       q: 'What does Sun bi-quintile Neptune mean in a birth chart?',
-      a: 'It means the Sun and Neptune were about 144 degrees apart when you were born, within 2 degrees of exact. It points to a subtle creative and spiritual gift that often blooms later in life. You may have a talent for seeing hidden meaning and expressing it through art or care.',
+      a: 'It means the Sun and Neptune were about 144 degrees apart when you were born, within 2 degrees of exact. The aspect hints at a subtle creative and spiritual gift that often blooms later in life. You may have a talent for seeing hidden meaning and expressing it through art or care.',
     },
     {
       q: 'What is a bi-quintile in astrology?',

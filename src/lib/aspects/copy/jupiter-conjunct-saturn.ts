@@ -76,7 +76,7 @@ export const JUPITER_CONJUNCT_SATURN: AspectCopy = {
       'A middle path works better. Give your Jupiter side a monthly fund for growth and fun, and give your Saturn side a fixed savings rule. Keep the two in separate accounts. Then neither side has to fight the other. You may find you enjoy money more, and worry about it less, within a single year.',
     ],
     feelings: [
-      'Inside, the strain can feel like a voice that says "good, but you could do more." You might finish a marathon and think only about your slow mile. You may feel guilty when you relax and anxious when you work. That inner judge often learned its lines early, maybe from a parent who praised results more than effort.',
+      'Inside, the strain can feel like a voice that says "good, but you could do more." You might win second place at the county fair and think only about the blue ribbon you missed. You may feel guilty when you relax and anxious when you work. That inner judge often learned its lines early, maybe from a parent who praised results more than effort.',
       'There can also be a fear of hope itself. If you let yourself dream, you might be let down. So you keep your hopes small and private. The cost is a life that feels smaller than you are. Sharing one big wish with a friend you trust can loosen that grip, and saying it out loud makes it feel possible.',
     ],
     actions: [

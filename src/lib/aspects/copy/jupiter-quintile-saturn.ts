@@ -76,7 +76,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
       'You may also hold back from spending on joy, because it falls outside the plan. A trip with friends or a nice dinner can feel like a design flaw. Build fun into the system on purpose. A line in the budget for pleasure is a sign of a well designed life, and it keeps you from rebelling against your own rules.',
     ],
     feelings: [
-      'Inside, the strain can feel like restless dissatisfaction. Something is always a little off. You see how the room could be arranged better and how your week could be planned better. That eye is a gift, and it can wear you out. Learning to say "good enough" and mean it is a real skill for you.',
+      'Inside, the strain feels like an itch that never settles. Something is always a little off. You see how the room could be arranged better and how your week could be planned better. That eye is a gift, and it can wear you out. Learning to say "good enough" and mean it is a real skill for you.',
       'Some people with this quintile also feel lonely in their talent. Few people around them care about elegant systems. Finding others who share the craft, through a design club or a mentor, can be a huge relief. Talent grows faster in good company, and it is far more fun to share a clever fix with someone who sees why it is clever.',
     ],
     actions: [

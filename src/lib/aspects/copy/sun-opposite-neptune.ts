@@ -48,17 +48,17 @@ export const SUN_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     actions: [
       'In action, you are strongest when you team up. You may struggle to push alone, then come alive when a partner shares the goal. Two friends training for a charity run together will both cross the finish line, and you will likely be the one cheering loudest for the other in the last mile.',
-      'You also act on behalf of others with grace. You might speak for a shy friend at a tense landlord meeting, or help a neighbor fill out a confusing benefits form. You lend your clear voice to people who need it, and you do it without ever making them feel small or helpless.',
+      'You also step in for others with grace. You might speak for a shy friend at a tense landlord meeting, or help a neighbor fill out a confusing benefits form. You lend your clear voice to people who need it, and you do it without ever making them feel small or helpless.',
     ],
   },
   strained: {
     overview: [
       'Under strain, Sun opposite Neptune can make you lose yourself in other people. You may feel strong alone, then turn to fog around a lover or a charismatic boss. Their dreams become your dreams. Their moods become your weather. Months later you look up and wonder where your own plans went.',
-      'Projection is the other strain. You may see a partner as a savior or a lost child, and treat them that way. The real person rarely matches the picture. When the gap shows, disappointment can hit hard. Sometimes others project onto you too, and you feel pressure to be the dream they see in you.',
+      'Projection adds to it. You may cast a partner as a savior or a lost child, and treat them that way. The real person rarely matches the picture. When the gap shows, disappointment can hit hard. Sometimes others project onto you too, and you feel pressure to be the dream they see in you.',
       'The opposition can also attract people who mislead. A charming friend borrows money and vanishes. A partner hides a drinking problem for a year. None of this is your fault, and you can learn to spot the signs early. The answer is a steady center, one that stays open without falling in.',
     ],
     lines: {
-      love: 'Falling for a dream partner and losing your own shape in the bond.',
+      love: 'Losing your own shape inside a dreamy bond.',
       career: 'Partners who charm and mislead, and credit you give away.',
       money: 'Loans to the wrong people and shared accounts left vague.',
     },
@@ -108,7 +108,7 @@ export const SUN_OPPOSITE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'What does Sun opposite Neptune say about the father?',
-      a: 'The Sun can stand for the father, and an opposition to Neptune can make him seem far away or larger than life. Some people with this aspect had a father who was often away or wrestling with his own troubles. Others had one who was artistic or devout. Seeing him clearly as a person often brings peace.',
+      a: 'The Sun can stand for the father, and an opposition to Neptune can make him seem far away or larger than life. Some grew up with a father who was often away or wrestling with his own troubles. Others had one who was artistic or devout. Seeing him clearly as a person often brings peace.',
     },
     {
       q: 'Do I need my birth time for Sun opposite Neptune?',

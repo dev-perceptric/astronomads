@@ -58,7 +58,7 @@ export const SUN_SQUARE_NEPTUNE: AspectCopy = {
       'The square also tempts escape. When the gap between dream and reality feels too wide, it is easy to numb it. That might mean drinking more than you planned or sleeping through whole afternoons. The kind truth is that these habits make the gap wider. The good news is that small, steady changes close it faster than you think.',
     ],
     lines: {
-      love: 'Falling for illusions and partners who need saving.',
+      love: 'Mirages in love, and partners who need saving.',
       career: 'Goals that keep shifting, and ideas that drift away unfinished.',
       money: 'A weakness for big promises and budgets that blur at the edges.',
     },
@@ -68,7 +68,7 @@ export const SUN_SQUARE_NEPTUNE: AspectCopy = {
       'Healing starts with facts. Ask direct questions early. Watch what a partner does over three months more than what they say on the first night. When you feel the urge to rescue someone, ask whether they asked to be rescued. Often the kindest act is to stay a partner and leave the saving to them.',
     ],
     career: [
-      'At work, a blurry sense of direction can cost time. You may switch fields every couple of years, each time sure the new one is it. Or you might hang back from leadership because standing out feels uncomfortable. Ambition and doubt tug in turn, so you start strong and fade before the finish line.',
+      'At work, the fog can cost you years. You may switch fields every couple of years, each time sure the new one is it. Or you might hang back from leadership because standing out feels uncomfortable. Ambition and doubt tug in turn, so you start strong and fade before the finish line.',
       'You may also be misled at work, by a charming boss or a vague contract. Read everything twice. Get agreements in writing, even with people you like. A short check with a trusted friend before signing can save you a year of trouble, and it costs nothing but an hour and a cup of coffee.',
     ],
     money: [
