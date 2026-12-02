@@ -13,10 +13,10 @@ export const VENUS_QUINTILE_NEPTUNE: AspectCopy = {
   },
   description: [
     `Venus is your sense of beauty and your way of loving. It shows in the small choices that make something feel right: the ribbon retied three times until the bow sits just so, the song picked for a friend's birthday drive. Venus wants pleasure, harmony and connection. In a chart it points to taste, charm and the things that make you feel at home in your own life.`,
-    `Neptune is the planet of dreams, music and longing for something beyond the everyday. It dissolves hard lines and lets images, moods and feelings run together. It moves slowly, about fourteen years in each sign, so its sign belongs to a generation. On its own, Neptune can be vague. Linked to a personal planet like Venus, it brings imagination into how one person loves and creates.`,
+    `Neptune stands for the hunger for something beyond the everyday, the kind of hunger music feeds. It dissolves hard lines and lets images, moods and feelings run together. It crawls through the zodiac, taking around fourteen years to cross one sign, so people born a few years apart often share it. On its own, Neptune can be vague. Linked to a personal planet like Venus, it brings imagination into how one person loves and creates.`,
     `A quintile forms when two planets sit 72 degrees apart, one fifth of the circle, within 2 degrees on our charts. It belongs to the fifth harmonic, the family of aspects tied to talent, style and craft. Quintiles rarely feel dramatic. They show up as a particular way of doing things, a skill that seems almost personal. They also tend to need work: the gift is a seed, and practice makes it bloom.`,
     `With Venus quintile Neptune, your talent lives in giving dreams a lovely shape. You can take a feeling, like longing or calm, and turn it into a room, a song, a dress or a meal. People often say your work has a mood they struggle to name. The quintile also shapes how you love, with care for small gestures and a touch of poetry in the everyday.`,
-    `This page reads the quintile in its developed and undeveloped forms. Developed, it gives a signature style and a craft that moves people. Undeveloped, it gives dreams that stay in the head, perfectionism and glamour without heart. The same quintile carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
+    `You will find two portraits of the quintile below. Developed, it gives a signature style and a craft that moves people. Undeveloped, it gives dreams that stay in the head, perfectionism and glamour without heart. The same quintile carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
   ],
   quote: `Venus quintile Neptune is a dream with steady hands: the more you practice, the more the world can see what you see.`,
   best: {
@@ -94,7 +94,7 @@ export const VENUS_QUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    `The main growth step for Venus quintile Neptune is daily practice. Pick one craft that lets you give form to moods, like drawing, music, sewing or cooking, and spend a little time on it every day. Twenty minutes counts. Someone who sketches one cup of coffee every morning for a year ends up with a book of small moods and a hand that knows its own line. Over months, you will see your style emerging in a way that surprises you.`,
+    `Daily practice matters more here than anything else. Pick one craft that lets you give form to moods, like drawing, music, sewing or cooking, and spend a little time on it every day. Twenty minutes counts. Someone who sketches one cup of coffee every morning for a year ends up with a book of small moods and a hand that knows its own line. Over months, you will see your style emerging in a way that surprises you.`,
     `Finish things. Choose one project and see it to the end, even if it is far from perfect. Finishing teaches more than starting ever can. Each finished piece shows you where your skill is and where it can grow next. Keep the finished pieces together in one box or folder, so on low days you can see how far you have come. The pile itself becomes proof that the dream has hands.`,
     `Show your work. Share one piece with a friend, post it online or enter a small local show. Feedback helps the quintile grow, and the courage to share builds confidence. Your style needs an audience to fully come alive. A café wall, a library display case or a market table on a Saturday all count. Watch which piece people linger over, because that piece often holds the purest version of your gift.`,
     `Learn from a master. Take a class, find a mentor or study the work of artists you love. Copy them for practice, then slowly add your own touches. The quintile builds on solid craft, and good teaching speeds the process. One weekend with a teacher who has spent thirty years on your craft can save you a year of guessing, and their small corrections tend to stay with you for life.`,
@@ -126,8 +126,8 @@ export const VENUS_QUINTILE_NEPTUNE: AspectCopy = {
       a: 'Practice a craft that lets you give form to moods and dreams. Finish projects, show your work and learn from teachers you admire. Use your gift to express real feelings. Over time, your personal style will grow clearer and stronger. Give it years, and keep the work you make along the way.',
     },
     {
-      q: 'What if I see both the developed and undeveloped sides in myself?',
-      a: 'That is normal. The same quintile carries both sets of traits, and most people show some of each, often in the same week. You might finish a lovely painting on Tuesday and buy more supplies for a project you never started on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do I finish some pieces and abandon others?',
+      a: 'Both habits come from one source. The same quintile carries both sets of traits, and most people show some of each, often in the same week. You might finish a lovely painting on Tuesday and buy more supplies for a project you never started on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How does Venus quintile Neptune show in love?',
@@ -135,7 +135,7 @@ export const VENUS_QUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Does Venus quintile Neptune get stronger with age?',
-      a: 'It tends to grow with practice, and practice takes time. Many people with this aspect find their style becomes clear in their thirties or forties, after years of work. The talent keeps refining throughout life, as long as you keep making.',
+      a: 'Practice takes time, so yes, in most cases. Many people with this aspect find their style becomes clear in their thirties or forties, after years of work. The talent keeps refining throughout life, as long as you keep making.',
     },
     {
       q: 'Do I need a birth time to find Venus quintile Neptune?',

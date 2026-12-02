@@ -125,7 +125,7 @@ export const MARS_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Mars in the 10th house good for starting a business?',
-      a: `Often, yes. This placement likes to be in charge and can handle the pressure of running a company. Many people with it start a business in their thirties or forties, once they have learned their trade. Clear goals, a good partner for the details and steady habits of rest help the business last.`,
+      a: `Often, yes. This placement likes to be in charge and can handle the pressure of running a company. Many people with it start a business after some years working for others, once they have learned their trade and saved a cushion. Clear goals, a good partner for the details and steady habits of rest help the business last.`,
     },
     {
       q: 'What if my Mars is close to the 11th house cusp?',

@@ -6,7 +6,7 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
   aspect: 'opposition',
   b: 'neptune',
   essence: `Venus opposite Neptune pulls love across the chart toward a dream, and you often meet that dream wearing someone else's face.`,
-  intro: `Venus opposite Neptune puts the planet of love on one side of your chart and the planet of dreams straight across from it. The two pull like ends of a rope. You may find that your partners carry the magic, the mystery or the trouble, while you hold the steady end. At a friend's wedding you somehow spend three hours talking to the drummer from the band, and you know the feeling well. This aspect teaches you to love a dreamer and keep your own feet planted. About 4 in 100 people have it.`,
+  intro: `Venus opposite Neptune places the planet of love on one side of your chart and the planet of dreams straight across from it. The two pull like ends of a rope. You may find that your partners carry the magic, the mystery or the trouble, while you hold the steady end. At a friend's wedding you somehow spend three hours talking to the drummer from the band, and you know the feeling well. This aspect teaches you to love a dreamer and keep your own feet planted. About 4 in 100 people have it.`,
   keywords: {
     best: ['inspired partnerships', 'muse and maker', 'compassion for outsiders', 'love with balance', 'shared art', 'gentle loyalty', 'seeing the soul in others', 'grounded romance'],
     strained: ['loving a mirage', 'rescuing partners', 'losing yourself in others', 'drawn to the elusive', 'hidden truths', 'shared money fog', 'giving up your own life', 'projection'],
@@ -14,9 +14,9 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
   description: [
     `Venus is how you love and what you treasure. It shows in the small list of restaurants someone keeps on their phone, saved for the day they meet a person worth taking there. Venus wants closeness, beauty and a fair give and take. It also shapes the kind of person you are drawn to and how you show care once you find them.`,
     `Neptune is the dreamer and the mystic. It longs for union with something larger and speaks through music, the sea, faith, art and the urge to save. It moves so slowly, about fourteen years per sign, that its sign belongs to a generation. Neptune makes things glow and blurs their edges. Where it sits, life asks for faith and also for clear eyes.`,
-    `An opposition forms when two planets sit about one hundred and eighty degrees apart, within 7 degrees on our charts. It is the aspect of polarity. The two planets look at each other across the chart like people on either side of a table. Oppositions are often lived through other people: we tend to own one end and meet the other end in partners, friends or rivals until we learn to hold both.`,
+    `An opposition forms when two planets sit about one hundred and eighty degrees apart, within 7 degrees on our charts. Its theme is polarity. The two planets look at each other across the chart like people on either side of a table. Oppositions are often lived through other people: we tend to own one end and meet the other end in partners, friends or rivals until we learn to hold both.`,
     `With Venus opposite Neptune, you often own the Venus end and meet Neptune in the people you love. You may keep falling for artists, healers, wanderers or souls in trouble. They bring magic and mystery into your life. They can also bring fog, broken promises and the urge to rescue. The task is to find some of that Neptune magic in yourself, so you can love dreamers without disappearing into them.`,
-    `This page reads the opposition in its developed and undeveloped forms. Developed, it gives balanced, inspired partnerships and deep compassion. Undeveloped, it gives projection, rescuing and a self that fades behind another person. The same opposition carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
+    `Two versions of this opposition run through the page. Developed, it gives balanced, inspired partnerships and deep compassion. Undeveloped, it gives projection, rescuing and a self that fades behind another person. The same opposition carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
   ],
   quote: `Venus opposite Neptune keeps handing your dream to the person across the table, until you learn to keep half of it for yourself.`,
   best: {
@@ -59,7 +59,7 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
   strained: {
     overview: [
       `Undeveloped, Venus opposite Neptune hands your dream to someone else. You fall for a person and see them as the answer to all your longing. No one could live up to it, and they fall short. When the dream cracks, you feel betrayed. Then the next person arrives, and the cycle starts again. The real dream was always partly yours to live.`,
-      `You may be drawn to people who need rescuing. Their pain calls to your kindness, and helping them feels like love. Over time, you can end up carrying two lives while your own fades. Friends may wonder where you went. You may wonder too, standing in a kitchen full of someone else's mess, unsure when your own plans slipped away.`,
+      `People who need rescuing seem to find you. Their pain calls to your kindness, and helping them feels like love. Over time, you can end up carrying two lives while your own fades. Friends may wonder where you went. You may wonder too, standing in a kitchen full of someone else's mess, unsure when your own plans slipped away.`,
       `Truth can blur in this aspect. Partners may hide things from you, or you may hide things to keep the peace. Shared money can become a fog. None of this makes you foolish. It means the Neptune end of your chart is being lived through others, and the way back starts with taking some of that dreaming into your own hands.`,
     ],
     lines: {
@@ -94,7 +94,7 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    `The main growth step for Venus opposite Neptune is to take back some of the dream. Ask what you love in the dreamers you fall for, and find a way to live that quality yourself. If you keep falling for musicians, learn an instrument. If you love healers, take a course in something that helps people. The longing will settle once it has a home in you.`,
+    `Take back some of the dream. Ask what you love in the dreamers you fall for, and find a way to live that quality yourself. If you keep falling for musicians, learn an instrument. If you love healers, take a course in something that helps people. The longing will settle once it has a home in you.`,
     `Watch what people do as closely as you listen to what they say. Let partners show you who they are over months. Notice when you start making excuses for someone, like telling your sister that a partner missed her birthday because work was busy. That is often the moment to slow down and look more clearly at the bond, and to ask a friend what they see.`,
     `Keep clear agreements in love and money. Write down loans, talk about shared costs and say what you need. These habits may feel unromantic at first. They are what let romance last, because they keep the fog from building up. A couple who sit down on the first Sunday of each month with their bank app and a pot of tea often find the talk gets shorter and warmer each time.`,
     `Hold on to your own life. Keep your friends, hobbies and goals, even in the most magical relationship. A partner who truly loves you will want you to keep them. When you stay yourself, you can love a dreamer without vanishing. Put your own standing plans in the calendar first, before anyone else's, and treat them as fixed.`,
@@ -116,7 +116,7 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
     `Across the 5th and 11th houses, the pull runs between personal romance and friendship or causes. With Venus in the 5th and Neptune in the 11th, you love romance and fun, yet may idealize friends or groups. Someone with this setup might fall for a friend who sees them only as a pal. With the planets reversed, friends feel lovely and romance feels dreamy and hard to grasp. The work is honest talk about what each bond really is.`,
     `Across the 6th and 12th houses, the pull runs between daily work and private retreat. With Venus in the 6th and Neptune in the 12th, you may find beauty in routine while longing for solitude or spiritual escape. Someone with this setup might love their tidy job and still dream of a cabin far away. With the planets reversed, the inner life is lovely and daily tasks feel vague. The work is building routines that make room for rest and dreaming.`,
   ],
-  outOfSign: `An out of sign opposition forms when Venus and Neptune sit about one hundred and eighty degrees apart by degree, yet in signs that sit five apart in place of six. Picture Venus at 28 degrees of Leo and Neptune at 3 degrees of Pisces, a gap of 185 degrees. The opposition is real, though a little less clear cut. Proud, warm Leo meets soft, dreamy Pisces, so the pull mixes a wish to shine with a wish to dissolve. Someone with it might long for both applause and a hidden, gentle love. Read both signs.`,
+  outOfSign: `An out of sign opposition forms when Venus and Neptune sit about one hundred and eighty degrees apart by degree, yet in signs that sit five apart in place of six. Picture Venus at 28 degrees of Leo and Neptune at 3 degrees of Pisces, a gap of 185 degrees. It is a genuine opposition, its two ends a little blurred. Proud, warm Leo meets soft, dreamy Pisces, so the pull mixes a wish to shine with a wish to dissolve. Someone with it might long for both applause and a hidden, gentle love. Read both signs.`,
   faq: [
     {
       q: 'What does Venus opposite Neptune mean in a birth chart?',
@@ -124,7 +124,7 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Is Venus opposite Neptune bad for marriage?',
-      a: 'It brings challenges, though it is far from a doom sign. The opposition can lead to idealizing or rescuing partners. With clear eyes, honest talk and written money agreements, many people with this aspect build deeply loving, inspired marriages, often with a creative or spiritual partner.',
+      a: 'Hard moments come with it, and so do some of the most inspired marriages. The opposition can lead to idealizing or rescuing partners. With clear eyes, honest talk and written money agreements, many people with this aspect build deeply loving, inspired marriages, often with a creative or spiritual partner.',
     },
     {
       q: 'Why do I keep meeting people who need rescuing?',
@@ -143,12 +143,12 @@ export const VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
       a: 'Yes. The houses show which areas of life the pull runs between, like self and partner, or home and career. You need an exact birth time to know your houses. With them, you can see where the dream tends to land and where you can bring balance.',
     },
     {
-      q: 'What if I see both the developed and undeveloped sides in myself?',
-      a: 'That is normal. The same opposition carries both sets of traits, and most people show some of each, often in the same week. You might keep clear money terms with a friend and still cover for a partner who lets you down. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do I handle some relationships wisely and others badly?',
+      a: 'Because the same opposition carries both sets of traits, and most people show some of each, often in the same week. You might keep clear money terms with a friend and still cover for a partner who lets you down. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
-      q: 'Does Venus opposite Neptune change with age?',
-      a: 'It often does. Early relationships may bring painful lessons in projection and rescue. Over time, many people learn to hold both ends of the pull and choose partners who meet them halfway. Later in life, the opposition can bring deeply balanced, inspired love, often with a partner who shares a craft or a faith.',
+      q: 'Does Venus opposite Neptune ease over the years?',
+      a: 'For most people, yes. Early relationships may bring painful lessons in projection and rescue. Over time, many people learn to hold both ends of the pull and choose partners who meet them halfway. Later in life, the opposition can bring deeply balanced, inspired love, often with a partner who shares a craft or a faith.',
     },
     {
       q: 'How does Venus opposite Neptune affect money?',

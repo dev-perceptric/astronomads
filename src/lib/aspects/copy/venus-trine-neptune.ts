@@ -13,10 +13,10 @@ export const VENUS_TRINE_NEPTUNE: AspectCopy = {
   },
   description: [
     `Venus shows what you love and how you share it. It is the planet of pleasure, taste and affection. Watch someone who keeps a shelf of odd mugs and picks the right one for each guest, the chipped blue one for the friend who loves the sea. That small act of matching beauty to a person is Venus. It shapes your style in love, art, friendship and spending.`,
-    `Neptune is the planet of dreams, music, faith and the urge to melt into something larger. It moves slowly, about fourteen years in each sign, so its sign marks a generation. Neptune makes life feel softer and more magical. It also blurs edges. On its own it can feel like weather. Through an aspect to a personal planet like Venus, it shows up in the details of how one person loves.`,
-    `A trine forms when two planets sit about one hundred and twenty degrees apart, within 6 degrees on our charts. It is the aspect of flow. The planets usually share an element, so they speak the same language and help each other without being asked. Trines bring natural talent and ease. Because they ask for so little, people often take them for granted and only notice them when someone else points them out.`,
+    `Neptune is the pull toward the endless: the sea, a hymn, the blur of a dream just after waking. It moves slowly, about fourteen years in each sign, so its sign marks a generation. Neptune makes life feel softer and more magical. It also blurs edges. On its own it can feel like weather. Through an aspect to a personal planet like Venus, it shows up in the details of how one person loves.`,
+    `A trine forms when two planets sit about one hundred and twenty degrees apart, within 6 degrees on our charts. Flow is its nature. The planets usually share an element, so they speak the same language and help each other without being asked. Trines bring natural talent and ease. Because they ask for so little, people often take them for granted and only notice them when someone else points them out.`,
     `When Venus trines Neptune, love and imagination move together like two dancers who never step on each other's feet. You tend to love gently and forgive with ease. Music, color and mood speak to you. You can make a room feel calm or a friend feel safe without trying. The trine gives Neptune's softness without much of its fog, though some of the haze can still drift in when life gets too comfortable.`,
-    `This page reads the trine in its developed and undeveloped forms. Developed, it gives grace, art and a soothing kind of love. Undeveloped, it gives drifting, coasting and a too easy trust. The same trine carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
+    `Like every aspect, the trine has two faces. Developed, it gives grace, art and a soothing kind of love. Undeveloped, it gives drifting, coasting and a too easy trust. The same trine carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
   ],
   quote: `Venus trine Neptune is a river that already knows the way to the sea; your part is to keep stepping in and letting it carry something.`,
   best: {
@@ -94,7 +94,7 @@ export const VENUS_TRINE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    `The main growth step for Venus trine Neptune is to take your easy gift seriously. Pick one talent that comes naturally, like singing, drawing or caring for others, and set a clear goal for it this year. Book the class, join the group or finish the piece. The trine makes it smooth once you start.`,
+    `An easy gift still deserves to be taken seriously. Pick one talent that comes naturally, like singing, drawing or caring for others, and set a clear goal for it this year. Book the class, join the group or finish the piece. The trine makes it smooth once you start.`,
     `Add a little friction on purpose. Ask a teacher or a friend for honest feedback on your work. Try a style or a skill that feels a bit hard. The trine gives ease, and some challenge turns that ease into real skill. Growth needs a small push, and you can give it to yourself. A painter who only uses soft pastels might spend one month working in bold ink, and come back to pastels with a surer hand.`,
     `Practice honest talk in love. When something bothers you, say it kindly before it grows. Your natural warmth makes hard words land softly. Over time, couples who can talk through small bumps keep the peace this trine loves, and keep it for real. One honest sentence about the late phone bill today saves a cold week next spring.`,
     `Watch your money and your trust. Look at your accounts every month, even if someone else handles them. Give new people time before you trust them fully. These small habits protect your open heart and let you stay generous without getting hurt. A shared money date with a partner, with snacks, can make the check feel like a treat in itself.`,
@@ -106,7 +106,7 @@ export const VENUS_TRINE_NEPTUNE: AspectCopy = {
     `In air signs, the trine flows through words, ideas and friendship. Neptune in Libra, from 1942 to 1957, trined Venus in Gemini or Aquarius, and Neptune in Aquarius, from 1998 to 2012, trined Venus in Gemini or Libra. Air adds talk and fairness, so love begins in conversation and art often involves writing or design. Someone with this mix might write love letters so good that friends ask for help with theirs. The undeveloped side lives in the head and talks about feelings more than it feels them.`,
     `In water signs, the trine runs deep and tender. Neptune in Scorpio, from 1955 to 1970, trined Venus in Cancer or Pisces, and Neptune in Pisces, from 2011 to 2026, trines Venus in Cancer or Scorpio. Neptune in Cancer, from 1901 to 1916, did the same with Venus in Scorpio or Pisces. Water brings empathy and intuition, so love feels almost psychic. Someone with this mix might know a friend is sad from the sound of a single hello. The undeveloped side soaks up every mood and drifts into escape.`,
   ],
-  outOfSign: `An out of sign trine forms when Venus and Neptune sit about one hundred and twenty degrees apart by degree, yet in signs from different elements. Picture Venus at 28 degrees of Cancer and Neptune at 2 degrees of Sagittarius, a gap of 124 degrees. The trine is real, though a little less smooth than usual. Tender, home loving Cancer meets free, roaming Sagittarius, so the gift mixes care with a love of the far away. Someone with it might miss home while traveling and long to travel while home. Read both signs.`,
+  outOfSign: `A trine can also cross the usual element line. With Venus at 28 degrees of Cancer and Neptune at 2 degrees of Sagittarius, the two sit 124 degrees apart, inside the 6 degree orb, though Cancer and Sagittarius sit five signs apart. The flow still runs, a little rougher than in a same element trine. Tender, home loving Cancer meets free, roaming Sagittarius, so the gift mixes care with a love of the far away. Someone with it might miss home while traveling and long to travel while home. Each sign colors one side of the gift.`,
   faq: [
     {
       q: 'What does Venus trine Neptune mean in a birth chart?',
@@ -133,12 +133,12 @@ export const VENUS_TRINE_NEPTUNE: AspectCopy = {
       a: 'It can. The trine assumes the best in people, and most of the time that works well. Once in a while someone takes advantage. Giving new people time before full trust and keeping an eye on shared money protects your open heart without making it hard.',
     },
     {
-      q: 'What if I see both the developed and undeveloped sides in myself?',
-      a: 'That is normal. The same trine carries both sets of traits, and most people show some of each, often in the same week. You might sing beautifully at a friend\'s party on Saturday and skip your own practice all week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Can I be gifted and lazy with the same trine?',
+      a: 'Yes, and most people are a bit of both. The same trine carries both sets of traits, and most people show some of each, often in the same week. You might sing beautifully at a friend\'s party on Saturday and skip your own practice all week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does Venus trine Neptune change with age?',
-      a: 'It tends to deepen. Young people with this trine often take the gift for granted. Later, many decide to use it on purpose, and the results can be lovely. In later life the trine often turns into a calm, warm faith and a gentle way with grandchildren, friends and art.',
+      a: 'Often the gift sits idle in youth. Young people with this trine often take the gift for granted. Later, many decide to use it on purpose, and the results can be lovely. In later life the trine often turns into a calm, warm faith and a gentle way with grandchildren, friends and art.',
     },
     {
       q: 'How does Venus trine Neptune show with money?',

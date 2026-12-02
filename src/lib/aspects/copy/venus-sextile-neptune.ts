@@ -48,7 +48,7 @@ export const VENUS_SEXTILE_NEPTUNE: AspectCopy = {
     feelings: [
       `Inside, this sextile tends to feel like a gentle, open mood. You are touched by small things, like a child waving at a passing train, yet you rarely drown in them. A walk in light rain with headphones on can turn a gray afternoon into something close to a film. You know how to soothe yourself in kind ways.`,
       `Your intuition works like a soft nudge. A friend sends a one word text, and you can tell she is having a rough night, so you call. You trust these hunches more as you get older, because they keep turning out right. The sextile makes intuition useful, a quiet tool more than a flood. You can act on it, check it and learn from the times it misses.`,
-      `Feelings and beauty feed each other here. When you are sad, you might rearrange a shelf, put on an old record and let the mood pass through the music. Many people with this aspect find that making something small, even a nice plate of food, lifts their heart within an hour. It is a skill worth keeping all your life.`,
+      `Feelings and beauty feed each other here. When you are sad, you might rearrange a shelf, put on an old record and let the mood pass through the music. Making something small, even a nice plate of food, tends to lift your heart within an hour. It is a skill worth keeping all your life.`,
     ],
     actions: [
       `In action, the developed sextile says yes to the invitation. A community theater posts a call for set builders, and you show up on a Saturday with a paintbrush, even though you have never painted a backdrop. By opening night you have turned plywood into a moonlit harbor. Small steps toward beauty add up when you keep taking them.`,
@@ -94,7 +94,7 @@ export const VENUS_SEXTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    `The main growth move for Venus sextile Neptune is simple: say yes to the next chance. When someone asks you to help with something creative or kind, take it as the sextile knocking. Put a date on it before the warm feeling fades. Many people with this aspect find that their whole life opens up after one small yes.`,
+    `Your next yes is most of the plan. When someone asks you to help with something creative or kind, take it as the sextile knocking. Put a date on it before the warm feeling fades. Many people with this aspect find that their whole life opens up after one small yes.`,
     `Treat your talent as worth something. Charge a fair price for creative favors, or at least trade for something you need. Make a simple page that shows your work, even if it is only five photos. Seeing your own gift laid out clearly helps you believe in it, and helps others find it. Someone with this sextile who posts five photos of their hand lettered signs often gets the first paid request within a season.`,
     `Practice kind honesty. When something bothers you, say it once, softly and early. You might be surprised how often the other person is glad to hear it. The sextile makes this easier than it feels, because your natural warmth carries hard words gently and people rarely take them badly from you. Start with something small, like asking a partner to text when they will be late.`,
     `Keep a chance list. When a soft idea or an offer drifts past, like a flyer for a ukulele club or a friend saying you should sell your jam, write it down that day. Once a month, pick one item and act on it. The sextile hands you more openings than most aspects do. A list keeps them from slipping away into the haze, and looking back over a year of crossed off items shows you how far small yeses can carry you.`,
@@ -104,7 +104,7 @@ export const VENUS_SEXTILE_NEPTUNE: AspectCopy = {
     `In fire and air signs, Venus sextile Neptune gets bright and social. Neptune in Sagittarius, from 1970 to 1984, sextiled Venus in Libra or Aquarius, and Neptune in Libra, from 1942 to 1957, sextiled Venus in Leo or Sagittarius. Fire adds courage and air adds talk, so the chances come through people, travel and big ideas. Someone with this mix might meet a future partner at a folk dance on a trip abroad and keep writing letters for a year. The undeveloped side talks about dreams more than it acts on them.`,
     `In earth and water signs, the sextile gets tender and hands on. Neptune in Capricorn, from 1984 to 1998, sextiled Venus in Scorpio or Pisces, and Neptune in Pisces, from 2011 to 2026, sextiles Venus in Taurus or Capricorn. Water brings feeling and earth brings form, so the gift shows in cooking, gardening, craft and care. Someone with this mix might turn a shared allotment plot into a small business selling cut flowers by the bunch. The undeveloped side clings to comfort and waits for chances to come to the front door.`,
   ],
-  outOfSign: `An out of sign sextile forms when Venus and Neptune sit about sixty degrees apart by degree, yet in signs that usually make a square or a trine. Picture Venus at 28 degrees of Taurus and Neptune at 1 degree of Leo, a gap of 63 degrees. The sextile is real, though a little less smooth. Earthy, steady Taurus meets warm, showy Leo, so the chances tend to mix comfort with a wish to shine. Someone with it might love both quiet craft and a big stage. Read both signs.`,
+  outOfSign: `Sometimes Venus and Neptune land about sixty degrees apart while sitting in signs that usually square each other. Picture Venus at 28 degrees of Taurus and Neptune at 1 degree of Leo, a gap of 63 degrees. That still counts as a true sextile, with a bumpier feel. Earthy, steady Taurus meets warm, showy Leo, so the chances tend to mix comfort with a wish to shine. Someone with it might love slow, private craft all week and still crave a big stage on Saturday night. Both signs belong in the reading.`,
   faq: [
     {
       q: 'What does Venus sextile Neptune mean in a birth chart?',
@@ -127,8 +127,8 @@ export const VENUS_SEXTILE_NEPTUNE: AspectCopy = {
       a: 'About 5 in 100 people have it. In births from 1900 to 2025, Venus and Neptune sat in a sextile within 4 degrees about 4.5 percent of the time. Venus moves fast and Neptune barely moves, so the aspect comes and goes in short windows a couple of times each year.',
     },
     {
-      q: 'What if I see both sides of this aspect in myself?',
-      a: 'That is the usual picture. The same sextile carries both the developed and undeveloped traits, and most people show some of each, often in the same week. You might design a lovely flyer for a friend on Monday and let your own project slide on Thursday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do I act on some chances and let others slide?',
+      a: 'Because the same sextile carries both the developed and undeveloped traits, and most people show some of each, often in the same week. You might design a lovely flyer for a friend on Monday and let your own project slide on Thursday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is the difference between Venus sextile Neptune and Venus trine Neptune?',

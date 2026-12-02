@@ -13,10 +13,10 @@ export const VENUS_BIQUINTILE_NEPTUNE: AspectCopy = {
   },
   description: [
     `Venus is your sense of beauty and the way you love. It shows in small, careful choices, like someone setting a table with mismatched plates arranged by color so the whole thing looks like a garden. Venus wants harmony and closeness. It shapes your taste, your charm and the kind of person or thing that makes your heart lift.`,
-    `Neptune is the planet of dreams, faith and longing. It blurs edges and lets moods, memories and images flow together. It moves very slowly, about fourteen years in each sign, so its sign belongs to a whole generation. Neptune speaks through music, the sea and the sense that something beautiful lies just behind ordinary life. It is the planet of the half remembered dream, the old song that brings back a whole summer.`,
+    `Neptune rules the hazy country of dreams, faith and longing. It blurs edges and lets moods, memories and images flow together. A single sign holds it for roughly fourteen years, long enough to color a whole generation. Neptune speaks through music, the sea and the sense that something beautiful lies just behind ordinary life. It is the planet of the half remembered dream, the old song that brings back a whole summer.`,
     `A bi-quintile forms when two planets sit 144 degrees apart, two fifths of the circle, within 2 degrees on our charts. Like the quintile, it belongs to the fifth harmonic, the family of talent and style. The bi-quintile is the subtler of the two. Its gifts often feel odd or sideways and tend to show up later in life, once experience has given them something to work with.`,
     `With Venus bi-quintile Neptune, the talent lies in finding beauty others miss and giving it a gentle form. You might see grace in a faded photograph or hear the music in an old friend's voice. Often the gift needs years of living before it wakes. Loss, love and time give it depth, and many people with this aspect find their creative voice in their forties, fifties or later.`,
-    `This page reads the bi-quintile in its developed and undeveloped forms. Developed, it gives late blooming art, deep and patient love and an eye for hidden beauty. Undeveloped, it gives a belief that it is too late, a private gift never shared and a pull toward nostalgia. The same bi-quintile carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
+    `Read on for the bi-quintile in both forms. Developed, it gives late blooming art, deep and patient love and an eye for hidden beauty. Undeveloped, it gives a belief that it is too late, a private gift never shared and a pull toward nostalgia. The same bi-quintile carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.`,
   ],
   quote: `Venus bi-quintile Neptune is a seed that waits for the right season; when it finally opens, it often holds a whole life's worth of beauty.`,
   best: {
@@ -94,7 +94,7 @@ export const VENUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    `The main growth step for Venus bi-quintile Neptune is to believe it is never too late. This aspect is made for late blooming. Sign up for the class, buy the instrument, open the paint box. The gift has been waiting for the life you have lived, and now it has something to say. Someone who has raised children, buried parents and changed cities brings far more to a first poem than a gifted teen does. Your years are your material.`,
+    `Nothing about this aspect runs on a deadline, so begin by letting go of the idea that the window has closed. It is made for late blooming. Sign up for the class, buy the instrument, open the paint box. The gift has been waiting for the life you have lived, and now it has something to say. Someone who has raised children, buried parents and changed cities brings far more to a first poem than a gifted teen does. Your years are your material.`,
     `Share your gift. Show one piece to one friend, then to a few more. Your way of seeing is unusual and valuable. Others need it, and sharing helps the gift grow stronger. A small table at a church craft fair or a single print in a café window is enough to start. The first stranger who buys something you made often changes how you see yourself for good.`,
     `Turn grief and memory into art. When you feel the pull of nostalgia or the weight of loss, make something from it: a song, a quilt, a garden, a letter. This is the bi-quintile's deepest gift, and it heals both you and others. A memory book made for a family after a funeral, full of photos and short stories, can become the thing everyone reaches for at every holiday after.`,
     `Practice patience. One rejection or one clumsy start means little. Keep going for a season, then a year. The bi-quintile reveals itself slowly, and steady effort lets it open fully. Keep a dated folder of your work. Looking back after a year, most people with this aspect are surprised by how far the later pieces have traveled from the early ones.`,
@@ -107,7 +107,7 @@ export const VENUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Why does the bi-quintile show later in life?',
-      a: 'The bi-quintile is subtler than the quintile, and its gifts often need life experience to wake. Love, loss and time give it something to work with. Many people with this aspect find their creative voice in midlife or later, once life has made room.',
+      a: 'The bi-quintile is subtler than the quintile, and its gifts often need life experience to wake. Love, loss and time give it something to work with. A good share of people with this aspect find their creative voice in midlife or later, once life has made room.',
     },
     {
       q: 'Is Venus bi-quintile Neptune a strong aspect?',
@@ -127,7 +127,7 @@ export const VENUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'What if I see both the developed and undeveloped sides in myself?',
-      a: 'That is normal. The same bi-quintile carries both sets of traits, and most people show some of each, often in the same week. You might finish a lovely quilt on Saturday and spend Sunday night wishing for a past love. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Most people do. The same bi-quintile carries both sets of traits, and most people show some of each, often in the same week. You might finish a lovely quilt on Saturday and spend Sunday night wishing for a past love. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How does Venus bi-quintile Neptune show in love?',
@@ -139,7 +139,7 @@ export const VENUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Do I need a birth time to find Venus bi-quintile Neptune?',
-      a: 'Usually no. Venus moves about a degree a day and Neptune barely moves, so the aspect is often present all day. Near the edge of the 2 degree orb, birth time can matter. An exact time also shows the houses, which tell you where the gift tends to show up.',
+      a: 'Most of the time your birth date is enough, because Neptune hardly shifts in a day and Venus covers only about one degree. If the aspect sits right at the 2 degree limit, the hour can tip it in or out. A known birth time adds the houses, which point to the part of life where this late gift tends to surface.',
     },
   ],
 };
