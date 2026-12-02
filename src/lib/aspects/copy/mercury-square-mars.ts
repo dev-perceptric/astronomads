@@ -14,7 +14,7 @@ export const MERCURY_SQUARE_MARS: AspectCopy = {
   },
   description: [
     'Mercury is the messenger in your chart. It shapes how you think, learn and talk, and how quickly your hands follow your head. Mars is the warrior. It holds your anger, your courage and your will to win, along with the energy that gets you moving each morning. Mercury carries the message. Mars decides how hard it lands.',
-    'A square is an angle of 90 degrees, a quarter of the circle. Our charts count it within 6 degrees. Squares usually link signs of the same mode, such as two cardinal signs, which share a rhythm and clash in style. Astrologers read squares as friction. They create pressure, and pressure makes you act. Many of the strongest people you know have squares at the heart of their charts.',
+    'Two planets in square sit 90 degrees apart, a quarter of the circle. On our charts the orb is 6 degrees. Squares usually link signs of the same mode, such as two cardinal signs, which share a rhythm and clash in style. Astrologers read squares as friction. They create pressure, and pressure makes you act. Many of the strongest people you know have squares at the heart of their charts.',
     'With Mercury square Mars, thinking and fighting get tangled up. Ideas come with a charge, and an ordinary disagreement can feel like a battle. Picture someone who asks a simple question about a bank fee, gets a vague answer and ends up asking for the manager. Underneath is a strong need to get to the truth. The square asks you to learn when to push and when to let the point go.',
   ],
   quote: 'Mercury square Mars is flint against steel. Strike it with care, and every spark becomes useful light.',
@@ -63,7 +63,7 @@ export const MERCURY_SQUARE_MARS: AspectCopy = {
       money: 'Spending fueled by stress, and money fights that turn personal.',
     },
     love: [
-      'In love, the strain often shows up as bickering. Small things, like which way the toilet paper hangs, become heated debates. You may feel your partner is criticizing you when they are only sharing a preference. Then you push back, they push back and an ordinary evening is gone. These fights are almost always about tone, and almost never about toilet paper.',
+      'Bickering is the usual sign of strain between partners. Small things, like which way the toilet paper hangs, become heated debates. You may feel your partner is criticizing you when they are only sharing a preference. Then you push back, they push back and an ordinary evening is gone. These fights are almost always about tone, and almost never about toilet paper.',
       'You may also need to win. Backing down can feel like losing yourself, so you keep going after the point is made. A partner might give in just to end it, and you both lose something. Practice saying "You might be right" and letting it sit. It feels strange at first. Then it feels like relief.',
       'Some people with this square pull back instead, afraid of their own temper. They say "fine" when nothing is fine, and the anger leaks out in eye rolls and sighs. A partner senses it and feels shut out. Either way, the fix is the same: talk sooner, in a softer voice, before the pressure builds.',
     ],
@@ -76,7 +76,7 @@ export const MERCURY_SQUARE_MARS: AspectCopy = {
       'Money talks at home can turn into blame. "You spent how much?" can start a fight that has more to do with respect than dollars. Set up money talks as a team meeting, with a shared goal on the table. When you both look at the numbers together, the numbers stop feeling like weapons.',
     ],
     feelings: [
-      'Inside, the strain can feel like a mind that keeps picking fights with itself. You argue with the news and with your own past choices. Small worries turn into loud inner debates at 2 a.m. You may feel tired without having done much, because your mind has been sparring all day with no rest.',
+      'Some nights your mind keeps picking fights with itself, long after the house goes dark. You argue with the news and with your own past choices. Small worries turn into loud inner debates at 2 a.m. You may feel tired without having done much, because your mind has been sparring all day with no rest.',
       'Under the anger, there is often worry. You may feel that if you stop being ready to fight, someone will take advantage. That fear made sense once, maybe in a loud house growing up or a tough school. Today it can rest a little. Most questions are just questions, and you can let them be.',
     ],
     actions: [

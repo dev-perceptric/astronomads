@@ -55,7 +55,7 @@ export const SUN_BIQUINTILE_JUPITER: AspectCopy = {
     overview: [
       'Under strain, Sun bi-quintile Jupiter can feel like a gift you doubt. Because it is subtle, you may wonder if your insight is real or just overthinking. You hold back your view in meetings, then hear someone else say the same thing to applause. The talent is real. It needs your trust to come out.',
       'Another strain is waiting too long. Since the gift ripens late, it is tempting to assume it will arrive on its own. Some people with this aspect drift through decades without practicing the skill they sense in themselves. Ripening takes sun and water. The fruit grows faster when you tend the tree.',
-      'Your views can also harden. A faith built from your own experience can feel so personal that you defend it too fiercely. You may lecture younger people or wave off ideas that seem naive. Wisdom stays wise only while it keeps learning. Stay curious, and your perspective stays fresh.',
+      'Your views can also harden. A faith built from your own experience can feel so personal that you defend it too fiercely. You may lecture younger people or wave off ideas that seem naive. Wisdom stays wise only while it keeps learning. Stay curious, and your perspective stays fresh enough to keep surprising you.',
     ],
     lines: {
       love: 'Slow to open up, and prone to giving advice when a partner wants closeness.',
@@ -63,7 +63,7 @@ export const SUN_BIQUINTILE_JUPITER: AspectCopy = {
       money: 'Too much caution, or generosity that drifts without a clear aim.',
     },
     love: [
-      'In love, the strain can be slowness. You think so carefully about what a relationship means that you miss the moment to act. A person you like may give up waiting for a sign. Sometimes love needs a simple, early yes, before you have it all figured out.',
+      'In love, the strain can be slowness. You think so carefully about what a relationship means that you miss the moment to act. A person you like may give up waiting for a sign. Sometimes love needs a simple, early yes, before you have it all figured out. The meaning can come later, built together.',
       'You may also play the wise one with a partner, giving advice when they want warmth. You see the lesson in their pain and say it too soon. They feel judged. Try holding the lesson back for a day or two. Offer a hug first. The wisdom will land better once they feel held.',
       'Some people with this aspect also keep a part of themselves locked away, even from a partner. The inner world is rich and private, and sharing it feels risky. Let a partner in, one room at a time. Read them a page from your journal, or share a belief you rarely speak about. Closeness grows through those small doors.',
     ],
@@ -73,22 +73,22 @@ export const SUN_BIQUINTILE_JUPITER: AspectCopy = {
     ],
     money: [
       'With money, the strain can be too much caution. You may keep savings in a plain account for years out of fear, missing the growth that a patient plan could bring. Learn the basics, or find an adviser you trust. Your gift for the long view works with money too, once you let it.',
-      'Generosity can also drift. You may give a little to everyone who asks and end up feeling scattered. Choosing one or two causes you truly care about makes your giving feel stronger. The same money, aimed well, can change a life, and you get to watch it happen.',
+      'Generosity can also drift. You may give a little to everyone who asks and end up feeling scattered. Choosing one or two causes you truly care about makes your giving feel stronger. The same money, aimed well, can change a life, and you get to watch it happen up close, year after year.',
     ],
     feelings: [
       'Inside, the strain can feel like a restless search for meaning. You read book after book and try practice after practice, sensing that the answer is close. The search can become its own trap. At some point, choose a path and walk it for a while. Depth comes from staying.',
       'There can also be a lonely feeling, as if few people see the world the way you do. That can be true, and it can also be a reason to share more. Write down what you have learned. Teach a small class. The people who understand you often appear once you speak.',
     ],
     actions: [
-      'In action, strain looks like thinking in place of doing. You reflect and wait, and the plan stays on paper. A simple rule helps: when an idea has stayed with you for three months, take one concrete step toward it. Insight needs a body to move it.',
-      'You may also get impatient with younger people who have yet to learn what life taught you. Remember how long it took you. Share your stories as gifts, never as proof that you know better, and the young will come back to hear more.',
+      'In action, strain looks like thinking in place of doing. You reflect and wait, and the plan stays on paper. A simple rule helps: when an idea has stayed with you for three months, take one concrete step toward it. Insight needs a body to move it, and even a small step turns a thought into a fact.',
+      'You may also get impatient with younger people who have yet to learn what life taught you. Remember how long it took you. Share your stories as gifts, never as proof that you know better, and the young will come back to hear more. Patience with them is part of the gift.',
     ],
   },
   growth: [
     'The main lesson for Sun bi-quintile Jupiter is to trust the gift before it feels finished. Your perspective is useful now, even if it will be richer later. Share it in small ways, like a note to a struggling friend or a short talk at work. Each time, notice how people respond. Their thanks is evidence.',
-    'Tend the ripening on purpose. Give time to the things that feed your wisdom, like reading, travel, long conversations and time alone. Keep a notebook of what you learn from hard times. Ten years from now, it may become a class, or simply the advice that saves a friend.',
+    'Tend the ripening on purpose. Give time to the things that feed your wisdom, like reading, travel, long conversations and time alone. Keep a notebook of what you learn from hard times. Ten years from now, it may become a class, or simply the advice that saves a friend on the worst night of their year.',
     'Stay open. The best wisdom keeps changing. Seek out people who see the world differently, especially younger ones, and let them teach you. Ask a teenager in the family to show you the music they love, and listen to the whole song. Revisit a belief you held at twenty and see what still fits. A mind that keeps learning stays young no matter how old the body gets.',
-    'Step into the mentor role when it comes. Many people with this aspect find their deepest purpose in guiding others. Say yes when someone asks for your time. Your long view can be the steady hand that helps a younger person through a storm you already weathered.',
+    'Step into the mentor role when it comes. Many people with this aspect find their deepest purpose in guiding others. Say yes when someone asks for your time. Your long view can be the steady hand that helps a younger person through a storm you already weathered. Few roles will feel more like home.',
   ],
   faq: [
     {

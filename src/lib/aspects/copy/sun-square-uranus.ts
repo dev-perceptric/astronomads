@@ -72,7 +72,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
       'You may also struggle with the slow, boring middle of any job. Once the challenge fades, the itch to leave grows. The fix is building change into your work through new projects and a side skill or two. When work changes by design, you stop needing to blow it up to feel alive.',
     ],
     money: [
-      'Rash money moves are the usual trouble. You might cash out savings to fund a sudden dream, or quit a job with no plan for next month\'s rent. Some leaps land. Many leave you starting over. The pattern can keep you from building the security that would actually make your bold moves safer.',
+      'Rash money moves tend to do the damage. You might cash out savings to fund a sudden dream, or quit a job with no plan for next month\'s rent. Some leaps land. Many leave you starting over. The pattern can keep you from building the security that would actually make your bold moves safer.',
       'A simple guardrail helps. Keep three months of expenses in an account you never touch for escapes. Then make big money choices only after a full week of thought. You keep your freedom to leap, and you gain a soft place to land. That pairing turns risk into real courage.',
     ],
     feelings: [

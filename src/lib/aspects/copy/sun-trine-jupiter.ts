@@ -86,7 +86,7 @@ export const SUN_TRINE_JUPITER: AspectCopy = {
   },
   growth: [
     'The main lesson for Sun trine Jupiter is to use your luck on purpose. Pick a goal that matters and point your natural ease at it. If you have a gift for teaching, sign up to tutor kids on Saturdays. If people trust you, join the board of your local food bank. Ease that is aimed becomes a real force for good.',
-    'Practice gratitude in a plain, daily way. Notice the green lights and the kind strangers. Say thank you out loud. This keeps luck from turning into entitlement, and it keeps you humble in a warm way. People love being around someone who is lucky and knows it.',
+    'Practice gratitude in a plain, daily way. Notice the green lights and the kind strangers. Say thank you out loud. This keeps luck from turning into entitlement, and it keeps you humble in a warm way. People love being around someone who is lucky and knows it, and they tend to root for you even harder.',
     'Seek out a little challenge. Take the class that scares you, or the job that stretches you. A trine gives you a soft landing, so you can afford to aim higher than you think. The ease you were born with is a safety net, and nets exist for people who jump.',
     'Share your hope with people who need it. You have more than enough faith to go around. Visit the friend in the hospital. Mentor the new hire who looks lost. Your calm can lift someone through their worst week, and helping them will make your own good fortune feel even more real.',
   ],

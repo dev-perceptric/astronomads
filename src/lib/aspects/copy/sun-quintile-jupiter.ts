@@ -81,13 +81,13 @@ export const SUN_QUINTILE_JUPITER: AspectCopy = {
     ],
     actions: [
       'In action, strain looks like starting creative projects and dropping them when they get hard. You write the first chapter or plan the podcast, then move on to the next exciting thing. Skill needs repetition. Choose one project and see it all the way through, even when it stops being thrilling.',
-      'You may also lecture. When you know something works, you want to teach it to everyone, asked or unasked. Friends start to tune out. Save your teaching for people who want to learn, and you will find that they listen far better and come back for more.',
+      'You may also lecture. When you know something works, you want to teach it to everyone, asked or unasked. Friends start to tune out. Save your teaching for people who want to learn, and you will find that they listen far better and come back for more. A gift offered to willing ears always travels farther.',
     ],
   },
   growth: [
     'The main lesson for Sun quintile Jupiter is to practice your gift on purpose. Name it first. Maybe you are great at encouraging people, or at explaining big ideas. Then give it a regular slot, like a weekly blog post or a monthly talk at the community center. Talent becomes craft through repetition, and repetition needs a calendar.',
     'Keep your craft honest. Inspire people with what you truly believe, and let them see your doubts as well as your hopes. People trust a voice that has felt the dark. Your optimism will carry more weight when it includes the hard parts, and it will reach people who need it most.',
-    'Find a teacher or a model. Quintiles grow fastest when you study someone who does the thing well. Watch how a great speaker pauses, or how a great teacher asks questions. Copy, then change it until it becomes yours. Every style starts as a borrowed one.',
+    'Find a teacher or a model. Quintiles grow fastest when you study someone who does the thing well. Watch how a great speaker pauses, or how a great teacher asks questions. Copy, then change it until it becomes yours. Every style starts as a borrowed one, and yours will grow its own accent with time.',
     'Use the gift for others. Your knack for hope is a real resource in a hard world. Coach a team of kids, or help a friend rewrite their resume so it sounds like them on their best day. Each time you lift someone, the skill grows, and so does your sense of purpose.',
   ],
   faq: [

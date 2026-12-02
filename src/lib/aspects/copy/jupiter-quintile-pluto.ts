@@ -65,11 +65,11 @@ export const JUPITER_QUINTILE_PLUTO: AspectCopy = {
     love: [
       'In love, the strain can look like playing chess with your partner. You know what will make them happy or upset, and you may use that knowledge to steer outcomes. Even small moves, like a sigh at the right moment, can add up. Partners may end up feeling outplayed instead of loved.',
       'You may also keep parts of yourself hidden while you study your partner closely. That imbalance can feel unsafe to them. Share your own fears and hopes as openly as you observe theirs. Intimacy needs both people to be seen, and it grows when you let yourself be read too.',
-      'The way back is to trade strategy for honesty. Say what you want directly, even when you could arrange it more cleverly. Let your partner surprise you. Love works best when both people show up unscripted, with their cards face up on the table.',
+      'The way back is to trade strategy for honesty. Say what you want directly, even when you could arrange it more cleverly. Let your partner surprise you. Love works best when both people show up unscripted, with their cards face up on the table. A clumsy, honest ask beats a perfect plan.',
     ],
     career: [
       'At work, this quintile under strain can lean toward secrecy and maneuvering. You may hoard information, play office politics or set up rivals to stumble. These moves can win battles and lose the war. A reputation for scheming follows a person from job to job, and it is slow to fade.',
-      'Perfectionism is another trap. You may polish a report for weeks while the deadline passes, or refuse to share work until it feels flawless. Mastery grows through feedback, and feedback needs finished drafts. Share sooner, and let others help shape your craft.',
+      'Perfectionism is another trap. You may polish a report for weeks while the deadline passes, or refuse to share work until it feels flawless. Mastery grows through feedback, and feedback needs finished drafts. Share sooner, and let others help shape your craft. A rough draft in a colleague\'s hands on Monday can save a month of solo polishing.',
     ],
     money: [
       'With money, the strain can mean chasing the perfect deal. You study the market so long that good chances slip by. Or you may fall for a complex scheme because it feels clever. Sometimes the plain, boring investment is the one that pays for your retirement.',

@@ -20,7 +20,7 @@ export const SUN_QUINTILE_URANUS: AspectCopy = {
   quote: 'Sun quintile Uranus is a five pointed star drawn in one line: a pattern only you would think to make, steadier each time you trace it.',
   best: {
     overview: [
-      'When this quintile is working, people can spot your touch from across the room. Your work has a twist that is clearly yours. Maybe it is the way you plate a simple dinner, or the odd color you slip into every design. Friends say "That is so you" about things you made without trying to stand out at all.',
+      'People can spot your touch from across the room. Your work has a twist that is clearly yours. Maybe it is the way you plate a simple dinner, or the odd color you slip into every design. Friends say "That is so you" about things you made without trying to stand out at all.',
       'You are a natural at reframing problems. Where others see a dead end, you see a side path. A person with this aspect might solve a cramped apartment by hanging the bike from the ceiling and putting the bed on pulleys. These solutions come from play, and play is how your talent likes to work.',
       'Practice makes the gift grow fast. The more you use your inventive side in one field, the more natural it becomes. A beginner\'s odd idea turns, after a few years, into a confident style. Many people with this quintile find their best work arrives in their thirties and forties, once skill catches up with vision.',
     ],
@@ -39,21 +39,21 @@ export const SUN_QUINTILE_URANUS: AspectCopy = {
       'The gift grows through repetition. A person with this aspect who spends ten years writing jingles might end up with a sound so distinct that companies ask for it by name. Patience with your craft turns cleverness into mastery. Mentors who push you to refine, more than to invent, often help most.',
     ],
     money: [
-      'With money, your best income tends to come from one signature skill. You might be the photographer known for strange angles, or the developer who builds tools nobody else has thought of yet. Clients pay for what only you can do. Finding that niche and polishing it can be worth more than any general job.',
+      'Your best income tends to come from one signature skill. You might be the photographer known for strange angles, or the developer who builds tools nobody else has thought of yet. Clients pay for what only you can do. Finding that niche and polishing it can be worth more than any general job.',
       'You also see clever ways to save. You might repair a broken lamp with parts from two others, or build a meal planning system that cuts the grocery bill in half. These small inventions add up. Money feels less like a chore when you treat it as a puzzle to solve on a rainy afternoon.',
     ],
     feelings: [
-      'Inside, this aspect feels like a spark of play that rarely dies out. Even on a dull day, your mind toys with ideas. You might sketch a new kind of chair on a napkin while waiting for a bus. That inner tinkering keeps you hopeful and curious, and it gives you a private place to go when life feels flat.',
+      'A spark of play rarely dies out in you. Even on a dull day, your mind toys with ideas. You might sketch a new kind of chair on a napkin while waiting for a bus. That inner tinkering keeps you hopeful and curious, and it gives you a private place to go when life feels flat.',
       'You also feel most like yourself when you make something new. A finished project, however small, gives you a deep sense of pride. It shows you who you are. Many people with this quintile say they feel lost in jobs with no creative outlet, and found again the minute they pick up their tools.',
     ],
     actions: [
-      'In action, you work in bursts of invention followed by careful tinkering. You get the big idea fast, then spend weeks adjusting the small details. A person with this aspect might build a working robot from old toy parts, testing and tweaking every evening until it finally walks across the kitchen floor.',
+      'You work in bursts of invention followed by careful tinkering. You get the big idea fast, then spend weeks adjusting the small details. A person with this aspect might build a working robot from old toy parts, testing and tweaking every evening until it finally walks across the kitchen floor.',
       'Your body may enjoy skillful, playful movement. Juggling, freestyle skating and dance styles with room to improvise suit you. You like moves you can make your own. Practice feels like play when you can add a twist to it. Over time, that twist becomes your signature on the dance floor or the skate ramp.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Sun quintile Uranus is talent left raw. The ideas come easily, so you may skip the slow practice that turns them into skill. You end up with a drawer full of clever sketches and very few finished pieces. The gift is real, and it waits patiently for you to train it.',
+      'Talent left raw is the first risk here. The ideas come easily, so you may skip the slow practice that turns them into skill. You end up with a drawer full of clever sketches and very few finished pieces. The gift is real, and it waits patiently for you to train it.',
       'There is also a risk of being different for show. When originality is part of who you are, being ordinary can feel like failure. You might add a weird twist to everything, even when a plain answer would serve better. People may start to see the quirk and miss the skill underneath it.',
       'Some people with this quintile also grow impatient with basics. Learning scales, grammar or a standard method feels boring next to inventing. Yet the best innovators know the rules well before they break them. Time spent on the basics gives your wild ideas a solid frame to stand in, like a canvas stretched tight.',
     ],
@@ -63,29 +63,29 @@ export const SUN_QUINTILE_URANUS: AspectCopy = {
       money: 'Big plans for one brilliant idea, with little follow through to cash it.',
     },
     love: [
-      'In love, the strain can look like using cleverness as a shield. You make a partner laugh or plan a quirky date, and you skip the plain, honest talk the moment needs. Creative gestures are lovely. They work best alongside simple words like "I am sorry" or "I need you tonight."',
+      'Cleverness can become a shield in love. You make a partner laugh or plan a quirky date, and you skip the plain, honest talk the moment needs. Creative gestures are lovely. They work best alongside simple words like "I am sorry" or "I need you tonight."',
       'You may also get restless when a relationship settles into ordinary life. Dishes, bills and the same Tuesday routine can feel like a slow fade for your spark. You might start looking for novelty somewhere else. Bringing your inventive gift into the ordinary, like turning dinner into a cooking contest, keeps both of you engaged.',
       'Some partners may feel they compete with your projects for attention. You lose hours in the workshop or at the screen and forget to check in. A simple habit, like a short walk together every evening before you start tinkering, helps them feel chosen and keeps your creativity from becoming a hiding place.',
     ],
     career: [
-      'At work, the strain often shows as gimmicks. You add a clever twist to impress, when the client wanted reliable basics. Or you bring a dozen new ideas to every meeting and finish none. Coworkers may admire your mind and still struggle to count on you. Steady delivery earns the trust your talent deserves.',
+      'Gimmicks can creep into your work. You add a clever twist to impress, when the client wanted reliable basics. Or you bring a dozen new ideas to every meeting and finish none. Coworkers may admire your mind and still struggle to count on you. Steady delivery earns the trust your talent deserves.',
       'You may also drop projects once the exciting part ends. The invention phase lights you up, and the polishing phase bores you. Partnering with someone who loves finishing can be a smart move. You dream it up, they help land it, and both of you share a result neither could reach alone.',
     ],
     money: [
-      'With money, the strain is often betting on one brilliant idea without the work to back it. You may spend months planning an invention and never test whether anyone wants it. Or you underprice your unique skill because it feels too easy to charge for. Both patterns leave money on the table.',
+      'Money can slip away when you bet on one brilliant idea without the work to back it. You may spend months planning an invention and never test whether anyone wants it. Or you underprice your unique skill because it feels too easy to charge for. Both patterns leave money on the table.',
       'Treat your talent like a small business. Test ideas cheaply with real customers, and raise your rates as your skill grows. A clear price list and a simple portfolio can turn a hobby into steady income. Your originality has market value, and being paid well for it is simply fair. Clients who love your style will gladly pay for it.',
     ],
     feelings: [
-      'Inside, the strain can feel like a fear of being ordinary. If your worth rests on being clever, a plain week can feel like a crisis. You might compare your work to others and worry it lacks a twist. Your value runs deeper than any single idea. You matter on the dull days too.',
+      'Strain can show up as a fear of being ordinary. If your worth rests on being clever, a plain week can feel like a crisis. You might compare your work to others and worry it lacks a twist. Your value runs deeper than any single idea. You matter on the dull days too.',
       'Restless perfectionism can also creep in. You see how a project could be even more original, so you keep tweaking and never release it. The song stays on your laptop. The design stays in a folder. Sharing rough work feels risky, yet feedback is exactly what helps a quintile talent grow.',
     ],
     actions: [
-      'In action, you may chase novelty at the cost of depth. A new tool or hobby grabs you, and the old one goes on a shelf. Over years, you collect many beginner skills and few deep ones. Choosing one craft to go deep in, while still playing with others, keeps the spark and builds the skill.',
+      'Novelty can win out over depth. A new tool or hobby grabs you, and the old one goes on a shelf. Over years, you collect many beginner skills and few deep ones. Choosing one craft to go deep in, while still playing with others, keeps the spark and builds the skill.',
       'You may also resist advice, sure that your own way is better. Sometimes it is. Sometimes a teacher spots a blind spot you would take years to find alone. Listening first and then adding your own twist gives you the best of both, and teachers love a student who does that.',
     ],
   },
   growth: [
-    'The main lesson for Sun quintile Uranus is to practice your spark. Pick the creative field where your twist shows most and give it regular time, even when ideas feel thin. Weekly practice turns flashes into skill. In five years, the style that once came by accident will be something you can call up at will.',
+    'Practice your spark. Pick the creative field where your twist shows most and give it regular time, even when ideas feel thin. Weekly practice turns flashes into skill. In five years, the style that once came by accident will be something you can call up at will.',
     'Learn the rules of your craft well. Study the classics in music, the basics in design or the core methods in your field. Knowing what others have done makes your originality sharper and easier to see. Breaking a rule on purpose lands far better than breaking one by accident, and people can tell the difference.',
     'Share your work early and often. Play the rough demo for a friend, or show the prototype to someone who will actually use it. Feedback helps you sort the brilliant twists from the merely odd ones. Each round of sharing makes your signature style clearer, and makes it easier for the right people to find you.',
   ],

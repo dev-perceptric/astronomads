@@ -47,7 +47,7 @@ export const VENUS_QUINTILE_CHIRON: AspectCopy = {
       'There is also a deep satisfaction in craft. Finishing a piece that says what you meant gives you a sense of worth that compliments alone rarely match. You know what you made, and you know what it cost. That inner knowing becomes a steady floor to stand on when other things wobble.',
     ],
     actions: [
-      'In action, practice is your path. Quintiles reward repetition, so you get better by showing up. You might write one page every morning before work, or sketch strangers on the train ride home. The habit matters more than any single result. Over time, the habit itself becomes the gift.',
+      'In action, practice is your path. Quintiles reward repetition, so you get better by showing up. You might write one page every morning before work, or sketch strangers on the train ride home. The habit matters more than any single result. Over time, the habit itself becomes the gift, and you can look back at a shelf of notebooks and see how far you came.',
       'You also share your work in ways that help others. You might teach a free collage workshop at a youth center, where kids cut up old magazines to make portraits of how they feel. Your actions show people that hurt can become something beautiful, and they leave with their own proof in hand.',
     ],
   },
@@ -69,7 +69,7 @@ export const VENUS_QUINTILE_CHIRON: AspectCopy = {
     ],
     career: [
       'At work, perfectionism can stall everything. You miss deadlines because the piece is almost right, and you turn down a gallery spot because the portfolio needs one more piece. A simple rule helps: finish it and share it, then make the next one better. Many creative careers are built on a pile of good enough work that kept getting out the door.',
-      'Comparing your work to others can also block you. You scroll through gifted strangers online and feel your own style is small. Remember that their style came from practice too. Limit the scrolling, and spend that hour on your own craft. Your voice gets stronger only by being used.',
+      'Comparing your work to others can also block you. You scroll through gifted strangers online and feel your own style is small. Remember that their style came from practice too. Limit the scrolling, and spend that hour on your own craft. Your voice gets stronger only by being used, the way a path through tall grass appears only after many walks.',
     ],
     money: [
       'With money, you may price your work too low because it feels personal. Asking for money for something born from hurt can feel strange. Yet that depth is exactly what buyers pay for. Look at what similar makers charge and meet them there, at least. Many makers find the right buyers take them more seriously after a price rise.',
@@ -88,7 +88,7 @@ export const VENUS_QUINTILE_CHIRON: AspectCopy = {
     'The main lesson of Venus quintile Chiron is to practice on purpose. Choose a craft that lets you turn feeling into form, and give it regular time each week. Treat it like training. Talent in the fifth harmonic comes alive through repetition, and your best work is likely still ahead of you.',
     'Let the hurt be raw material, and let yourself feel it first. Art made after you have truly felt something tends to ring truer than art made to avoid it. Cry, then write. Grieve, then paint. Your feelings give the work its weight, and the work gives the feelings a place to rest.',
     'Share your work before it feels ready. A finished, imperfect piece in someone\'s hands does more good than a perfect one in your drawer. Join a small writing group or a pottery studio where people show work in progress every week. Kind feedback helps your style grow faster than solo effort ever could.',
-    'Finally, use your style to help others heal. Teach a class at the library, or make something for a cause you love. Your talent was shaped by hurt, and it speaks straight to people who are hurting now. That link turns a private craft into something larger than yourself.',
+    'Finally, use your style to help others heal. Teach a class at the library, or make something for a cause you love. Your talent was shaped by hurt, and it speaks straight to people who are hurting now. That link turns a private craft into something larger than yourself, and it gives the old hurt a purpose it never had before.',
   ],
   faq: [
     {
@@ -97,7 +97,7 @@ export const VENUS_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is a quintile a strong aspect?',
-      a: 'Quintiles are quieter than conjunctions or squares, and they reward attention. They point to a specific talent with a personal stamp. Many people with Venus quintile Chiron only notice the gift once they start making things regularly. The more you practice, the stronger it reads in your life.',
+      a: 'Quintiles are subtler than conjunctions or squares, and they reward attention. They point to a specific talent with a personal stamp. Many people with Venus quintile Chiron only notice the gift once they start making things regularly. The more you practice, the stronger it reads in your life.',
     },
     {
       q: 'How common is Venus quintile Chiron?',

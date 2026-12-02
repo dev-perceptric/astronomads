@@ -20,7 +20,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
   quote: 'Sun bi-quintile Uranus is a photograph rising in the developer: a pale ghost at first, then a little sharper each year, until the whole odd picture shows.',
   best: {
     overview: [
-      'When this bi-quintile is at work, you see angles nobody else sees, and you know how to make them useful. Plenty of people have wild ideas. Your gift is turning wild ideas into something people can actually use. A person with this aspect might borrow a trick from video game design and use it to help kids finally understand fractions.',
+      'You see angles nobody else sees, and you know how to make them useful. Plenty of people have wild ideas. Your gift is turning wild ideas into something people can actually use. A person with this aspect might borrow a trick from video game design and use it to help kids finally understand fractions.',
       'The talent often shows later in life. You may have spent your twenties feeling a beat out of time with your friends. Somewhere in your thirties or forties, the oddness starts to pay. Experience gives your unusual mind a toolbox, and suddenly people come to you for the very thing that once set you apart.',
       'You also bring a calm grace to change. Where younger rebels might tear the old ways down, you tend to reform them. You understand how people feel about the familiar, and you help them across to the new with patience. That gentleness makes your originality easier for others to accept and adopt.',
     ],
@@ -30,7 +30,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
       money: 'Steady growth through a rare skill that gains value over time.',
     },
     love: [
-      'Your love life tends to improve with age. Early relationships may feel slightly off, as if you spoke a language your partners only half understood. With time, you meet people who love your odd angles, or you learn to share them in ways others can hear. Many people with this aspect find their deepest love in the second half of life.',
+      'Love tends to improve with age for you. Early relationships may feel slightly off, as if you spoke a language your partners only half understood. With time, you meet people who love your odd angles, or you learn to share them in ways others can hear. Many people with this aspect find their deepest love in the second half of life.',
       'You love with patient originality. You might write a partner one letter a year, every year on the same date, and hand them the whole bundle at a big anniversary. Your gestures carry meaning that grows over time. Partners come to see that your care runs deep, even when it looks unusual at first glance.',
       'You also give a partner room to change. You know people grow on their own clocks, because you did. If a spouse decides to switch careers at fifty or take up painting late, you cheer them on. That trust in slow change helps a long marriage stay alive and curious well into its later chapters.',
     ],
@@ -39,21 +39,21 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
       'Careers with this aspect often take a turn later. A person with it might work as an accountant for twenty years, then build a software tool that fixes a problem every accountant hates. Experience is the soil your talent grows in. Each year in a field gives you more material to reshape in your own way.',
     ],
     money: [
-      'With money, this aspect tends to reward patience. A rare skill you build over many years can become valuable as the world catches up to it. You might learn an unusual craft, like restoring old radios, long before anyone else cares, and find a steady market later. Your income may grow slowly and then leap.',
+      'Money rewards your patience. A rare skill you build over many years can become valuable as the world catches up to it. You might learn an unusual craft, like restoring old radios, long before anyone else cares, and find a steady market later. Your income may grow slowly and then leap.',
       'You also make clever long term choices. You notice trends early and wait for the right moment to act. You might buy a quirky old house in a neighborhood others overlook, then watch the area bloom around it. Your instinct for what will matter later is one of your best money tools.',
     ],
     feelings: [
-      'Inside, this bi-quintile often feels like a private sense of seeing more than you say. You notice links between things that seem unrelated, like a pattern in your dreams and a problem at work. You may keep these insights to yourself for years. In time, you learn which ones are worth sharing and how.',
+      'Privately, you often see more than you say. You notice links between things that seem unrelated, like a pattern in your dreams and a problem at work. You may keep these insights to yourself for years. In time, you learn which ones are worth sharing and how.',
       'There is also a growing peace with being different. What felt lonely at fifteen feels like a gift at forty five. You stop wishing you were ordinary. That acceptance gives you a calm confidence, and others feel safe bringing their own odd ideas to you, sure that you will take them seriously.',
     ],
     actions: [
-      'In action, you work in patient, thoughtful steps. You test an idea in your head for a long time before acting. When you finally move, the move is often clever and well timed. A person with this aspect might spend a year studying a new field on weekends, then switch into it as smoothly as changing lanes.',
+      'You work in patient, thoughtful steps. You test an idea in your head for a long time before acting. When you finally move, the move is often clever and well timed. A person with this aspect might spend a year studying a new field on weekends, then switch into it as smoothly as changing lanes.',
       'Your body may enjoy practices that deepen over decades. Tai chi, long distance swimming, sailing and gardening suit you, since each rewards years of patient refinement. You may find you move better at sixty than you did at thirty, because you kept finding fresh ways to practice the same old moves.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Sun bi-quintile Uranus is waiting for a gift that takes its time. In youth you may feel odd without a clear reason, and without the skill yet to turn that oddness into something useful. You may compare yourself to friends who seem to know exactly who they are, and feel far behind.',
+      'Waiting is the hardest part, because this gift takes its time. In youth you may feel odd without a clear reason, and without the skill yet to turn that oddness into something useful. You may compare yourself to friends who seem to know exactly who they are, and feel far behind.',
       'There is also a risk of hiding your strange side to fit in. If early attempts at sharing your unusual ideas got laughed off, you may tuck them away for good. The talent then stays in a drawer. Many people with this aspect need a moment of permission, often from a mentor, before they bring it back out.',
       'Some people with this bi-quintile also drift into detachment. Seeing from an odd angle can make you feel like an observer of life instead of a player in it. You watch and analyze and keep your distance. The cure is joining in, even when you feel a little out of step with the music.',
     ],
@@ -63,29 +63,29 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
       money: 'Underselling a unique skill and waiting too long to act on good hunches.',
     },
     love: [
-      'In love, the strain can look like feeling unseen. You may sense that partners love a version of you that leaves out your stranger parts. Rather than risk rejection, you keep those parts hidden. The relationship feels pleasant and a little thin, like a song played without its bass line.',
+      'Feeling unseen is the ache in love. You may sense that partners love a version of you that leaves out your stranger parts. Rather than risk rejection, you keep those parts hidden. The relationship feels pleasant and a little thin, like a song played without its bass line.',
       'You may also hold back from committing because you sense you are still becoming who you are. Why settle when you might be very different in five years? That doubt can keep good partners at arm\'s length. A partner who wants to grow alongside you can be exactly the steady company your slow change needs.',
-      'The way back is letting someone in on your odd side early. Share the strange hobby or the unusual dream on the third date instead of the third year. People who stay after that are people who will love you as you grow. You lose only the ones who would have left later anyway.',
+      'Let someone in on your odd side early. Share the strange hobby or the unusual dream on the third date instead of the third year. People who stay after that are people who will love you as you grow. You lose only the ones who would have left later anyway.',
     ],
     career: [
-      'At work, you may spend years in roles that use little of your real gift. The job is fine and the pay is fine, and something inside stays unused. You might notice better ways to do things and keep them to yourself, sure nobody would listen. That silence costs both you and the people you work with.',
+      'You may spend years in roles that use little of your real gift. The job is fine and the pay is fine, and something inside stays unused. You might notice better ways to do things and keep them to yourself, sure nobody would listen. That silence costs both you and the people you work with.',
       'Impatience can also hurt. Watching early bloomers get promoted can make you want to force your gift before it is ready. A rushed idea, pitched before you have the skill to back it, may fall flat and make you doubt yourself. Trust your timing. The talent is real, and it arrives on its own clock.',
     ],
     money: [
-      'With money, the strain is often underpricing a rare skill. Because it came slowly and feels personal, you may hesitate to charge for it. You might fix a friend\'s old camera for free every time, while camera shops would pay you well. Your unusual talent has real value, so treat it like the asset it is.',
+      'Underpricing a rare skill is a common slip. Because it came slowly and feels personal, you may hesitate to charge for it. You might fix a friend\'s old camera for free every time, while camera shops would pay you well. Your unusual talent has real value, so treat it like the asset it is.',
       'You may also wait too long on good hunches. You see a trend early, then doubt yourself until everyone else has jumped in. Keeping a written log of your money hunches, with dates, can show you how often you were right. That record builds the confidence to act sooner next time.',
     ],
     feelings: [
-      'Inside, the strain can feel like loneliness in a crowd. You see things others miss, and saying them out loud has gone badly before. You might feel like a visitor from a slightly different world, nodding along at parties while your mind wanders far away. Finding even one friend who thinks the way you do can ease this a great deal.',
+      'Strain can feel like loneliness in a crowd. You see things others miss, and saying them out loud has gone badly before. You might feel like a visitor from a slightly different world, nodding along at parties while your mind wanders far away. Finding even one friend who thinks the way you do can ease this a great deal.',
       'You may also overthink. With a mind that sees patterns everywhere, small choices can grow into big puzzles. Should you take the job? What does the dream mean? Setting a time limit for decisions, like choosing by Friday at noon, keeps your gift from tying you in circles for weeks.',
     ],
     actions: [
-      'In action, the strain looks like endless preparing. You read one more book and take one more course. The moment never feels ready. Meanwhile, years pass. Taking a small, real step, like sharing one idea at work this month, breaks the spell faster than any amount of study ever could.',
+      'Endless preparing is how the strain shows in action. You read one more book and take one more course. The moment never feels ready. Meanwhile, years pass. Taking a small, real step, like sharing one idea at work this month, breaks the spell faster than any amount of study ever could.',
       'Oddly, you may also resist change that comes from outside. Your own inventive changes feel right, while changes others push on you can feel clumsy. You might grumble at a new office system while privately designing a better one. Offering your version, instead of only resisting theirs, turns friction into a real contribution.',
     ],
   },
   growth: [
-    'The main lesson for Sun bi-quintile Uranus is to trust your timing. Your gift grows on its own clock, and comparing it to other people\'s clocks only slows it down. Keep a notebook of your odd ideas and reread it every year. You will see the pattern of your talent forming, page by page.',
+    'Trust your timing. Your gift grows on its own clock, and comparing it to other people\'s clocks only slows it down. Keep a notebook of your odd ideas and reread it every year. You will see the pattern of your talent forming, page by page.',
     'Find a mentor or a circle who welcomes your strange side. One teacher who says "Keep going, that is interesting" can make up for years of blank stares. Later, become that mentor for someone else. Many people with this aspect find their deepest joy in helping younger misfits find their footing.',
     'Share small pieces of your vision now, even before it feels finished. Each time you translate one odd idea into something useful, you train the skill this aspect promises. By midlife, you may find that the thing that once made you feel out of place is the very thing people thank you for.',
   ],

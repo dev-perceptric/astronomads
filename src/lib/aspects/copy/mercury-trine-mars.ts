@@ -14,7 +14,7 @@ export const MERCURY_TRINE_MARS: AspectCopy = {
   },
   description: [
     'Mercury is the part of you that notices and names. It handles thought, speech, reading, writing and the busy business of daily life. It also steers your hands. Mars is the part of you that wants and acts. It holds your energy, your temper and your nerve, and it decides how hard you go after something. You need both to get anything done.',
-    'A trine is an angle of 120 degrees, a third of the circle. Our charts count it within 6 degrees. Trines usually link signs of the same element, such as two water signs, so the planets share a basic nature. Astrologers read trines as flow. Energy moves between the two points with little resistance, like a river that already knows its course.',
+    'In a trine, the planets sit 120 degrees apart, a third of the circle, and our charts allow 6 degrees either way. Trines usually link signs of the same element, such as two water signs, so the planets share a basic nature. Astrologers read trines as flow. Energy moves between the two points with little resistance, like a river that already knows its course.',
     'With Mercury trine Mars, thinking and doing work as partners. Picture a rally car racing through a forest. The navigator reads the notes, the driver takes the turns, and neither one has to shout. That is how your head and your drive feel together. You plan and act in one smooth motion, and it feels rather ordinary to you, even when it impresses others.',
   ],
   quote: 'Mercury trine Mars moves like a good rally team: one voice reads the road, and the wheels are already turning.',
@@ -63,7 +63,7 @@ export const MERCURY_TRINE_MARS: AspectCopy = {
       money: 'Snap decisions made with too much confidence and too little homework.',
     },
     love: [
-      'In love, the strain can look like smooth talk without depth. You can say the right thing in the moment, and it feels sincere. Yet the harder talks, about fears or hopes for the future, may get a quick answer and a change of subject. A partner can feel charmed and still a little unheard.',
+      'Romance can drift into smooth talk without depth. You can say the right thing in the moment, and it feels sincere. Yet the harder talks, about fears or hopes for the future, may get a quick answer and a change of subject. A partner can feel charmed and still a little unheard.',
       'You may also make decisions for the couple too fast. You plan the trip and choose the couch before your partner has had time to think. They may go along, and then feel steamrolled. Ask first, then wait for an answer, even when you already know what you want. The waiting is a kind of respect.',
       'Some people with this trine avoid conflict because things usually go smoothly for them. When a real problem appears, they hope it will fade. Then it grows. A late night talk about money that should have happened in March finally happens in October, with more hurt in it. Speak sooner. Your words work well, so use them early.',
     ],
@@ -76,7 +76,7 @@ export const MERCURY_TRINE_MARS: AspectCopy = {
       'You may also undervalue a skill that comes easy to you. Because fixing a bike or editing a resume feels simple, you charge too little or do it for free. Remember that what is easy for you is hard for others, and that is exactly why they will pay. Set a fair rate and stick to it.',
     ],
     feelings: [
-      'Inside, the strain can feel like boredom. When nothing is hard, nothing feels exciting. You may drift between hobbies and jobs, enjoying the easy start and leaving when the challenge rises. A part of you wants a real test. Look for it on purpose, in a goal that will take years to reach.',
+      'Boredom is the hidden ache of this trine. When nothing is hard, nothing feels exciting. You may drift between hobbies and jobs, enjoying the easy start and leaving when the challenge rises. A part of you wants a real test. Look for it on purpose, in a goal that will take years to reach.',
       'There can also be a hidden fear of failing at something you care about. If you have always done well without trying hard, a true struggle can feel scary. You might avoid it altogether. Struggle is where deep confidence comes from, though, and you have more grit than you think.',
     ],
     actions: [

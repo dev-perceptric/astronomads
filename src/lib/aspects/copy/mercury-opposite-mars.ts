@@ -14,7 +14,7 @@ export const MERCURY_OPPOSITE_MARS: AspectCopy = {
   },
   description: [
     'Mercury is the voice of your mind. It shapes how you learn and speak, and how you sort the flood of small facts each day brings. It rules your hands and your local world, from siblings to the shop down the street. Mars is your drive and your fight. It shows how you stand up for yourself and how you chase what you want.',
-    'An opposition is an angle of 180 degrees: the two planets sit on opposite sides of the circle. Our charts count it within 7 degrees. Oppositions usually link signs that face each other across the zodiac, like Aries and Libra, which share a theme from opposite angles. Astrologers read this aspect as polarity. You feel a pull between two ends, and often you meet one end in someone else.',
+    'In an opposition, the two planets sit 180 degrees apart, on opposite sides of the circle. We allow up to 7 degrees either side of exact. Oppositions usually link signs that face each other across the zodiac, like Aries and Libra, which share a theme from opposite angles. Astrologers read this aspect as polarity. You feel a pull between two ends, and often you meet one end in someone else.',
     'With Mercury opposite Mars, your thinking and your drive face off. Picture an old crosscut saw with a handle at each end. One person pulls, then the other, and the blade cuts only when both take turns. Push from both sides at once, and it jams. Your mind and your will work like that. When they take turns, the work gets done. When they fight, everything sticks.',
   ],
   quote: 'Mercury opposite Mars works like a two person saw: pull in turn, and the wood gives way.',
@@ -63,7 +63,7 @@ export const MERCURY_OPPOSITE_MARS: AspectCopy = {
       money: 'Haggling turned to battle, and fights over shared money.',
     },
     love: [
-      'In love, the strain can show up as a partner who always seems to argue. You may feel attacked every time they question a choice. They may feel you never listen. Both of you hold one end of the rope and pull harder. The fight feels like theirs. Usually it belongs to both of you, and both can let go a little.',
+      'Romance may bring a partner who always seems to argue. You may feel attacked every time they question a choice. They may feel you never listen. Both of you hold one end of the rope and pull harder. The fight feels like theirs. Usually it belongs to both of you, and both can let go a little.',
       'You might also be drawn to people who act out the side of you that you hide. If you avoid anger, you may keep falling for hot tempered partners. If you are quick to act, you may pick slow, careful thinkers who frustrate you. Ask what this person shows you about yourself. The answer often changes the fight.',
       'Talk can also turn into a tennis match with no end. Every point gets a return, and every return gets a smash. Nobody wins, and both feel tired. Agree on a signal that means "pause," like a hand flat on the table. Take ten minutes, then come back and try to say the other person\'s view in your own words first.',
     ],

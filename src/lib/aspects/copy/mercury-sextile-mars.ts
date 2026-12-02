@@ -63,7 +63,7 @@ export const MERCURY_SEXTILE_MARS: AspectCopy = {
       money: 'Clever plans to earn more that stay plans.',
     },
     love: [
-      'In love, the strain often looks like waiting. You know what you want to say, and you wait for a better moment. Weeks pass. The crush moves to another city, or the issue at home grows bigger than it needed to be. Your words would have worked. The chance passed while you were picking the perfect time.',
+      'Waiting is the classic love trap here. You know what you want to say, and you wait for a better moment. Weeks pass. The crush moves to another city, or the issue at home grows bigger than it needed to be. Your words would have worked. The chance passed while you were picking the perfect time.',
       'You may also lean on banter to skip deeper talks. A joke can turn a hard moment into a laugh, and the laugh feels good. Yet the real topic, like where the relationship is heading, never gets a full hearing. A partner may come to feel that you only show up for the easy parts.',
       'Small digs can creep in when you are tired. A comment about how long your partner takes to get ready, said with a smile, still stings. Over time, these little jabs wear down trust. Try catching them as they happen. Swap one teasing remark a day for a sincere thank you, and watch the mood at home shift.',
     ],
@@ -76,7 +76,7 @@ export const MERCURY_SEXTILE_MARS: AspectCopy = {
       'You may also undercharge for your skills because asking for more feels awkward. A friend asks you to fix their laptop, and you do it for a pizza. Generosity is lovely. Still, if this becomes your work, set a fair price and say it out loud. Practice the number in the mirror until it sounds normal.',
     ],
     feelings: [
-      'Inside, the strain can feel like a low itch of unused potential. You sense that you could do more and you feel a little restless about it. Scrolling through other people\'s wins online makes it worse. The cure is rarely a big leap. It is usually one small action, done today, on the thing you keep thinking about.',
+      'A low itch of unused potential can sit under the surface. You sense that you could do more and you feel a little restless about it. Scrolling through other people\'s wins online makes it worse. The cure is rarely a big leap. It is usually one small action, done today, on the thing you keep thinking about.',
       'Some people with this aspect feel mild guilt about how easy talking comes to them. Others feel frustrated when friends need time to think while they are ready to act. Patience helps in both cases. Your speed is a gift, and so is the slower pace of others, who may notice what you skipped.',
     ],
     actions: [

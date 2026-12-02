@@ -14,7 +14,7 @@ export const MERCURY_QUINTILE_MARS: AspectCopy = {
   },
   description: [
     'Mercury is your mind in motion. It handles language, learning, quick thinking and the fine work of the hands. Mars is your will in motion. It brings energy and a taste for competition, along with the push to act. Together they cover a wide stretch of daily life, from what you say in a meeting to how fast you can change a tire.',
-    'A quintile is an angle of 72 degrees, found by dividing the circle into five equal parts. Our charts count it within 2 degrees, so it is tight and less common than the major aspects. Astrologers link the number five to creativity, play and personal style. Quintiles point to a talent you can build. They rarely show up as events. They show up in what you make and how you make it.',
+    'A quintile is an angle of 72 degrees, found by dividing the circle into five equal parts. Our charts allow only 2 degrees either way, so it is tight and less common than the major aspects. Astrologers link the number five to creativity, play and personal style. Quintiles point to a talent you can build. They rarely show up as events. They show up in what you make and how you make it.',
     'Mercury quintile Mars is a gift for skilled speed. Your mind sees the move and your body or voice makes it, with a bit of flair. Picture someone at a family party who borrows a deck of cards and does a trick so smooth that the kids beg to see it again. That smoothness came from hours of practice in front of a bedroom mirror. The talent is real, and it shows itself through work.',
   ],
   quote: 'Mercury quintile Mars is the magician\'s hand: quicker than the eye, and trained by a thousand hours nobody saw.',
@@ -76,7 +76,7 @@ export const MERCURY_QUINTILE_MARS: AspectCopy = {
       'You may also underprice your style. Because your skill feels like play, it is hard to charge for it. Yet the polish you bring took years to build. Look at what others charge for similar work, then set your rate near the top of that range. Your signature touch is worth it.',
     ],
     feelings: [
-      'Inside, the strain can feel like restlessness. You hop from hobby to hobby, chasing the rush of a new skill and quitting when it gets hard. A closet full of half used gear, from a guitar to a set of juggling clubs, tells the story. Pick one and stay with it through the boring middle.',
+      'A restless streak often runs under the surface. You hop from hobby to hobby, chasing the rush of a new skill and quitting when it gets hard. A closet full of half used gear, from a guitar to a set of juggling clubs, tells the story. Pick one and stay with it through the boring middle.',
       'You might also hide feelings behind humor so often that you lose track of them. Friends think you are always fine because you are always funny. Find one person you can be serious with. A plain talk now and then lets your wit come from joy, rather than from a need to cover pain.',
     ],
     actions: [

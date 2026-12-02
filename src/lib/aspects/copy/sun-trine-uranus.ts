@@ -63,7 +63,7 @@ export const SUN_TRINE_URANUS: AspectCopy = {
       money: 'Counting on luck over a plan, and drifting past good chances.',
     },
     love: [
-      'Keeping things light is the usual love trouble. You enjoy a partner\'s company and still hold back the deeper parts of yourself. Talks about the future get a joke and a change of subject. Partners may feel liked, yet never fully chosen, and that gap can grow wider each year.',
+      'Keeping things light is where love gets stuck. You enjoy a partner\'s company and still hold back the deeper parts of yourself. Talks about the future get a joke and a change of subject. Partners may feel liked, yet never fully chosen, and that gap can grow wider each year.',
       'You may also drift out of relationships without a clear ending. One day you are a couple, the next you are mostly friends, and nobody can point to when it changed. It feels painless at the time. Over years, the pattern can leave you with many warm memories and few deep roots.',
       'Choose someone on purpose. Tell a partner what you want with them a year from now. Plan something that takes commitment, like adopting a dog or planting a garden together. Closeness built on purpose can feel just as free as the light kind, and much warmer on a cold night.',
     ],
