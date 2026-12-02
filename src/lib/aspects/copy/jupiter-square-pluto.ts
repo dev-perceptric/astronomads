@@ -22,7 +22,7 @@ export const JUPITER_SQUARE_PLUTO: AspectCopy = {
   quote: 'Jupiter square Pluto is the river against the rock: in time the rock gives way, and the river learns where its strength lies.',
   best: {
     overview: [
-      "A developed Jupiter square Pluto hands you a fighter's spirit that serves something bigger than you. You notice where power is being misused, and you are willing to take it on. A paramedic who sees ambulances reach one side of the city twenty minutes late might bring response times to every council meeting for a year until the city builds a new station. You can stay in a conflict long enough to win it, which few people manage.",
+      "Here is a fighter's spirit that, once developed, serves something bigger than you. You notice where power is being misused, and you are willing to take it on. A paramedic who sees ambulances reach one side of the city twenty minutes late might bring response times to every council meeting for a year until the city builds a new station. You can stay in a conflict long enough to win it, which few people manage.",
       "Setbacks tend to sharpen you. You lose the first round, study the loss, then come back better prepared. Each fight teaches you how power really works: who decides, what they fear, what moves them. Over time you become very hard to push around, and people with less nerve start to lean on you. Your ambition has a spine, because it has been tested again and again.",
       "Whole birth years under this square tend to arrive while big forces clash: old rules against new money, faith against control, growth against limits. Children born in 2016 and 2017, under the long Libra and Capricorn square, came in during a loud and divided time. Many such groups grow up ready to argue, organize and reform. In one life, it might look like a ninth grader who starts a petition to change the school dress code and wins.",
     ],
@@ -91,7 +91,7 @@ export const JUPITER_SQUARE_PLUTO: AspectCopy = {
     actions: [
       "Every wall looks like a target to the undeveloped square. You push harder when you should step back, and you treat every no as a dare. A homeowner with this aspect might fight the neighborhood board over a fence for two years, spending thousands on lawyers to win a point worth a few hundred dollars.",
       "Big bursts followed by burnout are common. A month of fourteen hour days on a project is followed by a crash that leaves you in bed for a week. The rhythm feels heroic and wears you down. Steady effort with real rest would get you further, though it feels far less exciting at the time.",
-      "Sometimes the force gets aimed at the wrong target. Frustration at a boss comes out at a partner. Anger at the world comes out at a slow driver. Notice where your energy actually goes in a day. Then ask whether the fight you are picking is the one that matters. Redirecting even half that energy toward a real goal changes a great deal.",
+      "Misdirected force is another trap. Frustration at a boss comes out at a partner. Anger at the world comes out at a slow driver. Notice where your energy actually goes in a day. Then ask whether the fight you are picking is the one that matters. Redirecting even half that energy toward a real goal changes a great deal.",
     ],
   },
   growth: [

@@ -13,10 +13,10 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
     strained: ['a gift unnoticed', 'out of step', 'impatience with slow growth', 'odd timing', 'forcing results', 'hidden frustration', 'doubting the bond', 'talent buried in routine'],
   },
   description: [
-    "Mars is a person's push. It shows how they act, how they fight and what they will risk to get what they want. Mars moves through each sign in about six weeks to two months, so it carries a personal stamp. In a young person, Mars can be rash and loud. With experience, the same planet often turns into a steady, well aimed kind of courage that others lean on.",
-    "Jupiter is a person's reach. It shows their faith, their sense of humor and the generous side that wants to share good things. Jupiter stays about a year in each sign. In youth, Jupiter can promise too much and believe too fast. With age, it often grows into real wisdom: a sense of what matters, what lasts and what deserves a person's hope.",
+    "Push: that is Mars in a person's chart. It shows how they act, how they fight and what they will risk to get what they want. Mars moves through each sign in about six weeks to two months, so it carries a personal stamp. In a young person, Mars can be rash and loud. With experience, the same planet often turns into a steady, well aimed kind of courage that others lean on.",
+    "Reach: that is Jupiter. It shows a person's faith, their sense of humor and the generous side that wants to share good things. Jupiter stays about a year in each sign. In youth, Jupiter can promise too much and believe too fast. With age, it often grows into real wisdom: a sense of what matters, what lasts and what deserves a person's hope.",
     "A bi-quintile is an angle of 144 degrees, two fifths of the circle. It belongs to the same family as the quintile, the aspects of five, which astrologers link to creative skill and personal style. On our charts it counts within 2 degrees. Bi-quintiles are often called late bloomers. Their gift rarely shows on day one. It appears through shared experience, often after the pair have weathered something hard together.",
-    "Between one person's Mars and another person's Jupiter, the bi-quintile becomes a shared gift for brave, generous judgment. A couple in their thirties argue constantly about fixer upper houses: the Mars person wants to buy every one, and the Jupiter person dreams of a bed and breakfast. Twenty years later they run a small inn on a lake road and know at a glance which repairs to take on and which old house to pass by. The talent took time.",
+    "Across two lives, the bi-quintile becomes a shared gift for brave, generous judgment. A couple in their thirties argue constantly about fixer upper houses: the Mars person wants to buy every one, and the Jupiter person dreams of a bed and breakfast. Twenty years later they run a small inn on a lake road and know at a glance which repairs to take on and which old house to pass by. The talent took time.",
     "Two sets of traits live inside this one angle, a developed set and an undeveloped one. A pair might make a wise call about a parent's care on Monday and then force a bad decision out of impatience by Friday, which is typical: most show some of each, often in a single week. Which set leads depends on age and stress, on the people around them and on the effort they invest. The undeveloped side is simply an early stage, never a verdict on what the bond can become.",
   ],
   quote: 'The first summer we got stung every week. Now we can hear the hive tell us when to wait.',
@@ -32,7 +32,7 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
       conflict: 'Early clashes that teach them exactly when to fight and when to wait.',
     },
     attraction: [
-      "Attraction with this bi-quintile often builds slowly. Two people meet in a night class on local history and stay friends for years. Then one autumn evening, walking a dog together along the river, one of them realizes they have been in love for a while. The spark was there from the start. It needed time and shared experience to catch, and once it did, it burned steady.",
+      "Here the attraction often builds slowly. Two people meet in a night class on local history and stay friends for years. Then one autumn evening, walking a dog together along the river, one of them realizes they have been in love for a while. The spark was there from the start. It needed time and shared experience to catch, and once it did, it burned steady.",
       "Desire here tends to mature well. Early on, the Mars person may push too fast and the Jupiter person may romanticize too much. With time, they learn each other's rhythms. The Mars person learns patience, and the Jupiter person learns to say what they want plainly. Whatever their genders, many of these couples say their intimacy is better in their fifties than it was in their twenties.",
       "This contact also suits later life romance. Two people who meet in their sixties at a hiking club might find the bi-quintile wakes up fast, since both have the experience it needs. They bring decades of lessons and a willingness to take a brave chance on love. Their courtship is warm, funny and wise, and their friends are often delighted to watch it.",
     ],
@@ -42,8 +42,8 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
       "Hard calls at the office tend to land on this pair's desk. The Jupiter colleague sees the long view and the Mars colleague knows when to push. Their styles differ, so the click takes a while. Over years, they develop a partnership that seems to read the market, the boss or the client better than anyone else on the team.",
     ],
     conflict: [
-      "Fights under this bi-quintile tend to change over the years. Early on, the pair clash about timing. The Mars person wants to confront a shady business partner today. The Jupiter person wants to wait and gather more facts. They argue hard. Ten years later, faced with a similar problem, they agree within an hour on when to act. The old fights taught them a shared sense of timing.",
-      "The developed pair learn to argue with humor. They have been through enough together to see the funny side of most disputes. A tense talk about money might end with both laughing at how they sounded twenty years ago. That lightness comes from experience. It is earned, and it makes their bond feel safe even when they disagree.",
+      "Their fights change over the years. Early on, the pair clash about timing. The Mars person wants to confront a shady business partner today. The Jupiter person wants to wait and gather more facts. They argue hard. Ten years later, faced with a similar problem, they agree within an hour on when to act. The old fights taught them a shared sense of timing.",
+      "Humor arrives with experience. They have been through enough together to see the funny side of most disputes. A tense talk about money might end with both laughing at how they sounded twenty years ago. That lightness comes from experience. It is earned, and it makes their bond feel safe even when they disagree.",
       "Repair here runs on wisdom more than gestures. One of them names what the fight was really about, and the other agrees. The Mars person admits they pushed too hard, or the Jupiter person admits they promised too much. Simple, honest repair becomes their habit. Decade by decade they fight less and solve more, since each clash leaves them better informed.",
     ],
     longRun: [
@@ -53,12 +53,12 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
     ],
     forA: [
       "Patience as a form of strength is the lesson waiting for the Mars person. You want to quit an unfair job the moment your boss makes another empty promise. The Jupiter person suggests waiting four months, until your bonus is paid and a better role is lined up. It feels like weakness. You wait anyway. Four months later you leave with money in the bank and a new title, and you see that waiting was the bold move.",
-      "You also feel your courage get wiser. The Jupiter person helps you sort the fights worth having from the ones that just burn energy. Over time you pick your battles with more care, and you win more of them. People start to see you as steady and brave, a person who acts at the right moment rather than the first one.",
+      "Your courage gets wiser. The Jupiter person helps you sort the fights worth having from the ones that just burn energy. Over time you pick your battles with more care, and you win more of them. People start to see you as steady and brave, a person who acts at the right moment rather than the first one.",
       "Somewhere along the way you become a mentor. You find yourself telling younger coworkers when to push and when to wait, passing on what the Jupiter person taught you. The advice comes from hard won experience, and people trust it. You discover that your fire can warm others when it is aimed with care.",
     ],
     forB: [
       "The Jupiter person learns that faith needs testing. You want to give a large sum to a cousin's shaky restaurant, because you believe in family. The Mars person asks the hard question: what happens if it fails? You are hurt at first. Then you work out a smaller loan with a clear plan. The restaurant survives, the cousin stays grateful and your generosity did real good.",
-      "You also feel your hope get practical. The Mars person turns your big ideas into steps, and the steps reveal which ideas are worth it. Over the years your faith grows sturdier, built on experience rather than wishes. You become wiser about where to put your energy and your money.",
+      "Your hope gets practical. The Mars person turns your big ideas into steps, and the steps reveal which ideas are worth it. Over the years your faith grows sturdier, built on experience rather than wishes. You become wiser about where to put your energy and your money.",
       "An elder role tends to find you, often before you feel old enough for it. Your advice becomes sought after because it mixes hope with realism. You still believe in people, and you also know how to help them in ways that last. The Mars person helped shape that wisdom, and you are grateful for every hard question they asked.",
     ],
   },
@@ -75,7 +75,7 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
     },
     attraction: [
       "Odd timing is the love story of the undeveloped bi-quintile. One person is ready to move in together just as the other gets a job offer in another city. When the second is ready to commit, the first has started seeing someone else. The pull between them is real, and so is the mismatch in timing. They may drift in and out of each other's lives for years.",
-      "Desire can also feel slightly off. The Mars person wants one thing and the Jupiter person wants another, and they struggle to find a shared rhythm. Neither is wrong. They simply have yet to learn each other. Many pairs with this contact give up on the attraction too soon, assuming the awkwardness means they are a poor match.",
+      "Desire may feel slightly off as well. The Mars person wants one thing and the Jupiter person wants another, and they struggle to find a shared rhythm. Neither is wrong. They simply have yet to learn each other. Many pairs with this contact give up on the attraction too soon, assuming the awkwardness means they are a poor match.",
       "Patience and honest talk carry the pair through. Naming the timing problem out loud helps. \"I am ready now, and I can wait a while for you\" is a gift in this bond. Couples who stay with the slow build often find that the bi-quintile wakes up after a few years, and the love that grows from it is unusually deep.",
     ],
     friendship: [
@@ -84,7 +84,7 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
       "New colleagues with this contact may clash early, each finding the other's approach strange. The Mars colleague thinks the Jupiter colleague is too slow and dreamy. The Jupiter colleague thinks the Mars colleague is too rash. Without time to learn each other, they may avoid working together, missing a partnership that could have been one of the strongest on the team.",
     ],
     conflict: [
-      "Undeveloped conflict here often comes from impatience. A couple tries to sell their house in a slow market. The Mars person wants to drop the price right away. The Jupiter person insists the right buyer will come. They fight for weeks. In the end they sell at a loss after forcing it, and both feel the other made it worse.",
+      "Impatience drives most undeveloped conflict here. A couple tries to sell their house in a slow market. The Mars person wants to drop the price right away. The Jupiter person insists the right buyer will come. They fight for weeks. In the end they sell at a loss after forcing it, and both feel the other made it worse.",
       "Frustration can also hide. Because the bi-quintile is subtle, the pair may never name what bothers them. The Mars person feels held back without knowing why. The Jupiter person feels rushed without saying so. Small resentments build under the surface and come out sideways, in sharp comments or long silences.",
       "Slow down and name the real issue. Often it is timing: one wants to act, the other wants to wait. Saying so plainly lets the pair find a middle path, like setting a date to revisit the choice. Bi-quintiles respond to patience. Fights that once seemed endless often resolve once the pair agree on when as well as what.",
     ],
@@ -95,12 +95,12 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
     ],
     forA: [
       "Held back: that is the undeveloped Mars person's feeling here. You want to move, and the Jupiter person keeps asking you to wait. You start to feel that your energy is a problem in this bond. You may push harder to prove a point, or you may give up and go quiet, feeling smaller than you are.",
-      "You may also grow impatient with how slowly the bond seems to grow. Other relationships give quick results, while this one feels like planting a tree. You may chase faster thrills elsewhere, missing the deep thing growing at home. That impatience is natural, and it can cost you something rare.",
+      "Impatience with the slow pace is common. A friend at the gym describes a new romance that went from first date to shared apartment in three months, and you drive home wondering why your own bond still feels like a work in progress. Other relationships give quick results, while this one feels like planting a tree. You may chase faster thrills elsewhere, missing the deep thing growing at home. That impatience is natural, and it can cost you something rare.",
       "Trust the slow build. Pick one shared project and commit to it for a full year. Notice the small moments when your push and their faith click. Keep a list of those moments. The list grows, and you see the talent emerging. Your drive becomes part of something wiser than either of you alone.",
     ],
     forB: [
       "The undeveloped Jupiter person mostly feels rushed. Your sense that good things take time keeps getting trampled by the Mars person's push. You may start to doubt your own wisdom, or you may dig in and refuse to act at all, waiting for a perfect moment that never comes.",
-      "You may also doubt the bond itself. Since the gift is subtle, you might wonder whether this person is right for you. Your faith, usually so strong, wavers. You may look for signs that the relationship is meant to be, and feel let down when they are slow to appear.",
+      "The bond itself may start to look doubtful. Since the gift is subtle, you might wonder whether this person is right for you. Your faith, usually so strong, wavers. You may look for signs that the relationship is meant to be, and feel let down when they are slow to appear.",
       "Act on your faith in small ways. Take one of your hopes and let the Mars person help you build it, even if the timing feels early. Notice where their push helps. Season by season you will see that your wisdom and their drive fit better than you thought. The bi-quintile rewards those who keep believing through the slow years.",
     ],
   },

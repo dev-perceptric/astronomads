@@ -80,13 +80,13 @@ export const JUPITER_TRINE_PLUTO: AspectCopy = {
     ],
     money: [
       "Money that comes easily can leave just as easily. Because income tends to arrive, you may never build savings or a plan. A person might earn well for a decade and have little to show for it, because every bonus went to a new car, a bigger apartment or a last minute trip. The flow feels endless until a slow year shows how thin the cushion is.",
-      "There can be a habit of taking big risks on faith alone. You trust your gut so much that you skip the research. Sometimes it works out beautifully. When it fails, the loss can be large. A man might put his savings into a friend's restaurant because it felt right, without ever reading the lease or asking who owned the building.",
+      "Big bets made on faith alone are tempting. You trust your gut so much that you skip the research. Sometimes it works out beautifully. When it fails, the loss can be large. A man might put his savings into a friend's restaurant because it felt right, without ever reading the lease or asking who owned the building.",
       "Automate the good habits so ease works for you. Set up a transfer to savings on the day your paycheck lands, so it happens before you can spend it. Read the fine print before every big decision, even when your gut says yes. Your instincts are good. Plain, boring habits are what turn good instincts into lasting security.",
     ],
     feelings: [
       "Emotionally, the undeveloped trine can skip the hard work of feeling. Because you bounce back easily, you may brush past pain. A loss that deserves months gets a weekend, and the leftover sadness shows up later in odd places, like snapping at a friend over a parking spot or crying at a commercial with no idea why.",
       "A sense of being owed good things can creep in. When life goes well for a long time, it is tempting to expect it. A small setback, like a canceled flight, can feel unfair and almost personal. Noticing that expectation, and feeling real thanks for what does arrive, keeps the heart humble and open to people who have had a harder road.",
-      "Some people with this trine feel restless or empty and cannot say why. Life is good, yet something is missing. Often what is missing is challenge. Choosing a hard goal on purpose, like learning a new language or training for a long mountain hike, can bring back a sense of meaning that ease alone never provides.",
+      "Restlessness can arrive with no clear cause. Life is good, yet something is missing. Often what is missing is challenge. Choosing a hard goal on purpose, like learning a new language or training for a long mountain hike, can bring back a sense of meaning that ease alone never provides.",
     ],
     actions: [
       "The undeveloped trine lives on last minute rescues. Because you can usually rise to the moment, you leave things late every time. A student might write every paper the night before and do fine, right up until the night her laptop dies at eleven with nothing backed up. Luck runs out eventually, and the habit is what remains.",

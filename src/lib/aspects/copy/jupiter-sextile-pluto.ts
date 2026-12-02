@@ -60,7 +60,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       "The undeveloped side of this sextile is waste more than trouble. Doors open, and you walk past them. A friend offers an introduction, and you never send the email. A course you wanted is half price for a week, and the week slips by. Because nothing forces you, nothing happens. Years later you notice how many chances came your way and how few you took.",
-      "There can also be a habit of using connections without giving back. You call the friend in power when you need a favor and forget to call when they need one. Or you trade favors in ways that slowly give you a hold over people. A neighbor who lends his truck every weekend might start to feel he can ask for anything in return. The ease of the sextile can turn power into a game of who owes whom.",
+      "Using connections without giving back is a second pitfall. You call the friend in power when you need a favor and forget to call when they need one. Or you trade favors in ways that slowly give you a hold over people. A neighbor who lends his truck every weekend might start to feel he can ask for anything in return. The ease of the sextile can turn power into a game of who owes whom.",
       "Often a comfort habit sits beneath the drift. Life feels good enough, so reaching for more seems pointless. Or there is a fear that real power would change you, so you keep yourself small. Both are human. The way back is simple, though it takes effort: pick one open door each month and walk through it, even if it is only a phone call.",
     ],
     lines: {
@@ -75,7 +75,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
     ],
     career: [
       "Good chances slip past the undeveloped side at work. Your boss asks who wants to lead the new project, and you look down at your coffee. A recruiter calls, and you mean to call back. You know you could do more, and you tell yourself you will start next quarter. Meanwhile, people with less skill and more nerve take the roles you wanted.",
-      "Some people with this aspect lean on connections in place of effort. They get the job through an uncle and coast. Others learn to work the system so well that they forget to do the work itself. A sales rep might win accounts through long lunches and golf, then fail to deliver what he promised, burning trust that took years to build.",
+      "Leaning on connections in place of effort is common here. They get the job through an uncle and coast. Others learn to work the system so well that they forget to do the work itself. A sales rep might win accounts through long lunches and golf, then fail to deliver what he promised, burning trust that took years to build.",
       "Office politics can tempt you too. You see where power sits and use that knowledge to stay safe instead of to build something. Gossip becomes a tool. The fix is to aim your sharp eye at the work itself. Pick one problem nobody has solved and offer to dig into it. The same skill that reads people can read a broken process and repair it.",
     ],
     money: [
