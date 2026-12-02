@@ -101,7 +101,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
     forB: [
       "Undeveloped, your Pluto can get so comfortable here that you stop trying. You see the opening and assume the Mars person will act on it. When they do, you take the lead. When they hold back, you hold it against them without saying a word. Over time, the plans you care most about drift away.",
       "You may also use your gift for reading people in small, steering ways. A well timed sigh, a hint dropped at the right moment, and the Mars person does what you hoped. It works, but it leaves you feeling alone in the driver's seat. Asking straight out for what you want gives the Mars person a real chance to say yes.",
-      "Share the plan early, while it is still rough and full of holes. Let the Mars person shape it, even if their ideas feel too fast at first. A plan that both of you own moves much further than one you keep to yourself and hand out in pieces.",
+      "Share the plan early, while it is still rough and full of holes. Let the Mars person shape it, even if their ideas feel too fast at first. Bring the half finished budget for the market stall to dinner and ask, 'What am I missing?' A plan that both of you own moves much further than one you keep to yourself and hand out in pieces.",
     ],
   },
   growth: [
@@ -123,7 +123,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
     },
     {
       q: "How common is it?",
-      a: "In one birth chart, the Astronomads engine finds Mars sextile Pluto in about 4 in 100 people. Between two people, the odds of your Mars sextile their Pluto are in the same range for one direction, and counting both directions roughly doubles them. A tight contact within a degree is much rarer and tends to feel the strongest.",
+      a: "Fairly common. Our engine finds Mars sextile Pluto in about 4 in 100 single birth charts. Across two charts, the chance that your Mars sits 60 degrees from their Pluto lands in about the same range, and checking both directions roughly doubles it. Sextiles within one degree of exact are far rarer, and those are the ones that make teamwork feel almost automatic.",
     },
     {
       q: "Is this a strong sexual contact?",
@@ -139,15 +139,15 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
     },
     {
       q: "We see both sides in ourselves. Is that normal?",
-      a: "Completely. The same aspect carries the developed and undeveloped traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you both make. Undeveloped is a starting point, never a verdict. Small, steady steps move most pairs toward the developed side.",
+      a: "Completely. This one aspect holds both sets of traits, and most pairs drift between them, sometimes from one weekend to the next. Age, stress, the friends around you and the effort you both make all tip the balance. A season of missed chances is a starting point, never a verdict. One finished project tends to swing the whole contact toward its developed side.",
     },
     {
       q: "Does it change as we get older?",
-      a: "It often gets better. Young pairs may treat the sextile like a nice bonus and forget it. Older pairs tend to lean on it more on purpose, using it for second careers, family projects and big moves. The ease of the contact fits well with the patience that tends to come with time.",
+      a: "It often improves. In their twenties, many pairs treat the sextile like a pleasant bonus and forget it is there. Later in life they tend to lean on it on purpose, using it for second careers, a shared allotment, a grandchild's college fund or a big move. A contact that rewards effort fits well with the patience that tends to arrive with age.",
     },
     {
       q: "Do we need birth times to see it?",
-      a: "Usually birth dates are enough. Pluto barely moves in a day, and Mars moves less than a degree. A birth time matters only if the contact sits near the 4 degree edge of our orb, or if Mars sits right at the end of a sign.",
+      a: "Birth dates are nearly always enough. Over a single day Pluto hardly shifts at all, and Mars travels well under one degree. A time of birth becomes useful only when the sextile sits close to the 4 degree edge of our orb, or when one person's Mars is in the last degree of its sign, which changes the element reading.",
     },
   ],
 };

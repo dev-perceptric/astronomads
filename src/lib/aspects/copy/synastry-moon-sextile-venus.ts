@@ -63,7 +63,7 @@ export const SYNASTRY_MOON_SEXTILE_VENUS: AspectCopy = {
   },
   strained: {
     overview: [
-      `In its undeveloped form, the sextile becomes a string of missed chances. The Venus person keeps suggesting a salsa class on Tuesday nights. The Moon person keeps saying, "Maybe next month." Four years pass. The class still runs, and neither has ever gone. Nothing is wrong between them, exactly. The bond simply never grew the way it could have, because the offers kept getting set aside for later.`,
+      `Missed chances pile up when the sextile stays undeveloped. The Venus person keeps suggesting a salsa class on Tuesday nights. The Moon person keeps saying, "Maybe next month." Four years pass. The class still runs, and neither has ever gone. Nothing is wrong between them, exactly. The bond simply never grew the way it could have, because the offers kept getting set aside for later.`,
       `This side can also feel pleasant and flat. An anniversary dinner arrives, and the pair spend most of it talking about the waiter's tattoo and a show they both watched. They like each other. They feel safe. Yet neither feels deeply known. The ease that makes this contact sweet also makes it simple to stay on the surface, where nothing ever gets risked and nothing much gets gained.`,
       `Busy seasons bring out this side most. Small children, long commutes and demanding jobs leave little room for the small acts that keep a sextile alive. Young pairs may also miss it because they expect love to feel like fireworks and overlook a gentle offer. None of this is a flaw in the bond. It is where the contact starts when nobody has noticed yet that it needs a little action.`,
     ],
@@ -111,8 +111,8 @@ export const SYNASTRY_MOON_SEXTILE_VENUS: AspectCopy = {
     `This contact grows with use. Young pairs may barely notice it at first. Pairs who keep using it often find, years later, that it has become one of the strongest parts of their bond. Sextiles reward the people who show up. The more you act on the open door, the wider it gets, and the easier it becomes to walk through it together.`,
   ],
   bySign: [
-    `In fire and air signs, one person's Moon and the other's Venus connect through talk, play and fresh ideas. Fire brings warmth and nerve, and air brings humor and curiosity. Say the Moon person has the Moon in Sagittarius and the Venus person has Venus in Aquarius. The Moon person needs room and adventure, and the Venus person loves odd plans. Offers here sound like, "Want to drive to the desert to see the stars?" The risk is keeping things light, so a slow, deep talk now and then grounds the fun.`,
-    `In earth and water signs, the sextile feels nurturing and practical. Water brings feeling, and earth brings steady care. Picture a Moon in Pisces and a Venus in Capricorn. The Moon person needs gentle reassurance, and the Venus person shows love through quiet reliability, like remembering to renew the Moon person's library books. Offers here are concrete and kind: a meal, a ride, help with a hard task. The risk is too much routine, so a surprise now and then keeps the warmth from settling into habit.`,
+    `In fire and air signs, one person's Moon and the other's Venus connect through talk, play and fresh ideas. Fire brings warmth and nerve, and air brings humor and curiosity. Say the Moon person has the Moon in Sagittarius and the Venus person has Venus in Aquarius. The Moon person needs room and adventure, and the Venus person loves odd plans. Offers here sound like, "Want to drive to the desert to see the stars?" Lightness is their trap, so a slow, deep talk now and then grounds the fun.`,
+    `In earth and water signs, the sextile feels nurturing and practical. Water brings feeling, and earth brings steady care. Picture a Moon in Pisces and a Venus in Capricorn. The Moon person needs gentle reassurance, and the Venus person shows love through quiet reliability, like remembering to renew the Moon person's library books. Offers here are concrete and kind: a meal, a ride, help with a hard task. Too much routine can dull it, so a surprise now and then keeps the warmth from settling into habit.`,
   ],
   outOfSign: `Moon and Venus can also form a sextile across signs that usually clash, such as one person's Moon at 28 degrees Taurus and the other's Venus at 1 degree Leo. They sit 63 degrees apart, inside our 4 degree orb, yet earth and fire rarely mix this way. The contact is real and a little less smooth. The Moon person wants calm and comfort. The Venus person wants warmth and some flair. A cozy dinner with candles and a fancy dessert can bridge the gap.`,
   faq: [
@@ -122,7 +122,7 @@ export const SYNASTRY_MOON_SEXTILE_VENUS: AspectCopy = {
     },
     {
       q: `How common is Moon sextile Venus between two people?`,
-      a: `Between two people picked at random, one person's Moon sits within 4 degrees of a sextile to the other's Venus about 4 or 5 times in 100. Inside a single birth chart the share is about the same, around 4.5 in 100 people. If you check both directions, Moon to Venus and Venus to Moon, the chance of finding it one way or the other roughly doubles.`,
+      a: `Line up a hundred random pairs and look one way, from one person's Moon to the other's Venus: about 4 or 5 of them will have this sextile within our 4 degree orb. Single birth charts show nearly the same rate, around 4.5 in 100 people. Look both ways, Moon to Venus and Venus to Moon, and your odds of spotting it close to double.`,
     },
     {
       q: `How is a sextile different from a trine in synastry?`,

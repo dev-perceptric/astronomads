@@ -64,7 +64,7 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, the opposition becomes a tug of war. Each person pulls toward their own end and blames the other for the burn on their hands. The Mars person says, 'You are so controlling.' The Pluto person says, 'You are so reckless.' Both are partly right, and both are partly describing themselves. The fights keep circling like a plane that never gets cleared to land.",
+      "When the opposition stays undeveloped, it becomes a tug of war. Each person pulls toward their own end and blames the other for the burn on their hands. The Mars person says, 'You are so controlling.' The Pluto person says, 'You are so reckless.' Both are partly right, and both are partly describing themselves. The fights keep circling like a plane that never gets cleared to land.",
       "Projection is the heart of the trouble. The Mars person may hate the Pluto person's need for control while running the house in their own loud way. The Pluto person may judge the Mars person's temper while sitting on a well of anger of their own. Each sees the worst in the other, and neither looks in the mirror. Friends hear both sides and notice the two complaints sound oddly alike.",
       "Change begins with one honest question: what in this person bothers me that I also do? Asking it, even once, over a cup of coffee alone, can soften the whole bond. The undeveloped opposition is common and very workable. It mostly needs each person to take back the part of the fight that belongs to them and stop handing it across the rope.",
     ],
@@ -91,7 +91,7 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
     longRun: [
       "Over a long stretch, an undeveloped opposition can lock into fixed roles. One person becomes all anger and action, the other all control and silence. They stop sharing power and divide it into two camps, one person's side of the closet and the other's side of the budget, or wherever the lines fall in their home. Both feel misunderstood, and both feel they carry the whole weight.",
       "The same fight shows up on the calendar like a holiday. Every spring, when taxes come due, the old argument about money returns with the same lines. The Pluto person remembers every detail of every past round. The Mars person feels ambushed each time and storms off to the garage. The bond starts to feel stuck, like a seesaw with both people standing still at either end.",
-      "This side can shift at any point. A counselor, a long trip with no agenda or one brave conversation can break the pattern. Many pairs find that once each person takes back their own part of the fight, the opposition swings back into balance. The old magnetic pull returns, and the rope becomes something they hold together instead of something they pull apart.",
+      "Nothing about this pattern is fixed. A counselor, a long trip with no agenda or one brave conversation can break the pattern. Many pairs find that once each person takes back their own part of the fight, the opposition swings back into balance. The old magnetic pull returns, and the rope becomes something they hold together instead of something they pull apart.",
     ],
     forA: [
       "Undeveloped, the bond can leave the Mars person feeling watched and judged. You sense the Pluto person trying to steer you, and you push back hard. You may stay out late just to prove a point, or quit something you liked because they approved of it. Then you feel misunderstood and alone, and the push starts all over again the next morning.",
@@ -100,7 +100,7 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
     ],
     forB: [
       "To the undeveloped Pluto person, the Mars person can feel like chaos in a jacket. They act without asking and seem to brush past your feelings. You may try to rein them in with rules, hints or long silences. When that fails, you may pull away into your own world or plan a payback that you later regret. In the moment it all feels like self protection.",
-      "It can help to notice your own anger. Many Pluto people in this bond judge the Mars person's temper while sitting on a deep well of rage of their own. Letting that anger move in safe ways, like a hard run, a punching bag at the gym or a page of furious writing, can lower the pressure before it leaks out as cold remarks.",
+      "Look honestly at your own anger too. Many Pluto people in this bond judge the Mars person's temper while sitting on a deep well of rage of their own. Letting that anger move in safe ways, like a hard run, a punching bag at the gym or a page of furious writing, can lower the pressure before it leaks out as cold remarks.",
       "Your turning point comes when you trust a little more than feels comfortable. Let the Mars person handle one choice fully, such as a family visit or the new car, and notice that the bond survives. Share your fears in words instead of silent moves. That honesty can turn the tug of war into a real meeting in the middle.",
     ],
   },
