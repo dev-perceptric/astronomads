@@ -73,22 +73,22 @@ export const SUN_BIQUINTILE_MARS: AspectCopy = {
     ],
     money: [
       'With money, overthinking can cost you chances. You study a deal so long that someone else buys first. A little more willingness to act on good enough information can help. Set a deadline for decisions, and when it arrives, choose. A good choice made on time usually beats a perfect choice made too late.',
-      'Early years may also feel lean. You may earn less than friends while you build skills that pay off later. That gap can feel discouraging. Saving steadily and investing in your own learning carries you to the later years, when this aspect tends to bring its rewards.',
+      'Early years may also feel lean. You may earn less than friends while you build skills that pay off later. That gap can feel discouraging. Saving steadily and investing in your own learning carries you to the later years, when this aspect tends to bring its rewards. The lean years are the roots growing.',
     ],
     feelings: [
       'Inside, the strain can feel like doubt about your own strength. Because your drive works in subtle ways, you may wonder whether it exists at all. Then a challenge comes, you handle it with surprising skill, and the doubt fades for a while. Learning to trust that skill on calm days, too, is part of the growth.',
       'There can also be frustration that builds slowly. You hold back, wait and adjust, and sometimes the pressure piles up inside. A regular outlet helps, like long walks or swimming laps before work. Movement lets your Mars breathe, even when your strategy calls for patience and the plan is still a few months from ready.',
     ],
     actions: [
-      'In action, the trap is overthinking the move. You see five possible paths and want to choose the perfect one. While you weigh them, the moment slips by. Sometimes the best strategy is a quick, simple step that gets things moving. You can still adjust once you are underway.',
-      'Another trap is hiding your strength. You may let others take the lead because your style feels too odd to explain. Over time, you may resent being overlooked. Step forward when you see the answer. Even if your idea sounds strange, it may be exactly what the moment needs.',
+      'In action, the trap is overthinking the move. You see five possible paths and want to choose the perfect one. While you weigh them, the moment slips by. Sometimes the best strategy is a quick, simple step that gets things moving. You can still adjust once you are underway, the way a sailor trims the sail after leaving the dock.',
+      'Another trap is hiding your strength. You may let others take the lead because your style feels too odd to explain. Over time, you may resent being overlooked. Step forward when you see the answer. Even if your idea sounds strange, it may be exactly what the moment needs. The room often goes silent, and then someone says, "Why did nobody think of that?"',
     ],
   },
   growth: [
     'The main lesson for Sun bi-quintile Mars is patience with yourself. Your gift may take longer to show than other people\'s gifts, and that is part of its nature. Keep practicing and keep watching. The talent is ripening, even in the years when it feels like nothing is happening above the soil.',
-    'Learn when to act. Your sense of timing is strong, and it gets stronger when you trust it. Set small tests: speak up in one meeting, or make one bold offer. Notice how often your instinct about the moment was right. Each success builds confidence for bigger moves.',
+    'Learn when to act. Your sense of timing is strong, and it gets stronger when you trust it. Set small tests: speak up in one meeting, or make one bold offer. Notice how often your instinct about the moment was right. Each success builds confidence for bigger moves, until acting on your timing feels as natural as breathing.',
     'Give your talent a craft. The bi-quintile loves skills that reward patience, like woodworking or coaching. A craft gives your subtle drive a place to grow and shows others what you can do. It also gives you proof of your own strength on the days when you doubt it most.',
-    'Share what you learn. People with this aspect often become wise guides later in life, the coach or mentor who sees the angle others miss. Teaching turns your slow earned skill into something that helps younger people skip a few of the hard years you went through.',
+    'Share what you learn. People with this aspect often become wise guides later in life, the coach or mentor who sees the angle others miss. Teaching turns your slow earned skill into something that helps younger people skip a few of the hard years you went through. Your late bloom can become their early start.',
   ],
   faq: [
     {

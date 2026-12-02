@@ -65,15 +65,15 @@ export const MARS_BIQUINTILE_JUPITER: AspectCopy = {
     love: [
       'In love, the strain can look like hesitation. You wait for the perfect moment to say how you feel, and the moment passes. Someone else asks first. Or you rush in during a bad week and scare a new partner off. Learning your own rhythm in love takes time, and the early lessons can hurt.',
       'You may also feel out of step with friends. They marry and settle down, and you are still searching. That gap can feel lonely, especially at weddings. Remember that this aspect often brings love later, and the love that comes after a long wait tends to be deep and lasting.',
-      'Some people with this bi-quintile keep their feelings hidden too long, waiting for proof that it is safe to share them. A partner may wonder where they stand. Saying one small true thing now, without waiting for the perfect moment, keeps love growing between the big talks.',
+      'Some people with this bi-quintile keep their feelings hidden too long, waiting for proof that it is safe to share them. A partner may wonder where they stand. Saying one small true thing now, without waiting for the perfect moment, keeps love growing between the big talks, like a note in a lunch bag that says you were missed.',
     ],
     career: [
       'At work, the strain often shows up as a slow start. You may try several careers before finding your fit, and feel behind while you search. Bosses may overlook your quirky ideas. A person with this aspect might spend years in an office job that never quite fits before finding a role that uses their odd mix of skills.',
       'You may also struggle with impatience. You sense that you have a gift, and the world seems slow to see it. Frustration can lead to quitting too early. Keeping a record of your progress helps you see how far you have come, even when the big break is still ahead of you.',
     ],
     money: [
-      'With money, the strain is often timing. You may buy too early and sell too late, or chase a trend after it peaks. Early losses can shake your confidence. Learning to make small bets, and to wait patiently for them to grow, builds the very skill this aspect promises.',
-      'Impatience with slow growth can also tempt you into risky moves. When savings grow slowly, a flashy shortcut looks appealing. Resisting that pull, and trusting the long game, is one of the main lessons here. Patient money usually wins, and it lets you sleep better along the way.',
+      'With money, the strain is often timing. You may buy too early and sell too late, or chase a trend after it peaks. Early losses can shake your confidence. Learning to make small bets, and to wait patiently for them to grow, builds the very skill this aspect promises. A small fund you leave alone for a decade can teach more than any book.',
+      'Impatience with slow growth can also tempt you into risky moves. When savings grow slowly, a flashy shortcut looks appealing. Resisting that pull, and trusting the long game, is one of the main lessons here. Patient money usually wins, and it lets you sleep better along the way, without checking prices at three in the morning.',
     ],
     feelings: [
       'Inside, the strain can feel like a hidden frustration. You sense you have more to offer than the world has seen so far. That feeling can turn into bitterness if left unspoken. Talking about it with a friend or mentor helps, and so does finding one small outlet for your gift today.',
@@ -86,9 +86,9 @@ export const MARS_BIQUINTILE_JUPITER: AspectCopy = {
   },
   growth: [
     'The main lesson for Mars bi-quintile Jupiter is patience with your own gift. Trust that it is real, even while it has yet to show. Keep practicing and keep track of what works. The gift tends to arrive in midlife, and the people who stay the course often find it was worth every year of waiting.',
-    'Study your timing. Keep notes on when your moves worked and when they failed. Over the years you will see a pattern, and that pattern becomes your guide. Many people with this aspect become experts at reading moments simply because they paid close attention to their own track record.',
+    'Study your timing. Keep notes on when your moves worked and when they failed. Over the years you will see a pattern, and that pattern becomes your guide. Many people with this aspect become experts at reading moments simply because they paid close attention to their own track record, season after season.',
     'Value your odd combinations. The strange mix of skills and interests you carry is often the key to your success. Look for work and projects that use all of you, even the parts that seem unrelated. This bi-quintile shines in the gaps between fields, where few others think to look.',
-    'Share what you learn. Your hard won judgment can help younger people avoid mistakes and find their own timing. Mentoring brings out the best in this aspect, and it gives your slow ripening gift a purpose that reaches well beyond your own life and your own wins.',
+    'Share what you learn. Your hard won judgment can help younger people avoid mistakes and find their own timing. Mentoring brings out the best in this aspect, and it gives your slow ripening gift a purpose that reaches well beyond your own life and your own wins. The patience you earned the hard way becomes a shortcut for someone else.',
   ],
   faq: [
     {
