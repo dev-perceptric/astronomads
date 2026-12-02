@@ -89,7 +89,7 @@ export const JUPITER_TRINE_NORTH_NODE: AspectCopy = {
     ],
     actions: [
       `The undeveloped action is the path of least resistance. You choose the nearest college, the first job offer, the easiest route. A student might enroll in the program her friends chose, even though another one called to her, simply because it was easier. Each easy choice is fine on its own. Added up, they can steer a life far from the North Node.`,
-      `You might also stop at good enough. Once a skill is decent, you move on, even when a little more work would make it excellent. Picture someone who learned basic pottery, threw two bowls and never went further, though they loved it. The trine gives a fast start, and the undeveloped version mistakes the start for the finish line, then wonders where the joy went.`,
+      `You might also stop at good enough. Once a skill is decent, you move on, even when a little more work would make it excellent. Picture someone who learned basic knitting, made two scarves and never went further, though they loved it. The trine gives a fast start, and the undeveloped version mistakes the start for the finish line, then wonders where the joy went.`,
       `The bridge back is a chosen stretch. Once a season, pick one thing that feels slightly beyond you and do it: a public talk, a hard course, a long trip alone. Let the trine help you through it. Each stretch shows you how much further the flow can carry you, and after a year or two the coasting habit starts to fade.`,
     ],
   },

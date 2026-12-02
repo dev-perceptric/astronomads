@@ -66,7 +66,7 @@ export const SYNASTRY_JUPITER_SQUARE_PLUTO: AspectCopy = {
     overview: [
       'Undeveloped, Jupiter square Pluto becomes a tug of war that never ends. The Jupiter person pushes for more: more risk, more freedom, more spending. The Pluto person grips harder: more control, more secrecy, more caution. Each push from one side triggers a pull from the other. A couple might spend years fighting about the same thing, such as whether to sell the house, without ever really hearing each other.',
       'Beliefs can get used as weapons. The Jupiter person may preach, using morals or faith to win. The Pluto person may manipulate, using secrets or guilt. Money is a common battleground: one spends big on hope, the other hoards for safety. A brother and sister who inherit a cabin together might fight for a decade over whether to sell or keep it, each sure the other is being selfish.',
-      'The way back starts when both admit they want the same thing, a strong future, and differ only on the road there. That admission alone can lower the heat. From there, small agreements build trust: one spending rule, one shared decision, one fight that ends with a real compromise. The undeveloped square is hard work, and the work tends to pay.',
+      'Things start to turn when both admit they want the same thing, a strong future, and differ only on the road there. That admission alone can lower the heat. From there, small agreements build trust: one spending rule, one shared decision, one fight that ends with a real compromise. The undeveloped square is hard work, and the work tends to pay.',
     ],
     lines: {
       attraction: 'A pull that turns into a battle for control.',
@@ -120,7 +120,7 @@ export const SYNASTRY_JUPITER_SQUARE_PLUTO: AspectCopy = {
   faq: [
     {
       q: 'Is Jupiter square Pluto in synastry bad?',
-      a: 'It is challenging, and it can also be one of the most growth producing ties in a chart comparison. It brings friction over belief and control. Pairs who learn to fight fair often grow very strong together. Pairs who never learn may wear each other down. Look at Moon and Venus contacts to see how much softness balances the friction.',
+      a: 'It is challenging, and it can also be one of the most growth producing ties in a chart comparison. It brings friction over belief and control. Pairs who learn to fight fair often grow very strong together. Pairs who never learn may wear each other down. A warm Moon or Venus link elsewhere between your charts softens it a great deal.',
     },
     {
       q: 'How common is Jupiter square Pluto?',
@@ -148,7 +148,7 @@ export const SYNASTRY_JUPITER_SQUARE_PLUTO: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see it?',
-      a: 'Birth dates are enough to find the square, since both planets move slowly. Birth times add the houses, which show where the friction lands: home, money, career or partnership. They also show whether the square touches an Ascendant, which makes it more personal and more visible day to day.',
+      a: 'A birth date places each of these slow planets within about a degree, so dates alone will show the square. Birth times add the houses, which show where the friction lands: home, money, career or partnership. They also show whether the square touches an Ascendant, which makes it more personal and more visible day to day.',
     },
     {
       q: 'How close does the square need to be?',

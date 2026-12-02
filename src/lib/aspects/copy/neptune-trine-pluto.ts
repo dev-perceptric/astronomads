@@ -17,12 +17,12 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
     'Pluto is the part of life that ends and renews. It rules power, buried things and the deep changes that clear space for new growth, the way a forest fire opens pine cones. Its place in a chart shows the endings a person has to walk all the way through. Neptune melts walls and Pluto rebuilds from the foundation. Each asks for depth, and each can feel heavy without help.',
     'A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. It usually joins signs of one element, so both planets share a basic style. Trines bring flow. Their gifts arrive with little friction, which makes them easy to use and just as easy to overlook. Pluto travels an oval path, and near its closest point to the Sun it moves about as fast as Neptune.',
     'That is why the trine of the 1700s held on and off for a whole century, passing through all four elements on the way. The angle between the two planets barely changed for decades. With these two in a trine, dreams and deep change help each other along. Loss turns into new life without a long fight, and imagination finds the strength to last. The next long trine, from 2187 to 2286, will do the same.',
-    'The same trine carries both the developed and the undeveloped traits on this page. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. A woman might comfort a grieving friend with great wisdom one evening and avoid her own grief with a novel the next. Undeveloped is a starting point, never a verdict.',
+    'Both lists on this page, developed and undeveloped, belong to the same trine. Most people show a mix, often inside one week, and that mix moves with age, stress, the people nearby and how much effort they give it. A woman might comfort a grieving friend with great wisdom one evening and avoid her own grief with a novel the next. Undeveloped is a starting point, never a verdict.',
   ],
   quote: 'With Neptune trine Pluto, renewal rises on its own, and the only work is to notice it and steer.',
   best: {
     overview: [
-      'When Neptune trine Pluto is developed, it gives a calm, deep strength. People born under it can face loss and change without falling apart. They seem to trust that life renews itself, the way a field comes back green after a hard frost. A miller\'s widow born in 1720 might have run the mill alone within a season of the funeral and kept her husband\'s customers by remembering every family\'s grain order.',
+      'Noticed and developed, Neptune trine Pluto gives a calm, deep strength. People born under it can face loss and change without falling apart. They seem to trust that life renews itself, the way a field comes back green after a hard frost. A miller\'s widow born in 1720 might have run the mill alone within a season of the funeral and kept her husband\'s customers by remembering every family\'s grain order.',
       'As a generation, the people born from 1695 to 1794 lived through a century of big ideas. Music, science and new thinking about the rights of ordinary people grew strong in their lifetimes, and many tunes still played in concert halls were written then. Coffee houses filled with talk, and printed books reached shopkeepers and farmers. Deep change spread through conversation more often than through war, and the trine fits that mood.',
       'The trine turns personal through houses and contacts. With Neptune in the 9th and Pluto in the 5th, faith and creative passion feed each other. A tight orb, within two degrees, gives the person a resilience friends notice and envy. A wide orb near 6 degrees feels more like a hidden reserve that appears only in a crisis. Either way, the trine rarely shouts. It keeps the sails full.',
     ],
@@ -47,21 +47,21 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
       'The trine also brings a calm view of shared money. Couples with it can merge accounts, plan wills and talk about debts without old fears flaring up. A pair born in the 1750s might have drawn up a simple will together on a winter evening and laughed about who would get the good teapot. That ease keeps money from souring love.',
     ],
     feelings: [
-      'Inside, the developed trine feels like a deep, steady current. Grief, fear and anger move through without getting stuck. After a death, a person with this trine might weep hard at the graveside, then spend the next afternoon planting bulbs for spring. They let feelings run their course and trust that something new will grow.',
+      'The inner life runs like a deep, steady current. Grief, fear and anger move through without getting stuck. After a death, a person with this trine might weep hard at the graveside, then spend the next afternoon planting bulbs for spring. They let feelings run their course and trust that something new will grow.',
       'They also carry a natural faith. It may be religious, or it may be a simple sense that life is larger than any one loss. That faith rarely needs proving. When a friend asks how they stay so calm, they may shrug and say they have seen enough winters turn to spring. The trine makes trust in the long view feel ordinary.',
       'Age tends to make this side wiser. Younger people with the trine may take their calm for granted and wonder why friends panic. Later, they see it as a gift to share. An old man with this trine might become the person the neighborhood visits after bad news, because sitting with him for an hour makes the world feel steady again.',
     ],
     actions: [
       'Action under this trine flows more than it pushes. People with it tend to move at the right moment, without forcing. A farmer might plant a week later than everyone else because the soil felt wrong, and harvest the best crop in the valley. They read deep timing well and act on it calmly.',
       'They also use power softly. When influence comes their way, they spread it around. A woman who inherits a large house might turn its ground floor into a reading room for the village and never mention it in conversation. People remember that kind of power with gratitude, and it tends to last.',
-      'One move to try: once a season, list three changes you came through well and what helped you. The trine works best when it is noticed. Seeing the pattern on paper turns an invisible gift into a tool you can reach for. Share the list with someone younger who is facing a change. Your ease can become their map.',
+      'Once a season, list three changes you came through well and what helped you. The trine works best when it is noticed. Seeing the pattern on paper turns an invisible gift into a tool you can reach for. Share the list with someone younger who is facing a change. Your ease can become their map.',
     ],
   },
   strained: {
     overview: [
-      'In its undeveloped form, Neptune trine Pluto can make depth too comfortable. Gifts that arrive easily get taken for granted. A person may drift through big changes without looking closely, trusting the current to carry them. A clockmaker\'s son born in 1760 might have inherited the trade, coasted on his father\'s name for twenty years, and watched the business fade without ever asking why.',
+      'Taken for granted, Neptune trine Pluto can make depth too comfortable. Gifts that arrive easily get taken for granted. A person may drift through big changes without looking closely, trusting the current to carry them. A clockmaker\'s son born in 1760 might have inherited the trade, coasted on his father\'s name for twenty years, and watched the business fade without ever asking why.',
       'For a generation, the undeveloped trine can look like comfortable beliefs. Big ideas stay in pleasant talk and never reach the people who need them. The 1700s spoke grandly about rights while many lived without them. The trine can make it easy to admire a fine ideal at dinner and do nothing about it on the walk home.',
-      'This side is mild and very fixable. The fix is attention. Notice the gift, name it and put it to work. A trine left alone drifts. A trine steered can carry a person far. Undeveloped is a starting place, and with this trine the move toward the developed side often takes only a little steady effort.',
+      'This side is mild and very fixable. Attention is what it needs. Notice the gift, name it and put it to work. A trine left alone drifts. A trine steered can carry a person far. Undeveloped is a starting place, and with this trine the move toward the developed side often takes only a little steady effort.',
     ],
     lines: {
       love: 'Drifting along in a bond without facing the problems that need attention.',
@@ -69,29 +69,29 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
       money: 'Trusting things to work out and skipping the plan.',
     },
     love: [
-      'Undeveloped love under this trine can drift. Problems get smoothed over because the bond feels deep enough to survive anything. Years pass, and small hurts pile up unspoken. A couple might live side by side for decades, kind and polite, and one day realize they have stopped really talking. The trine made the silence feel peaceful.',
+      'A bond can drift under this trine. Problems get smoothed over because the bond feels deep enough to survive anything. Years pass, and small hurts pile up unspoken. A couple might live side by side for decades, kind and polite, and one day realize they have stopped really talking. The trine made the silence feel peaceful.',
       'Some people with this aspect also keep their depth private. They feel a great deal and share very little, trusting a partner to sense it. A husband might grieve his brother for a year without saying a word, while his wife wonders why he seems far away. The feelings are deep. Without words, the partner has no way to see them.',
-      'The way back is to bring the depth to the surface on purpose. Pick a regular time, such as a Sunday walk, to talk about what each of you is feeling and wanting. Ask one real question each week. The trine makes these talks easier than most people expect, once the habit begins.',
+      'Bringing the depth to the surface on purpose turns this around. Pick a regular time, such as a Sunday walk, to talk about what each of you is feeling and wanting. Ask one real question each week. The trine makes these talks easier than most people expect, once the habit begins.',
     ],
     career: [
-      'Undeveloped work can look like coasting. A person with natural talent for healing or art may rely on it without ever sharpening it. Early success comes easily, so practice feels optional. A gifted singer might perform the same ten songs at the same inn for fifteen years while younger singers learn new music and fill bigger halls.',
+      'Coasting is the career habit to watch. A person with natural talent for healing or art may rely on it without ever sharpening it. Early success comes easily, so practice feels optional. A gifted singer might perform the same ten songs at the same inn for fifteen years while younger singers learn new music and fill bigger halls.',
       'There can also be a passive stance toward power. People with this trine may see unfairness at work and let it slide, because confronting it feels unnecessary. A clerk might notice a manager favoring friends and say nothing, trusting it to work out. Sometimes it does. Often it simply goes on until someone with less ease speaks up.',
       'Stress tends to wake this side up. A sudden layoff can jolt a coasting person into real effort and show them how much they can do. A strong Saturn or a square from another planet to Neptune or Pluto helps too, adding the friction a trine lacks. Without that, the person may need to create the push on purpose, such as a teacher, a deadline or a goal.',
     ],
     money: [
-      'Undeveloped money habits under this trine lean on trust. Bills get paid, savings come and go, and the person assumes things will work out. They often do, which makes the habit stick. Then a hard year arrives with no cushion. A shopkeeper might keep cash in a drawer and no ledger at all, until a bad harvest leaves him unsure how much he has.',
+      'Money habits here lean hard on trust. Bills get paid, savings come and go, and the person assumes things will work out. They often do, which makes the habit stick. Then a hard year arrives with no cushion. A shopkeeper might keep cash in a drawer and no ledger at all, until a bad harvest leaves him unsure how much he has.',
       'Some people with this trine also let others manage their money without checking. A partner, a relative or an adviser handles everything, and the person never looks. It feels restful. It also leaves them exposed if the trust is misplaced. A yearly review, with every account on the table, keeps the ease and adds safety.',
-      'The fix is light. Set one small plan, such as a fixed saving each month, and review it each season. Learn the basics of where your money sits. The trine makes this easy once started, and the calm it brings deepens when the numbers back it up. A little structure turns easy luck into real security.',
+      'Only a light touch is needed. Set one small plan, such as a fixed saving each month, and review it each season. Learn the basics of where your money sits. The trine makes this easy once started, and the calm it brings deepens when the numbers back it up. A little structure turns easy luck into real security.',
     ],
     feelings: [
-      'Inside, the undeveloped trine can slide into easy escapes. Feelings flow so smoothly that hard ones get washed away before they are faced. A person might drift into long novels, sweet wine or daydreams whenever a painful memory rises. The relief is real. The memory waits underneath, and it comes back in dreams.',
+      'Easy escapes tempt the undeveloped trine. Feelings flow so smoothly that hard ones get washed away before they are faced. A person might drift into long novels, sweet wine or daydreams whenever a painful memory rises. The relief is real. The memory waits underneath, and it comes back in dreams.',
       'There can also be a habit of avoiding the hard look. The trine trusts renewal so much that it skips the grief. A woman might move house right after a loss and throw herself into decorating, never pausing to mourn. Months later, a song in a shop makes her sob, and she has no idea why.',
       'Feelings this deep deserve a little time. Sit with a hard feeling for ten minutes before reaching for comfort. Write about it, or tell a friend. The trine makes this easier than for most people, since the feeling usually moves once it is seen. Age often brings this lesson naturally, as people learn their losses need honoring.',
     ],
     actions: [
-      'Undeveloped action can look like waiting for the current to decide. People with this trine may trust timing so much that they never act. A young man might wait years for the right moment to propose, and watch his sweetheart marry someone who simply asked. The flow is real, and it still needs a hand on the tiller.',
+      'Some people with this trine wait for the current to decide. People with this trine may trust timing so much that they never act. A young man might wait years for the right moment to propose, and watch his sweetheart marry someone who simply asked. The flow is real, and it still needs a hand on the tiller.',
       'Some people with this aspect also let power sit unused. They have influence, money or a platform, and they leave it idle because using it feels like too much fuss. A respected elder might stay silent while the town council makes a poor choice, then regret it for years. Ease can become a reason to stand aside.',
-      'The fix is a small push. Set one goal a season that asks a little more than feels comfortable, like speaking at a meeting or starting a project with a deadline. The trine provides the energy once the decision is made. A small amount of friction, chosen on purpose, turns the flow into real movement.',
+      'A small push changes this. Set one goal a season that asks a little more than feels comfortable, like speaking at a meeting or starting a project with a deadline. The trine provides the energy once the decision is made. A small amount of friction, chosen on purpose, turns the flow into real movement.',
     ],
   },
   growth: [
@@ -139,7 +139,7 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
     },
     {
       q: 'Can one person show both sides of this trine?',
-      a: 'Yes, and most do. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Easily. Both sides live in the one trine, and most people show some of each within the same week. How the mix falls depends on age, stress, the company they keep and the effort they make. Someone can be the calm rock for friends and still avoid their own grief. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is the difference between Neptune trine Pluto and Neptune sextile Pluto?',
