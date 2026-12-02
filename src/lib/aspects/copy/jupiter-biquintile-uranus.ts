@@ -86,9 +86,9 @@ export const JUPITER_BIQUINTILE_URANUS: AspectCopy = {
   },
   growth: [
     'The main lesson for Jupiter bi-quintile Uranus is to trust your timing. Your gift may show up later than other people\'s, and that is part of its design. Each surprise you live through adds to your wisdom. Keep a journal of turning points, and over the years you will see the pattern of your growth.',
-    'Start small and start now. You need no big crisis to begin using your gift. Try one new skill or one fresh habit each year. These small changes build your comfort with the new and prepare you for the bigger leaps that come later.',
+    'Start small and start now. You need no big crisis to begin using your gift. Try one new skill or one fresh habit each year. These small changes build your comfort with the new and prepare you for the bigger leaps that come later. A pottery class at forty can make a career change at fifty feel far less scary.',
     'Share what you learn. Your hard won perspective can help people facing their first big upheaval. Mentor a younger coworker, or write about your own turning points. Your calm hope may be exactly what someone needs to hear on the worst week of their year.',
-    'Honor both sides of your nature. You value growth and you value freedom. Let them work together. A life with room for steady learning and sudden change will feel most like your own, and it will keep your gift alive well into old age.',
+    'Honor both sides of your nature. You value growth and you value freedom. Let them work together. A life with room for steady learning and sudden change will feel most like your own, and it will keep your gift alive well into old age. Picture yourself at eighty, still learning, still surprised, and still glad of it.',
   ],
   faq: [
     {

@@ -81,12 +81,12 @@ export const URANUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     actions: [
       'In action, the strain can be stalling. You plan the project for years and never start, waiting for the perfect time. The perfect time rarely arrives. Starting badly, today, teaches you more than planning well for another decade. One small rough draft can break a long spell of waiting and open the door.',
-      'You may also develop odd habits that push people away, like lecturing about your latest obsession through an entire dinner. These quirks often grow when your real talent has no outlet. Give the gift a proper channel, and the side habits usually soften on their own, sometimes within weeks.',
+      'You may also develop odd habits that push people away, like lecturing about your latest obsession through an entire dinner. These quirks often grow when your real talent has no outlet. Give the gift a proper channel, and the side habits usually soften on their own, sometimes within weeks. One hour a week at a workbench can be enough.',
     ],
   },
   growth: [
     'The main lesson for Uranus bi-quintile Ascendant is patience with your own timeline. Stop measuring yourself against people who bloomed early. Your gift is the slow kind, like a tree that grows hard wood. Keep feeding it with curiosity and small experiments, and trust that the conditions for its full growth will arrive.',
-    'Next, bring your oddness forward on purpose. Share one strange idea a month with someone you trust. Enter a local contest or teach a short workshop on your odd skill. Each small act of showing up builds courage and invites the feedback that sharpens the gift over time.',
+    'Next, bring your oddness forward on purpose. Share one strange idea a month with someone you trust, even if it still feels rough. Enter a local contest or teach a short workshop on your odd skill. Each small act of showing up builds courage and invites the feedback that sharpens the gift over time.',
     'Finally, honor the gift at every age. A ten year old with this aspect might need room to build strange machines. A seventy year old might need encouragement to start painting. Wherever you are, give your inventive side a place to play. It has been waiting a long time, and it still has much to show.',
   ],
   faq: [
