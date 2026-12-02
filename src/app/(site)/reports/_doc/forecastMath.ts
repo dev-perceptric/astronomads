@@ -3,7 +3,7 @@ import { eclipticLongitude, findAspect, houseOf, moonPhase, positionsAt, separat
 import { norm, type AspectDef, type BodyKey } from '@/lib/astro/constants';
 import { SLOW, type SkyHit } from '@/lib/astro/relate';
 import { natalPoints, transitsAt, type Transit } from '@/lib/astro/transits';
-import { engineOf, progressedTimeline, progressions, retrogrades, RETRO_BODIES, signChanges, YEAR_DAYS, type Retrograde } from '@/lib/astro/timing';
+import { crossings, engineOf, progressedTimeline, progressions, RETRO_BODIES, signChanges, speed, YEAR_DAYS, type Retrograde, type Station } from '@/lib/astro/timing';
 
 /*
  * The math behind the forecast reports: transit passages with every exact pass and their orb
@@ -233,34 +233,90 @@ export function dayScores(chart: Chart, from: Date, days: number): DayScore[] {
   return out;
 }
 
-/** The best and the most testing days of a list, in date order. */
+/** The best and the most testing days of a list, in date order, each with a different transit behind it. */
 export function pickDays(scores: DayScore[], n: number): { best: DayScore[]; easy: DayScore[] } {
+  const reason = (t: Transit | null) => (t ? `${t.transit}-${t.def.kind}-${t.natal}` : '');
+  const pick = (list: DayScore[], ok: (d: DayScore) => boolean, why: (d: DayScore) => Transit | null) => {
+    const used = new Set<string>();
+    const out: DayScore[] = [];
+    for (const d of list) {
+      if (out.length >= n || !ok(d)) continue;
+      const k = reason(why(d));
+      if (used.has(k)) continue;
+      used.add(k);
+      out.push(d);
+    }
+    return out.sort((a, b) => a.date.getTime() - b.date.getTime());
+  };
   const sorted = [...scores].sort((a, b) => b.score - a.score);
-  const best = sorted.slice(0, n).filter((d) => d.score > 0 && d.lift);
-  const easy = sorted.slice(-n).filter((d) => d.score < 0 && d.drag);
-  const byDate = (a: DayScore, b: DayScore) => a.date.getTime() - b.date.getTime();
-  return { best: best.sort(byDate), easy: easy.sort(byDate) };
+  return {
+    best: pick(sorted, (d) => d.score > 0 && d.lift !== null, (d) => d.lift),
+    easy: pick([...sorted].reverse(), (d) => d.score < 0 && d.drag !== null, (d) => d.drag),
+  };
 }
 
 /* ---------- Retrogrades ---------- */
 
 export type RetroTouch = Retrograde & { points: NatalKey[]; houses: number[]; signs: number[] };
 
-/** Every retrograde touching the span, with the natal points inside the stretch of sky it covers twice. */
-export function retroTouches(chart: Chart, from: Date, to: Date, bodies: BodyKey[] = RETRO_BODIES): RetroTouch[] {
-  // One wide search per person and start month, shared by every report on the page.
-  const lead = new Date(from.getTime() - 60 * DAY);
-  const wideFrom = new Date(Date.UTC(lead.getUTCFullYear(), 0, 1));
-  const wideTo = new Date(Math.max(to.getTime(), wideFrom.getTime() + 1000 * DAY));
-  const all = cached(`r|${chart.utc.getTime()}|${chart.asc}|${wideFrom.getTime()}|${wideTo.getTime()}`, () => findRetros(chart, wideFrom, wideTo));
-  return all.filter((r) => bodies.includes(r.body) && r.end.date >= from && r.start.date < to);
+const STATION_STEP: Partial<Record<BodyKey, number>> = { mercury: DAY, venus: 2 * DAY, mars: 2 * DAY, jupiter: 4 * DAY, saturn: 4 * DAY, uranus: 5 * DAY, neptune: 5 * DAY, pluto: 5 * DAY };
+const RETRO_PAD: Partial<Record<BodyKey, number>> = { mercury: 60, venus: 80, mars: 120 };
+
+/**
+ * The same periods as `retrogrades` in timing.ts (stations, then the shadow crossings), with a coarser
+ * first pass: the planet's motion is sampled once per step, and each turn is then narrowed with `speed`.
+ */
+function retroPeriods(body: BodyKey, from: Date, to: Date): Retrograde[] {
+  const engine = engineOf(body);
+  const pad = (RETRO_PAD[body] ?? 220) * DAY;
+  const step = STATION_STEP[body] ?? 4 * DAY;
+  const a0 = from.getTime() - pad;
+  const a1 = to.getTime() + pad;
+  const list: Station[] = [];
+  let prevLon = lonAt(body, a0);
+  let prevMove = 0;
+  for (let t = a0 + step; t <= a1 + step; t += step) {
+    const lon = lonAt(body, t);
+    const move = wrap(lon - prevLon);
+    if (prevMove !== 0 && Math.sign(move) !== Math.sign(prevMove)) {
+      // The turn lies between t - 2 steps and t.
+      const toRetro = move < 0;
+      let lo = t - 2 * step;
+      let hi = t;
+      while (hi - lo > 60e3) {
+        const mid = (lo + hi) / 2;
+        const v = speed(engine, mid);
+        if (toRetro ? v < 0 : v > 0) hi = mid;
+        else lo = mid;
+      }
+      list.push({ body, kind: toRetro ? 'retrograde' : 'direct', date: new Date(hi), lon: lonAt(body, hi) });
+    }
+    prevLon = lon;
+    prevMove = move;
+  }
+  const out: Retrograde[] = [];
+  for (let i = 0; i < list.length - 1; i++) {
+    const start = list[i];
+    const end = list[i + 1];
+    if (start.kind !== 'retrograde' || end.kind !== 'direct') continue;
+    if (end.date < from || start.date > to) continue;
+    const before = crossings(engine, end.lon, new Date(start.date.getTime() - pad), start.date);
+    const after = crossings(engine, start.lon, end.date, new Date(end.date.getTime() + pad));
+    out.push({ body, start, end, preShadow: before.length ? before[before.length - 1] : null, postShadow: after.length ? after[0] : null });
+  }
+  return out;
 }
 
-function findRetros(chart: Chart, from: Date, to: Date): RetroTouch[] {
+/** Every retrograde touching the span, with the natal points inside the stretch of sky it covers twice. */
+export function retroTouches(chart: Chart, from: Date, to: Date, bodies: BodyKey[] = RETRO_BODIES): RetroTouch[] {
+  return cached(`r|${chart.utc.getTime()}|${chart.asc}|${from.getTime()}|${to.getTime()}|${bodies.join()}`, () => findRetros(chart, from, to, bodies));
+}
+
+function findRetros(chart: Chart, from: Date, to: Date, bodies: BodyKey[]): RetroTouch[] {
   const pts = natalPoints(chart);
   const out: RetroTouch[] = [];
-  for (const b of RETRO_BODIES)
-    for (const r of retrogrades(b, from, to)) {
+  for (const b of bodies)
+    for (const r of retroPeriods(b, from, to)) {
       const lo = r.end.lon;
       const span = norm(r.start.lon - lo);
       const inside = (x: number) => norm(x - lo) <= span + 0.5 || norm(lo - x) <= 0.5;
@@ -330,6 +386,12 @@ export function moonDay(chart: Chart, day: Date): MoonDayInfo {
   const change = signChanges('Moon', start, new Date(noon.getTime() + 12 * 3600e3), 3600e3)[0] ?? null;
   const contacts = transitsAt(chart, noon).filter((t) => t.transit === 'moon');
   return { date: noon, sign: Math.floor(lon / 30), lon, phase: ph.name, illumination: ph.illumination, entersAt: change ? change.date : null, enters: change ? change.sign : null, house: chart.houses ? houseOf(lon, chart.houses) : null, contacts };
+}
+
+/** The transits of a day from the fast planets (the Moon left out), strongest first. */
+export function fastOfDay(chart: Chart, day: Date): Transit[] {
+  const noon = new Date(Date.UTC(day.getUTCFullYear(), day.getUTCMonth(), day.getUTCDate(), 12));
+  return transitsAt(chart, noon).filter((t) => FAST.includes(t.transit));
 }
 
 /** The strongest transit of a day from the planets other than the Moon. */

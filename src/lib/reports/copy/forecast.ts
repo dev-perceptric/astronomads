@@ -65,22 +65,22 @@ export const HOW_TO_READ: string[] = [
 export const SLOW_THEME: Record<SlowKey, { title: string; text: string; year: string }> = {
   jupiter: {
     title: 'Growth and open doors',
-    text: 'Jupiter grows whatever it touches. Its chapters last a few weeks to a few months and bring chances, teachers and a lift in hope. The task is to choose well, since Jupiter can also grow habits you would rather shrink.',
+    text: 'Jupiter grows whatever it touches. Its chapters last a few weeks to a few months and bring chances and a lift in hope. The task is to choose well, since Jupiter can also grow habits you would rather shrink.',
     year: 'Jupiter leads this year, so the mood leans toward growth. Doors open, and people offer help. Choose the few chances that fit your real goals and give them your full effort.',
   },
   saturn: {
     title: 'Structure and commitment',
-    text: 'Saturn asks for proof. Its chapters last several months and bring work, limits and a clear sense of what is real. The reward is something solid that lasts for years, built one honest step at a time.',
+    text: 'Saturn asks for proof. Its chapters last several months and bring hard work along with a clear sense of what is real. The reward is something solid that lasts for years, built one honest step at a time.',
     year: 'Saturn leads this year, so the mood leans toward building. Some things take longer than you would like, and the work you put in now holds for a long time. Pick one goal and commit to it.',
   },
   uranus: {
     title: 'Change and freedom',
-    text: 'Uranus wakes you up. Its chapters can last close to a year and bring news, sudden turns and a strong need for room. Old patterns break so a truer way of living can come through.',
+    text: 'Uranus wakes you up. Its chapters can last close to a year and bring sudden turns and a strong need for room. Old patterns break so a truer way of living can come through.',
     year: 'Uranus leads this year, so expect a few surprises. Plans may change fast, and some of the changes free you. Keep a little room in your schedule and say yes to the new idea that keeps coming back.',
   },
   neptune: {
     title: 'Dreams and softness',
-    text: 'Neptune softens edges. Its chapters can last a year or more and bring dreams, music and a pull toward faith or art. Clear facts help a lot during these months, since things can feel blurry.',
+    text: 'Neptune softens edges. Its chapters can last a year or more and bring dreams and a pull toward faith or art. Clear facts help a lot during these months, since things can feel blurry.',
     year: 'Neptune leads this year, so the mood is soft and inward. Feelings run deep, and your imagination is strong. Write down your dreams, check the facts on big choices and give time to art or rest.',
   },
   pluto: {
@@ -112,7 +112,7 @@ export const TONE_LABEL: Record<Tone, string> = { blend: 'A meeting', ease: 'A h
 export const TRANSIT_HOUSE: string[] = [
   'It moves through your 1st house, so the change shows in your body, your looks and the way you meet the world.',
   'It moves through your 2nd house, so the change shows in money, belongings and your sense of worth.',
-  'It moves through your 3rd house, so the change shows in talk, study, siblings and your daily trips.',
+  'It moves through your 3rd house, so the change shows in talk, study and your daily trips with siblings and neighbors.',
   'It moves through your 4th house, so the change shows at home, in family and in your roots.',
   'It moves through your 5th house, so the change shows in romance, play, children and the things you make.',
   'It moves through your 6th house, so the change shows in work, health and your daily habits.',
@@ -137,7 +137,7 @@ export const NEW_MOON_SIGN: string[] = [
   'A new Moon in Sagittarius opens the map. Plan a trip, start a course or set a big goal.',
   'A new Moon in Capricorn is a time to set long goals. Write down where you want to be by the end of the year.',
   'A new Moon in Aquarius favors new friends and fresh ideas. Join a group or try a new tool.',
-  'A new Moon in Pisces starts a softer cycle. Rest, dream and let a hope take shape.',
+  'A new Moon in Pisces starts a softer cycle. Rest and let a hope take shape.',
 ];
 
 /** A full Moon in each sign. */
@@ -178,7 +178,7 @@ export const FULL_MOON_HOUSE: string[] = [
   'For you it falls in the 2nd house. Money matters come to a head. Look at what you earn and what you spend with open eyes.',
   'For you it falls in the 3rd house. A talk or a piece of news peaks. Say what you mean in simple words.',
   'For you it falls in the 4th house. Home and work pull on you at once. Give some time to the people under your roof.',
-  'For you it falls in the 5th house. Romance, children or a creative project reach a high point. Enjoy the moment.',
+  'For you it falls in the 5th house. A romance or a creative project reaches a high point. Enjoy the moment.',
   'For you it falls in the 6th house. Your body asks for care. Look at your routines and drop one that drains you.',
   'For you it falls in the 7th house. A partner shows you something about yourself. Listen before you answer.',
   'For you it falls in the 8th house. Deep feelings and shared money surface. Speak plainly about what you need.',
@@ -200,7 +200,7 @@ export const EASY_DAYS_INTRO = 'These days carry the most testing transits. Go e
 export const RETRO_TOUCH = {
   points: 'During this retrograde, {planet} backs over your natal {points}. Expect old subjects tied to {them} to come back for review.',
   none: 'This retrograde crosses no planet in your chart, so it works in the background. Use it for review and repair.',
-  houses: 'It moves through your {houses} house, so that part of life is where you will notice the slow down.',
+  houses: 'It moves through your {houses}, so that is the part of life where you will feel the slower pace most.',
 };
 
 /** The overall tone of a span of time, from the balance of its transits. */
@@ -221,7 +221,7 @@ export const NO_TIME = 'Your birth time is unknown, so this forecast leaves out 
 
 /** Closing for every forecast. */
 export const CLOSING = 'A forecast shows the weather, and you choose how to dress for it. Use the helping dates to move forward and the testing dates to build strength. Your chart is the same chart all year, and you grow into more of it each time the planets come back around.';
-export const METHOD = 'Calculated from the true positions of the planets with Placidus houses. Orbs: 2° for the Sun to Jupiter, 1.5° for Saturn and 1.2° for Uranus to Pluto. Dates are given in the time zone of the birth place. Text written by Astronomads.';
+export const METHOD = 'Calculated from the true positions of the planets with Placidus houses. Orbs: 2.5° for the Sun, 2° for Mercury to Jupiter, 1.5° for Saturn and 1.2° for Uranus to Pluto. Dates are given in the time zone of the birth place. Text written by Astronomads.';
 
 /** The Personal Horoscope, written like a weekly letter. */
 export const HOROSCOPE = {
@@ -243,7 +243,7 @@ export const MOON_PHASE_DAY: Record<string, string> = {
   'Full Moon': 'The Moon is full, so feelings and results come to a peak. Notice what you see.',
   'Waning Gibbous': 'The Moon is past full. Share what you have learned and say thank you.',
   'Last Quarter': 'The Moon is at last quarter. Clear out what you no longer need.',
-  'Waning Crescent': 'The Moon is a fading crescent. Rest, reflect and get ready for the next start.',
+  'Waning Crescent': 'The Moon is a fading crescent. Rest and get ready for the next start.',
 };
 
 /** When a span has no chapter of a kind. */

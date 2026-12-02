@@ -357,7 +357,7 @@ export function RetroBlock({ r, fmt, short = false }: { r: RetroTouch; fmt: Fmt;
       <p className={s.p}>{sentences(info.now, short ? 2 : 3)}</p>
       <p className={s.p}>
         {pts.length ? fill(RETRO_TOUCH.points, { planet: pointName(r.body), points: joinList(pts), them: joinList(them) }) : RETRO_TOUCH.none}{' '}
-        {r.houses.length > 0 && fill(RETRO_TOUCH.houses, { houses: joinList(r.houses.map(ordinal)) })}
+        {r.houses.length > 0 && fill(RETRO_TOUCH.houses, { houses: `${joinList(r.houses.map(ordinal))} ${r.houses.length > 1 ? 'houses' : 'house'}` })}
       </p>
       {!short && (
         <ul className={f.lean}>
