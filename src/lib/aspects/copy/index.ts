@@ -1004,6 +1004,8 @@ import { SYNASTRY_NEPTUNE_SEXTILE_PLUTO } from './synastry-neptune-sextile-pluto
 import { SYNASTRY_NEPTUNE_SQUARE_PLUTO } from './synastry-neptune-square-pluto';
 import { SYNASTRY_NEPTUNE_TRINE_PLUTO } from './synastry-neptune-trine-pluto';
 import { SYNASTRY_NEPTUNE_OPPOSITE_PLUTO } from './synastry-neptune-opposite-pluto';
+import { SYNASTRY_NEPTUNE_QUINTILE_PLUTO } from './synastry-neptune-quintile-pluto';
+import { SYNASTRY_NEPTUNE_BIQUINTILE_PLUTO } from './synastry-neptune-biquintile-pluto';
 import { SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT } from './synastry-neptune-conjunct-ascendant';
 import { SYNASTRY_NEPTUNE_SEXTILE_ASCENDANT } from './synastry-neptune-sextile-ascendant';
 import { SYNASTRY_NEPTUNE_SQUARE_ASCENDANT } from './synastry-neptune-square-ascendant';
@@ -2028,6 +2030,8 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-neptune-square-pluto': SYNASTRY_NEPTUNE_SQUARE_PLUTO,
   'synastry-neptune-trine-pluto': SYNASTRY_NEPTUNE_TRINE_PLUTO,
   'synastry-neptune-opposite-pluto': SYNASTRY_NEPTUNE_OPPOSITE_PLUTO,
+  'synastry-neptune-quintile-pluto': SYNASTRY_NEPTUNE_QUINTILE_PLUTO,
+  'synastry-neptune-biquintile-pluto': SYNASTRY_NEPTUNE_BIQUINTILE_PLUTO,
   'synastry-neptune-conjunct-ascendant': SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT,
   'synastry-neptune-sextile-ascendant': SYNASTRY_NEPTUNE_SEXTILE_ASCENDANT,
   'synastry-neptune-square-ascendant': SYNASTRY_NEPTUNE_SQUARE_ASCENDANT,
