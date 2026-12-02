@@ -105,7 +105,7 @@ export const SUN_TRINE_SATURN: AspectCopy = {
     },
     {
       q: 'Is Sun trine Saturn a good aspect?',
-      a: 'Yes. It is one of the most stable aspects in astrology. It gives patience, self respect and a natural feel for long term goals. The main risk is comfort. Because things flow so well, you may avoid risk and stay in safe routines. Use it on purpose and it can carry you very far.',
+      a: 'Yes. It is one of the most stable aspects in astrology. It gives patience and a natural feel for long term goals. The main risk is comfort. Because things flow so well, you may avoid risk and stay in safe routines. Use it on purpose and it can carry you very far.',
     },
     {
       q: 'How common is Sun trine Saturn?',

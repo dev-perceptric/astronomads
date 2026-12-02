@@ -106,7 +106,7 @@ export const MOON_OPPOSITE_JUPITER: AspectCopy = {
     'Across the 6th and 12th houses, the pull is between daily duty and inner rest. The 6th house end wants routines and useful work. The 12th house end wants retreat and dreams. You might work long shifts caring for others and then need whole weekends alone to recover. Health can mirror the swing. Balance means building small moments of rest into each day, so retreat becomes a habit instead of a crash.',
   ],
   outOfSign:
-    'An opposition can also form across the usual sign line. Picture the Moon at 29 degrees of Gemini and Jupiter at 3 degrees of Capricorn. They sit 184 degrees apart, inside the 7 degree orb, yet the signs are Gemini and Capricorn instead of the usual Gemini and Sagittarius. This out of sign opposition is real and still brings polarity, though it feels a little less clean. Read it through both signs. Here a chatty, curious Moon faces a serious, ambitious Jupiter, so the pull might be between a lively social life and a career plan that asks for long hours.',
+    'An opposition can also form across the usual sign line. Picture the Moon at 29 degrees of Gemini and Jupiter at 3 degrees of Capricorn. They sit 184 degrees apart, inside the 7 degree orb, yet the signs are Gemini and Capricorn instead of the usual Gemini and Sagittarius. This out of sign opposition is real and still brings polarity, though it feels a little less clean. Read it through both signs. Here a chatty Moon faces a serious, ambitious Jupiter, so the pull might be between a lively social life and a career plan that asks for long hours.',
   faq: [
     {
       q: 'What does Moon opposite Jupiter mean in a birth chart?',

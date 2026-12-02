@@ -54,7 +54,7 @@ export const SUN_CONJUNCT_SATURN: AspectCopy = {
   strained: {
     overview: [
       'Under strain, Sun conjunct Saturn can feel like living under a heavy coat you never chose to wear. You may judge yourself harder than anyone else would. A small mistake at work replays in your head for days. Praise slides off while criticism sticks like burrs on a sock. The inner judge often speaks in a voice that sounds a lot like a strict parent.',
-      'Fear of failure is the other strain. When the self and the rules are fused, any failure can feel like proof that you are a failure. So you may wait until you feel fully ready, and fully ready can take forever to arrive. Years can pass in careful waiting while less prepared people try, stumble and succeed.',
+      'Fear of failure is the other strain. When the self and the rules are fused, any failure can feel like proof that you are a failure. So you may wait until you feel fully ready, and fully ready can take forever to arrive. Years can pass in careful waiting while less prepared people try and succeed.',
       'None of this is a life sentence. Saturn is the planet of time, and time is on your side. The weight tends to lift as you age and gather proof of your own strength. Think of a young tree tied to a stake. The tie feels tight for a while. Later the stake comes off, and the trunk stands straight on its own.',
     ],
     lines: {
@@ -127,7 +127,7 @@ export const SUN_CONJUNCT_SATURN: AspectCopy = {
     },
     {
       q: 'Is Sun conjunct Saturn a bad aspect?',
-      a: 'It is a heavy aspect, and heavy is different from bad. Youth can feel hard, with self doubt and too much responsibility on young shoulders. In return, you gain patience, staying power and a respect that grows with age. Many people with this conjunction say their forties feel far better than their twenties ever did.',
+      a: 'It is a heavy aspect, and heavy is different from bad. Youth can feel hard, with self doubt and too much responsibility on young shoulders. In return, you gain staying power and a respect that grows with age. Many people with this conjunction say their forties feel far better than their twenties ever did.',
     },
     {
       q: 'How common is Sun conjunct Saturn?',

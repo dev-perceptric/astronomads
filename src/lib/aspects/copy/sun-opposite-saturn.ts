@@ -115,7 +115,7 @@ export const SUN_OPPOSITE_SATURN: AspectCopy = {
     },
     {
       q: 'Is Sun opposite Saturn a difficult aspect?',
-      a: 'It can be, especially in youth, when others may feel controlling or critical. It brings tests in relationships and with authority figures. Over time, it builds fairness, strong boundaries and mature partnerships. Many people with this opposition find their forties far more balanced and rewarding than their twenties.',
+      a: 'It can be, especially in youth, when others may feel controlling or critical. It brings tests in relationships and with authority figures. Over time, it builds fairness and mature partnerships. Many people with this opposition find their forties far more balanced and rewarding than their twenties.',
     },
     {
       q: 'How common is Sun opposite Saturn?',

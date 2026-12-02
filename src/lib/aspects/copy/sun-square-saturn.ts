@@ -100,11 +100,11 @@ export const SUN_SQUARE_SATURN: AspectCopy = {
   faq: [
     {
       q: 'What does Sun square Saturn mean in a birth chart?',
-      a: 'It means the Sun and Saturn were about 90 degrees apart when you were born, within 6 degrees of exact. Your drive to shine meets pressure from rules and authority. Life may feel like a series of tests, especially early on. Over time, those tests build discipline, staying power and confidence you truly earned.',
+      a: 'It means the Sun and Saturn were about 90 degrees apart when you were born, within 6 degrees of exact. Your drive to shine meets pressure from rules and authority. Life may feel like a series of tests, especially early on. Over time, those tests build staying power and a confidence you truly earned.',
     },
     {
       q: 'Is Sun square Saturn a hard aspect?',
-      a: 'Yes, it is one of the more demanding contacts. Youth can bring self doubt, strict elders and slow progress. It is also one of the great builders. Many people with this square become capable and widely respected in midlife, precisely because they had to work for every step along the way.',
+      a: 'Yes, it is one of the more demanding contacts. Youth can bring self doubt and slow progress. It is also one of the great builders. Many people with this square become capable and widely respected in midlife, because they had to work for every step along the way.',
     },
     {
       q: 'How common is Sun square Saturn?',

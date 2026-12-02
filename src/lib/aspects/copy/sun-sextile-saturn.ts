@@ -13,7 +13,7 @@ export const SUN_SEXTILE_SATURN: AspectCopy = {
     strained: ['playing it small', 'chances left unused', 'too modest', 'safe over bold', 'waiting to be asked', 'dutiful and dull', 'leaning on approval', 'routine without joy'],
   },
   description: [
-    'Your Sun is the light you carry. It is the self that wants to grow, to be seen and to matter, and it holds your will and your pride. Saturn is the slow outer planet that marks time. It teaches through limits and practice, and it gives lasting results to anyone willing to wait for them. One planet wants to shine. The other wants to make sure the shine rests on something solid.',
+    'Your Sun is the light you carry. It is the self that wants to grow and to matter, and it holds your will and your pride. Saturn is the slow outer planet that marks time. It teaches through limits and practice, and it gives lasting results to anyone willing to wait for them. One planet wants to shine. The other wants to make sure the shine rests on something solid.',
     'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees of exact. Sextiles most often link signs of friendly elements, fire with air or earth with water, so the two planets speak languages that sound alike. The nature of a sextile is opportunity. It brings easy help, and that help pays off mainly when you reach out and use it.',
     'With the Sun sextile Saturn, structure feels like support more than a burden. Rules make sense to you, and you can see how a routine serves a dream. A teenager with this aspect might take a summer job at a print shop, learn the books from the owner, and run a small business of their own by twenty five. The help was there all along. They picked it up.',
   ],
@@ -25,7 +25,7 @@ export const SUN_SEXTILE_SATURN: AspectCopy = {
       'There is a calm dignity here as well. You respect yourself without needing to show off. You keep your word, and people notice. Over time this builds a reputation that opens doors on its own. A name for being reliable is worth a great deal in any town or trade, and you earn it with very little drama.',
     ],
     lines: {
-      love: 'Steady affection, kept promises and love that grows through shared plans.',
+      love: 'Kept promises, and love that grows through shared plans.',
       career: 'Organized and trusted: project lead, nurse manager, contractor, archivist, teacher.',
       money: 'Small, smart choices that add up to real security over the years.',
     },
@@ -103,7 +103,7 @@ export const SUN_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'Is Sun sextile Saturn a good aspect?',
-      a: 'Yes, it is one of the friendlier Saturn contacts. It brings patience, practical skill and a knack for winning the trust of people in charge. The main catch is that it can sit idle. People with this aspect do best when they push themselves a little past the safe choice now and then.',
+      a: 'Yes, it is one of the friendlier Saturn contacts. It brings practical skill and a knack for winning the trust of people in charge. The main catch is that it can sit idle. People with this aspect do best when they push themselves a little past the safe choice now and then.',
     },
     {
       q: 'How common is Sun sextile Saturn?',
