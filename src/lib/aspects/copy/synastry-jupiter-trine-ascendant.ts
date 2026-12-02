@@ -71,7 +71,7 @@ export const SYNASTRY_JUPITER_TRINE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       'Between friends, the trine can stay on the surface. The two have so much fun that they never get to the hard stuff. When one goes through a real crisis, the other has little idea how to help, because they have only shared good times. The bond feels thin just when life gets heavy.',
-      'Fun can also become the only goal. Weekends blur into one long party, and the friendship starts to cost money and health. Depth is the cure, such as a long walk where each shares a fear, or a project that means something to both. The friendship then grows roots.',
+      'Fun can also become the only goal. Weekends blur into one long party, and the friendship starts to cost money and health. Depth is the cure: a long walk where each shares a fear, or a project that means something to both. The friendship then grows roots.',
     ],
     conflict: [
       'When tension comes, the pair dodge conflict altogether. A joke deflects every hard topic. The Ascendant person feels hurt and says nothing, because the mood is too nice to spoil. The Jupiter person senses something off and makes another joke. The unspoken issues pile up like unopened mail in a hallway, each one small and all of them heavy together.',

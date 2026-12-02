@@ -58,7 +58,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
   strained: {
     overview: [
       'When it stalls, the bi-quintile\'s slowness turns into frustration. The pair sense something special between them, yet it never seems to land. The Jupiter person offers advice that feels abstract or preachy. The Ascendant person feels misunderstood and tunes out. The gift stays wrapped, and both wonder why the bond feels so hard to place.',
-      'Timing can also feel off. One person is ready to grow when the other is busy elsewhere. The Jupiter person\'s encouragement arrives in the wrong season, and the Ascendant person resents it. Patience and humility help most, accepting that this contact works on a longer clock than most and forgiving each other for bad timing.',
+      'Timing can also feel off. One person is ready to grow when the other is busy elsewhere. The Jupiter person\'s encouragement arrives in the wrong season, and the Ascendant person resents it. Patience and humility help most. Accept that this contact works on a longer clock than most, and forgive each other for bad timing.',
     ],
     lines: {
       attraction: 'A pull that feels real yet hard to name or act on.',
