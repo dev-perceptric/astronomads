@@ -7,7 +7,7 @@ export const NORTH_NODE_SEXTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your manner opens small side doors toward growth: friendly chances keep turning up, and they pay off when you say yes.',
   intro:
-    'North Node sextile Ascendant links your direction of growth to the way you meet the world through an easy angle of 60 degrees. The North Node points to the skills life asks you to learn. The Ascendant is your body and your first impression. Here your natural manner keeps drawing in chances to grow, like a tip from a cousin or a flyer on a cafe wall that seems meant for you. The help is real and it is gentle. Nobody pushes you through the door. The gift grows only as you keep saying yes.',
+    'North Node sextile Ascendant links your direction of growth to the way you meet the world through an easy angle of 60 degrees. The North Node points to the skills life asks you to learn. The Ascendant, your rising sign, sets your first impression. Here your natural manner keeps drawing in chances to grow, like a tip from a cousin or a flyer on a cafe wall that seems meant for you. The help is real and it is gentle. Nobody pushes you through the door. The gift grows only as you keep saying yes.',
   keywords: {
     best: ['open invitations', 'lucky timing', 'friendly helpers', 'learning by talking', 'growth through friends', 'a welcoming manner', 'saying yes', 'small steps that grow'],
     strained: ['chances left on the table', 'waiting to be asked twice', 'coasting on old talent', 'too comfortable to try', 'shallow networking', 'busy and unfocused', 'polite refusals', 'help taken for granted'],
@@ -43,7 +43,7 @@ export const NORTH_NODE_SEXTILE_ASCENDANT: AspectCopy = {
       'You may also learn about money from people around you. A sibling shows you how to read a lease, or a club member explains how they saved for a house. You try their method the next month, and it works. Money skill, for you, often arrives through a conversation over coffee instead of a textbook.',
     ],
     feelings: [
-      'Inside, this sextile often feels like a gentle sense of being in the right place. You may notice small signs, like a friend calling just as you were thinking of them. You do best when you treat these as nudges. Acting on one small nudge tends to bring the next, and life starts to feel connected.',
+      'Emotionally, this sextile brings a gentle sense of being in the right place. You may notice small signs, like a friend calling just as you were thinking of them. You do best when you treat these as nudges. Acting on one small nudge tends to bring the next, and life starts to feel connected.',
       'There is usually a light, curious mood under the surface. New ideas excite you, and you like learning from whoever is nearby, from a toddler to a plumber. That openness keeps you young in spirit. Even on a gray week, a good talk with someone new can lift your whole outlook by the evening.',
     ],
     actions: [
@@ -72,11 +72,11 @@ export const NORTH_NODE_SEXTILE_ASCENDANT: AspectCopy = {
       'You may also spread yourself thin. Since chances come often, you might say yes to everything at first and finish little. Ten half started projects help nobody. Pick the one or two openings that fit your North Node best. Often those are the ones that teach a new skill or build a community. Give them your best effort.',
     ],
     money: [
-      'With money, the strain is usually missed small wins. You hear about a better savings account and never switch. A friend offers paid weekend work and you decline because the couch feels nicer. None of these choices is a disaster. Over ten years, though, they add up to real money left on the table.',
+      'Missed small wins are the usual money leak here. You hear about a better savings account and never switch. A friend offers paid weekend work and you decline because the couch feels nicer. None of these choices is a disaster. Over ten years, though, they add up to real money left on the table.',
       'Another pattern is spending through social life. Because people matter so much to you, every invite turns into a dinner out or a concert ticket. Friendship is worth money, yet the budget still needs a shape. Try hosting a potluck at home once a month. You keep the connection and save the cost of a restaurant bill.',
     ],
     feelings: [
-      'Inside, the strain can feel like low key restlessness. You sense you could be doing more, and you are unsure where to start. The feeling may hit late at night, scrolling through photos of friends at events you skipped. Treat that restless feeling as information. It is your North Node asking for one small step tomorrow.',
+      'Some nights, strain shows up as low key restlessness. You sense you could be doing more, and you are unsure where to start. The feeling may hit late at night, scrolling through photos of friends at events you skipped. Treat that restless feeling as information. It is your North Node asking for one small step tomorrow.',
       'You may also feel shy about asking for help, even though help comes easily to you. It can seem like taking too much. Yet the sextile works best as a trade. When you accept a favor and return one later, the bond grows. Letting people help you is part of the lesson, and a big part.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const NORTH_NODE_SEXTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The main work of North Node sextile Ascendant is to treat small chances as real. Keep a short list on your phone of every invitation or tip that comes your way in a month. At the end of the month, pick one and act on it fully. You will be surprised how often that single choice grows into something larger.',
+    'Treat small chances as real. That is the heart of North Node sextile Ascendant. Keep a short list on your phone of every invitation or tip that comes your way in a month. At the end of the month, pick one and act on it fully. You will be surprised how often that single choice grows into something larger.',
     'Build your local web on purpose. Learn the names of your neighbors. Join one group that meets in person, like a choir or a community garden. Your North Node grows through the people near you, and those people become allies once they know you. A wave across the street today can turn into a job lead next spring.',
     'Use your old talents as a bridge. If you were always the storyteller, tell stories that help a local cause. If you were always the one with big answers, teach a beginners class at the library. The South Node gifts carry you in, and the North Node work keeps you growing once you arrive.',
     'Practice asking. Ask for an introduction to someone you admire, or ask to sit in on a meeting outside your usual circle. Most people say yes, since your manner makes helping you feel easy. Each yes you receive is the sextile working as it should, and each one makes the next request feel lighter.',
@@ -103,7 +103,7 @@ export const NORTH_NODE_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is a birth time needed to see this aspect?',
-      a: 'Yes. The Ascendant and Midheaven need an exact birth time, because the rising degree shifts about one degree every four minutes. With a 4 degree orb, a mistake of fifteen minutes can make this sextile appear or vanish. Check a birth certificate, or ask a relative who might have the hospital record.',
+      a: 'Yes, very much so. Like the Midheaven, the Ascendant depends on an exact birth time, because the rising degree shifts about one degree every four minutes. With a 4 degree orb, a mistake of fifteen minutes can make this sextile appear or vanish. Check a birth certificate, or ask a relative who might have the hospital record.',
     },
     {
       q: 'Where does the South Node fall with this aspect?',

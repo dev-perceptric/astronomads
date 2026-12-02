@@ -47,11 +47,11 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
       'Commitment grows when each person stops trying to change the other\'s mind and starts using it. A home renovation or a teenager in the house gives this square a real job. The friction never fully goes away. It turns into a working rhythm, like two gears that grind at first and then learn to turn together.',
     ],
     forA: [
-      'For the Mercury person, this contact feels like being stretched. The Jupiter person pushes you past your comfort zone of facts and lists. They ask, "What if it works?" and you feel your world widen. It can be uncomfortable. Yet you often find yourself saying yes to things you would never have tried on your own, and loving them.',
+      'On the Mercury side, this contact feels like being stretched. The Jupiter person pushes you past your comfort zone of facts and lists. They ask, "What if it works?" and you feel your world widen. It can be uncomfortable. Yet you often find yourself saying yes to things you would never have tried on your own, and loving them.',
       'You also feel your skills are needed. The Jupiter person has big ideas and little patience for details. When you sort out their plans, they notice and say so. Over time you learn that your doubts can be gifts when you offer them with care, and that faith and good sense can sit at the same table.',
     ],
     forB: [
-      'For the Jupiter person, this contact feels like being kept honest. The Mercury person spots the hole in your story and the gap in your budget. That can feel annoying at first. Later you see that your plans succeed more often with them around. Your big dreams gain a backbone, and you start to trust them more yourself.',
+      'On the Jupiter side, this contact feels like being kept honest. The Mercury person spots the hole in your story and the gap in your budget. That can feel annoying at first. Later you see that your plans succeed more often with them around. Your big dreams gain a backbone, and you start to trust them more yourself.',
       'Your beliefs get a workout too. The Mercury person asks why you think what you think. Answering them makes your views clearer and sometimes changes them. You learn to listen as well as preach. Over time, you find that the person who questions you most can also be the one who trusts you most.',
     ],
   },
@@ -85,11 +85,11 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
     ],
     forA: [
       'When the square grinds, you as the Mercury person can feel dismissed. You bring up a real concern and the Jupiter person laughs it off or gives you a speech. You may start to feel boring or nagging. You may stop sharing your ideas, or you may fight harder for every point until the fight itself wears you out.',
-      'Lead with what you agree on. Say, "I want this to work too," before naming the problem. Pick the details that truly matter and let the rest go. Your clear mind is a gift to this pair. Offered warmly, it lands as help and changes things for the better.',
+      'Lead with what you agree on. Say, "I want this to work too," before naming the problem. Pick the details that truly matter and let the rest go. Your clear mind is a gift to this pair. Offered warmly, it lands as help and changes things for the better. A question asked with a smile gets a far kinder answer.',
     ],
     forB: [
       'In a rough patch, you as the Jupiter person may feel your wings are being clipped. Every idea meets a question. Every hope meets a list of risks. You may feel the Mercury person doubts you as a person. You may respond by talking louder and bigger, or by pulling back and keeping your plans secret.',
-      'Hear the questions as a sign the Mercury person takes your plans seriously. Answer one or two with real facts and watch the mood shift. Keep your promises smaller and your follow through stronger. When your word proves good, the Mercury person relaxes and starts to cheer you on.',
+      'Hear the questions as a sign the Mercury person takes your plans seriously. Answer one or two with real facts and watch the mood shift. Keep your promises smaller and your follow through stronger. When your word proves good, the Mercury person relaxes and starts to cheer you on. Trust earned this way tends to stick.',
     ],
   },
   growth: [

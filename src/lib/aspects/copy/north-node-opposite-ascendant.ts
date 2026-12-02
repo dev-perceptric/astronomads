@@ -7,20 +7,20 @@ export const NORTH_NODE_OPPOSITE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your old strength is standing alone; your growth waits across the room, in the people you learn to meet halfway.',
   intro:
-    'North Node opposite Ascendant places your direction of growth on the Descendant, the point of partners, while the South Node sits right on your rising degree. The Ascendant is your body and the way you meet the world. Here that front door carries an old, familiar strength: you know how to stand on your own. The growth lies across the chart, in close bonds and real teamwork. Life keeps sending you people who show you what you need to learn. Polarity is the theme, a pull between me and we that you learn to balance.',
+    'North Node opposite Ascendant places your direction of growth on the Descendant, the point of partners, while the South Node sits right on your rising degree. Your Ascendant is the front door of the chart, the way you meet the world. Here that front door carries an old, familiar strength: you know how to stand on your own. The growth lies across the chart, in close bonds and real teamwork. Life keeps sending you people who show you what you need to learn. Polarity is the theme, a pull between me and we that you learn to balance.',
   keywords: {
     best: ['learning through partners', 'teamwork', 'a steady self to share', 'fair deals', 'good listening', 'mirrors that teach', 'shared wins', 'meeting halfway'],
     strained: ['going it alone', 'old independence on repeat', 'partners as projects', 'blaming the mirror', 'losing yourself in others', 'keeping score', 'reluctant to ask', 'a manner that walls people off'],
   },
   description: [
-    'The North Node and South Node are two points exactly opposite each other, where the Moon\'s orbit crosses the Sun\'s path. They slide backward through the zodiac and make a full lap in about 18.6 years. The North Node shows the direction of growth, the skills you came to build. The South Node shows the gifts you already carry, which are useful and can turn into a rut. The Ascendant is your rising degree, tied to your body and the way you greet the world. Across from it sits the Descendant, the point of partners.',
+    'The North Node and South Node are two points exactly opposite each other, where the Moon\'s tilted orbit cuts the plane of the Sun\'s path. They slide backward through the zodiac and make a full lap in about 18.6 years. The North Node shows the direction of growth, the skills you came to build. The South Node shows the gifts you already carry, which are useful and can turn into a rut. The Ascendant is your rising degree, tied to your body and the way you greet the world. Across from it sits the Descendant, the point of partners.',
     'An opposition is an angle of 180 degrees, two points facing each other across the circle. On our charts it counts within 7 degrees. Its nature is polarity. Two ends pull against each other like the two seats of a seesaw. You often meet the far end in other people, who seem to act out whatever you lack. Balance comes from owning both ends, so the seesaw can rest level for a while.',
     'When the North Node opposes the Ascendant, it sits on the Descendant, and the South Node sits on the Ascendant itself. Your manner carries an old strength, a habit of doing things your own way. People may say you seem older than your years, or that they feel they already know you. The growth sits across the chart, in partnership. Learning to share the wheel and build things with another person is where your life opens up.',
   ],
   quote: 'With North Node opposite Ascendant, the other half of your story often walks in through someone else\'s door.',
   best: {
     overview: [
-      'At its best, this opposition gives you a strong self and a big heart for others. You already know who you are, so you can afford to lean toward people. Partners and friends feel your steadiness and your interest in them. You become the person who can walk into a tense meeting between two rivals and help them find a deal.',
+      'When it works well, this opposition gives you a strong self and a big heart for others. You already know who you are, so you can afford to lean toward people. Partners and friends feel your steadiness and your interest in them. You become the person who can walk into a tense meeting between two rivals and help them find a deal.',
       'Other people become your best teachers. A business partner might show you how to read a contract, and a spouse might teach you patience in traffic. You learn fastest side by side. Many people with this aspect find that the big turns in their life came through one person who saw something in them.',
       'You also bring an old gift to every bond. The South Node on the Ascendant means you can hold your own, so you rarely vanish into a partner. That strength makes you a fair equal. When you add the North Node skill of listening, you get a rare mix: someone who is solid and still open.',
     ],
@@ -43,7 +43,7 @@ export const NORTH_NODE_OPPOSITE_ASCENDANT: AspectCopy = {
       'You also earn trust, which turns into money over time. Clients come back because you treat them as partners. A hairdresser with this aspect might keep the same customers for twenty years, simply because each visit feels like part of a real relationship. Loyalty builds income slowly and steadily, and it holds up in lean years.',
     ],
     feelings: [
-      'Inside, this opposition can bring a deep relief once you let people in. For years you may have carried everything yourself. Then one day a friend helps you move, and you feel lighter than you expected. That lightness is the North Node at work. You learn that being helped is a kind of strength.',
+      'Letting people in can bring you a deep relief. For years you may have carried everything yourself. Then one day a friend helps you move, and you feel lighter than you expected. That lightness is the North Node at work. You learn that being helped is a kind of strength.',
       'You may also feel more alive in good company. Time alone restores you, and time with one close person stretches you in the best way. A long dinner with an honest friend can leave you buzzing with new ideas for days. The other person sparks something in you that solitude never reaches.',
     ],
     actions: [
@@ -76,16 +76,16 @@ export const NORTH_NODE_OPPOSITE_ASCENDANT: AspectCopy = {
       'The opposite pattern can show up too. You may let a partner handle all the money, then feel powerless. Or you lend money freely to keep a bond, and it never comes back. Fair deals are the North Node lesson here. Write things down, even with people you love. Clear terms protect the relationship as well as the cash.',
     ],
     feelings: [
-      'Inside, the strain can feel like loneliness with a brave face. You look fine. People assume you have it handled. Under the calm, you may ache for someone to share the weight. Telling one person how you really feel is the start. It can be a short text: "Rough week. Could use a call."',
+      'Underneath, strain often looks like loneliness wearing a brave face. You look fine. People assume you have it handled. Under the calm, you may ache for someone to share the weight. Telling one person how you really feel is the start. It can be a short text: "Rough week. Could use a call."',
       'You may also feel unsure who you are inside a relationship. Alone, your identity is clear. In a couple, it can blur, and that blur feels scary. So you pull back. The answer is practice. Spend time close to people and notice that your self survives it, a little stronger each time.',
     ],
     actions: [
-      'In action, the strain looks like charging ahead before checking with anyone. You book the trip or quit the job, then tell the people it affects. They feel left out, and fairly so. A simple pause to ask, "What do you think?" can save a lot of hurt, and it rarely costs more than a minute.',
+      'When you act under strain, you may charge ahead before checking with anyone. You book the trip or quit the job, then tell the people it affects. They feel left out, and fairly so. A simple pause to ask, "What do you think?" can save a lot of hurt, and it rarely costs more than a minute.',
       'It can also look like waiting for others to move first. Some people with this aspect stall until a partner gives permission. Then nothing happens when the partner is busy. Balance is the aim. Act on your own when it is your call, and share the choice when it affects both of you.',
     ],
   },
   growth: [
-    'The main work of North Node opposite Ascendant is learning to grow with other people. Start small. Ask a coworker to review your work before you send it. Invite a friend to plan a weekend with you instead of planning it alone. Each shared step teaches you that two minds often see more than one.',
+    'Growing with other people is the heart of North Node opposite Ascendant. Start small. Ask a coworker to review your work before you send it. Invite a friend to plan a weekend with you instead of planning it alone. Each shared step teaches you that two minds often see more than one.',
     'Keep the South Node strength and lend it to partnership. Your self reliance is a gift. It means you can stand firm in a bond and avoid getting lost. Use that firmness to make fair deals and to say what you need clearly. A strong self is the best thing you can bring to a relationship.',
     'Watch the people who bother you. When someone\'s neediness or softness irritates you, ask what that trait would look like in a healthy form in you. Maybe you need to ask for help more often. Maybe you need to show tenderness more openly. Those small changes often heal old patterns.',
     'Choose partners who are true equals. Look for someone with a strong self of their own, someone who will push back kindly and also lean on you. That balance is the prize this opposition points to: two whole people building something neither could build alone. It may take a few tries to find, and each try teaches you something.',
@@ -107,7 +107,7 @@ export const NORTH_NODE_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does this aspect require an exact birth time?',
-      a: 'Yes. The Ascendant and Midheaven need an exact birth time. The rising degree moves about one degree every four minutes on average. A small error can shift the Descendant, and with it the node\'s place, by several degrees. Check the time on your birth certificate before you read too much into this aspect.',
+      a: 'It does. Any reading of the Ascendant or Midheaven needs an exact birth time. The rising degree moves about one degree every four minutes on average. A small error can shift the Descendant, and with it the node\'s place, by several degrees. Check the time on your birth certificate before you read too much into this aspect.',
     },
     {
       q: 'What does the South Node on the Ascendant mean?',

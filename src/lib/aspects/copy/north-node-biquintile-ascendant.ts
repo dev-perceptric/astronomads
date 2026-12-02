@@ -7,20 +7,20 @@ export const NORTH_NODE_BIQUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'A slow, sideways gift ties your presence to your growth, and it often ripens in the second half of life.',
   intro:
-    'North Node bi-quintile Ascendant links your direction of growth to your rising degree through an angle of 144 degrees, two fifths of the circle. The North Node shows the road that feeds you. The Ascendant is your body and how you meet each new face. A bi-quintile is a subtle talent, an odd angle of skill that takes time to find. Here it often shows up as a late bloom: a way of carrying yourself, or a craft, that grows more striking with age. Others may notice it first. You catch up later, often with real delight.',
+    'North Node bi-quintile Ascendant links your direction of growth to your rising degree through an angle of 144 degrees, two fifths of the circle. The North Node shows the road that feeds you. The Ascendant is the face and frame you carry into the world. A bi-quintile is a subtle talent, an odd angle of skill that takes time to find. Here it often shows up as a late bloom: a way of carrying yourself, or a craft, that grows more striking with age. Others may notice it first. You catch up later, often with real delight.',
   keywords: {
     best: ['a late bloom', 'an unusual angle', 'wisdom worn on the face', 'skill that ripens', 'creative reinvention', 'depth with style', 'a second act', 'seeing yourself anew'],
     strained: ['feeling out of step', 'comparing yourself to quick starters', 'odd gifts dismissed', 'impatience with the slow climb', 'hiding what feels strange', 'giving up early', 'chasing a borrowed style', 'unseen effort'],
   },
   description: [
-    'The North Node is one end of an axis set where the Moon\'s orbit crosses the Sun\'s path. It points to growth, the direction that feels unfamiliar and pays the most over time. The South Node, opposite, holds the habits and gifts you were born with. The axis slides backward through the zodiac and laps it in about 18.6 years. The Ascendant is the degree rising in the east at your birth. It shapes your body and the way you greet each new face.',
+    'Picture the Moon\'s tilted orbit cutting through the Sun\'s path at two points. The North Node is one of them, and it points to growth, the direction that feels unfamiliar and pays the most over time. The South Node, opposite, holds the habits and gifts you were born with. The axis slides backward through the zodiac and laps it in about 18.6 years. The Ascendant is the degree rising in the east at your birth. It shapes your body and the way you greet each new face.',
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. On our charts it counts within 2 degrees. It belongs to the fifth harmonic family, the aspects astrologers tie to talent and style. The quintile shows a knack you can spot early. The bi-quintile works at a slant, a skill seen from a strange angle. It often stays in the background for years and comes forward once life has given it enough raw material.',
     'When the North Node makes a bi-quintile to the Ascendant, your growth and your presence share a hidden thread. The node often sits near the 5th house, where growth comes through creative risk, or near the 8th, where it comes through depth and change. Meanwhile the South Node lands about 36 degrees from the Ascendant, a faint link of the same fifth family. So your old talents and your new path share a little of the same craft. With patience, the way you carry yourself becomes a tool for growth that looks like nobody else\'s.',
   ],
   quote: 'With North Node bi-quintile Ascendant, the gift takes the long road and arrives looking like no one else\'s.',
   best: {
     overview: [
-      'At its best, this bi-quintile gives you a talent that ripens. In your twenties it may look like a quirk, a funny way of dressing or an odd hobby. By your forties it has become a signature. A person with this aspect might start making puppets for their kids and, ten years later, run a small puppet theater in town. The gift was there all along, waiting for time.',
+      'The bright side of this bi-quintile is a talent that ripens. In your twenties it may look like a quirk, a funny way of dressing or an odd hobby. By your forties it has become a signature. A person with this aspect might start making puppets for their kids and, ten years later, run a small puppet theater in town. The gift was there all along, waiting for time.',
       'The angle of this talent is unusual. You see yourself, and the world, from a slightly sideways view. That view helps you solve problems others miss. A nurse with this aspect might notice that patients relax when she hums, and build a whole calming routine around music. Small odd insights, followed up, become real skills.',
       'Many people with this aspect feel they become more themselves with age. Their face and posture seem to settle into place. Strangers in later life describe them as striking or wise. It is less about looks and more about fit: the outer self has caught up with the inner road, and it shows in every room they enter.',
     ],
@@ -43,7 +43,7 @@ export const NORTH_NODE_BIQUINTILE_ASCENDANT: AspectCopy = {
       'If your node sits near the 8th house, money may grow through shared resources or work that handles other people\'s funds. You might become a trusted adviser after years of learning about money on your own time. The depth of your knowledge earns you clients who value care over speed, and they tend to stay.',
     ],
     feelings: [
-      'Inside, this bi-quintile can bring a deep sense that life is unfolding on its own schedule. You may feel behind early on, then surprised later when everything clicks. A moment arrives, maybe at forty five while teaching a grandchild to bake, when you think, "This is who I was meant to be." That feeling is worth the wait.',
+      'With this bi-quintile, you may sense that life is unfolding on its own schedule. You may feel behind early on, then surprised later when everything clicks. A moment arrives, maybe at forty five while teaching a grandchild to bake, when you think, "This is who I was meant to be." That feeling is worth the wait.',
       'There is also a private joy in your odd gifts. You might spend evenings on a hobby nobody else understands, like building tiny ships in bottles. The pleasure is real even without praise. Over time, that private joy often turns public, as others discover what you have been building in your spare hours.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const NORTH_NODE_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, this bi-quintile can feel like being out of step. Friends seem to find their paths early, and you are still searching. The talent is real, yet it hides in plain sight for years. You may decide you have no gift at all, simply because yours takes longer to show. That verdict comes far too early.',
+      'The shadow side of this bi-quintile is feeling out of step. Friends seem to find their paths early, and you are still searching. The talent is real, yet it hides in plain sight for years. You may decide you have no gift at all, simply because yours takes longer to show. That verdict comes far too early.',
       'The oddness of the gift can also feel embarrassing. A bi-quintile talent rarely looks like the usual kind. It might be a knack for making people laugh at funerals, or for arranging rooms so they feel calm. Because it fits no box, you may wave it away. Others, meanwhile, keep asking you for exactly that help.',
       'Impatience is the other strain. Since the gift ripens late, you may try to force it early, chasing a style or career that belongs to someone else. That borrowed path rarely fits. The way back is to trust the slower clock and keep gathering raw material for the bloom that comes later.',
     ],
@@ -72,20 +72,20 @@ export const NORTH_NODE_BIQUINTILE_ASCENDANT: AspectCopy = {
       'You may also feel unseen for a long time. Bosses praise the quick, obvious talents and miss your slower depth. It can sting. Keep a record of what you have built and the problems you have solved. When the right moment comes, you will have the proof, and you will be ready to show it.',
     ],
     money: [
-      'With money, the strain is often frustration with slow early income. Peers buy homes and you are still renting. That comparison can push you into rushed choices, like a risky investment made to catch up. Steady habits serve you better. Save small amounts and let time do some of the work for you.',
+      'Slow early income can test your patience most. Peers buy homes and you are still renting. That comparison can push you into rushed choices, like a risky investment made to catch up. Steady habits serve you better. Save small amounts and let time do some of the work for you.',
       'You might also give up on a money making talent just before it pays. A craft that has earned little for years can feel like a waste. Yet bi-quintile gifts often bloom late. Before you quit, ask a mentor or a fresh customer for an honest view. The payoff may be closer than it looks.',
     ],
     feelings: [
-      'Inside, the strain can feel like a long wait with no clear sign of progress. You may wonder if your effort means anything. Doubt grows in the slow years. Remember that bulbs planted in autumn show nothing above ground for months. The work happens underneath, in the dark, and spring still comes.',
+      'Your inner weather under strain is a long wait with no clear sign of progress. You may wonder if your effort means anything. Doubt grows in the slow years. Remember that bulbs planted in autumn show nothing above ground for months. The work happens underneath, in the dark, and spring still comes.',
       'You may also feel a little strange, as if you think differently from everyone around you. That feeling can lead to hiding. Yet your odd angle is the very source of your gift. Finding even one person who shares your way of seeing, maybe in a hobby group or an online forum, can turn that strangeness into belonging.',
     ],
     actions: [
-      'In action, the strain looks like quitting too soon. You start a craft, see slow results and drop it before the real growth begins. Bi-quintile skills need longer runways than most. Give a new practice at least a year before you judge it. Many of your best abilities will appear only after that point.',
+      'The most common slip in action is quitting too soon. You start a craft, see slow results and drop it before the real growth begins. Bi-quintile skills need longer runways than most. Give a new practice at least a year before you judge it. Many of your best abilities will appear only after that point.',
       'You might also chase quick wins to prove yourself. Small flashy successes feel good and distract from the slow, deep work your chart favors. Balance them. Keep one long project going alongside any short ones, like a family history you research a little each week. The long project is where the bloom happens.',
     ],
   },
   growth: [
-    'The main work of North Node bi-quintile Ascendant is patience with purpose. Your gift ripens on its own clock. Keep gathering skills and stories, even when the links between them stay hidden. One day the pieces fit together, often in a way you never planned, and you will be glad you saved them all.',
+    'Patience with purpose is what North Node bi-quintile Ascendant asks of you. Your gift ripens on its own clock. Keep gathering skills and stories, even when the links between them stay hidden. One day the pieces fit together, often in a way you never planned, and you will be glad you saved them all.',
     'Pay attention to what people ask of you. When friends keep seeking your help with a certain odd task, like planning a memorial or calming a nervous dog, take note. That repeated request often points straight at your bi-quintile talent. Practice it on purpose, and it can turn into a calling.',
     'Allow for a second act. Many people with this aspect change course in midlife, and the change feels right in a way the first path never did. Keep a list of the interests you put aside. Revisit it every few years. One of them may be the door to your next and best chapter.',
     'Let your outer self catch up with your inner growth. As you age, update your style to match who you are becoming. Wear what feels true. Speak in your own voice. The bi-quintile rewards a presence that has been shaped by years of honest effort, and others will notice the change.',

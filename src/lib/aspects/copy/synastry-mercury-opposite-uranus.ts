@@ -104,7 +104,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_URANUS: AspectCopy = {
     "Across Virgo and Pisces, one end pulls toward detail and order, the other toward dreams and feeling. Mercury rules Virgo and is in detriment and fall in Pisces, so its comfort shifts with each end. Picture a pair writing a song: one fixes every rhyme, the other wants to follow a sudden wave of inspiration. Frustration can rise when precision meets vision. Respecting both the craft and the magic lets the song get finished.",
   ],
   outOfSign:
-    "Mercury and Uranus can also oppose each other across unusual sign lines, such as one person's Mercury at 29° Gemini and the other person's Uranus at 1° Aquarius. Our charts count it, since the angle stays close to 180 degrees. The polarity is real, yet it mixes signs that share an element, so the clash can feel friendlier and harder to name. The Mercury person thinks with Gemini quickness, while the Uranus person brings Aquarius vision. The pull feels less like a tug of war and more like two friends on opposite sides of a lively question.",
+    "Mercury and Uranus can also oppose each other across the usual sign lines, such as one person's Mercury at 29° Gemini and the other person's Uranus at 1° Capricorn. Our charts count it, since the two sit 178 degrees apart. The polarity is real, yet it links two signs with no element or mode in common, so the pull feels odd and hard to name. The Mercury person thinks with Gemini speed and chatter, while the Uranus person wants to rebuild old systems with Capricorn grit. Neither sees the clash coming, and naming it out loud helps.",
   faq: [
     {
       q: 'Is Mercury opposite Uranus in synastry a bad sign?',

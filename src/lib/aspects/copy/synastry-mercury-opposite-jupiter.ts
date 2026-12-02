@@ -85,11 +85,11 @@ export const SYNASTRY_MERCURY_OPPOSITE_JUPITER: AspectCopy = {
     ],
     forA: [
       'As the Mercury person in a strained patch, you may feel talked down to. The Jupiter person seems to have an answer for everything, and your questions feel unwelcome. You may start to doubt your own mind, or dig in and argue every point. Either way, you feel far from the person you care about.',
-      'Trust the value of your view. Say what you notice, calmly and clearly. Then ask the Jupiter person what they see. Making room for both views shows them that your questions come from care. Most Jupiter people soften when they feel their vision is heard first.',
+      'Trust the value of your view. Say what you notice, calmly and clearly. Then ask the Jupiter person what they see. Making room for both views shows them that your questions come from care. Most Jupiter people soften when they feel their vision is heard first. Your view is the other half of the picture, and the picture needs it.',
     ],
     forB: [
       'As the Jupiter person, you may feel cut down to size. You share a big hope and the Mercury person picks it apart. You may feel unseen, or feel your faith is being mocked. You may talk louder, or stop sharing your dreams at all and keep them to yourself.',
-      'Hear the Mercury person\'s questions as an offer to help. Answer one or two with facts. Ask for their view before you give yours. When the Mercury person feels heard, they relax and often become your strongest supporter, the one who helps your vision reach the ground.',
+      'Hear the Mercury person\'s questions as an offer to help. Answer one or two with facts. Ask for their view before you give yours. When the Mercury person feels heard, they relax and often become your strongest supporter, the one who helps your vision reach the ground. Their care often hides inside their questions.',
     ],
   },
   growth: [

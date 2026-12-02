@@ -76,7 +76,7 @@ export const NORTH_NODE_CONJUNCT_ASCENDANT: AspectCopy = {
       'You may also spend to look the part. Since your growth is tied to how you appear, new clothes or a fancier phone can feel like progress. They rarely are. A better step is to put money into a skill you want, like a class in public speaking, and let your look follow your growth.',
     ],
     feelings: [
-      'Inside, the strain can feel like a running commentary about how you look to others. You replay what you said at a party for days. You check the mirror before every video call. That inner watcher is the old South Node habit of living through other eyes. It softens once you start asking how things feel to you.',
+      'On the inside, strain sounds like a running commentary about how you look to others. You replay what you said at a party for days. You check the mirror before every video call. That inner watcher is the old South Node habit of living through other eyes. It softens once you start asking how things feel to you.',
       'There can also be a sense of being late. Friends seem to know who they are, and you are still finding out. Comparison makes it worse. The North Node works on its own clock, and many people with this aspect come into their own around thirty or later. Late can still be right on time.',
     ],
     actions: [

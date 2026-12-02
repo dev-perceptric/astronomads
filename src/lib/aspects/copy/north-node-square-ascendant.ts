@@ -20,7 +20,7 @@ export const NORTH_NODE_SQUARE_ASCENDANT: AspectCopy = {
   quote: 'With North Node square Ascendant, the rough edge where your path meets your face is where you get shaped.',
   best: {
     overview: [
-      'At its best, this square makes you tough in a good way. You have felt pressure from early on, and you learned to keep going. People see someone who has clearly worked for their calm. A manager facing a crisis might look around the room and pick you, because your face says you have been through harder days than this one.',
+      'Used well, this square makes you tough in a good way. You have felt pressure from early on, and you learned to keep going. People see someone who has clearly worked for their calm. A manager facing a crisis might look around the room and pick you, because your face says you have been through harder days than this one.',
       'The friction also gives you drive. The gap between where you are and where you want to be never fully closes, so you keep moving. You might go back to school at thirty while working full time, studying flash cards on the train. Each step costs effort, and each step stays earned. Little about your growth comes by accident.',
       'Many people with this aspect become skilled at balance. They know the pull between a career that wants more hours and a family that wants more dinners. Over time they learn to set clear lines, like turning the work phone off at seven. That balance, built under pressure, becomes a gift they can teach others.',
     ],
@@ -43,7 +43,7 @@ export const NORTH_NODE_SQUARE_ASCENDANT: AspectCopy = {
       'You may also earn more once you settle the tug between home and work. A person who finally sets a fair price for their time, and stops working free for relatives, often sees income jump. Money responds to clear lines. Saying no to one unpaid favor can make room for one paid job.',
     ],
     feelings: [
-      'Inside, this square can bring a hard won steadiness. You have felt torn often enough that you know the feeling will pass. When a week goes badly, you remind yourself of worse weeks you survived. That memory works like a handrail. You keep climbing, one step at a time, while others stop to complain.',
+      'Over the years, this square can leave you with a hard won steadiness. You have felt torn often enough that you know the feeling will pass. When a week goes badly, you remind yourself of worse weeks you survived. That memory works like a handrail. You keep climbing, one step at a time, while others stop to complain.',
       'There is also a deep pride in growth that cost something. You might look at your first apartment, rented after years of sharing rooms, and feel a rush of pride at the cheap curtains you hung yourself. Small wins mean a lot when you remember the work behind them. That pride keeps you going when the next push comes.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const NORTH_NODE_SQUARE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, this square can make you feel split down the middle. Work pulls one way and family pulls the other, and you stand between them with your arms stretched wide. You may say yes to both and then crash. Others see a person who seems tense, even when you are smiling, because your shoulders give you away.',
+      'When pressure peaks, this square can make you feel split down the middle. Work pulls one way and family pulls the other, and you stand between them with your arms stretched wide. You may say yes to both and then crash. Others see a person who seems tense, even when you are smiling, because your shoulders give you away.',
       'The skipped step can also show up as a feeling of being behind. You may have grown up fast and missed chances to play or try things out. Now you rush to catch up, or you feel embarrassed to learn basics as an adult. Asking how to cook rice at twenty eight can feel silly. It is simply the step your chart asks for.',
       'Mixed signals are another strain. Since your Ascendant sits at a hard angle to your path, people may misread you. You look confident and feel unsure, or you look stern while you are only focused. A friend may think you are angry when you are thinking about a deadline. Naming what you feel out loud clears up a lot of confusion.',
     ],
@@ -85,7 +85,7 @@ export const NORTH_NODE_SQUARE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The main work of North Node square Ascendant is to build the self that stands between two pulls. Start by naming what you want, apart from work and apart from family. Write it on a card and keep it in your wallet. When the tug starts, read the card. It reminds you that you count too.',
+    'Your first task with North Node square Ascendant is to build the self that stands between two pulls. Start by naming what you want, apart from work and apart from family. Write it on a card and keep it in your wallet. When the tug starts, read the card. It reminds you that you count too.',
     'Go back for the skipped steps. Take the beginner class. Learn the basic skill you missed while you were busy growing up fast. There is no shame in being forty and learning to ride a bike or keep a budget. Each basic step you fill in makes the whole road steadier under your feet.',
     'Care for the body that carries the strain. A square to the Ascendant often lands in the shoulders and jaw. Stretching each morning can drain off pressure before it hardens, and so can a slow walk after dinner. Your body is the place where the two pulls meet, so treat it as worth your time and money.',
     'Use the friction as fuel on purpose. When you feel torn, pick one small action that serves your growth that same day, like sending one job application or booking one evening off. Movement eases the tension. Over time, the square stops feeling like a trap and starts feeling like an engine you know how to drive.',

@@ -47,11 +47,11 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
       'Commitment grows best when the pair keep learning. A trine can settle into comfort, so new things help, like a class or a trip to a place neither has seen. The Jupiter person can suggest them. The Mercury person can make them happen. Couples who keep growing together find that the easy talk only gets richer with age.',
     ],
     forA: [
-      'For the Mercury person, this contact feels like being understood without having to explain. You start a thought and the Jupiter person gets it. They add something wise or funny, and your idea grows. You feel clever and safe at once. It becomes easy to share the odd questions you usually keep to yourself.',
+      'Being the Mercury person in this trine means being understood without having to explain. You start a thought and the Jupiter person gets it. They add something wise or funny, and your idea grows. You feel clever and safe at once. It becomes easy to share the odd questions you usually keep to yourself.',
       'You also borrow some of their hope. When you get lost in small worries, the Jupiter person helps you step back and see the bigger picture. Your nerves calm down. Over time you learn to trust that problems have solutions and that your own mind is good at finding them.',
     ],
     forB: [
-      'For the Jupiter person, the Mercury person feels like the perfect listener and student. They take in what you share and ask the next good question. Your ideas feel welcome. Talking with them, you often discover what you really believe, because explaining it to them makes it clear to you as well.',
+      'Being the Jupiter person here means having the perfect listener and student. They take in what you share and ask the next good question. Your ideas feel welcome. Talking with them, you often discover what you really believe, because explaining it to them makes it clear to you as well.',
       'Your hopes take shape with them too. The Mercury person can put your vision into words and plans. You feel more capable with them around. Their sharp eye catches what you miss, and they do it kindly, so you feel supported and never small. With them, your generosity finally has a plan behind it.',
     ],
   },
@@ -77,15 +77,15 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
     ],
     conflict: [
       'Fights here are rare, and that can be a problem of its own. Real issues get smoothed over with a joke. The Mercury person lets a hurt slide. The Jupiter person changes the subject to something cheerful. The issue sinks out of sight and comes back later, often bigger and harder to untangle.',
-      'Finish the hard talk. Laugh, then come back to it. Say, "That was funny, and I still need to talk about the money." This pair have all the skills to solve problems well. They only need to stay in the room long enough to use them.',
+      'Finish the hard talk. Laugh, then come back to it. Say, "That was funny, and I still need to talk about the money." This pair have all the skills to solve problems well. They only need to stay in the room long enough to use them, even when a joke offers an easy exit.',
     ],
     longRun: [
       'Years in, an unused trine can feel like a friendly stall. The pair are kind to each other and talk easily, yet nothing new is happening. The Jupiter person may dream alone. The Mercury person may get busy with small tasks. The shared mind that once felt so alive slowly goes still.',
-      'A shared stretch helps. Learn something hard together, or start a project with a real deadline. The trine will make the work feel easier than expected. The challenge brings back the spark that comfort let fade, and the pair remember why they loved talking in the first place.',
+      'A shared stretch helps. Learn something hard together, like a musical instrument at forty, or start a project with a real deadline. The trine will make the work feel easier than expected. The challenge brings back the spark that comfort let fade, and the pair remember why they loved talking in the first place.',
     ],
     forA: [
       'If you hold the Mercury, strain can feel like your sharp side has gone dull. The Jupiter person is so easygoing that you stop questioning things. You may notice a problem and let it go to keep the peace. Over time, you may miss the version of yourself who loved a good debate.',
-      'Bring your full mind back. Ask the tough question and offer the honest edit. The Jupiter person can take it, and usually welcomes it. Your clarity keeps this easy bond from drifting into vagueness, and it makes your agreement mean more when you give it.',
+      'Bring your full mind back. Ask the tough question and offer the honest edit, the way you would for a friend you respect. The Jupiter person can take it, and usually welcomes it. Your clarity keeps this easy bond from drifting into vagueness, and it makes your agreement mean more when you give it.',
     ],
     forB: [
       'If you hold the Jupiter, the strain is having no one push back. The Mercury person agrees, and your ideas sail through without a test. It feels nice for a while. Then a plan fails, and you wonder why nobody warned you. You may realize you have stopped growing in this bond.',
@@ -120,7 +120,7 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
     },
     {
       q: 'How much do birth times matter here?',
-      a: 'Usually no. Jupiter moves slowly, and Mercury moves at most about two degrees a day, so birth dates place both planets well. A birth time helps when the trine sits near the edge of our 6 degree orb, or when Mercury sits near the end of a sign. For most pairs, dates alone are enough.',
+      a: 'For most pairs, very little. Jupiter creeps along at a fraction of a degree a day, and Mercury moves at most about two degrees, so birth dates place both planets closely. A birth time helps when the trine sits near the edge of our 6 degree orb, or when Mercury sits near the end of a sign and could fall on either side of the line.',
     },
     {
       q: 'Is this a good aspect for parents and children?',

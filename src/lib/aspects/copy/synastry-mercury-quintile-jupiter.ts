@@ -76,7 +76,7 @@ export const SYNASTRY_MERCURY_QUINTILE_JUPITER: AspectCopy = {
       'Their banter can also become a closed circle. Others in the group feel like an audience more than like friends. Inviting a third person into the project, or simply asking others what they think, opens the circle and keeps the friendship generous. The talent loses nothing by being shared, and the group gains a lot.',
     ],
     conflict: [
-      'Credit is the usual fight here. Who had the idea? Whose name goes first? The Mercury person may feel the Jupiter person takes the spotlight. The Jupiter person may feel the Mercury person nitpicks the vision to death. These fights hurt because both care so much about the work.',
+      'Credit is the usual fight here. Who had the idea? Whose name goes first? The Mercury person may feel the Jupiter person takes the spotlight. The Jupiter person may feel the Mercury person nitpicks the vision to death. These fights hurt because both care so much about the work, and because the work feels like a piece of each of them.',
       'Agree on roles and credit before you begin. Write it down if you need to. Remember that the magic happens in the mix, so neither part works alone. When both feel fairly seen, the creative flow returns, often stronger than it was before the fight. Putting both names on the finished piece settles more than you might expect.',
     ],
     longRun: [

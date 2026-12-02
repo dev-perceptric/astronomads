@@ -7,7 +7,7 @@ export const NORTH_NODE_TRINE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your manner and your path move with the same current: growth feels natural, and the real work is to steer it.',
   intro:
-    'North Node trine Ascendant joins your direction of growth and your rising degree through a smooth angle of 120 degrees. The North Node points to the road that feeds you most. The Ascendant is your body and the way you start things. Here the two share an element, so the person you seem to be and the person you are growing into get along well. People often see your future in you before you do. The risk is ease itself. A path this natural can be taken for granted and left to drift.',
+    'North Node trine Ascendant joins your direction of growth and your rising degree through a smooth angle of 120 degrees. The North Node points to the road that feeds you most. The Ascendant rules how you start things and how you look doing it. Here the two share an element, so the person you seem to be and the person you are growing into get along well. People often see your future in you before you do. The risk is ease itself. A path this natural can be taken for granted and left to drift.',
   keywords: {
     best: ['growth that fits', 'a natural compass', 'joy as a guide', 'easy confidence', 'wide horizons', 'creative play', 'grace under change', 'a manner that invites the future'],
     strained: ['drifting with the current', 'talent left untested', 'assuming it will all work out', 'dabbling', 'hiding in the crowd', 'comfort over stretch', 'shallow ease', 'goals left vague'],
@@ -43,7 +43,7 @@ export const NORTH_NODE_TRINE_ASCENDANT: AspectCopy = {
       'You may also be lucky with money that comes through travel or creative work. A grant for an art project or a job offer abroad can arrive at the right time. These breaks tend to land when you are already moving in the right direction. Keep moving, and they keep landing in your lap.',
     ],
     feelings: [
-      'Inside, this trine often brings a basic trust in life. You tend to believe things will work out, and often they do. That faith helps on hard days. When a plan falls through, you look for the next door instead of staring at the closed one. Your mood recovers quickly, like grass that springs back after rain.',
+      'Deep down, this trine gives you a basic trust in life. You tend to believe things will work out, and often they do. That faith helps on hard days. When a plan falls through, you look for the next door instead of staring at the closed one. Your mood recovers quickly, like grass that springs back after rain.',
       'There is also a sense of rightness when you follow what lights you up. Painting until midnight can leave you peaceful and full, and so can reading about faraway places. Those moods are clues. The things that make time disappear for you are usually the things your North Node wants you to grow.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const NORTH_NODE_TRINE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of this trine is drift. When growth feels this natural, it is easy to assume it will happen by itself. Years pass. You still have the talent and the bright future people keep mentioning, and little has been built. The current carried you, and you forgot to paddle toward any shore.',
+      'Drift is the hard side of this trine. When growth feels this natural, it is easy to assume it will happen by itself. Years pass. You still have the talent and the bright future people keep mentioning, and little has been built. The current carried you, and you forgot to paddle toward any shore.',
       'The South Node sextile adds a soft pull back. From the 11th house, it may tempt you to blend into a friend group and follow the crowd. From the 3rd, it may keep you busy with chatter and small errands. These old habits feel friendly, so they rarely set off alarms. They just fill the hours meant for growth.',
       'Ease can also make you shy of hard effort. Because so much comes quickly, the first real struggle can feel like a sign to quit. You may drop a class the moment it gets tough. Yet trines grow strongest with steady practice. The talent is real. It needs a structure to lean on, the way a vine needs a fence.',
     ],
@@ -76,7 +76,7 @@ export const NORTH_NODE_TRINE_ASCENDANT: AspectCopy = {
       'You may also skip the dull side of money. Taxes and contracts feel far from your bright path. Yet ignoring them can block the very growth you want. Spend one hour a month with your numbers. Pair it with something pleasant, like good music and a snack, so the habit sticks.',
     ],
     feelings: [
-      'Inside, the strain can feel like a faint sense of waste. You know you have gifts. You also know you have used only a part of them. That feeling may show up on birthdays or when an old friend shares big news. Treat it kindly. It is a nudge to aim the talent at something real.',
+      'Privately, you may carry a faint sense of waste. You know you have gifts. You also know you have used only a part of them. That feeling may show up on birthdays or when an old friend shares big news. Treat it kindly. It is a nudge to aim the talent at something real.',
       'You may also avoid hard feelings because they spoil the easy mood. Sadness gets pushed aside with a joke or a new plan. Over time, those buried feelings can make you restless. Let yourself feel the low moments too. A good cry on a rainy afternoon can clear the way for the next burst of growth.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const NORTH_NODE_TRINE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The main work of North Node trine Ascendant is to add aim to ease. Write down one goal that ties into your North Node, like publishing a short story or living abroad for a year. Then break it into steps you can take this month. The current will help, once you point the boat.',
+    'North Node trine Ascendant asks you to add aim to ease. Write down one goal that ties into your North Node, like publishing a short story or living abroad for a year. Then break it into steps you can take this month. The current will help, once you point the boat.',
     'Practice through the dull middle. Every talent hits a stretch where progress slows and the fun fades. That stretch is where the trine turns into real skill. Keep going for two weeks longer than you want to. Most people with this aspect find the joy returns, deeper and steadier than before.',
     'Use your old social gifts on behalf of your growth. If you are good at groups, start one around your new interest, like a travel club or a writing circle. If you are good at quick talk, interview people who already do what you want to do. The South Node can serve the North Node when you give it a job.',
     'Notice the people who mirror your path back to you. When someone says, "You would be great at that," write it down. Over a year, a pattern appears. Those comments are often the trine speaking through others, pointing to growth that already fits you like a well worn coat. Trust the pattern more than any single voice.',
@@ -101,11 +101,11 @@ export const NORTH_NODE_TRINE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does North Node trine Ascendant mean in a birth chart?',
-      a: 'It means your North Node sat about 120 degrees from your rising degree at birth, within 6 degrees. Your growth path suits your natural style, so learning and change come with ease. The South Node makes a sextile to your Ascendant, which keeps old habits friendly too. The main task is to aim the flow.',
+      a: 'Your North Node and your rising degree were about 120 degrees apart at birth, within 6 degrees. Your growth path suits your natural style, so learning and change come with ease. The South Node makes a sextile to your Ascendant, which keeps old habits friendly too. The main task is to aim the flow.',
     },
     {
       q: 'Do I need my birth time for this aspect?',
-      a: 'Yes. The Ascendant and Midheaven need an exact birth time. The rising degree moves about a degree every four minutes on average, so a time off by half an hour can change the aspect. A birth certificate gives the best answer. A rounded time like 9:00 is worth checking again with family.',
+      a: 'Yes. Both angles of the chart, the Ascendant and the Midheaven, rest on an exact birth time. The rising degree moves about a degree every four minutes on average, so a time off by half an hour can change the aspect. A birth certificate gives the best answer. A rounded time like 9:00 is worth checking again with family.',
     },
     {
       q: 'Is North Node trine Ascendant a good aspect?',
