@@ -7,7 +7,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'Saturn stands at the bend of your nodes like a toll gate: a skipped lesson in patience that your past and future both owe.',
   intro:
-    'Saturn square North Node sets the planet of rules and time at a right angle to both nodes at once. Astrologers call this a skipped step. Some lesson about patience, limits or plain hard work got missed, and now it stands in the road both behind you and ahead of you. Life keeps sending you back to it until it is learned. That sounds harsh. In practice it builds grit that few people match. About 7 in 100 people carry this square, which forms twice in every Saturn and node cycle.',
+    'Saturn square North Node sets the planet of rules and time at a right angle to both nodes at once. Astrologers call this a skipped step. Some lesson about patience or plain hard work got missed, and now it stands in the road both behind you and ahead of you. Life keeps sending you back to it until it is learned. That sounds harsh. In practice it builds grit that few people match. About 7 in 100 people carry this square, which forms twice in every Saturn and node cycle.',
   keywords: {
     best: ['hard won skill', 'grit under pressure', 'lessons finally learned', 'tested patience', 'firm boundaries', 'practical problem solving', 'respect earned late', 'balance between duties'],
     strained: ['stuck at the fork', 'torn between two roads', 'clashes with authority', 'bad timing', 'shortcut habits', 'steady background pressure', 'guilt over duty', 'stalled plans'],
@@ -31,12 +31,12 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'In love, Saturn square North Node often brings a bond that asks you to grow up together. There may be a hurdle at the start, like distance, an age gap or family doubts. Couples who clear it build something sturdy. You learn to show up when it is inconvenient, which is when love counts most.',
-      'You tend to value a partner who respects your limits and has some of their own. Clear agreements help you relax. Who pays which bill, how often you see each family, what each of you needs on a bad day. Spelling these out sounds unromantic, yet it frees you both to enjoy each other.',
+      'You tend to value a partner who respects your limits and has some of their own. Clear agreements help you relax. Who pays which bill, and how often you each see your families. Spelling these out sounds unromantic, yet it frees you both to enjoy each other, the way a fence lets a dog run without fear.',
       'Over time, you become a partner who can hold both freedom and duty. You can let a spouse take a solo trip and still keep the home running, then take your own turn. That balance took work to learn. It shows in how calm your home feels when life gets loud.',
     ],
     career: [
-      'At work, this square is a builder of careers through hurdles. Licensing exams, strict bosses or a slow industry can all stand in your way early on. Each one teaches a piece of the missing step. Someone with this square might fail the bar exam once, then pass it with a score that surprises everyone.',
-      'You tend to become the one who knows the rules best, and so the one who can bend them wisely. Fields with real gatekeeping suit you, such as law, building inspection or finance. Over time, you may sit on the panel that sets the test. You remember what it felt like to stand outside the gate.',
+      'At work, this square is a builder of careers through hurdles. Licensing exams or a strict boss can stand in your way early on. Each one teaches a piece of the missing step. Someone with this square might fail the bar exam once, then pass it with a score that surprises everyone.',
+      'You tend to become the one who knows the rules best, and so the one who can bend them wisely. Fields with real gatekeeping suit you, such as law or building inspection. Over time, you may sit on the panel that sets the test. You remember what it felt like to stand outside the gate.',
     ],
     money: [
       'With money, early lessons can be sharp. A credit card bill at 21 or a failed first business may teach you more than any class. Once you learn it, you rarely forget. Many people with this square become careful, clever savers who could teach a budgeting workshop from memory, with stories to match.',
@@ -58,7 +58,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
       'The transiting nodes cross your natal Saturn around ages 5, 14, 23, 33, 42 and 51. Those years often bring the test back in a new form. They are hard, and they are also chances. Each round, you get a little further up the staircase, and the step you build stays built.',
     ],
     lines: {
-      love: 'Right person, wrong time, or love that feels like one more test.',
+      love: 'Right person at the wrong time, or love that feels like one more test.',
       career: 'Blocked by gatekeepers, or skipping steps that come back to bite.',
       money: 'Costly shortcuts, or money worry that never quite lets up.',
     },
@@ -108,7 +108,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'What is a skipped step in astrology?',
-      a: 'It is a planet that squares both nodes at once, sitting halfway between them. The idea is that the skill this planet stands for was left out somewhere, so it blocks movement in both directions until you learn it. With Saturn, the missing skill is usually patience, structure or taking responsibility.',
+      a: 'It is a planet that squares both nodes at once, sitting halfway between them. The idea is that the skill this planet stands for was left out somewhere, so it blocks movement in both directions until you learn it. With Saturn, the missing skill is usually patience or taking responsibility.',
     },
     {
       q: 'Is Saturn square North Node bad?',

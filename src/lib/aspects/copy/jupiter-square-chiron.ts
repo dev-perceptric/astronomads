@@ -87,8 +87,8 @@ export const JUPITER_SQUARE_CHIRON: AspectCopy = {
   growth: [
     'The main lesson of Jupiter square Chiron is pacing. Growth and healing both happen in steps, and this square wants to skip them. Set goals that stretch you a little. Track your progress on paper. When you hit a wall, rest a day and try a smaller step.',
     'Turn your anger into fuel for others. The unfairness you felt can power real change when it has a direction. Join a group that fights for something you care about, or mentor someone facing what you faced. The heat that once burned you can warm a whole room.',
-    'Watch for the seesaw. When you feel sure everything is fixed, or sure nothing will ever be fixed, take a breath. The truth usually sits in the middle. A simple log of good days and hard days can show you the slow climb that moods hide.',
-    'Finally, let yourself be a student again. The square can make you defensive about what you know. Ask questions of people who healed in ways different from yours. A new view can loosen a knot you have pulled on for years.',
+    'Watch for the seesaw. When you feel sure everything is fixed, or sure nothing will ever be fixed, take a breath. The truth usually sits in the middle. A simple log of good days and hard days can show you the slow climb that moods hide. Look back at it on the rough mornings.',
+    'Finally, let yourself be a student again. The square can make you defensive about what you know. Ask questions of people who healed in ways different from yours. A new view can loosen a knot you have pulled on for years. A friend from another culture or faith may see the way out in five minutes, simply because they stand somewhere else.',
   ],
   bySign: [
     'In cardinal signs, the square pushes you to start things. Aries, Cancer, Libra and Capricorn all want to lead, each in its own way, so the friction shows up as clashes over who takes charge of the healing. You may launch projects to mend old hurts, then hit walls with family or bosses. Picture someone who starts a support group for young widows, then argues with the hospital about meeting rooms until a deal is struck. The lesson is to lead without bulldozing.',
@@ -96,7 +96,7 @@ export const JUPITER_SQUARE_CHIRON: AspectCopy = {
     'In mutable signs, the square scatters and shifts. Gemini, Virgo, Sagittarius and Pisces all adapt, so the friction shows up as restless searching for answers. You may jump from one teacher to the next and one belief to another. Picture a woman who tries six kinds of therapy in four years before one finally clicks, and who now writes a blog comparing them for others. The lesson is to stay with one path long enough to see it work.',
   ],
   outOfSign:
-    'Sometimes Jupiter and Chiron make a square by degree across a sign line. Picture Jupiter at 28 degrees of Aries and Chiron at 2 degrees of Leo. They are 94 degrees apart, inside our 6 degree orb, yet Aries is cardinal and Leo is fixed. This out of sign square is real, though the friction feels less sharp and more mixed. Read it through the signs it actually touches. Here, the urge to start fresh rubs against a hurt about being seen. Picture someone who keeps launching bold new projects and then freezes when it comes time to take a bow.',
+    'Sometimes Jupiter and Chiron make a square by degree across a sign line. Picture Jupiter at 28 degrees of Aries and Chiron at 2 degrees of Leo. They are 94 degrees apart, inside our 6 degree orb, yet Aries is cardinal and Leo is fixed. This out of sign square is real, though the friction feels more mixed. Read it through the signs it touches. Here, the urge to start fresh rubs against a hurt about being seen. Picture someone who keeps launching bold new projects and then freezes when it comes time to take a bow.',
   faq: [
     {
       q: 'What does Jupiter square Chiron mean in a birth chart?',

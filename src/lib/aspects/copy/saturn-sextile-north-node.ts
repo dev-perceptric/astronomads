@@ -13,14 +13,14 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
     strained: ['missed chances', 'waiting to be asked', 'gifts left half used', 'too much caution', 'safe little routines', 'politeness over action', 'doors left closed', 'leaning on old skills'],
   },
   description: [
-    'Saturn is the part of the chart that builds. It rules clocks, calendars and the patient work of getting good at something. Where Saturn sits, you meet limits early and learn to respect them. Later, those same limits become the walls of a house you live in with pride. Saturn spends about two and a half years in each sign.',
+    'Saturn is the part of the chart that builds. It rules clocks and the patient work of getting good at something. Where Saturn sits, you meet limits early and learn to respect them. Later, those same limits become the walls of a house you live in with pride. Saturn spends about two and a half years in each sign.',
     'The North Node marks the direction your life grows toward. It points to skills that feel unfamiliar, the kind you stretch for, and that leave you more like yourself once you have them. Across from it sits the South Node, the zone of habits you already know by heart. The nodes move backward and circle the zodiac every 18.6 years.',
     'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. Sextiles join friendly elements, fire with air or earth with water, and act like a standing offer of help. Saturn sextile the North Node also sits 120 degrees from the South Node, a trine. So your practiced discipline flows easily, and a short bridge leads from it to your future. Think of a bus that stops right at your corner. You still need to get on.',
   ],
   quote: 'Saturn sextile North Node hands you the right tool at the right time, then waits to see if you pick it up.',
   best: {
     overview: [
-      'People born in the months this sextile lasts tend to share a practical streak about the future. As a group they often treat growth as a skill to train, through courses and plans. On a personal level, the houses that hold Saturn and the node show where this help lands, and contacts to your Sun, Moon or Venus make it personal.',
+      'People born in the months this sextile lasts tend to share a practical streak about the future. As a group they often treat growth as a skill to train, through courses and plans. On a personal level, the houses that hold Saturn and the node show where this help lands, and contacts to your Sun or Venus make it personal.',
       'At its best, this aspect lines up effort with opportunity. Just as you finish the training, the job posting appears. Just as your savings reach the goal, the right apartment comes on the market. From the outside it looks like luck. From the inside, you know you have been getting ready for a long while.',
       'You also tend to draw helpful older people. A former teacher writes the letter that gets you in. A neighbor who ran a bakery for thirty years shows you how to price your cakes. Saturn works through mentors here, and they seem to notice you because you show up on time and listen well.',
     ],
@@ -65,7 +65,7 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, strain can look like caution that runs too long. You may like someone for months and never say so, waiting for a perfect moment. Or you stay with a partner who feels safe even though you have both stopped growing. The door to something better is ajar. It needs a push.',
       'You may also turn love into a project to manage. Schedules and budgets take over the talk, and tenderness gets crowded out. Your partner may long for a surprise, some sign that romance still lives under the chore chart. Try a small one this week, like a note tucked in a coat pocket.',
-      'Fear of rejection can hide under good sense. You tell yourself you are being practical when you are really scared. Naming that fear to a friend helps a lot. Usually the risk is smaller than it looks, and the reward fits the sextile: steady, real and worth the small leap.',
+      'Fear of rejection can hide under good sense. You tell yourself you are being practical when you are really scared. Naming that fear to a friend helps a lot. Usually the risk is smaller than it looks, and the reward fits the sextile: steady and real, and worth the small leap.',
     ],
     career: [
       'At work, you may be the best prepared person in the room and the last to raise a hand. Promotions go to louder coworkers. Courses pile up on your resume while the leap waits. Ask yourself what you are waiting for. Often the answer is permission, and you can give it to yourself.',
@@ -106,7 +106,7 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Is Saturn sextile North Node a good aspect?',
-      a: 'It is one of the kinder links between these two points. It brings mentors, good timing and skills that carry over from one stage of life to the next. Like every sextile, it needs you to take the first step. Used well, it turns steady effort into real progress on your path.',
+      a: 'It is one of the kinder links between these two points. It brings mentors and skills that carry over from one stage of life to the next. Like every sextile, it needs you to take the first step. Used well, it turns steady effort into real progress on your path.',
     },
     {
       q: 'What does Saturn trine the South Node add?',
