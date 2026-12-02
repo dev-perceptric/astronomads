@@ -22,7 +22,7 @@ export const SUN_TRINE_ASCENDANT: AspectCopy = {
   quote: 'A trine is a river already running. The question is only where you point the boat.',
   best: {
     overview: [
-      'Developed, Sun trine Ascendant makes you comfortable in your own skin, and that comfort spreads. A night nurse with this trine walks into a room where a frightened patient lies awake, sits down and talks about the rain, and within ten minutes the patient is calmer. She has no special trick. Her manner matches her care so closely that people feel it without explanation.',
+      'Comfort in your own skin is the first gift of a developed Sun trine Ascendant, and that comfort spreads to whoever stands near you. A night nurse with this trine walks into a room where a frightened patient lies awake, sits down and talks about the rain, and within ten minutes the patient is calmer. She has no special trick. Her manner matches her care so closely that people feel it without explanation.',
       'You also express yourself without much effort. Your clothes, your voice and your gestures fit together, and people remember you as all of a piece. That makes you a natural host, guide or teacher. Strangers ask you for directions in foreign cities. Children at family parties attach themselves to you. You give off a signal that says, plainly, this person is safe.',
       'What lifts the developed trine above simple charm is aim. People who use this aspect well pick something hard and pour their easy energy into it. Ease then becomes stamina. A tour guide with this trine can walk six miles a day telling stories and still enjoy the last group as much as the first, because the work flows from who she is.',
     ],
@@ -59,7 +59,7 @@ export const SUN_TRINE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'The undeveloped side of Sun trine Ascendant is coasting. Life feels pleasant, people like you and nothing pushes you to grow. So you stay where it is comfortable. A man with this trine had a gift for teaching, and he spent fifteen years in an office job he found easy and dull, because the easy path was always the one in front of him.',
+      'Coasting is how this trine looks while it is still undeveloped. Life feels pleasant, people like you and nothing pushes you to grow. So you stay where it is comfortable. A man with this trine had a gift for teaching, and he spent fifteen years in an office job he found easy and dull, because the easy path was always the one in front of him.',
       'Ease can also make setbacks feel shocking. When things usually go smoothly, a real failure lands hard. You may freeze or walk away, because you never built the muscles that friction builds. A breakup or a harsh review can knock you flatter than it would someone who grew up wrestling with life. A man with this trine failed his first driving test at thirty and refused to book another for two years.',
       'Conflict with other people is the third soft spot. Disagreement feels foreign to your easy nature, so you smooth over problems that really need facing, and the problems grow in the dark. The way back is choosing small, safe challenges on purpose: sending back the wrong order, telling a friend you need to leave early. When a big confrontation finally arrives, you will already know you can survive one.',
     ],

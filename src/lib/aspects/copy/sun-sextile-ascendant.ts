@@ -22,7 +22,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
   quote: 'A sextile hands you the ladder. Climbing it is the part that belongs to you.',
   best: {
     overview: [
-      'When Sun sextile Ascendant is developed, you have a gift for turning small moments into real chances. A man in line at the hardware store jokes with the clerk about a broken mower, learns she runs a repair class on Saturdays, signs up and three months later is fixing mowers for half the street. Your manner invites people in. Your purpose knows what to do once they arrive.',
+      'A developed Sun sextile Ascendant turns small moments into real chances. A man in line at the hardware store jokes with the clerk about a broken mower, learns she runs a repair class on Saturdays, signs up and three months later is fixing mowers for half the street. Your manner invites people in. Your purpose knows what to do once they arrive.',
       'People like being around you because you make things feel possible. You are friendly without pushing, and you remember details. You recall that a neighbor\'s daughter was starting college and you ask how the first month went. That kind of attention builds a wide circle of goodwill, and goodwill has a way of turning into tips, introductions and a spare room when you need one.',
       'This side of the aspect also learns fast. With the Sun near the 3rd house, you pick up skills by talking to people who already have them. With the Sun near the 11th, you grow through groups: a running club, a book circle, a volunteer crew. In both cases, other people act as the doorway, and you have the good sense to walk through.',
     ],
@@ -59,7 +59,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'The undeveloped side of Sun sextile Ascendant is waiting. The chances still come, because the aspect still works, yet they sit unused. A man gets a friendly message from an old classmate who now runs a hiring team, means to reply, and finds it again eight months later. The sextile only opens the door. It never pushes you through it.',
+      'Waiting is the signature habit of an undeveloped Sun sextile Ascendant. The chances still come, because the aspect still works, yet they sit unused. A man gets a friendly message from an old classmate who now runs a hiring team, means to reply, and finds it again eight months later. The sextile only opens the door. It never pushes you through it.',
       'Leaning on charm is the next trap. Because people warm to you so fast, you may skip the harder parts: the practice, the preparation, the deep conversation. You get the first interview on warmth alone, then show up having skimmed the job description. Charm opens the meeting. Skill and effort keep the seat once you are in it.',
       'Some people with this sextile spread themselves too thin. Every invitation sounds fun, and you say yes to all of them, then follow up on none. Your calendar fills, your energy empties and nothing grows deep roots. A man with this aspect once counted eleven group chats on his phone, each tied to a plan he had joined and dropped. The way back is choosing fewer doors and walking all the way through each one you pick.',
     ],
