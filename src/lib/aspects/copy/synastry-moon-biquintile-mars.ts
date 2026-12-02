@@ -92,7 +92,7 @@ export const SYNASTRY_MOON_BIQUINTILE_MARS: AspectCopy = {
   },
   growth: [
     'The growth path for Moon bi-quintile Mars is patience. This contact asks the pair to trust a slow process. Early awkwardness is normal. Keep showing up and keep learning each other\'s signals, even on days when it feels like guesswork. The gift grows in the background, and one day it is simply there.',
-    'Choose long projects. The bi-quintile loves anything that takes years: an orchard, a quilt, a family recipe book, a boat rebuilt plank by plank. Working on something slow teaches the pair to work together slowly too. The project becomes a mirror of the bond, growing richer with time.',
+    'Choose long projects. The bi-quintile loves anything that takes years: an orchard, a quilt, a family recipe book, a boat rebuilt plank by plank. Working on something slow teaches the pair to work together slowly too. The project becomes a mirror of the bond, growing richer with time and holding the story of every season you shared.',
     'Look back now and then. Every few years, talk about how you have changed each other. The Moon person may see how much braver they have become. The Mars person may see how much gentler they are. Naming these changes helps both people value the slow gift they share, and it sets them up for the next stretch of growth.',
   ],
   faq: [

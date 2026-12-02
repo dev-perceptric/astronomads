@@ -34,6 +34,7 @@ import { VENUS_SQUARE_NEPTUNE } from './venus-square-neptune';
 import { VENUS_TRINE_NEPTUNE } from './venus-trine-neptune';
 import { VENUS_OPPOSITE_NEPTUNE } from './venus-opposite-neptune';
 import { VENUS_QUINTILE_NEPTUNE } from './venus-quintile-neptune';
+import { VENUS_BIQUINTILE_NEPTUNE } from './venus-biquintile-neptune';
 import { VENUS_CONJUNCT_PLUTO } from './venus-conjunct-pluto';
 import { VENUS_SEXTILE_PLUTO } from './venus-sextile-pluto';
 import { VENUS_SQUARE_PLUTO } from './venus-square-pluto';
@@ -175,6 +176,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-trine-neptune': VENUS_TRINE_NEPTUNE,
   'venus-opposite-neptune': VENUS_OPPOSITE_NEPTUNE,
   'venus-quintile-neptune': VENUS_QUINTILE_NEPTUNE,
+  'venus-biquintile-neptune': VENUS_BIQUINTILE_NEPTUNE,
   'venus-conjunct-pluto': VENUS_CONJUNCT_PLUTO,
   'venus-sextile-pluto': VENUS_SEXTILE_PLUTO,
   'venus-square-pluto': VENUS_SQUARE_PLUTO,
