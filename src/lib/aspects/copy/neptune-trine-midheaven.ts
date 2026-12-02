@@ -90,7 +90,7 @@ export const NEPTUNE_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       "When the trine is undeveloped, action can lack push. You wait for things to come to you, and some do, so you never learn to go after them. Opportunities that need effort pass you by. Choose one goal that requires real work, like finishing a course or building a portfolio, and treat it as non negotiable for a season.",
-      "You may also take the easy way out of tough tasks. When a project gets hard, you hand it to someone else or let it slide. Over time, this keeps your skills shallow. Stay with one difficult task to the end, even when it feels clumsy. The friction you avoid is the exact friction that would sharpen your gift.",
+      "You may also hand off tough tasks the moment they get sticky. A web designer with this trine might breeze through the pretty homepage, then pass the tricky checkout page to a junior colleague every single time. Years later, the colleague can build a whole shop and the designer is still stuck at the homepage. Stay with one difficult task to the end, clumsy as it feels. The friction you dodge is the friction that would sharpen your gift.",
       "Some people with this trine follow the path of least resistance in every choice. They take the job closest to home, the class with the easiest grader, the role with no public speaking. Each choice is sensible. Together they keep a big gift in a small box. Once a month, deliberately choose the harder option and see what opens up when you do.",
     ],
   },
