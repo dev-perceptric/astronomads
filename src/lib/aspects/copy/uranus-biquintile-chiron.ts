@@ -80,14 +80,14 @@ export const URANUS_BIQUINTILE_CHIRON: AspectCopy = {
       'You may also hide the insights you do have, afraid they sound too odd. You might understand a friend\'s pain in a new way and keep it to yourself. Over time, holding back can feel like a second wound. Sharing even one odd thought with someone you trust begins to heal it.',
     ],
     actions: [
-      'In action, strain can look like waiting for permission. You wait to feel ready or qualified, and the years slip by. Meanwhile, ideas gather dust. The bi-quintile rewards people who keep moving slowly, even without a clear map. Small steps now prepare the ground for the gift later on.',
+      'In action, strain can look like waiting for permission. You wait to feel ready or qualified, and the years slip by. Meanwhile, ideas gather dust. The bi-quintile rewards people who keep moving slowly, even without a clear map. Small steps now prepare the ground for the gift later on, like turning soil in winter.',
       'Others swing to restless leaps in midlife, quitting everything at once to chase the late calling. Sometimes that works. Often it helps more to bridge the change, keeping a steady income while the new path grows roots. The gift is patient. You can be patient with it too, and it will meet you.',
     ],
   },
   growth: [
     'The main lesson for Uranus bi-quintile Chiron is trust in timing. Your gift may take decades to show itself fully. Keep a folder of odd ideas and insights over the years, and return to it every birthday. You may be surprised how much has ripened while you were busy living.',
-    'Learn from your own hurts on purpose. After each hard season, write down what it taught you about pain and change. These lessons are the raw material of the bi-quintile. Later, they become the wisdom you offer others, often in a form nobody else could have shaped.',
-    'Say yes to late chances. When a chance to mentor or start something new arrives in midlife, take it seriously. These openings are often the moment the gift has been waiting for. Age is an asset for this aspect, and each year adds to what you can give.',
+    'Learn from your own hurts on purpose. After each hard season, write down what it taught you about pain and change. These lessons are the raw material of the bi-quintile. Later, they become the wisdom you offer others, often in a form nobody else could have shaped. Your notebook of hard seasons becomes a map for others.',
+    'Say yes to late chances. When a chance to mentor or start something new arrives in midlife, take it seriously. These openings are often the moment the gift has been waiting for. Age is an asset for this aspect, and each year adds to what you can give. Gray hair can be a credential here.',
     'Be kind to your younger self. The years when you felt odd or behind were years of gathering. Nothing was wasted. Seeing your path this way can heal an old sense of failure and free you to use the gift fully now, with all the weight of what you have lived.',
   ],
   faq: [

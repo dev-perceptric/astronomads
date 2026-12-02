@@ -74,7 +74,7 @@ export const SYNASTRY_SATURN_QUINTILE_URANUS: AspectCopy = {
       "Between relatives, the risk is cold critique. A father keeps correcting his daughter's unusual art, and she stops showing it to him. The talent they share goes unused. Praising effort before offering advice can rebuild the creative bond they once had. Even one sincere compliment on a sketch can reopen the door.",
     ],
     conflict: [
-      "Fights here are often about control of the work. The Saturn person wants the final say on quality. The Uranus person wants the final say on design. Neither gives way. The project stalls, and resentment grows. Hurt feelings get dressed up as technical debates about glue, color or code.",
+      "Fights here are often about control of the work. The Saturn person wants the final say on quality. The Uranus person wants the final say on design. Neither gives way, and both dig in. The project stalls, and resentment grows. Hurt feelings get dressed up as technical debates about glue, color or code.",
       "The fix is to split roles clearly and respect them. Let the Saturn person own the timeline and the finish. Let the Uranus person own the concept. Check in at set points. When each feels trusted in their area, the fights drop and the talent flows again. The work starts to feel like play once more.",
     ],
     longRun: [
