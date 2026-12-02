@@ -73,7 +73,7 @@ export const MOON_SQUARE_NORTH_NODE: AspectCopy = {
     ],
     money: [
       'With money, the square can bring swings. You save hard for months, then spend it all in one stressed weekend. Or you deny yourself small treats, then crack and buy something big. The swing shows that a real need went unmet. Build small comforts into the budget so they stop exploding later.',
-      'You may also give money away to keep the peace, lending to a sibling again or paying a parent\'s bills while your own rent slips. Generosity is a gift. It works best with a clear limit, written down and kept, so that helping others never sinks you.',
+      'You may also give money away to keep the peace, lending to a sibling again or paying a parent\'s bills while your own rent slips. Generosity is a gift. It works best with a clear limit, written down and kept, so that helping others never sinks you. Saying "I can give this much and no more" is a kind act too.',
     ],
     feelings: [
       'Inside, the strain can feel like moods that come out of nowhere. You feel fine at breakfast and close to tears by lunch, with no clear reason. Often the reason is an old need tapping you on the shoulder. A short check in a few times a day helps: "Am I hungry, tired, lonely or upset?"',
