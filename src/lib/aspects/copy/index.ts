@@ -48,6 +48,7 @@ import { MOON_SEXTILE_MERCURY } from './moon-sextile-mercury';
 import { MOON_SQUARE_MERCURY } from './moon-square-mercury';
 import { MOON_TRINE_MERCURY } from './moon-trine-mercury';
 import { MOON_OPPOSITE_MERCURY } from './moon-opposite-mercury';
+import { MOON_QUINTILE_MERCURY } from './moon-quintile-mercury';
 import { MOON_CONJUNCT_VENUS } from './moon-conjunct-venus';
 import { MOON_SEXTILE_VENUS } from './moon-sextile-venus';
 import { MOON_SQUARE_VENUS } from './moon-square-venus';
@@ -82,6 +83,7 @@ import { MOON_SQUARE_URANUS } from './moon-square-uranus';
 import { MOON_TRINE_URANUS } from './moon-trine-uranus';
 import { MOON_OPPOSITE_URANUS } from './moon-opposite-uranus';
 import { MOON_QUINTILE_URANUS } from './moon-quintile-uranus';
+import { MOON_BIQUINTILE_URANUS } from './moon-biquintile-uranus';
 import { MOON_CONJUNCT_NEPTUNE } from './moon-conjunct-neptune';
 import { MOON_SEXTILE_NEPTUNE } from './moon-sextile-neptune';
 import { MOON_SQUARE_NEPTUNE } from './moon-square-neptune';
@@ -388,6 +390,7 @@ import { SYNASTRY_MARS_BIQUINTILE_ASCENDANT } from './synastry-mars-biquintile-a
 import { SYNASTRY_PLUTO_CONJUNCT_ASCENDANT } from './synastry-pluto-conjunct-ascendant';
 import { SYNASTRY_PLUTO_SEXTILE_ASCENDANT } from './synastry-pluto-sextile-ascendant';
 import { SYNASTRY_PLUTO_SQUARE_ASCENDANT } from './synastry-pluto-square-ascendant';
+import { SYNASTRY_PLUTO_TRINE_ASCENDANT } from './synastry-pluto-trine-ascendant';
 import type { AspectCopy } from '../types';
 
 /** Aspects whose page is written, by slug ("venus-trine-mars", "synastry-venus-trine-mars"). Made by scripts/aspect-pages.mjs. */
@@ -442,6 +445,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-square-mercury': MOON_SQUARE_MERCURY,
   'moon-trine-mercury': MOON_TRINE_MERCURY,
   'moon-opposite-mercury': MOON_OPPOSITE_MERCURY,
+  'moon-quintile-mercury': MOON_QUINTILE_MERCURY,
   'moon-conjunct-venus': MOON_CONJUNCT_VENUS,
   'moon-sextile-venus': MOON_SEXTILE_VENUS,
   'moon-square-venus': MOON_SQUARE_VENUS,
@@ -476,6 +480,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-trine-uranus': MOON_TRINE_URANUS,
   'moon-opposite-uranus': MOON_OPPOSITE_URANUS,
   'moon-quintile-uranus': MOON_QUINTILE_URANUS,
+  'moon-biquintile-uranus': MOON_BIQUINTILE_URANUS,
   'moon-conjunct-neptune': MOON_CONJUNCT_NEPTUNE,
   'moon-sextile-neptune': MOON_SEXTILE_NEPTUNE,
   'moon-square-neptune': MOON_SQUARE_NEPTUNE,
@@ -782,4 +787,5 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-pluto-conjunct-ascendant': SYNASTRY_PLUTO_CONJUNCT_ASCENDANT,
   'synastry-pluto-sextile-ascendant': SYNASTRY_PLUTO_SEXTILE_ASCENDANT,
   'synastry-pluto-square-ascendant': SYNASTRY_PLUTO_SQUARE_ASCENDANT,
+  'synastry-pluto-trine-ascendant': SYNASTRY_PLUTO_TRINE_ASCENDANT,
 };
