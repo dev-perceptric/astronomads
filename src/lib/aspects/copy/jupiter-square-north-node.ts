@@ -80,7 +80,7 @@ export const JUPITER_SQUARE_NORTH_NODE: AspectCopy = {
     money: [
       `Money swings like a pendulum. A good month brings a splurge: a new bike, a weekend away, rounds of drinks for everyone. The next month brings guilt and a strict budget that lasts until the next good month. That seesaw keeps savings low and stress high. The root is often a clash between Jupiter's wish for plenty and an old belief that money should be feared or hidden.`,
       `Giving can also run past your limits. You may say yes to every friend in need, every cause and every family request, because refusing feels unkind. A woman might cover her brother's rent three times in a year while her own car insurance lapses. Her heart is generous. The skipped step is learning that a limit is also a form of care, both for her and for him.`,
-      `Start with one honest look. Write down your three strongest beliefs about money and where each came from. Cross out any that belong to someone else. Then set a monthly giving amount and a monthly fun amount, and treat both as real bills. The swings often settle within a year once the beliefs and the numbers line up.`,
+      `Start with one honest look. Write down your three strongest beliefs about money and where each came from. Cross out any that belong to someone else. Then set a monthly giving amount and a monthly fun amount, and treat both as real bills. The swings often settle within a year once the beliefs and the numbers line up, and the guilt fades with them.`,
     ],
     feelings: [
       `The undeveloped square often feels like being blocked. You know you have big things in you, and yet doors seem to close just as you reach them. A writer might get three agents interested and then lose all three when the book stalls. The frustration can turn into a story about bad luck or unfair timing, which is painful because it hides the real lesson.`,
@@ -89,7 +89,7 @@ export const JUPITER_SQUARE_NORTH_NODE: AspectCopy = {
     ],
     actions: [
       `Overshooting is the signature move. You start a fitness plan with seven workouts a week, then quit by day ten. You sign up for three evening classes, then attend none after October. Jupiter wants the full size, and the square pushes back with reality. Picture a man who buys every piece of gear for a new hobby before his first lesson, then sells it all online a year later at half the price.`,
-      `Blaming outside forces when plans stall is another habit. The market was wrong, the boss was unfair, the timing was cursed. Some of that may be true. Yet the same story repeating across years points to something you can change. A developed square starts by asking, "What part of this was mine?" without beating itself up.`,
+      `Blaming outside forces when plans stall is another habit. The market was wrong, the boss was unfair, the timing was cursed. Some of that may be true. Yet the same story repeating across years points to something you can change. A woman whose bakery closed might blame the rent, then notice she launched four new product lines in its final year. A developed square starts by asking, "What part of this was mine?" without beating itself up.`,
       `Small tests change the pattern. Before any big move, run a trial at a tenth of the size. Join the gym for a month before buying a home gym. Take one class before enrolling in a degree. Each test shows you the real shape of the plan, and over time those tests turn the restless square into a skilled and steady builder.`,
     ],
   },

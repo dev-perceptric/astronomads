@@ -16,7 +16,7 @@ export const JUPITER_QUINTILE_NORTH_NODE: AspectCopy = {
     `Your North Node is a sensitive point where the Moon's orbit meets the Sun's yearly track on its way north. It marks your direction of growth, the new skills and places that stretch you. The South Node sits opposite and holds the old and easy. The nodes drift backward through the signs, a full lap every 18.6 years. A quintile is 72 degrees, a fifth of the circle. Fifth harmonic aspects are tied to talent, play and personal style, and on our charts they count within only 2 degrees.`,
     `With Jupiter quintile the North Node, growth comes with a creative edge. You have a knack for taking a lucky break and shaping it with skill. A woman finds a box of old road maps at an estate sale for five dollars. Over a winter she turns them into a series of illustrated essays about towns that have vanished, and a small press asks to publish them. The chance came from outside. The craft came from her, and it pointed straight toward her growth.`,
     `This aspect is shared by people born in short windows, a few weeks at a time, so it marks a small creative cohort. Its volume depends on how close it is and whether personal planets join in. A quintile within half a degree, or one where Mercury or Venus touches either point, tends to show early and clearly. Jupiter stands 108 degrees from the South Node here, another angle tied to the fifth harmonic, so even old habits can become raw material for new work.`,
-    `This quintile carries a developed side and an undeveloped side, and most people show some of each, often in the same week. One evening you turn a stray idea into a lovely small project. The next week you leave three sketchbooks untouched. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Talent aspects in particular grow with practice, sometimes slowly and then all at once.`,
+    `This quintile carries a developed side and an undeveloped side, and most people show some of each, often in the same week. One evening you turn a stray idea into a lovely small project. The next week you leave three sketchbooks untouched. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Talent aspects in particular grow with practice, often in a sudden leap after a long plateau.`,
   ],
   quote: `Luck hands you clay. The quintile is the hand that knows what to make of it.`,
   best: {
@@ -85,12 +85,12 @@ export const JUPITER_QUINTILE_NORTH_NODE: AspectCopy = {
     feelings: [
       `Frustration is the common feeling of an undeveloped quintile. You sense a gift that stays just out of reach. You might sit down to write and find that nothing comes out the way you hear it in your head. That gap between the vision and the result can feel painful, and some people quit to escape it. The gap is normal for every talent. Only practice closes it.`,
       `Imposter feelings are common too. When people praise your work, you feel like a fraud, sure they will soon see through you. So you hide or dismiss your gifts. A teacher might brush off compliments on her clever lesson plans, insisting anyone could do it. That self doubt keeps the talent small. Accepting praise with a plain "thank you" is a good first step.`,
-      `Stress tends to shut this talent down. When life is busy or hard, creative practice is often the first thing to go, and its absence makes everything feel flatter. In those weeks, give yourself a tiny version of your craft: five minutes of sketching, one paragraph or one photo. Even a small dose keeps the quintile breathing until life calms down.`,
+      `Stress tends to shut this talent down. When life is busy or hard, creative practice is often the first thing to go, and its absence makes everything feel flatter. At such times, keep a tiny version of your craft going: five minutes of sketching, one paragraph or one photo. Even a small dose keeps the quintile breathing until life calms down.`,
     ],
     actions: [
       `The undeveloped action is the false start. You begin with great energy, buy the supplies and plan the project, then stop when it gets hard. A garage with a half built guitar on the workbench, gathering dust for three years, tells the story. Each false start makes the next one harder, because it adds to a sense that you never finish things.`,
       `Showing off can creep in too. Jupiter likes an audience, and the quintile gives you something to show. The undeveloped version performs its talent in ways that make others feel small, such as correcting a friend's cooking or explaining an artwork too loudly in a gallery. The gift is real. Used to impress, it pushes people away instead of drawing them toward your growth.`,
-      `Finish small things. Choose a project you can complete in a week, such as one song, one short story or one small table, and finish it, flaws and all. Then choose another. Small finished works build confidence and skill far faster than big unfinished ones, and they slowly turn the quintile into a working craft.`,
+      `Finish small things. Choose a project you can complete in a week, such as one song, one short story or one small table, and finish it, flaws and all. Then choose another. Small finished works build confidence and skill far faster than big unfinished ones, and they slowly turn the quintile into a working craft. A shelf of small finished pieces is worth more than a garage full of grand beginnings.`,
     ],
   },
   growth: [
@@ -122,7 +122,7 @@ export const JUPITER_QUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: `I see both the developed and undeveloped sides in myself. What does that mean?`,
-      a: `It means you are reading the aspect honestly. The same quintile carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `That is the honest picture for nearly everyone. The same quintile carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `Does this talent grow with age?`,
