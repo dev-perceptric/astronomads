@@ -1,0 +1,64 @@
+/* Shared extras for the Solar Return, Complete Compatibility and Love Calendar documents. */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; width: 100%; margin: 10px 0 0; text-align: left; }
+.fact { border: 1px solid var(--rule); border-radius: 16px; padding: 14px 16px; background: var(--card); }
+.factLabel { display: block; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin-bottom: 6px; }
+.factValue { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 21px; line-height: 1.2; }
+
+.note { font-size: 14px; line-height: 1.5; letter-spacing: -0.01em; color: var(--muted-foreground); border-left: 2px solid var(--rule); padding: 2px 0 2px 14px; margin: 0 0 18px; }
+
+.tableWrap { width: 100%; overflow-x: auto; margin: 6px 0 18px; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; letter-spacing: -0.01em; }
+.table th { text-align: left; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); font-weight: 500; padding: 8px 10px 8px 0; border-bottom: 1px solid var(--rule); }
+.table td { padding: 9px 10px 9px 0; border-bottom: 1px solid var(--rule); vertical-align: middle; }
+.cell { display: inline-flex; align-items: center; gap: 8px; }
+.mono { font-family: var(--mono); font-size: 13px; font-variant-numeric: tabular-nums; }
+.retro { font-family: var(--mono); font-size: 11px; color: var(--muted-foreground); }
+
+.twoUp { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px; }
+.person { font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin: 30px 0 0; }
+
+.matrix td[data-tone='easy'] strong { color: var(--asp-ease); }
+.matrix td[data-tone='tense'] strong { color: var(--asp-hard); }
+.matrix td strong { font-weight: 500; }
+
+.hitDate { font-family: var(--mono); font-size: 12px; letter-spacing: 0; color: var(--muted-foreground); text-transform: uppercase; }
+
+/* Love Calendar month grid */
+.month { padding: 34px 0 10px; border-top: 1px solid var(--rule); break-inside: avoid-page; }
+.month:first-of-type { border-top: 0; padding-top: 0; }
+.monthHead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 0 0 6px; }
+.monthName { font-family: var(--serif); font-weight: 400; font-size: 34px; line-height: 1.1; margin: 0; }
+.monthYear { font-family: var(--mono); font-size: 13px; color: var(--muted-foreground); }
+.grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; margin: 14px 0 12px; }
+.dow { font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted-foreground); text-align: center; padding-bottom: 4px; }
+.day { position: relative; aspect-ratio: 1 / 0.86; border-radius: 8px; border: 1px solid var(--rule); padding: 5px 6px; display: flex; flex-direction: column; justify-content: space-between; font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; min-width: 0; overflow: hidden; }
+.day[data-empty] { border-color: transparent; }
+.day[data-best] { border-color: var(--kind); background: color-mix(in oklch, var(--kind) 14%, transparent); }
+.day[data-touchy] { border-style: dashed; border-color: var(--asp-hard); background: color-mix(in oklch, var(--asp-hard) 7%, transparent); }
+.dayMark { display: flex; align-items: center; gap: 3px; justify-content: flex-end; }
+.dayKind { font-family: var(--sans); font-size: 9px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--kind); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dayTouchy { font-family: var(--sans); font-size: 9px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--asp-hard); }
+.retroBar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--retro); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 12px; letter-spacing: 0.02em; text-transform: uppercase; margin: 6px 0 18px; }
+.legendItem { display: inline-flex; align-items: center; gap: 7px; }
+.swatch { width: 14px; height: 12px; border-radius: 4px; border: 1px solid var(--kind); background: color-mix(in oklch, var(--kind) 14%, transparent); display: inline-block; }
+.swatchTouchy { width: 14px; height: 12px; border-radius: 4px; border: 1px dashed var(--asp-hard); display: inline-block; }
+.swatchRetro { width: 14px; height: 3px; background: var(--retro); display: inline-block; }
+.dayList { list-style: none; margin: 4px 0 10px; padding: 0; border-top: 1px solid var(--rule); }
+.dayList li { display: grid; grid-template-columns: 92px 1fr; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--rule); break-inside: avoid; }
+.dayDate { font-family: var(--mono); font-size: 12px; text-transform: uppercase; color: var(--muted-foreground); padding-top: 4px; }
+.dayTitle { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: var(--serif); font-size: 20px; margin: 0 0 4px; }
+.dayWhy { font-size: 13px; letter-spacing: -0.01em; color: var(--muted-foreground); margin: 0 0 4px; }
+.dayIdea { font-family: var(--serif); font-size: 17px; line-height: 1.45; margin: 0; }
+.dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; background: var(--kind); }
+.ideas { margin: 0 0 16px; padding-left: 20px; font-family: var(--serif); font-size: 18px; line-height: 1.5; }
+
+@media (max-width: 560px) {
+  .day { font-size: 11px; padding: 3px 4px; border-radius: 6px; }
+  .dayKind, .dayTouchy { display: none; }
+  .dayList li { grid-template-columns: 1fr; gap: 4px; }
+}
+
+@media print {
+  .month { break-inside: avoid; }
+}
