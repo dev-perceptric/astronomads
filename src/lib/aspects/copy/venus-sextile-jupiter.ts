@@ -111,7 +111,7 @@ export const VENUS_SEXTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Venus sextile Jupiter?',
-      a: 'About 5 in 100 people have it. From 1900 to 2025, Venus and Jupiter sat within our 4 degree orb of a sextile about 4.8 percent of the time. Venus moves quickly, so the window opens and closes within days. Most other major aspects between these two are a bit more common, since their orbs are wider.',
+      a: 'About 5 in 100 people have it. From 1900 to 2025, Venus and Jupiter sat within our 4 degree orb of a sextile about 4.8 percent of the time. Venus moves quickly, so the window opens and closes within days. The conjunction, square and trine between these two are each a bit more common.',
     },
     {
       q: 'What is the difference between Venus sextile Jupiter and Venus trine Jupiter?',
