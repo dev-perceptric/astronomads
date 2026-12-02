@@ -5,16 +5,16 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
   a: 'sun',
   aspect: 'biquintile',
   b: 'neptune',
-  essence: 'Your Sun and their Neptune sit 144 degrees apart: a slow, subtle gift between you that often shines brightest after years together.',
+  essence: 'A slow, subtle gift links your Sun and their Neptune at 144 degrees, and it often shines brightest after years together.',
   intro:
-    'Sun bi-quintile Neptune in synastry means one person\'s Sun and the other person\'s Neptune sit about 144 degrees apart, two fifths of the zodiac. The bi-quintile is the softer sibling of the quintile. It marks a talent that ripens slowly. Between these two people, it blends one person\'s steady light with the other\'s imagination and mercy. Early on it may barely register. Years later, the pair look back and find that together they made something gentle and rare, often without planning to.',
+    'With Sun bi-quintile Neptune in synastry, one person\'s Sun lies about 144 degrees from the other person\'s Neptune, two fifths of the way around the zodiac. The bi-quintile is the softer sibling of the quintile. It marks a talent that ripens slowly. Between these two people, it blends one person\'s steady light with the other\'s imagination and mercy. Early on it may barely register. Years later, the pair look back and find that together they made something gentle and rare, often without planning to.',
   keywords: {
     best: ['a gift that ripens', 'wisdom with time', 'gentle timing', 'healing presence', 'late blooming art', 'grace under pressure', 'shared calm', 'seen in hindsight'],
     strained: ['a gift unnoticed', 'someday plans', 'drifting apart early', 'hurts left to settle', 'slow blur of direction', 'shared escapes with age', 'regret for lost time', 'waiting too long'],
   },
   description: [
     'The Sun is the self that keeps maturing. In youth it often wants to prove something. With age, its light tends to grow warmer and steadier, more interested in giving than in being seen. Neptune is the slow dissolver of a chart. It carries compassion and art and the sense of something sacred. It spends about fourteen years in each sign, so patience is built right into its nature.',
-    'A bi-quintile is an angle of 144 degrees, two fifths of the circle, and our charts count it within 2 degrees. Like the quintile, it belongs to the fifth harmonic, the family of craft and style. Its gift is more inward and slower to show. Think of sea glass. A broken bottle tumbles in the waves for decades until it turns smooth and frosted. Hold it up to the sun, and it glows.',
+    'A bi-quintile spans 144 degrees, two fifths of the circle, and our charts give it an orb of just 2 degrees. Like the quintile, it belongs to the fifth harmonic, the family of craft and style. Its gift is more inward and slower to show. Think of sea glass. A broken bottle tumbles in the waves for decades until it turns smooth and frosted. Hold it up to the sun, and it glows.',
     'Across two charts, the Neptune person is the sea that softens over time, and the Sun person is the light that reveals what the sea has made. The gift might show in caring for others side by side, in art made late in life, or in a wise and gentle way of handling hard news. About 2 in 100 pairs carry this aspect one way.',
   ],
   quote: 'Years in the waves turned broken glass into a jewel. It took the sun to show its color.',
@@ -83,7 +83,7 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'When this bond stalls, your Sun side can slowly lose its direction. Somewhere along the way, your goals went soft and blurry, and you could never say exactly when. You may feel a vague sadness about plans that faded, and wonder whether the gentle comfort of this bond made you settle.',
-      'Name clear goals again and chase them with your partner or friend beside you. Thank them for the softness they brought, and invite them to share your new direction. Your light still has plenty of warmth to give, at any age, and this bond can carry it far.',
+      'Name clear goals again and chase them with your partner or friend beside you. Write them on a card by the door. Thank your partner or friend for the softness they brought, and invite them to share your new direction. Your light still has plenty of warmth to give, at any age, and this bond can carry it far.',
     ],
     forB: [
       'When it stalls on the Neptune side, your gifts can stay hidden in someone else\'s shadow for years. You supported the Sun person\'s path and set your own dreams aside. Now you feel time pressing on you, and you are unsure whether it is too late to begin. Some days the old dream feels like it belongs to a stranger.',
@@ -91,7 +91,7 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'Patience with a purpose is how Sun bi-quintile Neptune grows. Tend the gift like an orchard. Plant slow things together, such as a long creative project or a habit of caring for others. Expect little at first, and trust that the fruit will come in its own time.',
+    'Patience with a purpose is how Sun bi-quintile Neptune grows. Tend the gift like an orchard. Plant slow things together, such as a long creative project or a habit of caring for others. Expect little at first, and trust that the fruit will come in its own time. Notice the small signs of it when they appear.',
     'Look back together on purpose. Once a year, maybe on an anniversary or a long winter evening, talk about what you have made as a pair. Name the moments when one of you helped the other at just the right time. Seeing the pattern makes the gift easier to use going forward.',
     'Offer the gift to others. Pairs with this bi-quintile often make wonderful mentors, caregivers and gentle guides for younger people. Volunteer at a care home, coach a youth art club or simply open your door to friends going through hard times. The more you share the softness, the brighter it glows.',
   ],

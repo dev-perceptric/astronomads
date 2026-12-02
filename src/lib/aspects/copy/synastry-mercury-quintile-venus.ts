@@ -13,8 +13,8 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     strained: ['talent left idle', 'perfectionism', 'competing for credit', 'clever over kind', 'performing for others', 'a closed little world', 'critique that stings', 'work over love'],
   },
   description: [
-    'Mercury governs how a person thinks and speaks, and also how they handle details and words on a page. Venus governs what a person loves, from colors to company, and how they offer charm. Mercury makes things clear. Venus makes things beautiful. Put the two together in one effort, and you get work that is both sharp and pleasing to the eye.',
-    'A quintile is an angle of 72 degrees, counted within 2 degrees on our charts, so it is a tight and specific contact. It comes from dividing the circle by five, and astrologers tie fifth harmonic aspects to talent and personal style. Quintiles rarely act like a gift handed over finished. They act like a natural ear for music that still needs years of lessons.',
+    'Mercury governs thought and speech, and also the way a person handles details and words on a page. Venus governs what a person loves, from colors to company, and how they offer charm. Mercury makes things clear. Venus makes things beautiful. Put the two together in one effort, and you get work that is both sharp and pleasing to the eye.',
+    'A quintile is an angle of 72 degrees, counted within 2 degrees on our charts, so it is a tight and specific contact. It comes from dividing the circle by five, and astrologers connect that fifth harmonic with skill and a personal touch. Quintiles rarely act like a gift handed over finished. They act like a natural ear for music that still needs years of lessons.',
     'Across two charts, Mercury quintile Venus says these two share a creative chemistry between words and beauty. The Mercury person\'s ideas take on grace when the Venus person shapes them. The Venus person\'s taste finds clear form when the Mercury person names it. Think of a songwriting pair where one writes the lyrics and the other finds the melody, and each makes the other\'s half better.',
   ],
   quote: 'Your words and their taste make a third thing that neither of you could make alone.',
@@ -78,11 +78,11 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
       'The way through is to drop the performance. Say the plain thing in plain words: "I felt hurt when you changed my design without asking." Skip the clever comeback. Listen fully, then answer. These two are skilled with words and beauty, and that skill works best when it serves honesty.',
     ],
     longRun: [
-      'Years in, the danger is letting work crowd out love. A couple who run a creative business together may talk only about clients and deadlines. The shared talent becomes a job. Each may feel valued for their skill and forgotten as a person. Joy shrinks to the size of a to do list on the fridge.',
-      'Protect a space for play with no goal. Make something just for the two of you, like a silly song for the dog or a sketch of each other at the kitchen table. Keep it out of the business and off social media. That private art keeps the talent tied to love instead of work.',
+      'Down the road, the danger is letting work crowd out love. A couple who run a creative business together may talk only about clients and deadlines. The shared talent becomes a job. Each may feel valued for their skill and forgotten as a person. Joy shrinks to the size of a to do list on the fridge.',
+      'Protect a space for play with no goal. Make something only the two of you will ever see, like a silly song for the dog or a sketch of each other at the kitchen table. Keep it out of the business and off social media. That private art keeps the talent tied to love instead of work.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like your ideas are always being edited. The Venus person tweaks your words and changes your plans to make them prettier. You may start to feel your mind matters less than their taste. Or you may push back hard and insist on every detail, which leaves both of you tired.',
+      'For the Mercury person, trouble shows up as a sense that your ideas are always being edited. The Venus person tweaks your words and changes your plans to make them prettier. You may start to feel your mind matters less than their taste. Or you may push back hard and insist on every detail, which leaves both of you tired.',
       'Your best move is to name your role and theirs. Agree that you own the ideas and the words, and they own the look and the feel, or swap on alternate projects. Clear lines let you both relax. Your talent and theirs can then sit side by side without fighting for the same space.',
     ],
     forB: [
@@ -97,28 +97,28 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
   ],
   faq: [
     {
-      q: 'What does Mercury quintile Venus mean in synastry?',
-      a: 'It means one person\'s Mercury and the other person\'s Venus sit 72 degrees apart, within 2 degrees. Astrologers link this fifth harmonic angle with creative talent and style. Between two people it often shows up as a strong creative partnership, where words and beauty work together in a way that feels special to both.',
+      q: 'What is Mercury quintile Venus between two people?',
+      a: 'It means one person\'s Mercury and the other person\'s Venus sit 72 degrees apart, give or take 2 degrees. This fifth harmonic angle is read as creative talent and style. In a couple or a friendship, the usual sign is a strong creative partnership, where words and beauty work together in a way that feels special to both.',
     },
     {
-      q: 'Is a quintile a strong aspect?',
-      a: 'It is subtle more than loud. Quintiles rarely bring drama or intense feelings. They bring skill and a shared style that grows with practice. Many couples and friends with this contact only notice it when they start making something together, and then wonder why they waited so long.',
+      q: 'How loud is a quintile next to a trine or a square?',
+      a: 'It is subtle more than loud. Quintiles rarely bring drama or intense feelings. They bring skill and a shared style that grows with practice. Plenty of pairs only notice it when they start making something together, and then kick themselves for waiting.',
     },
     {
       q: 'Do the signs of the two planets matter?',
-      a: 'They shape the flavor of the talent. A Mercury in Gemini and a Venus in Leo might make playful, showy work, while a Mercury in Capricorn and a Venus in Pisces might make something calm and dreamy. A 72 degree angle can join many different sign pairs, so we read the quintile mainly through the two planets.',
+      a: 'They shape the flavor of the talent. A Mercury in Gemini and a Venus in Leo might make playful, showy work, while a Mercury in Taurus and a Venus in Cancer might make something cozy and handmade. A 72 degree angle can join many different sign pairs, so we read the quintile mainly through the two planets.',
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person tends to bring the ideas and the words. The Venus person tends to bring the taste and the finish. Gender plays no part. If the quintile runs both ways, the pair swap roles easily, and their shared style becomes even more their own.',
+      a: 'Yes. The Mercury person tends to bring the ideas and the words. The Venus person tends to bring the taste and the finish. Gender has no say in it. Should the quintile run both ways, the two trade jobs from one project to the next, and their shared style becomes even more their own.',
     },
     {
       q: 'How rare is this contact between two people?',
-      a: 'Between two people picked at random, one person\'s Mercury makes a quintile to the other person\'s Venus about 2 times in 100 at our 2 degree orb, counting both sides of the circle. That makes it less common than the major aspects. Because the orb is so tight, the contact is worth noticing when it appears.',
+      a: 'Pick two people at random, and the odds that one person\'s Mercury sits 72 degrees from the other person\'s Venus, within 2 degrees, come to roughly 2 in 100. Count both directions between the charts and the odds double. It is less common than the major aspects, so it deserves a note when it appears.',
     },
     {
-      q: 'Do we need birth times?',
-      a: 'A birth time helps more here than with wider aspects. The orb is only 2 degrees, and Mercury can move nearly 2 degrees in a day. Birth dates alone often show the contact, yet an exact time confirms it when the angle sits near the edge of the orb.',
+      q: 'Do birth times matter for a quintile?',
+      a: 'More than for wider aspects. The orb is only 2 degrees, and Mercury can move nearly 2 degrees in a day. Birth dates alone often show the contact, yet an exact time settles it when the angle sits near the edge of the orb.',
     },
   ],
 };

@@ -13,8 +13,8 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
     strained: ['coasting', 'taking each other for granted', 'avoiding depth', 'lazy praise', 'too much sameness', 'shared blind spots', 'overspending together', 'boredom in comfort'],
   },
   description: [
-    'Mercury is the planet of the mind and the voice. It shapes how a person learns and how they tell a story at a party. Venus is the planet of attraction and value. It shapes what a person finds beautiful and how they like to be shown love. In a pair, Mercury does the talking and Venus responds to the music of it. Both live in every chart, whatever a person\'s gender.',
-    'A trine spans 120 degrees and counts within 6 degrees on our charts. It usually joins signs of the same element, so both planets share a basic nature: fire, earth, air or water. Trines bring flow. What they touch tends to work smoothly, often so smoothly that people forget it is a gift at all.',
+    'Mercury is the planet of the mind and the voice. It shapes how a person learns and how they tell a story at a party. Venus governs attraction and value. It shapes what a person finds beautiful and the kind of love that reaches them. In a pair, Mercury does the talking and Venus responds to the music of it. Each of us carries both planets somewhere in the chart.',
+    'A trine spans 120 degrees and counts within 6 degrees on our charts. Most trines link two signs of one element, so the planets start from a common nature: fire, earth, air or water. Trines bring flow. What they touch tends to work smoothly, often so smoothly that people forget it is a gift at all.',
     'Across two charts, Mercury trine Venus makes talk and affection move together. The Mercury person\'s ideas please the Venus person, and the Venus person\'s tastes make sense to the Mercury person. A pair might stand in an art gallery and drift toward the same small painting in a corner, each sure the other will love it. That kind of matching runs through every day, from what to cook to how to word a hard message.',
   ],
   quote: 'With this trine, your words and their heart already know the way to each other.',
@@ -22,7 +22,7 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
     overview: [
       'When this trine is at work, being together feels restful. Long drives pass in a blur of good talk and comfortable silence. Neither person has to explain the joke. The Mercury person can start a thought and wander off, and the Venus person follows without losing the thread. Talk feels less like effort and more like walking a familiar trail.',
       'There is grace in how these two speak to each other. The Mercury person rarely says things that wound, because the Venus person\'s feelings seem obvious to them. The Venus person rarely misreads the Mercury person\'s tone. Even hard news, like a lost job, comes out gently and gets met with care. Kindness here feels natural.',
-      'The pair also share a sense of what is worth enjoying. They like the same kind of evenings and laugh at the same kind of films. When one picks a restaurant, the other is glad, often right down to the dessert. That shared taste builds trust over time, because each feels the other truly gets them.',
+      'The pair also agree on what makes a good time. They like the same kind of evenings and laugh at the same kind of films. When one picks a restaurant, the other is glad, often right down to the dessert. That shared taste builds trust over time, because each feels the other truly gets them.',
     ],
     lines: {
       attraction: 'Romance that feels easy from the very first talk.',
@@ -30,12 +30,12 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
       conflict: 'Rare fights, settled with kind words and a shared laugh.',
     },
     attraction: [
-      'Attraction with this trine often feels like coming home. Two people meet at a book swap and talk for an hour as if they had known each other for years. The Venus person finds the Mercury person\'s voice easy to listen to. The Mercury person finds the Venus person easy to talk to. The spark is warm more than wild, and it lasts.',
+      'With this trine, attraction often feels like coming home. Two people meet at a book swap and talk for an hour as if they had known each other for years. The Venus person finds the Mercury person\'s voice easy to listen to. The Mercury person finds the Venus person easy to talk to. The spark is warm more than wild, and it lasts.',
       'Romance flows through small courtesies. The Mercury person remembers the title of the song the Venus person hummed last week and sends a link. The Venus person plans a picnic with the Mercury person\'s favorite snacks. Neither has to ask. Love gets shown in the details, because each one pays easy attention to the other.',
       'Desire grows from comfort and talk. Pillow talk matters a lot to this pair, those late chats in the dark about nothing and everything. The Venus person feels adored through words. The Mercury person feels wanted for their mind. Physical closeness follows naturally when the conversation already feels this intimate and this safe.',
     ],
     friendship: [
-      'As friends, these two can talk for hours and part feeling lighter. They swap book picks that always land and send each other photos of things the other would love, like a strange cloud or a perfect old door. Coworkers with this trine often become the pair who make meetings pleasant and get things done without friction.',
+      'Friends with this trine can talk for hours and part feeling lighter. They swap book picks that always land and send each other photos of things the other would love, like a strange cloud or a perfect old door. Coworkers with this trine often become the pair who make meetings pleasant and get things done without friction.',
       'Fun for this pair is simple. A long lunch where the bill sits ignored for an hour counts as a perfect day. They enjoy the same pace. Family members with this contact, such as an aunt and a niece, often share a lifelong habit, like a yearly drive to see the holiday lights with cocoa in the cup holders.',
     ],
     conflict: [
@@ -43,7 +43,7 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
       'Making up feels natural. One makes tea, the other says sorry, and the matter is closed. The danger is closing it too fast, before the real issue gets aired. A good habit is to ask one more question after the hug: "Is there anything else under this?" Then the ease stays honest.',
     ],
     longRun: [
-      'Over the years, this trine makes daily life pleasant. Couples with it often describe their home as calm. Chores get split without fuss. Plans for holidays and money get talked through in easy evening chats. The trine works like oil in a hinge, keeping the door of the relationship swinging smoothly for decades.',
+      'Daily life gets easier with this trine in the mix. Couples with it often describe their home as calm. Chores get split without fuss. Plans for holidays and money get talked through in easy evening chats. The trine works like oil in a hinge, keeping the door of the relationship swinging smoothly for decades.',
       'The bond also tends to grow sweeter with age. Many long couples with Mercury trine Venus still read to each other in bed or share a running joke from their first apartment. Their talk has a well worn comfort, like a favorite armchair that somehow fits both of them at once.',
     ],
     forA: [
@@ -70,63 +70,63 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
       'This pair can also spoil each other in ways that drift into excess. Venus loves treats and Mercury loves new things, so the two may spend too much on dinners and gadgets while telling each other it is fine. Kind words make it easy to dodge a budget talk. A gentle money check every month keeps the pleasure guilt free.',
     ],
     friendship: [
-      'As friends, strain shows up as a bond that stays comfortable and shallow. Two friends may meet for years and talk mostly about films and food. When one faces a crisis, they may turn to someone else, sure the easy friend would prefer to keep things light. Inviting deeper talk now and then lets the friendship carry more weight.',
+      'As friends, strain shows up as a bond that stays comfortable and shallow. Two friends may meet for years and talk mostly about films and food. When one faces a crisis, they may turn to someone else, sure the easy friend would prefer to keep things light. An invitation to go deeper, now and then, lets the friendship carry more weight.',
       'Too much agreement has a cost too. When two people like all the same things, they can miss what lies outside their bubble. A pair might visit the same beach town every summer for twenty years. Trying one thing neither would pick alone keeps the friendship fresh and both minds open.',
     ],
     conflict: [
-      'Conflict under strain is mostly hidden. The pair avoid hard talks because the peace feels too precious to risk. The Venus person may let a hurt go unspoken. The Mercury person may sense tension and change the subject with a joke. Over time small issues harden into distance, and neither can point to when the warmth thinned.',
+      'Under strain, conflict mostly hides. The pair avoid hard talks because the peace feels too precious to risk. The Venus person may let a hurt go unspoken. The Mercury person may sense tension and change the subject with a joke. Over time small issues harden into distance, and neither can point to when the warmth thinned.',
       'The fix is to trust the trine. These two can discuss hard things well, often better than most couples. The skill is already there. They only need to use it. Set aside a calm hour, name the topic plainly, and let the natural kindness carry the talk. It usually goes far better than either one fears.',
     ],
     longRun: [
-      'Years in, the risk is a relationship that feels pleasant and a little flat. Life runs smoothly and both are content, yet neither feels challenged or deeply known. One partner may start to feel restless without a clear reason. Comfort has turned into a kind of sleep. Even their arguments, rare as they are, feel like reruns.',
+      'Years in, the risk is a relationship that feels pleasant and a little flat. Life runs smoothly and both are content, yet neither feels challenged or deeply known. One partner may start to feel restless without a clear reason. Comfort has slowly become a nap that never ends. Even their arguments, rare as they are, feel like reruns.',
       'Fresh goals help. Learn something new together, like a second language for a trip abroad, or start a project with real stakes. The trine makes shared learning a joy. Each new challenge gives the pair fresh things to talk about, and the old easy warmth starts to feel alive again.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like being liked a little too easily. The Venus person agrees with everything you say. That feels good at first. Later you may miss being challenged, or wonder if they really hear you or simply enjoy the sound of your voice. Your sharpest ideas start to feel wasted on all that comfort.',
-      'Your best move is to ask for a real response. Invite their honest opinion, even their disagreement. Bring them a question that has no easy answer, like where you both want to be in ten years. The Venus person often has deep views. They simply need an invitation to share them.',
+      'For the Mercury person, the trouble is being liked a little too easily. The Venus person agrees with everything you say. That feels good at first. Later you may miss being challenged, or wonder if they really hear you or simply enjoy the sound of your voice. Your sharpest ideas start to feel wasted on all that comfort.',
+      'What helps is asking for a real response. Invite their honest opinion, even their disagreement. Bring them a question that has no easy answer, like where you both want to be in ten years. The Venus person often has deep views. They simply need an invitation to share them.',
     ],
     forB: [
-      'For the Venus person, strain can feel like the romance has gone a little stale. The Mercury person is still kind and still chatty, yet the words have lost their glow. Compliments come out of habit. You may long to feel courted again, the way you did when every message felt like a small present.',
-      'Your part is to ask for what you miss. Tell the Mercury person you loved the notes they wrote early on. Plan a date that breaks the routine, like a night hike to watch a meteor shower. Mercury people respond well to fresh input. A little newness reminds them how much they enjoy pleasing you.',
+      'For the Venus person, the romance may start to taste a little stale. The Mercury person is still kind and still chatty, yet the words have lost their glow. Compliments come out of habit. You may long to feel courted again, the way you did when every message felt like a small present.',
+      'Speak up about what you miss. Tell the Mercury person you loved the notes they wrote early on. Plan a date that breaks the routine, like a night hike to watch a meteor shower. Mercury people respond well to fresh input. A little newness reminds them how much they enjoy pleasing you.',
     ],
   },
   growth: [
-    'The growth path for Mercury trine Venus is using an easy gift on purpose. This contact makes talk and love flow. Point that flow at things that matter: plans, fears, dreams and the hard choices every couple faces. The trine makes such talks gentle. Used this way, it turns a pleasant bond into a deep one.',
+    'Growth with this trine means using an easy gift on purpose. This contact makes talk and love flow. Point that flow at things that matter: plans, fears, dreams and the hard choices every couple faces. The trine makes such talks gentle. Used this way, it turns a pleasant bond into a deep one.',
     'Create something together. These two have a natural harmony between words and beauty, which suits writing, design, music and teaching. A couple might write a picture book for their nieces, one writing the story and the other choosing the colors. Friends might start a small podcast about old films. The flow loves a channel.',
     'Keep noticing each other. The danger of a trine is forgetting it is there. Say thank you for the easy evenings. Name the moments when you felt understood. A trine you notice keeps giving for a lifetime, and both people stay aware of how rare it is to find a mind and a heart that fit so well.',
   ],
   bySign: [
-    'In fire signs, your Mercury and their Venus share the warmth of Aries, Leo or Sagittarius. Talk is lively and full of praise. The Mercury person speaks with enthusiasm, and the Venus person loves bold words and big plans. A Mercury in Sagittarius and a Venus in Aries might plan a spur of the moment trip over breakfast and be on the road by noon. Excitement comes easily here. The task is following through on all the plans they cook up.',
+    'In fire signs, the two planets share the warmth of Aries, Leo or Sagittarius. Talk is lively and full of praise. The Mercury person talks with bright enthusiasm, and the Venus person loves bold words and big plans. A Mercury in Sagittarius and a Venus in Aries might plan a spur of the moment trip over breakfast and be on the road by noon. Excitement comes easily here. The task is following through on all the plans they cook up.',
     'In earth signs, the trine flows through Taurus, Virgo or Capricorn, and the talk turns practical and warm. The Mercury person shows love through useful words and steady plans. The Venus person loves a partner who follows through. A Mercury in Capricorn and a Venus in Taurus might bond while building a budget for their first home, and find the whole evening oddly romantic. Comfort comes easily. The task is keeping room for play and surprise.',
     'In air signs, Gemini, Libra or Aquarius, the trine is all about conversation. Ideas fly, and the Venus person loves every clever turn of phrase. These two can talk about anything and agree on what is charming. A Mercury in Libra and a Venus in Aquarius might spend a whole evening designing a dream city on napkins at a diner. The flow is mental and social. The task is bringing feelings into the talk now and then.',
     'In water signs, Cancer, Scorpio or Pisces, the trine flows through feeling. Words carry tenderness, and the Venus person senses the heart behind every phrase. A Mercury in Scorpio and a Venus in Pisces might exchange long letters during months apart, then read them aloud to each other years later. Understanding runs deep, often without words at all. The task is saying the practical things clearly, so the dreamy flow stays grounded.',
   ],
   outOfSign:
-    'A trine can also form out of sign, such as one person\'s Mercury at 28° Cancer and the other person\'s Venus at 1° Sagittarius. They sit 123 degrees apart, inside our 6 degree orb, though Cancer is water and Sagittarius is fire. The flow is real, yet it mixes styles. The Mercury person speaks with Cancer tenderness while the Venus person loves Sagittarius frankness and fun. Their ease shows up in surprising ways, and both may need to learn the other\'s tone before it feels smooth.',
+    'An out of sign trine works a little differently. Say one person\'s Mercury sits at 28° Cancer and the other person\'s Venus at 1° Sagittarius. That is 123 degrees, within our 6 degree orb, though Cancer is water and Sagittarius is fire. The flow is real, yet it mixes styles. The Mercury person speaks with Cancer tenderness while the Venus person loves Sagittarius frankness and fun. Their ease shows up in surprising ways, and both may need to learn the other\'s tone before it feels smooth.',
   faq: [
     {
       q: 'Is Mercury trine Venus a good synastry aspect?',
-      a: 'Yes, it is one of the easiest contacts for talk and affection. It shows two people who understand each other\'s words and enjoy the same things. It brings comfort more than heat, so look at Mars and Moon contacts for passion and emotional depth. As a base for a kind daily life together, it is hard to beat.',
+      a: 'Very much so. Few contacts make talk and affection this easy. It marks two people who understand each other\'s words and enjoy the same things. It brings comfort more than heat, so look at Mars and Moon contacts for passion and emotional depth. As a base for a kind daily life together, it is hard to beat.',
     },
     {
-      q: 'Why can this happen in synastry when it never forms in one chart?',
-      a: 'Mercury and Venus stay close to the Sun in every birth chart, so they always sit within about 74 degrees of each other. A 120 degree trine is impossible inside one chart. Between two people, the planets can sit anywhere, so one person\'s Mercury can easily trine the other person\'s Venus.',
+      q: 'My own chart could never hold this trine. Why can ours?',
+      a: 'Inside one chart, Mercury and Venus never drift more than about 74 degrees apart, since both stay near the Sun. A trine needs 120. Across two charts that limit disappears, because the two people were born at different points in the year. So one person\'s Mercury can easily trine the other person\'s Venus.',
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person usually feels heard and enjoyed for their mind. The Venus person usually feels understood in their tastes and loved in words. Gender plays no part. When the contact runs both ways, the pair share both roles, and the flow between them tends to feel even stronger.',
+      a: 'Yes. The Mercury person usually feels heard and enjoyed for their mind. The Venus person usually feels understood in their tastes and loved in words. Either role suits any gender. With a double contact, each person\'s Mercury trine the other person\'s Venus, the flow between them tends to feel even stronger.',
     },
     {
       q: 'Can a trine be too easy?',
       a: 'It can. Easy contacts sometimes lead couples to coast and skip hard talks. The fix is to use the ease on purpose, for deeper topics and new shared goals. A trine you work with grows richer over time. A trine you ignore can drift into comfortable distance.',
     },
     {
-      q: 'Is this contact good for friends and coworkers?',
-      a: 'Very good. It marks friends who never run out of things to say and coworkers who write or pitch well together. In families it often shows the relative you call when you want an easy, warm chat. It suits any bond where good talk and shared taste matter.',
+      q: 'What does this trine look like between friends or coworkers?',
+      a: 'It looks like friends who never run out of things to say and coworkers who write or pitch well together. In families it often marks the relative you call for an easy, warm chat on a slow Sunday. Any bond where good talk and shared taste matter can lean on it.',
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: 'Usually no. Both planets move slowly enough that birth dates place them within a degree or two. On our charts the trine counts within 6 degrees. A birth time helps only if the angle sits near that edge or a planet sits near a sign boundary.',
+      q: 'Will a birth date be enough to find it?',
+      a: 'In most cases, yes. Mercury and Venus move slowly enough that a date alone fixes each within a degree or two. The trine counts within 6 degrees on our charts, so a birth time only matters when the angle sits near that limit or a planet sits on a sign boundary.',
     },
   ],
 };

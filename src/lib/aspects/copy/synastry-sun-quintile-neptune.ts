@@ -47,11 +47,11 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
       'Like any craft, the talent ripens with time. Couples who keep a shared practice, such as pottery on Thursday nights or playing music together on the porch, find the bond deepens year after year. Their skill grows, and so does their trust. Making things together becomes one of the ways they say love.',
     ],
     forA: [
-      'As the Sun person, you get your style sharpened by a gentle, gifted hand. The Neptune person suggests one small change to your speech or your outfit or your painting, and suddenly the whole thing shines. You start to trust their eye more than your own mirror.',
+      'As the Sun person, you get your style sharpened by a gentle, gifted hand. The Neptune person suggests one small change to your speech or your outfit or your painting, and suddenly the whole thing shines. You start to trust their eye more than your own mirror. Friends begin asking who helped you.',
       'You also feel more creative in general. Near them, your sense of self starts to include art and imagination. You might pick up a camera or start writing again. They make you believe that your life can be a creative work, and that you get to decide how it looks and feels.',
     ],
     forB: [
-      'As the Neptune person, you find your imagination finally has a lamp. Ideas that used to float around as vague feelings become visible, because the Sun person gives them a shape and a face. You watch your dream show up in the real world, wearing their smile, and it feels like a small miracle every time.',
+      'Your imagination, if you are the Neptune person, finally has a lamp. Ideas that used to float around as vague feelings become visible, because the Sun person gives them a shape and a face. You watch your dream show up in the real world, wearing their smile, and it feels like a small miracle every time.',
       'You also feel valued as an artist, maybe for the first time. The Sun person takes your vision seriously and asks for more. That respect pushes you to practice and to finish things. Your skill grows quickly in this bond, and you start to see yourself as someone who makes, as well as someone who dreams.',
     ],
   },
@@ -87,7 +87,7 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     forB: [
       'On the Neptune side, your contribution seems to vanish. The finished work looks like theirs to the world, even though half the magic came from you. You may retreat into private daydreams where your ideas stay safe and nobody can take them. Slowly, you share less, and the work loses the shimmer you gave it.',
-      'Sign your work and speak up about your part, kindly and clearly. Let a few projects be imperfect and finished. The Sun person usually wants to share credit and simply needs a reminder. Your imagination deserves to be seen, and stepping forward lets it be.',
+      'Sign your work and speak up about your part, kindly and clearly. Put both names on the poster. Let a few projects be imperfect and finished. The Sun person usually wants to share credit and simply needs a reminder. Your imagination deserves to be seen, and stepping forward lets it be.',
     ],
   },
   growth: [

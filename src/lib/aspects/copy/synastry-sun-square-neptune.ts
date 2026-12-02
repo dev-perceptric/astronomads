@@ -5,7 +5,7 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
   a: 'sun',
   aspect: 'square',
   b: 'neptune',
-  essence: 'Your Sun and their Neptune meet at a right angle: clear purpose rubs against haze, and the friction pushes both people toward honesty.',
+  essence: 'Clear purpose rubs against haze when your Sun squares their Neptune, and the friction pushes both people toward honesty.',
   intro:
     'Sun square Neptune in synastry means one person\'s Sun sits about 90 degrees from the other person\'s Neptune. A square is friction, the kind that wears things down and also sharpens them. The Sun person wants to be seen plainly and to move toward a goal. The Neptune person looks at life through a softer lens, full of hopes and half lit shapes. Signals cross between them. One feels misread, and the other feels pushed. The pull can still be strong and the bond can be good. Its gifts come from working through the confusion.',
   keywords: {
@@ -14,7 +14,7 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
   },
   description: [
     'The Sun is the will in a birth chart. It holds a person\'s sense of who they are and where they are headed, and it wants to be recognized for it. Neptune is the dissolver. It softens edges and opens a person to music, mercy and longing. It also blurs facts, so what one person calls a promise, Neptune may remember as a lovely idea.',
-    'A square is an angle of 90 degrees, a quarter of the circle, and our charts count it within 6 degrees. It usually joins signs of the same mode and different elements, so the two planets want things at the same pace in clashing ways. Picture heat haze on a summer highway. Up ahead the road shines as if covered in water. Drive toward it, and the water slides away.',
+    'A square is a right angle, 90 degrees or a quarter of the circle, with a 6 degree orb on our charts. It usually joins signs of the same mode and different elements, so the two planets want things at the same pace in clashing ways. Picture heat haze on a summer highway. Up ahead the road shines as if covered in water. Drive toward it, and the water slides away.',
     'Between the two of them, the Sun person keeps driving toward the shimmer, and the Neptune person keeps seeing a lake. The Neptune person may hang a dream on the Sun person, then feel let down when the real person differs. The Sun person may feel judged by a standard they never agreed to, or lost in the Neptune person\'s vague answers. About 7 in 100 pairs carry this square one way.',
   ],
   quote: 'The road ahead shines like water. Keep driving and keep talking, and you learn which parts are real.',
@@ -88,7 +88,7 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
     ],
     forB: [
       'You, the Neptune person, may feel steamrolled or unseen. Your sensitivity gets brushed aside as drama. You may retreat into daydreams, or say whatever keeps the peace, and then feel lonely inside your own home or friendship. A plan gets made for you, and you nod along while part of you floats away.',
-      'Speak up early, even with a shaky voice. Tell the truth while it is still small and easy to say. Keep one dream of your own and take one real step toward it each week. The more solid you feel, the less the Sun person can overwhelm you.',
+      'Speak up early, even with a shaky voice. Practice on small choices first, like the film or the route home. Tell the truth while it is still small and easy to say. Keep one dream of your own and take one real step toward it each week. The more solid you feel, the less the Sun person can overwhelm you.',
     ],
   },
   growth: [

@@ -5,7 +5,7 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
   a: 'sun',
   aspect: 'trine',
   b: 'neptune',
-  essence: 'Your Sun and their Neptune share an element: light passes through a dream with no resistance, and kindness moves both ways with ease.',
+  essence: 'Light passes through a dream with no resistance: your Sun and their Neptune share an element, and kindness moves both ways with ease.',
   intro:
     'Sun trine Neptune in synastry means one person\'s Sun and the other person\'s Neptune sit about 120 degrees apart, usually in signs of the same element. A trine is flow, and here it runs between one person\'s core self and the other person\'s imagination. The Sun person feels admired and free to be gentle. The Neptune person feels their dreams warmed into color. The bond tends to be kind, restful and often artistic or spiritual. Like many easy gifts, it can be taken for granted, so it does best when both people use it on purpose.',
   keywords: {
@@ -14,7 +14,7 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
   },
   description: [
     'The Sun is a person\'s vitality and sense of self, the part that wants to shine and keeps growing all life long. Neptune is the sea inside a chart. It is wide and deep and hard to hold in your hands. It carries compassion and the hunger for art and faith, and it also carries the wish to escape when life feels too sharp.',
-    'A trine is an angle of 120 degrees, a third of the circle, and our charts count it within 6 degrees. It usually links signs of the same element, so the two planets share a basic nature. Think of sunlight through stained glass in an old chapel. The sun simply shines. The glass simply holds its colors. The floor fills with color, and neither one had to strain to make it happen.',
+    'A trine is a third of the circle, 120 degrees, and our charts allow 6 degrees either side of exact. It usually links signs of the same element, so the two planets share a basic nature. Think of sunlight through stained glass in an old chapel. The sun simply shines. The glass simply holds its colors. The floor fills with color, and neither one had to strain to make it happen.',
     'Between two people, the Sun person\'s light passes through the Neptune person\'s imagination and comes out tinted with something lovely. The Neptune person feels their inner world lit up and taken seriously. This link blurs less than the conjunction and rubs less than the square. About 7 in 100 pairs carry it one way, and those pairs often say they felt at ease from the first hello.',
   ],
   quote: 'Sunlight touches old colored glass, and the whole floor turns to color. Neither one had to try.',
@@ -83,15 +83,15 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'When the trine goes slack, you may start to coast as the Sun person. Praise comes so easily that you stop stretching. You may drift from your own goals, since this bond rewards you for simply being there. Some days you feel adored and also a bit stuck, like a boat that floats well and never leaves the harbor.',
-      'Ask for honest feedback and keep your own fire lit. Set a goal that has nothing to do with the relationship and chase it. Your warmth matters most to the Neptune person when it has somewhere to go, so keep moving and invite them along.',
+      'Ask for honest feedback and keep your own fire lit. Set a goal that has nothing to do with the relationship and chase it. A night class or a race on the calendar works well. Your warmth matters most to the Neptune person when it has somewhere to go, so keep moving and invite them along.',
     ],
     forB: [
       'As the Neptune person, you may slip into dreaming instead of doing. You may idealize the Sun person and look away from problems that friends can see clearly. Comfort becomes a hiding place. You might put your own projects on hold for years because life with them already feels lovely enough.',
-      'Name what you see, gently and out loud. Take one real step toward a dream of your own this month. Let your famous compassion include yourself. The Sun person will cheer you on once they know what you want. Hints rarely reach them, and plain words always do.',
+      'Name what you see, gently and out loud. Take one real step toward a dream of your own this month. Let your famous compassion include yourself. The Sun person will cheer you on once they know what you want. Write the dream on paper first if saying it feels hard, then read it to them.',
     ],
   },
   growth: [
-    'Sun trine Neptune grows when you use the gift on purpose. Make something together that needs both your light and their imagination, such as a short film or a holiday tradition for the whole family. Ease turns into real talent the moment you give it work to do.',
+    'Sun trine Neptune grows when you use the gift on purpose. Make something together that needs both your light and their imagination, such as a short film or a holiday tradition for the whole family. Ease turns into real talent the moment you give it work to do. Even a small shared garden counts.',
     'Add a pinch of friction. Agree that honesty counts as kindness in this bond. Hold a monthly talk where each person shares one thing that bothers them and one thing they want more of. A little grit keeps the flow clear, the way stones in a creek bed keep the water moving and fresh.',
     'Share the light outward. Pairs with this trine often make wonderful teachers, helpers and hosts. Open your home for a monthly music night, or read stories at the children\'s hospital. Giving the softness away keeps it from turning stale, and it reminds both of you why the bond feels so good.',
   ],

@@ -87,20 +87,20 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
     ],
     forB: [
       'For the Venus person, a stalled sextile feels like being liked politely. The Mercury person is kind and chatty, yet you wonder if they see what truly matters to you. You may hint at a wish, like a weekend away, and watch the hint float right past them. Over time you may start to keep your wishes to yourself.',
-      'Your part is to say what you want in clear words. The Mercury person responds well to direct requests, and they enjoy helping once they know the goal. Tell them about the cabin you saw online. Ask them to help plan it. Speaking up turns a vague longing into a shared project, which is exactly where this contact thrives.',
+      'It helps to say what you want in clear words. The Mercury person responds well to direct requests, and they enjoy helping once they know the goal. Tell them about the cabin you saw online. Ask them to help plan it. Speaking up turns a vague longing into a shared project, which is exactly where this contact thrives.',
     ],
   },
   growth: [
-    'The growth path for Mercury sextile Venus is simple: use it. This contact gives a steady supply of good chances, and each one costs only a little effort. Say yes to the class or the trip. Ask the question you keep saving for later. The more often the pair act on the opening, the stronger and warmer the bond becomes.',
+    'For Mercury sextile Venus, growth is simple: use it. This contact gives a steady supply of good chances, and each one costs only a little effort. Say yes to the class or the trip. Ask the question you keep saving for later. The more often the pair act on the opening, the stronger and warmer the bond becomes.',
     'Pick projects that need both minds. The Mercury person brings planning and words, and the Venus person brings taste and a sense of worth. A small business or a renovated spare room gives each a clear role. Working side by side, the two learn to trust each other\'s gifts, and the trust spills into the rest of the relationship.',
     'Keep the compliments coming, and keep them specific. Sextiles fade when taken for granted and brighten fast when noticed. Thank the Mercury person for the way they explained the bill to the bank. Tell the Venus person the dinner table looked lovely. Small words, said often, keep this gate from swinging shut.',
   ],
   bySign: [
-    'In fire and air, your Mercury and their Venus meet in lively, social signs, one fire and one air. Ideas spark warmth, and warmth sparks more ideas. Picture a Mercury in Gemini chatting with a Venus in Leo at a street fair: the talk turns to a comedy night, and by Sunday they have booked a room above a bar to host one. This pair talk fast and laugh loud. The risk is a pile of plans with little follow through, so finish one before starting the next.',
+    'In fire and air, your Mercury and their Venus sit in lively, social signs, one fire and one air. Ideas spark warmth, and warmth sparks more ideas. Picture a Mercury in Gemini chatting with a Venus in Leo at a street fair: the talk turns to a comedy night, and by Sunday they have booked a room above a bar to host one. This pair talk fast and laugh loud. The risk is a pile of plans with little follow through, so finish one before starting the next.',
     'In earth and water, the sextile links a practical sign with a feeling one, and the talk turns slower and more caring. A Mercury in Virgo and a Venus in Cancer might bond while planning a move, one writing neat labels for every box while the other wraps the dishes in old sweaters. Words become a kind of shelter here. The risk is shared worry, so balance the careful talk with easy fun and a lazy afternoon now and then.',
   ],
   outOfSign:
-    'A sextile can also form out of sign, such as one person\'s Mercury at 29° Aries and the other person\'s Venus at 1° Cancer. Those points sit 62 degrees apart, well inside our 4 degree orb, even though Aries and Cancer usually square each other. The help is real, yet it carries a little grit. The Mercury person speaks in quick Aries bursts while the Venus person wants Cancer softness. They may need a few tries to find the right tone, and that effort teaches both of them something new.',
+    'Out of sign sextiles happen too. One person\'s Mercury might sit at 29° Aries and the other person\'s Venus at 1° Cancer. Those points are 62 degrees apart, well within our 4 degree orb, even though Aries and Cancer usually square each other. The help is real, yet it carries a little grit. The Mercury person speaks in quick Aries bursts while the Venus person wants Cancer softness. They may need a few tries to find the right tone, and that effort teaches both of them something new.',
   faq: [
     {
       q: 'Is Mercury sextile Venus a strong synastry contact?',
@@ -112,14 +112,14 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person tends to bring ideas and plans. The Venus person tends to bring taste and a sense of what is worth doing. Gender plays no role. If the contact runs both ways, with each person\'s Mercury sextile the other person\'s Venus, the pair trade those roles back and forth with ease.',
+      a: 'Yes. The Mercury person tends to bring ideas and plans. The Venus person tends to bring taste and a sense of what is worth doing. A person of any gender can sit on either side. When the sextile also runs the other way, the pair hand those roles back and forth with ease.',
     },
     {
       q: 'How common is this contact?',
       a: 'Between two people picked at random, one person\'s Mercury makes a sextile to the other person\'s Venus about 4 times in 100 at our 4 degree orb, counting both sides of the circle. Because it can run either way between two charts, the odds of finding it one way or the other are about twice that. It is common enough to be ordinary and useful enough to notice.',
     },
     {
-      q: 'Do we need birth times?',
+      q: 'Are birth times needed?',
       a: 'Usually no. Mercury moves up to about two degrees a day and Venus up to about one, so birth dates place them closely enough for most charts. The sextile counts within 4 degrees on our charts, so a birth time can matter when the angle sits right near that edge.',
     },
     {

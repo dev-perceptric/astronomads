@@ -86,8 +86,8 @@ export const SYNASTRY_SUN_SEXTILE_NEPTUNE: AspectCopy = {
       'Your best move is to ask clear questions gently and then wait. Their answers come slower than yours, and they are often wiser for it. Trust their instincts where they shine, like reading people or sensing when something is off. Let them lead in those places, and you will feel the load lighten.',
     ],
     forB: [
-      'As the Neptune person, you may feel one step behind a fast walker. The Sun person moves ahead and misses the subtle things you notice. You drop hints, they sail past, and you feel unseen. Over time you may stop sharing your ideas at all, which leaves you both poorer.',
-      'Say it plainly, even when that feels too bold. The Sun person is listening and simply needs words, since hints rarely reach them. Once you speak up, their warmth finds you fast. Your dreams deserve the daylight, and this person is good at giving it.',
+      'Sometimes, holding the Neptune here, you feel one step behind a fast walker. The Sun person moves ahead and misses the subtle things you notice. You drop hints, they sail past, and you feel unseen. Over time you may stop sharing your ideas at all, which leaves you both poorer.',
+      'Say it plainly, even when that feels too bold. The Sun person is listening and simply needs words, since hints rarely reach them. Once you speak up, their warmth finds you fast. Your dreams deserve the daylight, and this person is good at giving it. Start small, with where to eat on Friday.',
     ],
   },
   growth: [

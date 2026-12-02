@@ -7,14 +7,14 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
   b: 'venus',
   essence: 'One person\'s words keep rubbing against the other person\'s sense of beauty, and the rub can sharpen both like a blade on a stone.',
   intro:
-    'Mercury square Venus in synastry puts one person\'s Mercury about 90 degrees from the other person\'s Venus. Mercury is how a person thinks and speaks. Venus is what they treasure and how they want to be loved. At a right angle, the two keep meeting at awkward moments. The Mercury person says the clever thing when the Venus person wanted the kind one. The Venus person picks the pretty option when the Mercury person wanted the logical one. It can sting. It can also spark the liveliest banter either person has known.',
+    'Mercury square Venus in synastry puts one person\'s Mercury about 90 degrees from the other person\'s Venus. Mercury is a person\'s thinking voice. Venus is what they treasure and how they want to be loved. At a right angle, the two keep meeting at awkward moments. The Mercury person says the clever thing when the Venus person wanted the kind one. The Venus person picks the pretty option when the Mercury person wanted the logical one. It can sting. It can also spark the liveliest banter either person has known.',
   keywords: {
     best: ['sparkling banter', 'honest feedback', 'flirting through debate', 'sharpened taste', 'softened words', 'lively dinners', 'respect earned', 'growth through talk'],
     strained: ['tactless remarks', 'feeling judged', 'clashing tastes', 'money arguments', 'teasing that stings', 'mixed love languages', 'sulking', 'keeping score with words'],
   },
   description: [
-    'Mercury shows the mind in motion: how a person gathers facts and argues a point. Some Mercurys are quick and blunt, others slow and careful. Venus shows the heart\'s preferences. It holds what a person finds beautiful, what they will gladly pay for and the way they like affection delivered. Mercury wants to understand. Venus wants to enjoy. Every chart holds both, whatever a person\'s gender.',
-    'A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. It usually links signs of the same mode and different elements, such as fire and water. The two planets want different things at the same time. Squares are the aspect of friction, and friction is how a match gets lit and a knife gets its edge.',
+    'Mercury shows the mind in motion: how a person gathers facts and argues a point. Some Mercurys are quick and blunt, others slow and careful. Venus shows the heart\'s preferences. It holds what a person finds beautiful, what they will gladly pay for and the way they like affection delivered. Mercury wants to understand. Venus wants to enjoy. Everyone carries both, each in its own sign and mood.',
+    'Squares mark a 90 degree gap, a quarter turn of the circle, and on our charts they count within 6 degrees. Most join two signs that share a mode yet differ in element, such as fire and water. The two planets want different things at the same time. Squares are the aspect of friction, and friction is how a match gets lit and a knife gets its edge.',
     'When one person\'s Mercury squares another person\'s Venus, words and values meet at a sharp corner. The Mercury person\'s honest take on a new haircut or a pricey lamp may land as a verdict on the Venus person\'s taste. The Venus person\'s wish for grace may sound to the Mercury person like a request to fib. Neither one is wrong. They speak two dialects of care, and learning to translate is both the work and the reward.',
   ],
   quote: 'Every rub between your words and their taste leaves both of you a little sharper and a little kinder.',
@@ -82,16 +82,16 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
       'A yearly reset helps. Sit down and list the habits that grate, then trade: one partner drops a type of remark, and the other drops a type of sulk. Celebrate each other\'s taste on purpose too. Frame a photo of the garden the Venus person planted. Read aloud a funny email the Mercury person wrote. Respect, shown often, softens the corner.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like every word is under review. You say something simple, and the Venus person hears an insult. You start to weigh each sentence, or you stop talking about things that matter. Some Mercury people in this spot get sharper to defend themselves, which only makes the problem worse.',
-      'Your best move is to slow down by one beat. Before you comment on their choices, ask yourself whether the comment helps. When you need to raise a concern, start with what you like about their idea. You keep your honesty, and the Venus person can finally hear it without flinching.',
+      'For the Mercury person, a rough patch makes every word feel under review. You say something simple, and the Venus person hears an insult. You start to weigh each sentence, or you stop talking about things that matter. Some Mercury people in this spot get sharper to defend themselves, which only makes the problem worse.',
+      'Try slowing down by one beat. Before you comment on their choices, ask yourself whether the comment helps. When you need to raise a concern, start with what you like about their idea. You keep your honesty, and the Venus person can finally hear it without flinching.',
     ],
     forB: [
-      'For the Venus person, strain can feel like your taste is always on trial. The Mercury person questions your purchases and even the music you play while cooking. You may start hiding things you love, or you may dig in and defend them harder than you need to. Either way, joy drains out of small pleasures.',
+      'For the Venus person, the sore spot is a feeling that your taste is always on trial. The Mercury person questions your purchases and even the music you play while cooking. You may start hiding things you love, or you may dig in and defend them harder than you need to. Either way, joy drains out of small pleasures.',
       'Your part is to explain instead of sulk. When a remark stings, say so plainly and say why the thing matters to you. "This lamp reminds me of my grandmother\'s house" changes the whole talk at once. Most Mercury people soften fast when they understand. They wanted the reason all along.',
     ],
   },
   growth: [
-    'The growth path for Mercury square Venus is learning to translate. The Mercury person learns to wrap honest words in warmth. The Venus person learns to put feelings and tastes into clear words. Each lesson takes practice, and each one makes both people better at love and better at talking with everyone else in their lives.',
+    'Mercury square Venus asks both people to become translators. The Mercury person learns to wrap honest words in warmth. The Venus person learns to put feelings and tastes into clear words. Each lesson takes practice, and each one makes both people better at love and better at talking with everyone else in their lives.',
     'Use the friction for something good. Couples and friends with this square can make great editors for each other. The Venus person can polish the Mercury person\'s writing so it charms, and the Mercury person can test the Venus person\'s plans so they hold up. A home renovation or a business pitch gains a lot from this push and pull.',
     'Keep humor close. Squares turn heavy when taken too seriously and light when both can laugh. A shared joke about the endless towel debate can melt a tense moment faster than any long talk. Laugh together often, and the corner between you starts to feel like a place where two good minds meet.',
   ],
@@ -101,19 +101,19 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
     'In mutable signs, Gemini, Virgo, Sagittarius or Pisces, the square is restless and changeable. Talk shifts, and tastes shift with it. A Mercury in Virgo might fuss over every detail of a birthday gift while a Venus in Sagittarius just wants the grand gesture and a good laugh. The two can confuse each other more than they hurt each other. Writing plans down and checking in often keeps this square light and helpful.',
   ],
   outOfSign:
-    'A square can also form out of sign, such as one person\'s Mercury at 28° Gemini and the other person\'s Venus at 2° Libra. They sit 94 degrees apart, inside our 6 degree orb, though Gemini and Libra are both air signs and usually trine. The friction is real, yet it feels odd and harder to spot. The pair may seem to share a style, then clash over small things without knowing why. Naming the square helps them treat those clashes as tone problems they can fix together.',
+    'Sometimes the square forms out of sign. Take one person\'s Mercury at 28° Gemini and the other person\'s Venus at 2° Libra. The gap is 94 degrees, close enough for our 6 degree orb, though Gemini and Libra are both air signs and usually trine. The friction is real, yet it feels odd and harder to spot. The pair may seem to share a style, then clash over small things without knowing why. Naming the square helps them treat those clashes as tone problems they can fix together.',
   faq: [
     {
       q: 'Is Mercury square Venus bad for a relationship?',
       a: 'It is a challenge more than a problem. It brings friction between how one person talks and what the other person values. Many lively, loving couples have it. The square becomes a strength when both learn to speak with care and to explain their tastes, and it tends to keep their talks interesting for life.',
     },
     {
-      q: 'Why can this happen in synastry when it never forms in one chart?',
-      a: 'In one birth chart, Mercury and Venus both stay close to the Sun, so they always sit within about 74 degrees of each other. That rules out the square for one person. Between two people born at different times of year, one person\'s Mercury can sit anywhere compared with the other person\'s Venus. So the square shows up often in synastry.',
+      q: 'Why is this square possible between two people and never in one chart?',
+      a: 'Seen from Earth, Mercury and Venus both hug the Sun, so in a single chart they always fall within about 74 degrees of each other. A square needs 90. Two people born months apart have no such limit, so one person\'s Mercury can land a quarter circle away from the other person\'s Venus. That is why the square shows up often in synastry.',
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person is usually the one whose words cause friction, often without meaning to. The Venus person is usually the one whose feelings and taste feel questioned. Gender plays no part. If the square runs both ways, each person plays both roles, which can be lively and confusing in equal measure.',
+      a: 'Yes. The Mercury person is usually the one whose words cause friction, often without meaning to. The Venus person is usually the one whose feelings and taste feel questioned. This has nothing to do with gender. When the square runs both ways, each person plays both roles, which can be lively and confusing in equal measure.',
     },
     {
       q: 'How can we argue less with this square?',
@@ -124,8 +124,8 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
       a: 'Yes, and it often does. A parent and child with this square may clash over clothes and music for years, then grow into adults who value each other\'s honest eye. Friends with it often become each other\'s toughest and most trusted critics. The friction keeps the bond real and free of empty praise.',
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: 'Usually no. Both planets move slowly enough that a birth date places them within a degree or two. On our charts the square counts within 6 degrees. A birth time helps only when the angle sits near that edge or a planet sits near the end of a sign.',
+      q: 'Can birth dates alone show this square?',
+      a: 'Most of the time, yes. Both planets travel slowly enough that a birth date places each within a degree or two. The square counts within 6 degrees on our charts, so only a close call at that edge, or a planet at the very end of a sign, calls for a birth time.',
     },
   ],
 };

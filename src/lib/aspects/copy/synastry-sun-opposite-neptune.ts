@@ -7,14 +7,14 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'Your Sun faces their Neptune across the zodiac: a clear light and a wide sea, each holding the half of life the other lacks.',
   intro:
-    'Sun opposite Neptune in synastry means one person\'s Sun and the other person\'s Neptune sit about 180 degrees apart, on opposite sides of the zodiac. An opposition is polarity, two ends of one line pulling against each other. The Sun person stands for a strong sense of self and a clear direction. The Neptune person stands for imagination, mercy and mystery. Each sees in the other a part of life they have barely lived. That makes for a powerful pull and some real confusion, and the bond grows best when both learn to meet in the middle.',
+    'In Sun opposite Neptune synastry, one person\'s Sun faces the other person\'s Neptune from the far side of the zodiac, about 180 degrees away. An opposition is polarity, two ends of one line pulling against each other. The Sun person stands for a strong sense of self and a clear direction. The Neptune person stands for imagination, mercy and mystery. Each sees in the other a part of life they have barely lived. That makes for a powerful pull and some real confusion, and the bond grows best when both learn to meet in the middle.',
   keywords: {
     best: ['fascinated by opposites', 'completing each other', 'light meets depth', 'growing into balance', 'compassion and courage', 'mutual wonder', 'creative partnership', 'taking turns leading'],
     strained: ['projection', 'idealize then crash', 'rescuer and rescued', 'a seesaw of power', 'secrets and slips', 'one shines, one fades', 'blame across the gap', 'roles gone stiff'],
   },
   description: [
     'The Sun is the "I am" of a birth chart. It is the spark that wants to be noticed and to steer its own course. Neptune is the "we are." It holds the urge to dissolve into love or art or something holy, and to feel the walls between people melt. Neptune\'s sign marks a whole generation. Its exact degree still speaks between two people.',
-    'An opposition is an angle of 180 degrees, half the circle, and our charts count it within 7 degrees. It usually joins two signs across one axis, such as Aries and Libra. Picture a lighthouse and the sea. The lighthouse stands firm and throws a clear beam. The sea stretches out, shifting and often misty. Without the sea, a lighthouse has no reason to stand. Without the light, the sea can wreck ships.',
+    'An opposition spans 180 degrees, half the circle, with an orb of 7 degrees on our charts. It usually joins two signs across one axis, such as Aries and Libra. Picture a lighthouse and the sea. The lighthouse stands firm and throws a clear beam. The sea stretches out, shifting and often misty. Without the sea, a lighthouse has no reason to stand. Without the light, the sea can wreck ships.',
     'Here the Neptune person sees in the Sun person the focus and confidence they long for. The Sun person sees in the Neptune person the softness and faith they have kept at arm\'s length. Projection runs strong here. Each may love, or blame, the other for traits they carry themselves. About 4 in 100 pairs carry this opposition one way.',
   ],
   quote: 'The lighthouse needs the sea to matter, and the sea needs the light to be crossed safely.',
@@ -84,11 +84,11 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'On the Sun side, a strained opposition can feel like carrying the whole relationship on your back. You may feel used or drained, or misled about money or plans. Or you may start feeling superior and lonely, the only grown up in the room. None of these roles fits for long, and all of them wear you down.',
-      'Start by admitting your own needs and soft spots. Let them help you for a change, even with something small like a hard phone call. Show them your fear. When you stop being the lighthouse every hour of every day, they get the chance to be strong for you.',
+      'Start by admitting your own needs and soft spots. Let them help you for a change, even with something small like a hard phone call. It may feel strange at first. Show them your fear. When you stop being the lighthouse every hour of every day, they get the chance to be strong for you.',
     ],
     forB: [
       'On the Neptune side, it can feel like turning invisible next to their bright light. You may give up your own goals to support theirs. You may feel looked down on as the dreamy one, the one who needs help. Slowly, your own voice gets harder to hear, even inside your own head.',
-      'Claim your space, one clear sentence at a time. Speak your truth even when your voice shakes. Take a goal of your own seriously, and let them see you chase it. The sea has its own power, and you can remind both of you how deep it runs.',
+      'Claim your space, one clear sentence at a time. Begin at the dinner table, with one opinion said out loud. Speak your truth even when your voice shakes. Take a goal of your own seriously, and let them see you chase it. The sea has its own power, and you can remind both of you how deep it runs.',
     ],
   },
   growth: [
