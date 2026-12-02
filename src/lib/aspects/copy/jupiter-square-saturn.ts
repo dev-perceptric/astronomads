@@ -143,7 +143,7 @@ export const JUPITER_SQUARE_SATURN: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped traits in myself. Is that normal?',
-      a: 'Very normal. The same square carries both sets of traits, and most people show some of each, often in the same week. You might stay calm in a work crisis and then overspend on a whim. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict.',
+      a: 'Very normal. The same square carries both sets of traits, and most people show some of each, often in the same week. You might stay calm in a work crisis and then overspend on a whim. Getting older, going through hard stretches, the friends and partners you choose and the work you put in all change the balance. An undeveloped square is raw iron waiting for the forge, never a sentence passed on you.',
     },
   ],
 };

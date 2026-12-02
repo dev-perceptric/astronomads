@@ -22,7 +22,7 @@ export const MERCURY_SQUARE_PLUTO: AspectCopy = {
   quote: 'With Mercury square Pluto, the mind is a whetstone: every hard conversation leaves it a little sharper.',
   best: {
     overview: [
-      'Developed, Mercury square Pluto gives you a mind that does its finest thinking under pressure. A union steward with this aspect sits across the table from management at two in the morning. Everyone else is tired and ready to sign. She reads clause nine again and spots the line that would let the company cut overtime pay. She says so, calmly and firmly, and the deal gets fixed before dawn.',
+      'Pressure is where a developed square does its finest thinking. A union steward with this aspect sits across the table from management at two in the morning. Everyone else is tired and ready to sign. She reads clause nine again and spots the line that would let the company cut overtime pay. She says so, calmly and firmly, and the deal gets fixed before dawn.',
       'You are also unusually honest with yourself. The square keeps forcing your beliefs into the light, and many of them do survive. Those that fail, you tear down and rebuild. A man with this aspect might spend his twenties loudly defending the politics he grew up with, then spend his thirties testing every one of those views. What he keeps, he can explain. What he drops, he drops without shame.',
       'Your words carry force because they come from a place you fought to reach. When you finally say what you think, people can tell it cost you something. That gives your opinion weight. You often become the person who says the uncomfortable thing in the meeting, at the funeral or at the family table, and the people around them are grateful later, even if they squirm in the moment.',
     ],
@@ -59,7 +59,7 @@ export const MERCURY_SQUARE_PLUTO: AspectCopy = {
   },
   strained: {
     overview: [
-      'Undeveloped, Mercury square Pluto turns talk into combat. At a holiday dinner, someone mentions a news story, and within five minutes you are arguing with your uncle as if your life depends on winning. You may be right on every point. Still, everyone leaves the table tense, and nobody changed their mind. The square makes every disagreement feel like a test of power.',
+      'Talk turns into combat when this square runs undeveloped. At a holiday dinner, someone mentions a news story, and within five minutes you are arguing with your uncle as if your life depends on winning. You may be right on every point. Still, everyone leaves the table tense, and nobody changed their mind. The square makes every disagreement feel like a test of power.',
       'Suspicion is another undeveloped pattern. When you expect to be lied to, you look for lies everywhere. You might be convinced your landlord is reading your emails, or that a friend is talking about you behind your back. Sometimes you are right. Often you are seeing an old fear wearing their face, and the real person behind it is simply busy or careless. Before you accuse, ask one plain question and wait for the answer.',
       'Many people with this square grew up where words were weapons. A parent may have used logic to win every fight, or used silence to punish. You learned to think fast and hit hard because you had to. That was a survival skill once. As an adult, it can push away the very people who want to be close to you. The good news is that what was learned can also be unlearned.',
     ],
@@ -95,10 +95,10 @@ export const MERCURY_SQUARE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'The first step for Mercury square Pluto is to notice when you are arguing to win instead of to understand. Before your next hard talk, ask yourself: what do I want this person to feel when we are done? If the answer is "beaten," pause. If it is "heard," you are on the right path. That simple check changes how the whole conversation goes.',
+    'Catch yourself arguing to win. Understanding is the better prize, and noticing the difference is where change starts. Before your next hard talk, ask yourself: what do I want this person to feel when we are done? If the answer is "beaten," pause. If it is "heard," you are on the right path. That simple check changes how the whole conversation goes.',
     'Build a delay into your words. When you feel the heat rise, wait twenty minutes before sending an email or a text. Write the angry draft if you need to, then delete it. A man with this aspect started using a "drafts only" rule for any message written after nine at night. In six months, his marriage and his job both got easier.',
     'Turn the pressure into service. This square has a lot of force, and it needs a worthy target. Advocacy brings peace to a lot of people with this square: helping a neighbor fight an unfair eviction, joining a group that works for safer streets or volunteering with people who need a fierce voice. When the friction has a purpose, it stops grinding against the people you love.',
-    'Work on trust in small steps. Choose one person and decide to believe what they tell you for a whole month, unless you have clear proof otherwise. Notice how often your suspicions were wrong. Most of the time, the feared betrayal never shows up. That lesson, learned through experience, slowly loosens the grip of old fears.',
+    'Work on trust in small steps. Choose one person and decide to believe what they tell you for a whole month, unless you have clear proof otherwise. Notice how often your suspicions were wrong. Most of the time, the feared betrayal never shows up. Keep a short list of the worries and check it at the end of the month. That lesson, learned through experience, slowly loosens the grip of old fears.',
     'Expect the square to mellow with work and time. Many people with it look back on their twenties as years of fighting everyone, and on their forties as the time they finally learned to choose their battles. The square never goes away. It turns from a source of conflict into a source of strength, and the effort you put in makes that happen faster.',
   ],
   bySign: [

@@ -141,7 +141,7 @@ export const JUPITER_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides in myself. What does that mean?',
-      a: 'It means you are reading the aspect well. The same sextile carries both sets of traits, and most people show some of each, often in the same week. You might jump on one offer and ignore another. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict.',
+      a: 'It means you are reading the aspect well. The same sextile carries both sets of traits, and most people show some of each, often in the same week. You might jump on one offer and ignore another. Which side shows more depends on your age, your stress level, the people in your life and how much effort you give it. Think of the undeveloped side as the first rung of a ladder, never a label you have to wear.',
     },
   ],
 };

@@ -143,7 +143,7 @@ export const JUPITER_TRINE_SATURN: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped traits in myself. What does that mean?',
-      a: 'It means you are seeing the whole aspect. The same trine carries both sets of traits, and most people show some of each, often in the same week. You might plan a friend\'s budget with great skill and coast through your own career. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict.',
+      a: 'It means you are seeing the whole aspect. The same trine carries both sets of traits, and most people show some of each, often in the same week. You might plan a friend\'s budget with great skill and coast through your own career. The blend moves as you age, as stress comes and goes, as the people around you change and as you choose to stretch. Seeing the undeveloped side in yourself simply shows where your next stretch begins, and it decides nothing about who you are.',
     },
   ],
 };

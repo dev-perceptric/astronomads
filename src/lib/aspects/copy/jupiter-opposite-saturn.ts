@@ -150,7 +150,7 @@ export const JUPITER_OPPOSITE_SATURN: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped traits in myself. Is that normal?',
-      a: 'Completely normal. The same opposition carries both sets of traits, and most people show some of each, often in the same week. You might mediate a fair deal at work and then swing hard in a money talk at home. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict.',
+      a: 'Completely normal. The same opposition carries both sets of traits, and most people show some of each, often in the same week. You might mediate a fair deal at work and then swing hard in a money talk at home. How far you lean either way changes with age, with stress, with the people beside you and with the effort you put in. Spotting the undeveloped side is the first step toward balance, and it is never a final judgment on you.',
     },
     {
       q: 'Do I need a birth time to read the house axis?',
