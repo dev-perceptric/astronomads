@@ -131,7 +131,7 @@ export const JUPITER_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Jupiter sextile Uranus a generational aspect?',
-      a: 'Partly. Both planets move slowly, so the sextile lasts from a few weeks to several months, and everyone born in that window shares it. Recent windows include 1985 and 1986, 1999, 2008, 2012 and 2013, 2022 and the summer of 2026. Your houses and contacts to personal planets make it personal.',
+      a: 'To a degree. A sextile between two slow planets stays in orb for weeks or months, so everyone born in that stretch has it. Recent windows include 1985 and 1986, 1999, 2008, 2012 and 2013, 2022 and the summer of 2026. Your houses and contacts to personal planets make it personal.',
     },
     {
       q: 'Does Jupiter sextile Uranus get stronger with age?',
@@ -147,5 +147,5 @@ export const JUPITER_SEXTILE_URANUS: AspectCopy = {
     'In earth and water signs, the sextile turns practical and caring. Earth gives the openings a solid shape, and water adds feeling and loyalty. This version appeared in 2008 with Jupiter in Capricorn and Uranus in Pisces, and again in 2022 with Jupiter in Pisces and Uranus in Taurus. Here the sextile might notice that farmers at the Saturday market lose sales because they only take cash, then set them up with card readers and turn the favor into a small paid service. The undeveloped form waits too long to feel safe.',
   ],
   outOfSign:
-    'An out of sign sextile forms when Jupiter and Uranus are about 60 degrees apart by degree but sit in signs that usually clash or simply ignore each other. In the spring of 1981, Jupiter in early Libra and Uranus in the last degree of Scorpio made this kind of link, joining air and water. It still works as a sextile, a real one, with openings and help, but it needs a little more effort to read. The chances may arrive in a form you never pictured, from people who seem unlike you.',
+    'An out of sign sextile forms when Jupiter and Uranus are about 60 degrees apart by degree but sit in signs that usually clash or simply ignore each other. In the spring of 1981, Jupiter in early Libra and Uranus in the last degrees of Scorpio made this kind of link, joining air and water. It still works as a sextile, a real one, with openings and help, but it needs a little more effort to read. The chances may arrive in a form you never pictured, from people who seem unlike you.',
 };

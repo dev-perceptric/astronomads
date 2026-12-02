@@ -15,9 +15,9 @@ export const JUPITER_QUINTILE_URANUS: AspectCopy = {
   description: [
     'Begin with the two planets. Jupiter is expansion and belief, the part of you that reaches for meaning, wants to learn and likes to say yes. It brings generosity and a wide view. Uranus is the inventor and the rebel. It brings sudden ideas, a taste for the unusual and a need for freedom. Jupiter likes things large. Uranus likes them new. Put them together in a creative aspect and you get a love of big ideas with a strange, original twist.',
     'A quintile is 72 degrees, one fifth of the 360 degree circle. On our charts it counts within 2 degrees, so it is a tight, specific link. Quintiles come from the fifth harmonic, which astrologers tie to talent, style and the way you shape raw material into something with your own stamp. They rarely shout. Many people with a quintile have no idea it is there until they notice a skill that keeps getting better each time they use it.',
-    'A quintile window is short, and the handful of births inside it all share the aspect. Recent windows include late 1993 and early 1994, 1999 and early 2000, the turn of 2008, 2012 and 2013, 2021, and a few weeks in late 2026 and spring 2027. As a generation, these groups may share a playful attitude toward new tools, turning gadgets into toys and toys into art. The personal story lives in the houses involved and any links to your Sun, Moon, Venus, Mars or angles.',
+    'A quintile window is short, and the handful of births inside it all share the aspect. Recent windows include late 1993 and early 1994, 1999 and early 2000, the turn of 2008, 2012 and 2013, 2021, and a few weeks in the autumn of 2026 and the spring of 2027. As a generation, these groups may share a playful attitude toward new tools, turning gadgets into toys and toys into art. The personal story lives in the houses involved and any links to your Sun, Moon, Venus, Mars or angles.',
     'One hobby woodworker builds a guitar with an odd extra string, just to hear what it does. The first one sounds terrible. He builds another, and another, adjusting each time. Ten years later, musicians wait a year for one of his instruments, because nobody else makes that sound. That is the quintile at work. Jupiter supplies the faith that the strange idea is worth pursuing. Uranus supplies the idea. Practice turns them into a craft with his name on it.',
-    'Talent aspects come in two forms, developed and undeveloped, and one person carries both. Most people show some of each, often in the same week: a burst of real invention on Wednesday, a clever stunt that goes nowhere on Saturday. The mix shifts with age, with stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. With a quintile, the gap between the two sides is mostly practice.',
+    'Every quintile can show up developed or undeveloped, and the same person usually shows both. Wednesday brings a burst of real invention. Saturday brings a clever stunt that goes nowhere. How often each one appears changes with age, with stress, with the people who encourage or ignore you and with the hours you put in. Undeveloped only marks where you start, never a verdict. With a quintile, the distance between the two is mostly practice.',
   ],
   quote: 'Jupiter quintile Uranus turns a wild idea into a craft, one patient experiment at a time.',
   best: {
@@ -89,8 +89,8 @@ export const JUPITER_QUINTILE_URANUS: AspectCopy = {
       'Boredom sets in fast once a project leaves the fun stage. The middle of any craft, where you repeat and refine, can feel deadening. Learning to enjoy a smaller kind of pleasure in that middle, like the satisfaction of one clean joint in a chair or one tidy bar of music, is often the turning point that changes everything else about how this aspect feels.',
     ],
     actions: [
-      'The garage tells the story. A half built robot, a box of homemade candles still waiting for wicks, a guitar strung with two of its six strings. Each object marks a clever idea that ran out of steam before it was done. Together they show a talent waiting for follow through, and they can become a source of shame if left alone too long. Picking one object from the pile and finishing it, however small, is often the best first step.',
-      'Oddness for its own sake is the other habit. Asked to give a short toast at a friend\'s wedding, you deliver a strange poem about tectonic plates that leaves the guests puzzled. The urge to surprise overrides the need to serve the moment. The undeveloped quintile sometimes forgets that the best twist is the one that fits the room and the people in it. Asking yourself who the surprise is for, them or you, can save a lot of awkward moments.',
+      'The garage tells the story. A half built telescope, a box of homemade candles still waiting for wicks, a guitar strung with two of its six strings. Each object marks a clever idea that ran out of steam before it was done. Together they show a talent waiting for follow through, and they can become a source of shame if left alone too long. Picking one object from the pile and finishing it, however small, is often the best first step.',
+      'Oddness for its own sake is the other habit. Asked to say a few words at a colleague\'s retirement lunch, you deliver a strange poem about tectonic plates that leaves the whole table puzzled. The urge to surprise overrides the need to serve the moment. The undeveloped quintile sometimes forgets that the best twist is the one that fits the room and the people in it. Asking yourself who the surprise is for, them or you, can save a lot of awkward moments.',
       'Hiding unfinished work keeps the talent raw. Showing a rough draft feels risky, so it stays in the folder. Without feedback, the work stays the same from year to year. The developed shift begins with one small act of courage: sharing one rough piece with one trusted person and asking what works and what falls flat.',
     ],
   },
@@ -119,8 +119,8 @@ export const JUPITER_QUINTILE_URANUS: AspectCopy = {
       a: 'It is a gift, with one condition: it has to be practiced. Developed, it brings a signature creative style and joy in invention. Undeveloped, it stays a pile of clever ideas that never get finished. Nothing about it is harmful. The only real risk is leaving the talent unused.',
     },
     {
-      q: 'Can I show both the developed and undeveloped sides?',
-      a: 'Yes, and most people do. The same quintile carries both sets of traits, and many people show some of each in the same week: a real creative breakthrough, then a clever idea dropped halfway. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Can I be both gifted and stuck with this quintile?',
+      a: 'Yes. The same quintile carries both sets of traits, and most people show some of each, often in the same week: one finished, inventive piece, then a pile of clever ideas left half done. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and practice moves it more than anything else.',
     },
     {
       q: 'How does Jupiter quintile Uranus show in love?',
@@ -136,7 +136,7 @@ export const JUPITER_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Jupiter quintile Uranus a generational aspect?',
-      a: 'Partly. Both planets move slowly, so the quintile lasts a few weeks to a couple of months, and everyone born in that window shares it. Recent windows include 1999 and early 2000, 2012 and 2013, and 2021. Your houses and contacts to personal planets make it personal.',
+      a: 'Only a little. The quintile window is short, a few weeks to a couple of months, so it marks a small group more than a whole generation. Recent windows include 1999 and early 2000, 2012 and 2013, and 2021. The houses involved and any contact with your personal planets decide how much it shows in your own life.',
     },
     {
       q: 'Does Jupiter quintile Uranus grow stronger with age?',

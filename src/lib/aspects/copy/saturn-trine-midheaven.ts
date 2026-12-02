@@ -90,7 +90,7 @@ export const SATURN_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'In action, the undeveloped trine may do only what is needed. You finish your tasks well and stop there. A worker in a busy warehouse knows how to improve the system but never suggests it, because the current way works fine. The trine gives you skill and steadiness. Adding a little initiative turns that skill into real progress.',
-      'You may also put off big moves. Starting a business, going back to school or changing fields can always wait until next year. A man who has dreamed of opening a woodshop for twenty years keeps waiting for the right moment. The trine makes the waiting comfortable, which is why it can last so long. A firm date on the calendar can break the spell.',
+      'You may also put off big moves. Starting a business, going back to school or changing fields can always wait until next year. A man who has dreamed of opening a bicycle repair shop for twenty years keeps waiting for the right moment. The trine makes the waiting comfortable, which is why it can last so long. A firm date on the calendar can break the spell.',
       'Sometimes the undeveloped side sticks to rules without asking why. You follow procedures because that is how it has always been done. A clerk applies an outdated policy to a customer even though it makes no sense in this case. Saturn values structure. It also values judgment. Asking whether a rule still serves its purpose is a sign of real authority.',
     ],
   },

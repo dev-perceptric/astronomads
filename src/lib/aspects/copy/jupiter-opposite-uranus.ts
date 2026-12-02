@@ -135,7 +135,7 @@ export const JUPITER_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Jupiter opposite Uranus a generational aspect?',
-      a: 'Partly. Both planets move slowly, so the opposition lasts from a few weeks to several months, and everyone born in that window shares it. Recent windows include 1989 and 1990, 2003 and 2004, and 2016 and 2017. Your houses and contacts to personal planets make it personal.',
+      a: 'In part. A Jupiter and Uranus opposition holds for weeks or months, so a whole group of babies shares it. The most recent ones fell in 1989 and 1990, 2003 and 2004, and 2016 and 2017. What makes yours personal is the pair of houses it spans and any link to your Sun, Moon or other personal planets.',
     },
   ],
   bySign: [
@@ -155,5 +155,5 @@ export const JUPITER_OPPOSITE_URANUS: AspectCopy = {
     'Across the 6th and 12th houses, the opposition pulls between routine and retreat. Daily work and health habits compete with rest, solitude and the inner life. Punishing hours followed by a crash into weeks of exhaustion is the warning sign. Developed, you build a rhythm that includes both service and retreat, so the work stays sustainable and the inner life stays nourished.',
   ],
   outOfSign:
-    'An out of sign opposition forms when Jupiter and Uranus are about 180 degrees apart by degree but sit in signs that fall just short of facing each other. In August 2003, Jupiter in late Leo faced Uranus in the first degree of Pisces, joining fire and water across an uneven line. It is a real opposition with a real pull, but the two ends can be harder to name because they come from signs that rarely speak to each other. The seesaw may feel lopsided, with one end heavier than the other.',
+    'An out of sign opposition forms when Jupiter and Uranus are about 180 degrees apart by degree but sit in signs that fall just short of facing each other. In August 2003, Jupiter in late Leo faced Uranus in the opening degrees of Pisces, joining fire and water across an uneven line. It is a real opposition with a real pull, but the two ends can be harder to name because they come from signs that rarely speak to each other. The seesaw may feel lopsided, with one end heavier than the other.',
 };

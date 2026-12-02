@@ -107,7 +107,7 @@ export const SATURN_TRINE_URANUS: AspectCopy = {
     'In water signs, the trine works through feeling and care. Cancer, Scorpio and Pisces bring empathy and depth. Many born in late 2003 and 2004 have Saturn in Cancer and Uranus in Pisces, and those born in 1925 and 1926 had Saturn in Scorpio and Uranus in Pisces. One of them might set up a support group for young carers, with a steady schedule and a warm tone. The risk is mood, with progress tied too closely to how you feel that week.',
   ],
   outOfSign:
-    'A trine can also form by degree while the signs belong to different elements. Some babies born in early 1956 have Saturn at 28 degrees of Scorpio and Uranus at the very start of Leo. The gap is a true 118 degrees, yet water meets fire instead of water. The flow is real and a little less smooth. Scorpio brings depth and staying power, while Leo brings pride and a wish to be seen. Read it as genuine talent with an unexpected blend of styles.',
+    'Count degrees instead of signs, and a trine can cross elements. In early 1956, some babies arrived with Saturn at 28 degrees of Scorpio and Uranus at the very start of Leo. The gap is a true 118 degrees, yet water meets fire instead of water. The flow is real and a little less smooth. Scorpio brings depth and staying power, while Leo brings pride and a wish to be seen. Read it as genuine talent with an unexpected blend of styles.',
   faq: [
     {
       q: 'What does Saturn trine Uranus mean in a birth chart?',

@@ -13,7 +13,7 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     strained: ['impatient with limits', 'rebels on reflex', 'overpromises', 'risky all or nothing bets', 'quits mid stream', 'argues to win', 'chases the next high', 'scattered energy'],
   },
   description: [
-    'Start with what each planet wants. Jupiter wants growth. It shows what you believe in, how you reach for more and where you hope life will be generous. It can overdo things, promising too much or reaching too far. Uranus is the planet of sudden change. It wakes you up, breaks routines and brings the jolt of a new idea. It also hates being told what to do. Jupiter enlarges. Uranus disrupts. Both look ahead, but they want different kinds of future.',
+    'Start with what each planet wants. Jupiter wants growth. It shows what you believe in, how you reach for more and where you hope life will be generous. It can overdo things, promising too much or reaching too far. Uranus wants change, and it wants it now. It wakes you up, breaks routines and brings the jolt of a new idea. It also hates being told what to do. Jupiter enlarges. Uranus disrupts. Both look ahead, but they want different kinds of future.',
     'A square is a 90 degree angle between two planets, within 6 degrees on our charts. It is the aspect of friction. The planets sit in signs that share a mode, both cardinal, both fixed or both mutable, but differ in element, so they push in the same rhythm while wanting different things. A square rarely settles into comfort. It keeps asking for action. That pressure can feel uncomfortable, yet it is also what gets things built.',
     'Slow movers make long windows, and every child born inside one of these square windows carries it. Recent windows include 1965 and 1966, 1972 and 1973, 1979, 1986 and 1987, 1992 and 1993, 2000, 2006 and 2007, 2013 and 2014, and the turn of 2021. As a generation, these groups often feel impatient with the systems they inherit and keen to rebuild them. The personal side lives in the houses involved and in links to your Sun, Moon, Venus, Mars and angles.',
     'An apprentice electrician keeps suggesting smarter wiring layouts to a boss who likes the old way. Each suggestion gets a shrug. The friction builds for two years. He studies at night, takes small side jobs to test his ideas and, at thirty, opens his own firm doing exactly what he once pitched. That is the square at work: the pressure between more and different that, once aimed, turns into a business, a reform or a better method.',
@@ -79,7 +79,7 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
       'Whole working lives can bend around these clashes when the 10th or 6th house is involved. Jobs end suddenly. Plans flip. Each Jupiter return, about every 12 years, can stir the urge to burn it all down and start fresh. The developed shift begins when you learn to argue for change from inside, with patience and allies, before walking out the door.',
     ],
     money: [
-      'The big bet is the undeveloped square\'s favorite money move. You might put a whole bonus into a new coin because a friend swears it will triple. Some bets win, which only feeds the habit. Others wipe out months of savings. The thrill of the risk becomes part of the reward, and you start making choices for the rush more than for the result.',
+      'The big bet is the undeveloped square\'s favorite money move. You might put a whole bonus into a new coin because a friend swears it will triple. A win now and then only feeds the habit. Others wipe out months of savings. The thrill of the risk becomes part of the reward, and you start making choices for the rush more than for the result.',
       'Swings between extremes are common: careful saving for months, then a burst of spending on a new hobby kit or a trip booked on a whim. Think of the furniture maker who buys a costly new lathe on Monday and realizes on Friday that rent is due and the account is empty. The swings make it hard to build anything steady.',
       'Shared money can get caught in these swings too, especially with the square touching the 2nd or 8th house. A partner may feel anxious about your sudden decisions. The repair is a set of simple rules you agree to in advance: a cap on risky bets, a waiting period before big buys and a savings account that only moves with two signatures.',
     ],
@@ -132,11 +132,11 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'Does Jupiter square Uranus calm down with age?',
-      a: 'The drive stays, but the edge often softens. The twenties tend to be the most restless. Many people find their stride in their thirties or forties, once they pick a cause or a craft big enough to hold their energy. Each Jupiter return, about every 12 years, can bring the itch back for a while.',
+      a: 'The drive stays, but the edge often softens. Early adulthood usually runs hottest. Many people find their stride in their thirties or forties, once they pick a cause or a craft big enough to hold their energy. Each Jupiter return, about every 12 years, can bring the itch back for a while.',
     },
     {
       q: 'Is Jupiter square Uranus a generational aspect?',
-      a: 'Partly. Both planets move slowly, so the square lasts from a few weeks to several months, and everyone born in that window shares it. It appears twice in every 14 year cycle. Your houses and any contacts to personal planets make it personal.',
+      a: 'Yes, in part. Each square window stays open for weeks or months, and it opens twice in every 14 year cycle, so clusters of children share it. Whether it runs loud or soft in one life depends on the houses it touches and on links to the Sun, Moon, Venus or Mars.',
     },
     {
       q: 'What is the difference between Jupiter square Uranus and Jupiter conjunct Uranus?',
@@ -149,5 +149,5 @@ export const JUPITER_SQUARE_URANUS: AspectCopy = {
     'In mutable signs, the square scatters and adapts. Gemini, Virgo, Sagittarius and Pisces change shape easily, so the friction shows as too many ideas at once and a habit of switching paths. This version came in 1965 and 1966 across Gemini and Virgo, and in 1986, 1987, 2006 and 2007 across Sagittarius and Pisces. It often produces the student who changes majors four times and then finds the one field that ties all four together.',
   ],
   outOfSign:
-    'An out of sign square forms when Jupiter and Uranus are about 90 degrees apart by degree but sit in signs that usually get along. Babies born from mid December 2026 into the first days of January 2027 have one, with Jupiter in late Leo and Uranus in early Gemini. It is a real square, with real friction, but it can feel friendlier than it looks. The two signs like each other, so the push between growth and change may come with more humor and less heat.',
+    'An out of sign square forms when Jupiter and Uranus are about 90 degrees apart by degree but sit in signs that usually get along. Babies born between mid December 2026 and the first days of January 2027 carry one, with Jupiter in late Leo and Uranus in early Gemini. It is a real square, with real friction, but it can feel friendlier than it looks. The two signs like each other, so the push between growth and change may come with more humor and less heat.',
 };

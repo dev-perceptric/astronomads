@@ -17,7 +17,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     'An opposition is a 180 degree angle, half the circle. We draw it within 7 degrees. Its nature is polarity: a pull between two ends, often seen in other people. Think of the long pole a tightrope walker carries. Weight at both ends keeps the walker upright. Drop either end and the walker falls. Saturn and Uranus are the two weights, and your task is to hold the pole level as you cross.',
     'Saturn opposes Uranus at the halfway point of their 45 year cycle, when the structures built at the last conjunction meet the force of change. Our engine places the waves of the last century in 1917 to 1920, 1964 to 1968 and 2007 to 2011, with the next due from 2055 to 2058. The mid 1960s babies arrived in a decade when old customs and new freedoms argued loudly in public. The 2007 to 2010 babies arrived as banks shook and the smartphone settled into every hand.',
     'In one life, the opposition often plays out through relationships. A building inspector with this aspect might spend her days checking codes and then fall for a sculptor who lives in a converted bus. For a while each wants the other to change. Over years they learn to borrow from each other. She takes a welding class. He gets the bus registered and insured. Each holds one end of the pole, and the marriage stays upright.',
-    'This page lists developed and undeveloped traits, and both belong to the same opposition. Most people with it live some of each, sometimes in a single week. On Monday you hear both sides of a fight at work with real fairness. By Saturday you have slammed a door on a partner who asked you to plan ahead. Which side leads depends on how old you are, how much pressure you carry, who stands beside you and the effort you make. Undeveloped is the first step, never a verdict.',
+    'This page lists developed and undeveloped traits, and both belong to the same opposition. Most people with it live some of each, sometimes within days. On Monday you hear both sides of a fight at work with real fairness. By Saturday you have slammed a door on a partner who asked you to plan ahead. Which side leads depends on how old you are, how much pressure you carry, who stands beside you and the effort you make. Undeveloped is the first step, never a verdict.',
   ],
   quote: 'Saturn opposite Uranus hands you the tightrope walker\'s pole. Hold both ends, and you can cross almost anything.',
   best: {
@@ -44,7 +44,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     money: [
       'With money, the developed opposition builds a plan with room for both safety and adventure. You might keep a solid emergency fund and a separate account marked for bold moves. Each side needs the other. Safety alone feels dull and adventure alone feels reckless. With both in place, you can say yes to a chance without losing sleep over the rent.',
       'You also learn from people with different money styles. A careful saver might go into a small business with a natural risk taker and let each handle their strength. One watches costs. The other spots openings. A pair running a bicycle repair shop this way might grow it into three shops over a decade, each partner trusting the other with the half they find hard.',
-      'Over time, you tend to make steady progress with a few bold leaps. You might buy a modest flat and, years later, sell it to fund a year teaching abroad. Each leap launches from a secure base. A useful habit is a yearly money review with two questions on one page: what keeps me safe, and what sets me free? Both deserve a line in the budget.',
+      'Over time, you tend to make steady progress with a few bold leaps. You might buy a modest flat and, years later, sell it to fund a year teaching abroad. Each leap launches from a secure base. Each January, write two questions at the top of one page: what keeps me safe, and what sets me free? Both deserve a line in the budget.',
     ],
     feelings: [
       'Inside, the developed opposition feels like a calm center between two strong pulls. You still feel the tug toward safety and the tug toward freedom. Neither one runs your life now. You listen to both and then choose. A job offer in another city gets a week of real thought, with a list for each side, instead of a panicked yes or a frightened no.',
@@ -79,7 +79,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
       'A better path is work that holds both sides at once. A role inside a stable company that lets you lead new projects fits well. So does a freelance career with one steady anchor client paying the base bills. The goal is to stop choosing one end of the pole and start building a working life where both ends have a place to rest.',
     ],
     money: [
-      'With money, the undeveloped opposition swings between extremes. You might save hard for a year, then spend it all on a trip or a new venture in one week. Or you clutch every coin while a partner spends freely, and the two of you fight about it at the kitchen table. The swings leave you anxious and often short just when you need a cushion.',
+      'With money, the undeveloped opposition swings between extremes. You might save hard for a year, then spend it all on a trip or a new venture in one week. Or you clutch every coin while a partner spends freely, and the two of you fight about it at the kitchen table. The swings keep you on edge and leave you short just when you need a cushion.',
       'You may also project money fears onto others. A partner who spends looks reckless to you. A partner who saves looks stingy. In truth you carry both urges and have handed one to them. Seeing this can turn a money fight into a money talk. Ask each other what the money means: safety for one of you, perhaps, and freedom for the other.',
       'One practical habit helps. Set up two accounts, one for safety and one for freedom, and agree on how much goes into each on payday. Both needs are met and neither has to win. Over a year or two, the swings settle. Money starts to feel like a tool you share, and the kitchen table goes back to being a place for dinner.',
     ],
@@ -102,7 +102,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
   ],
   bySign: [
     'Across Aries and Libra, the opposition pulls between self and partner. Aries wants to act alone and fast. Libra wants fairness and agreement. A small group born in 2010 and 2011 has Saturn in Libra and Uranus in Aries, and a large wave arrives from 2055 to 2058 with Saturn in Aries and Uranus in Libra. Someone with it might found a shop alone, then learn to share the keys with a partner. The task is to lead without running over people.',
-    'Across Taurus and Scorpio, the opposition pulls between what you own and what you share. Taurus wants to hold on. Scorpio wants deep change and shared power. The engine finds no wave on this axis between 1890 and 2100, so this reading is a sketch. A person with it might guard savings tightly, then face a crisis that forces them to pool money with family. The task is to loosen control without losing your footing.',
+    'Across Taurus and Scorpio, the opposition pulls between what you own and what you share. Taurus wants to hold on. Scorpio wants deep change and shared power. The engine finds no wave on this axis between 1890 and 2100, so this reading is a sketch. Picture someone who guards savings tightly, then faces a crisis that forces them to pool money with family. The task is to loosen control without losing your footing.',
     'Across Gemini and Sagittarius, the opposition pulls between facts and beliefs. Gemini wants to gather information and talk it over. Sagittarius wants meaning and a big picture. The engine finds no wave on this axis between 1890 and 2100. Someone with it might swing between endless research and sudden leaps of faith, reading forty reviews of a car and then buying a different one on a hunch. The task is to let facts and beliefs inform each other.',
     'Across Cancer and Capricorn, the opposition pulls between home and career. Cancer wants roots and family. Capricorn wants achievement and standing. The engine finds no wave on this axis between 1890 and 2100. A person with it might feel torn between caring for an aging parent and taking a promotion two hundred miles away. The task is to build a life where both roots and ambition get real time and respect.',
     'Across Leo and Aquarius, the opposition pulls between personal glory and the good of the group. Leo wants to shine. Aquarius wants to serve the cause. The most recent wave was born from 1917 to 1919, with Saturn in Leo and Uranus in Aquarius. Saturn and Uranus both find Leo uneasy, so pride can harden here. Someone with it might lead a choir and then hand the solos to newcomers. The task is to shine in a way that lifts the crowd.',
@@ -117,7 +117,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     'Across the 6th and 12th houses, the opposition pulls between daily duty and inner retreat. You may push hard at work, then crash and need time alone. Health can mirror this swing. A person with it might work twelve hour shifts for months, then vanish for a week with the phone switched off. The task is to build rest into the routine, so you never have to break down to get it.',
   ],
   outOfSign:
-    'An opposition can also form by degree while the signs fail to face each other. Some babies born in late 1967 have Saturn at 1 degree of Aries and Uranus at 28 degrees of Virgo. That gap is 177 degrees, a real opposition, yet fire faces earth instead of air. The pull works and feels a little less clean. Aries brings bold action and Virgo brings careful detail, so read it as a tug between doing a thing and perfecting it, with the usual lessons of balance.',
+    'Late 1967 gave some babies an opposition that ignores the sign line: Saturn at 1 degree of Aries and Uranus at 28 degrees of Virgo. That gap is 177 degrees, a real opposition, yet fire faces earth instead of air. The pull works and feels a little less clean. Aries brings bold action and Virgo brings careful detail, so read it as a tug between doing a thing and perfecting it, with the usual lessons of balance.',
   faq: [
     {
       q: 'What is Saturn opposite Uranus in a natal chart?',
@@ -125,7 +125,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'How common is Saturn opposite Uranus?',
-      a: 'Around 4 people in 100 are born with it. The engine counted the opposition within 7 degrees on about 4 percent of days from 1900 to 2025. Its waves fell in 1917 to 1920, 1964 to 1968 and 2007 to 2011, and the next group arrives from 2055 to 2058.',
+      a: 'Around 4 people in 100 are born with it. The engine counted the opposition within 7 degrees on about 4 percent of days from 1900 to 2025. Its waves fell in 1917 to 1920, 1964 to 1968 and 2007 to 2011, and the next is due from 2055 to 2058.',
     },
     {
       q: 'Is Saturn opposite Uranus a hard aspect?',
@@ -153,7 +153,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'What does my birth time add to this aspect?',
-      a: 'The date alone shows whether you have the opposition, since both planets move slowly. The time adds the houses, which name the two areas of life the tug runs between, such as home and career or self and partner.',
+      a: 'Your birthday alone reveals the opposition, since both planets move slowly. The time adds the houses, which name the two areas of life the tug runs between, such as home and career or self and partner.',
     },
   ],
 };
