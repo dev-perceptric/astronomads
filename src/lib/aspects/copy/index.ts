@@ -13,6 +13,10 @@ import { SUN_TRINE_MARS } from './sun-trine-mars';
 import { SUN_OPPOSITE_MARS } from './sun-opposite-mars';
 import { SUN_QUINTILE_MARS } from './sun-quintile-mars';
 import { SUN_BIQUINTILE_MARS } from './sun-biquintile-mars';
+import { SUN_CONJUNCT_JUPITER } from './sun-conjunct-jupiter';
+import { SUN_SEXTILE_JUPITER } from './sun-sextile-jupiter';
+import { SUN_SQUARE_JUPITER } from './sun-square-jupiter';
+import { SUN_TRINE_JUPITER } from './sun-trine-jupiter';
 import { SUN_CONJUNCT_SATURN } from './sun-conjunct-saturn';
 import { SUN_SEXTILE_SATURN } from './sun-sextile-saturn';
 import { SUN_SQUARE_SATURN } from './sun-square-saturn';
@@ -21,6 +25,11 @@ import { SUN_OPPOSITE_SATURN } from './sun-opposite-saturn';
 import { SUN_QUINTILE_SATURN } from './sun-quintile-saturn';
 import { SUN_BIQUINTILE_SATURN } from './sun-biquintile-saturn';
 import { SUN_CONJUNCT_URANUS } from './sun-conjunct-uranus';
+import { SUN_SEXTILE_URANUS } from './sun-sextile-uranus';
+import { SUN_SQUARE_URANUS } from './sun-square-uranus';
+import { SUN_TRINE_URANUS } from './sun-trine-uranus';
+import { SUN_CONJUNCT_NEPTUNE } from './sun-conjunct-neptune';
+import { SUN_SEXTILE_NEPTUNE } from './sun-sextile-neptune';
 import { SUN_CONJUNCT_PLUTO } from './sun-conjunct-pluto';
 import { SUN_SEXTILE_PLUTO } from './sun-sextile-pluto';
 import { SUN_SQUARE_PLUTO } from './sun-square-pluto';
@@ -28,6 +37,10 @@ import { SUN_TRINE_PLUTO } from './sun-trine-pluto';
 import { SUN_OPPOSITE_PLUTO } from './sun-opposite-pluto';
 import { SUN_QUINTILE_PLUTO } from './sun-quintile-pluto';
 import { SUN_BIQUINTILE_PLUTO } from './sun-biquintile-pluto';
+import { MOON_CONJUNCT_MERCURY } from './moon-conjunct-mercury';
+import { MOON_SEXTILE_MERCURY } from './moon-sextile-mercury';
+import { MOON_SQUARE_MERCURY } from './moon-square-mercury';
+import { MOON_TRINE_MERCURY } from './moon-trine-mercury';
 import { MOON_CONJUNCT_VENUS } from './moon-conjunct-venus';
 import { MOON_SEXTILE_VENUS } from './moon-sextile-venus';
 import { MOON_SQUARE_VENUS } from './moon-square-venus';
@@ -57,6 +70,16 @@ import { MOON_OPPOSITE_SATURN } from './moon-opposite-saturn';
 import { MOON_QUINTILE_SATURN } from './moon-quintile-saturn';
 import { MOON_BIQUINTILE_SATURN } from './moon-biquintile-saturn';
 import { MOON_CONJUNCT_URANUS } from './moon-conjunct-uranus';
+import { MOON_SEXTILE_URANUS } from './moon-sextile-uranus';
+import { MOON_SQUARE_URANUS } from './moon-square-uranus';
+import { MOON_TRINE_URANUS } from './moon-trine-uranus';
+import { MOON_CONJUNCT_NEPTUNE } from './moon-conjunct-neptune';
+import { MOON_SEXTILE_NEPTUNE } from './moon-sextile-neptune';
+import { MOON_SQUARE_NEPTUNE } from './moon-square-neptune';
+import { MOON_TRINE_NEPTUNE } from './moon-trine-neptune';
+import { MOON_OPPOSITE_NEPTUNE } from './moon-opposite-neptune';
+import { MOON_QUINTILE_NEPTUNE } from './moon-quintile-neptune';
+import { MOON_BIQUINTILE_NEPTUNE } from './moon-biquintile-neptune';
 import { MOON_CONJUNCT_PLUTO } from './moon-conjunct-pluto';
 import { MOON_SEXTILE_PLUTO } from './moon-sextile-pluto';
 import { MOON_SQUARE_PLUTO } from './moon-square-pluto';
@@ -64,6 +87,13 @@ import { MOON_TRINE_PLUTO } from './moon-trine-pluto';
 import { MOON_OPPOSITE_PLUTO } from './moon-opposite-pluto';
 import { MOON_QUINTILE_PLUTO } from './moon-quintile-pluto';
 import { MOON_BIQUINTILE_PLUTO } from './moon-biquintile-pluto';
+import { MERCURY_CONJUNCT_VENUS } from './mercury-conjunct-venus';
+import { MERCURY_SEXTILE_VENUS } from './mercury-sextile-venus';
+import { MERCURY_CONJUNCT_MARS } from './mercury-conjunct-mars';
+import { MERCURY_SEXTILE_MARS } from './mercury-sextile-mars';
+import { MERCURY_SQUARE_MARS } from './mercury-square-mars';
+import { MERCURY_CONJUNCT_JUPITER } from './mercury-conjunct-jupiter';
+import { MERCURY_SEXTILE_JUPITER } from './mercury-sextile-jupiter';
 import { MERCURY_CONJUNCT_SATURN } from './mercury-conjunct-saturn';
 import { MERCURY_SEXTILE_SATURN } from './mercury-sextile-saturn';
 import { MERCURY_SQUARE_SATURN } from './mercury-square-saturn';
@@ -71,6 +101,10 @@ import { MERCURY_TRINE_SATURN } from './mercury-trine-saturn';
 import { MERCURY_OPPOSITE_SATURN } from './mercury-opposite-saturn';
 import { MERCURY_QUINTILE_SATURN } from './mercury-quintile-saturn';
 import { MERCURY_BIQUINTILE_SATURN } from './mercury-biquintile-saturn';
+import { MERCURY_CONJUNCT_PLUTO } from './mercury-conjunct-pluto';
+import { MERCURY_SEXTILE_PLUTO } from './mercury-sextile-pluto';
+import { MERCURY_SQUARE_PLUTO } from './mercury-square-pluto';
+import { MERCURY_TRINE_PLUTO } from './mercury-trine-pluto';
 import { VENUS_CONJUNCT_MARS } from './venus-conjunct-mars';
 import { VENUS_SQUARE_MARS } from './venus-square-mars';
 import { VENUS_TRINE_MARS } from './venus-trine-mars';
@@ -90,6 +124,9 @@ import { VENUS_OPPOSITE_SATURN } from './venus-opposite-saturn';
 import { VENUS_QUINTILE_SATURN } from './venus-quintile-saturn';
 import { VENUS_BIQUINTILE_SATURN } from './venus-biquintile-saturn';
 import { VENUS_CONJUNCT_URANUS } from './venus-conjunct-uranus';
+import { VENUS_SEXTILE_URANUS } from './venus-sextile-uranus';
+import { VENUS_SQUARE_URANUS } from './venus-square-uranus';
+import { VENUS_TRINE_URANUS } from './venus-trine-uranus';
 import { VENUS_CONJUNCT_NEPTUNE } from './venus-conjunct-neptune';
 import { VENUS_SEXTILE_NEPTUNE } from './venus-sextile-neptune';
 import { VENUS_SQUARE_NEPTUNE } from './venus-square-neptune';
@@ -104,6 +141,12 @@ import { VENUS_TRINE_PLUTO } from './venus-trine-pluto';
 import { VENUS_OPPOSITE_PLUTO } from './venus-opposite-pluto';
 import { VENUS_QUINTILE_PLUTO } from './venus-quintile-pluto';
 import { VENUS_BIQUINTILE_PLUTO } from './venus-biquintile-pluto';
+import { VENUS_CONJUNCT_CHIRON } from './venus-conjunct-chiron';
+import { VENUS_SEXTILE_CHIRON } from './venus-sextile-chiron';
+import { VENUS_CONJUNCT_ASCENDANT } from './venus-conjunct-ascendant';
+import { VENUS_SEXTILE_ASCENDANT } from './venus-sextile-ascendant';
+import { VENUS_SQUARE_ASCENDANT } from './venus-square-ascendant';
+import { VENUS_TRINE_ASCENDANT } from './venus-trine-ascendant';
 import { MARS_CONJUNCT_JUPITER } from './mars-conjunct-jupiter';
 import { MARS_SEXTILE_JUPITER } from './mars-sextile-jupiter';
 import { MARS_SQUARE_JUPITER } from './mars-square-jupiter';
@@ -140,6 +183,11 @@ import { MARS_OPPOSITE_PLUTO } from './mars-opposite-pluto';
 import { MARS_QUINTILE_PLUTO } from './mars-quintile-pluto';
 import { MARS_BIQUINTILE_PLUTO } from './mars-biquintile-pluto';
 import { JUPITER_CONJUNCT_SATURN } from './jupiter-conjunct-saturn';
+import { JUPITER_SEXTILE_SATURN } from './jupiter-sextile-saturn';
+import { JUPITER_SQUARE_SATURN } from './jupiter-square-saturn';
+import { JUPITER_TRINE_SATURN } from './jupiter-trine-saturn';
+import { JUPITER_CONJUNCT_PLUTO } from './jupiter-conjunct-pluto';
+import { JUPITER_SEXTILE_PLUTO } from './jupiter-sextile-pluto';
 import { SATURN_CONJUNCT_NEPTUNE } from './saturn-conjunct-neptune';
 import { SATURN_SEXTILE_NEPTUNE } from './saturn-sextile-neptune';
 import { SATURN_SQUARE_NEPTUNE } from './saturn-square-neptune';
@@ -147,6 +195,7 @@ import { SATURN_TRINE_NEPTUNE } from './saturn-trine-neptune';
 import { SATURN_OPPOSITE_NEPTUNE } from './saturn-opposite-neptune';
 import { SATURN_QUINTILE_NEPTUNE } from './saturn-quintile-neptune';
 import { SATURN_BIQUINTILE_NEPTUNE } from './saturn-biquintile-neptune';
+import { SATURN_CONJUNCT_CHIRON } from './saturn-conjunct-chiron';
 import { PLUTO_CONJUNCT_ASCENDANT } from './pluto-conjunct-ascendant';
 import { PLUTO_SEXTILE_ASCENDANT } from './pluto-sextile-ascendant';
 import { PLUTO_SQUARE_ASCENDANT } from './pluto-square-ascendant';
@@ -191,6 +240,10 @@ import { SYNASTRY_SUN_QUINTILE_PLUTO } from './synastry-sun-quintile-pluto';
 import { SYNASTRY_SUN_BIQUINTILE_PLUTO } from './synastry-sun-biquintile-pluto';
 import { SYNASTRY_MOON_CONJUNCT_MERCURY } from './synastry-moon-conjunct-mercury';
 import { SYNASTRY_MOON_SEXTILE_MERCURY } from './synastry-moon-sextile-mercury';
+import { SYNASTRY_MOON_SQUARE_MERCURY } from './synastry-moon-square-mercury';
+import { SYNASTRY_MOON_TRINE_MERCURY } from './synastry-moon-trine-mercury';
+import { SYNASTRY_MOON_OPPOSITE_MERCURY } from './synastry-moon-opposite-mercury';
+import { SYNASTRY_MOON_QUINTILE_MERCURY } from './synastry-moon-quintile-mercury';
 import { SYNASTRY_MOON_CONJUNCT_VENUS } from './synastry-moon-conjunct-venus';
 import { SYNASTRY_MOON_SEXTILE_VENUS } from './synastry-moon-sextile-venus';
 import { SYNASTRY_MOON_SQUARE_VENUS } from './synastry-moon-square-venus';
@@ -220,6 +273,9 @@ import { SYNASTRY_MOON_OPPOSITE_PLUTO } from './synastry-moon-opposite-pluto';
 import { SYNASTRY_MOON_QUINTILE_PLUTO } from './synastry-moon-quintile-pluto';
 import { SYNASTRY_MOON_BIQUINTILE_PLUTO } from './synastry-moon-biquintile-pluto';
 import { SYNASTRY_MOON_CONJUNCT_ASCENDANT } from './synastry-moon-conjunct-ascendant';
+import { SYNASTRY_MOON_SEXTILE_ASCENDANT } from './synastry-moon-sextile-ascendant';
+import { SYNASTRY_MOON_SQUARE_ASCENDANT } from './synastry-moon-square-ascendant';
+import { SYNASTRY_MOON_TRINE_ASCENDANT } from './synastry-moon-trine-ascendant';
 import { SYNASTRY_VENUS_CONJUNCT_MARS } from './synastry-venus-conjunct-mars';
 import { SYNASTRY_VENUS_SEXTILE_MARS } from './synastry-venus-sextile-mars';
 import { SYNASTRY_VENUS_SQUARE_MARS } from './synastry-venus-square-mars';
@@ -270,6 +326,10 @@ import { SYNASTRY_VENUS_OPPOSITE_ASCENDANT } from './synastry-venus-opposite-asc
 import { SYNASTRY_VENUS_QUINTILE_ASCENDANT } from './synastry-venus-quintile-ascendant';
 import { SYNASTRY_VENUS_BIQUINTILE_ASCENDANT } from './synastry-venus-biquintile-ascendant';
 import { SYNASTRY_MARS_CONJUNCT_JUPITER } from './synastry-mars-conjunct-jupiter';
+import { SYNASTRY_MARS_SEXTILE_JUPITER } from './synastry-mars-sextile-jupiter';
+import { SYNASTRY_MARS_SQUARE_JUPITER } from './synastry-mars-square-jupiter';
+import { SYNASTRY_MARS_TRINE_JUPITER } from './synastry-mars-trine-jupiter';
+import { SYNASTRY_MARS_OPPOSITE_JUPITER } from './synastry-mars-opposite-jupiter';
 import { SYNASTRY_MARS_CONJUNCT_SATURN } from './synastry-mars-conjunct-saturn';
 import { SYNASTRY_MARS_SEXTILE_SATURN } from './synastry-mars-sextile-saturn';
 import { SYNASTRY_MARS_SQUARE_SATURN } from './synastry-mars-square-saturn';
@@ -291,6 +351,8 @@ import { SYNASTRY_MARS_TRINE_ASCENDANT } from './synastry-mars-trine-ascendant';
 import { SYNASTRY_MARS_OPPOSITE_ASCENDANT } from './synastry-mars-opposite-ascendant';
 import { SYNASTRY_MARS_QUINTILE_ASCENDANT } from './synastry-mars-quintile-ascendant';
 import { SYNASTRY_MARS_BIQUINTILE_ASCENDANT } from './synastry-mars-biquintile-ascendant';
+import { SYNASTRY_PLUTO_CONJUNCT_ASCENDANT } from './synastry-pluto-conjunct-ascendant';
+import { SYNASTRY_PLUTO_SEXTILE_ASCENDANT } from './synastry-pluto-sextile-ascendant';
 import type { AspectCopy } from '../types';
 
 /** Aspects whose page is written, by slug ("venus-trine-mars", "synastry-venus-trine-mars"). Made by scripts/aspect-pages.mjs. */
@@ -310,6 +372,10 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-opposite-mars': SUN_OPPOSITE_MARS,
   'sun-quintile-mars': SUN_QUINTILE_MARS,
   'sun-biquintile-mars': SUN_BIQUINTILE_MARS,
+  'sun-conjunct-jupiter': SUN_CONJUNCT_JUPITER,
+  'sun-sextile-jupiter': SUN_SEXTILE_JUPITER,
+  'sun-square-jupiter': SUN_SQUARE_JUPITER,
+  'sun-trine-jupiter': SUN_TRINE_JUPITER,
   'sun-conjunct-saturn': SUN_CONJUNCT_SATURN,
   'sun-sextile-saturn': SUN_SEXTILE_SATURN,
   'sun-square-saturn': SUN_SQUARE_SATURN,
@@ -318,6 +384,11 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-quintile-saturn': SUN_QUINTILE_SATURN,
   'sun-biquintile-saturn': SUN_BIQUINTILE_SATURN,
   'sun-conjunct-uranus': SUN_CONJUNCT_URANUS,
+  'sun-sextile-uranus': SUN_SEXTILE_URANUS,
+  'sun-square-uranus': SUN_SQUARE_URANUS,
+  'sun-trine-uranus': SUN_TRINE_URANUS,
+  'sun-conjunct-neptune': SUN_CONJUNCT_NEPTUNE,
+  'sun-sextile-neptune': SUN_SEXTILE_NEPTUNE,
   'sun-conjunct-pluto': SUN_CONJUNCT_PLUTO,
   'sun-sextile-pluto': SUN_SEXTILE_PLUTO,
   'sun-square-pluto': SUN_SQUARE_PLUTO,
@@ -325,6 +396,10 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-opposite-pluto': SUN_OPPOSITE_PLUTO,
   'sun-quintile-pluto': SUN_QUINTILE_PLUTO,
   'sun-biquintile-pluto': SUN_BIQUINTILE_PLUTO,
+  'moon-conjunct-mercury': MOON_CONJUNCT_MERCURY,
+  'moon-sextile-mercury': MOON_SEXTILE_MERCURY,
+  'moon-square-mercury': MOON_SQUARE_MERCURY,
+  'moon-trine-mercury': MOON_TRINE_MERCURY,
   'moon-conjunct-venus': MOON_CONJUNCT_VENUS,
   'moon-sextile-venus': MOON_SEXTILE_VENUS,
   'moon-square-venus': MOON_SQUARE_VENUS,
@@ -354,6 +429,16 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-quintile-saturn': MOON_QUINTILE_SATURN,
   'moon-biquintile-saturn': MOON_BIQUINTILE_SATURN,
   'moon-conjunct-uranus': MOON_CONJUNCT_URANUS,
+  'moon-sextile-uranus': MOON_SEXTILE_URANUS,
+  'moon-square-uranus': MOON_SQUARE_URANUS,
+  'moon-trine-uranus': MOON_TRINE_URANUS,
+  'moon-conjunct-neptune': MOON_CONJUNCT_NEPTUNE,
+  'moon-sextile-neptune': MOON_SEXTILE_NEPTUNE,
+  'moon-square-neptune': MOON_SQUARE_NEPTUNE,
+  'moon-trine-neptune': MOON_TRINE_NEPTUNE,
+  'moon-opposite-neptune': MOON_OPPOSITE_NEPTUNE,
+  'moon-quintile-neptune': MOON_QUINTILE_NEPTUNE,
+  'moon-biquintile-neptune': MOON_BIQUINTILE_NEPTUNE,
   'moon-conjunct-pluto': MOON_CONJUNCT_PLUTO,
   'moon-sextile-pluto': MOON_SEXTILE_PLUTO,
   'moon-square-pluto': MOON_SQUARE_PLUTO,
@@ -361,6 +446,13 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-opposite-pluto': MOON_OPPOSITE_PLUTO,
   'moon-quintile-pluto': MOON_QUINTILE_PLUTO,
   'moon-biquintile-pluto': MOON_BIQUINTILE_PLUTO,
+  'mercury-conjunct-venus': MERCURY_CONJUNCT_VENUS,
+  'mercury-sextile-venus': MERCURY_SEXTILE_VENUS,
+  'mercury-conjunct-mars': MERCURY_CONJUNCT_MARS,
+  'mercury-sextile-mars': MERCURY_SEXTILE_MARS,
+  'mercury-square-mars': MERCURY_SQUARE_MARS,
+  'mercury-conjunct-jupiter': MERCURY_CONJUNCT_JUPITER,
+  'mercury-sextile-jupiter': MERCURY_SEXTILE_JUPITER,
   'mercury-conjunct-saturn': MERCURY_CONJUNCT_SATURN,
   'mercury-sextile-saturn': MERCURY_SEXTILE_SATURN,
   'mercury-square-saturn': MERCURY_SQUARE_SATURN,
@@ -368,6 +460,10 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-opposite-saturn': MERCURY_OPPOSITE_SATURN,
   'mercury-quintile-saturn': MERCURY_QUINTILE_SATURN,
   'mercury-biquintile-saturn': MERCURY_BIQUINTILE_SATURN,
+  'mercury-conjunct-pluto': MERCURY_CONJUNCT_PLUTO,
+  'mercury-sextile-pluto': MERCURY_SEXTILE_PLUTO,
+  'mercury-square-pluto': MERCURY_SQUARE_PLUTO,
+  'mercury-trine-pluto': MERCURY_TRINE_PLUTO,
   'venus-conjunct-mars': VENUS_CONJUNCT_MARS,
   'venus-square-mars': VENUS_SQUARE_MARS,
   'venus-trine-mars': VENUS_TRINE_MARS,
@@ -387,6 +483,9 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-quintile-saturn': VENUS_QUINTILE_SATURN,
   'venus-biquintile-saturn': VENUS_BIQUINTILE_SATURN,
   'venus-conjunct-uranus': VENUS_CONJUNCT_URANUS,
+  'venus-sextile-uranus': VENUS_SEXTILE_URANUS,
+  'venus-square-uranus': VENUS_SQUARE_URANUS,
+  'venus-trine-uranus': VENUS_TRINE_URANUS,
   'venus-conjunct-neptune': VENUS_CONJUNCT_NEPTUNE,
   'venus-sextile-neptune': VENUS_SEXTILE_NEPTUNE,
   'venus-square-neptune': VENUS_SQUARE_NEPTUNE,
@@ -401,6 +500,12 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-opposite-pluto': VENUS_OPPOSITE_PLUTO,
   'venus-quintile-pluto': VENUS_QUINTILE_PLUTO,
   'venus-biquintile-pluto': VENUS_BIQUINTILE_PLUTO,
+  'venus-conjunct-chiron': VENUS_CONJUNCT_CHIRON,
+  'venus-sextile-chiron': VENUS_SEXTILE_CHIRON,
+  'venus-conjunct-ascendant': VENUS_CONJUNCT_ASCENDANT,
+  'venus-sextile-ascendant': VENUS_SEXTILE_ASCENDANT,
+  'venus-square-ascendant': VENUS_SQUARE_ASCENDANT,
+  'venus-trine-ascendant': VENUS_TRINE_ASCENDANT,
   'mars-conjunct-jupiter': MARS_CONJUNCT_JUPITER,
   'mars-sextile-jupiter': MARS_SEXTILE_JUPITER,
   'mars-square-jupiter': MARS_SQUARE_JUPITER,
@@ -437,6 +542,11 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-quintile-pluto': MARS_QUINTILE_PLUTO,
   'mars-biquintile-pluto': MARS_BIQUINTILE_PLUTO,
   'jupiter-conjunct-saturn': JUPITER_CONJUNCT_SATURN,
+  'jupiter-sextile-saturn': JUPITER_SEXTILE_SATURN,
+  'jupiter-square-saturn': JUPITER_SQUARE_SATURN,
+  'jupiter-trine-saturn': JUPITER_TRINE_SATURN,
+  'jupiter-conjunct-pluto': JUPITER_CONJUNCT_PLUTO,
+  'jupiter-sextile-pluto': JUPITER_SEXTILE_PLUTO,
   'saturn-conjunct-neptune': SATURN_CONJUNCT_NEPTUNE,
   'saturn-sextile-neptune': SATURN_SEXTILE_NEPTUNE,
   'saturn-square-neptune': SATURN_SQUARE_NEPTUNE,
@@ -444,6 +554,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-opposite-neptune': SATURN_OPPOSITE_NEPTUNE,
   'saturn-quintile-neptune': SATURN_QUINTILE_NEPTUNE,
   'saturn-biquintile-neptune': SATURN_BIQUINTILE_NEPTUNE,
+  'saturn-conjunct-chiron': SATURN_CONJUNCT_CHIRON,
   'pluto-conjunct-ascendant': PLUTO_CONJUNCT_ASCENDANT,
   'pluto-sextile-ascendant': PLUTO_SEXTILE_ASCENDANT,
   'pluto-square-ascendant': PLUTO_SQUARE_ASCENDANT,
@@ -488,6 +599,10 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-biquintile-pluto': SYNASTRY_SUN_BIQUINTILE_PLUTO,
   'synastry-moon-conjunct-mercury': SYNASTRY_MOON_CONJUNCT_MERCURY,
   'synastry-moon-sextile-mercury': SYNASTRY_MOON_SEXTILE_MERCURY,
+  'synastry-moon-square-mercury': SYNASTRY_MOON_SQUARE_MERCURY,
+  'synastry-moon-trine-mercury': SYNASTRY_MOON_TRINE_MERCURY,
+  'synastry-moon-opposite-mercury': SYNASTRY_MOON_OPPOSITE_MERCURY,
+  'synastry-moon-quintile-mercury': SYNASTRY_MOON_QUINTILE_MERCURY,
   'synastry-moon-conjunct-venus': SYNASTRY_MOON_CONJUNCT_VENUS,
   'synastry-moon-sextile-venus': SYNASTRY_MOON_SEXTILE_VENUS,
   'synastry-moon-square-venus': SYNASTRY_MOON_SQUARE_VENUS,
@@ -517,6 +632,9 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-moon-quintile-pluto': SYNASTRY_MOON_QUINTILE_PLUTO,
   'synastry-moon-biquintile-pluto': SYNASTRY_MOON_BIQUINTILE_PLUTO,
   'synastry-moon-conjunct-ascendant': SYNASTRY_MOON_CONJUNCT_ASCENDANT,
+  'synastry-moon-sextile-ascendant': SYNASTRY_MOON_SEXTILE_ASCENDANT,
+  'synastry-moon-square-ascendant': SYNASTRY_MOON_SQUARE_ASCENDANT,
+  'synastry-moon-trine-ascendant': SYNASTRY_MOON_TRINE_ASCENDANT,
   'synastry-venus-conjunct-mars': SYNASTRY_VENUS_CONJUNCT_MARS,
   'synastry-venus-sextile-mars': SYNASTRY_VENUS_SEXTILE_MARS,
   'synastry-venus-square-mars': SYNASTRY_VENUS_SQUARE_MARS,
@@ -567,6 +685,10 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-venus-quintile-ascendant': SYNASTRY_VENUS_QUINTILE_ASCENDANT,
   'synastry-venus-biquintile-ascendant': SYNASTRY_VENUS_BIQUINTILE_ASCENDANT,
   'synastry-mars-conjunct-jupiter': SYNASTRY_MARS_CONJUNCT_JUPITER,
+  'synastry-mars-sextile-jupiter': SYNASTRY_MARS_SEXTILE_JUPITER,
+  'synastry-mars-square-jupiter': SYNASTRY_MARS_SQUARE_JUPITER,
+  'synastry-mars-trine-jupiter': SYNASTRY_MARS_TRINE_JUPITER,
+  'synastry-mars-opposite-jupiter': SYNASTRY_MARS_OPPOSITE_JUPITER,
   'synastry-mars-conjunct-saturn': SYNASTRY_MARS_CONJUNCT_SATURN,
   'synastry-mars-sextile-saturn': SYNASTRY_MARS_SEXTILE_SATURN,
   'synastry-mars-square-saturn': SYNASTRY_MARS_SQUARE_SATURN,
@@ -588,4 +710,6 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mars-opposite-ascendant': SYNASTRY_MARS_OPPOSITE_ASCENDANT,
   'synastry-mars-quintile-ascendant': SYNASTRY_MARS_QUINTILE_ASCENDANT,
   'synastry-mars-biquintile-ascendant': SYNASTRY_MARS_BIQUINTILE_ASCENDANT,
+  'synastry-pluto-conjunct-ascendant': SYNASTRY_PLUTO_CONJUNCT_ASCENDANT,
+  'synastry-pluto-sextile-ascendant': SYNASTRY_PLUTO_SEXTILE_ASCENDANT,
 };

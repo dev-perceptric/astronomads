@@ -15,7 +15,7 @@ export const SYNASTRY_MOON_CONJUNCT_ASCENDANT: AspectCopy = {
   description: [
     'The Moon is the private self. It holds your moods, your oldest memories of being cared for and the small habits that settle you, like the mug you reach for on a bad morning. The Ascendant is the degree rising on the eastern horizon when you were born. It shapes your body, your face and your walk, and the first impression you make on strangers. Think of a house at night. The Moon is the lamp in the kitchen window. The Ascendant is the front porch and the color of the door.',
     'A conjunction puts two points at nearly the same degree, within 8 degrees on our charts. In synastry it fuses a part of one person with a part of the other, so the two pieces start to act as one. With the Ascendant, the contact lands on the body and the first impression, the most visible place in a chart. The rising degree moves about one degree every four minutes, and the Moon about half a degree an hour, so this contact depends on exact times for both people.',
-    'When one person\'s Moon sits on the other person\'s Ascendant, the Moon person\'s emotional radar locks onto the Ascendant person\'s face and manner. The way that person stands in a doorway is the very thing that calms the Moon person. In return, the Ascendant person feels the Moon person\'s moods close to their skin. Picture two strangers on a long train ride, where one offers half a sandwich before anyone trades names. That ease is the signature. A Moon a few degrees above the rising degree sits in the Ascendant person\'s 12th house and feels more private. A Moon just past it sits in the 1st house and shows in daily life.',
+    'When one person\'s Moon sits on the other person\'s Ascendant, the Moon person\'s emotional radar locks onto the Ascendant person\'s face and manner. The way that person stands in a doorway is the very thing that calms the Moon person. In return, the Ascendant person feels the Moon person\'s moods close to their skin. Picture two strangers on a long train, where one offers half a sandwich before names. That ease is the signature. A Moon some degrees above the rising degree sits in the Ascendant person\'s 12th house and feels more private. A Moon just past it sits in the 1st house and shows in daily life.',
   ],
   quote: 'Your mood settles the moment they walk in, and they feel welcome before either of you says a word.',
   best: {
@@ -51,7 +51,7 @@ export const SYNASTRY_MOON_CONJUNCT_ASCENDANT: AspectCopy = {
       'You also feel useful in a deep way. Caring for them seems obvious, because you can read what they need from across a room. Your feelings find a shape around a real person, and your nurturing side comes alive whatever your gender. Many Moon people say this bond taught them how much tenderness they had stored up.',
     ],
     forB: [
-      'For the Ascendant person, the Moon person sees past the front you show the world. People may call you tough or cool or always cheerful, yet the Moon person spots the nerves under the confidence and answers them with care. That can feel startling at first. Soon it feels like a relief you did know you were waiting for.',
+      'For the Ascendant person, the Moon person sees past the front you show the world. People may call you tough or cool or always cheerful, yet the Moon person spots the nerves under the confidence and answers them with care. That can feel startling at first. Soon it feels like a relief you had been waiting for all along.',
       'You also feel at home in your own body near them. Worry about how you look fades, and you stop checking your reflection in shop windows. You start to trust that your face can show what you feel and still be met kindly. Some Ascendant people find they grow more relaxed and open with everyone after time with this person.',
     ],
   },
@@ -83,7 +83,7 @@ export const SYNASTRY_MOON_CONJUNCT_ASCENDANT: AspectCopy = {
       'The way back is separate space that both people honor. A room of one\'s own, a regular evening apart, a hobby the other has no part in. The Moon person builds comforts beyond the Ascendant person, such as a walking group or a sister to call. The Ascendant person comes home with stories, and the reunion feels warm again.',
     ],
     forA: [
-      'For the Moon person, strain feels like your peace depends on one face. When they look distant, the ground tilts. You may chase reassurance with questions or small tests, then feel embarrassed by your own need. Some nights you lie awake replaying a look they gave you at dinner.',
+      'For the Moon person, strain feels like your peace depends on one face. When they look distant, the ground tilts. You may chase reassurance with questions or small tests, then feel embarrassed by your own need. Some nights you lie awake replaying a single look they gave you across the dinner table.',
       'What helps is catching the urge to read their face and asking instead. Build a few other sources of comfort, like a friend, a long walk or a pet who greets you at the door. Your feelings are valid, and they also belong to you. When you hold them yourself first, sharing them feels lighter for both of you.',
     ],
     forB: [
