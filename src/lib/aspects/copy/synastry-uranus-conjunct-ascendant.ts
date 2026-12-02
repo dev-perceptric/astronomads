@@ -64,7 +64,7 @@ export const SYNASTRY_URANUS_CONJUNCT_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      "When this conjunction is undeveloped, the jolt keeps coming and never settles. The Ascendant person feels jumpy around the Uranus person, waiting for the next surprise. A text at midnight about quitting everything and moving to the coast. A plan for Saturday that turns into a different plan by Friday afternoon. The Ascendant person begins to brace before each meeting, shoulders creeping up toward the ears.",
+      "In the undeveloped conjunction, the jolt keeps coming and never settles. The Ascendant person feels jumpy around the Uranus person, waiting for the next surprise. A text at midnight about quitting everything and moving to the coast. A plan for Saturday that turns into a different plan by Friday afternoon. The Ascendant person begins to brace before each meeting, shoulders creeping up toward the ears.",
       "The undeveloped Ascendant person may start changing just to keep the Uranus person interested. New clothes, new opinions, even a new laugh. After a while they lose track of what they liked before. The undeveloped Uranus person may run hot and cold, fascinated in April and gone by June, chasing a newer face. For someone whose body took the full hit of the contact, that drop feels like a missed stair in the dark.",
       "Stress makes all of this louder: a move, a new baby, a lost job, a hard winter. In calm times the same pair may manage fine. The way back starts with naming two needs out loud, freedom for one and steady ground for the other, and treating both as fair. Pairs who say these needs plainly often find the jolt turns back into a spark within a few months.",
     ],
@@ -101,7 +101,7 @@ export const SYNASTRY_URANUS_CONJUNCT_ASCENDANT: AspectCopy = {
     forB: [
       "For the undeveloped Ascendant person, the contact can feel like a body always on alert. You notice tight shoulders or a racing heart before you even see them. In a coffee shop you might sit facing the door without knowing why. You may also feel you are losing yourself, trying on looks and moods to match theirs, then wondering in the mirror who picked this shirt.",
       "Old patterns can make this louder. If you grew up in a home where things changed without warning, the Uranus person may stir up that old fear. Their surprises feel like danger even when they are harmless. Naming this to yourself helps: part of the jolt you feel belongs to the past, and the person in front of you is a new story.",
-      "Your strongest move is to check in with what you like when you are alone. Keep a short list of clothes, music and places that feel like you on a slow afternoon. Hold on to the changes that pass that test and let the rest go. Then tell the Uranus person what helps you feel safe, such as a day's warning before a plan shifts. Clear words give them a way to love you without shaking you.",
+      "Checking in with what you like when you are alone is the best place to start. Keep a short list of clothes, music and places that feel like you on a slow afternoon. Hold on to the changes that pass that test and let the rest go. Then tell the Uranus person what helps you feel safe, such as a day's warning before a plan shifts. Clear words give them a way to love you without shaking you.",
     ],
   },
   growth: [

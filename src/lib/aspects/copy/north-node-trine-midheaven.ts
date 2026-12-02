@@ -21,7 +21,7 @@ export const NORTH_NODE_TRINE_MIDHEAVEN: AspectCopy = {
   quote: 'With the North Node trine the Midheaven, the current is already flowing your way, and the gift grows when you choose to swim with it.',
   best: {
     overview: [
-      'When this trine is developed, your career feels like a natural extension of who you are becoming. A hair stylist whose clients follow her from salon to salon for fifteen years may one day realize she has a business without ever setting out to build one. She rents her own chair, then her own shop. The growth felt like doing what she loved, and the career formed around it.',
+      'Once this trine is developed, your career feels like a natural extension of who you are becoming. A hair stylist whose clients follow her from salon to salon for fifteen years may one day realize she has a business without ever setting out to build one. She rents her own chair, then her own shop. The growth felt like doing what she loved, and the career formed around it.',
       'Right place, right time happens a lot with this trine. They hear about a role the day it opens, or meet the one person who can help. That timing comes partly from openness. When you follow your growth, you show up in rooms where your talents matter. Others call it luck. It looks more like a life lined up with its own direction.',
       'There is generosity in this aspect too. Because things came with some ease, many people with the developed trine love to help others rise. A senior engineer might spend every Friday afternoon reviewing the work of new hires, glad to pass on what flowed to her. That mentoring often becomes part of the public role, and the trine grows stronger as it gives.',
     ],
