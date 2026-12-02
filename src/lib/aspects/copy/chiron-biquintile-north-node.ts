@@ -91,7 +91,7 @@ export const CHIRON_BIQUINTILE_NORTH_NODE: AspectCopy = {
     actions: [
       "Waiting without looking is the undeveloped bi-quintile's habit. You hope your calling will find you and rarely go looking for it. A man might tell friends every New Year that this will be the year he figures it out, then spend the year in the same routine, too tired after work to try the evening course he keeps bookmarking.",
       "You may also brush off your hunches. The strange class, the odd invitation and the side path all get dismissed as silly. A woman might feel drawn to teach reading at the county jail, a pull she struggles to explain, and talk herself out of it because it seems unrelated to her job in insurance. The pull returns every few months, a little louder.",
-      "Follow one odd hunch within the next month. Take the class, accept the invitation, visit the place that keeps calling. The bi-quintile rewards curiosity more than planning. One man books a single beekeeping morning on a whim and comes home with a new hobby and, years later, a new trade. Even small experiments can reveal the side door where your gift has been waiting, and the second experiment always feels easier than the first.",
+      "Follow one odd hunch within the next month. Take the class, accept the invitation, visit the place that keeps calling. The bi-quintile rewards curiosity more than planning. One man books a single woodcarving morning on a whim and comes home with a new hobby and, years later, a new trade. Even small experiments can reveal the side door where your gift has been waiting, and the second experiment always feels easier than the first.",
     ],
   },
   growth: [
