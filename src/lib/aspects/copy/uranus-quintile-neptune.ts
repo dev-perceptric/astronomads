@@ -95,11 +95,11 @@ export const URANUS_QUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The first lesson of Uranus quintile Neptune is to practice on purpose. The talent is rare and real, and it only grows with steady use. Set aside regular time for your craft, even an hour a week, and guard it like a dentist appointment you would never skip. Over months and years, that steady practice turns a knack into a signature that people recognize from across a room.',
+    'Practice on purpose. That is the heart of working with Uranus quintile Neptune. The talent is rare and real, and it only grows with steady use. Set aside regular time for your craft, even an hour a week, and guard it like a dentist appointment you would never skip. Over months and years, that steady practice turns a knack into a signature that people recognize from across a room.',
     'Finish things. The undeveloped quintile loves to start and tinker. The developed form learns to carry a project to the end, even when the fun drains away in the middle. Choose one project at a time, give it a date, and see it through, then celebrate before starting the next. Each finished piece builds confidence and gives you something real to show people.',
     'Pair your effects with substance. A dreamy mood is powerful, and it lands best when it serves a story, a purpose or a feeling. Before you add one more layer of shimmer to a piece, ask yourself in a single sentence what the work is really about. Let the magic serve that sentence. Audiences forgive rough edges when the heart of a piece is clear.',
     'Share your work and your methods. Show a friend, post a short clip, teach a small class at the library. This quintile often feels too odd to share, and yet others are hungry for exactly what you make. Teaching also deepens your own skill, because putting words to methods that once lived only in your hands shows you what you actually know.',
-    'Finally, if you are raising a child born from 2030 to 2034, watch for the moments they use a new tool to make something dreamlike. Give them time, materials and patience. Encourage them to finish, and praise their strangest ideas loudest. This rare gift needs room to grow, and the adults who give it room often find themselves learning a few tricks as well.',
+    'Anyone raising a child born from 2030 to 2034 can help. If that is you, watch for the moments they use a new tool to make something dreamlike. Give them time, materials and patience. Encourage them to finish, and praise their strangest ideas loudest. This rare gift needs room to grow, and the adults who give it room often find themselves learning a few tricks as well.',
   ],
   faq: [
     {

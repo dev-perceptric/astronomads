@@ -95,11 +95,11 @@ export const URANUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The first lesson of Uranus bi-quintile Neptune is to trust the late harvest. Your gift may take decades to ripen, and every year of gathering feeds it. Keep collecting skills, ideas and experiences, even the ones that seem useless today. Write them down. When the season turns, you will find that the odd pieces fit together into something only you could have made.',
+    'Trust the late harvest above all. Your gift may take decades to ripen, and every year of gathering feeds it. Keep collecting skills, ideas and experiences, even the ones that seem useless today. Write them down. When the season turns, you will find that the odd pieces fit together into something only you could have made.',
     'Start now, however small. Ten minutes a day with a sketchbook, a notebook or an instrument keeps the thread alive through busy years. The bi-quintile rewards patient, steady effort far more than bursts of enthusiasm. A single page a week, kept up for ten years, adds up to a book, and a single sketch a day adds up to a show.',
     'Value your odd skills and look for links between them. Make a list of every hobby, job and strange interest you have had, from stamp collecting to fixing bicycles. Then ask which two could be combined into something new. Many late gifts come from exactly that kind of joining, like a retired electrician who turned his wiring know how into lamps made from old teapots.',
     'Share what you make while you are here to enjoy the response. Show a partner, a friend or a grandchild one piece this month. The undeveloped form hides its work out of modesty or fear. The developed form lets it be seen, and the warmth that comes back often fuels the next ten projects. Families treasure these things most when they knew the maker was proud of them.',
-    'Finally, if you are raising a child born in the 2060s, value their slow and subtle gifts. Let them take their time, offer them many small skills to collect, and praise their late blooms as warmly as anyone else\'s early ones. The developed side of this aspect grows in children who learn that patience is a strength and that their best work may still be decades ahead.',
+    'Parents of children born in the 2060s have a part to play too. If that is you, value their slow and subtle gifts. Let them take their time, offer them many small skills to collect, and praise their late blooms as warmly as anyone else\'s early ones. The developed side of this aspect grows in children who learn that patience is a strength and that their best work may still be decades ahead.',
   ],
   faq: [
     {
