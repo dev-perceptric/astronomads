@@ -42,7 +42,7 @@ export const SYNASTRY_VENUS_OPPOSITE_MARS: AspectCopy = {
     ],
     conflict: [
       `This pair disagree often, and the developed version disagrees well. The issue is usually which end of a polarity to choose. One wants a beach holiday and the other wants a city full of museums. The developed couple find a way to honor both, maybe alternating years or splitting the week. Each comes home with stories they would never have gathered alone.`,
-      `Making up involves meeting in the middle. The Mars person learns to soften their push, and the Venus person learns to state their needs instead of hinting. A fight about how much time to spend with friends might end with a clear deal: two nights out a week, one night just for the two of them. Clear agreements turn the tug of war into a handshake.`,
+      `Peace comes from meeting in the middle. The Mars person learns to soften their push, and the Venus person learns to state their needs instead of hinting. A fight about how much time to spend with friends might end with a clear deal: two nights out a week, one night just for the two of them. Clear agreements turn the tug of war into a handshake.`,
       `Over time, the conflicts teach both people their own blind spots. When the Venus person keeps saying the Mars person is too pushy, it may be that the Venus person needs to push more for themselves. When the Mars person keeps saying the Venus person is too passive, it may be that the Mars person needs to rest. Seeing that turns blame into growth.`,
     ],
     longRun: [

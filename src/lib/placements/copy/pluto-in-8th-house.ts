@@ -20,7 +20,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
   quote: 'Pluto in the 8th house carries a lantern down the cellar stairs, and it knows the way back up.',
   best: {
     overview: [
-      "When this placement is developed, Pluto gives you nerve for the moments most people dread. A friend calls from the car park of the hospital, too shaken to go back in for the results. You drive over, walk in beside her, and take notes while the doctor talks so she can simply listen. You know that endings are part of life, and that knowledge makes you a rock. People remember who showed up in their worst week, and they remember you.",
+      "Developed, this Pluto gives you nerve for the moments most people dread. A friend calls from the car park of the hospital, too shaken to go back in for the results. You drive over, walk in beside her, and take notes while the doctor talks so she can simply listen. You know that endings are part of life, and that knowledge makes you a rock. People remember who showed up in their worst week, and they remember you.",
       "You also have deep psychological insight. You sense what people want, fear and hide, and you see the motive under the action. A coworker snaps at everyone in a meeting, and while others roll their eyes, you notice he keeps touching his wedding ring and guess that home is falling apart. Used with care, that insight makes you a gifted healer, investigator or friend. People open up to you because they feel you can take it without flinching or gossiping.",
       "Your life likely includes more than one rebirth. A loss, an illness or a deep relationship may strip away an old version of you, and each time you come back with more depth. A person who loses a business in their late twenties may rebuild in a whole new field and look back on the collapse as the best thing that happened. Like a forest that grows back richer after a fire, you know that endings feed new growth.",
     ],
@@ -68,7 +68,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     },
     love: [
       "Intimacy can turn into a power game on the undeveloped side. You may feel jealous of a partner's past, asking again and again about an ex until the partner dreads the topic. You might use sex as a reward or a punishment, holding back warmth after a fight to make a point. Or you may check their messages while they shower. The fear underneath is often simple: if I let myself need you, you will hurt me.",
-      "Some people with this placement swing the other way and never let anyone in. A woman in her thirties may date for years, always ending things just as they start to feel real. She says she has high standards. The truth is that closeness feels like danger. Both patterns, the grip and the wall, come from the same place. Naming that place, often with a therapist, is how the pattern begins to loosen.",
+      "Others swing the other way and never let anyone in. A woman in her thirties may date for years, always ending things just as they start to feel real. She says she has high standards. The truth is that closeness feels like danger. Both patterns, the grip and the wall, come from the same place. Naming that place, often with a therapist, is how the pattern begins to loosen.",
       "Small acts of trust are the medicine. Tell a partner one real fear and see what they do with it. Let them see your phone without being asked, and ask nothing in return. Notice when you want to test them and pause instead. People who do this over a year or two often find that love starts to feel less like a fight for survival and more like rest.",
     ],
     career: [
@@ -110,7 +110,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can Pluto in the 8th house show both developed and undeveloped traits?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might be the calmest person at a funeral and then lie awake jealous over a text. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Almost everyone does. Both sets of traits belong to this one placement, and they often take turns within a single week. You might be the calmest person at a funeral and then lie awake jealous over a text. Which side leads depends on your age, your stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does Pluto in the 8th house mean inheritance?',

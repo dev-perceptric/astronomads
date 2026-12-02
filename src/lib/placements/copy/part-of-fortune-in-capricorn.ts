@@ -20,7 +20,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
   quote: 'Your luck climbs the mountain one switchback at a time.',
   best: {
     overview: [
-      "When this placement is developed, time is your friend. A carpenter spent ten years as an apprentice, sweeping floors and learning joints, while friends in other jobs moved faster. Now in her forties, she owns a workshop with a waiting list eight months long, and her prices go up every spring. That is the shape of your luck. It rarely arrives in a rush. It builds in layers, and each layer makes the next one stronger and harder to knock down.",
+      "Once this placement is developed, time becomes your friend. A carpenter spent ten years as an apprentice, sweeping floors and learning joints, while friends in other jobs moved faster. Now in her forties, she owns a workshop with a waiting list eight months long, and her prices go up every spring. That is the shape of your luck. It rarely arrives in a rush. It builds in layers, and each layer makes the next one stronger and harder to knock down.",
       "Structure brings you comfort. A clear plan for the week, a tidy desk and a list with boxes to tick make you feel safe and capable. Where others find routine dull, you find it freeing, since it lets your energy go into the work instead of into worry. Many people with this placement keep a notebook of long term goals and check it every New Year. Seeing progress over years is one of your deepest pleasures.",
       "Respect grows around you. People notice that you keep your word and finish what you start, and over time they trust you with more. This reputation becomes a kind of wealth. It brings you promotions, loyal clients and the chance to lead. With age, the developed version of this placement often grows lighter and funnier, as the hard early years give way to security and a dry humor about how far you have come.",
     ],
@@ -58,8 +58,8 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
   strained: {
     overview: [
       "In its undeveloped form, work becomes the whole of life. You may keep telling yourself you will relax once the next goal is met: after the promotion, after the house is paid off, after the kids are grown. The finish line keeps moving. A man answers client emails from a beach chair on the one holiday he took all year, while his family plays in the waves. Your luck fades when you forget to enjoy what you have built.",
-      "Pessimism is the second trap. Because effort has always been needed, you may expect everything to be hard and assume the worst. You might turn down a good chance because it looks too easy to trust, or spend years bracing for disasters that never come. This guarded outlook protects you from disappointment. It also keeps you from the ease your fortune promises, since ease requires you to believe it is allowed.",
-      "The undeveloped side can also chase status. You may care more about titles, labels and how your life looks on paper than how it feels to live. The right job, the right address and the right car can become proof that you are worth something. This often comes from a deep fear of failure, sometimes learned early. The way back starts with one small pleasure that has nothing to do with achievement.",
+      "Pessimism often rides along. Because effort has always been needed, you may expect everything to be hard and assume the worst. You might turn down a good chance because it looks too easy to trust, or spend years bracing for disasters that never come. This guarded outlook protects you from disappointment. It also keeps you from the ease your fortune promises, since ease requires you to believe it is allowed.",
+      "The undeveloped side can also chase status. You may care more about titles, labels and how your life looks on paper than how it feels to live. The right job, the right address and the right car can become proof that you are worth something. This often comes from a deep fear of failure, sometimes learned early. A good first step is one small pleasure that has nothing to do with achievement, like an hour in a café with no laptop.",
     ],
     lines: {
       love: 'Love put on hold for work, with care shown only as duty.',
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
     feelings: [
       "The undeveloped side often carries a harsh inner critic. At a yearly review, your manager praises nine things and suggests one small change. You leave the meeting thinking only about the one change, replaying it on the drive home. Good news slides off; criticism sticks. This voice may have started with a demanding parent or an early hard time. It pushes you to work harder, and it rarely lets you feel proud.",
       "You may also bottle up feelings until they turn into exhaustion or illness. Sadness, fear and even joy can feel like distractions from the work. You might push through grief by going back to the office the day after a funeral. The feelings wait. Months later, they come out as a cold that lingers for weeks, a bad back or a sudden, deep tiredness that makes no sense to you.",
-      "Talk to yourself the way you would talk to a hard working friend. When you notice the critic, ask, \"Would I say this to someone I respect?\" Write down three things you did well each evening. Stress and isolation make the undeveloped side louder. Rest, nature, laughter and one friend who loves you for more than your achievements make it softer. Give yourself the patience you give your plans.",
+      "Talk to yourself the way you would talk to a hard working friend. When you notice the critic, ask, \"Would I say this to someone I respect?\" Write down three things you did well each evening. The critic shouts loudest after long weeks with no break. It loses its grip after a weekend in the hills and an evening with a friend who loves you for more than your results. Give yourself the patience you give your plans.",
     ],
     actions: [
       "Rigidity shows up in small moments. You may insist that things be done your way, on your schedule, with no room for change. When a family trip falls behind your plan by an hour, you might sulk for the rest of the day. When a colleague suggests a new method, you shoot it down before hearing it out. This firmness feels like protecting quality. Others often feel shut out.",
@@ -129,7 +129,7 @@ export const PART_OF_FORTUNE_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'What if I have Cancer rising and Part of Fortune in Capricorn?',
-      a: "Then your Part of Fortune sits opposite your Ascendant, which means you were born near a full Moon. In whole sign houses it falls in your 7th house of partners. Your caring, home loving nature finds its luck through a steady, ambitious partner who brings structure and long term plans into your life. Partnerships built on shared goals tend to pay off.",
+      a: "This mix means a full Moon was close when you were born, because the Moon and Sun stood far apart and pushed the point across the chart from your Ascendant. With whole sign houses, it lands in the 7th, the house of partners. You lead with warmth and care; your luck grows beside someone steady and ambitious who helps you plan for the long haul.",
     },
     {
       q: 'Is Part of Fortune in Capricorn good with a Capricorn Sun?',

@@ -20,7 +20,7 @@ export const PLUTO_IN_9TH_HOUSE: PlacementCopy = {
   quote: 'Pluto in the 9th house burns the old map and walks off to draw a truer one.',
   best: {
     overview: [
-      "When this placement is developed, Pluto in the 9th house makes you a fearless seeker of truth. You ask the questions others avoid at dinner: why we believe what we believe, what happens when we die, who decided the rules. A graduate student with this placement spends a year doing fieldwork in a fishing village and comes home to tear up the thesis she planned, because the people she met proved her theory wrong. She starts again, and the new work is far better.",
+      "Once it is developed, Pluto in the 9th house makes you a fearless seeker of truth. You ask the questions others avoid at dinner: why we believe what we believe, what happens when we die, who decided the rules. A graduate student with this placement spends a year doing fieldwork in a fishing village and comes home to tear up the thesis she planned, because the people she met proved her theory wrong. She starts again, and the new work is far better.",
       "Travel can remake you. A month in a country where you barely speak the language, a long walk on an old pilgrim trail or a year teaching English in a small town far from home can strip away your old self and leave someone wiser. People with this placement often mark their life as before and after a certain trip. They come home with new habits, new friends and a new sense of what matters, and they rarely go back to the old version of themselves.",
       "You also have the power to teach and inspire. When you speak about what you believe, people listen, because they feel the depth behind your words. A high school history teacher who makes students argue both sides of a war, then watches them change their minds, is this placement in its developed form. With age, many people with Pluto here become mentors, the person younger seekers call when their own beliefs start to crack.",
     ],
@@ -74,7 +74,7 @@ export const PLUTO_IN_9TH_HOUSE: PlacementCopy = {
     career: [
       "Feuds over ideas are the classic career trap here. A professor may spend years attacking a rival's theory in journals, turning a debate into a war. An activist may split a group by insisting on one pure line. You may also burn bridges by preaching at work, turning every meeting into a chance to share your view. Colleagues start to avoid you, and good ideas get lost in the noise.",
       "Legal battles are possible too. You may get drawn into lawsuits over principle, fighting for years over something a mediator could have settled in a month. Or you may have trouble with visas, permits or foreign rules that stall your plans. With Saturn involved, they can drag on for years and cost a small fortune. Knowing when a fight is worth it and when to let go is a real skill to build.",
-      "Some people with this placement get stuck in endless study. They start a third degree, then a fourth, always searching for the final answer before they begin real work. A graduate student might spend nine years on a thesis that keeps growing. The undeveloped form fears that knowledge is never enough. The developed form learns that sharing what you know, even before it feels complete, is part of the learning.",
+      "Endless study is a trap of its own. A person may start a third degree, then a fourth, always searching for the final answer before they begin real work. A graduate student might spend nine years on a thesis that keeps growing. The undeveloped form fears that knowledge is never enough. The developed form learns that sharing what you know, even before it feels complete, is part of the learning.",
     ],
     money: [
       "Spending big on the search for truth is where money slips away on this side. You might pay thousands for retreats, workshops or the courses of a teacher who promises the answer. When that teacher disappoints you, you move to the next one. Over years, the costs add up, and the answers still feel out of reach. The hunger is real. The shopping cart is a poor way to feed it.",
@@ -110,7 +110,7 @@ export const PLUTO_IN_9TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can someone with Pluto in the 9th house show both developed and undeveloped traits?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might teach a fair, open class and then lose your temper in an online debate. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Yes, and most people do. This placement holds both sets of traits, and people swing between them, often in the same week. You might teach a fair, open class and then lose your temper in an online debate. The balance changes with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Is Pluto in the 9th house good for studying?',

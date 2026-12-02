@@ -83,7 +83,7 @@ export const PLUTO_IN_12TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "Nameless dread can be the hardest part of this placement. You might wake in the night with your heart racing and no idea why, or feel a heavy sadness settle over a sunny afternoon. These feelings can seem to come from nowhere, which makes them scary. Often they come from old pain, your own or your family's, that has never been given words.",
-      "Buried anger is also common. You may smile and say everything is fine while rage builds underneath. That anger can leak out as sarcasm, sudden tears or a body that aches without a clear cause. Many people with this placement were taught as children that strong feelings were dangerous, so they learned to hide them, even from themselves.",
+      "Anger tends to go underground here. You may smile and say everything is fine while rage builds underneath. That anger can leak out as sarcasm, sudden tears or a body that aches without a clear cause. Many people with this placement were taught as children that strong feelings were dangerous, so they learned to hide them, even from themselves.",
       "Loneliness can feel deep and old. Even surrounded by people who love you, you may feel that no one truly knows you. Part of that is real, since you keep so much hidden. Part of it is fear. Letting one person see a little more, a little at a time, can slowly ease that ache and remind you that being known is survivable.",
     ],
     actions: [
