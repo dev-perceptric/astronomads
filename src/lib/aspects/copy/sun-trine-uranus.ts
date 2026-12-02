@@ -14,7 +14,7 @@ export const SUN_TRINE_URANUS: AspectCopy = {
   },
   description: [
     'Think of the Sun as the main character of your chart. It holds your purpose and your will to live a life that is clearly yours, and it often carries the image of a father or an early hero. Uranus, the planet that orbits tipped on its side, stands for the sudden and the new. Astrologers link it to inventions, freedom, flashes of genius, friendship and the rule breaker who lives in each of us.',
-    'A trine is an angle of 120 degrees, a third of the circle. On our charts it counts within 6 degrees of exact. Trines usually join signs of one element, so the two planets share a basic temperament. The trine is the aspect of flow. Energy moves between the planets the way water runs downhill: no pumping needed, though it carves a deeper channel when you guide it.',
+    'Planets in trine sit 120 degrees apart, a third of the way around the wheel. Our charts allow 6 degrees either side of exact. Most trines join signs of the same element, which gives the two planets a shared temperament. The trine is the aspect of flow. Energy moves between the planets the way water runs downhill: no pumping needed, though it carves a deeper channel when you guide it.',
     'With the Sun trine Uranus, your identity and your need for freedom are on good terms. You can change your mind, your look or your city and still feel like yourself. A person with this aspect might move to a new country at twenty five and feel at home within a month. Others call it luck. Often it is a talent for meeting change halfway and shaking its hand.',
   ],
   quote: 'Sun trine Uranus rides change the way a surfer rides a wave: no fighting the water, only a good sense of when to stand up.',
@@ -54,8 +54,8 @@ export const SUN_TRINE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'Ease can turn into drift, and that is the shadow side of this trine. When change comes this easily, it is tempting to let life carry you along. You may float from job to job or city to city without building anything that lasts. Every move feels fine. Ten years later, you wonder what all the moving added up to.',
-      'There is also a risk of coasting on cleverness. Ideas come so easily that you may skip the slow work of making them real. The brilliant plan stays a plan. Others with fewer ideas and more patience pass you by. Talent without practice tends to stay small, like a seed left in its packet.',
-      'Some people with this trine also keep a cool distance from others. Freedom matters so much that closeness can start to feel optional. You are friendly with everyone and deep with few. It feels easy. The cost shows up on a lonely Sunday, when you realize nobody knows you well enough to call.',
+      'Coasting on cleverness tempts you too. Ideas come so easily that you may skip the slow work of making them real. The brilliant plan stays a plan. Others with fewer ideas and more patience pass you by. Talent without practice tends to stay small, like a seed left in its packet.',
+      'A cool distance from others can also creep in. Freedom matters so much that closeness can start to feel optional. You are friendly with everyone and deep with few. It feels easy. The cost shows up on a lonely Sunday, when you realize nobody knows you well enough to call.',
     ],
     lines: {
       love: 'Friendly and free, and sometimes too light to let love go deep.',
@@ -104,7 +104,7 @@ export const SUN_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'What is the difference between Sun trine Uranus and Sun conjunct Uranus?',
-      a: 'In a conjunction, the Sun and Uranus fuse, so your identity carries a strong, sometimes intense need to be different. In a trine, they help each other from a distance. The trine feels lighter and smoother. You can be original without making it your whole identity, and change rarely feels like a crisis.',
+      a: 'In a conjunction, the Sun and Uranus fuse, so your identity carries a strong, sometimes intense need to be different. In a trine, they sit a third of the circle apart and lend each other support. Life with the trine feels lighter. You can be original without making it your whole identity, and change rarely feels like a crisis.',
     },
     {
       q: 'Does Sun trine Uranus make you creative?',
@@ -117,10 +117,10 @@ export const SUN_TRINE_URANUS: AspectCopy = {
   ],
   bySign: [
     'In fire signs, the trine joins bold self expression with sudden inspiration. You act on new ideas fast and with flair. A person with the Sun in Leo and Uranus in Aries might start a street theater group on a whim and fill the park with an audience by summer. Courage comes easily. The risk is moving on before the fire has warmed anyone, so stay with your best sparks long enough to build something from them.',
-    'In earth signs, the trine brings practical invention. You find new ways to make real things work better. A person with the Sun in Virgo and Uranus in Taurus might design a cheap rain barrel system for the community garden that gardeners still use years later. Change here is steady and useful, and it tends to last. The risk is settling into comfort, so keep at least one experiment running at all times.',
+    'Earth signs give the trine practical hands. You find new ways to make real things work better. A person with the Sun in Virgo and Uranus in Taurus might design a cheap rain barrel system for the community garden that gardeners still use years later. Change here is steady and useful, and it tends to last. The risk is settling into comfort, so keep at least one experiment running at all times.',
     'In air signs, the trine lights up the mind. Ideas come fast, and you share them easily. Uranus rules Aquarius, so air feels like home ground for it. A person with the Sun in Libra and Uranus in Aquarius might start a podcast where strangers swap advice and grow a loyal crowd of listeners. Friendship and fresh thinking flow together. Watch for living in your head when life calls for your hands.',
     'In water signs, the trine works through intuition. Sudden insights arrive as feelings first. A person with the Sun in Scorpio and Uranus in Pisces might sense a friend is in trouble and call at the exact right moment. You can change deeply without much fuss, shedding old habits the way a snake sheds its skin. The risk is drifting with your moods, so give your intuition a clear task.',
   ],
   outOfSign:
-    'A trine can also form by degree between signs of two different elements. Picture the Sun at 28 degrees of Pisces and Uranus at 1 degree of Leo. They sit 123 degrees apart, inside the orb, though Pisces is water and Leo is fire. This out of sign trine is real and still flows, with a little more texture than usual. Read it through both signs. A dreamy, feeling self gets easy help from a bold, showy streak, like an artist who paints alone for years and then throws a loud, bright gallery night to show it all.',
+    'Now and then this trine crosses an element line. Picture the Sun at 28 degrees of Pisces and Uranus at 1 degree of Leo. That gap is 123 degrees, close enough to count, though Pisces is water and Leo is fire. It counts, and it flows, with a little more texture than usual. Read it through both signs. A dreamy, feeling self gets easy help from a bold, showy streak, like an artist who paints alone for years and then throws a loud, bright gallery night to show it all.',
 };

@@ -125,6 +125,7 @@ import { MERCURY_SEXTILE_JUPITER } from './mercury-sextile-jupiter';
 import { MERCURY_SQUARE_JUPITER } from './mercury-square-jupiter';
 import { MERCURY_TRINE_JUPITER } from './mercury-trine-jupiter';
 import { MERCURY_OPPOSITE_JUPITER } from './mercury-opposite-jupiter';
+import { MERCURY_QUINTILE_JUPITER } from './mercury-quintile-jupiter';
 import { MERCURY_CONJUNCT_SATURN } from './mercury-conjunct-saturn';
 import { MERCURY_SEXTILE_SATURN } from './mercury-sextile-saturn';
 import { MERCURY_SQUARE_SATURN } from './mercury-square-saturn';
@@ -550,6 +551,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-square-jupiter': MERCURY_SQUARE_JUPITER,
   'mercury-trine-jupiter': MERCURY_TRINE_JUPITER,
   'mercury-opposite-jupiter': MERCURY_OPPOSITE_JUPITER,
+  'mercury-quintile-jupiter': MERCURY_QUINTILE_JUPITER,
   'mercury-conjunct-saturn': MERCURY_CONJUNCT_SATURN,
   'mercury-sextile-saturn': MERCURY_SEXTILE_SATURN,
   'mercury-square-saturn': MERCURY_SQUARE_SATURN,

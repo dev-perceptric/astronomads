@@ -5,7 +5,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
   a: 'sun',
   aspect: 'square',
   b: 'uranus',
-  essence: 'Your sense of self and your urge to break free keep rubbing together, and the sparks drive you to build life your way.',
+  essence: 'Who you are and your urge to break free keep rubbing together, and the sparks drive you to build life your way.',
   intro:
     'Sun square Uranus sets your core self at a tense right angle to the planet of upheaval. The two rarely settle for long. Part of you wants to build a solid, known life. Another part kicks at every wall the moment it goes up. That push and pull can feel tiring, yet it is also the engine behind your boldest moves. About 7 in 100 people are born with this square. Many of them look back and see that their biggest breaks came right after their biggest jolts.',
   keywords: {
@@ -14,7 +14,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
   },
   description: [
     'The Sun shows the self you are here to become. It is your will, your vitality and the pride you take in a life that feels like yours. Early on, it is often colored by a father or the first person who showed you what a grown up looks like. Uranus is the planet of jolts. It rules flashes of insight, sudden breaks, revolutions and the drive to wriggle free of anything that holds you too tight.',
-    'A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees of exact. It usually links signs of the same mode, which share a way of moving and clash in style. The square is the aspect of friction. Like a tree root under a sidewalk, it builds pressure that cracks something open, and growth comes up through the crack.',
+    'A square is an angle of 90 degrees, a quarter of the circle. We count it within 6 degrees of exact. It usually links signs of the same mode, which share a way of moving and clash in style. The square is the aspect of friction. Like a tree root under a sidewalk, it builds pressure that cracks something open, and growth comes up through the crack.',
     'With the Sun square Uranus, your identity and your hunger for freedom pull at right angles. You might build a stable career and then feel a jolt of panic at the thought of doing it for thirty more years. Many people with this aspect grew up with sudden changes at home, such as a parent who moved out or a family that packed up every few years. You learned early that life can flip in a day, and you learned to flip with it.',
   ],
   quote: 'Sun square Uranus is a tree root under the pavement: slow pressure, a sudden crack, then green growing where the concrete used to be.',
@@ -93,7 +93,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
   faq: [
     {
       q: 'What does Sun square Uranus mean in a birth chart?',
-      a: 'It means the Sun and Uranus were about 90 degrees apart when you were born, within 6 degrees of exact. Your sense of self and your need for freedom pull against each other. That tension can bring sudden changes and restlessness, and it also drives bold reinvention. The signs and houses involved show where the friction plays out.',
+      a: 'It means the Sun and Uranus were about 90 degrees apart when you were born, within 6 degrees of exact. Your sense of self and your need for freedom pull against each other. That tension can bring sudden changes and restlessness, and it also drives bold reinvention. Its signs and houses point to where the friction plays out.',
     },
     {
       q: 'Is Sun square Uranus bad?',
@@ -122,5 +122,5 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
     'In mutable signs, the square ties together four restless signs: Gemini, Virgo, Sagittarius and Pisces. Change is constant, so the friction shows as scattered energy more than explosions. A person with the Sun in Virgo and Uranus in Gemini might switch majors three times, each move clever and each one a little dizzying. Adapting is the gift. Choosing a direction and holding it for a full season is the skill to build.',
   ],
   outOfSign:
-    'A square can also form by degree across the usual sign line. Picture the Sun at 28 degrees of Taurus and Uranus at 1 degree of Virgo. They sit 93 degrees apart, inside the orb, yet both signs are earth. The friction is real and wrapped in shared common sense, so it feels a little softer. You might argue with yourself for months over keeping a safe job or retraining, while both sides of you want something practical and solid at the end.',
+    'A square can also form by degree across the usual sign line. Picture the Sun at 28 degrees of Taurus and Uranus at 1 degree of Virgo. That makes 93 degrees, well inside the orb, yet both signs are earth. The friction is real and wrapped in shared common sense, so it feels a little softer. You might argue with yourself for months over keeping a safe job or retraining, while both sides of you want something practical and solid at the end.',
 };

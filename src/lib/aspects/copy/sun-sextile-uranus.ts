@@ -14,7 +14,7 @@ export const SUN_SEXTILE_URANUS: AspectCopy = {
   },
   description: [
     'Your Sun is the core of your chart. It points to your purpose, your pride and the warmth you give off when life feels right. It also carries the picture of whoever first modeled confidence for you, often a father figure. Uranus is the far, icy planet that spins on its side and takes 84 years to circle the Sun. In astrology it stands for freedom, invention and sudden insight, along with every part of you that wriggles out of a mold.',
-    'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees of exact. It usually links signs of friendly elements, fire with air or earth with water. This is the aspect of opportunity. It works like a toolbox on the shelf. Everything you need sits inside, and nothing happens until you lift the lid.',
+    'A sextile is an angle of 60 degrees, one sixth of the circle. Our charts count it within 4 degrees of exact. It usually links signs of friendly elements, fire with air or earth with water. This is the aspect of opportunity. It works like a toolbox on the shelf. Everything you need sits inside, and nothing happens until you lift the lid.',
     'With the Sun in sextile to Uranus, your identity and your appetite for change get along. You can update yourself without tearing everything down first. A person with this aspect might move from teaching to software design over two careful years, learning on nights and weekends. Change arrives in friendly doses. Your part is noticing the openings, because Uranus seldom forces them on you here.',
   ],
   quote: 'Sun sextile Uranus leaves a window cracked open, and fresh air comes in whenever you remember to lean toward it.',
@@ -54,7 +54,7 @@ export const SUN_SEXTILE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'This sextile has one catch: it waits for you. Chances appear, and if you let them pass, they simply drift off. You may know you want more freedom or a fresh start and still sit on the couch for another year. The gift is real. It needs you to stand up and reach for it.',
-      'There is also a risk of playing it too safe. You like change in small doses, and that can turn into a habit of being different only in harmless ways, such as bright socks at the office and a weird ringtone. Meanwhile the big dream you whisper about stays in a notebook at the back of a drawer.',
+      'Playing it too safe is another risk. You like change in small doses, and that can turn into a habit of being different only in harmless ways, such as bright socks at the office and a weird ringtone. Meanwhile the big dream you whisper about stays in a notebook at the back of a drawer.',
       'You can also spread yourself thin. With so many small chances on offer, you may sample everything and settle on nothing. Ten hobbies, ten starter kits, four unused gym passes and a drawer of tangled craft yarn. A little focus turns this scattered curiosity into real skill, and the sextile rewards anyone who picks one road and walks it for a while.',
     ],
     lines: {
@@ -104,7 +104,7 @@ export const SUN_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'What is the difference between Sun sextile Uranus and Sun trine Uranus?',
-      a: 'Both are friendly aspects. The trine works on its own, like a talent you use without thinking. The sextile needs a little effort to switch on, more like a skill you have to practice or a chance you have to take. The sextile often rewards action more clearly, since you can see what your effort made happen.',
+      a: 'Both are friendly aspects. The trine works on its own, like a skill you were born with. The sextile needs a little effort to switch on, more like a skill you have to practice or a chance you have to take. The sextile often rewards action more clearly, since you can see what your effort made happen.',
     },
     {
       q: 'How can I make the most of Sun sextile Uranus?',
@@ -120,5 +120,5 @@ export const SUN_SEXTILE_URANUS: AspectCopy = {
     'In earth and water signs, the sextile works slowly and lasts. One planet might sit in Taurus and the other in Pisces, or one in Virgo and the other in Scorpio. Change grows out of feeling and practical sense working side by side. A person with this mix might spend two years planning a move to the countryside, then plant an orchard that feeds the neighbors for decades. The pace can look slow from outside. Trust it, and watch for the moment when patience should turn into action.',
   ],
   outOfSign:
-    'Sometimes the Sun and Uranus make a sextile by degree from signs that usually form a different angle. Picture the Sun at 29 degrees of Gemini and Uranus at 1 degree of Virgo. They sit 62 degrees apart, though one sign is air and the other earth. The sextile is real, a touch less easy. Read it through the two signs it actually touches, both ruled by Mercury. A chatty, curious self gets help from a tidy, practical urge to improve things, like learning a skill from videos and then building a neat daily plan to practice it.',
+    'Sometimes the Sun and Uranus make a sextile by degree from signs that usually form a different angle. Picture the Sun at 29 degrees of Gemini and Uranus at 1 degree of Virgo. They sit 62 degrees apart, though one sign is air and the other earth. The sextile is real, a touch less easy. Both signs it touches belong to Mercury, so read it through them. A chatty, curious self gets help from a tidy, practical urge to improve things, like learning a skill from videos and then building a neat daily plan to practice it.',
 };

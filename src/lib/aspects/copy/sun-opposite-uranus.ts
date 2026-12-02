@@ -5,7 +5,7 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
   a: 'sun',
   aspect: 'opposition',
   b: 'uranus',
-  essence: 'Your sense of self meets its wild side in other people: partners and friends bring the surprises that wake you up.',
+  essence: 'Other people carry your wild side to you: partners and friends bring the surprises that wake up who you really are.',
   intro:
     'Sun opposite Uranus puts your core self across the sky from the planet of surprise. Around the day you were born, Uranus rose as the Sun set and shone near its brightest of the year. In a chart, that means a pull between two ends: your wish to shine as yourself and a force for change that often arrives through other people. Partners and sudden events play the rebel, so you get to see that rebel from the outside first. About 4 in 100 people are born with it. The lesson is learning that the free spirit you keep meeting is partly you.',
   keywords: {
@@ -68,7 +68,7 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
       'Talk honestly about freedom and closeness before they collide. Say what you need and ask what they need. A partner who wants to travel alone twice a year can be a perfect match for someone who loves time at home, as long as the plan is clear. Agreements turn surprise into trust.',
     ],
     career: [
-      'Clashes with people who hold power over your choices can flare at work. A boss changes your project overnight, and you feel the old jolt of defiance. You might push back hard in a meeting or quit on impulse. Sometimes the reaction is fair. Often it is the opposition flaring, and a calm pause would serve you better.',
+      'Clashes with people who hold power over your choices can flare at work. A boss changes your project overnight, and you feel the old jolt of defiance. You might argue in front of the whole team or quit on impulse. Sometimes the reaction is fair. Often it is the opposition flaring, and a calm pause would serve you better.',
       'Partnerships can also break suddenly. A cofounder walks away, or a big client drops you without warning. Building flexibility into contracts and keeping more than one source of work protects you. You do best when no single person holds all the keys to your future. Spreading your bets is a way of keeping your freedom safe.',
     ],
     money: [
@@ -111,8 +111,8 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
       a: 'A square creates friction inside you, an itch that pushes you to act and break free on your own. An opposition sets up a pull between two ends, and much of it plays out through other people. The square feels like inner pressure. The opposition feels more like a tug of war in your relationships.',
     },
     {
-      q: 'Do I need my birth time to read Sun opposite Uranus?',
-      a: 'For the aspect itself, your birth date usually settles it, since the Sun moves about one degree a day and Uranus barely moves. A birthday near the edge of the orb may need the exact time. The houses do need your birth time and city, because they show which areas of life the two ends pull between.',
+      q: 'Do I need a birth time for Sun opposite Uranus?',
+      a: 'For the aspect, the date alone is usually enough, since the Sun moves about one degree a day and Uranus barely moves. A birthday near the edge of the orb may need the exact time. The houses do need your birth time and city, because they show which areas of life the two ends pull between.',
     },
   ],
   bySign: [
@@ -128,9 +128,9 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
     'Across the 2nd and 8th houses, the pull runs between what you own and what you share. One end wants your own money and values. The other deals in loans, joint accounts and deep trust. Sudden changes in shared money are common, like a partner\'s surprise windfall or debt. A small, unexpected inheritance might buy your way out of a job you hated. Keep your own savings, and talk about money early.',
     'Across the 3rd and 9th houses, the pull runs between the nearby and the faraway. The 3rd house wants talk, short trips and daily learning. The 9th wants big ideas, long travel and a philosophy to live by. You may meet people who shake your beliefs or pull you into sudden adventures. One weekend trip with a friend can send you home planning a year of study abroad. Writing things down helps you hold both ends.',
     'Across the 4th and 10th houses, the pull runs between home and career. One end wants roots, family and private life. The other wants goals and a public role. Surprises from bosses may shake your home, or family changes may jolt your career. A person with this axis might get a sudden promotion that means moving the kids to a new city midway through the school year. Building a home that can travel with you eases the strain.',
-    'Across the 5th and 11th houses, the pull runs between personal joy and the group. The 5th house wants romance, play and creative pride. The 11th wants friends, causes and shared goals. Friends may bring sudden romances, or a love affair may reshape your social circle. You might fall for someone at a beach cleanup and find your weekends turning into activism. Balancing your own spotlight with the team\'s goals keeps both alive.',
+    'Across the 5th and 11th houses, the pull runs between personal joy and the group. The 5th house wants romance, play and creative pride. The 11th wants friends, causes and shared goals. Friends may bring sudden romances, or a love affair may reshape your social circle. A crush met at a beach cleanup could turn your weekends into activism. Balancing your own spotlight with the team\'s goals keeps both alive.',
     'Across the 6th and 12th houses, the pull runs between daily routine and a hidden inner life. The 6th wants order, work and health habits. The 12th wants rest, solitude and the unseen. Sudden changes at work may force you to slow down, or private needs may break up your schedule. Burning out at a hectic job and discovering meditation the year after is one way this plays out. Regular rest days protect your nerves.',
   ],
   outOfSign:
-    'An opposition can also form by degree between signs that sit a little off from straight across. Picture the Sun at 28 degrees of Leo and Uranus at 1 degree of Pisces. They sit 183 degrees apart, inside the orb, though Leo is fire and Pisces is water. This out of sign opposition is real, with a softer, stranger pull. Read it through both signs. A proud, warm self faces a dreamy, slippery force for change, and you might keep meeting partners who seem to slip through your fingers like water.',
+    'An opposition can also form by degree between signs that sit a little off from straight across. Picture the Sun at 28 degrees of Leo and Uranus at 1 degree of Pisces. That is 183 degrees, inside the orb, though Leo is fire and Pisces is water. This out of sign opposition is real, with a softer, stranger pull. Read it through both signs. A proud, warm self faces a dreamy, slippery force for change, and you might keep meeting partners who seem to slip through your fingers like water.',
 };

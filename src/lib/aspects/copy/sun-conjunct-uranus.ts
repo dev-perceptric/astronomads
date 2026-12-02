@@ -7,14 +7,14 @@ export const SUN_CONJUNCT_URANUS: AspectCopy = {
   b: 'uranus',
   essence: 'Your sense of self and your need to be free are welded together: being yourself means being a little unexpected, every day.',
   intro:
-    'In Sun conjunct Uranus, the center of your chart sits right on the planet of surprise and invention. The two merge into one signal. You feel most alive when you do things your own way, and most dimmed when someone hands you a script. People with this aspect often get called odd as kids and original as adults. The Sun passes Uranus once a year and stays in range for about two weeks, so roughly 5 in 100 people are born with it. The fusion brings a bright, restless spark. The lifelong task is aiming it.',
+    'In Sun conjunct Uranus, the center of your chart sits right on the planet of surprise and invention. The two merge into one signal. You feel most alive when you do things your own way, and most dimmed when someone hands you a script. People with this aspect often get called odd as kids and original as adults. The Sun passes Uranus once a year and stays in range for about two weeks, so roughly 5 in 100 people carry it. This fusion brings a bright, restless spark. The lifelong task is aiming it.',
   keywords: {
     best: ['original thinking', 'proud to be different', 'flashes of insight', 'fast to adapt', 'gift for invention', 'honest self', 'free spirit', 'friend to the outsider'],
     strained: ['restless streak', 'rebel by reflex', 'sudden exits', 'hard to pin down', 'contrary moods', 'frayed nerves', 'cool distance', 'shock for its own sake'],
   },
   description: [
     'The Sun is the heart of a chart. It shows the self you are growing into, the thing you shine at and the energy that gets you out of bed. It also stands for the people who first showed you how to be someone, often a father or another role model. Uranus is the seventh planet, a pale blue world that spins tipped over on its side. Astrologers tie it to freedom, sudden change, inventions and anything that breaks a pattern. It rules Aquarius.',
-    'A conjunction means two planets sit at nearly the same degree. On our charts it counts within 8 degrees, and a tighter gap speaks louder. This is the aspect of fusion: the two planets stop acting as separate voices and start acting as one. Uranus moves only about 4 degrees a year, so the Sun catches it once each year, a few days later on the calendar each time.',
+    'Two planets in conjunction share nearly the same degree of the zodiac. We count it within 8 degrees, and a tighter gap speaks louder. This is the aspect of fusion: the two planets stop acting as separate voices and start acting as one. Uranus moves only about 4 degrees a year, so the Sun catches it once each year, a few days later on the calendar each time.',
     'When the Sun fuses with Uranus, being yourself and being different turn into the same act. Think of that tilted planet rolling around the Sun while every other planet spins upright. You move through life at your own angle, and you feel it early. A child with this aspect might insist on wearing rain boots to a wedding and look completely at peace. Freedom is part of who you are, and so is an urge to wake other people up.',
   ],
   quote: 'Sun conjunct Uranus is a planet rolling on its side: the same orbit as everyone else, with a spin all its own.',
@@ -32,7 +32,7 @@ export const SUN_CONJUNCT_URANUS: AspectCopy = {
     love: [
       'Romance with you rarely follows the usual script. You might skip the dinner date and suggest a night at the planetarium, or propose with a ring you bent from an old guitar string. Partners who like surprises adore this. You want a lover who is also your best friend, someone you can talk with until the birds start singing outside.',
       'Freedom is your love language. You give a partner room to be fully themselves, and you ask for the same. Separate hobbies and separate friend groups feel healthy to you. That space keeps the bond fresh, because you come back to each other by choice. Each evening at home together is something you both picked, and that makes it sweeter.',
-      'You also love with honesty. When something feels off, you say so plainly, and you prefer a hard truth to a pretty lie. A partner always knows where they stand. Many people with this aspect build relationships in their own unusual shape, and those homemade designs often last longer than anyone at the wedding expected.',
+      'You also love with honesty. When something feels off, you say so plainly, and you prefer a hard truth to a pretty lie. A partner always knows where they stand. Many people with this aspect design love to fit them, and those homemade arrangements often outlast what anyone at the wedding predicted.',
     ],
     career: [
       'Work goes best for you where something new is being built. Tech, research, design, science, social causes and small start ups all reward your mind. You see the better way before others do. A person with this conjunction might be the one who moves the whole office onto a new system and trains everyone with patience and bad jokes.',
@@ -93,7 +93,7 @@ export const SUN_CONJUNCT_URANUS: AspectCopy = {
   faq: [
     {
       q: 'What does Sun conjunct Uranus mean in a birth chart?',
-      a: 'It means the Sun and Uranus were within 8 degrees of each other when you were born. Your sense of self is tied to freedom, change and originality. You feel most like yourself when you do things your own way. The sign of the conjunction shows its style, and the house shows the part of life it lights up.',
+      a: 'It means the Sun and Uranus sat less than 8 degrees apart at your birth. Your sense of self is tied to freedom, change and originality. You feel most like yourself when you do things your own way. The sign of the conjunction shows its style, and the house shows the part of life it lights up.',
     },
     {
       q: 'Is Sun conjunct Uranus a good aspect?',
@@ -109,11 +109,11 @@ export const SUN_CONJUNCT_URANUS: AspectCopy = {
     },
     {
       q: 'What is the difference between Sun conjunct Uranus and Sun square Uranus?',
-      a: 'In a conjunction, the two planets blend, so being yourself and being different feel like one thing. In a square, they sit about 90 degrees apart and rub against each other. The square often feels like an inner tug between wanting stability and needing change. The conjunction feels more like a spark you were born carrying.',
+      a: 'The conjunction merges the two, so being yourself and being different feel like one thing. A square sets them a quarter circle apart, rubbing against each other. The square often feels like an inner tug between wanting stability and needing change. The conjunction feels more like a spark you were born carrying.',
     },
     {
-      q: 'Do I need my birth time to read Sun conjunct Uranus?',
-      a: 'For the aspect itself, your birth date is usually enough, since the Sun moves about one degree a day and Uranus barely moves. A birth near the edge of the orb may need the time. The house the conjunction falls in does need an exact time and place. Enter both on the chart page to see it.',
+      q: 'Does Sun conjunct Uranus need an exact birth time?',
+      a: 'The date alone usually shows whether you have it, since the Sun moves about one degree a day and Uranus barely moves. A birth near the edge of the orb may need the time. The house the conjunction falls in does need an exact time and place. Our chart page shows it once you add both.',
     },
   ],
   bySign: [
@@ -131,7 +131,7 @@ export const SUN_CONJUNCT_URANUS: AspectCopy = {
     'In Pisces, the conjunction blends invention with imagination. Insight arrives through dreams, music and gut feelings. Late at night, you might compose songs on a laptop that sound like nothing on the radio. You may pick up the mood of a room the way an old radio picks up stations. The gift is art that opens people up. Guard your energy and keep one foot on dry land.',
   ],
   byHouse: [
-    'In the 1st house, the conjunction shows in your face, your clothes and your walk. People notice something different about you right away. You might show up to a job interview in bright blue glasses and still get hired for your ideas. You start things fast and on impulse. The risk is being known only for the surprise, so let people stay long enough to meet the rest of you.',
+    'In the 1st house, this conjunction is written all over you, from your haircut to your shoes. People sense something different about you before you speak. You might show up to a job interview in bright blue glasses and still get hired for your ideas. You start things fast and on impulse. The risk is being known only for the surprise, so let people stay long enough to meet the rest of you.',
     'In the 2nd house, the spark lands on money, skills and what you value. Your income may come from unusual sources or swing up and down. Earning from two gig apps and a small craft shop at once would surprise nobody who knows you. Your values are your own, and you may care little for status items. Building some savings gives your freedom a floor.',
     'In the 3rd house, your mind runs like a live wire. You talk fast and learn faster, and you love a strange fact. One winter you might teach yourself sign language simply because it seemed interesting. Siblings or neighbors may be unusual, or may come and go. Writing and teaching suit you well. Watch for blurting before you think, especially by text.',
     'In the 4th house, home is where the change happens. You may move often or live in an unusual space, such as a tiny house or a shared farm. Repainting the living room every spring, just to feel new again, is typical. Childhood may have held surprises, like a parent who came and went. Your task is building a home base that feels both free and safe.',

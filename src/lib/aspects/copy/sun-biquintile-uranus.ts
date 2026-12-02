@@ -14,7 +14,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
   },
   description: [
     'Your Sun shows who you are at heart: your purpose and the kind of light you give off when you feel at home in your life. It also echoes the father or early mentor who first showed you what a grown self could look like. Uranus is the planet of awakening. It spins on its side far beyond Saturn and rules sudden insight, freedom, invention and the courage to be unlike anyone else.',
-    'A bi-quintile is an angle of 144 degrees, two fifths of the circle. On our charts it counts within 2 degrees. Like the quintile, it belongs to the fifth harmonic, the family of aspects tied to talent and personal style. It can link signs that share little, such as Aries and Virgo, so its gift often involves translation: taking an idea from one world and making it work in another.',
+    'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Our charts give it only 2 degrees of orb. Like the quintile, it belongs to the fifth harmonic, the family of aspects tied to talent and personal style. It can link signs that share little, such as Aries and Virgo, so its gift often involves translation: taking an idea from one world and making it work in another.',
     'With the Sun bi-quintile Uranus, your identity holds a talent for the unusual that grows on its own clock. A teenager with this aspect might feel like a puzzle piece from a different box. Twenty years later, the same person might be the one who brings a strange new method into a hospital or a school and makes it work. The gift was always there. It needed time to develop, like a print rising slowly in the darkroom.',
   ],
   quote: 'Sun bi-quintile Uranus is a photograph rising in the developer: a pale ghost at first, then a little sharper each year, until the whole odd picture shows.',
@@ -54,7 +54,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'Waiting is the hardest part, because this gift takes its time. In youth you may feel odd without a clear reason, and without the skill yet to turn that oddness into something useful. You may compare yourself to friends who seem to know exactly who they are, and feel far behind.',
-      'There is also a risk of hiding your strange side to fit in. If early attempts at sharing your unusual ideas got laughed off, you may tuck them away for good. The talent then stays in a drawer. Many people with this aspect need a moment of permission, often from a mentor, before they bring it back out.',
+      'Hiding your strange side to fit in can follow. If early attempts at sharing your unusual ideas got laughed off, you may tuck them away for good. The talent then stays in a drawer. Many people with this aspect need a moment of permission, often from a mentor, before they bring it back out.',
       'Some people with this bi-quintile also drift into detachment. Seeing from an odd angle can make you feel like an observer of life instead of a player in it. You watch and analyze and keep your distance. The cure is joining in, even when you feel a little out of step with the music.',
     ],
     lines: {

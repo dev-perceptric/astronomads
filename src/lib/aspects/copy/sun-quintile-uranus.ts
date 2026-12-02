@@ -54,7 +54,7 @@ export const SUN_QUINTILE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'Talent left raw is the first risk here. The ideas come easily, so you may skip the slow practice that turns them into skill. You end up with a drawer full of clever sketches and very few finished pieces. The gift is real, and it waits patiently for you to train it.',
-      'There is also a risk of being different for show. When originality is part of who you are, being ordinary can feel like failure. You might add a weird twist to everything, even when a plain answer would serve better. People may start to see the quirk and miss the skill underneath it.',
+      'Being different for show is the other danger. When originality is part of who you are, being ordinary can feel like failure. You might add a weird twist to everything, even when a plain answer would serve better. People may start to see the quirk and miss the skill underneath it.',
       'Some people with this quintile also grow impatient with basics. Learning scales, grammar or a standard method feels boring next to inventing. Yet the best innovators know the rules well before they break them. Time spent on the basics gives your wild ideas a solid frame to stand in, like a canvas stretched tight.',
     ],
     lines: {
