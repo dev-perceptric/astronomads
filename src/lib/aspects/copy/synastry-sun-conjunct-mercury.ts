@@ -33,7 +33,7 @@ export const SYNASTRY_SUN_CONJUNCT_MERCURY: AspectCopy = {
     },
     attraction: [
       'Chemistry here usually begins with talk. Two people meet in a hospital waiting room, both stuck there for hours with relatives in surgery. The Mercury person asks a question about the Sun person\'s work and actually listens to the answer. The Sun person feels lit up by the attention. By the time the nurses call names, they have swapped numbers and a running joke about the vending machine.',
-      'Romance for this pair arrives in words. The Mercury person courts with voice memos recorded while walking the dog, full of small observations about the Sun person\'s day. The Sun person courts with focus, the kind that makes the Mercury person feel like the most interesting voice in any room. For couples of any gender, being admired for your mind can carry real heat.',
+      'Romance for this pair arrives in words. The Mercury person courts with voice memos recorded while walking the dog, full of small observations about the Sun person\'s day. The Sun person courts with focus, the kind that makes the Mercury person feel like the most interesting voice in any room. Any couple, of any gender, can find that being admired for your mind carries real heat.',
       'Desire grows when both feel known. The Mercury person can say, in plain and specific words, what they find beautiful about the Sun person: the way they square their shoulders before a hard call, say. The Sun person glows for days on a line like that. Flirting by text through a long workday feeds this pair. So does talking in the dark long after the lights go out.',
     ],
     friendship: [

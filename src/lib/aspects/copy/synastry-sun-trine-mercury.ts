@@ -33,7 +33,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     },
     attraction: [
       'Comfort comes first, and the pull grows out of it. Two people meet at a friend\'s barbecue and end up on the back steps, talking about the worst jobs they ever had. The conversation is so easy that both lose track of time. Neither feels nervous. A week later they meet for coffee and it feels like the hundredth time, in the best way.',
-      'The romance is gentle and runs on words. The Mercury person leaves short notes in the Sun person\'s coat pocket. The Sun person reads the Mercury person\'s favorite book and calls at midnight to talk about the ending. For couples of any gender, this trine builds a love that feels like coming home after a long day.',
+      'The romance is gentle and runs on words. The Mercury person leaves short notes in the Sun person\'s coat pocket. The Sun person reads the Mercury person\'s favorite book and calls at midnight to talk about the ending. Whatever the couple looks like, this trine builds a love that feels like coming home after a long day.',
       'Feeling understood is what kindles desire here. When the Sun person feels truly heard, they open up in body as well as mind. The Mercury person finds the Sun person\'s warmth irresistible. Flirting comes easily and stays playful. Many couples with this trine say they still enjoy talking in bed years later, long after the first rush has calmed down.',
     ],
     friendship: [

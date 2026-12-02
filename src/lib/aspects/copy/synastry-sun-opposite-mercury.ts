@@ -33,7 +33,7 @@ export const SYNASTRY_SUN_OPPOSITE_MERCURY: AspectCopy = {
     },
     attraction: [
       'Contrast lights the first spark. Two people meet in a book club and take opposite sides on the first night. The Sun person loved the book\'s hero. The Mercury person found him selfish and says so, with evidence. The debate runs past closing. On the walk to the car, the Sun person realizes it has been years since they felt this awake.',
-      'Push and pull shape the courtship. The Mercury person courts with questions that surprise: "What would you do if you were braver?" The Sun person courts with warmth that makes the Mercury person feel seen in return. For couples of any gender, the sense of being looked at from a new angle can feel deeply romantic.',
+      'Push and pull shape the courtship. The Mercury person courts with questions that surprise: "What would you do if you were braver?" The Sun person courts with warmth that makes the Mercury person feel seen in return. Any two lovers can feel it: being looked at from a new angle is deeply romantic.',
       'The space between them is where desire lives. Neither person can fully predict the other. That keeps some mystery alive long after the first months. Flirting often takes the form of playful debate: who has better taste in music, who tells a story better. Losing an argument to someone you find fascinating can be its own kind of pleasure.',
     ],
     friendship: [
