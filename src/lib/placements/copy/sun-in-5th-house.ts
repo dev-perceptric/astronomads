@@ -88,7 +88,7 @@ export const SUN_IN_5TH_HOUSE: PlacementCopy = {
     ],
     actions: [
       "The person with this Sun sits in the front row at their daughter's dance recital, filming, mouthing every step and then giving notes in the car on the way home. The child stops enjoying dance by the next season. The undeveloped 5th house Sun can live through children or creative projects, pushing them to shine for its own sake. It can also chase thrills that leave messes behind.",
-      "Mars in hard aspect to the Sun adds impulsiveness. A Saturn square may make you rigid about how things should be done. A Leo cusp can add pride that pushes too hard. A Libra or Pisces influence helps by bringing gentleness and empathy. The goal is to keep your joyful energy and let others find their own joy in their own way.",
+      "Mars in hard aspect to the Sun adds impulsiveness. A Saturn square may make you rigid about how things should be done. A Leo cusp can add pride that pushes too hard. A Libra or Pisces influence helps by bringing gentleness and empathy. Your joyful energy is a gift. Let others find their own joy in their own way, even when their way looks nothing like yours.",
       "As a kid, this side may show as needing to win every game. In the parenting years, it can look like pushing children too hard. Later, it might show as reliving old glories. Try this: ask a child or a younger person what they love most about their hobby, and just listen. Their joy is the point, and yours grows when you honor it.",
     ],
   },

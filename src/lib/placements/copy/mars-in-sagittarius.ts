@@ -15,7 +15,7 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
     'Sagittarius is the ninth sign, a mutable fire sign ruled by Jupiter. It is the sign of long trips, big questions, faith, higher learning and the search for meaning. Sagittarius season closes out autumn, the weeks when many people travel to see family and the year starts to look ahead. Its symbol is the centaur archer, half human and half horse, aiming at a target far beyond sight. Mutable signs adapt, so this fire spreads and shifts like a grass fire in the wind.',
     'Mars holds no traditional dignity in Sagittarius. It is a guest here, yet the fire of the sign suits the planet well. Mars brings drive, and Jupiter, the ruler of Sagittarius, makes everything bigger. In practice people with this Mars have energy to burn and a hunger for meaning behind every effort. They work hardest for a dream they believe in, and they tend to fade fast in work that feels pointless or small.',
     'The rest of the chart sets the volume. Mars in the 1st or 9th house makes the wanderlust obvious: the friend who moved abroad at 22. In the 4th it may bring a restless home life with many moves. In the 6th it needs variety at work to stay healthy. Saturn in aspect adds staying power and a sense of limits. Jupiter in aspect, which doubles the theme, can bring great luck along with a habit of overdoing everything.',
-    'This placement carries two sets of traits at once. When it is developed it inspires people, keeps its word and turns honesty into a gift. In its undeveloped form it quits halfway, lectures others and leaves a trail of half finished plans. Most people with Mars in Sagittarius show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+    'Every archer has two habits with the bow. In the developed habit, this Mars inspires people, keeps its word and turns honesty into a gift. In the undeveloped habit, it quits halfway, lectures others and leaves a trail of unfinished plans. Most people with Mars in Sagittarius show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
   ],
   quote: 'Mars in Sagittarius aims at the horizon and trusts the road to meet its feet.',
   best: {
@@ -106,7 +106,7 @@ export const MARS_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'Can Mars in Sagittarius be both developed and undeveloped?',
-      a: 'Yes. The same placement carries both sets of traits. Most people show some of each, often in the same week: an inspiring speech on Monday, a dropped project on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and finishing small things moves you toward the developed side.',
+      a: 'Almost always. The same placement carries both sets of traits, and most people show some of each, often in the same week: an inspiring speech on Monday, a dropped project on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and finishing small things moves you toward the developed side.',
     },
     {
       q: 'What is Mars in Sagittarius like in love and sex?',

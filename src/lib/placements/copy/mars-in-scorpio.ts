@@ -15,7 +15,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
     'Scorpio is the eighth sign, a fixed water sign. It is the sign of intimacy, shared money, secrets, crisis and deep change. Scorpio season falls in mid autumn, when leaves rot back into the soil and the land gets ready for a long sleep. Fixed signs hold steady, and water feels everything, so Scorpio holds feelings for a long time and at great depth. It is drawn to what lies under the surface and it has little fear of the dark.',
     'Traditional astrology gives Mars rulership of Scorpio, so the planet is at home here, in what the old writers called its night house. In Aries, Mars fights in the open with fire. In Scorpio it fights from under the water, with patience and nerve. Modern astrologers also link Scorpio to Pluto, which adds a feel of power, loss and rebirth. In practice this is one of the most concentrated forms of willpower in the zodiac, and it rarely gives up on anything it truly wants.',
     'Other parts of the chart change how loud it gets. Mars in the 1st or 8th house makes the intensity obvious from across a room. In the 3rd it shows up as a sharp tongue and a talent for research. In the 12th it goes underground and may surprise even its owner. Saturn in hard aspect adds iron control and a fear of being hurt. Jupiter in aspect adds warmth, generosity and a willingness to forgive sooner.',
-    'This placement carries two sets of traits at once. When it is developed you meet the person who stays calm in an emergency, keeps every secret and helps others rebuild after a loss. In its undeveloped form you meet the person who keeps score, checks phones and goes cold for days. Most people with Mars in Scorpio show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+    'Think of the two sides as the same blade held two ways. Developed, the Scorpio Mars is the person who stays calm in an emergency, keeps every secret and helps others rebuild after a loss. Undeveloped, it keeps score, checks phones and goes cold for days. Most people with Mars in Scorpio show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
   ],
   quote: 'Mars in Scorpio rarely raises its voice. It simply refuses to let go until the job is done.',
   best: {
@@ -106,7 +106,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'Can someone with Mars in Scorpio be both developed and undeveloped?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might stay calm and brave during a family crisis and then go cold over a small slight the next day. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Yes, and that is normal. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might stay brave and steady during a family crisis, then go cold over a small slight the next day. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is Mars in Scorpio like in bed?',

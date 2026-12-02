@@ -129,6 +129,10 @@ export const VENUS_IN_5TH_HOUSE: PlacementCopy = {
       a: 'Work that turns joy into a product fits best: acting, music, dance, art, design, photography, event planning, game design and teaching children. Even in an office job, you shine when you can add a creative touch. The best career lets your heart show and brings fun to other people.',
     },
     {
+      q: 'Is Venus in the 5th house good for artists?',
+      a: 'It is one of the kindest placements for art of any kind. Venus brings taste and charm, and the 5th house brings play and an audience, so your work tends to feel warm and alive. The developed side turns that gift into finished pieces through steady practice. The undeveloped side waits for applause before it keeps going.',
+    },
+    {
       q: 'How do I know if my Venus is in the 5th house?',
       a: 'You need a birth chart made with your exact birth time and place, because houses depend on the time of day. Look for the Venus symbol and check its house number. If Venus sits near the line to the 6th house, it can color that house too, adding joy to work and daily routines.',
     },

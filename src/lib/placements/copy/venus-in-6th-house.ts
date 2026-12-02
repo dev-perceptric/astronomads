@@ -129,6 +129,10 @@ export const VENUS_IN_6TH_HOUSE: PlacementCopy = {
       a: 'Very often. The 6th house rules small animals and pets, and Venus here brings real affection to them. Many people with this placement feel calmer with a cat on their lap or a dog at their feet. Some turn that love into work, like grooming, vet care or running a shelter.',
     },
     {
+      q: 'Is Venus in the 6th house good for marriage?',
+      a: 'It often makes a loving, practical partner who shows care through daily help, like packed lunches and a fixed porch light. The bond grows strong through shared routines. The main risk is keeping score of chores or giving until you feel used. Asking for help out loud, and letting your partner give back their own way, keeps the marriage warm.',
+    },
+    {
       q: 'How can I find out if Venus is in my 6th house?',
       a: 'You need your exact time and place of birth to calculate the houses. Make a free birth chart and find which house holds Venus. If it sits close to the start of the 7th house, it can also act like Venus in the 7th, bringing partnership themes into your daily work life.',
     },

@@ -15,7 +15,7 @@ export const MARS_IN_PISCES: PlacementCopy = {
     'Pisces is the twelfth and last sign, a mutable water sign. Jupiter rules it in the old tradition, and modern astrologers add Neptune, the planet of dreams. It is the sign of the unseen, of art, faith, mercy and the places where one thing melts into another. Pisces season ends winter, when snow turns to slush and rivers swell with meltwater before spring. Mutable water is a river: it bends, shifts course and finds a way through.',
     'Mars holds no traditional dignity in Pisces, so it works here as a guest in a sign that prefers to flow around obstacles instead of crashing into them. In practice this Mars acts through feeling and imagination. Its strength comes from empathy and from the stubborn persistence of water, which wears down stone over time. Its challenge is to claim its own wants instead of dissolving into everyone else\'s.',
     'Other parts of the chart change how it shows. Mars in the 1st or 10th house gives it a visible, artistic presence. In the 6th it pours drive into service and care. In the 12th it doubles the dreamy, hidden side. A hard aspect from Saturn can make it fearful and slow to act. A link to Jupiter, its traditional ruler, adds faith, generosity and a sense of being carried by luck. Neptune in strong contact adds deep imagination and a need for clear limits.',
-    'This placement carries two sets of traits at once. When it is developed you meet the artist, the healer and the friend who senses trouble before a word is spoken. In its undeveloped form you meet the person who drifts, avoids every fight and gives until nothing is left. Most people with Mars in Pisces show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+    'The same water can be a clear stream or a flood. Developed, the Pisces Mars is the artist, the healer and the friend who senses trouble before a word is spoken. Undeveloped, it drifts, avoids every fight and gives until nothing is left. Most people with Mars in Pisces show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
   ],
   quote: 'Mars in Pisces is water: soft to the touch, and patient enough to carve a canyon.',
   best: {
@@ -106,7 +106,7 @@ export const MARS_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'Can Mars in Pisces be both developed and undeveloped?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might rescue a friend in crisis on Monday and avoid a hard talk with your boss on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Very often, yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might rescue a friend in crisis on Monday and dodge a hard talk with your boss on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is Mars in Pisces like in love and sex?',

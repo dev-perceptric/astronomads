@@ -15,7 +15,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
     'Capricorn is the tenth sign, a cardinal earth sign ruled by Saturn. It is the sign of career, reputation, structure and the long climb toward mastery. Capricorn season begins at the winter solstice, the darkest day of the year in the north, when the light starts its slow return. Cardinal signs start things, and earth wants results it can hold, so Capricorn begins projects with a plan, a budget and a date for the finish.',
     'Traditional astrologers call Mars exalted in Capricorn, which means the planet is an honored guest here and does some of its finest work. The raw fire of Mars meets the patience of Saturn\'s sign, and the result is energy spent wisely. In practice this Mars knows how to wait for the right moment and then strike. It turns ambition into results, and it rarely burns out early because it paces itself like a long distance runner.',
     'The rest of the chart shapes how this shows. Mars in the 10th house sends the whole drive into career and public standing. In the 4th it may build a family home or a family business with the same grit. In the 7th it looks for a partner who shares its goals. A hard aspect from Saturn can make it severe with itself and fearful of failure. A link to Jupiter adds warmth, generosity and bigger, bolder goals.',
-    'This placement carries two sets of traits at once. When it is developed you meet the calm leader who keeps promises and lifts others up the mountain. In its undeveloped form you meet the person who works through every holiday, hides affection and judges everyone by their title. Most people with Mars in Capricorn show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+    'One goat, two paths up the mountain. On the developed path, this Mars is the calm leader who keeps promises and helps others climb. On the undeveloped path, it works through every holiday, hides affection and judges everyone by their title. Most people with Mars in Capricorn walk a bit of both, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
   ],
   quote: 'Mars in Capricorn climbs slowly, rests on purpose and arrives at the top with energy to spare.',
   best: {
@@ -106,7 +106,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'Can Mars in Capricorn show both developed and undeveloped traits?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might lead a team with calm wisdom on Monday and work through dinner on Thursday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Certainly. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might lead a team with calm wisdom on Monday and work through dinner on Thursday while your family eats without you. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is Mars in Capricorn like in bed?',
