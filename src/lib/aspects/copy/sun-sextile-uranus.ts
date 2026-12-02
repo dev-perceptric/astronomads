@@ -35,25 +35,25 @@ export const SUN_SEXTILE_URANUS: AspectCopy = {
       'This aspect also helps love grow over time. When things start to feel stale, you suggest a change before boredom sets in. Moving to a new town together or planning an odd anniversary trip comes naturally to you. Small updates keep the bond alive, the way fresh water keeps flowers standing tall in a vase.',
     ],
     career: [
-      'At work, you are often the person who suggests the small tweak that makes a big difference. Maybe it is a new app for scheduling shifts, or a shortcut in the filing system that nobody spotted. You get along with both the old hands and the young rebels, so you can carry fresh ideas between them. That bridge role makes you valuable.',
+      'You are often the coworker who suggests the small tweak that makes a big difference. Maybe it is a new app for scheduling shifts, or a shortcut in the filing system that nobody spotted. You get along with both the old hands and the young rebels, so you can carry fresh ideas between them. That bridge role makes you valuable.',
       'Fields with steady change suit you best. Tech support, teaching, design, journalism, science and consulting all reward a mind that updates with ease. You rarely need to quit to grow. You ask for a new project or a new title, and the change happens inside the job you already have, with your old friends still around you.',
     ],
     money: [
-      'With money, the sextile often brings a side stream. You might fix bikes on weekends or sell prints of your photos while holding a steady job. These small ventures add up over the years. You spot new ways to earn early, and you test them without betting the house on any single one.',
+      'Money often arrives with a side stream attached. You might fix bikes on weekends or sell prints of your photos while holding a steady job. These small ventures add up over the years. You spot new ways to earn early, and you test them without betting the house on any single one.',
       'You also handle money changes with calm. A pay cut or a surprise bill rattles you less than it rattles most people. You look at the numbers, find the new angle and adjust. A spreadsheet and a free afternoon can turn a money scare into a fresh plan by dinner time.',
     ],
     feelings: [
-      'Inside, this aspect feels like a light curiosity that rarely switches off. You wonder how things work and what might happen if you tried them a different way. That wondering keeps your spirits up on dull days. A free evening becomes a chance to learn a few chords on the ukulele or take apart an old clock radio.',
+      'A light curiosity runs through your days and rarely switches off. You wonder how things work and what might happen if you tried them a different way. That wondering keeps your spirits up on dull days. A free evening becomes a chance to learn a few chords on the ukulele or take apart an old clock radio.',
       'You feel fairly at home in your own skin, quirks and all. You know you are a little different, and you seem to enjoy it. That ease lets you be honest about what you want without much drama. People find you refreshing, because you seem to have made peace with being exactly who you are.',
     ],
     actions: [
-      'In action, you move in small, smart steps. You test before you leap. Want a new career? You take one evening class, then another, then a weekend gig. By the time you make the switch, it feels natural. This patient kind of boldness lets you change your life while the ground stays firm under your feet.',
+      'You move in small, smart steps. You test before you leap. Want a new career? You take one evening class, then another, then a weekend gig. By the time you make the switch, it feels natural. This patient kind of boldness lets you change your life while the ground stays firm under your feet.',
       'Your body enjoys variety too. You might rotate between swimming in summer and pickup basketball in winter. Trying one new sport each year keeps you excited to move. You also bounce back fast from stress when you change your scenery, even if that only means walking to a different park on your lunch break.',
     ],
   },
   strained: {
     overview: [
-      'The hard part of this sextile is that it waits for you. Chances appear, and if you let them pass, they simply drift off. You may know you want more freedom or a fresh start and still sit on the couch for another year. The gift is real. It needs you to stand up and reach for it.',
+      'This sextile has one catch: it waits for you. Chances appear, and if you let them pass, they simply drift off. You may know you want more freedom or a fresh start and still sit on the couch for another year. The gift is real. It needs you to stand up and reach for it.',
       'There is also a risk of playing it too safe. You like change in small doses, and that can turn into a habit of being different only in harmless ways, such as bright socks at the office and a weird ringtone. Meanwhile the big dream you whisper about stays in a notebook at the back of a drawer.',
       'You can also spread yourself thin. With so many small chances on offer, you may sample everything and settle on nothing. Ten hobbies, ten starter kits, four unused gym passes and a drawer of tangled craft yarn. A little focus turns this scattered curiosity into real skill, and the sextile rewards anyone who picks one road and walks it for a while.',
     ],
@@ -68,24 +68,24 @@ export const SUN_SEXTILE_URANUS: AspectCopy = {
       'The fix is simple and takes a little courage. Say the wish out loud. Suggest the trip, or the honest talk about what each of you wants next year. Most partners welcome it. A small change you speak does more for love than a big change you only picture in your head on the drive home.',
     ],
     career: [
-      'At work, you may wait for permission that never comes. You see the better system, mention it once, and let it drop when nobody acts. Someone else pitches a similar idea later and gets the credit. That sting can teach a useful lesson: your ideas need a champion, and you are the obvious choice.',
+      'Waiting for permission that never comes is a common career trap. You see the better system, mention it once, and let it drop when nobody acts. Someone else pitches a similar idea later and gets the credit. That sting can teach a useful lesson: your ideas need a champion, and you are the obvious choice.',
       'You can also get comfortable in a job that bores you. The pay is fine and the people are nice, so you stay. Years later you wonder where the restless, clever person you used to be went. A small step, like applying for one new role each spring, keeps you awake to your options.',
     ],
     money: [
-      'With money, the strain often shows up as good plans left on paper. You map out a side business in a notebook, buy the web address and then stall. You may also spend on gadgets that promise a new life, like a fancy camera that ends up living in the closet beside the yoga mat.',
+      'Good plans left on paper are the usual money trouble. You map out a side business in a notebook, buy the web address and then stall. You may also spend on gadgets that promise a new life, like a fancy camera that ends up living in the closet beside the yoga mat.',
       'Try giving each idea a short deadline. Thirty days to make the first sale, or the plan goes in the drawer for good. That small push turns a vague hope into a real test. You learn faster, and you stop paying for tools that sit in boxes while the idea gathers dust.',
     ],
     feelings: [
-      'Inside, the strain can feel like a low itch. You sense that life could be more interesting, yet nothing feels urgent enough to change. You might scroll through travel photos and job listings late at night, feeling a pull you never act on. That gap between wish and action can slowly harden into regret.',
+      'The strain often feels like a low itch. You sense that life could be more interesting, yet nothing feels urgent enough to change. You might scroll through travel photos and job listings late at night, feeling a pull you never act on. That gap between wish and action can slowly harden into regret.',
       'You may also keep your odder side hidden to fit in. At work you are agreeable. At home you might have strange, wonderful ideas you share with nobody. Letting even one friend see that side can feel like taking off a pair of tight shoes after a long day of standing.',
     ],
     actions: [
-      'In action, you might start many small things and finish few. A language app streak ends on day nine. A half painted bookshelf waits in the garage. Each start felt good. The pattern can leave you doubting yourself. Picking one project per season and seeing it all the way through rebuilds that trust.',
+      'Many small starts and few finishes can pile up. A language app streak ends on day nine. A half painted bookshelf waits in the garage. Each start felt good. The pattern can leave you doubting yourself. Picking one project per season and seeing it all the way through rebuilds that trust.',
       'You may also wait for a crisis to make the change for you. Instead of leaving the job, you hope for a layoff. Instead of dropping a stale habit, you wait until you are sick of it. Taking the step yourself feels harder and leaves you prouder. This aspect works best when you pull the lever with your own hand.',
     ],
   },
   growth: [
-    'The main lesson for Sun sextile Uranus is to say yes on purpose. Make a habit of taking one new chance each month. Go to the odd meetup. Answer the message from the friend with the wild plan. Most of these yeses will be small. A few will change your whole direction, and you will only find out which ones by saying yes.',
+    'Say yes on purpose. Make a habit of taking one new chance each month. Go to the odd meetup. Answer the message from the friend with the wild plan. Most of these yeses will be small. A few will change your whole direction, and you will only find out which ones by saying yes.',
     'Keep a running list of the ideas that excite you, and read it every few weeks. Pick the one that still feels alive and give it a real test. This turns your easy flow of ideas into results. Over a year, you may be surprised how many small experiments turn into lasting parts of your life.',
     'Let your odd side show. You have a gift for being different in a way people find easy to accept, so use it. Wear the strange jacket to the party, or try the new method at work before anyone asks you to. Each time you do, you make room for the people around you to be a bit more themselves too.',
   ],

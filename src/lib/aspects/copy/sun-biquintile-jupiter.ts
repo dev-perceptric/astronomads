@@ -87,7 +87,7 @@ export const SUN_BIQUINTILE_JUPITER: AspectCopy = {
   growth: [
     'The main lesson for Sun bi-quintile Jupiter is to trust the gift before it feels finished. Your perspective is useful now, even if it will be richer later. Share it in small ways, like a note to a struggling friend or a short talk at work. Each time, notice how people respond. Their thanks is evidence.',
     'Tend the ripening on purpose. Give time to the things that feed your wisdom, like reading, travel, long conversations and time alone. Keep a notebook of what you learn from hard times. Ten years from now, it may become a class, or simply the advice that saves a friend.',
-    'Stay open. The best wisdom keeps changing. Seek out people who see the world differently, especially younger ones, and let them teach you. A mind that keeps learning stays young no matter how old the body gets.',
+    'Stay open. The best wisdom keeps changing. Seek out people who see the world differently, especially younger ones, and let them teach you. Ask a teenager in the family to show you the music they love, and listen to the whole song. Revisit a belief you held at twenty and see what still fits. A mind that keeps learning stays young no matter how old the body gets.',
     'Step into the mentor role when it comes. Many people with this aspect find their deepest purpose in guiding others. Say yes when someone asks for your time. Your long view can be the steady hand that helps a younger person through a storm you already weathered.',
   ],
   faq: [

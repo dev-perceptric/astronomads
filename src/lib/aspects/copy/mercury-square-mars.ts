@@ -7,7 +7,7 @@ export const MERCURY_SQUARE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'Your mind and your temper rub against each other, and the sparks can light a lamp or start a fire.',
   intro:
-    'Mercury square Mars sets the planet of thought at a tense right angle to the planet of drive. They pull at each other. Your mind moves fast and your words come out with heat, and sometimes the heat arrives first. This is the classic aspect of the fighter with a pen, the person who will argue a point until the truth comes out. About 7 in 100 people are born with it. The friction is real, and so is what it builds: a mind sharpened on every hard talk it has lived through.',
+    'Mercury square Mars sets your thinking mind at a hard right angle to your fighting spirit. The two pull at each other. Your mind moves fast and your words come out with heat, and sometimes the heat arrives first. This is the classic aspect of the fighter with a pen, the person who will argue a point until the truth comes out. About 7 in 100 people are born with it. The friction is real, and so is what it builds: a mind sharpened on every hard talk it has lived through.',
   keywords: {
     best: ['a mind that sharpens under pressure', 'speaking truth to power', 'fierce problem solving', 'nerve in a crisis', 'honest critique', 'mental stamina', 'standing up for the underdog', 'skill won through practice'],
     strained: ['hair trigger replies', 'defensiveness', 'misreading tone', 'nervous tension', 'harsh words', 'needing the last word', 'accidents from haste', 'a clenched jaw'],

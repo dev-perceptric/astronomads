@@ -20,7 +20,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
   quote: 'Sun square Uranus is a tree root under the pavement: slow pressure, a sudden crack, then green growing where the concrete used to be.',
   best: {
     overview: [
-      'When this square works for you, you are a master of the fresh start. Where others stay stuck in a bad job or a dead end town for years, you feel the pressure building and you act. A person with this aspect might pack a car in one weekend and drive to a new city with two hundred dollars and a plan. It often works, because the nerve behind it is real.',
+      'Few people handle a fresh start as well as you do. Where others stay stuck in a bad job or a dead end town for years, you feel the pressure building and you act. A person with this aspect might pack a car in one weekend and drive to a new city with two hundred dollars and a plan. It often works, because the nerve behind it is real.',
       'Pressure also makes you inventive. You do your best thinking when something is broken. A jammed system at work or a plan that just fell apart wakes you right up. You may find a clever fix in minutes that others missed for months, simply because the frustration lit a fire under your mind.',
       'You also tend to be honest about what you need. Once you know something is wrong for you, you stop pretending. That honesty can be hard in the moment and freeing in the long run. Friends often admire your courage to walk away from what most people would put up with for a lifetime.',
     ],
@@ -39,11 +39,11 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
       'Many people with this aspect build their own path. They freelance, start businesses or invent a job title nobody had heard of before. Tight control drains you, while a goal and free rein bring out your best. Your career may zigzag. Looking back, the zigzags usually add up to a line only you could have drawn.',
     ],
     money: [
-      'With money, this square often brings sudden ups and downs, along with a gift for bouncing back. A lost job can turn into a new business. You might lose a big contract on Tuesday and land two smaller ones by Friday. You learn to stay steady when the floor shifts, because it has shifted before and you always found your feet.',
+      'Money tends to rise and fall suddenly here, and you have a gift for bouncing back. A lost job can turn into a new business. You might lose a big contract on Tuesday and land two smaller ones by Friday. You learn to stay steady when the floor shifts, because it has shifted before and you always found your feet.',
       'You also see money in odd places. A garage full of old records becomes an online shop. A skill you picked up for fun becomes a paid service. Your best income often comes from a path that no career test would ever have suggested, which makes it all the more yours.',
     ],
     feelings: [
-      'Inside, this aspect can feel like a current running under your skin. You are alert, quick and often a step ahead. When life is calm, you notice the calm. When it shakes, you get oddly clear. Many people with this square say they feel most like themselves right in the middle of a big change.',
+      'A current seems to run under your skin. You are alert, quick and often a step ahead. When life is calm, you notice the calm. When it shakes, you get oddly clear. Many people with this square say they feel most like themselves right in the middle of a big change.',
       'Over the years, you build a deep trust in your own resilience. You have been knocked sideways before and found your way back each time. That memory becomes a source of strength. When friends fall apart over a sudden loss, you can sit with them and say, with real authority, that life goes on.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Sun square Uranus can feel like living with a loose wire. Small things set you off. A new rule at work or a partner asking where you were can suddenly make you want to break everything and start over. The urge feels urgent, and acting on it can leave a mess you spend months cleaning up.',
+      'On a rough day, this square feels like living with a loose wire. Small things set you off. A new rule at work or a partner asking where you were can suddenly make you want to break everything and start over. The urge feels urgent, and acting on it can leave a mess you spend months cleaning up.',
       'Authority is a common sore spot. Bosses, teachers, landlords and parents can all trigger the same old reaction. Many people with this square had a father figure who was unpredictable, absent or very controlling, and the body remembers. You may fight battles today that really belong to a ten year old who felt powerless.',
       'The other strain is a fear of being trapped. Commitment, routine and long contracts can feel like walls closing in. You may leave right before things get serious, then wonder why life keeps resetting to zero. The pattern can change. It starts with seeing that safety and freedom are able to share the same house.',
     ],
@@ -63,29 +63,29 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
       money: 'Big swings, rash leaps and savings spent on the next escape.',
     },
     love: [
-      'In love, the strain often shows as push and pull. You want closeness, then feel smothered by it. A partner suggests moving in, and you start finding reasons to work late. You may pick fights right when things are going well, as if calm itself were a threat. It can confuse you as much as it confuses them.',
+      'Push and pull is the classic love pattern of this square. You want closeness, then feel smothered by it. A partner suggests moving in, and you start finding reasons to work late. You may pick fights right when things are going well, as if calm itself were a threat. It can confuse you as much as it confuses them.',
       'You may also be drawn to unstable people. Someone who disappears for days or keeps changing their mind can feel exciting, because the push and pull feels familiar. The drama keeps you awake. Yet it rarely gives you the steady warmth you need under the restlessness, and it leaves little energy for the rest of your life.',
-      'The way back is slowing down at the exact moment you want to bolt. When the urge to leave hits, wait three days and talk. Tell your partner, "I feel trapped, and I am staying to figure out why." Most of the time, the feeling passes or points to one small change, like a night out alone each week.',
+      'Slow down at the exact moment you want to bolt. When the urge to leave hits, wait three days and talk. Tell your partner, "I feel trapped, and I am staying to figure out why." Most of the time, the feeling passes or points to one small change, like a night out alone each week.',
     ],
     career: [
-      'At work, you may clash with authority in ways that cost you. You argue with the manager in public, or quit on the spot after one unfair comment. Your point may be right. The way you make it can close doors you wanted to keep open, and a resume full of sudden exits tends to follow you around.',
+      'Clashes with authority can cost you dearly at work. You argue with the manager in public, or quit on the spot after one unfair comment. Your point may be right. The way you make it can close doors you wanted to keep open, and a resume full of sudden exits tends to follow you around.',
       'You may also struggle with the slow, boring middle of any job. Once the challenge fades, the itch to leave grows. The fix is building change into your work through new projects and a side skill or two. When work changes by design, you stop needing to blow it up to feel alive.',
     ],
     money: [
-      'With money, the strain is often rash moves. You might cash out savings to fund a sudden dream, or quit a job with no plan for next month\'s rent. Some leaps land. Many leave you starting over. The pattern can keep you from building the security that would actually make your bold moves safer.',
+      'Rash money moves are the usual trouble. You might cash out savings to fund a sudden dream, or quit a job with no plan for next month\'s rent. Some leaps land. Many leave you starting over. The pattern can keep you from building the security that would actually make your bold moves safer.',
       'A simple guardrail helps. Keep three months of expenses in an account you never touch for escapes. Then make big money choices only after a full week of thought. You keep your freedom to leap, and you gain a soft place to land. That pairing turns risk into real courage.',
     ],
     feelings: [
-      'Inside, this square can feel like a hum of anxiety. You may scan for threats to your freedom, jump at small changes and lie awake when your mind is buzzing. Your nervous system works overtime. Some people with this aspect carry tension in the neck and jaw for days before they realize what has been bothering them.',
+      'Anxiety can hum in the background for weeks. You may scan for threats to your freedom, jump at small changes and lie awake when your mind is buzzing. Your nervous system works overtime. Some people with this aspect carry tension in the neck and jaw for days before they realize what has been bothering them.',
       'Anger can also arrive in a flash. One moment you are fine, the next you are furious, and the people nearby have no idea what happened. Usually something brushed against an old fear of being controlled. Naming that fear in your head can take the heat out: "This feels like a cage. It is only a schedule change."',
     ],
     actions: [
-      'In action, the strain looks like stop and start. You throw yourself into a plan with huge energy, then drop it the moment it feels like a cage. A half built website and two abandoned degree programs sit in your past. Each one began with real passion. Finishing is the skill this square keeps asking you to learn.',
+      'Stop and start is the rhythm of strain here. You throw yourself into a plan with huge energy, then drop it the moment it feels like a cage. A half built website and two abandoned degree programs sit in your past. Each one began with real passion. Finishing is the skill this square keeps asking you to learn.',
       'Rushing can also bring accidents. When your mind races ahead, your body may trip on the stairs or drive a little too fast. A small ritual before big tasks helps, like three slow breaths before you start the car. Slowing the body slows the current, and you make better choices with a calmer hand.',
     ],
   },
   growth: [
-    'The main skill for Sun square Uranus is changing on purpose, before pressure forces it. Check in with yourself every few months. What feels too tight? Make one small change there now, like a new schedule or a free day each month. Small releases keep the pressure from building into an explosion.',
+    'Change on purpose, before pressure forces it. Check in with yourself every few months. What feels too tight? Make one small change there now, like a new schedule or a free day each month. Small releases keep the pressure from building into an explosion.',
     'Work on your story with authority. If an early figure in your life was unpredictable or controlling, a counselor or a long talk with a trusted friend can help you separate that old figure from your current boss. Once you see the difference, you can disagree with people in charge calmly and win far more of your battles.',
     'In love, talk about freedom before it turns into a fight. Agree on what each of you needs, from time alone to room for separate friends. When freedom is built into the relationship, you can relax into closeness. The cage you feared turns out to have a door that opens from the inside.',
     'Finally, finish what matters. Choose one project that truly reflects you and see it through, even after the thrill fades. Each finished thing builds trust in your own will. Over the years, that trust turns your restless spark into a steady fire that keeps you warm instead of burning the house.',

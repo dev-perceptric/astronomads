@@ -22,7 +22,7 @@ export const SUN_TRINE_URANUS: AspectCopy = {
     overview: [
       'On a good day, this trine lets you be original without paying a high price for it. You can voice the strange idea in a meeting or take the unusual job, and people tend to shrug and smile. Your quirks read as charm. That freedom to be yourself is something many people spend years fighting for, and it came to you early.',
       'Ideas arrive with ease. You may wake up with the answer to a problem you took to bed, or see a new use for an old object in seconds. A person with this trine might turn a broken ladder into a bookshelf on a lazy Sunday. Invention feels like play to you, and you rarely need to force it.',
-      'Change rarely throws you. A new boss or a sudden move tends to roll off your back. You adjust, find what is good and carry on. Friends notice this calm. When their plans fall apart, you are the one who says "Okay, so what can we do now?" and means every word of it.',
+      'Upheaval barely ruffles you. A new boss or a sudden move tends to roll off your back. You adjust, find what is good and carry on. Friends notice this calm. When their plans fall apart, you are the one who says "Okay, so what can we do now?" and means every word of it.',
     ],
     lines: {
       love: 'Friendship and freedom in easy balance, with room for both people to grow.',
@@ -35,25 +35,25 @@ export const SUN_TRINE_URANUS: AspectCopy = {
       'Love also stays fresh with you. You suggest new things without turning them into a project. One month it is a salsa class, the next a weekend learning to pitch a tent. These small changes come naturally, and they keep both of you curious about each other years after the first spark.',
     ],
     career: [
-      'At work, you are often the natural innovator. You see a better way and slide it into place with so little fuss that people adopt it before they notice the change. Tech, science, media, design, research and any field that keeps reinventing itself reward this gift. You also teach new tools well, because you remember how fun they felt to learn.',
+      'Colleagues often see you as the natural innovator. You see a better way and slide it into place with so little fuss that people adopt it before they notice the change. Tech, science, media, design, research and any field that keeps reinventing itself reward this gift. You also teach new tools well, because you remember how fun they felt to learn.',
       'You get along with all kinds of people, from the oldest staff member to the newest intern. That makes you a good bridge when a company is changing. Bosses tend to give you room, because you deliver without needing to be watched. Freelancing also suits you, since control over your own hours brings out your best work.',
     ],
     money: [
-      'With money, this trine often brings lucky breaks. You hear about the job opening first, or you buy into a new idea early. A person with this aspect might pick up a cheap old camera at a yard sale and learn it is a rare model. Some of this is luck. Much of it is your eye for the new.',
+      'Lucky breaks seem to find you. You hear about the job opening first, or you buy into a new idea early. A person with this aspect might pick up a cheap old camera at a yard sale and learn it is a rare model. Some of this is luck. Much of it is your eye for the new.',
       'You also handle money surprises with calm. A sudden cost or a market dip rarely sends you into panic. You adjust your plan and move on. Many people with this trine earn in more than one way, perhaps a steady job and a small online shop, which gives them a cushion and a sense of freedom.',
     ],
     feelings: [
-      'Inside, this aspect often feels like lightness. You carry less fear of change than most people, so you spend less energy worrying about what might happen. There is usually a sense of possibility in the air. Even a bad week holds a small spark of "what if," and that spark keeps you hopeful.',
+      'Lightness is your usual inner weather. You carry less fear of change than most people, so you spend less energy worrying about what might happen. There is usually a sense of possibility in the air. Even a bad week holds a small spark of "what if," and that spark keeps you hopeful.',
       'You also feel at home with yourself. Being a little different never felt like a problem to fix. That self acceptance makes you easy to be around. People relax near you, sensing they can be odd too. You may barely notice it, yet you give others permission simply by being yourself in plain view.',
     ],
     actions: [
-      'In action, you move with flexible speed. You can change course mid stride and keep your footing. A person with this trine might plan a road trip, hit a closed highway and end up finding a better town to stay in. Detours become stories. You trust that a path will open, and it often does.',
+      'You move with flexible speed. You can change course mid stride and keep your footing. A person with this trine might plan a road trip, hit a closed highway and end up finding a better town to stay in. Detours become stories. You trust that a path will open, and it often does.',
       'Your body tends to enjoy free movement: surfing, dancing, cycling, anything with a flow you can feel. A long walk with no destination may clear your mind better than a set workout. Variety keeps you moving. When you mix up your exercise every few weeks, you rarely lose the habit.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Sun trine Uranus is that ease can turn into drift. When change comes this easily, it is tempting to let life carry you along. You may float from job to job or city to city without building anything that lasts. Every move feels fine. Ten years later, you wonder what all the moving added up to.',
+      'Ease can turn into drift, and that is the shadow side of this trine. When change comes this easily, it is tempting to let life carry you along. You may float from job to job or city to city without building anything that lasts. Every move feels fine. Ten years later, you wonder what all the moving added up to.',
       'There is also a risk of coasting on cleverness. Ideas come so easily that you may skip the slow work of making them real. The brilliant plan stays a plan. Others with fewer ideas and more patience pass you by. Talent without practice tends to stay small, like a seed left in its packet.',
       'Some people with this trine also keep a cool distance from others. Freedom matters so much that closeness can start to feel optional. You are friendly with everyone and deep with few. It feels easy. The cost shows up on a lonely Sunday, when you realize nobody knows you well enough to call.',
     ],
@@ -63,29 +63,29 @@ export const SUN_TRINE_URANUS: AspectCopy = {
       money: 'Counting on luck over a plan, and drifting past good chances.',
     },
     love: [
-      'In love, the strain often looks like keeping things light. You enjoy a partner\'s company and still hold back the deeper parts of yourself. Talks about the future get a joke and a change of subject. Partners may feel liked, yet never fully chosen, and that gap can grow wider each year.',
+      'Keeping things light is the usual love trouble. You enjoy a partner\'s company and still hold back the deeper parts of yourself. Talks about the future get a joke and a change of subject. Partners may feel liked, yet never fully chosen, and that gap can grow wider each year.',
       'You may also drift out of relationships without a clear ending. One day you are a couple, the next you are mostly friends, and nobody can point to when it changed. It feels painless at the time. Over years, the pattern can leave you with many warm memories and few deep roots.',
-      'The way back is choosing someone on purpose. Tell a partner what you want with them a year from now. Plan something that takes commitment, like adopting a dog or planting a garden together. Closeness built on purpose can feel just as free as the light kind, and much warmer on a cold night.',
+      'Choose someone on purpose. Tell a partner what you want with them a year from now. Plan something that takes commitment, like adopting a dog or planting a garden together. Closeness built on purpose can feel just as free as the light kind, and much warmer on a cold night.',
     ],
     career: [
-      'At work, you may rely on quick wit over steady effort. You can charm a meeting with a smart idea, while the follow up slips. A coworker who works harder and shines less ends up with the promotion. Talent gets you in the room. Practice is what keeps you there when the room gets crowded.',
+      'Quick wit can stand in for steady effort, and that costs you. You can charm a meeting with a smart idea, while the follow up slips. A coworker who works harder and shines less ends up with the promotion. Talent gets you in the room. Practice is what keeps you there when the room gets crowded.',
       'You may also get bored once a job stops being new. Since you adapt easily, quitting feels low risk, so you leave often. Each change is fine on its own. The trouble is that skill and reputation grow slowly, and they need you to stay in one place long enough to collect them.',
     ],
     money: [
-      'With money, the strain is counting on luck. Things have worked out before, so you skip the budget and the savings plan. You may assume the next break will arrive on time. Sometimes it does. Sometimes the rent is due first, and you scramble for a loan from a friend.',
+      'Counting on luck can catch you out. Things have worked out before, so you skip the budget and the savings plan. You may assume the next break will arrive on time. Sometimes it does. Sometimes the rent is due first, and you scramble for a loan from a friend.',
       'A little structure goes a long way. Set up automatic savings so your future self is cared for without effort. Keep one boring money habit, like checking your account every Sunday morning with coffee. Your luck is real. A plan simply gives it a place to land when it shows up a week late.',
     ],
     feelings: [
-      'Inside, the strain can feel like a vague restlessness with no clear cause. Life is fine, yet something feels unused. You may sense that you could be doing more and still lack the push to start. That low hum of wasted talent can slowly sour into boredom or a shrug at everything.',
+      'A vague restlessness with no clear cause can settle in. Life is fine, yet something feels unused. You may sense that you could be doing more and still lack the push to start. That low hum of wasted talent can slowly sour into boredom or a shrug at everything.',
       'You may also hide from your own feelings by staying busy with ideas. When something hurts, you think about it instead of feeling it. A breakup turns into an interesting puzzle about human nature. Letting yourself simply feel sad for a day can be harder for you than for most, and more healing.',
     ],
     actions: [
-      'In action, the trap is starting easily and finishing rarely. You pick up a new skill fast and drop it when it gets hard. The guitar gets learned to three chords, and the language gets learned to ordering coffee. Pushing past the easy stage is where your talent turns into real mastery.',
+      'Starting easily and finishing rarely is the trap. You pick up a new skill fast and drop it when it gets hard. The guitar gets learned to three chords, and the language gets learned to ordering coffee. Pushing past the easy stage is where your talent turns into real mastery.',
       'You may also avoid hard effort because it feels unnatural to you. Why grind when things usually flow? The answer shows up when you watch someone less gifted build something remarkable through daily practice. Your flow plus their grit would be hard to beat, and both are within your reach.',
     ],
   },
   growth: [
-    'The main lesson for Sun trine Uranus is to put your gift to work. Pick one idea that excites you and commit to it for a full year. Give it a schedule and a goal. The ease you feel will carry you through most of it, and the hard patches will teach you what the easy ones never could.',
+    'Put the gift to work. Pick one idea that excites you and commit to it for a full year. Give it a schedule and a goal. The ease you feel will carry you through most of it, and the hard patches will teach you what the easy ones never could.',
     'In love, go deeper on purpose. Share one real fear or hope with a partner each month. Choose commitments that tie you to people you love, like a shared lease or a monthly dinner with old friends. Freedom stays yours. Roots simply give it somewhere warm to come home to after each new adventure.',
     'Use your calm with change to help others. When friends or coworkers face upheaval, your ease can steady them. Teaching a parent to use a new phone or walking a friend through a career switch puts your gift to good use. Shared, it grows. Kept to yourself, it turns into a private comfort that helps nobody else.',
   ],

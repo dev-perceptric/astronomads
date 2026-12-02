@@ -118,6 +118,7 @@ import { MERCURY_SQUARE_MARS } from './mercury-square-mars';
 import { MERCURY_TRINE_MARS } from './mercury-trine-mars';
 import { MERCURY_OPPOSITE_MARS } from './mercury-opposite-mars';
 import { MERCURY_QUINTILE_MARS } from './mercury-quintile-mars';
+import { MERCURY_BIQUINTILE_MARS } from './mercury-biquintile-mars';
 import { MERCURY_CONJUNCT_JUPITER } from './mercury-conjunct-jupiter';
 import { MERCURY_SEXTILE_JUPITER } from './mercury-sextile-jupiter';
 import { MERCURY_SQUARE_JUPITER } from './mercury-square-jupiter';
@@ -181,6 +182,7 @@ import { VENUS_SEXTILE_CHIRON } from './venus-sextile-chiron';
 import { VENUS_SQUARE_CHIRON } from './venus-square-chiron';
 import { VENUS_TRINE_CHIRON } from './venus-trine-chiron';
 import { VENUS_OPPOSITE_CHIRON } from './venus-opposite-chiron';
+import { VENUS_QUINTILE_CHIRON } from './venus-quintile-chiron';
 import { VENUS_CONJUNCT_ASCENDANT } from './venus-conjunct-ascendant';
 import { VENUS_SEXTILE_ASCENDANT } from './venus-sextile-ascendant';
 import { VENUS_SQUARE_ASCENDANT } from './venus-square-ascendant';
@@ -235,6 +237,7 @@ import { JUPITER_SEXTILE_PLUTO } from './jupiter-sextile-pluto';
 import { JUPITER_SQUARE_PLUTO } from './jupiter-square-pluto';
 import { JUPITER_TRINE_PLUTO } from './jupiter-trine-pluto';
 import { JUPITER_OPPOSITE_PLUTO } from './jupiter-opposite-pluto';
+import { JUPITER_QUINTILE_PLUTO } from './jupiter-quintile-pluto';
 import { SATURN_CONJUNCT_NEPTUNE } from './saturn-conjunct-neptune';
 import { SATURN_SEXTILE_NEPTUNE } from './saturn-sextile-neptune';
 import { SATURN_SQUARE_NEPTUNE } from './saturn-square-neptune';
@@ -536,6 +539,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-trine-mars': MERCURY_TRINE_MARS,
   'mercury-opposite-mars': MERCURY_OPPOSITE_MARS,
   'mercury-quintile-mars': MERCURY_QUINTILE_MARS,
+  'mercury-biquintile-mars': MERCURY_BIQUINTILE_MARS,
   'mercury-conjunct-jupiter': MERCURY_CONJUNCT_JUPITER,
   'mercury-sextile-jupiter': MERCURY_SEXTILE_JUPITER,
   'mercury-square-jupiter': MERCURY_SQUARE_JUPITER,
@@ -599,6 +603,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-square-chiron': VENUS_SQUARE_CHIRON,
   'venus-trine-chiron': VENUS_TRINE_CHIRON,
   'venus-opposite-chiron': VENUS_OPPOSITE_CHIRON,
+  'venus-quintile-chiron': VENUS_QUINTILE_CHIRON,
   'venus-conjunct-ascendant': VENUS_CONJUNCT_ASCENDANT,
   'venus-sextile-ascendant': VENUS_SEXTILE_ASCENDANT,
   'venus-square-ascendant': VENUS_SQUARE_ASCENDANT,
@@ -653,6 +658,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'jupiter-square-pluto': JUPITER_SQUARE_PLUTO,
   'jupiter-trine-pluto': JUPITER_TRINE_PLUTO,
   'jupiter-opposite-pluto': JUPITER_OPPOSITE_PLUTO,
+  'jupiter-quintile-pluto': JUPITER_QUINTILE_PLUTO,
   'saturn-conjunct-neptune': SATURN_CONJUNCT_NEPTUNE,
   'saturn-sextile-neptune': SATURN_SEXTILE_NEPTUNE,
   'saturn-square-neptune': SATURN_SQUARE_NEPTUNE,

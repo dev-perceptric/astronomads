@@ -7,7 +7,7 @@ export const MERCURY_TRINE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'Your mind calls the turns and your drive takes them, with the easy timing of a team that has practiced for years.',
   intro:
-    'Mercury trine Mars joins the planet of thinking and the planet of action in the smoothest angle there is. Your ideas and your energy want the same things. You can decide without agonizing, speak up without a fight and follow through without needing a pep talk. Others may call you a natural at whatever you do with your head and hands. About 4 in 100 people are born with it. Like every trine, it can feel so normal that you forget it is a gift, so it grows best when you choose to train it.',
+    'With Mercury trine Mars, thought and action stand 120 degrees apart, in the smoothest angle there is. Your ideas and your energy want the same things. You can decide without agonizing, speak up without a fight and follow through without needing a pep talk. Others may call you a natural at whatever you do with your head and hands. About 4 in 100 people are born with it. Like every trine, it can feel so normal that you forget it is a gift, so it grows best when you choose to train it.',
   keywords: {
     best: ['clear thinking in motion', 'confident speech', 'easy decisions', 'skilled hands', 'calm under pressure', 'a born coach', 'quick wit without bite', 'mind and body in step'],
     strained: ['winging it', 'glib answers', 'impatience with slow minds', 'skill left untrained', 'overconfidence', 'skipping the homework', 'boredom with easy wins', 'talking past people'],

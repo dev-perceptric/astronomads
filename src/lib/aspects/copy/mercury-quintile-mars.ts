@@ -7,7 +7,7 @@ export const MERCURY_QUINTILE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'You have a knack for the clever move made fast, a skill of hand and tongue that grows sharper each time you practice.',
   intro:
-    'Mercury quintile Mars links the planet of thought and the planet of action at 72 degrees, one fifth of the circle. Fifth harmonic aspects describe talent and style, the things you can learn to do with flair. This one is a gift for quick, skilled moves, in words or with your hands. Think of a magician whose fingers move faster than the eye, or a comic who lands the line at the perfect second. About 3 in 100 people have it. The gift wakes up through practice, and it rewards every hour you give it.',
+    'Mercury quintile Mars sets your quick mind and your competitive spirit 72 degrees apart, one fifth of the way around the zodiac. Fifth harmonic aspects describe talent and style, the things you can learn to do with flair. This one is a gift for quick, skilled moves, in words or with your hands. Think of a magician whose fingers move faster than the eye, or a comic who lands the line at the perfect second. About 3 in 100 people have it. The gift wakes up through practice, and it rewards every hour you give it.',
   keywords: {
     best: ['sleight of hand', 'comic timing', 'tactical flair', 'wit as an art', 'learning by doing', 'skilled improvising', 'a style all your own', 'playful competition'],
     strained: ['cleverness that cuts', 'showing off', 'talent left in the drawer', 'one upping', 'tricks without heart', 'restless hobbies', 'impatience with drills', 'winning at any cost'],

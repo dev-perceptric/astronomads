@@ -7,7 +7,7 @@ export const MERCURY_SEXTILE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'Your mind and your drive are good neighbors: each one hands the other a tool, and things get done once you pick it up.',
   intro:
-    'Mercury sextile Mars links the planet of thinking with the planet of action at a helpful 60 degree angle. Your ideas find energy when you need it, and your energy finds a plan. Speaking up comes fairly easy, and so does turning a conversation into a next step. This aspect works like an open door, though. Nothing happens until you walk through it. About 5 in 100 people are born with it, and the ones who use it on purpose tend to get a lot done with little fuss.',
+    'In Mercury sextile Mars, your mind and your drive sit 60 degrees apart, close enough to lend each other a hand. Your ideas find energy when you need it, and your energy finds a plan. Speaking up comes fairly easy, and so does turning a conversation into a next step. This aspect works like an open door, though. Nothing happens until you walk through it. About 5 in 100 people are born with it, and the ones who use it on purpose tend to get a lot done with little fuss.',
   keywords: {
     best: ['useful courage', 'ideas put to work', 'speaking up with ease', 'handy skills', 'friendly debate', 'a quick study', 'good at pitching', 'teamwork in motion'],
     strained: ['talk without follow through', 'waiting to be asked', 'chances left on the table', 'half done projects', 'coasting on wit', 'mild impatience', 'too easy on yourself', 'small sharp jabs'],
