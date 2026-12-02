@@ -58,7 +58,7 @@ export const MARS_IN_12TH_HOUSE: PlacementCopy = {
     overview: [
       `In a team meeting, the person with an undeveloped Mars in the 12th house nods yes to a deadline they think is unfair. They say nothing. Then they miss it, again and again, without ever saying why. In its undeveloped form, this placement hides its anger so well that it leaks out sideways: passive aggression, self sabotage, sudden illness at key moments or a long resentment that nobody else knows about.`,
       `Aspects shape how hidden it stays. A hard Saturn aspect can make anger feel forbidden, leading to guilt, depression or exhaustion. A hard Jupiter aspect can bring escape through excess, like too much drinking, sleeping or spending. Aries or Scorpio on the cusp means the hidden anger can erupt suddenly after years of silence. Pisces or Cancer means it may stay buried and turn into martyrdom.`,
-      `This side wears different clothes. It can look like secret rebellion and trouble saying no, or like burnout from caring for everyone except yourself. Left alone long enough, it can become a deep tiredness and a sense of life passing by. Each of these can change. A small no, said out loud and kindly to one request you would rather skip, is a good first rep for a muscle that has gone unused.`,
+      `This side wears different clothes. It can look like secret rebellion and trouble saying no, or like burnout from caring for everyone except yourself. Ignored long enough, it can become a deep tiredness and a sense of life passing by. Each of these can change. A small no, said out loud and kindly to one request you would rather skip, is a good first rep for a muscle that has gone unused.`,
     ],
     lines: {
       love: 'Silent sacrifice that turns into secret resentment.',

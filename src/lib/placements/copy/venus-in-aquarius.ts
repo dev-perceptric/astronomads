@@ -78,7 +78,7 @@ export const VENUS_IN_AQUARIUS: PlacementCopy = {
     ],
     money: [
       "A partner opens the mail and finds a bill for a 3D printer nobody discussed. Undeveloped Venus in Aquarius may spend a whole paycheck on a new gadget or give big sums to a cause while rent waits. It may refuse any shared budget with a partner because it feels controlling. It may also swing between careless spending and sudden strict saving, with no clear system. Money can become another way to prove independence.",
-      "In the 2nd house income may rise and fall with sudden changes of job. In the 8th it may resist joint accounts or avoid talking about debt. Saturn under pressure turns into anxious saving, every coffee logged with guilt. Uranus or Jupiter under pressure turns into impulse buys and risky bets on new tech. Each pattern eases once it builds a simple system it agrees with.",
+      "In the 2nd house income may rise and fall with sudden changes of job. In the 8th it may resist joint accounts or avoid talking about debt. Saturn under pressure turns into anxious saving, every coffee logged with guilt. Uranus or Jupiter under pressure turns into impulse buys and risky bets on new tech. A simple system it helped design, and therefore agrees with, calms all of it down.",
       "Money can vanish on ideas, a partner can feel shut out of money choices, and a thin savings account can end up limiting the very freedom this Venus values. One shared rule helps. Sit down with your partner or a friend and agree on a single money rule you both like, such as a joint pot for trips. Write it on a card and stick it on the fridge so it feels real.",
     ],
     feelings: [

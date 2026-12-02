@@ -68,7 +68,7 @@ export const SUN_IN_CAPRICORN: PlacementCopy = {
     },
     love: [
       "In love, the undeveloped Capricorn puts the heart on hold. A partner wants to talk about feeling lonely in the relationship. The Capricorn listens for a minute, then asks, 'So what is the action item?' Or they keep saying the trip will happen after this quarter, after this promotion, after this project. The partner waits and waits. Coldness can come from fear: if they open up, they might lose control, and control feels like safety.",
-      "Under hard Saturn contact, partners may get chosen for status or security over love. Jupiter squaring the Sun leans toward buying affection with gifts instead of giving time. With the Sun in the 7th house, love can become another job to manage. Putting love off for a career can turn a marriage into a business arrangement, and the regret, when it comes, is usually about all the time work took from the people they loved.",
+      "Under hard Saturn contact, partners may get chosen for status or security over love. Jupiter squaring the Sun leans toward buying affection with gifts instead of giving time. With the Sun in the 7th house, love can become another job to manage. Some marriages here slide, year by year, into business arrangements. When regret comes, it is usually about all the time work took from the people they loved.",
       "Undeveloped Capricorns often think love will wait until life calms down, and life rarely calms down. The partner who asked about loneliness gets an answer weeks later: a lazy Saturday breakfast that went on the calendar in ink, with both phones left in a drawer. Nothing gets planned or solved. Making room like that shows a partner they matter more than the next goal, and it melts more ice than any gift.",
     ],
     career: [
@@ -83,7 +83,7 @@ export const SUN_IN_CAPRICORN: PlacementCopy = {
     ],
     feelings: [
       "When a Capricorn Sun is undeveloped and hurting, it judges itself harshly. One typo, spotted after the report has gone out, can cost a whole evening of calling themselves careless. Feelings get pushed aside as weakness. Many Capricorns grew up taking on adult roles early, caring for siblings or covering for a struggling parent, and they learned that needs were a luxury. The inner critic they built back then still talks loudly.",
-      "A hard Saturn aspect can deepen this into long low moods. The Sun in the 12th house can push feelings so far down that they come out only as exhaustion or illness. Loneliness can turn into numbness inside a busy life, and the feelings that were put off tend to ask for their turn eventually, often after a loss or a retirement party.",
+      "A hard Saturn aspect can deepen this into long low moods. The Sun in the 12th house can push feelings so far down that they come out only as exhaustion or illness. Loneliness goes numb inside a busy calendar. The feelings that were put off wait, and they tend to ask for their turn after a loss or on the drive home from a retirement party.",
       "The inner critic can be answered. When it says 'you are lazy,' a friend would reply, 'You worked hard today and you are allowed to rest.' The person with the typo might try saying that same line to themselves, out loud, in the car. Undeveloped Capricorns often think kindness to themselves will make them soft. In truth it makes them steadier, because a climber at peace with themselves has more energy for the mountain.",
     ],
     actions: [

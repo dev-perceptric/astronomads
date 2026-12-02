@@ -89,7 +89,7 @@ export const SUN_IN_8TH_HOUSE: PlacementCopy = {
     actions: [
       "One Sunday, before lunch, the undeveloped 8th house Sun cuts their hair short, deletes every social account and books a one way flight. This side swings to extremes. When life feels stuck, you may blow it all up instead of changing one piece. You may also use power in hidden ways: the silent treatment, a well timed secret, a cold withdrawal that makes others chase you.",
       "A Mars aspect makes the swings fast and loud. A Saturn aspect makes them slow and cold, like a door closing for good. A Sun in a fixed sign may refuse to change until a crisis forces it, then change everything at once. The root is the same: change feels like life or death, so it comes in floods instead of steady steps.",
-      "Reckless risks, a relative cut off after one fight, a long freeze that keeps everyone out: the scale changes, the swing stays the same. Before your next big choice, wait seventy two hours and make one smaller change first. Notice whether the smaller change was enough. Very often it is.",
+      "Reckless risks, a relative cut off after one fight, a long freeze that keeps everyone out: the scale changes, the swing stays the same. Give any big choice seventy two hours, and make one smaller change first. Notice whether the smaller change was enough. Very often it is.",
     ],
   },
   growth: [
@@ -106,7 +106,7 @@ export const SUN_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is the Sun in the 8th house bad?',
-      a: 'It can feel heavy, since the 8th house covers loss, debt and deep change, and old astrologers saw it as a hard place for the Sun. Modern astrologers see great strength here: resilience, insight and the power to rebuild. Many people with this placement become healers, advisers and trusted experts. The house brings depth, and depth is a gift once you learn to use it.',
+      a: 'It can feel heavy, since the 8th house covers loss, debt and deep change, and old astrologers saw it as a hard place for the Sun. Modern astrologers see great strength here: resilience, insight and the power to rebuild. This placement turns out a lot of healers, advisers and trusted experts. The house brings depth, and depth is a gift once you learn to use it.',
     },
     {
       q: 'Does the Sun in the 8th house mean inheritance?',
@@ -130,7 +130,7 @@ export const SUN_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What jobs suit the Sun in the 8th house?',
-      a: 'Work that handles what others find heavy or private. Finance, banking, insurance, tax, estates, research, investigation, psychology, surgery, hospice care and crisis work all fit. You do well where trust matters and where you can dig deep. Many people with this placement become the expert others call when a problem is complex and nobody else wants it.',
+      a: 'Work that handles what others find heavy or private. Finance, banking, insurance, tax, estates, research, investigation, psychology, surgery, hospice care and crisis work all fit. You do well where trust matters and where you can dig deep. Over a career you often become the expert others call when a problem is complex and nobody else wants it.',
     },
     {
       q: 'What if my Sun is near the 9th house cusp?',

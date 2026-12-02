@@ -59,7 +59,7 @@ export const SUN_IN_9TH_HOUSE: PlacementCopy = {
     overview: [
       "A neighbor mentions over the fence that she has started going to church again, and the undeveloped 9th house Sun spends the next twenty minutes explaining what is wrong with organized religion. The tomatoes she was holding go warm in her hands. In its undeveloped form, this placement turns its love of truth into preaching. You may lecture instead of listen, or treat your beliefs as the only sane ones. Restlessness can also pull you away from anything that asks you to stay.",
       "The grass often looks greener somewhere else. You may move cities, change jobs or switch beliefs whenever life gets dull or hard. A Sun in Sagittarius or Gemini feels this pull most. A Jupiter aspect can add overconfidence and big promises you later have to break. A Saturn aspect can freeze the other way, into rigid views and a fear of anything foreign or new.",
-      "It can look like wandering without roots, or like starting a fourth degree while the bills pile up on the counter. Left alone it can harden into a fixed set of opinions, unless you keep learning, and many people with this placement do. Two honest questions asked before sharing a view in a disagreement can turn a lecture back into a conversation.",
+      "It can look like wandering without roots, or like starting a fourth degree while the bills pile up on the counter. Given enough years, it can harden into a fixed set of opinions, unless you keep learning, and many people with this placement do. Two honest questions asked before sharing a view in a disagreement can turn a lecture back into a conversation.",
     ],
     lines: {
       love: 'Restless love, preaching to a partner, or leaving when things get real.',

@@ -59,7 +59,7 @@ export const MERCURY_IN_LIBRA: PlacementCopy = {
     overview: [
       "It is seven on a Friday and a group of friends is choosing a restaurant. The undeveloped Libra Mercury says 'I am happy with anything', then rejects the first two ideas with a small face. Forty minutes later they are still in the chat. In its undeveloped form, the scales get stuck in the middle. It weighs every option so long that it never picks, then feels guilty for slowing everyone down.",
       "It may also avoid conflict at a high price. It says yes when it means no, or softens a message so much that the point disappears. Mercury in the 7th house can make it lean on a partner for every decision. A square from Neptune blurs its sense of its own view. A hard Saturn aspect can freeze it with fear of choosing wrong, while Jupiter in a tense angle can make it promise more than it can deliver.",
-      "This side can show as copying the opinions of a new friend group, or as a career stuck in a role chosen to please a parent. Left alone, it adds up to years of swallowed preferences, each one small and all of them heavy together. The way out starts small too. Next time you hear yourself say 'whatever you want', replace it with a real choice, even a tiny one like the movie or the side dish.",
+      "This side can show as copying the opinions of a new friend group, or as a career stuck in a role chosen to please a parent. Each swallowed preference is small. Stacked up over years, they get heavy. The way out starts small too. Next time you hear yourself say 'whatever you want', replace it with a real choice, even a tiny one like the movie or the side dish.",
     ],
     lines: {
       love: 'Swallowed feelings and a habit of keeping the peace at its own cost.',

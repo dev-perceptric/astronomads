@@ -68,7 +68,7 @@ export const JUPITER_IN_TAURUS: PlacementCopy = {
     },
     love: [
       "In love, undeveloped Jupiter in Taurus can hold on too tightly. It is their anniversary, and she suggests the new Thai place across town. He says, 'Why? We always go to the steakhouse. We like it there.' She goes along, and the dinner is fine, but she feels unseen. This placement can confuse routine with love, and it may resist every new idea a partner brings, then sulk when the partner pulls away. Comfort that never moves can start to feel like a cage.",
-      "Possessiveness can show up too. A partner's free time, friends or plans may feel like a threat to the nest. Gifts may replace talks: a new necklace instead of an apology. Jupiter in the 7th or a hard aspect from Venus can make this louder. Left alone, the pattern can turn a first love into a clinging habit and a marriage into autopilot, until two people share a house and very little else.",
+      "Possessiveness can show up too. A partner's free time, friends or plans may feel like a threat to the nest. Gifts may replace talks: a new necklace instead of an apology. Jupiter in the 7th or a hard aspect from Venus can make this louder. If nobody shakes it up, the pattern can turn a first love into a clinging habit and a marriage into autopilot, until two people share a house and very little else.",
       "Love grows again when comfort leaves room for surprise. Saying yes to a partner's idea, even a small one, tells them they still shape the shared life. Had he said yes to the Thai place and asked her what to order, the anniversary might have felt like a date again. A small yes, given with real curiosity and followed by one honest compliment about the evening, can wake up a relationship that has been sleeping on the couch.",
     ],
     career: [
@@ -83,7 +83,7 @@ export const JUPITER_IN_TAURUS: PlacementCopy = {
     ],
     feelings: [
       "From the inside, undeveloped Jupiter in Taurus can feel heavy. After a hard phone call with her mother, a woman stands at the counter and eats a whole tray of brownies she baked for a coworker's birthday. She feels better for ten minutes, then worse. This placement often reaches for comfort instead of feeling the feeling. Food, shopping, sleep and television become ways to stay soft when life gets sharp, and the real hurt waits underneath, unspoken.",
-      "Change can feel like grief. A move, a job loss or a friend drifting away can shake this placement more than it shows. A Moon in a fixed sign adds to the heaviness; Jupiter in the 12th can make the comfort seeking secret. Over time the pattern can show as hiding at home, then a slump, and finally a life that looks fine on paper and feels flat inside.",
+      "Change can feel like grief. A move, a job loss or a friend drifting away can shake this placement more than it shows. A Moon in a fixed sign adds to the heaviness; Jupiter in the 12th can make the comfort seeking secret. Little by little the pattern can show as hiding at home, then a slump, and finally a life that looks fine on paper and feels flat inside.",
       "Healing comes through the body, gently. Movement, sunlight, good sleep and real conversation help more than the extra slice of cake. The woman at the counter might pause, hand on her chest, and ask what she is feeling before the next brownie. Naming it, even just 'I am hurt,' turns the comfort into a choice instead of a reflex. Sometimes the choice will still be the brownie, and that is fine.",
     ],
     actions: [

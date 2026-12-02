@@ -5,7 +5,7 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
   house: 1,
   essence: "Serious early, strong later. Saturn in the 1st house builds a self by hand, and that self grows sturdier every decade.",
   intro:
-    "On school picture day, the photographer asks the kid with Saturn in the 1st house to smile for the third time, and the smile still comes out careful. That is this placement in one snapshot. Saturn sits at the front door of the chart, where the body, the face and every first step live. People with it often grow up early and feel watched before they feel free. The planet of time pays back slowly, though. Many people with Saturn here feel bolder and more at ease in their own skin at 40 than they ever did at 16.",
+    "On school picture day, the photographer asks the kid with Saturn in the 1st house to smile for the third time, and the smile still comes out careful. That is this placement in one snapshot. Saturn sits at the front door of the chart, where the body, the face and every first step live. People with it often grow up early and feel watched before they feel free. The planet of time pays back slowly, though. Many people with Saturn here grow bolder and more at ease in their own skin with every passing year, until the careful kid in that school photo is hard to find.",
   keywords: {
     best: ['self command', 'steady presence', 'earned confidence', 'aging well', 'physical stamina', 'keeps their word', 'clear boundaries', 'calm authority'],
     strained: ['self consciousness', 'stiff first impressions', 'harsh inner judge', 'fear of starting', 'body worries', 'walls up', 'carrying too much', 'feeling older than you are'],
@@ -101,15 +101,15 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
   faq: [
     {
       q: "What does Saturn in the 1st house mean?",
-      a: "Saturn was in the house of the self, the body and first impressions when you were born. You likely grew up feeling serious or responsible, and you take care with how you show yourself. Confidence comes slowly here. The payoff is a strong, trusted presence that gets better with age, often clearly so after the first Saturn return near 29.",
+      a: "Saturn was in the house of the self, the body and first impressions when you were born. You likely grew up feeling serious or responsible, and you take care with how you show yourself. Confidence comes slowly here. The payoff is a strong, trusted presence that keeps getting better, often clearly so after the first Saturn return.",
     },
     {
       q: "Does Saturn in the 1st house make you look older?",
-      a: "Many people with this placement look mature as children and teens, with a serious face or an adult manner. Later the trend often flips. Because they tend to care for their health and dress with thought, many look younger than their age by midlife. Saturn gives back with one hand what it held back with the other.",
+      a: "Many people with this placement look mature early, with a serious face or an adult manner that teachers and shopkeepers notice. Later the trend often flips. Because they tend to care for their health and dress with thought, many end up looking younger than friends born the same year. Saturn gives back with one hand what it held back with the other.",
     },
     {
       q: "Is Saturn in the 1st house bad?",
-      a: "No placement is simply bad. Saturn here can make early life feel heavy and first impressions feel stiff. In exchange it gives stamina, self command and a strong sense of who you are. Most people with Saturn in the 1st house find their thirties and forties far easier than their teens, and their fifties easier still.",
+      a: "No placement is simply bad. Saturn here can make early life feel heavy and first impressions feel stiff. In exchange it gives stamina, self command and a strong sense of who you are. Most people with Saturn in the 1st house find that life gets easier with each passing decade, as the weight they carried early turns into strength they can use.",
     },
     {
       q: "Can I have both the developed and undeveloped traits of Saturn in the 1st house?",
@@ -129,7 +129,7 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
     },
     {
       q: "How does Saturn in the 1st house affect health?",
-      a: "It often points to a body that does well with routine and reacts to stress through tension in the joints, teeth, skin or back. Many people with this placement had a health lesson young that taught them to listen to their body. Over time they tend to build strong habits, and their stamina often grows with age.",
+      a: "It often points to a body that does well with routine and reacts to stress through tension in the joints, teeth, skin or back. Many people with this placement had an early health lesson, such as a sports injury or a long illness, that taught them to listen to their body. Over time they tend to build strong habits, and their stamina often keeps growing.",
     },
     {
       q: "How do I know if my Saturn is in the 1st house?",
