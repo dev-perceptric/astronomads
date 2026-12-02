@@ -52,7 +52,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       `Instinct drives what you do. You often know the right move before you can explain it, like calling a client the morning their divorce papers come through. At work this looks like timing. You launch the coat drive the week the first frost hits, and you ask for the raise on the afternoon the boss is laughing in the hall. People call it luck. It is feeling put to use.`,
-      `The needs of others get you moving faster than any goal on paper. Show you a family who lost their home in a fire and you will have a meal train and a clothing pile going by the weekend. A youth soccer coach with this aspect might drive a player home after every game when she learns his mom works late. Caring is your engine, and it rarely runs dry.`,
+      `The needs of others get you moving faster than any goal on paper. Show you a family who lost their home in a fire and you will have a meal train and a clothing pile going by the weekend. A swim coach with this aspect might drive a swimmer home after every practice when she learns his mom works late. Caring is your engine, and it rarely runs dry.`,
       `You also act on behalf of the public in a way people remember. When the town plans to close the only pool, you are the one who shows up with forty neighbors and a box of homemade cookies for the council. Your strength in public action comes from looking like what you are: someone who cares about people more than about being right.`,
     ],
   },

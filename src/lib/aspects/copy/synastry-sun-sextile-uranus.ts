@@ -7,7 +7,7 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "Their Uranus props open a side door for your Sun. Walk through it together and both lives get roomier.",
   intro:
-    "Sun sextile Uranus in synastry means one person's Sun sits about 60 degrees from the other person's Uranus, within 4 degrees on our charts. The Sun is the self a person grows into. Uranus is the part that wants something new and refuses to follow a script. A sextile is an aspect of opportunity: easy help that pays off once someone acts on it. Here the Uranus person keeps handing the Sun person fresh chances, a class, a contact, a crazy idea, and the Sun person turns the best of them into real change. The gift is friendly. It only grows when both pick it up.",
+    "Sun sextile Uranus in synastry means one person's Sun sits about 60 degrees from the other person's Uranus, within 4 degrees on our charts. On one side sits the self a person is growing into. On the other sits the part of a person that wants something new and tears up the script. A sextile is an aspect of opportunity: easy help that pays off once someone acts on it. Here the Uranus person keeps handing the Sun person fresh chances, a class, a contact, a crazy idea, and the Sun person turns the best of them into real change. The gift is friendly. It only grows when both pick it up.",
   keywords: {
     best: ["friendly nudges", "doors held open", "fresh ideas that stick", "easy laughter", "growth without drama", "shared side projects", "a curious friendship", "room to experiment"],
     strained: ["chances left on the table", "lazy comfort", "talk without follow through", "mild boredom", "a hint never taken", "polite distance", "missed timing", "fun that fizzles"],

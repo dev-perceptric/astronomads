@@ -95,7 +95,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the undeveloped Saturn person, this bi-quintile can feel like offering a gift nobody opens. You give careful, patient help, and the Ascendant person seems to rush right past it. You spent an evening writing them a detailed plan for their new job, and they skimmed it on the bus. You feel unthanked and a little invisible, and you start telling yourself to keep your help to yourself next time.",
-      "You may also slip into hints. Instead of open advice, you drop small remarks about how the Ascendant person could stand, speak or dress. A raised eyebrow here, a 'Are you sure about that jacket?' there. Each one seems harmless to you. Over years, they add up to a steady pressure the Ascendant person feels and struggles to put into words.",
+      "You may also slip into hints. Instead of open advice, you drop small remarks about how the Ascendant person could stand, speak or dress. A raised eyebrow here, an 'Are you sure about that jacket?' there. Each one seems harmless to you. Over years, they add up to a steady pressure the Ascendant person feels and struggles to put into words.",
       "Speak plainly, and speak sooner. When you see something useful, say it clearly the same week, instead of hinting or waiting for the perfect moment. Add praise to the guidance, at least as much praise as advice. The Ascendant person will feel your care more clearly, and your patient gift will finally have a chance to land where you meant it to.",
     ],
     forB: [
