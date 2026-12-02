@@ -7,14 +7,14 @@ export const SATURN_SQUARE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Saturn presses on your career from the side: walls at work build your grit, and the climb itself makes you strong.',
   intro:
-    'Saturn square Midheaven sets the planet of limits at a sharp 90 degree angle to the top of your chart. The Midheaven is your career and your place in public life. Saturn tests whatever it touches, and in a square the test arrives as friction. You may meet stern bosses, slow paperwork or a feeling that home and work keep pulling on the same rope. The pressure is real. So is the payoff: people with this square often build a career out of the very walls that once blocked them.',
+    'Saturn square Midheaven sets the planet of limits at a sharp 90 degree angle to the highest point in your chart. The Midheaven is your career and your place in public life. Saturn tests whatever it touches, and in a square the test arrives as friction. You may meet stern bosses, slow paperwork or a feeling that home and work keep pulling on the same rope. The pressure is real. So is the payoff: people with this square often build a career out of the very walls that once blocked them.',
   keywords: {
     best: ['grit under pressure', 'hard won skill', 'tested and trusted', 'firm limits at work', 'problem solver', 'patient comeback', 'strength from setbacks', 'self made standing'],
     strained: ['blocked by authority', 'work versus home', 'chronic overwork', 'fear of judgment', 'bitter about delays', 'rigid self control', 'proving yourself forever', 'tension in the body'],
   },
   description: [
-    'Saturn is the planet of weight, time and lessons that take years to learn. It marks the places where life asks for effort before it gives reward. Saturn rules Capricorn and has a natural link to the 10th house at the top of the chart, so it takes a strong interest in your career. When it touches the Midheaven by a hard angle, it takes that interest personally.',
-    'The Midheaven is the highest point of your chart: your public role and the work you want to be known for. Across from it sits the IC, the base of the chart, which stands for home and family. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. It usually links signs of one mode that want different things. Its nature is friction, a pressure that pushes you to act and to grow.',
+    'Saturn stands for weight, time and lessons that take years to learn. It marks the places where life asks for effort before it gives reward. Saturn rules Capricorn and has a natural link to the 10th house, the career corner of the chart, so it takes a strong interest in your career. When it touches the Midheaven by a hard angle, it takes that interest personally.',
+    'The Midheaven sits at the summit of your chart and stands for your public role and the work you want to be known for. Across from it sits the IC, the base of the chart, which stands for home and family. A square spans 90 degrees, a quarter turn of the wheel, and our charts count it within 6 degrees. Most squares join signs of one mode that want different things. Its nature is friction, a pressure that pushes you to act and to grow.',
     'A square to the Midheaven is also a square to the IC, so Saturn here leans on the whole line between home and career. Saturn usually sits near the Ascendant or the Descendant. Near the Ascendant, the pressure falls on you as a person, on your body and the way others size you up. Near the Descendant, it comes through partners, clients and contracts. Either way it can feel like pushing a heavy cart uphill. Each push makes you stronger, and the hill does end.',
   ],
   quote: 'With Saturn square the Midheaven, the weight you lift at work is what makes you strong.',
@@ -30,7 +30,7 @@ export const SATURN_SQUARE_MIDHEAVEN: AspectCopy = {
       money: 'Money earned the hard way, kept with care and rarely wasted.',
     },
     love: [
-      'In love, this square makes you a partner who knows the value of effort. You understand that a good relationship takes work, and you are willing to do it. When a partner goes through a rough patch, you stay steady, because you have lived through rough patches of your own and came out stronger on the far side.',
+      'In love, this square gives you deep respect for effort. You understand that a good relationship takes work, and you are willing to do it. When a partner goes through a rough patch, you stay steady, because you have lived through rough patches of your own and came out stronger on the far side.',
       'You also bring clear limits into love, and that is a gift. You can say, "I need Sunday morning for myself," and mean it kindly. Partners know where they stand with you. If Saturn sits near your Descendant, you may find love later than friends do, often with someone older or more settled, and the bond tends to last.',
       'Many people with this square balance work and love by setting rules together. Phones go in a basket at dinner. Thursdays belong to the two of you. Those rules can sound stiff. In practice they protect the relationship from a career that would happily take every hour you give it, and they leave room for the slow, ordinary evenings love needs.',
     ],
@@ -68,19 +68,19 @@ export const SATURN_SQUARE_MIDHEAVEN: AspectCopy = {
       'If Saturn sits near the Ascendant, the strain may be about showing yourself at all. You might hold back affection, stay formal or hide weak moments. Let your partner see you on a bad day. Say, "Work was awful and I need a hug." Simple honesty like that eases more tension than any grand gesture could.',
     ],
     career: [
-      'At work, the hard side can look like a long string of tests that never seem to end. You pass one and another appears. A manager keeps moving the goal. You start to feel you will never be allowed to arrive. Some of that is real. Some of it is an old belief that you must prove yourself again each morning.',
-      'You may also clash with authority, then feel crushed by the fallout. Speaking up feels risky, and staying silent feels worse. Learn to raise problems early, in writing, with a suggested fix. A calm email that says what went wrong and offers a plan is hard to argue with, and it protects you later.',
+      'On the job, strain often arrives as a long string of tests that never seem to end. You pass one and another appears. A manager keeps moving the goal. You start to feel you will never be allowed to arrive. Some of that is real. Some of it is an old belief that you must prove yourself again each morning.',
+      'Clashes with authority can follow, and the fallout may leave you crushed. Speaking up feels risky, and staying silent feels worse. Learn to raise problems early, in writing, with a suggested fix. A calm email that says what went wrong and offers a plan is hard to argue with, and it protects you later.',
     ],
     money: [
       'With money, strain can show as constant worry. Even with savings in the bank, you may feel one bad month from disaster. You might turn down a holiday or a better apartment because the cost frightens you. Track your real numbers each month. Facts on a page often calm a fear that thrives in the dark.',
       'Pay can also lag behind effort for a while. You may do the work of a senior role at a junior wage. Ask for a review, bring proof and name a number. If the answer is no, treat it as useful news about the job, and start looking at places that will pay for what you already know.',
     ],
     feelings: [
-      'Inside, the strain can feel like a tight jaw and hunched shoulders. Saturn near an angle often shows up in the body, and stress from work can settle in your neck or back. You may forget that rest is part of the work. A walk at lunch or a hot bath at night helps your body let go of the day.',
+      'Your body often keeps score first, with a tight jaw and hunched shoulders. Saturn near an angle often shows up in the body, and stress from work can settle in your neck or back. You may forget that rest belongs in the job too. A walk at lunch or a hot bath at night helps your body let go of the day.',
       'There can also be a harsh inner critic, a voice that grades every move. It may sound like a teacher or parent from long ago. Thank it for trying to protect you, then answer it with facts, such as what you finished today and who you helped. Each honest answer turns its volume down a notch.',
     ],
     actions: [
-      'In action, strain can look like pushing too hard. You keep forcing a stuck door when a side door stands open. You work late and grind through problems that a short break would solve. Stubborn effort is a strength. Paired with a pause, it becomes a far better one, and your work gets smarter along with it.',
+      'When you act under strain, you tend to push too hard. You keep forcing a stuck door when a side door stands open. You work late and grind through problems that a short break would solve. Stubborn effort is a strength. Paired with a pause, it becomes a far better one, and your work gets smarter along with it.',
       'You might also give up too soon on the one goal that truly matters, worn out by fights you never needed to pick. Choose your battles. Save your strength for the walls that stand between you and work you love, and let the small ones go. Energy saved there gets spent where it counts.',
     ],
   },
@@ -88,23 +88,23 @@ export const SATURN_SQUARE_MIDHEAVEN: AspectCopy = {
     'Saturn square Midheaven asks you to treat each obstacle as a teacher. When a door sticks, ask what it wants you to learn: a skill, a contact or better timing. Write the answer down. Then do one thing toward it. Pressure that gets used turns into progress, and pressure that only gets felt turns into stress.',
     'Draw clear lines between home and work, and draw them together with the people you love. Agree on hours that belong to family and keep them most weeks. When work has to win, say so, and make it up soon after. Fair rules beat silent guilt, and your family will trust the rules once they see you keep them.',
     'Care for your body as part of your career. Stretch in the morning and sleep enough at night. Saturn near an angle likes structure, so give your health a schedule as firm as your meetings. A strong body carries a heavy load with less strain, and your best working years can stretch well past the age when others slow down.',
-    'Roughly every seven years, Saturn in the sky reaches one of the four angles of your chart. Those seasons often bring a test at work or at home. Meet them early with a plan, and they tend to bring the very promotion or move you worked toward. Mark them on a calendar so they feel like milestones you prepared for.',
+    'Roughly every seven years, Saturn in the sky reaches one of the four angles of your chart. Those seasons often bring a test at work or at home. Prepare before they arrive, and those seasons often deliver the very promotion or move you worked toward. Mark them on a calendar so they feel like milestones you prepared for.',
   ],
   bySign: [
-    'In cardinal signs, the square turns into a contest of leaders. Cardinal signs start things, so Saturn and the Midheaven each want to set the course. You may clash with bosses over who makes the call, or feel torn between starting a family and starting a business. A person with Saturn in Cancer square an Aries Midheaven might put off running their own firm to care for a parent, then launch it at 45 with real wisdom behind it. The fix is timing: choose which start comes first.',
+    'In cardinal signs, the square turns into a contest of leaders. Cardinal signs start things, so Saturn and the Midheaven each want to set the course. You may clash with bosses over who makes the call, or feel torn between starting a family and starting a business. Someone with Saturn in Cancer square an Aries Midheaven might put off running their own firm to care for a parent, then launch it at 45 with real wisdom behind it. The fix is timing: choose which start comes first.',
     'In fixed signs, the square becomes a standoff. Fixed signs hold their ground, so the pressure builds slowly and lasts. You may stay in a tough job for years out of loyalty or pride, or dig in against a change that would help you. A person with Saturn in Taurus square an Aquarius Midheaven might fight a new computer system at work for months, then become the expert who trains everyone on it. Flexibility is the skill this version asks you to build.',
     'In mutable signs, the square shows up as scattered pressure. Mutable signs adapt, so the friction comes as constant change: new bosses, shifting duties, a career that keeps changing shape. You may doubt which path is truly yours. A person with Saturn in Virgo square a Gemini Midheaven might bounce between sales jobs and teaching before finding a lasting home as a technical writer, where care with words finally pays. Saturn here asks you to commit to one direction long enough to see results.',
   ],
   outOfSign:
-    'Now and then Saturn squares the Midheaven by degree from signs of two different modes. Picture Saturn at 29 degrees of Aries and the Midheaven at 2 degrees of Leo. They sit 93 degrees apart, inside the 6 degree orb, yet Aries is cardinal and Leo is fixed. The friction is real, though it tends to feel less locked in. Read it through both signs. Here an urge to start new things might rub against a wish for one proud public role, like an actor who keeps founding theater groups when the real goal is a lasting stage.',
+    'Now and then Saturn squares the Midheaven by degree from signs of two different modes. Take Saturn at 29 degrees of Aries with the Midheaven at 2 degrees of Leo. They sit 93 degrees apart, inside the 6 degree orb, yet Aries is cardinal and Leo is fixed. The friction is real, though it tends to feel less locked in. Read it through both signs. Here an urge to start new things might rub against a wish for one proud public role, like an actor who keeps founding theater groups when the real goal is a lasting stage.',
   faq: [
     {
       q: 'What does Saturn square Midheaven mean in a birth chart?',
-      a: 'Saturn sat about 90 degrees from your Midheaven when you were born, within 6 degrees of exact. Your career meets Saturn\'s tests through friction: stern bosses, slow paths and a pull between home and work. The pressure tends to build grit and real skill. Saturn usually sits near your Ascendant or Descendant, which shows whether the tests come through you or through partners.',
+      a: 'At your birth, Saturn stood about 90 degrees from your Midheaven, within 6 degrees of exact. Your career meets Saturn\'s tests through friction: stern bosses, slow paths and a pull between home and work. The pressure tends to build grit and real skill. Saturn usually sits near your Ascendant or Descendant, which shows whether the tests come through you or through partners.',
     },
     {
       q: 'How exact does my birth time need to be for Saturn square Midheaven?',
-      a: 'Close. The Midheaven turns through every sign in about a day, so each four minutes of clock time moves it by roughly a degree. A birth time off by twenty five minutes could pull this square in or push it out of the 6 degree orb. Saturn itself barely shifts over a day, so the date fixes Saturn and the minute fixes the Midheaven. A recorded time is worth hunting for.',
+      a: 'Close. The Midheaven turns through every sign in about a day, so every four minutes on the clock moves it by roughly a degree. A birth time off by twenty five minutes could pull this square in or push it out of the 6 degree orb. Saturn itself barely shifts over a day, so the date fixes Saturn and the minute fixes the Midheaven. A recorded time is worth hunting for.',
     },
     {
       q: 'Is Saturn square Midheaven bad for a career?',

@@ -315,6 +315,7 @@ import { MARS_BIQUINTILE_PLUTO } from './mars-biquintile-pluto';
 import { MARS_CONJUNCT_CHIRON } from './mars-conjunct-chiron';
 import { MARS_SEXTILE_CHIRON } from './mars-sextile-chiron';
 import { MARS_SQUARE_CHIRON } from './mars-square-chiron';
+import { MARS_TRINE_CHIRON } from './mars-trine-chiron';
 import { MARS_CONJUNCT_ASCENDANT } from './mars-conjunct-ascendant';
 import { MARS_SEXTILE_ASCENDANT } from './mars-sextile-ascendant';
 import { MARS_SQUARE_ASCENDANT } from './mars-square-ascendant';
@@ -1023,6 +1024,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-conjunct-chiron': MARS_CONJUNCT_CHIRON,
   'mars-sextile-chiron': MARS_SEXTILE_CHIRON,
   'mars-square-chiron': MARS_SQUARE_CHIRON,
+  'mars-trine-chiron': MARS_TRINE_CHIRON,
   'mars-conjunct-ascendant': MARS_CONJUNCT_ASCENDANT,
   'mars-sextile-ascendant': MARS_SEXTILE_ASCENDANT,
   'mars-square-ascendant': MARS_SQUARE_ASCENDANT,
