@@ -38,7 +38,7 @@ export const SUN_BIQUINTILE_MARS: AspectCopy = {
     ],
     career: [
       "At work, the developed bi-quintile shines in strategy and crisis. You keep a cool head when things go wrong, and you see moves that others miss. A hospital administrator with this aspect might handle a sudden staff shortage by calling in favors from three departments over coffee, so the night shift is covered before anyone knew there was a problem.",
-      "Negotiation suits you well. You sense when the other side is ready to deal, and you know how to wait them out. A union negotiator or a buyer for a big store might win better terms simply by pausing longer than anyone else at the table. Your patience is a weapon, and you use it with care.",
+      "Negotiation suits you well. You sense when the other side is ready to deal, and you know how to wait them out. A union negotiator or a buyer for a big store might win better terms simply by pausing longer than anyone else at the table. Your patience is a weapon, and you use it with care. The silence after your first offer does more work than any speech.",
       "Many people with this aspect find their best career years come later. The skill needs experience, so it often blooms in the forties or fifties. A carpenter who spent decades building houses might start a business restoring old churches in his fifties, using every trick he learned over a lifetime to save beams others would have torn out. The late bloom is often the strongest one.",
     ],
     money: [
@@ -47,21 +47,21 @@ export const SUN_BIQUINTILE_MARS: AspectCopy = {
       "Setbacks become lessons. When a money move fails, you study it and adjust. The retrograde Mars helps you see what went wrong and try again with more skill. Many people with this aspect say their worst financial loss taught them the most, and their second try did far better than the first. A woman who lost her savings on a friend's shaky restaurant might, ten years later, back a second friend only after reading every page of the lease.",
     ],
     feelings: [
-      "Inside, the developed bi-quintile feels calm and watchful. You sense the flow of events and trust your timing. A midwife with this aspect might sit for hours with a laboring mother, calm and steady, knowing exactly when to step in and when to let nature take its course. That inner patience gives you peace in tense moments.",
+      "Inside, the developed bi-quintile feels calm and watchful. You sense the flow of events and trust your timing. A midwife with this aspect might sit for hours with a laboring mother, calm and steady, knowing exactly when to step in and when to let nature take its course. That inner patience gives you peace in tense moments. Families remember her as the calm in the storm.",
       "Anger comes slowly and stays under control. You feel it, but you choose when and how to express it. Often you wait until the heat cools and then speak with clarity. A man with this aspect might feel furious at a coworker's rude remark, wait until the next morning and then say calmly, in private, exactly what bothered him. The coworker apologizes.",
       "There is also quiet confidence that grows with age. As your timing proves itself again and again, you trust yourself more. Many people with this aspect feel more sure of themselves at fifty than at twenty, because life has shown them their gift in action so many times. A grandmother with this aspect might laugh about how she froze at every job interview when young, then mention, almost in passing, that she ran a county election office for twenty years.",
     ],
     actions: [
       "In action, the developed bi-quintile moves at the right moment. A fly fisherman with this aspect might stand in a river for an hour, watching the water, then cast once and land the big trout that every other fisherman missed. Patience, then precision: that is the shape of the gift. He goes home with one fish and a calm head, and he counts both as the catch.",
       "You like strategy games and sports where timing matters. Tennis, martial arts, sailing, poker or chess all suit the aspect. A jazz drummer with this aspect might hold back during a solo, then drop one perfect accent that makes the whole band light up. Restraint becomes part of the art. The crowd hears the silence before the accent, and that silence is the skill.",
-      "Leverage is a favorite tool. You find the small push that moves a big weight. A community organizer might spend months building quiet relationships, then make one well timed phone call that brings the whole city council around. The effort looks small at the end because all the work came before.",
+      "Leverage is a favorite tool. You find the small push that moves a big weight. A community organizer might spend months building quiet relationships, then make one well timed phone call that brings the whole city council around. The effort looks small at the end because all the work came before. Months of coffee and listening sit behind that one call.",
     ],
   },
   strained: {
     overview: [
       "When this bi-quintile is undeveloped, timing turns into waiting. You hold back, waiting for the perfect moment, and the moment passes. A young man with this aspect might plan to ask for a promotion for two years, always sure that next month will be better, while others ask and move ahead. Each month he finds a new reason: a busy quarter, a moody boss, a holiday coming.",
-      "The gift can also go unseen. Because the talent is subtle, you may doubt it exists. You might feel slower or less forceful than others and decide you lack drive, when really your drive works in a different way. Many people with this aspect spend their youth thinking they are weaker than they are.",
-      "This undeveloped side often fades with experience. As life gives you real problems to solve, the timing talent starts to show. Many people with this aspect look back at their twenties with a smile, seeing how much they held back, and how much stronger they became once they trusted their own sense of the moment.",
+      "The gift can also go unseen. Because the talent is subtle, you may doubt it exists. You might feel slower or less forceful than others and decide you lack drive, when really your drive works in a different way. Many people with this aspect spend their youth thinking they are weaker than they are. A report card that says 'needs to speak up more' can follow them for years.",
+      "This undeveloped side often fades with experience. As life gives you real problems to solve, the timing talent starts to show. Many people with this aspect look back at their twenties with a smile, seeing how much they held back, and how much stronger they became once they trusted their own sense of the moment. The waiting, it turns out, was the training.",
     ],
     lines: {
       love: "Waiting too long to speak, and hidden frustration in the relationship.",
