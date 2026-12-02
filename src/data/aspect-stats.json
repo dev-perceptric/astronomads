@@ -1,0 +1,655 @@
+{
+ "note": "Share of moments from 1900 to 2025 (every 6 hours) with each natal aspect within orb, by astronomy-engine. Made by scripts/aspect-stats.mjs.",
+ "from": "1900-01-01",
+ "to": "2025-12-31",
+ "stepHours": 6,
+ "share": {
+  "sun|moon": {
+   "conjunction": 0.04368,
+   "sextile": 0.04486,
+   "square": 0.06787,
+   "trine": 0.06725,
+   "opposition": 0.03818,
+   "quintile": 0.02248,
+   "biquintile": 0.02207
+  },
+  "sun|mercury": {
+   "conjunction": 0.23471,
+   "sextile": 0,
+   "square": 0,
+   "trine": 0,
+   "opposition": 0,
+   "quintile": 0,
+   "biquintile": 0
+  },
+  "sun|venus": {
+   "conjunction": 0.12287,
+   "sextile": 0,
+   "square": 0,
+   "trine": 0,
+   "opposition": 0,
+   "quintile": 0,
+   "biquintile": 0
+  },
+  "sun|mars": {
+   "conjunction": 0.07384,
+   "sextile": 0.06228,
+   "square": 0.06661,
+   "trine": 0.03995,
+   "opposition": 0.01338,
+   "quintile": 0.02807,
+   "biquintile": 0.00938
+  },
+  "sun|jupiter": {
+   "conjunction": 0.05278,
+   "sextile": 0.04885,
+   "square": 0.06677,
+   "trine": 0.06028,
+   "opposition": 0.03133,
+   "quintile": 0.02361,
+   "biquintile": 0.01872
+  },
+  "sun|saturn": {
+   "conjunction": 0.04867,
+   "sextile": 0.04661,
+   "square": 0.06683,
+   "trine": 0.06344,
+   "opposition": 0.03504,
+   "quintile": 0.02291,
+   "biquintile": 0.02043
+  },
+  "sun|uranus": {
+   "conjunction": 0.04629,
+   "sextile": 0.04546,
+   "square": 0.0667,
+   "trine": 0.06514,
+   "opposition": 0.03718,
+   "quintile": 0.02259,
+   "biquintile": 0.02147
+  },
+  "sun|neptune": {
+   "conjunction": 0.04558,
+   "sextile": 0.04503,
+   "square": 0.06681,
+   "trine": 0.06588,
+   "opposition": 0.03775,
+   "quintile": 0.02236,
+   "biquintile": 0.02175
+  },
+  "sun|pluto": {
+   "conjunction": 0.04591,
+   "sextile": 0.04533,
+   "square": 0.06675,
+   "trine": 0.06552,
+   "opposition": 0.0374,
+   "quintile": 0.02246,
+   "biquintile": 0.02166
+  },
+  "sun|nnode": {
+   "conjunction": 0.04653,
+   "sextile": 0.04328,
+   "square": 0.06334,
+   "trine": 0.06493,
+   "opposition": 0.04103,
+   "quintile": 0.02126,
+   "biquintile": 0.02267
+  },
+  "moon|mercury": {
+   "conjunction": 0.04376,
+   "sextile": 0.04484,
+   "square": 0.06761,
+   "trine": 0.06703,
+   "opposition": 0.03827,
+   "quintile": 0.02255,
+   "biquintile": 0.02196
+  },
+  "moon|venus": {
+   "conjunction": 0.04413,
+   "sextile": 0.04475,
+   "square": 0.06733,
+   "trine": 0.06681,
+   "opposition": 0.03853,
+   "quintile": 0.02216,
+   "biquintile": 0.0221
+  },
+  "moon|mars": {
+   "conjunction": 0.04453,
+   "sextile": 0.04437,
+   "square": 0.06676,
+   "trine": 0.06685,
+   "opposition": 0.03893,
+   "quintile": 0.02236,
+   "biquintile": 0.02213
+  },
+  "moon|jupiter": {
+   "conjunction": 0.045,
+   "sextile": 0.04476,
+   "square": 0.06661,
+   "trine": 0.06647,
+   "opposition": 0.03854,
+   "quintile": 0.02232,
+   "biquintile": 0.02209
+  },
+  "moon|saturn": {
+   "conjunction": 0.04453,
+   "sextile": 0.04453,
+   "square": 0.06677,
+   "trine": 0.06681,
+   "opposition": 0.03887,
+   "quintile": 0.02221,
+   "biquintile": 0.02225
+  },
+  "moon|uranus": {
+   "conjunction": 0.04474,
+   "sextile": 0.04469,
+   "square": 0.06675,
+   "trine": 0.0665,
+   "opposition": 0.03889,
+   "quintile": 0.02213,
+   "biquintile": 0.02207
+  },
+  "moon|neptune": {
+   "conjunction": 0.04436,
+   "sextile": 0.04446,
+   "square": 0.06669,
+   "trine": 0.06679,
+   "opposition": 0.039,
+   "quintile": 0.02224,
+   "biquintile": 0.02241
+  },
+  "moon|pluto": {
+   "conjunction": 0.04433,
+   "sextile": 0.04439,
+   "square": 0.06658,
+   "trine": 0.06664,
+   "opposition": 0.0388,
+   "quintile": 0.02222,
+   "biquintile": 0.02223
+  },
+  "moon|nnode": {
+   "conjunction": 0.04485,
+   "sextile": 0.04421,
+   "square": 0.0662,
+   "trine": 0.06642,
+   "opposition": 0.03919,
+   "quintile": 0.02213,
+   "biquintile": 0.02234
+  },
+  "mercury|venus": {
+   "conjunction": 0.13319,
+   "sextile": 0.07798,
+   "square": 0,
+   "trine": 0,
+   "opposition": 0,
+   "quintile": 0.00934,
+   "biquintile": 0
+  },
+  "mercury|mars": {
+   "conjunction": 0.07751,
+   "sextile": 0.0536,
+   "square": 0.06573,
+   "trine": 0.0386,
+   "opposition": 0.01317,
+   "quintile": 0.03083,
+   "biquintile": 0.00901
+  },
+  "mercury|jupiter": {
+   "conjunction": 0.05223,
+   "sextile": 0.04823,
+   "square": 0.06725,
+   "trine": 0.05957,
+   "opposition": 0.03077,
+   "quintile": 0.02335,
+   "biquintile": 0.01852
+  },
+  "mercury|saturn": {
+   "conjunction": 0.04939,
+   "sextile": 0.04749,
+   "square": 0.06657,
+   "trine": 0.06279,
+   "opposition": 0.03423,
+   "quintile": 0.02377,
+   "biquintile": 0.02051
+  },
+  "mercury|uranus": {
+   "conjunction": 0.04621,
+   "sextile": 0.04575,
+   "square": 0.06687,
+   "trine": 0.06574,
+   "opposition": 0.03729,
+   "quintile": 0.022,
+   "biquintile": 0.0213
+  },
+  "mercury|neptune": {
+   "conjunction": 0.0478,
+   "sextile": 0.04384,
+   "square": 0.06803,
+   "trine": 0.06627,
+   "opposition": 0.03594,
+   "quintile": 0.02317,
+   "biquintile": 0.0219
+  },
+  "mercury|pluto": {
+   "conjunction": 0.04613,
+   "sextile": 0.04713,
+   "square": 0.06614,
+   "trine": 0.06472,
+   "opposition": 0.03589,
+   "quintile": 0.02139,
+   "biquintile": 0.0221
+  },
+  "mercury|nnode": {
+   "conjunction": 0.05411,
+   "sextile": 0.03808,
+   "square": 0.05966,
+   "trine": 0.08202,
+   "opposition": 0.03926,
+   "quintile": 0.02238,
+   "biquintile": 0.0218
+  },
+  "venus|mars": {
+   "conjunction": 0.08081,
+   "sextile": 0.06019,
+   "square": 0.06675,
+   "trine": 0.05181,
+   "opposition": 0.01368,
+   "quintile": 0.02426,
+   "biquintile": 0.01028
+  },
+  "venus|jupiter": {
+   "conjunction": 0.05274,
+   "sextile": 0.04755,
+   "square": 0.06626,
+   "trine": 0.06043,
+   "opposition": 0.03277,
+   "quintile": 0.02291,
+   "biquintile": 0.0201
+  },
+  "venus|saturn": {
+   "conjunction": 0.04906,
+   "sextile": 0.04487,
+   "square": 0.06722,
+   "trine": 0.06348,
+   "opposition": 0.03582,
+   "quintile": 0.02265,
+   "biquintile": 0.02025
+  },
+  "venus|uranus": {
+   "conjunction": 0.04478,
+   "sextile": 0.04548,
+   "square": 0.06669,
+   "trine": 0.06582,
+   "opposition": 0.03803,
+   "quintile": 0.02324,
+   "biquintile": 0.02109
+  },
+  "venus|neptune": {
+   "conjunction": 0.04602,
+   "sextile": 0.04453,
+   "square": 0.06689,
+   "trine": 0.06598,
+   "opposition": 0.03725,
+   "quintile": 0.02239,
+   "biquintile": 0.02139
+  },
+  "venus|pluto": {
+   "conjunction": 0.04622,
+   "sextile": 0.04528,
+   "square": 0.06657,
+   "trine": 0.0655,
+   "opposition": 0.03631,
+   "quintile": 0.02252,
+   "biquintile": 0.02213
+  },
+  "venus|nnode": {
+   "conjunction": 0.04619,
+   "sextile": 0.04338,
+   "square": 0.06447,
+   "trine": 0.06617,
+   "opposition": 0.03909,
+   "quintile": 0.02187,
+   "biquintile": 0.02311
+  },
+  "mars|jupiter": {
+   "conjunction": 0.04505,
+   "sextile": 0.05201,
+   "square": 0.0684,
+   "trine": 0.05638,
+   "opposition": 0.04903,
+   "quintile": 0.02933,
+   "biquintile": 0.01694
+  },
+  "mars|saturn": {
+   "conjunction": 0.04782,
+   "sextile": 0.04353,
+   "square": 0.05964,
+   "trine": 0.06448,
+   "opposition": 0.04221,
+   "quintile": 0.0201,
+   "biquintile": 0.02126
+  },
+  "mars|uranus": {
+   "conjunction": 0.04472,
+   "sextile": 0.04328,
+   "square": 0.06856,
+   "trine": 0.06687,
+   "opposition": 0.03836,
+   "quintile": 0.0234,
+   "biquintile": 0.02199
+  },
+  "mars|neptune": {
+   "conjunction": 0.04242,
+   "sextile": 0.04271,
+   "square": 0.06764,
+   "trine": 0.06509,
+   "opposition": 0.03851,
+   "quintile": 0.02309,
+   "biquintile": 0.02207
+  },
+  "mars|pluto": {
+   "conjunction": 0.04388,
+   "sextile": 0.04369,
+   "square": 0.06723,
+   "trine": 0.06247,
+   "opposition": 0.03551,
+   "quintile": 0.02511,
+   "biquintile": 0.02082
+  },
+  "mars|nnode": {
+   "conjunction": 0.04695,
+   "sextile": 0.04452,
+   "square": 0.06849,
+   "trine": 0.06578,
+   "opposition": 0.04199,
+   "quintile": 0.02521,
+   "biquintile": 0.01995
+  },
+  "jupiter|saturn": {
+   "conjunction": 0.05089,
+   "sextile": 0.04743,
+   "square": 0.06632,
+   "trine": 0.06289,
+   "opposition": 0.03554,
+   "quintile": 0.02795,
+   "biquintile": 0.01964
+  },
+  "jupiter|uranus": {
+   "conjunction": 0.05597,
+   "sextile": 0.03915,
+   "square": 0.05358,
+   "trine": 0.06303,
+   "opposition": 0.03862,
+   "quintile": 0.02665,
+   "biquintile": 0.02316
+  },
+  "jupiter|neptune": {
+   "conjunction": 0.04785,
+   "sextile": 0.04681,
+   "square": 0.06579,
+   "trine": 0.06393,
+   "opposition": 0.03792,
+   "quintile": 0.02087,
+   "biquintile": 0.022
+  },
+  "jupiter|pluto": {
+   "conjunction": 0.04277,
+   "sextile": 0.04236,
+   "square": 0.06487,
+   "trine": 0.06135,
+   "opposition": 0.03495,
+   "quintile": 0.02455,
+   "biquintile": 0.01613
+  },
+  "jupiter|nnode": {
+   "conjunction": 0.04125,
+   "sextile": 0.0317,
+   "square": 0.08155,
+   "trine": 0.05113,
+   "opposition": 0.03074,
+   "quintile": 0.01518,
+   "biquintile": 0.02499
+  },
+  "saturn|uranus": {
+   "conjunction": 0.03499,
+   "sextile": 0.04544,
+   "square": 0.07263,
+   "trine": 0.07133,
+   "opposition": 0.03956,
+   "quintile": 0.02259,
+   "biquintile": 0.02779
+  },
+  "saturn|neptune": {
+   "conjunction": 0.04547,
+   "sextile": 0.04402,
+   "square": 0.06825,
+   "trine": 0.06474,
+   "opposition": 0.03627,
+   "quintile": 0.02094,
+   "biquintile": 0.01938
+  },
+  "saturn|pluto": {
+   "conjunction": 0.05172,
+   "sextile": 0.04592,
+   "square": 0.06332,
+   "trine": 0.0667,
+   "opposition": 0.03327,
+   "quintile": 0.02163,
+   "biquintile": 0.02527
+  },
+  "saturn|nnode": {
+   "conjunction": 0.03421,
+   "sextile": 0.03779,
+   "square": 0.07297,
+   "trine": 0.08411,
+   "opposition": 0.04865,
+   "quintile": 0.02013,
+   "biquintile": 0.02636
+  },
+  "uranus|neptune": {
+   "conjunction": 0.06545,
+   "sextile": 0.03598,
+   "square": 0.03899,
+   "trine": 0.04852,
+   "opposition": 0.05708,
+   "quintile": 0.01329,
+   "biquintile": 0.01814
+  },
+  "uranus|pluto": {
+   "conjunction": 0.04921,
+   "sextile": 0.06363,
+   "square": 0.08374,
+   "trine": 0.04369,
+   "opposition": 0.0304,
+   "quintile": 0.03111,
+   "biquintile": 0.00985
+  },
+  "uranus|nnode": {
+   "conjunction": 0.04504,
+   "sextile": 0.05459,
+   "square": 0.06546,
+   "trine": 0.05369,
+   "opposition": 0.04247,
+   "quintile": 0.01813,
+   "biquintile": 0.01812
+  },
+  "neptune|pluto": {
+   "conjunction": 0,
+   "sextile": 0.3603,
+   "square": 0,
+   "trine": 0,
+   "opposition": 0,
+   "quintile": 0,
+   "biquintile": 0
+  },
+  "neptune|nnode": {
+   "conjunction": 0.0473,
+   "sextile": 0.0437,
+   "square": 0.06878,
+   "trine": 0.06523,
+   "opposition": 0.03641,
+   "quintile": 0.02307,
+   "biquintile": 0.02019
+  },
+  "pluto|nnode": {
+   "conjunction": 0.03965,
+   "sextile": 0.0452,
+   "square": 0.06692,
+   "trine": 0.06945,
+   "opposition": 0.04424,
+   "quintile": 0.02105,
+   "biquintile": 0.02863
+  }
+ },
+ "widest": {
+  "sun|mercury": 27.8,
+  "sun|venus": 47.3,
+  "mercury|venus": 73.8
+ },
+ "ascMc": [
+  "sextile",
+  "quintile",
+  "square",
+  "trine"
+ ],
+ "ascMcRange": [
+  39,
+  141
+ ],
+ "never": [
+  "sun-sextile-mercury",
+  "sun-square-mercury",
+  "sun-trine-mercury",
+  "sun-opposite-mercury",
+  "sun-quintile-mercury",
+  "sun-biquintile-mercury",
+  "sun-sextile-venus",
+  "sun-square-venus",
+  "sun-trine-venus",
+  "sun-opposite-venus",
+  "sun-quintile-venus",
+  "sun-biquintile-venus",
+  "mercury-square-venus",
+  "mercury-trine-venus",
+  "mercury-opposite-venus",
+  "mercury-biquintile-venus",
+  "ascendant-conjunct-midheaven",
+  "ascendant-opposite-midheaven",
+  "ascendant-biquintile-midheaven"
+ ],
+ "history": {
+  "neptune|pluto": {
+   "conjunction": [
+    [
+     1400,
+     1405
+    ],
+    [
+     1885,
+     1898
+    ],
+    [
+     2378,
+     2391
+    ]
+   ],
+   "square": [
+    [
+     1563,
+     1578
+    ],
+    [
+     1810,
+     1825
+    ],
+    [
+     2055,
+     2071
+    ],
+    [
+     2302,
+     2318
+    ],
+    [
+     2548,
+     2563
+    ]
+   ],
+   "trine": [
+    [
+     1589,
+     1603
+    ],
+    [
+     1695,
+     1794
+    ],
+    [
+     2082,
+     2096
+    ],
+    [
+     2187,
+     2286
+    ],
+    [
+     2575,
+     2589
+    ]
+   ],
+   "opposition": [
+    [
+     1638,
+     1653
+    ],
+    [
+     2131,
+     2147
+    ]
+   ],
+   "quintile": [
+    [
+     1548,
+     1557
+    ],
+    [
+     1832,
+     1837
+    ],
+    [
+     2040,
+     2049
+    ],
+    [
+     2325,
+     2330
+    ],
+    [
+     2532,
+     2541
+    ]
+   ],
+   "biquintile": [
+    [
+     1612,
+     1620
+    ],
+    [
+     1673,
+     1682
+    ],
+    [
+     2105,
+     2113
+    ],
+    [
+     2166,
+     2174
+    ],
+    [
+     2598,
+     2599
+    ]
+   ]
+  }
+ }
+}

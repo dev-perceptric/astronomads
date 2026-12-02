@@ -42,6 +42,14 @@ export default function AstrologyHub() {
   return (
     <>
       <Hero label="Astrology" title="Planets in signs and houses" lead="What each planet and point means in each sign of the zodiac and each house of the chart, read in depth for love, work, money and growth." />
+      <section className={`nm-section nm-void ${s.group}`}>
+        <p className="nm-label">00 · Aspects</p>
+        <h2 className="nm-title">Aspects, natal and synastry</h2>
+        <p style={{ maxWidth: '60ch', margin: '0 0 18px' }}>How two planets talk to each other, in your own chart and between two people: conjunct, sextile, square, trine, opposite, quintile and bi-quintile.</p>
+        <Link href="/astrology/aspects" className="nm-btn nm-btn-primary">
+          See every aspect
+        </Link>
+      </section>
       {POINTS.map((m, i) => (
         <section key={m.key} id={m.slug} className={`nm-section ${i % 2 ? 'nm-void' : 'nm-marble'} ${s.group}`}>
           <p className="nm-label">

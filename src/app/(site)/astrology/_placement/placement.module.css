@@ -134,3 +134,5 @@
 .tarotNumeral { font-size: 34px; min-width: 42px; text-align: center; }
 .sheetNumeral { font-size: 48px; color: var(--el, currentColor); }
 .navNumeral { font-family: var(--display); font-weight: 600; font-size: 15px; min-width: 26px; text-align: center; padding: 0 !important; }
+.navNote { margin: 14px 0 0; font-size: 15px; }
+.navNote a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }

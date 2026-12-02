@@ -107,4 +107,6 @@ Pages are static, so hosting cost per page is close to nothing. Writing is a one
 
 The December 2026 run wrote 300 placement pages (every point in every sign and house) with 25 Claude Opus 5.5 writer agents of 12 pages each. Agents reread their files and run the tests as they go, so input is mostly cached context: about $2 to $4 per agent, roughly $60 to $90 for the run (check: the exact bill is in the Anthropic console).
 
+Aspect pages (December 2026): 1,022 pages (637 natal, 385 synastry, 19 of them short never pages). At the rate of the placement run, about $200 to $310 one time (check). They are static, so the monthly bill stays the same.
+
 Monthly running cost does not change: $0 at Beta and at Growth, beyond the hosting already in `docs/plan.md`. Every page still needs a human read before it goes live, and `src/lib/placements/placements.test.ts` checks the copy rules and length.

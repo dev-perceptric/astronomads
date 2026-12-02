@@ -212,3 +212,10 @@
 /* House number decal (house pages) and wheel numerals */
 .numeral { font-family: var(--display, serif); font-weight: 700; fill: var(--void); letter-spacing: 0.02em; }
 .wheelNumeral { font-family: var(--display, serif); font-size: 15px; font-weight: 600; fill: currentColor; }
+
+/* Aspect pages: the line from one planet to the other draws itself when the plate is seen */
+.arc { fill: none; stroke-width: 3.2; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: arc-draw 1.8s cubic-bezier(0.4, 0, 0.2, 1) 0.5s forwards; filter: drop-shadow(0 0 1.5px var(--marble)) drop-shadow(0 2px 3px rgba(0, 0, 0, 0.5)); }
+.arcDashed { stroke-dasharray: 0.02 0.018; stroke-dashoffset: 0; animation: none; }
+@keyframes arc-draw { to { stroke-dashoffset: 0; } }
+:global([data-motion='on']) [data-reveal]:not([data-seen='true']) .arc { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .arc { animation: none; stroke-dashoffset: 0; } }

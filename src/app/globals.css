@@ -42,6 +42,7 @@
   --asp-soft: oklch(62% 0.12 220);
   --asp-hard: oklch(57% 0.22 27);
   --asp-blend: oklch(55% 0.15 145);
+  --asp-quint: oklch(50% 0.2 310);
 
   /* Type */
   --sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
@@ -111,6 +112,8 @@
     --asp-soft: oklch(76% 0.11 220);
     --asp-hard: oklch(70% 0.19 27);
     --asp-blend: oklch(74% 0.15 145);
+  --asp-quint: oklch(72% 0.15 310);
+    --asp-quint: oklch(72% 0.15 310);
     color-scheme: dark;
   }
 }

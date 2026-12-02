@@ -21,6 +21,8 @@ export type Theme = {
   /** The point's color */
   pc: string;
   mark: { sign: SignKey } | { roman: string };
+  /** Aspect pages: a second planet in place of the sign, joined to the first by a drawn line in the aspect's color */
+  pair?: { b: GlyphName; pcB: string; aspect: GlyphName; color: string; dashed?: boolean };
   element: Element;
   color: string;
   elLight: string;
@@ -107,11 +109,11 @@ function Sticker({ id, name, p, delay = 0 }: { id: string; name: StickerName; p:
 }
 
 /** A symbol cut from black vinyl with a white edge: used for the sign, and for planets without a photograph. */
-function Decal({ id, name, x, y, size, rot }: { id: string; name: GlyphName; x: number; y: number; size: number; rot: number }) {
+function Decal({ id, name, x, y, size, rot, color = 'var(--void)' }: { id: string; name: GlyphName; x: number; y: number; size: number; rot: number; color?: string }) {
   return (
     <g className={v.floaty} style={{ animationDelay: '0.6s' }}>
       <g transform={`translate(${x} ${y}) rotate(${rot})`} filter={`url(#${id}-decal)`}>
-        <GlyphAt name={name} x={0} y={0} size={size} color="var(--void)" weight={2.8} />
+        <GlyphAt name={name} x={0} y={0} size={size} color={color} weight={2.8} />
       </g>
     </g>
   );
@@ -132,15 +134,16 @@ function Label({ x, y, rot, text, anchor = 'start' }: { x: number; y: number; ro
 }
 
 /** The planet: its NASA photograph where we have one, otherwise a vinyl decal of its symbol. */
-function PlanetPiece({ id, theme, x, y, h, rot }: { id: string; theme: Theme; x: number; y: number; h: number; rot: number }) {
-  const photo = (theme.point === 'moon' ? 'moon' : `planet-${theme.point}`) as StickerName;
+function PlanetPiece({ id, theme, x, y, h, rot, point = theme.point }: { id: string; theme: Theme; x: number; y: number; h: number; rot: number; point?: GlyphName }) {
+  const photo = (point === 'moon' ? 'moon' : `planet-${point}`) as StickerName;
   // Saturn is wide with its rings, so it is sized by width.
-  if (photo in STICKERS) return <Sticker id={id} name={photo} p={theme.point === 'saturn' ? { x, y, w: h * 1.3, rot } : { x, y, h: theme.point === 'moon' ? h : h * 0.82, rot }} delay={1.2} />;
-  return <Decal id={id} name={theme.point} x={x} y={y} size={h * 0.55} rot={rot} />;
+  if (photo in STICKERS) return <Sticker id={id} name={photo} p={point === 'saturn' ? { x, y, w: h * 1.3, rot } : { x, y, h: point === 'moon' ? h : h * 0.82, rot }} delay={1.2} />;
+  return <Decal id={id} name={point} x={x} y={y} size={h * 0.55} rot={rot} />;
 }
 
 /** The sign as a vinyl decal, or on house pages the house number in Roman numerals. */
 function Mark({ id, theme, x, y, size, rot }: { id: string; theme: Theme; x: number; y: number; size: number; rot: number }) {
+  if (theme.pair) return <PlanetPiece id={id} theme={theme} point={theme.pair.b} x={x} y={y} h={size * 1.9} rot={rot} />;
   if ('sign' in theme.mark) return <Decal id={id} name={theme.mark.sign} x={x} y={y} size={size} rot={rot} />;
   return (
     <g className={v.floaty} style={{ animationDelay: '0.6s' }}>
@@ -164,61 +167,88 @@ function Photo({ id, element }: { id: string; element: Element }) {
   );
 }
 
+/** Aspect pages: a hand drawn line from one planet to the other in the aspect's color, the aspect symbol at its peak. */
+function AspectArc({ id, theme, from, to, part = 'line' }: { id: string; theme: Theme; from: [number, number]; to: [number, number]; part?: 'line' | 'glyph' }) {
+  if (!theme.pair) return null;
+  const [x1, y1] = from;
+  const [x2, y2] = to;
+  const cx = (x1 + x2) / 2;
+  const cy = Math.max(26, Math.min(y1, y2) - 80);
+  // The peak of the curve (t = 0.5 on the quadratic)
+  const px = r1((x1 + 2 * cx + x2) / 4);
+  const py = r1((y1 + 2 * cy + y2) / 4);
+  // The line sits behind the stickers; the symbol is stuck on top of them.
+  if (part === 'glyph') return <Decal id={id} name={theme.pair.aspect} x={px} y={py} size={44} rot={-4} color={theme.pair.color} />;
+  return <path d={`M${x1} ${y1} Q${cx} ${cy} ${x2} ${y2}`} pathLength={1} className={`${v.arc} ${theme.pair.dashed ? v.arcDashed : ''}`} style={{ stroke: theme.pair.color }} />;
+}
+
 function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme }) {
   switch (kind) {
     case 'love':
       return (
         <g>
+          <AspectArc id={id} theme={theme} from={[110, 120]} to={[620, 104]} />
           <PlanetPiece id={id} theme={theme} x={110} y={120} h={150} rot={-10} />
           <Sticker id={id} name="venus" p={{ x: 252, y: 160, h: 262, rot: -4 }} />
           <Sticker id={id} name="psyche" p={{ x: 466, y: 184, w: 250, rot: 5 }} delay={0.8} />
           <Mark id={id} theme={theme} x={620} y={104} size={64} rot={8} />
+          <AspectArc id={id} theme={theme} from={[110, 120]} to={[620, 104]} part="glyph" />
         </g>
       );
     case 'career':
       return (
         <g>
+          <AspectArc id={id} theme={theme} from={[110, 150]} to={[620, 196]} />
           <PlanetPiece id={id} theme={theme} x={110} y={150} h={170} rot={6} />
           <Sticker id={id} name="wreath" p={{ x: 370, y: 82, w: 300, rot: -3, tape: 'left' }} />
           <Sticker id={id} name="key" p={{ x: 370, y: 198, w: 330, rot: -10 }} delay={0.7} />
           <Mark id={id} theme={theme} x={620} y={196} size={64} rot={-8} />
+          <AspectArc id={id} theme={theme} from={[110, 150]} to={[620, 196]} part="glyph" />
         </g>
       );
     case 'money':
       return (
         <g>
+          <AspectArc id={id} theme={theme} from={[92, 104]} to={[630, 84]} />
           <PlanetPiece id={id} theme={theme} x={92} y={104} h={140} rot={-8} />
           <Sticker id={id} name="stater" p={{ x: 196, y: 214, h: 124, rot: -12 }} delay={0.5} />
           <Sticker id={id} name="casket" p={{ x: 370, y: 176, h: 200, rot: -2, tape: 'top' }} />
           <Sticker id={id} name="tetradrachm" p={{ x: 548, y: 210, h: 132, rot: 10 }} delay={0.9} />
           <Mark id={id} theme={theme} x={630} y={84} size={58} rot={10} />
+          <AspectArc id={id} theme={theme} from={[92, 104]} to={[630, 84]} part="glyph" />
         </g>
       );
     case 'feelings':
       return (
         <g>
+          <AspectArc id={id} theme={theme} from={[520, 98]} to={[100, 86]} />
           <PlanetPiece id={id} theme={theme} x={520} y={98} h={150} rot={-6} />
           <Sticker id={id} name="nymph" p={{ x: 300, y: 196, w: 360, rot: -3 }} />
           <Sticker id={id} name="shell" p={{ x: 600, y: 226, h: 100, rot: 12 }} delay={0.8} />
           <Mark id={id} theme={theme} x={100} y={86} size={60} rot={-8} />
+          <AspectArc id={id} theme={theme} from={[520, 98]} to={[100, 86]} part="glyph" />
         </g>
       );
     case 'actions':
       return (
         <g>
+          <AspectArc id={id} theme={theme} from={[100, 104]} to={[624, 130]} />
           <PlanetPiece id={id} theme={theme} x={100} y={104} h={150} rot={-12} />
           <path d="M392 78 C 460 30, 540 40, 592 96" className={v.doodle} />
           <path d="M582 84 L594 98 L576 100" className={v.doodle} />
           <Sticker id={id} name="horse" p={{ x: 320, y: 168, h: 250, rot: -3 }} />
           <Mark id={id} theme={theme} x={624} y={130} size={70} rot={6} />
+          <AspectArc id={id} theme={theme} from={[100, 104]} to={[624, 130]} part="glyph" />
         </g>
       );
     case 'growth':
       return (
         <g>
+          <AspectArc id={id} theme={theme} from={[124, 130]} to={[612, 118]} />
           <PlanetPiece id={id} theme={theme} x={124} y={130} h={168} rot={-6} />
           <Sticker id={id} name="peacock" p={{ x: 380, y: 160, h: 262, rot: 3 }} />
           <Mark id={id} theme={theme} x={612} y={118} size={64} rot={6} />
+          <AspectArc id={id} theme={theme} from={[124, 130]} to={[612, 118]} part="glyph" />
         </g>
       );
   }
@@ -227,8 +257,8 @@ function Motif({ id, kind, theme }: { id: string; kind: SceneKind; theme: Theme 
 const SECTION_LABEL: Record<SceneKind, string> = { love: 'Love', career: 'Career', money: 'Money', feelings: 'Feelings', actions: 'Actions', growth: 'Growth' };
 
 /** A framed celestial plate for one section, with the article's planet and sign. `strained` turns it to storm. */
-export function Scene({ kind, theme, strained = false, label }: { kind: SceneKind; theme: Theme; strained?: boolean; label: string }) {
-  const id = `sc-${theme.slug}-${kind}${strained ? '-x' : ''}`;
+export function Scene({ kind, theme, strained = false, label, section }: { kind: SceneKind; theme: Theme; strained?: boolean; label: string; section?: string }) {
+  const id = `sc-${theme.slug}-${kind}${section ? `-${section.toLowerCase().replace(/[^a-z]+/g, '')}` : ''}${strained ? '-x' : ''}`;
   const seed = `${theme.slug}-${kind}`;
   return (
     <figure className={`${v.plate} ${strained ? v.storm : ''}`} style={{ ['--el' as string]: theme.color, ['--pc' as string]: theme.pc }} role="img" aria-label={label}>
@@ -393,7 +423,7 @@ export function Scene({ kind, theme, strained = false, label }: { kind: SceneKin
         )}
  <rect x="0" y={H - 64} width={W} height="64" fill={`url(#${id}-scrim)`} />
         <Label x={34} y={H - 28} rot={-2} text={theme.title} />
-        <Label x={W - 34} y={H - 26} rot={1.5} anchor="end" text={`${strained ? 'Under strain' : 'At its best'} · ${SECTION_LABEL[kind]}`} />
+        <Label x={W - 34} y={H - 26} rot={1.5} anchor="end" text={`${strained ? 'Under strain' : 'At its best'} · ${section ?? SECTION_LABEL[kind]}`} />
       </svg>
     </figure>
   );

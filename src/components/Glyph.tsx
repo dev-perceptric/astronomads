@@ -4,7 +4,7 @@ import type { AspectKind, BodyKey, NodeKey } from '@/lib/astro/constants';
  * Astronomads' own symbol set, drawn on a 24×24 grid with round 1.6 strokes.
  * One family for planets, signs, aspects and angles, so every symbol shares weight and proportion.
  */
-export type GlyphName = BodyKey | NodeKey | SignKey | AspectKind | 'asc' | 'mc' | 'fortune' | 'lilith';
+export type GlyphName = BodyKey | NodeKey | SignKey | AspectKind | 'asc' | 'mc' | 'fortune' | 'lilith' | 'chiron' | 'quintile' | 'biquintile';
 export type SignKey =
   | 'aries'
   | 'taurus'
@@ -71,6 +71,11 @@ export const SHAPES: Record<GlyphName, Shape> = {
   // Calculated points: the Part of Fortune (a circle with a cross through it) and Black Moon Lilith (a dark crescent on a cross)
   fortune: { d: 'M6.2 6.2 17.8 17.8M17.8 6.2 6.2 17.8', circles: [[12, 12, 8.2]] },
   lilith: { f: 'M10.4 2.4A6 6 0 1 1 10.4 14.4A8 8 0 0 0 10.4 2.4Z', d: 'M12 14.6V21.6M8.8 18.4H15.2' },
+  // Chiron: a key, the K on a stem over a small ring
+  chiron: { d: 'M10 2.8V14.4M10 9.2 16.4 3.4M10 9.2 16.4 14.4', circles: [[10, 18.3, 3.1]] },
+  // The fifth harmonic: a pentagon for the quintile (72°), a five point star for the bi-quintile (144°)
+  quintile: { d: 'M12.0 4.2 20.2 10.1 17.1 19.8 6.9 19.8 3.8 10.1Z' },
+  biquintile: { d: 'M12.0 4.2 17.1 19.8 3.8 10.1 20.2 10.1 6.9 19.8Z' },
 };
 
 function Paths({ shape }: { shape: Shape }) {
