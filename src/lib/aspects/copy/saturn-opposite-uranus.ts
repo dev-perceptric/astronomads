@@ -54,7 +54,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'Under strain, this opposition can feel like being pulled apart. You swing from strict control to sudden rebellion and back again. One month you live on a perfect schedule. The next you throw it all out and sleep till noon. Friends may struggle to keep up, and you may struggle to know which side is the real you.',
-      'Another strain is meeting your own sides in other people and fighting them there. You may clash again and again with rigid bosses, or keep choosing partners who vanish when you need them. It can feel like bad luck. Often it is the opposition at work, showing you the half of yourself you have pushed away.',
+      'You may also meet your own sides in other people and fight them there. You may clash again and again with rigid bosses, or keep choosing partners who vanish when you need them. It can feel like bad luck. Often it is the opposition at work, showing you the half of yourself you have pushed away.',
       'Then there is all or nothing thinking. Either life follows the rules completely or it breaks every one. Either you stay forever or you leave today. The middle ground can seem invisible under strain. With practice, it becomes the place where you spend most of your life, and the swings get smaller each year.',
     ],
     lines: {
@@ -65,7 +65,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     love: [
       'In love, the strain often shows as a pattern. You might be drawn again and again to partners who are unreliable, then feel crushed when they leave. Or you choose partners who are controlling, then feel trapped and rebel. The pattern repeats until you notice that you keep choosing it.',
       'A relationship can also turn into a fight between roles. One person becomes the strict one and the other becomes the rebel, and each pushes the other further into the part. A small argument about dishes grows into a war about freedom. Neither person feels seen, and both feel tired.',
-      'The way back is to take back both roles. If you notice yourself playing only the responsible one, try being playful on purpose. If you always play the free one, try taking charge of something real, like the holiday plans. When both people can hold both sides, the fights shrink and the love has room to breathe.',
+      'The cure is to claim both roles yourself. If you notice yourself playing only the responsible one, try being playful on purpose. If you always play the free one, try taking charge of something real, like the holiday plans. When both people can hold both sides, the fights shrink and the love has room to breathe.',
     ],
     career: [
       'At work, this opposition under strain can leave you caught between a safe job and a dream. You stay in the safe job and feel numb, or you leap into the dream and panic about money. You may switch back and forth more than once. Each switch costs time and confidence.',
@@ -85,7 +85,7 @@ export const SATURN_OPPOSITE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn opposite Uranus is to own both ends of the rope. When you find yourself fighting someone who seems too strict or too wild, ask what part of you they reflect. That question takes the fight out of the room and puts it back in your hands, where you can work with it.',
+    'Saturn opposite Uranus grows up when you own both ends of the rope. When you find yourself fighting someone who seems too strict or too wild, ask what part of you they reflect. That question takes the fight out of the room and puts it back in your hands, where you can work with it.',
     'Practice the middle. Instead of choosing between a safe life and a free one, look for ways to have some of each every week. A steady job with a creative project on the side, or a long relationship with solo trips built in, can satisfy both pulls without breaking anything.',
     'Picture a tightrope walker with a long pole. The pole is heavy at both ends, and that weight is what keeps the walker upright. Your two pulls work the same way. With practice, you stop trying to drop one end and start using both to keep your balance on the wire, step after careful step.',
   ],

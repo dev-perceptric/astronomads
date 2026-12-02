@@ -20,8 +20,8 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
   quote: 'With Saturn bi-quintile Uranus, patience is the wire and surprise is the shape the years reveal.',
   best: {
     overview: [
-      'At its best, this bi-quintile gives you a fine sense of timing for change. You can feel when an old system is ready to give way and when it still needs time. A manager with this aspect might hold off on a big reorganization for two years, then make it in a single month once the team is ready. People later say you saw it coming before anyone else did.',
-      'As a generation, bi-quintile waves are small and spread out. Those born in short windows from 1959 to 1961 and from 1969 to 1971 are now in the years when this aspect tends to ripen, and many find their best ideas arriving in midlife. The children of 2004 to 2006 and 2012 to 2015 carry the same slow gift, and some may feel out of step at school before it starts to make sense.',
+      'The finest gift of this bi-quintile is a sense of timing for change. You can feel when an old system is ready to give way and when it still needs time. A manager with this aspect might hold off on a big reorganization for two years, then make it in a single month once the team is ready. People later say you saw it coming before anyone else did.',
+      'Bi-quintile generations are small and spread out. Those born in short windows from 1959 to 1961 and from 1969 to 1971 are now in the years when this aspect tends to ripen, and many find their best ideas arriving in midlife. The children of 2004 to 2006 and 2012 to 2015 carry the same slow gift, and some may feel out of step at school before it starts to make sense.',
       'This aspect is a gift for second acts. Many people with it do their most original work after forty or fifty. A retired engineer might take up furniture making and invent a new joint that other woodworkers copy. A nurse might write her first book at sixty about a better way to run a ward. The years of Saturn give the spark of Uranus something solid to strike.',
     ],
     lines: {
@@ -53,8 +53,8 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of this bi-quintile is that its gifts arrive late, and the waiting can hurt. In youth, you may feel out of step, as if you see something others miss and lack the words or the standing to share it. Peers may move ahead in obvious ways while your talent stays hidden. It is easy to lose faith in it.',
-      'Another strain is impatience. Knowing you have something to offer, you may push too early and fail, then decide you were wrong all along. Or you swing the other way and wait too long, holding back an idea until its moment has passed. Learning the timing is part of the talent, and it takes years of practice.',
+      'The ache of this bi-quintile is that its gifts arrive late, and the waiting can hurt. In youth, you may feel out of step, as if you see something others miss and lack the words or the standing to share it. Peers may move ahead in obvious ways while your talent stays hidden. It is easy to lose faith in it.',
+      'Impatience brings its own trouble. Knowing you have something to offer, you may push too early and fail, then decide you were wrong all along. Or you swing the other way and wait too long, holding back an idea until its moment has passed. Learning the timing is part of the talent, and it takes years of practice.',
       'There can also be a contrary streak. Because you see the flaws in old systems, you may resist every rule on principle, even the good ones. Or you cling to an old method out of fear while knowing it needs to change. Both are signs the gift has yet to settle. They usually ease with age and honest reflection.',
     ],
     lines: {
@@ -65,7 +65,7 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
     love: [
       'In love, the strain can show as early relationships that feel like a poor fit. You may chafe against commitment or cling to it too hard, and struggle to find the middle. A string of short relationships in your twenties can leave you wondering what is wrong with you. Often, the answer is simply that your gift for love matures later.',
       'You may also hold back your real self from a partner, waiting for a moment that never seems right. Years pass, and a partner may feel they know only part of you. The odd dream you never mentioned, like wanting to live on a boat someday, can sit between you like a closed door.',
-      'The way back is to share the hidden parts sooner. Tell a partner about the strange idea or the late dream, even if it seems silly. Love grows when it has room to change. A partner who sees all of you can grow alongside you over the years, which is exactly where this aspect does its best work.',
+      'Share the hidden parts sooner. Tell a partner about the strange idea or the late dream, even if it seems silly. Love grows when it has room to change. A partner who sees all of you can grow alongside you over the years, which is exactly where this aspect does its best work.',
     ],
     career: [
       'At work, the strain often looks like being overlooked. You may see a better way to do things for years and find nobody listening. Bosses might promote people who are louder or more conventional. That can lead to bitterness, or to giving up on your ideas altogether, which would be a real loss.',
@@ -85,7 +85,7 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn bi-quintile Uranus is to trust the long clock. Your gifts may take longer to show than other people\'s, and that is part of their nature. Keep practicing your craft and keep notes on your ideas. Learn the rules of your field in depth. The years are building something, even on the days it stays out of sight.',
+    'With Saturn bi-quintile Uranus, learn to trust the long clock. Your gifts may take longer to show than other people\'s, and that is part of their nature. Keep practicing your craft and keep notes on your ideas. Learn the rules of your field in depth. The years are building something, even on the days it stays out of sight.',
     'Find mentors, and later become one. Older people who bloomed late can show you what is possible. Later still, younger people will need your view of things. Teaching is often where this aspect comes fully alive, because it turns long experience into fresh help for someone just starting out. Your late bloom becomes their head start.',
     'Watch for the moment. Every so often, a door opens that fits the talent you have been building. It might be a job posting or a sudden idea in the shower. When it comes, act on it with everything you have learned. The patience was for this, and the surprise you bring will be worth the wait.',
   ],

@@ -21,7 +21,7 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
   best: {
     overview: [
       'At its best, this sextile makes you a sensible modernizer. You like new tools, and you like them to work. When your office switches software, you are the one who reads the manual on a Sunday and shows the team on Monday. Change feels less like a threat to you and more like a chore you can finish well, with a small sense of fun along the way.',
-      'As a generation, each sextile wave tends to bring people who update things without much drama. Those born from 1995 to 1997 grew up with the internet as a plain fact of daily life. Many treat a new app the way an older cousin treats a new kitchen gadget: worth a try, and kept only if it earns its place. The babies of 2025 and 2026 carry the same calm knack into a world that will hand them plenty of new tools.',
+      'Each sextile wave tends to bring people who update things without much drama. Those born from 1995 to 1997 grew up with the internet as a plain fact of daily life. Many treat a new app the way an older cousin treats a new kitchen gadget: worth a try, and kept only if it earns its place. The babies of 2025 and 2026 carry the same calm knack into a world that will hand them plenty of new tools.',
       'This aspect also helps you age well. Saturn rewards time and Uranus rewards fresh eyes, and the sextile lets you keep both. A grandmother with it might learn to edit video at seventy so she can post her bread recipes online. People with this sextile tend to stay curious long after their friends have settled into fixed habits, and that curiosity keeps them useful.',
     ],
     lines: {
@@ -53,8 +53,8 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of this sextile is that it waits to be used. Sextiles rarely push, so the gift can sit idle for years. You may see exactly how to improve your office and never take the first step. The idea stays in a notebook while someone else, with half your insight, goes ahead and does it. That sting can teach you a lot if you let it.',
-      'Another strain is waiting for permission. Saturn likes approval and Uranus likes freedom, and a soft angle can leave you parked between them. You may want a sign from a boss or a parent before you try something new. The sign never arrives, because they were waiting for you to lead. Meanwhile your best idea gathers dust on a shelf.',
+      'This sextile has one big weakness: it waits to be used. Sextiles rarely push, so the gift can sit idle for years. You may see exactly how to improve your office and never take the first step. The idea stays in a notebook while someone else, with half your insight, goes ahead and does it. That sting can teach you a lot if you let it.',
+      'Waiting for permission is a second trap. Saturn likes approval and Uranus likes freedom, and a soft angle can leave you parked between them. You may want a sign from a boss or a parent before you try something new. The sign never arrives, because they were waiting for you to lead. Meanwhile your best idea gathers dust on a shelf.',
       'Comfort can also win too often. Life with this sextile is usually pleasant enough, and pleasant enough can turn into a trap. The new skill and the move to a better town both stay on the someday list. The good news is that this door stays open for life. You can walk through it at thirty or at sixty, and the tools will still be on the bench.',
     ],
     lines: {
@@ -65,7 +65,7 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
     love: [
       'In love, the strain can show as comfort turning stale. You like your routines, and the sextile makes small tweaks easy, so you may skip the bigger change the relationship needs. A couple can keep the same weekend plans for six years while both feel a little bored and neither one says so out loud.',
       'You may also dodge a hard talk by keeping things light. When a partner raises something serious, like moving cities for a job, you might suggest a pros and cons list and then never sit down to write it. The calm is real, and it is also a way to stall. Partners can feel that you are open in theory and seldom in practice.',
-      'The way back is to treat your love life as a project worth real effort. Pick one change each season and see it through, such as a shared class or a savings fund for travel. Small finished steps rebuild the trust that change is safe between you, and they remind you both why you chose each other.',
+      'A better habit is to treat your love life as a project worth real effort. Pick one change each season and see it through, such as a shared class or a savings fund for travel. Small finished steps rebuild the trust that change is safe between you, and they remind you both why you chose each other.',
     ],
     career: [
       'At work, the risk is staying a capable helper when you could be a leader. You fix problems for others and train the new hires, yet you hold back from proposing the big idea. Years pass, and you watch a bolder coworker carry your plan to the boss and walk away with the credit.',
@@ -85,13 +85,13 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn sextile Uranus is to act on the openings you see. Keep a short list of ideas for improving your work or home. Once a month, pick one and take a single real step. The sextile grows stronger with use, the way a path through tall grass gets clearer each time you walk it.',
+    'Saturn sextile Uranus asks one thing above all: act on the openings you see. Keep a short list of ideas for improving your work or home. Once a month, pick one and take a single real step. The sextile grows stronger with use, the way a path through tall grass gets clearer each time you walk it.',
     'Find people who expect things from you. A mentor or a small study group can turn a gentle aspect into a reliable engine. When someone asks "How is that project going?" every few weeks, the project keeps moving. Saturn likes a deadline, and Uranus likes an audience, so give them both.',
     'Finally, trust that you are good at change. Look back at the moves and new skills you have already handled well. That record is your proof. The next opening will come, maybe in a meeting or a passing remark from a neighbor, and you will be ready to take it with both hands.',
   ],
   bySign: [
     'When one planet sits in fire and the other in air, the sextile turns bold and talkative. Ideas fly, and the nerve to try them comes fast. Picture Saturn in Aries and Uranus in Aquarius, as for many born in 1996. A starter\'s drive meets a love of the new, and the result is someone who might launch a coding club in their first week of college. The air side spreads the idea and the fire side keeps the energy high. Watch for rushing past the careful steps.',
-    'When the sextile links earth and water, it works slowly and with feeling. Change grows out of care and practical need. Picture Saturn in Virgo and Uranus in Scorpio, as for many born in 1980, or Saturn in Pisces and Uranus in Taurus, as for many born in 2025. Someone with this blend might set up a community fridge outside a church, with a cleaning roster taped to the door. The water side senses what people need. The earth side builds it to last. Watch for change that waits too long.',
+    'When the sextile links earth and water, it works slowly and with feeling. Change grows out of care and practical need. Think of Saturn in Virgo and Uranus in Scorpio, as for many born in 1980, or Saturn in Pisces and Uranus in Taurus, as for many born in 2025. Someone with this blend might set up a community fridge outside a church, with a cleaning roster taped to the door. The water side senses what people need. The earth side builds it to last. The trap is change that waits too long.',
   ],
   outOfSign:
     'Sometimes the sextile forms across a sign line, so the elements fail to match. Picture Saturn at 0 degrees of Virgo and Uranus at 29 degrees of Gemini, as for many born in June 1949. They sit about 60 degrees apart, a real sextile, yet one is in earth and the other in air. The opportunity is still there, though it feels a little less smooth. Read it through the two signs it touches. Virgo wants careful, useful fixes, and Gemini wants clever talk and fresh facts. Together they might make someone who writes plain manuals for new gadgets.',

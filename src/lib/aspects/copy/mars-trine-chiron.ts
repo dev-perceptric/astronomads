@@ -22,7 +22,7 @@ export const MARS_TRINE_CHIRON: AspectCopy = {
     overview: [
       'At its best, Mars trine Chiron makes you calm and useful when things go wrong. You stay steady in a flooded basement, or in a car with a flat tire on a dark road. People around you relax because you look like you know what comes next. Often, you do.',
       'You also have a way of making others braver. Your encouragement feels real, because it comes from someone who has been scared and kept moving. A friend nervous about a job interview leaves a talk with you feeling taller. You may barely remember what you said. They remember it for years.',
-      'Many people with this trine bounce back well. A sprain heals on schedule, and a breakup stings for a season and then fades. Life still brings hard knocks. You simply seem to have good instincts for what helps, and you follow them without much fuss or debate.',
+      'Many people with this trine bounce back well. A sprain heals on schedule, and a breakup stings for a season and then fades. Life still brings hard knocks. You simply seem to have good instincts for what helps, and you follow them without much fuss or debate. Others notice and ask how you do it.',
     ],
     lines: {
       love: 'Gentle passion, and a gift for helping a partner feel strong.',
@@ -31,24 +31,24 @@ export const MARS_TRINE_CHIRON: AspectCopy = {
     },
     love: [
       'In love, Mars trine Chiron gives you a warm, protective ease. You notice when a partner is hurting and offer the right kind of help, sometimes a fixed shelf, sometimes a long walk after dinner. You rarely make them ask twice. Being cared for by you feels natural and free of guilt.',
-      'Desire tends to be honest and kind. You can be bold without being pushy, and you read a partner\'s body well. Closeness feels safe with you, so partners with old hurts often open up. Many say you were the first person who made intimacy feel simple.',
+      'Desire tends to be honest and kind. You can be bold without being pushy, and you read a partner\'s body well. Closeness feels safe with you, so partners with old hurts often open up. Many say you were the first person who made intimacy feel simple. That trust becomes the ground the relationship stands on.',
       'Conflict also flows better than average. You can feel angry, say so and move on without long cold spells. When a partner snaps at you after a hard day, you can tell it was about the day. You might hand them a glass of water and wait. The storm passes faster that way.',
     ],
     career: [
-      'At work, this trine shines in jobs that blend action and care. Sports medicine, lifeguarding, emergency dispatch and martial arts teaching all use it. You can act fast in a crisis and stay kind while doing it. Patients and students often say you made a scary moment feel manageable.',
-      'You also teach well, often by example. People watch how you handle a mistake or a tough customer and learn from it. A new coworker might copy the way you calm an angry caller, almost word for word. Your skill spreads through a team without any speeches.',
+      'At work, this trine shines in jobs that blend action and care. Sports medicine, lifeguarding, emergency dispatch and martial arts teaching all use it. You can act fast in a crisis and stay kind while doing it. Patients and students often say you made a scary moment feel manageable, even funny.',
+      'You also teach well, often by example. People watch how you handle a mistake or a tough customer and learn from it. A new coworker might copy the way you calm an angry caller, almost word for word. Your skill spreads through a team without any speeches. Good habits travel that way.',
     ],
     money: [
-      'With money, Mars trine Chiron often supports steady earning through natural gifts. Many people with this aspect find work in health, fitness or rescue that feels like an extension of who they are. That ease keeps them in the field long enough to build real security.',
-      'You also stay calm in money trouble. A surprise car repair bill or a slow month at work gets handled with a plan instead of panic. You know how to cut back, pick up extra shifts and recover. Past bounces give you faith in the next one.',
+      'With money, Mars trine Chiron often supports steady earning through natural gifts. Many people with this aspect find work in health, fitness or rescue that feels like an extension of who they are. That ease keeps them in the field long enough to build real security. Staying power pays off in savings and in reputation.',
+      'You also stay calm in money trouble. A surprise car repair bill or a slow month at work gets handled with a plan instead of panic. You know how to cut back, pick up extra shifts and recover. Past bounces give you faith in the next one. Panic rarely gets a vote.',
     ],
     feelings: [
-      'Inside, this trine often feels like a steady, warm floor under your feet. Old hurts can surface, yet they rarely knock you flat. You can feel sad about something from childhood and still enjoy your lunch. Feelings move through without taking over.',
-      'There is also an easy relationship with anger. You feel it, use it and let it go. Many people with this aspect turn anger into motion, like a fast swim or an hour of yard work, and come back calm. That rhythm keeps resentment from building up.',
+      'Inside, this trine often feels like a steady, warm floor under your feet. Old hurts can surface, yet they rarely knock you flat. You can feel sad about something from childhood and still enjoy your lunch. Feelings move through without taking over. It is a bit like a river after rain, full for a while and then clear again.',
+      'There is also an easy relationship with anger. You feel it, use it and let it go. Many people with this aspect turn anger into motion, like a fast swim or an hour of yard work, and come back calm. That rhythm keeps resentment from building up. Old grudges find little room to grow.',
     ],
     actions: [
-      'In action, you move with an easy, sure rhythm. You know when to push and when to stop. If you take up rock climbing, you progress steadily and rarely get hurt, because your body tells you its limits and you listen. Effort and care sit together in each move.',
-      'You also step in for others without fuss. At a crowded street fair, when someone faints, you might be the first to clear space and call for help. You do it and then go back to your snack. To you it felt normal. To others it looked brave.',
+      'In action, you move with an easy, sure rhythm. You know when to push and when to stop. If you take up rock climbing, you progress steadily and rarely get hurt, because your body tells you its limits and you listen. Effort and care sit together in each move. Progress feels earned and safe.',
+      'You also step in for others without fuss. At a crowded street fair, when someone faints, you might be the first to clear space and call for help. You do it and then go back to your snack. To you it felt normal. To others it looked brave. Both are true.',
     ],
   },
   strained: {
@@ -63,31 +63,31 @@ export const MARS_TRINE_CHIRON: AspectCopy = {
       money: 'Undercharging for skills that feel too easy to be worth much.',
     },
     love: [
-      'In love, strain often shows as one sided care. You comfort, fix and protect, and you rarely ask for the same. Partners may love you and still feel shut out of your inner life. They know your strength well. They barely know your scars.',
-      'You may also smooth over anger too fast. A partner says something hurtful, and you shrug it off to keep the evening nice. The hurt stays, filed away. Months later it comes out sideways, over who forgot to buy milk. Saying "that stung" on the day keeps things clean.',
-      'Some people with this trine drift toward partners who need fixing. It feels good to help, and helping is easy for you. Yet a love built only on rescue tires both people over time. Look for someone who can hold you up some of the time, too.',
+      'In love, strain often shows as one sided care. You comfort, fix and protect, and you rarely ask for the same. Partners may love you and still feel shut out of your inner life. They know your strength well. They barely know your scars. Letting them see one scar, even a small one, brings you closer.',
+      'You may also smooth over anger too fast. A partner says something hurtful, and you shrug it off to keep the evening nice. The hurt stays, filed away. Months later it comes out sideways, over who forgot to buy milk. Saying "that stung" on the day keeps things clean. It takes ten seconds.',
+      'Some people with this trine drift toward partners who need fixing. It feels good to help, and helping is easy for you. Yet a love built only on rescue tires both people over time. Look for someone who can hold you up some of the time, too. Equal care lasts longer.',
     ],
     career: [
-      'At work, the strain often looks like coasting. You do well with little effort, so you never push for more. Years pass in a job beneath your skill. A friend might ask why you never trained as a paramedic when you are the one everyone calls in a crisis.',
-      'You can also burn out in helping roles. Because care flows so easily, you say yes to every extra shift and every coworker\'s problem. One day the flow runs dry. Rest days and firm limits keep the gift alive for the long run.',
+      'At work, the strain often looks like coasting. You do well with little effort, so you never push for more. Years pass in a job beneath your skill. A friend might ask why you never trained as a paramedic when you are the one everyone calls in a crisis. The question deserves an answer.',
+      'You can also burn out in helping roles. Because care flows so easily, you say yes to every extra shift and every coworker\'s problem. One day the flow runs dry. Rest days and firm limits keep the gift alive for the long run. A helper who rests can help for decades instead of a few hard years.',
     ],
     money: [
-      'With money, strain can mean undercharging. Skills that feel natural to you can seem too easy to be worth much. A gifted massage therapist might keep prices low for years, afraid to ask for more. Your ease took years of living to build. Price it fairly.',
-      'You may also be too relaxed about savings, trusting that things always work out. They often do, and still, a cushion matters. Set up an automatic transfer on payday so the future gets taken care of no matter what mood you wake up in.',
+      'With money, strain can mean undercharging. Skills that feel natural to you can seem too easy to be worth much. A gifted massage therapist might keep prices low for years, afraid to ask for more. Your ease took years of living to build. Price it fairly. Clients value what you value.',
+      'You may also be too relaxed about savings, trusting that things always work out. They often do, and still, a cushion matters. Set up an automatic transfer on payday so the future gets taken care of no matter what mood you wake up in. Then your trust about money has a real cushion under it.',
     ],
     feelings: [
-      'Inside, strain can feel like a vague sense that something is unfinished. Life is good, yet an old ache hums in the background. You may notice it at odd times, like during a sad movie or at a school reunion. That ache is an invitation to look closer.',
-      'There may also be a habit of staying busy to avoid feeling. Action is your comfort zone, so you run errands or help a friend move instead of sitting with a hard memory. Movement helps, and so does stillness. Try ten calm minutes with a journal now and then.',
+      'Inside, strain can feel like a vague sense that something is unfinished. Life is good, yet an old ache hums in the background. You may notice it at odd times, like during a sad movie or at a school reunion. That ache is an invitation to look closer. It will wait for you.',
+      'There may also be a habit of staying busy to avoid feeling. Action is your comfort zone, so you run errands or help a friend move instead of sitting with a hard memory. Movement helps, and so does stillness. Try ten calm minutes with a journal now and then. Notice what comes up.',
     ],
     actions: [
-      'In action, strain can mean starting strong and drifting. The trine makes beginnings feel smooth, so you may sign up for a coaching course with joy and then miss the final exam because nothing forced you to show up. Set a deadline and tell someone about it.',
-      'You may also take your body for granted. Because you heal fast, you skip warm ups and ignore small pains. Then one day an old injury returns and stays longer than you expected. Treat your body like a good tool you plan to use for fifty more years.',
+      'In action, strain can mean starting strong and drifting. The trine makes beginnings feel smooth, so you may sign up for a coaching course with joy and then miss the final exam because nothing forced you to show up. Set a deadline and tell someone about it. Outside eyes make the finish line real.',
+      'You may also take your body for granted. Because you heal fast, you skip warm ups and ignore small pains. Then one day an old injury returns and stays longer than you expected. Treat your body like a good tool you plan to use for fifty more years. Oil it often.',
     ],
   },
   growth: [
     'The growth path for Mars trine Chiron is to turn your gift inward. Spend time on your own old hurts, the way you would tend a friend\'s. A counselor or a support group can help you open the box in the attic. You may find it lighter than you feared.',
-    'Then use the gift on purpose. Get the training that turns instinct into skill, like a lifeguard course or a coaching license. Formal skill gives your natural talent a frame, and it lets you help more people safely. The trine flows further when it has banks to run between.',
-    'Practice a little healthy friction. Say no when you mean no, and let others see you struggle sometimes. Ask for help with something small. Letting people care for you completes the circle that this trine started, and it makes your own care stronger.',
+    'Then use the gift on purpose. Get the training that turns instinct into skill, like a lifeguard course or a coaching license. Formal skill gives your natural talent a frame, and it lets you help more people safely. The trine flows further when it has banks to run between. Structure turns a gift into a craft.',
+    'Practice a little healthy friction. Say no when you mean no, and let others see you struggle sometimes. Ask for help with something small. Letting people care for you completes the circle that this trine started, and it makes your own care stronger. Healers who receive care give better care, and they last longer in the work.',
   ],
   bySign: [
     'In fire signs, the trine burns bright and brave. Aries, Leo and Sagittarius bring courage and warmth, so healing often comes through bold action and loud encouragement. You might be the swim coach who gets a frightened adult to jump into the deep end on the last day of lessons, cheering loudest of all. The gift is nerve that spreads to others. The watch point is rushing past your own pain, because moving forward always feels better than looking back.',

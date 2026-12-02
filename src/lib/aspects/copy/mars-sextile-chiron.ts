@@ -32,28 +32,28 @@ export const MARS_SEXTILE_CHIRON: AspectCopy = {
     love: [
       'In love, Mars sextile Chiron makes you a gentle partner with a backbone. You can say "that hurt me" without turning it into a war. You also listen when your partner says the same. Small repairs happen often, so big breaks are rare. A spat about dirty dishes ends with both of you drying plates and laughing.',
       'Desire tends to grow alongside trust. You warm up as you feel safe, and you help your partner feel safe too. Many people with this aspect enjoy physical closeness as a way to heal, like a long hug after a hard day or a slow dance in the living room with the radio on.',
-      'You may also meet partners through shared effort. A beach cleanup or a self defense class can spark something real. Working side by side shows you who a person is when they get tired or muddy. Love that starts with teamwork often keeps that teamwork for years.',
+      'You may also meet partners through shared effort. A beach cleanup or a self defense class can spark something real. Working side by side shows you who a person is when they get tired or muddy. Love that starts with teamwork often keeps that teamwork for years, long after the beach is clean.',
     ],
     career: [
-      'At work, this sextile fits roles where you fix things and help people at once. Electricians, sports coaches, occupational therapists and outreach workers all use this mix. You see a problem, roll up your sleeves and leave things better. Coworkers learn to come to you when a plan stalls.',
-      'You also do well in teams. You can stand up for a coworker who got blamed unfairly, using facts and a calm voice. Bosses notice that you raise problems early and bring a fix along with them. That habit builds trust and often leads to more responsibility.',
+      'At work, this sextile fits roles where you fix things and help people at once. Electricians, sports coaches, occupational therapists and outreach workers all use this mix. You see a problem, roll up your sleeves and leave things better. Coworkers learn to come to you when a plan stalls or a tool breaks.',
+      'You also do well in teams. You can stand up for a coworker who got blamed unfairly, using facts and a calm voice. Bosses notice that you raise problems early and bring a fix along with them. That habit builds trust and often leads to more responsibility. It also makes the office feel safer for everyone.',
     ],
     money: [
-      'With money, Mars sextile Chiron often brings steady earning through skills people need. Many build income from something they first learned to heal themselves, like yoga, bike repair or cooking for a health condition. What helped you can help others, and they will pay for it.',
+      'With money, Mars sextile Chiron often brings steady earning through skills people need. Many build income from something they first learned to heal themselves, like yoga, bike repair or cooking for a health condition. What helped you can help others, and they will pay for it. Your own recovery becomes your best sales pitch.',
       'You also spot good chances. A coworker mentions a training course the company will pay for, and you sign up that day. A neighbor sells a used kayak for a fair price, and you grab it for weekends on the lake. Saying yes to the right offer is a skill you have.',
     ],
     feelings: [
       'Inside, the best of this aspect feels like trust in your own recovery. When something hurts, you know it will ease if you take care of it. That trust keeps you from sinking too far. A bad review at work stings for an evening, and by morning you have a plan to improve.',
-      'You also tend to feel anger in a manageable way. It rises, you spot it and you find a channel. Some people with this sextile chop wood or scrub the bathroom. Others write a fiery draft and delete it. The heat moves through, and you feel clear again.',
+      'You also tend to feel anger in a manageable way. It rises, you spot it and you find a channel. Some people with this sextile chop wood or scrub the bathroom. Others write a fiery draft and delete it. The heat moves through, and you feel clear again by dinner time.',
     ],
     actions: [
       'In action, you are a doer who knows how to pace yourself. You set a goal, break it into steps and ask for help when you need it. If you decide to run a 10K after a knee injury, you follow the physical therapist\'s plan and cross the line months later, sore and proud.',
-      'You also act for others in useful ways. You might drive an older neighbor to physical therapy every Tuesday, or teach a friend how to change a tire so they never feel stranded again. Small acts of courage and care fill your weeks, and they add up.',
+      'You also act for others in useful ways. You might drive an older neighbor to physical therapy every Tuesday, or teach a friend how to change a tire so they never feel stranded again. Small acts of courage and care fill your weeks, and they add up. Over a year, they shape a whole street.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the weak spot of Mars sextile Chiron is that its gifts wait for you. If you never reach for them, they sit unused. You may know that a class or a talk with a doctor would help, and still put it off for years.',
+      'Under strain, the weak spot of Mars sextile Chiron is that its gifts wait for you. If you never reach for them, they sit unused. You may know that a class or a talk with a doctor would help, and still put it off for years. The tools gather dust while the hurt stays put.',
       'Mild avoidance is common. The old hurt stings just a little, so it feels easy to ignore. You tell yourself it is fine. Meanwhile, the same small fear keeps shaping your choices. You skip the tryout, or let a friend speak for you, and the habit grows a little stronger each time.',
       'Some people with this aspect also pour all their help outward. They fix everyone else\'s problems while their own wound waits in line. It feels good to be useful. Yet you deserve the same care you give so freely, and you have every tool you need to give it to yourself.',
     ],
@@ -64,7 +64,7 @@ export const MARS_SEXTILE_CHIRON: AspectCopy = {
     },
     love: [
       'In love, strain can mean sitting on small hurts. Your partner makes a joke at your expense, and you laugh along. It happens again next month. Each time feels too minor to mention. Then one day a tiny thing sets off a big reaction, and your partner has no idea where it came from.',
-      'You may also hold back desire out of mild fear. Asking for what you want feels slightly risky, so you wait for your partner to guess. Sometimes they do. Often they miss it. One plain sentence, said at a calm moment, can change far more than you expect.',
+      'You may also hold back desire out of mild fear. Asking for what you want feels slightly risky, so you wait for your partner to guess. Sometimes they do. Often they miss it. One plain sentence, said at a calm moment, can change far more than you expect. Try it once this week.',
       'Some people with this aspect take the helper role in every relationship. You care for a partner through a rough patch, then another, and never let them care for you. Let the help run both ways. Ask for a back rub after a long week, or for them to make a hard phone call for you.',
     ],
     career: [
@@ -73,11 +73,11 @@ export const MARS_SEXTILE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, this aspect under strain can mean missing chances out of doubt. A side job comes up that fits your skills, and you hesitate until it goes to someone else. Or a raise is due, and you wait for your boss to bring it up. Waiting costs money over time.',
-      'You might also give away your skills for free. Friends ask you to fix their sink or plan their workouts, and you never charge. Generosity is lovely. If the requests keep growing, though, it is fair to set a price, or at least ask for a favor back.',
+      'You might also give away your skills for free. Friends ask you to fix their sink or plan their workouts, and you never charge. Generosity is lovely. If the requests keep growing, though, it is fair to set a price, or at least ask for a favor back. Fair trades keep friendships healthy.',
     ],
     feelings: [
-      'Inside, strain can feel like a low hum of unease. Nothing is badly wrong, yet an old sting lingers under the surface. You may feel a flash of shame when someone raises their voice, then shrug it off. Shrugging works for a while. Naming the feeling works better.',
-      'There may also be a habit of waiting until you feel ready. You plan to start the boxing class when you are fitter, or call the counselor when life calms down. Readiness rarely arrives on its own. It usually shows up a week after you start.',
+      'Inside, strain can feel like a low hum of unease. Nothing is badly wrong, yet an old sting lingers under the surface. You may feel a flash of shame when someone raises their voice, then shrug it off. Shrugging works for a while. Naming the feeling, even just to yourself, works better.',
+      'There may also be a habit of waiting until you feel ready. You plan to start the boxing class when you are fitter, or call the counselor when life calms down. Readiness rarely arrives on its own. It usually shows up a week after you start. Begin before you feel brave.',
     ],
     actions: [
       'In action, strain can look like stopping halfway. You go to two physical therapy sessions, feel a bit better and skip the rest. The injury hangs around for years. Finishing what you start is the main skill this sextile asks of you, and each finish makes the next one easier.',
@@ -86,7 +86,7 @@ export const MARS_SEXTILE_CHIRON: AspectCopy = {
   },
   growth: [
     'The growth path for Mars sextile Chiron is to say yes more often. When a chance to heal shows up, whether it is an invite to a dance class or a friend offering to train with you, take it. The offers keep coming for people with this aspect, and they reward the ones who act.',
-    'Speak small hurts while they are still small. Practice with low stakes first, like telling a barista they got your order wrong. Then work up to a partner or a boss, one talk at a time. Each clear sentence teaches you that standing up can be calm and kind.',
+    'Speak small hurts while they are still small. Practice with low stakes first, like telling a barista they got your order wrong. Then work up to a partner or a boss, one talk at a time. Each clear sentence teaches you that standing up can be calm and kind. It gets easier fast.',
     'Finally, pass it on. You have a gift for showing people the next step. Teach a nephew to ride a bike again after a scary fall, or walk a new coworker through their first tough client call. Helping someone else take one brave step often reminds you how far you have come.',
   ],
   bySign: [

@@ -20,8 +20,8 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
   quote: 'With Saturn quintile Uranus, the rules are the paper and the surprise lives in the fold.',
   best: {
     overview: [
-      'At its best, this quintile gives you a gift for elegant solutions. You see the hidden pattern in a messy problem and design a simple rule that fixes it. A parent with this aspect might invent a chore chart with points and prizes so clever that the kids start racing to take out the trash. Your fixes tend to be useful and a little delightful.',
-      'As a generation, each quintile wave is small and scattered, so the talent shows up in individuals more than in a crowd. Still, people born in these short windows often share a taste for clever systems. Many born in 1997 and 1998 grew up as games and online worlds took off, and they feel at home inventing rules for new spaces. The babies of 2023 and 2024 will meet their own new tools and do the same.',
+      'Working well, this quintile gives you a gift for elegant solutions. You see the hidden pattern in a messy problem and design a simple rule that fixes it. A parent with this aspect might invent a chore chart with points and prizes so clever that the kids start racing to take out the trash. Your fixes tend to be useful and a little delightful.',
+      'Quintile waves are small and scattered, so the talent shows up in individuals more than in a crowd. Still, people born in these short windows often share a taste for clever systems. Many born in 1997 and 1998 grew up as games and online worlds took off, and they feel at home inventing rules for new spaces. The babies of 2023 and 2024 will meet their own new tools and do the same.',
       'This talent also grows with time. Quintiles reward practice the way a garden rewards weeding. In your twenties the knack may show up only as a liking for puzzles or strategy games. By your forties, after years of use, it can become a signature skill people pay for, like designing the shift system for a whole hospital.',
     ],
     lines: {
@@ -53,8 +53,8 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of this quintile is that talent needs practice, and practice takes time. Without it, the gift stays a vague cleverness. You may notice clever ideas all day long and never build any of them. Years later, you might feel you had a knack you never used, like a piano in the living room that nobody plays.',
-      'Another strain is perfectionism. Saturn wants it done right and Uranus wants it done in a new way. Together they can set a bar so high that nothing ever feels finished. You may redesign the same project five times and never show it to anyone, because it still feels a little off.',
+      'Trouble starts with this quintile when talent goes without practice, and practice takes time. Without it, the gift stays a vague cleverness. You may notice clever ideas all day long and never build any of them. Years later, you might feel you had a knack you never used, like a piano in the living room that nobody plays.',
+      'Perfectionism is the next snag. Saturn wants it done right and Uranus wants it done in a new way. Together they can set a bar so high that nothing ever feels finished. You may redesign the same project five times and never show it to anyone, because it still feels a little off.',
       'Cleverness can also turn cold. When you love systems, you may forget that people live inside them. A rule that looks elegant on paper might feel harsh to the person who has to follow it. The fix is simple: ask the people affected before you lock a design in place.',
     ],
     lines: {
@@ -65,7 +65,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     love: [
       'In love, the strain can show as too much system. You may set up rules for the relationship that once felt fun and now feel like chores. A weekly date night turns into a quota. A shared budget turns into a source of fights. When love starts to feel like a project, something warm slips out the back door.',
       'You may also hide feelings behind cleverness. When things get tender, you might make a joke or steer toward a problem you can solve. A partner who wants to hear "I am scared too" gets a ten step plan instead. The plan may be good. It misses the moment. Say the feeling first, then offer the plan if they want it.',
-      'The way back is to let some things be messy. Leave part of each week unplanned. When a partner shares a feeling, try simply listening for a full minute before you suggest anything. The quintile\'s gift for design works best in love when it serves warmth first. A little mess makes room for closeness.',
+      'Try letting some things be messy. Leave part of each week unplanned. When a partner shares a feeling, try simply listening for a full minute before you suggest anything. The quintile\'s gift for design works best in love when it serves warmth first. A little mess makes room for closeness.',
     ],
     career: [
       'At work, the strain often looks like endless tinkering. You keep improving a product or a report, and it never leaves your desk. Bosses lose patience. Coworkers wonder what you do all day. Meanwhile, a simpler version made by someone else gets used everywhere. A good version shared today often beats a perfect one finished next year.',
@@ -85,7 +85,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn quintile Uranus is to practice your gift on purpose. Choose one craft where structure and invention meet, like woodwork, music theory, coding or knitting complex patterns, and give it regular hours. Quintile talents grow like muscles. The more you use them, the more they surprise you.',
+    'Everything about Saturn quintile Uranus improves with use, so practice the gift on purpose. Choose one craft where structure and invention meet, like woodwork, music theory, coding or knitting complex patterns, and give it regular hours. Quintile talents grow like muscles. The more you use them, the more they surprise you.',
     'Share what you make. Talent kept private stays small. Post the board game rules you wrote, or teach your bread method to a friend. Other people\'s feedback sharpens your style and shows you which of your ideas truly work, and which ones only looked good in your notebook. Even one honest reader helps a great deal.',
     'Let some things stay simple. Some problems need only a plain fix, and some moments need no fix at all. Save your inventive energy for the places where it counts most, and let the rest of life be easy. The gift shines brighter when you aim it at one target at a time.',
   ],

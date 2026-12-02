@@ -72,7 +72,7 @@ export const MARS_CONJUNCT_CHIRON: AspectCopy = {
       'You might also hold back your ambition out of fear. Competing can feel dangerous, so you let others take the credit or skip the promotion you deserve. Try one small step at a time. Ask for one new task this month. Speak first in one meeting. Each step teaches your body that trying is safe.',
     ],
     money: [
-      'With money, this aspect can make asking feel almost painful. You may undercharge, skip raises or let people pay you late. Then the anger comes out later, at the wrong person. A roommate who forgets the electric bill might get the full blast that was meant for your boss.',
+      'With money, this aspect can make asking feel almost painful. You may undercharge, skip raises or let people pay you late. Then the anger comes out later, at the wrong person. A roommate who forgets the electric bill might get the full blast that was meant for your boss. Then you both feel bad.',
       'Some people go the other way and spend to feel powerful. A new truck or a pricey gym plan can feel like armor. Before a big purchase, ask what you are trying to fix. If the answer is a feeling, a cheaper path may work better, like a long talk with a friend or a walk by the water.',
     ],
     feelings: [

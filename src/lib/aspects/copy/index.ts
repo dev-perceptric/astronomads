@@ -598,6 +598,7 @@ import { SYNASTRY_MERCURY_SEXTILE_PLUTO } from './synastry-mercury-sextile-pluto
 import { SYNASTRY_MERCURY_SQUARE_PLUTO } from './synastry-mercury-square-pluto';
 import { SYNASTRY_MERCURY_TRINE_PLUTO } from './synastry-mercury-trine-pluto';
 import { SYNASTRY_MERCURY_OPPOSITE_PLUTO } from './synastry-mercury-opposite-pluto';
+import { SYNASTRY_MERCURY_QUINTILE_PLUTO } from './synastry-mercury-quintile-pluto';
 import { SYNASTRY_VENUS_CONJUNCT_MARS } from './synastry-venus-conjunct-mars';
 import { SYNASTRY_VENUS_SEXTILE_MARS } from './synastry-venus-sextile-mars';
 import { SYNASTRY_VENUS_SQUARE_MARS } from './synastry-venus-square-mars';
@@ -1314,6 +1315,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-square-pluto': SYNASTRY_MERCURY_SQUARE_PLUTO,
   'synastry-mercury-trine-pluto': SYNASTRY_MERCURY_TRINE_PLUTO,
   'synastry-mercury-opposite-pluto': SYNASTRY_MERCURY_OPPOSITE_PLUTO,
+  'synastry-mercury-quintile-pluto': SYNASTRY_MERCURY_QUINTILE_PLUTO,
   'synastry-venus-conjunct-mars': SYNASTRY_VENUS_CONJUNCT_MARS,
   'synastry-venus-sextile-mars': SYNASTRY_VENUS_SEXTILE_MARS,
   'synastry-venus-square-mars': SYNASTRY_VENUS_SQUARE_MARS,

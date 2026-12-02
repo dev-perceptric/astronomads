@@ -32,7 +32,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_PLUTO: AspectCopy = {
     attraction: [
       'The pull here can be easy to miss at first. Two people might be friends or coworkers for years before they notice the deeper current. Then something shifts, maybe a long talk after a funeral or a trip where both open up, and the attraction arrives with a sense of having been there all along.',
       'Romance grows through shared meaning more than flash. A couple with this bi-quintile might bond over caring for a sick parent, or over a long talk about what they want the second half of life to hold. Couples of any gender with this contact often say their love got better with age, like a song that makes sense once you have lived a little.',
-      'Intimacy carries depth and gentle hope. Pluto brings the wish to be fully known. Jupiter brings faith that being known is safe. Over years, the two build a closeness that can hold grief and joy in the same evening. Their bond grows sturdier each time it survives a change.',
+      'Intimacy carries depth and gentle hope. Pluto brings the wish to be fully known. Jupiter brings faith that being known is safe. Over years, the two build a closeness that can hold grief and joy in the same evening. Their bond grows sturdier each time it survives a change, the way a rope gains strength from each new strand.',
     ],
     friendship: [
       'As friends, these two often start out as casual acquaintances. Years later, they find themselves leaning on each other through divorces or job losses, and something clicks. They start a book club that turns into a lifeline, or a walking habit that lasts a decade. The friendship ripens slowly and lasts.',
@@ -40,10 +40,10 @@ export const SYNASTRY_JUPITER_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     conflict: [
       'Fights here can feel puzzling while they happen. The Jupiter person thinks the issue is about values. The Pluto person thinks it is about trust. Months later, both realize the fight taught them something neither could see at the time. Their conflicts tend to make more sense in hindsight, and they learn to wait for that clarity.',
-      'Making up often involves a shift in perspective. One person reframes the problem in a way the other never considered, and the tension drains away. A hard talk about money might end with both agreeing that what they really want is time together, and the budget follows from that.',
+      'Making up often involves a shift in perspective. One person reframes the problem in a way the other never considered, and the tension drains away. A hard talk about money might end with both agreeing that what they really want is time together, and the budget follows easily from that.',
     ],
     longRun: [
-      'Years in, this pair tends to grow closer in purpose. Their shared talent ripens as both gather life experience. In their fifties or sixties, they may take on projects that would have overwhelmed them at thirty, like raising grandchildren or starting a fund in memory of someone they lost.',
+      'Years in, this pair tends to grow closer in purpose. Their shared talent ripens as both gather life experience. In their fifties or sixties, they may take on projects that would have overwhelmed them at thirty, like raising grandchildren or starting a fund in memory of someone they lost and still talk about.',
       'Commitment feels like a long investment that pays off late. Early years may bring misread signals and odd timing. Later years bring a deep sense of partnership. Couples who stay through the early puzzles often say the reward was worth every confusing season. Patience is the price of entry, and the payoff is a bond few people get.',
     ],
     forA: [
@@ -71,19 +71,19 @@ export const SYNASTRY_JUPITER_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     friendship: [
       'Friends with this contact may drift in and out of each other\'s lives. They reconnect every few years with real warmth, then lose touch again. The talent they share never gets a chance to grow. A standing date, even once a season, can give the gift time to wake up.',
-      'Help can also miss the mark. The Jupiter friend sends a cheerful card when the Pluto friend needed someone to sit with their anger. The Pluto friend offers a hard truth when the Jupiter friend needed encouragement. Asking what would help most right now saves a lot of misfires.',
+      'Help can also miss the mark. The Jupiter friend sends a cheerful card when the Pluto friend needed someone to sit with their anger. The Pluto friend offers a hard truth when the Jupiter friend needed encouragement. Asking what would help most right now saves a lot of misfires and hurt feelings.',
     ],
     conflict: [
       'Fights under strain can go in circles because each person misreads the other. The Jupiter person hears criticism where the Pluto person meant concern. The Pluto person hears dismissal where the Jupiter person meant comfort. The same argument repeats for years with slightly different words. Neither one feels truly heard.',
-      'The fix is to slow down and translate. Repeat back what you heard before you answer. Ask whether that was what the other meant. This simple step clears up much of the confusion the angle creates. Over time, the two learn each other\'s language, and the fights get shorter.',
+      'The fix is to slow down and translate. Repeat back what you heard before you answer. Ask whether that was what the other meant. This simple step clears up much of the confusion the angle creates. Over time, the two learn each other\'s language, and the fights get shorter and kinder.',
     ],
     longRun: [
-      'Over years, a sleeping bi-quintile can leave a couple feeling like they never quite reached their potential together. They had good years, yet something always felt slightly unfinished. That feeling can turn into a soft regret, or into a habit of blaming the timing for everything.',
-      'This aspect keeps its own clock, and its gift often arrives late anyway. A major life change, like retirement or an empty nest, can be the moment it wakes up. Saying yes to a new shared project in that season can turn old regret into a late bloom.',
+      'Over years, a sleeping bi-quintile can leave a couple feeling like they never quite reached their potential together. They had good years, yet something always felt slightly unfinished. That feeling can turn into a soft regret, or into a habit of blaming the timing for everything. Each may privately wonder what the other was waiting for.',
+      'This aspect keeps its own clock, and its gift often arrives late anyway. A major life change, like retirement or an empty nest, can be the moment it wakes up. Saying yes to a new shared project in that season can turn old regret into a late bloom that surprises everyone, the two of them most of all.',
     ],
     forA: [
       'For the Jupiter person, strain can feel like your hope never lands. You offer faith and encouragement, and the Pluto person seems unmoved or even annoyed. You may start to doubt your own gifts, or decide the Pluto person is simply too dark to reach. Both conclusions sell you short.',
-      'Your way back is to change the form of your help. Ask what kind of support the Pluto person wants. Sometimes your best gift is presence, sitting beside them without fixing anything. When you meet them where they are, your hope can reach them later, at the right time.',
+      'Your way back is to change the form of your help. Ask what kind of support the Pluto person wants. Sometimes your best gift is presence, sitting beside them without fixing anything. When you meet them where they are, your hope can reach them later, at the right time, and it will land.',
     ],
     forB: [
       'For the Pluto person, strain can feel like being misunderstood by someone who means well. The Jupiter person\'s cheer can seem to skip over your truth. You may stop sharing, or you may test them with dark moods to see if they will stay. Neither move gets you what you need.',
@@ -92,7 +92,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_PLUTO: AspectCopy = {
   },
   growth: [
     'The growth path for Jupiter bi-quintile Pluto is patience with purpose. This gift keeps its own schedule. Stay in touch, keep talking and watch for the season when both of you are ready. Often it comes after a big ending, when the old way is gone and something new is needed.',
-    'Learn each other\'s language. The angle makes it easy to misread intent. Ask more questions, assume good will and translate before reacting. Over years, these small habits turn confusion into a private shorthand that only the two of you share, and that shorthand becomes part of the gift itself.',
+    'Learn each other\'s language. The angle makes it easy to misread intent. Ask more questions, assume good will and translate before reacting. Over years, these small habits turn confusion into a private shorthand that only the two of you share, and that shorthand becomes part of the gift itself. Friends may tease you for it.',
     'When the gift wakes, use it to help others. These two are good at finding meaning in loss and building something new from it. A memorial fund or a book of family stories can give the talent a home. Shared purpose keeps the bond alive into old age and gives it a reason to keep growing.',
   ],
   faq: [
