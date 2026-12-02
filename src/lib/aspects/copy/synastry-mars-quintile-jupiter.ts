@@ -13,10 +13,10 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
     strained: ['talent left on the shelf', 'showing off', 'outshining each other', 'clever dodges', 'restless without a project', 'style over care', 'quitting after one flop', 'performing instead of connecting'],
   },
   description: [
-    "Mars is a person's nerve. It shows how they move, compete and go after what they want, and how they act when the pressure is on. Mars changes sign about every six weeks to two months, so it marks a fairly personal style. In a creative partnership, Mars is the one who steps on stage first, takes the first swing or hits record before anyone feels ready.",
-    "Jupiter is a person's big heart and wide view. It brings faith, humor and generosity, and it shows how a person finds meaning. Jupiter stays about a year in each sign. In a creative pair, Jupiter is the one who sees how good the thing could become and laughs off the early mistakes. It also brings the urge to share the result with a crowd.",
+    "Mars stands for nerve. It shows how they move, compete and go after what they want, and how they act when the pressure is on. Mars changes sign about every six weeks to two months, so it marks a fairly personal style. In a creative partnership, Mars is the one who steps on stage first, takes the first swing or hits record before anyone feels ready.",
+    "Jupiter stands for a big heart and a wide view. It brings faith, humor and generosity, and it shows how a person finds meaning. Jupiter stays about a year in each sign. In a creative pair, Jupiter is the one who sees how good the thing could become and laughs off the early mistakes. It also brings the urge to share the result with a crowd.",
     "A quintile is an angle of 72 degrees, found by dividing the circle into five. Astrologers tie the number five to creativity, play and a personal stamp on things. On our charts a quintile counts within 2 degrees, so it is tight and specific. Quintiles rarely make a loud first impression. They show up as a knack the pair discover by doing something together, then refine for years.",
-    "Between one person's Mars and another person's Jupiter, the quintile becomes a shared talent for doing bold things with flair. Two friends sign up for an improv night at a coffee shop on a dare. The first show is rough. Six months later, the regulars cheer when the pair walk in, because their scenes have a rhythm no one else can match. The Mars person brings timing and guts. The Jupiter person brings warmth and the big laugh.",
+    "Set between two people, the quintile becomes a shared talent for doing bold things with flair. Two friends sign up for an improv night at a coffee shop on a dare. The first show is rough. Six months later, the regulars cheer when the pair walk in, because their scenes have a rhythm no one else can match. The Mars person brings timing and guts. The Jupiter person brings warmth and the big laugh.",
     "Any talent has a trained form and a raw one, and this quintile is no different: it holds a developed and an undeveloped side in the same angle. A duo might create something wonderful on Saturday and spend Tuesday trying to outshine each other at a party. That mix within a week is normal for most pairs. Age, stress, the people in their lives and the hours of practice all move the balance. Undeveloped means untrained, never missing.",
   ],
   quote: 'We fell off that same move a hundred times. Now people ask us how we make it look so easy.',
@@ -42,8 +42,8 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
       "Pitches and presentations are where this pair shine on the clock. The Jupiter colleague crafts the big story and the Mars colleague delivers it with punch. Clients remember them. They tend to develop a style together, little moves and phrases they repeat, and coworkers start to ask them for tips. The developed version shares the craft and lifts the whole team.",
     ],
     conflict: [
-      "Fights under this quintile tend to end with a creative fix. A couple argues about how to set up a small living room. The Mars person wants space for a home gym. The Jupiter person wants a reading corner. After an hour of back and forth, they build a bookshelf on wheels that rolls aside for workouts. Both win, and the solution becomes a story they tell guests.",
-      "The developed pair argue with a bit of wit. They can tease each other in the middle of a hard talk and still get to the point. That lightness keeps fights from going too dark. It also helps them say hard things, since humor softens the blow. Friends sometimes marvel at how they can argue and laugh within the same five minutes.",
+      "Most fights here end with a creative fix. A couple argues about how to set up a small living room. The Mars person wants space for a home gym. The Jupiter person wants a reading corner. After an hour of back and forth, they build a bookshelf on wheels that rolls aside for workouts. Both win, and the solution becomes a story they tell guests.",
+      "Wit runs through their arguments. They can tease each other in the middle of a hard talk and still get to the point. That lightness keeps fights from going too dark. It also helps them say hard things, since humor softens the blow. Friends sometimes marvel at how they can argue and laugh within the same five minutes.",
       "Apologies come with a wink. The Mars person might leave a funny drawing on the fridge. The Jupiter person might plan a small surprise. These gestures are part of their shared language. The quintile gives them a style for repair, and the style makes up for the hurt fast. Each year their fights get shorter and their make ups get funnier.",
     ],
     longRun: [
@@ -53,12 +53,12 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
     ],
     forA: [
       "If you hold the Mars, your nerve gets a style. You love to cook fast and loud, and one night at the supper club you and the Jupiter person run, they suggest you finish the dessert at the table with a flame. You practice in the backyard for a week, singeing an eyebrow once. At the next dinner, the whole room gasps and claps. Your boldness has turned into something people remember.",
-      "You also feel trusted to take risks. The Jupiter person treats your mistakes as part of the process, which makes you braver about trying new moves. You stop worrying so much about looking foolish. Your energy gets sharper and more skilled with every round, because you are practicing with someone who believes the practice is worth it.",
+      "Risks feel safer, too. The Jupiter person treats your mistakes as part of the process, which makes you braver about trying new moves. You stop worrying so much about looking foolish. Your energy gets sharper and more skilled with every round, because you are practicing with someone who believes the practice is worth it.",
       "A love of teaching often sneaks up on you. You realize your moves can be shown to others. You start coaching a friend, or showing a younger cook how to do the flame trick safely. Sharing your skill makes you feel generous and proud at the same time, and it deepens the bond with the Jupiter person, who taught you that sharing first.",
     ],
     forB: [
       "For the Jupiter person, the Mars person turns your visions into something with timing and punch. Every Halloween you dream up a haunted house in the garage, with a story and a theme. The Mars person builds the jump scares and times them to the second. The kids on the block scream and come back for more. Your big ideas land because someone gave them precision.",
-      "You also feel your humor and generosity get a stage. The Mars person loves to perform, and you love to share. Together you put on events that bring people joy. You find that your faith in a project gets rewarded, since the Mars person keeps working until it shines. That makes you more willing to dream big, knowing the dream has a partner.",
+      "Your humor and generosity get a stage. The Mars person loves to perform, and you love to share. Together you put on events that bring people joy. You find that your faith in a project gets rewarded, since the Mars person keeps working until it shines. That makes you more willing to dream big, knowing the dream has a partner.",
       "Refining your visions becomes part of the fun. You see that a smaller, sharper idea often works better than a sprawling one. You start to plan with the Mars person's strengths in mind. Your creativity grows wiser and more focused. You end up with a style the two of you share, and that shared style is one of the great pleasures of the bond.",
     ],
   },
@@ -75,7 +75,7 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
     },
     attraction: [
       "Romance can turn into a performance when the quintile is undeveloped. The couple plans elaborate dates that look amazing in photos: a picnic on a rooftop, a scavenger hunt across the city. The pictures get lots of likes. But the real talk, about fears and wants and money, keeps getting pushed off. The style is there. The substance is thin.",
-      "Desire can also become competitive. Each tries to top the other's last surprise, and the gestures grow bigger and less personal. The Mars person brings boldness without care. The Jupiter person brings grandness without listening. What gets lost is the simple pleasure of being together without an audience, even an imagined one.",
+      "Desire turns competitive as well. Each tries to top the other's last surprise, and the gestures grow bigger and less personal. The Mars person brings boldness without care. The Jupiter person brings grandness without listening. What gets lost is the simple pleasure of being together without an audience, even an imagined one.",
       "Small, private gestures heal this. A handwritten note, a favorite meal cooked on a weeknight, a long walk with phones at home. Quintiles respond to craft, and there is real craft in a small, thoughtful act. Couples who shift from show to care often find the spark grows stronger, since it no longer has to impress anyone.",
     ],
     friendship: [
@@ -84,7 +84,7 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
       "Coworkers with this quintile may outshine each other in meetings, each trying to deliver the best line. Coworkers start to see them as performers rather than partners. Projects suffer when style beats substance. A shared goal, with credit split evenly in advance, brings the two back into a creative team.",
     ],
     conflict: [
-      "Undeveloped conflict here often hides behind wit. A couple needs to talk about money: one is overspending and the other is worried. Every time the topic comes up, the Mars person makes a joke and the Jupiter person turns it into a funny story. They laugh. Nothing changes. Months pass, and the worry grows under all the clever talk.",
+      "Wit becomes a hiding place when conflict goes undeveloped. A couple needs to talk about money: one is overspending and the other is worried. Every time the topic comes up, the Mars person makes a joke and the Jupiter person turns it into a funny story. They laugh. Nothing changes. Months pass, and the worry grows under all the clever talk.",
       "The quintile's playfulness can become a way to dodge feelings. Both people are good at deflecting, and they use the skill on each other. Hard topics never quite land. Gradually each may feel a little unseen, even though they spend lots of time together and laugh a lot. The bond feels light on the surface and lonely underneath.",
       "Try a no jokes rule for hard talks. Once a week, or whenever something big comes up, the pair agree to speak plainly for ten minutes. No bits, no wit, just honest words. It feels strange at first. After a few tries, most pairs find they can go deeper than they expected, and the humor returns afterward, lighter for it.",
     ],
@@ -95,12 +95,12 @@ export const SYNASTRY_MARS_QUINTILE_JUPITER: AspectCopy = {
     ],
     forA: [
       "Some undeveloped Mars people here feel used as a performer. The Jupiter person enters you in a local talent contest without asking, sure you will love it. You feel pushed onto a stage you never chose. You may go along and resent it, or refuse and feel guilty. Either way, your nerve stops feeling like your own.",
-      "You may also grow restless. Without a shared project, your energy has nowhere to go, and you start picking fights or chasing thrills alone. The Jupiter person may see you as moody. In truth, you miss the craft you used to share, the rhythm of practicing and getting better together.",
+      "Restlessness follows. Without a shared project, your energy has nowhere to go, and you start picking fights or chasing thrills alone. The Jupiter person may see you as moody. In truth, you miss the craft you used to share, the rhythm of practicing and getting better together.",
       "Choose your own stage. Tell the Jupiter person which kinds of performances excite you and which ones feel forced. Then suggest a new project you would love to try together. Your Mars thrives on practice it picks for itself, and the bond thrives when you both feel like equal partners in the craft.",
     ],
     forB: [
       "Upstaged is the undeveloped Jupiter person's complaint. You plan a careful dinner party with a theme and music, and the Mars person shows up late, skips the rehearsal you planned and steals the spotlight with a loud story. You feel your vision ignored. You may start to plan less or share less, worried it will be taken over.",
-      "You may also inflate your role. To make up for feeling sidelined, you tell bigger stories about your shared work, taking more credit than you earned. The Mars person notices and pulls back. The creative partnership turns into a quiet tug over who is the real talent.",
+      "Inflating your role is the other trap. To make up for feeling sidelined, you tell bigger stories about your shared work, taking more credit than you earned. The Mars person notices and pulls back. The creative partnership turns into a quiet tug over who is the real talent.",
       "Share the stage on purpose. Plan projects where each person has a clear part, and give credit freely. Ask the Mars person what they want to bring to the next idea. When each feels their piece is valued, the old magic comes back. Your vision and their nerve fit together best when both feel seen.",
     ],
   },
