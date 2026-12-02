@@ -233,6 +233,7 @@ import { VENUS_TRINE_CHIRON } from './venus-trine-chiron';
 import { VENUS_OPPOSITE_CHIRON } from './venus-opposite-chiron';
 import { VENUS_QUINTILE_CHIRON } from './venus-quintile-chiron';
 import { VENUS_BIQUINTILE_CHIRON } from './venus-biquintile-chiron';
+import { VENUS_CONJUNCT_NORTH_NODE } from './venus-conjunct-north-node';
 import { VENUS_CONJUNCT_ASCENDANT } from './venus-conjunct-ascendant';
 import { VENUS_SEXTILE_ASCENDANT } from './venus-sextile-ascendant';
 import { VENUS_SQUARE_ASCENDANT } from './venus-square-ascendant';
@@ -291,6 +292,7 @@ import { JUPITER_CONJUNCT_NEPTUNE } from './jupiter-conjunct-neptune';
 import { JUPITER_SEXTILE_NEPTUNE } from './jupiter-sextile-neptune';
 import { JUPITER_SQUARE_NEPTUNE } from './jupiter-square-neptune';
 import { JUPITER_TRINE_NEPTUNE } from './jupiter-trine-neptune';
+import { JUPITER_OPPOSITE_NEPTUNE } from './jupiter-opposite-neptune';
 import { JUPITER_CONJUNCT_PLUTO } from './jupiter-conjunct-pluto';
 import { JUPITER_SEXTILE_PLUTO } from './jupiter-sextile-pluto';
 import { JUPITER_SQUARE_PLUTO } from './jupiter-square-pluto';
@@ -802,6 +804,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-opposite-chiron': VENUS_OPPOSITE_CHIRON,
   'venus-quintile-chiron': VENUS_QUINTILE_CHIRON,
   'venus-biquintile-chiron': VENUS_BIQUINTILE_CHIRON,
+  'venus-conjunct-north-node': VENUS_CONJUNCT_NORTH_NODE,
   'venus-conjunct-ascendant': VENUS_CONJUNCT_ASCENDANT,
   'venus-sextile-ascendant': VENUS_SEXTILE_ASCENDANT,
   'venus-square-ascendant': VENUS_SQUARE_ASCENDANT,
@@ -860,6 +863,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'jupiter-sextile-neptune': JUPITER_SEXTILE_NEPTUNE,
   'jupiter-square-neptune': JUPITER_SQUARE_NEPTUNE,
   'jupiter-trine-neptune': JUPITER_TRINE_NEPTUNE,
+  'jupiter-opposite-neptune': JUPITER_OPPOSITE_NEPTUNE,
   'jupiter-conjunct-pluto': JUPITER_CONJUNCT_PLUTO,
   'jupiter-sextile-pluto': JUPITER_SEXTILE_PLUTO,
   'jupiter-square-pluto': JUPITER_SQUARE_PLUTO,

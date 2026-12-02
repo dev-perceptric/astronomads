@@ -7,7 +7,7 @@ export const SUN_OPPOSITE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your Sun sat on the western horizon, so you find your own light in the people who stand across from you.',
   intro:
-    'Sun opposite Ascendant places the Sun right across from your rising degree, on the point astrologers call the Descendant. You were born around sunset. In a chart, this sets your core self opposite your outer manner, and the space between them fills with other people. You tend to discover who you are through partners, close friends and even rivals. Relationships are your mirror and your training ground. The gift is a deep talent for connection. The work is keeping hold of your own light while you share it.',
+    'Sun opposite Ascendant places the Sun right across from your rising degree, on the point astrologers call the Descendant. You were born around sunset. In a chart, this sets your core self opposite your outer manner, and the space between them fills with other people. You tend to discover who you are through partners and even rivals. Relationships are your mirror and your training ground. The gift is a deep talent for connection. The work is keeping hold of your own light while you share it.',
   keywords: {
     best: ['shines in partnership', 'a gift for listening', 'fair play', 'drawing out others', 'strong teamwork', 'reading people well', 'a loyal partner', 'growth through others'],
     strained: ['losing yourself in others', 'giving away your power', 'needing a mirror', 'drawn to bossy partners', 'people pleasing', 'self doubt when alone', 'blaming the other side', 'seesaw moods'],
@@ -27,7 +27,7 @@ export const SUN_OPPOSITE_ASCENDANT: AspectCopy = {
     lines: {
       love: 'A devoted partner who shines brightest as half of a team.',
       career: 'Work done one to one or in partnership: counseling, law, consulting, agency work, health care.',
-      money: 'Earns well through partners, clients and joint ventures.',
+      money: 'Earns well through partners and joint ventures.',
     },
     love: [
       'In love, this opposition puts partnership near the center of your life. You take relationships seriously. When you commit, you show up fully. Partners feel seen by you in a way few people manage. You remember the name of their childhood dog and the date of their first big win at work.',
@@ -63,7 +63,7 @@ export const SUN_OPPOSITE_ASCENDANT: AspectCopy = {
       money: 'Tied to a partner\'s choices, with your own goals left out of the plan.',
     },
     love: [
-      'In love, the strain often looks like merging too fully. You take on a partner\'s hobbies, friends and opinions. A year in, you realize you have stopped seeing your own friends. The love was real, and so was the loss. Keep one evening a week that belongs only to your own life.',
+      'In love, the strain often looks like merging too fully. You take on a partner\'s hobbies and opinions. A year in, you realize you have stopped seeing your own friends. The love was real, and so was the loss. Keep one evening a week that belongs only to your own life.',
       'You may also be drawn to partners who take up a lot of space. Their light is bright, and you stand in its glow. Sometimes that turns into a pattern where they lead and you follow, even when you would choose differently. Speak up early. Your wishes deserve a place at the table.',
       'Then there is the habit of seeing your problems in your partner. You may feel they are too bossy or too selfish, when part of you wants to be a little more of both. Ask what a trait in your partner might be showing you about yourself. The answer can clear up a lot of fights.',
     ],

@@ -107,26 +107,26 @@ export const SYNASTRY_MERCURY_CONJUNCT_VENUS: AspectCopy = {
     'In Sagittarius, the talk gets big and a little wild. Mercury sits in its detriment, so details blur while the big picture shines. The Mercury person speaks with bold honesty, and the Venus person loves the humor and the sense of adventure in it. A pair might plan a trip across a whole continent on the back of a grocery receipt. Blunt words can sting more than intended, so pair frankness with a warm tone.',
     'In Capricorn, words are careful and built to last. The Mercury person thinks in plans and speaks with a dry wit that the Venus person finds very attractive. Affection shows through reliability, like calling when you said you would. A pair might bond while drafting a business plan for a bakery they both dream about. Talk can turn too practical over time, so leave some room for silly chatter on the weekends.',
     'In Aquarius, the conjunction feels like a meeting of odd and brilliant minds. The Mercury person brings strange ideas, and the Venus person loves a partner who thinks differently from the crowd. Friendship often comes first. A pair might meet volunteering at a community radio station, arguing happily about robots and rooftop gardens between songs. Feelings can get lost behind ideas, so naming emotions in simple words keeps the warmth alive.',
-    'In Pisces, Venus is exalted while Mercury sits in its detriment and fall, so words turn poetic and a little foggy. The Mercury person speaks in images and feelings, and the Venus person melts at the softness of it. A pair might share a playlist that says what neither one could say out loud. Clear plans can slip away like water through fingers, so write down the practical things and keep the poetry for everything else.',
+    'Pisces lifts Venus to its exaltation and leaves Mercury in its detriment and fall, so here words turn poetic and a little foggy. The Mercury person speaks in images and feelings, and the Venus person melts at the softness of it. A pair might share a playlist that says what neither one could say out loud. Clear plans can slip away like water through fingers, so write down the practical things and keep the poetry for everything else.',
   ],
   outOfSign:
-    'Mercury and Venus can also be conjunct across a sign line, such as one person\'s Mercury at 28° Taurus and the other person\'s Venus at 3° Gemini. Our charts count it, since the two sit five degrees apart. The bond is real, yet the styles blend in an unusual way. The Mercury person speaks slowly and with care, in the Taurus fashion, while the Venus person loves quick, playful words in the Gemini fashion. Each may need time to tune in to the other\'s tone, and that learning can make the talk richer.',
+    'A conjunction can also straddle two signs. Picture one person\'s Mercury at 28° Taurus and the other person\'s Venus at 3° Gemini. Our charts count it, since the two sit five degrees apart. The bond is real, yet the styles blend in an unusual way. The Mercury person talks in an unhurried Taurus way, while the Venus person loves quick, playful words in the Gemini fashion. Each may need time to tune in to the other\'s tone, and that learning can make the talk richer.',
   faq: [
     {
       q: 'Is Mercury conjunct Venus a good sign in synastry?',
-      a: 'It is one of the friendliest signs for talk and affection. It shows two people who enjoy each other\'s minds and speak kindly by nature. It says less about deep emotional safety or staying power, so look at Moon and Saturn contacts too. Think of it as a lovely shared language, with the story still to be written.',
+      a: 'For talk and affection, few contacts are friendlier. It marks a pair who delight in each other\'s minds and speak kindly by nature. Emotional safety and staying power come from elsewhere, mostly from Moon and Saturn links between the charts. Treat this one as a lovely shared language, with the story still to be written.',
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person usually does more of the talking and feels admired for their mind. The Venus person usually feels charmed and understood. Gender plays no part, since anyone can hold either role. When it runs both ways, with each person\'s Mercury on the other\'s Venus, the pair take turns being the speaker and the listener.',
+      a: 'Yes. The Mercury person usually does more of the talking and feels admired for their mind. The Venus person usually feels charmed and understood. Any gender can hold either role. If each person\'s Mercury also lands on the other\'s Venus, the pair trade the parts of speaker and listener back and forth.',
     },
     {
       q: 'Is this a romantic contact or a friendly one?',
       a: 'It can be either. Between partners it adds sweet talk and flirting by text. Between friends it shows up as easy company and shared taste. It is common between siblings and cousins who stay in touch for life. The other contacts in the two charts decide how much heat joins the warmth.',
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: 'Usually no. Venus moves about a degree a day at most, and Mercury up to about two, so birth dates alone place them within a degree or two. On our charts the conjunction counts within 8 degrees. A birth time helps when a planet sits near the edge of a sign or the orb is close to the limit.',
+      q: 'Can we spot this contact without birth times?',
+      a: 'Almost always. Venus covers about a degree a day at most and Mercury up to about two, so a birth date pins each one down closely. With our 8 degree orb, the contact is usually clear either way. A birth time matters mostly when one planet is about to change signs, or when the gap sits right at 8 degrees.',
     },
     {
       q: 'Why do our talks feel so easy when we still argue about big things?',
@@ -134,7 +134,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_VENUS: AspectCopy = {
     },
     {
       q: 'Can this contact help a relationship that is struggling?',
-      a: 'Yes, if both people use it. The pair already share a gentle way of speaking, which makes hard talks safer. Many couples with this contact find that a set weekly talk works well, because words are their strongest tool. The gift is already in place. It simply needs harder topics and a little courage.',
+      a: 'Yes, if both people use it. The pair already share a gentle way of speaking, which makes hard talks safer. A set weekly talk suits this pair well, because words are their strongest tool. The gift is already in place. It simply needs harder topics and a little courage.',
     },
   ],
 };

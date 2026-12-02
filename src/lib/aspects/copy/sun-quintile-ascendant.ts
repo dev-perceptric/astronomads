@@ -20,9 +20,9 @@ export const SUN_QUINTILE_ASCENDANT: AspectCopy = {
   quote: 'With the Sun quintile the Ascendant, who you are becomes something you craft, one draft at a time.',
   best: {
     overview: [
-      'At its best, Sun quintile Ascendant gives you a gift for style. Your look, your voice and your way of moving carry a personal stamp. People remember how you did something as well as what you did. A teacher with this aspect might become known for writing on the board in bold colored chalk, and former students still talk about it years later.',
+      'At its best, Sun quintile Ascendant gives you a gift for style. Your look and your way of moving carry a personal stamp. People remember how you did something as well as what you did. A teacher with this aspect might become known for writing on the board in bold colored chalk, and former students still talk about it years later.',
       'This talent grows with practice. You may have tried many looks and voices as a teenager, each one a rough draft. Somewhere along the way, a style clicked. Now you know what suits you and what tells your story. That skill keeps sharpening as you age, like a cook who keeps refining one favorite dish.',
-      'There is also a playful streak here. Fifth harmonic aspects love invention. You enjoy surprising people with how you present an idea, a gift or yourself. You might wrap a birthday present in a hand drawn map instead of paper. Small creative touches turn ordinary moments into ones people remember.',
+      'There is also a playful streak here. Fifth harmonic aspects love invention. You enjoy surprising people with how you present an idea or a gift. You might wrap a birthday present in a hand drawn map instead of paper. Small creative touches turn ordinary moments into ones people remember.',
     ],
     lines: {
       love: 'Courtship with flair, and creative gestures partners find hard to forget.',
@@ -104,7 +104,7 @@ export const SUN_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Sun quintile Ascendant make me an artist?',
-      a: 'It gives a creative edge to how you present yourself. That may lead to art, design or performance, or it may show in teaching, sales or simply in how you dress and speak. The talent is real. What you build with it depends on how much you practice.',
+      a: 'It gives a creative edge to how you present yourself. That may lead to art or performance, or it may show simply in how you dress and speak. The talent is real. What you build with it depends on how much you practice.',
     },
     {
       q: 'Why are there no sign readings for this aspect?',

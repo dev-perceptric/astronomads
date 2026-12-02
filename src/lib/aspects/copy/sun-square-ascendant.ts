@@ -15,7 +15,7 @@ export const SUN_SQUARE_ASCENDANT: AspectCopy = {
   description: [
     'Think of the Sun as the engine in your chart. It powers your will and your wish to become someone. It is the part of you that wants to feel proud of your life. Your Sun sign colors that engine, giving it a certain sound and speed, from the roar of Leo to the hum of Virgo.',
     'The Ascendant is the face of the house, the point that was rising in the east when you were born. It sets your body language, your style and how you begin things. A square is an angle of 90 degrees, a quarter of the circle, and on our charts it counts within 6 degrees. Squares usually link signs of the same mode, which share a pace and clash in style.',
-    'With the Sun square the Ascendant, the engine and the face pull in different directions. The Sun usually sits near the top of the chart, so you were born close to midday, or near the bottom, so you were born close to midnight. Near the top, the friction plays out in public, at work and in your reputation. Near the bottom, it plays out at home and in the private self you build away from view.',
+    'With the Sun square the Ascendant, the engine and the face pull in different directions. The Sun usually sits near the top of the chart, so you were born close to midday, or near the bottom, so you were born close to midnight. Near the top, the friction plays out in public and at work. Near the bottom, it plays out at home and in the private self you build away from view.',
   ],
   quote: 'With the Sun square the Ascendant, you become yourself the way a blade gets sharp: by meeting resistance.',
   best: {
@@ -26,7 +26,7 @@ export const SUN_SQUARE_ASCENDANT: AspectCopy = {
     ],
     lines: {
       love: 'Love that grows past a rocky first impression into deep, honest knowing.',
-      career: 'Ambition that climbs, built through effort, setbacks and stubborn learning.',
+      career: 'Ambition that climbs, built through effort and stubborn learning.',
       money: 'Earns through hard won skill, often with a slow start and a strong finish.',
     },
     love: [
@@ -55,7 +55,7 @@ export const SUN_SQUARE_ASCENDANT: AspectCopy = {
     overview: [
       'The hard side of Sun square Ascendant is feeling misread. You walk into a room meaning to be friendly and someone thinks you are cold. You speak up from nerves and they hear arrogance. Over time, this can make you guarded. You may start to expect people to get you wrong, and act defensive before they have a chance.',
       'There can also be an inner tug of war. Your will wants one thing and your manner does another. You want to lead and your body goes shy. Or you long for privacy and your face seems to invite every stranger in. The mismatch is tiring, like driving with the parking brake half on.',
-      'Some people with this square push too hard to close the gap. They overwork, overtrain or overexplain. Each new goal becomes a test of whether they finally measure up. The way back is to see the friction as a teacher. You never needed to be smooth to be worth something.',
+      'Some people with this square push too hard to close the gap. They overwork or overexplain. Each new goal becomes a test of whether they finally measure up. The way back is to see the friction as a teacher. You never needed to be smooth to be worth something.',
     ],
     lines: {
       love: 'Mixed signals, defensive first dates, and fights over how something was said.',
@@ -100,7 +100,7 @@ export const SUN_SQUARE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Sun square Ascendant mean in a birth chart?',
-      a: 'It means the Sun was about 90 degrees from your rising degree at birth, within 6 degrees. Your core self and your outer manner work at cross purposes. People may misread you at first. Over time, the friction builds strength, self knowledge and a powerful drive.',
+      a: 'It means the Sun was about 90 degrees from your rising degree at birth, within 6 degrees. Your core self and your outer manner work at cross purposes. People may misread you at first. Over time, the friction builds strength and a powerful drive.',
     },
     {
       q: 'Was I born at noon or midnight with this aspect?',
@@ -120,7 +120,7 @@ export const SUN_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter whether the Sun is near the top or bottom of my chart?',
-      a: 'Yes. Near the top, in the 10th house area, the square plays out in career and public life. Near the bottom, in the 4th house area, it plays out at home, in family and in your private sense of self. Both build strength, each in a different setting.',
+      a: 'Yes. Near the top, in the 10th house area, the square plays out in career and public life. Near the bottom, in the 4th house area, it plays out at home and in your private sense of self. Both build strength, each in a different setting.',
     },
   ],
 };

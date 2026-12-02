@@ -86,7 +86,7 @@ export const SUN_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   growth: [
     'The main lesson for Sun bi-quintile Ascendant is patience with your own bloom. Trust that your gift is real even while it is still forming. Give it time and steady attention, like a gardener who plants bulbs in fall and waits through winter for spring.',
-    'Learn from every chapter. Each job, move or heartbreak adds something to your style. Keep a journal of what you learn about yourself. Over the years, you will see a pattern, and that pattern is the shape of your gift.',
+    'Learn from every chapter. Each job or heartbreak adds something to your style. Keep a journal of what you learn about yourself. Over the years, you will see a pattern, and that pattern is the shape of your gift.',
     'Finally, share what you find. When your style comes into its own, use it to help others who feel slow or out of step. Your story tells them that late blooms are real and often the loveliest. That may be the deepest gift this aspect holds.',
   ],
   faq: [

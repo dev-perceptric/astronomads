@@ -35,7 +35,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
       'You also help each other grow. The sextile is a give and take angle. You might push a shy partner to apply for the job, while they push you to finish the guitar lessons you keep putting off. Love works best for you as a team, with two people cheering from the same side of the field.',
     ],
     career: [
-      'At work, Sun sextile Ascendant does well wherever people skills meet purpose. Teaching, writing, local media, sales and nonprofit work all use it. You present ideas clearly, and people trust them. A Sun near the 11th house may shine in teams and big groups, while a Sun near the 3rd house may thrive with words, short trips and local work.',
+      'At work, Sun sextile Ascendant does well wherever people skills meet purpose. Teaching, writing, local media, sales and nonprofit work all use it. You present ideas clearly, and people trust them. A Sun near the 11th house may shine in teams and big groups, while a Sun near the 3rd house may thrive with words and local work.',
       'Your network is a real asset. Many of your best jobs may come through someone who knew someone. Keep in touch with old coworkers and say yes to the occasional coffee. The sextile rewards a little effort with a lot of goodwill. A single thank you note can open a door five years later.',
     ],
     money: [
@@ -48,7 +48,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     actions: [
       'In action, the sextile works best when you take the first small step. You send the message or sign up for the workshop. Things tend to move from there. You rarely need to push hard, since one move leads to the next, like a row of dominoes set up by a friendly hand.',
-      'You also move well with others. Group projects, team sports and community events bring out your best. You might organize a street cleanup and find that half the block shows up because you asked each person by name. Your energy gathers people, and it makes hard tasks feel lighter for everyone.',
+      'You also move well with others. Group projects and team sports bring out your best. You might organize a street cleanup and find that half the block shows up because you asked each person by name. Your energy gathers people, and it makes hard tasks feel lighter for everyone.',
     ],
   },
   strained: {
@@ -98,7 +98,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Sun sextile Ascendant mean in a birth chart?',
-      a: 'It means the Sun was about 60 degrees from your rising degree at birth, within 4 degrees. Your core self and your outer manner support each other. People find you easy to approach, and chances often come through friends, talk and groups. The gift grows when you act on it.',
+      a: 'It means the Sun was about 60 degrees from your rising degree at birth, within 4 degrees. Your core self and your outer manner support each other. People find you easy to approach, and chances often come through friends and groups. The gift grows when you act on it.',
     },
     {
       q: 'What time of day does Sun sextile Ascendant suggest?',
@@ -110,7 +110,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Sun sextile Ascendant lucky?',
-      a: 'It brings a kind of social luck: good timing, helpful people and an easy manner. That luck depends on use. A sextile is an open invitation, so it pays off most for people who say yes, follow up and ask for what they want.',
+      a: 'It brings a kind of social luck: good timing and helpful people. That luck depends on use. A sextile is an open invitation, so it pays off most for people who say yes and follow up.',
     },
     {
       q: 'How is a sextile different from a trine between the Sun and Ascendant?',
@@ -118,7 +118,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter which house the Sun is in?',
-      a: 'Yes. With the Sun near the 3rd house, the sextile works through words, siblings, neighbors and learning. With the Sun near the 11th, it works through friends, teams and hopes for the future. Both are social, and each points your purpose toward a different kind of company.',
+      a: 'Yes. With the Sun near the 3rd house, the sextile works through words, siblings, neighbors and learning. With the Sun near the 11th, it works through friends and hopes for the future. Both are social, and each points your purpose toward a different kind of company.',
     },
   ],
 };
