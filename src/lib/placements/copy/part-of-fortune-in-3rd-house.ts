@@ -93,7 +93,7 @@ export const PART_OF_FORTUNE_IN_3RD_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "Start by protecting your mind. Choose what you feed it as carefully as you choose your food. Trade an hour of scrolling for a book, a podcast that teaches you something, or a long talk with a friend. Notice how your mood shifts. Your Part of Fortune in the 3rd house grows when your daily inputs are rich and calm instead of loud and endless. Even one screen free hour before bed can change how you wake up.",
+    "Protect your mind first. Choose what you feed it as carefully as you choose your food. Trade an hour of scrolling for a book, a podcast that teaches you something, or a long talk with a friend. Notice how your mood shifts. Your Part of Fortune in the 3rd house grows when your daily inputs are rich and calm instead of loud and endless. Even one screen free hour before bed can change how you wake up.",
     "Build your local web on purpose. Learn the names of your neighbors. Shop at the same small stores. Say yes to the street party or the library book club. Offer help when you can. These small ties are where your luck lives. The more people near you who know and trust you, the more good news finds its way to your door, often at the exact moment you need it.",
     "Practice clear speech. Before a hard conversation, write down the one thing you most want the other person to hear. Say it first, in plain words. Then listen. This habit helps in love, at work and with family. It also trains your quick mind to slow down and choose words with care, which keeps your reputation for kindness strong. Over time people come to trust that what you say is what you mean.",
     "Look at your siblings, cousins or close neighbors as part of your luck. If those ties are warm, nurture them with regular calls or visits. If they are tense, consider one small step toward repair, like a friendly message or a shared meal. You do the work for yourself, whatever the outcome. Many people with this placement find that easing an old sibling tension opens up an easy flow in their whole daily life.",
@@ -126,7 +126,7 @@ export const PART_OF_FORTUNE_IN_3RD_HOUSE: PlacementCopy = {
     },
     {
       q: 'What Moon phase goes with a 3rd house Part of Fortune?',
-      a: 'The Part sits as far from the Ascendant as the Moon sits from the Sun. In the 3rd house that gap is usually two to three signs, a wide crescent near the half Moon. Day births tend to fall in the waxing phase and night births in the waning one. Unequal house sizes make this a rough guide only.',
+      a: 'Count from your Ascendant to your Part and you get the same gap as from your Sun to your Moon. In the 3rd house that gap is usually two to three signs, a wide crescent near the half Moon. Day births tend to fall in the waxing phase and night births in the waning one. Unequal house sizes make this a rough guide only.',
     },
     {
       q: 'Is the Part of Fortune in the 3rd house good for students?',

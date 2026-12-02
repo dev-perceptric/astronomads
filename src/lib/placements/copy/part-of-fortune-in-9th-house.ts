@@ -88,7 +88,7 @@ export const PART_OF_FORTUNE_IN_9TH_HOUSE: PlacementCopy = {
     ],
     actions: [
       "When you feel trapped, you may bolt. You quit the job by email, buy a one way ticket or cut off a friend who challenged your view. These exits feel brave in the moment. A few months later, the same problem often turns up at the new address, because the restlessness traveled with you in the same suitcase as your shoes.",
-      "Another undeveloped habit is the soapbox. You may post long rants online, correct people at parties or turn a simple question into a lecture. Some people with this placement mean well and simply love ideas, yet others hear arrogance. Friendships thin out, the group chat goes still when you post, and the invitations that might have brought luck stop coming.",
+      "Another undeveloped habit is the soapbox. You may post long rants online, correct people at parties or turn a simple question into a lecture. Some people with this placement mean well and simply love ideas, yet others hear arrogance. Friendships thin out, the replies under your posts dry up, and the invitations that might have brought luck stop coming. The people who stay are often the ones who agree with you, which shrinks your world further.",
       "Before you bolt or preach, pause for one full day. Write down what you are running from, or why you need to be right. Then ask one person you trust for their view, and listen to the end without planning your reply. Often the urge passes, and the next step turns out to be smaller and wiser than the leap you planned.",
     ],
   },

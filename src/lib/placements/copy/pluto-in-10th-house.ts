@@ -69,7 +69,7 @@ export const PLUTO_IN_10TH_HOUSE: PlacementCopy = {
     love: [
       "Career may come first every time on the undeveloped side, and love pays for it. You might miss an anniversary dinner because a client calls, then miss the next one too. A partner may start to feel like an assistant to your success, there to host dinners and smile at events. Or you may see a partner as a symbol of status, choosing someone who looks good on your arm more than someone who truly knows you.",
       "Competition can creep into love too. If your partner gets a promotion, you might feel threatened instead of proud. You may compare salaries, titles or praise in ways that turn a marriage into a contest. One couple might stop sharing good news with each other because each one secretly fears the other will feel small. That silence slowly turns two allies into rivals sharing a house.",
-      "Healing starts with protecting time for love the way you protect time for work. Put date nights in the calendar like meetings, and keep them. Ask your partner what they need from you, and listen without defending your schedule. Celebrate their wins loudly. People with this placement who learn this in mid life often find that a strong home life makes them stronger leaders, because they stop running on fear.",
+      "Protect time for love the way you protect time for work. Put date nights in the calendar like meetings, and keep them. Ask your partner what they need from you, and listen without defending your schedule. Celebrate their wins loudly. People with this placement who learn this in mid life often find that a strong home life makes them stronger leaders, because they stop running on fear.",
     ],
     career: [
       "Clashing with every boss you have is one of the clearest signs of this side. You may resent being told what to do, push back in meetings and slip around rules you find pointless. A person with this side active might get fired after a heated argument with a director in front of the whole team, then repeat the pattern at the next job. The real fight is often with an old authority from childhood.",
@@ -79,7 +79,7 @@ export const PLUTO_IN_10TH_HOUSE: PlacementCopy = {
     money: [
       "Wealth can turn into a scoreboard. You might lease a car that eats a third of your pay because of how it looks in the company car park. You may judge yourself and others by income, title or the size of a house. Each new raise brings only a short thrill before you start chasing the next one, and the finish line keeps moving.",
       "Fear of losing it all can also shape your money life. Someone who grew up watching a parent lose a business may hoard savings and still lie awake at night, sure that ruin is one bad year away. Or they may take huge risks to prove they are untouchable. Both patterns come from the same fear. Naming it, often with a therapist or a trusted friend, helps money become a tool again.",
-      "A healthy fix is to define enough. Write down what you truly need to feel safe and what you want for your family and your future. Once you reach it, give some of the extra to causes or people you believe in. Some people overshoot and pour everything into status. Others, especially with a strong Saturn, need help allowing themselves to enjoy what they earned.",
+      "Decide what enough looks like. Write down what you truly need to feel safe and what you want for your family and your future. Once you reach it, give some of the extra to causes or people you believe in. Some people overshoot and pour everything into status. Others, especially with a strong Saturn, need help allowing themselves to enjoy what they earned.",
     ],
     feelings: [
       "This side, when it hurts, feels like a constant fear of being seen as a failure. The night before a performance review, you may lie awake rehearsing answers to criticism no one has yet spoken. A small mistake at work can feel like a disaster that everyone will remember. That fear keeps you running, and it rarely lets you rest.",
@@ -89,7 +89,7 @@ export const PLUTO_IN_10TH_HOUSE: PlacementCopy = {
     actions: [
       "You may work all the time and still feel behind. You check your phone during your child's school play, answer emails at midnight and treat holidays as a chance to catch up. You may refuse to delegate because no one else does it right, then resent carrying everything alone. The body often pays first, through tension headaches, poor sleep or an old injury that flares under stress.",
       "You might also hold grudges against old bosses or rivals for years. A manager who passed you over for promotion in your twenties may still live rent free in your mind in your forties. You may spend energy proving them wrong instead of building what you love. Or you may become controlling with your own team, repeating the very style you hated in others.",
-      "When you notice yourself grasping for control or overworking, pause and ask what you are trying to prove, and to whom. Often the answer is a parent or an old boss. Then choose one action that serves your real goals instead of that old audience. People with this placement who practice this find that their power grows, because it stops being spent on ghosts.",
+      "Grasping for control or overworking usually hides a question: what are you trying to prove, and to whom? Often the answer is a parent or an old boss. Then choose one action that serves your real goals instead of that old audience. People with this placement who practice this find that their power grows, because it stops being spent on ghosts.",
     ],
   },
   growth: [
@@ -130,7 +130,7 @@ export const PLUTO_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if my Pluto is near the 11th house cusp?',
-      a: 'A planet within a few degrees of the next house often colors that house too. Pluto near the 11th house cusp can tie your career to groups, networks and causes. You may gain power through allies, lead an organization or find that your work serves a larger community goal. Read the Pluto in the 11th house page as well.',
+      a: 'Close to a cusp, a planet tends to blend the two houses it sits between. Pluto near the 11th house cusp can tie your career to groups, networks and causes. You may gain power through allies, lead an organization or find that your work serves a larger community goal. Read the Pluto in the 11th house page as well.',
     },
     {
       q: 'Do I need an exact birth time for Pluto in the 10th house?',

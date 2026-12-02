@@ -59,7 +59,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     overview: [
       "Left undeveloped, Pluto in the 8th house can turn depth into obsession and trust into control. You may feel a constant fear of loss: of a partner, of money, of your own power. A man with this side active keeps a second bank account his wife knows nothing about, telling himself it is only for safety. Secrets grow, jealousy grows, and the urge to control shared money or a partner's behavior can become strong.",
       "Some people with this placement live through a crisis early, like the sudden death of a parent or a family money disaster, and carry that fear for years. They may stay on guard, braced for the next loss. That can show as clinging, or as pushing people away before they can leave. A teenager who lost a father young may grow into an adult who never lets a partner see them cry.",
-      "This side tends to flare in times of big change: a death, a divorce, a large debt, a move far from home. A hard aspect from Mars can make conflicts about sex or money feel like war. A hard Moon aspect can tie the fear to early childhood. Seeing these patterns clearly is the first step. Undeveloped is a starting point, and many people turn this side around in their thirties and forties with honest work.",
+      "Big changes wake it up: a death, a divorce, a large debt, a move far from home. A hard aspect from Mars can make conflicts about sex or money feel like war. A hard Moon aspect can tie the fear to early childhood. Seeing these patterns clearly is the first step. Undeveloped is a starting point, and many people turn this side around in their thirties and forties with honest work.",
     ],
     lines: {
       love: 'Jealousy, power struggles in intimacy and fear of being left.',
@@ -69,7 +69,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     love: [
       "Intimacy can turn into a power game on the undeveloped side. You may feel jealous of a partner's past, asking again and again about an ex until the partner dreads the topic. You might use sex as a reward or a punishment, holding back warmth after a fight to make a point. Or you may check their messages while they shower. The fear underneath is often simple: if I let myself need you, you will hurt me.",
       "Some people with this placement swing the other way and never let anyone in. A woman in her thirties may date for years, always ending things just as they start to feel real. She says she has high standards. The truth is that closeness feels like danger. Both patterns, the grip and the wall, come from the same place. Naming that place, often with a therapist, is how the pattern begins to loosen.",
-      "Healing starts with small acts of trust. Tell a partner one real fear and see what they do with it. Let them see your phone without being asked, and ask nothing in return. Notice when you want to test them and pause instead. People who do this over a year or two often find that love starts to feel less like a fight for survival and more like rest.",
+      "Small acts of trust are the medicine. Tell a partner one real fear and see what they do with it. Let them see your phone without being asked, and ask nothing in return. Notice when you want to test them and pause instead. People who do this over a year or two often find that love starts to feel less like a fight for survival and more like rest.",
     ],
     career: [
       "Office life brings its own trap: digging for secrets about colleagues and using them for leverage. You may know who is having an affair, who is about to be fired, and who padded their expenses, and you may feel a rush of power from holding that information. Over time, people start to fear you instead of trust you, and that fear can close doors you never see.",
@@ -79,7 +79,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     money: [
       "Debt that grows in the dark is the classic money problem here. You might use buy now pay later apps until the small payments stack into a wall, then avoid opening the email. Or you may control a partner's spending so tightly that they have to ask for every coffee. Money becomes a way to hold power or to hide fear instead of a tool for living.",
       "Inheritance can bring out the worst. A family that seemed close splits apart over a grandmother's ring or the sale of the old house. Siblings stop speaking for years over a few thousand dollars. With this placement, you may feel that money from family carries love or betrayal, and you fight for it as if your worth depends on it. Seeing that the fight is really about love can soften it.",
-      "The fix is daylight. Write down every debt, every account and every shared bill in one place, and look at it once a month. If you are in a partnership, share the list. If you fear an inheritance fight, ask your parents to write clear wishes while they are well. If Jupiter touches your Pluto, gambling and big risky bets are the thing to watch.",
+      "Daylight is the cure. Write down every debt, every account and every shared bill in one place, and look at it once a month. If you are in a partnership, share the list. If you fear an inheritance fight, ask your parents to write clear wishes while they are well. If Jupiter touches your Pluto, gambling and big risky bets are the thing to watch.",
     ],
     feelings: [
       "Living with this side active can feel like carrying a constant fear of loss. Your partner is twenty minutes late driving home in the rain, and by minute ten you have imagined the crash, the phone call and the funeral. That rush of dread is exhausting. Under it is often an old wound: a loss that came too early, before you had the tools to grieve it.",
@@ -89,7 +89,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     actions: [
       "Undeveloped, you may snoop, keep score or plan revenge. A coworker takes credit for your idea, and instead of saying so, you spend weeks gathering proof of their mistakes to bring down later. You may also cut people off completely and suddenly, blocking a friend of fifteen years over one comment. These actions feel like power in the moment and leave you lonelier over time.",
       "You might also hold on far past the point of sense. Staying in a dead marriage because the shared mortgage is too complex, or keeping a failing investment because selling would mean admitting a loss, are both versions of this. The undeveloped form fears endings so much that it lets things rot instead of closing them. Learning that a clean ending can be an act of care changes everything.",
-      "When you notice the urge to control, snoop or strike back, pause for one full day before acting. Ask yourself what you are afraid of losing. Then say that fear out loud to someone you trust, or write it down. People with this placement who build this habit often find that most of their sharp actions were really attempts to feel safe, and that safety can come from honesty instead.",
+      "Give any urge to control, snoop or strike back a full day of waiting before you act on it. Ask yourself what you are afraid of losing. Then say that fear out loud to someone you trust, or write it down. People with this placement who build this habit often find that most of their sharp actions were really attempts to feel safe, and that safety can come from honesty instead.",
     ],
   },
   growth: [
@@ -130,7 +130,7 @@ export const PLUTO_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if my Pluto is close to the 9th house cusp?',
-      a: 'A planet within a few degrees of the next house often colors that house too. Pluto near the 9th house cusp can link your deep changes to travel, study or faith. A crisis may send you abroad, or a loss may lead you to philosophy or religion. Read the Pluto in the 9th house page as well and see which parts fit.',
+      a: 'House lines are soft edges, and a Pluto sitting just before one leaks into the next. Pluto near the 9th house cusp can link your deep changes to travel, study or faith. A crisis may send you abroad, or a loss may lead you to philosophy or religion. Read the Pluto in the 9th house page as well and see which parts fit.',
     },
     {
       q: 'How can I tell which house my Pluto is in?',

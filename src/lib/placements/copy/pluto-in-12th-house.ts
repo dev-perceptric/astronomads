@@ -59,7 +59,7 @@ export const PLUTO_IN_12TH_HOUSE: PlacementCopy = {
     overview: [
       "Undeveloped, Pluto in the 12th house can turn its power against you. Self sabotage is a common theme. A person with this side active might finish a strong job application, hover over the send button for twenty minutes, then close the laptop and tell no one. You may undo your own progress right when things start to go well, without knowing why. Hidden fears, buried anger and secret struggles can shape your life from behind the scenes.",
       "Family ghosts often play a part. You may carry a pattern or a pain that began generations ago, like a grandfather's drinking no one ever mentions or a loss that was never mourned. These things can live in you as nameless anxiety or a heavy sadness that seems to come from nowhere. Until you bring them into the light, they keep shaping your choices without your consent.",
-      "This side tends to grow louder in times of stress, illness or isolation, and in the years right before a major life change. A hard Moon contact can tie the fears to childhood and a parent's hidden struggles. A hard Mars contact can turn the anger inward, into exhaustion or illness. The undeveloped side is a starting point, and many people turn it around with patient inner work.",
+      "Stress, illness and isolation make it louder, and so do the years right before a major life change. A hard Moon contact can tie the fears to childhood and a parent's hidden struggles. A hard Mars contact can turn the anger inward, into exhaustion or illness. The undeveloped side is a starting point, and many people turn it around with patient inner work.",
     ],
     lines: {
       love: 'Secret affairs, hidden feelings and rescuing partners who drag you down.',
@@ -69,7 +69,7 @@ export const PLUTO_IN_12TH_HOUSE: PlacementCopy = {
     love: [
       "Love can become a place of secrets. You may hide your true feelings for years, carrying a crush on a friend you never tell, or keep a relationship hidden from family. Some people with this placement fall into affairs or double lives, drawn to love that must stay in the shadows. The secrecy feels safe at first. Over time, it can grow heavy and lonely.",
       "You may also try to rescue partners who are struggling with addiction, depression or chaos. A woman with this side active might spend six years covering for a partner's drinking, calling his boss to say he is sick and hiding the bottles before her parents visit. You give and give, hoping your love will heal them, and lose yourself in the process.",
-      "The way back starts with naming what is hidden. Tell one trusted person the truth about your relationship, out loud. Notice if you keep choosing people who need saving or who can never fully show up. A counselor can help you see the pattern. People with this placement who do this work often find, in their forties, a love that feels open and safe instead of secret and heavy.",
+      "Naming what is hidden opens the door back. Tell one trusted person the truth about your relationship, out loud. Notice if you keep choosing people who need saving or who can never fully show up. A counselor can help you see the pattern. People with this placement who do this work often find, in their forties, a love that feels open and safe instead of secret and heavy.",
     ],
     career: [
       "Feeling invisible at work is a common struggle. You might do the hardest, most important work on a team while others take the credit, and stay silent about it. A research assistant with this side active may write half of a major paper and see only someone else's name on the cover. Over time, resentment builds, and you may leave suddenly without ever having asked for what you deserved.",
@@ -79,7 +79,7 @@ export const PLUTO_IN_12TH_HOUSE: PlacementCopy = {
     money: [
       "Money can become a hidden struggle. You might spend in secret, buying things late at night and hiding the boxes, or carry a debt that no one in your life knows about. Bank statements may pile up unopened in a drawer because looking feels unbearable. The hiding often hurts more than the debt itself, because it cuts you off from help.",
       "You may also lose money by avoiding it. Missed deadlines for tax forms, forgotten bills that turn into fines, or an insurance claim you never filed are all versions of this. Some people with this placement give money away to people who keep asking, like a sibling who always needs a loan, because saying no feels impossible. The leaks add up over the years, one small drip at a time.",
-      "The fix is gentle daylight. Choose one afternoon, make tea and open every envelope, then write the total on one page. Tell one trusted person what you found. Set up automatic payments for the basics so they happen without willpower. People who take this first step often find the problem was smaller than the fear, and that relief alone gives them energy to keep going.",
+      "Go gently, and open the curtains a little at a time. Choose one afternoon, make tea and open every envelope, then write the total on one page. Tell one trusted person what you found. Set up automatic payments for the basics so they happen without willpower. People who take this first step often find the problem was smaller than the fear, and that relief alone gives them energy to keep going.",
     ],
     feelings: [
       "Nameless dread can be the hardest part of this placement. You might wake in the night with your heart racing and no idea why, or feel a heavy sadness settle over a sunny afternoon. These feelings can seem to come from nowhere, which makes them scary. Often they come from old pain, your own or your family's, that has never been given words.",
@@ -89,7 +89,7 @@ export const PLUTO_IN_12TH_HOUSE: PlacementCopy = {
     actions: [
       "Escapism is the most common undeveloped action. You might sleep twelve hours on weekends, scroll until dawn, drink alone or lose yourself in games or fantasy worlds to avoid feeling. Some people with this placement vanish for days, turning off their phone and ignoring every message. The escape brings relief at first, then guilt, then a stronger urge to escape again.",
       "Self sabotage shows up in action too. You might cancel plans at the last minute, skip the doctor's appointment you need, or start an argument right before a big step forward. These moves often happen fast, before you can think. Later, you may wonder why you did it. The answer usually lies in an old fear that success or closeness is dangerous.",
-      "When you notice the urge to escape or undo your own progress, pause and name the feeling under it, even with one word: scared, angry, ashamed. Then do one small thing that keeps you connected, like sending a short text to a friend or stepping outside for five minutes. Those tiny actions, repeated, slowly build a bridge from your hidden world back to the light.",
+      "The moment the urge to escape or undo your progress shows up, name the feeling under it, even with one word: scared, angry, ashamed. Then do one small thing that keeps you connected, like sending a short text to a friend or stepping outside for five minutes. Those tiny actions, repeated, slowly build a bridge from your hidden world back to the light.",
     ],
   },
   growth: [
@@ -130,7 +130,7 @@ export const PLUTO_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Does Pluto in the 12th house cause addiction?',
-      a: 'No single placement causes addiction. Pluto here can bring a pull toward escape when feelings get too heavy, and that pull can show as drinking, scrolling, sleeping too much or other habits. Knowing this tendency helps. Building healthy outlets for hard feelings, and asking for help early, turns the same depth into strength and often into a calling to help others.',
+      a: 'Astrology never pins addiction on one placement. Pluto here can bring a pull toward escape when feelings get too heavy, and that pull can show as drinking, scrolling, sleeping too much or other habits. Knowing this tendency helps. Building healthy outlets for hard feelings, and asking for help early, turns the same depth into strength and often into a calling to help others.',
     },
     {
       q: 'How do I find my 12th house?',

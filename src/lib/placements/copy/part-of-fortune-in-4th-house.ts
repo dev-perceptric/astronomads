@@ -69,7 +69,7 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     love: [
       "In love, the undeveloped side can blur the line between partner and parent. You may look for someone to give you the care you missed as a child, or slip into caring for a partner like a child. A woman might find herself reminding her husband to wear a coat and packing his lunch, then feeling unseen when he never asks about her day. Either way, the balance tips, and closeness turns into duty on one side and drift on the other.",
       "Moodiness can cause trouble too. You may pull back into your shell when you feel hurt, expecting your partner to guess what is wrong. A door closed a little harder than usual is meant as a message, yet the message rarely gets through. Old family patterns, like silent treatments or loud fights, can repeat in your own home before you notice them. Hearing yourself use your father's exact words in an argument can be a jolting wake up call.",
-      "The fix is to name your feelings early and in simple words. Say I feel lonely tonight instead of going quiet. Look at which family habits you want to keep and which you want to leave behind. A partner can be a teammate in building a new kind of home, one that heals instead of repeats. Couples who do this work often say their home feels lighter within a year, and that their children grow up with fewer of the old ghosts.",
+      "Name your feelings early, in the plainest words you have. Say I feel lonely tonight instead of going quiet. Look at which family habits you want to keep and which you want to leave behind. A partner can be a teammate in building a new kind of home, one that heals instead of repeats. Couples who do this work often say their home feels lighter within a year, and that their children grow up with fewer of the old ghosts.",
     ],
     career: [
       "At work, the undeveloped side may hide. You might turn down chances because they mean travel, a move or time away from home. Or you might stay in a job you dislike because it is close to family and feels safe. An accountant who loves her work yet refuses every promotion that requires a monthly trip may watch younger coworkers pass her for years. Safety is good for you, yet too much of it can shrink your world.",
@@ -79,7 +79,7 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     money: [
       "With money, the undeveloped side can sink too much into the house. Renovations that never end, furniture you cannot afford or a mortgage that stretches you thin can drain your wellbeing. A couple who redoes the kitchen twice in five years, chasing a feeling of safety, may end up with a beautiful room and a frightening credit card bill. The home meant to make you feel safe starts to feel like a burden you carry on your back.",
       "Family money can also get tangled. You might lend to relatives who never pay back, feel guilty about an inheritance or fight with siblings over a parent's estate. A will read at a lawyer's office can reopen wounds older than anyone in the room. These knots can drain your peace far more than the money itself. Clear agreements and honest talks, set down on paper, help keep love and money from poisoning each other.",
-      "A steady plan helps. Set a clear budget for the home and stick to it. Write down any loans to family, even small ones. Build a cushion so that one surprise repair cannot shake your sense of safety. Your fortune in the 4th house grows when the home serves you, and when your family money supports love instead of guilt. A modest emergency fund labeled roof can do wonders for your sleep.",
+      "Give the house a firm budget and treat it like a bill you owe. Write down any loans to family, even small ones. Build a cushion so that one surprise repair cannot shake your sense of safety. Your fortune in the 4th house grows when the home serves you, and when your family money supports love instead of guilt. A modest emergency fund labeled roof can do wonders for your sleep.",
     ],
     feelings: [
       "On hard days, you may feel deeply homesick, even when you are home. A longing for a past that may never have been as good as you remember can fill you with sadness. You might also feel unsafe in your own space after a move, a breakup or a family loss. Someone with this placement might drive past their childhood home on a rainy evening, park across the street and sit there for an hour without knowing why.",
@@ -122,7 +122,7 @@ export const PART_OF_FORTUNE_IN_4TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What Moon phase matches a 4th house Part of Fortune?',
-      a: 'The Part sits as far from the Ascendant as the Moon sits from the Sun. A 4th house Part usually means the two lights were about a quarter of the sky apart, near a half Moon. Day births tend toward the first quarter and night births toward the last quarter. House sizes vary, so this is a guide only.',
+      a: 'Your Part of Fortune mirrors the spacing of the Sun and Moon. A 4th house Part usually means the two lights were about a quarter of the sky apart, near a half Moon. Day births tend toward the first quarter and night births toward the last quarter. House sizes vary, so this is a guide only.',
     },
     {
       q: 'How do I find my Part of Fortune house?',

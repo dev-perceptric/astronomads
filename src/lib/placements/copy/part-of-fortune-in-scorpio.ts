@@ -20,7 +20,7 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
   quote: 'Your best luck is often waiting on the other side of the hard part.',
   best: {
     overview: [
-      "When this placement is developed, you have a rare gift: you get stronger in hard times. A woman whose family hardware store flooded spent one week crying and the next three filing claims, calling suppliers and borrowing from a cousin. The shop reopened with a better layout and twice the trade. That pattern repeats in your life. A loss clears the ground, you rebuild with what you learned, and the new version works far better than the old one ever did.",
+      "Developed, this fortune hands you a rare gift: you get stronger in hard times. A woman whose family hardware store flooded spent one week crying and the next three filing claims, calling suppliers and borrowing from a cousin. The shop reopened with a better layout and twice the trade. That pattern repeats in your life. A loss clears the ground, you rebuild with what you learned, and the new version works far better than the old one ever did.",
       "Trust is the root of your fortune. You are slow to let people in, but once you do, the bond is deep and lasting. Those few close people often become the source of your best luck: a friend who lends you the deposit, a partner who backs your risky plan, a mentor who tells you the truth about your work when everyone else is polite. You give the same loyalty back, and over the years this small circle becomes a kind of wealth.",
       "Your instincts are sharp. You sense what lies under the surface of a deal, a room or a person, and you are usually right. In its developed form, this skill helps you avoid bad partners, spot good investments early and know when a friend needs help before they say a word. You also find real renewal in endings. Clearing out a closet, closing a chapter or letting a stale friendship fade leaves you lighter, and fresh luck tends to follow soon after.",
     ],
@@ -84,7 +84,7 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
     feelings: [
       "The undeveloped side holds on to pain for a very long time. You might be driving home and suddenly replay an argument from six years ago, word for word, feeling the same anger as if it were yesterday. Old betrayals stay fresh. You may refuse to forgive, telling yourself it keeps you safe. In practice, the grudge keeps the hurt alive and ties you to the very person you wanted to escape.",
       "Your feelings can also swing between full intensity and full shutdown. When something hurts too much, you may go cold, cutting someone off without a word. People around you feel the freeze and have no idea what caused it. You may feel numb for weeks, then flooded. This all or nothing pattern is exhausting, and it often comes from never having had a safe place to feel things in small, manageable doses.",
-      "Find a place where your feelings can come out in full: a therapist, a journal, a long run, a boxing class. Mars rules this sign in the old tradition, so your body wants to move the intensity through it. Stress, isolation and lack of sleep make the undeveloped side louder. Honest friends, steady exercise and one person who can hear your darkest thought without leaving make it softer. Forgiveness, when you are ready, is for your own freedom.",
+      "Find a place where your feelings can come out in full: a therapist, a journal, a long run, a boxing class. Mars rules this sign in the old tradition, so your body wants to move the intensity through it. The pull toward old grudges grows strongest on nights with little sleep and too much time alone. A hard workout and one person who can hear your darkest thought without leaving weaken it fast. Forgiveness, when you are ready, is for your own freedom.",
     ],
     actions: [
       "Burning bridges comes far too easily to the undeveloped side. Hurt by a friend, you cut them off completely. Frustrated with a job, you quit in a blaze, sending the email at midnight. These endings feel powerful in the moment and can leave you with fewer allies than you need. The urge to end things is part of your gift for renewal. The undeveloped form simply uses it too fast and too often.",
@@ -130,7 +130,7 @@ export const PART_OF_FORTUNE_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'What if I have Taurus rising and Part of Fortune in Scorpio?',
-      a: "Then your Part of Fortune sits opposite your Ascendant, which means you were born close to a full Moon. In whole sign houses it falls in your 7th house. Your steady, comfort loving nature finds its luck through a deep partner who brings intensity and change into your life. Close bonds and shared money tend to be where your fortune grows.",
+      a: "That pairing tells you something about your birth: the Moon was close to full, because the point lands opposite your rising sign. Counted in whole signs, your fortune sits in the 7th house of partners. You come across as calm and steady, yet your luck asks for someone who stirs you up. A deep, honest partner and money you share openly are where your fortune grows.",
     },
     {
       q: 'Is the Part of Fortune important in astrology?',
