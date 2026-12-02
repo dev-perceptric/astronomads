@@ -111,8 +111,8 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
       a: 'Both are friendly. A trine flows on its own, like a talent you barely notice. A sextile asks for a small push before it pays off. With Mercury sextile Venus, the talks and plans are easy once started, yet someone has to start them. Many people find that the push makes the bond feel earned.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person tends to bring ideas and plans. The Venus person tends to bring taste and a sense of what is worth doing. A person of any gender can sit on either side. When the sextile also runs the other way, the pair hand those roles back and forth with ease.',
+      q: 'Which of us brings what to this sextile?',
+      a: 'The Mercury person tends to bring ideas and plans. The Venus person tends to bring taste and a sense of what is worth doing. A person of any gender can sit on either side. When the sextile also runs the other way, the pair hand those roles back and forth with ease.',
     },
     {
       q: 'How common is this contact?',

@@ -51,7 +51,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_VENUS: AspectCopy = {
       'You also find your words have a powerful effect on them. The Venus person listens closely and lets your ideas change their mind. That responsibility can be sweet. It teaches you to speak with care, because you can see how much your voice matters to someone who sees the world so differently.',
     ],
     forB: [
-      'For the Venus person, the Mercury person opens doors to ideas you never explored. They explain a news story or a family puzzle in a way that makes you curious. You may find yourself reading more and asking more questions. Your heart stays the same, yet it gets a sharper set of tools to work with.',
+      'For the Venus person, the Mercury person opens doors to ideas you never explored. They explain a news story or a family puzzle so well that you grow curious. You may find yourself reading more and asking more questions. Your heart stays the same, yet it gets a sharper set of tools to work with.',
       'You also see your values from the outside. The Mercury person sometimes questions what you love, and in answering, you learn why it matters. That makes your choices stronger and more sure. Over time you may trust your own taste more, because it has been tested by someone who truly listened.',
     ],
   },
@@ -115,7 +115,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_VENUS: AspectCopy = {
       a: 'Both planets travel close to the Sun, so within a single birth chart they stay inside about 74 degrees of each other. A full 180 degree opposition is out of reach for one person. Between two people born about half a year apart, though, one person\'s Mercury can sit right across from the other person\'s Venus.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Venus?',
+      q: 'Do the Mercury person and the Venus person feel it differently?',
       a: 'Yes. The Mercury person usually brings the words and the reasons. The Venus person usually brings warmth and a sense of value. Gender has nothing to do with who holds which planet. If the opposition runs both ways, both people swing between the two roles, which can feel rich and a little dizzying.',
     },
     {

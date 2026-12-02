@@ -113,8 +113,8 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
       a: 'Inside one chart, Mercury and Venus never drift more than about 74 degrees apart, since both stay near the Sun. A trine needs 120. Across two charts that limit disappears, because the two people were born at different points in the year. So one person\'s Mercury can easily trine the other person\'s Venus.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person usually feels heard and enjoyed for their mind. The Venus person usually feels understood in their tastes and loved in words. Either role suits any gender. With a double contact, each person\'s Mercury trine the other person\'s Venus, the flow between them tends to feel even stronger.',
+      q: 'Does this trine feel different for each person?',
+      a: 'Each feels it in a different way. The Mercury person usually feels heard and enjoyed for their mind. The Venus person usually feels understood in their tastes and loved in words. Either role suits any gender. With a double contact, each person\'s Mercury trine the other person\'s Venus, the flow between them tends to feel even stronger.',
     },
     {
       q: 'Can a trine be too easy?',
@@ -126,7 +126,7 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
     },
     {
       q: 'Will a birth date be enough to find it?',
-      a: 'In most cases, yes. Mercury and Venus move slowly enough that a date alone pins both down to within a degree or two. The trine counts within 6 degrees on our charts, which means a birth time only matters when the angle sits near that limit or a planet sits on a sign boundary.',
+      a: 'In most cases, yes. Mercury and Venus move slowly enough that a date alone pins both down to a degree or two. The trine counts within 6 degrees on our charts, which means a birth time only matters when the angle sits near that limit or a planet sits on a sign boundary.',
     },
   ],
 };

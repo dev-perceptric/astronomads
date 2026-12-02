@@ -86,7 +86,7 @@ export const SATURN_OPPOSITE_ASCENDANT: AspectCopy = {
   },
   growth: [
     'The main lesson for Saturn opposite Ascendant is to own your Saturn instead of meeting it only in others. Notice the qualities you admire or fear in partners, like discipline or strictness, and ask where they live in you. Then build them on purpose. A person who carries their own weight makes a far better partner.',
-    'Choose partners with your head and your heart. Saturn helps you see character clearly, so use that skill, and also check how you feel around someone. Do you relax? Do you laugh? A good partner offers structure and warmth together, and you deserve both.',
+    'Choose partners with your head and your heart. Saturn helps you see character clearly, so use that skill, and also check how you feel around someone. Do you relax? Do you laugh at their jokes on a slow Sunday morning? A good partner offers structure and warmth together, and you deserve both in equal measure.',
     'Let time work for you. Many people with this aspect find that love and partnership improve after their late twenties, when Saturn makes its first return. The lessons of early relationships turn into wisdom. The right bond often arrives once you have learned to stand on your own.',
   ],
   bySign: [

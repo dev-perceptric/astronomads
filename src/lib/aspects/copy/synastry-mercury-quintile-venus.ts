@@ -7,7 +7,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
   b: 'venus',
   essence: 'Together, one person\'s words and the other person\'s taste make a style of their own, a shared craft that grows sharper with practice.',
   intro:
-    'Mercury quintile Venus in synastry links one person\'s Mercury to the other person\'s Venus at 72 degrees, one fifth of the circle. Mercury is wit and the knack for making things clear. Venus is taste and the sense of what is lovely. The quintile belongs to the fifth harmonic, a family of angles linked with talent and personal style. Between two people it often shows up as a creative spark: something they make better together than apart. The gift is real and specific. It also grows the way any craft does, through hours of practice.',
+    'Mercury quintile Venus in synastry links one person\'s Mercury to the other person\'s Venus at 72 degrees, one fifth of the circle. Mercury is wit and the knack for making things clear. Venus is taste and the sense of what is lovely. The quintile is one of the angles made by cutting the circle into fifths, and those angles are read as talent and flair. Between two people it often shows up as a creative spark: something they make better together than apart. The gift is real and specific. It also grows the way any craft does, through hours of practice.',
   keywords: {
     best: ['creative teamwork', 'shared style', 'clever charm', 'playful wordcraft', 'making things together', 'inside jokes as art', 'tasteful ideas', 'skill grown together'],
     strained: ['talent left idle', 'perfectionism', 'competing for credit', 'clever over kind', 'performing for others', 'a closed little world', 'critique that stings', 'work over love'],
@@ -82,7 +82,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
       'Protect a space for play with no goal. Make something only the two of you will ever see, like a silly song for the dog or a sketch of each other at the kitchen table. Keep it out of the business and off social media. That private art keeps the talent tied to love instead of work.',
     ],
     forA: [
-      'For the Mercury person, trouble shows up as a sense that your ideas are always being edited. The Venus person tweaks your words and changes your plans to make them prettier. You may start to feel your mind matters less than their taste. Or you may push back hard and insist on every detail, which leaves both of you tired.',
+      'For the Mercury person, trouble shows up as a sense that your ideas are always being edited. The Venus person tweaks your words and changes your plans to make them prettier. You may begin to suspect your mind matters less than their taste. Or you may push back hard and insist on every detail, which leaves both of you tired.',
       'Name your role and theirs. Agree that you own the ideas and the words, and they own the look and the feel, or swap on alternate projects. Clear lines let you both relax. Your talent and theirs can then sit side by side without fighting for the same small space.',
     ],
     forB: [
@@ -109,8 +109,8 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
       a: 'They shape the flavor of the talent. A Mercury in Gemini and a Venus in Leo might make playful, showy work, while a Mercury in Taurus and a Venus in Cancer could make something cozy and handmade. A 72 degree angle can join many different sign pairs, so we read the quintile mainly through the two planets.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person tends to bring the ideas and the words. The Venus person tends to bring the taste and the finish. Gender has no say in it. Should the quintile run both ways, the two trade jobs from one project to the next, and their shared style becomes even more their own.',
+      q: 'Who does what in a Mercury quintile Venus pair?',
+      a: 'The Mercury person tends to bring the ideas and the words. The Venus person tends to bring the taste and the finish. Gender has no say in it. Should the quintile run both ways, the two trade jobs from one project to the next, and their shared style becomes even more their own.',
     },
     {
       q: 'How rare is this contact between two people?',

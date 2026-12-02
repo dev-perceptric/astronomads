@@ -83,11 +83,11 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, the hard part is watching your best ideas fall flat with the Venus person. You share something clever, and they look puzzled. You may stop trying, sure they will never get it. Or you may feel lonely in a part of yourself that matters a great deal to you.',
-      'Keep offering, gently and over time. Share one idea a week, without needing instant praise. Show them why it delights you. The bi-quintile responds to patience. One day the Venus person may surprise you by building on an idea you shared a whole year ago.',
+      'Keep offering, gently and over time. Share one idea a week, without needing instant praise. Show them why it delights you, and let them sit with it for a while. The bi-quintile responds to patience. One day the Venus person may surprise you by building on an idea you shared a whole year ago.',
     ],
     forB: [
       'For the Venus person, the gap shows up as taste lost in translation. You show the Mercury person something beautiful, and they respond with analysis or a joke. You may feel unseen in what you love most. Over time you might stop sharing your sense of beauty with them at all.',
-      'Try explaining what moves you, in simple words. "This painting makes me feel calm, like early morning" gives the Mercury person a way in. They often want to understand. Give them time and clues, and they may become the person who appreciates your taste more than anyone.',
+      'Try explaining what moves you, in simple words. "This painting makes me feel calm, like early morning" gives the Mercury person a way in. They often want to understand. Give them time and clues, and they may become the person who appreciates your taste more than anyone else you know.',
     ],
   },
   growth: [
@@ -98,18 +98,18 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
   faq: [
     {
       q: 'How does Mercury bi-quintile Venus work between two people?',
-      a: 'One person\'s Mercury and the other person\'s Venus sit 144 degrees apart, within 2 degrees. This fifth harmonic angle points to a subtle talent that shows itself over time. In a couple or a friendship, it often means a shared knack for making things lovely and clear, which the pair uncover slowly and value deeply.',
+      a: 'One person\'s Mercury and the other person\'s Venus sit 144 degrees apart, within 2 degrees. This fifth harmonic angle points to a subtle talent that shows itself over time. Between partners or friends, it often means a shared knack for making things lovely and clear, which the pair uncover slowly and value deeply.',
     },
     {
       q: 'Can Mercury bi-quintile Venus appear in one birth chart?',
-      a: 'No. Mercury and Venus both stay near the Sun in our sky, so in a single chart the gap between them tops out at about 74 degrees. A bi-quintile needs 144. It forms only between two charts, where the planets of two different birthdays can land anywhere on the circle.',
+      a: 'No. Mercury and Venus both stay near the Sun in our sky, which keeps them within about 74 degrees of each other in any one chart. A bi-quintile needs 144. It forms only between two charts, where the planets of two different birthdays can land anywhere on the circle.',
     },
     {
       q: 'How is a bi-quintile different from a quintile?',
-      a: 'Both come from dividing the circle by five. The quintile, at 72 degrees, tends to show its gift sooner and more clearly. The bi-quintile, at 144 degrees, is subtler and slower. Its talent often appears later in the relationship, sometimes in a form neither person saw coming.',
+      a: 'Both belong to the family of fifths. The quintile, at 72 degrees, tends to show its gift sooner and more clearly. The bi-quintile, at 144 degrees, is subtler and slower. Its talent often appears later in the relationship, sometimes in a form neither person saw coming.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Venus?',
+      q: 'Does each person bring something different?',
       a: 'Yes. The Mercury person tends to bring odd, original ideas and the words for them. The Venus person tends to bring refined taste and a sense of beauty. Gender makes no difference. With the contact running both ways, the two trade roles as the years go by, and their shared style grows richer.',
     },
     {
@@ -118,7 +118,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     },
     {
       q: 'How exact do our birth details need to be?',
-      a: 'Birth times help here. The orb is only 2 degrees, and Mercury can cover almost that much in a single day. A birth date may show the angle well enough, yet only birth times can settle a near miss at the edge of the orb.',
+      a: 'Birth times help here. The orb is only 2 degrees, and Mercury can cover almost that much in a single day. A birth date may show the angle well enough, yet only birth times can settle a near miss right at the limit.',
     },
   ],
 };

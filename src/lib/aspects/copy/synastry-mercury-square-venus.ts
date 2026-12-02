@@ -112,8 +112,8 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
       a: 'Seen from Earth, Mercury and Venus both hug the Sun, so in a single chart they always fall within about 74 degrees of each other. A square needs 90. Two people born months apart have no such limit, so one person\'s Mercury can land a quarter circle away from the other person\'s Venus. That is why the square shows up often in synastry.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person is usually the one whose words cause friction, often without meaning to. The Venus person usually feels their taste and feelings put to the test. This has nothing to do with gender. When the square runs both ways, each person plays both roles, which can be lively and confusing in equal measure.',
+      q: 'Who usually feels the sting with this square?',
+      a: 'Most often the Venus person feels it first, as if their taste and feelings were being put to the test. The Mercury person is usually the one whose words cause the friction, often without meaning to. This has nothing to do with gender. When the square runs both ways, each person plays both roles, which can be lively and confusing in equal measure.',
     },
     {
       q: 'How can we argue less with this square?',
