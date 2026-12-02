@@ -48,7 +48,7 @@ export const SYNASTRY_VENUS_QUINTILE_JUPITER: AspectCopy = {
     ],
     longRun: [
       "Across the decades, this quintile can become the core of a shared life. A couple might start with holiday parties and end up running a small events business, a guest house or a craft workshop. The Venus person shapes the look and feel. The Jupiter person shapes the vision and brings in the people. Their joint style becomes known in their town, and their home becomes a place people want to visit.",
-      "Commitment is strengthened by the shared craft. When things get hard, the pair have something to build together, which keeps them talking and working side by side. A couple going through a rough patch might find their way back through a project, like redesigning the back garden. The doing reconnects them in a way that talking alone might miss.",
+      "Commitment is strengthened by the shared craft. When things get hard, the pair have something to build together, which keeps them talking and working side by side. A couple going through a rough patch might find their way back through a project, like redesigning the back garden. The doing reconnects them in a way that talking alone might miss. By the time the new beds are planted, the argument that started the rough patch feels small.",
       "Plenty of pairs with this aspect end up teaching what they learned. They might run workshops, mentor young couples starting businesses or write a book about hosting. Their skill, built over years of practice, becomes a gift to others. For siblings or longtime friends, the long run might look like a shared tradition, such as a yearly art show in the barn, that keeps growing with each decade.",
     ],
     forA: [
