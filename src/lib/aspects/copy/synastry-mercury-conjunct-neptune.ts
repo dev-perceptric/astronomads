@@ -95,7 +95,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the undeveloped Mercury person, this contact can feel like losing your footing. You were sure you said Thursday, and the Neptune person heard Friday. You start doubting your own memory, or you get pulled into a cloud of feelings when you only wanted a simple yes or no. For a mind that likes tidy facts, months of this can be exhausting.",
-      "Some Mercury people react by going cold and exact, turning every chat into a cross examination. That pushes the Neptune person further into the mist. Others give up and let the haze take over, until they cannot recall the last decision they made on their own. Both moves come from the same tired place, and both are common in the first year or two of a bond.",
+      "Some Mercury people react by going cold and exact, turning every chat into a cross examination. That pushes the Neptune person further into the mist. Others give up and let the haze take over, until they struggle to recall the last decision they made on their own. Both moves come from the same tired place, and both are common in the first year or two of a bond.",
       "Your way back is to be gently exact. Repeat plans back in a warm voice. Put dates and amounts in writing and keep the feelings in person. Ask direct questions without heat, like \"what do you need from me tonight?\" Wanting clarity is fair. Your clear mind is a gift in this bond, as long as you hand it over with patience.",
     ],
     forB: [
