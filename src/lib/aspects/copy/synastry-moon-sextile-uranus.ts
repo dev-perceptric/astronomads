@@ -22,9 +22,9 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
   quote: 'They leave a door open, and your heart learns that walking through it can feel like coming home.',
   best: {
     overview: [
-      "When this sextile is developed, the Uranus person becomes a gentle source of fresh air in the Moon person's life. Picture a Moon person stuck in a dull office job who hears the Uranus person mention, in passing, an evening class on furniture repair. By spring the Moon person is sanding an old chair in the garage and humming. The Uranus person barely pushed. They just made the idea sound normal.",
+      "A developed sextile makes the Uranus person a steady supply of fresh air in the Moon person's life. Picture a Moon person stuck in a dull office job who hears the Uranus person mention, in passing, an evening class on furniture repair. By spring the Moon person is sanding an old chair in the garage and humming. The Uranus person barely pushed. They just made the idea sound normal.",
       "The Moon person gives back something the Uranus person rarely gets: a warm, steady audience. Many people treat the Uranus person's ideas as odd or tiring. The Moon person listens, feels the appeal and asks a practical question, such as what time the class starts. That question turns a passing thought into a plan. The Uranus person feels useful, and their restless mind finally has somewhere to land.",
-      "Developed, the pair builds a life full of small upgrades. A new route to work, a different way to cook rice, a weekend spent learning to read a star map. None of it is dramatic. Together the changes keep the bond lively and the Moon person's world a little wider each year. Friends often describe these two as the couple who always has something new to show them.",
+      "The result, in a developed bond, is a life full of small upgrades. A new route to work, a different way to cook rice, a weekend spent learning to read a star map. None of it is dramatic. Together the changes keep the bond lively and the Moon person's world a little wider each year. Ask their friends, and they will call these two the couple who always has something new to show.",
     ],
     lines: {
       attraction: 'Easy sparks that grow brighter each time you act on them.',
@@ -32,41 +32,41 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
       conflict: 'Light tiffs that end with a fresh idea instead of a grudge.',
     },
     attraction: [
-      "Attraction under the developed sextile tends to build through shared curiosity. Two people meet in a library queue, both returning the same odd book about lighthouse keepers, and start comparing notes. The Moon person feels a warm pull. The Uranus person feels the rare relief of being understood without having to explain. The first date is easy and the second one is easier, because each finds the other refreshing.",
+      "Shared curiosity is usually what lights the first spark. Two people meet in a library queue, both returning the same odd book about lighthouse keepers, and start comparing notes. The Moon person feels a warm pull. The Uranus person feels the rare relief of being understood without having to explain. The first date is easy and the second one is easier, because each finds the other refreshing.",
       "Romance here likes a twist inside a familiar frame. The Moon person might plan a cozy evening at home, and the Uranus person adds a surprise: a projector pointed at the bedroom ceiling showing old space footage. The Moon person still gets the comfort they wanted, with a new memory folded in. Small, clever gestures matter more than grand ones, and both people keep score of the good moments.",
-      "Desire stays fresh when the pair uses the opening this sextile gives. The Uranus person can suggest something new in the bedroom or on a trip, and the Moon person feels safe enough to say yes or to say \"maybe later\" without a fuss. That safety is the secret. Couples of any gender with this contact often say their closeness kept growing for years, because trying new things never felt like a test.",
+      "Desire stays fresh when the pair uses the opening this sextile gives. The Uranus person can suggest something new in the bedroom or on a trip, and the Moon person feels safe enough to say yes or to say \"maybe later\" without a fuss. That safety is the secret. Lovers with this contact, whatever their genders, often say their closeness kept growing for years, because trying new things never felt like a test.",
     ],
     friendship: [
-      "As friends, this pair is easy and generous. Two neighbors swap spare keys and, within a few months, start a Saturday repair table on the sidewalk, fixing lamps and toasters for anyone who brings one. The Uranus friend had the idea. The Moon friend brought coffee, chairs and the knack for making strangers feel welcome. Neither could have done it alone, and both look forward to Saturdays.",
-      "In families, the sextile often links a relative who nudges and a relative who blooms. A stepfather with Uranus sextile his stepson's Moon might suggest building a telescope from a kit one winter. The boy, shy at first, ends up showing it to the whole class. The stepfather gave him a door, and the boy found the courage to walk through it with someone kind at his side.",
+      "Friendship comes easy and generous here. Two neighbors swap spare keys and, within a few months, start a Saturday repair table on the sidewalk, fixing lamps and toasters for anyone who brings one. The Uranus friend had the idea. The Moon friend brought coffee, chairs and the knack for making strangers feel welcome. Neither could have done it alone, and both look forward to Saturdays.",
+      "Inside a family, the sextile often links a relative who nudges and a relative who blooms. A stepfather with Uranus sextile his stepson's Moon might suggest building a telescope from a kit one winter. The boy, shy at first, ends up showing it to the whole class. The stepfather gave him a door, and the boy found the courage to walk through it with someone kind at his side.",
       "The friendship stays alive through small, regular contact. A text with a link to a strange museum, a call to share news about a new recipe, a plan to try the climbing gym on Thursday. The Moon friend feels cared for, and the Uranus friend feels heard. Over many years, the two often trade roles, with the Moon friend bringing the next new idea back to the table.",
     ],
     conflict: [
-      "Fights under the developed sextile tend to be mild and short. The Moon person feels hurt when the Uranus person forgets a dinner with the Moon person's parents. They say so plainly. The Uranus person apologizes and offers a fix: next time they will put family dinners in a shared calendar with two reminders. The answer is practical, and the Moon person feels the care behind it.",
+      "Spats stay mild and short in the developed version. The Moon person feels hurt when the Uranus person forgets a dinner with the Moon person's parents. They say so plainly. The Uranus person apologizes and offers a fix: next time they will put family dinners in a shared calendar with two reminders. The answer is practical, and the Moon person feels the care behind it.",
       "The Uranus person often brings a new way to argue. They might suggest a five minute timer where each person talks while the other just listens, then they switch. It sounds odd, and it works. The Moon person feels heard all the way through, and the Uranus person stays calm because the rules are clear. A fight that could have dragged on wraps up before the kettle boils.",
       "Making up comes easily because neither person holds much of a grudge. A walk to get ice cream, a funny note on the fridge, a hand on the shoulder in passing. The sextile lets both people move on once the issue is named. Over time, the pair builds a small set of fixes they trust, and fights become rare enough that both forget when the last one was.",
     ],
     longRun: [
       "Living together goes smoothly when both use the sextile on purpose. The Uranus person keeps suggesting small changes to the home, like a rotating chore chart drawn on a chalkboard wall. The Moon person tries each one, keeps the good ones and drops the rest. After five years the home feels personal and well tuned, as if it grew around the two of them.",
       "Commitment tends to come at a natural pace. The pair may test a big change before making it, such as renting in a new neighborhood for a month before buying there. The Moon person gets the calm of a trial run, and the Uranus person gets the fun of a fresh start. That habit of testing first keeps big choices from turning into big fights.",
-      "Years in, the developed sextile shows up as a bond that keeps learning. A couple in their fifties might take up birdwatching, then sign up to count birds for a local survey each winter. The Uranus person found the survey online. The Moon person turned it into a ritual with a thermos and two folding stools. The pair stays curious about the world and about each other.",
+      "Decades along, this sextile shows up as a bond that keeps learning. A couple in their fifties might take up birdwatching, then sign up to count birds for a local survey each winter. The Uranus person found the survey online. The Moon person turned it into a ritual with a thermos and two folding stools. The pair stays curious about the world and about each other.",
     ],
     forA: [
-      "For the Moon person, the developed sextile feels like a steady breeze at their back. They feel freer to try new things because the Uranus person makes change sound normal and doable. A Moon person who always vacationed at the same lake might find themself on a train through the mountains, delighted, and wondering why they waited so long.",
+      "The Moon person feels the developed sextile as a steady breeze at their back. They feel freer to try new things because the Uranus person makes change sound normal and doable. A Moon person who always vacationed at the same lake might find themself on a train through the mountains, delighted, and wondering why they waited so long.",
       "They also feel accepted in their need for comfort. The Uranus person never mocks their love of routine. Instead they help the Moon person tweak it, such as swapping the nightly news for a short walk before bed. The Moon person keeps the comfort of a ritual while the content of it changes, which makes the change feel safe instead of scary.",
-      "Over time, the Moon person grows more confident. They learn that they can handle surprises, and they start bringing their own new ideas to the bond. A Moon person who once froze at any change might, a few years in, be the one who suggests learning to sail. The Uranus person cheers, a little proud, and a little delighted to be surprised for once.",
+      "Confidence follows. They learn that they can handle surprises, and they start bringing their own new ideas to the bond. A Moon person who once froze at any change might, a few years in, be the one who suggests learning to sail. The Uranus person cheers, a little proud, and a little delighted to be surprised for once.",
     ],
     forB: [
-      "For the Uranus person, the developed sextile feels like finally being taken seriously. Their ideas get tried rather than brushed aside. When they sketch a plan for a backyard shed with a green roof, the Moon person asks how many plants it would hold. By summer the shed stands there, covered in moss and thyme, and the Uranus person feels deeply seen.",
-      "They also learn to care in a warmer way. Uranus types can be cool and quick, moving from idea to idea. The Moon person shows them how to slow down enough to feel. A Uranus person might notice, for the first time, that the Moon person goes quiet before a big family visit, and offer a hug instead of a solution.",
-      "Over time, the Uranus person comes to value a steady home. They still love their freedom, and they find that a calm base makes their experiments better. A Uranus person who once moved every year might stay put for a decade, happily, because home with the Moon person never feels like a cage. It feels like a lab with a soft couch.",
+      "The Uranus person, meanwhile, finally gets taken seriously. Their ideas get tried rather than brushed aside. When they sketch a plan for a backyard shed with a green roof, the Moon person asks how many plants it would hold. By summer the shed stands there, covered in moss and thyme, and the Uranus person feels deeply seen.",
+      "Warmth is the other lesson. Uranus types can be cool and quick, moving from idea to idea. The Moon person shows them how to slow down enough to feel. A Uranus person might notice, for the first time, that the Moon person goes quiet before a big family visit, and offer a hug instead of a solution.",
+      "Slowly the Uranus person comes to value a steady home. They still love their freedom, and they find that a calm base makes their experiments better. A Uranus person who once moved every year might stay put for a decade, happily, because home with the Moon person never feels like a cage. It feels like a lab with a soft couch.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, this sextile stays a promise that never quite gets kept. The two enjoy each other and talk about all the things they could try. Then the weekend comes and goes. Picture a notes app on the Moon person's phone titled \"Someday with them,\" holding forty plans and zero dates. The good feeling remains, with a faint sense of waste underneath it.",
+      "Left undeveloped, this sextile stays a promise that never quite gets kept. The two enjoy each other and talk about all the things they could try. Then the weekend comes and goes. Picture a notes app on the Moon person's phone titled \"Someday with them,\" holding forty plans and zero dates. The good feeling remains, with a faint sense of waste underneath it.",
       "The trouble is that a sextile needs action. Unlike a conjunction or a square, it rarely pushes the pair. If neither person picks up the opening, it simply sits there. The Uranus person may toss out ideas and then lose interest when the Moon person hesitates. The Moon person may wait for the Uranus person to make everything happen, then feel let down when nothing does.",
-      "None of this is a sign of a bad match. The undeveloped sextile is easy chemistry left on the shelf. Busy jobs, small kids and long commutes make it worse, since there is little energy left for new things. Even a small step, like one new plan a month with a real date on it, can wake the contact up within weeks.",
+      "Plenty of good matches start here. The undeveloped sextile is easy chemistry left on the shelf. Busy jobs, small kids and long commutes make it worse, since there is little energy left for new things. Even a small step, like one new plan a month with a real date on it, can wake the contact up within weeks.",
     ],
     lines: {
       attraction: 'A pleasant pull that never quite catches fire.',
@@ -74,38 +74,38 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
       conflict: 'Small irritations brushed aside until they pile up.',
     },
     attraction: [
-      "Attraction in the undeveloped form feels nice and a little flat. The pair enjoys dinner, laughs at the same jokes and goes home early. Months pass. The Moon person starts to wonder whether the spark they felt at the start was real. The Uranus person, used to bigger jolts from other people, may drift toward someone more exciting without ever saying why.",
+      "The undeveloped pull feels nice and a little flat. The pair enjoys dinner, laughs at the same jokes and goes home early. Months pass. The Moon person starts to wonder whether the spark they felt at the start was real. The Uranus person, used to bigger jolts from other people, may drift toward someone more exciting without ever saying why.",
       "Romance can slide into autopilot. The same restaurant every Friday, the same show every Sunday. The Uranus person feels restless and stops suggesting changes, assuming the Moon person will say no. The Moon person, who would have said yes, never hears the offer. A couple can spend years in this polite fog, each one assuming the other prefers it.",
       "Desire can fade through simple neglect. The pair has the easy trust to try new things together, yet never uses it. A Moon person might long for a weekend away and keep it to themself, while the Uranus person secretly wishes for the same thing. The fix is often embarrassingly small: one of them has to say the wish out loud, with a date attached.",
     ],
     friendship: [
-      "As friends, the undeveloped pair trades endless \"we should\" messages. We should try that new noodle place. We should go to the lake this summer. The texts are warm and the plans are real in spirit, but the calendar stays empty. After a year the friendship feels thin, held together by memes and good intentions rather than shared moments.",
-      "In families, the sextile can turn into a missed chance. A grandmother with Uranus sextile her grandson's Moon might keep meaning to teach him to drive stick shift on her old truck. Summers pass. One day the grandson is grown and living far away, and both feel a pang about the lessons that never happened. The warmth was always there; the action was missing.",
-      "Friends in this mode may also feel a vague restlessness around each other. The Uranus friend senses there could be more and gets bored. The Moon friend senses the boredom and pulls back. Neither says anything because there is no real problem to name. A single bold plan, like a weekend workshop together, often breaks the spell faster than any talk.",
+      "Endless \"we should\" messages fill the undeveloped friendship. We should try that new noodle place. We should go to the lake this summer. The texts are warm and the plans are real in spirit, but the calendar stays empty. After a year the friendship feels thin, held together by memes and good intentions rather than shared moments.",
+      "Families can feel it as a missed chance. A grandmother with Uranus sextile her grandson's Moon might keep meaning to teach him to drive stick shift on her old truck. Summers pass. One day the grandson is grown and living far away, and both feel a pang about the lessons that never happened. The warmth was always there; the action was missing.",
+      "A vague restlessness can creep in when these friends meet. The Uranus friend senses there could be more and gets bored. The Moon friend senses the boredom and pulls back. Neither says anything because there is no real problem to name. A single bold plan, like a weekend workshop together, often breaks the spell faster than any talk.",
     ],
     conflict: [
-      "Fights in the undeveloped form are rare, and that can be its own problem. The Moon person feels hurt by small things, such as the Uranus person changing a plan without asking, and lets it slide because it seems too minor to mention. The Uranus person keeps doing it, unaware. Months later the Moon person snaps over something trivial, and the Uranus person feels ambushed.",
+      "Open fights are rare here, and that can be its own problem. The Moon person feels hurt by small things, such as the Uranus person changing a plan without asking, and lets it slide because it seems too minor to mention. The Uranus person keeps doing it, unaware. Months later the Moon person snaps over something trivial, and the Uranus person feels ambushed.",
       "The Uranus person may dodge conflict by changing the subject or proposing a distraction. \"Let's go see a movie\" becomes the answer to every tense moment. The Moon person goes along, glad to avoid a scene, and the real issue sits unspoken. The pair stays pleasant on the surface while small resentments gather like dust under a couch.",
       "The way out is to treat small irritations as worth a short talk. A weekly ten minute check in over tea, with one question, \"Anything bugging you?\", can do wonders. It feels formal at first. Within a month it becomes the easiest part of the week, and the sextile starts doing its real job of helping both people adjust with grace.",
     ],
     longRun: [
-      "Over the long run, the undeveloped sextile can settle into a comfortable rut. The house stays the same, the vacations stay the same, the jokes stay the same. The pair gets along and feels a little stuck. The Moon person may grow too settled, and the Uranus person may start looking outside the bond for the newness they crave, through a hobby or a new circle of friends.",
+      "Given enough years, the undeveloped sextile can settle into a comfortable rut. The house stays the same, the vacations stay the same, the jokes stay the same. The pair gets along and feels a little stuck. The Moon person may grow too settled, and the Uranus person may start looking outside the bond for the newness they crave, through a hobby or a new circle of friends.",
       "Commitment can feel lukewarm. Neither person doubts the other, yet neither feels much thrill either. A couple might stay engaged for five years without setting a date, simply because no one pushed. The love is real. It just needs the pair to act on the openings this sextile keeps offering, instead of waiting for something to force a choice.",
-      "The good news is that this rut is easy to climb out of. A shared project, such as fixing up an old camper van or planting a fruit tree in the yard, can restart the flow. The sextile responds quickly to effort. Many long term couples say a single new hobby taken up together changed the mood of the whole house.",
+      "Climbing out of this rut is easier than it looks. A shared project, such as fixing up an old camper van or planting a fruit tree in the yard, can restart the flow. The sextile responds quickly to effort. Many long term couples say a single new hobby taken up together changed the mood of the whole house.",
     ],
     forA: [
-      "For the undeveloped Moon person, the sextile can feel like waiting at a bus stop for a bus that never comes. They sense the Uranus person could bring fresh air into their life, and they wait for it to happen. When it stays away, they feel let down and a bit dull, as if they were too boring to inspire anything.",
+      "An undeveloped Moon person can feel like someone waiting at a bus stop for a bus that never comes. They sense the Uranus person could bring fresh air into their life, and they wait for it to happen. When it stays away, they feel let down and a bit dull, as if they were too boring to inspire anything.",
       "They may also hold back their own wishes. A Moon person might long to try salsa dancing and say nothing, assuming the Uranus person would find it silly. The Uranus person would actually love it. The Moon person's fear of rejection keeps the door shut, and the chance passes. Over time, these small silences add up to a feeling of being stuck.",
-      "The way back for the Moon person is to go first. Instead of waiting, they can pick one idea and set a date: \"Let's take that bread class on the 14th.\" The Uranus person usually responds with real joy. The Moon person learns that their own ideas can spark the bond, and the sextile starts flowing both ways.",
+      "Going first is the Moon person's fix. Instead of waiting, they can pick one idea and set a date: \"Let's take that bread class on the 14th.\" The Uranus person usually responds with real joy. The Moon person learns that their own ideas can spark the bond, and the sextile starts flowing both ways.",
     ],
     forB: [
-      "For the undeveloped Uranus person, the sextile can feel like talking into a pillow. They share ideas and get a polite smile, then nothing happens. After a while they stop sharing. They may decide the Moon person is too settled to change, and start saving their best ideas for friends or coworkers instead.",
+      "Talking into a pillow is how it can feel to the undeveloped Uranus person. They share ideas and get a polite smile, then nothing happens. After a while they stop sharing. They may decide the Moon person is too settled to change, and start saving their best ideas for friends or coworkers instead.",
       "They may also fail to notice how their own flakiness feeds the pattern. The Uranus person suggests a trip, gets excited, then forgets about it a week later. The Moon person learns to treat their suggestions as idle chatter. Each person blames the other for the lack of spark, when both are leaving the opening untouched.",
-      "The way back for the Uranus person is follow through. They can pick one idea a month and see it all the way to the end, from booking the tickets to packing the snacks. The Moon person notices and starts saying yes more often. The Uranus person finds that a single finished plan does more for the bond than ten exciting ones left hanging.",
+      "What helps the Uranus person most is follow through. They can pick one idea a month and see it all the way to the end, from booking the tickets to packing the snacks. The Moon person notices and starts saying yes more often. The Uranus person finds that a single finished plan does more for the bond than ten exciting ones left hanging.",
     ],
   },
   growth: [
-    "The growth path for this sextile is turning good intentions into real plans. Both people already have the easy chemistry. What they need is a habit of acting on it. A shared calendar with one new thing each month, written down with a date, is often enough to wake the contact up. The plan can be tiny: a new park, a new dish, a new board game.",
+    "Growth here means turning good intentions into real plans. Both people already have the easy chemistry. What they need is a habit of acting on it. A shared calendar with one new thing each month, written down with a date, is often enough to wake the contact up. The plan can be tiny: a new park, a new dish, a new board game.",
     "Take turns being the one who starts. The Uranus person usually brings the ideas, so the Moon person can practice choosing one and making it happen. Then switch. When the Moon person brings an idea, the Uranus person can show up with full energy. This keeps either person from feeling like the only engine in the bond.",
     "Use the sextile when life gets heavy. During a stressful season, such as a job loss or a new baby, the Uranus person can offer small fresh things, like a walk on a new street or a different breakfast. These tiny changes help the Moon person feel a little lighter without overwhelming them. The sextile shines in small doses.",
     "Notice the moments when the contact works and name them. \"I loved that we tried the night market\" tells the other person what lands. Over time, the pair builds a clear picture of the kinds of change that feel good to both of them. That shared map makes the next opening easier to spot and easier to use.",
@@ -120,7 +120,7 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
   faq: [
     {
       q: 'What does Moon sextile Uranus mean in synastry?',
-      a: "It means one person's Moon and the other person's Uranus sit about 60 degrees apart, within 4 degrees. The Uranus person offers easy, friendly chances for the Moon person to try new things, and the Moon person finds those changes feel safe. It is a gentle, helpful contact that grows when both people act on it.",
+      a: "One person's Moon and the other person's Uranus sit about 60 degrees apart, within 4 degrees. The Uranus person offers easy, friendly chances for the Moon person to try new things, and the Moon person finds those changes feel safe. It is a gentle, helpful contact that grows when both people act on it.",
     },
     {
       q: 'Is Moon sextile Uranus a strong aspect?',
@@ -136,7 +136,7 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Do we need birth times to check it?',
-      a: "The Moon moves about 13 degrees a day, so the Moon person's birth time helps place it. Uranus moves very slowly, so a birth date is enough for that side. With only a 4 degree orb, a missing time can make a big difference, so treat the contact as a maybe until you know the hour.",
+      a: "For the Moon side, it helps a great deal. With only a 4 degree orb and a Moon that covers about 13 degrees a day, a few hours can make or break the contact. Uranus crawls along, so a birth date settles that side. Until the Moon person's hour is known, call it a maybe.",
     },
     {
       q: 'Why does it feel like nothing is happening between us?',
@@ -144,7 +144,7 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'How does it show up with money and work?',
-      a: "With money, the Uranus person may spot clever ways to save or earn, like selling unused gear online, and the Moon person turns the idea into a steady habit. At work, the pair makes a good team for small improvements: the Uranus person sees what could change and the Moon person helps others feel safe with it.",
+      a: "The Uranus person tends to spot clever ways to save or earn, like selling unused gear online, and the Moon person turns the idea into a steady habit. At work, the pair makes a good team for small improvements: the Uranus person sees what could change and the Moon person helps others feel safe with it.",
     },
     {
       q: 'Does Moon sextile Uranus fade with age?',
@@ -152,7 +152,7 @@ export const SYNASTRY_MOON_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'We show both the developed and undeveloped sides. What does that mean?',
-      a: "It means you are a normal pair. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and every plan you act on tips the balance.",
+      a: "That mix is ordinary. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and every plan you act on tips the balance.",
     },
   ],
 };
