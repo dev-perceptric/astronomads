@@ -168,6 +168,7 @@ import { MERCURY_CONJUNCT_NEPTUNE } from './mercury-conjunct-neptune';
 import { MERCURY_SEXTILE_NEPTUNE } from './mercury-sextile-neptune';
 import { MERCURY_SQUARE_NEPTUNE } from './mercury-square-neptune';
 import { MERCURY_TRINE_NEPTUNE } from './mercury-trine-neptune';
+import { MERCURY_OPPOSITE_NEPTUNE } from './mercury-opposite-neptune';
 import { MERCURY_CONJUNCT_PLUTO } from './mercury-conjunct-pluto';
 import { MERCURY_SEXTILE_PLUTO } from './mercury-sextile-pluto';
 import { MERCURY_SQUARE_PLUTO } from './mercury-square-pluto';
@@ -680,6 +681,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-sextile-neptune': MERCURY_SEXTILE_NEPTUNE,
   'mercury-square-neptune': MERCURY_SQUARE_NEPTUNE,
   'mercury-trine-neptune': MERCURY_TRINE_NEPTUNE,
+  'mercury-opposite-neptune': MERCURY_OPPOSITE_NEPTUNE,
   'mercury-conjunct-pluto': MERCURY_CONJUNCT_PLUTO,
   'mercury-sextile-pluto': MERCURY_SEXTILE_PLUTO,
   'mercury-square-pluto': MERCURY_SQUARE_PLUTO,

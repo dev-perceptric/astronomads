@@ -30,7 +30,7 @@ export const SYNASTRY_MOON_QUINTILE_JUPITER: AspectCopy = {
       conflict: 'Clashes that turn into inside jokes and better ideas.',
     },
     attraction: [
-      'Attraction often starts during a shared task. A community play, a fundraiser or a summer spent as camp counselors brings these two side by side. The Moon person notices how the Jupiter person can hold a crowd. The Jupiter person notices how the Moon person reads every face in that crowd. Each admires a skill the other brings to the work.',
+      'Attraction often starts during a shared task. A community play or a summer spent as camp counselors brings these two side by side. The Moon person notices how the Jupiter person can hold a crowd. The Jupiter person notices how the Moon person reads every face in that crowd. Each admires a skill the other brings to the work.',
       'Romance has an inventive flair. A hand drawn map leads to a picnic spot. An anniversary gift arrives as a homemade comic book telling the story of how they met, with each panel a little exaggerated. These gestures take effort, and both people treasure that effort as much as the gift itself.',
       'Desire grows alongside creative trust. Showing someone a half written poem or a rough sketch can feel more exposing than a first kiss. When these two share unfinished work and meet it with warmth, a deep closeness follows. Couples of any gender with this quintile often say that making things together is one of the most intimate parts of their bond.',
     ],
@@ -43,15 +43,15 @@ export const SYNASTRY_MOON_QUINTILE_JUPITER: AspectCopy = {
       'Repair often comes through a creative gesture: a funny drawing slipped under a door, or a voice message with an apology set to a tune. These are sweet. The good habit is to pair them with plain words. Say what hurt and what you need, then add the drawing. The cleverness lands better after the honesty.',
     ],
     longRun: [
-      'Years in, this contact can leave a real body of work. A shelf of photo albums with funny captions. A family tradition, like a yearly talent show at Thanksgiving. A Saturday art class for neighborhood kids that runs for fifteen years. The pair look back and see a life full of things they made together.',
-      'Commitment deepens through shared projects. When one project ends, the bond does best with a new one ready. Retirement, an empty nest or a move can all be chances to start fresh, perhaps a book of family stories or a garden designed for the grandchildren to explore.',
+      'Years in, this contact can leave a real body of work. A family tradition, like a yearly talent show at Thanksgiving. A Saturday art class for neighborhood kids that runs for fifteen years. The pair look back and see a life full of things they made together.',
+      'Commitment deepens through shared projects. When one project ends, the bond does best with a new one ready. A blank month can feel strangely flat to this pair. An empty nest or a move can be a chance to start fresh, perhaps a book of family stories or a garden designed for the grandchildren to explore.',
     ],
     forA: [
-      'For the Moon person, this contact feels like your feelings becoming useful. The moods you once hid turn into raw material for songs, stories or a lesson that helps someone else. The Jupiter person shows you that sensitivity is a skill, and that your gut sense of what people need can guide real work.',
-      'You also feel inspired. Their faith in your ideas makes you braver about sharing them. Over time you may find a creative voice you never knew you had, and a partner who loves hearing it.',
+      'For the Moon person, this contact feels like your feelings becoming useful. The moods you once hid turn into raw material for songs or stories that help someone else. The Jupiter person shows you that sensitivity is a skill, and that your gut sense of what people need can guide real work.',
+      'You also feel inspired. Their faith in your ideas makes you braver about sharing them. Over time you may find a creative voice you never knew you had, and a partner who loves hearing it. The shy part of you gets a stage, and a friendly face in the front row.',
     ],
     forB: [
-      'For the Jupiter person, the Moon person gives your wisdom a heart. Your big ideas take on feeling when they pass through the Moon person\'s hands. A lesson you might have delivered like a lecture becomes a story people actually remember.',
+      'For the Jupiter person, the Moon person gives your wisdom a heart. Your big ideas take on feeling when they pass through the Moon person\'s hands. A lesson you might have delivered like a lecture becomes a story people actually remember. You learn that a single honest feeling can teach more than a long speech, and you start to trust that.',
       'You also grow as a teacher and a giver. The Moon person shows you what lands and what falls flat, often with a single look. Your humor softens, and your hope gets warmer. Many Jupiter people with this contact say their best work came from these shared projects.',
     ],
   },
@@ -66,7 +66,7 @@ export const SYNASTRY_MOON_QUINTILE_JUPITER: AspectCopy = {
       conflict: 'Wit used to dodge a hurt that needs plain words.',
     },
     attraction: [
-      'Romance can slide into performance. The pair keep up the clever gestures, the themed dates and the funny cards, while ordinary tenderness fades. One partner starts to feel like an audience instead of a lover. A plain "I missed you today" can mean more than another elaborate surprise.',
+      'Romance can slide into performance. The pair keep up the clever gestures and themed dates while ordinary tenderness fades. One partner starts to feel like an audience instead of a lover. A plain "I missed you today" can mean more than another elaborate surprise.',
       'Creative rivalry can creep in too. Who is the funny one? Who gets the credit when a shared project succeeds? Small jealousies build when one person gets praised for work both made. Naming each person\'s part out loud, and sharing the spotlight on purpose, keeps the partnership sweet.',
     ],
     friendship: [
@@ -79,21 +79,21 @@ export const SYNASTRY_MOON_QUINTILE_JUPITER: AspectCopy = {
     ],
     longRun: [
       'Years in, perfectionism can stall this pair. The family history book never gets printed because one more chapter needs work. The song stays in a drawer. Or the talent goes unused for so long that both feel a quiet ache of regret, a sense that something special was left on the shelf.',
-      'What helps is finishing small things. Make one short story a year, or one album of photos with captions, or one holiday show for the family. Done beats perfect. Each finished piece builds the habit, and the habit is where a quintile shines brightest.',
+      'What helps is finishing small things. Make one short story a year, or one holiday show for the family. Put a date on it and invite an audience, even if the audience is two cousins and a cat. Done beats perfect. Each finished piece builds the habit, and the habit is where a quintile shines brightest.',
     ],
     forA: [
       'For the Moon person, strain can feel like being exposed. Your private feelings may end up in someone else\'s story or joke, and that can sting even when it was meant kindly. Or you may feel frustrated that a gift you both have sits idle while life rushes by.',
-      'Your best move is to set clear limits about what stays private, and then to take the first step on a project yourself. Pick up the pen, book the rehearsal room, start the blog. Your lead often wakes up the Jupiter person\'s enthusiasm.',
+      'Your best move is to set clear limits about what stays private, and then to take the first step on a project yourself. Pick up the pen, or book the rehearsal room. Your lead often wakes up the Jupiter person\'s enthusiasm. Once something exists on paper, the two of you can shape it together.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like your ideas going unappreciated. You may push your vision too hard, preach through your work or feel hurt when the Moon person pulls back from a project.',
+      'For the Jupiter person, strain can feel like your ideas going unappreciated. You may push your vision too hard and feel hurt when the Moon person pulls back from a project. It can seem as if your enthusiasm is the only engine, and that gets lonely fast.',
       'Your best move is to let the Moon person\'s feeling guide the work. Ask how a piece feels before you ask what it means. Share credit generously. When the Moon person feels safe and seen, the creative spark returns, and the work gets better than either of you could manage alone.',
     ],
   },
   growth: [
-    'The growth path for Moon quintile Jupiter is practice. Set aside regular time to make something together, even an hour a week. Write a story, plan a family event, record a silly song. The quintile rewards repetition more than any other aspect, and the skill that grows is real.',
-    'Protect the tender source. The talent here comes from feeling, so treat feelings with care. Ask before sharing private moments. Let raw emotions rest before turning them into art or lessons. When the Moon person trusts that their heart is safe, the creative flow runs freely.',
-    'Use the gift for others. This pair can comfort and teach people in ways most cannot. A storytime at the local library, a grief support group with a gentle humor, a blog that helps new parents laugh through the hard nights: each turns the private knack into public good, and the pair grow closer through the giving.',
+    'The growth path for Moon quintile Jupiter is practice. Set aside regular time to make something together, even an hour a week. Write a story or record a silly song for a friend\'s birthday. The quintile rewards repetition more than any other aspect, and the skill that grows is real.',
+    'Protect the tender source. The talent here comes from feeling, so treat feelings with care. Ask before sharing private moments. Let raw emotions rest before turning them into art or lessons. When the Moon person trusts that their heart is safe, the creative flow runs freely. That trust is the real instrument this pair plays.',
+    'Use the gift for others. This pair can comfort and teach people in ways few others can. A storytime at the local library or a blog that helps new parents laugh through the hard nights: each turns the private knack into public good, and the pair grow closer through the giving.',
   ],
   faq: [
     {
@@ -102,7 +102,7 @@ export const SYNASTRY_MOON_QUINTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'Is Moon quintile Jupiter a strong aspect?',
-      a: 'It is subtle more than loud. Unlike a conjunction or a square, a quintile rarely dominates how a relationship feels. Its strength shows up in what the pair create together, such as stories, lessons or gatherings that carry both heart and hope. The more they practice, the stronger it becomes.',
+      a: 'It is subtle more than loud. Unlike a conjunction or a square, a quintile rarely dominates how a relationship feels. Its strength shows up in what the pair create together, such as stories or gatherings that carry both heart and hope. The more they practice, the stronger it becomes.',
     },
     {
       q: 'Why does this aspect need practice?',
