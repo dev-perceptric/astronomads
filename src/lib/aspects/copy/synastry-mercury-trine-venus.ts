@@ -14,7 +14,7 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
   },
   description: [
     'Mercury is the planet of the mind and the voice. It shapes how a person learns and how they tell a story at a party. Venus governs attraction and value. It shapes what a person finds beautiful and the kind of love that reaches them. In a pair, Mercury does the talking and Venus responds to the music of it. Each of us carries both planets somewhere in the chart.',
-    'A trine spans 120 degrees and counts within 6 degrees on our charts. Most trines link two signs of one element, so the planets start from a common nature: fire, earth, air or water. Trines bring flow. What they touch tends to work smoothly, often so smoothly that people forget it is a gift at all.',
+    'A trine spans 120 degrees and counts within 6 degrees on our charts. Most trines link two signs that share an element, which gives the planets a common nature: fire, earth, air or water. Trines bring flow. What they touch tends to work smoothly, often so smoothly that people forget it is a gift at all.',
     'Across two charts, Mercury trine Venus makes talk and affection move together. The Mercury person\'s ideas please the Venus person, and the Venus person\'s tastes make sense to the Mercury person. A pair might stand in an art gallery and drift toward the same small painting in a corner, each sure the other will love it. That kind of matching runs through every day, from what to cook to how to word a hard message.',
   ],
   quote: 'With this trine, your words and their heart already know the way to each other.',
@@ -78,12 +78,12 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
       'The fix is to trust the trine. These two can discuss hard things well, often better than most couples. The skill is already there. They only need to use it. Set aside a calm hour, name the topic plainly, and let the natural kindness carry the talk. It usually goes far better than either one fears.',
     ],
     longRun: [
-      'Years in, the risk is a relationship that feels pleasant and a little flat. Life runs smoothly and both are content, yet neither feels challenged or deeply known. One partner may start to feel restless without a clear reason. Comfort has slowly become a nap that never ends. Even their arguments, rare as they are, feel like reruns.',
+      'Deep into a long partnership, the risk is a bond that feels pleasant and a little flat. Life runs smoothly and both are content, yet neither feels challenged or deeply known. One partner may start to feel restless without a clear reason. Comfort has slowly become a nap that never ends. Even their arguments, rare as they are, feel like reruns.',
       'Fresh goals help. Learn something new together, like a second language for a trip abroad, or start a project with real stakes. The trine makes shared learning a joy. Each new challenge gives the pair fresh things to talk about, and the old easy warmth starts to feel alive again.',
     ],
     forA: [
       'For the Mercury person, the trouble is being liked a little too easily. The Venus person agrees with everything you say. That feels good at first. Later you may miss being challenged, or wonder if they really hear you or simply enjoy the sound of your voice. Your sharpest ideas start to feel wasted on all that comfort.',
-      'What helps is asking for a real response. Invite their honest opinion, even their disagreement. Bring them a question that has no easy answer, like where you both want to be in ten years. The Venus person often has deep views. They simply need an invitation to share them.',
+      'What helps is asking for a real response. Invite their honest opinion, even their disagreement. Bring them a question that has no easy answer, like where you both want to be in ten years. The Venus person often has deep views. They simply need a clear invitation to share them with you.',
     ],
     forB: [
       'For the Venus person, the romance may start to taste a little stale. The Mercury person is still kind and still chatty, yet the words have lost their glow. Compliments come out of habit. You may long to feel courted again, the way you did when every message felt like a small present.',
@@ -97,12 +97,12 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
   ],
   bySign: [
     'In fire signs, the two planets share the warmth of Aries, Leo or Sagittarius. Talk is lively and full of praise. The Mercury person talks with bright enthusiasm, and the Venus person loves bold words and big plans. A Mercury in Sagittarius and a Venus in Aries might plan a spur of the moment trip over breakfast and be on the road by noon. Excitement comes easily here. The task is following through on all the plans they cook up.',
-    'In earth signs, the trine flows through Taurus, Virgo or Capricorn, and the talk turns practical and warm. The Mercury person shows love through useful words and steady plans. The Venus person loves a partner who follows through. A Mercury in Capricorn and a Venus in Taurus might bond while building a budget for their first home, and find the whole evening oddly romantic. Comfort comes easily. The task is keeping room for play and surprise.',
+    'In earth signs, Taurus, Virgo or Capricorn, the talk turns practical and warm. The Mercury person shows love through useful words and steady plans. The Venus person loves a partner who follows through. A Mercury in Capricorn and a Venus in Taurus might bond while building a budget for their first home, and find the whole evening oddly romantic. Comfort comes easily. The task is keeping room for play and surprise.',
     'In air signs, Gemini, Libra or Aquarius, the trine is all about conversation. Ideas fly, and the Venus person loves every clever turn of phrase. These two can talk about anything and agree on what is charming. A Mercury in Libra and a Venus in Aquarius might spend a whole evening designing a dream city on napkins at a diner. The flow is mental and social. The task is bringing feelings into the talk now and then.',
     'In water signs, Cancer, Scorpio or Pisces, the trine flows through feeling. Words carry tenderness, and the Venus person senses the heart behind every phrase. A Mercury in Scorpio and a Venus in Pisces might exchange long letters during months apart, then read them aloud to each other years later. Understanding runs deep, often without words at all. The task is saying the practical things clearly, so the dreamy flow stays grounded.',
   ],
   outOfSign:
-    'An out of sign trine works a little differently. Say one person\'s Mercury sits at 28° Cancer and the other person\'s Venus at 1° Sagittarius. That is 123 degrees, within our 6 degree orb, though Cancer is water and Sagittarius is fire. The flow is real, yet it mixes styles. The Mercury person speaks with Cancer tenderness while the Venus person loves Sagittarius frankness and fun. Their ease shows up in surprising ways, and both may need to learn the other\'s tone before it feels smooth.',
+    'Trines can also cross sign lines, and then they work a little differently. Say one person\'s Mercury sits at 28° Cancer and the other person\'s Venus at 1° Sagittarius. That is 123 degrees, within our 6 degree orb, though Cancer is water and Sagittarius is fire. The flow is real, yet it mixes styles. The Mercury person speaks with Cancer tenderness while the Venus person loves Sagittarius frankness and fun. Their ease shows up in surprising ways, and both may need to learn the other\'s tone before it feels smooth.',
   faq: [
     {
       q: 'Is Mercury trine Venus a good synastry aspect?',
@@ -126,7 +126,7 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
     },
     {
       q: 'Will a birth date be enough to find it?',
-      a: 'In most cases, yes. Mercury and Venus move slowly enough that a date alone fixes each within a degree or two. The trine counts within 6 degrees on our charts, so a birth time only matters when the angle sits near that limit or a planet sits on a sign boundary.',
+      a: 'In most cases, yes. Mercury and Venus move slowly enough that a date alone pins both down to within a degree or two. The trine counts within 6 degrees on our charts, which means a birth time only matters when the angle sits near that limit or a planet sits on a sign boundary.',
     },
   ],
 };

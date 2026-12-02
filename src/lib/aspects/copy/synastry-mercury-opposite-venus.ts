@@ -7,13 +7,13 @@ export const SYNASTRY_MERCURY_OPPOSITE_VENUS: AspectCopy = {
   b: 'venus',
   essence: 'One person\'s words and the other person\'s heart sit face to face across the zodiac, drawn together by everything they see in each other.',
   intro:
-    'Mercury opposite Venus in synastry puts one person\'s Mercury straight across the zodiac from the other person\'s Venus, about 180 degrees apart. Mercury is the mind that names and explains. Venus is the heart that enjoys and values. An opposition is a polarity, so each person sees in the other a part of life they lean away from themselves. The Mercury person finds a living lesson in pleasure and grace. The Venus person finds a living lesson in words and reasons. The pull is strong, and so is the urge to tug.',
+    'Mercury opposite Venus in synastry puts one person\'s Mercury straight across the zodiac from the other person\'s Venus, about 180 degrees apart. Mercury is the mind that names and explains. Venus is the heart that enjoys and values. An opposition is a polarity, so each person sees in the other a part of life they lean away from themselves. The Mercury person finds a living lesson in pleasure and grace. The Venus person gets a crash course in words and reasons. The pull is strong, and so is the urge to tug.',
   keywords: {
     best: ['attraction of opposites', 'face to face talk', 'learning from each other', 'flirty debate', 'balance found together', 'charm meets wit', 'fresh views', 'meeting halfway'],
     strained: ['tug of war', 'talking past each other', 'projection', 'head against heart', 'keeping score', 'one talks, one withdraws', 'clashing values', 'seesaw moods'],
   },
   description: [
-    'Mercury shows how a person uses their mind. It covers how they speak, what they notice first and how they settle a question. Venus shows how a person uses their heart. It covers what they find lovely and how they like to be wooed. One planet wants to know. The other wants to enjoy. Each person carries both, whatever their gender, yet one side often leads.',
+    'Mercury shows how a person uses their mind. It covers how they speak, what they notice first and how they settle a question. Venus reveals what a person does with their heart. It covers what they find lovely and how they like to be wooed. One planet wants to know. The other wants to enjoy. Each person carries both, whatever their gender, yet one side often leads.',
     'An opposition links two points 180 degrees apart, directly across the circle, within 7 degrees on our charts. Most oppositions join a natural pair of signs, like Aries and Libra, which share a theme from opposite ends. Oppositions are the aspect of polarity. They work like a seesaw: when one side rises, the other drops, and balance takes two people leaning in together.',
     'Across two charts, Mercury opposite Venus sets the Mercury person\'s way of talking across from the Venus person\'s way of loving. The two face each other like players in a long tennis rally. The Mercury person serves an idea, and the Venus person returns it with feeling. The rally can be thrilling. It can also turn into a match where each tries to win. The difference lies in whether they play with each other or against each other.',
   ],
@@ -83,10 +83,10 @@ export const SYNASTRY_MERCURY_OPPOSITE_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, a bad patch feels like talking to someone who refuses to engage with reason. You lay out the facts, and the Venus person answers with a feeling. You may grow frustrated or dismissive. You may also start to feel that your mind is unwelcome, which hurts more than you show.',
-      'Meet the feeling first. Before the facts, ask how the Venus person feels about the issue, and listen without fixing. Once they feel heard, they often welcome your reasons. You may find that warmth opens their ears faster than any argument, and that the facts land softer that way.',
+      'Meet the feeling first. Before the facts, ask how the Venus person feels about the issue, and listen without fixing. Once they feel heard, they often welcome your reasons. You may find that warmth opens their ears faster than any argument, and that the facts land much softer that way.',
     ],
     forB: [
-      'For the Venus person, a bad patch feels like being argued with all the time. You share something you love, and the Mercury person picks it apart. You may start to feel your tastes and values look silly in their eyes. Or you may pull back into cool politeness to protect what matters to you.',
+      'For the Venus person, the low point is feeling argued with all the time. You share something you love, and the Mercury person picks it apart. You may start to feel your tastes and values look silly in their eyes. Or you may pull back into cool politeness to protect what matters to you.',
       'Stay in the talk. Instead of withdrawing, say what you value and why, in plain words. "I want this trip because it makes me feel close to you" gives the Mercury person something solid to work with. Most Mercury people respect a clear reason. Your heart deserves a voice in the debate.',
     ],
   },
@@ -116,7 +116,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_VENUS: AspectCopy = {
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person usually brings the words and the reasons. The Venus person usually brings warmth and a sense of value. A person of any gender can play either part. If the opposition runs both ways, both people swing between the two roles, which can feel rich and a little dizzying.',
+      a: 'Yes. The Mercury person usually brings the words and the reasons. The Venus person usually brings warmth and a sense of value. Gender has nothing to do with who holds which planet. If the opposition runs both ways, both people swing between the two roles, which can feel rich and a little dizzying.',
     },
     {
       q: 'Why do we keep arguing from opposite sides?',
@@ -127,7 +127,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_VENUS: AspectCopy = {
       a: 'Yes. Friends with this opposition often become each other\'s best sounding board, because each sees what the other misses. In families it can mark a parent and child who seem very different yet learn the most from each other. The pull of opposites works in every kind of bond.',
     },
     {
-      q: 'Do we need exact birth times for this?',
+      q: 'Will we need exact birth times for this?',
       a: 'Seldom. A birth date fixes Mercury and Venus closely, because neither moves more than about two degrees in a day. Our charts count the opposition within 7 degrees, so a time only matters for a near miss at that edge, or when a planet sits right at the start or end of a sign.',
     },
   ],
