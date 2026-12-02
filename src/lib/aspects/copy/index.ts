@@ -479,6 +479,7 @@ import { URANUS_SQUARE_NEPTUNE } from './uranus-square-neptune';
 import { URANUS_TRINE_NEPTUNE } from './uranus-trine-neptune';
 import { URANUS_OPPOSITE_NEPTUNE } from './uranus-opposite-neptune';
 import { URANUS_QUINTILE_NEPTUNE } from './uranus-quintile-neptune';
+import { URANUS_BIQUINTILE_NEPTUNE } from './uranus-biquintile-neptune';
 import { URANUS_CONJUNCT_PLUTO } from './uranus-conjunct-pluto';
 import { URANUS_SEXTILE_PLUTO } from './uranus-sextile-pluto';
 import { URANUS_SQUARE_PLUTO } from './uranus-square-pluto';
@@ -701,6 +702,7 @@ import { SYNASTRY_MERCURY_SQUARE_SATURN } from './synastry-mercury-square-saturn
 import { SYNASTRY_MERCURY_TRINE_SATURN } from './synastry-mercury-trine-saturn';
 import { SYNASTRY_MERCURY_OPPOSITE_SATURN } from './synastry-mercury-opposite-saturn';
 import { SYNASTRY_MERCURY_QUINTILE_SATURN } from './synastry-mercury-quintile-saturn';
+import { SYNASTRY_MERCURY_BIQUINTILE_SATURN } from './synastry-mercury-biquintile-saturn';
 import { SYNASTRY_MERCURY_CONJUNCT_PLUTO } from './synastry-mercury-conjunct-pluto';
 import { SYNASTRY_MERCURY_SEXTILE_PLUTO } from './synastry-mercury-sextile-pluto';
 import { SYNASTRY_MERCURY_SQUARE_PLUTO } from './synastry-mercury-square-pluto';
@@ -1327,6 +1329,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'uranus-trine-neptune': URANUS_TRINE_NEPTUNE,
   'uranus-opposite-neptune': URANUS_OPPOSITE_NEPTUNE,
   'uranus-quintile-neptune': URANUS_QUINTILE_NEPTUNE,
+  'uranus-biquintile-neptune': URANUS_BIQUINTILE_NEPTUNE,
   'uranus-conjunct-pluto': URANUS_CONJUNCT_PLUTO,
   'uranus-sextile-pluto': URANUS_SEXTILE_PLUTO,
   'uranus-square-pluto': URANUS_SQUARE_PLUTO,
@@ -1549,6 +1552,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-trine-saturn': SYNASTRY_MERCURY_TRINE_SATURN,
   'synastry-mercury-opposite-saturn': SYNASTRY_MERCURY_OPPOSITE_SATURN,
   'synastry-mercury-quintile-saturn': SYNASTRY_MERCURY_QUINTILE_SATURN,
+  'synastry-mercury-biquintile-saturn': SYNASTRY_MERCURY_BIQUINTILE_SATURN,
   'synastry-mercury-conjunct-pluto': SYNASTRY_MERCURY_CONJUNCT_PLUTO,
   'synastry-mercury-sextile-pluto': SYNASTRY_MERCURY_SEXTILE_PLUTO,
   'synastry-mercury-square-pluto': SYNASTRY_MERCURY_SQUARE_PLUTO,
