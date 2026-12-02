@@ -15,7 +15,7 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
   description: [
     'The Moon is the part of you that feels and needs. It shows how you seek comfort, what home means to you and how you were cared for as a small child. It moves fast, about 13 degrees a day, and circles the whole zodiac in under a month. Chiron is a small, icy body found in 1977 between Saturn and Uranus. It takes about 50 years for one lap. Astrologers link it to the wise centaur of Greek myth, a healer who could mend others but carried a wound of his own.',
     'A conjunction is a fusion. The two bodies sit at nearly the same degree, within 8 degrees on our charts, and they stop acting apart. Chiron crawls while the Moon races, so the Moon catches up with Chiron about once a month and stays in range for little more than a day. That makes this aspect personal. A baby born on a Monday may have it, while a baby born that Wednesday goes without.',
-    'When the Moon fuses with Chiron, feeling and hurt grow up side by side. Some people with this aspect had a parent who was ill or far away. Others moved house often, or felt like the odd one out at the dinner table. The need for comfort got linked with an ache. Over time, that same ache teaches a deep kind of care. You learn what a frightened child needs, because you were one, and you can offer it to a coworker crying in a parked car.',
+    'When the Moon fuses with Chiron, feeling and hurt grow up side by side. Maybe a parent was ill or far away. Or you moved house often, and always felt like the odd one out at the dinner table. The need for comfort got linked with an ache. Over time, that same ache teaches a deep kind of care. You learn what a frightened child needs, because you were one, and you can offer it to a coworker crying in a parked car.',
   ],
   quote: 'With Moon conjunct Chiron, the comfort you once went without becomes the comfort you know how to give.',
   best: {
@@ -32,7 +32,7 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
     love: [
       'In love, you offer the kind of care most people only dream of. You remember that your partner hates loud restaurants after a long week, so you cook at home and dim the lights. You notice the small sigh when they read an email. Your love feels like a warm blanket that arrives before they knew they were cold.',
       'You also give room for tears. A partner who was taught to hide sadness can finally let it out with you. You never shame a bad mood. You sit on the edge of the bath and listen while they talk about a hard week with their father. Over the years, this kind of safety lets love grow roots that hold through rough seasons.',
-      'The best partners for this aspect give care back. When you let someone bring you soup, the old hurt softens. Many people with this conjunction find that a loving home in adult life rewrites the story of the home they grew up in. The kitchen table becomes a place of laughter, where once it held tension.',
+      'The best partners for this aspect give care back. When you let someone bring you soup, the old hurt softens. A loving home in adult life often rewrites the story of the home you grew up in. The kitchen table becomes a place of laughter, where once it held tension.',
     ],
     career: [
       'At work, this aspect points to any job where people arrive hurting and leave a bit better. Nurses, midwives, therapists, hospice staff, school counselors and vets all draw on this gift. So do cooks who make meals for a shelter. You stay calm with people at their worst, because their fear looks familiar to you, and they can feel it.',
@@ -44,11 +44,11 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, this conjunction can feel like a deep inner sea. Your feelings run strong, and you know their tides well. You often understand why you feel low before the day is out, and that self knowledge lets you care for yourself with a warm bath or an early night. You treat your own moods with the patience you once wished someone had shown you.',
-      'A hard won peace tends to come with age. Many people with this aspect say their thirties or forties brought a softening, a sense that the old ache had turned into something useful. Around age 50, when Chiron returns to its birth spot, a fresh round of healing often arrives. The child inside finally feels held.',
+      'A hard won peace tends to come with age. Plenty of people with it say their thirties or forties brought a softening, a sense that the old ache had turned into something useful. Around age 50, when Chiron returns to its birth spot, a fresh round of healing often arrives. The child inside finally feels held.',
     ],
     actions: [
       'In action, you care with your hands. When a friend loses a parent, you show up with a casserole and wash the dishes before you leave. When a neighbor is sick, you walk their dog without being asked. You turn feeling into deeds, and the deeds say more than any card from the drugstore could.',
-      'You also make spaces that heal. Your home may be the one where friends crash after a breakup, with a spare blanket always folded on the couch. Some people with this conjunction build community gardens or support groups. Wherever you set up, people find a seat and a cup of tea waiting for them.',
+      'You also make spaces that heal. Your home may be the one where friends crash after a breakup, with a spare blanket always folded on the couch. You might build a community garden or start a support group. Wherever you set up, people find a seat and a cup of tea waiting for them.',
     ],
   },
   strained: {
@@ -76,7 +76,7 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
       'Try a small comfort budget each month, spent with care and zero guilt. Before a big purchase on a sad day, sleep on it. If you lend to family, decide the amount ahead of time and treat it as a gift. Money handled this way stops being a bandage and starts being real security.',
     ],
     feelings: [
-      'Inside, the strain can feel like an ache with no name. You may wake up sad for no clear reason, or feel lonely in a crowded room. Some people with this conjunction carry a sense of being an outsider in their own family, a cuckoo in the nest. The feeling is old, and it deserves a second look.',
+      'Inside, the strain can feel like an ache with no name. You may wake up sad for no clear reason, or feel lonely in a crowded room. You may carry a sense of being an outsider in your own family, a cuckoo in the nest. The feeling is old, and it deserves a second look.',
       'The body often holds the hurt. You may eat for comfort, skip meals when upset or get a stomach ache before hard visits home. These are signals, and they deserve kindness. A warm meal at a set time each day can steady a mood better than any pep talk you give yourself in the mirror.',
     ],
     actions: [
@@ -115,7 +115,7 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
     'In the 9th house, the conjunction ties feeling to belief and big questions. You may have felt torn between your family\'s faith and your own. The gift is helping people find meaning after pain. You might teach a class on grief, or lead a hiking group for people in recovery. Healing comes when you trust your own sense of what life means, even when it differs from home.',
     'In the 10th house, the hurt and the gift both show in public life. A parent may have pushed hard for success, or your feelings may have seemed out of place in a family that prized toughness. The gift is a career in care. You might become known as the doctor who listens, or the manager everyone trusts. Healing comes when success no longer has to prove your worth.',
     'In the 11th house, the conjunction lives in friendships and groups. You may have felt left out at school, always on the edge of the circle. The gift is building groups where people belong. You might start a support group that meets in a church basement every Tuesday night. Healing comes when you let a group care for you too, and accept a seat at the table.',
-    'In the 12th house, the hurt may feel hidden, even from you. Feelings surface in dreams or late at night. Some people with this placement grew up around illness or silence. The gift is care in hidden places, like hospitals or shelters. You might volunteer at a hospice and feel more at home there than at a party. Healing comes through rest and time alone that you treat as sacred.',
+    'In the 12th house, the hurt may feel hidden, even from you. Feelings surface in dreams or late at night. A childhood near illness or long silences is common here. The gift is care in hidden places, like hospitals or shelters. You might volunteer at a hospice and feel more at home there than at a party. Healing comes through rest and time alone that you treat as sacred.',
   ],
   outOfSign:
     'Sometimes the Moon and Chiron sit close by degree yet fall in two different signs. Picture the Moon at 28 degrees of Pisces and Chiron at 3 degrees of Aries. They are only 5 degrees apart, inside the orb, yet one is in water and the other in fire. This out of sign conjunction is real and still fuses feeling with the old hurt, a little less smoothly. Read it through both signs: a soft, absorbing hurt with a brave way of healing, like crying hard one night and signing up for a self defense class the next day.',

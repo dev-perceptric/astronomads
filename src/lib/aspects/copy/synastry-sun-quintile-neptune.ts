@@ -5,7 +5,7 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
   a: 'sun',
   aspect: 'quintile',
   b: 'neptune',
-  essence: 'Your Sun and their Neptune sit a fifth of the circle apart: a shared creative touch that turns into real craft the more you practice it.',
+  essence: 'Your Sun and their Neptune sit a fifth of the circle apart: a shared creative touch that becomes real craft with practice.',
   intro:
     'Sun quintile Neptune in synastry means one person\'s Sun and the other person\'s Neptune sit about 72 degrees apart, a fifth of the zodiac. Quintiles are talent aspects. They point to a skill two people can build together through play and practice. Here the skill joins the Sun\'s urge to express itself with Neptune\'s imagination. The pair often find they make lovely things together, from a song to a party that guests talk about for years. The pull is faint at first. It grows clearer with every project.',
   keywords: {
@@ -15,7 +15,7 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
   description: [
     'The Sun is a person\'s creative fire and personal style. It is the signature they put on everything they touch, from the way they tell a joke to the way they set a table. Neptune is imagination and atmosphere. It knows how a room should feel and what music should play. It brings the sense of magic that makes ordinary moments glow.',
     'A quintile is an angle of 72 degrees, one fifth of the circle, and our charts count it within 2 degrees. It belongs to the fifth harmonic, the family of aspects tied to craft and play. Think of shadow puppets: a lamp, a pair of hands and a bare wall. Anyone can make a rough dog. Making a bird that seems to breathe and fly takes hours of practice.',
-    'Across two charts, the Sun person brings the clear lamp, and the Neptune person brings the shaping hands and the dreamy dark around them. Together they can make art, or simply make life feel more magical. About 2 in 100 pairs carry this quintile one way. Since the orb is so tight, it often goes unnoticed until the two start making things side by side.',
+    'Across two charts, the Sun person brings the clear lamp, and the Neptune person brings the shaping hands and the dreamy dark around them. Together they can make art, or simply make ordinary life feel like a story. About 2 in 100 pairs carry this quintile one way. Since the orb is so tight, it often goes unnoticed until the two start making things side by side.',
   ],
   quote: 'A lamp, two hands and a bare wall. With practice, the shadows learn to fly.',
   best: {
@@ -51,7 +51,7 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
       'You also feel more creative in general. Near them, your sense of self starts to include art and imagination. You might pick up a camera or start writing again. They make you believe that your life can be a creative work, and that you get to decide how it looks and feels.',
     ],
     forB: [
-      'For the Neptune person, this contact feels like your imagination finally has a lamp. Ideas that used to float around as vague feelings become visible, because the Sun person gives them a shape and a face. You watch your dream show up in the real world, wearing their smile.',
+      'For the Neptune person, this contact feels like your imagination finally has a lamp. Ideas that used to float around as vague feelings become visible, because the Sun person gives them a shape and a face. You watch your dream show up in the real world, wearing their smile, and it feels like a small miracle every time.',
       'You also feel valued as an artist, maybe for the first time. The Sun person takes your vision seriously and asks for more. That respect pushes you to practice and to finish things. Your skill grows quickly in this bond, and you start to see yourself as someone who makes, as well as someone who dreams.',
     ],
   },
@@ -74,24 +74,24 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
       'Perfectionism is the other trap. The Neptune person\'s ideal can grow so grand that nothing feels good enough. The Sun person may lose patience and push to finish. Projects stall at ninety percent and sit in a closet, half painted and fully loved, waiting for someone to call them done.',
     ],
     conflict: [
-      'Creative clashes can turn personal under strain. "That idea feels weak" gets heard as "you are weak." Taste becomes a stand in for worth, and both people dig in to defend themselves instead of the work. The studio, once a playground, starts to feel like a courtroom.',
+      'Creative clashes can turn personal under strain. "That idea feels weak" gets heard as "you are weak." Taste becomes a stand in for worth, and both people dig in to defend themselves instead of the work. The studio, once a playground, starts to feel like a courtroom where every brushstroke is on trial.',
       'The fix is separating the work from the person. Say what you love about their idea before you say what you would change. Take a real break, even a day, and come back with fresh eyes. Often the thing that seemed worth fighting over looks small in the morning light.',
     ],
     longRun: [
       'Years in, the gift may sit unused, and one person may feel a quiet ache of regret. They remember the plays they planned and the album they meant to record. Life filled up with jobs and errands, and the shared craft slipped away without either one deciding to let it go.',
-      'Repair starts small. Pick one yearly project, such as a holiday card you design together or a single song recorded on a phone. Small, finished pieces rebuild the habit. Once the two start making again, the old spark tends to return quickly, as if it had only been waiting.',
+      'Repair starts small. Pick one yearly project, such as a holiday card you design together or a single song recorded on a phone. Small, finished pieces rebuild the habit. Once the two start making again, the old spark tends to return quickly, as if it had only been waiting in the next room for an invitation.',
     ],
     forA: [
       'For the Sun person, strain can feel like your spotlight is resented, or like their ideals are a bar you can never reach. You offer your best, and they still see the gap between your work and their dream. You may stop sharing your efforts to avoid that faint look of letdown.',
-      'Your way back is to share credit freely and invite their vision early, before you have built too much to change. Ask what they see that you might miss. When they feel like a true partner in the work, their high standards turn into fuel instead of judgment.',
+      'Your way back is to share credit freely and invite their vision early, before you have built too much to change. Ask what they see that you might miss. When they feel like a true partner in the work, their high standards stop feeling like judgment. They turn into fuel that lifts what you make together.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like your contribution vanishes. The finished work looks like theirs to the world, even though half the magic came from you. You may retreat into private daydreams where your ideas stay safe and nobody can take them.',
+      'For the Neptune person, strain can feel like your contribution vanishes. The finished work looks like theirs to the world, even though half the magic came from you. You may retreat into private daydreams where your ideas stay safe and nobody can take them. Slowly, you share less, and the work loses the shimmer you gave it.',
       'Your way back is to sign your work and speak up about your part, kindly and clearly. Let a few projects be imperfect and finished. The Sun person usually wants to share credit and simply needs a reminder. Your imagination deserves to be seen, and stepping forward lets it be.',
     ],
   },
   growth: [
-    'The growth path for Sun quintile Neptune is practice. Quintiles reward repetition. Choose one craft you both enjoy, such as photography or bread baking, and return to it again and again. Each round teaches the hands and the lamp to work together a little better.',
+    'The growth path for Sun quintile Neptune is practice. Quintiles reward repetition. Choose one craft you both enjoy, such as photography or bread baking, and return to it again and again. Each round teaches the hands and the lamp to work together a little better, and small wins pile up into real skill over the seasons.',
     'Keep it playful. This quintile thrives on lightness and fun. Set silly creative challenges for each other, like writing a poem about the cat or building a birdhouse from scraps in one afternoon. Play keeps the pressure low and the ideas flowing, and it reminds both people why they started.',
     'Share what you make. The talent grows bigger when it reaches others. Put on a small show for friends, sell a few pieces at a local market or teach a class together at the library. Seeing other people moved by your joint work proves the gift is real and gives you both a reason to keep going.',
   ],
