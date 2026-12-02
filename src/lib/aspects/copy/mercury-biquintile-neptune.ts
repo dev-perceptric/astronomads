@@ -73,14 +73,14 @@ export const MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     money: [
       'With money, the risk is never giving the gift a chance to earn. You may assume no one would pay for your memoir workshop or your music for meditation. So you never try. A small test, like offering one class at the library, can show you what is possible and what people value.',
-      'You might also give your subtle skills away to everyone who asks. You write the eulogy for a neighbor and the heartfelt letter for a friend\'s business, all for free. Generosity is lovely. Set a few limits so you have energy left for your own work, which matters too.',
+      'You might also give your subtle skills away to everyone who asks. You write the eulogy for a neighbor and the heartfelt letter for a friend\'s business, all for free. Generosity is lovely. Set a few limits so you have energy left for your own work, which matters too. A kind no now protects the book you might write later.',
     ],
     feelings: [
       'Inside, strain can feel like a vague ache, a sense of something unfinished. You may feel there is a book in you somewhere, with no clear path to reach it. That ache is a signal. It points toward the work you are meant to do, and it eases as soon as you begin, even in a small way.',
       'You may also drift into memory and dream more than is good for you. Hours pass looking at old photos or replaying past conversations. A little of this feeds the gift. Too much becomes a fog. Set a timer, then turn what you remembered into a few written lines before you close the album.',
     ],
     actions: [
-      'In action, strain can look like endless preparation. You read every book about writing memoir and never start your own. You buy the journal and leave it blank. Begin with something tiny: one paragraph about one memory. The darkroom needs paper in the tray before any picture can appear.',
+      'In action, strain can look like endless preparation. You read every book about writing memoir and never start your own. You buy the journal and leave it blank. Begin with something tiny: one paragraph about one memory. The darkroom needs paper in the tray before any picture can appear. Put one sheet in tonight.',
       'You might also wait for permission, from a teacher or from some sign that says the time is now. That permission rarely comes from outside. Give it to yourself. Sign up for the class or share the poem. The gift has waited long enough, and it has grown richer while it waited.',
     ],
   },

@@ -21,7 +21,7 @@ export const NEPTUNE_BIQUINTILE_ASCENDANT: AspectCopy = {
   best: {
     overview: [
       'At its best, Neptune bi-quintile Ascendant gives you a presence that settles people. You might sit beside a nervous stranger in a waiting room, and within minutes their breathing slows. You rarely need to say much. Something in your manner tells people that they are safe here, and they respond to it without knowing why.',
-      'This aspect often blooms later. A person who drifted through their twenties may find a calling at forty, training as a music therapist or teaching meditation in a community hall. The early years were far from wasted. They were years of gathering experience, and now that store of feeling becomes a tool other people can lean on.',
+      'This aspect often blooms later. A person who drifted through their twenties may find a calling at forty, training as a music therapist or teaching meditation in a community hall. The early years counted too. They were years of gathering experience, and now that store of feeling becomes a tool other people can lean on.',
       'You may also have a talent for turning dreams into something others can use. Some people with this bi-quintile write down their night dreams and shape them into poems. Others feel a melody in their body and teach it to a choir. The inner images come easily. Learning to carry them out into the world is the craft.',
     ],
     lines: {
@@ -54,7 +54,7 @@ export const NEPTUNE_BIQUINTILE_ASCENDANT: AspectCopy = {
   strained: {
     overview: [
       'The shadow of this aspect is that the gift can go unseen for a long time, even by you. In youth you may feel out of step with friends who seem sure of their paths. You daydream through classes and wonder what you are meant to do. That waiting can feel like failure, though it is often the slow start of a real talent.',
-      'Another strain is taking in other people\'s pain. Your calm presence draws people who need comfort, and you may give it freely until you feel hollow. With no clear limits, the gift that helps others can wear you down. Rest and solitude are part of the work, far from a luxury you have to earn.',
+      'Another strain is taking in other people\'s pain. Your calm presence draws people who need comfort, and you may give it freely until you feel hollow. With no clear limits, the gift that helps others can wear you down. Rest and solitude are part of the work itself, and you have every right to them.',
       'You may also doubt your own intuition because it works so softly. A hunch arrives, and you talk yourself out of it. Later you learn it was right. The fix is to keep a simple record of your hunches and how they turn out. Over time, the record teaches you to trust the voice inside.',
     ],
     lines: {

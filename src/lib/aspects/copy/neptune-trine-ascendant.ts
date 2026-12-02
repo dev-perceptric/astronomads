@@ -20,7 +20,7 @@ export const NEPTUNE_TRINE_ASCENDANT: AspectCopy = {
   quote: 'With Neptune trine the Ascendant, grace comes easily. The art lies in using it on purpose.',
   best: {
     overview: [
-      'At its best, Neptune trine Ascendant gives you a soft glow that draws people in. You may be far from the loudest person at a wedding, yet by the end of the night half the guests know your name and want your number. You make others feel safe enough to be themselves, and they remember how good that felt.',
+      'At its best, Neptune trine Ascendant gives you a soft glow that draws people in. You may be one of the softer voices at a wedding, yet by the end of the night half the guests know your name and want your number. You make others feel safe enough to be themselves, and they remember how good that felt.',
       'This trine also gives a natural feel for beauty. You may frame a photo or pick an outfit with almost no thought, and it simply works. Friends ask you to help decorate for a party because you know exactly where the paper lanterns should hang. Your taste flows without strain, and it lifts every space you touch.',
       'Luck often comes to you through kindness. You help a lost tourist find the train station and end up with a pen pal in another country for twenty years. You lend a stranger your umbrella and later meet them again across the desk at a job interview. Your good will tends to circle back in surprising ways.',
     ],

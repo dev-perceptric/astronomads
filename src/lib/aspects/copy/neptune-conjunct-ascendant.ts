@@ -21,7 +21,7 @@ export const NEPTUNE_CONJUNCT_ASCENDANT: AspectCopy = {
   best: {
     overview: [
       'At its best, Neptune conjunct Ascendant gives you a presence that puts people at ease. Your face seems to say "you can tell me." Strangers at bus stops share their worries, and kids at a family party drift over to sit beside you. You rarely push into a room. You arrive like music turned low, and people relax without knowing why.',
-      'You also have a gift for shifting your look and tone to fit the moment. At a funeral you know how to be still. At a beach bonfire you can be the one who starts the singing. This is far from fake. You feel the mood around you so clearly that your body answers it before your mind has time to plan.',
+      'You also have a gift for shifting your look and tone to fit the moment. At a funeral you know how to be still. At a beach bonfire you can be the one who starts the singing. Every version is honest. You feel the mood around you so clearly that your body answers it before your mind has time to plan.',
       'Imagination runs close to the surface for you. Many people with this placement draw, sing, act, take photos or design clothes, and they often have a strong sense of color and line. Even in a plain office job, you may be the one who makes the break room feel nicer with a plant and a soft lamp. Beauty and kindness come through you in small ways each day.',
     ],
     lines: {
@@ -55,7 +55,7 @@ export const NEPTUNE_CONJUNCT_ASCENDANT: AspectCopy = {
     overview: [
       'Under strain, the fog on your front step gets thick. People may see what they want to see in you, and you may let them. A friend thinks you are always calm, and a boss thinks you will always say yes. Each picture is partly true. Living up to every picture other people hold of you can wear you out fast.',
       'A second strain is a soft sense of your own edges. You may find it hard to say what you want, or even to know it, when someone stronger is in the room. You may agree with the last person you spoke to. This comes from deep empathy. The fix is to check in with yourself before you check in with everyone else.',
-      'Your body can also be sensitive. One glass of wine may hit harder than it does for your friends, and medicine can have big side effects. Some people with this placement reach for escape when life feels too sharp, through screens, sleep or drinks. This is far from a flaw in your character. It is a sign that your system needs gentle care and firm rest.',
+      'Your body can also be sensitive. One glass of wine may hit harder than it does for your friends, and medicine can have big side effects. Some people with this placement reach for escape when life feels too sharp, through screens, sleep or drinks. Your character is fine. Your system simply asks for gentle care and firm rest.',
     ],
     lines: {
       love: 'Falling for a dream, or becoming someone else to keep a partner happy.',

@@ -20,7 +20,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
   quote: 'Mercury sextile Uranus keeps a window open in the mind, and fresh air comes in whenever you lift the sash.',
   best: {
     overview: [
-      'At its best, this sextile gives you a light touch with new ideas. You hear about a strange solution and think, "Let me try that." You might test a new route to work or a recipe with an odd spice, and keep whatever works. You rarely cling to the old way out of habit. You also rarely throw it out just for fun. You test first, then you choose.',
+      'When this sextile is working well, you have a light touch with new ideas. You hear about a strange solution and think, "Let me try that." You might test a new route to work or a recipe with an odd spice, and keep whatever works. You rarely cling to the old way out of habit. You also rarely throw it out just for fun. You test first, then you choose.',
       'This aspect also helps you explain new things to others. You can take a confusing change, like a new phone plan or a new rule at work, and put it in plain words. People feel calmer after talking to you. Your gift here is translation: turning the unfamiliar into something friendly and usable for people who feel lost in front of it.',
       'Chances tend to come through talk, classes, groups and gadgets. A comment in a group chat leads to a side gig. A free workshop at the library teaches you a skill you use for years. The sextile works like a bus that stops near your house. It comes often. The trick is to be at the stop with your fare ready when it pulls up.',
     ],
@@ -31,7 +31,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
     },
     love: [
       'In love, Mercury sextile Uranus makes conversation fun and easy. You enjoy a partner who can trade ideas and swap silly theories with you. The best dates for you include talk, like a trivia night or a road trip with a playlist you built together. You often start as friends, and the friendship gives the romance a sturdy floor to stand on.',
-      'You also bring small surprises that keep love from going stale. A new cafe on a Tuesday. A note tucked in a lunch bag with a riddle on it. These little sparks cost almost nothing and mean a great deal. You know that a bond grows when two people keep learning about each other, and you keep finding new things to learn.',
+      'You also bring small surprises that keep love from going stale. A new cafe on a Tuesday. A note tucked in a lunch bag with a riddle on it. These little sparks cost almost nothing and mean a great deal. You know that a bond grows when two people keep learning about each other, and the questions you ask each other never really run out.',
       'When problems come up, you look for a new angle. Instead of having the same fight twice, you might suggest a different approach, like writing feelings down before talking, or setting a timer so each person gets a full turn. Partners appreciate that you treat trouble as a puzzle to solve together, with neither person cast as the villain.',
     ],
     career: [
@@ -43,7 +43,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
       'You may also earn through new skills. Someone with this sextile might pick up photo editing on a whim and then sell portrait sessions on weekends. The extra income comes from saying yes to a skill when it appears. Keep an eye on what friends keep asking you to help with. That is often where the money waits.',
     ],
     feelings: [
-      'Inside, Mercury sextile Uranus often feels like a fresh breeze. Your mind stays curious without racing. You enjoy new ideas the way some people enjoy new music, as a small daily pleasure. Even an ordinary week holds something interesting, like a podcast that changes how you see your city, or a strange fact you keep sharing with everyone at lunch.',
+      'Inside, Mercury sextile Uranus often feels like a fresh breeze. Your mind stays curious without racing. You enjoy new ideas the way some people enjoy new music, as a small daily pleasure. Even an ordinary week holds something interesting, like a podcast that makes your own city look brand new, or a strange fact you keep sharing with everyone at lunch.',
       'You also tend to feel calm about change. When plans shift, you adjust fairly fast. That is a gift worth noticing, because many people lose sleep over every small surprise. You can turn a canceled flight into a free afternoon, finding a museum near the airport and coming home with a story instead of a grudge.',
     ],
     actions: [
@@ -55,7 +55,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
     overview: [
       'The hard side of Mercury sextile Uranus is easy to miss. Sextiles rarely cause trouble. They simply sit unused. You may have a gift for new ideas and never test it, because daily life keeps you busy and the chance never feels urgent. Years pass, and the guitar app on your phone still shows lesson one.',
       'Another strain is dabbling. Because new things come easily, you might try a little of everything and master none of it. You sample a language for a month, then coding for a week, then a podcast idea for a weekend. Each one feels exciting at the start. None gets far enough to pay you back for the time.',
-      'There can also be a habit of waiting for the right moment. You see the chance, think "maybe next month," and let it pass. The sextile keeps offering, so each loss feels small. Added up over years, it becomes a long list of almosts. The fix is simple: act on one chance a season, from the first step to the last.',
+      'Waiting for the right moment is a habit to watch, too. You see the chance, think "maybe next month," and let it pass. The sextile keeps offering, so each loss feels small. Added up over years, it becomes a long list of almosts. The fix is simple: act on one chance a season, from the first step to the last.',
     ],
     lines: {
       love: 'Fun talk that stays light, and dodging the deeper conversations.',
@@ -72,20 +72,20 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
       'You may also skim. Because you learn fast, you can get by on a quick read and a smart guess. That works until a task needs real depth. Pick one area each year where you go past the surface. Take the full course, read the whole manual and become the person others trust on that topic.',
     ],
     money: [
-      'With money, strain often hides in small leaks. Free trials turn into charges. Apps you tried once still bill you each month. You liked each new tool when you signed up and forgot it within a week. A quick look at your bank statement may reveal a dozen small costs you never meant to keep paying.',
+      'Money trouble here often hides in small leaks. Free trials turn into charges. Apps you tried once still bill you each month. You liked each new tool when you signed up and forgot it within a week. A quick look at your bank statement may reveal a dozen small costs you never meant to keep paying.',
       'There can also be missed chances. You might notice a smart way to save or earn and keep putting it off. Set a monthly money hour. Cancel what you no longer use, and act on one idea you have been saving. Small steps, repeated, turn this easy aspect into a steady advantage that grows each year.',
     ],
     feelings: [
-      'Inside, the strain can feel like mild restlessness without a target. Your mind wants something new and settles for scrolling. You may feel a vague sense that you could be doing more, without knowing what. That feeling is a signal. It usually means your curiosity is hungry for a real project, something with a goal and an end date.',
+      'From the inside, this strain shows up as mild restlessness without a target. Your mind wants something new and settles for scrolling. You may feel a vague sense that you could be doing more, without knowing what. That feeling is a signal. It usually means your curiosity is hungry for a real project, something with a goal and an end date.',
       'You might also feel a little guilty about all the things you started. Unfinished courses and half read books can feel like proof that you lack discipline. Be kind to yourself. Exploring is part of how this aspect works. The goal is to keep exploring and also finish one thing now and then, so the exploring has somewhere to land.',
     ],
     actions: [
-      'In action, strain shows up as many tabs open and few closed. You read about building a website, compare five website tools and never pick one. Research feels like doing. It is only a first step. Set a small deadline, like putting one page online by Sunday, and let the rest follow from there.',
+      'In daily life, the strain looks like many tabs open and few closed. You read about building a website, compare five website tools and never pick one. Research feels like doing. It is only a first step. Set a small deadline, like putting one page online by Sunday, and let the rest follow from there.',
       'You may also lean on shortcuts too often. A clever hack can save time, and sometimes the long way builds a skill you need. Learning to cook a few meals from scratch teaches more than any meal kit. Choose the slow route now and then, on purpose, to give the quick mind something solid to stand on.',
     ],
   },
   growth: [
-    'The main lesson for Mercury sextile Uranus is to say yes to good chances. When an interesting class or project shows up, treat it as the sextile knocking. You only need some of the chances, never all of them. Choose one each season and see it through to the end. The results will often surprise you.',
+    'Say yes to good chances. That is the heart of working with Mercury sextile Uranus. When an interesting class or project shows up, treat it as the sextile knocking. You only need some of the chances, never all of them. Choose one each season and see it through to the end. The results will often surprise you.',
     'Keep a list of ideas and test one every month. Try a new way to study, or a new route on your morning walk. Small experiments build a habit of change that feels safe. Over time you become the person who knows what works because you actually tried it, and people start asking you first.',
     'Share what you learn. This aspect loves to pass ideas along. Write a short guide for a friend, or teach your parents a new app over Sunday lunch. Teaching locks a skill in place, and it often leads to the next chance, because people remember who helped them and send new chances your way.',
   ],
@@ -94,7 +94,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
     'When the sextile links earth and water signs, new ideas come slower and land deeper. Think of Mercury in Cancer with Uranus in Taurus. You trust change once you can see it working, and you test it with care. You might try a new way of storing food, like a vacuum sealer, then teach the whole family once it saves real money. Earth adds patience and water adds feeling. The risk is holding back a good idea too long because it still feels unproven.',
   ],
   outOfSign:
-    'Sometimes Mercury and Uranus form a sextile by degree across the usual sign line. Picture Mercury at 29 degrees of Gemini and Uranus at 1 degree of Virgo. They sit 62 degrees apart, inside the 4 degree orb, yet the signs are air and earth, a pair that usually forms a square. This out of sign sextile is real and still offers chances, though it feels a little less smooth. Read it through Gemini curiosity meeting Virgo care, like a quick idea for a cleaning hack that you then test with a checklist.',
+    'A sextile can also form by degree while the signs say otherwise. Picture Mercury at 29 degrees of Gemini and Uranus at 1 degree of Virgo. They sit 62 degrees apart, inside the 4 degree orb, yet the signs are air and earth, a pair that usually forms a square. This out of sign sextile is real and still offers chances, though the help it offers comes with a bit more effort. Read it through Gemini curiosity meeting Virgo care, like a quick idea for a cleaning hack that you then test with a checklist.',
   faq: [
     {
       q: 'What does Mercury sextile Uranus mean in a birth chart?',

@@ -20,7 +20,7 @@ export const MERCURY_TRINE_URANUS: AspectCopy = {
   quote: 'Mercury trine Uranus makes the new feel familiar, as if you read tomorrow\'s instructions yesterday.',
   best: {
     overview: [
-      'At its best, this trine gives you a mind that learns the way water finds its level. You watch a friend play chess twice and you can follow the game. You read a manual once and the machine makes sense. Skills that take others months take you weeks. The ease can feel like luck, and in a way it is: a lucky wiring that makes learning fun.',
+      'This trine gives you a mind that learns the way water finds its level. You watch a friend play chess twice and you can follow the game. You read a manual once and the machine makes sense. Skills that take others months take you weeks. The ease can feel like luck, and in a way it is: a lucky wiring that makes learning fun.',
       'You also think in fresh ways without making a scene of it. Your ideas tend to be original and still practical, so people accept them. In a group project, you might suggest a new approach that everyone agrees on in minutes. There is little friction between your odd thoughts and the world around you, which makes you an easy person to work beside.',
       'This aspect brings a light, steady confidence in your own mind. You trust your hunches, and they often prove right. You handle surprise news without panic. When the schedule changes or the plan falls apart, you shrug and find another way. Friends find your calm reassuring, especially when the rest of the group is starting to spiral.',
     ],
@@ -54,7 +54,7 @@ export const MERCURY_TRINE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'The trouble with Mercury trine Uranus is that it can make you lazy about your own gifts. Because learning comes so easily, you may skip the hard practice that turns talent into mastery. You coast through school on quick wits and hit a wall when a subject finally demands real study. The wall surprises you, and it can sting for a while.',
-      'There can also be a cool, detached streak. You enjoy ideas so much that feelings can seem messy by comparison. When a friend needs comfort, you might offer a clever solution instead of a hug. You mean well. They may feel analyzed when they wanted to feel held, and they may hesitate to come to you next time.',
+      'A cool, detached streak can creep in as well. You enjoy ideas so much that feelings can seem messy by comparison. When a friend needs comfort, you might offer a clever solution instead of a hug. You mean well. They may feel analyzed when they wanted to feel held, and they may hesitate to come to you next time.',
       'Trines rarely push, so this one can drift. Without a challenge, your bright mind may spend itself on trivia and endless reading with no aim. The gift stays real. It just needs a direction, the way a fast car needs a road before it can take you anywhere worth going.',
     ],
     lines: {
@@ -76,16 +76,16 @@ export const MERCURY_TRINE_URANUS: AspectCopy = {
       'A little structure goes a long way. Set reminders for bills. Read contracts slowly, even when you think you know what they say. Give each money idea a start date and a first small step. Your mind is quick enough to make good plans. The habits are what make those plans pay.',
     ],
     feelings: [
-      'Inside, the strain can feel like boredom with life as it is. You may crave a new idea or a new place and feel restless in ordinary days. That restlessness can push you toward screens or constant plans for the next big change, with little joy left over for the present moment and the people in it.',
-      'There can also be a hidden pride. Because you understand things quickly, you may feel a little above people who need more time. That attitude can creep into your tone without you meaning it. Humility helps here. Everyone learns at a different speed, and slow learners often dig deeper than fast ones.',
+      'Boredom with life as it is can settle in on the inside. You may crave a new idea or a new place and feel restless in ordinary days. That restlessness can push you toward screens or constant plans for the next big change, with little joy left over for the present moment and the people in it.',
+      'A hidden pride may grow, too. Because you understand things quickly, you may feel a little above people who need more time. That attitude can creep into your tone without you meaning it. Humility helps here. Everyone learns at a different speed, and slow learners often dig deeper than fast ones.',
     ],
     actions: [
-      'In action, strain looks like shortcuts that skip important steps. You might assemble a bookshelf without reading the directions and end up with two extra screws and a wobble. Most of the time your instincts serve you well. Sometimes the directions matter. Check them when the stakes are high, like wiring a light or filing taxes.',
+      'Shortcuts that skip important steps are the trine\'s favorite mistake. You might assemble a bookshelf without reading the directions and end up with two extra screws and a wobble. Most of the time your instincts serve you well. Sometimes the directions matter. Check them when the stakes are high, like wiring a light or filing taxes.',
       'You may also leave ideas half shared. You think of a great solution and assume others see it too, so you never explain it. Then someone else gets the credit or the problem drags on. Speak up, even when the answer seems obvious to you. It probably seems far less obvious to everyone else in the room.',
     ],
   },
   growth: [
-    'The main lesson for Mercury trine Uranus is to give your gift real work. Pick a subject that interests you and study it past the easy part. Learn a language to fluency, or master a hard instrument. The trine carries you through the start. Discipline carries you to the finish, where the real reward waits.',
+    'Give your gift real work. A trine left idle fades into a pleasant hum, while a trine put to use grows. Pick a subject that interests you and study it past the easy part. Learn a language to fluency, or master a hard instrument. The trine carries you through the start. Discipline carries you to the finish, where the real reward waits.',
     'Practice feeling as well as thinking. When someone shares a problem, ask what they need before offering an answer. Sometimes a solution is welcome. Often a kind silence works better. Your bright mind becomes even more useful when it learns to listen with the heart as well as the head.',
     'Share your ideas widely. Teach a class at the community center, or mentor someone younger at work. This trine makes hard ideas simple, and the world needs that skill badly. Each time you explain something, you also deepen your own understanding. The people you help will remember you long after the lesson ends.',
   ],
@@ -96,7 +96,7 @@ export const MERCURY_TRINE_URANUS: AspectCopy = {
     'In water signs, this trine works through intuition. Think of Mercury in Pisces and Uranus in Scorpio. Insights arrive as feelings first and facts later. You might sense that a friend is about to quit their job before they say a word, and know just what to ask. Water gives the trine depth and empathy. The risk is trusting a hunch without checking it, since even a strong intuition can miss a detail.',
   ],
   outOfSign:
-    'Sometimes Mercury and Uranus form a trine by degree across the usual sign line. Picture Mercury at 27 degrees of Cancer and Uranus at 1 degree of Sagittarius. They sit 124 degrees apart, inside the 6 degree orb, yet one is water and the other fire. This out of sign trine is real and still flows, though it feels a little less smooth. Read it through both signs: a Cancer mind that thinks through feelings, linked to a Sagittarius urge to roam, like a homesick traveler who writes the best letters home.',
+    'Now and then the trine forms by degree between signs of two different elements. Picture Mercury at 27 degrees of Cancer and Uranus at 1 degree of Sagittarius. They sit 124 degrees apart, inside the 6 degree orb, yet one is water and the other fire. This out of sign trine is real and still flows, though the current runs with a few more ripples. Read it through both signs: a Cancer mind that thinks through feelings, linked to a Sagittarius urge to roam, like a homesick traveler who writes the best letters home.',
   faq: [
     {
       q: 'What does Mercury trine Uranus mean in a birth chart?',
@@ -112,7 +112,7 @@ export const MERCURY_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'What is the difference between Mercury trine Uranus and Mercury sextile Uranus?',
-      a: 'Both are easy aspects. The trine is a natural talent that flows without much effort, sometimes so smoothly you forget it is there. The sextile is a chance that appears when you reach for it. The trine gives more ease, while the sextile tends to build more effort into the skill.',
+      a: 'Both are easy aspects. The trine is a natural talent that flows without much effort, sometimes so smoothly you forget it is there. The sextile is more like an open door you still have to walk through. The trine gives more ease, while the sextile tends to build more effort into the skill.',
     },
     {
       q: 'What careers suit Mercury trine Uranus?',

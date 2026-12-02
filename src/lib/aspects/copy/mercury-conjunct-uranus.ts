@@ -77,10 +77,10 @@ export const MERCURY_CONJUNCT_URANUS: AspectCopy = {
     ],
     feelings: [
       'Inside, the strain can feel like static. Your mind keeps flipping channels and never lands on one. Sleep may be hard when thoughts race at night. You lie in bed and replay a conversation, then design a new phone case, then wonder about black holes. By the small hours you feel tired and wired at the same time.',
-      'There can also be a lonely feeling of being out of step. When people miss your point, you may decide they are slow, or decide you are too strange to belong. Both thoughts sting. Most of the time the gap is about pace. Finding one or two people on your wavelength, and being patient with the rest, eases that ache a great deal.',
+      'A lonely feeling of being out of step can creep in. When people miss your point, you may decide they are slow, or decide you are too strange to belong. Both thoughts sting. Most of the time the gap is about pace. Finding one or two people on your wavelength, and being patient with the rest, eases that ache a great deal.',
     ],
     actions: [
-      'In action, strain looks like starting ten things and finishing two. You buy the paint and the canvas, then switch to learning code. Your home might hold a half built bookshelf and a stack of unread manuals. The ideas were good. The energy simply moved on before the work was done, and the leftovers start to feel like a silent scolding every time you walk past them.',
+      'Starting ten things and finishing two is the classic pattern. You buy the paint and the canvas, then switch to learning code. Your home might hold a half built bookshelf and a stack of unread manuals. The ideas were good. The energy simply moved on before the work was done, and the leftovers start to feel like a silent scolding every time you walk past them.',
       'Nerves can show in the body too. You may tap your foot, bite your nails or check your phone every two minutes. Your system runs on high voltage. Regular movement helps, and so does a set time to put the screens away. A walk outside often clears the static faster than any amount of thinking about why it is there.',
     ],
   },

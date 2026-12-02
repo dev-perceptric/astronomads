@@ -20,7 +20,7 @@ export const MERCURY_BIQUINTILE_URANUS: AspectCopy = {
   quote: 'Mercury bi-quintile Uranus warms up like an old tube radio: a long hum, and then music no one else can tune in.',
   best: {
     overview: [
-      'At its best, this bi-quintile gives you a gift for seeing patterns. You notice how things repeat and connect, across years and across subjects. A friend complains about a run of bad luck, and you spot that every rough patch started in the same month. You see the shape behind events, and that view can help people make better choices.',
+      'The heart of this bi-quintile is a gift for seeing patterns. You notice how things repeat and connect, across years and across subjects. A friend complains about a run of bad luck, and you spot that every rough patch started in the same month. You see the shape behind events, and that view can help people make better choices.',
       'Your inventive streak often grows with age. Many people with this aspect describe a turning point in their thirties or forties when their odd ideas started to work. A retired nurse might start building websites at sixty and find she has a knack for clever layouts. The talent was waiting. Experience gave it something to build on.',
       'There is also a calm quality to your originality. You rarely need to shock anyone. Your new ideas come out sounding sensible, because you have thought them through. People trust your strange suggestions more than they would from someone louder. Over time, you may become the one others ask when the usual answers stop working.',
     ],
@@ -53,7 +53,7 @@ export const MERCURY_BIQUINTILE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mercury bi-quintile Uranus can leave your gift on a back burner for too long. Ideas simmer and simmer, and you never serve them. You may wait for the perfect moment or the perfect certainty. Meanwhile years pass, and the brilliant pattern you spotted stays locked in your head.',
+      'The hard side of Mercury bi-quintile Uranus is a gift left on a back burner for too long. Ideas simmer and simmer, and you never serve them. You may wait for the perfect moment or the perfect certainty. Meanwhile years pass, and the brilliant pattern you spotted stays locked in your head.',
       'There can also be self doubt about your odd views. Because this talent ripens slowly, you may spend your early years feeling out of step. Teachers may have missed your way of thinking, and classmates may have found your ideas strange. That history can teach you to hide your insights, even after they become valuable.',
       'Restlessness in the middle years is another sign of strain. You sense there is more to your mind than your daily work uses. That feeling can grow into frustration, or into sudden changes made without much of a plan. The better path is to start feeding the talent now, in small steady ways, so it has room to grow.',
     ],
@@ -68,25 +68,25 @@ export const MERCURY_BIQUINTILE_URANUS: AspectCopy = {
       'Sometimes you might take a long time to commit, waiting until you fully understand the person. That care has value. Yet love also asks for a leap before every question is answered. Notice when your need for certainty is holding a good bond back, and take one small step forward.',
     ],
     career: [
-      'At work, you may feel overlooked for years. Your slow, deep insights may get less attention than flashier ideas. A colleague who talks fast might win the meeting while your better plan sits in your notes. Speak up anyway. Present your idea clearly, with the pattern behind it, and give people time to see it.',
+      'Feeling overlooked for years is a common work story with this aspect. Your slow, deep insights may get less attention than flashier ideas. A colleague who talks fast might win the meeting while your better plan sits in your notes. Speak up anyway. Present your idea clearly, with the pattern behind it, and give people time to see it.',
       'There can also be frustration with the slow climb. You see peers rise quickly and wonder why your path takes longer. The bi-quintile often rewards the long game. Keep building your skill and your record. Many people with this aspect find their best work arrives after forty, when depth finally counts for more than speed.',
     ],
     money: [
-      'With money, strain often shows up as ideas that never launch. You might spot a smart investment pattern or a gap in the local market and wait for more proof. By the time you act, others have moved. Set a rule: when an idea has passed three honest checks, take one small step on it.',
+      'Money ideas that never launch are the usual cost. You might spot a smart investment pattern or a gap in the local market and wait for more proof. By the time you act, others have moved. Set a rule: when an idea has passed three honest checks, take one small step on it.',
       'You may also lose track of daily details while thinking about long range plans. Bills slip, receipts pile up and small fees grow. Pair your big picture mind with simple systems like automatic payments. That way the long view stays clear and the everyday stays tidy, with fewer surprise charges.',
     ],
     feelings: [
-      'Inside, the strain can feel like loneliness. Your way of seeing the world may feel hard to explain, and you may doubt that anyone truly gets it. That doubt can make you go silent in groups. Finding even one person who enjoys your kind of thinking can lift that weight. Look for clubs built around your odd interests.',
+      'Loneliness is the inner face of this strain. Your way of seeing the world may feel hard to explain, and you may doubt that anyone truly gets it. That doubt can make you go silent in groups. Finding even one person who enjoys your kind of thinking can lift that weight. Look for clubs built around your odd interests.',
       'You might also feel impatient with your own slow progress. You know you have a gift, and it seems to take forever to show. That impatience is normal. The bi-quintile works like a fruit tree, which needs years before the first good harvest. Water it, wait, and trust the season.',
     ],
     actions: [
-      'In action, strain can look like overthinking. You plan and research and plan again, and the first step never happens. Perfect information rarely arrives. Give yourself a deadline to start, even if the plan feels unfinished. Movement often brings the clarity you were waiting for, and it brings it faster than more reading would.',
+      'Overthinking is how it shows in what you do. You plan and research and plan again, and the first step never happens. Perfect information rarely arrives. Give yourself a deadline to start, even if the plan feels unfinished. Movement often brings the clarity you were waiting for, and it brings it faster than more reading would.',
       'You may also make sudden leaps after years of holding back. Frustration builds until you quit a job or start a bold project overnight. Some of these leaps work. Others come too fast. A steady habit of small changes along the way can release the pressure long before it bursts.',
     ],
   },
   growth: [
-    'The main lesson for Mercury bi-quintile Uranus is to feed the talent slowly and steadily. Keep a notebook of patterns and odd ideas. Read widely across subjects. Give ideas time to simmer, and then, when one feels ready, bring it out into the world and see what it does. A half formed idea shared at the right time can grow faster than one kept in a drawer.',
-    'Trust your timeline. Your gifts may peak later than other people\'s, and that is part of their design. Use the early years to gather knowledge and the later years to put it together. Many people with this aspect do their most original work after forty, and some after sixty. Comparing your pace to a friend who peaked at twenty helps no one, least of all you.',
+    'Feed the talent slowly and steadily. Keep a notebook of patterns and odd ideas. Read widely across subjects. Give ideas time to simmer, and then, when one feels ready, bring it out into the world and see what it does. A half formed idea shared at the right time can grow faster than one kept in a drawer.',
+    'Trust your timeline. Your gifts may peak later than other people\'s, and that is part of their design. Use the early years to gather knowledge and the later years to put it together. Plenty of people with this aspect make their most original work after forty, and some after sixty. Comparing your pace to a friend who peaked at twenty helps no one, least of all you.',
     'Share your insights even when they feel strange. The patterns you see can help others make sense of their lives and their work. Start with one trusted person, then widen the circle. Each time you speak up, the talent grows stronger and the fear of sounding odd grows weaker. A cousin or coworker may thank you years later for the one strange idea that helped.',
     'Keep learning at every age. Take up a new skill or subject each decade, maybe a language at forty and woodworking at fifty. This bi-quintile loves fresh material, and it does its best work when it has something new to connect to everything you already know. Fresh input is the fuel, and your long memory is the engine that turns it into insight.',
   ],

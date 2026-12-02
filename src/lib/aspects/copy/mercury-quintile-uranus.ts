@@ -20,7 +20,7 @@ export const MERCURY_QUINTILE_URANUS: AspectCopy = {
   quote: 'Mercury quintile Uranus gives the ordinary a fifth of a turn, and suddenly everyone sees it fresh.',
   best: {
     overview: [
-      'At its best, this quintile gives you a playful, inventive mind with a style all its own. People recognize your work by its surprises. Your birthday cards have a riddle hidden inside. Your slideshow at work has one joke slide that wakes up the whole room. You put a little spark of the unexpected into whatever you touch, and people start to look forward to it.',
+      'This quintile gives you a playful, inventive mind with a style all its own. People recognize your work by its surprises. Your birthday cards have a riddle hidden inside. Your slideshow at work has one joke slide that wakes up the whole room. You put a little spark of the unexpected into whatever you touch, and people start to look forward to it.',
       'You often love puzzles and games, especially the ones with a trick to them. Logic riddles, escape rooms and mystery novels with a final twist may all delight you. Many people with this aspect move from solving puzzles to making them. Picture someone who designs a treasure hunt for a niece\'s birthday, with clues hidden in library books and a map drawn in lemon juice.',
       'Your humor tends to be quick and odd in the best way. You find the funny angle that others miss, and you can make a tense room laugh with one unexpected line. Over the years, that knack can grow into real skill, whether you write comedy for a living or simply give the best toast at every wedding you attend.',
     ],
@@ -47,7 +47,7 @@ export const MERCURY_QUINTILE_URANUS: AspectCopy = {
       'There is also a deep satisfaction in making something new. When an idea clicks and the twist works, you feel a rush that lasts for hours. That joy is a sign you are using the talent well. Many people with this aspect say they feel most like themselves in the middle of a creative project, with glue on their fingers.',
     ],
     actions: [
-      'In action, you tinker. You take things apart to see how they work and put them back together with an improvement. You might turn an old radio into a speaker for your phone, or rebuild a bike from the parts of three different ones. Your hands follow your curiosity, and the results often surprise even you.',
+      'In action, you tinker. You open up broken things to learn their secrets and close them again with an upgrade inside. You might turn an old radio into a speaker for your phone, or rebuild a bike from the parts of three different ones. Your hands follow your curiosity, and the results often surprise even you.',
       'You also practice in bursts of playful focus. A whole evening can vanish while you write jokes or perfect a card trick in front of the mirror. You learn the craft by playing with it over and over. That kind of practice feels like fun, and it slowly turns a knack into a skill people admire.',
     ],
   },
@@ -72,20 +72,20 @@ export const MERCURY_QUINTILE_URANUS: AspectCopy = {
       'You may also leave projects unfinished. The fun lies in the first spark of invention. The long stretch of testing and fixing feels like a chore. Partnering with a detail lover, or setting small deadlines, can help you carry ideas all the way to the finish line where they can earn their keep.',
     ],
     money: [
-      'With money, strain often looks like spending on tools for projects you never finish. A 3D printer or a box of electronics kits each held a bright idea. Many end up gathering dust in a closet. Before buying more gear, finish one small project with what you already have on the shelf.',
+      'Spending on tools for projects you never finish is the classic money slip here. A 3D printer or a box of electronics kits each held a bright idea. Many end up gathering dust in a closet. Before buying more gear, finish one small project with what you already have on the shelf.',
       'You might also undervalue your talent. Because invention comes as play, it can feel wrong to charge for it. Friends ask for your clever help for free, and you agree. A fair price honors your skill. Start small, maybe by charging for one kind of project, and see how people respond.',
     ],
     feelings: [
-      'Inside, the strain can feel like frustration at an unused gift. You sense you could make something special, and daily life keeps getting in the way. That gap between what you could do and what you are doing can feel heavy. It eases the moment you start, even with ten minutes a day.',
+      'An unused gift can feel like an itch you are unable to reach. You sense you could make something special, and daily life keeps getting in the way. That gap between what you could do and what you are doing can feel heavy. It eases the moment you start, even with ten minutes a day.',
       'There may also be a fear of being too strange. Your ideas can feel odd, even to you, and you may hide them to fit in. Yet the oddness is the talent. People who share their unusual work often find an audience waiting, a group that has been looking for exactly that twist.',
     ],
     actions: [
-      'In action, strain looks like endless tinkering without a goal. You take apart the toaster and never put it back together. You start drawing a comic and stop after page two. Tinkering is how the talent grows. Finishing is how it becomes real. Aim for one complete piece each month, however small.',
+      'Endless tinkering without a goal is the trap. You take apart the toaster and never put it back together. You start drawing a comic and stop after page two. Tinkering is how the talent grows. Finishing is how it becomes real. Aim for one complete piece each month, however small.',
       'You may also give up when the first try falls short. The twist you imagined looked perfect in your head, and the real version is clumsy. Every inventor lives in that gap for a while. Keep going. The fifth try is usually far better than the first, and the tenth may surprise everyone, including you.',
     ],
   },
   growth: [
-    'The main lesson for Mercury quintile Uranus is to practice the twist on purpose. Pick a craft that rewards surprise, like comedy writing, puzzle design or coding, and give it regular time. Quintiles grow through repetition. A little practice every week does more than a big burst once a year, and the progress shows faster than you expect.',
+    'Practice the twist on purpose. Mercury quintile Uranus rewards the hours you give it more than almost any other aspect. Pick a craft that rewards surprise, like comedy writing, puzzle design or coding, and give it regular time. Quintiles grow through repetition. A little practice every week does more than a big burst once a year, and the progress shows faster than you expect.',
     'Finish and share your work. Post the comic online, or send the puzzle to a friend who loves a challenge. Feedback sharpens the talent faster than anything else. People often love the work you think is unfinished, and their reactions will show you which twists land best and which ones need another pass.',
     'Learn the rules before you bend them. The best twists come from people who know the standard way well. A comic who studies timing, or a coder who knows the basics cold, can surprise people in ways that feel brilliant instead of random. Depth gives your cleverness weight, and weight makes it last.',
     'Use your talent to lift others. A well placed joke can calm a nervous friend before a job interview. A clever fix can save a neighbor money on a repair. When you aim your gift at real needs, it becomes more than a party trick. It becomes the thing people remember you for, with gratitude.',

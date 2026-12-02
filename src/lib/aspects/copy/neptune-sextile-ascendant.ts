@@ -77,7 +77,7 @@ export const NEPTUNE_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     feelings: [
       'Inside, you may feel a gap between who you are in your head and how others see you. In your dreams you are a painter or a healer. In daily life you are the nice person who works at the bank. That gap can bring a soft, aching restlessness that returns every Sunday evening.',
-      'Some people with this sextile slip into escape more than they realize. An hour of scrolling becomes three. A novel becomes a way to avoid a phone call. This is far from a crisis. It is a hint that your imagination wants a real outlet, one where it can build instead of hide.',
+      'Some people with this sextile slip into escape more than they realize. An hour of scrolling on the couch becomes three. A novel becomes a way to avoid a phone call. Treat it as a hint: your imagination wants a real outlet, one where it can build something solid instead of hide.',
     ],
     actions: [
       'Day to day, the strain looks like starting many small things and finishing few. You buy the watercolor set and join the community choir in the same month. Each one fades when it gets hard. The closets fill with good intentions, and a small voice starts to say you never finish anything.',

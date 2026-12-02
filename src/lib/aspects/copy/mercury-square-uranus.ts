@@ -20,7 +20,7 @@ export const MERCURY_SQUARE_URANUS: AspectCopy = {
   quote: 'Mercury square Uranus thinks best with its back against the wall and a clock ticking down.',
   best: {
     overview: [
-      'At its best, this square gives you a mind that thrives on a challenge. Hand you a problem that has stumped everyone, and something switches on. You might fix a jammed printer on a busy morning with a move no manual would mention. Pressure sharpens you. When others freeze, you think faster, and you often find the way out while they are still reading the warning signs.',
+      'Working well, this square gives you a mind that thrives on a challenge. Hand you a problem that has stumped everyone, and something switches on. You might fix a jammed printer on a busy morning with a move no manual would mention. Pressure sharpens you. When others freeze, you think faster, and you often find the way out while they are still reading the warning signs.',
       'You also ask the questions people avoid. In a class or meeting, you are the one who raises a hand and says, "Wait, why do we do it this way?" Sometimes that annoys a teacher. Often it starts a change that helps everyone. You have the nerve to point at the problem everyone keeps stepping around and give it a name.',
       'Squares grow strength through use, and this one builds a sturdy, independent mind over the years. Each clash teaches you how to argue better and listen more. Many people with this aspect become sharp writers or inventive problem solvers by their thirties. The tension never fully leaves. It simply turns into fuel, and you learn where to pour it.',
     ],
@@ -53,7 +53,7 @@ export const MERCURY_SQUARE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mercury square Uranus can feel like living with a car alarm in your head. Thoughts go off at random, loud and hard to silence. You may feel jumpy and on edge for no clear reason. Small noises distract you. A long meeting can feel like torture, and you might start doodling or checking your phone just to cope with the stillness.',
+      'On a bad stretch, Mercury square Uranus can feel like living with a car alarm in your head. Thoughts go off at random, loud and hard to silence. You may feel jumpy and on edge for no clear reason. Small noises distract you. A long meeting can feel like torture, and you might start doodling or checking your phone just to cope with the stillness.',
       'Speech can also turn abrupt. You might interrupt or blurt a harsh truth at the wrong moment. You rarely mean harm. Your mind simply moves faster than your manners. Yet others can feel steamrolled, and they may stop sharing ideas around you, which leaves you with less to work with and fewer people on your side.',
       'There is often a contrary streak, too. If someone says "black," you feel the urge to say "white," just to test the idea. That can sharpen a debate, and it can also wreck one. The way forward is to notice the urge and ask whether you truly disagree. The square loses much of its sting once you choose your moments with care.',
     ],
@@ -76,16 +76,16 @@ export const MERCURY_SQUARE_URANUS: AspectCopy = {
       'A cooling off rule helps. Before any big money change, wait a week and talk it over with someone calm. Keep a rainy day fund large enough to cover a surprise or two. That way, the bold ideas still get their chance, and a bad bet costs you a lesson without costing you the roof over your head.',
     ],
     feelings: [
-      'Inside, the strain can feel like nervous energy with nowhere to go. You might feel wired after a long day and unable to wind down. Your mind replays an argument from the morning and writes better comebacks. Rest feels out of reach until you burn off the charge, and on bad nights that can take hours.',
-      'There can also be a feeling of being misunderstood. You see something clearly, say it plainly and get blank stares or pushback. Over time, you may decide that people are slow or that you are too much. Both ideas hurt. The truth is usually that your delivery needs a softer edge, and your ideas are worth that extra care.',
+      'Inside, it can feel like nervous energy with nowhere to go. You might feel wired after a long day and unable to wind down. Your mind replays an argument from the morning and writes better comebacks. Rest feels out of reach until you burn off the charge, and on bad nights that can take hours.',
+      'Feeling misunderstood is common with this square. You see something clearly, say it plainly and get blank stares or pushback. Over time, you may decide that people are slow or that you are too much. Both ideas hurt. The truth is usually that your delivery needs a softer edge, and your ideas are worth that extra care.',
     ],
     actions: [
-      'In action, strain looks like sudden stops and starts. You make a plan, then tear it up a day later. You rearrange your whole schedule on a whim, then feel lost inside it. People around you may struggle to keep up. Your energy works better when you change one thing at a time and give each change a fair trial.',
+      'Sudden stops and starts mark this square under pressure. You make a plan, then tear it up a day later. You rearrange your whole schedule on a whim, then feel lost inside it. People around you may struggle to keep up. Your energy works better when you change one thing at a time and give each change a fair trial.',
       'Your nerves can also show in your hands and body. A dropped phone or a stubbed toe while rushing out the door: the square likes speed, and speed brings small accidents. Slowing down by even a few seconds, especially with sharp knives or hot pans, saves you a lot of bandages and a few broken mugs.',
     ],
   },
   growth: [
-    'The main lesson for Mercury square Uranus is to turn tension into invention. When your mind buzzes, give it a hard problem. A repair job or a tough question at work can soak up the charge and turn it into progress. Boredom is the enemy here. A worthy challenge is your best friend, and it keeps the sparks pointed somewhere useful.',
+    'Turn tension into invention. That is the core lesson of Mercury square Uranus. When your mind buzzes, give it a hard problem. A repair job or a tough question at work can soak up the charge and turn it into progress. Boredom is the enemy here. A worthy challenge is your best friend, and it keeps the sparks pointed somewhere useful.',
     'Practice the two step reply. Step one: listen until the other person finishes. Step two: say your idea, kindly and clearly. This small habit changes how people hear you. Your opinions stay sharp, and they land with less damage. You may be surprised how often people agree once they feel heard first.',
     'Pick your rebellions. Some rules are worth breaking, and many are just annoying. Save your fire for the ones that truly matter, and follow the small ones without a fight. People trust a reformer who picks battles well far more than one who fights every rule in sight, and they follow that person further.',
     'Care for your nervous system. Regular exercise and a calm hour before bed can lower the static a great deal. Many people with this square feel much better after a run or a swim. Cutting back on coffee after noon helps too. Burn off the extra charge in your body, and your mind can do its best work.',
@@ -96,7 +96,7 @@ export const MERCURY_SQUARE_URANUS: AspectCopy = {
     'In mutable signs, the square scatters and adapts. Mutable signs (Gemini, Virgo, Sagittarius, Pisces) bend and shift, so your thoughts move in many directions at once. Picture Mercury in Virgo squaring Uranus in Gemini: careful detail meeting a mind that wants to jump. You might rewrite the same essay five times, each one in a new style. The upside is flexibility. The risk is frayed nerves and a focus so split that the final draft never arrives.',
   ],
   outOfSign:
-    'Sometimes Mercury and Uranus form a square by degree across the usual sign line. Picture Mercury at 28 degrees of Leo and Uranus at 2 degrees of Sagittarius. They sit 94 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable, and both are fire. This out of sign square is real and still brings friction, though it feels a little less sharp. Read it through both signs, like a proud Leo voice insisting on its plan for a trip and a restless Sagittarius urge that wants to scrap it on day two.',
+    'A square can also form by degree across the usual sign line. Picture Mercury at 28 degrees of Leo and Uranus at 2 degrees of Sagittarius. They sit 94 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable, and both are fire. This out of sign square is real and still brings friction, though it feels a little less sharp. Read it through both signs, like a proud Leo voice insisting on its plan for a trip and a restless Sagittarius urge that wants to scrap it on day two.',
   faq: [
     {
       q: 'What does Mercury square Uranus mean in a birth chart?',
@@ -104,7 +104,7 @@ export const MERCURY_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Mercury square Uranus a bad aspect?',
-      a: 'It is a challenging one, and challenge can be useful. The square brings restlessness and blunt talk, and it also builds an original, independent mind. Many people with this aspect do their best work in a crisis. The key is learning to manage your nerves and the timing of your words.',
+      a: 'It is a challenging one, and challenge can be useful. The square brings restlessness and blunt talk, and it also builds an original, independent mind. This aspect often brings out its best in a crisis. The key is learning to manage your nerves and the timing of your words.',
     },
     {
       q: 'How common is Mercury square Uranus?',
