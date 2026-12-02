@@ -109,4 +109,6 @@ The December 2026 run wrote 300 placement pages (every point in every sign and h
 
 Aspect pages (December 2026): 1,022 pages (637 natal, 385 synastry, 19 of them short never pages). At the rate of the placement run, about $200 to $310 one time (check). They are static, so the monthly bill stays the same.
 
+Deeper rewrite (December 2026): every placement, aspect, sign, sign pair, tool guide and Learn article rewritten to the new standard (over 3,500 words for placement and aspect pages, developed and undeveloped in place of strain), 1,449 pages in 222 writer agents. Each agent reads its pages and writes about twice as many words as the first run, so about $2 to $3.50 per agent, roughly $450 to $780 one time (check: the exact bill is in the Anthropic console). The pages stay static, so the monthly bill stays the same.
+
 Monthly running cost does not change: $0 at Beta and at Growth, beyond the hosting already in `docs/plan.md`. Every page still needs a human read before it goes live, and `src/lib/placements/placements.test.ts` checks the copy rules and length.
