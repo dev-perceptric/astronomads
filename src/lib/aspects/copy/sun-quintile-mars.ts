@@ -44,11 +44,11 @@ export const SUN_QUINTILE_MARS: AspectCopy = {
     ],
     feelings: [
       'Inside, this quintile often feels like the joy of getting better at something. You feel most like yourself in the middle of practice, when a hard move finally clicks. That feeling can carry you through dull stretches. You know the click is coming if you keep showing up, and that knowledge keeps you steady.',
-      'Anger can also turn creative. When something frustrates you, you may channel it into a project. A breakup might become a song, and a lost game might become a new training plan. That habit keeps strong feelings from going sour. It turns heat into fuel for your craft.',
+      'Anger can also turn creative. When something frustrates you, you may channel it into a project. A breakup might become a song, and a lost game might become a new training plan. That habit keeps strong feelings from going sour. It turns heat into fuel for your craft, and some of your best work may grow out of your worst weeks.',
     ],
     actions: [
       'In action, you like to find your own way. Given a task, you may skip the obvious method and invent a better one. Sometimes that wastes time. Often it leads to a shortcut that the whole team adopts. Your boldness lies in trying things your own way and trusting what you find.',
-      'Physical skill is common with this aspect. Many people with Sun quintile Mars enjoy activities that reward precision and flair, like rock climbing, fencing or juggling. The body learns tricks quickly when the mind enjoys the puzzle. Mastery grows through hours that feel more like play than work.',
+      'Physical skill is common with this aspect. Many people with Sun quintile Mars enjoy activities that reward precision and flair, like rock climbing, fencing or juggling. The body learns tricks quickly when the mind enjoys the puzzle. Mastery grows through hours that feel more like play than work, and you may lose track of time on a climbing wall the way others lose it in a good book.',
     ],
   },
   strained: {
@@ -64,12 +64,12 @@ export const SUN_QUINTILE_MARS: AspectCopy = {
     },
     love: [
       'In love, the strain can show up as romance turned into a show. You plan the grand gesture and struggle with the ordinary days. Partners may love the surprise trip yet wish you would just sit with them on a dull Tuesday evening. Real closeness needs plain effort too, with no flair at all.',
-      'You may also use charm to dodge hard talks. A clever joke can end a fight before the real problem gets aired. Over time, a partner may feel managed instead of heard. Letting yourself be clumsy and honest, without the perfect line, brings you closer than any performance could.',
+      'You may also use charm to dodge hard talks. A clever joke can end a fight before the real problem gets aired. Over time, a partner may feel managed instead of heard. Letting yourself be clumsy and honest, without the perfect line, brings you closer than any performance could. Your partner fell for you, and the tricks were only the wrapping.',
       'Competition can creep in as well. You may want to be the more interesting, more creative partner. If your partner shines, part of you may feel threatened. Learning to cheer for their talent, the way you want them to cheer for yours, turns rivalry into partnership and makes both of you better.',
     ],
     career: [
       'At work, the strain is often skipped basics. You may jump to the creative part of a project and leave the boring parts half done. A brilliant design with sloppy measurements will fail in the real world. Bosses may love your ideas and lose patience with your follow through. The fix is treating the dull steps as part of the craft.',
-      'You may also bounce between skills without mastering any. Guitar for a year, then woodworking. Each one shows promise, and each one stops before it gets great. Quintiles reward depth. Choosing one craft to stay with for several years is how this gift becomes something people will pay for.',
+      'You may also bounce between skills without mastering any. Guitar for a year, then woodworking. Each one shows promise, and each one stops before it gets great. Quintiles reward depth. Choosing one craft to stay with for several years is how this gift becomes something people will pay for. Depth is where your odd ideas start to work every time.',
     ],
     money: [
       'With money, income can rise and fall with your interest. When you love your craft, you earn well. When you lose interest, the work slows and so does the money. Building some steady income alongside your creative work can smooth out the dips, so a slow season never turns into a crisis.',
@@ -77,7 +77,7 @@ export const SUN_QUINTILE_MARS: AspectCopy = {
     ],
     feelings: [
       'Inside, the strain can feel like harsh self judgment. You know what great looks like, and you notice every gap between your work and that picture. Some people with this quintile quit because the gap feels too big. Others push themselves so hard that practice stops being fun and starts feeling like a punishment.',
-      'There can also be restlessness when you have no creative outlet. Your drive wants a craft to pour into. Without one, the energy may turn into irritation or boredom. A simple daily practice, even fifteen minutes of sketching or drumming on the kitchen table, can settle the mind.',
+      'There can also be restlessness when you have no creative outlet. Your drive wants a craft to pour into. Without one, the energy may turn into irritation or boredom. A simple daily practice, even fifteen minutes of sketching or drumming on the kitchen table, can settle the mind and give the restless part of you a job it enjoys.',
     ],
     actions: [
       'In action, the trap is impatience. You want the skill today, without the years of practice. You may give up on a sport or a craft too early because progress feels slow. Mastery with this aspect often arrives in jumps after long flat stretches. Staying through the flat part is the key.',

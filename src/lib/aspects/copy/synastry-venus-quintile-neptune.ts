@@ -70,12 +70,12 @@ export const SYNASTRY_VENUS_QUINTILE_NEPTUNE: AspectCopy = {
       'Perfectionism can also creep in. The Venus person may pick at details. The Neptune person may chase an ideal no real evening can match. Romantic plans become stressful projects with deadlines. Letting go of perfection and allowing some mess, like a burnt dinner laughed off over takeout, brings the warmth back.',
     ],
     friendship: [
-      'In friendship, this quintile can turn into creative rivalry. Two friends who used to make art together start comparing who is better. One feels overshadowed. The other feels envied and guilty for it. Talking openly about credit and roles can save both the friendship and the work they love.',
+      'In friendship, this quintile can turn into creative rivalry. Two friends who used to make art together start comparing who is better. One feels overshadowed. The other feels envied and guilty for it. Talking openly about credit and roles, before a big show or sale, can save both the friendship and the work they love.',
       'In a couple, the friendship side suffers when projects take over. A home renovation might stretch for years and swallow every weekend. The pair become coworkers more than friends. Setting aside time that has nothing to do with making anything, like a lazy morning in bed with coffee, keeps the friendship alive.',
     ],
     conflict: [
       'Conflict under strain often hides behind gestures. The Neptune person might give a beautiful gift in place of an apology. The Venus person might redecorate a room to avoid a hard talk. The surface stays pretty while hurts go unspoken, and sooner or later the cracks show through the fresh paint.',
-      'Repair means pairing art with honesty. Make the gesture, then say the words. Ask what the other person actually needs. Sometimes the answer is a plain conversation at the kitchen table, and that can be the most beautiful thing this creative pair makes together.',
+      'Repair means pairing art with honesty. Make the gesture, then say the words out loud. Ask what the other person actually needs from you this time. Sometimes the answer is a plain conversation at the kitchen table, and that honest talk can be the most beautiful thing this creative pair ever makes together.',
     ],
     longRun: [
       'Years in, an unused quintile can leave both feeling something is missing. The relationship works, yet it lacks the spark of shared creation. One partner may seek creative partners elsewhere, joining a band or a theater group alone, which can stir jealousy at home if no one talks about it.',
@@ -83,7 +83,7 @@ export const SYNASTRY_VENUS_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being valued for your taste more than your heart. The Neptune person may treat you as a muse or a design partner and forget you have needs beyond the project. You may feel like a tool for their dreams, useful and admired and somehow alone.',
-      'Your way back is to speak up for your own needs and your own creative voice. Suggest projects that matter to you. Ask for affection that has nothing to do with the work, like a long hug for no reason. Your gifts deserve credit, and so does your heart.',
+      'Your way back is to speak up for your own needs and your own creative voice. Suggest projects that matter to you. Ask for affection that has nothing to do with the work, like a long hug for no reason. Your gifts deserve credit, and so does your heart, which wants to be loved on days when nothing gets made at all.',
     ],
     forB: [
       'For the Neptune person, strain can feel like your visions being judged too harshly. The Venus person\'s eye for detail may land as criticism, even when they mean it as help. You may stop sharing ideas, or drift into private daydreams in place of shared work, and feel lonelier for it.',

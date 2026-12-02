@@ -74,8 +74,8 @@ export const SYNASTRY_VENUS_SQUARE_NEPTUNE: AspectCopy = {
       'In a couple, friendship suffers when talk turns to fiction. One person paints a rosier picture of their day or their spending. The other senses it and stops asking. Without honest small talk, closeness withers. A daily habit of sharing one true high and one true low can bring it back within weeks.',
     ],
     conflict: [
-      'Fights here often go in circles. The Venus person raises a concern. The Neptune person apologizes beautifully, maybe with tears, and nothing changes. Next month the same issue returns. Over time the Venus person stops believing apologies, and the Neptune person feels hopeless about ever being enough for anyone.',
-      'Breaking the circle takes specifics. Swap "I will do better" for one concrete change with a date attached. Write it down. Check in after two weeks. This feels dry, yet it gives the square the solid ground it lacks. Couples who try it often feel relief within a month.',
+      'Fights here often go in circles. The Venus person raises a concern. The Neptune person apologizes beautifully, maybe with tears, and nothing changes. Next month the same issue returns. Over time the Venus person stops believing apologies, and the Neptune person feels hopeless about ever being enough for anyone, least of all this person.',
+      'Breaking the circle takes specifics. Swap "I will do better" for one concrete change with a date attached. Write it down. Check in after two weeks. This feels dry, yet it gives the square the solid ground it lacks. Couples who try it often feel real relief within a month, and the apologies start to mean something again.',
     ],
     longRun: [
       'Years in, an unhealed square can leave one partner feeling lonely inside the relationship. The Venus person may feel they live with a ghost who drifts through the house. The Neptune person may feel they live with a critic. Each blames the other, though both are mourning the dream they started with.',
@@ -83,7 +83,7 @@ export const SYNASTRY_VENUS_SQUARE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like slowly losing your footing. You trusted the romance, and now you second guess everything. Did they mean that? Where were they on Thursday? You may give more and more, hoping to win back the early magic, while your sense of your own worth wears thin.',
-      'Your way back is to trust your own eyes. Notice what happens, and believe it. Set limits around money and time, and keep them. Talk to friends who know you well. You can love the Neptune person with compassion and still ask for honesty as the price of closeness.',
+      'Your way back is to trust your own eyes. Notice what happens, and believe it. Set limits around money and time, and keep them. Talk to friends who know you well. You can love the Neptune person with compassion and still ask for honesty as the price of closeness, without apologizing for asking.',
     ],
     forB: [
       'For the Neptune person, strain can feel like failing a test you never saw coming. The Venus person seems disappointed in you, and that hurts deeply. You may hide more to avoid more letdowns, which only feeds the problem. Escape can tempt you, through sleep or screens or something stronger.',

@@ -48,7 +48,7 @@ export const SYNASTRY_VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Venus person, this contact feels like meeting someone from a world you secretly wanted to visit. The Neptune person opens doors to art and imagination you had kept shut. You feel more alive and more tender. You may also discover a hidden dreamer in yourself, one who writes poems in the margins of grocery lists.',
-      'At the same time, you get to offer something precious: grounding warmth. The Neptune person treasures your ability to enjoy simple pleasures, like fresh sheets or a good peach. Your love helps them feel at home on earth. That role, offered freely and with joy, brings you deep satisfaction.',
+      'At the same time, you get to offer something precious: grounding warmth. The Neptune person treasures your ability to enjoy simple pleasures, like fresh sheets or a good peach. Your love helps them feel at home on earth. That role, offered freely and with joy, brings you deep satisfaction and a new respect for your own gifts.',
     ],
     forB: [
       'For the Neptune person, the Venus person feels like the ideal you have long carried in your heart, now standing in front of you. You feel moved and sometimes shy. Their simple joy in life feels like a gift you want to protect. Being near them makes the world seem kinder than you expected.',
@@ -83,7 +83,7 @@ export const SYNASTRY_VENUS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like loving a mirage. You reach for the Neptune person, and they seem to slip away. You may try harder or change yourself to fit their dream. Over time, you feel drained and unsure of your own worth, as if you were the one who failed.',
-      'Your way back is to stop chasing and stand still. Let the Neptune person come toward you. Value yourself as you are, and say clearly what you need. Often, the Neptune person responds with surprising warmth once the pressure eases, because the space lets them choose you freely.',
+      'Your way back is to stop chasing and stand still. Let the Neptune person come toward you. Value yourself as you are, and say clearly what you need. Often, the Neptune person responds with surprising warmth once the pressure eases, because the space finally lets them choose you freely and with their whole heart.',
     ],
     forB: [
       'For the Neptune person, strain can feel like being asked to leave your dream world for a cold, bright room. The Venus person wants clarity and commitment, and you feel pinned. You may slip away, then feel guilty and lonely. The cycle wears on you as much as on them.',
