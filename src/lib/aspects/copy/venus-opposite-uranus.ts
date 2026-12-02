@@ -72,12 +72,12 @@ export const VENUS_OPPOSITE_URANUS: AspectCopy = {
       'You might also swing between wanting a steady job and wanting total freedom. One year you crave a salary and benefits. The next you want to quit and freelance. Finding work that offers both, such as a stable role with room to create your own projects, can calm this restless swing.',
     ],
     money: [
-      'With money, sudden changes often come through others. A partner might lose a job, or spend from a shared account without telling you. You might also make bold money moves to feel free, then regret them when the bills arrive. Shared finances need clear rules with this aspect.',
-      'A simple fix is to keep some money separate. Each person has their own account for personal spending, plus a joint one for shared bills. This protects your freedom and your partner\'s freedom while keeping the home steady. Regular money talks, even just once a month, prevent nasty surprises.',
+      'With money, sudden changes often come through others. A partner might lose a job, or spend from a shared account without telling you. You might also make bold money moves to feel free, then regret them when the bills arrive. Shared finances need clear rules with this aspect, written down where both people can see them.',
+      'A simple fix is to keep some money separate. Each person has their own account for personal spending, plus a joint one for shared bills. This protects your freedom and your partner\'s freedom while keeping the home steady. Regular money talks, even just once a month over breakfast, prevent nasty surprises.',
     ],
     feelings: [
       'Inside, the strain can feel like being pulled in two directions. When you are close to someone, you miss your freedom. When you are free, you miss closeness. This can make it hard to feel settled anywhere. Knowing that both feelings are normal for you is the first step toward peace.',
-      'You might also blame partners for feelings that belong to you. If you feel trapped, you may decide your partner is too needy. If you feel lonely, you may decide they are too distant. Owning your own needs, and saying them clearly, frees both of you from guessing games.',
+      'You might also blame partners for feelings that belong to you. If you feel trapped, you may decide your partner is too needy. If you feel lonely, you may decide they are too distant. Owning your own needs, and saying them clearly, frees both of you from guessing games that nobody ever wins.',
     ],
     actions: [
       'In action, strain can look like sudden exits. You might end a relationship or move away when the tension gets too high. Sometimes this is right. Often it is a way to escape a feeling that would have passed if you had talked it through over one long, honest dinner.',
@@ -86,8 +86,8 @@ export const VENUS_OPPOSITE_URANUS: AspectCopy = {
   },
   growth: [
     'The main lesson for Venus opposite Uranus is to own both ends of the swing. You need love, and you need freedom. Neither belongs only to your partner. When you accept both in yourself, you stop needing others to act them out for you, and your choices in love get calmer.',
-    'In relationships, make freedom part of the plan. Talk openly about how much time apart each person needs, and how much closeness. Write it down if that helps. A couple who agree on a weekly solo evening and a monthly trip together can enjoy both without fights.',
-    'Notice your patterns with partners. If you keep choosing people who leave, ask what part of you feels safer with distance. If you keep leaving, ask what you fear in staying. These questions, asked kindly, open the door to a more balanced kind of love.',
+    'In relationships, make freedom part of the plan. Talk openly about how much time apart each person needs, and how much closeness. Write it down if that helps. A couple who agree on a weekly solo evening and a monthly trip together can enjoy both without fights. The plan can change as life changes, which suits Uranus just fine.',
+    'Notice your patterns with partners. If you keep choosing people who leave, ask what part of you feels safer with distance. If you keep leaving, ask what you fear in staying. These questions, asked kindly and without blame, open the door to a more balanced kind of love. A good friend or a counselor can help you see the pattern faster.',
   ],
   faq: [
     {

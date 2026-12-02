@@ -122,7 +122,7 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Can this square show up in a family?',
-      a: 'Yes, often. A parent or in-law with this contact may push hard on how the Ascendant person lives, from their style to their choice of partner. The push can feel heavy. It can also build a strong, self aware adult. Respectful distance and honest talks help family members with this square get along.',
+      a: 'Yes, often. A parent or a partner\'s parent with this contact may push hard on how the Ascendant person lives, from their style to their choice of partner. The push can feel heavy. It can also build a strong, self aware adult. Respectful distance and honest talks help family members with this square get along.',
     },
     {
       q: 'How close does the square need to be?',

@@ -5,7 +5,7 @@ export const MERCURY_OPPOSITE_VENUS: AspectCopy = {
   a: 'mercury',
   aspect: 'opposition',
   b: 'venus',
-  essence: 'Mercury opposite Venus never forms in a birth chart, because the two never stand across the sky from each other. Read on for what does.',
+  essence: 'Mercury opposite Venus never forms in one birth chart: the two never face each other across the sky. Here is what does.',
   intro:
     'An opposition puts two planets across the sky from each other, one rising as the other sets. Mercury and Venus never manage that in a single chart. Both stay near the Sun, so they spend their whole lives in the same part of the sky. The search is still a fair one, since this opposition shows up between two people and in a few other places. Here is the plain astronomy, and what to read in its place.',
   why: [

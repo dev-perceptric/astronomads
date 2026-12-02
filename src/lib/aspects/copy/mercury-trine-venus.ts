@@ -5,7 +5,7 @@ export const MERCURY_TRINE_VENUS: AspectCopy = {
   a: 'mercury',
   aspect: 'trine',
   b: 'venus',
-  essence: 'Mercury trine Venus never forms in one birth chart: the pair never gets a third of the sky apart. Here is what to read instead.',
+  essence: 'Mercury trine Venus never forms in one chart: the pair never gets a third of the sky apart. Here is what to read instead.',
   intro:
     'Mercury trine Venus sounds like a sweet gift, a mind and a heart in easy harmony. It also sits outside what the sky allows in any single chart. Both planets ride close to the Sun, and a trine asks them to spread across a third of the zodiac. They never manage it. Here is the astronomy in plain words, along with the aspects that do give your mind and heart that easy flow.',
   why: [

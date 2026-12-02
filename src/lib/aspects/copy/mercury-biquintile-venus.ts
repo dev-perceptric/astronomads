@@ -5,7 +5,7 @@ export const MERCURY_BIQUINTILE_VENUS: AspectCopy = {
   a: 'mercury',
   aspect: 'biquintile',
   b: 'venus',
-  essence: 'Mercury bi-quintile Venus never appears in a birth chart: the pair can stretch to one fifth of the circle, and two fifths stays out of reach.',
+  essence: 'Mercury bi-quintile Venus never appears in a birth chart: the pair stretches to one fifth of the circle, never two.',
   intro:
     'The bi-quintile is an angle of 144 degrees, two fifths of the circle, and astrologers read it as a late blooming talent. Mercury and Venus never get that far apart in one chart. They can just barely reach a single fifth, the quintile, and that is their limit. This page explains the sky behind it and points you to the contacts that carry the creative gift you may be looking for.',
   why: [

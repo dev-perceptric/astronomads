@@ -44,18 +44,18 @@ export const VENUS_QUINTILE_URANUS: AspectCopy = {
     ],
     feelings: [
       'Inside, this aspect feels like a spark of delight when something clicks into place. You might feel it when a color finally works on a canvas, or when a playlist flows from song to song just right. That small thrill keeps you making things. It also gives you a way to lift your own mood on a gray day.',
-      'You may also feel most like yourself when you are creating. Making something beautiful helps you work through feelings that are hard to say out loud. A breakup might become a song, and a happy season might become a quilt. Your inner life finds its voice through your hands.',
+      'You may also feel most like yourself when you are creating. Making something beautiful helps you work through feelings that are hard to say out loud. A breakup might become a song, and a happy season might become a quilt. Your inner life finds its voice through your hands, often before it finds words.',
     ],
     actions: [
       'In action, you experiment. You try new combinations and new tools just to see what happens. A home cook with this aspect might add chili to a chocolate cake and win the town bake off with it. Some experiments flop, and you laugh about them. The ones that work become part of your signature.',
-      'You also share your gift with others. You might help a friend style a first apartment, or design the invitations for a cousin\'s wedding. These acts of creative help deepen your bonds. People remember the friend who made their big day look like a dream they had once described.',
+      'You also share your gift with others. You might help a friend style a first apartment, or design the invitations for a cousin\'s wedding. These acts of creative help deepen your bonds. People remember the friend who made their big day look like a dream they had once described over a late dinner.',
     ],
   },
   strained: {
     overview: [
       'Under strain, Venus quintile Uranus can turn style into a shield. You may use cleverness and cool taste to keep people at a distance. A sharp comment about someone\'s outfit, or a home so perfect nobody dares sit down, can hide a fear of being truly seen. The gift becomes a wall.',
       'Novelty can also become the goal. You may chase what is new and edgy and lose touch with what is simply lovely. A room full of odd objects can start to feel more like a museum than a home. Your art may impress people without moving them, and some part of you will know it.',
-      'These traps are common with talent aspects, and they ease with honesty. Think of a jeweler who learns that the setting should serve the stone. When your style serves your heart, instead of hiding it, the gift turns warm again and people can feel the difference.',
+      'These traps are common with talent aspects, and they ease with honesty. Think of a jeweler who learns that the setting should serve the stone. When your style serves your heart, instead of hiding it, the gift turns warm again and people can feel the difference. They stop admiring from across the room and come closer.',
     ],
     lines: {
       love: 'Clever gestures that cover real feelings, and a partner kept at arm\'s length.',
@@ -81,13 +81,13 @@ export const VENUS_QUINTILE_URANUS: AspectCopy = {
     ],
     actions: [
       'In action, strain can look like change for its own sake. You might rearrange your home every month, or switch creative tools before you master any of them. The constant motion feels creative, and it can block real progress. Depth comes from staying with one medium long enough to hit its limits.',
-      'You may also hide your gift. Fear of judgment can keep your best work in a drawer. You might share only safe, plain things and keep the strange, beautiful ideas to yourself. Showing one bold piece, even to one friend over coffee, can start to break that habit.',
+      'You may also hide your gift. Fear of judgment can keep your best work in a drawer. You might share only safe, plain things and keep the strange, beautiful ideas to yourself. Showing one bold piece, even to one friend over coffee, can start to break that habit. Their delight is often the push you need.',
     ],
   },
   growth: [
     'The main lesson for Venus quintile Uranus is to practice. Treat your eye for beauty like a muscle. Make something every week, even something small, like arranging flowers from the garden or editing a photo. Over months and years, the knack becomes a real skill that others can see and trust.',
-    'In love, let your creativity serve closeness. Pair every clever gesture with plain, honest words. A handmade card means more with "I missed you today" written inside it. Your gift shines brightest when it carries real feeling, and a partner can tell the difference at once.',
-    'Share your work. Show your designs, sell your pieces or teach a class at the community center. Feedback helps the talent grow, and other people often see value in your work that you miss. The fifth harmonic is about making things, and things are made to be seen.',
+    'In love, let your creativity serve closeness. Pair every clever gesture with plain, honest words. A handmade card means more with "I missed you today" written inside it. Your gift shines brightest when it carries real feeling, and a partner can tell the difference at once. Clever plus warm is what makes this aspect so lovable.',
+    'Share your work. Show your designs, sell your pieces or teach a class at the community center. Feedback helps the talent grow, and other people often see value in your work that you miss. The fifth harmonic is about making things, and things are made to be seen and used. A gift kept in a closet slowly loses its shine.',
   ],
   faq: [
     {

@@ -299,6 +299,7 @@ import { SYNASTRY_MOON_SEXTILE_ASCENDANT } from './synastry-moon-sextile-ascenda
 import { SYNASTRY_MOON_SQUARE_ASCENDANT } from './synastry-moon-square-ascendant';
 import { SYNASTRY_MOON_TRINE_ASCENDANT } from './synastry-moon-trine-ascendant';
 import { SYNASTRY_MOON_OPPOSITE_ASCENDANT } from './synastry-moon-opposite-ascendant';
+import { SYNASTRY_MOON_QUINTILE_ASCENDANT } from './synastry-moon-quintile-ascendant';
 import { SYNASTRY_VENUS_CONJUNCT_MARS } from './synastry-venus-conjunct-mars';
 import { SYNASTRY_VENUS_SEXTILE_MARS } from './synastry-venus-sextile-mars';
 import { SYNASTRY_VENUS_SQUARE_MARS } from './synastry-venus-square-mars';
@@ -683,6 +684,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-moon-square-ascendant': SYNASTRY_MOON_SQUARE_ASCENDANT,
   'synastry-moon-trine-ascendant': SYNASTRY_MOON_TRINE_ASCENDANT,
   'synastry-moon-opposite-ascendant': SYNASTRY_MOON_OPPOSITE_ASCENDANT,
+  'synastry-moon-quintile-ascendant': SYNASTRY_MOON_QUINTILE_ASCENDANT,
   'synastry-venus-conjunct-mars': SYNASTRY_VENUS_CONJUNCT_MARS,
   'synastry-venus-sextile-mars': SYNASTRY_VENUS_SEXTILE_MARS,
   'synastry-venus-square-mars': SYNASTRY_VENUS_SQUARE_MARS,
