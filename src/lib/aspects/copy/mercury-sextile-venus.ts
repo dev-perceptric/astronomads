@@ -16,7 +16,7 @@ export const MERCURY_SEXTILE_VENUS: AspectCopy = {
     `A sextile is an angle of 60 degrees. Our charts count it within 4 degrees of exact. Sextiles usually link signs of friendly elements, fire with air or earth with water, so the two planets speak dialects that get along. Astrologers read the sextile as opportunity: help that sits within easy reach and pays off once you use it. It rarely pushes. It waits by the door with its coat on, and it leaves if nobody calls its name.`,
     `For Mercury and Venus, 60 degrees sits near the edge of what the sky allows. Mercury stays within about 28 degrees of the Sun and Venus within about 47, so a sextile needs one planet on each side of it. In the sky, one shows up as a morning star and the other as an evening star. You were born while one lit the dawn and the other lit the dusk. Your mind and your heart look at life through two windows, and the whole room shows when both are open.`,
     `When the two meet at this angle, they talk like neighbors over a fence. Neither takes over the other. Your head can say the cheaper flat makes sense while your heart points at the one with the big window, and you hear both voices clearly. A tight sextile, within a degree, makes the conversation easy to hear. Near the 4 degree edge, it feels more like a radio in the next room: there if you lean in, easy to miss on a busy day.`,
-    `This page reads the sextile in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most people with it show some of each, often in the same week: a perfect thank you speech at a colleague's leaving party, then a week of letting a good offer go cold. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. For a sextile, it usually just means the offer is still waiting.`,
+    `You will find two lists of traits below, one developed and one undeveloped, and you will likely see yourself in both. That is normal, because one sextile carries both sets. A man might give a perfect thank you speech at a colleague's leaving party on Wednesday, then let a good freelance offer go cold by the weekend. Age moves the balance, and so do stress, the company you keep and how much effort you give the gift. Undeveloped is a starting point, never a verdict. For a sextile, it usually means the offer is still waiting.`,
   ],
   quote: `With Mercury sextile Venus, the right word and the right feeling are one small step apart. Take the step.`,
   best: {
@@ -94,7 +94,7 @@ export const MERCURY_SEXTILE_VENUS: AspectCopy = {
     ],
   },
   growth: [
-    `The main lesson for Mercury sextile Venus is to say yes to small chances on purpose. Offer to write the card for a coworker, or design the poster for the school fair. Each one stretches the gift a little. Keep a list of these moments in your phone with the date. A year later, scroll back through it. Most people are amazed at where a dozen small yeses led.`,
+    `Say yes to small chances on purpose, since that is how a sextile wakes up. Offer to write the card for a coworker, or design the poster for the school fair. Each one stretches the gift a little. Keep a list of these moments in your phone with the date. A year later, scroll back through it. Most people are amazed at where a dozen small yeses led.`,
     `In love, use your words for brave things as well as sweet ones. Once a week, tell a partner or a close friend something real, such as a worry or a small hurt. Your gift for gentle phrasing makes these talks easier than you expect. A sentence like "Can I tell you something that has been on my mind?" opens the door softly, and closeness grows on the other side.`,
     `Let your mind and heart consult each other out loud. When a choice is hard, write two short lists on one page: what your head says and what your heart says. Read them side by side. The sextile is built for this kind of fair meeting between the two, and the answer often shows up before you reach the bottom of the page.`,
     `Turn one talent into something other people can see. A sextile needs an outside push, and a small audience gives it one. Post one drawing a week, read a poem at an open mic night, or offer to write the speech for a friend's big birthday. You will feel exposed the first time. By the fifth, the nerves fade, and the gift starts to feel like yours.`,
@@ -133,8 +133,8 @@ export const MERCURY_SEXTILE_VENUS: AspectCopy = {
       a: `It often does, because a sextile grows with use. Young people with it may barely notice the gift, or keep it as a hobby. Each chance taken builds skill and confidence, so many people find it far more useful in midlife than in their teens. The aspect itself stays the same for life.`,
     },
     {
-      q: `I see both the developed and undeveloped sides in myself. Is that normal?`,
-      a: `Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might write a lovely note to a friend on Tuesday and let a good job lead go cold on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      q: `Why do I recognize myself in both the developed and undeveloped lists?`,
+      a: `Because one sextile holds both. Most people with it show some of each, often in the same week: a lovely note to a friend on Tuesday, a job lead left to go cold by Friday. Which side leads depends on your age, your stress level, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `Do the signs matter for Mercury sextile Venus?`,

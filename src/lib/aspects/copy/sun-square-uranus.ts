@@ -128,7 +128,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'Does Sun square Uranus get easier with age?',
-      a: 'For most people, yes. The teens and twenties often bring the most clashes and sudden exits. By midlife many people have learned to plan their changes and vent pressure in small doses. The years around age 42, when Uranus opposes its own birth place, can stir the square again, and that time often brings the biggest breakthroughs.',
+      a: 'For most people, yes. The teens and twenties often bring the most clashes and sudden exits. By midlife many people have learned to plan their changes and vent pressure in small doses. The years around 21, when transiting Uranus first squares its own birth place, tend to stir the square hard, and many people make their first big break then.',
     },
     {
       q: 'Why do I show both the developed and undeveloped sides of Sun square Uranus?',

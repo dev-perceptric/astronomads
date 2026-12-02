@@ -25,6 +25,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
       'Developed, this quintile shows up as an eye for structure that others find almost uncanny. Hand you a messy process and you see the clean version hiding inside it. A friend who runs a dog walking business complains that her schedule collapses every time she adds a client. You spend one evening at her table drawing routes and time blocks, and three years later she runs it with six walkers and no chaos.',
       'Your designs tend to grow well. You build in room for more from the start, so things expand without breaking. You think about the tenth member of a group on the day it has three, and the hundredth customer when there is one. Because the orb is so tight, the gift is usually sharp and specific, a clear knack for a certain kind of order instead of a vague liking for neatness.',
       'Quintiles reward practice, and the developed form usually belongs to someone who has practiced for years. A city planner with this aspect may look back on twenty years of bike lanes, bus routes and park layouts and see one long craft, each project a little better shaped than the last. Like a joiner whose dovetails get tighter every decade, the skill keeps compounding.',
+      'This talent gets louder when the quintile touches your personal planets or sits in a house of daily work, like the 6th or the 10th. Then it can shape a whole career. In the 12th, the design work tends to happen behind the scenes, in systems nobody notices, like the volunteer who keeps a theater company\'s donor records so tidy that every fundraiser opens on time.',
     ],
     lines: {
       love: 'A partnership designed with care, with room left for both people to grow.',
@@ -62,6 +63,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
       'Raw and unpracticed, this quintile can turn into endless tinkering. You design and redesign the perfect plan, and it never leaves the notebook. A home studio gets laid out on graph paper eleven times while the paints stay in their box. The talent is real. It simply never meets the world, and that can leave you feeling clever and stuck at the same time.',
       'Another undeveloped pattern is control dressed up as design. You build systems so tight that other people feel boxed in. The family calendar turns into a rule book. The office workflow has fourteen steps for a task that needs three. People start working around your designs instead of inside them, and you feel unappreciated for all the thought you put in.',
       'Because quintiles are minor aspects, the undeveloped form can also look like nothing at all. The gift sits unused because you never try designing anything. Many people with this aspect discover it only when a job or a crisis forces them to build a system, and then wonder why they waited so long. Practice is what turns this aspect from a seed into a skill.',
+      'Age and setting make a big difference. A teenager with this aspect may be the one who reorganizes every group project and annoys the rest of the team. By thirty, the same person can learn to ask before redesigning, and suddenly the team wants their help. The gift stays the same. What grows is the patience to let other people shape the design alongside you.',
     ],
     lines: {
       love: 'Overplanned romance, or a partner squeezed into your system.',
@@ -133,6 +135,10 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
     {
       q: 'I see both the developed and undeveloped traits in myself. Is that normal?',
       a: 'Yes. One quintile carries both sets of traits, and most people show some of each, often within the same week. You might design a clever system for a friend and leave your own plan half finished. The balance moves with age, stress, the people near you and how much you practice. The undeveloped side is where the talent starts, never a final judgment.',
+    },
+    {
+      q: 'Do I need my birth time for Jupiter quintile Saturn?',
+      a: 'The aspect itself needs only your birth date, because Jupiter and Saturn move slowly and the angle holds for days around your birthday. A birth time adds the houses, which show where in life the design talent works most, such as career, home or friendships. A birth certificate is the most reliable source for that time.',
     },
     {
       q: 'How is the quintile different from the bi-quintile?',

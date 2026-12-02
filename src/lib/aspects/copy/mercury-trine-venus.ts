@@ -5,7 +5,7 @@ export const MERCURY_TRINE_VENUS: AspectCopy = {
   a: 'mercury',
   aspect: 'trine',
   b: 'venus',
-  essence: `Mercury trine Venus is a lovely idea that the sky never allows in a birth chart. Here is the reason, and where the real flow lives.`,
+  essence: `Mercury trine Venus is a lovely idea the sky never allows in a birth chart. Here is the reason, and where the real flow lives.`,
   intro: `Mercury trine Venus sounds like the perfect gift: a mind and a heart in easy flow. Plenty of horoscopes describe it. Yet no one is born with it, because these two planets never get anywhere near 120 degrees apart. The trine does exist in other places, between two people and as a passing transit, and Mercury and Venus have their own real ways of working together in a single chart. This page walks through the astronomy first, then the places to look instead.`,
   why: [
     `A trine is a third of the circle. Cut a round cake into three equal slices, and the angle at the tip of each slice is 120 degrees. For Mercury and Venus to make a trine, they would need to stand a full slice apart. Our charts allow 6 degrees of orb, so the smallest gap that counts is 114 degrees. The widest the pair has managed in any birth from 1900 to 2025 is about 74 degrees, roughly a fifth of the cake.`,
@@ -23,7 +23,7 @@ export const MERCURY_TRINE_VENUS: AspectCopy = {
   faq: [
     {
       q: `Can I have Mercury trine Venus in my birth chart?`,
-      a: `No birth chart can hold it. Mercury and Venus never get more than about 74 degrees apart, and a trine needs at least 114 with our orb. The aspects they can make in one chart are the conjunction, the sextile and the quintile.`,
+      a: `Nobody can. A trine is a third of the circle, and these two planets never stretch past about a fifth of it, roughly 74 degrees. With our 6 degree orb, a trine would need 114 at the least. What you can have is their conjunction, sextile or quintile.`,
     },
     {
       q: `Why do so many websites describe Mercury trine Venus?`,

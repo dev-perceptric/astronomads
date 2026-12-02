@@ -17,12 +17,12 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     "A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. It usually links two signs of the same element, which share a basic temperament. Its nature is flow. Trines show natural talent and ease, the things that work without trying. The catch is that ease can be taken for granted, so a trine shows its full worth when two people use it on purpose.",
     "With one person's Moon trine the other's Ascendant, the Moon person's needs and the Ascendant person's manner share a key. The way the Ascendant person moves and talks is exactly what soothes the Moon person. The Ascendant person feels liked for their natural style and relaxes. A Moon 120 degrees past the rising degree usually sits in the Ascendant person's 5th house, the zone of play and romance. A Moon 120 degrees before it sits in the 9th, where the bond grows through travel, study and big talks.",
     "A tight orb makes the ease almost uncanny, as if the two have known each other's rhythms for years. Near the 6 degree edge it feels more like a pleasant hum in the background. The element sets the flavor: fire makes the flow lively, earth makes it steady, air makes it chatty and water makes it tender. Since the rising degree moves about one degree every four minutes, both birth times need to be good for this contact to count.",
-    "Every pair with this trine carries a developed and an undeveloped version of it. Most show some of each, often in the same week: a lovely spontaneous day trip on Saturday, then three evenings of scrolling on the couch while a real worry goes unspoken. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. With a trine, the step forward is usually a small, deliberate effort.",
+    "Like every aspect, this trine comes in a developed and an undeveloped form, and one pair carries both. Most show some of each, often in the same week: a lovely spontaneous day trip on Saturday, then three evenings of scrolling on the couch while a real worry goes unspoken. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. With a trine, the step forward is usually a small, deliberate effort.",
   ],
   quote: 'Being near them asks nothing of you, and somehow that is exactly what you needed.',
   best: {
     overview: [
-      "When this trine is developed, two people share a pace without ever discussing it. Picture two friends on a long night drive, one at the wheel and one choosing the music. Hours pass. Neither checks the time, the songs keep landing right, and at a gas station near midnight both reach for the same bag of pretzels. That ease is the signature of this contact, and developed pairs treasure it.",
+      "Two people with a developed trine share a pace without ever discussing it. Picture two friends on a long night drive, one at the wheel and one choosing the music. Hours pass. Neither checks the time, the songs keep landing right, and at a gas station near midnight both reach for the same bag of pretzels. That ease is the signature of this contact, and developed pairs treasure it.",
       "The Moon person feels good simply watching the Ascendant person be themselves. Their laugh, their walk and their way of greeting a dog all feel right. The Ascendant person, in turn, feels liked for exactly who they are on the surface, which lets them stop performing. That double comfort costs little energy, so the pair have plenty left over for fun and for everything else in life.",
       "The developed version also puts the ease to work. Instead of drifting, the pair use their natural flow to plan trips, host friends and back each other's goals. The trine turns into a resource, like a well in the yard. Every bucket drawn up is free, and the well rewards the people who bother to walk out to it with a bucket.",
     ],
@@ -33,7 +33,7 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction flows rather than crashes. The Moon person finds the Ascendant person lovely to look at and easy to be near, and the Ascendant person enjoys the warm, steady attention. At a friend's beach bonfire, two people end up side by side on a driftwood log and talk until the fire is embers. Nobody planned it. The night just kept going, and both woke up the next day smiling.",
-      "With the Moon in the 5th house, romance turns playful: silly dances in the kitchen, small dares, flirting that never gets old. With the Moon in the 9th, it grows through shared adventures, such as a weekend in a city neither has seen, or a long talk about faith and meaning on a hotel balcony. Both versions keep desire light and fun. Couples of any gender find it easy to be affectionate in public.",
+      "With the Moon in the 5th house, romance turns playful: silly dances in the kitchen, small dares, flirting that never gets old. With the Moon in the 9th, it grows through shared adventures, such as a weekend in a city neither has seen, or a long talk about faith and meaning on a hotel balcony. Both versions keep desire light and fun. Holding hands on a busy street comes naturally to these two.",
       "The developed couple keep the play alive by adding something new now and then. Ease can turn into routine, so they book a salsa class, try a fresh trail, cook a dish from a country neither has visited. The trine makes every new thing feel fun instead of forced. A small, regular dose of novelty keeps the chemistry humming for years.",
     ],
     friendship: [
@@ -54,17 +54,17 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Moon person, the Ascendant person feels like a deep breath. Their manner calms you without trying. You feel more yourself near them, freer to laugh and freer to be tired. On a rough day, simply seeing their face in the doorway can lift your mood a notch or two before either of you says a word.",
       "You may also find they bring out your playful side. With them you sing in the car, dance at weddings and try things you would usually skip. Their outer style invites your inner child to come out. Many Moon people say this bond made them lighter and more fun, and that the change carried into other parts of their life.",
-      "The developed Moon person gives back by sharing the deeper feelings too. You let them see you sad or scared, and you show more than the happy side. Since the bond flows so easily, it can hold heavier moods than you might expect. Letting it carry them makes the trust run deeper, and it lets the Ascendant person feel truly needed.",
+      "Give back by sharing the deeper feelings too. You let them see you sad or scared, and you show more than the happy side. Since the bond flows so easily, it can hold heavier moods than you might expect. Letting it carry them makes the trust run deeper, and it lets the Ascendant person feel truly needed.",
     ],
     forB: [
       "For the Ascendant person, the Moon person loves you as you are. Your style, your looks and your manner all seem to please them. You can show up in old sweatpants after a long week and still feel welcome. That acceptance lets you relax deeply, and you may find yourself kinder and more open with everyone else too.",
       "You also find that your presence helps them. Just being yourself near the Moon person makes them happier. That is a lovely feeling, to be good for someone without having to try. Many Ascendant people say this bond gave them a kind of confidence that has little to do with looks and everything to do with being liked.",
-      "The developed Ascendant person adds effort to the ease. You plan the surprise weekend, ask about the hard thing they mentioned last week, show up for the boring errands. The trine makes those efforts feel natural, and the Moon person notices every one. Your presence already makes them happy. Your attention makes them feel cherished.",
+      "Ease grows richer when you add effort. Plan the surprise weekend, ask about the hard thing they mentioned last week, show up for the boring errands. The trine makes those efforts feel natural, and the Moon person notices every one. Your presence already makes them happy. Your attention makes them feel cherished.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the trine coasts. Things feel nice, so nobody pushes. Two people who share a home might spend every weekend on the couch with takeout and shows, happy enough and rarely doing anything new. Months slip by. One day one of them looks up and wonders where the year went, and why they feel a little flat.",
+      "The undeveloped trine coasts. Things feel nice, so nobody pushes. Two people who share a home might spend every weekend on the couch with takeout and shows, happy enough and rarely doing anything new. Months slip by. One day one of them looks up and wonders where the year went, and why they feel a little flat.",
       "The ease can also hide problems. Since time together usually feels good, both skip the harder talks about money, children or where they want to live. The Moon person assumes the Ascendant person feels the same, because their face always looks content. The Ascendant person assumes the Moon person is fine, because they never complain. Assumptions pile up out of sight.",
       "The trine can also egg on bad habits. The Moon person's need for comfort and the Ascendant person's easygoing manner can team up to skip the gym, stay up too late or put off the hard phone call to a sibling. Each makes the other's habits feel normal. Naming the pattern gently, with humor, starts to turn it around.",
     ],
@@ -105,7 +105,7 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    "Growth for Moon trine Ascendant starts with gratitude. Easy comfort is a gift many people never get. Say so to each other, plainly: thank you for being so easy to be with. That small sentence turns the background ease into something both people see, value and protect, and it often opens the door to a deeper talk.",
+    "Gratitude comes first. Easy comfort is a gift many people never get. Say so to each other, plainly: thank you for being so easy to be with. That small sentence turns the background ease into something both people see, value and protect, and it often opens the door to a deeper talk.",
     "Then add effort on purpose. Plan dates, trips and projects. Treat the trine like a sunny garden plot: it grows well on its own, and it grows best with some watering. A standing date night or a yearly trip to a place neither has seen keeps the flow fresh and stops comfort from sliding into routine.",
     "Make room for hard talks. Once a month, share something heavy: a worry, a goal, a fear about the future. The trine can hold it far better than most contacts can. Each honest talk adds depth, and the ease stays right where it was, now with roots underneath it.",
     "Push each other kindly. Ask what each person wants to learn or change in the coming year, then cheer each other on. The trine makes encouragement feel natural, almost like play. Used this way, it helps both people grow instead of staying still in a comfortable chair.",
@@ -137,8 +137,8 @@ export const SYNASTRY_MOON_TRINE_ASCENDANT: AspectCopy = {
       a: 'It can, in one way. Trines bring so little friction that a pair may skip the hard talks that build deep trust. The ease is still a real gift. Pairs who add honest talk and new adventures get the best of both: comfort and growth.',
     },
     {
-      q: 'We see both the developed and the undeveloped sides. Is that normal?',
-      a: 'Yes. The same trine carries both sets of traits, and most pairs show some of each, often in the same week: lively, joyful plans one day and lazy avoidance the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Our bond is easy, yet sometimes we coast for weeks. Does that mean the trine has worn off?',
+      a: 'No trine wears off. The same trine carries both sets of traits, and most pairs show some of each, often in the same week: lively, joyful plans one day and lazy avoidance the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does Moon trine Ascendant show up between friends and family?',

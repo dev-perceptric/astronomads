@@ -16,7 +16,7 @@ export const MERCURY_QUINTILE_VENUS: AspectCopy = {
     `A quintile is one fifth of the circle. Our charts count it within 2 degrees of exact, which makes it tight and specific. Quintiles belong to the fifth harmonic, a family of aspects astrologers tie to skill, style and the urge to make things. They seldom show up as luck. They behave more like a seed packet with no picture on the front. You learn what grows by planting it and watering it, sometimes for years.`,
     `With Mercury quintile Venus, the seed is a way with words and form. You might arrange a sentence so it sounds like a tune, or lay out a poster that explains a hard idea at a glance. Some people find it in songwriting, others in lettering, others in the patient art of translating a poem from one language to another. The common thread is making meaning lovely and making loveliness mean something.`,
     `The quintile has no sign groups on our pages, since a 72 degree angle can link many different pairs of signs. Your Mercury sign and Venus sign still flavor it a lot. Mercury in Capricorn with Venus in Pisces gives a crisp mind beside a dreamy heart, so the talent might show as clean prose about tender subjects. Read each sign on its own, then picture this aspect as the bridge you build between them.`,
-    `This page reads the quintile in two forms, developed and undeveloped. The same aspect carries both sets of traits. Most people with it show some of each, often in the same week: a birthday poem that makes a friend cry happy tears, then four evenings lost to one paragraph that never feels good enough. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. For a talent aspect, it usually means the practice has yet to begin.`,
+    `Every trait on this page belongs to the same quintile, whether it sits under developed or undeveloped. Most people with the aspect live some of each, often in the same week. A woman might write a birthday poem on Sunday that makes her brother cry happy tears, then lose four evenings to one paragraph of a work report. How the two sides balance changes with age and stress, with the people nearby and with the effort spent. Undeveloped is a starting point, never a verdict. For a talent aspect, it usually means the practice has yet to begin.`,
   ],
   quote: `Mercury quintile Venus is a style you earn: one more draft, one better word, until the voice on the page is plainly yours.`,
   best: {
@@ -94,7 +94,7 @@ export const MERCURY_QUINTILE_VENUS: AspectCopy = {
     ],
   },
   growth: [
-    `The main growth step for Mercury quintile Venus is daily practice, kept small enough to keep. Choose one craft, such as writing, lettering, songwriting or design, and give it fifteen minutes a day. Track the days on a calendar. The quintile is a talent that grows with use, and steady practice often wakes it up within a season or two, long before you expect it.`,
+    `Daily practice, kept small enough to keep, does more for this quintile than anything else. Choose one craft, such as writing, lettering, songwriting or design, and give it fifteen minutes a day. Track the days on a calendar. The quintile is a talent that grows with use, and steady practice often wakes it up within a season or two, long before you expect it.`,
     `Set finish lines. Decide in advance how many drafts a piece gets, maybe three, and then share it. A woman who writes one short story a month and posts it on the first of the month, polished or rough, will have twelve stories after a year. Twelve finished pieces teach more than one perfect piece still in progress.`,
     `Let warmth lead the style. Before you polish, ask what you feel and what you want the reader to feel. Write that first in plain words. Then add the craft. A thank you note that starts with "You made my week" and then gets lovely will reach the heart. One that starts with clever phrasing may only impress.`,
     `Find your people. Join a writing group, a sketch club, a choir or an online circle where others share drafts. Being around people who practice the same craft makes it normal to show unfinished work. Their notes sharpen yours, and your notes sharpen theirs. Many people with this aspect find their voice speeds up once they stop working alone.`,
@@ -134,8 +134,8 @@ export const MERCURY_QUINTILE_VENUS: AspectCopy = {
       a: `Usually, yes. Like other quintiles, it grows through use. Many people barely notice it in their teens and find it becomes one of the clearest things about them by midlife, once a craft has had years to develop. The aspect itself stays the same for life.`,
     },
     {
-      q: `I see both the developed and undeveloped sides in myself. Is that normal?`,
-      a: `Completely. The same aspect carries both sets of traits, and most people show some of each, often in the same week. A lovely card for a friend on Monday and a stalled project on Thursday can both come from this quintile. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      q: `Can one person have the developed and undeveloped traits at once?`,
+      a: `Almost everyone does. This quintile carries both sets, and most people show some of each, often in the same week. A lovely card for a friend on Monday and a stalled project on Thursday can come from the same gift. The balance moves with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `Does Mercury quintile Venus have sign or house readings?`,
