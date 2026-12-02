@@ -87,7 +87,7 @@ export const MERCURY_BIQUINTILE_JUPITER: AspectCopy = {
   growth: [
     'The main lesson for Mercury bi-quintile Jupiter is to trust your slow clock. Your insights take time to ripen, and that is part of their value. Keep a journal of the lessons that arrive late, and reread it each year. You will see a pattern of wisdom forming that you might miss in the rush of daily life.',
     'Show your path along with your conclusion. When you share a sideways idea, walk people through the steps that led you there. Use one plain example to build the bridge. Your odd angles will start to land, and others will learn to think a little more freely by watching how you do it.',
-    'Start sharing before you feel wise enough. Mentor one younger person, or write one short essay a month. The bi-quintile grows through use, and each small act of teaching shows you more of what you know. The later years may bring the full flower, and the planting happens now.',
+    'Start sharing before you feel wise enough. Mentor one younger person, or write one short essay a month. The bi-quintile grows through use, and each small act of teaching shows you more of what you know. The later years may bring the full flower, and the planting happens now, in whatever season you are in.',
   ],
   faq: [
     {

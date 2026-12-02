@@ -326,6 +326,7 @@ import { SYNASTRY_MOON_OPPOSITE_MARS } from './synastry-moon-opposite-mars';
 import { SYNASTRY_MOON_QUINTILE_MARS } from './synastry-moon-quintile-mars';
 import { SYNASTRY_MOON_BIQUINTILE_MARS } from './synastry-moon-biquintile-mars';
 import { SYNASTRY_MOON_CONJUNCT_JUPITER } from './synastry-moon-conjunct-jupiter';
+import { SYNASTRY_MOON_SEXTILE_JUPITER } from './synastry-moon-sextile-jupiter';
 import { SYNASTRY_MOON_CONJUNCT_SATURN } from './synastry-moon-conjunct-saturn';
 import { SYNASTRY_MOON_SEXTILE_SATURN } from './synastry-moon-sextile-saturn';
 import { SYNASTRY_MOON_SQUARE_SATURN } from './synastry-moon-square-saturn';
@@ -764,6 +765,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-moon-quintile-mars': SYNASTRY_MOON_QUINTILE_MARS,
   'synastry-moon-biquintile-mars': SYNASTRY_MOON_BIQUINTILE_MARS,
   'synastry-moon-conjunct-jupiter': SYNASTRY_MOON_CONJUNCT_JUPITER,
+  'synastry-moon-sextile-jupiter': SYNASTRY_MOON_SEXTILE_JUPITER,
   'synastry-moon-conjunct-saturn': SYNASTRY_MOON_CONJUNCT_SATURN,
   'synastry-moon-sextile-saturn': SYNASTRY_MOON_SEXTILE_SATURN,
   'synastry-moon-square-saturn': SYNASTRY_MOON_SQUARE_SATURN,
