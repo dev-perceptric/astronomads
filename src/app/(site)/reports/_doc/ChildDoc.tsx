@@ -25,6 +25,7 @@ import {
   RHYTHM_LIGHT,
   RHYTHM_STRONG,
   SATURN_NOTE,
+  childLink,
   fillName,
   type ChildPoint,
 } from '@/lib/reports/copy/child';
@@ -144,7 +145,7 @@ export default function ChildDoc({ a, full }: DocProps) {
                     {pointName(ka)} {ASPECT_WORD[x.def.kind]} {pointName(kb)}
                   </p>
                   <p className={s.aspectText}>
-                    This link ties {CHILD_CHAPTER[ka].phrase.replace('your child', n)} to {CHILD_CHAPTER[kb].phrase.replace('your child', n)}. {f(CHILD_TONE[x.def.tone])}
+                    {CHILD_TONE[x.def.tone]} {f(childLink(ka, kb, x.def.tone))}
                   </p>
                 </li>
               );

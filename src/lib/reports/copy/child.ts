@@ -9,41 +9,34 @@ export type ChildPoint = 'moon' | 'sun' | 'asc' | 'mercury' | 'venus' | 'mars' |
 /** The order of the chapters. The Moon leads, since a young child lives by their needs. */
 export const CHILD_ORDER: ChildPoint[] = ['moon', 'sun', 'asc', 'mercury', 'venus', 'mars', 'saturn'];
 
-export const CHILD_CHAPTER: Record<ChildPoint, { title: string; role: string; phrase: string }> = {
+export const CHILD_CHAPTER: Record<ChildPoint, { title: string; role: string }> = {
   moon: {
     title: 'Feeling safe',
     role: 'The Moon in a child’s chart shows their needs, their moods and the comfort that works.',
-    phrase: 'what makes your child feel safe',
   },
   sun: {
     title: 'Who they are growing into',
     role: 'The Sun is the self your child grows into, a light that shines a little brighter every year.',
-    phrase: 'who your child is growing into',
   },
   asc: {
     title: 'Meeting the world',
     role: 'The Ascendant, or rising sign, is the first face your child shows to new people and new places.',
-    phrase: 'how your child meets new people',
   },
   mercury: {
     title: 'Learning and talking',
     role: 'Mercury shows how your child takes in ideas, asks questions and talks.',
-    phrase: 'how your child thinks and talks',
   },
   venus: {
     title: 'Friends and favorite things',
     role: 'Venus shows what your child loves and how they make friends.',
-    phrase: 'how your child loves and makes friends',
   },
   mars: {
     title: 'Energy, temper and play',
     role: 'Mars is your child’s engine: how they move, play, compete and get cross.',
-    phrase: 'your child’s energy and temper',
   },
   saturn: {
     title: 'Fears and slow lessons',
     role: 'Saturn shows where your child feels unsure, and the slow lessons that turn into lasting strength.',
-    phrase: 'your child’s fears and slow lessons',
   },
 };
 
@@ -210,12 +203,112 @@ export const CHILD_HOUSE: string[] = [
   'their inner world and time alone',
 ];
 
-/** How two parts of the chart get along, by the kind of aspect. */
+/** One line on what each kind of aspect does. */
 export const CHILD_TONE: Record<'blend' | 'ease' | 'tension', string> = {
-  blend: 'These two parts of {n} work as one. They are hard to tell apart, and together they make a strong theme in {n}’s character. When you support one, you support the other.',
-  ease: 'These two parts of {n} help each other. This is a natural gift, and it grows when grown ups notice it and name it out loud.',
-  tension: 'These two parts of {n} pull in different directions. That pull is a source of drive, and at times it feels like a tug of war. Help {n} see that both needs are real and can take turns.',
+  blend: 'A conjunction fuses the two into one strong theme.',
+  ease: 'This is an easy link, a gift that grows when grown ups notice it.',
+  tension: 'This is a lively link: the pull between the two builds drive over time.',
 };
+
+/**
+ * What a link between two points means for the child. Keys follow CHILD_ORDER ("moon-sun").
+ * `easy` is read for trines and sextiles, `hard` for squares and oppositions; conjunctions read
+ * `hard` when Mars or Saturn is involved and `easy` otherwise.
+ */
+export const CHILD_LINK: Record<string, { easy: string; hard: string }> = {
+  'moon-sun': {
+    easy: 'What {n} needs and who {n} wants to be agree, which gives a settled, whole feeling. A happy child at home tends to shine at school too.',
+    hard: 'What {n} needs to feel safe can clash with who {n} wants to become, so a brave day may end in tears. Give extra comfort after big steps forward.',
+  },
+  'moon-asc': {
+    easy: '{n}’s feelings show on the face, and people respond warmly to that openness.',
+    hard: '{n} may look fine on the outside while feeling unsettled inside. Ask gently after new situations, since the face tells only half the story.',
+  },
+  'moon-mercury': {
+    easy: '{n} can put feelings into words early, which makes comfort easier for everyone. Talking is a natural way to calm down.',
+    hard: 'Head and heart may argue, so {n} can talk in circles about a worry. Name the feeling first and solve the problem second.',
+  },
+  'moon-venus': {
+    easy: '{n} has a sweet, loving nature and finds comfort in friends and pretty things. Kindness comes easily and comes back easily.',
+    hard: '{n} may want comfort and friendship in different ways at once, asking for a playdate and then wanting to be alone. Let both wishes be fine.',
+  },
+  'moon-mars': {
+    easy: '{n} has brave feelings and bounces back quickly from upsets. Energy and mood lift each other.',
+    hard: 'Feelings turn into action fast, so tears and temper can arrive together. Teach a pause, and stay calm yourself, since your calm is the brake.',
+  },
+  'moon-saturn': {
+    easy: '{n} has a steady, sensible streak and copes well with routine. Reliable care builds a deep sense of security.',
+    hard: '{n} may feel that feelings must be kept in check, and can seem older than their years. Make warmth and comfort easy to ask for, again and again.',
+  },
+  'sun-asc': {
+    easy: 'Who {n} is and how {n} comes across match closely. What you see is very much what you get.',
+    hard: 'The first impression {n} gives can differ from the child underneath. Help others meet the real {n} by giving time and room to show it.',
+  },
+  'sun-mercury': {
+    easy: '{n} thinks and speaks from the heart of who they are, with clear opinions from an early age. Let them share their views, and teach listening too.',
+    hard: '{n}’s mind and sense of self are tightly bound, so a criticism of an idea can feel personal. Separate the idea from the child when you correct.',
+  },
+  'sun-venus': {
+    easy: '{n} has natural charm and a love of beauty that shines through. Friendship and art feed their spirit.',
+    hard: '{n} may want to please others and still be themselves, and the two can tug. Praise honest choices as well as kind ones.',
+  },
+  'sun-mars': {
+    easy: '{n} has plenty of drive and courage, and likes to act on goals. Sport and active play build confidence.',
+    hard: '{n} has a strong will and may clash with grown ups over who is in charge. Offer real choices, and save firm limits for what truly matters.',
+  },
+  'sun-saturn': {
+    easy: '{n} is responsible and patient, and slowly builds real skill. Praise steady effort and they will keep going.',
+    hard: '{n} may doubt themselves or feel they must earn love by being good. Tell them often that they are loved simply for being themselves.',
+  },
+  'asc-mercury': {
+    easy: '{n} comes across as bright and chatty, and new people enjoy talking with them.',
+    hard: '{n} may say the first thing that comes to mind in new settings, then feel awkward. Practice greetings and small talk at home.',
+  },
+  'asc-venus': {
+    easy: '{n} has a sweet, friendly manner that draws people in. New places often feel welcoming because {n} welcomes them first.',
+    hard: '{n} may try too hard to be liked in new places. Remind them that true friends like the real them.',
+  },
+  'asc-mars': {
+    easy: '{n} meets the world with energy and courage, ready for action.',
+    hard: '{n} may come on strong with new people or bump into rules. Teach a calm first step, like a hello before a hug or a game.',
+  },
+  'asc-saturn': {
+    easy: '{n} comes across as sensible and mature, and grown ups trust them early.',
+    hard: '{n} may feel shy or guarded with new people for a while. Give extra time to warm up, and let them set the pace.',
+  },
+  'mercury-venus': {
+    easy: '{n} has a gift for kind words and may love music, rhymes or drawing. Praise their sweet way with language.',
+    hard: '{n} may soften the truth to keep everyone happy. Show that honest words can be kind words too.',
+  },
+  'mercury-mars': {
+    easy: '{n} has a quick, lively mind and enjoys debate and games of skill.',
+    hard: '{n} may argue hard and speak sharply when upset. Teach respectful words for strong feelings, and show them yourself.',
+  },
+  'mercury-saturn': {
+    easy: '{n} thinks carefully and learns in depth, with a strong memory for facts.',
+    hard: '{n} may worry about getting things wrong or speaking up. Be patient with their words and celebrate every brave question.',
+  },
+  'venus-mars': {
+    easy: '{n} mixes warmth and energy in play, and makes friends through fun and games.',
+    hard: '{n} may swing between wanting closeness and wanting to win. Help them see that friends can compete and still care.',
+  },
+  'venus-saturn': {
+    easy: '{n} is a loyal friend who values a few lasting bonds.',
+    hard: '{n} may feel shy about friendship or fear being left out. Help them build one or two steady friendships at a gentle pace.',
+  },
+  'mars-saturn': {
+    easy: '{n} has staying power and can work hard toward a goal.',
+    hard: '{n} may swing between rushing ahead and holding back, and frustration can build. Break goals into small steps and praise patience.',
+  },
+};
+
+/** The link reading for two points and an aspect tone. */
+export function childLink(a: ChildPoint, b: ChildPoint, tone: 'blend' | 'ease' | 'tension'): string {
+  const [x, y] = CHILD_ORDER.indexOf(a) <= CHILD_ORDER.indexOf(b) ? [a, b] : [b, a];
+  const entry = CHILD_LINK[`${x}-${y}`];
+  const hard = tone === 'tension' || (tone === 'blend' && (x === 'mars' || y === 'mars' || x === 'saturn' || y === 'saturn'));
+  return hard ? entry.hard : entry.easy;
+}
 
 export const ASPECT_WORD: Record<AspectKind, string> = {
   conjunction: 'joined with',
