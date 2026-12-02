@@ -20,7 +20,7 @@ export const SYNASTRY_SUN_OPPOSITE_JUPITER: AspectCopy = {
   quote: 'Across the chart, their Jupiter holds the horizon and your Sun holds the center. Love lives on the line between them.',
   best: {
     overview: [
-      'At its best, Sun opposite Jupiter feels like meeting someone who opens a window you never knew was there. The Jupiter person brings stories of far places and a sense that life is larger than the Sun person imagined. The Sun person finds that thrilling. In return, the Sun person offers a steady sense of self that helps the Jupiter person land.',
+      'Sun opposite Jupiter, at its finest, is meeting someone who opens a window you never knew was there. The Jupiter person brings stories of far places and a sense that life is larger than the Sun person imagined. The Sun person finds that thrilling. In return, the Sun person offers a steady sense of self that helps the Jupiter person land.',
       'This pair learns a lot from each other. Their differences feel interesting more than threatening, at least on good days. One may love to stay close to home while the other dreams of teaching abroad for a year. Talking it through, they often find a plan that gives each a taste of the other\'s world, like a long summer trip that ends back in the home garden.',
       'There is also a strong pull across the gap. Opposites do draw. The Jupiter person admires the Sun person\'s presence and pride. The Sun person admires the Jupiter person\'s faith and open hand. Each sees in the other a kind of greatness they want close by, and each feels a little larger for having it near.',
     ],
@@ -35,7 +35,7 @@ export const SYNASTRY_SUN_OPPOSITE_JUPITER: AspectCopy = {
       'The physical side can be generous and lively. The pull between opposites adds tension in a good way. The Jupiter person brings warmth and fun, and the Sun person brings confidence and focus. Both enjoy giving. Over time, closeness grows from the curiosity each still feels about the other, years after the first date.',
     ],
     friendship: [
-      'As friends, these two widen each other\'s world. The Jupiter friend lends books and drags the Sun friend to strange festivals. The Sun friend brings the Jupiter friend back to what matters to them personally, the goals they keep forgetting in the rush of new ideas. They make a good team for any project that needs both vision and drive.',
+      'Between friends, this contact widens both worlds. The Jupiter friend lends books and drags the Sun friend to strange festivals. The Sun friend brings the Jupiter friend back to what matters to them personally, the goals they keep forgetting in the rush of new ideas. They make a good team for any project that needs both vision and drive.',
       'In families, this opposition may link a worldly aunt and a niece who wants her own path, or a parent who teaches and a child who wants to do things differently. Inside a couple, the friendship side often looks like long talks about meaning, where each person stretches the other. Respect grows as both learn to see from the other end.',
     ],
     conflict: [
@@ -43,15 +43,15 @@ export const SYNASTRY_SUN_OPPOSITE_JUPITER: AspectCopy = {
       'Making up works best when the pair name the axis out loud. "You want room to roam, and I want to feel central." Once both see the shape of the fight, they can look for the middle. Often the fix is a schedule that gives each end its time. Laughter helps too, and this pair usually finds the humor in their opposite natures.',
     ],
     longRun: [
-      'Over the years, Sun opposite Jupiter can give a relationship a strong sense of balance. Each person brings what the other lacks. The Jupiter person keeps the Sun person\'s life big and full of meaning. The Sun person keeps the Jupiter person grounded in a real, shared life. Together they cover more ground than either could alone.',
+      'Across decades, Sun opposite Jupiter can give a relationship a strong sense of balance. Each person brings what the other lacks. The Jupiter person keeps the Sun person\'s life big and full of meaning. The Sun person keeps the Jupiter person grounded in a real, shared life. Together they cover more ground than either could alone.',
       'Commitment grows when the pair build a life with room for both ends: a home base the Sun person loves, plus regular trips or causes the Jupiter person cares about. Shared values help most. When both agree on why they are together, the pull between them becomes a source of energy instead of strain.',
     ],
     forA: [
-      'For the Sun person, this contact feels like looking out from a high window. The Jupiter person shows you how much more there is to see. Your sense of what is possible stretches. You may find yourself trying things you never planned, like a language class or a year working in another city.',
+      'Your side of it, as the Sun person, feels like looking out from a high window. The Jupiter person shows you how much more there is to see. Your sense of what is possible stretches. You may find yourself trying things you never planned, like a language class or a year working in another city.',
       'You also see yourself more clearly. Standing across from someone so different makes your own nature stand out. You learn what you value and what you will keep, even as you grow. The Jupiter person\'s faith in the world can slowly become your own, giving you a wider, braver confidence.',
     ],
     forB: [
-      'For the Jupiter person, the Sun person feels like a bright center. Your mind tends to wander across many causes and dreams. The Sun person gives you one clear point to focus on. Their warmth makes your big ideas feel personal and real. You find meaning in helping them shine, and in sharing your wide world with them.',
+      'From the Jupiter end, the Sun person looks like a bright center. Your mind tends to wander across many causes and dreams. The Sun person gives you one clear point to focus on. Their warmth makes your big ideas feel personal and real. You find meaning in helping them shine, and in sharing your wide world with them.',
       'You also learn from their sense of self. The Sun person knows who they are, and that steadiness can teach you to commit. Your generosity gains a direction. In place of spreading your hope thin, you learn to put it where it counts, and the bond grows stronger for it.',
     ],
   },
@@ -59,7 +59,7 @@ export const SYNASTRY_SUN_OPPOSITE_JUPITER: AspectCopy = {
     overview: [
       'Under strain, Sun opposite Jupiter becomes a tug of war. The Jupiter person wants freedom and new horizons. The Sun person wants attention and loyalty to a shared plan. Each feels the other pulling too hard. The rope between them can fray from all the tension, and small choices start to feel like tests of love.',
       'Projection is another risk. The Sun person may see the Jupiter person as preachy or reckless, while missing their own hunger for growth. The Jupiter person may see the Sun person as self centered, while missing their own wish to be seen. Each blames the other for a trait they share. The way back begins when each one owns their end of the rope.',
-      'Promises can also stretch too far. The Jupiter person may offer the moon, then drift toward a new cause or a new circle of friends. The Sun person feels left behind. Trust fades in steps. Small, steady acts of loyalty bring it back faster than any grand gesture.',
+      'Promises can also stretch too far. The Jupiter person may offer the moon, then drift toward a new cause or a new circle of friends. The Sun person feels left behind. Trust fades in steps. Small, steady acts of loyalty bring it back faster than any grand gesture. A phone call from the road counts for more than a promise of Paris.',
     ],
     lines: {
       attraction: 'Fascination that turns to frustration when the gap feels too wide.',
@@ -69,33 +69,33 @@ export const SYNASTRY_SUN_OPPOSITE_JUPITER: AspectCopy = {
     attraction: [
       'In romance, strain can feel like loving someone who is always halfway out the door. The Jupiter person\'s eyes drift to the next adventure or crowd of friends. The Sun person feels like one item on a long list. Desire fades when one person feels like second place, and the Sun person may stop reaching out.',
       'Or the strain runs the other way. The Sun person wants steady attention, and the Jupiter person feels boxed in by it. They try to give, then feel smothered and pull back. The Sun person reads that as rejection and pushes harder. Breaking this loop takes clear agreements about time together and time apart.',
-      'Promises often sit at the center. The Jupiter person speaks in big terms about seeing the world and building a dream house. The Sun person believes it, then feels let down when plans fade. Keeping smaller promises, on time, rebuilds trust and keeps the attraction alive.',
+      'Promises often sit at the center. The Jupiter person speaks in big terms about seeing the world and building a dream house. The Sun person believes it, then feels let down when plans fade. Keeping smaller promises, on time, rebuilds trust and keeps the attraction alive. A weekend away that actually happens is worth ten dream trips.',
     ],
     friendship: [
-      'Friends under strain may lecture each other. The Jupiter friend preaches about how to live. The Sun friend defends their choices with pride. Neither listens. A friendship that once felt like an open window starts to feel like a debate club with no closing bell.',
+      'Strained friendships under this aspect often turn into lectures. The Jupiter friend preaches about how to live. The Sun friend defends their choices with pride. Neither listens. A friendship that once felt like an open window starts to feel like a debate club with no closing bell. One honest question, and real interest in the full answer, can reopen it.',
       'In families, a Jupiter parent may push big beliefs or plans on a Sun child, who feels unseen as a person in their own right. The child may rebel and go the opposite way. Healing comes when the parent learns to ask, and the child learns that the parent\'s big dreams came from love.',
     ],
     conflict: [
-      'Fights under strain tend to circle without end. The Jupiter person talks about principles and the big picture. The Sun person talks about feelings and personal pride. They speak past each other. Each fight leaves both more convinced that the other is simply too much.',
+      'The hard fights tend to circle without end. The Jupiter person talks about principles and the big picture. The Sun person talks about feelings and personal pride. They speak past each other. Each fight leaves both more convinced that the other is simply too much. Meanwhile the real need on each side goes unspoken.',
       'Repair needs a shared language. Try naming needs in place of positions: "I need to feel like a priority." "I need room to grow." Then trade. One weekend for the Sun person\'s plan, one for the Jupiter person\'s. Fair trades soften the tug of war and turn it back into a dance.',
     ],
     longRun: [
-      'Years in, the risk is drifting to opposite corners. The Jupiter person builds a life full of travel and causes. The Sun person builds one around their own work and circle. They share a house and little else. The polarity that once drew them together now keeps them apart, and neither is sure how it happened.',
+      'Later on, the pair may drift to opposite corners. The Jupiter person builds a life full of travel and causes. The Sun person builds one around their own work and circle. They share a house and little else. The polarity that once drew them together now keeps them apart, and neither is sure how it happened.',
       'The way back is to meet in the middle on purpose. Plan shared adventures that also honor the Sun person\'s needs, like a trip where the Sun person picks the hotel and the Jupiter person picks the route. Talk about values. When the pair remember what they admire in each other, the bridge across the gap gets rebuilt.',
     ],
     forA: [
-      'For the Sun person, strain can feel like competing with the whole world for attention. The Jupiter person gives to everyone, and you wonder where you fit. Their big ideas may make your own goals feel small. You may grow defensive or demanding, and then dislike yourself for it.',
-      'Your best move is to ask clearly for what you need, then make room for their bigness. You can feel central and still let them roam. Try joining one of their adventures with an open heart. You may find that the world they love has plenty of room for you.',
+      'From the Sun end, it can feel like competing with the whole world for attention. The Jupiter person gives to everyone, and you wonder where you fit. Their big ideas may make your own goals feel small. You may grow defensive or demanding, and then dislike yourself for it. The bond starts to feel like a contest.',
+      'Ask clearly for what you need, then make room for their bigness. You can feel central and still let them roam. Try joining one of their adventures with an open heart. You may find that the world they love has plenty of room for you. Being central and being free can live in one home.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like being asked to shrink. The Sun person wants your attention, and you feel your horizons closing. You may preach or wander off. Neither brings the closeness you want, and the distance only makes the Sun person hold on tighter.',
-      'Your best move is to bring your big world home. Share your adventures with the Sun person, and invite them in. Keep your promises small and real. Show them they matter more than any cause. When they feel secure, they often give you more freedom than you ever asked for.',
+      'From the Jupiter end, it can feel like being asked to shrink. The Sun person wants your attention, and you feel your horizons closing. You may preach or wander off. Neither brings the closeness you want, and the distance only makes the Sun person hold on tighter. The circle tightens on both of you.',
+      'Bring your big world home. Share your adventures with the Sun person, and invite them in. Keep your promises small and real. Show them they matter more than any cause. When they feel secure, they often give you more freedom than you ever asked for. Loyalty, it turns out, buys you room to roam.',
     ],
   },
   growth: [
-    'The growth path for Sun opposite Jupiter is learning from the other end of the seesaw. The Sun person can borrow the Jupiter person\'s faith and generosity. The Jupiter person can borrow the Sun person\'s focus and pride. When both grow toward the middle, the pull stops feeling like a fight and starts feeling like a dance.',
+    'Each person here can learn from the other end of the seesaw. The Sun person can borrow the Jupiter person\'s faith and generosity. The Jupiter person can borrow the Sun person\'s focus and pride. When both grow toward the middle, the pull stops feeling like a fight and starts feeling like a dance.',
     'Make a map of your two ends. Write down what each of you needs, from time alone to a big trip every year. Then build a calendar that gives each need its turn. Polarity gets easier when both people can see the balance on paper and trust that their turn is coming.',
-    'Celebrate the difference. Opposites bring two views into one life. Every argument about freedom and focus can end with both people seeing more than they did. Over the years, these pairs often grow wise in a rare way, because they learned to love someone who stands across from them.',
+    'Celebrate the difference. Opposites bring two views into one life. Every argument about freedom and focus can end with both people seeing more than they did. Over the years, these pairs often grow wise in a rare way, because they learned to love someone who stands across from them. Their love holds two views, and it is stronger for that.',
   ],
   bySign: [
     'Across Aries and Libra, the pull runs between going alone and going together. Aries pulls toward bold action on your own. Libra pulls toward fairness and company. With your Sun in Aries and their Jupiter in Libra, the Jupiter person keeps inviting the Sun person into shared plans, like turning a solo race into a charity relay with friends. Flip it, with the Sun in Libra and Jupiter in Aries, and the Jupiter person dares a gentle Sun to be braver. Either way, taking turns at the lead keeps both ends happy.',

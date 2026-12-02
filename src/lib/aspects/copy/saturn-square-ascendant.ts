@@ -20,8 +20,8 @@ export const SATURN_SQUARE_ASCENDANT: AspectCopy = {
   quote: 'Saturn square Ascendant makes the climb steep, and the view from the top belongs to you.',
   best: {
     overview: [
-      'At its best, Saturn square Ascendant gives you a grit that others notice. When a project goes wrong at the worst moment, you stay and fix it. You have handled pressure before, so a hard week feels like weather you know how to dress for. That steadiness under fire earns real respect from the people around you.',
-      'This aspect also turns criticism into skill. Maybe a strict piano teacher made you replay the same bar twenty times. It stung back then. Years later, you hear mistakes others miss and fix them before anyone asks. The friction sharpened you, and now the edge is yours to use however you like.',
+      'Worked through, this square leaves you with a grit that others notice. When a project goes wrong at the worst moment, you stay and fix it. You have handled pressure before, so a hard week feels like weather you know how to dress for. That steadiness under fire earns real respect from the people around you.',
+      'Criticism turns into skill here. Maybe a strict piano teacher made you replay the same bar twenty times. It stung back then. Years later, you hear mistakes others miss and fix them before anyone asks. The friction sharpened you, and now the edge is yours to use however you like.',
       'Many people with this square bloom late and bloom well. Their twenties feel like pushing a stalled car uphill. Somewhere in their thirties the car starts rolling, and by their forties they hold roles that took real effort to earn. Because they built it brick by brick, they know exactly how it works and how to keep it standing.',
     ],
     lines: {
@@ -30,31 +30,31 @@ export const SATURN_SQUARE_ASCENDANT: AspectCopy = {
       money: 'Money built through steady effort, with respect for every dollar.',
     },
     love: [
-      'In love, Saturn square Ascendant brings a serious kind of loyalty. You know relationships take work, and you are willing to do it. When a partner loses a job, you sit at the kitchen table with them and rewrite the budget line by line. Commitment means more to you than romance on a good day.',
+      'A serious kind of loyalty marks your love life. You know relationships take work, and you are willing to do it. When a partner loses a job, you sit at the kitchen table with them and rewrite the budget line by line. Commitment means more to you than romance on a good day.',
       'You may have waited longer than friends to settle down, or learned about love through a hard first try. Those early lessons stay with you. You tend to choose a partner with care, someone who can handle your bluntness and match your drive. Once chosen, they get your full effort for the long haul.',
       'Partners often admire your strength. You do what you say, and you defend them in front of difficult relatives. Your love may come with high standards, yet it also comes with a real willingness to grow. Many people with this aspect make better partners at forty than at twenty, and they know it.',
     ],
     career: [
-      'At work, this square is an engine. Pressure from above, from a demanding boss or a tough market, pushes you to get better. Fields with clear ranks and hard tests suit you, such as medicine, law, the building trades or competitive sports. You may stumble early, and you keep showing up until the work bends to your skill.',
+      'Careers are where this square becomes an engine. Pressure from above, from a demanding boss or a tough market, pushes you to get better. Fields with clear ranks and hard tests suit you, such as medicine, law, the building trades or competitive sports. You may stumble early, and you keep showing up until the work bends to your skill.',
       'Over time you often become the authority you once struggled against. The trainee who clashed with the head chef runs the kitchen ten years later. You remember what it felt like to be pushed, so you can be firm and fair with the people under you. That makes you a leader others respect and follow.',
     ],
     money: [
-      'With money, this aspect teaches through effort. You may have worked a weekend job at fifteen and paid for your first car with your own wages. That early lesson shapes how you treat every paycheck. You know what an hour of work costs, so you spend with care and think twice before big buys.',
+      'Money lessons come through effort. You may have worked a weekend job at fifteen and paid for your first car with your own wages. That early lesson shapes how you treat every paycheck. You know what an hour of work costs, so you spend with care and think twice before big buys.',
       'Wealth tends to come slowly and stick. You may hit a few hard years, such as a lean start in a new city, and come out stronger. By midlife, many people with this square have built something solid, often a home or a small business, through choices made one careful month at a time.',
     ],
     feelings: [
-      'Inside, the best of this square feels like hard won pride. You know what you went through to get here. When you finish a tough degree or pay off a loan, the joy runs deep because it cost you something. That sense of earning your place gives you a calm confidence later in life.',
+      'Hard won pride is the feeling this square leaves behind. You know what you went through to get here. When you finish a tough degree or pay off a loan, the joy runs deep because it cost you something. That sense of earning your place gives you a calm confidence later in life.',
       'You also learn to stand on your own judgment. Early criticism may have shaken you, yet over the years you sort fair feedback from noise. You keep what helps and drop what was simply someone else\'s bad mood. That skill protects you in every room you walk into.',
     ],
     actions: [
-      'In action, you push through. When the snow piles up, you are out with the shovel at six, clearing your own walk and then the neighbor\'s. Hard tasks call to you more than they scare you. You may even like a challenge best when the odds look bad and everyone else has gone home.',
+      'You push through. When the snow piles up, you are out with the shovel at six, clearing your own walk and then the neighbor\'s. Hard tasks call to you more than they scare you. You may even like a challenge best when the odds look bad and everyone else has gone home.',
       'Your body often carries strength built over time. Many people with Saturn square Ascendant train hard, with heavy lifting, long runs or physical jobs. You respond well to a clear program with steady goals. The same push that makes life feel tough also makes you tough, in muscle as well as in mind.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Saturn square Ascendant is the feeling of a lid on your head. You try to step forward and someone says no. Maybe a parent doubted your choices, or a boss passed you over twice. That pattern can leave you braced for rejection before you even knock on the door.',
-      'Another strain is a chip on the shoulder. When life has pushed hard, it is tempting to push back at everyone. You may read a simple note from a manager as an attack, or argue with a rule just because it is a rule. The fight that once protected you can start to cost you friends and chances.',
+      'Under strain, this square feels like a lid on your head. You try to step forward and someone says no. Maybe a parent doubted your choices, or a boss passed you over twice. That pattern can leave you braced for rejection before you even knock on the door.',
+      'A chip on the shoulder can follow. When life has pushed hard, it is tempting to push back at everyone. You may read a simple note from a manager as an attack, or argue with a rule just because it is a rule. The fight that once protected you can start to cost you friends and chances.',
       'There is also the risk of being too hard on yourself. Saturn here can make you your own strictest boss, working late and never feeling done. None of this is a flaw in who you are. It is pressure looking for a better outlet, and you can give it one.',
     ],
     lines: {
@@ -63,29 +63,29 @@ export const SATURN_SQUARE_ASCENDANT: AspectCopy = {
       money: 'Tight fists and money fears left over from lean early years.',
     },
     love: [
-      'In love, this square can make you guarded. Past hurt or strict family rules may have taught you to expect judgment, so you look for it in a partner. A small comment about your cooking can sound like a verdict on your worth. You may snap back before they finish the sentence.',
+      'Guardedness is the usual trouble in romance. Past hurt or strict family rules may have taught you to expect judgment, so you look for it in a partner. A small comment about your cooking can sound like a verdict on your worth. You may snap back before they finish the sentence.',
       'Some people with this aspect test the people they love. They push a partner away to see if they come back, or act cold to see if the warmth holds. It feels like protection. To the partner it feels like walking through a minefield, and even patient people get tired of watching their step.',
       'The way back starts with saying the real fear out loud. "I worry you will see my flaws and leave" is a hard sentence. It is also the one that lets a good partner reach you. Love softens Saturn faster than anything else, once you let it near.',
     ],
     career: [
-      'At work, the strain often shows up as trouble with authority. You may clash with bosses, push back on every policy or feel that no one sees what you do. Sometimes the boss really is unfair. Sometimes old anger at a strict parent gets aimed at the nearest person in charge.',
+      'Trouble with authority is the most common work story for this square. You may clash with bosses, push back on every policy or feel that no one sees what you do. Sometimes the boss really is unfair. Sometimes old anger at a strict parent gets aimed at the nearest person in charge.',
       'Progress can also feel blocked for a stretch. You apply for the promotion three times and lose it twice. It is easy to decide the world is against you. Look for one small change you control, like a new skill or a mentor in a different team, and push there with all you have.',
     ],
     money: [
-      'With money, lean early years can leave a mark. Even when you earn well, you may feel one bad month away from disaster. You might put off a needed repair until the car breaks down for good, which costs more in the end. Fear can make you thrifty in the wrong places.',
+      'Lean early years can leave a mark on your wallet. Even when you earn well, you may feel one bad month away from disaster. You might put off a needed repair until the car breaks down for good, which costs more in the end. Fear can make you thrifty in the wrong places.',
       'A clear plan calms this. Build an emergency fund big enough to cover three months, and write the number on a sticky note. Once it is there, let yourself spend on things that matter without guilt. Saturn feels safer with a written rule than with a vague worry.',
     ],
     feelings: [
-      'Inside, the strain can feel like carrying a heavy pack up a hill that never ends. You reach the top of one rise and see another. Tired, you may start to believe that life will always be this hard. That belief is the heaviest stone in the pack, and it is the one you can set down.',
+      'Some years feel like carrying a heavy pack up a hill that never ends. You reach the top of one rise and see another. Tired, you may start to believe that life will always be this hard. That belief is the heaviest stone in the pack, and it is the one you can set down.',
       'Some people with this square also struggle with low moods or a feeling of being judged by everyone. Talk to someone you trust, a friend or a counselor, about where that voice came from. Often it belongs to one person from long ago. Naming it shrinks it down to size.',
     ],
     actions: [
-      'In action, strain can look like rigid rules. You plan every hour and get angry when the day goes off script. Or you push your body past its limits, training through injury because stopping feels like failing. Strength that never rests turns brittle over time, like a rope pulled tight for too long.',
+      'Rigid rules are another sign of strain. You plan every hour and get angry when the day goes off script. Or you push your body past its limits, training through injury because stopping feels like failing. Strength that never rests turns brittle over time, like a rope pulled tight for too long.',
       'You may also hold tension in your body, often in the neck, back or knees. Stress from a hard day settles there and stays. Regular stretching and real days off help a lot. Treat rest as part of the training, because Saturn respects a body that lasts for decades.',
     ],
   },
   growth: [
-    'The main lesson for Saturn square Ascendant is to turn pressure into fuel without letting it harden into armor. Use the push to train, study and build. Then take the armor off at home. A person who can work hard and also laugh at dinner is stronger than one who only works.',
+    'Pressure makes good fuel and heavy armor. Learning to burn the first without wearing the second is the core task of this square. Use the push to train, study and build. Then take the armor off at home. A person who can work hard and also laugh at dinner is stronger than one who only works.',
     'Make peace with authority by becoming a fair one. Mentor someone younger or coach a kids\' soccer team. When you set rules for others, notice what makes a rule feel fair, and bring that knowing back to how you treat yourself. The inner boss can learn to be kind.',
     'Saturn\'s own cycle brings it back to a key point in your chart about every seven years, each time it squares or meets its birth place. These stretches often bring a test at work or home, like a new role or a family duty. Each one goes smoother than the last, because you have done this before.',
   ],

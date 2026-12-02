@@ -48,7 +48,7 @@ export const SYNASTRY_MARS_SQUARE_URANUS: AspectCopy = {
     ],
     forA: [
       'For the Mars person, this contact feels like being dared every day. The Uranus person refuses to follow your lead, and that frustrates and excites you in equal parts. You find yourself thinking faster and trying new ways to reach them. Your energy gets less predictable and more creative. Life with them is rarely dull.',
-      'You also learn the limits of force. Pushing the Uranus person only makes them bolt. So you learn to invite, and that skill serves you everywhere, at work and with family. Many Mars people with this square say the relationship taught them a patience they never expected to have.',
+      'You also learn the limits of force. Pushing the Uranus person only makes them bolt. So you learn to invite, and that skill serves you everywhere, at work and with family. Many Mars people with this square say the relationship taught them a patience they never expected to have, and they are grateful for it.',
     ],
     forB: [
       'For the Uranus person, the Mars person feels like a constant test of your freedom. Their energy pushes on you, and your first reflex is to push back or slip away. Yet you also feel seen. Few people match your speed, and this one does, even on days when you wish they would slow down a little.',
@@ -86,7 +86,7 @@ export const SYNASTRY_MARS_SQUARE_URANUS: AspectCopy = {
       'Your best move is to pick your battles. Ask yourself which plans truly need your control and let the rest go loose. When you give the Uranus person real freedom on purpose, they often choose to stay close. Put your extra fire into a sport or a goal of your own, where pushing gets you somewhere.',
     ],
     forB: [
-      'For the Uranus person, strain feels like a cage closing in. The Mars person\'s demands, even small ones, can feel like orders. You may rebel just to feel free, showing up late or changing plans without warning. Then you feel guilty, or you double down and call it honesty.',
+      'For the Uranus person, strain feels like a cage closing in. The Mars person\'s demands, even small ones, can feel like orders. You may rebel just to feel free, showing up late or changing plans without warning. Then you feel guilty, or you double down and call it honesty, and the cycle starts again.',
       'Your best move is to say what you need before you rebel. Tell the Mars person which parts of life you need to keep open. Then keep your word on the parts you agree to fix in place. Steady follow through on small promises buys you a great deal of freedom on the big ones.',
     ],
   },

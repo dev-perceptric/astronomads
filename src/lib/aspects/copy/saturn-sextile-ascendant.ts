@@ -20,7 +20,7 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
   quote: 'Saturn sextile Ascendant hands you the ladder, and every rung you climb is yours to keep.',
   best: {
     overview: [
-      'At its best, Saturn sextile Ascendant makes you someone who gets better at things on purpose. You learn guitar by practicing twenty minutes a night, and a year later you play at a friend\'s wedding. Progress feels possible to you, and that belief alone puts you ahead of people who wait for talent to strike.',
+      'Used well, this sextile makes you someone who gets better at things on purpose. You learn guitar by practicing twenty minutes a night, and a year later you play at a friend\'s wedding. Progress feels possible to you, and that belief alone puts you ahead of people who wait for talent to strike.',
       'People read you as grounded and easy to trust. You have a calm, practical air without the heavy weight that harder Saturn aspects can bring. At a new job, coworkers ask you where the forms are kept even though you started last week. You seem like someone who knows how things work, and soon you do.',
       'This aspect also draws good helpers. Teachers, bosses and older friends tend to like you and offer a hand. A retired neighbor might show you how to sharpen a chisel or file your taxes. The help is real, and it pays off most when you thank them, show up on time and use what they gave you.',
     ],
@@ -30,31 +30,31 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
       money: 'Small, regular saving that adds up to real security.',
     },
     love: [
-      'In love, Saturn sextile Ascendant favors bonds that start as friendship. You might know someone for a year through a book club or a work crew before either of you says a word about feelings. That slow start gives the relationship roots. By the time romance arrives, you already know how the other person handles a flat tire.',
+      'Your romances often start as friendships. You might know someone for a year through a book club or a work crew before either of you says a word about feelings. That slow start gives the relationship roots. By the time romance arrives, you already know how the other person handles a flat tire.',
       'You show love through reliability. You remember the vet appointment and keep your phone on when your partner drives home late in the rain. These small acts add up. Partners feel looked after without feeling smothered, because Saturn here is supportive more than strict. They know where they stand with you.',
       'Commitment feels natural to you once trust is in place. You like having a plan together, such as a savings jar for a trip or a shared calendar on the fridge. Some people find that dull at first. Over the years, they come to see it as one of the kindest things about you.',
     ],
     career: [
-      'At work, this aspect is a gift for any path that rewards practice. Trades, nursing, accounting, music and coaching all build skill one session at a time, and you have the patience for that. You may land an apprenticeship or a mentor early, often through someone you met by chance, like a friend\'s parent who runs a print shop.',
+      'Any career that rewards practice suits this aspect. Trades, nursing, accounting, music and coaching all build skill one session at a time, and you have the patience for that. You may land an apprenticeship or a mentor early, often through someone you met by chance, like a friend\'s parent who runs a print shop.',
       'You also make a good team member who grows into a leader. People trust your judgment because you do your homework. When a manager needs someone to train the new hires, your name comes up. Say yes to these chances. Each one adds a rung to the ladder, and the climb gets easier the higher you go.',
     ],
     money: [
-      'With money, Saturn sextile Ascendant makes good habits easier to start. A small automatic transfer to savings each payday feels natural, and you stick with it. You may have learned about money from a grandparent who showed you how to balance a checkbook at the kitchen table, one careful line at a time.',
+      'Good money habits are easier for you to start than for most. A small automatic transfer to savings each payday feels natural, and you stick with it. You may have learned about money from a grandparent who showed you how to balance a checkbook at the kitchen table, one careful line at a time.',
       'Over time those habits stack up. You may never feel rich in a single moment, yet ten years later you look up and find a solid cushion. Friends ask how you did it. The honest answer is boring and true: you saved a little, often, and let time do the heavy lifting.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a steady floor. You get nervous like anyone, yet you trust that hard work will see you through. Before a big exam or interview, you prepare, and the preparing itself calms you down. That habit turns worry into a to do list you can actually finish.',
+      'Emotionally, the sextile works like a steady floor under your feet. You get nervous like anyone, yet you trust that hard work will see you through. Before a big exam or interview, you prepare, and the preparing itself calms you down. That habit turns worry into a to do list you can actually finish.',
       'There is also a kind self respect that grows with each kept promise. When you say you will run three mornings a week and you do it, you feel proud in a calm, private way. Those small wins stack up into a sturdy sense of who you are and what you can handle.',
     ],
     actions: [
-      'In action, Saturn sextile Ascendant favors routines that serve you. You might lay out your gym clothes the night before or prep lunches every Sunday. These habits free your mind for bigger things. You rarely need a dramatic push to get going, because the structure is already doing half the work for you.',
+      'Day to day, you lean on routines that serve you. You might lay out your gym clothes the night before or prep lunches every Sunday. These habits free your mind for bigger things. You rarely need a dramatic push to get going, because the structure is already doing half the work for you.',
       'Your body tends to respond well to steady care. Many people with this aspect enjoy activities with clear progress, like swimming laps or martial arts with belts to earn. You like seeing proof that you improved. Over the years, that patience shows in your strength, your posture and a body that ages with ease.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Saturn sextile Ascendant is easy to miss, because it makes no noise. Sextiles offer chances and leave the choice to you. A mentor offers help, and you mean to call back, and then the week gets busy. The ladder stays against the wall, sturdy and unused, while the years go by.',
-      'Another strain is playing it too safe. With Saturn touching your sense of self, you may pick the sure thing every time. You take the stable job over the exciting one and order the same meal at every restaurant. Safety has its place, yet a life built only on it can feel small by forty.',
+      'Where this sextile goes wrong is easy to miss, because it makes no noise. Sextiles offer chances and leave the choice to you. A mentor offers help, and you mean to call back, and then the week gets busy. The ladder stays against the wall, sturdy and unused, while the years go by.',
+      'Playing it too safe is the second trap. With Saturn touching your sense of self, you may pick the sure thing every time. You take the stable job over the exciting one and order the same meal at every restaurant. Safety has its place, yet a life built only on it can feel small by forty.',
       'Some people with this aspect also come across as polite and a little distant. They are kind and reliable, yet they keep their real self tucked away. Friends know you will help them move house on a hot Saturday, and they may still wonder what you dream about at night.',
     ],
     lines: {
@@ -63,29 +63,29 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
       money: 'Saving well and investing never, out of a caution that costs more than it saves.',
     },
     love: [
-      'In love, the risk is letting comfort turn into routine. Friday is pizza night, Sunday is laundry, and nobody remembers the last surprise. Saturn likes a schedule, and you may lean on it so hard that romance fades into chores. The love is still there. It simply needs some fresh air.',
+      'Comfort can slide into routine in a long relationship. Friday is pizza night, Sunday is laundry, and nobody remembers the last surprise. Saturn likes a schedule, and you may lean on it so hard that romance fades into chores. The love is still there. It simply needs some fresh air.',
       'You may also hold back from the first move. Saturn sextile Ascendant can make you wait for proof that the other person is safe. Meanwhile, a good match drifts away because you never asked them to coffee. A small risk, like a simple invite, often opens a door that waiting would keep shut.',
       'Some people with this aspect keep their feelings neat and private, even with a partner. They share plans and chores easily and feelings rarely. The fix is gentle. Pick one evening a week to talk about something other than logistics, maybe a memory or a hope, and let it be a little messy.',
     ],
     career: [
-      'At work, you might stay in a safe role long after you have outgrown it. The job pays fine and you know every task by heart, so why rock the boat? Meanwhile, the offer to lead a new team goes to someone with less skill and more nerve. Comfort can become a cage with the door wide open.',
+      'You might stay in a safe role long after you have outgrown it. The job pays fine and you know every task by heart, so why rock the boat? Meanwhile, the offer to lead a new team goes to someone with less skill and more nerve. Comfort can become a cage with the door wide open.',
       'Another trap is waiting to be noticed. You do good work and assume someone will reward it. Sometimes they do. Often the reward goes to the person who speaks up. Write down your wins from this year and bring the list to your next review. Saturn rewards effort, and it also rewards those who ask.',
     ],
     money: [
-      'With money, caution can cost you. You may keep every dollar in a plain savings account because investing feels risky, while prices rise year after year. Or you may skip a course that would raise your pay because the fee scares you. Safe choices sometimes turn out to be the costly ones.',
+      'Caution can cost you money. You may keep every dollar in a plain savings account because investing feels risky, while prices rise year after year. Or you may skip a course that would raise your pay because the fee scares you. Safe choices sometimes turn out to be the costly ones.',
       'The way back is to learn slowly, the way Saturn likes. Read one good book on money, or talk to someone you trust who invests with care. Start with a small amount you can afford to watch go up and down. Knowledge turns fear into a plan you can live with.',
     ],
     feelings: [
-      'Inside, the strain may feel like a low hum of "is this all?" Life is fine. You did what you were supposed to do. Yet some part of you wonders what you missed by never taking the leap. That restless feeling is a message, and it deserves a fair hearing.',
+      'A low hum of "is this all?" may follow you around. Life is fine. You did what you were supposed to do. Yet some part of you wonders what you missed by never taking the leap. That restless feeling is a message, and it deserves a fair hearing.',
       'You may also judge yourself for wanting more. Saturn can whisper that ambition is selfish or that you should simply be grateful. Gratitude and growth can live in the same house. Let yourself want something bigger, write it on a card by the mirror and take one small step toward it this month.',
     ],
     actions: [
-      'In action, strain looks like stalling at the follow up. You go to the first class and collect the business card. Then the card sits in a drawer for a year. The sextile asks for one more step than feels comfortable, usually a simple email you keep meaning to send.',
+      'Stalling at the follow up is the classic sextile slip. You go to the first class and collect the business card. Then the card sits in a drawer for a year. The sextile asks for one more step than feels comfortable, usually a simple email you keep meaning to send.',
       'Routines can also turn into ruts. The morning run that once felt great now feels like a chore, yet you keep the same route out of habit. Change one thing. Try a new path through the park, or swap the run for a swim once a week. Structure can grow and shift and still hold you up.',
     ],
   },
   growth: [
-    'The main lesson for Saturn sextile Ascendant is simple: say yes. When an older coworker offers to show you the ropes, take them up on it. When a friend invites you to join the board of a local group, go to one meeting. Opportunities here come in plain wrapping, and they pay off for decades.',
+    'Two small words carry this whole aspect: say yes. When an older coworker offers to show you the ropes, take them up on it. When a friend invites you to join the board of a local group, go to one meeting. Opportunities here come in plain wrapping, and they pay off for decades.',
     'Pair your steady habits with one stretch goal each year. Maybe it is learning to speak in public or running a half marathon. Saturn gives you the patience to train, and the sextile brings the help. All you add is the choice to start, and the rest tends to follow.',
     'Finally, become the mentor. Somewhere along the way you learned a lot from people who gave you their time. Pass it on. Teach a niece to change a tire, or help a new hire find their feet. Giving back closes the loop, and it often opens fresh doors for you as well.',
   ],

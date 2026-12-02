@@ -20,8 +20,8 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
   quote: 'With Saturn trine Ascendant, steadiness fits you like a coat tailored for your shoulders.',
   best: {
     overview: [
-      'At its best, Saturn trine Ascendant gives you a calm that steadies a room. You can carry a full cup of hot tea across a crowded kitchen without spilling a drop, and you handle a tense meeting the same way. People feel safe near you. They hand you the map when the group gets lost on a hike.',
-      'This aspect brings good timing. You sense when to wait and when to move. You might hold off on buying a house for two years and then buy at the right moment, or save an idea until the boss is ready to hear it. Patience feels natural, so you rarely need to force things.',
+      'Your calm steadies a room. You can carry a full cup of hot tea across a crowded kitchen without spilling a drop, and you handle a tense meeting the same way. People feel safe near you. They hand you the map when the group gets lost on a hike.',
+      'Timing is one of the finest gifts of this trine. You sense when to wait and when to move. You might hold off on buying a house for two years and then buy at the right moment, or save an idea until the boss is ready to hear it. Patience feels natural, so you rarely need to force things.',
       'You also tend to age well. Saturn rules time, and here time is kind to you. Many people with this trine look composed in youth and keep a fresh energy deep into old age. They keep up with walks and good food without making a big deal of it, and the years show the care.',
     ],
     lines: {
@@ -30,31 +30,31 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
       money: 'Sensible choices that add up, with wealth that builds without drama.',
     },
     love: [
-      'In love, Saturn trine Ascendant makes you a partner people can count on. You show up on time for the first date and keep showing up for decades. You are serious about love without being heavy. Partners feel like they can lean on you, and that sense of safety lets the relationship relax and grow.',
+      'Partners can count on you. You show up on time for the first date and keep showing up for decades. You are serious about love without being heavy. Partners feel like they can lean on you, and that sense of safety lets the relationship relax and grow.',
       'You may be drawn to people who are mature, or to people who grow more mature by being near you. You bring structure to a messy life without nagging. A partner who never kept a calendar might start using one after a year with you, simply because your steady rhythm rubs off.',
       'Commitment comes naturally. You think in years, so building a home together feels like a project you look forward to. Love deepens with time for you, the way a good stew tastes better the second day. Many people with this aspect say their marriage got better at the twenty year mark, which says a lot.',
     ],
     career: [
-      'At work, people trust your judgment early. You may get put in charge of the cash drawer at your first job, or picked to lead a group project in school. You make authority look easy. Fields that need a cool head, like teaching, management, law, architecture and medicine, often suit you well.',
+      'Employers trust your judgment early. You may get put in charge of the cash drawer at your first job, or picked to lead a group project in school. You make authority look easy. Fields that need a cool head, like teaching, management, law, architecture and medicine, often suit you well.',
       'You also build a solid reputation without trying too hard. Clients come back because you deliver what you promise, on time and as described. Over the years, your name becomes a kind of guarantee. That reputation opens doors, and you walk through them at your own measured pace.',
     ],
     money: [
-      'With money, this trine favors steady, sensible choices. You may find saving easy and debt easy to avoid. You buy what you need, care for it well and replace it only when it wears out. The same reading lamp might sit by your bed for twenty years and still work perfectly.',
+      'Steady, sensible choices come easily when money is involved. You may find saving easy and debt easy to avoid. You buy what you need, care for it well and replace it only when it wears out. The same reading lamp might sit by your bed for twenty years and still work perfectly.',
       'Wealth builds slowly and safely. You rarely win big on a risky bet, and you rarely lose big either. Over a lifetime, that adds up to real security. Friends who chased fast money often end up asking how you did so well with so little fuss, and the answer is mostly time.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a solid center. Moods come and go, yet you seldom feel knocked off your feet. When bad news arrives, you take a breath and start working out the next step. That inner balance makes hard times easier to bear, for you and for those around you.',
+      'The trine feels like a solid center inside you. Moods come and go, yet you seldom feel knocked off your feet. When bad news arrives, you take a breath and start working out the next step. That inner balance makes hard times easier to bear, for you and for those around you.',
       'There is also a deep comfort with your own company. You can sit alone on a park bench for an hour and feel content. Outside praise is nice, yet you rarely need it to feel okay. Your self worth rests on what you know you can do, and that base holds steady.',
     ],
     actions: [
-      'In action, you move at a sure and even pace. You plan, start and finish with very little wasted motion. A big task, like clearing out a cluttered garage, gets broken into small steps and done over a few weekends without stress. Others wonder how you make it look so simple.',
+      'Your pace is sure and even. You plan, start and finish with very little wasted motion. A big task, like clearing out a cluttered garage, gets broken into small steps and done over a few weekends without stress. Others wonder how you make it look so simple.',
       'Your body often shows this ease. Many people with Saturn trine Ascendant have good posture and a graceful, upright way of standing. They take to steady practices like hiking or tai chi, where slow work brings strength. Their physical habits feel like second nature, which keeps them strong for life.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Saturn trine Ascendant grows out of its ease. Because responsibility comes naturally, you may never push yourself into real challenge. You do well enough, so you stop there. The gift sits in reserve, like a sturdy truck that only ever drives to the grocery store and back.',
-      'Another strain is getting set in your ways. Saturn likes what works, and the trine makes that comfortable. You may eat the same breakfast for ten years and resist any change at work. Stability is a strength, until it turns into a rut so deep you can no longer see over the sides.',
+      'Ease is the root of this trine\'s trouble. Because responsibility comes naturally, you may never push yourself into real challenge. You do well enough, so you stop there. The gift sits in reserve, like a sturdy truck that only ever drives to the grocery store and back.',
+      'Getting set in your ways comes next. Saturn likes what works, and the trine makes that comfortable. You may eat the same breakfast for ten years and resist any change at work. Stability is a strength, until it turns into a rut so deep you can no longer see over the sides.',
       'Some people with this aspect also seem older than they need to be. They act like the sensible one even when friends want them to cut loose. It can leave them watching the fun from the edge of the dance floor. A trine like this works best when you let yourself play as well.',
     ],
     lines: {
@@ -63,30 +63,30 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
       money: 'Such caution with money that good chances slip away.',
     },
     love: [
-      'In love, the risk is comfort turning into habit. You and your partner know each other\'s routines by heart. Dinner at six, news at seven, bed at ten. It feels safe, and it can also feel flat. Romance needs some surprise to stay alive, and surprise sits outside your comfort zone.',
+      'Long love can harden into habit. You and your partner know each other\'s routines by heart. Dinner at six, news at seven, bed at ten. It feels safe, and it can also feel flat. Romance needs some surprise to stay alive, and surprise sits outside your comfort zone.',
       'You may also take on the role of the grown up in the relationship. You handle the bills and the hard calls, and your partner gets used to it. Over time this can feel lonely. Let your partner carry some of the weight, even if they carry it differently than you would.',
       'Some people with this trine hold back their feelings because staying calm feels safer. A partner may want a bigger reaction, more joy or even more anger, and get a level, even answer. Try letting your face show what you feel. A real laugh or a few tears can bring you closer than any steady word.',
     ],
     career: [
-      'At work, the danger is coasting. You do your job well, so no one pushes you to grow. Years pass in the same role. You may look up at fifty and wonder why you never tried for the top job you could have held. Natural authority needs a goal to aim at.',
+      'Coasting is the career danger. You do your job well, so no one pushes you to grow. Years pass in the same role. You may look up at fifty and wonder why you never tried for the top job you could have held. Natural authority needs a goal to aim at.',
       'You may also resist new ideas because the old way works. When the company changes its systems, you might drag your feet for months. Saturn values proven methods, and the trine makes them feel right. Learning one new skill a year keeps your edge fresh and your mind curious.',
     ],
     money: [
-      'With money, caution can turn into missed chances. You may skip a good investment because it feels uncertain. Years later, you see that a small risk would have paid off well. Safety is good. Too much of it can leave your money sitting still while the world moves on.',
+      'Financial caution can turn into missed chances. You may skip a good investment because it feels uncertain. Years later, you see that a small risk would have paid off well. Safety is good. Too much of it can leave your money sitting still while the world moves on.',
       'A middle path helps. Keep most of your money safe and set a small part aside for growth, such as a fund or a course that raises your skills. Let a trusted adviser help you think it through. Saturn likes a plan, and a plan can hold a little bold thinking too.',
     ],
     feelings: [
-      'Inside, the strain may feel like a low boredom that is hard to name. Life is fine and stable, yet some spark seems to be missing. You may wonder if this is all there is. That feeling is a sign that the gift wants a bigger job, and it is worth listening to.',
+      'A low boredom, hard to name, can creep in. Life is fine and stable, yet some spark seems to be missing. You may wonder if this is all there is. That feeling is a sign that the gift wants a bigger job, and it is worth listening to.',
       'Some people with this trine also hide hard feelings behind their calm. They seem fine, so no one checks on them. Then one day the stress spills out all at once. Let a close friend know when you are struggling, even if you look fine. Strength includes asking for help.',
     ],
     actions: [
-      'In action, strain looks like doing the same things the same way. You take the same route to work for fifteen years and order the usual at every cafe. These habits save energy, yet they also close off new paths. Shake up one routine each month, just to remind yourself you can.',
+      'Doing the same things the same way is the trap in daily life. You take the same route to work for fifteen years and order the usual at every cafe. These habits save energy, yet they also close off new paths. Shake up one routine each month, just to remind yourself you can.',
       'You may also avoid anything you might fail at. Since many things come easily, the hard ones feel like a threat to your sense of self. So you skip the salsa class or the new sport. Failing at something new is how growth starts, and you have the patience to stick with it past the clumsy part.',
     ],
   },
   growth: [
-    'The main lesson for Saturn trine Ascendant is to give the gift a real job. Pick something hard that matters to you, like a degree or a business, and aim your patience at it. You have the staying power most people lack. Use it on purpose, and you can build something that outlasts you.',
-    'Make room for play. Your steady nature grows richer when mixed with fun. Take a pottery class where the first pots come out lopsided. Plan a trip without a full schedule. Let yourself be a beginner sometimes, because Saturn respects the student as much as the master.',
+    'Give the gift a real job. Pick something hard that matters to you, like a degree or a business, and aim your patience at it. You have the staying power most people lack. Use it on purpose, and you can build something that outlasts you.',
+    'Make room for play. Your steady nature grows richer when mixed with fun. Take a watercolor class where the first paintings come out muddy. Plan a trip without a full schedule. Let yourself be a beginner sometimes, because Saturn respects the student as much as the master.',
     'Share your calm. People around you benefit from your steadiness, so offer it on purpose. Mentor a young coworker, or sit with a friend through a hard week. When you give your patience away, you find out how much of it you really have, and it tends to grow.',
   ],
   bySign: [

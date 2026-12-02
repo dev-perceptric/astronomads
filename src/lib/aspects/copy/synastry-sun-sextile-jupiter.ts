@@ -20,7 +20,7 @@ export const SYNASTRY_SUN_SEXTILE_JUPITER: AspectCopy = {
   quote: 'Their Jupiter keeps pointing at open doors. Your Sun decides which one to walk through.',
   best: {
     overview: [
-      'At its best, this sextile feels like having a lucky friend on speed dial. The Jupiter person mentions a job opening at the museum, and three weeks later the Sun person works there. They suggest a weekend in the mountains, and it turns into the trip both of them still talk about. None of it feels heavy. The help arrives the way good weather does.',
+      'Think of a lucky friend on speed dial. That is this sextile working well. The Jupiter person mentions a job opening at the museum, and three weeks later the Sun person works there. They suggest a weekend in the mountains, and it turns into the trip both of them still talk about. None of it feels heavy. The help arrives the way good weather does.',
       'The Sun person, for their part, gives the Jupiter person\'s ideas a home. Jupiter people often see more chances than they can use themselves. Handing one to someone who will run with it feels wonderful. The Sun person\'s follow through makes the Jupiter person feel wise, and that feeling keeps the tips coming, week after week.',
       'There is an easy respect between these two. Each one likes who the other is, without wanting to change much. Talks move fast and stay kind. A short coffee can end with two new plans and a name to call. Over months, those small offers add up to real growth, the kind you notice only when you look back.',
     ],
@@ -43,21 +43,21 @@ export const SYNASTRY_SUN_SEXTILE_JUPITER: AspectCopy = {
       'Making up rarely takes long. A simple apology and a shared snack usually clear the air. The main risk is that small hurts get skipped because both people prefer the easy mood. A short check in after a tense moment keeps the friendship honest. "Are we good?" is a powerful question for this pair, and they do well to ask it often.',
     ],
     longRun: [
-      'Over the years, this sextile becomes a pattern of growth. The pair look back and see a string of good choices made with each other\'s help, like the move to a better city and the career change that came after it. Each step looked small at the time. Together they built a life wider than either person pictured at the start.',
+      'Given years, this sextile becomes a pattern of growth. The pair look back and see a string of good choices made with each other\'s help, like the move to a better city and the career change that came after it. Each step looked small at the time. Together they built a life wider than either person pictured at the start.',
       'Commitment grows best when the pair keep acting on their chances. A sextile loses its charge if both people settle into routine and stop offering each other new things. A yearly plan for something fresh, like learning a language or visiting a place neither knows, keeps the contact alive. The habit of mutual help then turns into deep loyalty.',
     ],
     forA: [
-      'For the Sun person, this contact feels like the world got a little bigger. The Jupiter person keeps showing you paths you had never noticed. Some you ignore. Some change everything. You feel lucky in their company, and you start to trust that good things can come from simply saying yes to an idea.',
+      'As the Sun person, you may feel the world got a little bigger. The Jupiter person keeps showing you paths you had never noticed. Some you ignore. Some change everything. You feel lucky in their company, and you start to trust that good things can come from simply saying yes to an idea.',
       'You also feel respected. The Jupiter person treats your goals as worth helping, so you treat them that way too. Your confidence grows in small, solid steps. One day you notice that you are the one handing out tips to others, because the habit of seeing chances has rubbed off on you.',
     ],
     forB: [
-      'For the Jupiter person, the Sun person is a joy to help. You give a tip and watch it bloom. That is rare. Many people nod at your ideas and do nothing with them. The Sun person runs with them, and their success shows you that your vision has value in the real world.',
+      'As the Jupiter person, you find the Sun person a joy to help. You give a tip and watch it bloom. That is rare. Many people nod at your ideas and do nothing with them. The Sun person runs with them, and their success shows you that your vision has value in the real world.',
       'You also feel warmed by their light. The Sun person\'s confidence makes your own plans feel possible. They cheer you on when you take a risk, and they remember to thank you when your help pays off. Around them you feel useful and hopeful in equal parts, and your own luck seems to improve too.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the problem with this sextile is that nothing forces it. Chances come and go. The Jupiter person suggests a class, the Sun person says it sounds great, and neither one signs up. Months pass. The contact stays pleasant, yet it slowly turns into a list of things the two meant to do and never did.',
+      'The weak spot of this sextile is that nothing forces it. Chances come and go. The Jupiter person suggests a class, the Sun person says it sounds great, and neither one signs up. Months pass. The contact stays pleasant, yet it slowly turns into a list of things the two meant to do and never did.',
       'Advice can also lose its value when it flows too freely. The Jupiter person may toss out ideas without thinking them through, and the Sun person may stop listening. Or the Sun person may wait for the Jupiter person to bring the next lucky break, in place of making their own. The way back is simple: pick one offer and act on it this week.',
     ],
     lines: {
@@ -71,7 +71,7 @@ export const SYNASTRY_SUN_SEXTILE_JUPITER: AspectCopy = {
       'There can also be a gap between promise and delivery. The Jupiter person talks about the trip to the coast for a whole year. The Sun person stops believing it will happen and quits asking. Trust in the contact fades a little each time. Smaller promises, kept, matter more here than big dreams spoken over a glass of wine.',
     ],
     friendship: [
-      'Friends with this strain may slide into a habit of polite cheering with no follow up. They send each other links to classes and open jobs, and nobody clicks. The friendship stays nice and thin. A shared goal with a date on it, even a small one like a spring fun run, can wake the contact back up.',
+      'Some friends with this contact slide into a habit of polite cheering with no follow up. They send each other links to classes and open jobs, and nobody clicks. The friendship stays nice and thin. A shared goal with a date on it, even a small one like a spring fun run, can wake the contact back up.',
       'In families, a Jupiter relative may offer help that the Sun person feels too proud to take. Or the Sun person may lean on that help and stop trying. Both versions waste the gift. Honest talk about what kind of help is welcome, and when, keeps the bond useful and kind for everyone involved.',
     ],
     conflict: [
@@ -79,20 +79,20 @@ export const SYNASTRY_SUN_SEXTILE_JUPITER: AspectCopy = {
       'Repair starts with naming one thing at a time. The Sun person can say, "I felt brushed off when you laughed at my plan." The Jupiter person can answer with curiosity before advice. Since the base of the contact is friendly, these talks usually go better than either person fears. The mood afterward feels lighter and more real.',
     ],
     longRun: [
-      'Years in, the risk is a life that looks fine and feels a little small. The pair had chances to grow and let them pass. They may tell stories about the house they almost bought or the city they almost moved to. Regret can creep in, aimed at each other, when each one wonders why the other never pushed harder.',
+      'Ten years on, a life can look fine and feel a little small. The pair had chances to grow and let them pass. They may tell stories about the house they almost bought or the city they almost moved to. Regret can creep in, aimed at each other, when each one wonders why the other never pushed harder.',
       'The way back is to treat the sextile like a muscle. Start small, with one new skill each this season. Celebrate progress out loud. As the old habit of mutual help returns, so does the warmth. Many pairs find that the chances never really left. They were waiting for someone to reach for them again.',
     ],
     forA: [
-      'For the Sun person, strain can feel like a stream of advice you never asked for, or a sense that the Jupiter person sees more in you than you can live up to. You may nod along and do nothing, then feel guilty. Or you may wait for their next tip in place of trusting your own sense of direction.',
-      'Your best move is to choose. You need only one offer at a time, so pick one and give it your full effort. Tell the Jupiter person which kind of help suits you best. Thank them when it works. Acting on even a single idea brings back the feeling of momentum that made this contact special.',
+      'On the Sun side, strain can look like a stream of advice you never asked for, or a sense that the Jupiter person sees more in you than you can live up to. You may nod along and do nothing, then feel guilty. Or you may wait for their next tip in place of trusting your own sense of direction.',
+      'Choose. You need only one offer at a time, so pick one and give it your full effort. Tell the Jupiter person which kind of help suits you best. Thank them when it works. Acting on even a single idea brings back the feeling of momentum that made this contact special.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like talking into the wind. You keep offering chances, and the Sun person keeps letting them pass. You may start to feel unappreciated, or you may push harder with bigger ideas. Either way, the easy flow between you slows to a trickle.',
-      'Your best move is to offer less and ask more. Ask what the Sun person wants for themselves, then help with that. Keep some of your bright ideas for your own life and act on them. When the Sun person sees you take a leap, it often inspires them to take one too.',
+      'On the Jupiter side, it can feel like talking into the wind. You keep offering chances, and the Sun person keeps letting them pass. You may start to feel unappreciated, or you may push harder with bigger ideas. Either way, the easy flow between you slows to a trickle. You may even start to doubt your own good judgment.',
+      'Offer less and ask more. Ask what the Sun person wants for themselves, then help with that. Keep some of your bright ideas for your own life and act on them. When the Sun person sees you take a leap, it often inspires them to take one too. Your example says more than your advice.',
     ],
   },
   growth: [
-    'The growth path for Sun sextile Jupiter is learning to say yes on purpose. The contact keeps bringing chances. The work is choosing the ones that fit and following through. A simple ritual helps: once a month, each person names one offer from the other that they plan to act on, and reports back the next month.',
+    'Learning to say yes on purpose is the whole lesson of Sun sextile Jupiter. The contact keeps bringing chances. The work is choosing the ones that fit and following through. A simple ritual helps: once a month, each person names one offer from the other that they plan to act on, and reports back the next month.',
     'Make the luck visible. Keep a note on the fridge or a shared file listing the good things that came from each other\'s help. A job here, a new friend there. Seeing the list grow reminds both people that this contact works best when used. It also builds gratitude, which keeps the Jupiter person giving and the Sun person trying.',
     'Swap roles from time to time. Let the Sun person bring the next big idea, and let the Jupiter person be the one who acts on it. Sextiles grow stronger when both people give and receive. Over time, the pair become a small engine of good fortune for each other and for the people around them.',
   ],

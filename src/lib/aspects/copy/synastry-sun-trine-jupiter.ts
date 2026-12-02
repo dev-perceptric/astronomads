@@ -20,7 +20,7 @@ export const SYNASTRY_SUN_TRINE_JUPITER: AspectCopy = {
   quote: 'With their Jupiter in flow with your Sun, the good days come easy. The great days come when you both reach for them.',
   best: {
     overview: [
-      'At its best, Sun trine Jupiter feels like coming home to a warm kitchen. The Jupiter person welcomes the Sun person without conditions, and the Sun person brings light into the Jupiter person\'s days. There is little need to perform. Silence feels comfortable. A long drive can pass without the radio, and both arrive in a better mood than when they left.',
+      'On a good day, Sun trine Jupiter feels like coming home to a warm kitchen. The Jupiter person welcomes the Sun person without conditions, and the Sun person brings light into the Jupiter person\'s days. There is little need to perform. Silence feels comfortable. A long drive can pass without the radio, and both arrive in a better mood than when they left.',
       'This contact brings shared optimism. When one of them hits a setback, the other sees a way through. Their humor fits. They laugh at the same odd things, like a misspelled sign on the highway or a dog that refuses to walk past one certain tree. That easy laughter makes hard times lighter and good times better.',
       'Luck seems to follow the pair. Plans work out, and strangers seem glad to help them. Some of that is mood, since hope makes people open. Some of it is the trine itself, which helps the two move with life instead of against it. Friends often describe them as a couple that makes everything look easy, even the move across the country.',
     ],
@@ -35,7 +35,7 @@ export const SYNASTRY_SUN_TRINE_JUPITER: AspectCopy = {
       'The physical side feels relaxed and playful. Both people feel safe enough to be silly and honest. Desire grows from comfort and trust, which can make it last longer than a sudden spark. A pair with this trine might still hold hands on the couch after twenty years, out of plain pleasure in each other.',
     ],
     friendship: [
-      'As friends, these two are easy company. They can go months without talking and pick up right where they left off. The Jupiter friend brings stories and big ideas. The Sun friend brings attention and warmth. Their friendship feels like a safe harbor in a busy life, the kind of bond people are lucky to find once.',
+      'Friends with this trine are easy company. They can go months without talking and pick up right where they left off. The Jupiter friend brings stories and big ideas. The Sun friend brings attention and warmth. Their friendship feels like a safe harbor in a busy life, the kind of bond people are lucky to find once.',
       'In families, this trine often links a grandparent and grandchild who simply enjoy each other. They fish or bake together without needing to talk much. Inside a couple, the friendship side means shared hobbies and a habit of cheering each other on. They make good travel partners, since plans fall into place and moods match.',
     ],
     conflict: [
@@ -43,23 +43,23 @@ export const SYNASTRY_SUN_TRINE_JUPITER: AspectCopy = {
       'The real skill this pair builds is speaking up before small issues grow. Because things feel so easy, both may skip hard talks. When they do talk, it usually goes well, since the trust runs deep. A short weekly check in, even during an evening walk, helps keep the ease honest.',
     ],
     longRun: [
-      'Over the years, Sun trine Jupiter gives a relationship a deep reserve of good will. Hard seasons come, such as a job loss or an illness, and the pair face them with hope. The Jupiter person keeps faith when the Sun person struggles. The Sun person keeps the household warm when the Jupiter person\'s spirits sink. Their bond becomes a shelter for both.',
+      'With time, Sun trine Jupiter gives a relationship a deep reserve of good will. Hard seasons come, such as a job loss or an illness, and the pair face them with hope. The Jupiter person keeps faith when the Sun person struggles. The Sun person keeps the household warm when the Jupiter person\'s spirits sink. Their bond becomes a shelter for both.',
       'Commitment feels natural here. These pairs often build a home that friends love to visit, full of good food and laughter. To keep the trine alive, they need fresh goals now and then. A trip to a new country or a shared hobby keeps them growing together and reminds them how lucky they are.',
     ],
     forA: [
-      'For the Sun person, this contact feels like being liked for exactly who you are. You can relax around the Jupiter person. You show your silly side and your serious side, and both are welcome. Your confidence grows in a slow, steady way, without any pushing. You find yourself more generous with others because you feel so well received.',
+      'On the Sun side, this contact feels like being liked for exactly who you are. You can relax around the Jupiter person. You show your silly side and your serious side, and both are welcome. Your confidence grows in a slow, steady way, without any pushing. You find yourself more generous with others because you feel so well received.',
       'You also feel lucky. Good things seem to arrive more often since this person entered your life. Some of that is the Jupiter person\'s faith in you, which opens you up. Some of it is the ease between you, which frees energy for other goals. You walk a little taller and smile a little more.',
     ],
     forB: [
-      'For the Jupiter person, the Sun person feels like a bright spot in the week. Giving to them comes naturally, and your gifts land well. You feel wise and useful in their company. Your hopes find a warm place to rest, and your big ideas get a friendly hearing every time you share one.',
+      'On the Jupiter side, the Sun person feels like a bright spot in the week. Giving to them comes naturally, and your gifts land well. You feel wise and useful in their company. Your hopes find a warm place to rest, and your big ideas get a friendly hearing every time you share one.',
       'You also feel encouraged. The Sun person\'s warmth lifts your spirits on days when your faith runs low. Their steady sense of self gives you a model for focus, which Jupiter types can lack. Being near them makes you want to grow, and the growth feels joyful instead of forced.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the problem with this trine is comfort. Things go so smoothly that neither person pushes the other to grow. Goals drift. Habits settle in. The pair may spend years in a pleasant routine and wake up one day wondering where the time went. Ease has a way of hiding missed chances.',
-      'Shared indulgence is another risk. Jupiter loves more, and the Sun enjoys pleasure, so the two can feed each other\'s appetites. One more dessert turns into a habit, and one more weekend away turns into debt. Neither wants to spoil the fun by saying no. The way back starts with a gentle, shared limit that both agree to keep.',
-      'The trine can also make hard talks feel unneeded. Since the mood is so good, small problems get brushed aside. Over time, unspoken worries build up. When they finally surface, both may feel surprised. Honest check ins keep the warmth real and stop the calm from turning into avoidance.',
+      'Comfort is the catch with this trine. Things go so smoothly that neither person pushes the other to grow. Goals drift. Habits settle in. The pair may spend years in a pleasant routine and wake up one day wondering where the time went. Ease has a way of hiding missed chances.',
+      'Then there is appetite. Jupiter loves more, and the Sun enjoys pleasure, so the two can feed each other\'s appetites. One more dessert turns into a habit, and one more weekend away turns into debt. Neither wants to spoil the fun by saying no. The way back starts with a gentle, shared limit that both agree to keep.',
+      'The trine can also make hard talks feel unneeded. Since the mood is so good, small problems get brushed aside. Over time, unspoken worries build up. When they finally surface, both may feel surprised. Honest check ins keep the warmth real and stop the calm from turning into avoidance. A good calm feels like rest. A false one feels like holding your breath.',
     ],
     lines: {
       attraction: 'Comfortable love that slowly loses its spark through neglect.',
@@ -67,35 +67,35 @@ export const SYNASTRY_SUN_TRINE_JUPITER: AspectCopy = {
       conflict: 'Problems skipped to keep the peace, until they pile up.',
     },
     attraction: [
-      'In romance, strain often shows up as drift. The pair love each other, yet they stop trying. Dates fade. Compliments become rare. The Jupiter person assumes the Sun person knows they are adored, and the Sun person assumes the same in return. Each one waits for the other to bring the spark back.',
+      'Drift is the usual romantic strain. The pair love each other, yet they stop trying. Dates fade. Compliments become rare. The Jupiter person assumes the Sun person knows they are adored, and the Sun person assumes the same in return. Each one waits for the other to bring the spark back.',
       'The Jupiter person may also overpromise without meaning harm. They talk about big trips and grand plans, and the Sun person enjoys the dream. When the plans never happen, a low hum of disappointment sets in. Keeping a few small promises each month builds trust better than big words ever can.',
-      'Desire can soften into pure comfort. The pair feel like best friends more than lovers. That can be lovely, yet one or both may miss the thrill. Trying something new together, even a dance class or a weekend in a strange town, can rekindle the warmth without much effort.',
+      'Desire can soften into pure comfort. The pair feel like best friends more than lovers. That can be lovely, yet one or both may miss the thrill. Trying something new together, even a dance class or a weekend in a strange town, can rekindle the warmth without much effort. The trine does the rest once someone makes the first move.',
     ],
     friendship: [
-      'Friends under strain may enable each other. The Jupiter friend praises every choice, even the poor ones, and the Sun friend never hears a useful doubt. Both feel supported, yet neither grows. A good friend sometimes says the hard thing, kindly, and this pair can learn to do that for each other.',
-      'In families, a Jupiter relative may spoil a Sun child, giving praise and treats without limits. The child feels loved and also unready for a world that judges more harshly. Balance comes from adding gentle structure to the warmth, like chores paired with rewards and praise for effort.',
+      'Close friends with this trine may enable each other. The Jupiter friend praises every choice, even the poor ones, and the Sun friend never hears a useful doubt. Both feel supported, yet neither grows. A good friend sometimes says the hard thing, kindly, and this pair can learn to do that for each other.',
+      'In families, a Jupiter relative may spoil a Sun child, giving praise and treats without limits. The child feels loved and also unready for a world that judges more harshly. Balance comes from adding gentle structure to the warmth, like chores paired with rewards and praise for effort. Love with a few limits feels safer to a child than love with none.',
     ],
     conflict: [
-      'Conflict under strain often looks like no conflict at all. Both people avoid it. The Sun person hides a hurt to keep the mood bright. The Jupiter person waves off a problem with a cheerful line. The issues stay below the surface, where they grow larger each month.',
-      'Repair starts with permission. Agree that it is fine to raise small issues, and that doing so is an act of love. Pick a calm time and a short list. Because the trust is strong, these talks usually go well, and both people feel closer afterward.',
+      'Conflict under strain often looks like no conflict at all. Both people avoid it. The Sun person hides a hurt to keep the mood bright. The Jupiter person waves off a problem with a cheerful line. The issues stay below the surface, where they grow larger each month. A small worry about money can become a big fear by spring.',
+      'Permission is the first step back. Agree that it is fine to raise small issues, and that doing so is an act of love. Pick a calm time and a short list. Because the trust is strong, these talks usually go well, and both people feel closer afterward. Over time, the habit makes the ease feel honest again.',
     ],
     longRun: [
-      'Years in, the risk is a life that feels pleasant and small. The pair may have settled for comfort and let big dreams fade. They may have spent more than they saved, or simply stopped growing as people. The bond survives all of this, yet it can leave both people feeling restless.',
+      'Down the road, the pair may find a life that feels pleasant and small. The pair may have settled for comfort and let big dreams fade. They may have spent more than they saved, or simply stopped growing as people. The bond survives all of this, yet it can leave both people feeling restless.',
       'The way back is to wake the trine up. Set a shared goal that stretches both people, like a long trip or a joint project in the community. Celebrate small steps. The ease that made the bond comfortable can now carry the pair toward something new, and the luck they once took for granted returns in a fresh form.',
     ],
     forA: [
-      'For the Sun person, strain can feel like being stuck in a cozy room. You feel loved, yet you have stopped growing. The Jupiter person\'s praise no longer pushes you. You may coast on charm, or lean on their faith in you instead of building your own.',
-      'Your best move is to set a goal of your own and share it. Ask the Jupiter person for honest feedback as well as cheering. Taking one bold step brings back the spark you felt early on, and it reminds both of you what this trine can do.',
+      'If you are the Sun person, a strained trine can feel like a cozy room you never leave. You feel loved, yet you have stopped growing. The Jupiter person\'s praise no longer pushes you. You may coast on charm, or lean on their faith in you instead of building your own. Life feels nice, and also a little flat.',
+      'Set a goal of your own and share it. Ask the Jupiter person for honest feedback as well as cheering. Taking one bold step brings back the spark you felt early on, and it reminds both of you what this trine can do. Your comfort then becomes a base camp for the climb.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like giving into a void. You praise and support the Sun person, yet nothing seems to change. Or you notice that your own growth has stalled, since the comfort of the bond has replaced your old hunger for adventure.',
-      'Your best move is to bring your own fire back. Take on a project or a trip for yourself. Offer the Sun person honest feedback along with praise. When you grow, the whole relationship grows with you, and the trine finds new work to do.',
+      'If you are the Jupiter person, it can feel like giving into a void. You praise and support the Sun person, yet nothing seems to change. Or you notice that your own growth has stalled, since the comfort of the bond has replaced your old hunger for adventure. You may wonder where your spark went.',
+      'Bring your own fire back. Take on a project or a trip for yourself. Offer the Sun person honest feedback along with praise. When you grow, the whole relationship grows with you, and the trine finds new work to do. Your joy is catching, and the Sun person will soon feel it too.',
     ],
   },
   growth: [
-    'The growth path for Sun trine Jupiter is using ease on purpose. The flow between these two is a real gift. The work is pointing it at goals that matter. Pick one shared dream a year and plan it in detail. The trine will help it come together faster than either person expects.',
-    'Keep gratitude alive. Trines get taken for granted because they feel so natural. A weekly habit of naming one thing you appreciate about the other keeps both people aware of their luck. It also stops the Jupiter person from feeling unseen and the Sun person from feeling forgotten.',
-    'Invite a little challenge. Ask each other for honest feedback now and then. Take a class where one of you is a beginner. Small doses of friction keep the trine fresh, and they turn natural ease into a skill both people can rely on for life.',
+    'Use the ease on purpose. That is the growth this trine asks for. The flow between these two is a real gift. The work is pointing it at goals that matter. Pick one shared dream a year and plan it in detail. The trine will help it come together faster than either person expects.',
+    'Keep gratitude alive. Trines get taken for granted because they feel so natural. A weekly habit of naming one thing you appreciate about the other keeps both people aware of their luck. It also stops the Jupiter person from feeling unseen and the Sun person from feeling forgotten. Thanks said out loud costs nothing and pays well.',
+    'Invite a little challenge. Ask each other for honest feedback now and then. Take a class where one of you is a beginner. Small doses of friction keep the trine fresh, and they turn natural ease into a skill both people can rely on for life. Ease that has been tested grows stronger.',
   ],
   bySign: [
     'In fire signs, your Sun and their Jupiter share a bright, bold temper. One of you sits in Aries, Leo or Sagittarius, and the other sits in a second fire sign. Energy runs high, and so does hope. This pair might plan a last minute road trip across the desert and treat every wrong turn as part of the fun. Jupiter rules Sagittarius and the Sun rules Leo, so fire gives both planets a happy home. The risk is burning out. Rest days keep the flame steady.',

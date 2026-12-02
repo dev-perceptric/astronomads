@@ -87,7 +87,7 @@ export const MERCURY_SQUARE_ASCENDANT: AspectCopy = {
   growth: [
     'The lesson of Mercury square Ascendant is that friction can be trained. Treat speaking like a sport. Join a debate club or a public speaking group, or sign up for a storytelling night. Each time you speak under pressure in a safe room, your body learns that it can survive the spotlight.',
     'Learn to check your tone. Record yourself on a voice memo once in a while and listen back. You may be surprised how stern you sound when you feel relaxed. A smile in the voice, or a softer start to a sentence, can change how your message lands with the people you care about.',
-    'Write it down first. For hard talks, jot your main points and the feeling behind them. Then lead with the feeling. "I felt left out" goes further than a list of facts. You keep your sharp mind, and the other person hears the heart behind it.',
+    'Write it down first. For hard talks, jot your main points and the feeling behind them. Then lead with the feeling. "I felt left out" goes further than a list of facts. You keep your sharp mind, and the other person hears the heart behind it. The facts can follow once they feel safe.',
     'Honor what the square built in you. Many people with this aspect become the clearest voices in their families or workplaces because they had to fight for clarity. A nephew who stutters, or a new hire afraid to speak, may need exactly what you learned. Teaching it is one of the best uses of this aspect.',
   ],
   bySign: [

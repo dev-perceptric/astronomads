@@ -20,8 +20,8 @@ export const SATURN_CONJUNCT_ASCENDANT: AspectCopy = {
   quote: 'With Saturn on the Ascendant, the face you show the world is carved slowly, and it holds.',
   best: {
     overview: [
-      'At its best, Saturn conjunct Ascendant gives you a presence people lean on. You walk into a crisis and the room calms down. When the power goes out at a family gathering, you are the one who finds the flashlight and checks the fuse box while everyone else laughs nervously in the dark. Nobody voted you in charge. People simply look your way.',
-      'This aspect also brings the famous Saturn reward of aging well. Many people with Saturn rising looked stern in their school photos and serious at twenty. By forty they seem relaxed, even playful, as if they finally grew into the coat they were handed as kids. Their faces often keep their shape too, with good bones that time treats kindly.',
+      'Done well, this conjunction gives you a presence people lean on. You walk into a crisis and the room calms down. When the power goes out at a family gathering, you are the one who finds the flashlight and checks the fuse box while everyone else laughs nervously in the dark. Nobody voted you in charge. People simply look your way.',
+      'Then comes the famous Saturn reward: aging well. Many people with Saturn rising looked stern in their school photos and serious at twenty. By forty they seem relaxed, even playful, as if they finally grew into the coat they were handed as kids. Their faces often keep their shape too, with good bones that time treats kindly.',
       'There is a dry humor here as well. Because you take life seriously, you notice how absurd it can be. One deadpan line from you at the right moment can bring down a whole table. People learn that under the reserve sits a warm, loyal person who keeps promises and remembers what they told you six months ago.',
     ],
     lines: {
@@ -30,31 +30,31 @@ export const SATURN_CONJUNCT_ASCENDANT: AspectCopy = {
       money: 'Saves first and spends with care, building wealth one brick at a time.',
     },
     love: [
-      'In love, Saturn on the Ascendant moves at a careful pace. You may take months to say how you feel, so a partner learns to read small signs. You remember how they take their tea. You fix the loose hinge on their kitchen cabinet without being asked. For you, love gets proven over seasons, and that makes it very hard to fake.',
+      'Romance with Saturn on the Ascendant moves at a careful pace. You may take months to say how you feel, so a partner learns to read small signs. You remember how they take their tea. You fix the loose hinge on their kitchen cabinet without being asked. For you, love gets proven over seasons, and that makes it very hard to fake.',
       'Many people with this aspect feel drawn to partners who are steady, older or simply grown up in spirit. You want someone who pays the electric bill on time and means what they say. Flashy charm leaves you cold. A person who calls when they said they would call wins your trust faster than any bouquet of roses.',
       'Once committed, you stay. You show up for the hospital visit and for the dull Tuesday evenings alike. Partners often say they feel safe with you, as if they have a wall at their back. Your affection may look plain from the outside, yet it runs deep and holds firm through the hard years that end weaker bonds.',
     ],
     career: [
-      'At work, people hand you responsibility before you ask for it. A new hire with Saturn rising often gets mistaken for a manager in the first week, simply because they look like someone who has done this before. That head start helps in fields that reward trust and patience. Engineering, law, surgery, construction, finance and teaching all suit you well.',
+      'Bosses hand you responsibility before you ask for it. A new hire with Saturn rising often gets mistaken for a manager in the first week, simply because they look like someone who has done this before. That head start helps in fields that reward trust and patience. Engineering, law, surgery, construction, finance and teaching all suit you well.',
       'You also handle the long haul. Projects that take years, like earning a license or growing a business from one truck to a fleet, play to your strength. You keep going after the excitement fades. Bosses notice that you finish what you start, and clients come back because you did the job right the first time.',
     ],
     money: [
-      'With money, this aspect tends to make you careful and wise. You may have opened a savings account at ten and checked the balance every month. You prefer to buy one good pair of boots and have them resoled for a decade. Debt makes you uneasy, so you pay it down fast and sleep better once it is gone.',
+      'Money tends to stay put in your careful hands. You may have opened a savings account at ten and checked the balance every month. You prefer to buy one good pair of boots and have them resoled for a decade. Debt makes you uneasy, so you pay it down fast and sleep better once it is gone.',
       'Over time, the slow approach pays off. Many people with Saturn rising feel tight with money in their twenties and secure by their fifties. They buy property, plan for retirement early and keep a cushion for bad years. Friends may tease you for being thrifty, then call you for advice when their own budget falls apart.',
     ],
     feelings: [
-      'Inside, Saturn conjunct Ascendant often feels like a strong sense of duty. You notice what needs doing and feel it as your job. That can be a deep source of pride. When you look back at a hard year you got through, you see a person who held steady, and that memory becomes a rock to stand on next time.',
+      'From the inside, this fusion often feels like a strong sense of duty. You notice what needs doing and feel it as your job. That can be a deep source of pride. When you look back at a hard year you got through, you see a person who held steady, and that memory becomes a rock to stand on next time.',
       'There is also a growing calm with age. The worries that ruled your teens tend to loosen as you prove to yourself, again and again, that you can handle things. By midlife many people with this aspect feel more at home in their body and their life than they ever did when they were young.',
     ],
     actions: [
-      'In action, you move with purpose and few wasted steps. You read the instructions before you build the bookshelf, and the shelf stands straight. You plan the route before the road trip. Others may call it slow, yet you rarely have to go back and redo anything, and that saves you time in the end.',
+      'You move with purpose and few wasted steps. You read the instructions before you build the bookshelf, and the shelf stands straight. You plan the route before the road trip. Others may call it slow, yet you rarely have to go back and redo anything, and that saves you time in the end.',
       'Your body often shows this too. Many people with Saturn rising have strong bones, good posture or a lean, sturdy frame. They may take to steady exercise like weight training or long hikes, where progress comes in small, earned steps. Discipline in the body becomes a kind of confidence you carry into every room.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Saturn conjunct Ascendant often starts with a heavy early life. Many people with this aspect felt older than other kids. Maybe money was tight at home, or a parent leaned on you for help. You learned to be good and careful before you learned to be free, and that habit can stick around for years.',
-      'Another strain is the first impression you give. Strangers may read you as cold or judging when you are only shy. You walk into a party, stand by the wall to get your bearings, and someone decides you are unfriendly. That gap between how you feel inside and how you look outside can be lonely.',
+      'Trouble with this conjunction often starts in a heavy early life. Many people with this aspect felt older than other kids. Maybe money was tight at home, or a parent leaned on you for help. You learned to be good and careful before you learned to be free, and that habit can stick around for years.',
+      'First impressions can work against you. Strangers may read you as cold or judging when you are only shy. You walk into a party, stand by the wall to get your bearings, and someone decides you are unfriendly. That gap between how you feel inside and how you look outside can be lonely.',
       'The inner critic can be loud too. Saturn on the Ascendant sometimes turns its strict eye on your own body and face. You may stare at a photo of yourself and see every flaw. None of this means something is wrong with you. It means the teacher in your chart needs to learn kindness, starting with you.',
     ],
     lines: {
@@ -63,29 +63,29 @@ export const SATURN_CONJUNCT_ASCENDANT: AspectCopy = {
       money: 'Fear of loss that turns into hoarding and joyless saving.',
     },
     love: [
-      'In love, the trouble often lies in the waiting. You may want someone for a year and keep it to yourself, sure they would say no. By the time you speak, they have moved on. Fear of looking foolish can cost you chances that a lighter heart would grab with both hands.',
+      'With crushes, the trouble often lies in the waiting. You may want someone for a year and keep it to yourself, sure they would say no. By the time you speak, they have moved on. Fear of looking foolish can cost you chances that a lighter heart would grab with both hands.',
       'Once in a relationship, you may hold back warmth to stay safe. A partner reaches for your hand in public and you stiffen. They ask how you feel and you list what you did today. It can leave them feeling locked out of a house they thought they shared with you.',
-      'Some people with this aspect also pick partners who need a parent. You take charge, pay the bills and fix every problem, then feel tired and unseen. The way back is to let someone carry you sometimes. Ask for help with one small thing this week and let them do it their own way.',
+      'Some people with this aspect also pick partners who need a parent. You take charge, pay the bills and fix every problem, then feel tired and unseen. What helps is letting someone carry you sometimes. Ask for help with one small thing this week and let them do it their own way.',
     ],
     career: [
-      'At work, you may carry more than your share. You stay late because someone has to, and soon everyone expects it. Bosses love you, yet the raise goes to the person who asked for it. Saturn rising can make you so reliable that people forget you have needs of your own.',
+      'On the job, you may carry more than your share. You stay late because someone has to, and soon everyone expects it. Bosses love you, yet the raise goes to the person who asked for it. Saturn rising can make you so reliable that people forget you have needs of your own.',
       'Another trap is waiting for permission. You may feel you need one more degree or ten more years before you can lead. Meanwhile, people with half your skill take the job. Your ability is real today. Raise your hand for the next project you could run, and let others see what you already know.',
     ],
     money: [
-      'With money, fear can run the show. You save and save, yet never feel safe enough to spend. A trip with friends feels reckless, so you stay home and check your account again. Money that only sits in a bank can protect you and still leave your life thin and gray.',
+      'Fear can run your budget. You save and save, yet never feel safe enough to spend. A trip with friends feels reckless, so you stay home and check your account again. Money that only sits in a bank can protect you and still leave your life thin and gray.',
       'A simple fix helps. Set a savings goal that feels safe, and once you reach it, give yourself a fun budget each month. Spend it on something that brings joy, like a concert or a long dinner with friends. Saturn respects a plan, and a plan that includes pleasure still counts as a good plan.',
     ],
     feelings: [
-      'Inside, the strain can feel like a gray cloud that sits over good days. You may carry a belief that joy must be earned and that rest is lazy. Even on vacation, part of you checks email. Over time this can slide into low moods or a tired feeling that sleep alone does little to fix.',
+      'Some weeks a gray cloud sits over everything, even the good days. You may carry a belief that joy must be earned and that rest is lazy. Even on vacation, part of you checks email. Over time this can slide into low moods or a tired feeling that sleep alone does little to fix.',
       'There may also be old hurt about being judged. If you were criticized a lot as a child, you may still flinch when a boss reviews your work. Talking it over with a good friend or a counselor can loosen that knot. Saturn\'s weight gets lighter the moment you share some of it.',
     ],
     actions: [
-      'In action, strain can look like freezing at the start. You want to take the class or post the drawing, yet you wait until you feel ready. Ready never comes, and months slip by. The first step is often the hardest for Saturn rising, so make it tiny, like signing up for one lesson in place of a whole course.',
+      'Freezing at the start is a common pattern. You want to take the class or post the drawing, yet you wait until you feel ready. Ready never comes, and months slip by. The first step is often the hardest for Saturn rising, so make it tiny, like signing up for one lesson in place of a whole course.',
       'Your body may hold tension too. Tight shoulders, a clenched jaw and stiff knees often show up with this aspect, because stress lands in the frame. Stretching, warm baths and a regular bedtime help more than you might think. Treat your body like a good tool you plan to keep for life, with steady care.',
     ],
   },
   growth: [
-    'The main lesson for Saturn conjunct Ascendant is that you are allowed to be young at any age. Play belongs in a good life. Put fun on the calendar the way you would book a dentist visit. Take the dance class. Wear the bright jacket. The serious face will still be there whenever you need it.',
+    'Here is the big secret of Saturn rising: you are allowed to be young at any age. Play belongs in a good life. Write fun into your week in ink, the same as a work meeting. Take the dance class. Wear the bright jacket. The serious face will still be there whenever you need it.',
     'Learn to let people in before you feel sure of them. Tell one friend something real about how you feel, even something small. Smile first at the new coworker. Most people will meet your warmth with warmth, and the few who hold back were never your crowd anyway.',
     'Watch the years around 29 and 58, when Saturn comes back to its birth place and crosses your rising degree again. These often bring big steps in maturity, like a new role or a clear end to an old one. Treat them as graduations. Each one leaves you more yourself, and a little lighter than before.',
   ],
