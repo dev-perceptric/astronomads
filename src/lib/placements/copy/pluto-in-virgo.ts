@@ -114,7 +114,7 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Virgo work with the Sun sign or rising sign?',
-      a: "The angle between them tells the story. Pluto in Virgo close to the Sun can make work, skill and service the center of a person's identity. Close to the Ascendant, it gives a careful, observant manner that people sense right away. Earth signs felt at home with it. Fire and air signs sometimes found its pull toward detail and caution a source of tension.",
+      a: "The angle between them tells the story. A Virgo, Taurus or Capricorn Sun tends to blend easily with it, adding skill and patience. A Gemini or Sagittarius Sun may feel a square, with a big picture mind tugged toward small details. With Pluto close to a Virgo or Libra Ascendant, the first impression is calm, neat and a little reserved, someone who notices your untied shoelace before your smile.",
     },
     {
       q: 'Is Pluto in Virgo a perfectionist placement?',
@@ -130,7 +130,7 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'How do I find the house of my Pluto in Virgo?',
-      a: "Only a birth time and place can answer that. Pluto in Virgo in the 6th house makes daily work and health the central drama of life. In the 10th, it drives a public career built on skill. In the 2nd, it shapes how money and resources are managed. A birth chart made from a known time and city shows the house right away.",
+      a: "Only a birth time and place can answer that. Pluto in Virgo in the 6th house makes daily work and health the central drama of life. In the 10th, it drives a public career built on skill. In the 2nd, it shapes how money and resources are managed. A birth certificate usually lists the time; enter it with the city in our chart tool to see the house.",
     },
     {
       q: 'What does Pluto in Virgo mean in love?',

@@ -114,7 +114,7 @@ export const PLUTO_IN_LEO: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Leo work with the Sun sign or rising sign?',
-      a: "It depends on the angle between them. Pluto in Leo close to the Sun can make the need to shine the center of a person's identity. Close to the Ascendant, it gives a commanding, warm presence that people notice right away. Fire signs wore it easily. Earth and water signs sometimes felt its pull toward the spotlight as a source of tension.",
+      a: "It depends on the angle between them. A Leo, Aries or Sagittarius Sun usually wears this Pluto like a good coat: warm, proud and natural. A Taurus or Scorpio Sun can feel it as a square, a tug of war between pride and stubbornness. Pluto rising in Leo gives a presence that fills a doorway, the person the room turns toward before they say a word.",
     },
     {
       q: 'Is Pluto in Leo good?',
@@ -130,7 +130,7 @@ export const PLUTO_IN_LEO: PlacementCopy = {
     },
     {
       q: 'Which house matters for Pluto in Leo?',
-      a: "You need an exact birth time and place to know. Pluto in Leo in the 5th house makes creativity, romance or children the central drama of life. In the 10th, it drives a public career. In the 1st, it shapes a powerful personal presence. A birth chart made from a known time and city shows the house right away.",
+      a: "You need an exact birth time and place to know. Pluto in Leo in the 5th house makes creativity, romance or children the central drama of life. In the 10th, it drives a public career. In the 1st, it shapes a powerful personal presence. A hospital record or a parent's memory of the hour is often enough to start with.",
     },
     {
       q: 'How does Pluto in Leo handle getting older?',

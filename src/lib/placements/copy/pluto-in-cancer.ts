@@ -114,7 +114,7 @@ export const PLUTO_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does Pluto in Cancer work with the Sun sign or rising sign?',
-      a: "Start with how Pluto meets the Sun. Close to it, Pluto in Cancer can make family and home the center of a person's identity. Close to the Ascendant, it gives a protective, watchful manner people sense right away. Water signs felt at home with it. Fire and air signs sometimes felt its pull toward family as a weight they had to balance with their own freedom.",
+      a: "Start with how Pluto meets the Sun. A conjunction or square can make family the core of who someone is, the person who never misses a birthday and keeps every photo. Pluto near the Ascendant shows as a watchful, guarded first manner that warms once trust is earned. Cancer, Scorpio and Pisces Suns tend to feel at home with it. A Sagittarius or Aquarius Sun may spend years balancing family duty with a hunger for room.",
     },
     {
       q: 'What does Pluto in Cancer mean in love?',
@@ -130,7 +130,7 @@ export const PLUTO_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'What house is Pluto in Cancer in?',
-      a: "That takes a birth time and place, which older relatives may find on a baptism record or a hospital card. Pluto in Cancer in the 4th house made home and family the central drama of life. In the 10th, it drove a public role guarding others. In the 7th, it played out through marriage. A birth chart made from a known time and city shows the house right away.",
+      a: "That takes a birth time and place, which older relatives may find on a baptism record or a hospital card. Pluto in Cancer in the 4th house made home and family the central drama of life. In the 10th, it drove a public role guarding others. In the 7th, it played out through marriage. Once you have the time, any free chart tool can place it in seconds.",
     },
     {
       q: 'How can I understand an older relative with Pluto in Cancer?',
