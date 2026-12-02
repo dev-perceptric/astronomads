@@ -89,7 +89,7 @@ export const JUPITER_IN_SCORPIO: PlacementCopy = {
     actions: [
       "On a bad Monday, after a small comment from a manager, a person with this placement types a resignation email, sends it and blocks the manager's number before lunch. By Wednesday they regret it. Undeveloped Jupiter in Scorpio acts in extremes: total commitment or total exit, with nothing between. It may also test people with traps to see if they stay loyal, or retreat into days of silence as a kind of punishment.",
       "A Mars square makes the exits faster and louder. Pluto in aspect adds the urge to tear down and rebuild. The silent treatment can stretch for weeks. Jupiter in the 1st house may make the person seem intimidating without meaning to, so others back away before trust can form. A Venus or Moon aspect softens the edges, if the person lets those gentler parts of the chart speak.",
-      "Young adults with this side may burn through friends, jobs and cities. In the thirties the cost becomes clear: too many closed doors. At midlife many learn to pause and ask whether a cut is truly needed. One practice helps more than most: the forty eight hour rule. This week, when you feel the urge to end something, wait two full days before acting. Usually the fire settles into a clearer decision.",
+      "Wednesday's regret is the signature of this pattern. Friends, jobs and cities can burn through fast until the cost becomes clear: too many closed doors. Many learn to pause and ask whether a cut is truly needed. One practice helps more than most, the forty eight hour rule. When you feel the urge to end something, wait two full days before acting. Usually the fire settles into a clearer decision.",
     ],
   },
   growth: [
