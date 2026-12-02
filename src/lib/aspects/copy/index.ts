@@ -59,6 +59,7 @@ import { SATURN_SQUARE_NEPTUNE } from './saturn-square-neptune';
 import { SATURN_TRINE_NEPTUNE } from './saturn-trine-neptune';
 import { SATURN_OPPOSITE_NEPTUNE } from './saturn-opposite-neptune';
 import { SATURN_QUINTILE_NEPTUNE } from './saturn-quintile-neptune';
+import { SATURN_BIQUINTILE_NEPTUNE } from './saturn-biquintile-neptune';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -210,6 +211,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-trine-neptune': SATURN_TRINE_NEPTUNE,
   'saturn-opposite-neptune': SATURN_OPPOSITE_NEPTUNE,
   'saturn-quintile-neptune': SATURN_QUINTILE_NEPTUNE,
+  'saturn-biquintile-neptune': SATURN_BIQUINTILE_NEPTUNE,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
