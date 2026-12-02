@@ -65,7 +65,7 @@ export const MOON_SQUARE_URANUS: AspectCopy = {
     love: [
       'In love, the strain often looks like a pattern of sudden endings. Things go well for months, and then a small moment, like a partner asking where you were, sets off an alarm. You feel boxed in. You leave, or you push until they leave. Later, you wonder what happened.',
       'You may also be drawn to partners who keep things unstable, because chaos feels familiar. The partner who texts back days later can feel more exciting than the one who calls every night. Steady love can seem dull at first. Give it time, and it can feel like the safest kind of freedom.',
-      'The way back starts with naming the pattern. Tell a partner, "When I feel close, I sometimes want to run. If I go silent for a day, I am coming back." Then come back. Over time, each return teaches your heart that closeness and freedom can live in the same house.',
+      'Change begins with naming the pattern. Tell a partner, "When I feel close, I sometimes want to run. If I go silent for a day, I am coming back." Then come back. Over time, each return teaches your heart that closeness and freedom can live in the same house.',
     ],
     career: [
       'At work, you may rebel against rules before you understand them. A strict boss can feel like a parent you need to defy. You might quit on a bad day and regret it a week later. The pattern can leave a resume full of short stays and a nagging sense of starting over.',

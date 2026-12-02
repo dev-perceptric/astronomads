@@ -55,7 +55,7 @@ export const MOON_QUINTILE_URANUS: AspectCopy = {
     overview: [
       'Under strain, this quintile can stay hidden. Quintile talents need practice, and if you never try, the skill stays small. You may sense that you have a creative way with people and homes, yet never give it time. Years go by, and the gift sits in a drawer like an unopened set of paints.',
       'Another strain is cleverness that replaces warmth. You may get so caught up in inventing the perfect gesture that you miss the simple need in front of you. Sometimes a person just wants a hug, and the elaborate surprise feels a little cold. The best care mixes your inventive streak with plain presence.',
-      'Some people with this aspect also feel odd and misunderstood. Their way of caring looks strange to family, and they learn to hide it. The way back is to find people who enjoy your style and to trust that your oddness is part of the gift.',
+      'Some people with this aspect also feel odd and misunderstood. Their way of caring looks strange to family, and they learn to hide it. A child who built a cardboard spaceship for a sad little brother might have heard only that it cluttered the hall. Find people who enjoy your style, and trust that your oddness is part of the gift.',
     ],
     lines: {
       love: 'Clever gestures in place of simple presence, and care that feels a bit distant.',
@@ -65,7 +65,7 @@ export const MOON_QUINTILE_URANUS: AspectCopy = {
     love: [
       'In love, the strain can be care that feels more like a project than a feeling. You plan a perfect surprise and miss that your partner just wanted to talk. Your gestures are lovely, yet they may keep the heavy feelings at a distance. A partner might feel admired more than held.',
       'You might also get bored once the creative phase of a bond passes. Inventing new traditions is fun, while showing up for the same tired Tuesday night is harder. If the spark fades, you may start tinkering with the relationship itself, changing rules and routines your partner liked as they were.',
-      'The way back is to balance invention with simple presence. Some days, skip the clever plan and just sit with your partner. Ask what they need, and give it plainly. Save your creativity for the moments when it adds joy, and let the ordinary moments be enough.',
+      'Try mixing invention with simple presence. Some days, skip the clever plan and just sit with your partner on the couch. Ask what they need, and give it plainly. Save your creativity for the moments when it adds joy, and let the ordinary moments be enough.',
     ],
     career: [
       'At work, the risk is ideas that never leave the sketch stage. You may start many clever projects and finish few. The craft only grows through finished work, so the talent stays raw. A drawer full of half done plans can start to feel like proof that you lack the gift.',

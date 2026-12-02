@@ -55,7 +55,7 @@ export const MOON_BIQUINTILE_URANUS: AspectCopy = {
     overview: [
       'Under strain, the bi-quintile may stay hidden for a long time. Its gifts are subtle, and they often need years of living to show up. In your younger years, you may only feel the restless side of Uranus, without the wisdom that comes later. That can be frustrating, as if you were promised a gift that keeps getting delayed in the mail.',
       'Another strain is doubting your own way of living. Your path may look unusual, and family or friends may question it. You might hide your odd ideas about home and family to fit in. Over time, that hiding can make you feel cut off from your own talent.',
-      'The way back is patience and trust. Notice the small ways you have already turned change into comfort, like the first night in a new place when you made tea and hung one picture. Write them down. You may find that the gift has been growing all along, just below the surface, waiting for you to claim it.',
+      'Patience and trust help here. Notice the small ways you have already turned change into comfort, like the first night in a new place when you made tea and hung one picture. Write them down. You may find that the gift has been growing all along, just below the surface, waiting for you to claim it.',
     ],
     lines: {
       love: 'Slow to trust closeness, with old patterns of distance that take years to soften.',
@@ -65,7 +65,7 @@ export const MOON_BIQUINTILE_URANUS: AspectCopy = {
     love: [
       'In love, the early years may bring a pattern of distance. You may have learned as a child that comfort could vanish, so you hold back. Partners might feel you are kind and a bit hard to reach. This often softens with age, yet it takes real work.',
       'You might also repeat old upheavals without meaning to. A sudden breakup or a sudden move may echo something from childhood. When you see the echo, you can choose a different path. The bi-quintile gives you the tools to do so, though they may take time to find.',
-      'The way back is to let love be slow. Give a relationship years to show its depth. Talk about your old fears with a partner who listens. Over time, you may find that the steady bonds you build later in life feel freer and warmer than anything before.',
+      'Let love be slow. Give a relationship years to show its depth. Talk about your old fears with a partner who listens, maybe on a long drive where words come easier. Over time, you may find that the steady bonds you build later in life feel freer and warmer than anything before.',
     ],
     career: [
       'At work, the strain is often impatience. You sense you have something original to offer, yet it may take years to show. Watching others rise fast while your path winds can sting. You may jump between jobs, searching for the place where the talent fits.',

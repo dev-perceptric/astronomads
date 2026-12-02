@@ -65,7 +65,7 @@ export const MOON_SEXTILE_URANUS: AspectCopy = {
     love: [
       'In love, the trouble is a habit of keeping things breezy. You enjoy the fun parts of dating and stay friendly when it ends, yet you may hold back the heavier feelings. A partner can feel close to your mind and far from your heart. They ask, "What are you really feeling?" and get a joke.',
       'You may also slide into routine and then feel restless without saying why. Instead of suggesting something new together, you might drift into your phone or a hobby that leaves your partner out. Small distance grows when nobody names it, like dust on a shelf nobody looks at.',
-      'The way back is easy, since the sextile is on your side. Tell your partner you want more fun, and plan one new thing together this month. Share one heavy feeling a week, even a small one. Love grows when both the play and the depth get their turn.',
+      'Repair comes easily here, since the sextile is on your side. Tell your partner you want more fun, and plan one new thing together this month. Share one heavy feeling a week, even a small one. Love grows when both the play and the depth get their turn.',
     ],
     career: [
       'At work, the risk is good ideas that never leave the notebook. You see how a process could run better, then wait for someone else to bring it up. A year later, a coworker pitches the same idea and gets the credit. The sextile gave you the spark. Action is the part only you can add.',

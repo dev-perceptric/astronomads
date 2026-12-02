@@ -65,7 +65,7 @@ export const MOON_TRINE_URANUS: AspectCopy = {
     love: [
       'In love, you may stay friendly and light when your partner wants more. You enjoy the bond, yet you hold back from the deeper talks about fears and the future. A partner might say, "I feel like I only see the fun version of you." That can sting, because you mean well.',
       'You may also put off commitment because everything feels fine as it is. Why sign a lease together when things are going so well apart? For some partners, this is a relief. For others, it slowly feels like you are keeping one hand free. Talk about it before it hardens into a wall.',
-      'The way back is to let love get a little messy. Share a worry before you have solved it. Ask for comfort on a bad day in place of fixing it alone. Your partner will likely feel closer to you, and you may find that being known feels just as free as being free.',
+      'Let love get a little messy. Share a worry before you have solved it. Ask for comfort on a bad day in place of fixing it alone. Your partner will likely feel closer to you, and you may find that being known feels just as free as being free.',
     ],
     career: [
       'At work, the risk is talent without depth. You learn fast and get bored fast, so you may jump to a new role just as you start to master the old one. Ten years later, you are good at many things and expert at none. That can feel fine until you want a bigger role.',

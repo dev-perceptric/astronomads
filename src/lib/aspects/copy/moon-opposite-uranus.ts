@@ -65,7 +65,7 @@ export const MOON_OPPOSITE_URANUS: AspectCopy = {
     love: [
       'In love, the strain often shows up as a pull toward partners who keep you guessing. The one who disappears for a week and then returns with flowers feels thrilling. Steady partners may seem dull at first. Over time, the thrill turns into exhaustion, and you wonder why love always feels like a storm.',
       'You might also swing between clinging and pushing away. When a partner is distant, you chase. When they come close, you feel trapped. This seesaw can wear down even good relationships, and partners may feel they can never get it right no matter what they try.',
-      'The way back is to notice which end you are holding and talk about it. Say, "When you pull back, I feel scared. When you get close, I sometimes panic." Honest words like these turn a hidden pattern into a shared one. Then the two of you can build a rhythm together, with planned time apart and planned time close.',
+      'Healing starts when you notice which end you are holding and talk about it. Say, "When you pull back, I feel scared. When you get close, I sometimes panic." Honest words like these turn a hidden pattern into a shared one. Then the two of you can build a rhythm together, with planned time apart and planned time close.',
     ],
     career: [
       'At work, you may clash with partners or bosses who bring sudden change. A manager who reshuffles the team every month can leave you feeling unsafe. Or you may be the one pushing change on others who need stability. Either way, the friction can drain you by Friday.',
