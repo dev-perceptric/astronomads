@@ -94,14 +94,14 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
       "The good news is that this contact wakes quickly. A single shared win, like paying off a credit card together or finishing a backyard deck, can restart the whole cycle. Once the pair remember how good it feels to build something, the sextile starts working again. They often wonder why they waited so long to try.",
     ],
     forA: [
-      "If you hold the Jupiter side, you may feel the Saturn person is holding back. You share an idea, and they nod politely and change the subject. You wonder if they believe in you at all. You may stop sharing plans and look for encouragement elsewhere. Part of you misses the useful friend you sensed they could be.",
-      "The undeveloped Jupiter person also tends to take help without using it. The Saturn person sends you a link to a training course, and you mean to look but never do. Over time they stop sending. Notice that pattern. If they offer you something, respond within a day, even with a simple thank you and a note about whether you will try it.",
-      "Your growth step is to show follow through. Pick one piece of their advice and act on it fully. Tell them how it went. The Saturn person will light up and offer more. You may find that the help you needed was there all along, waiting for you to reach out and take it.",
+      "From the Jupiter side, an undeveloped sextile can feel like knocking on a friendly door that never quite opens. You share an idea for a weekend market stall, and the Saturn person nods, smiles and asks about your cousin's wedding. You wonder if they think the idea is silly. So you take it to someone louder, someone who cheers and never helps, and the stall never happens.",
+      "You may also collect their help without using it. They send a link to a free coding course, and you bookmark it with real intent. Three months later they ask how it went, and you change the subject. After the third time, they stop sending links. Nobody fought. The flow just stopped. A reply within a day, even a short one, keeps that door from swinging shut.",
+      "The step that changes things is follow through. Take one piece of their advice and act on it fully, then report back with details: what worked, what flopped, what you learned. The Saturn person will light up in a way you may never have seen. More help will follow, and you may find the backing you wanted was sitting there the whole time, waiting for you to reach for it.",
     ],
     forB: [
-      "If you hold the Saturn side, you may feel the Jupiter person never quite takes you seriously. You give careful advice and watch them ignore it. Or they keep inviting you to things you feel too busy for, and you start to feel guilty. You may pull back to protect yourself, then feel lonely in your careful corner.",
-      "The undeveloped Saturn person also tends to hold back help until asked. You see exactly how the Jupiter person could land that promotion, yet you stay silent because they never asked for input. Offer it once, warmly, with no strings attached. They may surprise you with how eagerly they listen when the advice comes as a gift.",
-      "Your growth step is to say yes. When the Jupiter person invites you along, go, even once. When they float an idea, help with one practical step. The sextile rewards motion on both sides. You may find that a little risk, taken with someone you trust, feels lighter than you feared.",
+      "From the Saturn side, the undeveloped sextile can feel like being liked and yet overlooked. You give careful advice about a car loan and watch the Jupiter person sign the worse deal anyway. Or they invite you to a game night every month, and you keep saying you are swamped, then feel guilty scrolling at home. You pull back to protect yourself and end up lonely in your careful corner.",
+      "You may also sit on help until someone asks. You can see exactly how the Jupiter person could win that promotion, since you sat on the hiring panel for a similar job last year. You keep it to yourself because they never asked. Offer it once, warmly and with no strings. Many Saturn people are surprised by how eagerly the advice gets taken when it arrives as a gift.",
+      "The step that changes things is saying yes before you feel ready. When the Jupiter person invites you along, go, even for an hour. When they float an idea, add one practical piece, like a phone number or a price. The sextile pays out only when both sides move. A small risk taken next to someone you trust usually feels lighter than the worry that came before it.",
     ],
   },
   growth: [
@@ -111,7 +111,7 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
     "Think about the generation too. If you were born in the same year, you share this tie with many peers, and it says as much about your age group as about your bond. If you were born years apart, the contact is yours alone. Either way, the reward goes to whoever acts. The key sits under the mat for both of you.",
   ],
   bySign: [
-    "In fire and air, the sextile is quick and full of talk. Your Jupiter in a fire sign brings bold enthusiasm, and their Saturn in an air sign brings clear thinking and good rules. Or the reverse: a Jupiter in air with grand ideas, and a Saturn in fire with steady drive. The pair do well launching things fast, like a community podcast or a neighborhood running club. The risk is starting too many projects at once. Pick one, finish it, then start the next.",
+    "In fire and air, the sextile is quick and full of talk. Your Jupiter in a fire sign brings bold enthusiasm, and their Saturn in an air sign brings clear thinking and good rules. Or the reverse: a Jupiter in air with grand ideas, and a Saturn in fire with steady drive. The pair do well launching things fast, like a monthly open mic or a neighborhood running club. The risk is starting too many projects at once. Pick one, finish it, then start the next.",
     "In earth and water, the sextile is patient and grounded. A Jupiter in an earth sign brings practical luck with money and land, and a Saturn in a water sign brings loyalty and careful feeling. Or a water Jupiter offers warmth and faith, while an earth Saturn offers solid plans. These two build slow wealth and deep trust, like a family that turns a backyard into a market garden over a decade. The risk is caution so heavy that good chances pass by.",
   ],
   outOfSign:
@@ -151,7 +151,7 @@ export const SYNASTRY_JUPITER_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see this aspect?',
-      a: "Usually no. Jupiter and Saturn move slowly, so a birth date places them closely enough. On our charts, the sextile counts within 4 degrees. Birth times add the houses, which show where in life the help lands, such as money or career, and whether it touches the other person's Ascendant.",
+      a: "A birth date does the job for most pairs. These two planets crawl, so their degrees shift very little in a day. On our charts, the sextile counts within 4 degrees. Birth times add the houses, which show where the help tends to land, such as work or shared money, and whether either planet sits on the other person's Ascendant."
     },
   ],
 };

@@ -94,21 +94,21 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
       "The good news is that this square can turn developed at any age. Many pairs find that a crisis, like a health scare or a job loss, forces them to finally work together. Once they solve one hard problem as a team, the pattern shifts. The square still rubs. Now the rub hones the blade.",
     ],
     forA: [
-      "If you hold the Jupiter side, a bad stretch feels like trying to grow in a box. Every idea gets shot down. Every dream feels too big for the room. You may start hiding plans or acting on them alone, which only feeds the Saturn person's worry. Part of you wonders if you should just stop dreaming.",
-      "The undeveloped Jupiter person also tends to rebel through spending or promises. You buy the expensive bike to prove a point, or you agree to host a big holiday without asking. Those moves feel freeing in the moment and cost you later, both in money and in trust. Notice the urge to rebel, and try a calmer move instead.",
-      "Your growth step is to carry a plan in with the dream. Show the first step, what it costs and where the exit sits if it flops. Ask the Saturn person what would make them comfortable. That respect for their worry often softens it. You keep your vision, and you gain a partner who can help make it real.",
+      "Holding the Jupiter end of an undeveloped square can feel like growing inside a shoebox. You pitch a move to a bigger apartment and hear six reasons it will fail before you reach the part about the balcony. After a while you stop pitching. You start deciding things on your own and telling the Saturn person afterward, which only proves their fear that you act without thinking.",
+      "Rebellion is the classic Jupiter slip here. Feeling boxed in, you buy the expensive road bike to make a point, or you say yes to hosting the whole family for the holidays without checking first. The rush of freedom lasts a day or two. The bill, in money and in trust, lasts much longer. When you feel the urge to prove something, wait one night before you act on it.",
+      "The way through is to carry a plan in with the dream. Show the first step, what it costs and where the exit sits if it flops. Ask the Saturn person what would make them comfortable, then build that into the plan. Their worry often shrinks once it has a seat at the table. You keep your vision, and you gain a partner who wants it to work.",
     ],
     forB: [
-      "If you hold the Saturn side, a bad stretch feels like being the only adult in the room. The Jupiter person keeps throwing out risky ideas, and you keep catching them. You may grow stern, then feel guilty and lonely in that role. Part of you wishes someone else would carry the weight of worry for once.",
-      "The undeveloped Saturn person also tends to withhold approval. You may hold back praise even when the Jupiter person does well, out of fear that praise will encourage more risk. That leaves them feeling unseen and pushes them toward rebellion. Notice when you hold back a kind word, and say it anyway.",
-      "Your growth step is to say yes to one thing. Pick an idea of theirs that you can live with, and back it fully. Let them lead it, even if they do it differently from you. Watching them succeed builds your trust. Watching you back them builds theirs. That shared trust is the start of a better pattern.",
+      "Holding the Saturn end can feel like being the only grown up at a long party. The Jupiter person tosses out risky ideas, and you keep catching them before they hit the floor. Picture lying awake at two in the morning, running numbers on a plan they mentioned over dinner and probably forgot by dessert. You grow stern, then guilty about being stern, and lonely in both.",
+      "Withheld praise is the Saturn slip. When the Jupiter person does well, you may stay silent, half afraid that praise will invite the next big risk. A promotion they earned gets a nod and a question about the new tax bracket. That silence leaves them feeling unseen and pushes them toward the very rebellion you dread. When a kind word comes to mind, say it before the caution does.",
+      "The way through is a single yes. Pick an idea of theirs you can live with, maybe a weekend course or a used kayak, and back it with your whole chest. Let them lead it, even if they do it in a way you would never choose. Watching them succeed builds your trust. Watching you back them builds theirs. One kept yes can loosen a whole year of no.",
     ],
   },
   growth: [
     "Squares grow through practice, and this one rewards every honest attempt. Set a regular time, maybe once a month, to talk about plans and money with no distractions. Each person brings one idea and one concern. Take turns speaking. Over time, these talks become shorter and more useful, as both people learn the other's patterns.",
     "Test before you commit. When the Jupiter person wants to try something big, find a small version first: a weekend rental before buying a cabin, a side gig before quitting a job. The Saturn person gets data. The Jupiter person gets a taste of the dream. Small trials turn the friction into a lesson both can use.",
     "Name what each person brings. The Jupiter person brings courage and a sense of what could be. The Saturn person brings staying power. Say it out loud now and then. When both people see the gifts behind the friction, the arguments start to feel like teamwork.",
-    "Remember the generation. If you were born in the same year, you share this square both ways, and you both wrestle with the same push between growth and caution. Then the fight is rarely about each other. If you were born years apart, the contact belongs to the two of you, and it is worth tending on purpose.",
+    "Keep the generation in mind. Two people born in the same year share this square both ways, and both wrestle with the same push between growth and caution, so the fight is rarely about each other. Two people born years apart hold it as their own. In that case the friction is a private workshop, and it rewards the time you spend in it on purpose.",
   ],
   bySign: [
     "In cardinal signs, the square is a contest of starts. Your Jupiter in Aries might want to launch now, while their Saturn in Cancer wants to protect home and family first. Or a Jupiter in Libra wants to bring people together, while a Saturn in Capricorn wants a clear chain of command. The pair argue about who leads and when to begin. When it works, they become a powerful team for launching projects with both courage and care.",
@@ -143,12 +143,12 @@ export const SYNASTRY_JUPITER_SQUARE_SATURN: AspectCopy = {
       a: "Usually yes. Squares improve with practice. Each hard decision the pair make together builds skill and trust. Many couples find the first few years toughest and the later years much smoother. The friction never fully disappears, yet it shifts from wearing them down to honing them as both learn to work with it.",
     },
     {
-      q: 'We see both the good and hard sides of this. Is that normal?',
-      a: "Yes. The same square carries both the developed and the undeveloped traits, and most pairs show some of each, often in the same week. A tense money talk on Monday can turn into a great plan by Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      q: 'Why do we clash one week and click the next?',
+      a: "Because the same square carries both the developed and the undeveloped traits, and most pairs show some of each, often in the same week. A tense money talk on Monday can turn into the smartest plan you have made by Friday, once both sides have been heard. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'Do we need birth times to see it?',
-      a: "Usually no. Jupiter and Saturn move slowly, so a birth date places them closely enough. On our charts, the square counts within 6 degrees. Birth times add the houses, which show where the friction lands, such as money or career, and whether it touches the other person's Ascendant.",
+      a: "A birth date is enough in most cases. Both planets move so slowly that their degrees barely change across a single day. On our charts, the square counts within 6 degrees. Adding birth times brings in the houses, which show where the friction plays out for you two, such as money or career, and whether it hits the other person's Ascendant.",
     },
   ],
 };

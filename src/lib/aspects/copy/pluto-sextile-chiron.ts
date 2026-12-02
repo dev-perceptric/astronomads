@@ -61,7 +61,7 @@ export const PLUTO_SEXTILE_CHIRON: AspectCopy = {
     overview: [
       "In its undeveloped form, this sextile hands you chances and you let them pass. The flyer goes unread. A friend's offer to connect you with her counselor gets a 'maybe later' that never turns into a phone call. Picture someone scrolling past a post about a support group for the fifth time, sure it would help, telling themselves the timing is wrong. The door stays open, and the hallway stays empty.",
       "Because the angle is gentle, there is little pressure to act. The old hurt aches without screaming, so it is easy to live around it for years. Squares and oppositions tend to force a crisis. This sextile can let you coast. You may tell people you are fine, and mostly you are, while one sore spot keeps shaping your choices from the background.",
-      "None of this is fixed. Many people with the undeveloped version wake up to it after a small loss, such as a pet dying or a close friend moving away, when the old ache gets just loud enough to notice. The good news is built into the aspect: the help is still nearby, often closer than you think. You only need to reach for it once to get things moving.",
+      "This can change at any point. Many people with the undeveloped version wake up to it after a small loss, such as a pet dying or a close friend moving away, when the old ache gets just loud enough to notice. The good news is built into the aspect: the help is still nearby, often closer than you think. You only need to reach for it once to get things moving.",
     ],
     lines: {
       love: "Keeping partners at arm's length, or waiting for love to do the healing for you.",
@@ -91,7 +91,7 @@ export const PLUTO_SEXTILE_CHIRON: AspectCopy = {
     actions: [
       "In action, the undeveloped side starts things and drops them. You join a support group, go twice, and then let a busy week become a busy year. You buy the workbook, fill out the first chapter, and leave it under a stack of mail. Each start shows that you want change. Each stop keeps the change from sinking in deep enough to last.",
       "You may also wait for a rescue that looks exactly right. The perfect therapist, the perfect class, the perfect moment. Meanwhile, decent help goes by. A coworker offers to walk with you at lunch to talk through a hard time, and you say you will let her know. The sextile hands you good enough, and good enough, used, beats perfect every time.",
-      "The way back is a habit of follow through. Pick one door that has opened and walk through it for six weeks straight. Six Wednesday meetings, six counseling sessions, or six Saturday mornings in the garden program at the shelter. By the end, the habit carries itself, and the next door tends to appear right on time, often through someone you met along the way.",
+      "Follow through is the cure. Pick one door that has opened and walk through it for six weeks straight. Six Wednesday meetings, six counseling sessions, or six Saturday mornings in the garden program at the shelter. By the end, the habit carries itself, and the next door tends to appear right on time, often through someone you met along the way.",
     ],
   },
   growth: [
