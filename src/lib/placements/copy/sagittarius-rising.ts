@@ -127,7 +127,7 @@ export const SAGITTARIUS_RISING: PlacementCopy = {
     },
     {
       q: 'Is Sagittarius rising common?',
-      a: `In much of the northern half of the world it is fairly common. Sagittarius takes a long time to rise at those latitudes, often more than two hours, so more births land in it than in quick signs like Pisces or Aries. South of the equator, the pattern reverses. An accurate birth time and place are needed to confirm it.`,
+      a: `For births in the northern half of the world, yes, it turns up often. Sagittarius takes a long time to rise at those latitudes, often more than two hours, so more births land in it than in quick signs like Pisces or Aries. South of the equator, the pattern reverses. An accurate birth time and place are needed to confirm it.`,
     },
     {
       q: 'Can a Sagittarius rising be both developed and undeveloped?',
