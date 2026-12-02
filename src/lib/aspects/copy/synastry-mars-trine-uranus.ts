@@ -64,7 +64,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Undeveloped, Mars trine Uranus lets the pair coast. Things feel so easy that nobody puts in effort. Hard talks get skipped because the mood is always fine. Picture a couple who share a car, a lease and a dog, and who realize one night over cold noodles that they have spent six months talking only about logistics. The ease that once felt like a gift now feels like a polite fog.',
+      'Undeveloped, Mars trine Uranus lets the pair coast. Things feel so easy that nobody puts in effort. Hard talks get skipped because the mood is always fine. Picture a couple who share a car, a lease and a dog, and who realize one night over reheated soup that they have spent six months talking only about logistics. The ease that once felt like a gift now feels like a polite fog.',
       'The other risk is two people egging each other on with no one to say wait. Both love a thrill, and the trine offers no friction to check it. A pair might decide over brunch to quit their jobs and buy a run down motel in the desert, with no hotel experience and a thin savings account. The trine makes the leap feel obvious. The bills arrive later.',
       'This pattern says nothing bad about the bond itself. It means the ease needs aim. The way back starts when both people agree to spend a little effort on the bond on purpose, like a weekly walk where each person shares one real worry and one real wish. Most pairs find that a small dose of effort wakes the trine right back up, sometimes within days.',
     ],

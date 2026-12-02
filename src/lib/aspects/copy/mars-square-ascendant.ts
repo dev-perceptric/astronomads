@@ -139,7 +139,7 @@ export const MARS_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'I show both the strong side and the angry side. What does that mean?',
-      a: 'It means you have the whole square. The same aspect carries developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you make. A supportive boss can bring out your grit, while a family visit may stir old anger. Undeveloped is a starting point, never a verdict.',
+      a: 'That is the square in full. Grit and old anger come from one source, so most people with this aspect see both, often a few days apart. Which one leads depends on age, stress, the people around you and the work you put in. A supportive boss can bring out your grit, while a family visit may stir the old anger. Undeveloped is a starting point, never a verdict, and the grit tends to win more often each year you practice.',
     },
   ],
 };

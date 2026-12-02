@@ -122,7 +122,7 @@ export const MARS_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What does it mean for work and money?',
-      a: 'You do well in jobs where energy moves through people: sales, teaching, coaching, events and team roles. Money often comes through contacts, referrals and well timed offers. The main leak is good intentions left undone, like a pension match never claimed, and group spending that creeps past what you planned.',
+      a: 'Jobs where energy moves through people fit best: sales, teaching, coaching, events and team roles. Money often comes through contacts, referrals and well timed offers. The main leak is good intentions left undone, like a pension match never claimed, along with group spending that creeps past what you planned.',
     },
     {
       q: 'Is Mars in the 3rd house or the 11th house with this sextile?',
@@ -138,7 +138,7 @@ export const MARS_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'I take some chances and let others pass. Does that mean the aspect is weak?',
-      a: 'No single choice decides it. The same sextile holds developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you make. A month with an encouraging friend may bring out the bold side, while a tired month brings out the waiting. Undeveloped is a starting point, never a verdict.',
+      a: 'No single choice decides it. The developed and undeveloped traits are two settings on the same sextile, and most people slide between them, sometimes within one week. Age moves the dial, and so do stress, the company you keep and the effort you make. A month with an encouraging friend may bring out the bold side, while a tired month brings out the waiting. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };

@@ -110,11 +110,11 @@ export const MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Mars bi-quintile Ascendant?',
-      a: 'Yes, very much. The Ascendant moves about one degree every four minutes on average, and the bi-quintile orb is only 2 degrees. A birth time off by ten minutes could make the aspect appear or vanish. A recorded time from a birth certificate or hospital is the most reliable source.',
+      a: 'It matters a great deal. With an orb of just 2 degrees, and an Ascendant that moves roughly one degree every four minutes, ten minutes of error could make the aspect appear or vanish. Family memories of birth times are often rounded. A time written on a birth certificate or in a hospital record is the one to trust.',
     },
     {
       q: 'Is Mars bi-quintile Ascendant good or bad?',
-      a: 'It is a helpful aspect, a quiet talent waiting to be found. It brings timing, unusual skills and courage in odd moments. The main challenges are restlessness, mistimed action and envy of people who found their path sooner. Patience and steady practice bring out its best.',
+      a: 'Good, though in a slow and subtle way. It brings timing, unusual skills and courage in odd moments. The main challenges are restlessness, mistimed action and envy of people who found their path sooner. Patience and steady practice bring out what it has to offer.',
     },
     {
       q: 'How does Mars bi-quintile Ascendant show in love?',
@@ -134,11 +134,11 @@ export const MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where does Mars sit in the chart with this aspect?',
-      a: 'Usually around the 5th or 6th house, or around the 8th or 9th, since it sits 144 degrees from the rising degree on either side. It also sits about 36 degrees from the Descendant. Near the 6th or 8th, the gift often shows in crisis work, health or research. Near the 5th or 9th, it may show in play, travel or study.',
+      a: 'Most often around the 5th or 6th house, or around the 8th or 9th, depending on which side of the rising degree it falls. Mars also lies about 36 degrees from the Descendant. Near the 6th or 8th, the gift often shows in crisis work, health or research. Near the 5th or 9th, it may show in play, travel or study.',
     },
     {
       q: 'I feel both restless and oddly gifted. Is that this aspect?',
-      a: 'Quite possibly. The same bi-quintile carries developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. A good mentor can bring out the gift, while a dull routine can stir the restlessness. Undeveloped is a starting point, never a verdict.',
+      a: 'Quite possibly. Restlessness is often the undeveloped edge of the very gift you sense, since this bi-quintile holds developed and undeveloped traits together. Most people show some of each, sometimes in the same week, and the blend changes with age, stress, the people around you and the effort you put in. A good mentor can draw the gift out, while a dull routine can stir the restlessness. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };

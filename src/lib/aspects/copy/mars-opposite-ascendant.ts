@@ -138,11 +138,11 @@ export const MARS_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Mars opposite Ascendant change with age?',
-      a: 'Often it improves. Many people with this aspect have stormy early relationships and learn through them. In their thirties and forties they tend to own their drive, choose better partners and fight more fairly. The aspect stays the same, while the skill of handling it grows with each relationship.',
+      a: 'Most people find it gets easier. Many with this aspect have stormy early relationships and learn through them. In their thirties and forties they tend to own their drive, choose better partners and fight more fairly. Each relationship teaches a little more about holding the rope from both ends.',
     },
     {
       q: 'I am calm with strangers and fiery with my partner. Is that this aspect?',
-      a: 'Very likely. The same opposition carries developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. A kind partner may draw out your fair, honest side, while a hard month at work may push the fire onto them. Undeveloped is a starting point, never a verdict.',
+      a: 'Very likely. Calm with strangers and fiery at home is a classic split for this opposition, which carries developed and undeveloped traits in one package. Most people show some of each, often in the same week, and the balance moves with age, stress, the people around you and the effort you put in. A kind partner may draw out your fair, honest side, while a hard month at work may push the fire onto them. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };

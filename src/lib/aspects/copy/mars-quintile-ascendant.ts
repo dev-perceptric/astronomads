@@ -114,7 +114,7 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Mars quintile Ascendant good or bad?',
-      a: 'It is a helpful aspect, a talent waiting to be trained. It brings skill, style and creative courage in action. The only real risk is leaving the talent raw or using it to show off. People who practice steadily and share what they learn get the most from it.',
+      a: 'Mostly helpful. Think of it as a talent waiting to be trained, bringing skill, style and creative courage in action. The only real risk is leaving the talent raw or using it to show off. People who practice steadily and share what they learn get the most from it.',
     },
     {
       q: 'How does Mars quintile Ascendant show in love?',
@@ -122,7 +122,7 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What does it mean for work and money?',
-      a: 'You do well in work where skill and style meet: crafts, trades, cooking, sport, surgery and performance. Money often grows from a skill polished over years. The risks are undercharging, buying tools you never use and skipping the dull parts of a job. Setting fair rates and finishing projects keeps income steady.',
+      a: 'Crafts, trades, cooking, sport, surgery and performance are natural homes for this aspect. Money often grows from a skill polished over years. The risks are undercharging, buying tools you never use and skipping the dull parts of a job. Setting fair rates and finishing projects keeps income steady.',
     },
     {
       q: 'How is a quintile different from a trine?',
@@ -130,7 +130,7 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Mars quintile Ascendant get stronger with age?',
-      a: 'Often it does. Because quintiles reward practice, the skill grows with every year of effort. Many people with this aspect find that their craft or sport reaches its peak in their thirties, forties or later, long after people who relied on early talent have moved on.',
+      a: 'Usually, yes, and more than most aspects. Because quintiles reward practice, the skill grows with every year of effort. Many people with this aspect find that their craft or sport reaches its peak in their thirties, forties or later, long after people who relied on early talent have moved on.',
     },
     {
       q: 'Where does Mars sit in the chart with this quintile?',
@@ -138,7 +138,7 @@ export const MARS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'I have real skill and also a habit of showing off. Is that this aspect?',
-      a: 'It may well be. The same quintile carries developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. A patient teacher may bring out your craft, while a crowd may bring out the urge to impress. Undeveloped is a starting point, never a verdict.',
+      a: 'It may well be. Skill and showing off spring from the same quintile, two faces of one knack, and most people show some of each, often in the same week. Age changes the mix, as do stress, the people around you and the effort you put in. A patient teacher tends to bring out the craft, while a crowd tends to bring out the urge to impress. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };

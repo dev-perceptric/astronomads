@@ -15,7 +15,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
     `Mars is the part of you that wants to move. It is the spark behind every goal you chase, every argument you win and every finish line you cross. Mars governs muscle, heat, desire and the instinct to defend. It rules Aries and, by tradition, Scorpio. It is exalted in Capricorn and has a harder time in Libra, Taurus and Cancer. Where Mars sits, you learn what you will fight for. Its aspects show how freely that fight flows through the rest of you.`,
     `The Ascendant is the sign rising over the eastern horizon when you took your first breath. It shapes your body, your style and the way strangers read you. A trine is an angle of 120 degrees, a third of the circle, counted within 6 degrees on our charts. Trines usually link signs of the same element, so the two points speak a common language. Their nature is flow: talent that runs by itself, and sometimes gets taken for granted because it never had to fight.`,
     `With a trine, Mars usually sits in the 5th house or the 9th. In the 5th, your drive shows up in play, romance, sport, children and creative work. In the 9th, it shows up in travel, study, teaching and big ideas. From either spot Mars also sextiles the Descendant, so partners tend to enjoy your energy. A tight orb within a degree or two makes the ease striking. Near the 6 degree edge, the flow is softer and easier to overlook.`,
-    `Like every aspect, this trine carries two sets of traits, developed and undeveloped. Developed, the ease becomes skill, because you train a gift that others would envy. Undeveloped, the same ease turns into coasting, risky fun and a habit of stopping once things feel good enough. Most people with the aspect show some of each, often in the same week. The mix shifts with age, with stress, with the people around them and with the effort they choose to make. Undeveloped is a starting point, never a verdict.`,
+    `Two sets of traits live inside this trine, developed and undeveloped. Developed, the ease becomes skill, because you train a gift that others would envy. Undeveloped, the same ease turns into coasting, risky fun and a habit of stopping once things feel good enough. Most people with the aspect show some of each, often in the same week. The mix shifts with age, with stress, with the people around them and with the effort they choose to make. Undeveloped is a starting point, never a verdict.`,
   ],
   quote: `Mars trine Ascendant is a strong current under the boat: it carries you anywhere, once you pick up the oars.`,
   best: {
@@ -128,7 +128,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What does it mean for work and money?',
-      a: 'You do well in work that rewards natural energy: sport, coaching, teaching, travel, performance and outdoor jobs. Money often comes through talent and enthusiasm. The risks are stalling at good enough and spending on fun before the bills are paid. Setting goals and budgets turns the ease into steady growth.',
+      a: 'Work that rewards natural energy tends to suit you: sport, coaching, teaching, travel, performance and outdoor jobs. Money often comes through talent and enthusiasm. The risks are stalling at good enough and spending on fun before the bills are paid. Goals and a simple budget turn the ease into steady growth.',
     },
     {
       q: 'Does Mars trine Ascendant make you athletic?',
@@ -140,7 +140,7 @@ export const MARS_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'I am both talented and lazy about it. What does that mean?',
-      a: 'It means you have the whole trine. The same aspect carries developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you make. A good coach or friend can bring out your best, while a comfortable routine can lull the gift to sleep. Undeveloped is a starting point, never a verdict.',
+      a: 'Plenty of people with this trine would say the same. Talent and the urge to coast both grow from the same ease, so most people carry some of each and may show both within a single week. Age, stress, the people around you and the effort you make all tip the balance. A good coach can wake the gift up, while a comfortable routine can lull it back to sleep. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };
