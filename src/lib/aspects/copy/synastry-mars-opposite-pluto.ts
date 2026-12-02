@@ -134,8 +134,8 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
       a: "That is the mirror of the opposition. Each person often carries a hidden piece of what the other shows openly. The Mars person may hold more depth than they let on, and the Pluto person may hold more raw drive. The bond pulls those hidden parts into the light, which is uncomfortable at first and freeing later.",
     },
     {
-      q: "Is the physical chemistry strong?",
-      a: "Often, yes. Oppositions bring a strong push and pull, and Mars with Pluto adds heat and depth. The chemistry can last for many years. It can also get tangled with power games, where closeness is given or held back to make a point. Pairs who keep their anger at the kitchen table and their closeness free of it tend to keep the spark healthy.",
+      q: "How strong is the physical chemistry?",
+      a: "Usually very strong. Oppositions bring a push and pull, and Mars with Pluto adds heat and depth. The chemistry can last for many years. It can also get tangled with power games, where closeness is given or held back to make a point. Pairs who keep their anger at the kitchen table and their closeness free of it tend to keep the spark healthy.",
     },
     {
       q: "Why do we keep breaking up and getting back together?",
@@ -152,6 +152,10 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
     {
       q: "Do we need birth times to check it?",
       a: "Dates alone usually do the job. Pluto creeps along at a tiny fraction of a degree per day, and even Mars covers less than a degree. A birth time only matters if the opposition sits close to the edge of our 7 degree orb, or if one person's Mars sits in the last degree of a sign, which changes the axis reading.",
+    },
+    {
+      q: "Why do we keep fighting about money?",
+      a: "Money is one of the main ropes this opposition pulls on. One person tends to want freedom to spend now, the other wants control and a plan for later. Each casts the other as reckless or stingy. Taking turns running the budget, a year each, often ends the war, because each person learns firsthand why the other worried.",
     },
   ],
 };

@@ -164,5 +164,9 @@ export const SYNASTRY_MARS_CONJUNCT_PLUTO: AspectCopy = {
       q: "Can it work between friends or family?",
       a: "Yes. Between friends it often makes training partners, business partners or allies in a hard cause. In families it can show as a parent who pushes a child to excel, or as siblings who compete hard and defend each other just as hard. Respect for each person's own will keeps it healthy at any age and in any kind of bond.",
     },
+    {
+      q: "What does it do to shared money?",
+      a: "Money tends to become a stand in for power with this fusion. One partner may want full say over the accounts, while the other spends big to prove a point. Developed pairs turn the same force into a savings drive that shocks their friends, such as clearing a mortgage ten years early. Opening the books together every month, with both names on every account, keeps money a shared tool.",
+    },
   ],
 };

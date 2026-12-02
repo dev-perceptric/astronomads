@@ -150,5 +150,9 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
       q: "Do we need birth times to see it?",
       a: "In most cases, no. Pluto crawls so slowly that its position hardly changes in a day, and Mars shifts by less than one degree. A birth time earns its keep only when the square sits right at the edge of our 6 degree orb, or when Mars sits at the very end of a sign, which can change the mode reading.",
     },
+    {
+      q: "Does this square cause money fights?",
+      a: "It often does in its undeveloped form. The Mars person may spend on impulse, and the Pluto person may keep a secret stash or track every receipt. Each sees the other as the problem. Pairs who set simple money rules on a calm day, like a personal fund for each person and a shared limit for big buys, find the fights shrink and the savings grow.",
+    },
   ],
 };

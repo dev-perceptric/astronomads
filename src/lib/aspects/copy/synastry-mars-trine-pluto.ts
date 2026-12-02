@@ -128,8 +128,8 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
       a: "Our engine counts Mars trine Pluto in about 6 in 100 individual birth charts. For two people, the chance of your Mars sitting 120 degrees from their Pluto runs close to that, and counting both ways roughly doubles it. A trine within two degrees of exact is much rarer, and pairs who have one often describe their teamwork as uncanny.",
     },
     {
-      q: "Is the sexual chemistry strong?",
-      a: "Often, yes, in a deep and steady way. The trine is less dramatic than the conjunction or the square, yet many couples find it lasts longer. Desire grows from trust and stays warm over years, even through tired seasons like a new baby or a hard job. Keeping date nights and talking openly about wants helps it stay fresh.",
+      q: "How does the trine affect desire?",
+      a: "It makes desire deep and steady. The trine is less dramatic than the conjunction or the square, yet many couples find it lasts longer. Desire grows from trust and stays warm over years, even through tired seasons like a new baby or a hard job. Keeping date nights and talking openly about wants helps it stay fresh.",
     },
     {
       q: "Is it good for business partners?",
@@ -150,6 +150,10 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
     {
       q: "Do we need birth times?",
       a: "Dates of birth are usually plenty. Pluto barely budges from morning to night, and Mars covers less than a degree. You would need a birth time only if the trine sits near the edge of our 6 degree orb, or if Mars falls in the final degree of a sign, which could move it into another element.",
+    },
+    {
+      q: "How does this trine handle money?",
+      a: "Usually well. The pair save steadily and handle a money shock, like a car dying in January, without much panic. The Mars person earns and acts, and the Pluto person plans for the long haul. The blind spot is shared splurges. Because they agree so easily, a run of expensive dinners or gadgets can slip past both of them until the statement arrives.",
     },
   ],
 };

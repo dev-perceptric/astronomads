@@ -149,5 +149,9 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
       q: "Do we need birth times to see it?",
       a: "Birth dates are nearly always enough. Over a single day Pluto hardly shifts at all, and Mars travels well under one degree. A time of birth becomes useful only when the sextile sits close to the 4 degree edge of our orb, or when one person's Mars is in the last degree of its sign, which changes the element reading.",
     },
+    {
+      q: "Is this contact good for money?",
+      a: "It can be, once the pair act on it. The Pluto person tends to spot the undervalued thing, a cheap duplex in a rising area or a skill the market will pay for, and the Mars person makes the calls and does the legwork. Many pairs with this sextile build a side income together. The risk is talking about the plan for years and never opening the account.",
+    },
   ],
 };

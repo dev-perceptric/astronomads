@@ -101,14 +101,14 @@ export const SYNASTRY_VENUS_OPPOSITE_JUPITER: AspectCopy = {
     forB: [
       "On the undeveloped Jupiter side, the bond can feel like a cage with velvet walls. The Venus person offers love and comfort, yet you feel it holding you back from the life you want. You may pull away, filling your calendar with travel and projects. Or you may preach about freedom in a way that makes the Venus person feel small.",
       "You might also project your own longing for comfort onto them. Part of you wants to rest, to stay, to enjoy. Yet you call them shallow or materialistic for wanting those things. That judgment stings them, and it keeps you from admitting what you need.",
-      "Your path forward is to let yourself enjoy home. Sit with the Venus person on a slow evening without checking your phone. Let their pleasures in, and notice how they feed you. When you claim your own Venus side, you need less freedom from them, and your adventures become something you share rather than something you flee to.",
+      "What frees you is letting yourself enjoy home. Sit with the Venus person on a slow evening without checking your phone. Let their pleasures in, and notice how they feed you. When you claim your own Venus side, you need less freedom from them, and your adventures become something you share rather than something you flee to.",
     ],
   },
   growth: [
     "Balance is the craft this opposition asks for. Each of you holds one end of a wide arc, pleasure and closeness on one side, meaning and freedom on the other. The work is to honor both ends, in the relationship and inside yourselves. Start by naming what each of you needs, without judging the other's need as wrong.",
     "Plan your year with both poles in mind. Many couples with this aspect thrive with a simple rhythm: one adventure, one home project, one shared stretch each season. A month of saving for a trip, then a month of cozy weekends at home. When both people see their needs on the calendar, the tug of war loses its grip.",
     "Watch for projection. When you catch yourself judging your partner for being too free or too comfortable, ask whether part of you wants what they have. Then go get a little of it yourself. The Venus person might take a solo trip. The Jupiter person might learn to cook a long, slow meal. Each step toward the middle eases the pull.",
-    "Use your difference as a gift to others. Pairs with this aspect often make wonderful hosts for travelers, or teachers who blend comfort and challenge. Host a foreign student. Lead a community trip. Open your home to friends passing through. When the two ends of your seesaw work together for something larger, the developed side of the opposition becomes your shared strength.",
+    "Let each of you be the other's guide on home ground. Once a season, the Venus person plans a day of pure pleasure close to home: a long bath, a good bakery, a film in bed. Once a season, the Jupiter person plans a day of stretch: a new town, a lecture, a trail neither knows. Each follows the other's lead without complaint. Over the years these swapped days teach both ends of the seesaw, and the developed side becomes your shared strength.",
   ],
   bySign: [
     "Across Aries and Libra, the opposition pulls between self and partnership. Aries pulls toward bold solo action, and Libra pulls toward harmony and sharing. Take your Venus in Libra and their Jupiter in Aries. The Venus person wants an elegant dinner party for eight. The Jupiter person wants to spend the weekend training for a solo triathlon. The pull can be thrilling. The balance comes when the Jupiter person brings their courage home and the Venus person cheers loudly at the finish line.",
@@ -130,8 +130,8 @@ export const SYNASTRY_VENUS_OPPOSITE_JUPITER: AspectCopy = {
       a: "Venus pulls toward what is near and lovely. Jupiter pulls toward what is far and meaningful. The opposition puts these two urges on opposite ends of a seesaw. Each person's move affects the other. A planned rhythm of adventure and home time often settles the fight.",
     },
     {
-      q: 'We feel both the magnetic pull and the tug of war. Is that normal?',
-      a: "Yes. The developed and undeveloped traits belong to the same opposition, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Owning your own end of the seesaw is the first step.",
+      q: 'Is it strange to feel drawn together and pulled apart by the same person?',
+      a: "It is the most natural thing about an opposition. The developed pull and the undeveloped tug of war come from one aspect, and nearly every pair feels some of both, often in the same week. Age, stress, the friends and family around you and the effort you invest all change which one leads. Undeveloped is a starting point, never a verdict. Owning your own end of the seesaw is the first step.",
     },
     {
       q: 'What is projection, and why does it matter here?',

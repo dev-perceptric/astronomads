@@ -33,7 +33,7 @@ export const SYNASTRY_SUN_QUINTILE_MARS: AspectCopy = {
     },
     attraction: [
       'Attraction under Sun quintile Mars often grows from watching each other in action. The Mars person sees the Sun person lead a rehearsal or present a design, and something clicks. The Sun person sees the Mars person fix a stuck engine with total focus, grease up to the elbows, and feels a pull that catches them by surprise. Skill is attractive to this pair. Competence is a kind of flirting.',
-      'Romance often has a creative streak. Dates might mean painting pottery side by side, entering a chili cookoff as a team or building a fort out of couch cushions on a rainy Sunday. The pair likes to make something even when they relax. Gifts tend to be handmade: a mix of songs, a carved spoon, a framed sketch of the first place they kissed. Small, crafted things carry big feeling here.',
+      'Romance often has a creative streak. Dates might mean screen printing T shirts side by side, entering a chili cookoff as a team or building a fort out of couch cushions on a rainy Sunday. The pair likes to make something even when they relax. Gifts tend to be handmade: a mix of songs, a carved spoon, a framed sketch of the first place they kissed. Small, crafted things carry big feeling here.',
       'Desire stays fresh because the pair keeps surprising each other with new skills. One learns to cook Thai food, and the other learns to make the perfect cocktail to go with it. Over years, the romance becomes a series of shared creations, and each one adds a layer of closeness. The spark is less a sudden blaze and more a craftsman\'s fire, banked and steady, ready to roar when fed.',
     ],
     friendship: [
@@ -79,7 +79,7 @@ export const SYNASTRY_SUN_QUINTILE_MARS: AspectCopy = {
       'Early in a bond, the undeveloped quintile can make the pair try too hard to impress. Each shows off their skills, hoping to win the other. The effort feels forced. Relaxing, laughing at mistakes and making something silly together, like a terrible birthday cake for a friend, helps them see each other as people instead of performers.',
     ],
     friendship: [
-      'Friends with an undeveloped quintile often have big plans and small results. They dream up a podcast, a comic book or a startup, and the ideas stay in a notebook. Each waits for the other to start. Months pass, and the excitement fades. They still enjoy each other, but a sense of missed chance hangs over the friendship.',
+      'Friends with an undeveloped quintile often have big plans and small results. They dream up a board game, a comic book or a startup, and the ideas stay in a notebook. Each waits for the other to start. Months pass, and the excitement fades. They still enjoy each other, but a sense of missed chance hangs over the friendship.',
       'Harsh critique can damage the bond. One friend shares a poem, and the other points out every weak line. The feedback might be accurate, but it lands like a slap. The first friend stops sharing. Over time, the friendship loses its creative spark. Kinder critique, with praise first and one clear note, keeps the gift alive.',
       'In families, the undeveloped side might look like a parent who pushes a child too hard in music or sports. The parent\'s Mars drives the child\'s Sun toward excellence, and the child starts to feel loved only for performance. Letting the child choose their own craft, and praising effort as much as results, turns the pressure back into shared joy.',
     ],

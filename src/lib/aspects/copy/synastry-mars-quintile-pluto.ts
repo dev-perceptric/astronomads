@@ -120,11 +120,11 @@ export const SYNASTRY_MARS_QUINTILE_PLUTO: AspectCopy = {
       a: "Our engine finds Mars quintile Pluto in about 2 or 3 in 100 single birth charts. Between two people, the chance of your Mars sitting 72 degrees from their Pluto runs in a similar range for one direction, and counting both directions roughly doubles it. The tight 2 degree orb is what keeps it uncommon, and it is why so few people have heard of it.",
     },
     {
-      q: "Is it a strong contact?",
+      q: "How strongly will we feel it?",
       a: "It is subtle compared with a conjunction or a square, yet it can be very powerful in the right setting. It shows most clearly when the pair work on something together, like a band, a startup or a stage show. Pairs who never make anything together may barely feel it, and then wonder why other people call them a great team.",
     },
     {
-      q: "Is the physical chemistry strong?",
+      q: "What does it do for physical chemistry?",
       a: "It can be inventive and lasting. The quintile adds curiosity and play to the deep intensity of Mars and Pluto. Many pairs say intimacy feels like a shared art they keep learning, with new ideas even after many years. It works best when both people stay honest and keep their games friendly instead of strategic.",
     },
     {
@@ -142,6 +142,14 @@ export const SYNASTRY_MARS_QUINTILE_PLUTO: AspectCopy = {
     {
       q: "Do we need birth times to see it?",
       a: "Sometimes. The quintile has a tight 2 degree orb, and Mars can move more than half a degree in a single day. If the contact sits near the edge of that orb, a birth time helps confirm it is really there. Pluto barely moves, so the birth date alone places it well enough for this check.",
+    },
+    {
+      q: "Is Mars quintile Pluto a good or bad sign?",
+      a: "Mostly a good one, with a catch. It points to a shared talent for shaping intensity into skill, which can make a couple, a pair of friends or business partners unusually creative together. The catch is that talent pointed at each other turns into mind games and cutting wit. Aimed at a shared project, it becomes one of the more rewarding links two charts can have.",
+    },
+    {
+      q: "Can it help us earn money together?",
+      a: "It can, especially through a craft or a creative business. Pairs with this quintile often do well with something that has their own stamp on it, such as a small brand, a design studio or a food stall with a cult following. The Mars person sells and builds, and the Pluto person shapes the product and the strategy. Perfectionism is the main money risk, since a product kept forever in testing earns nothing.",
     },
   ],
 };
