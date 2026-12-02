@@ -55,7 +55,7 @@ export const MOON_BIQUINTILE_URANUS: AspectCopy = {
     overview: [
       'Under strain, the bi-quintile may stay hidden for a long time. Its gifts are subtle, and they often need years of living to show up. In your younger years, you may only feel the restless side of Uranus, without the wisdom that comes later. That can be frustrating, as if you were promised a gift that keeps getting delayed in the mail.',
       'Another strain is doubting your own way of living. Your path may look unusual, and family or friends may question it. You might hide your odd ideas about home and family to fit in. Over time, that hiding can make you feel cut off from your own talent.',
-      'The way back is patience and trust. Notice the small ways you have already turned change into comfort. Write them down. You may find that the gift has been growing all along, just below the surface, waiting for you to claim it.',
+      'The way back is patience and trust. Notice the small ways you have already turned change into comfort, like the first night in a new place when you made tea and hung one picture. Write them down. You may find that the gift has been growing all along, just below the surface, waiting for you to claim it.',
     ],
     lines: {
       love: 'Slow to trust closeness, with old patterns of distance that take years to soften.',
@@ -77,17 +77,17 @@ export const MOON_BIQUINTILE_URANUS: AspectCopy = {
     ],
     feelings: [
       'Inside, strain can feel like an old restlessness that never quite settles. Even when life is calm, you may sense that something should change. A person in their twenties might change apartments four times in three years and still feel unsettled. In younger years, this feeling can lead to sudden choices you later regret.',
-      'Try giving the restlessness a creative outlet. Rearrange a room or plan a trip a year away. These small moves let the feeling breathe without tearing down what you have built. Over time, the restlessness turns into a steady source of fresh ideas.',
+      'Try giving the restlessness a creative outlet. Rearrange a room or plan a trip a year away. Take a class in something you know nothing about. These small moves let the feeling breathe without tearing down what you have built. Over time, the restlessness turns into a steady source of fresh ideas.',
     ],
     actions: [
       'In action, the strain is waiting too long or moving too fast, with little in between. You may hold back from change for years, then make a sudden leap that shocks everyone. A person might stay in a job they dislike for a decade, then quit by text on a Monday morning. The talent of this aspect lies in finding the middle path.',
-      'Practice small steps toward big goals. If you dream of a different life, start with one change this year. Let it settle. Then take the next. The bi-quintile rewards this kind of steady, patient building, and the results often surprise you later.',
+      'Practice small steps toward big goals. If you dream of a different life, start with one change this year. Let it settle for a few months. Then take the next, and the next. The bi-quintile rewards this kind of steady, patient building, and the results often surprise you later.',
     ],
   },
   growth: [
     'The main lesson of Moon bi-quintile Uranus is patience with your own gift. It may take years to see clearly, and that is part of its nature. Notice the times you have turned change into comfort, even in small ways, and trust that the skill is growing.',
-    'Share what you learn. People going through upheaval can benefit from your experience, even if you feel you are still learning. A kind word to a friend facing a divorce or a move might be exactly what helps them find their feet again.',
-    'Let your life look the way it needs to. Your home and your family may differ from the usual picture, and that is fine. The bi-quintile shines when you stop trying to fit a mold and start building what truly works for you.',
+    'Share what you learn. People going through upheaval can benefit from your experience, even if you feel you are still learning. A kind word to a friend facing a divorce or a move might be exactly what helps them find their feet again. You know the road because you have walked it.',
+    'Let your life look the way it needs to. Your home and your family may differ from the usual picture, and that is fine. The bi-quintile shines when you stop trying to fit a mold and start building what truly works for you. A Sunday supper for neighbors in place of a big family dinner can be just as warm.',
     'Last, look forward to the later chapters. This aspect often brings its best gifts in midlife and beyond. The scraps of every change you have lived through can become a warm, original life, and you may find your greatest comfort in the years when others expect to slow down.',
   ],
   faq: [

@@ -52,14 +52,14 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     ],
     forB: [
       "For the Ascendant person, the Pluto person feels like solid ground under your feet. You feel more like yourself around them, and more willing to be seen. A bold new haircut or a first night on stage feels possible with them in the room. Their calm becomes your calm, and you carry it with you when you leave.",
-      "Over time you notice you carry yourself differently. People at work listen more when you speak. Strangers seem to trust you faster. You may never trace it back to this bond, yet the Pluto person's steady presence helped build it, one easy evening at a time.",
+      "Over time you notice you carry yourself differently. People at work listen more when you speak. Strangers seem to trust you faster. You may never trace it back to this bond, yet the Pluto person's steady presence helped build it, one easy evening at a time. Friends who knew you before may say you finally look comfortable in your own skin.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the trouble with this trine is ease itself. Because the bond flows so well, both people may take it for granted. They stop putting in effort. The depth Pluto offers sits unused, like a gym membership paid every month and left untouched.",
+      "Under strain, the trouble with this trine is ease itself. Because the bond flows so well, both people may take it for granted. They stop putting in effort. The depth Pluto offers sits unused, like a gym membership paid every month and left untouched. Years can pass this way, pleasant and a little flat.",
       "The Pluto person's influence can also work in the background, shaping the Ascendant person without either one noticing. The Ascendant person may slowly take on the Pluto person's tastes and views, and later wonder where their own went. Ease can hide a pull that runs very deep, and a trine gives no warning bells.",
-      "The way back is attention. Notice the gift and use it on purpose. Ask what each person is learning from the other, and what each one still wants to learn. A trine that gets attention turns from a comfortable habit into a living source of growth.",
+      "The way back is attention. Notice the gift and use it on purpose. Ask what each person is learning from the other, and what each one still wants to learn. A trine that gets attention turns from a comfortable habit into a living source of growth. Even a short weekly talk about it can make the difference.",
     ],
     lines: {
       attraction: 'Comfort that slides into routine, and passion left on low.',
@@ -72,10 +72,10 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       "Among friends, strain can look like too much leaning. The Ascendant friend may call the Pluto friend before every hard choice and stop trusting their own gut. The Pluto friend may enjoy being needed, so the pattern grows. Both lose something, since a friendship of equals runs stronger and lasts longer.",
-      "The fix is a gentle step back. The Ascendant friend can make one choice alone and report the result. The Pluto friend can cheer the choice, even if they would have chosen something else. Small steps like these rebuild balance, and the friendship feels fresher for it.",
+      "The fix is a gentle step back. The Ascendant friend can make one choice alone and report the result. The Pluto friend can cheer the choice, even if they would have chosen something else. Small steps like these rebuild balance, and the friendship feels fresher for it. The Ascendant friend also gets a little taller in their own eyes.",
     ],
     conflict: [
-      "Fights under strain are rare for a bad reason. Both people avoid them. Problems get smoothed over with a joke or a hug, and the real issue stays buried. Months later, a small spark can set off a big fire, because all that buried fuel is still there waiting.",
+      "Fights under strain are rare for a bad reason. Both people avoid them. Problems get smoothed over with a joke or a hug, and the real issue stays buried. Months later, a small spark can set off a big fire, because all that buried fuel is still there waiting. The blowup then shocks both people, since things looked so calm.",
       "The repair is to talk about small things while they are small. Pick a regular time, like a Sunday walk, to bring up anything that bugs either person. The trine makes these talks easy once they start. The trick is starting them, and after the first few, both people look forward to the walk.",
     ],
     longRun: [
@@ -84,7 +84,7 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Pluto person, strain can feel like being taken for granted. You give strength and depth, and the Ascendant person accepts it without much thanks. Or you may slip into shaping their life by habit, and feel guilty when you finally notice. Both leave you feeling a bit lonely inside a warm bond.",
-      "Your way forward is to say what you need too. Ask for attention, and ask for growth on both sides. Notice when you steer, and step back. Your power stays a gift when you offer it openly and let the Ascendant person decide what to do with it.",
+      "Your way forward is to say what you need too. Ask for attention, and ask for growth on both sides. Notice when you steer, and step back. Your power stays a gift when you offer it openly and let the Ascendant person decide what to do with it. Being open about your own needs also shows them how to voice theirs.",
     ],
     forB: [
       "For the Ascendant person, strain feels like losing your own edge. Life with the Pluto person is so comfortable that you stop pushing yourself. You may borrow their strength until you forget how to find your own. A hard week without them can feel shaky, and that shakiness is a sign.",
@@ -115,7 +115,7 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Pluto trine Ascendant good for marriage?',
-      a: "It is one of the gentler Pluto contacts, and it supports deep trust and lasting loyalty. Many long marriages carry it. Like any trine, it works best when both people use it on purpose, through shared growth and honest talks. Look at Moon, Venus and Saturn contacts too for the full picture.",
+      a: "It is one of the gentler Pluto contacts, and it supports deep trust and lasting loyalty. Many long marriages carry it. Like any trine, it works best when both people use it on purpose, through shared growth and honest talks. Look at Moon and Saturn contacts too for the full picture.",
     },
     {
       q: 'Can a trine be too easy?',
@@ -123,7 +123,7 @@ export const SYNASTRY_PLUTO_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter who has the Pluto?',
-      a: "Yes. The Pluto person usually gives depth and strength, and the Ascendant person usually receives it and grows. If the contact runs both ways, with your Pluto trine their Ascendant and their Pluto trine yours, the support flows in both directions. That double contact is common between people born a few years apart with rising signs in matching elements.",
+      a: "Yes. The Pluto person usually gives depth and strength, and the Ascendant person usually receives it and grows. If the contact runs both ways, with your Pluto trine their Ascendant and their Pluto trine yours, the support flows in both directions. That double contact can happen between people born a few years apart, when both rising signs sit in the element that trines their shared Pluto sign.",
     },
   ],
 };
