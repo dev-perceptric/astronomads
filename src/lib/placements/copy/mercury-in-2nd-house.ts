@@ -46,7 +46,7 @@ export const MERCURY_IN_2ND_HOUSE: PlacementCopy = {
       "Read one short guide on a money topic you have been avoiding, such as pensions, index funds or how interest on a credit card is worked out. Take notes in your own words. Then explain it to a friend over coffee. Teaching it locks the knowledge in, and this placement tends to keep for life whatever it has managed to explain once.",
     ],
     feelings: [
-      "Sunday evening, kettle on, a school cook opens her bank app, checks the week and moves a small amount into savings. She feels a clear, warm satisfaction, the same feeling some people get from a clean kitchen. Inside, all this feels steady. You think things through until they make sense, and that sense of order lets your body relax.",
+      "Sunday evening, kettle on, a school cook opens her bank app, checks the week and moves a small amount into savings. She feels a clear, warm satisfaction, the same feeling some people get from a clean kitchen. Inside, all this feels steady. You think things through until they make sense, and that sense of order lets your body relax. On those nights, sleep tends to come easily.",
       "Part of the calm comes from knowing what matters to you. You can spend freely on good boots or fresh bread and feel no guilt, because they fit your values, while skipping the trendy thing everyone else is buying. That clear inner list keeps envy low. When friends show off a new purchase, you can be happy for them without feeling poorer yourself.",
       "Make a short list of five things you own that bring you real joy, then mark the price of each, roughly, next to it. Many people with this placement find that the cheapest items rank highest: a mug from a grandparent, a library card, a pair of old jeans. Keep the list somewhere you will see it on a low day. It reminds you where contentment actually comes from.",
     ],
@@ -59,7 +59,7 @@ export const MERCURY_IN_2ND_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       "It is past midnight and a man with an undeveloped 2nd house Mercury has spent three hours reading reviews of two kettles that differ by six dollars. He has opened eleven tabs, watched two videos and still has no kettle. The undeveloped side turns careful thought into worry. Every buy becomes a test, and the fear of choosing wrong costs more time and calm than any price difference ever could.",
-      "This side gets louder when Mercury sits in a mutable sign like Gemini or Pisces, or when Saturn squares it, adding fear of loss. It gets softer with a fire sign on the 2nd cusp, which adds a willingness to decide and move on. A Jupiter opposition can swing things the other way, so you overspend on a big idea and then worry afterward. Either way, the mind loops instead of landing.",
+      "Worry like this grows when Mercury sits in a mutable sign like Gemini or Pisces, or when Saturn squares it, adding fear of loss. It gets softer with a fire sign on the 2nd cusp, which adds a willingness to decide and move on. A Jupiter opposition can swing things the other way, so you overspend on a big idea and then worry afterward. Either way, the mind loops instead of landing.",
       "Give yourself a ten minute limit on research for any purchase under a set amount, and use a kitchen timer to hold the line. When it rings, choose the best option you have found and buy it, or walk away. The first few tries may feel uncomfortable. That discomfort is your mind learning that good enough is safe, and that time has value too.",
     ],
     lines: {

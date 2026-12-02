@@ -11,7 +11,7 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     strained: ["overwork", "saying yes to every task", "health excess", "fussing over details", "burnout", "martyr mode", "a cabinet of supplements", "rigid routines"],
   },
   description: [
-    "Jupiter, the largest planet, rules growth. It shows where you are lucky, where you find faith and where you tend to stretch past your limits. It takes about twelve years to travel the zodiac, so it spends roughly a year in each sign. That makes the sign a shared feature of your birth year. The house is set by your birth time, and it tells you where in your life Jupiter actually lands.",
+    "Jupiter, the largest planet, rules growth. It marks your luck, your faith and the places where you stretch past your limits. It takes about twelve years to travel the zodiac, so it spends roughly a year in each sign. That makes the sign a shared feature of your birth year. The house is set by your birth time, and it tells you where in your life Jupiter actually lands.",
     "Daily life belongs to the 6th house. It covers your job and your tasks, your health and your habits, the coworkers you see every day, the pets you care for and the service you give. It is a cadent house, a place of skill and adjustment. Its natural sign is Virgo. Tradition named it a house of Bad Fortune, a place of toil and illness, and gave it to Mars as his joy.",
     "Jupiter in such a working house can feel like a big guest in a small kitchen. Tradition also finds Jupiter uneasy in Virgo, the natural sign of this house, because Virgo is one of its signs of detriment: Jupiter loves the wide view and Virgo loves the fine print. Yet this mix holds a real gift. Jupiter softens the grind, brings helpers and good jobs, and helps the body heal. It turns duty into a source of meaning.",
     "Where Jupiter sits by sign shifts the tone of your workday. In Sagittarius or Pisces, its home signs, work feels like a calling and service comes from faith. In Cancer, where it is exalted, you care for coworkers like family. In Capricorn, its sign of fall, you work hard and expect a lot, often of yourself first. In Gemini or Virgo, the detriment doubles, and the gift for detail grows sharp, sometimes too sharp. Mercury, ruler of Virgo, and any aspect from Saturn shape how steady your routines feel.",
@@ -47,7 +47,7 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     feelings: [
       "Five in the afternoon, and you cross the last item off a handwritten list on your desk. The pen makes a satisfying scratch. You lean back, take a deep breath and feel a calm that lasts all evening. For people with this placement, a day of useful work is a source of peace. Feeling helpful and capable is how you feel well.",
       "Habits are your emotional anchor. A morning walk, a cup of tea at the same time, a tidy desk: these keep your mood steady. A Moon in an earth sign makes this even stronger. A Saturn aspect gives a sense of order that feels safe. Jupiter in Pisces adds a spiritual side to service, so helping others can feel like prayer.",
-      "With time, many people with this placement learn that rest is part of good work. The calmest years often come when they build routines that include play and rest as well as tasks. Add one restful habit to your day this week, like ten minutes of stretching or a short walk after lunch, and notice how it changes your mood.",
+      "Over the years, a lot of people with this placement discover that rest is part of good work. The calmest years often come when they build routines that include play and rest as well as tasks. Add one restful habit to your day this week, like ten minutes of stretching or a short walk after lunch, and notice how it changes your mood.",
     ],
     actions: [
       "The shelter has a scruffy gray cat with one torn ear that nobody wants. You visit three times, fill out the forms and bring him home in a cardboard carrier. On Thursday evenings, you sort cans at the local food bank. Acts of service, for people and animals, are how this placement grows. Your hands are rarely still, and they tend to be helping.",
@@ -73,7 +73,7 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     ],
     career: [
       "In the team meeting, your manager asks who can cover a coworker's project while she is out. Your hand goes up. You are already covering two other tasks, running the new hire training and answering client calls. By the end of the month, you are exhausted, snapping at people and making mistakes you never used to make. Burnout often comes to this placement wrapped as kindness.",
-      "Jupiter in Capricorn or Virgo may tie your worth to how much you do. A Mars square can make you push through exhaustion. A Neptune aspect may make it hard to say no to anyone who needs you. A Saturn aspect can help you set limits, though it may first show as fear of letting people down.",
+      "Jupiter in Capricorn or Virgo may tie your worth to how much you do. A Mars square can make you push through exhaustion. A Neptune aspect may make it hard to say no to anyone who needs you. Saturn in aspect can teach you limits, after a first round of fear about letting people down.",
       "Most workplaces will take as much as you give. People with this placement grow when they learn to say, I can do that next week, or, I have no room for that right now. Practice one of those lines on the next request, and watch how little the world falls apart when you use it.",
     ],
     money: [
@@ -101,7 +101,7 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: "What does Jupiter in the 6th house mean?",
-      a: "It means Jupiter sat in your 6th house, the house of work, health, habits and service, when you were born. You likely find luck and meaning in daily work, good habits and helping others. Coworkers and jobs tend to come your way. The challenge is overwork, health worry or routines that grow too rigid.",
+      a: "The planet of growth landed in your 6th house, the house of work, health, habits and service, at your birth. You likely find luck and meaning in daily work, good habits and helping others. Coworkers and jobs tend to come your way. The challenge is overwork, health worry or routines that grow too rigid.",
     },
     {
       q: "Is Jupiter in the 6th house good for health?",
@@ -129,15 +129,15 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: "What happens at my Jupiter return with Jupiter in the 6th house?",
-      a: "Around ages 12, 24, 36, 48 and 60, Jupiter returns to its birth spot. With Jupiter in the 6th house, these years often bring a new job, a new health habit or a pet. Work may grow or shift. It is a good time to improve your routines and look for work that feels meaningful.",
+      a: "Jupiter returns to its birth position about once every twelve years. In the 6th house, those years, near 12, 24, 36, 48 and 60, often bring a new job, a fresh health habit or a pet that changes your routine. Work may grow or shift direction. Use the year to clean up your daily habits and look for work that feels meaningful.",
     },
     {
       q: "How do I find out what house my Jupiter is in?",
-      a: "You need your exact birth time and birth place. The houses depend on the time of day, and they shift about every two hours. Enter your details in our free birth chart and look for the Jupiter symbol in the house band. A birth certificate or hospital record usually gives the most accurate time.",
+      a: "You need the hour and minute you were born, plus the town. Houses are built from the horizon at that moment, so they shift fast through the day. Put those details into our free birth chart, then find the Jupiter symbol in the house band or read the positions list beside the wheel. A hospital record is often more exact than family memory.",
     },
     {
       q: "What if my Jupiter is in the 6th house near the Descendant?",
-      a: "A planet close to the next house cusp often colors that house too. Jupiter late in the 6th house, near the Descendant, may tie your work to partners and one to one bonds. You might meet a partner at work or build a career with a business partner. Read the 7th house page as well.",
+      a: "Jupiter in the final degrees of the 6th already brushes the 7th. Jupiter late in the 6th house, near the Descendant, may tie your work to partners and one to one bonds. You might meet a partner at work or build a career with a business partner. Read the 7th house page as well.",
     },
   ],
 };

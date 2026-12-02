@@ -109,7 +109,7 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
     },
     {
       q: "Is Jupiter in the 2nd house good for money?",
-      a: "Yes, it is one of the classic signs of money luck. Jupiter brings growth to whatever house it sits in, and the 2nd house is the house of income and savings. Luck works best when paired with steady habits. Without a plan, the same Jupiter can bring overspending or clutter.",
+      a: "Yes. Astrologers have long read Jupiter here as a mark of money luck. Jupiter brings growth to whatever house it sits in, and the 2nd house is the house of income and savings. Luck works best when paired with steady habits. Without a plan, the same Jupiter can bring overspending or clutter.",
     },
     {
       q: "Can Jupiter in the 2nd house be developed and undeveloped at the same time?",
@@ -129,11 +129,11 @@ export const JUPITER_IN_2ND_HOUSE: PlacementCopy = {
     },
     {
       q: "How do I find which house Jupiter is in?",
-      a: "You need your exact birth time and birth place. The houses depend on the time you were born, and they shift about every two hours. Enter your details in our free birth chart and look for the Jupiter symbol in the house band. A birth certificate or hospital record usually gives the most accurate time.",
+      a: "Your birth time decides it. Two babies born on the same day in the same city can have Jupiter in different houses if they arrive a few hours apart. Ask a parent, check a hospital bracelet or a baby book, then put the time and place into our free birth chart. Look for the Jupiter symbol in the numbered ring.",
     },
     {
       q: "What if my Jupiter is in the 2nd house near the 3rd house cusp?",
-      a: "A planet near the next house cusp often colors that house too. Jupiter late in the 2nd house, close to the 3rd, may tie your income to talking, writing, teaching or local trade. Read the 3rd house page as well. Many people find their money comes through words and ideas when Jupiter sits on that line.",
+      a: "Planets sitting a degree or two before a house line tend to borrow from the next house. Jupiter late in the 2nd house, close to the 3rd, may tie your income to talking, writing, teaching or local trade. Read the 3rd house page as well. Many people find their money comes through words and ideas when Jupiter sits on that line.",
     },
   ],
 };

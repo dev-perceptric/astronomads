@@ -101,7 +101,7 @@ export const JUPITER_IN_1ST_HOUSE: PlacementCopy = {
   faq: [
     {
       q: "What does Jupiter in the 1st house mean?",
-      a: "It means Jupiter sat in your first house, the house of the self, when you were born. You likely come across as warm, upbeat and generous, and your luck tends to grow when you put yourself forward. It can also point to a big appetite for life, so balance is part of the lesson. The sign on your Ascendant shapes the style of that warmth.",
+      a: "When you were born, Jupiter sat in the first house, the house of the self. You likely come across as warm, upbeat and generous, and your luck tends to grow when you put yourself forward. It can also point to a big appetite for life, so balance is part of the lesson. The sign on your Ascendant shapes the style of that warmth.",
     },
     {
       q: "Does Jupiter in the 1st house make you gain weight?",
@@ -125,11 +125,11 @@ export const JUPITER_IN_1ST_HOUSE: PlacementCopy = {
     },
     {
       q: "How do I know which house my Jupiter is in?",
-      a: "You need your exact birth time and birth place. Jupiter stays in one sign for about a year, but the houses turn with the Earth every day, so Jupiter moves into a new house about every two hours. Enter your details in our free birth chart and look for the Jupiter symbol in the house band. A birth certificate or hospital record is the best source for the time.",
+      a: "Start with your birth certificate, since the hour and minute matter. Jupiter lingers about a year in one sign, yet the houses wheel past every two hours or so as the Earth turns. Type your date, time and town into our free birth chart. The house band on the wheel shows where Jupiter landed, and the positions list names the house in words.",
     },
     {
       q: "What happens at my Jupiter return with Jupiter in the 1st house?",
-      a: "Around ages 12, 24, 36, 48 and 60, Jupiter comes back to its birth spot. With Jupiter in the 1st house, these years often bring a new look, a new start or a boost in confidence. People may notice you more. It is a good time to launch something under your own name, and a good time to check your health habits too.",
+      a: "Jupiter takes about twelve years to circle back to where it stood when you were born, so the returns land near ages 12, 24, 36, 48 and 60. With Jupiter in the 1st house, these years often bring a new look, a fresh start or a burst of confidence. People notice you more. Launch something under your own name, and check your health habits while you are at it.",
     },
     {
       q: "What if my Jupiter is in the 12th house but close to my Ascendant?",

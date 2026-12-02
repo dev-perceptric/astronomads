@@ -59,7 +59,7 @@ export const MERCURY_IN_4TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       "Before every big meeting, a woman with an undeveloped 4th house Mercury hears her father's voice asking, 'Who do you think you are?' She is forty years old and a senior manager, yet the old phrase still tightens her throat. Left alone, the undeveloped side keeps replaying family scripts, the words and tones of childhood, as if they were still true today, and those old voices can drown out her own.",
-      "This side gets louder with Cancer or Scorpio on the IC, which hold on to memory, or when Saturn makes hard aspects to Mercury, adding an inner critic that sounds like a strict parent. It softens with air signs on the IC, which add distance. A Jupiter square can swing the other way, making family stories bigger than life, so the past feels like a legend you can never live up to.",
+      "The echo grows with Cancer or Scorpio on the IC, both signs that hold on to memory, and again when Saturn makes hard aspects to Mercury, adding an inner critic that sounds like a strict parent. It softens with air signs on the IC, which add distance. A Jupiter square can swing the other way, making family stories bigger than life, so the past feels like a legend you can never live up to.",
       "Write down one sentence you often hear in your head when you feel small, and next to it write whose voice it really is. Then write a new sentence in your own voice, one you would say to a friend. Read the new one aloud each morning for a week. Old scripts lose their grip when they meet a fresh one you chose for yourself.",
     ],
     lines: {
@@ -74,7 +74,7 @@ export const MERCURY_IN_4TH_HOUSE: PlacementCopy = {
     ],
     career: [
       "At team meetings, a senior analyst sits silent while colleagues share half formed ideas. At home that evening, she writes out a brilliant solution and never sends it. Her boss thinks she has little to offer. This is the undeveloped 4th house Mercury at work. It keeps its best thinking for the private sphere and struggles to speak up in public, so talent stays hidden.",
-      "This pattern is louder with Cancer, Pisces or Scorpio on the IC, which favor privacy. Leo or Aries there helps, adding confidence. A Saturn aspect can bring fear of judgment from authority figures, echoing an old parent. A Jupiter aspect may push you the other way, into overworking from home with no clear line between job and family. The laptop stays open on the kitchen table through dinner, and both worlds suffer for it.",
+      "Privacy loving signs on the IC, such as Cancer, Pisces or Scorpio, deepen the habit. Leo or Aries there helps, adding confidence. A Saturn aspect can bring fear of judgment from authority figures, echoing an old parent. A Jupiter aspect may push you the other way, into overworking from home with no clear line between job and family. The laptop stays open on the kitchen table through dinner, and both worlds suffer for it.",
       "Share one idea in a meeting, or by email, within a day of having it, before you can talk yourself out of it. Start small: a suggestion about a process, a question about a plan. Each time you speak up and the sky stays in place, the private mind grows more comfortable in public. Your best thinking deserves to leave the kitchen table.",
     ],
     money: [

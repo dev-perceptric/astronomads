@@ -52,7 +52,7 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
     actions: [
       "The sibling group chat lights up when you share news, and you are the one who remembers every birthday. When the street needs a cleanup day, you print flyers, knock on doors and end up with thirty neighbors holding trash bags on a Saturday morning. Small local acts are your way of making the world kinder, one block at a time.",
       "Jupiter in a fire sign makes you start these projects with gusto. In an earth sign, you see them through. A Mars aspect gives energy for running around town. A Saturn aspect makes you the steady organizer people rely on year after year. Jupiter in Libra may cast you as the peacemaker between siblings or neighbors.",
-      "These ties tend to deepen with time. The cousin you kept texting through a hard year becomes your closest friend. The neighbor you met at the cleanup ends up watering your plants every summer. Many people with this placement find that their richest support comes from the people closest by, built through hundreds of small chats nobody else bothered to have.",
+      "These ties tend to deepen with time. The cousin you kept texting through a hard year becomes your closest friend. The neighbor you met at the cleanup ends up watering your plants every summer. For a lot of people with this placement, the richest support comes from the people closest by, built through hundreds of small chats nobody else bothered to have.",
     ],
   },
   strained: {
@@ -101,11 +101,11 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
   faq: [
     {
       q: "What does Jupiter in the 3rd house mean?",
-      a: "It means Jupiter sat in your 3rd house, the house of talk, learning, siblings and neighbors, when you were born. You likely have a curious mind, a way with words and luck that comes through people nearby. It can also mean a habit of talking too much or spreading yourself thin. Focus and listening help this placement grow.",
+      a: "Your Jupiter fell in the 3rd house, the house of talk, learning, siblings and neighbors. You likely have a curious mind, a way with words and luck that comes through people nearby. It can also mean a habit of talking too much or spreading yourself thin. Focus and listening help this placement grow.",
     },
     {
       q: "Is Jupiter in the 3rd house good for writers?",
-      a: "Yes, it is one of the classic signs of a writer, speaker or teacher. Jupiter in the 3rd house brings a gift for words and a love of ideas. It helps you explain big things in plain language. A strong Mercury makes it even better. The main challenge is finishing projects, so a steady routine helps.",
+      a: "Very much so. Few placements suit a writer, speaker or teacher better. Jupiter in the 3rd house brings a gift for words and a love of ideas. It helps you explain big things in plain language. A strong Mercury makes it even better. The main challenge is finishing projects, so a steady routine helps.",
     },
     {
       q: "What does Jupiter in the 3rd house say about siblings?",
@@ -125,15 +125,15 @@ export const JUPITER_IN_3RD_HOUSE: PlacementCopy = {
     },
     {
       q: "Do I need a birth time to know if Jupiter is in my 3rd house?",
-      a: "Yes. Jupiter's sign is the same for everyone born in about the same year, but its house depends on your exact birth time and place. The houses shift about every two hours. Enter your details in our free birth chart and look for the Jupiter symbol in the house band. A birth certificate is the best source for your time.",
+      a: "Yes. Your classmates share your Jupiter sign, but the house is set by the minute you arrived and the town you were born in, because the houses rotate about once every two hours. A guessed time can push Jupiter into the 2nd or 4th by mistake. Use the time on your birth record in our free chart for the clearest answer.",
     },
     {
       q: "What happens at my Jupiter return with Jupiter in the 3rd house?",
-      a: "Around ages 12, 24, 36, 48 and 60, Jupiter returns to its birth spot. With Jupiter in the 3rd house, these years often bring a new course, a writing project, a move to a new neighborhood or a closer bond with a sibling. Your mind feels hungry. It is a good time to start learning something new.",
+      a: "Every twelve years or so Jupiter reaches its birth degree again. For a 3rd house Jupiter, those years, close to your 12th, 24th, 36th, 48th and 60th birthdays, tend to bring a new course, a writing project, a move to a new street or a closer bond with a sibling. Your mind feels hungry, so feed it with one subject you have wanted to learn for years.",
     },
     {
       q: "What if my Jupiter sits in the 3rd house close to the IC?",
-      a: "A planet near the next house cusp often colors that house too. Jupiter late in the 3rd house, close to the IC, may tie your talk and learning to home and family. You might teach from home, write about your roots, or keep the family stories alive. Read the 4th house page as well to see what fits.",
+      a: "When Jupiter sits just before the IC, it leans into the 4th house as well. Jupiter late in the 3rd house, close to the IC, may tie your talk and learning to home and family. You might teach from home, write about your roots, or keep the family stories alive. Read the 4th house page as well to see what fits.",
     },
   ],
 };

@@ -59,7 +59,7 @@ export const MERCURY_IN_6TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       "At midnight, a man with an undeveloped 6th house Mercury types his headache into a search engine. Forty minutes later he has read about six rare conditions and is sure he has two of them. He sleeps badly and wakes with a worse headache. Undeveloped, this placement aims its sharp attention at worry, collecting details that frighten instead of details that help.",
-      "This side gets louder with Virgo or Pisces on the 6th cusp, or when Mercury squares Neptune, which blurs facts with fear. It softens with fire signs there, which push you to act instead of loop. A Saturn aspect can add a fear of falling short at work, so you overwork to stay safe. A Jupiter aspect may swing the other way: taking on more tasks than any one person could finish.",
+      "Virgo or Pisces on the 6th cusp feeds the worry habit, as does a square from Neptune, which blurs facts with fear. It softens with fire signs there, which push you to act instead of loop. A Saturn aspect can add a fear of falling short at work, so you overwork to stay safe. A Jupiter aspect may swing the other way: taking on more tasks than any one person could finish.",
       "Next time a worry about your health or work starts to spin, write the worry on paper and next to it one fact you know for sure. If you still feel worried in a day, call a professional instead of searching again. This small rule sends the busy mind toward real answers and away from the late night spiral that feeds on itself.",
     ],
     lines: {
@@ -68,7 +68,7 @@ export const MERCURY_IN_6TH_HOUSE: PlacementCopy = {
       money: 'Spends on health fixes and gadgets, then worries about every bill.',
     },
     love: [
-      "A woman with this placement watches her partner load the dishwasher and, before she can stop herself, moves three plates and explains the right way to stack bowls. He walks out of the kitchen. She meant to help. The undeveloped side corrects, advises and fixes, until the partner feels like a project instead of a person.",
+      "A woman with this placement watches her partner load the dishwasher and, before she can stop herself, moves three plates and explains the right way to stack bowls. He walks out of the kitchen. She meant to help. The undeveloped side corrects, advises and fixes, until the partner feels like a project instead of a person. The love is real; it simply arrives as a correction.",
       "The habit grows from fear more than from judgment. When life feels out of control, a messy kitchen or a missed bill can feel like a small emergency, and correcting it brings relief. The partner, though, hears only criticism. Underneath, you are asking for safety and order. Saying that plainly, such as 'I feel anxious when the kitchen is messy', lets your partner help instead of defend.",
       "Before you offer advice to someone you love, ask one question: 'Do you want help or just to vent?' Then do what they say, even if your fix is a good one. Try it for seven days and count how often the answer surprises you. Many people with this placement find that listening without fixing brings them closer than any perfect solution.",
     ],
@@ -78,8 +78,8 @@ export const MERCURY_IN_6TH_HOUSE: PlacementCopy = {
       "Choose one task this week that someone else can do at eighty percent of your standard, and hand it over with clear notes. Resist the urge to check it twice. Notice what happens. Most of the time the result is fine, and you gain an hour back. Delegating well is a skill the developed side of this placement can master like any other craft.",
     ],
     money: [
-      "A hairdresser has a cupboard full of supplements, a fitness tracker, a posture corrector, two kinds of water filter and a gadget that measures sleep. Most were bought after a late night worry, and few are used. Money flows out here toward fixes for health fears, and then worry follows about the bills those fixes created.",
-      "This side is louder with Pisces or Virgo on the 6th cusp, both prone to worry about the body. Taurus or Capricorn there adds caution, which helps. A Neptune aspect may blur health facts, making each new product feel like the answer. A Saturn aspect may bring the opposite: refusing to spend on real care, such as a dentist or physical therapy, out of fear of cost.",
+      "A hairdresser has a cupboard full of supplements, a fitness tracker, a posture corrector, two kinds of water filter and a gadget that measures sleep. Most were bought after a late night worry, and few are used. Money flows out here toward fixes for health fears, and then worry follows about the bills those fixes created. The cycle repeats every few weeks.",
+      "Pisces or Virgo on the 6th cusp, both prone to worry about the body, makes this kind of spending more likely. Taurus or Capricorn there adds caution, which helps. A Neptune aspect may blur health facts, making each new product feel like the answer. A Saturn aspect may bring the opposite: refusing to spend on real care, such as a dentist or physical therapy, out of fear of cost.",
       "Underneath the spending sits a wish for control. Buying a gadget feels like taking action, and the box arriving at the door brings a small rush of relief. Yet real health often comes from free habits: sleep, walks, water, meals at regular times. Put the next health purchase on a list for two weeks, and in that time try the free habit that does the same job. Often the list ends up shorter than you expected.",
     ],
     feelings: [
@@ -88,7 +88,7 @@ export const MERCURY_IN_6TH_HOUSE: PlacementCopy = {
       "When the knot in your stomach arrives, stop and take five slow breaths, counting the out breath to six. Then name the worry in a short sentence and ask if there is one thing you can do about it today. If there is, do it. If there is none, write it on a list for tomorrow. This simple ritual tells the body that the mind is handling things.",
     ],
     actions: [
-      "A gym teacher skips his best friend's birthday party because it falls on his meal prep night and would throw off his week. He spends the evening chopping vegetables and feeling oddly lonely. The undeveloped side lets routine harden like this, choosing the schedule over people and joy, until the routine feels like a cage instead of a support.",
+      "A gym teacher skips his best friend's birthday party because it falls on his meal prep night and would throw off his week. He spends the evening chopping vegetables and feeling oddly lonely. The undeveloped side lets routine harden like this, choosing the schedule over people and joy, until the routine feels like a cage instead of a support. Friends stop asking, and he hardly notices why.",
       "In young adulthood the rigidity may show as strict diets or workout plans that leave no room for fun. In the middle years it can look like a calendar so full of chores that friends stop asking. Later in life it may harden into fixed habits that make travel or change feel threatening. Each version starts with a good idea, a healthy routine, and grows too tight.",
       "Routines serve life best when they bend. A developed 6th house Mercury builds in flexibility: a spare evening each week, a rule that people come before chores, a habit of asking 'What would make today easier?' instead of 'What did I forget?' The routine becomes a trellis that holds you up while leaving room to grow, instead of a fence that keeps the world out.",
     ],

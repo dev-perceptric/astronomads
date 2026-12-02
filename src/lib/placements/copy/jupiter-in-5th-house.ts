@@ -101,7 +101,7 @@ export const JUPITER_IN_5TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: "What does Jupiter in the 5th house mean?",
-      a: "It means Jupiter sat in your 5th house, the house of joy, romance, children and creativity, when you were born. You likely find luck through play, love and creative work. Children and fun come naturally to you. The challenge is keeping joy from turning into excess, like gambling, drama or spending too much on fun.",
+      a: "Jupiter was crossing your 5th house, the house of joy, romance, children and creativity, at the moment you were born. You likely find luck through play, love and creative work. Children and fun come naturally to you. The challenge is keeping joy from turning into excess, like gambling, drama or spending too much on fun.",
     },
     {
       q: "Does Jupiter in the 5th house mean many children?",
@@ -109,7 +109,7 @@ export const JUPITER_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: "Is Jupiter in the 5th house lucky in love?",
-      a: "Yes, it is one of the classic marks of luck in romance. People with this placement tend to attract partners easily and make dating fun. The main risk is falling in love with the rush instead of the person. Slowing down helps the luck turn into lasting love.",
+      a: "Often, yes. Romance is one of the places this Jupiter shines brightest. People with this placement tend to attract partners easily and make dating fun. The main risk is falling in love with the rush instead of the person. Slowing down helps the luck turn into lasting love.",
     },
     {
       q: "Is Jupiter in the 5th house good for gambling?",
@@ -129,15 +129,15 @@ export const JUPITER_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: "What happens at my Jupiter return with Jupiter in the 5th house?",
-      a: "Around ages 12, 24, 36, 48 and 60, Jupiter comes back to its birth spot. With Jupiter in the 5th house, these years often bring a new romance, a child, a creative breakthrough or a hobby that takes over your weekends. Fun feels urgent. It is a lovely time to start an art project, and a wise time to keep an eye on spending.",
+      a: "When Jupiter comes home to its birth spot, near your 12th, 24th, 36th, 48th and 60th birthdays, a 5th house Jupiter tends to wake up the heart. These years often bring a new romance, a child, a creative breakthrough or a hobby that takes over your weekends. It is a lovely time to start an art project, and a wise time to keep an eye on spending.",
     },
     {
       q: "Do I need my birth time for Jupiter in the 5th house?",
-      a: "Yes. Jupiter's sign is shared by everyone born in about the same year, but its house depends on your exact birth time and place. The houses shift about every two hours. Enter your details in our free birth chart and look for the Jupiter symbol in the house band. A birth certificate usually gives the most accurate time.",
+      a: "You do. The sign of Jupiter comes with your birth year, while the house comes from the turning sky at your birth hour, and it changes roughly every two hours. Enter your date, time and birthplace in our free chart. If your time is only a rough guess, read the 4th and 6th house pages too, in case Jupiter sits close to a line.",
     },
     {
       q: "What if my Jupiter is near the cusp of the 6th house?",
-      a: "A planet close to the next house cusp often colors that house too. Jupiter late in the 5th house, close to the 6th, may bring joy into daily work and routines. You might find your fun in a job you love or turn a hobby into your daily work. Read the 6th house page as well to see which fits best.",
+      a: "Close to a cusp, a planet works for two houses. Jupiter late in the 5th house, close to the 6th, may bring joy into daily work and routines. You might find your fun in a job you love or turn a hobby into your daily work. Read the 6th house page as well to see which fits best.",
     },
   ],
 };
