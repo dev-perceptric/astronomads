@@ -13,7 +13,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     strained: ["drifting along", "ease taken for granted", "skipped hard talks", "shared escapes", "lazy idealism", "fuzzy plans", "comfort zones", "gifts left unused"],
   },
   description: [
-    "Uranus is the planet of freedom, invention and sudden insight. In a chart it shows where you think for yourself and where life likes to throw a curveball. Neptune is the planet of imagination and compassion. It shows where you dream, where you feel joined to everything and where hard edges go soft. Uranus moves through a sign in about seven years and Neptune in about fourteen, so they speak first about the outlook of an age group and only then about you.",
+    "Freedom, invention and sudden insight are Uranus territory. In a chart Uranus shows where you think for yourself and where life likes to throw a curveball. Neptune is the planet of imagination and compassion. It shows where you dream, where you feel joined to everything and where hard edges go soft. Uranus moves through a sign in about seven years and Neptune in about fourteen, so they speak first about the outlook of an age group and only then about you.",
     "A trine is an angle of 120 degrees, within 6 degrees on our charts, and it links signs of the same element: fire, earth, air or water. Signs of one element understand each other without translation. About 5 in 100 people born since 1900 carry Uranus trine Neptune in their own chart, nearly all born from 1936 to 1946, with Uranus in Taurus or Gemini and Neptune in Virgo or Libra. The next span runs from 2048 to 2056. Between people of different years the gap is often twenty to forty years, so the trine is common between parents and children. Among people born in the 1950s and 1960s, it often joins partners about ten to fifteen years apart.",
     "Picture two ice dancers on a frozen pond at dusk. The Uranus person is the one who suddenly launches a spin nobody planned. The Neptune person is the glide, the long curve that turns the spin into a story. Neither has to explain the next move. Their timing just works. People watching from the bank see grace. The dancers know there is real skill underneath, and that the ice can crack if they stop paying attention.",
     "Because the trine feels so natural, its strength depends on what it touches. If your Uranus also falls on their Moon or Venus, the easy flow becomes something both of you feel every day. A tight orb, within a degree or two, makes the shared vision unusually clear. If the pair sits in the ninth house of either chart, the flow runs through travel, study and belief; in the twelfth, through private faith and gentle healing. At five or six degrees it reads as a pleasant background hum.",
@@ -23,7 +23,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
   best: {
     overview: [
       "When this trine is developed, two people seem to finish each other's thoughts about the future. A manager born in 1966 with Uranus in Virgo and a new hire born in 1990 with Neptune in Capricorn might sit down to plan a staff wellness program. Within an hour they have a design both love. She brings the clever schedule. He brings the reason people will want to show up. Nobody argues. The plan simply fits.",
-      "The ease frees both of them to be more themselves. The Uranus person can float strange ideas without fear of mockery, and the Neptune person can share tender hopes without fear of being called naive. Each finds the other's oddness charming. Over time both grow braver in the rest of their lives too, because one bond has shown them that their full self is welcome somewhere.",
+      "The ease frees both of them to be more themselves. The Uranus person can float strange ideas without fear of mockery, and the Neptune person can share tender hopes without fear of being called naive. Each finds the other's oddness charming. Gradually both grow braver in the rest of their lives too, because one bond has shown them that their full self is welcome somewhere.",
       "When the trine links people born far apart, it often feels like a family likeness of the spirit. An uncle born in 1957 with Uranus in Leo and a niece born in 1971 with Neptune in Sagittarius might be the only two relatives who love wild travel and strange old temples. He sends her postcards from a desert festival. She sends back a sketch of a shrine she found on a mountain. Each feels seen across the gap of years.",
     ],
     lines: {
@@ -37,7 +37,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
       "Couples with a gap of ten to fifteen years often feel this trine strongly. Partners born in 1953 with Uranus in Cancer and in 1965 with Neptune in Scorpio might find that their desire runs on deep feeling and fresh ways of making a home. Touch feels like a shared language. Intimacy keeps renewing itself through small changes, like a new bedtime ritual or a weekend in a strange city.",
     ],
     friendship: [
-      "As friends, this pair can talk for hours without running out of things to say. One brings a new podcast on lucid dreaming. The other brings a story about a dream that came true. They trade ideas the way kids trade stickers, with open delight. Other friends often join just to be near the warmth of it, and leave with a book to read and an odd plan for next Friday.",
+      "Conversation between these friends can run for hours without running dry. One brings a new podcast on lucid dreaming. The other brings a story about a dream that came true. They trade ideas the way kids trade stickers, with open delight. Other friends often join just to be near the warmth of it, and leave with a book to read and an odd plan for next Friday.",
       "Creative projects come easily. Two friends might start a zine about their neighborhood's forgotten history, one doing strange layouts and the other writing tender profiles of old shopkeepers. The work flows. Deadlines feel less like pressure and more like a shared game. Years later they still keep every issue in a shoebox under the bed and laugh at the early ones.",
       "In families, the trine often links a parent and child who simply get each other. A father born in 1970 with Uranus in Libra and a daughter born in 2000 with Neptune in Aquarius may agree on almost everything that matters, from fairness to a hopeful view of technology. They argue about music and laugh about it. When she starts a nonprofit at twenty four, he is her first volunteer.",
     ],
@@ -52,21 +52,21 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
       "The trine also deepens with age. In youth it can feel like easy fun, a friend or partner who makes life lighter. In midlife it often turns into real teamwork on something that matters, like raising kids with open minds or caring for an aging parent with creativity. Late in life, many pairs with this trine say their bond feels like a long river that carried them both somewhere good.",
     ],
     forA: [
-      "For the Uranus person, the Neptune person feels like a calm harbor for a restless mind. Your ideas, which can seem too strange or too fast for others, land softly with them. They see the heart inside your plans. You may notice that you feel less defensive around them, and that you explain yourself less, because they already understand what you meant.",
+      "Your restless Uranus mind finds a calm harbor in the Neptune person, a place to drop anchor. Your ideas, which can seem too strange or too fast for others, land softly with them. They see the heart inside your plans. You may notice that you feel less defensive around them, and that you explain yourself less, because they already understand what you meant.",
       "You also find that your inventions gain meaning. A gadget you built for fun turns into a tool for a friend who uses a wheelchair, because the Neptune person saw how it could help. Your talent for change starts to serve something larger than novelty. That shift can reshape a whole career over a few years, steering you toward work that feels kind as well as clever.",
       "The bond also gives you rest. With most people you feel you must keep moving or keep proving yourself. With the Neptune person, you can sit on a porch and say nothing for an hour and feel fully at peace. Those slow hours feed your best ideas later. Many Uranus people say this bond is the place where they recharge.",
     ],
     forB: [
-      "For the Neptune person, the Uranus person feels like a breath of fresh air that never chills you. They bring new ideas and new chances without shaking your sense of safety. You find yourself trying things you had only imagined, like a pottery class at sixty or a move to a smaller, freer home. Change feels like an adventure instead of a threat.",
-      "You also feel your dreams respected. When you talk about a vision, they lean in and ask how it would work. They help you find the first step without draining the magic. Over time you trust your own imagination more, because someone with a sharp mind takes it seriously. You may start sharing ideas at work that you used to keep private.",
+      "On the Neptune side, the Uranus person feels like a breath of fresh air that never chills you. They bring new ideas and new chances without shaking your sense of safety. You find yourself trying things you had only imagined, like a pottery class at sixty or a move to a smaller, freer home. Change feels like an adventure instead of a threat.",
+      "Your dreams get real respect here. When you talk about a vision, they lean in and ask how it would work. They help you find the first step without draining the magic. Season by season you trust your own imagination more, because someone with a sharp mind takes it seriously. You may start sharing ideas at work that you used to keep private.",
       "The bond helps you stay grounded in the present. The Uranus person's curiosity pulls you out of long daydreams and into real experience, like a strange little museum or a protest march on a cold morning. You come home with stories. Your inner world gets richer because your outer world got bigger, and you have them to thank for the push.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the dancers keep gliding and forget to look at the ice. The ease of this trine can make both people coast. They share beautiful ideas over dinner and act on none of them. Years pass in pleasant talk about a dream farm or a book they will write together. Nothing goes wrong, exactly, and nothing much happens either. One day they notice the dream has gone stale.",
-      "The flow can also carry them into shared escapes. Because they feel so in tune, they may slide into the same avoidant habits together: long weekends of streaming, too much wine, endless scrolling side by side. It feels cozy. Over time it drains energy from both lives. Neither one pushes the other to wake up, because neither wants to break the gentle mood.",
-      "Between generations, the undeveloped trine can look like a mentor who coddles and a protégé who never stretches. A manager praises every idea from a young employee and never gives hard feedback. The young person never learns where the work falls short. Warmth is lovely, and it needs honesty to become growth. One clear, kind critique a month can change the whole picture.",
+      "When the trine stays undeveloped, the dancers keep gliding and forget to look at the ice. The ease of this trine can make both people coast. They share beautiful ideas over dinner and act on none of them. Years pass in pleasant talk about a dream farm or a book they will write together. Nothing goes wrong, exactly, and nothing much happens either. One day they notice the dream has gone stale.",
+      "The flow can also carry them into shared escapes. Because they feel so in tune, they may slide into the same avoidant habits together: long weekends of streaming, too much wine, endless scrolling side by side. It feels cozy. Month by month it drains energy from both lives. Neither one pushes the other to wake up, because neither wants to break the gentle mood.",
+      "Across an age gap, the undeveloped trine can look like a mentor who coddles and a protégé who never stretches. A manager praises every idea from a young employee and never gives hard feedback. The young person never learns where the work falls short. Warmth is lovely, and it needs honesty to become growth. One clear, kind critique a month can change the whole picture.",
     ],
     lines: {
       attraction: "A sweet, easy bond that stays sweet and never goes deep.",
@@ -74,38 +74,38 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
       conflict: "Hard topics skipped to protect the gentle mood.",
     },
     attraction: [
-      "The most common pattern is a romance that floats. Two people feel a lovely ease, and both assume it will last without effort. They skip the talks about money and about what each needs in a crisis. When a real test comes, like a job loss or an illness, they find they never built a foundation. The ease was real. It simply needed a floor under it.",
+      "A romance with this trine can simply float. Two people feel a lovely ease, and both assume it will last without effort. They skip the talks about money and about what each needs in a crisis. When a real test comes, like a job loss or an illness, they find they never built a foundation. The ease was real. It simply needed a floor under it.",
       "Romance can also fade into a friendly haze. Without friction, desire can lose its edge. The couple becomes kind roommates who share good taste in films. Neither one complains, and neither one feels fully alive. A simple fix is planned novelty: one surprise a month, chosen by turns, from a dance class to a night in a strange hotel by the sea.",
       "Some pairs mistake shared ideals for full compatibility. They agree on politics and the future, so they assume they will agree on daily life. Then they discover that one wants a tidy house and the other leaves dishes for days. The trine never prepared them for small, dull conflicts. Learning to talk about chores as calmly as they talk about dreams keeps love healthy.",
     ],
     friendship: [
-      "As friends, the undeveloped trine is all inspiration and no follow through. They brainstorm a podcast and a street festival. They buy domain names. They never record the first episode. Each waits for the other to take the lead, since the ease makes urgency feel unnecessary. A friend who sets one firm date and books the room can break the spell.",
-      "The friendship can also become an echo chamber. Since they agree so easily, they may never hear a different view. Two friends might talk themselves into a shared belief that is wildly off, like a strange health trend or a scheme to get rich fast, because neither questions the other. Inviting a third friend with a different outlook keeps their shared vision honest.",
+      "An undeveloped trine between friends is all inspiration and no follow through. They brainstorm a podcast and a street festival. They buy domain names. They never record the first episode. Each waits for the other to take the lead, since the ease makes urgency feel unnecessary. A friend who sets one firm date and books the room can break the spell.",
+      "An echo chamber is the next risk. Since they agree so easily, they may never hear a different view. Two friends might talk themselves into a shared belief that is wildly off, like a strange health trend or a scheme to get rich fast, because neither questions the other. Inviting a third friend with a different outlook keeps their shared vision honest.",
       "Sometimes one friend leans too much on the other's calm. The Uranus friend shows up only when life is chaotic and needs soothing. The Neptune friend gives comfort and never asks for anything back. Over years, the Neptune friend feels used, and the Uranus friend never knew. A simple question now and then, like how are you really, keeps the giving balanced.",
     ],
     conflict: [
-      "In the undeveloped form, conflict is avoided at almost any cost. Small hurts get swallowed to keep the peace. The Uranus person feels restless and says nothing. The Neptune person feels overlooked and says nothing either. Then, years in, one of them leaves suddenly, and the other is stunned. The calm surface hid a lot of unspoken weather, and it broke all at once.",
+      "Conflict gets dodged at almost any cost. Small hurts get swallowed to keep the peace. The Uranus person feels restless and says nothing. The Neptune person feels overlooked and says nothing either. Then, years in, one of them leaves suddenly, and the other is stunned. The calm surface hid a lot of unspoken weather, and it broke all at once.",
       "When an issue does surface, both may try to smooth it over too quickly. One says, it is fine, really, and the other gladly agrees. The issue goes underground and comes back months later, bigger and harder to name. Slowing down helps: sit with the discomfort for ten minutes, ask what is really going on and let the answer be messy for a while.",
       "Some pairs use shared escapes instead of fights. After a tense day, they open a bottle and binge a show instead of talking. It feels like closeness. It is actually distance. A better habit is a short walk after any tense moment, phones left at home, with one rule: each says one true thing before they reach the corner shop.",
     ],
     longRun: [
-      "Years in, the risk is a life that feels pleasant and unlived. The couple or the friends stay kind and never take the risks they once dreamed of. The cabin and the world trip both stay in the someday pile. Both feel a gentle regret that neither names. The trine still works at sixty or seventy; it simply needs someone to say, this year, let us actually go.",
+      "Decades can slip by in a life that feels pleasant and unlived. The couple or the friends stay kind and never take the risks they once dreamed of. The cabin and the world trip both stay in the someday pile. Both feel a gentle regret that neither names. The trine still works at sixty or seventy; it simply needs someone to say, this year, let us actually go.",
       "Another risk is drifting apart without noticing. Each person follows their own interests, and the easy flow means nobody fights about it. The Uranus person joins new groups. The Neptune person sinks into a private art or faith. They remain friendly and lose the shared thread. A standing joint project, from a garden to an annual trip, keeps their paths crossing.",
       "Money can also drift in a long partnership. With so much trust and so little friction, nobody checks the budget. Both may assume the other has it handled. A surprise bill or a forgotten tax form can then shake the calm. A short money check each month, done together over a pot of tea, keeps the gentle flow from washing away their security.",
     ],
     forA: [
-      "For the undeveloped Uranus person, the Neptune person can become a soft place you take for granted. You bring them your chaos and your ideas, and you forget to ask about their dreams. Because they rarely complain, you assume all is well. One day they seem distant, and you have no idea why. Paying attention to their needs, even when they stay silent, keeps the bond alive.",
+      "Undeveloped, your Uranus side may treat the Neptune person as a soft place to land and take them for granted. You bring them your chaos and your ideas, and you forget to ask about their dreams. Because they rarely complain, you assume all is well. One day they seem distant, and you have no idea why. Paying attention to their needs, even when they stay silent, keeps the bond alive.",
       "You may also get bored with the ease. Part of you craves a spark of conflict or challenge, and the gentle flow can feel too calm. You might chase excitement elsewhere, in a new friendship or a risky project. Bringing that energy into the bond instead, by proposing a bold shared adventure, gives you the thrill you want without leaving anyone behind.",
-      "Your best move is to give as much as you receive. Ask the Neptune person what they dream of this year and help them take a step. Show up for their art show or their volunteer shift. Your support matters more to them than you may think, and it keeps the trine flowing both ways instead of pooling on your side.",
+      "Give as much as you receive, and keep a loose count if it helps. Ask the Neptune person what they dream of this year and help them take a step. Show up for their art show or their volunteer shift. Your support matters more to them than you may think, and it keeps the trine flowing both ways instead of pooling on your side.",
     ],
     forB: [
-      "For the undeveloped Neptune person, the Uranus person can become a source of ideas you admire and never act on. You love their vision and float along with it, putting your own dreams on hold. Over time you may feel like a passenger in your own life. Choosing one dream of your own and taking a real step toward it puts you back in the driver's seat.",
+      "Undeveloped, your Neptune side drifts along on the Uranus person's plans while your own dreams wait on a high shelf. You cheer for their projects and skip your own deadlines. Eventually you may feel like a passenger in your own life. Choosing one dream of your own and taking a real step toward it puts you back in the driver's seat.",
       "You may also avoid saying hard things to keep the peace. When the Uranus person makes a decision you dislike, you go along and feel hurt later. When they forget something important, you say nothing. Your silence keeps the calm and builds a hidden wall. Speaking up gently, even once a week, protects both the bond and you from a slow chill.",
-      "Your best move is to bring structure to the dream. You are good at seeing the beautiful version of the future. Write it down, give it a date and ask the Uranus person to help with the first concrete step. They usually love a clear challenge. When you lead in this way, the trine turns into real progress for both of you.",
+      "Bring structure to the dream, the one thing this bond often lacks. You are good at seeing the beautiful version of the future. Write it down, give it a date and ask the Uranus person to help with the first concrete step. They usually love a clear challenge. When you lead in this way, the trine turns into real progress for both of you.",
     ],
   },
   growth: [
-    "The main growth for a Uranus trine Neptune pair is turning ease into effort. A gift this natural is easy to waste. Choose one shared goal each season, like learning a language together or starting a small fund for a cause you both love, and work on it every week. The trine makes the work feel light. The effort makes it count, and the results build on each other over the years.",
+    "Turn ease into effort. A gift this natural is easy to waste. Choose one shared goal each season, like learning a language together or starting a small fund for a cause you both love, and work on it every week. The trine makes the work feel light. The effort makes it count, and the results build on each other over the years.",
     "Make space for hard conversations. Set a monthly check in about money, chores and feelings, even if nothing seems wrong. These talks may feel unnecessary at first, because the bond runs so smoothly. They catch small issues before they grow, and they show both people that honesty and ease can live in the same house without spoiling each other.",
     "Invite challenge from outside. Take on a project with a real deadline, or volunteer somewhere that stretches both of you. The trine thrives when it has something to flow around, the way a stream sings over stones. A couple who builds a community garden with strangers, dealing with permits and arguments, will find their own bond feels deeper for the effort.",
     "Share your gift with others. This trine carries a gentle vision of a kinder, freer world. Teaching, mentoring or making art for people outside the pair gives that vision a purpose. Older pairs can guide younger dreamers, and younger pairs can show their elders new tools. The flow grows stronger the more people it carries along with it.",
@@ -133,7 +133,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: "Does it matter whose Uranus and whose Neptune?",
-      a: "Yes. The Uranus person usually brings the new idea and the push for freedom. The Neptune person usually brings the vision and the compassion. In a trine, these roles blend so smoothly that both people may feel they share them, and they often swap without noticing.",
+      a: "It does, though less than with the harder aspects. The Uranus person usually brings the new idea and the push for freedom. The Neptune person usually brings the vision and the compassion. In a trine, these roles blend so smoothly that both people may feel they share them, and they often swap without noticing.",
     },
     {
       q: "How does Uranus trine Neptune show up in love?",
@@ -141,7 +141,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: "How does this trine show up at work and with money?",
-      a: "At work it suits mentors and protégés, or teammates where one invents and the other gives the work meaning. Ideas pass between them with almost no friction. With money, the risk is that nobody watches the budget because everything feels fine. A short monthly check keeps the trust well placed.",
+      a: "Mentors and protégés feel it most at work, along with teammates where one invents and the other gives the work meaning. Ideas pass between them with almost no friction. With money, the risk is that nobody watches the budget because everything feels fine. A short monthly check keeps the trust well placed.",
     },
     {
       q: "Can a trine be a problem?",
@@ -149,7 +149,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: "We see both the developed and undeveloped sides. Is that normal?",
-      a: "Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. You might build something lovely together on Saturday and spend Sunday avoiding a hard talk. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Completely normal. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. You might build something lovely together on Saturday and spend Sunday avoiding a hard talk. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "Does Uranus trine Neptune fade with age?",
@@ -157,7 +157,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: "Do we need birth times to see this trine?",
-      a: "No. Uranus and Neptune move slowly enough that birth dates are plenty. Birth times show which houses the planets fall in and whether they touch an Ascendant or Midheaven, which needs an exact time and can turn a mild generational contact into a strong personal one.",
+      a: "You can skip them. Uranus and Neptune move slowly enough that birth dates are plenty. Birth times show which houses the planets fall in and whether they touch an Ascendant or Midheaven, which needs an exact time and can turn a mild generational contact into a strong personal one.",
     },
   ],
 };

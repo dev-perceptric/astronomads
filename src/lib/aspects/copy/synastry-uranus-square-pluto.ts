@@ -59,7 +59,7 @@ export const SYNASTRY_URANUS_SQUARE_PLUTO: AspectCopy = {
     forB: [
       "For the Pluto person, the Uranus person feels like an alarm clock you never set. You have kept some habits since childhood, like checking the locks three times or saying yes to every family demand. This person notices and asks why, out loud, at the dinner table. It stings. Later that night, alone with the question, you realize you have no good answer, and part of you feels relief.",
       "You also learn to loosen your hands on the wheel. Your instinct is to plan every detail so nothing can hurt you. The Uranus person books a surprise weekend in a town you have never heard of, and you go, stiff at first. By Sunday you are laughing in a diner at midnight. Life starts to feel bigger, and surprises stop feeling like threats.",
-      "As the years pass, your power grows wiser. You pick the few things worth guarding and let the rest go. When your sister asks how you became so calm about change, you think of all the arguments with the Uranus person that ended in a new plan instead of a wound. You became steadier by being pushed, which still surprises you.",
+      "In time you learn to pick your battles. You pick the few things worth guarding and let the rest go. When your sister asks how you became so calm about change, you think of all the arguments with the Uranus person that ended in a new plan instead of a wound. You became steadier by being pushed, which still surprises you.",
     ],
   },
   strained: {
@@ -94,12 +94,12 @@ export const SYNASTRY_URANUS_SQUARE_PLUTO: AspectCopy = {
       "A shared goal larger than the fight helps. Raising a child well, caring for an aging parent or building a house with their own hands can give the friction a job. Some couples find a counselor useful, mostly as a referee who teaches fair rules. The aim is a bond where pressure still exists and points outward, at a problem both want solved.",
     ],
     forA: [
-      "For the undeveloped Uranus person, this bond feels like a cage you keep testing. Every rule looks like a trap. A simple question, like when will you be home, sounds like an accusation. So you come home two hours late on purpose to prove a point, then lie awake knowing you hurt someone who matters. The freedom you won feels thin by morning.",
+      "As an undeveloped Uranus person in this square, you live like someone testing the bars of a cage. Every rule looks like a trap. A simple question, like when will you be home, sounds like an accusation. So you come home two hours late on purpose to prove a point, then lie awake knowing you hurt someone who matters. The freedom you won feels thin by morning.",
       "You may also start hiding plans, sure the Pluto person will try to block them. You apply for a job in another state and mention it only after the interview. That secrecy makes them grip tighter, which makes you want to run harder. Part of you wonders if closeness and freedom can ever live in the same house. They can. You have simply yet to find the arrangement that fits.",
       "Your step forward is to show your cards early. Tell the Pluto person about the wild idea while it is still an idea. Let them ask their hard questions, and answer without sulking. You may find their questions improve the plan. Most of all, being included calms them, and a calmer partner hands you more room than any act of rebellion ever won.",
     ],
     forB: [
-      "For the undeveloped Pluto person, this bond feels like holding water in your hands. The Uranus person's sudden changes frighten you. When they announce at a barbecue that they might take a job overseas, you smile for the guests and then say nothing on the drive home. Inside you are already planning how to stop it. The harder you hold, the faster things seem to slip.",
+      "On the Pluto side, the undeveloped square feels like holding water in your hands. The Uranus person's sudden changes frighten you. When they announce at a barbecue that they might take a job overseas, you smile for the guests and then say nothing on the drive home. Inside you are already planning how to stop it. The harder you hold, the faster things seem to slip.",
       "You may also keep a long ledger of hurts. Each surprise gets filed away: the canceled anniversary dinner, the haircut they never mentioned, the new friend from the gym. You keep score without meaning to, and the score makes trust feel foolish. The Uranus person senses the ledger and feels judged before they speak. Both of you end up guarding a door instead of opening it.",
       "Your step forward is to trade control for clarity. Instead of watching for danger, ask for the one thing that would help you feel safe, such as a heads up before big decisions. Then let smaller surprises pass without comment. Each time you hold back the urge to clamp down, you show the Uranus person that closeness is safe, and they start to bring their plans to you first.",
     ],
@@ -152,7 +152,7 @@ export const SYNASTRY_URANUS_SQUARE_PLUTO: AspectCopy = {
     },
     {
       q: 'Do we need birth times to check this?',
-      a: 'Usually no. Uranus and Pluto move so slowly that a birth date places them within a fraction of a degree. Birth times show the houses involved, which tells you where in life the friction shows up most, like home, money or career. On our charts the square counts within 6 degrees.',
+      a: 'A birth date does most of the work, since these two planets barely move from one month to the next, and our charts count the square within 6 degrees. A birth time adds the houses at each end, which show where the friction bites hardest: home against career, say, or money against freedom. It also shows whether an Ascendant is involved.',
     },
   ],
 };

@@ -53,13 +53,13 @@ export const SYNASTRY_URANUS_TRINE_PLUTO: AspectCopy = {
     ],
     forA: [
       "Being the Uranus person in this bond feels like finally having a partner who gets your ideas without a long speech. You mention wanting to try a year without a car, and the Pluto person is already mapping bike routes and asking which grocery store delivers. Your wild thoughts land softly here, and they come back to you with roots attached, ready to grow.",
-      "You also feel safe being fully yourself. The Pluto person never flinches at your odd views or sudden plans. When you announce at a family barbecue that you want to learn the cello at forty, they back you in front of everyone, then ask you later, in private, what drew you to it. They look for the meaning behind your ideas and help you see where those ideas could lead.",
-      "Over the years you notice you have grown more grounded. The Pluto person showed you how to stay with a change long enough to see it bloom. The cello lessons last six years instead of six weeks. You still love new beginnings, yet now you finish more of what you start, and the people around you begin to rely on your follow through.",
+      "Nothing about you seems too strange for them. The Pluto person never flinches at your odd views or sudden plans. When you announce at a family barbecue that you want to learn the cello at forty, they back you in front of everyone, then ask you later, in private, what drew you to it. They look for the meaning behind your ideas and help you see where those ideas could lead.",
+      "Somewhere along the way, your feet find the ground. The Pluto person showed you how to stay with a change long enough to see it bloom. The cello lessons last six years instead of six weeks. You still love new beginnings, yet now you finish more of what you start, and the people around you begin to rely on your follow through.",
     ],
     forB: [
-      "Being the Pluto person in this bond feels like having a guide who makes change feel safe. You tend to hold on to the familiar, even when it hurts. The Uranus person shows you a new way forward, and somehow it feels natural to follow. A single suggestion from them, like signing up for a writing class, can open a whole new chapter.",
-      "You also feel free to share your depth. Usually you keep your inner world locked, wary of judgment. One night you admit to the Uranus person that you still dream about a brother who died young. They answer with curiosity and warmth instead of an awkward silence. That acceptance helps you loosen old pain, and you start to trust that change can carry good things too.",
-      "With time your power grows lighter. Instead of gripping hard, you hold things with care and let them shift when needed. When your company reorganizes and coworkers panic, you find yourself calm, already sketching a plan on a legal pad. The Uranus person helped you see that letting go can be a kind of strength, and others start leaning on you during their own big changes.",
+      "Your Uranus partner works like a trail guide who makes change feel safe. You tend to hold on to the familiar, even when it hurts. The Uranus person shows you a new way forward, and somehow it feels natural to follow. A single suggestion from them, like signing up for a writing class, can open a whole new chapter.",
+      "Your darker corners get to come out here. Usually you keep your inner world locked, wary of judgment. One night you admit to the Uranus person that you still dream about a brother who died young. They answer with curiosity and warmth instead of an awkward silence. That acceptance helps you loosen old pain, and you start to trust that change can carry good things too.",
+      "Your hold on life loosens in a good way. Instead of clutching, you hold things with care and let them shift when needed. When your company reorganizes and coworkers panic, you find yourself calm, already sketching a plan on a legal pad. The Uranus person helped you see that letting go can be a kind of strength, and others start leaning on you during their own big changes.",
     ],
   },
   strained: {
@@ -94,12 +94,12 @@ export const SYNASTRY_URANUS_TRINE_PLUTO: AspectCopy = {
       "A yearly trip with one rule can wake it back up: each trip must include something neither has ever done. Sleep in a lighthouse, sing karaoke in a language neither speaks, ride a ferry to an island with no cars. The new memory resets the current between them. Many couples find that one shared first a year does more for this trine than a dozen dinners out.",
     ],
     forA: [
-      "For the undeveloped Uranus person, the ease starts to feel like a waiting room. You pitch a road trip, they say sure, and somehow the dates never get booked. You pitch a new budget app, they nod, and the old spreadsheet stays. Bit by bit you stop pitching, and you start chasing excitement with coworkers or online friends instead of at home.",
+      "If you are the Uranus person and the trine has gone slack, the ease starts to feel like a waiting room. You pitch a road trip, they say sure, and somehow the dates never get booked. You pitch a new budget app, they nod, and the old spreadsheet stays. Bit by bit you stop pitching, and you start chasing excitement with coworkers or online friends instead of at home.",
       "You may also take the Pluto person's support for granted. They pick up your prescriptions, remember your mother's birthday and talk you down every time a project at work blows up. Because they never complain, you stop seeing it. Then one night they mention that they feel like staff in their own home, and the words land hard, because you know they are right.",
       "What turns it around is attention. Notice one thing the Pluto person did for you each day and say it out loud. Once a week, ask a real question about their inner life, then wait through the pause for the full answer. Bring your ideas to them with care instead of tossing them out between other tasks. The trine responds fast to that kind of effort, often within a month.",
     ],
     forB: [
-      "For the undeveloped Pluto person, the bond can turn into a shelter from your own growth. The Uranus person handles every move, every new plan, every reinvention. You follow along, agreeable. At some point you notice that the life you live was mostly designed by someone else. It is a nice life. It simply has very little of you in it, and you feel that lack late at night.",
+      "Leaning too hard on this trine, you as the Pluto person can turn the bond into a shelter from your own growth. The Uranus person handles every move, every new plan, every reinvention. You follow along, agreeable. At some point you notice that the life you live was mostly designed by someone else. It is a nice life. It simply has very little of you in it, and you feel that lack late at night.",
       "You may keep your deeper feelings to yourself, since everything looks fine. When the Uranus person asks how you are, you say good, even on the night you sat in the parked car for an hour after work. Staying silent protects the calm. It also leaves them guessing, and it leaves you alone with the heavy parts that a trine like this could help you carry.",
       "Things shift the first time you lead. Choose one change that is yours alone, maybe a new job, a garden plot or a trip to the town your grandparents left. Tell the Uranus person you want to plan it yourself. They will likely cheer from the sidelines and offer help only when asked. You will feel your own power wake up, and it will feel clean and light.",
     ],
@@ -120,40 +120,40 @@ export const SYNASTRY_URANUS_TRINE_PLUTO: AspectCopy = {
     "Now and then the trine forms by degree across a sign line, such as one person's Uranus at 28° Taurus and the other person's Pluto at 2° Aquarius. That exact pairing was in the sky in 2025. They sit 116 degrees apart, which our charts count, yet the signs are earth and air, two fixed signs that usually square off. The trine still works, with a little more grit. The Uranus person brings steady Taurus reforms, the Pluto person brings Aquarius ideals, and both dig in once they agree.",
   faq: [
     {
-      q: 'How common is Uranus trine Pluto?',
-      a: 'About 4 in 100 people born from 1900 to 2025 have it in their own chart. Most were born from 1919 to 1925, and a new wave began in 2023 and runs to about 2030. Peers from those years often share it in synastry. Across wider age gaps it forms only when the signs line up.',
+      q: "How rare is Uranus trine Pluto between two people?",
+      a: "About 4 in 100 people born from 1900 to 2025 have this trine in their own chart. Most were born from 1919 to 1925, and a new wave began in 2023 and runs to about 2030. Two people from the same wave often share it. Across wider age gaps, it forms only when the elements line up, such as Uranus in Capricorn and Pluto in Virgo.",
     },
     {
-      q: 'Is Uranus trine Pluto a good sign in synastry?',
-      a: 'Yes, it is one of the most supportive contacts between these two planets. It shows two people who can change and grow together with little fear. The only catch is that ease can turn into coasting. On its own it says little about romance, so look at Venus, Mars and Moon contacts too.',
+      q: "Is this trine a lucky contact for a couple?",
+      a: "It is one of the kindest contacts these two planets can make. It lets two people face moves, job changes and losses with a shared calm. The one catch is that ease can slide into coasting. On its own it says little about romance or daily warmth, so read it next to Venus, Mars and Moon contacts.",
     },
     {
-      q: 'What does this trine bring to a romance?',
-      a: 'It brings a partner who makes big changes feel safe and even fun. Couples with it often move, switch careers or start families with less stress than most. Attraction tends to feel deep and easy. The main risk is letting comfort replace the shared adventures that keep the spark alive.',
+      q: "How does Uranus trine Pluto feel in a long relationship?",
+      a: "Usually like having a teammate for every big turn in life. Couples with it tend to relocate, retrain or start a family with less fear than most. The developed form keeps renewing the bond every few years. The undeveloped form lets comfort replace the shared adventures that drew the two together.",
     },
     {
-      q: 'Is it good for working together?',
-      a: 'Very often. The Uranus person spots new ways of working, and the Pluto person sees how to make them stick. Teams with this trine can lead change in a company or start a business with little friction. Checking each other\'s blind spots keeps the ease from turning into rash decisions.',
+      q: "Does the trine help people who run a business together?",
+      a: "Very often. The Uranus partner spots the new market or the better method, and the Pluto partner knows how to make it stick and what to cut. Change inside the company feels natural to them. The risk is that both nod along to a weak plan, so one person should always play skeptic before a big move.",
     },
     {
-      q: 'How does it affect money as a couple?',
-      a: 'Usually in a calm, forward looking way. The pair may invest in new ideas or change how they earn without much worry. The developed form makes bold yet sound choices. The undeveloped form can lead to shared risks that neither questions, so a second look before big moves helps.',
+      q: "Will this trine make us reckless with money?",
+      a: "It can, if no one asks hard questions. The pair may back a new idea or change careers with very little worry, and often it works out well. Developed, they make bold and sound choices. Undeveloped, they take shared risks nobody checked. A one week pause before any large purchase keeps the gift working for them.",
     },
     {
-      q: 'Does this contact fade over time?',
-      a: 'Only if it goes unused. Couples who keep making changes together often find it grows stronger, as they learn how well they move through life side by side. Later in life it tends to show as grace during big transitions like retirement, moving or loss.',
+      q: "Can the trine wear off after years together?",
+      a: "Only through neglect. Couples who keep choosing changes together often find it grows stronger, because they learn how well they move side by side. Late in life it tends to show as grace during retirement, a downsizing move or the loss of a parent, when these two handle what others find overwhelming.",
     },
     {
-      q: 'Can a couple show both sides of this trine?',
-      a: 'Yes, almost always. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict.',
+      q: "We get along easily but sometimes drift. Is that the same aspect?",
+      a: "Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. The drifting is the undeveloped side, and it is a starting point, never a verdict. One shared new project can turn it around.",
     },
     {
-      q: 'Why do babies born now share this contact?',
-      a: 'From 2023 to about 2030, Uranus forms a trine to Pluto in the sky, first in Taurus and Capricorn, then mostly in Gemini and Aquarius. Everyone born then has it in their own chart, so they share it with each other in synastry. It may give that generation an easy way of changing the world.',
+      q: "What does this trine mean for babies born in the late 2020s?",
+      a: "From 2025 to about 2030, Uranus in Gemini trines Pluto in Aquarius in the sky, after a short stretch in Taurus and Capricorn in 2023 and 2024. Everyone born then carries it in their own chart and shares it with classmates. It may give that generation an easy, hopeful way of changing how people talk and organize.",
     },
     {
-      q: 'Do we need birth times to see this?',
-      a: 'Usually a birth date is enough, since both planets move very slowly. On our charts the trine counts within 6 degrees. Birth times show which houses the planets fall in, which tells you where in life the easy change shows up most, such as home, career or friendship.',
+      q: "Can we find this trine without birth times?",
+      a: "Yes. A birth date pins Uranus and Pluto to within a small fraction of a degree, and our charts count the trine within 6 degrees. A birth time adds the houses, which show where the easy change lands, whether in home life, work or friendship, and it shows whether either planet sits near an Ascendant.",
     },
   ],
 };

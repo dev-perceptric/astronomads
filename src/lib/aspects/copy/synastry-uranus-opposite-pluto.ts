@@ -52,14 +52,14 @@ export const SYNASTRY_URANUS_OPPOSITE_PLUTO: AspectCopy = {
       "For partners with a wide age gap, the long run asks for honest talk about time. The younger one may still be building, while the older one is looking back. Couples who thrive with this contact plan for both stages, making room for new adventures and for rest. Their bond becomes a bridge between two eras, rich with stories from both ends.",
     ],
     forA: [
-      "Being the Uranus person in this bond feels like finding someone who takes your strange ideas seriously and gives them a past. You tell the Pluto person about your plan to build a tiny house on wheels, and they share how their own grandparents built a cabin by hand. Suddenly your wild idea has roots, and you feel less alone in wanting something different.",
-      "You also learn the value of waiting. The Pluto person tells you about the oak they planted forty years ago that only now shades the porch. You start to see that some changes need years, and that patience can be a kind of power. You slow down, listen longer and think twice before tearing something down. Your ideas grow deeper, and people begin to trust them more.",
+      "As the Uranus person, you finally meet someone who takes your strange ideas seriously and gives them a past. You tell the Pluto person about your plan to build a tiny house on wheels, and they share how their own grandparents built a cabin by hand. Suddenly your wild idea has roots, and you feel less alone in wanting something different.",
+      "Waiting starts to look different. The Pluto person tells you about the oak they planted forty years ago that only now shades the porch. You start to see that some changes need years, and that patience can be a kind of power. You slow down, listen longer and think twice before tearing something down. Your ideas grow deeper, and people begin to trust them more.",
       "Over the years you carry some of their wisdom into your own life. A younger friend comes to you with a reckless plan to sink their savings into a food truck, and you hear yourself asking the same careful questions the Pluto person once asked you. You smile at that. Without meaning to, you have become a bridge too, passing on what you were given.",
     ],
     forB: [
-      "Being the Pluto person in this bond feels like having a window opened in a room you thought you had furnished for good. You have strong views, built through long experience. The Uranus person questions them, cheerfully and without fear. At first it stings. Then, one by one, you find some of your old views ready to change, and you feel lighter for it.",
+      "If you hold the Pluto end, this person rearranges a house you thought you had furnished for good. You have strong views, built through long experience. The Uranus person questions them, cheerfully and without fear. At first it stings. Then, one by one, you find some of your old views ready to change, and you feel lighter for it.",
       "You also find new meaning in what you know. The Uranus person wants to hear how you met your first love, how you fixed the furnace in the winter of the big storm and why you left your hometown. Telling those stories to someone who will carry them forward feels like a gift to yourself. Your depth, once private, becomes a legacy, and that changes how you see your own life.",
-      "Over the years your power grows gentler. Instead of guarding every old way, you choose which ones to pass on and which to release. You hand over the family recipe box with a few cards removed and a few new ones tucked in. The Uranus person helped you see that letting go of some things makes room for others to grow, and that feels like freedom.",
+      "In later years you become choosy about what to defend. Instead of guarding every old way, you choose which ones to pass on and which to release. You hand over the family recipe box with a few cards removed and a few new ones tucked in. The Uranus person helped you see that letting go of some things makes room for others to grow, and that feels like freedom.",
     ],
   },
   strained: {
@@ -94,12 +94,12 @@ export const SYNASTRY_URANUS_OPPOSITE_PLUTO: AspectCopy = {
       "A shared task that needs both ends can heal it. Caring for an aging relative, restoring a family boat or keeping a holiday tradition alive in a new form calls for fresh ideas and deep memory at once. When both see that the job fails without what the other brings, the tug of war turns into two people pulling on the same side of the rope.",
     ],
     forA: [
-      "For the undeveloped Uranus person, this bond feels like a wall of warnings. You mention a plan to move to another country and get a list of every risk before you finish the sentence. So you stop mentioning plans. You make choices alone and announce them late, partly to dodge the lecture and partly to prove you can. Either way, you lose the depth that could have made your plans stronger.",
+      "From the undeveloped Uranus end of this seesaw, you hear mostly warnings. You mention a plan to move to another country and get a list of every risk before you finish the sentence. So you stop mentioning plans. You make choices alone and announce them late, partly to dodge the lecture and partly to prove you can. Either way, you lose the depth that could have made your plans stronger.",
       "You may also write the Pluto person off as stuck or out of touch. That is easier than facing their deeper point, which sometimes stings because it is true. When you roll your eyes at their story about the year they lost a business, you miss the warning inside it, and later you may hit the very wall they were trying to describe.",
       "What helps is asking for the story behind the warning. Next time they push back, say: tell me what happened to you. Then listen to the whole thing, even the long parts. You may still choose your own road, yet you will choose it with better maps. And they will feel respected, which softens their grip faster than any argument you could win.",
     ],
     forB: [
-      "For the undeveloped Pluto person, this bond feels like watching someone take a hammer to what you spent decades building. The Uranus person wants to change the family recipe, the business name and the way holidays run. Each question lands like an attack. You may grip tighter, pull your support or go silent at the next gathering to make your point, and the distance grows.",
+      "From the undeveloped Pluto end, it can look like someone is taking a hammer to what you spent decades building. The Uranus person wants to change the family recipe, the business name and the way holidays run. Each question lands like an attack. You may grip tighter, pull your support or go silent at the next gathering to make your point, and the distance grows.",
       "You may also dismiss the Uranus person as naive or rude. That feels safer than admitting some of your old ways might be ready to retire. The more you defend everything, the less they hear the parts that truly matter. Years later you may find they built a life with little of your wisdom in it, simply because it came wrapped in so many warnings.",
       "What helps is choosing what to keep. Make a short list, even on the back of an envelope, of the traditions and values you would truly fight for. Let everything else change without comment. Share the short list with the Uranus person and tell them why each item matters. They will respect your depth far more when you share it than when you guard it.",
     ],
@@ -122,40 +122,40 @@ export const SYNASTRY_URANUS_OPPOSITE_PLUTO: AspectCopy = {
     "Sometimes the opposition forms by degree across a sign line, such as one person's Uranus at 28° Pisces and the other person's Pluto at 3° Libra. That could be a child born around 2010 and a parent born around 1972. They sit 175 degrees apart, which our charts count, yet the signs are water and air instead of the usual opposite pair. The pull feels real, though harder to name. The Uranus person brings Pisces dreams, the Pluto person brings Libra's sense of fairness, and the insight comes once both slow down.",
   faq: [
     {
-      q: 'How common is Uranus opposite Pluto?',
-      a: 'About 3 in 100 people born from 1900 to 2025 have it in their own chart, nearly all born from 1899 to 1904. The next wave comes from about 2043 to 2050. Among people alive today, it usually forms between people born 25 to 60 years apart, which is why it shows up so often between generations.',
+      q: "How often does Uranus opposite Pluto appear between two charts?",
+      a: "About 3 in 100 people born from 1900 to 2025 have it in their own chart, nearly all born from 1899 to 1904. The next wave comes from about 2043 to 2050. Among people alive today, it usually links someone with a person born 25 to 60 years earlier or later, so it lives mostly between parents, grandparents, mentors and the young.",
     },
     {
-      q: 'Is Uranus opposite Pluto in synastry a bad sign?',
-      a: 'It is a contact of balance, and it can be very good with effort. It shows a strong pull between opposite views of change. Pairs who respect the difference often grow a lot. On its own it says little about warmth or daily comfort, so look at Venus, Moon and Saturn contacts too.',
+      q: "Does this opposition mean we are wrong for each other?",
+      a: "No single aspect decides that. This one shows a strong pull between opposite views of change, which can feel like balance or like a tug of war. Pairs who respect the difference often learn more from each other than from anyone else. For daily warmth and comfort, look at Venus, Moon and Saturn contacts too.",
     },
     {
-      q: 'What does it mean between romantic partners?',
-      a: 'Among people alive today, it usually means a wide age gap, often thirty years or more. The attraction comes from contrast: each carries what the other lacks. The developed form feels like completion. The undeveloped form can turn into a power struggle, so clear talks about money and decisions matter.',
+      q: "Can Uranus opposite Pluto work in a couple with a big age gap?",
+      a: "It can, and it often appears in exactly those couples, since among living people it usually needs a gap of thirty years or more. The pull comes from contrast. The developed form feels like finding a missing half. The undeveloped form turns into a contest over money and say, so plain talks about both matter early.",
     },
     {
-      q: 'Is it a good contact for mentors and students?',
-      a: 'Very often. The Uranus person brings fresh questions, and the Pluto person brings deep knowledge. Mentorships with this contact can change both lives. The key is mutual respect: the mentor stays open to new ideas, and the student honors what the mentor has learned.',
+      q: "Is it a strong contact for a mentor and an apprentice?",
+      a: "Often one of the best. The Uranus person brings fresh questions and new tools. The Pluto person brings memory and hard won depth. A woodworker in her seventies and a student in his twenties might each leave the shop changed. It works when the mentor stays curious and the apprentice honors what took decades to learn.",
     },
     {
-      q: 'How does it affect money between two people?',
-      a: 'Money often becomes a symbol of the larger pull. The Uranus person may want to spend on new ventures, while the Pluto person guards what was built. Inheritances and family property can stir this up. Honest talks and shared plans that keep something old and fund something new help both feel safe.',
+      q: "Why do inheritances and family property stir this contact up?",
+      a: "Because money and property hold the whole pull in one object. The Uranus person may want to sell and fund something new, and the Pluto person may want to guard what earlier generations built. Agreeing early on a plan that keeps one cherished piece and funds one fresh start helps both sides feel safe.",
     },
     {
-      q: 'Does this opposition fade with age?',
-      a: 'It tends to deepen and soften. Early on, the pull can feel like a constant fight. Over time, many pairs learn to trade roles, with each growing toward the other end. In families, it often comes full circle as the younger person becomes the steady one.',
+      q: "Does the pull between us ease as we get older?",
+      a: "It tends to deepen and soften. Early on, it can feel like the same fight on repeat. Over years, many pairs trade roles, each growing toward the other's end. In families it often comes full circle, as the child who once pushed for change becomes the steady one at a parent's bedside.",
     },
     {
-      q: 'Why do we show both the developed and undeveloped sides?',
-      a: 'The same aspect carries both sets of traits. Most pairs show some of each, often in the same week, and the mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict.',
+      q: "Some days we balance each other and some days we clash. Why?",
+      a: "The same aspect carries both sets of traits. Most pairs show some of each, often in the same week, and the mix shifts with age, stress, the people around you and the effort you put in. The clashing is the undeveloped side. It is a starting point, never a verdict, and it eases each time one of you asks why before arguing.",
     },
     {
-      q: 'Who feels what in this opposition?',
-      a: 'The Uranus person usually feels drawn to change, freedom and the future. The Pluto person usually feels drawn to depth, power and what must end before something new can start. Each sees in the other the trait they lack, which can feel balancing or frustrating.',
+      q: "Which of us is the Uranus side, and what does that mean?",
+      a: "The person whose Uranus is involved usually leans toward freedom, new methods and the future. The person whose Pluto is involved usually leans toward depth, control and what has to end before something starts. Each tends to see in the other the trait they keep out of sight in themselves, which is why this contact can feel like a mirror.",
     },
     {
-      q: 'Do we need birth times to see this?',
-      a: 'Usually a birth date is enough, since both planets move very slowly. On our charts the opposition counts within 7 degrees. Birth times show which houses the planets fall in, which tells you where in life the pull shows up, such as home, career or partnership.',
+      q: "What do birth times add to this opposition?",
+      a: "A birth date already places both planets closely, and our charts count the opposition within 7 degrees. Birth times add the houses at each end, which show where the pull plays out: perhaps home against career, or money against partnership. They also show whether either planet sits on an Ascendant, which makes the contact far more personal.",
     },
   ],
 };

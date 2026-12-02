@@ -52,14 +52,14 @@ export const SYNASTRY_URANUS_QUINTILE_PLUTO: AspectCopy = {
       "Later in life, the developed quintile often shows as a pair who teach. They run a Saturday workshop at the community center, take on a young apprentice or fill a battered notebook with their methods and odd tricks. Passing on the knack gives the bond fresh purpose. They find that their style, once a private game between two people, has become a gift that keeps working in other hands.",
     ],
     forA: [
-      "For the Uranus person, the Pluto person is the rare partner who sees the deep use of a strange idea. You mention a half joke about turning old phone booths into tiny libraries. Instead of laughing it off, they ask what would make people stop and use one, and how to keep the books dry. Six months later there are three phone booth libraries on your street.",
-      "You feel free to be fully weird. Most people politely change the subject when you get excited about a bizarre notion, like a coat that doubles as a tent. The Pluto person leans in and asks where the idea came from and who would wear it. That kind of attention makes you braver and more focused. Your ideas used to scatter like sparks. With them, a few catch and burn for years.",
-      "Over time, you learn the value of depth. The Pluto person shows you that a clever idea gains power only when you stay with it long enough to find its heart. You start revising, testing and finishing, sometimes on the fifth draft instead of the first. Your work gains weight, and you become known for ideas that are surprising and meaningful at once, which feels better than being merely quick.",
+      "Your Pluto partner is that rare person who sees the deep use of a strange idea. You mention a half joke about turning old phone booths into tiny libraries. Instead of laughing it off, they ask what would make people stop and use one, and how to keep the books dry. Six months later there are three phone booth libraries on your street.",
+      "Your oddest notions get a fair hearing. Most people politely change the subject when you get excited about a bizarre notion, like a coat that doubles as a tent. The Pluto person leans in and asks where the idea came from and who would wear it. That kind of attention makes you braver and more focused. Your ideas used to scatter like sparks. With them, a few catch and burn for years.",
+      "Slowly you discover what depth adds. The Pluto person shows you that a clever idea gains power only when you stay with it long enough to find its heart. You start revising, testing and finishing, sometimes on the fifth draft instead of the first. Your work gains weight, and you become known for ideas that are surprising and meaningful at once, which feels better than being merely quick.",
     ],
     forB: [
-      "For the Pluto person, the Uranus person feels like a key to rooms you never thought to open. You tend to dig deep into one path and stay there. They show up with a sideways idea that turns your whole project inside out. At first you resist. Then you try it, and your work suddenly has a freshness it lacked.",
-      "You also feel safe being intense. You care about things with a fierce focus that can scare other people off, like the month you spent learning everything about bees. The Uranus person finds it fascinating instead. They enjoy watching you chase a problem to the bottom, and they offer playful breaks that keep you from burning out. Your intensity becomes a strength they openly admire.",
-      "Over the years you grow lighter in how you hold your work. The Uranus person teaches you to play, to try things that might flop and to laugh when they do. One winter you build a ridiculous birdhouse shaped like a castle just for fun, and it turns out to be the best thing you made all year. That freedom makes your deep work better, because mistakes stop feeling like threats.",
+      "The Uranus person hands you keys to rooms you never thought to open. You tend to dig deep into one path and stay there. They show up with a sideways idea that turns your whole project inside out. At first you resist. Then you try it, and your work suddenly has a freshness it lacked.",
+      "Your intensity finds a fan. You care about things with a fierce focus that can scare other people off, like the month you spent learning everything about bees. The Uranus person finds it fascinating instead. They enjoy watching you chase a problem to the bottom, and they offer playful breaks that keep you from burning out. Your intensity becomes a strength they openly admire.",
+      "Play sneaks into your work. The Uranus person teaches you to play, to try things that might flop and to laugh when they do. One winter you build a ridiculous birdhouse shaped like a castle just for fun, and it turns out to be the best thing you made all year. That freedom makes your deep work better, because mistakes stop feeling like threats.",
     ],
   },
   strained: {
@@ -94,12 +94,12 @@ export const SYNASTRY_URANUS_QUINTILE_PLUTO: AspectCopy = {
       "What helps is finishing small things. Pick one project that can be done in a month, like a framed collage of a favorite trip or a short video for a parent's birthday, and see it all the way through. Mark the finish with a small celebration. Then choose the next. The quintile grows with practice, and with the confidence that only a finished piece can give.",
     ],
     forA: [
-      "For the undeveloped Uranus person, this bond can feel like your ideas are being taken over. You suggest a playful theme for the holiday party, and by the next day the Pluto person has a color chart, a budget and a list of rules. The fun drains out. You lose interest, or you start keeping ideas to yourself so they stay yours, and the shared talent goes quiet.",
+      "As the undeveloped Uranus person here, you may feel your ideas keep getting taken over. You suggest a playful theme for the holiday party, and by the next day the Pluto person has a color chart, a budget and a list of rules. The fun drains out. You lose interest, or you start keeping ideas to yourself so they stay yours, and the shared talent goes quiet.",
       "You may also use your wit to stay safe. When a talk gets deep, you make a joke and change the subject. The Pluto person feels brushed off and pushes harder, asking what you really mean. That pushes you toward the door. The dance repeats until both feel tired, and the talent you share gets lost under all the steps.",
       "The way through is to stay with an idea past the fun part. When the first rush fades, keep going for one more week and invite the Pluto person to help you dig. Trust that their depth adds to your freedom instead of stealing it. When you finish something together, you will feel a kind of pride that quick tricks have never given you.",
     ],
     forB: [
-      "For the undeveloped Pluto person, this bond can feel like working with someone who treats everything as a game. You pour your heart into a shared project, maybe a family cookbook, and the Uranus person drifts off to the next shiny idea after three recipes. You feel abandoned, or you grip the project tighter and push them out to protect it. Either way, you end up alone with the work.",
+      "As an undeveloped Pluto person here, you can feel stuck working with someone who treats everything as a game. You pour your heart into a shared project, maybe a family cookbook, and the Uranus person drifts off to the next shiny idea after three recipes. You feel abandoned, or you grip the project tighter and push them out to protect it. Either way, you end up alone with the work.",
       "You may also try to control the creative work. You want it done your way, with your depth and your standards, down to the order of the chapters. When the Uranus person suggests something odd, you shut it down before they finish the sentence. They feel boxed in and pull back. The very spark you need to make the work come alive slips out of the room.",
       "What helps is letting play back in. Try one of the Uranus person's odd ideas each week, even the silly ones, and give it a fair shot before judging. Let some experiments fail with no blame. When you loosen your grip on the work, the quintile's talent can move again, and your depth will shine through it instead of weighing it down.",
     ],
@@ -112,40 +112,40 @@ export const SYNASTRY_URANUS_QUINTILE_PLUTO: AspectCopy = {
   ],
   faq: [
     {
-      q: 'What is a quintile in synastry?',
-      a: 'A quintile is a fifth harmonic aspect, with two points 72 degrees apart. Astrologers link it with talent, style and skill built through practice. In synastry it shows a shared knack the two can develop together. On our charts it counts within 2 degrees.',
+      q: "What does a quintile mean between two charts?",
+      a: "A quintile splits the circle into five, so the two points sit 72 degrees apart. Astrologers link it with talent, style and skill that grows through practice. Between two people, it points to a knack they share and can train together, like two musicians who find a sound neither makes alone. Our charts count it within 2 degrees.",
     },
     {
-      q: 'How common is Uranus quintile Pluto?',
-      a: 'About 3 in 100 people born from 1900 to 2025 have it in their own chart, most born from 2001 to 2006 or from 1938 to 1941. Peers from those years often share it in synastry. Between people born years apart, it forms at specific age gaps, such as about seven years in some decades.',
+      q: "How many people share Uranus quintile Pluto?",
+      a: "About 3 in 100 people born from 1900 to 2025 have it in their own chart, most born from 2001 to 2006 or from 1938 to 1941. Classmates from those years often find it between their charts. Across ages, it forms at set gaps, such as someone born around 1990 with someone born around 1983.",
     },
     {
-      q: 'Is Uranus quintile Pluto a good sign?',
-      a: 'It is a gift, though a subtle one. It shows two people who can create, solve problems and change things together in clever, deep ways. It needs practice to show its best. On its own it says little about romance or comfort, so look at Venus, Moon and Mars contacts too.',
+      q: "Is Uranus quintile Pluto lucky for a relationship?",
+      a: "It is a gift that needs use. It shows two people who can invent, fix and remake things in clever, deep ways. Left untrained, it may show up only as sharp banter. It says little about warmth or loyalty by itself, so look at Venus, Moon and Mars contacts for those.",
     },
     {
-      q: 'How does this quintile show up in love?',
-      a: 'It often brings a playful, inventive bond with a private style. Couples with it tend to make things together, from home projects to shared jokes. The developed form keeps romance fresh and deep for years. The undeveloped form can stay stuck in clever banter or mind games.',
+      q: "What kind of romance does this quintile bring?",
+      a: "Usually a playful, inventive one with a private style: shared codes, odd dates, home projects only these two would attempt. The developed form keeps romance fresh for decades. The undeveloped form can get stuck in clever sparring or mind games, which usually ends once the two start making something real together.",
     },
     {
-      q: 'Is it good for working together?',
-      a: 'Very often. Creative teams with this quintile can produce original, meaningful work. The Uranus person brings fresh angles, and the Pluto person brings depth and stamina. Clear credit and regular practice keep the partnership strong.',
+      q: "Should two people with this quintile start a creative business?",
+      a: "It can be a strong base for one. The Uranus partner brings the odd angle, and the Pluto partner brings depth and stamina. A design studio, a workshop or a small brand can thrive on that mix. Agree in writing who owns what, and set finish dates, so credit and endless tinkering never sink the venture.",
     },
     {
-      q: 'What does it mean for shared money?',
-      a: 'It can point to clever ways of earning together, such as a creative business or an unusual investment. The developed form turns the talent into income. The undeveloped form can pour money into endless projects that never launch, so setting budgets and finish dates helps.',
+      q: "Can this quintile help us earn money together?",
+      a: "Often through skill. The developed form turns a shared craft into income, maybe through commissions or a small product line. The undeveloped form pours money into prototypes that never ship. A simple rule, such as no new purchase for a project until the last one is finished, keeps the gift paying its way.",
     },
     {
-      q: 'Does this contact grow stronger over time?',
-      a: 'Yes, often. Quintiles are linked with skill that grows through practice. Pairs who keep making things together tend to get better and better. Later in life, the gift often shows as a style they can teach to others.',
+      q: "Does the quintile get stronger the longer we know each other?",
+      a: "Usually, yes. Quintiles are tied to skill built through practice, so pairs who keep making things together tend to sharpen year by year. Later in life, many find they have a method worth teaching, and passing it on becomes part of the bond.",
     },
     {
-      q: 'Can we show both the developed and undeveloped sides?',
-      a: 'Yes, nearly every pair does. The same aspect carries both sets of traits. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. The undeveloped side is a starting point, never a verdict.',
+      q: "We make brilliant things and also hurt each other with words. Is that one aspect?",
+      a: "Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. The cutting words are the undeveloped side, a starting point, never a verdict. Aim the cleverness at a shared project and it softens.",
     },
     {
-      q: 'Do we need birth times to see this?',
-      a: 'Usually no. Both planets move slowly, so a birth date places them closely enough. Because the orb is only 2 degrees, check the exact positions on your charts. Birth times show the houses involved, which tells you where in life the shared talent shows up.',
+      q: "How exact does this quintile need to be, and do we need birth times?",
+      a: "Our charts count it only within 2 degrees, so check the exact positions on both charts. A birth date is usually enough, because both planets move slowly. A birth time adds the houses, which show where the shared talent tends to appear, such as at home, at work or among friends.",
     },
   ],
 };
