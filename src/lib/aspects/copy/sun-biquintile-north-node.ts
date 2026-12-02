@@ -63,13 +63,13 @@ export const SUN_BIQUINTILE_NORTH_NODE: AspectCopy = {
       money: 'Selling your experience short because it took so long to gain.',
     },
     love: [
-      'In love, strain can show as feeling behind. Friends marry, settle down and post their anniversaries, while you are still figuring things out. You may rush into a relationship just to catch up. Or you may give up on love too early, sure that your chance has passed.',
+      'In love, strain can show as feeling behind. Friends marry, settle down and post their anniversaries, while you are still figuring things out. You may rush into a relationship just to catch up. Or you may give up on love too early, sure that your chance has passed. Both moves come from the same worry about the clock.',
       'You might also hide your creative side from partners, afraid it seems strange or unfinished. A partner may know you for years without seeing the sketchbooks under the bed. Sharing that side of yourself can deepen love in ways you never expected, and it often makes a partner feel trusted.',
-      'The way back is to trust your own timing. Love that comes later is every bit as real. Let a partner see the talent you are still growing. The right person will be glad to watch it bloom, and may even help water it on the days you forget.',
+      'The way back is to trust your own timing. Love that comes later is every bit as real. Let a partner see the talent you are still growing. The right person will be glad to watch it bloom, and may even help water it on the days you forget. That kind of partner is worth the wait.',
     ],
     career: [
       'At work, the strain is often quitting too soon. You start a craft or a career shift, see slow progress and give up just before things click. A writer might abandon a novel at chapter ten, never knowing it would have come together by chapter twenty. Slow gifts punish early exits.',
-      'You may also feel stuck in early jobs that seem unrelated to your gifts. That can breed frustration or a sense of drifting. Try seeing each job as a puzzle piece. Ask what skill it teaches. Later, that skill may be the very one that makes your talent work.',
+      'You may also feel stuck in early jobs that seem unrelated to your gifts. That can breed frustration or a sense of drifting. Try seeing each job as a puzzle piece. Ask what skill it teaches. Later, that skill may be the very one that makes your talent work. Nothing you learn goes to waste here.',
     ],
     money: [
       'With money, the strain is often undervaluing your experience. Because your skill took decades to build, you may forget how rare it is. You might charge too little or give advice away for free. Experience is worth paying for, and yours is one of a kind. Price it like the rare thing it is.',
@@ -85,10 +85,10 @@ export const SUN_BIQUINTILE_NORTH_NODE: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Sun bi-quintile North Node is patience with purpose. Your gift grows with time, so give it time and attention. Keep practicing your odd interests, even when they seem to lead nowhere. They are building something, piece by piece, that you will only see clearly later.',
-    'Collect your pieces. Keep a notebook of skills, ideas and experiences that light you up. Look back at it every year on the same date. Over time, you will see patterns forming, and those patterns point toward your North Node more clearly than any plan you could write today.',
-    'Share your wisdom. As you grow older, your talent becomes something you can pass on. Mentor someone younger, teach a class or write down what you know. Your gift was built from a lifetime, and it can enrich many other lives when you hand it on.',
-    'Trust your timing. Some talents bloom in spring and some in autumn, and yours may be an autumn talent. That makes it every bit as beautiful. Ask any farmer: the late harvest often has the richest flavor, and it feeds people through the winter.',
+    'The main lesson of Sun bi-quintile North Node is patience with purpose. Your gift grows with time, so give it time and attention. Keep practicing your odd interests, even when they seem to lead nowhere. They are building something, piece by piece, that you will only see clearly later. Give it one regular hour a week.',
+    'Collect your pieces. Keep a notebook of skills, ideas and experiences that light you up. Look back at it every year on the same date. Over time, you will see patterns forming, and those patterns point toward your North Node more clearly than any plan you could write today. The notebook becomes your map.',
+    'Share your wisdom. As you grow older, your talent becomes something you can pass on. Mentor someone younger, teach a class or write down what you know. Your gift was built from a lifetime, and it can enrich many other lives when you hand it on. Teaching also shows you how much you really know, which is often more than you think.',
+    'Trust your timing. Some talents bloom in spring and some in autumn, and yours may be an autumn talent. That makes it every bit as beautiful. Ask any farmer: the late harvest often has the richest flavor, and it feeds people through the winter. Let yours ripen, then share it widely.',
   ],
   faq: [
     {

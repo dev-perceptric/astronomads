@@ -352,6 +352,7 @@ import { JUPITER_TRINE_PLUTO } from './jupiter-trine-pluto';
 import { JUPITER_OPPOSITE_PLUTO } from './jupiter-opposite-pluto';
 import { JUPITER_QUINTILE_PLUTO } from './jupiter-quintile-pluto';
 import { JUPITER_BIQUINTILE_PLUTO } from './jupiter-biquintile-pluto';
+import { JUPITER_CONJUNCT_CHIRON } from './jupiter-conjunct-chiron';
 import { JUPITER_CONJUNCT_NORTH_NODE } from './jupiter-conjunct-north-node';
 import { JUPITER_SEXTILE_NORTH_NODE } from './jupiter-sextile-north-node';
 import { JUPITER_SQUARE_NORTH_NODE } from './jupiter-square-north-node';
@@ -372,6 +373,7 @@ import { SATURN_SQUARE_URANUS } from './saturn-square-uranus';
 import { SATURN_TRINE_URANUS } from './saturn-trine-uranus';
 import { SATURN_OPPOSITE_URANUS } from './saturn-opposite-uranus';
 import { SATURN_QUINTILE_URANUS } from './saturn-quintile-uranus';
+import { SATURN_BIQUINTILE_URANUS } from './saturn-biquintile-uranus';
 import { SATURN_CONJUNCT_NEPTUNE } from './saturn-conjunct-neptune';
 import { SATURN_SEXTILE_NEPTUNE } from './saturn-sextile-neptune';
 import { SATURN_SQUARE_NEPTUNE } from './saturn-square-neptune';
@@ -1063,6 +1065,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'jupiter-opposite-pluto': JUPITER_OPPOSITE_PLUTO,
   'jupiter-quintile-pluto': JUPITER_QUINTILE_PLUTO,
   'jupiter-biquintile-pluto': JUPITER_BIQUINTILE_PLUTO,
+  'jupiter-conjunct-chiron': JUPITER_CONJUNCT_CHIRON,
   'jupiter-conjunct-north-node': JUPITER_CONJUNCT_NORTH_NODE,
   'jupiter-sextile-north-node': JUPITER_SEXTILE_NORTH_NODE,
   'jupiter-square-north-node': JUPITER_SQUARE_NORTH_NODE,
@@ -1083,6 +1086,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-trine-uranus': SATURN_TRINE_URANUS,
   'saturn-opposite-uranus': SATURN_OPPOSITE_URANUS,
   'saturn-quintile-uranus': SATURN_QUINTILE_URANUS,
+  'saturn-biquintile-uranus': SATURN_BIQUINTILE_URANUS,
   'saturn-conjunct-neptune': SATURN_CONJUNCT_NEPTUNE,
   'saturn-sextile-neptune': SATURN_SEXTILE_NEPTUNE,
   'saturn-square-neptune': SATURN_SQUARE_NEPTUNE,
