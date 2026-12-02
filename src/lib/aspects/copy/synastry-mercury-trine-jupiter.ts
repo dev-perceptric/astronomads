@@ -20,7 +20,7 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
   quote: 'Between your Mercury and their Jupiter, talk runs downhill like water and always finds somewhere good to go.',
   best: {
     overview: [
-      'At its best, this trine feels like a long walk with someone who knows the way and enjoys the scenery. Conversation drifts from a work story to a childhood memory to a plan for next summer, and nothing feels forced. Both people leave lighter. Often all they remember is that it felt good, and that they want to do it again soon.',
+      'On a good day, this trine feels like a long walk with someone who knows the way and enjoys the scenery. Conversation drifts from a work story to a childhood memory to a plan for next summer, and nothing feels forced. Both people leave lighter. Often all they remember is that it felt good, and that they want to do it again soon.',
       'The Jupiter person brings warmth and a sense that things will work out. The Mercury person brings sharp observations and good questions. The mix is gentle and encouraging. A worry shared with this pair tends to shrink. A hope shared tends to grow, gaining both a reason and a plan before the evening ends.',
       'This trine is also a teaching contact. Knowledge passes easily between these two. One explains a hobby and the other picks it up fast. A grandparent with this link to a grandchild might teach chess in a single afternoon. A couple might learn a new language together in half the usual time, laughing at their mistakes the whole way.',
     ],
@@ -35,7 +35,7 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
       'Desire stays steady through kind words. The Jupiter person praises freely, and the Mercury person notices the small things worth praising. Compliments feel honest here. Over time, being admired for your mind and your heart at once becomes a deep source of attraction. Many couples with this trine say they fell for each other\'s way of thinking first.',
     ],
     friendship: [
-      'As friends, this pair are a comfort to each other. They can call after months apart and pick up mid sentence. The Mercury friend shares news and ideas. The Jupiter friend shares perspective and a good laugh. When life gets hard, they talk it through and somehow end the call feeling hopeful about what comes next.',
+      'Friends with this trine are a comfort to each other. They can call after months apart and pick up mid sentence. The Mercury friend shares news and ideas. The Jupiter friend shares perspective and a good laugh. When life gets hard, they talk it through and somehow end the call feeling hopeful about what comes next.',
       'Their fun is easygoing. A long dinner or a road trip with a great playlist suits them fine. They rarely compete, and each is happy to let the other shine. This makes them good travel partners and the kind of friends who stay close for decades, even across cities and time zones.',
     ],
     conflict: [
@@ -43,7 +43,7 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
       'Making up comes naturally, often with a joke. One of them cracks a line that breaks the tension, and both laugh. The healthy habit here is to still finish the talk after the laugh. That way the issue gets solved, and the ease between them stays honest instead of turning into a cover.',
     ],
     longRun: [
-      'Over the years, Mercury trine Jupiter keeps a relationship friendly and hopeful. Long term couples with it often say their partner is still their favorite person to talk to. They share inside jokes from decades ago. Even in hard seasons, like a job loss or a sick parent, they can talk it through and find a reason to keep going.',
+      'Decades in, Mercury trine Jupiter keeps a relationship friendly and hopeful. Long term couples with it often say their partner is still their favorite person to talk to. They share inside jokes from decades ago. Even in hard seasons, like a job loss or a sick parent, they can talk it through and find a reason to keep going.',
       'Commitment grows best when the pair keep learning. A trine can settle into comfort, so new things help, like a class or a trip to a place neither has seen. The Jupiter person can suggest them. The Mercury person can make them happen. Couples who keep growing together find that the easy talk only gets richer with age.',
     ],
     forA: [
@@ -52,12 +52,12 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
     ],
     forB: [
       'For the Jupiter person, the Mercury person feels like the perfect listener and student. They take in what you share and ask the next good question. Your ideas feel welcome. Talking with them, you often discover what you really believe, because explaining it to them makes it clear to you as well.',
-      'You also find a partner who helps your hopes take shape. The Mercury person can put your vision into words and plans. You feel more capable with them around. Their sharp eye catches what you miss, and they do it kindly, so you feel supported and never small. With them, your generosity finally has a plan behind it.',
+      'Your hopes take shape with them too. The Mercury person can put your vision into words and plans. You feel more capable with them around. Their sharp eye catches what you miss, and they do it kindly, so you feel supported and never small. With them, your generosity finally has a plan behind it.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trouble with this trine is comfort. Talk flows so easily that nobody digs deeper. The pair agree on everything, praise each other freely and steer around the hard questions. Years can pass without a real challenge. Both may grow a little lazy in thought, sure they are right because the other always agrees.',
+      'The trouble with this trine, when it sags, is comfort. Talk flows so easily that nobody digs deeper. The pair agree on everything, praise each other freely and steer around the hard questions. Years can pass without a real challenge. Both may grow a little lazy in thought, sure they are right because the other always agrees.',
       'Details can slip too. Jupiter trusts things will work out, and Mercury relaxes under that trust. Bills go unpaid and a trip gets planned with no hotel. The good mood hides small problems until they become big ones. The way back is to keep the ease and add a little structure, such as a weekly look at the calendar and the bank account.',
       'Flattery can creep in. The Jupiter person may praise ideas that need more work. The Mercury person may say what the Jupiter person wants to hear. Both feel good, yet neither grows. Honest feedback, offered with the warmth this trine already has, keeps the talk real and keeps the praise worth having.',
     ],
@@ -67,7 +67,7 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
       conflict: 'Problems smoothed over with a joke and left unsolved.',
     },
     attraction: [
-      'In love, the risk is a slow fade into routine. The talks are pleasant, yet they circle the same topics. Romance feels nice and a little sleepy. The Mercury person may get restless for a sharper mind. The Jupiter person may look for more adventure. Neither is unhappy, exactly. The spark just needs fresh fuel.',
+      'The risk in love is a slow fade into routine. The talks are pleasant, yet they circle the same topics. Romance feels nice and a little sleepy. The Mercury person may get restless for a sharper mind. The Jupiter person may look for more adventure. Neither is unhappy, exactly. The spark just needs fresh fuel.',
       'Easy praise can lose its meaning too. If the Jupiter person calls everything wonderful, the Mercury person stops believing it. If the Mercury person agrees with every plan, the Jupiter person stops feeling seen. Specific praise, for the exact thing you loved, brings the words back to life and makes them land again.',
       'Sometimes the pair avoid real feelings because talk about ideas is so much easier. They can discuss a film for an hour and never mention that one of them is lonely. A gentle question, like "How are you, really?", opens the door. This trine makes the hard talk easier than it looks, once someone starts it.',
     ],
@@ -77,23 +77,23 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
     ],
     conflict: [
       'Fights here are rare, and that can be a problem of its own. Real issues get smoothed over with a joke. The Mercury person lets a hurt slide. The Jupiter person changes the subject to something cheerful. The issue sinks out of sight and comes back later, often bigger and harder to untangle.',
-      'The fix is to finish the hard talk. Laugh, then come back to it. Say, "That was funny, and I still need to talk about the money." This pair have all the skills to solve problems well. They only need to stay in the room long enough to use them.',
+      'Finish the hard talk. Laugh, then come back to it. Say, "That was funny, and I still need to talk about the money." This pair have all the skills to solve problems well. They only need to stay in the room long enough to use them.',
     ],
     longRun: [
       'Years in, an unused trine can feel like a friendly stall. The pair are kind to each other and talk easily, yet nothing new is happening. The Jupiter person may dream alone. The Mercury person may get busy with small tasks. The shared mind that once felt so alive slowly goes still.',
-      'What helps is a shared stretch. Learn something hard together, or start a project with a real deadline. The trine will make the work feel easier than expected. The challenge brings back the spark that comfort let fade, and the pair remember why they loved talking in the first place.',
+      'A shared stretch helps. Learn something hard together, or start a project with a real deadline. The trine will make the work feel easier than expected. The challenge brings back the spark that comfort let fade, and the pair remember why they loved talking in the first place.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like your sharp side has gone dull. The Jupiter person is so easygoing that you stop questioning things. You may notice a problem and let it go to keep the peace. Over time, you may miss the version of yourself who loved a good debate.',
-      'Your best move is to bring your full mind back. Ask the tough question and offer the honest edit. The Jupiter person can take it, and usually welcomes it. Your clarity keeps this easy bond from drifting into vagueness, and it makes your agreement mean more when you give it.',
+      'If you hold the Mercury, strain can feel like your sharp side has gone dull. The Jupiter person is so easygoing that you stop questioning things. You may notice a problem and let it go to keep the peace. Over time, you may miss the version of yourself who loved a good debate.',
+      'Bring your full mind back. Ask the tough question and offer the honest edit. The Jupiter person can take it, and usually welcomes it. Your clarity keeps this easy bond from drifting into vagueness, and it makes your agreement mean more when you give it.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like having no one push back. The Mercury person agrees, and your ideas sail through without a test. It feels nice for a while. Then a plan fails, and you wonder why nobody warned you. You may realize you have stopped growing in this bond.',
+      'If you hold the Jupiter, the strain is having no one push back. The Mercury person agrees, and your ideas sail through without a test. It feels nice for a while. Then a plan fails, and you wonder why nobody warned you. You may realize you have stopped growing in this bond.',
       'Patience and invitation help most. Ask the Mercury person to poke holes in your plan. Thank them when they do. Keep your praise specific, so it means something. When you make room for honest talk, the ease between you deepens instead of thinning out. A good question from them is a sign of care, so welcome it the way you welcome praise.',
     ],
   },
   growth: [
-    'The growth path for Mercury trine Jupiter is using the gift on purpose. The ease will always be there. The work is aiming it at something that matters. Write a family history together, or teach a class side by side at the library. Gifts grow with use, and this one can carry a lot more than small talk.',
+    'Mercury trine Jupiter asks one thing of a pair: use the gift on purpose. The ease will always be there. The work is aiming it at something that matters. Write a family history together, or teach a class side by side at the library. Gifts grow with use, and this one can carry a lot more than small talk.',
     'Invite friendly challenge. Once in a while, take opposite sides of an easy question just for practice. Read something that surprises you both and talk it over. Ask each other, "What do you think I am missing?" These habits keep the flow fresh and stop shared blind spots from growing in the dark.',
     'Keep the details close. Let the Jupiter person hold the hope and the Mercury person hold the calendar, with a short check once a week. That small structure frees the trine to do what it does best, which is to make two people feel lucky to have each other. Ease with a little order lasts far longer than ease alone.',
   ],
@@ -115,11 +115,11 @@ export const SYNASTRY_MERCURY_TRINE_JUPITER: AspectCopy = {
       a: 'The conjunction fuses the two minds, which can feel intense and sometimes overblown. The trine keeps them separate and in harmony, like two voices singing in tune. It feels lighter and easier, though it can also be easier to take for granted. Many pairs find the trine wears especially well over the years.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Jupiter?',
-      a: 'Yes. The Mercury person usually feels understood and encouraged. The Jupiter person usually feels heard and helped. Gender plays no part. If the trine runs both ways, the pair take turns as teacher and student from one topic to the next, which can make the bond feel very balanced and very warm.',
+      q: 'Is it different for the Mercury person and the Jupiter person?',
+      a: 'A little. The Mercury person usually feels understood and encouraged. The Jupiter person usually feels heard and helped. Gender plays no part. If the trine runs both ways, the pair take turns as teacher and student from one topic to the next, which can make the bond feel very balanced and very warm.',
     },
     {
-      q: 'Do we need birth times to check this aspect?',
+      q: 'How much do birth times matter here?',
       a: 'Usually no. Jupiter moves slowly, and Mercury moves at most about two degrees a day, so birth dates place both planets well. A birth time helps when the trine sits near the edge of our 6 degree orb, or when Mercury sits near the end of a sign. For most pairs, dates alone are enough.',
     },
     {

@@ -81,15 +81,15 @@ export const SYNASTRY_MERCURY_CONJUNCT_JUPITER: AspectCopy = {
     ],
     longRun: [
       'Years in, the risk is a life full of plans that never quite happened. The trip to Japan stays on the list. The garden stays a sketch on the fridge. Bills and forms, the dull Mercury work, pile up because both would rather talk about the future. One partner may start to feel like the only adult in the house.',
-      'What helps is splitting the work by strength. The Jupiter person can hold the vision and keep spirits up. The Mercury person can keep the calendar and read the contracts, with real thanks for doing it. A monthly check in, short and practical, keeps big hopes tied to real dates. Over time the dreams start to come true, one at a time.',
+      'Splitting the work by strength helps a great deal. The Jupiter person can hold the vision and keep spirits up. The Mercury person can keep the calendar and read the contracts, with real thanks for doing it. A monthly check in, short and practical, keeps big hopes tied to real dates. Over time the dreams start to come true, one at a time.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like being talked over by someone very sure of themselves. You raise a detail, and the Jupiter person brushes it aside. You may start to feel small, or like the fussy one who spoils the fun. Or you get swept up in their plans and only later notice that nobody checked the facts.',
+      'On a bad day, you as the Mercury person can feel talked over by someone very sure of themselves. You raise a detail, and the Jupiter person brushes it aside. You may start to feel small, or like the fussy one who spoils the fun. Or you get swept up in their plans and only later notice that nobody checked the facts.',
       'Your best move is to speak your doubts early and kindly. Say, "I love this idea, and I need to see the numbers." Most Jupiter people respond well when the question comes with warmth. Your eye for detail is a gift in this bond, and the relationship works better when you use it with confidence.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like being picked apart. You share a hope, and the Mercury person goes straight to the flaws. It can sound like doubt in you as a person. You may respond by talking bigger and louder, or by going silent and keeping your dreams to yourself for a while.',
-      'Patience helps you most. Hear the Mercury person\'s questions as care. They ask because they want the plan to work. Try saying, "Help me make this real," and watch them light up. Keep your promises small enough to keep, and your word will grow more trusted with every one you finish.',
+      'When things go sour, you as the Jupiter person can feel picked apart. You share a hope, and the Mercury person goes straight to the flaws. It can sound like doubt in you as a person. You may respond by talking bigger and louder, or by going silent and keeping your dreams to yourself for a while.',
+      'Hearing the Mercury person\'s questions as care changes a lot. They ask because they want the plan to work. Try saying, "Help me make this real," and watch them light up. Keep your promises small enough to keep, and your word will grow more trusted with every one you finish.',
     ],
   },
   growth: [

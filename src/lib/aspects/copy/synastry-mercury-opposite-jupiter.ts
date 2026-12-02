@@ -40,19 +40,19 @@ export const SYNASTRY_MERCURY_OPPOSITE_JUPITER: AspectCopy = {
     ],
     conflict: [
       'Conflict here swings like a pendulum. The Mercury person argues from the details. The Jupiter person argues from the big picture. Each feels the other misses the point. Yet when both slow down, they often find their points fit together. The right answer usually sits somewhere in the middle of the room, waiting for both of them.',
-      'Making up works best when each says out loud what the other got right. "You were right about the cost." "You were right that it matters." That simple swap turns the seesaw into a balance. These two are capable of very fair agreements, because each one holds a real half of the truth.',
+      'Repair works best when each says out loud what the other got right. "You were right about the cost." "You were right that it matters." That simple swap turns the seesaw into a balance. These two are capable of very fair agreements, because each one holds a real half of the truth.',
     ],
     longRun: [
-      'Over the years, Mercury opposite Jupiter can grow into a deep partnership of minds. The pair learn to call on each other\'s strengths. The Jupiter person brings the long view to money and family choices. The Mercury person keeps daily life running smoothly. Their home often balances big dreams with neat routines, and guests can feel both.',
-      'Commitment grows when both stop trying to win the other over to their side. The opposition works best as a team with two ends, like a bridge held up at both shores. Shared travel or a family business gives it a real job. Long term, the pull becomes a source of strength, and each partner learns to carry a little of the other.',
+      'With time, Mercury opposite Jupiter can grow into a deep partnership of minds. The pair learn to call on each other\'s strengths. The Jupiter person brings the long view to money and family choices. The Mercury person keeps daily life running smoothly. Their home often balances big dreams with neat routines, and guests can feel both.',
+      'The bond holds best once both stop trying to win the other over to their side. The opposition works best as a team with two ends, like a bridge held up at both shores. Shared travel or a family business gives it a real job. Long term, the pull becomes a source of strength, and each partner learns to carry a little of the other.',
     ],
     forA: [
       'For the Mercury person, this contact feels like a door opening onto a wide view. You usually focus on what is right in front of you. The Jupiter person shows you the horizon. Suddenly a small worry looks tiny against the larger story. You start to dream a little bigger, and you enjoy it more than you expected.',
-      'You also feel your skills are valued. The Jupiter person may struggle with details, and you shine there. When you fill in the gaps in their plans, they look at you with real gratitude. You learn that your sharp mind is a gift, and that it works best paired with someone who sees far.',
+      'Your skills feel valued too. The Jupiter person may struggle with details, and you shine there. When you fill in the gaps in their plans, they look at you with real gratitude. You learn that your sharp mind is a gift, and that it works best paired with someone who sees far.',
     ],
     forB: [
       'For the Jupiter person, the Mercury person feels like a clear lens. Your beliefs and hopes are big, sometimes blurry around the edges. The Mercury person helps you focus them into words and steps. You feel understood in a new way, as if someone finally put your thoughts in order and handed them back to you.',
-      'You also find a worthy partner in debate. The Mercury person asks questions you have never been asked. Answering them stretches your beliefs and keeps them fresh. Over time, you learn to listen as much as you teach, and you discover that wisdom grows best in conversation with someone who sees differently.',
+      'In them you find a worthy partner in debate. The Mercury person asks questions you have never been asked. Answering them stretches your beliefs and keeps them fresh. Over time, you learn to listen as much as you teach, and you discover that wisdom grows best in conversation with someone who sees differently.',
     ],
   },
   strained: {
@@ -67,33 +67,33 @@ export const SYNASTRY_MERCURY_OPPOSITE_JUPITER: AspectCopy = {
       conflict: 'A tug of war between facts and faith, with no one winning.',
     },
     attraction: [
-      'In love, the strain often shows up as a power swing. One person becomes the teacher and the other the pupil, and the roles harden. The Jupiter person may lecture without meaning to. The Mercury person may push back with endless questions. The romance starts to feel like a classroom, and nobody wants to spend their evenings there.',
+      'Romantic strain here often looks like a power swing. One person becomes the teacher and the other the pupil, and the roles harden. The Jupiter person may lecture without meaning to. The Mercury person may push back with endless questions. The romance starts to feel like a classroom, and nobody wants to spend their evenings there.',
       'Different views on faith, travel or how to live can also split the pair. The Jupiter person wants to move abroad, and the Mercury person wants to stay near family. The Jupiter person trusts a gut feeling, and the Mercury person wants proof. These are real differences. They need patient talk and a willingness to try each other\'s way for a while.',
       'Promises can become a sore spot. The Jupiter person speaks of a grand future, and the Mercury person checks it against the facts. When the facts fall short, the Mercury person feels let down and the Jupiter person feels doubted. Keeping promises small and specific helps both feel safe again, one kept promise at a time.',
     ],
     friendship: [
-      'Between friends, this contact can make every hangout a debate with sides. One friend always plays the skeptic. The other always plays the believer. Other friends get tired of the show and start making plans without them. The two may begin to feel more like rivals than allies, and the friendship can lose the warmth that made the debates fun.',
+      'With friends, this contact can make every hangout a debate with sides. One friend always plays the skeptic. The other always plays the believer. Other friends get tired of the show and start making plans without them. The two may begin to feel more like rivals than allies, and the friendship can lose the warmth that made the debates fun.',
       'The fix is to swap roles on purpose. Let the Mercury friend argue the big picture for once, and the Jupiter friend argue the details. It can be funny and eye opening. It reminds both that they carry a bit of the other inside, and the friendship relaxes back into fun.',
     ],
     conflict: [
-      'Fights under this opposition can stall in a standoff. Each person holds their end of the rope and pulls. The Mercury person says, "Show me the facts." The Jupiter person says, "Trust me." Neither moves. The longer it lasts, the more each sees the other as stubborn and the less either one listens.',
+      'A fight between these two can stall in a standoff. Each person holds their end of the rope and pulls. The Mercury person says, "Show me the facts." The Jupiter person says, "Trust me." Neither moves. The longer it lasts, the more each sees the other as stubborn and the less either one listens.',
       'A better way is to meet in the middle on purpose. Each names one thing they can give. The Jupiter person can offer one solid fact or a clear plan. The Mercury person can offer one act of trust. Small moves toward the center break the standoff and remind both that they are on the same team.',
     ],
     longRun: [
-      'Years in, the risk is two people living at opposite ends of the same house in their minds. The Jupiter person keeps the dreams. The Mercury person keeps the chores. Each feels the other has the easier job. Resentment can build over who does the real work, and the old fascination fades into a tired truce.',
-      'What helps is shared work that needs both ends. Plan a big trip together, with the Jupiter person picking the places and the Mercury person picking the trains. Or sketch a family plan for the next five years. When both ends meet in one project, the bridge between you holds strong again.',
+      'Later in a long relationship, the risk is two people living at opposite ends of the same house in their minds. The Jupiter person keeps the dreams. The Mercury person keeps the chores. Each feels the other has the easier job. Resentment can build over who does the real work, and the old fascination fades into a tired truce.',
+      'Shared work that needs both ends is the remedy. Plan a big trip together, with the Jupiter person picking the places and the Mercury person picking the trains. Or sketch a family plan for the next five years. When both ends meet in one project, the bridge between you holds strong again.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like being talked down to. The Jupiter person seems to have an answer for everything, and your questions feel unwelcome. You may start to doubt your own mind, or dig in and argue every point. Either way, you feel far from the person you care about.',
-      'Your best move is to trust the value of your view. Say what you notice, calmly and clearly. Then ask the Jupiter person what they see. Making room for both views shows them that your questions come from care. Most Jupiter people soften when they feel their vision is heard first.',
+      'As the Mercury person in a strained patch, you may feel talked down to. The Jupiter person seems to have an answer for everything, and your questions feel unwelcome. You may start to doubt your own mind, or dig in and argue every point. Either way, you feel far from the person you care about.',
+      'Trust the value of your view. Say what you notice, calmly and clearly. Then ask the Jupiter person what they see. Making room for both views shows them that your questions come from care. Most Jupiter people soften when they feel their vision is heard first.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like being cut down to size. You share a big hope and the Mercury person picks it apart. You may feel unseen, or feel your faith is being mocked. You may talk louder, or stop sharing your dreams at all and keep them to yourself.',
-      'Patience helps you most. Hear the Mercury person\'s questions as an offer to help. Answer one or two with facts. Ask for their view before you give yours. When the Mercury person feels heard, they relax and often become your strongest supporter, the one who helps your vision reach the ground.',
+      'As the Jupiter person, you may feel cut down to size. You share a big hope and the Mercury person picks it apart. You may feel unseen, or feel your faith is being mocked. You may talk louder, or stop sharing your dreams at all and keep them to yourself.',
+      'Hear the Mercury person\'s questions as an offer to help. Answer one or two with facts. Ask for their view before you give yours. When the Mercury person feels heard, they relax and often become your strongest supporter, the one who helps your vision reach the ground.',
     ],
   },
   growth: [
-    'The growth path for Mercury opposite Jupiter is learning to hold both ends. Each of you carries half of a good way of thinking. The work is bringing the halves together instead of fighting over which one is right. Start big choices with the Jupiter person\'s why, then add the Mercury person\'s how, and make the decision only when both are on the table.',
+    'Holding both ends is the skill this opposition teaches. Each of you carries half of a good way of thinking. The work is bringing the halves together instead of fighting over which one is right. Start big choices with the Jupiter person\'s why, then add the Mercury person\'s how, and make the decision only when both are on the table.',
     'Notice when you are projecting. If the other person seems too preachy or too picky, ask whether a bit of that trait lives in you too. That honest look softens the edge. It also helps you borrow the other\'s gift for yourself: a little more faith for the Mercury person, a little more detail for the Jupiter person.',
     'Travel and learning are good medicine for this pair. A trip forces both views to work together, from big plans to train times. A class taken side by side lets each be a beginner. In new places and new topics, the opposition turns back into what it was at the start: two curious minds facing each other with interest.',
   ],
@@ -117,12 +117,12 @@ export const SYNASTRY_MERCURY_OPPOSITE_JUPITER: AspectCopy = {
       a: 'Oppositions link two ends of an axis, and each end holds what the other lacks. The Mercury person sees detail, and the Jupiter person sees meaning. That difference feels fresh and exciting. It is the classic case of opposites attracting, here on the level of the mind, where it often lasts longer than looks.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Jupiter?',
-      a: 'Yes. The Mercury person usually feels widened, and sometimes lectured. The Jupiter person usually feels focused, and sometimes doubted. Gender has no part in it. If the opposition runs both ways, the roles swap from topic to topic, which can make the pull feel more even and the debates more playful.',
+      q: 'How does it feel different on each side?',
+      a: 'The Mercury person usually feels widened, and sometimes lectured. The Jupiter person usually feels focused, and sometimes doubted. Gender has no part in it. If the opposition runs both ways, the roles swap from topic to topic, which can make the pull feel more even and the debates more playful.',
     },
     {
-      q: 'Do we need birth times to check this?',
-      a: 'Usually no. Jupiter moves slowly, and Mercury moves at most about two degrees a day, so birth dates place both planets well. A birth time helps when the opposition sits near the edge of our 7 degree orb, or when Mercury sits close to a sign change and could land on either side.',
+      q: 'Can we check this without birth times?',
+      a: 'In most cases, dates are enough. Jupiter shifts only a sliver each day, and Mercury covers two degrees at most, so a birth date pins both down closely. A birth time helps when the opposition sits near the edge of our 7 degree orb, or when Mercury sits close to a sign change and could land on either side.',
     },
     {
       q: 'How do we stop arguing in circles?',

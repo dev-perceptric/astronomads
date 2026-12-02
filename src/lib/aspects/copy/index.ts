@@ -600,6 +600,7 @@ import { CHIRON_CONJUNCT_MIDHEAVEN } from './chiron-conjunct-midheaven';
 import { CHIRON_SEXTILE_MIDHEAVEN } from './chiron-sextile-midheaven';
 import { CHIRON_SQUARE_MIDHEAVEN } from './chiron-square-midheaven';
 import { CHIRON_TRINE_MIDHEAVEN } from './chiron-trine-midheaven';
+import { CHIRON_OPPOSITE_MIDHEAVEN } from './chiron-opposite-midheaven';
 import { NORTH_NODE_CONJUNCT_ASCENDANT } from './north-node-conjunct-ascendant';
 import { NORTH_NODE_SEXTILE_ASCENDANT } from './north-node-sextile-ascendant';
 import { NORTH_NODE_SQUARE_ASCENDANT } from './north-node-square-ascendant';
@@ -773,6 +774,7 @@ import { SYNASTRY_MERCURY_CONJUNCT_URANUS } from './synastry-mercury-conjunct-ur
 import { SYNASTRY_MERCURY_SEXTILE_URANUS } from './synastry-mercury-sextile-uranus';
 import { SYNASTRY_MERCURY_SQUARE_URANUS } from './synastry-mercury-square-uranus';
 import { SYNASTRY_MERCURY_TRINE_URANUS } from './synastry-mercury-trine-uranus';
+import { SYNASTRY_MERCURY_OPPOSITE_URANUS } from './synastry-mercury-opposite-uranus';
 import { SYNASTRY_MERCURY_CONJUNCT_NEPTUNE } from './synastry-mercury-conjunct-neptune';
 import { SYNASTRY_MERCURY_SEXTILE_NEPTUNE } from './synastry-mercury-sextile-neptune';
 import { SYNASTRY_MERCURY_SQUARE_NEPTUNE } from './synastry-mercury-square-neptune';
@@ -1567,6 +1569,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'chiron-sextile-midheaven': CHIRON_SEXTILE_MIDHEAVEN,
   'chiron-square-midheaven': CHIRON_SQUARE_MIDHEAVEN,
   'chiron-trine-midheaven': CHIRON_TRINE_MIDHEAVEN,
+  'chiron-opposite-midheaven': CHIRON_OPPOSITE_MIDHEAVEN,
   'north-node-conjunct-ascendant': NORTH_NODE_CONJUNCT_ASCENDANT,
   'north-node-sextile-ascendant': NORTH_NODE_SEXTILE_ASCENDANT,
   'north-node-square-ascendant': NORTH_NODE_SQUARE_ASCENDANT,
@@ -1740,6 +1743,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-sextile-uranus': SYNASTRY_MERCURY_SEXTILE_URANUS,
   'synastry-mercury-square-uranus': SYNASTRY_MERCURY_SQUARE_URANUS,
   'synastry-mercury-trine-uranus': SYNASTRY_MERCURY_TRINE_URANUS,
+  'synastry-mercury-opposite-uranus': SYNASTRY_MERCURY_OPPOSITE_URANUS,
   'synastry-mercury-conjunct-neptune': SYNASTRY_MERCURY_CONJUNCT_NEPTUNE,
   'synastry-mercury-sextile-neptune': SYNASTRY_MERCURY_SEXTILE_NEPTUNE,
   'synastry-mercury-square-neptune': SYNASTRY_MERCURY_SQUARE_NEPTUNE,

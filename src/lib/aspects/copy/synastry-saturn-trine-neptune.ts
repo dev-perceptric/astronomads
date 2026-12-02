@@ -82,12 +82,12 @@ export const SYNASTRY_SATURN_TRINE_NEPTUNE: AspectCopy = {
       'The fix is to pick one old dream and give it a small start. Book the class or plant the first row. The Saturn person can set the schedule, and the Neptune person can set the tone. This trine responds fast once it has a reason to move, and the old warmth returns with it.',
     ],
     forA: [
-      'For the Saturn person, strain feels like getting lazy in a comfortable chair. You may stop planning and let the mood of the Neptune person set the pace. Later you may feel frustrated with yourself, and quietness turns into blame for your own drift.',
+      'For the Saturn person, strain feels like getting lazy in a comfortable chair. You may stop planning and let the mood of the Neptune person set the pace. Later you may feel frustrated with yourself, and that frustration can leak out as blame aimed at them for a drift you both chose.',
       'Your way forward is to bring your gift back into play. Offer one plan or one routine for the two of you. Keep it light. The Neptune person usually welcomes it, and you will feel more like yourself again once your hands have something to build.',
     ],
     forB: [
       "For the Neptune person, strain feels like floating with nowhere to land. The Saturn person's calm may start to feel like distance. You may slip into daydreams or escapes and lose touch with your own gifts, the ones that once made you feel most alive.",
-      'Your best move is to ask the Saturn person for help with one dream. Tell them what you want to make and ask how they would start. Their steady answer may surprise you, and the dream may finally take shape after years of waiting.',
+      'Your best move is to ask the Saturn person for help with one dream. Tell them what you want to make and ask how they would start. Their steady answer may surprise you, and the dream may finally take shape after years of waiting. Thank them out loud when it does.',
     ],
   },
   growth: [

@@ -20,7 +20,7 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
   quote: 'Your Mercury asks for proof. Their Jupiter asks for faith. The best answers carry a little of each.',
   best: {
     overview: [
-      'At its best, this square works like a good editor and a bold writer sharing a desk. The Jupiter person comes in with a sweeping idea. The Mercury person marks it up in red ink. It stings for a minute, and then the idea is twice as strong. Both learn to value the other\'s view, even on the days when it rubs them the wrong way.',
+      'When it works, this square is like a good editor and a bold writer sharing a desk. The Jupiter person comes in with a sweeping idea. The Mercury person marks it up in red ink. It stings for a minute, and then the idea is twice as strong. Both learn to value the other\'s view, even on the days when it rubs them the wrong way.',
       'The friction keeps the talk alive. These two rarely bore each other. They can argue about a movie for an hour on the drive home and still grin as they pull into the driveway. Each pushes the other to defend a view, and in doing so both find out what they really think. Many lifelong friends share exactly this kind of spark.',
       'This contact also builds honesty. Neither person can coast on vague talk around the other. The Mercury person will spot the gap in a story, and the Jupiter person will call out a view that is too narrow. Over time that honesty turns into trust. Each one knows the other will tell the truth, even when the truth is a little uncomfortable to hear.',
     ],
@@ -43,7 +43,7 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
       'Making up works best when both name what they value in the other. "I love your vision, and I need you to follow through." "I love your care, and I need you to trust me sometimes." Saying both halves turns a fight into a deal. These two can be very good at deals once they stop trying to win every round.',
     ],
     longRun: [
-      'Over the years, Mercury square Jupiter can become one of the most useful contacts in a long partnership. The pair learn to divide the work: one dreams and one checks. They argue less as they learn each other\'s ways. Many couples with this square say friends come to them for advice, because together they see both the big picture and the fine print.',
+      'Given time, Mercury square Jupiter can become one of the most useful contacts in a long partnership. The pair learn to divide the work: one dreams and one checks. They argue less as they learn each other\'s ways. Many couples with this square say friends come to them for advice, because together they see both the big picture and the fine print.',
       'Commitment grows when each person stops trying to change the other\'s mind and starts using it. A home renovation or a teenager in the house gives this square a real job. The friction never fully goes away. It turns into a working rhythm, like two gears that grind at first and then learn to turn together.',
     ],
     forA: [
@@ -52,12 +52,12 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
     ],
     forB: [
       'For the Jupiter person, this contact feels like being kept honest. The Mercury person spots the hole in your story and the gap in your budget. That can feel annoying at first. Later you see that your plans succeed more often with them around. Your big dreams gain a backbone, and you start to trust them more yourself.',
-      'You also feel challenged to grow your beliefs. The Mercury person asks why you think what you think. Answering them makes your views clearer and sometimes changes them. You learn to listen as well as preach. Over time, you find that the person who questions you most can also be the one who trusts you most.',
+      'Your beliefs get a workout too. The Mercury person asks why you think what you think. Answering them makes your views clearer and sometimes changes them. You learn to listen as well as preach. Over time, you find that the person who questions you most can also be the one who trusts you most.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, this square turns into a running argument. The Mercury person corrects, the Jupiter person dismisses, and both feel unheard. Every topic becomes a contest. Small talk about the weather slides into a fight about climate. The pair may still care deeply for each other while dreading their own conversations at dinner.',
+      'On a hard stretch, this square turns into a running argument. The Mercury person corrects, the Jupiter person dismisses, and both feel unheard. Every topic becomes a contest. Small talk about the weather slides into a fight about climate. The pair may still care deeply for each other while dreading their own conversations at dinner.',
       'Promises are a big source of hurt. The Jupiter person says yes to too much, from a friend\'s party to a big favor for a neighbor. When they fall short, the Mercury person keeps score. The Jupiter person feels nagged and blamed for meaning well. The cycle repeats until both feel tired of each other and of themselves.',
       'The way back begins with tone. Most of the hurt here comes from how things are said, more than from what is said. A softer voice and a pause before correcting can turn this square from a battle into a workshop. Both people want to be respected. Whoever gives that respect first changes the whole mood.',
     ],
@@ -67,12 +67,12 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
       conflict: 'Old arguments about promises and details that keep coming back.',
     },
     attraction: [
-      'In love, the strain often shows up as feeling talked down to. The Jupiter person may explain things the Mercury person already knows. The Mercury person may correct the Jupiter person in front of others. Both feel small in those moments, and the attraction dims. Respect is the fuel of this bond, and it runs out fast when either one acts superior.',
+      'Romance under strain often brings a feeling of being talked down to. The Jupiter person may explain things the Mercury person already knows. The Mercury person may correct the Jupiter person in front of others. Both feel small in those moments, and the attraction dims. Respect is the fuel of this bond, and it runs out fast when either one acts superior.',
       'Beliefs can also become a wall. Faith, politics or how to raise children can turn into a fight with no end. The Jupiter person speaks with strong conviction. The Mercury person picks apart the logic. Neither feels heard. Agreeing on a few topics that stay off the table on date night, and saving them for calmer talks, protects the romance.',
       'Big promises can hurt in love. The Jupiter person may talk about a future together with great warmth, then hesitate when it is time to act. The Mercury person remembers every word. A good rule for this pair is to promise only what you can do this month. Small kept promises rebuild trust better than any grand speech.',
     ],
     friendship: [
-      'Between friends, this square can turn every hangout into a debate. One friend posts an opinion, and the other replies with a link that proves it wrong. Group chats tense up. Other friends start to dodge topics when both are present. The friendship is real, yet it can wear thin under constant sparring.',
+      'Among friends, this square can turn every hangout into a debate. One friend posts an opinion, and the other replies with a link that proves it wrong. Group chats tense up. Other friends start to dodge topics when both are present. The friendship is real, yet it can wear thin under constant sparring.',
       'The fix is to make room for fun with no stakes. A hike with only small talk or a game where luck decides everything helps a lot. Laughing together reminds both why they liked each other in the first place. Then a good debate can feel like play again, and the eye rolls turn back into grins.',
     ],
     conflict: [
@@ -80,20 +80,20 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
       'A better pattern is to fight about one thing at a time. Write it down if you need to. Each person says what happened and what they need, then the pair agree on one change. The Mercury person can let go of being right about every detail. The Jupiter person can admit when a promise fell short. That trade ends most fights faster.',
     ],
     longRun: [
-      'Years in, the risk is a stale standoff. The pair stop arguing because they have given up, and each starts making plans alone. The Jupiter person dreams without sharing. The Mercury person manages things without asking. The house runs well enough, yet the two minds have drifted to separate rooms.',
-      'What helps is fresh ground to learn on together. Take a class neither knows anything about, or travel somewhere new with no plan. On new ground, nobody is the expert. The Mercury person and the Jupiter person can both be beginners, and the old roles of critic and preacher fall away for a while.',
+      'After many years, the risk is a stale standoff. The pair stop arguing because they have given up, and each starts making plans alone. The Jupiter person dreams without sharing. The Mercury person manages things without asking. The house runs well enough, yet the two minds have drifted to separate rooms.',
+      'Fresh ground to learn on together breaks the standoff. Take a class neither knows anything about, or travel somewhere new with no plan. On new ground, nobody is the expert. The Mercury person and the Jupiter person can both be beginners, and the old roles of critic and preacher fall away for a while.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like being dismissed. You bring up a real concern and the Jupiter person laughs it off or gives you a speech. You may start to feel boring or nagging. You may stop sharing your ideas, or you may fight harder for every point until the fight itself wears you out.',
-      'Your best move is to lead with what you agree on. Say, "I want this to work too," before naming the problem. Pick the details that truly matter and let the rest go. Your clear mind is a gift to this pair. Offered warmly, it lands as help and changes things for the better.',
+      'When the square grinds, you as the Mercury person can feel dismissed. You bring up a real concern and the Jupiter person laughs it off or gives you a speech. You may start to feel boring or nagging. You may stop sharing your ideas, or you may fight harder for every point until the fight itself wears you out.',
+      'Lead with what you agree on. Say, "I want this to work too," before naming the problem. Pick the details that truly matter and let the rest go. Your clear mind is a gift to this pair. Offered warmly, it lands as help and changes things for the better.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like having your wings clipped. Every idea meets a question. Every hope meets a list of risks. You may feel the Mercury person doubts you as a person. You may respond by talking louder and bigger, or by pulling back and keeping your plans secret.',
-      'Patience helps you most. Hear the questions as a sign the Mercury person takes your plans seriously. Answer one or two with real facts and watch the mood shift. Keep your promises smaller and your follow through stronger. When your word proves good, the Mercury person relaxes and starts to cheer you on.',
+      'In a rough patch, you as the Jupiter person may feel your wings are being clipped. Every idea meets a question. Every hope meets a list of risks. You may feel the Mercury person doubts you as a person. You may respond by talking louder and bigger, or by pulling back and keeping your plans secret.',
+      'Hear the questions as a sign the Mercury person takes your plans seriously. Answer one or two with real facts and watch the mood shift. Keep your promises smaller and your follow through stronger. When your word proves good, the Mercury person relaxes and starts to cheer you on.',
     ],
   },
   growth: [
-    'The growth path for Mercury square Jupiter is learning to disagree well. The friction will always be there. The work is turning it into a tool. Set a few house rules, such as one topic per fight and no correcting each other in public. Rules like these clear away the noise and leave room for the useful part of the clash.',
+    'Learning to disagree well is the real work of Mercury square Jupiter. The friction will always be there. The work is turning it into a tool. Set a few house rules, such as one topic per fight and no correcting each other in public. Rules like these clear away the noise and leave room for the useful part of the clash.',
     'Give each person a clear role in big decisions. Let the Jupiter person speak first about the goal and why it matters. Then let the Mercury person speak about the steps and the risks. Writing both down side by side shows that the two views fit together. Most choices go better when both voices shape them.',
     'Celebrate the wins this square makes possible. When a plan works because the Mercury person caught a mistake, say so. When a risk pays off because the Jupiter person believed in it, say that too. Naming these moments shows both people that the friction has a purpose, and it makes the next debate feel more like teamwork.',
   ],
@@ -114,12 +114,12 @@ export const SYNASTRY_MERCURY_SQUARE_JUPITER: AspectCopy = {
       a: 'Jupiter rules belief, and Mercury rules how we reason. At a square, one person\'s reasoning keeps testing the other person\'s convictions. It can feel personal, though it rarely is. Try listening for the value under each view, such as safety or fairness, and you may find you agree on more than you thought.',
     },
     {
-      q: 'Does it matter whose Mercury and whose Jupiter?',
-      a: 'Yes. The Mercury person usually plays the questioner and can feel dismissed. The Jupiter person usually plays the visionary and can feel doubted. Gender has nothing to do with it. If the square runs both ways, both people play each role at times, which can feel confusing and also more balanced.',
+      q: 'Who plays which part in this square?',
+      a: 'Most often, the Mercury person plays the questioner and can feel dismissed. The Jupiter person usually plays the visionary and can feel doubted. Gender has nothing to do with it. If the square runs both ways, both people play each role at times, which can feel confusing and also more balanced.',
     },
     {
       q: 'Do we need birth times to check this?',
-      a: 'Usually no. Jupiter moves slowly and Mercury moves at most about two degrees a day, so birth dates place both planets well. A birth time helps when the angle sits near the edge of our 6 degree orb, or when Mercury sits near a sign change and could fall on either side of it.',
+      a: 'Seldom. Jupiter moves slowly and Mercury moves at most about two degrees a day, so birth dates place both planets well. A birth time helps when the angle sits near the edge of our 6 degree orb, or when Mercury sits near a sign change and could fall on either side of it.',
     },
     {
       q: 'Can this square work for coworkers or business partners?',
