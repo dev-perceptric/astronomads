@@ -114,7 +114,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Uranus sextile Chiron?',
-      a: 'For the aspect itself, your birth date is enough, since both bodies barely move in a day. An exact birth time shows the houses the two points occupy, and the houses tell you where in life the chances to heal tend to come from.',
+      a: 'For the aspect itself, your birth date is enough, since both bodies barely move in a day. Add your exact birth time and you also get the houses, which tell you where in life the chances to heal tend to come from.',
     },
     {
       q: 'What is the difference between Uranus sextile Chiron and Uranus trine Chiron?',

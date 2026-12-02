@@ -7,7 +7,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "One person's Saturn and the other person's Uranus sit 144 degrees apart: a late blooming gift for renewing old things, a talent that ripens with the years.",
   intro:
-    "Saturn bi-quintile Uranus in synastry links one person's Saturn and the other person's Uranus at 144 degrees, two fifths of the circle. Like the quintile, the bi-quintile is an aspect of talent, yet it works at a slant and often shows later. Think of an orchard planted by two people. The first years bring only leaves. Then one autumn the branches bend with fruit. Saturn brings patience and form. Uranus brings fresh sight. Both planets move slowly, so this angle repeats across an age group. It turns personal across an age gap, or when it touches personal planets.",
+    "Saturn bi-quintile Uranus in synastry links one person's Saturn and the other person's Uranus at 144 degrees, two fifths of the circle. Like the quintile, the bi-quintile is an aspect of talent, yet it works at a slant and often shows later. Think of an orchard planted by two people. The first years bring only leaves. Then one autumn the branches bend with fruit. Saturn brings patience and form. Uranus brings fresh sight. Since Saturn and Uranus crawl, a whole birth year can share this angle. It grows into a bond of your own across a gap of years, or when a Sun, Moon or Ascendant joins in.",
   keywords: {
     best: ['late blooming skill', 'renewing the old', 'patient insight', 'unusual timing', 'wisdom with a twist', 'second acts', 'slow genius', 'quirky craft'],
     strained: ['missed timing', 'gift unnoticed', 'impatience early on', 'odd friction', 'stubborn habits', 'half seen talent', 'mistimed change', 'waiting too long'],
@@ -93,7 +93,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_URANUS: AspectCopy = {
   growth: [
     "The growth path for Saturn bi-quintile Uranus is trusting slow timing. This talent rarely shows early. It ripens with experience and shared effort. Pairs who stay curious about each other often find their best work together comes years into the bond. Keep asking what the other person is learning, and keep trying small shared projects.",
     "Look for renewal projects. This contact excels at bringing old things back to life with a fresh twist. A house, a family tradition, a forgotten skill or a dusty piece of land can all become shared creative work. The Saturn person knows what is worth saving. The Uranus person knows how to make it new. Start small, like one old chair, and see what you make of it.",
-    "Check the wider charts too. When this bi-quintile touches a personal planet or an angle, the talent can shape daily life strongly. When it only links two people born close in time, it may reflect a gift of your generation. Either way, it rewards the pair willing to bloom late.",
+    "Keep the whole chart in view. Two neighbors born the same year may share this angle with thousands of others, so it says more about their era than about them. A grandparent and grandchild, or a pair where it touches a Moon or an Ascendant, will feel it as their own. Either way, it rewards the pair willing to bloom late.",
   ],
   faq: [
     {
@@ -106,7 +106,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'We were born close in time. Does this matter for us?',
-      a: "Less so. People born within a few months share the same angle between Saturn and Uranus. For you, it may reflect a gift of your generation. It matters more when it touches a Sun, Moon, Venus or Ascendant, or when your births were years apart.",
+      a: "Only lightly. Your whole birth cohort shares this angle, so between close peers it reads as a gift of the times. It ripens into a bond of your own when it meets a Sun, Moon, Venus or Ascendant, or when your births stand years apart, as between a mentor and an apprentice.",
     },
     {
       q: 'Why does this aspect seem to show up later?',

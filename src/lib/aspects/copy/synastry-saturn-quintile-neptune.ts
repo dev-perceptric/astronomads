@@ -79,7 +79,7 @@ export const SYNASTRY_SATURN_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     longRun: [
       'Years in, the danger is that the gift fades from daily life. Jobs and chores fill the calendar, and the creative work slips away. Both remember the old projects fondly and feel a pang when they pass the dusty easel in the garage. The talent is still there, waiting to be used.',
-      'Bring it back with a small, regular practice. Set aside one hour a week to make something together, without pressure to be good. The fifth harmonic responds to steady use, and within a few months the old ease often returns, sometimes stronger than before.',
+      'Bring it back with a small, regular practice. Set aside one hour a week to make something together, without pressure to be good. The fifth harmonic responds to steady use, and within a few months the old ease often returns, sometimes stronger than before. Keep the first pieces small, so the hour feels like play.',
     ],
     forA: [
       'For the Saturn person, strain feels like seeing all the flaws and none of the magic. You may grow frustrated with the slowness or vagueness of the Neptune person. You may also doubt your own creativity and hide behind criticism, because judging feels safer than making.',

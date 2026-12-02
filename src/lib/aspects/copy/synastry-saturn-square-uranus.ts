@@ -109,7 +109,7 @@ export const SYNASTRY_SATURN_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'We were born close together. Does this square matter for us?',
-      a: "Less so. People born within a few months share the same angle between Saturn and Uranus. In that case it mostly reflects your generation. It matters more when it also touches a Sun, Moon, Venus or Ascendant, or when your births were years apart.",
+      a: "For people born close together, this square is mostly a sign of the times. Your whole age group carries it, so it shapes the world you grew up in more than the bond itself. It sharpens when it lands on a Sun, Moon, Venus or Ascendant, or when one of you was born a decade before the other.",
     },
     {
       q: 'Why do we keep having the same fight?',

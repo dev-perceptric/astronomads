@@ -35,7 +35,7 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
       'A partner who enjoys your odd mind is a gift. You want someone who laughs at your experiments and joins some of them. Old hurts from love, like being told you were too weird, soften when someone treats your strangeness as part of what they adore about you. Being loved for the odd bits is its own medicine.',
     ],
     career: [
-      'Your work carries a signature style of helping. You might be the physical therapist who turns exercises into a game, or the teacher whose odd methods reach the kids nobody else can. People start asking for you by name. Your approach carries a mark that others recognize.',
+      'Your work carries a signature style of helping. You might be the physical therapist who turns exercises into a game, or the teacher whose odd methods reach the kids nobody else can. People start asking for you by name. Your approach carries a mark that others recognize. Some even try to copy it.',
       'This talent grows with practice, so the early years matter. Take classes, study the best people in your field and then bend what you learn into your own shape. Many people with this aspect hit their stride after a decade of steady work, when skill and style finally meet. Patience is part of the talent here.',
     ],
     money: [
@@ -43,7 +43,7 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
       'You may also find clever ways to manage money. Turning savings into a game with a chart on the fridge, or naming each account for a dream, can make a dull task fun. Those little tricks keep you on track in places where plain budgets tend to fail you. Fun is a real money tool for this aspect.',
     ],
     feelings: [
-      'Emotionally, the gift feels like curiosity about your own pain. Instead of only suffering, part of you asks, "What could I make of this?" That question gives you a sense of control. Even a hard day can turn into material for a poem or a new trick for coping.',
+      'Emotionally, the gift feels like curiosity about your own pain. Instead of only suffering, part of you asks, "What could I make of this?" That question gives you a sense of control. Even a hard day can turn into material for a poem or a new trick for coping. Pain becomes raw material.',
       'You also feel joy when you craft something that helps. Fixing a problem in a clever way lights you up. That spark of pride is healthy. It reminds you that the old hurt has turned into a source of skill, and skill is something nobody can take away from you.',
     ],
     actions: [
@@ -101,7 +101,7 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Uranus quintile Chiron a generational aspect?',
-      a: 'Partly. Slow bodies make it shared by everyone born within some months of each other. The tight orb makes that span shorter than for wider aspects. Your personal version depends on the houses and on links to your Mercury, Venus or other personal points.',
+      a: 'Partly. Since both bodies are slow, babies born a few months apart often share it. The tight orb makes that span shorter than for wider aspects. Your personal version depends on the houses and on links to your Mercury, Venus or other personal points.',
     },
     {
       q: 'How common is Uranus quintile Chiron?',
@@ -113,7 +113,7 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Uranus quintile Chiron?',
-      a: 'For the aspect, your birth date is enough. An exact birth time shows the houses the two points sit in, which tells you where in life the talent is most likely to show up.',
+      a: 'For the aspect, your birth date is enough. Add a precise birth time and the houses appear, telling you where in life the talent is most likely to show up.',
     },
   ],
 };

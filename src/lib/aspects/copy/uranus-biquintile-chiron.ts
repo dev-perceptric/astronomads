@@ -65,7 +65,7 @@ export const URANUS_BIQUINTILE_CHIRON: AspectCopy = {
     love: [
       'Low confidence is where love gets stuck. You may feel your odd way of caring is unwanted, and hide it. Partners see a polite, careful version of you and miss the deep, original healer underneath. Some people with this aspect settle for relationships that ask little of them, because they doubt they could give more.',
       'You may also feel impatient with how slowly love heals you. Old hurts linger, and you wonder why they still sting after years. That impatience can lead you to leave a good bond just before it deepens. The bi-quintile works on a long clock, and love with it needs seasons to ripen.',
-      'The way back is trust in time. Share your strange insights with a partner even when they feel half formed. Let the relationship mature through good years and lean ones. Often the best years in love come after the hard ones, built on everything those years taught them.',
+      'The way back is trust in time. Share your strange insights with a partner even when they feel half formed. Let the relationship mature through good years and lean ones. Often the best years in love come after the hard ones, built on everything those years taught them. Slow love is still love.',
     ],
     career: [
       'At work, the strain often looks like feeling behind. Friends get promoted while you drift between jobs. You may feel you lack a clear talent. Under the surface, though, you are gathering the odd mix of skills your later work will need. The trouble is that nobody, you included, can see it yet.',
@@ -73,19 +73,19 @@ export const URANUS_BIQUINTILE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, the strain can mean uneven income for years and a nagging fear that it will always be so. Odd jobs and false starts drain savings. You may compare yourself to friends with steady careers and feel ashamed. That shame can keep you from trying the unusual idea that might finally pay.',
-      'A long view helps. Save what you can, even small amounts, and track the skills you gain along with the money. Earning power often rises sharply in midlife for this aspect, once their odd mix of experience becomes valuable. Patience here works as a real money plan.',
+      'A long view helps. Save what you can, even small amounts, and track the skills you gain along with the money. Earning power often rises sharply in midlife for this aspect, once their odd mix of experience becomes valuable. Patience here works as a real money plan. Keep a list of skills next to your savings total.',
     ],
     feelings: [
-      'The feeling underneath is a low ache of being unfinished. You sense something in you wants to come out, and you have no idea what it is. That can bring restlessness or sadness, especially around birthdays and big life markers like a fortieth or a child leaving home.',
+      'The feeling underneath is a low ache of being unfinished. You sense something in you wants to come out, and you have no idea what it is. That can bring restlessness or sadness, especially around birthdays and big life markers like a fortieth or a child leaving home. Those dates can sting.',
       'You may also hide the insights you do have, afraid they sound too odd. You might understand a friend\'s pain in a new way and keep it to yourself. Over time, holding back can feel like a second wound. Sharing even one odd thought with someone you trust begins to heal it.',
     ],
     actions: [
-      'Strained, you wait for permission. You wait to feel ready or qualified, and the years slip by. Meanwhile, ideas gather dust. The bi-quintile rewards people who keep moving slowly, even without a clear map. Small steps now prepare the ground for the gift later on, like turning soil in winter.',
+      'Strain often means waiting for permission. You hold out to feel ready or qualified, and the years slip by. Meanwhile, ideas gather dust. The bi-quintile rewards people who keep moving slowly, even without a clear map. Small steps now prepare the ground for the gift later on, like turning soil in winter.',
       'Others swing to restless leaps in midlife, quitting everything at once to chase the late calling. Sometimes that works. Often it helps more to bridge the change, keeping a steady income while the new path grows roots. The gift is patient. You can be patient with it too, and it will meet you.',
     ],
   },
   growth: [
-    'Trust the timing. Your gift may take decades to show itself fully. Keep a folder of odd ideas and insights over the years, and return to it every birthday. You may be surprised how much has ripened while you were busy living.',
+    'Trust the timing. Your gift may take decades to show itself fully. Keep a folder of odd ideas and insights over the years, and return to it every birthday. You may be surprised how much has ripened while you were busy living. Some pages will read like notes from an earlier you.',
     'Learn from your own hurts on purpose. After each hard season, write down what it taught you about pain and change. These lessons are the raw material of the bi-quintile. Later, they become the wisdom you offer others, often in a form nobody else could have shaped. Your notebook of hard seasons becomes a map for others.',
     'Say yes to late chances. When a chance to mentor or start something new arrives in midlife, take it seriously. These openings are often the moment the gift has been waiting for. Age is an asset for this aspect, and each year adds to what you can give. Gray hair can be a credential here.',
     'Be kind to your younger self. The years when you felt odd or behind were years of gathering. Nothing was wasted. Seeing your path this way can heal an old sense of failure and free you to use the gift fully now, with all the weight of what you have lived.',
@@ -93,15 +93,15 @@ export const URANUS_BIQUINTILE_CHIRON: AspectCopy = {
   faq: [
     {
       q: 'What does Uranus bi-quintile Chiron mean in a birth chart?',
-      a: 'At your birth, Uranus and Chiron were two fifths of the circle apart, 144 degrees within a 2 degree margin. You carry a subtle gift for healing through fresh, unusual insight. It often stays hidden in youth and grows stronger with age, once life has given you enough experience to draw on.',
+      a: 'When you arrived, Uranus and Chiron were two fifths of the circle apart, 144 degrees within a 2 degree margin. You carry a subtle gift for healing through fresh, unusual insight. It often stays hidden in youth and grows stronger with age, once life has given you enough experience to draw on.',
     },
     {
       q: 'What is a bi-quintile in astrology?',
-      a: 'A bi-quintile is an angle of 144 degrees, two fifths of a circle. Like the quintile, it belongs to the fifth harmonic, which astrologers tie to talent and personal style. We count it within 2 degrees. It is subtler than the quintile and often shows its gift later in life.',
+      a: 'Two fifths of a circle make 144 degrees, and that angle is the bi-quintile. It shares the fifth harmonic with the quintile, a family of angles tied to talent and personal style. On our charts the orb is 2 degrees. Subtler than its sibling, it often shows its gift later in life.',
     },
     {
       q: 'Is Uranus bi-quintile Chiron a generational aspect?',
-      a: 'Partly. These are slow bodies, so a cluster of births over some months shares it. The tight orb keeps that span fairly short. Your own version depends on the houses the two points occupy and on links to your Sun, Moon or other personal points.',
+      a: 'Partly. These are slow bodies, so a cluster of births over some months shares it. The tight orb keeps that span fairly short. What makes it yours is the house placement and any tie to a fast point like the Moon.',
     },
     {
       q: 'How common is Uranus bi-quintile Chiron?',
@@ -113,7 +113,7 @@ export const URANUS_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Uranus bi-quintile Chiron?',
-      a: 'For the aspect, your birth date is enough. An exact birth time shows the houses involved, which tells you where in life the late blooming gift is most likely to appear.',
+      a: 'For the aspect, your birth date is enough. Knowing the birth time adds the houses, which tell you where in life the late blooming gift is most likely to appear.',
     },
   ],
 };

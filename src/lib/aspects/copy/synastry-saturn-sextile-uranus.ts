@@ -7,7 +7,7 @@ export const SYNASTRY_SATURN_SEXTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "One person's Saturn and the other person's Uranus sit 60 degrees apart: a friendly handshake between patience and new ideas that pays off when you use it.",
   intro:
-    "Saturn sextile Uranus in synastry links one person's Saturn and the other person's Uranus at a friendly 60 degree angle. Saturn knows how to build and wait. Uranus knows how to spot the next thing. The sextile lets them trade help with very little friction, like neighbors who swap a ladder for a lawn mower. The gift sits ready, and it grows only when both reach for it. Both planets move slowly, so people born near each other may share this angle as a generation. It turns personal across an age gap, or when it touches personal planets.",
+    "Saturn sextile Uranus in synastry links one person's Saturn and the other person's Uranus at a friendly 60 degree angle. Saturn knows how to build and wait. Uranus knows how to spot the next thing. The sextile lets them trade help with very little friction, like neighbors who swap a ladder for a lawn mower. The gift sits ready, and it grows only when both reach for it. Saturn and Uranus both travel slowly, so people born near each other may share this angle as a generation. The sextile turns into your own across an age gap, or when it touches a Moon or Venus.",
   keywords: {
     best: ['useful teamwork', 'smart upgrades', 'patient experiments', 'easy trust', 'practical vision', 'mentor and spark', 'timely change', 'calm reinvention'],
     strained: ['missed chances', 'polite distance', 'ideas left on the shelf', 'lazy comfort', 'mild impatience', 'one person carrying', 'talk without action', 'drifting apart'],
@@ -93,7 +93,7 @@ export const SYNASTRY_SATURN_SEXTILE_URANUS: AspectCopy = {
   growth: [
     "The growth path for Saturn sextile Uranus is turning easy talk into real steps. This contact holds a lot of quiet promise for any pair, as long as someone acts. Pick one project each season that mixes the Saturn person's patience with the Uranus person's ideas, and finish it before starting the next.",
     "Treat each other as resources. The Saturn person can ask the Uranus person to look at an old problem with fresh eyes. The Uranus person can ask the Saturn person to test a plan for weak spots. Asking for help on purpose turns a pleasant link into one that changes both lives.",
-    "Remember the wider chart as well. When this sextile also touches a personal planet or an angle, it shapes the daily feel of the bond. When it only links two people born close in time, it speaks more of shared history. Either way, the sextile pays best when both people use it.",
+    "Weigh it against the rest of the picture. Two classmates born the same spring may share this sextile with half their school, so for them it sounds like background music. A teacher and a student born eight years apart, or a pair where it also lands on someone's Moon, hear it much louder. In every case, the sextile pays best when both people use it.",
   ],
   bySign: [
     "In fire and air, your Saturn and their Uranus pair up between bold signs and clever ones. One might have Saturn in Aries and the other Uranus in Gemini, or Saturn in Libra and Uranus in Leo. Change comes fast and gets talked through out loud. A good example is two friends who start a small events business, one drafting the bold pitch and the other setting firm prices. Enthusiasm runs high, so the Saturn side keeps the plan honest and the Uranus side keeps it lively.",
@@ -108,7 +108,7 @@ export const SYNASTRY_SATURN_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'We are the same age. Does it still matter?',
-      a: "Less so. People born within a few months share the same Saturn to Uranus angle, so the contact mostly reflects your generation. It turns personal when it also touches a Sun, Moon, Venus or Ascendant, or when one of you was born several years before the other.",
+      a: "Only a little. Everyone born in the same few months carries the same gap between Saturn and Uranus, so between age mates this sextile is shared ground with a whole cohort. Look for it to touch a Sun, Moon, Venus or Ascendant in either chart. If it does, or if one of you is several years older, it becomes yours.",
     },
     {
       q: 'Who leads in this contact?',

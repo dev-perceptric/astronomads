@@ -80,12 +80,12 @@ export const URANUS_TRINE_CHIRON: AspectCopy = {
       'You may also feel a vague restlessness. Life is comfortable, yet some part of you knows you have a gift for healing that sits unused. That knowing can turn into low guilt or a sense of drifting. The fix is simple to say and harder to do: give the gift a job.',
     ],
     actions: [
-      'Dabbling is the trap in what you do. You take a weekend course in massage, then switch to coding before the month is out. Each one drops when it stops feeling new. The trine makes starting easy and finishing optional. Over time, the half done projects pile up in a closet.',
+      'Dabbling is a common snag here. You take a weekend course in massage, then switch to coding before the month is out. Each one drops when it stops feeling new. The trine makes starting easy and finishing optional. Over time, the half done projects pile up in a closet. Finishing even one would feel great.',
       'You may also step back when someone needs more than calm. A friend in a long, slow crisis needs steady visits, and the quick fix you are good at runs out. Showing up week after week, even when it feels dull, turns your easy gift into real care. That kind of loyalty is the rarest help of all.',
     ],
   },
   growth: [
-    'Put the trine to work on purpose. Pick one way you help people well, maybe calming others in a crisis, and train it. Take a first aid course or a peer support class. A natural talent with training behind it becomes a calling.',
+    'Put the trine to work on purpose. Pick one way you help people well, maybe calming others in a crisis, and train it. Take a first aid course or a peer support class. A natural talent with training behind it becomes a calling. Ease plus effort is a strong mix.',
     'Let yourself feel what changes cost you. After a move or a loss, set aside an evening to sit with it. Write a page about it, or take a long walk without music. The ease will return. It works better when the feelings have had their say first. Grief that gets a hearing tends to pass faster.',
     'Ask for help too. You give it so freely that people forget you might need it. Tell one friend when you are struggling, even a little. Letting care flow back toward you completes the circle, and the trine grows stronger for it. A healer who can also receive lasts much longer in the work.',
   ],
@@ -116,7 +116,7 @@ export const URANUS_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Uranus trine Chiron?',
-      a: 'For the aspect itself, the date is enough, because both bodies barely move in a day. An exact birth time shows the houses involved, and those tell you where in life the flow between change and healing is strongest.',
+      a: 'For the aspect itself, the date is enough, because both bodies barely move in a day. With a precise birth time the houses show up too, and those tell you where in life the flow between change and healing is strongest.',
     },
     {
       q: 'What is the difference between Uranus trine Chiron and Uranus square Chiron?',

@@ -80,12 +80,12 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
       'You may also feel that other people cause your pain or your chaos. It is easier to see the problem across the room than inside. That view brings short relief and long frustration, since others rarely change on request. The shift comes when you see the pattern as yours to work with, which gives you real power over it.',
     ],
     actions: [
-      'All or nothing swings mark the strained version in action. You quit the job and move away in one week, then spend the next month calling home every day. Big leaps and big retreats follow each other. Others find you hard to predict, and you may find yourself hard to trust.',
+      'All or nothing swings mark the strained version. You quit the job and move away in one week, then spend the next month calling home every day. Big leaps and big retreats follow each other. Others find you hard to predict, and you may find yourself hard to trust. Steadier steps rebuild that trust.',
       'You may also act through others, pushing a friend to take the risk you secretly want, or nursing someone else\'s wound to avoid your own. The way back is to act for yourself in small steps. Take one risk of your own this month. Tend one old hurt of your own as well.',
     ],
   },
   growth: [
-    'Hold both ends of the rope. When you feel pulled toward freedom, ask what the hurt needs. When you feel pulled toward the hurt, ask what freedom would offer it. A simple journal with two columns, one for each pull, can make this practice real.',
+    'Hold both ends of the rope. When you feel pulled toward freedom, ask what the hurt needs. When you feel pulled toward the hurt, ask what freedom would offer it. A simple journal with two columns, one for each pull, can make this practice real. Read it back each month and watch the balance shift.',
     'Use relationships as mirrors on purpose. When someone sets you off, write down what they show you about yourself. Over time you will see that the free spirits and the wounded ones in your life each hold a piece of you. Taking those pieces back makes you steadier and kinder.',
     'Find a middle path that honors both. Maybe that means a career with freedom built in, like contract work, along with a steady support group for old wounds. Or a relationship with clear time apart and clear time together. Balance for you is a design, built on purpose and adjusted often.',
   ],

@@ -7,7 +7,7 @@ export const SYNASTRY_SATURN_TRINE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "One person's Saturn trines the other person's Uranus: structure and invention flow together like a river inside good banks, easy enough to take for granted.",
   intro:
-    "Saturn trine Uranus in synastry links one person's Saturn and the other person's Uranus at a smooth 120 degree angle. Saturn is the planet of patience, rules and long effort. Uranus is the planet of sudden insight and the urge to be free. In a trine, they share an element and a basic rhythm, so the two people find it natural to blend order with change. Think of a piano duet, one hand keeping the beat and the other playing something new. Both planets move slowly, so this angle repeats across an age group. It turns personal across an age gap, or when it touches personal planets.",
+    "Saturn trine Uranus in synastry links one person's Saturn and the other person's Uranus at a smooth 120 degree angle. Saturn is the planet of patience, rules and long effort. Uranus is the planet of sudden insight and the urge to be free. In a trine, they share an element and a rhythm, so the two find it natural to blend order with change. Think of a piano duet, one hand keeping the beat and the other playing something new. Neither planet hurries, so classmates often share this trine. Its flow becomes personal across a gap of several years, or when it also reaches a Sun, Moon, Venus or Ascendant.",
   keywords: {
     best: ['natural teamwork', 'steady progress', 'freedom with roots', 'wise risks', 'easy respect', 'calm change', 'lasting reform', 'trust in each other'],
     strained: ['coasting', 'taking each other for granted', 'comfortable ruts', 'unused talent', 'mild boredom', 'avoiding hard talks', 'too much ease', 'slow drift'],
@@ -93,7 +93,7 @@ export const SYNASTRY_SATURN_TRINE_URANUS: AspectCopy = {
   growth: [
     "The growth path for Saturn trine Uranus is using an easy gift on purpose. This pair has a rare ability to blend order and change. The challenge is to keep using it, instead of letting comfort take over. Set goals that ask both people to stretch, and celebrate when they work.",
     "Say thank you often. The trine flows so smoothly that it is easy to forget the gift. The Saturn person can thank the Uranus person for keeping life fresh. The Uranus person can thank the Saturn person for keeping life steady. Naming the gift keeps it alive. A short note left on the counter can do more than a big speech.",
-    "Look at the full charts too. When this trine also touches a personal planet or an angle, it shapes daily life in a strong way. When it only links two people born close in time, it speaks more to the age you share than to your bond. Either way, the flow is a good foundation to build on.",
+    "Put the trine in context. Two cousins born a month apart share it with everyone in their year, the way they share the same pop songs from their teens. A couple born nine years apart, or one where the trine also touches a Venus or an Ascendant, feel it far more directly. Either way, the flow is a good foundation to build on.",
   ],
   bySign: [
     "In fire signs, your Saturn and their Uranus share a bold spirit, such as Saturn in Leo and Uranus in Sagittarius, or Saturn in Aries and Uranus in Leo. Change comes with enthusiasm and courage. The Saturn person gives the fire a direction, and the Uranus person keeps it blazing. A good example is two friends who start a youth theater, one handling the schedule and the other writing wild new plays. Their shared confidence makes big risks feel natural.",
@@ -110,7 +110,7 @@ export const SYNASTRY_SATURN_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'We are close in age. Does this trine count?',
-      a: "Less so. People born within a few months share the same angle between Saturn and Uranus, so the contact mostly reflects your generation. It matters more when it touches a Sun, Moon, Venus or Ascendant, or when your births were years apart.",
+      a: "A little, and mostly as shared background. People born in the same season all hold this trine, so for close peers it says more about your era. Check whether either planet also touches a Sun, Moon, Venus or Ascendant. That link, or a gap of several years between your births, makes the trine personal.",
     },
     {
       q: 'Can it get boring?',

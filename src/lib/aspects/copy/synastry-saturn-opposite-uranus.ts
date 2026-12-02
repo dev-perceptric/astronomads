@@ -93,7 +93,7 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
   growth: [
     "The growth path for Saturn opposite Uranus is meeting in the middle. Each person holds half of a balance the other needs. The Saturn person carries steadiness. The Uranus person carries freedom. Neither half works well alone. Together they can make a life that is both stable and alive, with room for change.",
     "Own your half of the pull. Notice when you blame the other for a trait you also carry. The Saturn person can admit their wish to break free. The Uranus person can admit their wish to settle. That honesty turns projection into partnership. Blame fades when each person sees their own reflection in the fight.",
-    "Check the wider charts too. When this opposition touches a personal planet or an angle, it shapes the bond in a strong way. When it only links two people born close in time, it speaks more to the times you share. Either way, the seesaw rewards the pair who keep pushing off the ground together.",
+    "Read the opposition in the light of the whole chart. Between two friends born the same winter, it mirrors a tension their whole generation feels, like the pull between a steady job and a wandering life. Between a parent and child, or a pair where it crosses someone's Sun, it turns into a daily teacher. Either way, the seesaw rewards the pair who keep pushing off the ground together.",
   ],
   bySign: [
     "On the Aries and Libra axis, one end pulls toward bold, solo action and the other toward partnership and fairness. If your Saturn sits in Libra and their Uranus in Aries, you want a fair, steady bond and they want to go it alone. Picture a couple where one keeps signing them up for joint classes and the other keeps booking solo hikes. Taking turns between doing things together and apart keeps this seesaw moving.",
@@ -112,7 +112,7 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'We were born close together. Does it apply to us?',
-      a: "Less so. People born within a few months share the same angle between Saturn and Uranus. For you, it mostly reflects your generation. It matters more when it also touches a Sun, Moon, Venus or Ascendant, or when your births were years apart.",
+      a: "Mostly as a mark of your age group. Anyone born within a few months of you carries this same opposition, so it colors your shared outlook more than your bond. It grows personal when one end sits on a Sun, Moon, Venus or Ascendant, or when your birthdays fall years apart.",
     },
     {
       q: 'Why do I see my own fears in this person?',

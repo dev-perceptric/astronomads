@@ -127,7 +127,7 @@ export const SYNASTRY_NEPTUNE_SQUARE_PLUTO: AspectCopy = {
     },
     {
       q: "Can this square work inside a family?",
-      a: "Yes, and it often does. An older aunt, uncle or sibling may hold the Pluto, pushing a younger relative to face reality. When the pressure comes with love and respect, it can shape a life for the better. When it comes with control, clear limits help both sides.",
+      a: "Yes, and it often does. An older aunt or sibling may hold the Pluto, pushing a younger relative to face reality. When the pressure comes with love and respect, it can shape a life for the better. When it comes with control, clear limits help both sides.",
     },
   ],
 };

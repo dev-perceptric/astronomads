@@ -7,7 +7,7 @@ export const SYNASTRY_SATURN_QUINTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "One person's Saturn and the other person's Uranus sit 72 degrees apart: a shared knack for inventing with discipline, sharpened by practice into a style of your own.",
   intro:
-    "Saturn quintile Uranus in synastry links one person's Saturn and the other person's Uranus at 72 degrees, one fifth of the circle. The quintile is an aspect of talent. It rarely shouts. It shows up as a skill two people build together, the way a pair of woodworkers slowly develop their own odd joints. Saturn brings craft and patience. Uranus brings the strange idea that makes the work unlike anyone else's. Both planets move slowly, so this angle repeats across an age group. It turns personal across an age gap, or when it also touches personal planets.",
+    "Saturn quintile Uranus in synastry links one person's Saturn and the other person's Uranus at 72 degrees, one fifth of the circle. The quintile is an aspect of talent. It rarely shouts. It shows up as a skill two people build together, the way a pair of woodworkers slowly develop their own odd joints. Saturn brings craft and patience. Uranus brings the strange idea that makes the work unlike anyone else's. Slow planets like these give the same quintile to many people born in one season. The talent belongs to your pair when your births fall years apart, or when a personal planet sits in the link.",
   keywords: {
     best: ['crafted originality', 'disciplined play', 'inventive skill', 'a shared style', 'patient tinkering', 'clever structures', 'mastery over time', 'odd and exact'],
     strained: ['perfectionism', 'cold cleverness', 'unfinished projects', 'talent left idle', 'fussy rules', 'showing off', 'creative stalemate', 'work over warmth'],
@@ -93,7 +93,7 @@ export const SYNASTRY_SATURN_QUINTILE_URANUS: AspectCopy = {
   growth: [
     "The growth path for Saturn quintile Uranus is practice. This talent rarely arrives fully formed. It grows through shared work and second tries. Pick one project you both care about and give it regular time, even an hour a week. Over years, the skill between you can become remarkable, the kind that friends ask you to teach.",
     "Balance the craft with care. The quintile can pull the pair into work and away from tenderness. Make time for affection that has nothing to do with skill. Praise each other's effort as often as you critique the result. A Sunday spent doing nothing useful together can feed the talent more than another long night at the bench.",
-    "Look at the wider charts as well. When this quintile also touches a personal planet or an angle, the talent shapes daily life strongly. When it only links two people born close in time, it may speak more to a gift your generation shares. Either way, the quintile rewards the pair who keep practicing together.",
+    "Notice where else the quintile reaches. If it only links two people born the same year, it may be a knack their whole cohort shares, like a generation that grew up taking radios apart. If it also touches a Mercury, a Venus or an Ascendant, the talent lives right inside the bond. Either way, the quintile rewards the pair who keep practicing together.",
   ],
   faq: [
     {
@@ -106,7 +106,7 @@ export const SYNASTRY_SATURN_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'We were born close together. Does this matter for us?',
-      a: "Less so. People born within a few months share the same angle between Saturn and Uranus. For you, it may mostly reflect a gift of your generation. It matters more when it also touches a Sun, Moon, Venus or Ascendant, or when your births were years apart.",
+      a: "Somewhat less. Everyone born within a few months of you holds the same quintile, so it may describe a skill your age group shares. It becomes a talent of your pair when it touches a Sun, Moon, Venus or Ascendant, or when one of you was born years earlier.",
     },
     {
       q: 'Why is the orb so small?',
