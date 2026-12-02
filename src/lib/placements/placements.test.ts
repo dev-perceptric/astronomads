@@ -1,7 +1,6 @@
 import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { PLACEMENT_COPY } from './copy';
 import { dignity } from './facts';
 import { famousWith } from './famous';
 import { famousLilith } from './famous';
@@ -30,7 +29,9 @@ describe('placement pages', () => {
   it('has at least one written page', () => expect(entries.length).toBeGreaterThan(0));
   it('lists every written page in the index', () => {
     if (only.length) return;
-    for (const [slug] of entries) expect(PLACEMENT_COPY[slug], slug).toBeDefined();
+    return import('./copy').then(({ PLACEMENT_COPY }) => {
+      for (const [slug] of entries) expect(PLACEMENT_COPY[slug], slug).toBeDefined();
+    });
   });
 
   for (const [slug, c] of entries) {

@@ -4,7 +4,6 @@ import { describe, expect, it } from 'vitest';
 import STATS from '@/data/aspect-stats.json';
 import { trueNode } from '@/lib/astro/chart';
 import type { SideCopy } from '@/lib/placements/types';
-import { ASPECT_COPY } from './copy';
 import { aspPoint, aspectSlug, hasOutOfSign, houseGroups, pairs, signGroups } from './meta';
 import { aspectCopySlug, type AspectCopy, type SynastrySide } from './types';
 
@@ -33,7 +32,9 @@ const never = new Set(STATS.never);
 describe('aspect pages', () => {
   it('lists every written page in the index', () => {
     if (only.length) return;
-    for (const slug of Object.keys(FILES)) expect(ASPECT_COPY[slug], slug).toBeDefined();
+    return import('./copy').then(({ ASPECT_COPY }) => {
+      for (const slug of Object.keys(FILES)) expect(ASPECT_COPY[slug], slug).toBeDefined();
+    });
   });
 
   for (const [slug, c] of Object.entries(FILES)) {
