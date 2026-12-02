@@ -33,11 +33,11 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
     },
     attraction: [
       'Play is where the pull begins. Two people meet in a beginner improv class at a community center. The Sun person makes a bold offer on stage, and the Mercury person answers with a line so perfect the whole room laughs. They pair up for every scene after that. By the end of the eight weeks, both are curious about what else they might make together.',
-      'Courtship gets handmade. The Mercury person writes a short story in which the Sun person is the hero, and leaves it on their pillow. The Sun person plans a date around a theme only the two of them would understand, like a picnic where every dish is named after an old joke. For couples of any gender, love expressed through clever effort feels deeply personal.',
+      'Courtship gets handmade. The Mercury person writes a short story in which the Sun person is the hero, and leaves it on their pillow. The Sun person plans a date around a theme only the two of them would understand, like a picnic where every dish is named after an old joke. Love shown through clever effort feels personal in a way store bought gifts never do, whoever the two lovers are.',
       'Shared invention feeds desire. These two find each other most attractive in the middle of making something, heads bent over a sketch or laughing at a draft. The thrill of a good idea and the thrill of closeness blend together. Long after the first months, a fresh project can bring back the spark, because it reminds both of them what drew them in.',
     ],
     friendship: [
-      'Friends with this quintile tend to form a creative team. They might design a homemade board game for family holidays, with the Sun friend dreaming up the theme and the Mercury friend writing the rules and cards. Every year they add a new expansion. Cousins look forward to it more than the turkey. The game becomes a small family legend.',
+      'A creative team often grows out of this friendship. They might design a homemade board game for family holidays, with the Sun friend dreaming up the theme and the Mercury friend writing the rules and cards. Every year they add a new expansion. Cousins look forward to it more than the turkey. The game becomes a small family legend.',
       'People around them notice how the two riff off each other like a comedy duo. One sets up the joke and the other lands it. Group chats come alive when both are in them. Their shared wit gives the friendship a bright, playful energy that draws people in and keeps them laughing.',
       'Relatives can share this quintile too, and they tend to make things together. An uncle with the Sun and a niece with Mercury might write and illustrate a picture book for her younger brother, one doing the pictures and one the words. Coworkers with it often become the pair everyone asks to plan the office party or name the new product.',
     ],
@@ -99,7 +99,7 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
       'Learn a little of their craft. Ask them to teach you one skill, like editing a photo or structuring a story. Share credit generously and out loud. When you bring your vision to the table, invite their changes with curiosity. The partnership grows when both people grow.',
     ],
     forB: [
-      'The undeveloped Mercury person can feel used. You do the detailed work, and the Sun person takes the bows. You write the clever lines, and they deliver them to applause. Resentment builds in silence, and you may start holding back your best work. You save the sharpest line for your own notebook instead of the shared draft.',
+      'Feeling used is the risk for the undeveloped Mercury person. You do the detailed work, and the Sun person takes the bows. You write the clever lines, and they deliver them to applause. Resentment builds in silence, and you may start holding back your best work. You save the sharpest line for your own notebook instead of the shared draft.',
       'Wit can become your weapon. When you feel unappreciated, your sharp mind finds the Sun person\'s weak spots. A teasing remark at a party lands harder than you meant. You win the moment and lose some trust, which makes the next project harder to start.',
       'Ask for credit clearly and kindly. Say, "I want my name on this too." Use your skill to build instead of cut, even when you feel hurt. Share your own creative ideas along with your craft. Your gift deserves to shine on its own as well as in service of the Sun person\'s vision.',
     ],

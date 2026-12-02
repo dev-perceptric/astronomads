@@ -13,9 +13,9 @@ export const SUN_TRINE_ASCENDANT: AspectCopy = {
     strained: ['coasting on ease', 'skipping hard lessons', 'avoiding friction', 'talent left unused', 'too comfortable', 'surprised by setbacks', 'a soft complacency', 'charm without aim'],
   },
   description: [
-    'The Sun in a chart is your source of warmth and will. It shows what lights you up and what you want to be known for. It also hints at how you recharge. A Sagittarius Sun recharges on a long drive with the windows down. A Cancer Sun recharges at a kitchen table with soup on the stove and people it loves within arm\'s reach.',
-    'The Ascendant is the rising sign, the one coming up in the east at the minute you were born. It shapes your body, your first impression and your approach to anything new. A trine is an angle of 120 degrees, a third of the circle, and on our charts it counts within 6 degrees. Trines usually join signs of one element, so the two points share a basic temperament, the way two songs in the same key sound right played back to back.',
-    'With the Sun trine the Ascendant, the self inside and the self on show agree. The Sun usually sits near the 9th house, which means you were born in the early afternoon, or near the 5th house, which means you were born in the evening, a few hours after sunset. The 9th adds travel, teaching and big ideas to your ease. The 5th adds play, romance and creative flair. A tight orb within a degree makes the fit almost seamless. A wide one at 5 or 6 degrees still helps, with a little more room to choose.',
+    'Your Sun is the furnace of the chart: the warmth you give off, the goals you chase and the kind of pride that feels earned. It also tells you how you refill the tank once it runs low. A Sagittarius Sun fills up on a long drive with the windows down and no fixed plan. A Cancer Sun fills up at a kitchen table, soup on the stove, with the people it loves close enough to touch.',
+    'The Ascendant is the sign that was lifting over the eastern skyline as you took your first breath. It governs the body you move in, the impression you leave in the first minute and the way you walk into anything unfamiliar, from a new school to a new country. A trine is an angle of 120 degrees, a third of the circle, and on our charts it counts within 6 degrees. Trines usually join signs of one element, so the two points share a basic temperament, the way two songs in the same key sound right played back to back.',
+    'With the Sun trine the Ascendant, the self you carry and the self you show are working from one script. The Sun usually sits near the 9th house, which means you were born in the early afternoon, or near the 5th house, which means you were born in the evening, a few hours after sunset. The 9th adds travel, teaching and big ideas to your ease. The 5th adds play, romance and creative flair. A tight orb within a degree makes the fit almost seamless. A wide one at 5 or 6 degrees still helps, with a little more room to choose.',
     'The nature of a trine is flow: natural talent and ease, sometimes taken for granted. Picture a camp counselor on the first day, with thirty nervous kids at the bus. She has never met them. Within an hour, they are following her to the lake singing a song she made up on the spot. She is barely trying, and that is the gift and the risk at once. Ease like that can carry a person far, or it can let them avoid every hill that would make them stronger.',
     'The same trine carries a developed and an undeveloped set of traits. Most people show some of each, often in the same week: a generous, graceful day at work, then an evening of dodging a hard conversation because avoiding it feels easier. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. The trine simply asks you to give your ease somewhere worthwhile to flow.',
   ],
@@ -111,19 +111,19 @@ export const SUN_TRINE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Sun trine Ascendant mean in a birth chart?',
-      a: 'It means the Sun was about 120 degrees from your rising degree at birth, within 6 degrees. Your core self and your outer manner agree. You come across as you are, which helps people trust you quickly. Self expression tends to feel easy and natural.',
+      a: 'When you were born, the Sun stood roughly 120 degrees from the rising degree, within 6 degrees. That angle lets your purpose and your outward style pull in the same direction. People read you accurately from the start, so trust tends to form fast, and showing who you are rarely feels like a performance.',
     },
     {
       q: 'What time of day does Sun trine Ascendant point to?',
-      a: 'Usually one of two windows. With the Sun near the 9th house, you were born in the early afternoon, a couple of hours after noon. With the Sun near the 5th, you were born in the evening, a few hours after sunset. Season and place shift the clock time a good deal.',
+      a: 'Two windows are most likely. A Sun near the 9th house points to the early afternoon, an hour or two past the highest point of the day. A Sun near the 5th house points to the evening, after dark has settled. Your birthplace and the season can push either window earlier or later by a good margin.',
     },
     {
       q: 'Do I need my exact birth time to know if I have this trine?',
-      a: 'Yes. Your Sun sign stays put for a month, while the rising degree slides across the sky all day long. With a 6 degree orb, a time that is off by half an hour can change the answer. Check a birth certificate or ask a relative who was there. That is also why Astronomads gives no share of births for this aspect.',
+      a: 'You do. The Sun stays in one sign for about a month, while the rising degree glides through all twelve in a single day. With a 6 degree orb, half an hour of error can flip the answer. A birth certificate is the best source; a parent\'s memory of the evening news being on is a weaker one. That is also why Astronomads lists no share of births for this aspect.',
     },
     {
       q: 'Is Sun trine Ascendant good or bad?',
-      a: 'It is one of the easiest links between the self and the body, and that ease is a real gift. People with it often feel at home in their skin and make warm first impressions. The only risk is coasting. The trine pays off most when you aim it at goals that ask something of you.',
+      a: 'It counts among the gentlest bonds between self and body, and the gentleness is a true gift: comfort in your own skin and warm first meetings. Its single risk is drift. A trine left without a goal tends to idle, while a trine pointed at something demanding becomes stamina and grace under pressure.',
     },
     {
       q: 'Can I show both the developed and undeveloped sides?',
@@ -139,7 +139,7 @@ export const SUN_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What is the difference between Sun trine Ascendant and Sun conjunct Ascendant?',
-      a: 'In a conjunction, the Sun sits right on the rising degree and fuses with your manner. That is intense and very visible. In a trine, the Sun sits in a separate part of the chart and supports your manner from a distance. The trine feels lighter and more relaxed, and it is easier to forget you have it.',
+      a: 'A conjunction parks the Sun on the rising degree itself, so self and manner melt together, loud and obvious to everyone. A trine keeps the Sun in its own corner of the sky, a third of the circle away, lending support from across the room. The conjunction feels like a spotlight. The trine feels like good lighting you only notice when it goes out.',
     },
     {
       q: 'Does Sun trine Ascendant fade with age?',

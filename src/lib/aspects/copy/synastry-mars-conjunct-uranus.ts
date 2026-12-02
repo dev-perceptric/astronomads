@@ -129,7 +129,7 @@ export const SYNASTRY_MARS_CONJUNCT_URANUS: AspectCopy = {
   faq: [
     {
       q: 'Is Mars conjunct Uranus in synastry good or bad?',
-      a: 'It is exciting more than good or bad. It shows sudden attraction and a pair who push each other to try new things. On its own it says little about comfort or loyalty, so look at Moon, Venus and Saturn contacts too. Think of it as a live wire: thrilling and useful when grounded, risky when left loose on the floor.',
+      a: 'It is exciting more than good or bad. It promises a pair who wake each other up and try things neither would try alone. It says little about comfort or loyalty, so read it next to Moon, Venus and Saturn contacts. A couple who also share a Moon trine Moon can ride this jolt for decades. A couple with nothing steady between them may burn bright and fast.',
     },
     {
       q: 'How common is Mars conjunct Uranus?',
@@ -137,11 +137,11 @@ export const SYNASTRY_MARS_CONJUNCT_URANUS: AspectCopy = {
     },
     {
       q: 'Does it matter whose Mars and whose Uranus?',
-      a: 'Yes. The Mars person usually feels energized and dared, and sometimes jerked around. The Uranus person usually feels woken up, and sometimes pressured. Gender plays no part. When the contact runs both ways, with each person\'s Mars near the other\'s Uranus, the restless energy flows in both directions and the pair takes turns being the rebel.',
+      a: 'Yes. The Mars person tends to feel dared and charged, the one who grabs the car keys. The Uranus person tends to feel woken up, the one who suggests the odd destination. Gender plays no part. When each person\'s Mars also sits near the other\'s Uranus, the roles swap from week to week, and friends stop guessing who started the latest plan.',
     },
     {
       q: 'Why does the attraction feel so on and off?',
-      a: 'Uranus works in bursts. It switches things on fast and can switch them off just as fast, especially when the Uranus person feels boxed in. Transits to either planet stir it up too. Most pairs find the rhythm steadies once freedom is talked about openly and the Mars person stops reading a quiet evening apart as rejection.',
+      a: 'Uranus works in bursts, like a light on a loose switch. Desire flares when life feels new and dips when the Uranus person feels boxed in. Transits over the shared degree can stir a fresh burst too. Pairs who talk openly about space, and agree that an evening apart means nothing bad, usually find the flicker settles into a steadier glow.',
     },
     {
       q: 'We see both the developed and the undeveloped sides. Is that normal?',
@@ -157,15 +157,15 @@ export const SYNASTRY_MARS_CONJUNCT_URANUS: AspectCopy = {
     },
     {
       q: 'Why do I feel this with so many people my age?',
-      a: 'Uranus takes about seven years to cross a sign, so people born within a year or two of each other share nearly the same Uranus. If your Mars sits on that degree, you may feel this charge with many people your age. What makes one contact stand out is a tight orb, the house it touches and the other aspects between you.',
+      a: 'Uranus lingers about seven years in a sign, so classmates born a year or two apart carry it at nearly the same degree. If your Mars sits there, a whole cohort can feel oddly electric to you, from your lab partner to your cousin\'s best friend. One bond rises above the rest when the orb is tight and the contact lands in a house that matters, like the 5th or 7th.',
     },
     {
       q: 'Can Mars conjunct Uranus work between friends or family?',
-      a: 'Yes, and often brilliantly. Between friends it makes partners in adventure and invention. Between a parent and child it can show a kid who pushes the parent to try new things, or a parent whose odd ideas fire up the child. Clear safety rules help, since this pair loves to test limits.',
+      a: 'Often brilliantly. Two friends with this contact are the ones who turn a snow day into a sled jump contest with a homemade judging panel. A parent and child may share a love of taking radios apart. Because both sides like to push limits, a short list of safety rules agreed in advance saves a lot of trips to urgent care.',
     },
     {
       q: 'How close does it need to be, and do we need birth times?',
-      a: 'Our charts count the conjunction within 8 degrees, and tighter feels stronger. Uranus barely moves in a day, and Mars moves less than a degree, so birth dates alone usually place them well. A birth time matters mostly for houses, which show where in life the jolt lands, such as home, work or love.',
+      a: 'Our charts count the conjunction within 8 degrees, and a gap of 2 degrees or less feels far stronger than a gap of 7. Birth dates usually settle it, since Uranus inches along and Mars covers well under a degree a day. A birth time adds the houses, which tell you whether the jolt lands on home life, work or love.',
     },
   ],
 };

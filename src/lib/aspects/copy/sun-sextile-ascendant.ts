@@ -13,8 +13,8 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     strained: ['waiting to be asked', 'unopened invitations', 'coasting on charm', 'too many loose threads', 'small talk only', 'a borrowed opinion', 'busy and unfocused', 'missed chances'],
   },
   description: [
-    'The Sun is your core. It holds your sense of purpose and the kind of pride that keeps you going on a hard afternoon. It shows what you are here to grow into, and its sign gives that growth a flavor. Your Sun sign is the one printed in the horoscope column, and it is only the first page of the book you are writing with your life.',
-    'The Ascendant is the sign that was rising on the eastern horizon when you took your first breath. It is your manner, your body and your way of greeting a stranger. A sextile is an angle of 60 degrees, one sixth of the circle, and on our charts it counts within 4 degrees. It usually links signs of friendly elements: fire with air, or earth with water. Fire and air feed each other the way wind feeds a campfire, and earth and water make soil.',
+    'Your Sun is the part of you that wants to amount to something. It holds your purpose, your pride and the stubborn spark that gets you out of bed on a gray Monday. Its sign flavors that spark: a Capricorn Sun wants to build, a Pisces Sun wants to heal, a Gemini Sun wants to know. The horoscope column covers only this one point, which is why it so often feels like half the story.',
+    'The Ascendant marks the sign climbing over the eastern horizon in the minute you arrived. It is the handshake of the chart: your posture, your face at rest and the tone you strike with a stranger at a bus stop. A sextile is an angle of 60 degrees, one sixth of the circle, and on our charts it counts within 4 degrees. It usually links signs of friendly elements: fire with air, or earth with water. Fire and air feed each other the way wind feeds a campfire, and earth and water make soil.',
     'With the Sun sextile the Ascendant, the self you carry and the face you show help each other along. The Sun usually sits near the 11th house, which means you were born a few hours after sunrise, or near the 3rd house, which means you came in the dark hours before dawn. The 11th brings friends, clubs and teams into the story. The 3rd brings talk, siblings, neighbors and short trips. A tight orb, within a degree, makes the help more obvious; at 4 degrees it is a gentler nudge.',
     'The nature of a sextile is opportunity. It is easy help that pays off when you use it, like a bicycle that carries you a long way once you start pedaling. Picture a woman at her cousin\'s backyard barbecue. A stranger by the grill mentions his company is hiring. With this aspect, she has a natural, friendly way of asking one more question, and two weeks later she is in an interview. The chance came easily. Taking it was still her move.',
     'Like every aspect, this one carries a developed and an undeveloped set of traits. Most people show some of each, often in the same week: they follow up on one lead and let three others go cold. The mix shifts with age, with stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. The sections below show both sides so you can see which habits to feed.',
@@ -61,7 +61,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     overview: [
       'The undeveloped side of Sun sextile Ascendant is waiting. The chances still come, because the aspect still works, yet they sit unused. A man gets a friendly message from an old classmate who now runs a hiring team, means to reply, and finds it again eight months later. The sextile only opens the door. It never pushes you through it.',
       'Another undeveloped habit is coasting on charm. Because people like you easily, you may skip the harder parts: the practice, the preparation, the deep conversation. You get the first interview on warmth alone, then show up having skimmed the job description. Charm opens the meeting. Skill and effort keep the seat once you are in it.',
-      'Some people with this sextile spread themselves too thin. Every invitation sounds fun, and you say yes to all of them, then follow up on none. Your calendar fills, your energy empties and nothing grows deep roots. The way back is choosing fewer doors and walking all the way through each one you pick.',
+      'Some people with this sextile spread themselves too thin. Every invitation sounds fun, and you say yes to all of them, then follow up on none. Your calendar fills, your energy empties and nothing grows deep roots. A man with this aspect once counted eleven group chats on his phone, each tied to a plan he had joined and dropped. The way back is choosing fewer doors and walking all the way through each one you pick.',
     ],
     lines: {
       love: 'Friendly with everyone, close to no one, and slow to say what you feel.',
@@ -71,7 +71,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     love: [
       'In love, the undeveloped side can stall in the friend zone, sometimes by choice. You enjoy the easy talk so much that you avoid the risk of saying more. A woman with this aspect texts her crush every day for a year about movies and lunch, and never once mentions how she feels. Then he starts dating someone else, and she wonders what happened.',
       'You may also keep love light to avoid hard talks. Fights get turned into jokes, and big questions get pushed to some later weekend. That feels pleasant for a while. Over time, a partner may feel that they know your opinions on everything except the two of you. Love grows when someone risks a serious sentence now and then.',
-      'Another pattern is drifting into relationships through convenience. You date the friend of a friend because the group expects it, or you stay because breaking up would make the next barbecue awkward. A sextile brings partners easily. The undeveloped version forgets to ask whether this is someone you would choose if choosing took effort.',
+      'Another pattern is drifting into relationships through convenience. You date the friend of a friend because the group expects it, or you stay because breaking up would make the next barbecue awkward. A sextile brings partners easily. The undeveloped version forgets to ask whether this is someone you would choose if choosing took effort. One honest walk alone, asking yourself that question out loud, can save years of drifting.',
     ],
     career: [
       'At work, the undeveloped side is often liked by everyone and promoted rarely. You are pleasant company in meetings, you help others and you never make enemies. Yet when a big role opens, it goes to someone who asked for it. A man with this sextile may train three people who later become his boss, because he never said out loud that he wanted the job.',
@@ -109,19 +109,19 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Sun sextile Ascendant mean in a birth chart?',
-      a: 'It means the Sun was about 60 degrees from your rising degree at birth, within 4 degrees. Your core self and your outer manner support each other. People find you easy to approach, and chances often come through friends, siblings, neighbors and groups. The gift grows when you act on what it brings.',
+      a: 'At the moment you were born, the Sun stood roughly 60 degrees from the rising degree, within 4 degrees either way. That puts your purpose and your manner on friendly terms. Strangers find you approachable, and openings tend to reach you through friends, siblings, neighbors and clubs. What you do with those openings decides how much the aspect gives.',
     },
     {
       q: 'What time of day does Sun sextile Ascendant suggest?',
-      a: 'Usually one of two windows. With the Sun near the 11th house, you were born a few hours after sunrise, in the morning light. With the Sun near the 3rd house, you came in the dark hours after midnight, a while before dawn. The season and your birthplace shift the exact clock time.',
+      a: 'There are two likely windows. If the Sun is near the 11th house, you arrived in the bright middle of the morning, a few hours after the Sun came up. If it is near the 3rd house, you came while it was still dark, somewhere between midnight and first light. Where and when in the year you were born moves the exact hour.',
     },
     {
       q: 'Why do I need an exact birth time for this aspect?',
-      a: 'The Ascendant is set by the minute of birth, since the eastern horizon sweeps through the whole zodiac each day. With an orb of only 4 degrees, a birth time off by fifteen or twenty minutes can add or remove this sextile. Use the time on an official record if you have one. That is also why Astronomads shows no share of births for it.',
+      a: 'The rising degree depends on the minute of birth, because the eastern horizon sweeps through all twelve signs in one day. With only 4 degrees of orb, a time that is off by a quarter of an hour can create this sextile or erase it. A time written on a birth certificate or hospital bracelet is worth hunting down. This is also why Astronomads lists no share of births for it.',
     },
     {
       q: 'Is Sun sextile Ascendant good or bad?',
-      a: 'It is a helpful aspect, with social luck and good timing. The only catch is that it depends on use. A sextile is an open invitation, so it pays off most for people who say yes and follow up. Left alone, it simply sits there, pleasant and unused.',
+      a: 'It leans helpful, bringing social luck and good timing. The one condition is effort. A sextile works like an invitation slipped under the door: it changes nothing until someone picks it up and replies. People who answer their invitations tend to find this aspect generous for life.',
     },
     {
       q: 'Can I have both the developed and undeveloped traits?',
@@ -137,7 +137,7 @@ export const SUN_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How is a sextile different from a trine between these two points?',
-      a: 'Both are friendly. A trine gives flow that works on its own, sometimes so smoothly you forget it is there. A sextile gives a chance that needs a small push from you. Think of the trine as a river and the sextile as a bicycle: both carry you, and only one needs pedaling.',
+      a: 'Both angles are kind. The trine supplies ease that runs by itself, so smoothly that people often forget they have it. The sextile supplies an opening that waits for your move. Picture a trine as a garden that waters itself, and a sextile as a packet of good seeds on the windowsill: the seeds can feed you all summer, once you plant them.',
     },
     {
       q: 'Does Sun sextile Ascendant change with age?',

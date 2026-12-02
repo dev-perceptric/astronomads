@@ -33,7 +33,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
     },
     attraction: [
       'The first pull is mild and easy to miss. Two people meet while volunteering at a food bank, sorting cans side by side on a Saturday. The Mercury person mentions a shortcut for stacking boxes, and the Sun person laughs and tries it. They keep talking through the next three shifts. Nothing dramatic happens. One day the Sun person realizes they rearranged their week to be there.',
-      'Courtship looks like favors with feeling folded inside. The Mercury person remembers that the Sun person wants to visit a certain museum and finds a free entry night. The Sun person notices how the Mercury person lights up talking about old maps and buys tickets to a map fair. For couples of any gender, these small, thoughtful moves add up to real warmth.',
+      'Courtship looks like favors with feeling folded inside. The Mercury person remembers that the Sun person wants to visit a certain museum and finds a free entry night. The Sun person notices how the Mercury person lights up talking about old maps and buys tickets to a map fair. Gay or straight, new or long together, couples find these small, thoughtful moves add up to real warmth.',
       'Heat arrives once someone acts on an opening. A sextile gives chances, and lovers who take them, by asking for the second date or saying the warm thing out loud, find the bond deepens. The talk itself can be flirty in a light way: teasing about a bad haircut, or a shared joke about a waiter who called them both "chief."',
     ],
     friendship: [
@@ -94,7 +94,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
       'Reviving the habit of saying yes turns it around. Once a season, each person picks one new thing to do together, however small: a ferry ride to an island, a new recipe, a free lecture at the library. Thank each other for the daily help, out loud. A sleepy sextile wakes up fast once it gets used again.',
     ],
     forA: [
-      'Coasting is the Sun person\'s trap in the undeveloped form. You enjoy their ideas, you nod, you mean to follow through, and the week runs away from you. Later you feel a little guilty when they ask, "Did you ever call that guy?" Guilt then makes you avoid the topic.',
+      'If you are the Sun person, the undeveloped trap is coasting. You enjoy their ideas, you nod, you mean to follow through, and the week runs away from you. Later you feel a little guilty when they ask, "Did you ever call that guy?" Guilt then makes you avoid the topic.',
       'Their effort can slip past you unseen. The Mercury person spends an hour comparing car insurance quotes for you, and you barely look up from your phone when they show you. To you it was a small thing. To them it was an act of care. Missing that can slowly cool the bond.',
       'Close the loop. When the Mercury person gives you a tip, tell them what you did with it, even if the answer is "I decided against it, and here is why." That one habit makes them feel heard, and it pushes you to make real choices instead of letting good chances drift.',
     ],

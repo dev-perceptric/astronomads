@@ -90,7 +90,7 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
     ],
     longRun: [
       'Years in, the undeveloped sextile can turn into a polite, sleepy bond. The house runs well, the bills get paid, and there is little spark left. One partner may secretly long for a change, like moving abroad or starting a business, and never say it. The other may feel the distance and fill it with work. The chances that once showed up so easily seem to have dried up.',
-      'Often they have only been ignored. The pair can wake the sextile up at any point. A couple in their fifties might finally take that long dreamed of rail trip across the country and come back talking like newlyweds. It helps to keep a running list of things both want to try, taped inside a cupboard, and to pick one every season.',
+      'Often they have only been ignored. The pair can wake the sextile up at any point. A couple in their fifties might finally take that long dreamed of rail trip across the country and come back talking like newlyweds. It helps to keep a jar of folded notes, each one a thing someone wants to try, and to draw one at the start of every season.',
       'The danger in the long run is regret. Looking back, the pair may wish they had said yes more often. That feeling can be a gift if it arrives early enough. One frank conversation about what each person still wants to do, followed by one booking, can turn a sleepy bond into a lively one again. It is rarely too late for this aspect.',
     ],
     forA: [
@@ -119,7 +119,7 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
   faq: [
     {
       q: 'Is Mars sextile Uranus in synastry a good aspect?',
-      a: 'Yes. It is one of the friendlier ways these two planets can meet. It shows a pair who spark ideas and act on them with ease. Its gifts depend on use, though. Couples and friends who try new things together feel it strongly. Those who stay in a routine may barely notice it.',
+      a: 'Yes, it is one of the kindest ways these two planets meet. It brings a steady supply of fresh chances and an easy willingness to try them. The catch is that it works like a gym membership: it pays off only when used. Two people who sign up for things together feel it constantly. Two who stay home every weekend may hardly notice it.',
     },
     {
       q: 'How common is Mars sextile Uranus?',
@@ -127,15 +127,15 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'How is the sextile different from the trine?',
-      a: 'Both are easy aspects. A trine flows on its own, like a river. A sextile is more like a door that opens when you push it. With Mars sextile Uranus, chances for fun and growth show up often, and someone has to grab them for anything to happen.',
+      a: 'A trine is a tailwind that pushes you whether you pedal or coast. A sextile is a green light: it turns green often, and you still have to press the gas. With Mars sextile Uranus, the green lights are new hobbies, odd trips and fresh ideas. The pair who keeps pressing the gas ends up far from where they started.',
     },
     {
       q: 'Does it matter whose Mars and whose Uranus?',
-      a: 'Yes. The Mars person tends to be the starter, the one who puts energy into a plan. The Uranus person tends to bring the unusual angle. Gender has nothing to do with it. When the aspect runs both ways, each person plays both parts, and the teamwork gets even stronger.',
+      a: 'Yes. The Uranus person is usually the scout who spots the strange flyer or the unusual class. The Mars person is usually the one who fills in the form and drives. Gender has nothing to do with it. If the contact runs both ways, the two trade jobs freely, and their shared calendar fills up fast.',
     },
     {
       q: 'Is it a sign of attraction?',
-      a: 'It can be. The pull here is playful and curious more than intense. Many couples with this sextile say the other person made them laugh first and then made them want to try new things. For strong physical heat, look at Venus and Mars contacts, and at conjunctions and oppositions between the charts.',
+      a: 'It can be, in a light and curious way. The pull often starts with a joke and a dare to try something. Many couples with this sextile say they fell for how fun the other person made an ordinary Tuesday. For deep physical heat, look at Venus and Mars contacts, or at a conjunction or opposition between the charts.',
     },
     {
       q: 'We see both the developed and undeveloped sides. Is that normal?',
@@ -147,11 +147,11 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Why do I click this way with people of one age group?',
-      a: 'Uranus spends about seven years in each sign, so everyone born in the same few years has their Uranus close together. If your Mars sits 60 degrees from that spot, you may click with many people of that age. A tight orb and the houses involved make one connection stand out from the rest.',
+      a: 'Uranus sits in each sign for roughly seven years, so people born close together hold it at almost the same spot. When your Mars sits 60 degrees from that spot, you may find it easy to start projects with a whole group of people a few years apart from you. A tight orb and the houses involved pick out the one bond that truly stands out.',
     },
     {
       q: 'Do we need exact birth times to see it?',
-      a: 'Usually no. Uranus moves very slowly, and Mars moves less than a degree a day, so birth dates are enough to spot this sextile within 4 degrees. Birth times add the houses, which show where in life the openings appear, such as home, friends or work.',
+      a: 'Rarely. Uranus barely moves from one week to the next, and Mars moves under a degree a day, so dates of birth are enough to check the 4 degree orb. A birth time adds the houses, which show whether the openings arrive through friends, work, romance or the home.',
     },
   ],
 };
