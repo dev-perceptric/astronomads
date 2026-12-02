@@ -278,6 +278,7 @@ import { MARS_CONJUNCT_ASCENDANT } from './mars-conjunct-ascendant';
 import { MARS_SEXTILE_ASCENDANT } from './mars-sextile-ascendant';
 import { MARS_SQUARE_ASCENDANT } from './mars-square-ascendant';
 import { MARS_TRINE_ASCENDANT } from './mars-trine-ascendant';
+import { MARS_OPPOSITE_ASCENDANT } from './mars-opposite-ascendant';
 import { JUPITER_CONJUNCT_SATURN } from './jupiter-conjunct-saturn';
 import { JUPITER_SEXTILE_SATURN } from './jupiter-sextile-saturn';
 import { JUPITER_SQUARE_SATURN } from './jupiter-square-saturn';
@@ -345,6 +346,7 @@ import { SYNASTRY_SUN_SEXTILE_MERCURY } from './synastry-sun-sextile-mercury';
 import { SYNASTRY_SUN_SQUARE_MERCURY } from './synastry-sun-square-mercury';
 import { SYNASTRY_SUN_TRINE_MERCURY } from './synastry-sun-trine-mercury';
 import { SYNASTRY_SUN_OPPOSITE_MERCURY } from './synastry-sun-opposite-mercury';
+import { SYNASTRY_SUN_QUINTILE_MERCURY } from './synastry-sun-quintile-mercury';
 import { SYNASTRY_SUN_CONJUNCT_VENUS } from './synastry-sun-conjunct-venus';
 import { SYNASTRY_SUN_SEXTILE_VENUS } from './synastry-sun-sextile-venus';
 import { SYNASTRY_SUN_SQUARE_VENUS } from './synastry-sun-square-venus';
@@ -838,6 +840,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-sextile-ascendant': MARS_SEXTILE_ASCENDANT,
   'mars-square-ascendant': MARS_SQUARE_ASCENDANT,
   'mars-trine-ascendant': MARS_TRINE_ASCENDANT,
+  'mars-opposite-ascendant': MARS_OPPOSITE_ASCENDANT,
   'jupiter-conjunct-saturn': JUPITER_CONJUNCT_SATURN,
   'jupiter-sextile-saturn': JUPITER_SEXTILE_SATURN,
   'jupiter-square-saturn': JUPITER_SQUARE_SATURN,
@@ -905,6 +908,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-square-mercury': SYNASTRY_SUN_SQUARE_MERCURY,
   'synastry-sun-trine-mercury': SYNASTRY_SUN_TRINE_MERCURY,
   'synastry-sun-opposite-mercury': SYNASTRY_SUN_OPPOSITE_MERCURY,
+  'synastry-sun-quintile-mercury': SYNASTRY_SUN_QUINTILE_MERCURY,
   'synastry-sun-conjunct-venus': SYNASTRY_SUN_CONJUNCT_VENUS,
   'synastry-sun-sextile-venus': SYNASTRY_SUN_SEXTILE_VENUS,
   'synastry-sun-square-venus': SYNASTRY_SUN_SQUARE_VENUS,
