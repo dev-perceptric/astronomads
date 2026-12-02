@@ -21,8 +21,8 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
   best: {
     overview: [
       "At its best, this opposition works like a pendulum that keeps a clock on time. The swing from one side to the other keeps the bond alive. Some seasons the Saturn person steers, with savings plans and steady routines. Other seasons the Uranus person steers, with a sudden move or a fresh start. Over time, the two learn to trade the lead gracefully.",
-      "These two teach each other what they lack. The Saturn person learns to loosen up, take a chance and laugh at a broken plan. The Uranus person learns to commit, follow through and enjoy a routine that works. Neither becomes the other. Each grows a little rounder from the contact.",
-      "The gift is wholeness. Most people lean toward safety or toward freedom and fight the other half of themselves. This pair, together, holds both. They can raise a family, run a business or keep a friendship going for decades because they cover each other's blind spots.",
+      "These two teach each other what they lack. The Saturn person learns to loosen up and laugh at a broken plan. The Uranus person learns to follow through and enjoy a routine that works. Neither becomes the other. Each grows a little rounder from the contact, the way two stones smooth each other in a stream.",
+      "The gift is wholeness. Most people lean toward safety or toward freedom and fight the other half of themselves. This pair, together, holds both. They can raise a family or keep a friendship going for decades because they cover each other's blind spots. Where one sees danger, the other sees a door, and together they see the whole room.",
     ],
     lines: {
       attraction: 'A magnetic pull toward the person who lives the life you never dared.',
@@ -43,7 +43,7 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
       "Making up often means trading something. The Saturn person drops a rule that never mattered much. The Uranus person agrees to show up for something that matters a lot. These trades, made fairly, build deep trust. Over time the pair gets faster at finding the middle, and the fights grow shorter.",
     ],
     longRun: [
-      "Over the years, this pair builds a life that has both roots and wings. Their home might be a solid old house with an odd studio out back, or a steady job paired with a wild hobby. They hold each other's extremes in check, which keeps the life balanced.",
+      "Over the years, this pair builds a life that has both roots and wings. Their home might be a solid old house with an odd studio out back, or a steady job paired with a wild hobby. They hold each other's extremes in check, which keeps the life balanced. Visitors often say the place feels both calm and alive.",
       "Commitment grows when both people accept the pull as part of the deal. The Saturn person stops trying to tame the Uranus person. The Uranus person stops trying to free the Saturn person. Instead, each enjoys what the other brings. That acceptance turns a tug of war into a dance with a long run.",
     ],
     forA: [
@@ -52,12 +52,12 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
     ],
     forB: [
       "For the Uranus person, the Saturn person feels like a mirror held up to your future. They show you what commitment and patience can build. At first it can feel heavy. In time you see that you want some of what they have, and that you can have it without losing yourself.",
-      "You also learn that freedom needs a base. The Saturn person gives you a home to return to, a steady presence that makes your wild ideas safer to try. Your rebellion grows wiser. You start to build things that last, and you find that roots can feed your wings.",
+      "You also learn that freedom needs a base. The Saturn person gives you a home to return to, a steady presence that makes your wild ideas safer to try. Your rebellion grows wiser. You start to build things that last, and you find that roots can feed your wings. The plans you make with them actually happen.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the seesaw jams. One person sits on the ground and refuses to push, and the other hangs in the air, stuck. The Saturn person digs into rules and duty. The Uranus person pulls further away. Each blames the other for the imbalance and refuses to move first.",
+      "Under strain, the seesaw jams. One person sits on the ground and refuses to push, and the other hangs in the air, stuck. The Saturn person digs into rules and duty. The Uranus person pulls further away. Each blames the other for the imbalance and refuses to move first. The playground goes still.",
       "Projection becomes the main problem. The Saturn person sees the Uranus person as reckless and forgets their own buried wish for freedom. The Uranus person sees the Saturn person as rigid and forgets their own hidden need for stability. The way back begins when each person owns their half of the pull.",
     ],
     lines: {
@@ -67,32 +67,32 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
     },
     attraction: [
       "The attraction can swing hot and cold. The Uranus person pulls close, then needs space. The Saturn person reaches, then shuts down to protect themselves. Each move sets off the other. Over time the pair may feel like two magnets flipped the wrong way, pushing apart even as they want to connect.",
-      "Trust can wear thin. The Saturn person may fear the Uranus person will leave. The Uranus person may fear the Saturn person will trap them. Both fears feed each other. Clear, kind agreements about space and contact, and keeping them, slowly rebuild the trust.",
+      "Trust can wear thin. The Saturn person may fear the Uranus person will leave. The Uranus person may fear the Saturn person will trap them. Both fears feed each other. Clear, kind agreements about space and contact, and keeping them, slowly rebuild the trust. A text at the promised time can matter more than a grand gesture.",
     ],
     friendship: [
       "As friends, the strain shows as judgment. The Saturn friend thinks the Uranus friend is flaky and irresponsible. The Uranus friend thinks the Saturn friend is boring and stuck. Each says it behind the other's back. The friendship survives when both see the value in the other's way of living.",
-      "Between relatives, the opposition can freeze into roles. The responsible sibling and the wild sibling stop speaking except at funerals. Each feels the other let the family down. Reaching out with curiosity, maybe asking what the other's life is really like, can thaw years of distance.",
+      "Between relatives, the opposition can freeze into roles. The responsible sibling and the wild sibling stop speaking except at funerals. Each feels the other let the family down. Reaching out with curiosity, maybe asking what the other's life is really like, can thaw years of distance. One honest lunch can undo a decade of cold silence.",
     ],
     conflict: [
-      "Fights tend to become standoffs. The Saturn person lays down an ultimatum. The Uranus person refuses and leaves. Days pass. Neither wants to move first, because moving first feels like losing. The issue stays unsolved, and the gap grows.",
+      "Fights tend to become standoffs. The Saturn person lays down an ultimatum. The Uranus person refuses and leaves. Days pass. Neither wants to move first, because moving first feels like losing. The issue stays unsolved, and the gap grows. Friends and kids feel the chill too. Some couples go weeks speaking only about chores, each sure the other one owes the apology.",
       "The fix is to step to the middle on purpose. Each person names one thing they could give up and one thing they need. Write it down. Try the deal for a month, then review it. The opposition softens when both people see compromise as a win for the pair, and stop treating it as a loss.",
     ],
     longRun: [
-      "Years in, the danger is a split life. The Saturn person runs the home and the money. The Uranus person lives more and more outside it. The bond holds on paper and feels hollow in practice. Each person feels they gave up too much and got too little.",
+      "Years in, the danger is a split life. The Saturn person runs the home and the money. The Uranus person lives more and more outside it. The bond holds on paper and feels hollow in practice. Each person feels they gave up too much and got too little, and neither says it out loud.",
       "What helps is shared ground. Choose one area of life where the two meet in the middle, like a yearly trip planned together or a shared hobby with room for both styles. Small common ground grows over time. It reminds both people that the pull between them can bring them together as well as apart.",
     ],
     forA: [
-      "For the Saturn person, strain feels like being left holding everything. You carry the bills, the plans and the worry, while the Uranus person seems free of it all. You may feel resentful, tired and unappreciated, and you may tighten your rules to feel some control.",
-      "Your best move is to look at your own buried wish for freedom. Ask what you envy in the Uranus person, and find one small way to live it yourself. When you loosen up a little, you stop needing to control them, and the seesaw starts moving again.",
+      "For the Saturn person, strain feels like being left holding everything. You carry the bills, the plans and the worry, while the Uranus person seems free of it all. You may feel tired and unseen, and you may tighten your rules to feel some control. The tighter you hold, the more alone you feel.",
+      "Your best move is to look at your own buried wish for freedom. Ask what you envy in the Uranus person, and find one small way to live it yourself. When you loosen up a little, you stop needing to control them, and the seesaw starts moving again. You may even enjoy the ride.",
     ],
     forB: [
-      "For the Uranus person, strain feels like being judged for who you are. Every choice seems to disappoint the Saturn person. You may feel trapped, then pull further away to breathe, which only makes things worse.",
+      "For the Uranus person, strain feels like being judged for who you are. Every choice seems to disappoint the Saturn person. You may feel trapped, then pull further away to breathe, which only makes things worse. Part of you wishes they could see how hard you try. Another part wonders if you will ever be enough for them, and that doubt makes you act out even more.",
       "Your best move is to look at your own hidden wish for roots. Ask what you admire in the Saturn person, and find one small way to build it into your life. When you show some steadiness, the Saturn person relaxes, and you find more freedom than you had before.",
     ],
   },
   growth: [
-    "The growth path for Saturn opposite Uranus is meeting in the middle. Each person holds half of a balance the other needs. The Saturn person carries steadiness. The Uranus person carries freedom. Neither half works well alone. Together they can make a life that is both stable and alive.",
-    "Own your half of the pull. Notice when you blame the other for a trait you also carry. The Saturn person can admit their wish to break free. The Uranus person can admit their wish to settle. That honesty turns projection into partnership.",
+    "The growth path for Saturn opposite Uranus is meeting in the middle. Each person holds half of a balance the other needs. The Saturn person carries steadiness. The Uranus person carries freedom. Neither half works well alone. Together they can make a life that is both stable and alive, with room for change.",
+    "Own your half of the pull. Notice when you blame the other for a trait you also carry. The Saturn person can admit their wish to break free. The Uranus person can admit their wish to settle. That honesty turns projection into partnership. Blame fades when each person sees their own reflection in the fight.",
     "Check the wider charts too. When this opposition touches a personal planet or an angle, it shapes the bond in a strong way. When it only links two people born close in time, it speaks more to the times you share. Either way, the seesaw rewards the pair who keep pushing off the ground together.",
   ],
   bySign: [
@@ -100,7 +100,7 @@ export const SYNASTRY_SATURN_OPPOSITE_URANUS: AspectCopy = {
     "On the Taurus and Scorpio axis, one end pulls toward simple comfort and the other toward deep change and shared power. If your Saturn sits in Taurus and their Uranus in Scorpio, you guard what you own and they want to transform it. A good example is two siblings fighting over whether to sell or keep a parent's house. Talking openly about money and feelings helps both people find middle ground.",
     "On the Gemini and Sagittarius axis, one end pulls toward facts and local talk and the other toward big beliefs and far travel. If your Saturn sits in Gemini and their Uranus in Sagittarius, you want details and they want the big picture. Picture two friends planning a trip where one checks every train time and the other wants to wander. Honoring both the map and the adventure keeps this pair close.",
     "On the Cancer and Capricorn axis, one end pulls toward home and feelings and the other toward career and public duty. If your Saturn sits in Capricorn and their Uranus in Cancer, you push for achievement and they shake up family life. A good example is a parent who wants a stable career for the child, and a child who wants to raise a family in a shared house with friends. Valuing both work and home brings balance.",
-    "On the Leo and Aquarius axis, one end pulls toward personal pride and the other toward the group and the future. If your Saturn sits in Aquarius and their Uranus in Leo, you want rules for the group and they want to shine on their own terms. Picture a band where one member keeps the schedule and the other keeps changing the setlist. Saturn sits in its detriment in Leo, so this axis asks for patience on both sides.",
+    "On the Leo and Aquarius axis, one end pulls toward personal pride and the other toward the group and the future. If your Saturn sits in Aquarius and their Uranus in Leo, you want rules for the group and they want to shine on their own terms. Picture a band where one member keeps the schedule and the other keeps changing the setlist. Saturn feels at home in Aquarius and stiff in Leo, so this axis asks for patience on both sides.",
     "On the Virgo and Pisces axis, one end pulls toward order and useful work and the other toward dreams and surrender. If your Saturn sits in Virgo and their Uranus in Pisces, you want a clean plan and they want to follow inspiration. A good example is two partners running a café, one tracking every cost and the other trying new art on the walls. Respecting both the detail and the dream helps this pair thrive.",
   ],
   outOfSign:
