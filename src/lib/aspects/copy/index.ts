@@ -103,6 +103,7 @@ import { MOON_TRINE_PLUTO } from './moon-trine-pluto';
 import { MOON_OPPOSITE_PLUTO } from './moon-opposite-pluto';
 import { MOON_QUINTILE_PLUTO } from './moon-quintile-pluto';
 import { MOON_BIQUINTILE_PLUTO } from './moon-biquintile-pluto';
+import { MOON_CONJUNCT_NORTH_NODE } from './moon-conjunct-north-node';
 import { MERCURY_CONJUNCT_VENUS } from './mercury-conjunct-venus';
 import { MERCURY_SEXTILE_VENUS } from './mercury-sextile-venus';
 import { MERCURY_SQUARE_VENUS } from './mercury-square-venus';
@@ -518,6 +519,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-opposite-pluto': MOON_OPPOSITE_PLUTO,
   'moon-quintile-pluto': MOON_QUINTILE_PLUTO,
   'moon-biquintile-pluto': MOON_BIQUINTILE_PLUTO,
+  'moon-conjunct-north-node': MOON_CONJUNCT_NORTH_NODE,
   'mercury-conjunct-venus': MERCURY_CONJUNCT_VENUS,
   'mercury-sextile-venus': MERCURY_SEXTILE_VENUS,
   'mercury-square-venus': MERCURY_SQUARE_VENUS,
