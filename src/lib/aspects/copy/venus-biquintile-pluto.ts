@@ -85,8 +85,8 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Venus bi-quintile Pluto is patience with yourself. Your gift ripens slowly. Keep feeding it with study and practice, even when it seems no one is watching. The years you spend learning are part of the talent, the way roots are part of the fruit.',
-    'Trust your eye. When you sense hidden worth in a person or a place, write it down. Check back a year later. Over time you will see how often you were right, and that record will help you act sooner the next time.',
+    'Venus bi-quintile Pluto rewards patience with yourself. Your gift ripens slowly. Keep feeding it with study and practice, even when it seems no one is watching. The years you spend learning are part of the talent, the way roots are part of the fruit.',
+    'Trust your eye. When you sense hidden worth in a person or a place, write it down. Check back a year later. Over time you will see how often you were right, and that record will help you act sooner the next time. A small notebook by the bed works well, since many of these hunches arrive late at night.',
     'Let old hurts turn into wisdom. Pick one past heartbreak and ask what it taught you about love. Share that lesson with someone who needs it. Each time you do, the hurt loses weight and your gift gains it.',
     'Finally, welcome your later years. Many people with this aspect find their richest love and best work after forty. Treat each decade as a new season for your talent. The sweetest fruit often comes at the very end of summer.',
   ],
