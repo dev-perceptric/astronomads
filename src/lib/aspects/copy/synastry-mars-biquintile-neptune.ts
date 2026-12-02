@@ -5,9 +5,9 @@ export const SYNASTRY_MARS_BIQUINTILE_NEPTUNE: AspectCopy = {
   a: 'mars',
   aspect: 'biquintile',
   b: 'neptune',
-  essence: 'Your drive and their dream share a hidden talent at an odd angle: inspired action that waits for years, then blooms.',
+  essence: 'Hidden at an odd angle, a talent for inspired action waits between you for years, then blooms when life finally makes room.',
   intro:
-    "Mars bi-quintile Neptune in synastry links one person's Mars and the other person's Neptune at 144 degrees, two fifths of the circle. Mars is the will to act. Neptune is the pull toward dreams and mercy. The bi-quintile belongs to the same talent family as the quintile, with a slower, stranger touch. Between two people, it hints at a shared gift for action guided by imagination. Often nobody sees it at first. Then, ten or twenty years in, the pair pick up a paddle or a paintbrush together, and the talent wakes up.",
+    "Mars bi-quintile Neptune in synastry forms when one person's Mars and the other person's Neptune sit 144 degrees apart, two fifths of the circle. Mars is the will to act. Neptune is the pull toward dreams and mercy. The bi-quintile belongs to the same talent family as the quintile, with a slower, stranger touch. Between two people, it hints at a shared gift for action guided by imagination. Often nobody sees it at first. Then, ten or twenty years in, the pair pick up a paddle or a paintbrush together, and the talent wakes up.",
   keywords: {
     best: ['late blooming teamwork', 'intuitive timing', 'compassion in motion', 'an unusual knack', 'healing hands', 'patient craft', 'wordless coordination', 'second act courage'],
     strained: ['gift asleep', 'impatience', 'odd misfires', 'effort with no outlet', 'drifting purpose', 'comparing to others', 'restless waiting', 'missed cues'],
@@ -36,7 +36,7 @@ export const SYNASTRY_MARS_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       "As friends, these two might seem unlikely at first. One loves the gym and the other loves poetry. Then a shared situation, like a flood in town or a friend in crisis, shows how well they work together. The Mars friend hauls sandbags while the Neptune friend comforts the neighbors, and both feel they have found a teammate.",
-      "In a couple, the friendship side often grows around an odd shared hobby discovered later. It might be beekeeping or building model ships with tiny sails. The hobby may look random to others. To the pair, it feels like a secret language that took years to learn and gets richer every season, with its own jokes and its own vocabulary.",
+      "Married or partnered, these two often bond over an odd hobby found later in life. It might be beekeeping or building model ships with tiny sails. The hobby may look random to others. To the pair, it feels like a secret language that took years to learn and gets richer every season, with its own jokes and its own vocabulary.",
     ],
     conflict: [
       "Fights under this bi-quintile often come from crossed signals. The Mars person thinks they were clear, and the Neptune person heard something else entirely. Early on, this can be confusing. Over time, the pair learn each other's codes and laugh at their old mix ups. The angle teaches patience through practice, one puzzling evening at a time.",
@@ -47,19 +47,19 @@ export const SYNASTRY_MARS_BIQUINTILE_NEPTUNE: AspectCopy = {
       "The bond also shows strength in hard times later in life. When one partner faces illness or loss, the other tends to know exactly what to do, and the help feels graceful. The Mars person acts and the Neptune person soothes, and the roles flow back and forth. Years of practice pay off when it matters most.",
     ],
     forA: [
-      "For the Mars person, this contact feels like slowly discovering a new kind of strength. At first, you may feel your energy does little around the Neptune person. Over time, you find that your actions land more gently and more wisely with them. You become a better helper and a more graceful mover, at home and beyond it.",
+      "On the Mars side, this bond slowly reveals a new kind of strength. At first, you may feel your energy does little around the Neptune person. Over time, you find that your actions land more gently and more wisely with them. You become a better helper and a more graceful mover, at home and beyond it.",
       "You may also find a late talent. Around the Neptune person, you might pick up an art or a form of service you never tried before. It might feel awkward at first. Then something clicks, often years later, and you realize the Neptune person saw this in you all along and simply waited for you to notice.",
     ],
     forB: [
-      "For the Neptune person, this contact feels like a dream that slowly finds legs. Early on, the Mars person may seem too direct or too busy for your inner world. Over time, you notice how well they help your private hopes take form. Plans you shelved long ago come back to life with their support, one practical step at a time.",
+      "If you hold the Neptune side, this bond feels like a dream that slowly finds legs. Early on, the Mars person may seem too direct or too busy for your inner world. Over time, you notice how well they help your private hopes take form. Plans you shelved long ago come back to life with their support, one practical step at a time.",
       "You also grow braver with age in this bond. The Mars person encourages you to try things that once felt too bold, like performing on stage or leading a group. The talent you share gives you confidence. You may find your strongest creative years arrive later than you expected, with someone steady beside you.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the bi-quintile's gift stays asleep. The two may share a talent, yet life never gives it room. Work and worry fill the years. The pair may feel a vague sense that something between them is unfinished, without knowing what. That unspoken itch can turn into restlessness, and one partner may start to wonder what the bond is for.",
+      "On a hard road, the bi-quintile's gift stays asleep. The two may share a talent, yet life never gives it room. Work and worry fill the years. The pair may feel a vague sense that something between them is unfinished, without knowing what. That unspoken itch can turn into restlessness, and one partner may start to wonder what the bond is for.",
       "Odd timing can also cause friction. The Mars person moves when the Neptune person wants to wait, and the Neptune person drifts when the Mars person wants to act. Small misfires pile up. Both people have a point. The angle simply asks for more practice than most, and impatience makes it harder.",
-      "The way back is to give the gift a chance. Try a new shared activity, especially one that mixes movement and imagination. Expect it to feel clumsy for a while. The bi-quintile rarely shines on the first try. Persistence turns its odd angle into a rare skill, and the first small success often changes the mood of the whole relationship.",
+      "Give the gift a chance. Try a new shared activity, especially one that mixes movement and imagination. Expect it to feel clumsy for a while. The bi-quintile rarely shines on the first try. Persistence turns its odd angle into a rare skill, and the first small success often changes the mood of the whole relationship.",
     ],
     lines: {
       attraction: 'A pull that feels a little out of sync and slow to warm.',
@@ -67,12 +67,12 @@ export const SYNASTRY_MARS_BIQUINTILE_NEPTUNE: AspectCopy = {
       conflict: 'Crossed signals that leave both people puzzled.',
     },
     attraction: [
-      "In love, the strain often shows as poor timing. One person wants closeness when the other wants space. Desire rises and falls at different moments for each of them. The Mars person may feel turned away, and the Neptune person may feel rushed. Over time, both can start to doubt the attraction. It is usually still there, waiting for a shared rhythm.",
+      "Poor timing is the usual complaint in love. One person wants closeness when the other wants space. Desire rises and falls at different moments for each of them. The Mars person may feel turned away, and the Neptune person may feel rushed. Over time, both can start to doubt the attraction. It is usually still there, waiting for a shared rhythm.",
       "Comparison can also hurt. The pair may look at couples with flashier chemistry and wonder what they are missing. The bi-quintile's charge is subtle and grows with care. Couples who stop comparing and start practicing together, through dance or simple daily rituals, often find their own spark burning warmer than they expected.",
     ],
     friendship: [
       "Between friends, this aspect can feel like a near miss. They like each other, yet every plan seems to stall. One cancels, the other forgets, and the friendship fades without any real conflict. A shared class or a regular standing date can give the bi-quintile the steady practice it needs to show itself.",
-      "In couples, the friendship side can feel thin in the busy years. Each partner has separate hobbies and separate friends. The shared talent stays hidden. Trying one new joint activity each year, even something small like a weekend pottery workshop, gives the gift a chance to surface. Most of these tries will be forgettable. One may change everything.",
+      "During the busy years, a couple's friendship can feel thin. Each partner has separate hobbies and separate friends. The shared talent stays hidden. Trying one new joint activity each year, even something small like a weekend pottery workshop, gives the gift a chance to surface. Most of these tries will be forgettable. One may change everything.",
     ],
     conflict: [
       "Fights under strain often come from misreading. The Mars person takes the Neptune person's vagueness as avoidance. The Neptune person takes the Mars person's directness as aggression. Each reacts to a story in their head. The real issue gets buried under assumptions, and by the end neither can remember how it started.",
@@ -83,16 +83,16 @@ export const SYNASTRY_MARS_BIQUINTILE_NEPTUNE: AspectCopy = {
       "The fix is patience and curiosity. Treat the relationship as a long project with its best chapters still unwritten. Keep trying new shared things, especially later in life. Many couples find their second act together is richer than their first, once they finally make room for the gift and give it a few seasons to grow.",
     ],
     forA: [
-      "For the Mars person, strain feels like effort that goes nowhere. You try to help or connect, and it lands oddly. You may feel misunderstood or start to hold back. Your energy, with no clear outlet in the relationship, may go entirely into work or sport. Home can start to feel like a place where your strength has no use.",
-      "Your path back is to stay curious. Ask the Neptune person what kind of action would help, and try their way. Take up something new together, even if it feels odd. The bi-quintile rewards your persistence more than your speed. Your best teamwork may still be ahead of you, waiting for the right season.",
+      "Your effort as the Mars person can seem to go nowhere when this aspect is strained. You try to help or connect, and it lands oddly. You may feel misunderstood or start to hold back. Your energy, with no clear outlet in the relationship, may go entirely into work or sport. Home can start to feel like a place where your strength has no use.",
+      "Stay curious. Ask the Neptune person what kind of action would help, and try their way. Take up something new together, even if it feels odd. The bi-quintile rewards your persistence more than your speed. Your best teamwork may still be ahead of you, waiting for the right season. Many Mars people with this contact say their proudest shared work came after fifty.",
     ],
     forB: [
-      "For the Neptune person, strain feels like your inner world and the Mars person's outer world keep missing each other. Their plans may feel rushed or off key to you. You may retreat into private dreams and stop inviting them in. Over time, you may feel alone in the relationship, even on a shared couch.",
-      "Your path back is to share your dreams in concrete terms. Describe what you imagine and what part the Mars person could play. Invite them into one small project. Be patient with the clumsy start. The talent between you may surprise you both once it finally has room to grow.",
+      "If you are the Neptune person, strain shows up as two worlds missing each other: your inner one and their outer one. Their plans may feel rushed or off key to you. You may retreat into private dreams and stop inviting them in. Over time, you may feel alone in the relationship, even on a shared couch.",
+      "Try sharing your dreams in concrete terms. Describe what you imagine and what part the Mars person could play. Invite them into one small project. Be patient with the clumsy start. The talent between you may surprise you both once it finally has room to grow. A single shared afternoon of making something can say more than a month of talk.",
     ],
   },
   growth: [
-    "The growth path for Mars bi-quintile Neptune is patience paired with practice. This aspect works on a long clock. Keep trying shared activities that mix body and imagination, like tai chi, sailing or a community theater group. Some will flop. One will click, and that one may shape your later years in ways neither of you could plan.",
+    "This bi-quintile grows through patience paired with practice. This aspect works on a long clock. Keep trying shared activities that mix body and imagination, like tai chi, sailing or a community theater group. Some will flop. One will click, and that one may shape your later years in ways neither of you could plan.",
     "Value the subtle. The bi-quintile's gifts are easy to overlook. Notice the moments when you move well together, like cooking a holiday meal in sync or calming a crying baby as a team. Say them out loud. Naming the talent helps it grow, and it reminds both of you that the bond has a hidden strength.",
     "Plan for a second act. Talk about what you might do together when work slows down or the kids are grown. Write the wild ideas on a list and keep it somewhere you will see it. This aspect often blooms late, and couples who prepare the ground give it the best chance to flower when the time comes.",
   ],
@@ -114,7 +114,7 @@ export const SYNASTRY_MARS_BIQUINTILE_NEPTUNE: AspectCopy = {
       a: 'The 144 degree angle usually links signs that share neither an element nor a mode, so the two planets start out speaking different dialects. That can feel like odd timing. With practice, the difference becomes a strength, because each person adds something the other lacks.',
     },
     {
-      q: 'Do we need birth times to check it?',
+      q: 'Should we look up our birth times?',
       a: 'A birth time is a nice extra here. The orb is narrow, just 2 degrees each way. Neptune sits nearly still from morning to night, yet Mars can shift by most of a degree, so a borderline case can tip either way. If the angle comes out close to 144 degrees, dates alone settle it.',
     },
     {

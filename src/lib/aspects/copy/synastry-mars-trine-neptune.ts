@@ -7,20 +7,20 @@ export const SYNASTRY_MARS_TRINE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'Your drive and their dream move in one easy rhythm, like two dancers who never have to count the steps.',
   intro:
-    "Mars trine Neptune in synastry links one person's Mars and the other person's Neptune at 120 degrees, a third of the circle. Mars is how we act and what we desire. Neptune is what we long for and imagine. The trine is the aspect of flow, so here the doing and the dreaming slip into the same current. The Mars person acts with unusual grace around the Neptune person. The Neptune person feels their ideals move without strain. It is a soft, generous contact. Its main danger is that it feels so easy both people forget to use it.",
+    "In synastry, Mars trine Neptune means one person's Mars and the other person's Neptune sit 120 degrees apart, a third of the circle. Mars is how we act and what we desire. Neptune is what we long for and imagine. The trine is the aspect of flow, so here the doing and the dreaming slip into the same current. The Mars person acts with unusual grace around the Neptune person. The Neptune person feels their ideals move without strain. It is a soft, generous contact. Its main danger is that it feels so easy both people forget to use it.",
   keywords: {
     best: ['graceful desire', 'easy rhythm', 'kindness in action', 'shared imagination', 'soft strength', 'inspired effort', 'gentle romance', 'faith in each other'],
     strained: ['drifting along', 'avoiding hard talks', 'shared escapes', 'sleepy passion', 'unspoken needs', 'taking it for granted', 'too much comfort', 'plans left floating'],
   },
   description: [
     "Mars is the planet of action. It shows how you move toward what you want and how you use your body, along with how you handle a fight. Neptune is the planet of longing. It shows what you dream about and what you would give yourself to, along with where you blur the line between hope and fact. Mars is a runner. Neptune is the music in the runner's ears.",
-    "A trine is an angle of 120 degrees, counted within 6 degrees on our charts. It usually joins two signs of the same element, both fire, both earth, both air or both water, so the planets share a basic temperament. Trines feel like natural talent, smooth and easy to rely on. The catch is that talent you never practice tends to stay small, and a trine is easy to forget you have.",
+    "A trine spans 120 degrees, and our charts allow up to 6 degrees either way. It usually joins two signs of the same element, both fire, both earth, both air or both water, so the planets share a basic temperament. Trines feel like natural talent, smooth and easy to rely on. The catch is that talent you never practice tends to stay small, and a trine is easy to forget you have.",
     "Across two charts, Mars trine Neptune means the Mars person's way of acting fits the Neptune person's way of dreaming. The two move like paddlers in one canoe, strokes falling into time without a word. The Mars person feels inspired, and their effort turns gentle. The Neptune person feels supported, and their dreams turn practical. Neither has to force anything.",
   ],
   quote: 'Your Mars rows. Their Neptune hums the tune. Somehow the boat always goes where you both wanted.',
   best: {
     overview: [
-      "At its best, this trine feels like ease with a purpose. The two people simply move well together. They can cook a big meal in a tiny kitchen without bumping elbows. They can plan a trip in an hour, with the Neptune person picking the dreamy places and the Mars person booking the trains. Friends often comment on how little these two need to explain to each other.",
+      "When it shines, this trine feels like ease with a purpose. The two people simply move well together. They can cook a big meal in a tiny kitchen without bumping elbows. They can plan a trip in an hour, with the Neptune person picking the dreamy places and the Mars person booking the trains. Friends often comment on how little these two need to explain to each other.",
       "The contact also brings out the best of each planet. The Mars person's drive becomes kinder, less about winning and more about giving. The Neptune person's dreams become braver, less about escape and more about doing. One volunteers to coach the kids' soccer team, and the other designs the team banner with stars and waves on it.",
       "There is a sweet spiritual note here too. Many couples with this trine share a faith or a love of art that matters more than words can say. They may sing in a choir or sit by the sea in silence for an hour. In those moments, action and longing become the same thing, and both people feel at home in the world.",
     ],
@@ -57,9 +57,9 @@ export const SYNASTRY_MARS_TRINE_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      "Under strain, this trine can turn into drift. Everything feels so easy that neither person pushes. Plans float and needs go unspoken, and the relationship settles into a sleepy comfort. Nothing seems wrong, yet nothing grows. The Mars person loses some of their fire, and the Neptune person loses some of their spark.",
+      "Left on autopilot, this trine can turn into drift. Everything feels so easy that neither person pushes. Plans float and needs go unspoken, and the relationship settles into a sleepy comfort. Nothing seems wrong, yet nothing grows. The Mars person loses some of their fire, and the Neptune person loses some of their spark.",
       "Escape can also become a shared habit. The two may slip into long evenings of wine and TV as a way to avoid stress. Because it feels so cozy, it is hard to see the cost. Months later, both may wonder where their goals went and why they feel tired all the time.",
-      "The way back is to add a little friction on purpose. Set a shared goal with a real deadline. Try something new and a bit scary together, like a climbing wall or a talk in front of a crowd. The trine responds well to effort. A small push brings back the joy of flowing toward something.",
+      "The cure is a little friction, added on purpose. Set a shared goal with a real deadline. Try something new and a bit scary together, like a climbing wall or a talk in front of a crowd. The trine responds well to effort. A small push brings back the joy of flowing toward something.",
     ],
     lines: {
       attraction: 'Gentle passion that slowly falls asleep.',
@@ -72,7 +72,7 @@ export const SYNASTRY_MARS_TRINE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       "Between friends, this trine can turn into pleasant wasted time. They meet every Friday, talk about big plans and go home with nothing started. Or they enable each other's escapes, like late nights and too many drinks. The friendship stays warm, yet neither friend grows. A shared goal, even a short charity run in spring, gives the warmth a direction.",
-      "In couples, the friendship side can lose its spark of adventure. Shared hobbies fade into routine. The Mars person stops suggesting new things, and the Neptune person stops dreaming out loud. Bringing in one fresh activity each season, such as a cooking class or a weekend camping trip, wakes up the old flow.",
+      "Romantic partners can lose their spark of adventure. Shared hobbies fade into routine. The Mars person stops suggesting new things, and the Neptune person stops dreaming out loud. Bringing in one fresh activity each season, such as a cooking class or a weekend camping trip, wakes up the old flow.",
     ],
     conflict: [
       "Under strain, the trouble is less the fights that happen and more the ones that never do. Both people avoid conflict, so small hurts pile up out of sight. The Neptune person keeps the peace by staying vague. The Mars person keeps the peace by swallowing irritation. One day, a tiny issue sparks a big blowup that shocks them both.",
@@ -83,27 +83,27 @@ export const SYNASTRY_MARS_TRINE_NEPTUNE: AspectCopy = {
       "The answer is to keep choosing growth. Plan a big shared goal every few years, like a move abroad or a new business. Let the trine carry you there. With direction, this easy contact becomes a strong engine for a long, rich life together, and the comfort turns back into a base for adventure.",
     ],
     forA: [
-      "For the Mars person, strain feels like losing your edge. You may grow lazy, unsure what you want or why it matters. The Neptune person's calm can feel like a pillow you sink into a little too deep. Restlessness builds under the comfort. You might find yourself picking small fights just to feel something move.",
-      "Your path back is to claim a goal of your own. Train for a race or learn a hard skill. Bring that energy home. The Neptune person will likely cheer you on, and your renewed drive can wake up the whole relationship. Your fire is part of what this bond needs, so keep feeding it.",
+      "The first sign of trouble for you as the Mars person is a dulled edge. You may grow lazy, unsure what you want or why it matters. The Neptune person's calm can feel like a pillow you sink into a little too deep. Restlessness builds under the comfort. You might find yourself picking small fights just to feel something move.",
+      "Claim a goal of your own. Train for a race or learn a hard skill. Bring that energy home. The Neptune person will likely cheer you on, and your renewed drive can wake up the whole relationship. Your fire is part of what this bond needs, so keep feeding it.",
     ],
     forB: [
-      "For the Neptune person, strain feels like floating without a shore. The Mars person's steady support makes it easy to keep dreaming without acting. You may lean on them too much, or slip into habits that numb your feelings. Somewhere inside, you know your dreams want more from you than wishes.",
-      "Your path back is to choose one dream and act on it, with the Mars person as a helper while you steer. Set small, clear steps, and let them hold you to your word. You will find that action feels good when it comes from your own wish, and the flow between you gets stronger for it.",
+      "On the Neptune side, trouble feels like floating without a shore. The Mars person's steady support makes it easy to keep dreaming without acting. You may lean on them too much, or slip into habits that numb your feelings. Somewhere inside, you know your dreams want more from you than wishes.",
+      "Choose one dream and act on it, with the Mars person as a helper while you steer. Set small, clear steps, and let them hold you to your word. You will find that action feels good when it comes from your own wish, and the flow between you gets stronger for it.",
     ],
   },
   growth: [
-    "The growth path for Mars trine Neptune is using the gift on purpose. Flow is lovely, and flow with a direction is better. Pick a shared dream and give it real effort, like writing a children's book together or turning a backyard into a wildflower meadow. The trine makes the work feel light, and the result gives you both something to be proud of.",
+    "Use the gift on purpose. Flow is lovely, and flow with a direction is better. Pick a shared dream and give it real effort, like writing a children's book together or turning a backyard into a wildflower meadow. The trine makes the work feel light, and the result gives you both something to be proud of.",
     "Keep honesty alive, even when it feels unnecessary. Ease can hide small needs. A regular check in, done with warmth, keeps the water clear. Ask what each of you wants now, which may differ from what you wanted when you met. People change, and a trine handles change well when it is named.",
     "Watch your shared escapes. Rest is good, and this trine is great at rest. Too much comfort, though, can turn into drift. Balance cozy nights with active days, like a Saturday hike after a lazy Friday, or a swim in the lake before the movie. Do that, and the flow between you will stay fresh for years.",
   ],
   bySign: [
-    "In fire signs, your Mars and their Neptune share courage and faith. Fire gives Mars a bold, warm push, and gives Neptune a dream of adventure and meaning. Take your Mars in Aries and their Neptune in Sagittarius, born between January 1970 and November 1984. Picture a couple who drive across three states to watch a total eclipse, laughing the whole way. The Mars person handles the route, and the Neptune person feels the sky open. The risk is chasing the next thrill and skipping the follow through.",
+    "In fire signs, your Mars and their Neptune share courage and faith. Fire gives Mars a bold, warm push, and gives Neptune a dream of adventure and meaning. One example is your Mars in Aries with their Neptune in Sagittarius, born between January 1970 and November 1984. Picture a couple who drive across three states to watch a total eclipse, laughing the whole way. The Mars person handles the route, and the Neptune person feels the sky open. The risk is chasing the next thrill and skipping the follow through.",
     "In earth signs, the trine turns steady and useful. Earth gives Mars patience and gives Neptune a dream you can build with your hands. Say your Mars in Taurus meets their Neptune in Capricorn, born between January 1984 and November 1998. Picture two people who buy a run down farmhouse and spend years turning it into a small inn. The Mars person lays the stone path. The Neptune person dreams up the garden and the name on the sign. Rigid routines are the risk.",
     "In air signs, the flow runs through ideas and talk. Air gives Mars a quick, curious drive and gives Neptune a dream made of ideals and connections. Picture your Mars in Gemini with their Neptune in Aquarius, born between January 1998 and February 2012. The two might create a webcomic together, swapping sketches and jokes late into the night. The Mars person keeps the pages coming, and the Neptune person invents a whole world. The risk is living in your heads, so shared walks help.",
     "In water signs, the trine feels tender and intuitive. Water gives Mars a protective, feeling drive and gives Neptune a dream of deep connection. Take your Mars in Cancer and their Neptune in Scorpio, born between December 1955 and November 1970. Picture a couple who take in rescue dogs, nursing each scared one back to trust. The Mars person builds the kennels, and the Neptune person senses each animal's fear. The risk is soaking up too much feeling, so rest days matter.",
   ],
   outOfSign:
-    "The trine can also form across the usual sign lines, such as your Mars at 28° Virgo and their Neptune at 1° Aquarius. They sit 123 degrees apart, so our charts count it, yet Virgo and Aquarius share no element and usually feel awkward together. The flow is real, with a few bumps. Your Mars acts through care for detail, while their Neptune dreams of a better world for everyone. Picture you handling the spreadsheet while they pitch a community fridge to the neighbors. Each style takes a little getting used to, then fits.",
+    "A trine by degree can also cross a sign line. Your Mars at 28° Virgo and their Neptune at 1° Aquarius are 123 degrees apart, well inside our orb, yet Virgo and Aquarius share no element and usually feel awkward together. The flow is real, with a few bumps. Your Mars acts through care for detail, while their Neptune dreams of a better world for everyone. Picture you handling the spreadsheet while they pitch a community fridge to the neighbors. Each style takes a little getting used to, then fits.",
   faq: [
     {
       q: 'Is Mars trine Neptune in synastry a romantic aspect?',
@@ -126,7 +126,7 @@ export const SYNASTRY_MARS_TRINE_NEPTUNE: AspectCopy = {
       a: 'Sometimes the Mars person feels inspired while the Neptune person feels a bit pushed, or the Neptune person feels soothed while the Mars person feels restless. Other contacts between the charts color the trine. Talk about it openly. This trine makes those talks easier than most aspects do.',
     },
     {
-      q: 'Do we need birth times?',
+      q: 'Will birth dates alone show this trine?',
       a: 'Most of the time, no. The trine counts within 6 degrees on our charts. Neptune hardly moves from one day to the next, and Mars covers well under a degree, so birth dates usually settle it. A birth time helps if the angle sits close to the 6 degree edge or a planet sits right on a sign line.',
     },
   ],

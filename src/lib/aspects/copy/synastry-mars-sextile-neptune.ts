@@ -5,7 +5,7 @@ export const SYNASTRY_MARS_SEXTILE_NEPTUNE: AspectCopy = {
   a: 'mars',
   aspect: 'sextile',
   b: 'neptune',
-  essence: 'Your drive and their dream sit at a friendly angle: an open offer of help that grows real once you both say yes.',
+  essence: 'A friendly angle joins your Mars and their Neptune: an open offer of help that grows real once you both say yes.',
   intro:
     "Mars sextile Neptune in synastry links one person's Mars to the other person's Neptune at 60 degrees, a sixth of the circle. Mars brings drive and the courage to start. Neptune brings imagination and a sense of something larger. The sextile is the aspect of opportunity. It works like a side door between two houses: always there, easy to open, and useful only when someone walks through. This pair can turn soft hopes into small, steady actions. The help is gentle and real, and it grows the more you use it.",
   keywords: {
@@ -20,7 +20,7 @@ export const SYNASTRY_MARS_SEXTILE_NEPTUNE: AspectCopy = {
   quote: 'Their Neptune shows you a door. Your Mars turns the handle. Neither of you has to push very hard.',
   best: {
     overview: [
-      "At its best, Mars sextile Neptune feels like a tailwind. Nothing dramatic happens when these two meet. They simply find it easy to help each other. The Neptune person mentions wanting to learn the guitar, and the next week the Mars person shows up with a secondhand one from a yard sale. Small acts like that pile up into a life.",
+      "Think of this sextile as a tailwind. Nothing dramatic happens when these two meet. They simply find it easy to help each other. The Neptune person mentions wanting to learn the guitar, and the next week the Mars person shows up with a secondhand one from a yard sale. Small acts like that pile up into a life.",
       "The Mars person gets a softer reason to move. Their energy, which can turn sharp or competitive in other company, finds a kinder target here. The Neptune person gets a gentle push toward the things they keep dreaming about and never start. Neither feels forced. The push arrives at the right speed, like a friend jogging beside you at your own pace.",
       "This contact also brings a talent for helping other people together. Many pairs with it feel drawn to volunteering, caregiving or art with a message. The Mars person handles the logistics and the heavy boxes. The Neptune person brings the heart and senses who needs what. Others leave their events feeling a little lighter, and often ask how these two make it look so easy.",
     ],
@@ -47,19 +47,19 @@ export const SYNASTRY_MARS_SEXTILE_NEPTUNE: AspectCopy = {
       "The bond deepens each time the pair choose to use it. Couples who keep making things together, from a family photo album to a backyard pond, tend to stay close. The sextile rewards attention more than luck. Ten years in, these two often look back and feel surprised at how much they built without a single big fight.",
     ],
     forA: [
-      "For the Mars person, this contact feels like being useful in the best way. Your energy has somewhere good to go. The Neptune person's ideas give you projects that feel meaningful, and their thanks feels warm and real. You may notice your temper cooling around them. Winning matters less when helping feels this good.",
+      "You, the Mars person, get to feel useful here in the best way. Your energy has somewhere good to go. The Neptune person's ideas give you projects that feel meaningful, and their thanks feels warm and real. You may notice your temper cooling around them. Winning matters less when helping feels this good.",
       "You also gain a softer side. The Neptune person invites you into music, film or simple daydreams you might skip on your own. You learn that rest and wonder can feed your drive. A Mars person who has always rushed may find that slowing down for a sunset makes the next push stronger, and that a slow morning can be its own kind of win.",
     ],
     forB: [
-      "For the Neptune person, this contact feels like encouragement without pressure. The Mars person believes your dreams are worth acting on and offers a hand at exactly the right moment. You start finishing things. The painting gets framed, and the story gets sent to a contest. Your confidence grows each time a dream turns real.",
+      "On the Neptune side, the bond brings encouragement without pressure. The Mars person believes your dreams are worth acting on and offers a hand at exactly the right moment. You start finishing things. The painting gets framed, and the story gets sent to a contest. Your confidence grows each time a dream turns real.",
       "You also feel safe with the Mars person's strength. Their directness lands softly on you, so you can hear it without flinching. Over time, you borrow some of that courage. You might ask for a raise or speak up at a meeting, and notice that the Mars person's steady faith in you made it easier.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the trouble with this sextile is mostly what goes unused. The two get along so easily that neither pushes for more. The Neptune person keeps dreaming out loud, the Mars person keeps nodding, and months go by with nothing started. The chance sits on the table like an unopened letter, collecting coffee rings.",
+      "When this sextile struggles, the trouble is mostly what goes unused. The two get along so easily that neither pushes for more. The Neptune person keeps dreaming out loud, the Mars person keeps nodding, and months go by with nothing started. The chance sits on the table like an unopened letter, collecting coffee rings.",
       "Small mismatches can grow, too. The Mars person may offer help that the Neptune person never asked for and feel hurt when it goes unused. The Neptune person may agree to plans to be kind, then drift away from them. Neither means harm. Over time, though, good will without follow through can feel like a promise broken in slow motion.",
-      "The way back is simple: pick one shared goal and start. Name who does what, and set a date to check in. The sextile responds fast to effort. One phone call or one afternoon of real work often brings back the ease these two felt at the start, with a fresh sense of purpose on top.",
+      "Recovery is simple: pick one shared goal and start. Name who does what, and set a date to check in. The sextile responds fast to effort. One phone call or one afternoon of real work often brings back the ease these two felt at the start, with a fresh sense of purpose on top.",
     ],
     lines: {
       attraction: 'A pleasant pull that both people wait for the other to act on.',
@@ -84,15 +84,15 @@ export const SYNASTRY_MARS_SEXTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Mars person, strain can feel like pushing a swing that never gets going. You offer energy and ideas, and they seem to vanish into the Neptune person's moods. You may start to feel your help is unwanted, or that you care more about the shared plans than they do. That hurts more than you admit.",
-      "Your best move is to ask before you act. Find out what kind of help the Neptune person actually wants. Then do one thing well and let it be enough. A small, well timed push often lands better than a big rescue. Keep some of your drive for your own goals too, so your sense of worth never rests on one person's reply.",
+      "Ask before you act. Find out what kind of help the Neptune person actually wants. Then do one thing well and let it be enough. A small, well timed push often lands better than a big rescue. Keep some of your drive for your own goals too, so your sense of worth never rests on one person's reply.",
     ],
     forB: [
       "For the Neptune person, strain can feel like being gently managed. The Mars person's offers of help may land as hints that you are falling short. You might say yes to keep the peace and then feel trapped by plans you never wanted. Or you may hide in daydreams and miss chances that were right in front of you.",
-      "Your best move is honest sorting. Tell the Mars person which dreams you really want to act on and which ones are just for dreaming. That simple list saves both of you a lot of wasted effort. It also lets their help land where it matters most, and lets your private daydreams stay private.",
+      "Honest sorting helps you most. Tell the Mars person which dreams you really want to act on and which ones are just for dreaming. That simple list saves both of you a lot of wasted effort. It also lets their help land where it matters most, and lets your private daydreams stay private.",
     ],
   },
   growth: [
-    "The growth path for Mars sextile Neptune is action. This aspect rewards the couple who say yes to their own ideas. Keep a shared list of dreams on the fridge, and each season pick one to make real. Cross items off with a bright marker, so you can see how far you have come. The list itself can become a family treasure.",
+    "Action is how this sextile grows. This aspect rewards the couple who say yes to their own ideas. Keep a shared list of dreams on the fridge, and each season pick one to make real. Cross items off with a bright marker, so you can see how far you have come. The list itself can become a family treasure.",
     "Let each person lead in their own way. The Neptune person can lead on the why: what matters, who it helps and how it should feel. The Mars person can lead on the how and the when. When each respects the other's half, the two halves fit with little friction, and the work starts to feel like play.",
     "Stay honest about small things. Sextiles fade through neglect far more often than through conflict. A kind word of thanks and a clear yes or no keep the door between you open. Used often, this gentle aspect can carry a friendship or a marriage for decades, long after flashier contacts have burned out.",
   ],
@@ -124,7 +124,7 @@ export const SYNASTRY_MARS_SEXTILE_NEPTUNE: AspectCopy = {
       a: 'It is one of the nicest contacts for friends and relatives. It often shows up between a grandparent and grandchild who make crafts together, or between friends who volunteer side by side at a soup kitchen. The bond feels easy and kind, with a shared sense that small acts of care add up.',
     },
     {
-      q: 'Do we need birth times?',
+      q: 'Can we check this without birth times?',
       a: 'Usually no. On our charts the sextile counts within 4 degrees. Neptune barely shifts in a day, so the date alone places it well. Mars travels a little under one degree a day at most, so a birth time helps only when the angle sits right at the edge of the orb or a planet sits on a sign line.',
     },
   ],

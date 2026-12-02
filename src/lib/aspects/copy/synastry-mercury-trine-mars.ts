@@ -20,7 +20,7 @@ export const SYNASTRY_MERCURY_TRINE_MARS: AspectCopy = {
   quote: 'Half a sentence is enough. By the time you finish the thought, they have finished the job.',
   best: {
     overview: [
-      'At its best, this trine feels like two cooks in a small kitchen who never bump elbows. One chops while the other stirs, and the meal comes together without a word. Daily life runs smooth. Small choices get made fast and without fuss, which leaves more time for the fun parts of the week.',
+      'When it hums, this trine feels like two cooks in a small kitchen who never bump elbows. One chops while the other stirs, and the meal comes together without a word. Daily life runs smooth. Small choices get made fast and without fuss, which leaves more time for the fun parts of the week.',
       'The trine also brings a relaxed kind of confidence. The Mercury person trusts their ideas will be respected. The Mars person trusts their energy will be guided well. Neither needs to prove anything. That ease shows to others too, and friends often say the pair seem to read each other\'s minds.',
       'Talks between them feel light and lively. They joke and make plans in the same breath. Even serious topics, like money or family, go down easier, because both trust the other to listen and act fairly. Few contacts make two people feel so naturally on the same side of the table.',
     ],
@@ -57,7 +57,7 @@ export const SYNASTRY_MERCURY_TRINE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the trine\'s ease becomes a trap. Things go so smoothly that the pair stop paying attention. Hard talks get skipped because the easy ones feel like enough. Small problems pile up out of sight, until one day a big one surfaces and neither knows how to handle it.',
+      'The trouble with this trine is that its ease can become a trap. Things go so smoothly that the pair stop paying attention. Hard talks get skipped because the easy ones feel like enough. Small problems pile up out of sight, until one day a big one surfaces and neither knows how to handle it.',
       'Another risk is rushing together. Two people who agree this easily can talk each other into rash choices. One says, "Let\'s buy the boat," and the other says, "Yes!" with no one asking about the fee for a slip at the marina. The way back is to name a doubter: one person agrees to ask the hard questions before every big decision.',
     ],
     lines: {
@@ -91,7 +91,7 @@ export const SYNASTRY_MERCURY_TRINE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury trine Mars is using the gift with care. This pair have natural teamwork. The work is pointing it at things that matter and keeping it honest. Ease is a starting point, and what you build with it is up to the two of you.',
+    'To grow with this trine, use the gift with care. This pair have natural teamwork. The work is pointing it at things that matter and keeping it honest. Ease is a starting point, and what you build with it is up to the two of you.',
     'Make room for hard talks. Because the trine makes conversation easy, use it to discuss the things most couples dread, like money or aging parents. You will find these talks go better than you feared. Each one deepens trust and makes the next one easier.',
     'Keep challenging each other. Set shared goals that stretch you, and learn new skills side by side. Thank each other often. Over the years, these two can build a life that looks effortless from the outside, while both know the ease came from tending a real gift.',
   ],

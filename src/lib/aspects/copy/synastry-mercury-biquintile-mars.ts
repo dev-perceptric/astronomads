@@ -20,7 +20,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_MARS: AspectCopy = {
   quote: 'It took you ten years to learn each other\'s rhythm. Now you can fix almost anything with a look and a wrench.',
   best: {
     overview: [
-      'At its best, this bi-quintile gives a pair a talent nobody saw coming. Two people who once bickered over how to hang a picture might, twenty years later, restore an old sailboat together, plank by plank, with barely a word between them. Their teamwork looks effortless. It is the fruit of long practice.',
+      'Given time, this bi-quintile gives a pair a talent nobody saw coming. Two people who once bickered over how to hang a picture might, twenty years later, restore an old sailboat together, plank by plank, with barely a word between them. Their teamwork looks effortless. It is the fruit of long practice.',
       'The gift has an unusual flavor. These two solve problems from strange angles. When the usual approach fails, one of them says something odd, the other tries it, and it works. Friends start bringing them their puzzles, from tangled budgets to stuck car doors. The pair\'s sideways thinking often finds the answer first.',
       'The bi-quintile also builds deep respect. Because the skill takes time to grow, both people learn to value patience and effort. The Mercury person comes to trust the Mars person\'s instincts. The Mars person comes to trust the Mercury person\'s odd ideas. That trust is earned the slow way, and it holds.',
     ],
@@ -71,18 +71,18 @@ export const SYNASTRY_MERCURY_BIQUINTILE_MARS: AspectCopy = {
     ],
     friendship: [
       'In a friendship, the bi-quintile can fizzle early. The two friends find each other a bit puzzling and drift toward easier company. Years later, they may meet again at a reunion and wonder what might have been. Some reconnect then and finally find their rhythm, with more patience than they had at twenty.',
-      'Effort can also go unseen. One friend may put in work the other never notices, because they approach tasks so differently. Naming what each one contributes, even when it looks odd from the outside, keeps resentment from building up over the years.',
+      'Effort can also go unseen. One friend may put in work the other never notices, because they approach tasks so differently. The Mars friend may spend a whole Saturday fixing a fence while the Mercury friend spends it sorting out the permit, and each thinks the other did less. Naming what each one contributes, even when it looks odd from the outside, keeps resentment from building up over the years.',
     ],
     conflict: [
       'Fights under strain come from misunderstanding more than malice. The Mercury person explains, and the Mars person acts on a different reading. Each feels the other is being difficult on purpose. The same crossed wire can spark fights for years if neither one names it.',
-      'The cure is checking meaning often. After any important talk, each person repeats back what they heard and what they plan to do. It sounds tedious. It saves hours of arguing, and it slowly teaches the pair each other\'s language, word by word.',
+      'The cure is checking meaning often. After any important talk, each person repeats back what they heard and what they plan to do. It sounds tedious, like reading back a phone number. It saves hours of arguing, and it slowly teaches the pair each other\'s language, word by word.',
     ],
     longRun: [
       'Over the years, the danger is giving up too soon, or staying together while the gift sits unused. Some pairs with this contact live side by side for decades without finding their shared craft. Life feels fine and a little flat, and both sense something left undiscovered between them.',
       'The fix is experimenting. Try new projects together, especially odd ones, like a garden plot or an old car to restore. The bi-quintile hides its talent until it finds the right outlet. Keep looking, and it often appears when you least expect it, sometimes decades in.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like speaking a language the Mars person half understands. Your best ideas get acted on wrongly or set aside. You may feel unheard and start keeping your thoughts to yourself, which only widens the gap between you.',
+      'For the Mercury person, strain can feel like speaking a language the Mars person half understands. Your best ideas get acted on wrongly or set aside. You may feel unheard and start keeping your thoughts to yourself, which only widens the gap between you. A plan you described with care comes back built in a shape you never pictured.',
       'Try showing more and telling less. Draw a quick sketch, or show the idea with your hands. The Mars person often understands action better than explanation. Over time, they will learn to read your words, and you will learn to speak in a way that reaches them.',
     ],
     forB: [
@@ -91,7 +91,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury bi-quintile Mars is patience. This gift ripens slowly, and early awkwardness is part of the process. Keep working together, and keep laughing at the mistakes. Give the skill the years it needs, the way you would give an apple tree its seasons before judging the harvest.',
+    'Patience comes first with Mercury bi-quintile Mars. This gift ripens slowly, and early awkwardness is part of the process. Keep working together, and keep laughing at the mistakes. Give the skill the years it needs, the way you would give an apple tree its seasons before judging the harvest.',
     'Look for your craft. The bi-quintile often hides its talent until the pair find the right medium. It might be building furniture or running a family business. Try many things. When you find the one that clicks, you will know, because the hours will fly by and both of you will want to come back.',
     'Value the odd angle. This contact gives solutions that others miss. When one of you suggests something strange, try it before you brush it off. Over the years, those strange ideas become the pair\'s signature, and the source of a pride that only long partnerships know.',
   ],
@@ -118,7 +118,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_MARS: AspectCopy = {
     },
     {
       q: 'Is such a subtle aspect worth paying attention to?',
-      a: 'Yes, especially in long relationships. The bi-quintile often explains a talent a pair discovers later, like a shared skill in their fifties that surprises everyone. Knowing it is there can encourage patience during the awkward early years.',
+      a: 'Yes, especially in long relationships. The bi-quintile often explains a talent a pair discovers later, like a shared skill in their fifties that surprises everyone. Knowing it is there can encourage patience during the awkward early years, when it is tempting to decide the two of you simply think too differently to work as a team.',
     },
   ],
 };

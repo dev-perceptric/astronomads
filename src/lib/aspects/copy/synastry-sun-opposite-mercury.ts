@@ -44,7 +44,7 @@ export const SYNASTRY_SUN_OPPOSITE_MERCURY: AspectCopy = {
     ],
     longRun: [
       'Over the years, this opposition keeps a relationship balanced. The pair cover each other\'s blind spots. One handles the big picture and the other the details, or one leads in public while the other thinks things through at home. Together they make wiser choices than either would make alone, and both know it.',
-      'Commitment deepens as the two grow toward each other. The Sun person becomes more thoughtful. The Mercury person becomes more confident. Couples married for decades with this contact often say they have become a little more like each other, while still enjoying the old differences that drew them together.',
+      'Commitment deepens as the two grow toward each other. The Sun person becomes more thoughtful. The Mercury person becomes more confident. Couples married for decades with this contact often say they have become a little more like each other, while still enjoying the old differences that drew them together. The seesaw still tips, just more gently now.',
     ],
     forA: [
       'Facing the Mercury person, the Sun person gets an honest mirror. They tell you how you come across, and it is often surprising. Some of it is flattering and some is hard to hear. Either way, you learn about yourself in ways you never would alone, and that knowledge makes you stronger.',
@@ -69,27 +69,27 @@ export const SYNASTRY_SUN_OPPOSITE_MERCURY: AspectCopy = {
     attraction: [
       'In love, the strain can turn attraction into opposition. What once felt exciting now feels like constant disagreement. The Sun person wants to go out, and the Mercury person wants to stay home. Every plan becomes a negotiation. The spark is still there, buried under a heap of debates about small things.',
       'The Mercury person may also describe the Sun person in ways that sting, accurate perhaps and still unkind. The Sun person may feel judged by the very person who should admire them most. Distance grows, and each starts to feel the other is a stranger who happens to share the house.',
-      'Repair starts with curiosity. Ask why your partner sees things their way, and listen to the whole answer. Name one thing you admire about their opposite style. The pull between you is a strength, and remembering that helps desire return, often faster than either of you expects.',
+      'Repair starts with curiosity. Ask why your partner sees things their way, and listen to the whole answer. Name one thing you admire about their opposite style. The pull between you is a strength, and remembering that helps desire return, often faster than either of you expects. Opposites that admire each other rarely stay cold for long.',
     ],
     friendship: [
       'Between friends, the strain is endless disagreement. The friends argue about everything, from movies to money, and stop enjoying each other. The Mercury friend\'s comments start to feel like attacks. The Sun friend\'s confidence starts to feel like arrogance. Others in the group tire of the sparring and drift off.',
-      'Shared ground fixes a lot. Do things together that need no debate, like cooking or a long hike. Agree to disagree on certain topics. Laugh at how predictably opposite you are. A friendship built on difference can last a lifetime when both value the other side.',
+      'Shared ground fixes a lot. Do things together that need no debate, like cooking or a long hike. Agree to disagree on certain topics. Laugh at how predictably opposite you are. A friendship built on difference can last a lifetime when both value the other side. Some of the closest friends on earth vote differently and order different pizza.',
     ],
     conflict: [
-      'Fights under strain are about winning. Each person digs in on their side, and the gap widens. The Sun person defends their pride. The Mercury person defends their logic. Neither budges. Soon the fight has left the issue behind and turned into a contest over who is right.',
-      'Switch sides on purpose. Each person argues the other\'s view for a minute. It sounds silly, and it works well. Seeing the other side from inside softens the edges and often turns up a solution both can live with. Some pairs make it a rule for every big decision.',
+      'Fights under strain are about winning. Each person digs in on their side, and the gap widens. The Sun person defends their pride. The Mercury person defends their logic. Neither budges. Soon the fight has left the issue behind and turned into a contest over who is right. The dishes sit in the sink while two people defend their corners.',
+      'Switch sides on purpose. Each person argues the other\'s view for a minute. It sounds silly, and it works well. Seeing the other side from inside softens the edges and often turns up a solution both can live with. Some pairs make it a rule for every big decision, and they say it has saved them from many silly fights.',
     ],
     longRun: [
       'Years in, constant opposition can wear a pair down. They may stop raising anything important to dodge a fight. Or they split life into separate zones, each running their own, with little shared ground. The relationship starts to feel like two countries with a tense border and very few crossings.',
-      'Couples who last with this opposition learn to see each other as a team with two strengths. They divide tasks to suit their differences and meet in the middle on big choices. Many say the opposition, once tamed, became the best part of their bond.',
+      'Couples who last with this opposition learn to see each other as a team with two strengths. They divide tasks to suit their differences and meet in the middle on big choices. Many say the opposition, once tamed, became the best part of their bond. What used to split them now makes them a complete team, each one covering the other\'s gaps.',
     ],
     forA: [
       'Under strain, the Sun person may feel they have a critic for a partner. The Mercury person seems to see only your flaws, or to question every choice. You may feel they misread you entirely. Or you grow defensive and stop listening to anything they say, even the helpful parts.',
-      'Ask what they see and why. Some of it will be useful. Some will tell you more about them than about you. Sort the two, keep what helps, and let the rest go. Then tell them, kindly, how their words land, so they have a chance to adjust.',
+      'Ask what they see and why. Some of it will be useful. Some will tell you more about them than about you. Sort the two, keep what helps, and let the rest go. Then tell them, kindly, how their words land, so they have a chance to adjust. Most Mercury people want to be fair once they see the hurt.',
     ],
     forB: [
-      'Under strain, the Mercury person may feel they speak a foreign language. The Sun person seems to hear the opposite of what you mean. Your honest views come across as attacks. You may feel misunderstood, or start to describe the Sun person in harsher terms than you intend.',
-      'Check your words for fairness. Ask yourself whether you are describing the Sun person or your own worries. Speak with warmth as well as truth. When the Sun person feels respected, they listen far better, and your clear view becomes the gift it was meant to be.',
+      'Under strain, the Mercury person may feel they speak a foreign language. The Sun person seems to hear the opposite of what you mean. Your honest views come across as attacks. You may feel misunderstood, or start to describe the Sun person in harsher terms than you intend. Frustration can make even a kind observer sound cruel.',
+      'Check your words for fairness. Ask yourself whether you are describing the Sun person or your own worries. Speak with warmth as well as truth. When the Sun person feels respected, they listen far better, and your clear view becomes the gift it was meant to be. Truth lands best when it arrives with respect.',
     ],
   },
   growth: [

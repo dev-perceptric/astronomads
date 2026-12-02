@@ -31,7 +31,7 @@ export const SYNASTRY_MERCURY_SQUARE_MARS: AspectCopy = {
     },
     attraction: [
       'Attraction under this square often begins with a clash. Two people meet in a night class and disagree out loud on the first evening. Annoyance turns to interest, and interest turns to heat. The Mars person likes that the Mercury person refuses to back down. The Mercury person likes being taken on by someone so direct.',
-      'Desire stays charged by tension. A little friction keeps things from going stale. These couples often flirt through mock fights and playful bets, like who can name the capital of Peru first. The stakes are tiny and the spark is real. It works the same for any couple, of any gender: the push and pull keeps both people curious.',
+      'Desire stays charged by tension. A little friction keeps things from going stale. These couples often flirt through mock fights and playful bets, like who can name the capital of Peru first. The stakes are tiny and the spark is real. It works the same for any couple, of any gender: the little tug keeps both people curious.',
       'Making up can be its own kind of romance. After a hot argument, the relief is strong, and the closeness that follows feels earned. The healthiest pairs settle the actual point before they kiss and make up. That way the warmth rests on solid repair, and the next fight starts from a better place.',
     ],
     friendship: [
@@ -57,7 +57,7 @@ export const SYNASTRY_MERCURY_SQUARE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the friction burns instead of sharpening. Every conversation has a tense edge. The Mercury person picks at small things, and the Mars person snaps back. A simple question like "Did you call your mom?" turns into a fight about control. Both feel attacked, and both feel justified.',
+      'When it goes wrong, the friction burns instead of sharpening. Every conversation has a tense edge. The Mercury person picks at small things, and the Mars person snaps back. A simple question like "Did you call your mom?" turns into a fight about control. Both feel attacked, and both feel justified.',
       'The deeper problem is defensiveness. Each person hears criticism in what the other says, even when none was meant. The Mars person bristles at advice. The Mercury person bristles at force. The way back starts with assuming good intent and asking, "What did you mean by that?" before reacting.',
     ],
     lines: {
@@ -91,7 +91,7 @@ export const SYNASTRY_MERCURY_SQUARE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury square Mars is learning to argue well. This pair will disagree often, and that is fine. The work is turning fights into debates, where both people win by finding a better answer. Ground rules help. So does humor, the kind that laughs with each other.',
+    'Mercury square Mars asks one big thing of a pair: learn to argue well. This pair will disagree often, and that is fine. The work is turning fights into debates, where both people win by finding a better answer. Ground rules help. So does humor, the kind that laughs with each other.',
     'Use the friction as fuel. Give it a target outside the relationship, like a steep hike or a tricky business problem. When the pressure points outward, it turns into teamwork. Many square pairs find they work brilliantly together once they share an opponent, even if the opponent is a broken boiler.',
     'Practice repair often. Say sorry quickly and clearly. Name what you learned from the fight. A hug after a hard talk counts, and so does a kind note tucked into a lunch bag. Over the years, these two can become the pair who trust each other most, because they have seen each other at their sharpest and chosen to stay kind.',
   ],

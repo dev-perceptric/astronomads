@@ -48,11 +48,11 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
     ],
     forA: [
       'In this pairing, the Sun person finds the perfect collaborator. The Mercury person knows how to put your vision into words or into form. Your ideas come out sharper and more stylish with their help. You feel more creative around them, and your confidence as a maker grows month by month.',
-      'You also enjoy the play of it. Working with the Mercury person feels light, even when the task is hard. Their wit keeps you laughing, and their skill makes you look good. You may find yourself starting projects you would never have tried alone, and finishing them.',
+      'You also enjoy the play of it. Working with the Mercury person feels light, even when the task is hard. Their wit keeps you laughing, and their skill makes you look good. You may find yourself starting projects you would never have tried alone, and finishing them. That last part is the real surprise, and it feels great.',
     ],
     forB: [
-      'In this pairing, the Mercury person finds a muse. Your mind wakes up around the Sun person. Ideas flow and words come easily. The Sun person gives your skills a stage and a purpose, which makes you want to keep practicing long after a lesson would have ended.',
-      'You also gain appreciation for your talent. The Sun person admires your cleverness and tells others about it. That recognition feels deeply satisfying. Over time you take your own gifts more seriously, and you may chase creative goals you once kept to yourself.',
+      'In this pairing, the Mercury person finds a muse. Your mind wakes up around the Sun person. Ideas flow and words come easily. The Sun person gives your skills a stage and a purpose, which makes you want to keep practicing long after a lesson would have ended. Practice stops feeling like a chore and starts feeling like a date.',
+      'You also gain appreciation for your talent. The Sun person admires your cleverness and tells others about it. That recognition feels deeply satisfying. Over time you take your own gifts more seriously, and you may chase creative goals you once kept to yourself, like a novel in a drawer or a song you hummed only in the car. The Sun person wants to hear it.',
     ],
   },
   strained: {
@@ -66,35 +66,35 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
       conflict: 'Critiques that cut deeper because both care so much about the work.',
     },
     attraction: [
-      'In love, the strain can show as wit replacing warmth. The pair trade clever lines and avoid saying anything tender. Romance becomes a show. Each impresses the other, yet neither feels truly close. The Sun person may wonder whether the Mercury person sees them or only their talent.',
-      'Perfectionism can also creep in. A date or a gift has to be original and impressive. The pressure takes the fun away. Simple acts of love, like holding hands on the couch, start to feel too ordinary for this stylish pair, so they happen less, and both miss them.',
+      'In love, the strain can show as wit replacing warmth. The pair trade clever lines and avoid saying anything tender. Romance becomes a show. Each impresses the other, yet neither feels truly close. The Sun person may wonder whether the Mercury person sees them or only their talent. The Mercury person may wonder the same thing.',
+      'Perfectionism can also creep in. A date or a gift has to be original and impressive. The pressure takes the fun away. Simple acts of love, like holding hands on the couch, start to feel too ordinary for this stylish pair, so they happen less, and both miss them without quite knowing why.',
       'Let love be simple. Some moments need only a hug. Say the plain words: I like you, I missed you. The quintile\'s talent can rest for an evening, and the bond will feel warmer for it. Ordinary affection, given freely, often feeds this pair more than any grand creative gesture.',
     ],
     friendship: [
-      'Between friends, the strain often shows as competition. Both want credit for the best idea. The Mercury friend feels the Sun friend hogs the spotlight. The Sun friend feels the Mercury friend steals the punchline. Their private jokes start to shut others out, and the wider group pulls away.',
-      'Share credit openly. Say whose idea it was and celebrate it. Invite others into the creative fun now and then. A friendship built on talent stays healthy when both remember the friend matters more than the work, and that the work was always meant to be fun.',
+      'Between friends, the strain often shows as competition. Both want credit for the best idea. The Mercury friend feels the Sun friend hogs the spotlight. The Sun friend feels the Mercury friend steals the punchline. Their private jokes start to shut others out, and the wider group pulls away. The duo ends up performing for an empty room.',
+      'Share credit openly. Say whose idea it was and celebrate it. Invite others into the creative fun now and then. A friendship built on talent stays healthy when both remember the friend matters more than the work, and that the work was always meant to be fun. Credit shared freely tends to come back doubled.',
     ],
     conflict: [
       'Fights under strain cut deep because both care about the craft. A critique of the Mercury person\'s writing feels like a critique of their mind. A critique of the Sun person\'s performance feels like a critique of their self. Feelings get hurt fast, and the project stalls on the desk.',
       'Separate the work from the worth. Both can agree that a draft is just a draft. Keep feedback about the piece itself. End every critique with one thing that works. That keeps the creative spark alive while the work improves, and it lets both stay brave enough to try bold ideas.',
     ],
     longRun: [
-      'Years in, the creative bond can fade if life gets too busy. Jobs and chores crowd out the projects. The pair may feel something is missing without knowing what. They miss the version of themselves that used to make things together late at night.',
-      'Bringing back creativity revives the bond. Set aside one evening a week for a shared hobby. Take a class together. Even small projects, like writing a holiday card poem, can bring back the old spark and remind them of their shared gift.',
+      'Years in, the creative bond can fade if life gets too busy. Jobs and chores crowd out the projects. The pair may feel something is missing without knowing what. They miss the version of themselves that used to make things together late at night, with paint on their hands or a half written song on the table. That version is still in there.',
+      'Bringing back creativity revives the bond. Set aside one evening a week for a shared hobby. Take a class together. Even small projects, like writing a holiday card poem, can bring back the old spark and remind them of their shared gift. The skill comes back faster than either expects, like riding a bike after years away.',
     ],
     forA: [
-      'Strain can leave the Sun person feeling outshone. The Mercury person\'s cleverness gets the laughs, and you feel like the setup for their jokes. Or you may feel pressure to perform all the time, as if your worth depends on being impressive.',
-      'Claim your own creative space. Take a project that is yours alone. Tell the Mercury person when you want to simply be, without performing. True collaborators respect each other\'s need for rest and solo work, and the shared work gets better for it.',
+      'Strain can leave the Sun person feeling outshone. The Mercury person\'s cleverness gets the laughs, and you feel like the setup for their jokes. Or you may feel pressure to perform all the time, as if your worth depends on being impressive. That pressure can drain the fun out of everything you make together, and out of your free time too.',
+      'Claim your own creative space. Take a project that is yours alone. Tell the Mercury person when you want to simply be, without performing. True collaborators respect each other\'s need for rest and solo work, and the shared work gets better for it. Coming back after time apart, you bring fresh ideas the Mercury person has never heard.',
     ],
     forB: [
-      'Strain can leave the Mercury person feeling used. The Sun person takes your words and gets the applause. Or their need for the spotlight crowds out your creative voice. You may grow sarcastic, or hold back your best ideas for yourself.',
-      'Ask for credit clearly and kindly. Share some ideas in places where they belong to you alone. And remember why you enjoy working with the Sun person in the first place. When both feel valued, the creative flow returns.',
+      'Strain can leave the Mercury person feeling used. The Sun person takes your words and gets the applause. Or their need for the spotlight crowds out your creative voice. You may grow sarcastic, or hold back your best ideas for yourself. Then the work suffers, and so does the friendship that made it.',
+      'Ask for credit clearly and kindly. Share some ideas in places where they belong to you alone. And remember why you enjoy working with the Sun person in the first place. When both feel valued, the creative flow returns. A simple line in the credits, or a thank you in front of friends, can repair months of quiet resentment.',
     ],
   },
   growth: [
     'Treat the shared talent like a craft. It improves with practice, so practice. Pick a creative project together and give it regular time on the calendar. The more the two work together, the sharper and more joyful their joint style becomes, and the more each one learns about their own gifts.',
-    'Keep the heart in the work. Make things for people you love: a song for a friend\'s wedding, or a bedtime story for a child. Purpose keeps the quintile warm. It also keeps competition at bay, since the gift is for someone else and nobody needs to win.',
-    'Celebrate the talent without leaning on it. The quintile is one gift among many in a relationship. Let it shine on special occasions, and enjoy plain closeness the rest of the time. A pair who can be brilliant and also simply kind has the best of both worlds.',
+    'Keep the heart in the work. Make things for people you love: a song for a friend\'s wedding, or a bedtime story for a child. Purpose keeps the quintile warm. It also keeps competition at bay, since the gift is for someone else and nobody needs to win. Watching a friend cry happy tears at your song beats any applause.',
+    'Celebrate the talent without leaning on it. The quintile is one gift among many in a relationship. Let it shine on special occasions, and enjoy plain closeness the rest of the time. A pair who can be brilliant and also simply kind has the best of both worlds, and a bond that lasts long after the applause fades.',
   ],
   faq: [
     {

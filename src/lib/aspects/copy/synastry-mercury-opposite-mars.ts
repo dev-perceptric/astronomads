@@ -20,7 +20,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_MARS: AspectCopy = {
   quote: 'From your side of the table, they look rash. From theirs, you look slow. The answer usually sits right in the middle.',
   best: {
     overview: [
-      'At its best, this opposition is a magnetic balance. Each person brings what the other lacks. The Mercury person helps the Mars person think before leaping. The Mars person helps the Mercury person stop circling and land. Choices made together come out better than either one would make alone, and both people can feel the difference.',
+      'In its healthy form, this opposition is a magnetic balance. Each person brings what the other lacks. The Mercury person helps the Mars person think before leaping. The Mars person helps the Mercury person stop circling and land. Choices made together come out better than either one would make alone, and both people can feel the difference.',
       'There is real chemistry in the contrast. These two find each other fascinating precisely because they work so differently. A conversation between them feels like a long tennis rally, quick returns and sharp angles, with neither player able to coast. Friends enjoy watching them spar across the table at dinner parties.',
       'The opposition also works like a mirror. The Mercury person sees their own buried boldness in the Mars person. The Mars person sees their own hidden thoughtfulness in the Mercury person. Over time, each grows into the missing half. Many pairs with this contact say the other made them feel more whole.',
     ],
@@ -91,7 +91,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury opposite Mars is learning from the other end. Each person takes on a little of the other\'s way. The Mercury person learns to act sooner. The Mars person learns to think longer. Over time, both become more balanced people, and the relationship becomes a bridge between two banks of one river.',
+    'With this opposition, growth means borrowing from the other end. Each person takes on a little of the other\'s way. The Mercury person learns to act sooner. The Mars person learns to think longer. Over time, both become more balanced people, and the relationship becomes a bridge between two banks of one river.',
     'Make a shared process for decisions. Agree on how long to discuss and when to act. Write it down if you need to, and stick it on the fridge. This simple structure turns the tug of war into teamwork, because both sides know they will get their turn.',
     'Celebrate the difference. Name what you admire in each other\'s style, out loud and often. Many pairs with this contact find that the very thing that annoyed them at first becomes the thing they love most. Opposites make a whole when both hands hold the same rope and pull the same way.',
   ],

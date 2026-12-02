@@ -36,7 +36,7 @@ export const SYNASTRY_MARS_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       "As friends, these two are the ones who actually start the community garden or the charity run everyone else talks about. The Neptune friend dreams it up. The Mars friend calls the city about permits and shows up at six with a shovel. They also share a taste for escape, from horror movie marathons to long drives with no destination and stories told at three in the morning.",
-      "In a couple, the friendship side often grows around a shared ideal. They may volunteer at the same animal shelter or play in a band on weekends. The Neptune person brings vision and empathy, and the Mars person brings stamina. Work that would exhaust either one alone feels lighter side by side, and the laughter on the drive home is part of the reward.",
+      "Partners with this contact often build their friendship around a shared ideal. They may volunteer at the same animal shelter or play in a band on weekends. The Neptune person brings vision and empathy, and the Mars person brings stamina. Work that would exhaust either one alone feels lighter side by side, and the laughter on the drive home is part of the reward.",
     ],
     conflict: [
       "Fights here rarely last long. The Mars person may flare up, yet Neptune's softness drains the heat out of the moment, a bit like rain on a campfire. The Neptune person may cry or go silent, and the Mars person feels a strong pull to comfort instead of attack. Both would rather be close than be right, and both usually say sorry within the hour.",
@@ -47,7 +47,7 @@ export const SYNASTRY_MARS_CONJUNCT_NEPTUNE: AspectCopy = {
       "Daily life asks for a little structure around the magic. A shared calendar and an honest budget keep the dream from turning into drift. Couples who add that structure often find the tenderness lasts. Twenty years on, the Mars person still brings coffee to the Neptune person's studio, and the Neptune person still leaves little notes in the Mars person's coat pocket.",
     ],
     forA: [
-      "For the Mars person, this contact feels like finding a reason. Your drive, which can feel restless or even selfish at times, suddenly has a direction that feels good and clean. You want to protect the Neptune person and help their hopes come true. Your anger softens around them. You may surprise yourself with patience you never knew you had.",
+      "As the Mars person, you find a reason in this bond. Your drive, which can feel restless or even selfish at times, suddenly has a direction that feels good and clean. You want to protect the Neptune person and help their hopes come true. Your anger softens around them. You may surprise yourself with patience you never knew you had.",
       "You also feel a little enchanted. The Neptune person seems to see a finer version of you, and you want to live up to it. That can make you braver and more generous, and more willing to try art or faith. The task is to keep one foot on the ground, so your own wants stay clear in the haze.",
     ],
     forB: [

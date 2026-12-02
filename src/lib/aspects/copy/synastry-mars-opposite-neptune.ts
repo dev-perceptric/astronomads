@@ -5,7 +5,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
   a: 'mars',
   aspect: 'opposition',
   b: 'neptune',
-  essence: 'Your drive and their dream face each other: each of you sees in the other what you lack, and the pull runs both ways.',
+  essence: 'Across the zodiac, the doer meets the dreamer: each of you sees in the other what you lack, and the pull runs both ways.',
   intro:
     "Mars opposite Neptune in synastry puts one person's Mars directly across the zodiac from the other person's Neptune, 180 degrees apart. Mars is the doer, the one who wants and acts. Neptune is the dreamer, the one who longs and imagines. Oppositions work like two ends of a seesaw. The Mars person looks across and sees a muse to protect. The Neptune person looks back and sees a hero, or on hard days, a bulldozer. The pull is strong. The work is seeing the real person under the picture.",
   keywords: {
@@ -14,13 +14,13 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
   },
   description: [
     "Mars is the part of a birth chart that reaches out and takes action. It shows what you desire, how you compete and how you defend yourself. Neptune is the part that lets go. It shows where you dream and where you feel one with something larger, and also where you can be fooled or fool yourself. One planet draws a line in the sand. The other watches the tide wash it away.",
-    "An opposition is an angle of 180 degrees, counted within 7 degrees on our charts. The two planets sit on opposite sides of the circle, usually in opposite signs that share a theme from two angles. Astrologers call it the aspect of polarity. It often shows up through other people: we see in them the part of ourselves we have pushed away, and we feel strongly pulled toward it.",
+    "An opposition puts two planets 180 degrees apart, and our charts allow 7 degrees of slack. The two planets sit on opposite sides of the circle, usually in opposite signs that share a theme from two angles. Astrologers call it the aspect of polarity. It often shows up through other people: we see in them the part of ourselves we have pushed away, and we feel strongly pulled toward it.",
     "In synastry, this makes Mars opposite Neptune a classic case of opposites attracting. The Mars person carries the action, and the Neptune person carries the dream, as if each has taken one half of a whole. That can feel complete and thrilling. It can also tempt each one to stop growing their own missing half. A ferry runs best when it docks at both shores.",
   ],
   quote: 'Across the water, your Mars sees a lighthouse and their Neptune sees a ship. Each is right, and each holds only half the picture.',
   best: {
     overview: [
-      "At its best, this opposition feels like meeting your missing piece. The Mars person, who may rush through life, is drawn to the Neptune person's calm, dreamy depth. The Neptune person, who may float above the ground, is drawn to the Mars person's clear will. Each one admires what the other does without effort. Together they cover more ground than either could alone.",
+      "In its happiest form, this opposition feels like meeting your missing piece. The Mars person, who may rush through life, is drawn to the Neptune person's calm, dreamy depth. The Neptune person, who may float above the ground, is drawn to the Mars person's clear will. Each one admires what the other does without effort. Together they cover more ground than either could alone.",
       "The pair often play complementary roles. The Neptune person dreams up the vision, and the Mars person makes it real. One sees a vacant lot and pictures a community garden. The other gathers the neighbors, rents the tiller and gets the permit. The roles can swap over time, and the best couples let them.",
       "This contact can also teach both people balance. Over years, the Mars person learns to trust feelings and intuition, borrowing some of Neptune's softness. The Neptune person learns to stand firm and act, borrowing some of Mars's fire. The opposition works like a teacher who lives across the table. In time, each grows into a fuller version of themselves.",
     ],
@@ -36,7 +36,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       "As friends, these two balance each other. The Mars friend gets things done, and the Neptune friend sees the bigger meaning. Picture two coworkers who plan a charity concert. One books the venue and haggles over the sound system. The other picks the songs that make the whole room cry. Each respects the other's gift.",
-      "In a couple, the friendship side thrives on difference. The Neptune person introduces the Mars person to poetry or a meditation class. The Mars person drags the Neptune person to a climbing gym or a football match. Both grumble a little, and both end up enjoying it. Their worlds grow wider every year they spend together.",
+      "Inside a romance, their friendship feeds on difference. The Neptune person introduces the Mars person to poetry or a meditation class. The Mars person drags the Neptune person to a climbing gym or a football match. Both grumble a little, and both end up enjoying it. Their worlds grow wider every year they spend together.",
     ],
     conflict: [
       "Fights under this opposition often start from very different views of the same event. The Mars person remembers what was said and done. The Neptune person remembers how it felt. Both are right, and both feel unheard. At their best, the two learn to ask a simple question: what did it look like from your side?",
@@ -59,7 +59,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     overview: [
       "Under strain, this opposition becomes a game of projection. The Mars person falls for an image of the Neptune person as pure or fragile, and feels betrayed when the real person shows flaws. The Neptune person sees the Mars person as a savior, then feels crushed or controlled when the savior turns out to be human. Each blames the other for failing to match the picture.",
       "A rescuer and victim pattern can also form. The Mars person keeps stepping in to fix the Neptune person's problems, from money trouble to a bad landlord. The Neptune person keeps needing rescue and feels smaller each time. Resentment grows on both sides. Neither is a villain. They have simply each taken half of a role that both need to share.",
-      "The way back is to take the pictures down. Each person can ask: what part of myself am I asking the other to carry? The Mars person can practice softness on their own. The Neptune person can practice standing firm. When each grows their own missing half, the opposition turns from a tug of war into a dance.",
+      "Healing begins when the pictures come down. Each person can ask: what part of myself am I asking the other to carry? The Mars person can practice softness on their own. The Neptune person can practice standing firm. When each grows their own missing half, the opposition turns from a tug of war into a dance.",
     ],
     lines: {
       attraction: 'Loving a fantasy, then feeling let down by the real person.',
@@ -72,7 +72,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       "Between friends, this opposition can tip into a lopsided bond. The Mars friend becomes the fixer, always lending money or driving across town at midnight. The Neptune friend becomes the one in crisis. At first it feels like loyalty. Later it feels like a trap. Each friend needs room to play the other role sometimes.",
-      "In couples, the friendship side can turn into judgment. The Mars person calls the Neptune person flaky. The Neptune person calls the Mars person harsh. Each sees the other's trait as a flaw when it began as the very gift they fell for. A simple shift helps: once a week, name out loud one thing you admire in the other's way of being.",
+      "Between partners, admiration can sour into judgment. The Mars person calls the Neptune person flaky. The Neptune person calls the Mars person harsh. Each sees the other's trait as a flaw when it began as the very gift they fell for. A simple shift helps: once a week, name out loud one thing you admire in the other's way of being.",
     ],
     conflict: [
       "Fights under strain often turn into blame. The Mars person says the Neptune person never follows through. The Neptune person says the Mars person never listens. Both feel like the reasonable one. The argument becomes a contest over whose reality is true, and nobody wins. The gap widens with each round.",
@@ -83,12 +83,12 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
       "The fix is balance, built on purpose. Swap a few roles at home: let the Neptune person handle the budget for a month, and let the Mars person plan a slow day with no goals. A counselor can help if the pattern runs deep. Couples who rebalance often rediscover why they fell for each other in the first place.",
     ],
     forA: [
-      "For the Mars person, strain feels like pouring energy into a bottomless well. You try to help and protect, and little seems to change. You may feel used, or angry at yourself for caring so much. Underneath, you may also feel lost, unsure what you want for yourself once the rescue work is done.",
-      "Your path back is to trade rescuing for partnering. Ask the Neptune person what help they want, and let them do their share. Put some of your energy into your own goals. You will find that your love feels lighter when it no longer has to save anyone, and that the Neptune person stands taller when you step back.",
+      "Under pressure, your Mars side starts pouring energy into a bottomless well. You try to help and protect, and little seems to change. You may feel used, or angry at yourself for caring so much. Underneath, you may also feel lost, unsure what you want for yourself once the rescue work is done.",
+      "Trade rescuing for partnering. Ask the Neptune person what help they want, and let them do their share. Put some of your energy into your own goals. You will find that your love feels lighter when it no longer has to save anyone, and that the Neptune person stands taller when you step back.",
     ],
     forB: [
-      "For the Neptune person, strain feels like being overpowered. The Mars person's drive can feel like a wave that knocks you over. You may give in, then feel resentful. Or you may hide behind vagueness and small fibs to avoid a clash. Later, you may feel guilty and unsure how to fix it.",
-      "Your path back is to claim your own strength. Practice saying a clear yes or no. Take charge of one area of your life fully, like your own money or your own schedule. When you stand on your own feet, the Mars person can relax, and the bond can rest on two strong people.",
+      "As the Neptune person, you may feel overpowered when this opposition strains. The Mars person's drive can feel like a wave that knocks you over. You may give in, then feel resentful. Or you may hide behind vagueness and small fibs to avoid a clash. Later, you may feel guilty and unsure how to fix it.",
+      "What helps most is claiming your own strength. Practice saying a clear yes or no. Take charge of one area of your life fully, like your own money or your own schedule. When you stand on your own feet, the Mars person can relax, and the bond can rest on two strong people.",
     ],
   },
   growth: [
@@ -105,7 +105,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     "On the Virgo and Pisces axis, the pull runs between order and surrender. Virgo pulls toward details and useful work. Pisces pulls toward dreams and the wish to dissolve. Neptune rules Pisces, so when their Neptune sits there, the dream is at full strength. Today that means children born from April 2011 to January 2026, paired with an adult whose Mars is in Virgo. Picture a tidy parent who sets bedtime charts for a child who drifts off into made up worlds. Each slowly learns the other's way.",
   ],
   outOfSign:
-    "This opposition can also form across the usual sign lines, such as your Mars at 29° Cancer and their Neptune at 2° Aquarius. The two sit 183 degrees apart, so our charts count it, yet Cancer and Aquarius rarely face each other this way. The polarity is real, with a different flavor. Your Mars acts to protect home and family, while their Neptune dreams of a better world for strangers. Picture you guarding a free weekend at home while they want to spend it at a rally downtown. The pull feels odder and still teaches balance.",
+    "Sometimes the opposition crosses a sign line. With your Mars at 29° Cancer and their Neptune at 2° Aquarius, the gap is 183 degrees, inside our 7 degree orb, though Cancer and Aquarius rarely face each other this way. The polarity is real, with a different flavor. Your Mars acts to protect home and family, while their Neptune dreams of a better world for strangers. Picture you guarding a free weekend at home while they want to spend it at a rally downtown. The pull feels odder and still teaches balance.",
   faq: [
     {
       q: 'Is Mars opposite Neptune in synastry a good aspect?',
@@ -128,7 +128,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
       a: 'Yes. Friends with this opposition often lead very different lives and learn a lot from each other. In families, it can link a practical parent with a dreamy child, or a bold teen with a gentle grandparent. Respect for both styles keeps the bond warm, and each side gains a skill it would have missed.',
     },
     {
-      q: 'Do we need birth times?',
+      q: 'Does the hour of birth matter here?',
       a: 'Usually the dates are enough. The opposition counts within 7 degrees on our charts. Neptune\'s place on a birth date is steady, and Mars moves under a degree a day, so the hour rarely changes the result. Check with a time if the angle sits near the edge of the orb.',
     },
   ],

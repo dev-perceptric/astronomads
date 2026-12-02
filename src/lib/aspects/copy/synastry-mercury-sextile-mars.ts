@@ -20,7 +20,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
   quote: 'You mention it in passing. They take it as an invitation. A week later, you are both glad they did.',
   best: {
     overview: [
-      'At its best, this sextile turns ordinary talk into small wins. Two roommates chat about the clutter in the hall, and by evening there are hooks on the wall and shoes in a rack. Nothing dramatic happens. Life just works a little better whenever these two compare notes over coffee.',
+      'On a good day, this sextile turns ordinary talk into small wins. Two roommates chat about the clutter in the hall, and by evening there are hooks on the wall and shoes in a rack. Nothing dramatic happens. Life just works a little better whenever these two compare notes over coffee.',
       'The pair also learn well side by side. One reads the manual, and the other tries the moves. Picture a couple learning to salsa: the Mercury person counts the steps out loud, and the Mars person leads with gusto. Mistakes feel funny instead of shameful, so progress comes fast and both look forward to the next class.',
       'Respect flows both ways here. The Mars person values the Mercury person\'s ideas because they tend to work. The Mercury person values the Mars person\'s energy because it turns talk into proof. That mutual respect makes the bond feel steady and fair, a kind of friendship inside whatever else the relationship becomes.',
     ],
@@ -31,7 +31,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
     },
     attraction: [
       'Attraction here tends to build. It may start with a chat at the dog park that runs long, then a borrowed book, then a walk by the river. The Mercury person enjoys being listened to. The Mars person enjoys having a reason to act. Each step feels natural, and one day both realize they have been courting for weeks.',
-      'Desire grows through dares and invitations. The Mercury person says, "I have always wanted to try rock climbing." The Mars person books the class that night. That habit of saying a wish out loud and having it met creates a warm, playful kind of heat. Couples of any gender find it keeps romance fresh well past the first year.',
+      'Desire grows through dares and invitations. The Mercury person says, "I have always wanted to try rock climbing." The Mars person books the class that night. That habit of saying a wish out loud and having it met creates a warm, playful kind of heat. Any pairing can feel it, and it keeps romance fresh well past the first year.',
       'In private, these two talk easily about what they like. The Mercury person can put desire into words, and the Mars person answers with action. Little requests get heard. A note left on the pillow, or a whispered idea at a wedding reception, can shape a whole evening. The chemistry is warm more than wild, and it lasts.',
     ],
     friendship: [
@@ -91,7 +91,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury sextile Mars is using the gift on purpose. This contact gives easy help, yet it waits for a request. Make a habit of asking each other for input on real choices, from a job offer to a new couch. Then act on what you hear, even in a small way.',
+    'Growth with this sextile comes from using the gift on purpose. This contact gives easy help, yet it waits for a request. Make a habit of asking each other for input on real choices, from a job offer to a new couch. Then act on what you hear, even in a small way.',
     'Pick shared skills to learn, like a language or a sport. The sextile shines brightest when one person explains and the other practices, and then the roles swap. Each lesson builds trust. Each small win gives you a new story to tell at dinner with friends.',
     'Keep the talk honest and kind. Small gripes said early stay small, and small praise said often goes a long way. These two have what they need for a smooth, productive bond. The work is showing up for it week after week, and letting each conversation lead somewhere real.',
   ],
