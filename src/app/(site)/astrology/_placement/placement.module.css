@@ -76,3 +76,61 @@
 .productText { font-size: 15px; line-height: 1.5; color: var(--muted-foreground); }
 .productPrice { font-family: var(--serif); font-size: 24px; margin-top: auto; }
 @media (prefers-reduced-motion: reduce) { .product { transition: none; } }
+
+/* Famous people with their faces: little black and white prints, slightly tilted */
+.face { grid-template-columns: 28px 88px minmax(0, 1fr) !important; align-items: center; gap: 4px 16px !important; }
+.face > .faceText { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.face :global(a) { overflow-wrap: anywhere; }
+.portrait { grid-row: span 1; width: 88px; height: 88px; padding: 4px; background: var(--marble); box-shadow: 0 6px 14px -6px rgba(0, 0, 0, 0.45), 0 0 0 1px var(--rule); transform: rotate(var(--tilt, 0deg)); transition: transform 0.3s ease; display: block; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.face:hover .portrait { transform: rotate(0deg) scale(1.06); }
+.initials { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--void); color: var(--marble); font-family: var(--display); font-size: 30px; }
+.photoCredit { font-size: 11px; color: var(--faint-foreground); text-decoration: none; margin-top: 2px; }
+.photoCredit:hover { text-decoration: underline; }
+@media (prefers-reduced-motion: reduce) { .portrait { transition: none; } }
+
+/* Keywords as two tarot cards: the strained card is dealt reversed and turns upright as it comes into view */
+.deck { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 32px); perspective: 1400px; padding: 10px 0 6px; }
+@media (max-width: 640px) { .deck { grid-template-columns: 1fr; } }
+.tarot { position: relative; margin: 0; min-height: 460px; border-radius: 18px; overflow: hidden; background: var(--void); color: var(--marble); box-shadow: 0 22px 40px -22px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(0, 0, 0, 0.2); transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s ease; }
+.tarot:hover { transform: translateY(-6px) rotateX(4deg) rotateY(-4deg); box-shadow: 0 32px 50px -24px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(0, 0, 0, 0.2); }
+.reversed:hover { transform: translateY(-6px) rotateX(4deg) rotateY(4deg); }
+.tarotPhoto { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(1) contrast(1.1); opacity: 0.55; transform: scale(1.08); animation: tarot-drift 30s ease-in-out infinite alternate; }
+.reversed .tarotPhoto { background-position: 30% 70%; }
+@keyframes tarot-drift { to { transform: scale(1.16) translate(-10px, 6px); } }
+.tarotTint { position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--el) 45%, transparent), color-mix(in srgb, var(--void) 70%, transparent) 70%); mix-blend-mode: normal; }
+.reversed .tarotTint { background: linear-gradient(180deg, color-mix(in srgb, var(--void) 50%, transparent), color-mix(in srgb, var(--el) 30%, var(--void)) 100%); }
+.tarotSheen { position: absolute; inset: -40%; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.22) 50%, transparent 60%); transform: translateX(-60%); pointer-events: none; }
+.tarotTape { position: absolute; top: -6px; left: 50%; width: 86px; height: 24px; margin-left: -43px; background: rgba(236, 226, 198, 0.82); transform: rotate(-3deg); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25); z-index: 2; }
+.reversed .tarotTape { transform: rotate(4deg); }
+.tarotInner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 18px; height: 100%; min-height: 460px; padding: 40px 26px 26px; margin: 10px; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 12px; outline: 1px solid rgba(255, 255, 255, 0.14); outline-offset: 4px; box-sizing: border-box; min-height: calc(100% - 20px); }
+.tarotLabel { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; background: var(--marble); color: var(--void); padding: 6px 12px; transform: rotate(-2deg); box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35); }
+.reversed .tarotLabel { transform: rotate(2deg); }
+.tarotSigil { display: flex; align-items: center; gap: 12px; padding: 12px 18px; border-radius: 999px; background: rgba(0, 0, 0, 0.35); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); }
+.tarotDot { width: 5px; height: 5px; border-radius: 50%; background: var(--marble); opacity: 0.7; }
+.tarotWords { list-style: none; margin: auto 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.tarotWords li { font-family: var(--display); font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; display: flex; align-items: center; gap: 12px; }
+.tarotWords li::after, .tarotWords li::before { content: ''; width: 5px; height: 5px; transform: rotate(45deg); background: color-mix(in oklch, var(--el), white 50%); flex: none; opacity: 0.8; }
+.tarotFoot { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.75; text-align: center; }
+
+/* The deal: cards slide in from a stack; the reversed card turns upright; words appear one by one; a sheen passes */
+:global([data-motion='on']) .tarot { opacity: 0; transform: translateY(60px) rotate(-8deg) scale(0.94); transition: opacity 0.7s ease, transform 1.1s cubic-bezier(0.2, 0.8, 0.2, 1); }
+:global([data-motion='on']) .reversed { transform: translateY(60px) rotate(188deg) scale(0.94); transition-delay: 0.2s; }
+:global([data-motion='on']) .tarot[data-seen='true'] { opacity: 1; transform: none; }
+:global([data-motion='on']) .reversed[data-seen='true'] { transition: opacity 0.7s ease 0.2s, transform 1.6s cubic-bezier(0.5, 0, 0.2, 1) 0.4s; }
+:global([data-motion='on']) .tarot[data-seen='true']:hover { transform: translateY(-6px) rotateX(4deg) rotateY(-4deg); transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+:global([data-motion='on']) .tarotWords li { opacity: 0; transform: translateY(8px); transition: opacity 0.5s ease, transform 0.5s ease; }
+:global([data-motion='on']) [data-seen='true'] .tarotWords li { opacity: 1; transform: none; }
+:global([data-motion='on']) [data-seen='true'] .tarotSheen { animation: sheen 1.6s ease 1.2s both; }
+@keyframes sheen { from { transform: translateX(-60%); } to { transform: translateX(60%); } }
+@media (prefers-reduced-motion: reduce) {
+  .tarot, .tarot:hover, .reversed:hover { transition: none; transform: none; }
+  .tarotPhoto, .tarotSheen { animation: none !important; }
+}
+
+/* House pages: the house number in Roman numerals where sign pages show the sign */
+.heroNumeral { display: grid; place-items: center; aspect-ratio: 1; width: 100%; font-family: var(--display); font-size: clamp(140px, 30vw, 300px); line-height: 1; color: transparent; -webkit-text-stroke: 1.5px color-mix(in oklch, var(--el), white 30%); text-shadow: 0 0 60px color-mix(in oklch, var(--el) 40%, transparent); opacity: 0.5; }
+.tarotNumeral, .sheetNumeral { font-family: var(--display); font-weight: 600; line-height: 1; color: color-mix(in oklch, var(--el), white 45%); }
+.tarotNumeral { font-size: 34px; min-width: 42px; text-align: center; }
+.sheetNumeral { font-size: 48px; color: var(--el, currentColor); }
+.navNumeral { font-family: var(--display); font-weight: 600; font-size: 15px; min-width: 26px; text-align: center; padding: 0 !important; }

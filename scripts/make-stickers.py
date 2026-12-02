@@ -3,10 +3,12 @@
 Cuts public domain photographs out of their backgrounds for the collage plates on placement pages.
 Sources are The Met's Open Access objects (CC0) and NASA imagery (public domain). No AI: the background
 is the flat color around the object, removed by a flood fill from the edges, then the largest piece is
-kept, the edge softened, and the result turned to black and white. Writes public/stickers/<name>.webp
-(transparent) and public/stickers/CREDITS.md.
+kept, the edge softened, and the result turned to black and white. The planets (NASA photographs on black
+space) keep their color. Writes public/stickers/<name>.webp (transparent), public/stickers/CREDITS.md and the
+sizes in src/data/stickers.json.
 
-  python3 scripts/make-stickers.py            (needs network, numpy and Pillow)
+  python3 scripts/make-stickers.py                 (all; needs network, numpy and Pillow)
+  python3 scripts/make-stickers.py planet-mars     (only the names given)
 """
 import io, json, os, sys, urllib.request
 from collections import deque
@@ -33,6 +35,16 @@ SOURCES = {
     'shell': ('met', 244131, 16, 'Shell'),
     'horse': ('met', 195356, 28, 'Pegasus', 'dark'),
     'peacock': ('met', 205629, 30, 'Peacock'),
+    # The planets, whole disks photographed on black space, kept in color.
+    'planet-sun': ('nasa', 'GSFC_20171208_Archive_e002069', 30, 'The Sun (Solar Dynamics Observatory)', 'space'),
+    'planet-mercury': ('nasa', 'PIA16853', 30, 'Mercury in enhanced color (MESSENGER)', 'space'),
+    'planet-venus': ('nasa', 'PIA23791', 30, 'Venus (Mariner 10)', 'space'),
+    'planet-mars': ('nasa', 'PIA00407', 30, 'Mars (Viking)', 'space'),
+    'planet-jupiter': ('nasa', 'PIA02873', 30, 'Jupiter (Cassini)', 'space'),
+    'planet-saturn': ('nasa', 'PIA11141', 30, 'Saturn (Cassini)', 'space'),
+    'planet-uranus': ('nasa', 'PIA18182', 30, 'Uranus (Voyager 2)', 'space'),
+    'planet-neptune': ('nasa', 'PIA01492', 30, 'Neptune (Voyager 2)', 'space'),
+    'planet-pluto': ('nasa', 'PIA20291', 30, 'Pluto (New Horizons)', 'space'),
 }
 
 
@@ -149,8 +161,12 @@ def cut(im, tol, mode='light'):
             best, best_n = cur, n
     keep = lab == best
     alpha = Image.fromarray((keep * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
-    gray = ImageOps.autocontrast(im.convert('L'), cutoff=0.5)
-    out = Image.merge('LA', (gray, alpha))
+    if mode == 'space':
+        out = im.convert('RGBA')
+        out.putalpha(alpha)
+    else:
+        gray = ImageOps.autocontrast(im.convert('L'), cutoff=0.5)
+        out = Image.merge('LA', (gray, alpha))
     box = alpha.getbbox()
     out = out.crop((max(0, box[0] - 4), max(0, box[1] - 4), min(w, box[2] + 4), min(h, box[3] + 4)))
     out.thumbnail((560, 560), Image.LANCZOS)
@@ -160,8 +176,16 @@ def cut(im, tol, mode='light'):
 def main():
     os.makedirs(OUT, exist_ok=True)
     only = set(sys.argv[1:])
-    sizes = {}
-    lines = ['# Collage stickers', '', 'Cut out of public domain images by `scripts/make-stickers.py` (flood fill from the edges, no AI), turned to black and white.', '', '| File | Source | Link |', '|---|---|---|']
+    sizes_path = os.path.join(ROOT, 'src', 'data', 'stickers.json')
+    credits_path = os.path.join(OUT, 'CREDITS.md')
+    # A run for a few names keeps everything else as it was.
+    sizes = json.load(open(sizes_path)) if only and os.path.exists(sizes_path) else {}
+    rows = {}
+    if only and os.path.exists(credits_path):
+        for line in open(credits_path):
+            if line.startswith('| ') and '.webp' in line:
+                rows[line.split('|')[1].strip()] = line.rstrip('\n')
+    head = ['# Collage stickers', '', 'Cut out of public domain images by `scripts/make-stickers.py` (flood fill from the edges, no AI). Objects are turned to black and white; the planets keep their color.', '', '| File | Source | Link |', '|---|---|---|']
     for name, spec in SOURCES.items():
         kind, ident, tol, note = spec[:4]
         mode = spec[4] if len(spec) > 4 else 'light'
@@ -171,12 +195,12 @@ def main():
         st = cut(im, tol, mode).convert('RGBA')
         st.save(os.path.join(OUT, f'{name}.webp'), 'WEBP', quality=72, method=6)
         sizes[name] = [st.width, st.height]
-        lines.append(f'| {name}.webp | {credit} | {link} |')
+        rows[f'{name}.webp'] = f'| {name}.webp | {credit} | {link} |'
         print(name, 'ok')
-    if not only:
-        open(os.path.join(OUT, 'CREDITS.md'), 'w').write('\n'.join(lines) + '\n')
-        # Sizes for the page layout (src/data/stickers.json).
-        json.dump(sizes, open(os.path.join(ROOT, 'src', 'data', 'stickers.json'), 'w'), indent=1)
+    order = [f'{n}.webp' for n in SOURCES]
+    open(credits_path, 'w').write('\n'.join(head + [rows[k] for k in order if k in rows]) + '\n')
+    # Sizes for the page layout (src/data/stickers.json).
+    json.dump({k: sizes[k] for k in SOURCES if k in sizes}, open(sizes_path, 'w'), indent=1)
 
 
 if __name__ == '__main__':

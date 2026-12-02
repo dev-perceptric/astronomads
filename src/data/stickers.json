@@ -46,5 +46,41 @@
  "peacock": [
   533,
   560
+ ],
+ "planet-sun": [
+  501,
+  455
+ ],
+ "planet-mercury": [
+  484,
+  483
+ ],
+ "planet-venus": [
+  356,
+  387
+ ],
+ "planet-mars": [
+  560,
+  560
+ ],
+ "planet-jupiter": [
+  487,
+  476
+ ],
+ "planet-saturn": [
+  560,
+  227
+ ],
+ "planet-uranus": [
+  560,
+  547
+ ],
+ "planet-neptune": [
+  551,
+  560
+ ],
+ "planet-pluto": [
+  554,
+  560
  ]
 }

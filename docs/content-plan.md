@@ -82,8 +82,7 @@ Every keyword pattern we plan pages for is in `docs/content-keywords.csv` (made 
 
 ## Page templates
 
-- **placement** (`/astrology/<planet>-in-<sign>`, built): laid out like a tarot card meaning page. Hero with the planet and sign, a facts row (element, mode, sign ruler, dignity), keywords at its best and under strain (astrology's upright and reversed), description, the placement at its best (love, career, money, feelings, actions), a shop block, the placement under strain (same five), working with it, a cheat sheet, famous people from the Pantheon list, questions, quick links to the same planet in every sign and every planet in the same sign, then products. Copy goes in `src/lib/placements/copy/<planet>-<sign>.ts` (type `PlacementCopy`), then `node scripts/placement-pages.mjs`.
-- **placement in a house, angles, points**: the same template with house facts in place of sign facts. Next to build.
+- **placement** (built): laid out like a tarot card meaning page, for every point in every sign and house: `/astrology/<planet>-in-<sign>`, `/astrology/<sign>-rising`, `/astrology/<sign>-midheaven`, `/astrology/part-of-fortune-in-<sign>`, `/astrology/lilith-in-<sign>` and `/astrology/<point>-in-<nth>-house`. Hero with the point and sign (or house), a facts row (element, mode, sign ruler, dignity; for houses the life area, house type and natural sign), keywords at its best and under strain (astrology's upright and reversed), description, the placement at its best (love, career, money, feelings, actions), a shop block, the placement under strain (same five), working with it, a cheat sheet, famous people from the Pantheon list, questions, quick links to the same point in every sign or house and every point in the same sign or house, then products. Copy goes in `src/lib/placements/copy/<slug>.ts` (type `PlacementCopy`, written to `docs/placement-writing.md`), then `node scripts/placement-pages.mjs`.
 - **planet, house, sign section, cycle, sky, synastry, combo, aspect, transit, article**: later templates, in that order of search demand.
 
 ## Writing order
@@ -105,5 +104,7 @@ Pages are static, so hosting cost per page is close to nothing. Writing is a one
 | Planet in sign | 120 | ~$19 | ~$10 |
 | Planet and point placements, angles, houses (signs and houses) | 540 | ~$86 | ~$43 |
 | Every keyword in the list | 2,930 | ~$470 | ~$235 |
+
+The December 2026 run wrote 300 placement pages (every point in every sign and house) with 25 Claude Opus 5.5 writer agents of 12 pages each. Agents reread their files and run the tests as they go, so input is mostly cached context: about $2 to $4 per agent, roughly $60 to $90 for the run (check: the exact bill is in the Anthropic console).
 
 Monthly running cost does not change: $0 at Beta and at Growth, beyond the hosting already in `docs/plan.md`. Every page still needs a human read before it goes live, and `src/lib/placements/placements.test.ts` checks the copy rules and length.

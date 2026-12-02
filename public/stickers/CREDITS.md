@@ -1,6 +1,6 @@
 # Collage stickers
 
-Cut out of public domain images by `scripts/make-stickers.py` (flood fill from the edges over a fitted backdrop, no AI), turned to black and white.
+Cut out of public domain images by `scripts/make-stickers.py` (flood fill from the edges, no AI). Objects are turned to black and white; the planets keep their color.
 
 | File | Source | Link |
 |---|---|---|
@@ -16,3 +16,12 @@ Cut out of public domain images by `scripts/make-stickers.py` (flood fill from t
 | shell.webp | The Met, Shell (n.d.), object 244131, CC0 | https://www.metmuseum.org/art/collection/search/244131 |
 | horse.webp | The Met, Pegasus (1575–1599), object 195356, CC0 | https://www.metmuseum.org/art/collection/search/195356 |
 | peacock.webp | The Met, Peacock (1741), object 205629, CC0 | https://www.metmuseum.org/art/collection/search/205629 |
+| planet-sun.webp | NASA, GSFC_20171208_Archive_e002069, public domain | https://images.nasa.gov/details/GSFC_20171208_Archive_e002069 |
+| planet-mercury.webp | NASA, PIA16853, public domain | https://images.nasa.gov/details/PIA16853 |
+| planet-venus.webp | NASA, PIA23791, public domain | https://images.nasa.gov/details/PIA23791 |
+| planet-mars.webp | NASA, PIA00407, public domain | https://images.nasa.gov/details/PIA00407 |
+| planet-jupiter.webp | NASA, PIA02873, public domain | https://images.nasa.gov/details/PIA02873 |
+| planet-saturn.webp | NASA, PIA11141, public domain | https://images.nasa.gov/details/PIA11141 |
+| planet-uranus.webp | NASA, PIA18182, public domain | https://images.nasa.gov/details/PIA18182 |
+| planet-neptune.webp | NASA, PIA01492, public domain | https://images.nasa.gov/details/PIA01492 |
+| planet-pluto.webp | NASA, PIA20291, public domain | https://images.nasa.gov/details/PIA20291 |

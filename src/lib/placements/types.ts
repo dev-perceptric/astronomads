@@ -1,5 +1,5 @@
 import type { SignKey } from '@/components/Glyph';
-import type { BodyKey } from '@/lib/astro/constants';
+import { slugFor, type PlacePoint } from './meta';
 
 /**
  * The written part of a placement page ("Moon in Scorpio"), laid out like a tarot card meaning page:
@@ -22,14 +22,17 @@ export type SideCopy = {
 };
 
 export type PlacementCopy = {
-  body: BodyKey;
-  sign: SignKey;
+  /** A planet, the Ascendant, the Midheaven, the Part of Fortune or Lilith */
+  point: PlacePoint;
+  /** Exactly one of sign or house */
+  sign?: SignKey;
+  house?: number;
   /** One line for the hero and the share card */
   essence: string;
   /** The opening paragraph */
   intro: string;
   keywords: { best: string[]; strained: string[] };
-  /** What the placement is: the planet's job, the sign's style, and how they meet */
+  /** What the placement is: the point's job, the sign's style or the house's life area, and how they meet */
   description: string[];
   /** A short pull quote */
   quote: string;
@@ -40,4 +43,6 @@ export type PlacementCopy = {
   faq: { q: string; a: string }[];
 };
 
-export const placementSlug = (body: BodyKey, sign: SignKey) => `${body}-in-${sign}`;
+/** The page address of a written placement ("moon-in-scorpio", "leo-rising", "venus-in-7th-house"). */
+export const placementSlug = (c: Pick<PlacementCopy, 'point' | 'sign' | 'house'>) => slugFor(c.point, c.house ? { house: c.house } : { sign: c.sign! });
+

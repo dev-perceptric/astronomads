@@ -4,7 +4,7 @@ import type { AspectKind, BodyKey, NodeKey } from '@/lib/astro/constants';
  * Astronomads' own symbol set, drawn on a 24×24 grid with round 1.6 strokes.
  * One family for planets, signs, aspects and angles, so every symbol shares weight and proportion.
  */
-export type GlyphName = BodyKey | NodeKey | SignKey | AspectKind | 'asc' | 'mc';
+export type GlyphName = BodyKey | NodeKey | SignKey | AspectKind | 'asc' | 'mc' | 'fortune' | 'lilith';
 export type SignKey =
   | 'aries'
   | 'taurus'
@@ -67,6 +67,10 @@ export const SHAPES: Record<GlyphName, Shape> = {
   // Angles: a small arrowhead for the Ascendant, a crowned M for the Midheaven
   asc: { d: 'M4 12H20M14 6 20 12 14 18' },
   mc: { d: 'M4.5 19V6.5L12 15L19.5 6.5V19M8 3.5H16' },
+
+  // Calculated points: the Part of Fortune (a circle with a cross through it) and Black Moon Lilith (a dark crescent on a cross)
+  fortune: { d: 'M6.2 6.2 17.8 17.8M17.8 6.2 6.2 17.8', circles: [[12, 12, 8.2]] },
+  lilith: { f: 'M10.4 2.4A6 6 0 1 1 10.4 14.4A8 8 0 0 0 10.4 2.4Z', d: 'M12 14.6V21.6M8.8 18.4H15.2' },
 };
 
 function Paths({ shape }: { shape: Shape }) {

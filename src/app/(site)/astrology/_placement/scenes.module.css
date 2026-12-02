@@ -208,3 +208,7 @@
   .reveal, .flip, .chips li { opacity: 1 !important; transform: none !important; transition: none !important; }
   .progress, .card { transition: none; }
 }
+
+/* House number decal (house pages) and wheel numerals */
+.numeral { font-family: var(--display, serif); font-weight: 700; fill: var(--void); letter-spacing: 0.02em; }
+.wheelNumeral { font-family: var(--display, serif); font-size: 15px; font-weight: 600; fill: currentColor; }
