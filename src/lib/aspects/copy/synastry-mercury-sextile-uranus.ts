@@ -75,7 +75,7 @@ export const SYNASTRY_MERCURY_SEXTILE_URANUS: AspectCopy = {
     },
     attraction: [
       "What usually goes wrong is a slow fade. The early talks were fun, but neither person took the next step. Two people meet at a garage sale, swap numbers over a box of old maps and then trade friendly messages for months without ever making a real plan. Both wonder what might have been, and both wait for the other to move first.",
-      "Partners can go flat when they stop surprising each other. The Uranus person used to bring odd dates and wild ideas, but life got busy, and now the evenings look the same. The Mercury person may miss it at first. Then one day the routine feels heavy, and both wonder where the spark went.",
+      "Partners can go flat when they stop surprising each other. The Uranus person used to bring odd dates and wild ideas, but life got busy, and now the evenings look the same. The Mercury person may miss it at first. Then one Thursday, eating the same pasta in front of the same show, the routine feels heavy, and both wonder where the spark went.",
       "Desire returns when someone acts. A surprise trip to a strange town, a new class taken together, even a different route on the evening walk can wake the sextile up. It only needs a small push. The Uranus person can offer an idea, and the Mercury person can say yes and plan it. The ease that made the bond feel good is still there, waiting to be used.",
     ],
     friendship: [
@@ -90,18 +90,18 @@ export const SYNASTRY_MERCURY_SEXTILE_URANUS: AspectCopy = {
     ],
     longRun: [
       "Ten or twenty years on, the danger is a comfortable rut. The pair live well enough, but life feels smaller than it could be. One pair always meant to learn to sail, and twenty years later they still talk about it on the porch every summer. The sextile kept the talk pleasant. It never got the push it needed to become something more.",
-      "Restlessness can creep in for the Uranus person. They may start projects alone or seek new friends who share their wilder side. The Mercury person may feel left behind or confused. Neither did anything wrong. The bond simply stopped growing, and Uranus, more than most planets, needs growth to feel alive.",
+      "Restlessness can creep in for the Uranus person. They may start projects alone or seek new friends who share their wilder side. The Mercury person may feel left behind or confused. Neither did anything wrong. The bond simply stopped growing, and Uranus, more than most planets, needs growth to feel alive. A Uranus partner who signs up for a night class alone, without mentioning it, is often sending this signal.",
       "One new thing each year makes a real difference. A shared class, a trip to a place neither has seen, a home project with an odd twist. The Mercury person can plan it, and the Uranus person can pick it. A small yearly ritual like this keeps the sextile active and turns a quiet rut back into a road that leads somewhere.",
     ],
     forA: [
       "For the Mercury person, the undeveloped sextile can feel like a missed connection. You sense the Uranus person has interesting ideas, but you never quite catch them. You might feel too busy, too tired or too unsure to follow up. Picture yourself at a party, half listening to the Uranus person describe a wild plan while you check the time.",
-      "You may also play it safe. When the Uranus person suggests something new, you list reasons it might fail. Each reason is sensible, and together they stop anything from starting. Over time, the Uranus person may stop sharing ideas with you, and you lose the very spark that made you enjoy their company.",
+      "You may also play it safe. When the Uranus person suggests something new, you list reasons it might fail. Each reason is sensible, and together they stop anything from starting. Over time, the Uranus person may stop sharing ideas with you, and you lose the very spark that made you enjoy their company. You notice it only when they light up telling a coworker about a plan you never heard.",
       "Start by saying yes to one small idea. Try the strange recipe. Go to the odd lecture. Read the book they keep mentioning. Each small yes teaches you that the Uranus person's suggestions can be useful, and each one makes the next yes easier. The sextile rewards action more than caution, and it rewards it quickly.",
     ],
     forB: [
       "For the Uranus person, the undeveloped sextile can feel like talking into a pleasant fog. You share an idea, and the Mercury person smiles and changes the subject. You suggest a change, and they agree but never follow up. You have mentioned a weekend road trip three months in a row, and there is still no plan.",
       "You may grow restless and start looking elsewhere for people who share your energy. Or you may stop sharing ideas altogether and keep your inner life to yourself. Either way, the bond loses its spark. You might feel bored and blame the Mercury person, when the truth is that neither of you pushed hard enough.",
-      "Make your ideas easy to act on. Instead of a vague 'we should travel more', offer a concrete plan: 'How about the train to the coast on the twelfth?' The Mercury person responds well to specifics. Once they see your ideas can be planned and done, they will start helping you build them.",
+      "Make your ideas easy to act on. Instead of a vague 'we should travel more', offer a concrete plan: 'How about the train to the coast on the twelfth?' The Mercury person responds well to specifics. Once they see your ideas can be planned and done, they will start helping you build them. Bring a date, a price and a first step, and watch how fast the Mercury person reaches for a calendar.",
     ],
   },
   growth: [

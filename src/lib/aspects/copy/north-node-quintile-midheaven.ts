@@ -70,7 +70,7 @@ export const NORTH_NODE_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       'In love, the undeveloped quintile can hide its creative side. You fear your partner will find it silly, so you keep your poems or your sketches to yourself. A man who builds model ships in the garage may never invite his wife to see them. She feels shut out, and he feels unseen. Sharing the craft, even shyly, often brings the two closer.',
-      'You might also pick a partner who dismisses your craft. They call it a waste of time or tease you about it at parties. Over years, you stop practicing to keep the peace. A woman whose husband rolls his eyes at her pottery class may quit after one semester. The quintile needs encouragement. A partner who supports your craft is worth far more than one who merely tolerates it.',
+      'You might also pick a partner who dismisses your craft. They call it a waste of time or tease you about it at parties. Over years, you stop practicing to keep the peace. A woman whose husband rolls his eyes at her watercolor class may quit after one semester. The quintile needs encouragement. A partner who supports your craft is worth far more than one who merely tolerates it.',
       'Some people with this aspect pour all their creativity into pleasing a partner and none into their own growth. Every gift is perfect, every party beautifully planned, yet their own projects sit untouched. That generosity is lovely, and it can become a way to avoid the risk of making something just for yourself. Save some of the craft for your own path.',
     ],
     career: [

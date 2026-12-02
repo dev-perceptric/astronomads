@@ -17,7 +17,7 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
     "Uranus is the planet of the sudden idea and the broken mold. It brings invention, independence and a love of the new for its own sake. It spends about seven years in each sign, so its sign is shared by everyone born in a span of years, and its house and contacts make it personal. When another person's Mercury reaches it at a creative angle, that Uranus finds a voice and a pair of hands to work through.",
     "A quintile is an angle of 72 degrees. On our charts it counts within 2 degrees, so it has to be close to count. It belongs to the fifth harmonic, a family of angles that astrologers tie to creative skill, style and play. Its nature is talent built through practice. A quintile rarely makes noise. It works like a piano in the corner of a rented flat: easy to walk past for months, lovely the moment someone sits down and plays.",
     "With Mercury quintile Uranus, the knack is inventive thinking. Picture two roommates the week before a costume party, broke and short on time. The Uranus roommate says they should go as a pair of traffic lights that actually blink. The Mercury roommate figures out the batteries, the wiring and the cardboard. By Friday the costumes work, and strangers at the party ask how they did it. Neither could have built it alone. That is the quintile showing up.",
-    "This one quintile carries a developed and an undeveloped set of traits, and most pairs with it show a bit of each, often in the same week: a Saturday spent making something brilliant, then a Tuesday where every clever remark turns into a contest. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Because quintiles grow through practice, effort matters more here than with most contacts.",
+    "This one quintile carries a developed and an undeveloped set of traits, and most pairs with it show a bit of each, often in the same week: a Saturday spent making something brilliant, then a Tuesday where every clever remark turns into a contest. Age, stress, the people around them and their effort all move the balance. Undeveloped is a starting point, never a verdict. Because quintiles grow through practice, effort matters more here than with most contacts.",
   ],
   quote: 'Their Uranus tosses you a strange key. Your Mercury spends a happy afternoon finding the lock it fits.',
   best: {
@@ -142,7 +142,7 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'We see both the clever and the competitive sides. What should we make of it?',
-      a: "Yes. The same quintile carries both developed and undeveloped traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With a quintile, effort counts for more than usual, so a single finished project can shift the balance.",
+      a: "Yes. The same quintile carries both developed and undeveloped traits, and most pairs show some of each, often in the same week. Your ages, your stress levels, the people around you and the effort you make all tilt it one way or the other. Undeveloped is a starting point, never a verdict. With a quintile, effort counts for more than usual, so a single finished project can shift the balance.",
     },
     {
       q: 'How can we make the most of this quintile?',
