@@ -1,0 +1,32 @@
+import { test } from 'vitest';
+import { computeChart } from '@/lib/astro/chart';
+import { SAMPLE_A, SAMPLE_FROM } from '@/lib/reports/catalog';
+import { passages, FAST, SLOW, lunations, dayScores, retroTouches, progressedSpan, DAY } from './forecastMath';
+
+test('timing', () => {
+  const p = SAMPLE_A;
+  const chart = computeChart({ date: p.date, time: p.time, lat: p.city.lat, lon: p.city.lon, timeZone: p.city.timeZone });
+  const from = SAMPLE_FROM, y1 = new Date(from.getTime() + 365 * DAY), y2 = new Date(from.getTime() + 730 * DAY);
+  let t = performance.now();
+  const sl = passages(chart, SLOW, from, y2);
+  console.log('slow 2y', (performance.now() - t).toFixed(0), sl.length);
+  for (const s of sl) console.log(s.mover, s.def.kind, s.natal, s.start.toISOString().slice(0,10), s.end.toISOString().slice(0,10), s.passes.map(d=>d.toISOString().slice(0,10)).join(','), s.house);
+  t = performance.now();
+  const f = passages(chart, FAST, from, y1);
+  console.log('fast 1y', (performance.now() - t).toFixed(0), f.length);
+  t = performance.now();
+  const f2 = passages(chart, FAST, from, y1, ['sun','moon','asc','mc']);
+  console.log('fast 1y 4pts', (performance.now() - t).toFixed(0), f2.length);
+  t = performance.now();
+  const l = lunations(chart, from, y1);
+  console.log('lun', (performance.now() - t).toFixed(0), l.length, l.filter(x=>x.eclipse).map(x=>x.eclipse+x.date.toISOString()));
+  t = performance.now();
+  const d = dayScores(chart, from, 90);
+  console.log('days90', (performance.now() - t).toFixed(0));
+  t = performance.now();
+  const r = retroTouches(chart, from, y1);
+  console.log('retro', (performance.now() - t).toFixed(0), r.map(x=>x.body+' '+x.start.date.toISOString().slice(0,10)+' '+x.points.join('/')));
+  t = performance.now();
+  const pr = progressedSpan(chart, p.city.lat, from, y2);
+  console.log('prog', (performance.now() - t).toFixed(0), JSON.stringify(pr));
+}, 120000);

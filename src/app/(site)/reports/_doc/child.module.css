@@ -1,0 +1,26 @@
+/* Child Portrait extras: the at a glance grid, parent tips, notes and the rhythm bars. */
+.glance { list-style: none; margin: 8px 0 20px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+.glanceItem { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 16px; break-inside: avoid; }
+.glanceText { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.glanceWhat { font-family: var(--mono); font-size: 11px; letter-spacing: -0.02em; text-transform: uppercase; color: var(--muted-foreground); }
+.glanceSign { display: inline-flex; align-items: center; gap: 6px; font-family: var(--serif); font-size: 18px; line-height: 1.2; }
+.ascMark { font-family: var(--roman); font-size: 11px; font-weight: 600; min-width: 30px; height: 30px; border-radius: 50%; box-shadow: inset 0 0 0 1.2px currentColor; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+.note { font-family: var(--serif); font-size: 18px; line-height: 1.5; margin: 0 0 16px; padding: 14px 18px; border-left: 2px solid var(--astral); background: var(--secondary); border-radius: 0 8px 8px 0; }
+
+.tips { margin: 8px 0 20px; padding: 18px 22px; border: 1px solid var(--rule); border-radius: 16px; background: var(--secondary); break-inside: avoid; }
+.tipsHead { font-family: var(--mono); font-size: 12px; letter-spacing: -0.02em; text-transform: uppercase; color: var(--muted-foreground); margin: 0 0 10px; }
+.tipList { margin: 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 8px; }
+.tipList li { font-family: var(--serif); font-size: 18px; line-height: 1.45; }
+.tipList li::marker { color: var(--astral); }
+
+.rhythm { display: flex; flex-direction: column; gap: 10px; margin: 6px 0 8px; }
+.rhythmRow { display: grid; grid-template-columns: 64px 1fr 28px; align-items: center; gap: 12px; }
+.rhythmName { font-family: var(--mono); font-size: 12px; letter-spacing: -0.02em; text-transform: uppercase; }
+.rhythmBar { height: 8px; border-radius: 999px; background: var(--secondary); overflow: hidden; }
+.rhythmBar span { display: block; height: 100%; border-radius: 999px; }
+.rhythmNum { font-family: var(--mono); font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; color: var(--muted-foreground); }
+
+@media print {
+  .tipList li, .glanceSign, .note { font-size: 11pt; }
+}
