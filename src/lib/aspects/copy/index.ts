@@ -191,6 +191,7 @@ import { MERCURY_QUINTILE_PLUTO } from './mercury-quintile-pluto';
 import { MERCURY_BIQUINTILE_PLUTO } from './mercury-biquintile-pluto';
 import { MERCURY_CONJUNCT_ASCENDANT } from './mercury-conjunct-ascendant';
 import { MERCURY_SEXTILE_ASCENDANT } from './mercury-sextile-ascendant';
+import { MERCURY_SQUARE_ASCENDANT } from './mercury-square-ascendant';
 import { VENUS_CONJUNCT_MARS } from './venus-conjunct-mars';
 import { VENUS_SQUARE_MARS } from './venus-square-mars';
 import { VENUS_TRINE_MARS } from './venus-trine-mars';
@@ -796,6 +797,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-biquintile-pluto': MERCURY_BIQUINTILE_PLUTO,
   'mercury-conjunct-ascendant': MERCURY_CONJUNCT_ASCENDANT,
   'mercury-sextile-ascendant': MERCURY_SEXTILE_ASCENDANT,
+  'mercury-square-ascendant': MERCURY_SQUARE_ASCENDANT,
   'venus-conjunct-mars': VENUS_CONJUNCT_MARS,
   'venus-square-mars': VENUS_SQUARE_MARS,
   'venus-trine-mars': VENUS_TRINE_MARS,
