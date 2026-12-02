@@ -42,7 +42,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
     money: [
       'At a kitchen table one December night, a couple with a developed Capricorn Mars between them makes the final payment on their mortgage, eight years early. There is a small cake. This placement treats money like a mountain path: slow, steady and planned. It saves before it spends and invests in things it understands, such as property, a pension or a business it can see.',
       'It earns through hard work and steady promotion. Mars in the 2nd house makes it a strong, patient earner. Mars in the 8th can bring money through long investments or shared business. Saturn in aspect may make it overly careful, and Jupiter in aspect can bring growth through bold but well planned bets. In early adulthood it may live on very little to build a base. By midlife it has a solid cushion, and later it often helps family members get started.',
-      'It also negotiates firmly and fairly, with numbers ready. Sometime this week, open your budget or bank app and find one regular cost you no longer need. Cancel it and move the same amount into savings each month. The quiet satisfaction of watching that number grow is exactly what keeps this Mars on track.',
+      'It also negotiates firmly and fairly, with numbers ready. Sometime this week, open your budget or bank app and find one regular cost you no longer need. Cancel it and move the same amount into savings each month. The quiet satisfaction of watching that number grow is exactly what keeps this Mars on track. Name the account after the goal, such as "cabin by the lake," so every deposit feels like a step up the trail.',
     ],
     feelings: [
       'Late on a winter evening after a long workday, the developed Capricorn Mars sits by a window with a cup of tea and lets the day settle. It feels its emotions in a measured way, like snow melting slowly instead of a flash flood. Inside, it draws strength from purpose. When it has a clear goal and steady progress, it feels calm and proud in a private way.',
@@ -72,9 +72,9 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'Young, it may delay love for career. In midlife it may find the marriage running like a business. Later many people with this Mars learn to slow down and enjoy their partner. Tonight, put your phone away for one meal and ask your partner a question with no practical purpose: "What made you laugh today?" Then listen to the whole answer.',
     ],
     career: [
-      'After a promotion, the undeveloped Capricorn Mars works longer hours than ever, checks every detail of the team\'s work and rarely says thank you. The team gets things done and feels unseen. For this side of the goat, control equals safety. It may micromanage, refuse to delegate and treat any mistake as a disaster.',
+      'After a promotion, the undeveloped Capricorn Mars works longer hours than ever, checks every detail of the team\'s work and rarely says thank you. The team gets things done and feels unseen. For this side of the goat, control equals safety. It may micromanage, refuse to delegate and treat any mistake as a disaster. Good people start to leave, and it reads their exit as proof that nobody else can be trusted.',
       'Fear of failure drives much of this. Mars in the 10th house can make status the main goal. Mars in the 6th can turn daily work into a grind that hurts health. Saturn in hard aspect deepens the fear. Jupiter in square may push it to take on more than anyone could handle. It may also use people as stepping stones, then feel lonely at the top.',
-      'In early jobs it may burn out trying to impress. In the middle years it may lead through fear. Later it may realize the best leaders it knew were kind. Before Friday, thank one person on your team for a specific thing they did, in writing. Watch how it changes the room.',
+      'In early jobs it may burn out trying to impress. In the middle years it may lead through fear. Later it may realize the best leaders it knew were kind. Before Friday, thank one person on your team for a specific thing they did, in writing. Watch how it changes the room. Next week, hand one task you usually keep to someone else and resist the urge to check it twice.',
     ],
     money: [
       'In a closet sits a box of designer watches, bought one per promotion, each a little more expensive than the last. The undeveloped Capricorn Mars rarely wears them; they are proof. Money goes one of two ways when this Mars is undeveloped: it gets hoarded out of fear, keeping everyone on a tight budget, or it gets spent on status symbols that show the world it has made it.',
@@ -82,22 +82,22 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'The repair is a fun budget. Starting this payday, set aside a small amount of money for pure enjoyment, with one rule: it has to be spent on something with no practical purpose. A concert ticket, a long lunch, a book you want instead of one you need. The world keeps turning, and your savings still grow.',
     ],
     feelings: [
-      'At 4 a.m. the undeveloped Capricorn Mars lies awake making mental lists of everything that could go wrong at work. Inside, this placement can feel a heavy weight of duty and a constant fear of falling behind. It may feel alone even in a crowd, because it rarely lets anyone see its worries.',
+      'At 4 a.m. the undeveloped Capricorn Mars lies awake making mental lists of everything that could go wrong at work. Inside, this placement can feel a heavy weight of duty and a constant fear of falling behind. It may feel alone even in a crowd, because it rarely lets anyone see its worries. Asked how it is, it answers "busy" and changes the subject.',
       'Anger may freeze into resentment. With the Moon in an earth sign, it may hide feelings behind routine. With the Moon in water, it may feel hurt deeply but show only coldness. Saturn on Mars can make it numb for long stretches. In the twenties the weight may seem normal. In the thirties it may show up as health trouble. Past fifty, many learn to set the weight down for good.',
       'Talking helps more than this Mars expects. Pick one trusted person and, within the next few days, tell them one worry, out loud and without solving it. Let them listen. A counselor or coach can also be a strong ally for people with this placement, since it respects expertise and needs a safe place to unload.',
     ],
     actions: [
-      'In training for a marathon, the undeveloped Capricorn Mars ignores a sore knee for six weeks because skipping a run feels like failure. It finishes the race and then limps for a month. Its body gets treated like a machine: pain is ignored and rest is refused.',
+      'In training for a marathon, the undeveloped Capricorn Mars ignores a sore knee for six weeks because skipping a run feels like failure. It finishes the race and then limps for a month. Its body gets treated like a machine: pain is ignored and rest is refused. Friends who suggest a day off get a polite nod and a training schedule in reply.',
       'It may also act rigidly, sticking to a plan long after the plan stopped working. Mars in the 1st house can make this visible as a stiff posture or tight jaw. Saturn in hard aspect deepens the rigidity. Jupiter in square may push it to overcommit. Early on it may get injured from overtraining. In midlife it may get stuck in a career that no longer fits. Later it may finally learn to bend.',
-      'Treat rest as part of the plan. For the next seven days, schedule two full rest days and one fun activity with no goal at all. Write them in your calendar like meetings. Then keep them, and notice how much better the work feels when you return to it.',
+      'Treat rest as part of the plan. For the next seven days, schedule two full rest days and one fun activity with no goal at all. Write them in your calendar like meetings. Then keep them, and notice how much better the work feels when you return to it. If a rest day makes you anxious, take a slow walk with no step count and no goal. That still counts as rest.',
     ],
   },
   growth: [
     'Make rest part of the climb. Mars in Capricorn treats rest like weakness, yet every serious climber knows the summit depends on camps along the way. Schedule rest days, vacations and evenings off the same way you schedule work. Keep them as seriously as any meeting. You will go farther and enjoy the view when you get there.',
-    'Let warmth show. This Mars often shows love through deeds and forgets words. Try saying one warm thing a day to someone you care about: "I am glad you are here," "You did well," "I love you." It may feel awkward at first. People around you will soften, and you will feel less alone.',
-    'Measure more than results. Success for this placement often means numbers and titles. Add other measures: how rested you feel, how much you laughed this week, how many people you helped. Keep a short weekly note of these. Over time, the list becomes a better guide than any salary.',
+    'Let warmth show. This Mars often shows love through deeds and forgets words. Try saying one warm thing a day to someone you care about: "I am glad you are here," "You did well," "I love you." It may feel awkward at first. People around you will soften, and you will feel less alone. A short text at lunch counts as much as a speech at dinner.',
+    'Measure more than results. Success for this placement often means numbers and titles. Add other measures: how rested you feel, how much you laughed this week, how many people you helped. Keep a short weekly note of these. Over time, the list becomes a better guide than any salary, and it shows you which weeks felt like a life instead of a race.',
     'Lift others as you climb. A developed Capricorn Mars becomes a mentor. Teach a younger coworker the skills that took you years to learn, or coach a youth team. Sharing your discipline turns ambition into legacy, and it gives you a reason to climb that goes beyond your own name on the door.',
-    'Forgive your own mistakes. This Mars can be its own harshest critic. When you slip, write down what you learned in one sentence and move on. Treat yourself the way you would treat a promising young worker you believe in. That kindness is the final piece of mastery.',
+    'Forgive your own mistakes. This Mars can be its own harshest critic. When you slip, write down what you learned in one sentence and move on. Treat yourself the way you would treat a promising young worker you believe in. That kindness is the final piece of mastery. People with this Mars who learn it often find their work improves too, since fear makes a poor coach.',
   ],
   faq: [
     {
@@ -122,7 +122,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'What careers suit Mars in Capricorn?',
-      a: 'Careers with a clear path to the top. Management, business, engineering, architecture, law, finance, construction and government all fit. This Mars likes long term goals and the chance to earn authority through hard work. It often rises to lead the team it joined years earlier.',
+      a: 'Careers with a clear path to the top. Management, business, engineering, architecture, law, finance, construction and government all fit. This Mars likes long term goals and the chance to earn authority through hard work. It often rises to lead the team it joined years earlier. Trades and crafts with a master and apprentice path also suit it well.',
     },
     {
       q: 'Is Mars in Capricorn the strongest Mars sign?',
@@ -134,7 +134,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'What attracts Mars in Capricorn?',
-      a: 'Competence, reliability and quiet confidence. This Mars is drawn to people who keep their word, have goals of their own and handle pressure well. A partner with warmth and humor can help it relax. Cancer, the opposite sign, often brings a tender balance to its drive.',
+      a: 'Competence, reliability and quiet confidence. This Mars is drawn to people who keep their word, have goals of their own and handle pressure well. A partner with warmth and humor can help it relax. Cancer, the opposite sign, often brings a tender balance to its drive. A shared goal, such as a home to build, can deepen the bond for decades.',
     },
   ],
 };

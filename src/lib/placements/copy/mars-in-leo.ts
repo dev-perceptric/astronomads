@@ -19,7 +19,7 @@ export const MARS_IN_LEO: PlacementCopy = {
   quote: `Mars in Leo would rather lose with style than win without heart.`,
   best: {
     overview: [
-      `Developed, Mars in Leo is courage that warms a room. Picture a youth soccer coach at halftime with her team down three goals and twelve kids staring at their cleats. She kneels down, tells a silly story about her own worst game, then lays out one simple plan. The kids laugh, run back on the field and play with joy. They still lose, by one goal, and every one of them walks off proud. That is this Mars: it leads by lifting.`,
+      `Developed, Mars in Leo is courage that warms a room. It is halftime for a youth soccer coach, her team down three goals and twelve kids staring at their cleats. She kneels down, tells a silly story about her own worst game, then lays out one simple plan. The kids laugh, run back on the field and play with joy. They still lose, by one goal, and every one of them walks off proud. That is this Mars: it leads by lifting.`,
       `As a guest in the Sun's sign, this Mars shines brighter when the Sun is strong in the chart. A trine from Saturn gives it discipline, so the big heart also does the hard work behind the scenes. Jupiter in good aspect adds a huge, generous spirit and a talent for hosting. In the 5th house it feels at home, playful and creative. In the 10th it may lead a company or a cause with a warm public face that people trust.`,
       `In the early twenties the developed side often shows as bold creative risks: a band, a show, a big move. Through the thirties it grows into leadership, the person who brings a team together. By the fifties many become patrons and mentors, cheering on younger people. Pick a day this week to praise someone in front of others for a job well done, and watch how it lights them up.`,
     ],
@@ -44,8 +44,8 @@ export const MARS_IN_LEO: PlacementCopy = {
       `In the early twenties people with this Mars may spend freely on fun and friends. Through the thirties the developed side learns to save while still enjoying life. By the fifties many give back through gifts, donations or support for family. Pick a night this week to set aside a small fund just for generosity, so you can give freely without hurting your budget.`,
     ],
     feelings: [
-      `Picture someone at a piano recital, bowing after a hard piece, the room clapping. The glow in their chest lasts for days. That is how a developed Leo Mars feels when its effort is seen. Inside, this Mars has a warm, proud heart. It needs to feel that its work matters and that the people it loves are proud of it. When that need is met, it gives warmth back tenfold.`,
-      `Anger here is loud and short. This Mars may roar when its pride is hurt, then forgive fast. The Moon's sign shapes the feelings. A water Moon adds tenderness and helps this Mars feel others' pain. An earth Moon steadies the moods. Saturn on Mars can make it fear looking foolish, while Jupiter in good aspect adds a sunny, forgiving nature.`,
+      `A teenager at a piano recital bows after a hard piece while the room claps. The glow in their chest lasts for days. That is how a developed Leo Mars feels when its effort is seen. Inside, this Mars has a warm, proud heart. It needs to feel that its work matters and that the people it loves are proud of it. When that need is met, it gives warmth back tenfold.`,
+      `Anger here is loud and short. This Mars may roar when its pride is hurt, then forgive fast. Where your Moon sits counts too. A water Moon adds tenderness and helps this Mars feel others' pain. An earth Moon steadies the moods. Saturn on Mars can make it fear looking foolish, while Jupiter in good aspect adds a sunny, forgiving nature.`,
       `In the early twenties these feelings may swing with praise and criticism. Through the thirties the developed side often learns to feel proud of itself without needing applause. By the fifties many have a calm, steady confidence. Within the next few days, write down three things you did this month that you are proud of, and read the list out loud.`,
     ],
     actions: [
@@ -56,7 +56,7 @@ export const MARS_IN_LEO: PlacementCopy = {
   },
   strained: {
     overview: [
-      `Undeveloped, Mars in Leo can let pride run the show. Picture a group project at work. The team pulls together a great pitch, and the boss praises a coworker for one idea. The person with this Mars goes silent, then later reminds everyone who did most of the slides. Credit matters too much. This Mars may sulk when overlooked, dig in to save face or turn small slights into big dramas.`,
+      `Undeveloped, Mars in Leo can let pride run the show. Take a group project at work. The team pulls together a great pitch, and the boss praises a coworker for one idea. The person with this Mars goes silent, then later reminds everyone who did most of the slides. Credit matters too much. This Mars may sulk when overlooked, dig in to save face or turn small slights into big dramas.`,
       `As a guest in the Sun's sign, this Mars can feel lost when the Sun is weak in the chart, and it may chase praise to fill the gap. Saturn in hard aspect can make it terrified of looking foolish, so it overcompensates with bravado. A Jupiter square can inflate the ego and the gestures. In the 1st house, the need to be seen shows in every move. In the 10th, it may clash with bosses over who gets credit.`,
       `In the early twenties the undeveloped side may show as showing off or picking fights to look tough. Through the thirties it can look like bossiness at work or at home. By the fifties it may harden into a sense of being underappreciated. The way back starts with sharing the light. Pick a day this week to give credit to someone else for an idea, out loud.`,
     ],
@@ -87,7 +87,7 @@ export const MARS_IN_LEO: PlacementCopy = {
     ],
     actions: [
       `At a kids' baseball game, the person with this Mars argues loudly with the umpire over a call, in front of the whole crowd. The child on the field looks mortified. Undeveloped, this Mars can turn small things into big dramas and refuse to back down to save face. It may also take risks to look brave, like a dangerous stunt on a dare.`,
-      `Old medical astrology gave Leo the heart and spine, and people with this Mars may feel stress there, as a racing heart or back pain. Saturn in hard aspect can add tension in the upper back. A Jupiter square may lead to overdoing it at the gym to look strong. In the 1st house, the drama shows in every gesture. In the 12th, it may hide behind a mask of confidence.`,
+      `The heart and spine belong to Leo in the classic body chart, and people with this Mars may feel stress there, as a racing heart or back pain. Saturn in hard aspect can add tension in the upper back. A Jupiter square may lead to overdoing it at the gym to look strong. In the 1st house, the drama shows in every gesture. In the 12th, it may hide behind a mask of confidence.`,
       `In the early twenties the action may be bold and attention seeking. Through the thirties it can show as burnout from always performing. By the fifties many people with this Mars learn to act for joy instead of applause. Over the weekend, do something kind for someone without telling anyone about it, and notice how the good feeling holds even with no audience.`,
     ],
   },
@@ -117,7 +117,7 @@ export const MARS_IN_LEO: PlacementCopy = {
     },
     {
       q: 'How does Mars in Leo work with my Sun or rising sign?',
-      a: `With a fire Sun or rising, the confident drive doubles, and you may seem bold and magnetic. An earth Sun adds patience and practical goals to the warm Mars. An air Sun brings ideas and social energy. A water Sun adds deep feeling, so your heart may show in quieter, more tender ways.`,
+      a: `Fire in the Sun or rising makes this Mars blaze, and you may seem bold and magnetic from the first hello. An earth Sun adds patience and practical goals to the warm Mars. An air Sun brings ideas and social energy. A water Sun adds deep feeling, so your heart may show in quieter, more tender ways.`,
     },
     {
       q: 'What careers suit Mars in Leo?',

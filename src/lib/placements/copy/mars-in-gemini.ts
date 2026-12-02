@@ -19,7 +19,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
   quote: `Mars in Gemini wins the argument three ways before the other person finds their first point.`,
   best: {
     overview: [
-      `Developed, Mars in Gemini is a sharp, nimble mind on a mission. Picture a substitute teacher walking into a rowdy class of fourteen year olds. A boy in the back cracks a joke about her shoes. She laughs, asks him where he learned that line, and two minutes later his joke has become the start of a lesson on persuasive writing. The room is hers. That is this Mars: it turns a challenge into a conversation and wins by being quicker.`,
+      `Developed, Mars in Gemini is a sharp, nimble mind on a mission. A substitute teacher walks into a rowdy class of fourteen year olds. A boy in the back cracks a joke about her shoes. She laughs, asks him where he learned that line, and two minutes later his joke has become the start of a lesson on persuasive writing. The room is hers. That is this Mars: it turns a challenge into a conversation and wins by being quicker.`,
       `As a guest in Mercury's sign, this Mars takes on the host's gifts. A strong Mercury makes the wit even sharper and the speech more precise. A trine from Saturn helps it focus, so the quick mind finishes what it starts. Jupiter in good aspect adds a big, generous curiosity and a talent for teaching. In the 3rd house this Mars feels at home, all errands and chats and clever notes. In the 9th it argues big ideas with real joy.`,
       `In their twenties, people with this Mars often try on many paths, learning a little of everything. By the mid thirties, the developed side tends to find one or two fields where speed and talk are prized, and they shine there. Around fifty, many become the person who explains hard things in plain words. Over the next seven days, pick one question you have been curious about and spend an hour finding the answer.`,
     ],
@@ -45,7 +45,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
     ],
     feelings: [
       `Inside, a developed Gemini Mars feels like a radio scanning many stations, picking up music, news and chatter all at once. Picture someone on a long evening walk with earbuds in, pausing every few blocks to type a note into their phone. By the time they get home, a knot from the day has untangled into words. That is how this Mars processes feelings: by thinking, talking and writing them out.`,
-      `Anger arrives in words first. This Mars may feel a flash of irritation and turn it into a clever line before it even knows why it is upset. The Moon changes the picture. A water Moon adds depth and helps this Mars feel what lies under the words. An earth Moon slows the mind and steadies the mood. Saturn on Mars can make it more careful with speech, while Jupiter adds humor and an easy laugh.`,
+      `Anger arrives in words first. This Mars may feel a flash of irritation and turn it into a clever line before it even knows why it is upset. Your Moon sign tilts this. A water Moon adds depth and helps this Mars feel what lies under the words. An earth Moon slows the mind and steadies the mood. Saturn on Mars can make it more careful with speech, while Jupiter adds humor and an easy laugh.`,
       `In their twenties these feelings can jump fast, with moods shifting by the hour. By the mid thirties people with this Mars often know that talking a problem through with a friend calms them like nothing else. Around fifty, many keep a journal or a trusted friend on speed dial. One experiment for this week: when something bothers you, write three sentences about it before you text anyone.`,
     ],
     actions: [
@@ -56,7 +56,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
   },
   strained: {
     overview: [
-      `Undeveloped, Mars in Gemini scatters. Picture a laptop with twenty three browser tabs open, three half read books on the nightstand and a sourdough starter dying on the counter because the bread project lost its thrill after one loaf. Energy pours out in every direction, so very little gets finished. Words can also turn sharp. A joke lands as a jab, and a debate becomes a way to score points instead of finding the truth.`,
+      `Undeveloped, Mars in Gemini scatters. Look at a laptop with twenty three browser tabs open, three half read books on the nightstand and a sourdough starter dying on the counter because the bread project lost its thrill after one loaf. Energy pours out in every direction, so very little gets finished. Words can also turn sharp. A joke lands as a jab, and a debate becomes a way to score points instead of finding the truth.`,
       `As a guest in Mercury's sign, this Mars borrows Mercury's troubles too. A Mercury under pressure can make the speech rushed or cutting. Saturn in hard aspect may add worry and a habit of overthinking every choice. A Jupiter square can lead to taking on too many projects and promising too much. In the 3rd house the sharp tongue may cause fights with siblings or neighbors. In the 1st, it shows in nervous habits like tapping feet and fast talk.`,
       `In their twenties the undeveloped side can look like constant change: new jobs, new cities, new partners. By the mid thirties it may show as burnout from never resting the mind. Around fifty, some people with this Mars feel they skimmed life instead of diving in. The way back starts with one thing at a time. Before Sunday, close every tab you are no longer reading and finish one small task you left halfway.`,
     ],
@@ -87,7 +87,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
     ],
     actions: [
       `At a family dinner, the person with this Mars plays devil's advocate on every topic, from politics to the best way to cook rice. A sibling finally gets up and leaves the table. Undeveloped, this Mars argues for the fun of it and forgets that others may feel hurt. It may also interrupt, finish people's sentences or talk over them in its rush to get the next idea out.`,
-      `Old medical astrology gave Gemini the hands, arms, lungs and nerves, and people with this Mars may fidget, bite nails or breathe shallowly when stressed. Saturn in hard aspect can add stiff shoulders. A Jupiter square can lead to too much talking and too little doing. In the 3rd house, accidents may happen on short trips when the mind wanders. In the 12th, the restless energy can hide as insomnia.`,
+      `Traditional lore hands Gemini the hands, arms, lungs and nerves, and people with this Mars may fidget, bite nails or breathe shallowly when stressed. Saturn in hard aspect can add stiff shoulders. A Jupiter square can lead to too much talking and too little doing. In the 3rd house, accidents may happen on short trips when the mind wanders. In the 12th, the restless energy can hide as insomnia.`,
       `In their twenties the action may scatter across many hobbies and nights out. By the mid thirties it may show as being busy all the time and tired all the time. Around fifty, many people with this Mars find peace in one physical practice they keep for years. Before the weekend, try one activity that keeps your hands busy and your mind still, like knitting, drawing or kneading bread.`,
     ],
   },
@@ -117,7 +117,7 @@ export const MARS_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'How does Mars in Gemini work with my Sun or rising sign?',
-      a: `With an air Sun or rising, the mental drive doubles, and you may seem chatty and quick. A fire Sun adds boldness, so your words carry more heat. An earth Sun grounds the restless Mars and helps you finish what you start. A water Sun adds feeling, so your words may be gentler and more intuitive.`,
+      a: `An air Sun or rising, like Libra or Aquarius, speeds this Mars up even more, and you may seem chatty and quick. A fire Sun adds boldness, so your words carry more heat. An earth Sun grounds the restless Mars and helps you finish what you start. A water Sun adds feeling, so your words may be gentler and more intuitive.`,
     },
     {
       q: 'What is the best exercise for Mars in Gemini?',

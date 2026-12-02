@@ -19,7 +19,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
   quote: `Mars in Cancer may back away from its own fight, then charge in headfirst for yours.`,
   best: {
     overview: [
-      `Developed, Mars in Cancer is courage wrapped in care. Picture a soft spoken father who has smiled through every school meeting for years. Then he learns his daughter is being bullied, and the school has done little. The next morning he is in the principal's office, calm and clear, with a list of dates and a plan, and he leaves only when the plan is signed. That is this Mars: gentle until someone it loves is hurt, then immovable.`,
+      `Developed, Mars in Cancer is courage wrapped in care. A soft spoken father has smiled through every school meeting for years. Then he learns his daughter is being bullied, and the school has done little. The next morning he is in the principal's office, calm and clear, with a list of dates and a plan, and he leaves only when the plan is signed. That is this Mars: gentle until someone it loves is hurt, then immovable.`,
       `Fall makes the direct punch feel awkward here, and the developed version finds other ways to win. It reads people well and senses what they fear, so it can solve a conflict before it starts. A strong Moon makes this Mars steady and wise. Saturn in good aspect gives it a tough shell and great endurance. Jupiter in contact makes its care generous and wide, reaching past family to friends and strangers. In the 4th house, this Mars builds a home that feels like a fortress of warmth.`,
       `A young adult with this Mars may seem shy about conflict yet fierce in defense of friends. In midlife the developed side often takes charge of a family or a team, the person who keeps everyone fed and safe through hard times. Later on, many become the elder others turn to for comfort and advice. Sometime this week, do one protective act for someone you love, such as fixing a lock or calling a doctor on their behalf.`,
     ],
@@ -56,7 +56,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
   },
   strained: {
     overview: [
-      `Undeveloped, Mars in Cancer turns anger sideways. Picture a sink full of dishes that someone else left. Instead of asking for help, the person with this Mars washes them very loudly, sighing, banging pots, while the roommate watches television in the next room. No words are said, yet the message is clear. This Mars may sulk, guilt trip or go silent instead of saying what it wants, and the anger leaks out in ways that confuse everyone.`,
+      `Undeveloped, Mars in Cancer turns anger sideways. There is a sink full of dishes that someone else left. Instead of asking for help, the person with this Mars washes them very loudly, sighing, banging pots, while the roommate watches television in the next room. No words are said, yet the message is clear. This Mars may sulk, guilt trip or go silent instead of saying what it wants, and the anger leaks out in ways that confuse everyone.`,
       `Fall makes direct action feel unsafe here, so the undeveloped side avoids it. A stressed Moon can make moods swing hard. Saturn in hard aspect may build a shell so thick that nobody gets in. A Jupiter square can lead to smothering care, helping so much that others feel controlled. In the 1st house, moods show on the face for all to see. In the 7th, the sideways anger can wear down a marriage over the years.`,
       `A young adult with this Mars may avoid conflict at all costs, then explode in tears or rage. In midlife, the undeveloped side can show as resentment toward family for all the care it gave without thanks. Later on, it may cling to the past and refuse to let go of old hurts. The way back starts with one direct sentence. In the coming days, ask for one thing you need, plainly, without hints.`,
     ],
@@ -87,7 +87,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
     ],
     actions: [
       `The neighbor's dog barks every morning at six. The person with this Mars complains to their partner, their mother, the mail carrier and three coworkers, yet never once knocks on the neighbor's door. Undeveloped, this Mars avoids direct action. It moves sideways like the crab, hoping the problem will solve itself, and the frustration builds in the meantime. By winter, the barking has become a feud that the neighbor knows nothing about.`,
-      `Old medical astrology gave Cancer the stomach and chest, and people with this Mars may feel stress there, as heartburn or a tight chest. Saturn in hard aspect can add stomach troubles that flare under worry. A Jupiter square may lead to comfort eating. In the 12th house, the avoidance may turn into hiding at home for days. In the 3rd, it may complain to siblings instead of acting.`,
+      `Astrologers have long linked Cancer with the stomach and chest, and people with this Mars may feel stress there, as heartburn or a tight chest. Saturn in hard aspect can add stomach troubles that flare under worry. A Jupiter square may lead to comfort eating. In the 12th house, the avoidance may turn into hiding at home for days. In the 3rd, it may complain to siblings instead of acting.`,
       `A young adult with this Mars may let others make choices for them. In midlife, the undeveloped side can show as frustration that builds over years of avoided talks. Later on, many people with this Mars find relief in finally speaking up. Starting tonight, pick one small problem you have been avoiding and take one direct step toward fixing it.`,
     ],
   },
@@ -117,7 +117,7 @@ export const MARS_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How does Mars in Cancer work with my Sun or rising sign?',
-      a: `With a water Sun or rising, the emotional drive deepens, and you may seem gentle yet fierce when pushed. A fire Sun adds boldness, so you may act more directly. An earth Sun gives the feeling Mars a practical outlet. An air Sun helps you talk about feelings instead of holding them in.`,
+      a: `A Scorpio or Pisces Sun, or a water rising, deepens the emotional drive, and you may seem gentle yet fierce when pushed. A fire Sun adds boldness, so you may act more directly. An earth Sun gives the feeling Mars a practical outlet. An air Sun helps you talk about feelings instead of holding them in.`,
     },
     {
       q: 'What motivates Mars in Cancer?',

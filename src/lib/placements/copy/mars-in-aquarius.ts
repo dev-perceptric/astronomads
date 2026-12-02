@@ -42,7 +42,7 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
     money: [
       'At a community meeting, the developed Aquarius Mars pitches a tool library where neighbors share ladders, drills and lawnmowers. Within a year it has two hundred members and saves everyone money. This placement thinks about money as a shared resource. It earns through new ideas, tech skills and group projects, and it likes to spend on causes and tools that make life better.',
       'It may also invest in the future: green energy, new tech, a friend\'s startup with a clever idea. Mars in the 2nd house turns that into a strong earning drive. Mars in the 8th may bring money through partners or shared ventures. Saturn in aspect teaches careful planning, and Jupiter in aspect can bring windfalls from forward looking bets. Young, it may live simply to fund a cause. In the thick of a career it often earns well from expertise. Later it may give generously.',
-      'This Mars negotiates with data. It shows the numbers and argues for what is fair. Over the weekend, choose one cause you care about and set up a small regular donation or volunteer shift. Watching your money and time do good keeps this Mars satisfied in a way no shopping trip can match.',
+      'This Mars negotiates with data. It shows the numbers and argues for what is fair. Over the weekend, choose one cause you care about and set up a small regular donation or volunteer shift. Watching your money and time do good keeps this Mars satisfied in a way no shopping trip can match. Check in after three months and see what your small amount has helped build.',
     ],
     feelings: [
       'On a quiet night after a long group project, the developed Aquarius Mars glows with pride in what the team built together. Inside, this placement feels most alive when it belongs to something bigger than itself. It processes emotions through the mind first, so it may need time to name what it feels, and it tends to feel things for the group as strongly as for itself.',
@@ -52,7 +52,7 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
     actions: [
       'At an indoor climbing gym on a Wednesday night, the developed Aquarius Mars joins a group of strangers working on the same hard route. They swap tips, cheer each other on and go out for noodles afterward. This Mars likes exercise with a social or inventive twist: team sports, climbing, cycling clubs, new fitness trends, anything with gadgets and data.',
       'It acts by organizing. It starts the petition, builds the website, sets up the group chat for the protest. Mars in the 3rd house makes it a strong writer and speaker for causes. In the 11th it leads networks. Saturn in aspect adds structure and follow through, and Jupiter in aspect widens its reach. Uranus in contact may add sudden bursts of brilliant activity.',
-      'A young Aquarius Mars may join every cause. A mid life version often chooses one and goes deep. An older one may become the respected organizer others turn to. Before the weekend, join or start one group around something you care about, a running club, a repair café, a study circle. Show up for the first meeting.',
+      'A young Aquarius Mars may join every cause. A mid life version often chooses one and goes deep. An older one may become the respected organizer others turn to. Before the weekend, join or start one group around something you care about, a running club, a repair café, a study circle. Show up for the first meeting, even if you only listen. Groups need people who arrive, and this Mars does its best work once it belongs.',
     ],
   },
   strained: {
@@ -67,9 +67,9 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       money: 'Erratic spending on gadgets or causes, and dislike of budgets.',
     },
     love: [
-      'A partner says, "I need you to just hold me tonight." The undeveloped Aquarius Mars responds with a list of practical solutions to the problem that upset them. The partner feels unseen. Love stays in the head. It may struggle to show tenderness and may pull away when a relationship starts to feel too close.',
+      'A partner says, "I need you to just hold me tonight." The undeveloped Aquarius Mars responds with a list of practical solutions to the problem that upset them. The partner feels unseen. Love stays in the head. It may struggle to show tenderness and may pull away when a relationship starts to feel too close. It suddenly needs a lot of time with friends, or a project, or the garage.',
       'It may also leave suddenly, ending things by text after months of hinting through silence. Venus in Aquarius with Mars can double the distance. Saturn in square can add coldness when hurt. Uranus in hard aspect may bring on and off relationships. A partner who gives space and asks gently for warmth helps it stay.',
-      'In youth it may date many people and commit to none. In midlife it may wonder why partners call it distant. Later it often learns that closeness and freedom can live together. In the next few days, when your partner shares a feeling, try saying "That sounds hard" before offering any idea. Let the feeling land first.',
+      'In youth it may date many people and commit to none. In midlife it may wonder why partners call it distant. Later it often learns that closeness and freedom can live together. In the next few days, when your partner shares a feeling, try saying "That sounds hard" before offering any idea. Let the feeling land first. Ideas can wait an hour, and your partner will hear them better once they feel heard.',
     ],
     career: [
       'In a team meeting, the boss announces a new policy. The undeveloped Aquarius Mars objects on the spot, sends a long email to the whole department and refuses to follow the rule until it is changed. It may be right, yet the way it fights burns bridges. Every rule starts to look like an enemy, and every boss like a sparring partner.',
@@ -77,17 +77,17 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       'Fresh out of school it may quit in protest. In midlife it may stay stuck in a role because it refuses to compromise. Later it may realize it could have won more by working with allies. Before your next meeting, find one person who shares your concern and plan together how to raise it: who speaks first, which facts to bring, what small change to ask for. Teamwork wins more battles than lone protest, and it keeps your name off the list of people the boss sighs about.',
     ],
     money: [
-      'Three new gadgets sit in a drawer, each bought because it promised to change everything. The undeveloped Aquarius Mars also gave a large sum to a cause it read about once at midnight. In its undeveloped form money follows sudden ideas. It may resist budgets as too limiting and swing between thrift and wild spending.',
+      'Three new gadgets sit in a drawer, each bought because it promised to change everything. The undeveloped Aquarius Mars also gave a large sum to a cause it read about once at midnight. In its undeveloped form money follows sudden ideas. It may resist budgets as too limiting and swing between thrift and wild spending. One month it lives on rice to fund a project, the next it buys a drone.',
       'Mars in the 2nd house can make money swings louder. Uranus in hard aspect can bring sudden gains and losses. Saturn in aspect can swing it the other way into strict, joyless rules. Young, it may spend on every new tech release. In midlife it may lose money on a risky startup. Later it often learns to plan for both causes and security.',
       'A simple rule helps. Give every big purchase a three day cooling period and research one alternative during it. Pick that amount today and save it as a phone note. Do the same for donations: give to the cause you read about at midnight only after you have checked how it spends its money. Most urges fade, and the ones that remain are often good bets.',
     ],
     feelings: [
-      'After a breakup, the undeveloped Aquarius Mars tells friends it is fine and throws itself into a new project. Three months later, a song in a café brings on sudden tears. Inside, this placement can bury feelings under logic and busyness. It may feel cut off, even from itself, and confuse that numbness with calm.',
+      'After a breakup, the undeveloped Aquarius Mars tells friends it is fine and throws itself into a new project. Three months later, a song in a café brings on sudden tears. Inside, this placement can bury feelings under logic and busyness. It may feel cut off, even from itself, and confuse that numbness with calm. Friends may notice the change long before it does.',
       'Anger may come out as cold sarcasm or lofty superiority. With the Moon in an air sign, it may stay in its head even longer. With the Moon in water, the buried feelings may flood out all at once. Saturn on Mars can freeze it further. Young, the detachment may feel like strength. In the thirties it may cost relationships. Later many learn that feelings are data too.',
       'The body knows what the mind skips. On three evenings this coming week, take a slow walk without music or podcasts and notice what you feel. Name it in one word when you get home and jot it on a sticky note on the fridge. By the end of the week you have a small map of your inner weather. Over time this simple practice helps this Mars bridge head and heart.',
     ],
     actions: [
-      'At a protest, the undeveloped Aquarius Mars argues with its own side about the slogan and leaves before the march begins. The undeveloped rebel may fight everyone, even allies. It can also start many projects with bursts of energy and abandon them when a newer idea arrives.',
+      'At a protest, the undeveloped Aquarius Mars argues with its own side about the slogan and leaves before the march begins. The undeveloped rebel may fight everyone, even allies. It can also start many projects with bursts of energy and abandon them when a newer idea arrives. The garage fills with half built prototypes, and the group chat with plans nobody follows.',
       'It may ignore the body too: skipping sleep, forgetting meals, treating exercise as optional. Mars in the 1st house can make the restlessness visible. Uranus in hard aspect adds sudden changes. Saturn in square can add rigid, joyless routines. Early on it may burn out on causes. In midlife it may drift between projects. Later it may wish it had stayed with one long enough to see it bloom.',
       'Pick one cause and one routine. Pick both today, and tell a friend which ones you chose so someone will ask how it is going. Show up for the cause once a week and keep the routine, such as a daily walk or a set bedtime, for a month. Steady effort lets this Mars change the world in ways its bursts never could.',
     ],
@@ -96,8 +96,8 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
     'Let feelings in. Mars in Aquarius often thinks its way through emotions. Try naming one feeling a day, out loud or in writing, without explaining it. "I feel lonely," "I feel proud." It may seem small, yet it builds a bridge between mind and heart that makes relationships much warmer.',
     'Bend on purpose. Fixed air holds opinions firmly. Once a month, pick one view you hold strongly and look for the best argument against it. Talk with someone who disagrees and listen to understand. You may still keep your view, but the practice keeps your mind truly open, which is what this Mars values most.',
     'Choose allies over enemies. When you want to change something, find one or two people who share your concern before you speak up. Plan together. Movements win when people work together, and this Mars has a gift for bringing people around a shared idea once it stops fighting alone.',
-    'Care for the body. This Mars can live in its head and forget sleep, food and movement. Set a few simple rules, such as a regular bedtime, a walk each day and meals without a screen. A rested body makes the mind sharper and the temper cooler.',
-    'Put your vision to work. Volunteer, organize, invent. A developed Aquarius Mars changes the world one project at a time. Pick one cause and stay with it for a year. Seeing real change from steady effort is deeply satisfying, and it teaches this restless Mars the power of patience.',
+    'Care for the body. This Mars can live in its head and forget sleep, food and movement. Set a few simple rules, such as a regular bedtime, a walk each day and meals without a screen. A rested body makes the mind sharper and the temper cooler. Many people with this placement are surprised how much calmer arguments get after a week of good sleep.',
+    'Put your vision to work. Volunteer, organize, invent. A developed Aquarius Mars changes the world one project at a time. Pick one cause and stay with it for a year. Seeing real change from steady effort is deeply satisfying, and it teaches this restless Mars the power of patience. One cause served for years can change more than ten causes served for a month.',
   ],
   faq: [
     {
@@ -110,7 +110,7 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'What is Mars in Aquarius like in love and sex?',
-      a: 'Curious and open minded. This Mars often starts as a friend and is drawn to an original mind. It enjoys exploring and talking openly about desire. It needs space and equality, and it stays loyal when it feels free to be itself. Warmth grows over time as trust builds.',
+      a: 'Curious and open minded. This Mars often starts as a friend and is drawn to an original mind. It enjoys exploring and talking openly about desire. It needs space and equality, and it stays loyal when it feels free to be itself. Warmth grows over time as trust builds, and a long friendship often turns into its strongest romance.',
     },
     {
       q: 'How does Mars in Aquarius handle anger?',

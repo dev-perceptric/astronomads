@@ -19,7 +19,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
   quote: `Mars in Virgo wins the fight the night before, with a checklist and a sharp pencil.`,
   best: {
     overview: [
-      `Developed, Mars in Virgo is calm skill under pressure. Picture an outdoor wedding where dark clouds roll in an hour before the vows. Guests start to panic. The planner with this Mars has already parked a van behind the barn with two tents, forty umbrellas and a stack of towels. By the time the rain starts, the chairs are under cover and the band is still playing. That is this Mars: it wins because it saw the storm coming.`,
+      `Developed, Mars in Virgo is calm skill under pressure. At an outdoor wedding, dark clouds roll in an hour before the vows. Guests start to panic. The planner with this Mars has already parked a van behind the barn with two tents, forty umbrellas and a stack of towels. By the time the rain starts, the chairs are under cover and the band is still playing. That is this Mars: it wins because it saw the storm coming.`,
       `As a guest in Mercury's sign, this Mars takes on the host's precision. A strong Mercury makes it quick and clear. A trine from Saturn gives it the patience to master any craft, practicing the same move a thousand times. Jupiter in good aspect turns its eye for detail into a talent for teaching others. In the 6th house it finds real joy in daily work. In the 10th it builds a name as the person who gets it right.`,
       `As a student, a person with this Mars may be the one with color coded notes and a study plan. In the busy middle years the developed side often becomes the expert others rely on, the one who catches the error before it costs money. Past fifty, many become master craftspeople or trusted advisors. Tomorrow, pick one messy area of your life, such as a drawer or an inbox, and spend twenty minutes putting it in order.`,
     ],
@@ -45,7 +45,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
     ],
     feelings: [
       `On a Sunday evening, the person with this Mars lines up five glass containers on the counter, each filled with a healthy lunch for the week. As the last lid clicks shut, the mind settles. That is how a developed Virgo Mars finds calm: through order and useful work. Inside, this Mars feels a deep need to be helpful and to make things better. When it can do that, it feels at peace.`,
-      `Anger here often shows up as criticism. This Mars notices what is wrong and wants to fix it. The Moon's sign shapes the feelings. A fire Moon adds warmth and a quicker temper. A water Moon brings tenderness and helps it be gentle. Saturn on Mars can add worry, while Jupiter in good aspect brings a sense of humor about imperfection.`,
+      `Anger here often shows up as criticism. This Mars notices what is wrong and wants to fix it. The Moon adds its own flavor. A fire Moon adds warmth and a quicker temper. A water Moon brings tenderness and helps it be gentle. Saturn on Mars can add worry, while Jupiter in good aspect brings a sense of humor about imperfection.`,
       `As a young adult, a person with this Mars may feel anxious when things are out of place. In the busy middle years the developed side often learns that small routines keep worry away. Past fifty, many find a calm acceptance that life is messy and still good. Try it tomorrow: when you feel stressed, pick one small task you can finish in five minutes, and notice how your mood shifts.`,
     ],
     actions: [
@@ -56,7 +56,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
   },
   strained: {
     overview: [
-      `Undeveloped, Mars in Virgo can turn its sharp eye into a weapon. Picture a coworker who shares a slide deck for feedback. The person with this Mars sends it back with thirty seven comments, from font size to commas, and the coworker feels crushed. Nothing is ever quite good enough. This Mars may nitpick, worry and overwork, and its anger leaks out as criticism of others or of itself.`,
+      `Undeveloped, Mars in Virgo can turn its sharp eye into a weapon. A coworker shares a slide deck for feedback, and the person with this Mars sends it back with thirty seven comments, from font size to commas. The coworker feels crushed. Nothing is ever quite good enough. This Mars may nitpick, worry and overwork, and its anger leaks out as criticism of others or of itself.`,
       `As a guest in Mercury's sign, this Mars borrows Mercury's nerves when Mercury is under pressure. Saturn in hard aspect can tip it into rigid perfectionism and fear of failure. A Jupiter square may make it take on too much work and then feel overwhelmed. In the 1st house, the nervous energy shows in tense shoulders and fast speech. In the 7th, it may criticize a partner without meaning to hurt.`,
       `As a young adult, the undeveloped side may show as anxiety about grades or jobs. In the busy middle years it can look like burnout from trying to do everything perfectly. Past fifty, it may harden into a habit of seeing only what is wrong. The way back starts with kindness to self. Tomorrow, when you notice a flaw, also name one thing that went right.`,
     ],
@@ -87,12 +87,12 @@ export const MARS_IN_VIRGO: PlacementCopy = {
     ],
     actions: [
       `A sprained ankle aches, yet the person with this Mars refuses to skip a single day of their workout plan. A week later the injury is worse. Undeveloped, this Mars can cling to rigid routines even when they hurt. When angry, it may clean the whole house at midnight or reorganize the garage instead of talking about what is wrong.`,
-      `Old medical astrology gave Virgo the gut and the nerves, and people with this Mars may feel stress there, as a nervous stomach or restless legs. Saturn in hard aspect can add tension and stiffness. A Jupiter square may lead to over doing health routines or diets. In the 6th house, overwork can lead to illness. In the 12th, worry may show as poor sleep.`,
+      `Traditional medical astrology files the gut and the nerves under Virgo, and people with this Mars may feel stress there, as a nervous stomach or restless legs. Saturn in hard aspect can add tension and stiffness. A Jupiter square may lead to over doing health routines or diets. In the 6th house, overwork can lead to illness. In the 12th, worry may show as poor sleep.`,
       `As a young adult, a person with this Mars may push too hard in sports or school. In the busy middle years it can show as burnout from rigid schedules. Past fifty, many learn that rest is part of the routine. Before the week ends, plan one full rest day and keep it, even if you feel the urge to work.`,
     ],
   },
   growth: [
-    `The path from the undeveloped side to the developed one starts with "good enough." Mars in Virgo wants everything perfect, and that can slow it down and wear it out. Practice finishing tasks at ninety percent and letting them go. Send the email, hand in the report, serve the meal. Most people will never notice the last ten percent, and you will free up time and energy for what matters.`,
+    `Most of the move from undeveloped to developed comes down to two words: "good enough." Mars in Virgo wants everything perfect, and that can slow it down and wear it out. Practice finishing tasks at ninety percent and letting them go. Send the email, hand in the report, serve the meal. Most people will never notice the last ten percent, and you will free up time and energy for what matters.`,
     `Turn your eye for flaws into a gift. This Mars spots problems fast, and that skill helps others when it is offered with kindness. Before giving feedback, name one thing that works well. Ask if the person wants help before you jump in to fix things. Over time, people will seek out your advice instead of bracing for it. Try the two to one rule this month: two honest compliments for every correction you give.`,
     `Be as kind to yourself as you are helpful to others. This Mars often gives care freely and saves little for itself. Treat your own mistakes the way you would treat a friend's. Keep a list of small wins each day. A gentle inner voice gives this Mars the calm it needs to do its best work. At bedtime, write down a few things you handled well that day, however small, before any list of tasks for tomorrow.`,
     `Move your body to calm your mind. Mars in Virgo stores worry in the gut and nerves, and steady exercise helps release it. Walking, yoga, swimming or gardening can quiet the busy mind. Choose one and do it a few times a week. Notice how your worry drops after you move. Many people with this placement find a daily walk after lunch does more for a nervous stomach than any new diet or supplement.`,
@@ -104,7 +104,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
       a: `It means your drive works through skill, planning and care. You go after goals by preparing well, fixing flaws and working hard. Your anger may come out as criticism. You show love by being helpful and paying attention to details. You do best with clear goals and room to perfect your craft.`,
     },
     {
-      q: 'Can Mars in Virgo have both developed and undeveloped traits?',
+      q: 'Why do I act like both sides of Mars in Virgo?',
       a: `Yes. The same placement carries both. Most people with Mars in Virgo show some of each, often in the same week: a calm, skilled helper one day, a worried critic the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
@@ -117,7 +117,7 @@ export const MARS_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'How does Mars in Virgo work with my Sun or rising sign?',
-      a: `With an earth Sun or rising, the practical drive doubles, and you may seem calm and very capable. A fire Sun adds boldness and speed to the careful Mars. An air Sun brings ideas and a love of talk. A water Sun adds feeling, so your helpful nature may come with deep empathy.`,
+      a: `Pair this Mars with a Capricorn or Taurus Sun, or an earth rising, and the practical drive grows stronger still, so you may seem calm and very capable. A fire Sun adds boldness and speed to the careful Mars. An air Sun brings ideas and a love of talk. A water Sun adds feeling, so your helpful nature may come with deep empathy.`,
     },
     {
       q: 'What jobs suit Mars in Virgo?',
