@@ -67,7 +67,7 @@ export const LILITH_IN_3RD_HOUSE: PlacementCopy = {
       money: 'Contracts signed unread, sibling money feuds and words that cost deals.',
     },
     love: [
-      "At 11 p.m., a couple is fighting by text from two rooms in the same apartment. The person with an undeveloped 3rd house Lilith drafts the perfect cutting reply, edits it twice to make it sharper, and sends it. It wins the argument and wounds the relationship. In its undeveloped form, this placement uses words to stay in control, picking the one line that will hurt most, often aimed at a soft spot learned in a happier moment.",
+      "At 11 p.m., a couple is fighting by text from two rooms in the same apartment. The person with an undeveloped 3rd house Lilith drafts the perfect cutting reply, edits it twice to make it sharper, and sends it. It wins the argument and wounds the relationship. Left undeveloped, this placement uses words to stay in control, picking the one line that will hurt most, often aimed at a soft spot learned in a happier moment.",
       "The silent version is just as hard on love. This person may agree to plans they hate, then complain to friends instead of the partner. Resentment builds behind closed lips until one small thing, a dish left in the sink, sets off a speech that has been waiting for months. A Scorpio cusp on the 3rd keeps the words locked deeper. A Gemini or Sagittarius cusp lets them spill out too soon.",
       "Sibling patterns often repeat in love. If a brother or sister always got the last word, the person may fight to win every argument with a partner, or give up before it starts. The repair is slower talk, which matters more than extra talk. Try writing the angry message in a notes app instead of the chat, then wait an hour. Rewrite it with one sentence about the feeling and one sentence about what you need. Send only that version.",
     ],
@@ -87,17 +87,17 @@ export const LILITH_IN_3RD_HOUSE: PlacementCopy = {
       "The racing mind tends to slow when it gets a safe outlet. Some people find it on long walks with headphones off, others in a journal or a therapist's office. When the loop starts, try naming it out loud: 'I am rehearsing a fight.' Saying the pattern in plain words often takes away half its power, and the other half fades once your body moves for twenty minutes.",
     ],
     actions: [
-      "At the school gate, a parent with this placement leans in and shares a juicy story about another family. By the weekend it has spread across three classes and come back changed. In its undeveloped form, Lilith in the 3rd house can act through gossip, harsh online reviews or late night comments under a stranger's post, words that feel like power in the moment and leave a mess behind.",
+      "At the school gate, a parent with this placement leans in and shares a juicy story about another family. By the weekend it has spread across three classes and come back changed. While it stays undeveloped, Lilith in the 3rd house can act through gossip, harsh online reviews or late night comments under a stranger's post, words that feel like power in the moment and leave a mess behind.",
       "Another undeveloped pattern is scattered action. The mind jumps between ideas so fast that nothing gets finished: seven browser tabs of courses never started, five notebooks each a quarter full. Mutable signs on the cusp make this worse. Fixed signs can swing the other way, into stubborn arguments repeated for years with the same neighbor over the same hedge, each round louder than the last and none of them settled.",
       "The way out is choosing words with care and following them with steps. Before you post, comment or forward a story, ask one plain question: would I say this to their face? If the answer is no, close the app. Then pick one unfinished notebook or course and give it twenty minutes on two evenings, so your mind learns that finishing feels good too.",
     ],
   },
   growth: [
-    "The core work for Lilith in the 3rd house is learning to speak the truth with care instead of with a blade. A simple test helps: before saying something hard, check that it is true, that it is yours to say, and that the timing gives it a chance to land. If all of that holds, say it plainly and briefly. If any part fails, wait. Over a few months, people start to trust your words more, and you start to trust them too.",
+    "With Lilith in the 3rd house, growth means learning to speak the truth with care instead of with a blade. A simple test helps: before saying something hard, check that it is true, that it is yours to say, and that the timing gives it a chance to land. If all of that holds, say it plainly and briefly. If any part fails, wait. Over a few months, people start to trust your words more, and you start to trust them too.",
     "Write every day, even for five minutes. A notebook, a voice memo or a private document gives the wild voice somewhere to go before it reaches the group chat. Many people with this placement find that writing changes their speaking: the sharp edges get filed down on the page, and what comes out loud is clearer. Some go on to share that writing, and some keep it private forever. Both count.",
     "Look at your sibling story with fresh eyes. Who got to talk at the dinner table, and who got hushed? Write a short letter to a brother, sister or cousin that you never send, saying what you wish had been said back then. If you have no siblings, think of the classmates or neighbors who filled that role. Seeing the old pattern often frees your voice in the present.",
     "Practice listening as hard as you talk. Next time someone shares an opinion you dislike, ask two curious questions before giving your view. This is hard for a developed 3rd house Lilith and harder for an undeveloped one. It also makes people far more willing to hear your truth when you do speak, which is the whole point.",
-    "Finally, use your voice for others. Translate for a neighbor, help a friend write a complaint, speak up at a local meeting. Lilith's return every nine years or so, around 27, 35 and 44, often brings a fresh test of courage in speech. Treat each one as a chance to say something you were once afraid to say, in a calmer and clearer way than you could before.",
+    "Finally, lend your voice to someone who needs it. Translate for a neighbor at the pharmacy, help a friend word a complaint, or stand up at a local meeting for the family that never speaks. Speaking for others has a way of steadying your voice for yourself. Over the years, many people with this placement notice that brave sentences come easier each time, until the child who was hushed has become the adult others call when the words matter.",
   ],
   faq: [
     {
@@ -118,7 +118,7 @@ export const LILITH_IN_3RD_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Lilith in the 3rd house bad?',
-      a: "No placement is bad. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. A sharp tongue and a brave voice come from the same source. Undeveloped is a starting point, never a verdict.",
+      a: "No more than any other placement. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. That mix shifts with age, stress, the people around you and the effort you put in. A sharp tongue and a brave voice come from the same source. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'How does Lilith in the 3rd house show at school?',
@@ -130,7 +130,7 @@ export const LILITH_IN_3RD_HOUSE: PlacementCopy = {
     },
     {
       q: 'Does my birth time matter for Lilith in the 3rd house?',
-      a: "Yes. The houses turn with the Earth, so Lilith can change house in about two hours. You need your birth date, exact time and city to find it. A free birth chart from your details shows Lilith in its sign and house together. If your time is a guess, read the house with care, since a small change in time can move it.",
+      a: "Yes, a lot. Lilith's sign comes from the date alone, yet its house depends on where the horizon sat at the moment you were born. That moves fast, so a birth time off by an hour can shift Lilith from the 3rd to the 2nd or the 4th. A time from a birth record is best. If you only know morning or evening, read the house as a hint.",
     },
     {
       q: 'How do I calm a sharp tongue with Lilith in the 3rd house?',

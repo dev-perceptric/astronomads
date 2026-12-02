@@ -20,7 +20,7 @@ export const LILITH_IN_6TH_HOUSE: PlacementCopy = {
   quote: 'Lilith in the 6th house works hard for a life it chose, and walks out on one it never agreed to.',
   best: {
     overview: [
-      "A night shift nurse with a developed 6th house Lilith comes home at 7:30 a.m., pulls the blackout curtains, puts on a sleep mask and switches her phone to silent until three. Her mother calls this lazy. She calls it survival, and she has been well for five years straight. That is the developed form: a daily life built around what the body truly needs, defended calmly against anyone who thinks routine should look the same for everyone.",
+      "A night shift nurse with a developed 6th house Lilith comes home at 7:30 a.m., pulls the blackout curtains, puts on a sleep mask and switches her phone to silent until three. Her mother calls this lazy. She calls it survival, and she has been well for five years straight. Her routine shows the developed side clearly: a daily life built around what the body truly needs, defended calmly against anyone who thinks routine should look the same for everyone.",
       "This placement is also a strong voice for fair treatment. It notices when the new hire is being overloaded, or when the cleaning staff get talked down to. It speaks up, organizes and, when needed, joins a union or files a formal complaint. An earth sign on the 6th cusp makes that advocacy methodical, with notes and dates. A fire sign makes it quick and fearless. Mars in good shape adds grit for the long fight.",
       "Over time, the developed side tends to grow from rebellion into design. Early on, the person may simply hate every job with a strict boss. Later they learn to shape their own work around their energy, perhaps by going freelance or moving into a role with more trust. Look at your last week and mark the two hours when your mind felt sharpest. Guard those same hours next week for the work that matters most.",
     ],
@@ -45,7 +45,7 @@ export const LILITH_IN_6TH_HOUSE: PlacementCopy = {
       "It also spends with health in mind. Good shoes, a solid chair for the home office, regular massages or a gym pass feel like basic upkeep, and the developed person pays for them without guilt. Look at your monthly spending and find one cost that supports your body. If there is none, set aside a small sum for one thing that would make your workday easier on your back, eyes or hands.",
     ],
     feelings: [
-      "Walking home after a long day, the person with a developed 6th house Lilith notices their jaw is clenched and their shoulders are up near their ears. Instead of ignoring it, they stop at a bench, breathe slowly and let the tension drop. Then they ask what caused it. This is the core feeling of the developed side: the body treated as a trusted messenger, and its signals answered with care.",
+      "Walking home after a long day, the person with a developed 6th house Lilith notices their jaw is clenched and their shoulders are up near their ears. Instead of ignoring it, they stop at a bench, breathe slowly and let the tension drop. Then they ask what caused it. The developed side treats the body as a trusted messenger and answers its signals with care.",
       "The emotional life here is steady when the routine is right. Order brings calm, and small daily wins, like a clean kitchen or a finished task list, give real satisfaction. A water sign on the 6th cusp makes feelings show up in the stomach first. Fire makes them show as restlessness. Saturn in a hard aspect can bring a younger self who felt worth only when useful, and the developed adult learns that rest is earned simply by being alive.",
       "Pets often hold a special place in this person's heart. A dog waiting at the door or a cat on the desk gives comfort that people sometimes fail to match, and caring for an animal can calm the restless mind. If you have a pet, spend ten minutes today with no phone, just stroking or playing with them, and notice what happens to your breathing.",
     ],
@@ -67,19 +67,19 @@ export const LILITH_IN_6TH_HOUSE: PlacementCopy = {
       money: 'Unpaid labor, undercharging and spending on health fads.',
     },
     love: [
-      "A partner forgets to take out the trash for the third time this week. The person with an undeveloped 6th house Lilith says nothing, takes it out themselves with loud sighs, then explodes two days later over a cup left on the counter. In its undeveloped form, this placement keeps a silent tally of every chore, and love starts to feel like a job with no pay and no thanks.",
+      "A partner forgets to take out the trash for the third time this week. The person with an undeveloped 6th house Lilith says nothing, takes it out themselves with loud sighs, then explodes two days later over a cup left on the counter. Left undeveloped, this placement keeps a silent tally of every chore, and love starts to feel like a job with no pay and no thanks.",
       "Caretaking can also turn sour. The person may cook, clean and fix things for a partner, then feel invisible when nobody notices. Phrases like 'after all I do for you' creep into arguments. A Virgo or Capricorn cusp on the 6th leans toward perfectionism in the home. A Pisces cusp leans toward self sacrifice. Saturn in a hard aspect can bring a partner who expects to be served.",
-      "Some people with this Lilith avoid love altogether during busy work years, telling themselves there is no time. The work becomes a place to hide from closeness. The way back starts with asking for help directly. Choose one chore you resent doing, and ask your partner or housemate to take it over for a month, without a long speech about fairness.",
+      "Some people with this Lilith avoid love altogether during busy work years, telling themselves there is no time. The work becomes a place to hide from closeness. Asking for help directly breaks the cycle. Choose one chore you resent doing, and ask your partner or housemate to take it over for a month, without a long speech about fairness or a list of past grievances.",
     ],
     career: [
       "A new manager checks timestamps on every email and asks for hourly updates. The person with an undeveloped 6th house Lilith grits their teeth for three months, then sends a sharp resignation letter on a Tuesday afternoon, with no job lined up. In its undeveloped form, this placement clashes hard with micromanagement and can swing from silent suffering to sudden exits that cost more than they should.",
       "Credit theft is another sore spot. A coworker presents the person's analysis as their own, and the person with this Lilith fumes for weeks without saying a word. Or they flip into a public scene in the meeting. An Aries or Leo cusp on the 6th makes these blowups more likely. A Virgo cusp tends toward perfectionism, redoing a slide deck at 2 a.m. until it feels flawless.",
-      "Burnout is the biggest risk of this side. Saturn in a hard aspect makes it chronic, the kind that creeps in over years. Jupiter in a hard aspect makes it a crash after saying yes to everything. A useful habit is to keep a short list each Friday of what you did, what you said yes to, and what you could have said no to. Patterns jump out within a month.",
+      "Burnout is the biggest risk of this side. Saturn in a hard aspect makes it chronic, the kind that creeps in over years. Jupiter in a hard aspect makes it a crash after saying yes to everything. Try a short list each Friday: what you did, what you agreed to, and what you could have turned down. Patterns jump out within a month.",
     ],
     money: [
-      "Every time a coworker calls in sick, the person with an undeveloped 6th house Lilith covers the shift for free, telling themselves it is only once. By the end of the year, it adds up to six unpaid weeks. In its undeveloped form, this placement gives away labor without asking for fair pay, then feels bitter about money it never claimed.",
+      "Every time a coworker calls in sick, the person with an undeveloped 6th house Lilith covers the shift for free, telling themselves it is only once. By the end of the year, it adds up to six unpaid weeks. While it stays undeveloped, this placement gives away labor without asking for fair pay, then feels bitter about money it never claimed.",
       "Health spending can also go astray. The person may buy every new supplement, juice cleanse or fitness gadget in search of a fix for stress that really comes from overwork. A Virgo or Pisces cusp on the 6th makes this pattern more likely. Saturn in a hard aspect can swing it the other way: skipping the dentist and wearing broken shoes to save money for others.",
-      "The way back starts with one clear number. Work out what your time is worth, and write it down. Next time someone asks for extra help, mention that number, even if you then choose to help for free. Saying it out loud reminds both of you that your labor has value. Over a few months, people start asking with more care, and the free favors you do give feel like gifts again instead of debts.",
+      "One clear number changes the pattern. Work out what your time is worth, and write it down. Next time someone asks for extra help, mention that number, even if you then choose to help for free. Saying it out loud reminds both of you that your labor has value. Over a few months, people start asking with more care, and the free favors you do give feel like gifts again instead of debts.",
     ],
     feelings: [
       "In a doctor's office, the person with an undeveloped 6th house Lilith lists symptoms: tight chest, bad sleep, an itchy rash that flares before deadlines. The doctor asks about stress, and the person laughs it off. In its undeveloped form, this placement pushes feelings into the body, where they show up as aches and tiredness that refuse to be ignored. Any lasting symptom deserves real medical care, and stress is worth naming too.",
@@ -87,17 +87,17 @@ export const LILITH_IN_6TH_HOUSE: PlacementCopy = {
       "Harsh diets and strict routines can grow from this place, a way to feel in control when life feels out of control. The body becomes a project to fix instead of a home to live in. Try a gentle check in each evening: put a hand on your stomach and ask how your body feels, then write one word in a notebook.",
     ],
     actions: [
-      "At 2 a.m., the person with an undeveloped 6th house Lilith is redoing a spreadsheet for the fourth time, fixing fonts nobody will notice. Their eyes burn, and the meeting is at nine. In its undeveloped form, this placement acts through perfectionism, using endless tasks to manage a feeling that nothing they do is ever good enough. The work gets polished while the person gets worn thin.",
+      "At 2 a.m., the person with an undeveloped 6th house Lilith is redoing a spreadsheet for the fourth time, fixing fonts nobody will notice. Their eyes burn, and the meeting is at nine. Undeveloped, this placement acts through perfectionism, using endless tasks to manage a feeling that nothing they do is ever good enough. The work gets polished while the person gets worn thin.",
       "The opposite pattern is chaos: no routine at all, cereal for dinner, unopened mail piling up, a calendar full of missed appointments. It can feel like freedom, and it often hides a deep tiredness with rules imposed by others. Cardinal signs on the cusp tend to start routines with fire and drop them fast. Mutable signs tend to drift between systems without ever choosing one.",
-      "The way back is building routines from the inside out. Choose one daily habit that truly makes you feel better, like a morning walk or a set bedtime, and keep it for two weeks. Let everything else stay messy for now. Once one habit feels like yours, add another, and let the structure grow around your real needs, the way a vine finds its own path up a fence.",
+      "Routines built from the inside out tend to stick. Choose one daily habit that truly makes you feel better, like a morning walk or a set bedtime, and keep it for two weeks. Let everything else stay messy for now. Once one habit feels like yours, add another, and let the structure grow around your real needs, the way a vine finds its own path up a fence.",
     ],
   },
   growth: [
-    "The main work for Lilith in the 6th house is building a daily life that serves you, instead of one that only serves others. Start by tracking your energy for a week. Note when you feel sharp, when you drag and what you ate or did beforehand. Use those notes to shape your routine around your body's real rhythm, even if it looks odd to everyone else.",
+    "For Lilith in the 6th house, growth means building a daily life that serves you, instead of one that only serves others. Start by tracking your energy for a week. Note when you feel sharp, when you drag and what you ate or did beforehand. Use those notes to shape your routine around your body's real rhythm, even if it looks odd to everyone else.",
     "Learn to say no at work without guilt. Practice one short sentence, such as 'I can do that next week' or 'That falls outside my role'. Say it calmly and stop talking. People with this placement often fear that a no will cost them their job, yet clear limits tend to earn more respect than endless yeses.",
     "Treat your body as a partner, never a machine. Book the checkup, rest when you are sick and move in ways you enjoy. If stress shows up in your body, take it seriously as a message. Many people with this Lilith feel better within months once they listen to tiredness and pain instead of pushing through.",
     "Look at the helper role you learned as a child. Who did you serve, and who served you? Write down the chores and duties you carried, and notice which ones still shape your adult life. Then pick one duty you can hand back to its rightful owner, whether that is a sibling, a partner or a coworker.",
-    "Finally, find work that respects your nature. That may mean a new job, self employment or simply a better deal in your current role. Lilith's return every nine years or so, around 27, 35 and 44, often brings a work turning point. Treat each one as a chance to ask whether your daily life still feels like your own.",
+    "Finally, find work that respects your nature. That may mean a new job, self employment or simply a better deal in your current role. Write a one page description of your ideal workday, from the moment you wake to the moment you stop, and compare it with your real one. Close the biggest gap first, even by an hour, and keep the page where you will see it every few months.",
   ],
   faq: [
     {
@@ -106,7 +106,7 @@ export const LILITH_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Lilith in the 6th house bad?',
-      a: "No placement is bad. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Burnout and a gift for fair, careful work come from the same root. Undeveloped is a starting point, never a verdict.",
+      a: "It can feel hard, yet it is far from bad. The same placement carries both developed and undeveloped traits, and most people show some of each, sometimes on the same day. The mix shifts with age, stress, the people around you and the effort you put in. Burnout and a gift for fair, careful work come from the same root. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'Is Lilith in the 6th house linked to health problems?',
@@ -134,7 +134,7 @@ export const LILITH_IN_6TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find which house my Lilith is in?',
-      a: "You need your birth date, exact time and city. The houses turn with the Earth, so Lilith can change house in about two hours. A free birth chart from your details shows Lilith in its sign and house together. If your birth time is a guess, read the house with care, since a small change in time can move it.",
+      a: "You can see it in a free birth chart made from your date, time and city of birth. Lilith's house shows next to its sign. Since houses depend on the exact minute, a parent's best guess may put Lilith in the wrong one. Many people find their time on a long form birth certificate. Astronomads uses mean Lilith, so compare charts that use the same version.",
     },
   ],
 };

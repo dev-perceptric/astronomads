@@ -20,7 +20,7 @@ export const LILITH_IN_5TH_HOUSE: PlacementCopy = {
   quote: 'Lilith in the 5th house dances like the neighbors are watching, and keeps dancing.',
   best: {
     overview: [
-      "Karaoke night at a sticky corner bar. Everyone else picks safe songs. The person with a developed 5th house Lilith chooses a huge power ballad, misses half the high notes and sings it with total heart, eyes closed, arms out. By the last chorus, the friends who came only to watch are singing along. That is the developed form: play done full out, without a permission slip, and so contagious that others forget to feel shy.",
+      "Karaoke night at a sticky corner bar. Everyone else picks safe songs. The person with a developed 5th house Lilith chooses a huge power ballad, misses half the high notes and sings it with total heart, eyes closed, arms out. By the last chorus, the friends who came only to watch are singing along. Here is the developed side in a single song: play done full out, without a permission slip, and so contagious that others forget to feel shy.",
       "Its creative voice is bold and personal. When this placement is developed, it makes work that touches nerves: songs about desire, comedy about awkward family holidays, photos of bodies as they really are. Audiences feel the honesty right away. A fire sign on the 5th cusp makes the work loud and theatrical. An earth sign gives it craft and patience, so the honesty shows up in a hand carved chair or a garden that looks a little wild on purpose.",
       "Over a lifetime, the developed side often grows from rebellion into generosity. The teen who painted on their bedroom walls becomes the adult who runs a free art night at the library. Saturn in a smooth aspect can make the creative gift a late bloomer that ripens into real mastery. Find a creative thing you loved at age ten, whether that was clay, drums or comic strips, and give it one hour before the weekend ends.",
     ],
@@ -45,7 +45,7 @@ export const LILITH_IN_5TH_HOUSE: PlacementCopy = {
       "Money from play is a real possibility here. Some people with this placement earn from games, sport, performance or teaching kids, and they treat that income as proof that joy has value. It helps to keep a small fund just for creative risks, separate from bills. Decide on a sum you could lose without pain, label it as your play money, and let yourself spend it without guilt this season.",
     ],
     feelings: [
-      "At one in the morning, paint on both hands and a song on repeat, the person with a developed 5th house Lilith steps back from a canvas and feels a rush of pure, physical joy. Nobody asked for this painting. Nobody needs to see it. This is the core feeling of the developed side: delight as a right instead of a reward, felt in the chest and the fingertips.",
+      "At one in the morning, paint on both hands and a song on repeat, the person with a developed 5th house Lilith steps back from a canvas and feels a rush of pure, physical joy. Nobody asked for this painting. Nobody needs to see it. Delight arrives here as a right instead of a reward, felt in the chest and the fingertips.",
       "The emotional life here is warm and bright, with big laughs and big crushes. A water sign on the 5th cusp makes joy tender, so the person may cry at a beautiful song in a crowded café without embarrassment. Fire makes it explosive and fun. A hard aspect from Saturn can mean joy felt guilty in younger years, and the developed adult learns that pleasure does no harm and needs no excuse.",
       "Pride matters to this placement too, in a healthy form. When the developed person finishes a creative project, they let themselves feel proud, share it with a friend and enjoy the praise without brushing it off. When someone compliments your work this week, practice saying a simple thank you and nothing else, then notice how long the warm feeling lasts.",
     ],
@@ -67,9 +67,9 @@ export const LILITH_IN_5TH_HOUSE: PlacementCopy = {
       money: 'Gambling, splurging on fun to hide sadness, or no joy budget at all.',
     },
     love: [
-      "It is 1 a.m., and the person with an undeveloped 5th house Lilith is swiping through a dating app, a little drunk, looking for a new spark. Last month's crush already feels flat after three dates, because things got steady. In its undeveloped form, this placement falls for the rush of new romance and loses interest when the game ends. Partners feel adored, then dropped, and the person feels lonely in a crowd of options.",
+      "Well past midnight, the person with an undeveloped 5th house Lilith is swiping through a dating app, a little drunk, looking for a new spark. Last month's crush already feels flat after three dates, because things got steady. Left undeveloped, this placement falls for the rush of new romance and loses interest when the game ends. Partners feel adored, then dropped, and the person feels lonely in a crowd of options.",
       "Secret affairs and love triangles can also belong to this side. The forbidden quality of a romance becomes the main attraction, and the person mistakes danger for depth. Mars in a hard aspect raises the heat and the risk. A Scorpio cusp on the 5th makes secrets more tempting. A Capricorn or Virgo cusp tends toward the opposite: a love life kept so careful and controlled that nothing playful can grow.",
-      "Some people with this placement keep romance at arm's length after an early heartbreak or a crush that became family gossip. They may joke through every date or avoid dating at all. The way back starts with honesty about what you want. Write down the kind of love you would choose if nobody would judge it, and read it to one trusted friend before you go on another date.",
+      "Some people with this placement keep romance at arm's length after an early heartbreak or a crush that became family gossip. They may joke through every date or avoid dating at all. Honesty about what you want opens the door again. Write down the kind of love you would choose if nobody would judge it, and read it to one trusted friend before you go on another date.",
     ],
     career: [
       "In an accounting office, a forty year old who once got into art school checks spreadsheets and doodles in the margins of meeting notes. They left the art path after one harsh critique and never went back. In its undeveloped form, Lilith in the 5th house can keep real talent hidden behind a sensible job, with a creative hunger that leaks out as boredom, irritation or sudden daydreams of quitting.",
@@ -77,27 +77,27 @@ export const LILITH_IN_5TH_HOUSE: PlacementCopy = {
       "Creative work done in secret can still grow, as long as it gets some light. Some people with this placement keep a hidden blog, a secret band or a box of short stories for decades. Choose one piece of creative work you are hiding and show it to a single person who has always been kind. One trusted audience is often enough to break the spell.",
     ],
     money: [
-      "On a phone screen late at night, a sports betting app glows with bright colors. The person with an undeveloped 5th house Lilith bets on a game they barely care about, wins twenty dollars and bets it again. By Friday they are down three hundred. In its undeveloped form, this placement can turn play into a money drain, using risk to fill a gap that joy used to fill.",
+      "On a phone screen late at night, a sports betting app glows with bright colors. The person with an undeveloped 5th house Lilith bets on a game they barely care about, wins twenty dollars and bets it again. By Friday they are down three hundred. While it stays undeveloped, this placement can turn play into a money drain, using risk to fill a gap that joy used to fill.",
       "Splurging on fun to cover sadness is another pattern. The person throws a lavish birthday party they can barely afford, or buys concert tickets every month to prove life is exciting. Jupiter in a hard aspect leans toward this big spending. Saturn in a hard aspect leans the other way: no money for fun at all, every purchase justified, and a life that runs like a budget meeting with no laughter.",
       "A healthy money rule for this placement is a joy budget with a ceiling. Decide what you can spend on fun each month, keep it in its own account, and stop when it is empty. If betting or gambling feels hard to control, delete the apps for thirty days and notice what feeling shows up in the space they leave behind.",
     ],
     feelings: [
-      "A free Saturday stretches out with no plans. The person with an undeveloped 5th house Lilith sits on the couch, phone in hand, and nothing feels fun. Friends post photos from a beach. They feel a flat numbness, then a sting of envy. This is the core feeling of the undeveloped side: joy that has gone underground, replaced by a gray mood and a sense that fun belongs to other people.",
+      "A free Saturday stretches out with no plans. The person with an undeveloped 5th house Lilith sits on the couch, phone in hand, and nothing feels fun. Friends post photos from a beach. They feel a flat numbness, then a sting of envy. On the undeveloped side, joy has gone underground, replaced by a gray mood and a sense that fun belongs to other people.",
       "Shame often sits underneath. Maybe pleasure was seen as selfish at home, or the child was mocked for being dramatic. A water sign on the cusp holds this shame close, where it turns into sadness. A fire sign hides it behind loud fun that never quite feels real. A hard aspect from Saturn can make the person feel guilty for every small treat.",
       "The numbness usually lifts with tiny doses of play. Long speeches about joy rarely help. Put on one song you loved at fifteen and dance alone in the kitchen for its full length, even if you feel silly. Do it again the next day. Within a week, many people with this placement notice a small spark coming back, often in the middle of some ordinary chore like folding laundry or waiting for the kettle.",
     ],
     actions: [
       "At a backyard party, the person with an undeveloped 5th house Lilith takes a dare to jump off the shed roof into the pool, missing the deep end by a foot. Everyone cheers, then gasps. In its undeveloped form, this placement acts out risk for attention: dares, stunts and shows of bravado that hide a fear of being ordinary or unseen.",
       "With children, this side can show as pressure on a child to shine in the ways the parent never got to, such as endless auditions or lessons. It can also show as deep mixed feelings about having children at all, often with judgment from family. A Leo cusp on the 5th leans toward living through a child's spotlight. An Aquarius cusp leans toward keeping distance from family life.",
-      "The way back is to swap risky play for safe play that still feels alive. Climbing walls, improv classes, ocean swims with a group or a drum circle can give the body the rush it craves without the cost. Pick one safe thrill this month and plan it with a friend, so the excitement has somewhere good to go and someone to share the story with afterward.",
+      "Swapping risky play for safe play that still feels alive helps a great deal. Climbing walls, improv classes, ocean swims with a group or a drum circle can give the body the rush it craves without the cost. Pick one safe thrill this month and plan it with a friend, so the excitement has somewhere good to go and someone to share the story with afterward.",
     ],
   },
   growth: [
-    "The core work for Lilith in the 5th house is reclaiming joy as a basic need. Start with small daily play: a song in the car, ten minutes of doodling, a silly game with a child or a pet. Treat these moments as seriously as brushing your teeth. Joy that gets regular practice grows stronger, and the urge to chase big, risky thrills tends to shrink.",
+    "Reclaiming joy as a basic need is the heart of the work with Lilith in the 5th house. Start with small daily play: a song in the car, ten minutes of doodling, a silly game with a child or a pet. Treat these moments as seriously as brushing your teeth. Joy that gets regular practice grows stronger, and the urge to chase big, risky thrills tends to shrink.",
     "Make something with your hands every week, even if it is bad. Write a terrible poem, bake a lopsided cake, film a goofy video. The point is to separate making from judging. Many people with this placement were judged too early, so the inner critic shows up the moment they create. Let it talk, and keep making anyway.",
     "Look honestly at your love patterns. Write down the last few romances and how each one began and ended. Notice whether you chase new sparks, avoid steady love or hide from romance altogether. Choose one small change for the next relationship, such as staying through the boring third month or saying what you want on the first date.",
     "Set clear limits around risk. Decide what kinds of bets, stunts or spending are fine for you, and write them down. A simple rule, such as never gambling money meant for bills, protects the fun. Play feels better when you know you can afford it, and the developed side of this Lilith loves risks that come with a safety net.",
-    "Finally, share your joy. Teach a child to paint, host a game night, play music for friends. Lilith's return every nine years or so, around 27, 35 and 44, often brings a creative or romantic turning point. Treat each one as a chance to ask whether you are playing for real, or still waiting for permission.",
+    "Finally, share your joy. Teach a niece to paint, host a messy game night, play a song for friends even with shaky hands. Joy grows when it is passed around, and seeing others light up tells the old inner critic that play does good in the world. Keep a short list of the moments this month when you made someone laugh or create, and read it back on a gray day.",
   ],
   faq: [
     {
@@ -110,7 +110,7 @@ export const LILITH_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Lilith in the 5th house bad?',
-      a: "No placement is bad. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. A gift for joy and a pull toward reckless thrills come from the same root. Undeveloped is a starting point, never a verdict.",
+      a: "Placements work like tools, never like curses. The same placement carries both developed and undeveloped traits, and most people show some of both, often in the same week. How much of each shifts with age, stress, the people around you and the effort you put in. A gift for joy and a pull toward reckless thrills come from the same root. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'Does Lilith in the 5th house affect having children?',
@@ -134,7 +134,7 @@ export const LILITH_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find which house my Lilith is in?',
-      a: "You need your birth date, exact time and city. The houses turn with the Earth, so Lilith can change house in about two hours. A free birth chart from your details shows Lilith in its sign and house together. If your birth time is a guess, read the house with care, since a small change in time can move it.",
+      a: "Start with an accurate birth time, since that is what sets the houses. Put it into a free birth chart along with your date and birthplace, and look for Lilith in the list of points. The table shows its sign and its house. If your time is rounded to the hour, check whether Lilith sits near a cusp, because then the true house could easily be the one next door.",
     },
   ],
 };

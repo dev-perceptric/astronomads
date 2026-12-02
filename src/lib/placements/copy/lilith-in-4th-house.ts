@@ -45,7 +45,7 @@ export const LILITH_IN_4TH_HOUSE: PlacementCopy = {
       "Even renters with this Lilith tend to treat home as an investment of the soul. They spend on good bedding, a real table and plants that turn a rental into a den. Spending on home rarely feels wasteful to them, and it rarely is. Take a slow walk through your space and choose one corner that feels unloved. Give it a small budget and an afternoon, and make it yours.",
     ],
     feelings: [
-      "Late at night, the person with a developed 4th house Lilith lies on the living room rug in a home that is finally theirs, listening to the fridge hum and the rain on the window. They feel a deep, physical sense of belonging, the kind they spent years trying to find in other people's houses. This is the core feeling of the developed side: home as an inner state, carried wherever they go.",
+      "Late at night, the person with a developed 4th house Lilith lies on the living room rug in a home that is finally theirs, listening to the fridge hum and the rain on the window. They feel a deep, physical sense of belonging, the kind they spent years trying to find in other people's houses. Home has become an inner state for them, carried wherever they go.",
       "The inner life here runs deep and private. These people often have a rich world inside that few others ever see: memories, dreams, family stories and feelings they turn over like stones. A water sign on the IC makes that world tender and full of memory. Earth makes it steady, a well of calm under stress. Saturn in contact can make it guarded, and the developed person learns to open the door to a few trusted guests.",
       "Many people with this placement make peace with their roots in midlife, often near the fifth return of Lilith to its birth place, around 44. They may visit an old hometown, sort a parent's photos or write down family stories nobody else remembers. The anger softens into understanding without the hurt being erased. Pull out one old family photo and write three sentences about what the person in it might have been carrying.",
     ],
@@ -67,7 +67,7 @@ export const LILITH_IN_4TH_HOUSE: PlacementCopy = {
       money: 'Money tied to family strings, or a home you never let yourself make.',
     },
     love: [
-      "Three years into a relationship, the person with an undeveloped 4th house Lilith hears their partner use the exact tone their mother used, and something in their chest goes cold. Looking back, the signs were there on the first date. In its undeveloped form, this placement often picks partners who echo a difficult parent, then fights the parent through the partner. The home they build starts to look like the one they fled, down to the silences at dinner.",
+      "Three years into a relationship, the person with an undeveloped 4th house Lilith hears their partner use the exact tone their mother used, and something in their chest goes cold. Looking back, the signs were there on the first date. Left undeveloped, this placement often picks partners who echo a difficult parent, then fights the parent through the partner. The home they build starts to look like the one they fled, down to the silences at dinner.",
       "The other pattern keeps partners outside. The person may avoid moving in for years, rarely let a date stay the night or keep their home a private island that nobody else gets to change. A Scorpio or Capricorn IC can make this wall high and hard. An Aquarius IC can make the person float between homes and partners without settling. Saturn in a hard aspect often adds a deep fear that letting someone in means being controlled.",
       "These patterns tend to show most clearly when a couple talks about moving in, marriage or children, the moments when two family histories have to share one roof. Old hurts surface fast. A helpful step is to tell a partner one family pattern you are scared of repeating, in a calm moment, and ask them to point it out kindly if they ever see it. Naming the ghost often keeps it from moving in.",
     ],
@@ -77,12 +77,12 @@ export const LILITH_IN_4TH_HOUSE: PlacementCopy = {
       "Working from home can also tangle things. The kitchen table turns into an office, the office never closes, and the home loses its role as a refuge. People with this placement often need a clear line between work and private life, even in a tiny flat. A simple fix is a ritual that ends the workday: shut the laptop, put it in a drawer and change your shirt.",
     ],
     money: [
-      "Two years after moving in, the person with an undeveloped 4th house Lilith still has boxes stacked in the hallway, a mattress on the floor and bare walls. They pay full rent on a place they never let become a home, as if settling down would be a trap. In its undeveloped form, this placement may spend freely on travel or nights out and almost nothing on the space where it sleeps.",
+      "Two years after moving in, the person with an undeveloped 4th house Lilith still has boxes stacked in the hallway, a mattress on the floor and bare walls. They pay full rent on a place they never let become a home, as if settling down would be a trap. While it stays undeveloped, this placement may spend freely on travel or nights out and almost nothing on the space where it sleeps.",
       "Family money can also come with heavy strings. A parent who pays the rent may expect a key, a say or regular visits. An inheritance may arrive with guilt or a fight among siblings over the old house. Saturn in a hard aspect tends to bring scarcity at home, so the person grows up afraid that the roof could vanish. Jupiter in a hard aspect can bring an easy family cushion that slowly smothers independence.",
       "Some people with this Lilith also spend to fill an empty feeling about home: the perfect sofa, the dream kitchen, a house too big for their needs, bought to finally feel safe. The feeling rarely arrives with the delivery truck. Look at your housing costs next to your sense of home, and ask honestly whether you are paying for comfort or paying to quiet an old fear.",
     ],
     feelings: [
-      "In December, when the shop windows fill with warm family scenes, the person with an undeveloped 4th house Lilith feels a familiar ache. They are homesick, yet the home they miss never quite existed. This is the core feeling of the undeveloped side: a longing for a place of safety that the old house failed to give, mixed with guilt for wanting more than the family could offer.",
+      "In December, when the shop windows fill with warm family scenes, the person with an undeveloped 4th house Lilith feels a familiar ache. They are homesick, yet the home they miss never quite existed. That ache sits at the center of the undeveloped side: a longing for a place of safety that the old house failed to give, mixed with guilt for wanting more than the family could offer.",
       "Old anger at a parent often sits underneath the ache. It may be anger at control, at neglect, at a wildness that frightened the household, or at being asked to grow up too soon. A water sign on the IC holds this anger in, where it turns into sadness or illness. A fire sign lets it out in sudden fights at holiday tables. A hard aspect from Saturn can make the anger feel too dangerous to touch at all.",
       "These feelings often grow louder when a parent ages or dies, since the hope of a better childhood finally has to be let go. Grief and relief can arrive together, which confuses people. A useful practice is to write a letter to your younger self, in the room where you felt most alone as a child, telling them what you know now. Keep it, and read it at the next family gathering.",
     ],
@@ -93,11 +93,11 @@ export const LILITH_IN_4TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The main work for Lilith in the 4th house is building a home that fits who you are now, instead of who your family needed you to be. Start small and physical. Hang art you love even if it shocks visitors. Put a lock on a door. Cook the dish you were never allowed to make. Each choice tells the old family voice, kindly and firmly, that this house runs on new rules.",
+    "Building a home that fits who you are now, instead of who your family needed you to be, sits at the center of this placement. Start small and physical. Hang art you love even if it shocks visitors. Put a lock on a door. Cook the dish you were never allowed to make. Each choice tells the old family voice, kindly and firmly, that this house runs on new rules.",
     "Look honestly at your family story. Draw a simple family tree and mark the people who broke rules, left town or carried a secret. Many people with this placement find they are part of a long line of wild ones nobody talked about. Seeing yourself in that line can turn shame into a sense of belonging, and it often explains feelings you could never place.",
     "Set boundaries with relatives in clear, calm words. You might agree to visit for one day instead of three, or leave a dinner when a certain topic comes up. Practice the sentence in advance and say it gently. Most families adjust faster than expected once the boundary is steady, and the visits that remain often feel warmer.",
     "Build chosen family on purpose. Friends, neighbors and mentors can give the warmth a birth family held back. Start a small tradition, such as a monthly dinner or a yearly trip, and keep it going. Over time it becomes a root system of its own, strong enough to hold you when old family wounds open.",
-    "Finally, remember that the 4th house is also about the end of life, the place where things return to the ground. Many people with this Lilith find deep peace later on by caring for family stories, gardens or old homes. Lilith's return every nine years or so, around 27, 35 and 44, often brings a fresh look at home. Treat each one as a chance to ask whether your home still feels like yours.",
+    "Finally, remember that the 4th house is also about the end of life, the place where things return to the ground. Many people with this Lilith find deep peace later on by caring for family stories, gardens or old homes. Keep a small box of family things you choose to carry forward, and let go of the rest without guilt. What goes in the box is an inheritance picked by you, and that choice is the wild self finally at home.",
   ],
   faq: [
     {
@@ -114,7 +114,7 @@ export const LILITH_IN_4TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Lilith in the 4th house bad?',
-      a: "No placement is bad. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Old family wounds and a gift for building a true home come from the same place. Undeveloped is a starting point, never a verdict.",
+      a: "Astrology has no bad placements, only lessons and gifts. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Old family wounds and a gift for building a true home come from the same place. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'What if Lilith is close to my IC?',
@@ -130,7 +130,7 @@ export const LILITH_IN_4TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find which house my Lilith is in?',
-      a: "You need your birth date, exact time and city. The houses turn with the Earth, so Lilith can change house in about two hours. A free birth chart from your details shows Lilith in its sign and house together. If your birth time is a guess, read the house with care, since a small change in time can move it.",
+      a: "Make a free birth chart with your date, time and place of birth. Lilith appears as a small crescent over a cross, and the chart tells you which house it sits in. Because houses come from the turning Earth, your birth time decides the house. A guess that is off by even an hour can change it, so look for the time on official papers if you can.",
     },
     {
       q: 'Does Lilith in the 4th house affect how I parent?',

@@ -67,7 +67,7 @@ export const LILITH_IN_2ND_HOUSE: PlacementCopy = {
       money: 'Hoarding and splurging in turns, with shame running underneath.',
     },
     love: [
-      "After a loud fight, a person with an undeveloped 2nd house Lilith buys their partner an expensive watch instead of saying sorry. The gift is lovely, and it also carries a hook: see how much I give. In its undeveloped form, this placement can turn money into a tool for keeping love in place. The opposite version also happens: a partner pays for everything, and the person with this Lilith stays long after the love has gone because the apartment is warm.",
+      "After a loud fight, a person with an undeveloped 2nd house Lilith buys their partner an expensive watch instead of saying sorry. The gift is lovely, and it also carries a hook: see how much I give. Left undeveloped, this placement can turn money into a tool for keeping love in place. The opposite version also happens: a partner pays for everything, and the person with this Lilith stays long after the love has gone because the apartment is warm.",
       "Taste and touch can turn into a contest too. The person may feel jealous when a partner spends money on friends or pleasures of their own, or they may hide purchases in the trunk of the car. A Scorpio or Capricorn cusp on the 2nd house tends toward control. A Pisces or Libra cusp tends toward giving too much and resenting it later. Saturn in a hard aspect often brings a partner who uses money to keep score.",
       "Money tangles in love often stay hidden until a big moment drags them into the light: moving in, a wedding, a divorce, or writing a shared will. Then old scores come out, sometimes decades old. The repair begins small. The next time you reach for your wallet to fix a mood with a partner, pause and say the mood instead, even awkwardly. 'I feel scared you will leave' lands better than a gift with a hook in it, and it costs nothing at all.",
     ],
@@ -97,7 +97,7 @@ export const LILITH_IN_2ND_HOUSE: PlacementCopy = {
     "Next, separate worth from wealth. Write two lists: what you are good at, and what you earn. Notice where the lists match and where they part ways. A developed 2nd house Lilith knows its value first and then asks the world to pay for it. Raise one price or ask for one raise in the next three months, and rehearse the sentence until it sounds boring.",
     "Pleasure needs practice too. Plan one small sensual treat each week with no reason attached: a ripe mango eaten over the sink, a long shower, an hour with a record playing. If guilt shows up, let it sit beside you and keep going. Over time, the body learns that enjoying life is safe, and the urge to splurge in secret fades.",
     "Look at the money stories you inherited. Ask an older relative how money was handled when they were young: who held it, who asked for it, what was said at the kitchen table. Many people with this placement discover that their shame belonged to someone else first. Seeing that clearly lets you keep the useful habits and set down the rest.",
-    "Finally, build your own cushion, however small. A separate account in your name alone gives Lilith the freedom it craves without drama or secrecy. Add to it on the same day each month, even when the amount is tiny, and watch it grow. Lilith returns to its birth place every nine years or so, around 27, 35 and 44, and each return makes a natural moment to ask whether your money still reflects what you value most.",
+    "Finally, build your own cushion, however small. A separate account in your name alone gives Lilith the freedom it craves without drama or secrecy. Add to it on the same day each month, even when the amount is tiny, and watch it grow. Once a year, on a date that means something to you, read through what you spent and saved, and ask whether your money still matches what you value most. Adjust one thing, then close the file.",
   ],
   faq: [
     {
@@ -110,7 +110,7 @@ export const LILITH_IN_2ND_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Lilith in the 2nd house bad?',
-      a: "No placement is bad. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and many people with this Lilith feel far richer, in every sense, by midlife.",
+      a: "It is neither good nor bad. The same placement carries both developed and undeveloped traits, and most people show a little of each, often within a single week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and many people with this Lilith feel far richer, in every sense, by midlife.",
     },
     {
       q: 'What does Lilith in the 2nd house mean in relationships?',
@@ -130,7 +130,7 @@ export const LILITH_IN_2ND_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find which house my Lilith is in?',
-      a: "You need your birth date, exact time and city. The houses turn with the Earth, so Lilith can change house in about two hours. A free birth chart from your details shows Lilith in its sign and house together. If your birth time is a guess, read the house with care, since a small change in time can move it.",
+      a: "Enter your birth date, birth time and birthplace into a free chart. The chart lists Lilith with its sign and its house number. The time matters most, because the house cusps move about one degree every four minutes, and Lilith can slip into the next house within a couple of hours. If your time comes from memory, check a birth certificate or a hospital record first.",
     },
     {
       q: 'Does Lilith in the 2nd house change with age?',
