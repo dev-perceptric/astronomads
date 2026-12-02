@@ -22,7 +22,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
   quote: 'With you, ease arrives on its own, like the first warm evening of spring.',
   best: {
     overview: [
-      "When this contact is developed, being together feels like the easiest thing in the world. The Ascendant person wanders into the kitchen in a rumpled shirt, and the Venus person thinks, 'There you are.' No effort is needed to like each other. The two can spend a rainy Saturday doing almost nothing, a jigsaw puzzle here and a nap there, and come out of it feeling closer than before.",
+      "In its developed form, being together feels like the easiest thing in the world. The Ascendant person wanders into the kitchen in a rumpled shirt, and the Venus person thinks, 'There you are.' No effort is needed to like each other. The two can spend a rainy Saturday doing almost nothing, a jigsaw puzzle here and a nap there, and come out of it feeling closer than before.",
       "The trine brings grace to the Ascendant person. Around the Venus person, they move more freely, their jokes land better and their clothes seem to fit right. Friends often notice the Ascendant person looks happier with this partner, even if they struggle to say why. The Venus person's easy approval works like good lighting: it brings out the best in someone without anyone fussing over it.",
       "The developed version adds gratitude to the ease. The pair notice how lucky they are and say so. They plan fun on purpose instead of waiting for it to happen. A couple might keep a list of towns they want to visit on the fridge and cross one off every season. The trine supplies the flow, and their attention keeps it from going still.",
     ],
@@ -54,19 +54,19 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the Ascendant person is simply a joy to be around. You like how they look, how they move and how they handle the world. Very little about them grates. You might find yourself smiling at them across a crowded backyard at a family reunion for no reason other than that they are there, being themselves, holding a paper plate and telling a story.",
       "You also feel that your love lands well. Your compliments seem welcome, your gifts get used and your plans get a happy yes. That makes loving feel natural, almost effortless. Many Venus people with this trine say this relationship taught them how good love can feel when it flows, after earlier bonds that felt like hard work every single day.",
-      "Your part is to keep noticing. Because it all feels so easy, you may start to take the Ascendant person for granted. Keep naming what you enjoy about them, out loud and in detail. Plan the trip, buy the tickets, leave the note on the bathroom mirror. Your effort turns a pleasant flow into a deep and lasting delight that both of you can feel.",
+      "Keep noticing. Because it all feels so easy, you may start to take the Ascendant person for granted. Keep naming what you enjoy about them, out loud and in detail. Plan the trip, buy the tickets, leave the note on the bathroom mirror. Your effort turns a pleasant flow into a deep and lasting delight that both of you can feel.",
     ],
     forB: [
       "For the Ascendant person, the Venus person makes you feel graceful. Around them you feel attractive without trying. You move more freely, laugh more easily and feel more like yourself. You might notice you stand taller in photos taken with them, because you feel liked just as you are, even on a day when your hair refused to cooperate.",
       "You also enjoy the Venus person's taste and company. They bring beauty and fun into your days without fuss. A simple dinner becomes a small celebration with candles on a weeknight, and a trip to a new city becomes an adventure with a map neither of you can read. You may find you are more open to new experiences with them than with anyone else.",
-      "Your part is to give back in kind. The Venus person's warmth flows to you so easily that you might forget to return it. Tell them what you love about their style and their care. Make some of the plans yourself, even small ones. The trine works both ways, and it grows richest when both people feed it with attention and thanks.",
+      "Give back in kind. The Venus person's warmth flows to you so easily that you might forget to return it. Tell them what you love about their style and their care. Make some of the plans yourself, even small ones. The trine works both ways, and it grows richest when both people feed it with attention and thanks.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the ease turns into drift. The pair get along so well that they stop trying. Evenings blur into television and takeout. Neither is unhappy, yet the spark grows dim. A couple might realize, sitting across from each other at their usual Friday pizza place, that they have run out of new things to say and have been ordering the same pie for years.",
+      "The undeveloped trine lets ease slide into drift. The pair get along so well that they stop trying. Evenings blur into television and takeout. Neither is unhappy, yet the spark grows dim. A couple might realize, sitting across from each other at their usual Friday pizza place, that they have run out of new things to say and have been ordering the same pie for years.",
       "The trine can also make hard topics feel unnecessary. Everything seems fine, so why rock the boat? Money worries, family tension or a growing dream go unspoken because the mood is pleasant. Over time, the unspoken things pile up under the smooth surface, and the bond starts to feel less real to the person carrying the most of them.",
-      "The way back is to add a little effort and honesty. Plan something new together, even something small, like a cooking class or a day trip to a town neither has seen. Make room for real talk at a calm moment. The trine responds quickly to care, and the warmth usually comes back faster than either person expects.",
+      "A little effort and honesty bring it back. Plan something new together, even something small, like a cooking class or a day trip to a town neither has seen. Make room for real talk at a calm moment. The trine responds quickly to care, and the warmth usually comes back faster than either person expects.",
     ],
     lines: {
       attraction: 'Comfort that slips into habit and loses its spark.',
@@ -96,20 +96,20 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the undeveloped side can feel like loving on autopilot. You still like the Ascendant person, yet you stop noticing them. Your compliments get vague and your plans get lazy. You may miss that the Ascendant person feels less seen than before, because on the surface everything between you still looks perfectly fine.",
       "You might also lean on the ease and avoid giving real feedback. If something bothers you, you let it slide to keep the peace. Over time, that silence can build into a slow distance. The Ascendant person may sense it and feel confused, since you seem as pleasant as ever. Saying the small thing early keeps the warmth honest.",
-      "Your move is to wake your Venus up. Look at the Ascendant person with fresh eyes, as if meeting them again at a party. Name something specific you love about them today. Plan something you have never done together. Small efforts from you bring the trine back to full sparkle, and both of you feel the difference within days.",
+      "Wake your Venus up. Look at the Ascendant person with fresh eyes, as if meeting them again at a party. Name something specific you love about them today. Plan something you have never done together. Small efforts from you bring the trine back to full sparkle, and both of you feel the difference within days.",
     ],
     forB: [
       "For the Ascendant person, the undeveloped side can feel like being comfortable and unseen. The Venus person is pleasant, yet the old warmth feels routine. You might dress up for a night out and get only a distracted 'You look nice' from behind a phone. That stings more than you expect, and you may hide the sting with a shrug.",
       "You may also coast. Because the Venus person is so easy to be with, you stop trying to please or surprise them. Your own growth may stall too, since nothing in the bond pushes you. Over time, you may feel a little stuck and blame yourself, when the real issue is that the two of you stopped feeding the flow.",
-      "Your move is to speak up and stir things up. Tell the Venus person you miss being noticed. Suggest a trip or a class. Share a dream you have been holding back for a year. The trine responds quickly to fresh energy, and your effort can bring the spark right back, often within a single good weekend.",
+      "Speak up, and stir things up a little. Tell the Venus person you miss being noticed. Suggest a trip or a class. Share a dream you have been holding back for a year. The trine responds quickly to fresh energy, and your effort can bring the spark right back, often within a single good weekend.",
     ],
   },
   growth: [
-    "The growth path for Venus trine Ascendant is learning to tend an easy gift. The ease between you is real and rare. Plenty of couples would trade a lot for it. The work is keeping it alive with attention, gratitude and a little effort. When both people treat the trine as something precious, it can carry a bond through decades with grace.",
+    "Venus trine Ascendant matures when a pair learn to tend an easy gift. The ease between you is real and rare. Plenty of couples would trade a lot for it. The work is keeping it alive with attention, gratitude and a little effort. When both people treat the trine as something precious, it can carry a bond through decades with grace.",
     "Practice gratitude out loud. Once a week, each person can name one thing they enjoyed about the other. It sounds simple, and it is. Some pairs do it over Sunday dinner; others send a short text before bed. Either way, it keeps the Venus person's admiration fresh and the Ascendant person's sense of being loved strong and current.",
     "Add challenge on purpose. Plan a trip somewhere unfamiliar, take a class neither has tried, or set a shared goal like hiking a long trail by the end of summer. The trine handles new things well, and novelty keeps it bright. Even a new recipe on a weeknight counts as long as both people are learning something.",
     "Make room for hard talks. Ease can hide important feelings. A regular, gentle check in gives worries a safe place to land before they grow. The trine makes these talks easier than in most bonds, so use that gift instead of letting it cover things up. A five minute honest talk can save a five month drift.",
-    "Expect both sides to appear. In a busy or tired season, the drift may return, and that is normal for an easy contact. When you notice the spark fading, treat it as a nudge to plan something new and say something true. The flow between you rarely disappears. It only waits for one of you to open the window again.",
+    "Busy years test every trine. In a tired season, the drift may return, and that is normal for an easy contact. When you notice the spark fading, treat it as a nudge to plan something new and say something true. The flow between you rarely disappears. It only waits for one of you to open the window again.",
   ],
   bySign: [
     "In fire signs, your Venus and their Ascendant both burn bright, like Venus in Sagittarius with a Leo Ascendant, or Venus in Aries with a Sagittarius Ascendant. The ease here is playful and bold. The Venus person loves the Ascendant person's confident energy, and the Ascendant person feels cheered on. These two might grab last minute seats at a ballgame and end up on the big screen, waving and laughing. The risk is restlessness, so some calm evenings at home help balance the fun.",
@@ -153,7 +153,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
       a: 'The ease itself tends to stay. What can fade is the attention both people pay to it. Pairs who keep planning new things and saying thank you often find the trine grows warmer with the years, while pairs who coast may feel it slip into the background.',
     },
     {
-      q: 'We see both the developed and undeveloped sides. Is that normal?',
+      q: 'Can a couple show both sides of the trine?',
       a: 'Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a lovely spontaneous date on Saturday and a lazy, distant Tuesday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
     },
   ],

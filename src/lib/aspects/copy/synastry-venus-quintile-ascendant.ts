@@ -22,7 +22,7 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
   quote: 'Your Venus holds the brush, their Ascendant sits for the portrait, and each sitting turns out a little truer than the last.',
   best: {
     overview: [
-      "When this contact is developed, the Venus person becomes a kind of creative partner for the Ascendant person's look and presence. It shows in small moments. Before a sister's wedding, the Venus person hands over a scarf in a deep green the Ascendant person would never have picked, and every photo from that day looks better because of it. The talent is real, specific and a little uncanny.",
+      "Once developed, this quintile turns the Venus person into a kind of creative partner for the Ascendant person's look and presence. It shows in small moments. Before a sister's wedding, the Venus person hands over a scarf in a deep green the Ascendant person would never have picked, and every photo from that day looks better because of it. The talent is real, specific and a little uncanny.",
       "The quintile rewards practice. The first time the two shop together, it may feel awkward. By the tenth time, they move through a store like a team, the Venus person pulling pieces from the racks and the Ascendant person trying them on with growing trust. Each round sharpens the shared eye. The gift grows with use, the way a pianist's hands grow surer with every scale.",
       "Developed, the contact is a two way creative exchange. The Ascendant person is a willing muse, yet also an artist in their own right, with ideas and taste of their own. The Venus person learns as much as they teach. Together they invent something neither had alone: a style and a way of moving through the world that feels truly theirs, built one choice at a time.",
     ],
@@ -54,19 +54,19 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the Ascendant person is an endless source of inspiration. You see possibilities in how they look and move that others miss. You might spend an afternoon in a fabric store imagining a jacket that would suit them perfectly, already picturing the cut, the lining and the buttons, before you have even decided whether you can sew it.",
       "You also find your own creative skill grows through them. Dressing them, decorating a home with them or photographing them teaches you more about color, shape and light than any class could. Many Venus people with this contact say the Ascendant person helped them discover a talent they never knew they had, and some turn it into work later in life.",
-      "Your part is to keep it a collaboration. Your eye is strong, and you may want to direct everything. Ask for their ideas. Let them lead some days, even when you would choose differently. The best work comes when you treat them as a fellow artist, and that keeps the bond warm and equal instead of turning you into the boss of their closet.",
+      "Keep it a collaboration. Your eye is strong, and you may want to direct everything. Ask for their ideas. Let them lead some days, even when you would choose differently. The best work comes when you treat them as a fellow artist, and that keeps the bond warm and equal instead of turning you into the boss of their closet.",
     ],
     forB: [
       "For the Ascendant person, the Venus person helps you discover your own style. They see something in you that you had trouble seeing yourself. You might look in the mirror after a new haircut they suggested and think, 'Oh, that is who I am.' That moment can feel like coming home to your own face after years of guessing.",
       "You also enjoy being a muse. Being looked at with that much care and creativity feels flattering and fun. You may find yourself more willing to try bold looks or step into the spotlight, knowing the Venus person has your back. Many Ascendant people with this contact say they grew far more confident through it, at work and in public.",
-      "Your part is to bring your own creativity. Share what you like, what you want to try and what feels true to you. The quintile works best as a two way exchange. When you add your ideas, the shared style becomes richer and more truly yours, and the Venus person gets to be surprised by you, which they love.",
+      "Bring your own creativity too. Share what you like, what you want to try and what feels true to you. The quintile works best as a two way exchange. When you add your ideas, the shared style becomes richer and more truly yours, and the Venus person gets to be surprised by you, which they love.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the creative eye turns critical. The Venus person sees what could be better and keeps pointing it out. The Ascendant person begins to feel like a mannequin. Before a dinner party, the Venus person might swap their outfit four times and fuss with their collar, while the Ascendant person stands in the hallway feeling tired and small.",
+      "Undeveloped, the quintile's creative eye turns critical. The Venus person sees what could be better and keeps pointing it out. The Ascendant person begins to feel like a mannequin. Before a dinner party, the Venus person might swap their outfit four times and fuss with their collar, while the Ascendant person stands in the hallway feeling tired and small.",
       "The quintile can also drift into image over substance. The pair become very good at looking good together, yet the deeper connection lags behind. Their photos online are stunning, and their talks at home are thin. Friends admire them from a distance without knowing much about what goes on inside the bond, and the couple may barely know either.",
-      "The way back is to put warmth before craft. When the Venus person praises the Ascendant person as they are, before suggesting any change, and the Ascendant person shares their own ideas freely, the gift becomes playful again. The talent between them is real. It simply needs love underneath it, the way a painting needs a sturdy canvas.",
+      "Warmth before craft is the cure. When the Venus person praises the Ascendant person as they are, before suggesting any change, and the Ascendant person shares their own ideas freely, the gift becomes playful again. The talent between them is real. It simply needs love underneath it, the way a painting needs a sturdy canvas.",
     ],
     lines: {
       attraction: 'Admiration that turns a partner into a project.',
@@ -96,20 +96,20 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the undeveloped side can feel like a constant itch to improve. You see what could be better, and holding back feels hard. You may feel frustrated when the Ascendant person ignores your advice, or guilty when you see them shrink under it. Either way, your gift starts to feel like a burden.",
       "It helps to remember that the Ascendant person is a person first and a muse second. Your eye is a gift, and it is meant to serve love. Ask yourself before each suggestion: 'Will this make them feel more loved, or more judged?' That one question can change the whole feel of the bond within weeks.",
-      "Your move is to praise what you see before you suggest anything. Notice what already works. Say it. Then offer ideas only when asked. Many Venus people who keep to this find the Ascendant person asks for their input more often, because it finally feels safe to hear it. Your eye stays just as sharp, and it starts to feel welcome again.",
+      "Praise what you see before you suggest anything. Notice what already works. Say it. Then offer ideas only when asked. Many Venus people who keep to this find the Ascendant person asks for their input more often, because it finally feels safe to hear it. Your eye stays just as sharp, and it starts to feel welcome again.",
     ],
     forB: [
       "For the Ascendant person, the undeveloped side can feel like being someone's project. You feel seen, yet only in parts. Some days you feel like a doll being dressed for a show. You may start to resent the Venus person's eye, even when their ideas are good, simply because there are so many of them.",
       "You may also lose touch with your own taste. If you always defer to the Venus person, you forget what you like. Shopping alone feels confusing, and you text them photos from the fitting room out of habit. That loss can make you feel smaller over time, even as you look more polished than ever.",
-      "Your move is to reclaim your own style. Pick one outfit, one room or one hobby that is fully yours. Tell the Venus person how their advice feels. Most Venus people with this contact want you to shine, and hearing your voice helps them become a better creative partner instead of a director.",
+      "Reclaim your own style. Pick one outfit, one room or one hobby that is fully yours. Tell the Venus person how their advice feels. Most Venus people with this contact want you to shine, and hearing your voice helps them become a better creative partner instead of a director.",
     ],
   },
   growth: [
-    "The growth path for Venus quintile Ascendant is learning to use a creative gift with love. The talent between you is real and specific. The work is making sure it serves the bond instead of ruling it. When warmth comes first and craft second, the quintile becomes one of the most delightful contacts two people can share.",
+    "Venus quintile Ascendant ripens when the pair use a creative gift with love. The talent between you is real and specific. The work is making sure it serves the bond instead of ruling it. When warmth comes first and craft second, the quintile becomes one of the most delightful contacts two people can share.",
     "Practice the gift on purpose. Plan a creative project together, such as redecorating a room, putting together outfits for a trip or making a photo book of the past year. The quintile grows with use, and shared projects build both skill and closeness. Finish them, too: a completed project gives the pair something to point at and be proud of.",
     "Balance the roles. Let the Ascendant person direct some projects while the Venus person plays the muse. Swapping roles keeps the exchange fair and fresh, and it reminds both people that each has taste and each has presence. The Venus person may find being styled is harder, and more fun, than they thought, and the Ascendant person may reveal an eye nobody had noticed before.",
     "Leave room for the unstyled self. Make a habit of enjoying each other in old clothes, with messy hair, on slow days with nowhere to go. Beauty lives there too. That habit keeps the bond warm under the polish, and it tells the Ascendant person they are loved with or without the finishing touches. A Sunday spent in pajamas, eating toast and doing nothing, counts as part of the craft.",
-    "Expect both sides to show. Quintile gifts often grow over years, and so do the habits around them. In a stressful season, the critique may come back. When it does, return to praise first and ask before advising, and the creative joy usually comes back with it, often stronger than before. A rough patch is a pause in the practice, never the end of the gift.",
+    "Quintile gifts often grow over years, and so do the habits around them. In a stressful season, the critique may come back. When it does, return to praise first and ask before advising, and the creative joy usually comes back with it, often stronger than before. A rough patch is a pause in the practice, never the end of the gift.",
   ],
   faq: [
     {
@@ -145,7 +145,7 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
       a: 'Usually, yes. Quintiles build through use, so pairs who keep making things together often find their shared eye sharper after ten years than after one. The contact also tends to shift from looks toward presence as the pair grow older.',
     },
     {
-      q: 'We see both the developed and undeveloped sides. Is that normal?',
+      q: 'We have good weeks and hard weeks with this. Is that normal?',
       a: 'Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a joyful afternoon making something lovely, then a tense night over a rejected idea. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
     },
   ],

@@ -22,7 +22,7 @@ export const SYNASTRY_VENUS_OPPOSITE_ASCENDANT: AspectCopy = {
   quote: 'Where your chart looks out for a partner, my Venus is already standing there, smiling back.',
   best: {
     overview: [
-      "When this contact is developed, the two people feel like a natural pair. The Ascendant person looks across a friend's dinner table and has the odd thought, 'That is what my partner would look like.' The Venus person, meanwhile, finds the Ascendant person's way of entering a room, quick or careful or bold, completely appealing. Each sees in the other something they have been looking for without quite knowing it.",
+      "A developed opposition makes two people feel like a natural pair. The Ascendant person looks across a friend's dinner table and has the odd thought, 'That is what my partner would look like.' The Venus person, meanwhile, finds the Ascendant person's way of entering a room, quick or careful or bold, completely appealing. Each sees in the other something they have been looking for without quite knowing it.",
       "The opposition creates balance. The Ascendant person brings their own style of meeting the world, and the Venus person brings the grace, taste and warmth that round it out. A blunt person meets a tactful one, or a dreamer meets a planner. Together they cover more ground than either could alone. Friends often say the two make sense as a pair, like salt and pepper on the same tray.",
       "Developed, the polarity turns into teamwork. Each person stays whole and brings their own strengths, so the bond becomes a meeting place instead of a merger. They learn from each other. The Ascendant person picks up some of the Venus person's charm and fairness, and the Venus person picks up some of the Ascendant person's directness. Both grow more complete without losing who they are.",
     ],
@@ -54,19 +54,19 @@ export const SYNASTRY_VENUS_OPPOSITE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the Ascendant person feels like someone you were meant to stand across from. You find their way of meeting the world appealing, and you love bringing your warmth and taste into their life. You may find yourself drawn into partnership with them in many forms: romance, work, even a shared allotment where you plant the flowers and they build the fence.",
       "You also find that your love fills a gap in their life. The Ascendant person seems to want exactly what you offer, whether that is gentleness, beauty or fairness. That makes you feel valued. Many Venus people with this contact say they finally felt like the right partner for someone, instead of always trying too hard to fit a shape that was never theirs.",
-      "Your part is to stay whole. It can be tempting to become only what the Ascendant person needs. Keep your own friends, your own tastes and your own voice. The Ascendant person was drawn to you as a full person, and the bond stays strongest when you keep showing up as one, opinions and all.",
+      "Stay whole. It can be tempting to become only what the Ascendant person needs. Keep your own friends, your own tastes and your own voice. The Ascendant person was drawn to you as a full person, and the bond stays strongest when you keep showing up as one, opinions and all.",
     ],
     forB: [
       "For the Ascendant person, the Venus person looks like the partner you always pictured. Their grace, their style and their manner fit what you hoped to find. Being with them feels right, almost familiar. You may catch yourself thinking, in the middle of a noisy gathering, 'That is my person,' with a sense of calm settling over you.",
       "You also find that they balance you. Where you rush, they slow you down, and where you hold back, they draw you out. Around them, you feel more complete. Many Ascendant people with this contact say the Venus person helped them grow into a fuller, kinder version of themselves, one their old friends barely recognize at first.",
-      "Your part is to see the real person behind the ideal. The Venus person may fit your picture of a partner, yet they have their own needs, moods and flaws. Love them as they are, and let them surprise you. That keeps the bond honest and alive, and it frees them from the job of being perfect for you.",
+      "See the real person behind the ideal. The Venus person may fit your picture of a partner, yet they have their own needs, moods and flaws. Love them as they are, and let them surprise you. That keeps the bond honest and alive, and it frees them from the job of being perfect for you.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the polarity becomes a tug of war. The two feel drawn together, yet each pulls toward their own end. The Ascendant person wants things their way, and the Venus person wants harmony at any cost. One gives too much and the other takes too much, and both feel it. A couple might smile politely for the waiter while a cold argument hums under the table.",
+      "When the opposition stays undeveloped, the polarity becomes a tug of war. The two feel drawn together, yet each pulls toward their own end. The Ascendant person wants things their way, and the Venus person wants harmony at any cost. One gives too much and the other takes too much, and both feel it. A couple might smile politely for the waiter while a cold argument hums under the table.",
       "Projection is the other trap. The Ascendant person may see the Venus person as the perfect partner and then feel let down when they turn out to be human. Or each person may hand over a trait they dislike in themselves: the Ascendant person gives away all their softness, and the Venus person all their edge. The bond then feels lopsided, with each depending on the other for half a personality.",
-      "The way back is to find the middle and take back what you projected. Each person can practice the other's strengths a little: the Ascendant person learning tact, the Venus person learning to say no. When both stand on their own feet, the opposition turns back into a fair and warm partnership, and the tug of war becomes a dance.",
+      "Balance returns when each person finds the middle and takes back what they projected. Each person can practice the other's strengths a little: the Ascendant person learning tact, the Venus person learning to say no. When both stand on their own feet, the opposition turns back into a fair and warm partnership, and the tug of war becomes a dance.",
     ],
     lines: {
       attraction: 'An ideal partner who later feels like a stranger.',
@@ -96,20 +96,20 @@ export const SYNASTRY_VENUS_OPPOSITE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the undeveloped side can feel like disappearing into pleasing. You want harmony so much that you bend to fit the Ascendant person's wishes. You agree to their restaurant, their friends and their plans. Slowly you may lose track of what you want, until someone asks your favorite food and you have to think.",
       "You may also feel the weight of their ideal. The Ascendant person sees you as the perfect partner, and you fear letting them down. Every mood or flaw feels like a crack in the picture. That pressure can make you anxious and less yourself, and you may hide sadness or anger to keep the picture intact.",
-      "Your move is to speak your own mind, kindly and often. Say what you want for dinner. Share your real opinion about the film. Let the Ascendant person see the whole of you, flaws included. Most Ascendant people with this contact find they love the real person even more than the picture, and you get to breathe again.",
+      "Speak your own mind, kindly and often. Say what you want for dinner. Share your real opinion about the film. Let the Ascendant person see the whole of you, flaws included. Most Ascendant people with this contact find they love the real person even more than the picture, and you get to breathe again.",
     ],
     forB: [
       "For the Ascendant person, the undeveloped side can feel like losing a dream. The Venus person seemed like the perfect partner, and now they seem flawed or distant. You may feel let down and blame them for changing, when really you are seeing them more clearly than before. That clearer view is a gift, even if it feels like a loss.",
       "You may also lean too hard on them. If they carry all the grace and warmth in the bond, you may stop building those traits in yourself. Then when they are tired or away on a trip, you feel lost and cold. That dependence can make you clingy, or it can make you try to control them so they never leave.",
-      "Your move is to grow your own Venus side. Practice kindness, beauty and fairness in your own life, without waiting for the Venus person to supply it. Then love them as a real person, with moods and needs of their own. The bond becomes freer and warmer for both of you, and far less fragile.",
+      "Grow your own Venus side. Practice kindness, beauty and fairness in your own life, without waiting for the Venus person to supply it. Then love them as a real person, with moods and needs of their own. The bond becomes freer and warmer for both of you, and far less fragile.",
     ],
   },
   growth: [
-    "The growth path for Venus opposite Ascendant is learning to be two whole people in one partnership. The pull between you is strong and real. The work is keeping both ends of the axis healthy, so neither person disappears and neither carries the whole load. A bond like that can stand for a lifetime, and it often becomes the steady center that friends and family lean on too.",
+    "Venus opposite Ascendant asks for two whole people in one partnership. The pull between you is strong and real. The work is keeping both ends of the axis healthy, so neither person disappears and neither carries the whole load. A bond like that can stand for a lifetime, and it often becomes the steady center that friends and family lean on too.",
     "Practice each other's strengths. The Ascendant person can borrow some of the Venus person's grace and tact, maybe by being the one who smooths things over at the next family gathering. The Venus person can borrow some of the Ascendant person's directness, maybe by returning a meal that came out wrong. Each small swap makes both people more complete.",
     "Keep the give and take visible. A short weekly talk about who is doing what, who needs what and what feels uneven keeps resentment from building. Use it to trade fairly, never to blame. One week the Venus person takes on the school run, and the next the Ascendant person handles the calls to the landlord.",
     "Keep a life of your own. A hobby, a friend group or a regular evening out alone helps each person stay whole. Bring the stories home and share them over dinner. The bond grows richer when each person has something of their own to bring to the table, and the attraction stays fresher too, because each of you keeps a little mystery to discover.",
-    "Expect both sides to appear. Under stress, the tug of war or the people pleasing may return. That is normal for an opposition. When it does, slow down, restate each other's views and look for the middle again. Each time you find it, the arch between you grows a little stronger, and the next round of tension tends to pass more quickly.",
+    "Stress tips any scale. Under pressure, the tug of war or the people pleasing may return. That is normal for an opposition. When it does, slow down, restate each other's views and look for the middle again. Each time you find it, the arch between you grows a little stronger, and the next round of tension tends to pass more quickly.",
   ],
   bySign: [
     "Aries and Libra form the axis of me and we: Aries pulls toward the self, Libra toward the partner. If your Venus sits in Libra, a sign it rules, and their Ascendant in Aries, you bring grace and fairness to a bold, quick person. If your Venus is in Aries, its detriment, and their Ascendant in Libra, you bring direct passion to someone smooth and diplomatic. Picture one partner haggling hard at a car dealership while the other keeps the salesperson smiling. Each borrows a little of the other's style.",
@@ -155,7 +155,7 @@ export const SYNASTRY_VENUS_OPPOSITE_ASCENDANT: AspectCopy = {
       a: 'Yes. Early on it often feels like finding a missing half. Over time, the healthiest pairs grow each other\'s traits in themselves, so they feel less like halves and more like two whole people. Pairs who skip that growth may find the tug of war gets louder with age.',
     },
     {
-      q: 'We see both the developed and undeveloped sides. Is that normal?',
+      q: 'Is it normal to feel both sides of this opposition?',
       a: 'Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a beautifully fair talk on Sunday and a score keeping squabble on Wednesday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
     },
   ],

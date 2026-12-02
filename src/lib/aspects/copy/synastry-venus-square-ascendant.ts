@@ -22,7 +22,7 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
   quote: 'Your Venus wants to straighten the picture, and their Ascendant keeps it at its own angle. In time, you both learn to like the tilt.',
   best: {
     overview: [
-      "When this contact is developed, the friction becomes fuel. The Venus person notices everything about the Ascendant person, including the parts that clash with their taste, and finds the clash exciting. Think of someone who has always dated neat dressers falling for a person who wears paint spattered boots to a fancy restaurant. Part of them winces. A bigger part leans in, curious about a life lived by different rules.",
+      "Worked with on purpose, the developed square turns friction into fuel. The Venus person notices everything about the Ascendant person, including the parts that clash with their taste, and finds the clash exciting. Think of someone who has always dated neat dressers falling for a person who wears paint spattered boots to a fancy restaurant. Part of them winces. A bigger part leans in, curious about a life lived by different rules.",
       "The square keeps attraction awake. Easy contacts can settle into habit, yet here something always catches the eye. The Ascendant person changes their hair, takes a new job or shows up with a new opinion, and the Venus person reacts. That reaction, a mix of surprise and interest, keeps the two of them alert to each other years after a softer bond might have gone sleepy on the couch.",
       "Developed, the contact turns honest feedback into a gift. The Venus person can say, 'That color washes you out,' and the Ascendant person can answer, 'Thanks, and I am keeping the coat anyway,' and both laugh. Each widens the other's sense of what looks good. Over time, both end up with broader taste and thicker skin, which serves them well far beyond the relationship.",
     ],
@@ -64,9 +64,9 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, admiration turns into critique. The Venus person sees what they would change and says it, again and again. The Ascendant person begins to feel like a renovation project. A partner might stand behind them at the mirror before a wedding, fixing the collar, then the hair, then sighing at the shoes. Each fix is small. Together they seem to say, 'You fall short as you are.'",
+      "Undeveloped, the square turns admiration into critique. The Venus person sees what they would change and says it, again and again. The Ascendant person begins to feel like a renovation project. A partner might stand behind them at the mirror before a wedding, fixing the collar, then the hair, then sighing at the shoes. Each fix is small. Together they seem to say, 'You fall short as you are.'",
       "The Ascendant person may answer with defiance or with shrinking. Some dig in, wearing the disputed shirt every day out of pure stubbornness. Others give up their own style and dress only to please. Neither feels good. The attraction is still there, yet it gets tangled with resentment, and the pair can swing between hot desire and cold irritation within one afternoon.",
-      "The way back starts with one simple rule: ask before you advise. When the Venus person says, 'Do you want my opinion?' and accepts a no, the pressure drops at once. When the Ascendant person shares how the comments feel, the Venus person usually softens. The friction can then go back to being lively instead of hurtful, which is where it belongs.",
+      "Repair starts with one simple rule: ask before you advise. When the Venus person says, 'Do you want my opinion?' and accepts a no, the pressure drops at once. When the Ascendant person shares how the comments feel, the Venus person usually softens. The friction can then go back to being lively instead of hurtful, which is where it belongs.",
     ],
     lines: {
       attraction: 'Desire mixed with a wish to change them.',
@@ -105,11 +105,11 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    "The growth path for Venus square Ascendant is learning to love a style you would never have chosen. The Venus person stretches their taste and finds beauty in new places. The Ascendant person learns to stand firm in their own skin while staying open to good ideas. Both come out with bigger hearts and a wider sense of what looks lovely on a real human being.",
+    "This square asks both people to love a style they would never have chosen. The Venus person stretches their taste and finds beauty in new places. The Ascendant person learns to stand firm in their own skin while staying open to good ideas. Both come out with bigger hearts and a wider sense of what looks lovely on a real human being.",
     "Agree on a feedback rule. Many pairs find that asking first works best: the Venus person asks, 'Do you want my take?' before giving it, and accepts a no without sulking. The Ascendant person agrees to say yes now and then, when they really want an outside eye. This one habit can cut the friction sharply within a month or two.",
     "Turn the clash into play. Take turns choosing outfits for a night out, or let each pick a restaurant the other would never try. The square loves action, and playful challenges give its energy somewhere useful to go. The night the Venus person wears the loud shirt the Ascendant person picked can become a favorite story for years.",
     "Praise the difference out loud. The Venus person can say, 'I love that you wear what you like.' The Ascendant person can say, 'Your eye has made me braver.' Naming the gift reminds both people why the friction is worth it. It also turns the square from a sore spot into something the two of you are proud of.",
-    "Expect both sides to show up. In a stressful season, the picking and bristling may return, often around a wedding, a move or a new job. Treat that as a sign to slow down and reset the rules, never as proof the bond is doomed. Pairs who reset a few times usually find each round shorter and gentler than the last.",
+    "Old habits flare under pressure. In a stressful season, the picking and bristling may return, often around a wedding, a move or a new job. Treat that as a sign to slow down and reset the rules, never as proof the bond is doomed. Pairs who reset a few times usually find each round shorter and gentler than the last.",
   ],
   bySign: [
     "In cardinal signs, your Venus and their Ascendant both want to lead, like Venus in Libra square a Capricorn Ascendant, or Venus in Aries square a Cancer Ascendant. Each one starts things in their own way, so clashes come quick. The Venus person may want grace or speed, while the Ascendant person meets the world with caution or ambition. A pair like this might fight all spring over who plans the wedding, then pull off a beautiful day in record time once they split the jobs.",
@@ -152,8 +152,8 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
       a: 'Yes. Squares often come with some of the strongest chemistry in synastry, because the tension keeps both people alert. The clash and the pull come from the same place. What matters is turning the clash into respect, so the pull has something solid to stand on.',
     },
     {
-      q: 'We see both the developed and undeveloped sides. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a playful, loving tease on Monday and a hurtful jab on Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do we swing between the developed and undeveloped sides?',
+      a: 'That swing is normal. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a playful, loving tease on Monday and a hurtful jab on Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };

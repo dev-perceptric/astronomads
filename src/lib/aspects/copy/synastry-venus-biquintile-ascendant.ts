@@ -22,7 +22,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
   quote: 'Some beauty takes years to show. Your Venus saw it on the first day and waited.',
   best: {
     overview: [
-      "When this contact is developed, the Venus person sees the Ascendant person's beauty before anyone else does, and keeps seeing it. Picture two people who met in a college library, one of them lanky and unsure in a borrowed sweater. The Venus person thought, 'There is something lovely there.' Twenty years later, at a reunion, old classmates do a double take at how striking the Ascendant person has become. The Venus person just smiles.",
+      "The developed bi-quintile lets the Venus person see the Ascendant person's beauty before anyone else does, and keep seeing it. Picture two people who met in a college library, one of them lanky and unsure in a borrowed sweater. The Venus person thought, 'There is something lovely there.' Twenty years later, at a reunion, old classmates do a double take at how striking the Ascendant person has become. The Venus person just smiles.",
       "The bi-quintile works on a long clock. Its gifts unfold through years of shared living, small kindnesses and patient admiration. A couple may only notice it in hindsight, flipping through an album and seeing how both have grown more graceful in each other's company, photo by photo. What looked ordinary at the time turns out to have been a slow, steady blooming that neither person could have rushed.",
       "Developed, the contact brings a deep, unusual kind of appreciation. The Venus person loves the Ascendant person's quirks, the very traits others found odd, like a honking laugh or a habit of humming in elevators. The Ascendant person feels that and stops hiding them. Over time, the quirks become part of their charm. The bond rewards patience, and the reward grows richer with each passing year.",
     ],
@@ -54,19 +54,19 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the Ascendant person holds a beauty you feel lucky to see. Others may miss it, yet you notice it every day. You might watch them asleep on the couch after a long shift and feel a rush of tenderness at the curve of their cheek, a sight no one else gets to treasure in quite the same way.",
       "You also feel your taste deepen through them. Loving someone whose beauty is unusual teaches you to look past fashion and find what is truly lovely. Many Venus people with this contact say it changed how they see everyone, making them kinder and more patient with strangers, coworkers and even their own reflection.",
-      "Your part is to keep saying what you see. The Ascendant person may take years to believe you. Tell them anyway, gently and often. Your words help them grow into the person you already see, and that growth is one of the deepest gifts one human can give another. It costs you only the courage to say it out loud.",
+      "Keep saying what you see. The Ascendant person may take years to believe you. Tell them anyway, gently and often. Your words help them grow into the person you already see, and that growth is one of the deepest gifts one human can give another. It costs you only the courage to say it out loud.",
     ],
     forB: [
       "For the Ascendant person, the Venus person sees something in you that others missed. At first, that may feel puzzling or even uncomfortable. Over time, it becomes a source of steady strength. You may stand differently, dress more boldly or speak up more, simply because one person kept believing in your beauty through every awkward phase.",
       "You may also grow into your looks and manner over the years. Many Ascendant people with this contact say they feel more attractive with gray hair than they ever did as teenagers, and they credit the Venus person's patient eye. That slow bloom is the heart of the bi-quintile for you, and it often arrives just when you had stopped expecting it.",
-      "Your part is to let yourself be seen. It can be tempting to deflect the Venus person's admiration with a joke. Accept it instead: say 'thank you' and let it land. The more you allow it, the faster the gift unfolds, and the more the Venus person feels free to keep offering it.",
+      "Let yourself be seen. It can be tempting to deflect the Venus person's admiration with a joke. Accept it instead: say 'thank you' and let it land. The more you allow it, the faster the gift unfolds, and the more the Venus person feels free to keep offering it.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the bi-quintile's slow gift can feel like no gift at all. Early on, the pair may struggle to see why they are together. Friends ask, 'What do you two see in each other?' and neither has a ready answer. The attraction is real, yet hard to name, and that can breed doubt on both sides, especially in the first year.",
+      "While it stays undeveloped, the bi-quintile's slow gift can feel like no gift at all. Early on, the pair may struggle to see why they are together. Friends ask, 'What do you two see in each other?' and neither has a ready answer. The attraction is real, yet hard to name, and that can breed doubt on both sides, especially in the first year.",
       "The Venus person may also keep their admiration to themselves. They see the Ascendant person's beauty, yet never say it. The Ascendant person, never hearing it, feels unseen. Years can pass with a gift unspoken, like a letter written and never mailed. That silence can leave the bond feeling cool, even when the love underneath is warm.",
-      "The way back is patience and speech. Give the bond time, and say what you see. The bi-quintile's gifts ripen slowly, and they ripen faster when both people name them out loud. A pair who start talking about what they admire in each other often find the doubt fading within months, replaced by a growing sense that this odd match is exactly right.",
+      "Patience and speech are the remedy. Give the bond time, and say what you see. The bi-quintile's gifts ripen slowly, and they ripen faster when both people name them out loud. A pair who start talking about what they admire in each other often find the doubt fading within months, replaced by a growing sense that this odd match is exactly right.",
     ],
     lines: {
       attraction: 'A pull that seems unlikely and gets doubted.',
@@ -95,21 +95,21 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Venus person, the undeveloped side can feel like doubt about your own taste. You love the Ascendant person, yet you wonder why. Friends or family may question the match, and you may question it too. That doubt can make you hold back your affection, even when your heart is clear.",
-      "You may also keep your admiration silent, assuming the Ascendant person knows. They often have no idea. Your silence leaves them feeling unseen, even as you treasure them in private. The gap between what you feel and what you say can grow wide without you ever meaning it to.",
-      "Your move is to trust your eye and speak. Tell the Ascendant person what you see, even if it seems odd: 'I love the way you frown when you read.' Your words are the sunlight this slow gift needs. Say one each week, and watch how they change in the light of it.",
+      "You may also keep your admiration silent, assuming the Ascendant person knows. They often have no idea. Your silence leaves them feeling unseen, even as you treasure them in private. The gap between what you feel and what you say can grow wide without you ever meaning it to. One spoken sentence can start to close it.",
+      "Trust your eye and speak. Tell the Ascendant person what you see, even if it seems odd: 'I love the way you frown when you read.' Your words are the sunlight this slow gift needs. Say one each week, and watch how they change in the light of it.",
     ],
     forB: [
       "For the Ascendant person, the undeveloped side can feel like waiting to be seen. You sense the Venus person cares, yet their admiration feels hazy. You may wonder if they truly find you attractive, or if they are settling for less than they want. That doubt can sting for a long time.",
       "You may also brush aside the Venus person's compliments out of old habit. If you were overlooked growing up, praise can feel suspicious. You may deflect or change the subject. That makes the Venus person hesitant to try again, and the silence between you deepens without either one choosing it.",
-      "Your move is to receive. When the Venus person says something kind, pause and take it in. Ask for more: 'What else do you see?' Letting yourself be seen is how the bi-quintile's gift finally reaches you, and it often reaches you faster than you would guess once you stop pushing it away.",
+      "Practice receiving. When the Venus person says something kind, pause and take it in. Ask for more: 'What else do you see?' Letting yourself be seen is how the bi-quintile's gift finally reaches you, and it often reaches you faster than you would guess once you stop pushing it away.",
     ],
   },
   growth: [
-    "The growth path for Venus bi-quintile Ascendant is learning to trust a slow gift. The beauty between you is real, even if it takes time to show. The work is staying patient, speaking your admiration and giving the bond room to ripen. Pairs who do this often say the bond surprised them, in the best way, long after they thought they knew it.",
+    "Venus bi-quintile Ascendant teaches a pair to trust a slow gift. The beauty between you is real, even if it takes time to show. The work is staying patient, speaking your admiration and giving the bond room to ripen. Pairs who do this often say the bond surprised them, in the best way, long after they thought they knew it.",
     "Name what you see. The Venus person can make a habit of telling the Ascendant person one specific thing they find lovely each week. The Ascendant person can practice receiving it without brushing it off. Over months, those words shape how the Ascendant person sees themselves, and over years, they shape how the world sees them too.",
     "Build something slow together. Plant a garden, learn to throw pots or restore an old rocking chair found at a yard sale. Slow, patient projects suit the bi-quintile and let its gifts show through the work. Watching something take shape over months mirrors what is happening between the two of you, and it gives you both proof.",
     "Look back now and then. Old photos, letters or journals reveal how much both have grown. Seeing that growth helps both people trust the bond during dull stretches, when the gift seems to have gone quiet. A yearly evening with an old shoebox of pictures can be one of the most loving rituals this pair keeps.",
-    "Expect both sides to show. Doubt, silence and comparison may return during hard seasons. That is normal for a slow contact. When it happens, speak your admiration again and give it time. The bi-quintile has always worked on a long clock, and it tends to reward the pairs who stay to see what it becomes.",
+    "Old habits can resurface. Doubt, silence and comparison may return during hard seasons. That is normal for a slow contact. When it happens, speak your admiration again and give it time. The bi-quintile has always worked on a long clock, and it tends to reward the pairs who stay to see what it becomes.",
   ],
   faq: [
     {
@@ -145,8 +145,8 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
       a: 'That pattern fits the bi-quintile well. Its gifts tend to unfold over time. As both people grow and practice loving each other, the shared grace becomes clearer. Many couples with this contact say the best years came later.',
     },
     {
-      q: 'We see both the developed and undeveloped sides. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a tender, specific compliment one evening and a long silence the next. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do we feel close one week and distant the next?',
+      a: 'That is normal. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week: a tender, specific compliment one evening and a long silence the next. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
     },
   ],
 };
