@@ -215,6 +215,10 @@ personal planets make it personal). Neptune and Pluto make only some aspects in 
 
 These Neptune and Pluto pages are full natal pages written about those generations, past and future.
 
+When a page names the years a slow planet spent in a sign (Pluto in Scorpio, Neptune in Capricorn), use only the
+"Generational periods" table in `docs/placement-writing.md`, which comes from the Astronomads engine. Never give years
+from memory.
+
 ## Never pages
 
 These can never form in one birth chart, because Mercury stays within 28° of the Sun, Venus within 47° of the

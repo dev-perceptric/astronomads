@@ -87,7 +87,7 @@ export const MOON_SQUARE_SATURN: AspectCopy = {
   growth: [
     'The work of Moon square Saturn is learning to parent yourself kindly. Picture what a good, firm, warm parent would say to you on a hard day. Then say it. Something like, "You are tired. Eat something, then go to bed. The dishes can wait." Over time, that kinder voice starts to sound like your own.',
     'Release feelings in small, regular doses. A weekly long walk, a journal page each night or a standing call with a friend can keep the pressure from building. You are less likely to explode when the steam has somewhere to go. Think of letting a little air out of an overfilled tire, so it never bursts on the highway.',
-    'Give the critic a name, and answer it when it speaks. When it says "you are too much," you might reply, "Thanks, I have it from here." Over time the critic gets smaller and the inner friend gets louder.',
+    'Give the critic a name, and answer it when it speaks. When it says "you are too much," you might reply, "Thanks, I have it from here." Over time the critic gets smaller and the inner friend gets louder. The old voice may always visit now and then. It just stops running the house.',
     'Trust that time is on your side. Moon and Saturn squares often feel hardest in youth and around the Saturn return near age 29. Each decade after that tends to bring more ease. Many people with this aspect say their fifties felt lighter than any years before them.',
   ],
   bySign: [

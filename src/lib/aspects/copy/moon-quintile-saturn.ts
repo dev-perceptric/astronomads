@@ -86,7 +86,7 @@ export const MOON_QUINTILE_SATURN: AspectCopy = {
   },
   growth: [
     'The main lesson for Moon quintile Saturn is that talent needs practice. Pick a craft that lets you shape feeling, like writing or woodwork, and give it a regular slot in your week. Saturn loves a schedule, and quintiles bloom through repetition, so the two work well together.',
-    'Let your work be imperfect for a while. Finish things, share them and learn from the response. Each finished piece teaches more than ten unfinished ones. Your style will come through more clearly with every piece you let go of.',
+    'Let your work be imperfect for a while. Finish things, share them and learn from the response. Each finished piece teaches more than ten unfinished ones. Your style will come through more clearly with every piece you let go of. A finished, flawed song can comfort a friend tonight, while a perfect one that stays in your head helps no one.',
     'Bring your talent into daily life too. Plan a small ritual for a friend on a hard day, or set your table with care on an ordinary Tuesday. This aspect is about giving feelings a home in form, and that can happen in any kitchen as well as any studio.',
   ],
   faq: [

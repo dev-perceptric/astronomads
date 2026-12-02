@@ -48,7 +48,7 @@ export const MOON_TRINE_SATURN: AspectCopy = {
     ],
     actions: [
       'In action, you are patient and thorough. You take on long projects, like building a boat in the garage or learning a language over many years, and you finish them. Small steps are enough for you, as long as they keep coming. The boat does float in the end, and you knew it would.',
-      'You also bring order to emotional moments. At a family crisis, you are the one who makes the calls and remembers to feed everyone. You do it without fuss, so others may barely notice. They just feel better when you walk into the room.',
+      'You also bring order to emotional moments. At a family crisis, you are the one who makes the calls and remembers to feed everyone. You do it without fuss, so others may barely notice. They just feel better when you walk into the room. Weeks later, someone may thank you for a sandwich they barely remember eating.',
     ],
   },
   strained: {
@@ -69,7 +69,7 @@ export const MOON_TRINE_SATURN: AspectCopy = {
     ],
     career: [
       'At work, the strain is coasting on reliability. You do good work with ease, so you may stop learning. A younger coworker with fresh skills can pass you by. Take a class now and then, or ask for a project that scares you a little. Your steadiness is a base to build on.',
-      'You may also carry the load for others. Because you are so dependable, people hand you their messes. You fix them, and they learn little. Let others carry their own share. It builds their strength, and it saves yours for what matters most to you.',
+      'You may also carry the load for others. Because you are so dependable, people hand you their messes. You fix them, and they learn little. Let others carry their own share. It builds their strength, and it saves yours for what matters most to you. Saying "you can handle this one" is a gift too.',
     ],
     money: [
       'With money, playing it safe can mean missing out. You might keep all your savings in a basic account earning almost nothing for years, because investing feels risky. A little learning about long term growth can help. Talk to someone you trust and take one small, careful step.',
@@ -87,7 +87,7 @@ export const MOON_TRINE_SATURN: AspectCopy = {
   growth: [
     'The key with Moon trine Saturn is to use your steadiness on purpose. Pick one long goal that matters to you, like writing a family history or training for a long hike, and give it your patient energy. This trine is built for slow, deep work.',
     'Let people in on your inner life. Share a worry with a friend, even if you have it handled. Tell a partner when you feel sad. People feel closer to you when they see the feelings under the calm, and you may feel lighter for it.',
-    'Add a little change to your life on purpose. Take a trip somewhere new, or rearrange the living room. Small changes keep your steadiness flexible. A good keel lets a boat lean into the wind without tipping over.',
+    'Add a little change to your life on purpose. Take a trip somewhere new, or rearrange the living room. Small changes keep your steadiness flexible. A good keel lets a boat lean into the wind without tipping over. Start with one change a season, and notice how your calm comes along for the ride.',
   ],
   bySign: [
     'In fire signs, the trine turns steady courage into a way of life. Feelings run warm and brave, and Saturn gives them staying power. A Moon in Leo trine Saturn in Sagittarius might coach a kids\' team for twenty seasons, cheering loudly and still enforcing the rules. Saturn is in its fall in Aries, so a Saturn there may need extra patience. The gift is warmth with a backbone. The risk is pride that hides tiredness behind a big smile.',

@@ -53,7 +53,7 @@ export const MOON_BIQUINTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      'Before it ripens, this bi-quintile can make you feel like your gift is invisible. In youth, you may see others shine early while you seem slow. That can bring doubt or envy. The talent is real. It simply runs on a longer clock than most.',
+      'Before it ripens, this bi-quintile can make you feel like your gift is invisible. In youth, you may see others shine early while you seem slow. That can bring doubt or envy. The talent is real. It simply runs on a longer clock than most. Late fruit is often the sweetest on the tree.',
       'You may also get stuck in old sorrow. Your skill with grief can turn into living inside it. An old loss can sit at the center of your life for too long. Mending needs patience and also an end point. At some stage the repair is done, and it is time to use the bowl again.',
       'Some people with this aspect wait too long to start. They tell themselves they are too old or too late. That fear can stop a late bloom before it opens. This aspect is made for late starts. Your timing is part of the gift, so let it be on your side.',
     ],
@@ -86,8 +86,8 @@ export const MOON_BIQUINTILE_SATURN: AspectCopy = {
   },
   growth: [
     'The main lesson for Moon bi-quintile Saturn is to trust your own clock. Your gift grows slowly, and that is fine. Keep practicing your craft, whether it is a trade, an art or the skill of listening well. The rewards will come, often when you least expect them.',
-    'Let go of what is fully mended. Grief and repair are part of your gift, and so is finishing. When a hurt has taught you what it can, set it down. Your hands are then free for something new, and they will find it.',
-    'Share your wisdom. Mentor a younger worker or write down what you have learned. This aspect is built to pass gifts on, and others need what you know. Your hard years can become a map for someone who is just starting out.',
+    'Let go of what is fully mended. Grief and repair are part of your gift, and so is finishing. When a hurt has taught you what it can, set it down. Your hands are then free for something new, and they will find it. Mending well includes knowing the moment to put down the needle.',
+    'Share your wisdom. Mentor a younger worker or write down what you have learned. This aspect is built to pass gifts on, and others need what you know. Your hard years can become a map for someone who is just starting out. One honest conversation can save a younger person a whole year of struggle.',
   ],
   faq: [
     {
