@@ -127,7 +127,7 @@
 .nm-header-trigger[aria-current="page"], .nm-header-trigger[aria-expanded="true"] { background: rgba(0, 0, 0, 0.07); }
 .nm-header-end { justify-content: flex-end; gap: 6px; }
 .nm-header-cart {
-  position: relative; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 40px; border-radius: 30px;
+  position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 40px; border-radius: 30px;
   background: var(--void); color: var(--marble); text-decoration: none; transition: background-color 0.2s;
 }
 .nm-header-cart:hover, .nm-header-cart[aria-current="page"] { background: var(--astral); }
@@ -272,9 +272,16 @@
 }
 @media (max-width: 760px) {
   .nm-root { padding-top: 76px; }
-  .nm-header-bar { height: 56px; padding: 0 8px; }
-  .nm-header-logo svg { height: 22px; }
+  .nm-header-bar { height: 56px; padding: 0 8px; gap: 4px; }
+  .nm-header-logo { padding-inline: 0; }
+  .nm-header-logo svg { height: 18px; }
+  .nm-header-end { gap: 4px; }
+  .nm-header-search { width: 38px; height: 38px; }
+  .nm-header-cart { width: 40px; height: 38px; }
   .nm-header-cta, .nm-header-signin, .nm-account { display: none; }
+}
+@media (max-width: 380px) {
+  .nm-header-logo svg { height: 15px; }
 }
 
 /* Signature footer */
@@ -286,7 +293,65 @@
 .nm-foot-links a { color: var(--marble); text-decoration: none; }
 .nm-foot-links a:hover { text-decoration: underline; }
 
+/* Site search: a round button in the header, and a box over the page */
+.nm-header-search {
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 0; border-radius: 30px;
+  background: rgba(0, 0, 0, 0.05); color: var(--void); cursor: pointer; transition: background-color 0.2s;
+}
+.nm-header-search:hover, .nm-header-search[aria-expanded="true"] { background: rgba(0, 0, 0, 0.1); }
+.nm-header-search svg { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; }
+.nm-search {
+  position: fixed; inset: 0; z-index: 200; display: flex; justify-content: center; align-items: flex-start;
+  padding: clamp(72px, 12vh, 140px) 16px 16px; background: rgba(0, 0, 0, 0.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  animation: nm-search-in 0.18s ease both;
+}
+.nm-search-box {
+  width: min(640px, 100%); max-height: min(560px, calc(100svh - 120px)); display: flex; flex-direction: column;
+  background: var(--marble); color: var(--void); border-radius: 16px; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.06);
+  overflow: hidden; animation: nm-search-up 0.22s ease both;
+}
+.nm-search-field { display: flex; align-items: center; gap: 12px; padding: 0 12px 0 18px; border-bottom: 1px solid rgba(0, 0, 0, 0.08); }
+.nm-search-field svg { flex: none; fill: none; stroke: var(--ash); stroke-width: 1.9; stroke-linecap: round; }
+.nm-search-field input {
+  flex: 1; min-width: 0; height: 60px; border: 0; outline: none; background: none; color: var(--void);
+  font-family: var(--sans); font-size: 18px; letter-spacing: -0.02em;
+}
+.nm-search-field input::placeholder { color: var(--stone); }
+.nm-search-field input::-webkit-search-cancel-button { display: none; }
+.nm-search-close {
+  flex: none; height: 28px; padding: 0 9px; border: 1px solid rgba(0, 0, 0, 0.14); border-radius: 6px; background: none; cursor: pointer;
+  font-family: var(--mono); font-size: 11px; color: var(--ash);
+}
+.nm-search-close:hover { color: var(--void); border-color: rgba(0, 0, 0, 0.3); }
+.nm-search-status { margin: 0; padding: 12px 18px 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ash); }
+.nm-search-list { list-style: none; margin: 0; padding: 0 8px 8px; overflow-y: auto; overscroll-behavior: contain; }
+.nm-search-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 10px 12px; border-radius: 10px; cursor: pointer;
+}
+.nm-search-item[aria-selected="true"] { background: color-mix(in oklch, var(--astral), transparent 90%); }
+.nm-search-item[aria-selected="true"] .nm-search-title { color: var(--astral-ink); }
+.nm-search-title { font-size: 16px; letter-spacing: -0.02em; line-height: 1.25; }
+.nm-search-kind { flex: none; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ash); }
+.nm-search-hint { margin: 0; padding: 10px 18px 16px; font-size: 13px; color: var(--ash); border-top: 1px solid rgba(0, 0, 0, 0.06); }
+@keyframes nm-search-in { from { opacity: 0; } }
+@keyframes nm-search-up { from { opacity: 0; transform: translateY(8px); } }
+@media (max-width: 760px) {
+  .nm-search { padding-top: 12px; }
+  .nm-search-box { max-height: calc(100svh - 24px); }
+  .nm-search-kind { display: none; }
+}
+
+/* An aspect's name links to its article; "Read the meaning" sits under the short reading. */
+.nm-asp-link { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.2s ease; }
+.nm-asp-link:hover, .nm-asp-link:focus-visible { background-size: 100% 1px; }
+.nm-asp-more { display: inline-block; margin-top: 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.nm-asp-more:hover { text-decoration-thickness: 2px; }
+.nm-asp-cell { display: block; color: inherit; text-decoration: none; border-radius: 4px; }
+.nm-asp-cell:hover, .nm-asp-cell:focus-visible { background: color-mix(in oklch, currentColor, transparent 88%); }
+
 @media (prefers-reduced-motion: reduce) {
+  .nm-asp-link, .nm-header-search { transition: none; }
+  .nm-search, .nm-search-box { animation: none; }
   .nm-header a, .nm-header button, .nm-btn, .nm-header-cart { transition: none; }
   .nm-account-menu, .nm-header-sheet, .nm-mega { animation: none; }
   .nm-mega-item, .nm-mega-sign, .nm-mega-card, .nm-mega-product, .nm-header-trigger svg, .nm-sheet-section summary::after { transition: none; }

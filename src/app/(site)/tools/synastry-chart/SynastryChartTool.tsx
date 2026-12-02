@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { synastryAspectHref } from '@/lib/aspects/meta';
 import { useSearchParams } from 'next/navigation';
 import { useMemo, useState } from 'react';
 import ChartWheel from '@/components/ChartWheel';
@@ -99,7 +100,19 @@ export default function SynastryChartTool() {
                   </td>
                   {BODIES.map((c) => {
                     const hit = grid(r.key, c.key);
-                    return <td key={c.key}>{hit ? <span title={`${hit.def.kind}, orb ${degLabel(hit.orb)}`}><Glyph name={hit.def.kind} size={15} color={hit.def.color} weight={2} /></span> : null}</td>;
+                    const href = hit ? synastryAspectHref(r.key, hit.def.kind, c.key) : null;
+                    const mark = hit ? <Glyph name={hit.def.kind} size={15} color={hit.def.color} weight={2} /> : null;
+                    return (
+                      <td key={c.key}>
+                        {hit && href ? (
+                          <Link href={href} className="nm-asp-cell" title={`${hit.def.kind}, orb ${degLabel(hit.orb)}`}>
+                            {mark}
+                          </Link>
+                        ) : hit ? (
+                          <span title={`${hit.def.kind}, orb ${degLabel(hit.orb)}`}>{mark}</span>
+                        ) : null}
+                      </td>
+                    );
                   })}
                 </tr>
               ))}
@@ -122,6 +135,11 @@ export default function SynastryChartTool() {
                 </p>
                 <p className={p.listMeta}>Orb {degLabel(c.orb)}</p>
                 <p style={{ margin: '6px 0 0', fontSize: 18 }}>{SYNASTRY[c.key]?.[c.def.tone]}</p>
+                {synastryAspectHref(c.a, c.def.kind, c.b) && (
+                  <Link href={synastryAspectHref(c.a, c.def.kind, c.b)!} className="nm-asp-more">
+                    Read the meaning
+                  </Link>
+                )}
               </div>
             </li>
           ))}

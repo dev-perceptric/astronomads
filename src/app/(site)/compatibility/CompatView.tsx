@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { synastryAspectHref } from '@/lib/aspects/meta';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { useMemo, useState } from 'react';
 import { Glyph, type SignKey } from '@/components/Glyph';
@@ -143,6 +144,11 @@ function Result({ a, b }: { a: BirthProfile; b: BirthProfile }) {
                   {first(a.name)}&apos;s {bodyByKey(c.a).name} {c.def.kind} {first(b.name)}&apos;s {bodyByKey(c.b).name}
                 </p>
                 <p className={s.contactText}>{SYNASTRY[c.key]?.[c.def.tone]}</p>
+                {synastryAspectHref(c.a, c.def.kind, c.b) && (
+                  <Link href={synastryAspectHref(c.a, c.def.kind, c.b)!} className="nm-asp-more">
+                    Read the meaning
+                  </Link>
+                )}
               </div>
               <span className={s.orb}>{c.orb.toFixed(1)}°</span>
             </li>

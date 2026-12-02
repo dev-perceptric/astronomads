@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { synastryAspectHref } from '@/lib/aspects/meta';
 import { useEffect, useMemo, useState } from 'react';
 import { Glyph } from '@/components/Glyph';
 import { useChart } from '@/components/useChart';
@@ -105,7 +106,12 @@ export default function CelebrityMatchTool() {
                     <span className={p.cellRow}>
                       <PointMark k={t.a} size={20} /> <Glyph name={t.def.kind} size={12} color={t.def.color} weight={2} /> <PointMark k={t.b} size={20} /> Your {bodyByKey(t.a).name} {t.def.kind} their {bodyByKey(t.b).name}.
                     </span>{' '}
-                    {SYNASTRY[t.key]?.[t.def.tone]}
+                    {SYNASTRY[t.key]?.[t.def.tone]}{' '}
+                    {synastryAspectHref(t.a, t.def.kind, t.b) && (
+                      <Link href={synastryAspectHref(t.a, t.def.kind, t.b)!} className="nm-asp-more">
+                        Read the meaning
+                      </Link>
+                    )}
                   </p>
                 ))}
               </div>

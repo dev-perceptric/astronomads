@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useRef } from 'react';
 import { Glyph, type GlyphName } from '@/components/Glyph';
 import { Glyph3D } from '@/components/Glyph3D';
@@ -7,6 +8,7 @@ import { formatDegree, type Chart, type PointKey } from '@/lib/astro/chart';
 import { SIGNS, type BodyKey, type NodeKey } from '@/lib/astro/constants';
 import { IN_HOUSE, IN_SIGN, POINT_INFO, aspectReading, isAngle, ordinal, pointColor, pointName, pointPosition, readingOrder } from '@/lib/astro/interpretations';
 import { HOUSE_REALM } from '@/lib/astro/readings';
+import { natalAspectHref } from '@/lib/aspects/meta';
 import s from './reading.module.css';
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
@@ -150,6 +152,11 @@ export default function ReadingSheet({ chart, point, onClose, onPick }: { chart:
                         <span className={s.orb}>{a.orb.toFixed(1)}°</span>
                       </button>
                       <p className={s.aspectText}>{aspectReading(a)}</p>
+                      {natalAspectHref(a.a, a.def.kind, a.b) && (
+                        <Link href={natalAspectHref(a.a, a.def.kind, a.b)!} className="nm-asp-more">
+                          Read the meaning of {pointName(a.a)} {a.def.kind} {pointName(a.b)}
+                        </Link>
+                      )}
                     </li>
                   );
                 })}

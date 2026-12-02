@@ -16,6 +16,7 @@ import { HOUSE_REALM } from '@/lib/astro/readings';
 import { utcOffsetLabel } from '@/lib/astro/time';
 import { api, profileBody, useAccount } from '@/lib/account';
 import { saveProfile, type BirthProfile } from '@/lib/profile';
+import { natalAspectHref } from '@/lib/aspects/meta';
 import ReadingSheet from './ReadingSheet';
 import s from './chart.module.css';
 
@@ -253,9 +254,22 @@ export default function ChartView() {
                 </span>
                 <span className={s.aspectMain}>
                   <span className={s.aspectName}>
-                    {pointName(a.a)} {a.def.kind} {pointName(a.b)}
+                    {natalAspectHref(a.a, a.def.kind, a.b) ? (
+                      <Link href={natalAspectHref(a.a, a.def.kind, a.b)!} className="nm-asp-link">
+                        {pointName(a.a)} {a.def.kind} {pointName(a.b)}
+                      </Link>
+                    ) : (
+                      <>
+                        {pointName(a.a)} {a.def.kind} {pointName(a.b)}
+                      </>
+                    )}
                   </span>
                   <span className={s.aspectText}>{aspectReading(a)}</span>
+                  {natalAspectHref(a.a, a.def.kind, a.b) && (
+                    <Link href={natalAspectHref(a.a, a.def.kind, a.b)!} className="nm-asp-more">
+                      Read the meaning
+                    </Link>
+                  )}
                 </span>
                 <span className={s.orb}>{a.orb.toFixed(1)}°</span>
               </li>
@@ -356,6 +370,24 @@ function Balance({ chart }: { chart: Chart }) {
   );
 }
 
+/** One filled square of the aspect grid, linked to the aspect's article when there is one. */
+function GridHit({ row, col, hit }: { row: PointKey; col: PointKey; hit: Chart['aspects'][number] }) {
+  const inner = (
+    <>
+      <Glyph name={hit.def.kind} size={15} color={hit.def.color} weight={2} className={s.gridGlyph} />
+      <span className={s.gridOrb}>{hit.orb.toFixed(0)}°</span>
+    </>
+  );
+  const href = natalAspectHref(row, hit.def.kind, col);
+  return href ? (
+    <Link href={href} className="nm-asp-cell" aria-label={`${pointName(row)} ${hit.def.kind} ${pointName(col)}: read the meaning`}>
+      {inner}
+    </Link>
+  ) : (
+    inner
+  );
+}
+
 function AspectTable({ chart }: { chart: Chart }) {
   const points: PointKey[] = chart.placements.map((p) => p.body);
   for (const n of chart.nodes) points.push(n.key);
@@ -371,12 +403,7 @@ function AspectTable({ chart }: { chart: Chart }) {
                 const hit = between(row, col);
                 return (
                   <td key={col} title={hit ? `${pointName(row)} ${hit.def.kind} ${pointName(col)}, orb ${hit.orb.toFixed(1)}°` : undefined}>
-                    {hit && (
-                      <>
-                        <Glyph name={hit.def.kind} size={15} color={hit.def.color} weight={2} className={s.gridGlyph} />
-                        <span className={s.gridOrb}>{hit.orb.toFixed(0)}°</span>
-                      </>
-                    )}
+                    {hit && <GridHit row={row} col={col} hit={hit} />}
                   </td>
                 );
               })}

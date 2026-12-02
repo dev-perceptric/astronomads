@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { synastryAspectHref } from '@/lib/aspects/meta';
 import type { ReactNode } from 'react';
 import { Glyph } from '@/components/Glyph';
 import { useChart } from '@/components/useChart';
@@ -71,6 +72,11 @@ export default function RelateView({
                 </p>
                 <p className={p.listMeta}>Orb {degLabel(c.orb)}</p>
                 <p style={{ margin: '6px 0 0', fontSize: 18 }}>{contacts[c.key]?.[c.def.tone]}</p>
+                {synastryAspectHref(c.a, c.def.kind, c.b) && (
+                  <Link href={synastryAspectHref(c.a, c.def.kind, c.b)!} className="nm-asp-more">
+                    Read the meaning
+                  </Link>
+                )}
               </div>
             </li>
           ))}

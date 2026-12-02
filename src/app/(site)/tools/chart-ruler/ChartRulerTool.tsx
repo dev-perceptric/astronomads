@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { natalAspectHref } from '@/lib/aspects/meta';
 import { Glyph } from '@/components/Glyph';
 import { useChart } from '@/components/useChart';
 import { BODIES, SIGNS, type BodyKey } from '@/lib/astro/constants';
@@ -101,6 +102,11 @@ export default function ChartRulerTool() {
                     <p className={p.listMeta} style={{ fontFamily: 'var(--serif)', fontSize: 18, color: 'var(--foreground)' }}>
                       {aspectReading(a)}
                     </p>
+                    {natalAspectHref(a.a, a.def.kind, a.b) && (
+                      <Link href={natalAspectHref(a.a, a.def.kind, a.b)!} className="nm-asp-more">
+                        Read the meaning
+                      </Link>
+                    )}
                   </div>
                 </li>
               );

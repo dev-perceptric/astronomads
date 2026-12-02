@@ -65,6 +65,30 @@ export function aspectTitle(kind: AspKind, a: AspPoint, aspect: AspName, b: AspP
   return `${aspPoint(x).name} ${cap(aspMeta(aspect).word)} ${aspPoint(y).name}${kind === 'synastry' ? ' in Synastry' : ''}`;
 }
 
+const hasPoint = (k: string, kind: AspKind): k is AspPoint => ASP_POINTS.some((p) => p.key === k && (kind === 'natal' || p.synastry));
+
+/**
+ * The article for an aspect found in a birth chart, or null when there is none. The South Node always sits
+ * opposite the North Node, so a planet on the South Node reads as that planet opposite the North Node.
+ */
+export function natalAspectHref(a: string, aspect: AspName, b: string): string | null {
+  let [x, y, asp] = [a, b, aspect];
+  if (x === 'snode' || y === 'snode') {
+    if (asp !== 'conjunction') return null;
+    asp = 'opposition';
+    if (x === 'snode') x = 'nnode';
+    else y = 'nnode';
+  }
+  if (x === y || !hasPoint(x, 'natal') || !hasPoint(y, 'natal')) return null;
+  return `/astrology/${aspectSlug('natal', x, asp, y)}`;
+}
+
+/** The article for a contact between two charts (one person's planet to the other's), or null. */
+export function synastryAspectHref(a: string, aspect: AspName, b: string): string | null {
+  if (a === b || !hasPoint(a, 'synastry') || !hasPoint(b, 'synastry')) return null;
+  return `/astrology/${aspectSlug('synastry', a, aspect, b)}`;
+}
+
 /** Every pair for a kind of page, in page order. */
 export function pairs(kind: AspKind): [AspPoint, AspPoint][] {
   const pts = ASP_POINTS.filter((p) => kind === 'natal' || p.synastry).map((p) => p.key);

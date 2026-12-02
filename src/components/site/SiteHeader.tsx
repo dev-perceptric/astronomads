@@ -5,6 +5,7 @@ import { usePathname, useRouter } from 'next/navigation';
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { Glyph, type GlyphName, type SignKey } from '@/components/Glyph';
 import Logo from '@/components/Logo';
+import SiteSearch from '@/components/site/SiteSearch';
 import { moonPhase, positionsAt } from '@/lib/astro/chart';
 import { ELEMENT_COLORS, SIGNS, bodyByKey } from '@/lib/astro/constants';
 import { stations } from '@/lib/astro/timing';
@@ -155,6 +156,7 @@ export default function SiteHeader() {
               Support
             </Link>
           </nav>
+          <SiteSearch />
           {account.status !== 'loading' && <AccountMenu account={account} onSignOut={leave} />}
           <Link href="/cart" className="nm-header-cart" aria-current={here === 'cart' ? 'page' : undefined} aria-label={cart.count ? `Cart, ${cart.count} item${cart.count === 1 ? '' : 's'}` : 'Cart'}>
             <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
