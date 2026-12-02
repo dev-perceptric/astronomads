@@ -17,12 +17,12 @@ export const MARS_SQUARE_SATURN: AspectCopy = {
     "A square is a 90 degree angle, counted within 6 degrees on our charts. It usually links signs of the same mode, such as two cardinal signs, which want the same kind of thing in clashing ways. Squares are the aspects of friction. They create pressure, and pressure creates action. People with many squares tend to grow through effort, because life keeps asking them to push through something that resists.",
     "With Mars square Saturn, the resistance comes from inside. Imagine a sprinter crouched in the starting blocks with every muscle loaded and the gun refusing to fire. The waiting is agony. When it finally goes off, the burst is huge. A woman with this aspect might fail her law exam twice, build a strict study system out of the pieces and pass the third time near the top of her group. The friction became her method.",
     "This square carries both a developed side and an undeveloped side, and most people show some of each, often in the same week. You can stay cool through a tense negotiation on Monday and kick a jammed drawer so hard it splits on Wednesday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. This aspect, more than most, rewards the work.",
-    "A tight orb, within 2 degrees, makes the friction loud and constant. A wide orb, near 6 degrees, shows up mainly under pressure. Squares from cardinal signs push hardest at starting things, fixed signs at letting go and mutable signs at staying the course. The aspect is often loudest in the twenties and the years around the Saturn return near 29, then softens into a hard won steadiness that friends find very reassuring.",
+    "Orb matters a lot with this square. Within 2 degrees the grinding is close to constant; out near 6 degrees, it mostly wakes up under pressure. Squares from cardinal signs push hardest at starting things, fixed signs at letting go and mutable signs at staying the course. The aspect is often loudest in the twenties and the years around the Saturn return near 29, then softens into a hard won steadiness that friends find very reassuring.",
   ],
   quote: "Mars square Saturn is the climber's hand on cold rock: every hold is earned, and every height is real.",
   best: {
     overview: [
-      "When this square is developed, you have a toughness that only comes from meeting resistance and going through it. Setbacks become information. A climber with this aspect might fall off the same move on a hard route for six straight weekends, adjusting her grip a little each time, until the seventh Saturday she floats past it. Friends call her stubborn. She calls it learning. That patience with hard things is the square's great gift.",
+      "The developed square leaves you with a toughness that only comes from meeting resistance and going through it. Setbacks become information. A climber with this aspect might fall off the same move on a hard route for six straight weekends, adjusting her grip a little each time, until the seventh Saturday she floats past it. Friends call her stubborn. She calls it learning. That patience with hard things is the square's great gift.",
       "You also gain respect for rules by testing them first. Many people with this aspect were rebels at fifteen, pushing every limit at home and school. The developed adult often becomes the fairest supervisor on the floor, the one who knows which rules protect people and which ones only protect egos. A shift manager like that enforces the safety rules without exception and bends the silly ones with a wink.",
       "Pressure brings out your best decisions. When everything is going wrong, you stop wobbling and act. A restaurant owner with this aspect might watch a flood ruin her kitchen two weeks before the busy season, sit down for one hour with a notebook and come out with a plan to reopen in a borrowed space. Her staff follow her because she looks the way they hope to feel: steady and ready to move.",
     ],
@@ -59,9 +59,9 @@ export const MARS_SQUARE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this square feels like driving uphill with the handbrake half on. You push, the engine roars and the car barely moves. Then the brake slips and you lurch forward too fast. Effort comes in jerks: bursts of drive, sudden stops, frustration in between. You can feel strong and stuck at the same time, which is one of the most tiring feelings there is.",
+      "The undeveloped square feels like driving uphill with the handbrake half on. You push, the engine roars and the car barely moves. Then the brake slips and you lurch forward too fast. Effort comes in jerks: bursts of drive, sudden stops, frustration in between. You can feel strong and stuck at the same time, which is one of the most tiring feelings there is.",
       "A man with this aspect might start three side businesses in five years: a coffee cart, a phone repair stall and an online shop. Each one begins with big energy and a new logo. Each one stalls at the first serious problem, a permit, a slow month, a bad review. He tells himself the timing was wrong. The pattern repeats until he learns to stay through the hard middle.",
-      "The undeveloped side often grows from early experiences of being blocked. Maybe a parent said no to everything, or a teacher punished every outburst. The child learned that wanting things leads to walls. The adult still carries that expectation. The good news is that this square changes with effort more than almost any other aspect. Each hard thing finished rewrites the old story.",
+      "Where does this come from? Often from early experiences of being blocked. Maybe a parent said no to everything, or a teacher punished every outburst. The child learned that wanting things leads to walls. The adult still carries that expectation. The good news is that this square changes with effort more than almost any other aspect. Each hard thing finished rewrites the old story.",
     ],
     lines: {
       love: "Chases, then freezes, and turns small disagreements into contests of control.",
@@ -132,7 +132,7 @@ export const MARS_SQUARE_SATURN: AspectCopy = {
     },
     {
       q: "Why do I see both the developed and undeveloped sides of Mars square Saturn?",
-      a: "Because one aspect carries both sets of traits. Most people show some of each, often in the same week: calm and decisive at work, then snapping at a jammed drawer at home. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Both sides live in the same square. Most people show some of each, often in the same week: calm and decisive at work, then snapping at a jammed drawer at home. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "How can I work with the frustration of Mars square Saturn?",

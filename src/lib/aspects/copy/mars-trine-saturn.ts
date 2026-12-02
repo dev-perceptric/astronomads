@@ -17,12 +17,12 @@ export const MARS_TRINE_SATURN: AspectCopy = {
     "A trine is a 120 degree angle, counted within 6 degrees on our charts. It usually links signs of the same element, so both planets speak a shared language: fire with fire, earth with earth. Trines are the aspects of flow. They bring talent that feels effortless, because it rarely needs to be fought for. The gift is real. The risk is that you never notice it, or never stretch it.",
     "With Mars trine Saturn, drive and discipline move as one current. You can work long and steady without burning out. A midwife with this aspect might sit with a woman through a fourteen hour labor, keeping the same calm voice at hour thirteen that she had at hour one. To her it feels normal. To everyone in the room, it looks like a kind of strength they wish they had.",
     "Like every aspect, this one carries a developed side and an undeveloped side, and most people show some of each, often in the same week. You might carry a whole team through a crisis at work and then let your own health routine slide for a month because it felt optional. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
-    "A tight orb, within 2 degrees, makes the flow strong and obvious. A wide orb near 6 degrees feels more like a quiet backup that appears when needed. Earth signs give the most solid version, fire the boldest. The trine often shows early as a child who works without being told, and it tends to mature into a respected steadiness in middle life, when others start asking how you make it look so simple.",
+    "Close to exact, the flow is obvious to anyone who works beside you. Out near the 6 degree edge, it acts more like a spare tank that opens when needed. Earth signs give the most solid version, fire the boldest. The trine often shows early as a child who works without being told, and it tends to mature into a respected steadiness in middle life, when others start asking how you make it look so simple.",
   ],
   quote: "Mars trine Saturn is a river that never hurries and never stops, and in time it carves its own canyon.",
   best: {
     overview: [
-      "When this trine is developed, effort feels like breathing. You work long and steady, keep your head and finish what you start, often without anyone noticing how much it took. A removal worker with this aspect might carry a piano up three flights of stairs with a calm smile and a joke for the nervous owner. His partner on the job is red faced and panting. He is already planning the next lift.",
+      "Effort feels like breathing once this trine is developed. You work long and steady, keep your head and finish what you start, often without anyone noticing how much it took. A removal worker with this aspect might carry a piano up three flights of stairs with a calm smile and a joke for the nervous owner. His partner on the job is red faced and panting. He is already planning the next lift.",
       "People lean on you, and you can hold the weight. When a family loses a parent, you might be the one who calls the funeral home, books the hall, writes the order of service and checks that the elderly aunt has a lift. You do it without fuss. Afterward, everyone remembers how smooth the day felt, and many never realize how many hours of calm work stood behind it.",
       "Your strength grows with time. Each year adds a layer of skill and confidence. Like the river in the canyon, you rarely make dramatic leaps. You simply keep going in the same direction until the results are impossible to ignore. Many people with this trine look back in their fifties at a career, a home and a set of skills that seem to have built themselves, almost by habit.",
     ],
@@ -59,9 +59,9 @@ export const MARS_TRINE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this trine is a strong horse kept in a small paddock. The power is there, and it never gets used for anything that matters. Because effort comes so easily, you may drift into a life that asks for very little. Days are smooth and predictable. From outside you look content. Inside, a sense of unused strength can turn into dull restlessness.",
+      "Picture a strong horse kept in a small paddock. That is the undeveloped trine. The power is there, and it never gets used for anything that matters. Because effort comes so easily, you may drift into a life that asks for very little. Days are smooth and predictable. From outside you look content. Inside, a sense of unused strength can turn into dull restlessness.",
       "A man with this aspect might stay assistant manager at the same garden center for fifteen years. He could run the place, and the owner has hinted as much. Yet the current job is easy, and the bigger one feels like a lot of fuss. Each year he says maybe next spring. The talent sits waiting. The undeveloped trine rarely fails. It just never tests itself.",
-      "The kindest way to see this side is as a comfort trap. Trines bring ease, and ease can make challenge feel unnecessary. Real growth usually needs a little stretch: a goal slightly beyond your reach, a skill that makes you clumsy for a while. The moment you choose one, this trine wakes up fast, because the stamina was there all along.",
+      "Call this side a comfort trap, and be gentle about it. Trines bring ease, and ease can make challenge feel unnecessary. Real growth usually needs a little stretch: a goal slightly beyond your reach, a skill that makes you clumsy for a while. The moment you choose one, this trine wakes up fast, because the stamina was there all along.",
     ],
     lines: {
       love: "Settles into routine and lets a partner feel taken for granted.",
@@ -128,7 +128,7 @@ export const MARS_TRINE_SATURN: AspectCopy = {
     },
     {
       q: "Why do I see both the developed and undeveloped sides of Mars trine Saturn?",
-      a: "Because one aspect carries both sets of traits. Most people show some of each, often in the same week: steady and capable at work, then coasting or stuck in a rut at home. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Every aspect holds both sets of traits, this trine included. Most people show some of each, often in the same week: steady and capable at work, then coasting or stuck in a rut at home. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "Does Mars trine Saturn change with age?",

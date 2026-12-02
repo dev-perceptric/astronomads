@@ -22,7 +22,7 @@ export const SYNASTRY_SUN_QUINTILE_SATURN: AspectCopy = {
   quote: 'Your Sun draws the design. Their Saturn knows which nail holds it up.',
   best: {
     overview: [
-      "When this quintile is developed, the pair becomes a small workshop. Two people start a letterpress print shop in a rented garage, making wedding invitations by hand. The Sun person draws the designs, all loose flowers and bold letters. The Saturn person sets the type, checks the spacing to the width of a hair and runs each card through the press twice. A year later, couples drive two hours to order from them.",
+      "Put to work, this quintile turns the pair into a small workshop. Two people start a letterpress print shop in a rented garage, making wedding invitations by hand. The Sun person draws the designs, all loose flowers and bold letters. The Saturn person sets the type, checks the spacing to the width of a hair and runs each card through the press twice. A year later, couples drive two hours to order from them.",
       "The Saturn person often loves having someone to pass skills to. The Sun person loves learning a craft that lets them shine. The bond starts as something like an apprenticeship and slowly becomes a partnership of equals. Each new skill learned together adds a layer of trust. Before long, they can sketch a plan on a napkin and each knows exactly which half is theirs to finish.",
       "This aspect brings a special kind of pride. The pair do things well, and they know it. They hold each other to a high bar, and they enjoy reaching it. Whether they host a dinner party or plant a border of tulips along the fence, the result has a mix of warmth and polish that friends can spot from the street.",
       "A tight orb, within half a degree, can make the gift feel almost uncanny. A wider orb, close to the 2 degree edge, shows the talent more in certain fields than in all of life. Either way, the quintile grows with practice. Pairs who make something together every week find, after a few years, that they have a shared style people recognize.",
@@ -53,19 +53,19 @@ export const SYNASTRY_SUN_QUINTILE_SATURN: AspectCopy = {
       "The quintile also changes over time. Early on, the Saturn person may teach more and the Sun person may learn more. Later, the Sun person often brings skills of their own, and the teaching flows both ways. By the later years, it can be hard to tell whose idea started anything. Their work carries one style, made by two people.",
     ],
     forA: [
-      "For the Sun person, this contact feels like having your talent taken seriously. A photographer with this contact might learn darkroom timing from the Saturn person, who knows exactly how many seconds each print needs. Your pictures suddenly look the way you saw them in your head. You feel proud, and you know the skill you gained will serve you for life.",
+      "Your talent, taken seriously at last, is what the Sun person feels first. A photographer with this contact might learn darkroom timing from the Saturn person, who knows exactly how many seconds each print needs. Your pictures suddenly look the way you saw them in your head. You feel proud, and you know the skill you gained will serve you for life.",
       "You also feel a new kind of confidence. Your ideas no longer float away. With the Saturn person's method, they land. You start to finish things: the album, the quilt, the short film. Each finished piece shows you that you can do hard work and still keep your spark. Your style grows stronger because it has a frame to hold it.",
       "You may notice you enjoy practice more than before. The Saturn person makes the slow middle part of any craft feel worthwhile. You start to love the hour of scales before playing, or the careful sanding before painting. That patience feels like a gift you received from them, and it changes how you work long after any one project ends.",
     ],
     forB: [
-      "For the Saturn person, the Sun person gives your discipline a voice. You have spent years learning to do things properly, often with little praise. Then the Sun person takes your careful frame and fills it with color. A plain cabinet you built becomes the centerpiece of a room once they paint it deep green and add brass handles. You see your work shine, and it moves you.",
+      "Your discipline finds its voice through the Sun person. You have spent years learning to do things properly, often with little praise. Then the Sun person takes your careful frame and fills it with color. A plain cabinet you built becomes the centerpiece of a room once they paint it deep green and add brass handles. You see your work shine, and it moves you.",
       "You also find joy in teaching. The Sun person learns fast and adds their own twist, which delights you. Passing on what you know feels meaningful, and watching it bloom in someone else feels even better. You start to see your rules as tools for beauty, never just limits. Your craft feels more alive than it has in years.",
       "Being admired for your skill is new for many Saturn people. The Sun person notices the hours behind your work and says so, often in front of others. That recognition softens you and makes you braver. You might try a new style or show your work in public for the first time, because someone you respect believes it deserves to be seen.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, the quintile can turn into perfectionism. The letterpress in the garage gathers dust, because the Saturn person decided the first batch of cards fell short and the Sun person grew tired of hearing why. Months pass. The talent is still there, waiting, and both feel a small sorrow when they walk past the covered press on the way to the car.",
+      "Perfectionism is the undeveloped quintile's favorite trap. The letterpress in the garage gathers dust, because the Saturn person decided the first batch of cards fell short and the Sun person grew tired of hearing why. Months pass. The talent is still there, waiting, and both feel a small sorrow when they walk past the covered press on the way to the car.",
       "Sometimes the gift simply goes unused. The pair never tries a project together, so they never find out what they could make. They get along fine and sense something more is possible without knowing what it is. A quintile left asleep feels like a book on a high shelf that nobody takes down. The bond is pleasant, and it carries a faint feeling of a missed chance.",
       "Stress makes the undeveloped side louder. When life is busy, the Saturn person may grow more critical and the Sun person more scattered. Work turns into a source of tension instead of joy. The way back starts small: one easy project, with no grades and no pressure, just to remember how good it feels to make something together.",
     ],
@@ -95,18 +95,18 @@ export const SYNASTRY_SUN_QUINTILE_SATURN: AspectCopy = {
       "The way back is a fresh, small project with low stakes. Pick something you can finish in a weekend, like a birdhouse or a single painted chair. Agree that good enough is the goal. Finishing it together can remind both why they loved working side by side, and one small success often leads to the next.",
     ],
     forA: [
-      "For the undeveloped Sun person, this contact can feel like never being good enough. You share a sketch, and the Saturn person points out the crooked line. You play a song, and they mention the missed note. Their notes are often right, and they still sting. Over time, you may stop creating around them at all, keeping your work hidden to protect it.",
+      "In the undeveloped quintile, you may feel you are never good enough. You share a sketch, and the Saturn person points out the crooked line. You play a song, and they mention the missed note. Their notes are often right, and they still sting. Over time, you may stop creating around them at all, keeping your work hidden to protect it.",
       "You may also lose patience with practice. The Saturn person's careful method feels slow and dull, and you want to jump straight to the fun part. When they insist on the basics, you feel held back. You might drop projects halfway, which frustrates them and leaves you with a pile of unfinished dreams.",
       "Your way back is to ask for the kind of feedback you need. Say, today I just want you to enjoy it, or, tell me one thing you love and one thing to fix. Choose one project to see all the way through with their help. Finishing something good together can rebuild your trust in both of you.",
     ],
     forB: [
-      "For the undeveloped Saturn person, this contact can feel like working with someone who never takes the craft seriously. You see the Sun person's talent and feel frustrated when they cut corners. You want to help, and your help seems to annoy them. You may feel like an unpaid teacher whose lessons go ignored.",
+      "On the Saturn side, the undeveloped quintile feels like working with someone who never takes the craft seriously. You see the Sun person's talent and feel frustrated when they cut corners. You want to help, and your help seems to annoy them. You may feel like an unpaid teacher whose lessons go ignored.",
       "You may also hold back praise without meaning to. You notice flaws faster than strengths, and you assume the Sun person knows what you admire. They never hear it, so they never feel it. Your silence about the good parts can feel colder than any criticism.",
       "Your way back is to lead with praise. Name what you love about their work first, every time. Let some imperfections go. Ask what kind of help they want before giving it. When the Sun person feels admired, they become eager to learn from you, and your shared craft can bloom again.",
     ],
   },
   growth: [
-    "The growth path for Sun quintile Saturn is to make things together, on purpose, often. The talent is real, and it only grows with use. Pick a shared project that excites you both, such as a garden, a recipe book, a piece of music or a small home build. Set a regular time for it, like Saturday mornings. The rhythm matters as much as the project.",
+    "Make things together, on purpose and often. The talent is real, and it only grows with use. Pick a shared project that excites you both, such as a garden, a recipe book, a piece of music or a small home build. Set a regular time for it, like Saturday mornings. The rhythm matters as much as the project.",
     "Agree on roles that fit your gifts. Often the Sun person takes the lead on style and the Saturn person takes the lead on method and timing. Swap now and then, so each learns the other's side. When both feel their part is respected, the work flows, and the pride is shared equally.",
     "Protect the joy. Set a rule that first drafts are never judged, or that each project gets one celebration at the halfway mark. The Saturn person can practice praising before correcting, and the Sun person can practice patience with the slow middle part. Joy keeps the practice going, and practice is what grows a quintile.",
     "Look back now and then. Keep a box of photos or a notebook of finished projects. On an anniversary, look through it together. Seeing how far your shared craft has come builds pride and reminds you both of what the bond can do. It also points toward the next thing worth making.",
@@ -126,7 +126,7 @@ export const SYNASTRY_SUN_QUINTILE_SATURN: AspectCopy = {
       a: "It is subtle, and it grows stronger with use. Quintiles are minor aspects, so they rarely shape a whole relationship alone. Yet with practice, this one can become one of the most rewarding parts of the bond, especially for creative or practical projects shared over years.",
     },
     {
-      q: 'What if we show both the developed and undeveloped sides?',
+      q: 'What does it mean if we see both the developed and undeveloped sides?',
       a: "That is common. The same quintile carries both sets of traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. A season of nitpicking or unused talent is a starting point, never a verdict. One small finished project can tip things back toward the developed side.",
     },
     {

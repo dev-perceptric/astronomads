@@ -17,12 +17,12 @@ export const MARS_SEXTILE_SATURN: AspectCopy = {
     "A sextile is an angle of 60 degrees, counted within 4 degrees on our charts. It usually links signs of friendly elements, fire with air or earth with water. Astrologers call it the aspect of opportunity. It works like a gym pass in a kitchen drawer: real help, ready to go, and worth exactly as much as the times you use it. A sextile rarely forces anything. It offers, and you decide.",
     "Here the offer is between drive and discipline. Mars gives Saturn the energy to start, and Saturn gives Mars a shape to pour that energy into. Picture a small sailing boat with two people aboard, one hauling the ropes and one reading the chart. Neither could make the crossing alone. When a manager asks you to take over a stalled project, this sextile is the part of you that says yes and opens a calendar the same afternoon.",
     "Like every aspect, this one carries a developed side and an undeveloped side, and most people show some of each, often in the same week. A woman might keep a perfect training log through April, then leave her running shoes by the door all of June. The mix shifts with age, stress, the people around her and the effort she puts in. Undeveloped is a starting point, never a verdict, and with a sextile the gap closes fast once you move.",
-    "A tight orb, within a degree or so, makes the knack easier to feel. A wide orb near 4 degrees works more like a hint you have to look for. The houses involved show where chances tend to appear, such as work, home or study. Many people first notice this aspect in their late twenties, when life hands them a real responsibility and they find they already know how to carry it.",
+    "How strongly you feel the knack depends on the orb. Within a degree or so, it is easy to spot. A wide orb near 4 degrees works more like a hint you have to look for. The houses involved show where chances tend to appear, such as work, home or study. Many people first notice this aspect in their late twenties, when life hands them a real responsibility and they find they already know how to carry it.",
   ],
   quote: "Mars sextile Saturn hands you a ready ladder; every rung you climb is a choice you make.",
   best: {
     overview: [
-      "When this sextile is developed, effort turns into results with less waste than most people manage. You see what needs doing, you see the order to do it in, and you start. A volunteer firefighter with this aspect might join the weekend training squad and find that the drills simply click. Hose, ladder, radio call: she learns the sequence once, practices it twice and is soon teaching the new recruits the same steps.",
+      "Developed, this sextile turns effort into results with less waste than most people manage. You see what needs doing, you see the order to do it in, and you start. A volunteer firefighter with this aspect might join the weekend training squad and find that the drills simply click. Hose, ladder, radio call: she learns the sequence once, practices it twice and is soon teaching the new recruits the same steps.",
       "Chances also seem to find you, partly because people trust you to use them. A boy who takes a Saturday job at a hardware store might learn to cut keys in his first week and mix paint by his first month. By the time he finishes school, the owner hands him the keys on Sundays. Nobody gave him a lucky break. He kept saying yes to the next small task, and each yes opened another door.",
       "Your timing is a quiet strength you can count on. You sense when to push and when to hold. Like a sailor who reads the wind before raising the sail, you wait for the right moment and then commit fully. That makes you useful in any team that has to move at the right time, from a family planning a house move to a crew launching a product. People learn that when you say go, it is time.",
     ],
@@ -59,7 +59,7 @@ export const MARS_SEXTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this sextile looks like talent left in the shed. The tools are all there, hanging neatly on their hooks, and the door stays shut. You have the energy and the sense of structure to do something real, yet nothing in your life forces you to use them. So you drift. From outside you look capable and calm. Inside there can be a dull feeling that something is waiting for you.",
+      "Undeveloped, this sextile looks like talent left in the shed. The tools are all there, hanging neatly on their hooks, and the door stays shut. You have the energy and the sense of structure to do something real, yet nothing in your life forces you to use them. So you drift. From outside you look capable and calm. Inside there can be a dull feeling that something is waiting for you.",
       "A man whose employer offers a free coding course might sign up in a burst of enthusiasm, watch the first two lessons and then let the login expire. Nothing bad happens. His job carries on, his evenings stay comfortable, and a year later a coworker who finished the course gets the new role he wanted. The chance was real. It simply needed him to show up on a dull Tuesday night.",
       "The undeveloped side is easy to miss, because a sextile never shouts. It feels like comfort, or like being sensible. Many people with this aspect coast for years before a friend, a crisis or a birthday wakes them up. That is fine. The help never leaves. The moment you start using it, the sextile responds quickly, and the years of coasting become a store of rested energy.",
     ],
@@ -128,7 +128,7 @@ export const MARS_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: "Why do I see both the developed and undeveloped sides of this aspect?",
-      a: "Because one aspect carries both sets of traits. Most people show some of each, often in the same week: organized and driven on Monday, coasting by Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and sextiles respond quickly to action.",
+      a: "That is normal: the same aspect holds both sets of traits. Most people show some of each, often in the same week: organized and driven on Monday, coasting by Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and sextiles respond quickly to action.",
     },
     {
       q: "Does Mars sextile Saturn get stronger with age?",
