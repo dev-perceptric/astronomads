@@ -28,7 +28,7 @@ export const SYNASTRY_MOON_CONJUNCT_SATURN: AspectCopy = {
     ],
     lines: {
       attraction: 'A slow, serious pull that feels safe from the first real talk.',
-      friendship: 'The friend who shows up on moving day and keeps your secrets for life.',
+      friendship: 'The friend who keeps your secrets for life and picks up on the first ring.',
       conflict: 'Calm, grown up repair that puts the bond above being right.',
     },
     attraction: [
@@ -59,7 +59,7 @@ export const SYNASTRY_MOON_CONJUNCT_SATURN: AspectCopy = {
     forB: [
       "For the Saturn person, the Moon person feels like a reason. Your sense of duty, which can feel heavy and lonely, suddenly has a warm place to go. You want to protect them, and that wish gives your effort meaning. You might catch yourself planning the next five years with them in mind, mapping a savings account or a bigger apartment, and the planning feels good for once instead of frightening.",
       "Around them you feel your guard come down. The Moon person welcomes the parts of you that feel stiff or shy. You can laugh at your own rules, admit a fear out loud and even cry at a film without bracing for judgment. Many Saturn people say this bond taught them that strength includes softness, and that the people they look after can look after them in return.",
-      "Your steadiness matters more to them than you might guess. On the night the Moon person's father lands in the hospital, you are the one who books the flight, packs the bag and remembers the phone charger. You may feel you did very little. To them, it was everything. Let yourself hear their thanks without brushing it away, because receiving well is part of how this bond keeps its balance.",
+      "Your steadiness matters more to them than you might guess. On the night the Moon person's father lands in the hospital, you are the one who books the flight, packs the bag and remembers their reading glasses. You may feel you did very little. To them, it was everything. Let yourself hear their thanks without brushing it away, because receiving well is part of how this bond keeps its balance.",
     ],
   },
   strained: {
