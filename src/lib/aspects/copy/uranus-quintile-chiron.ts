@@ -107,10 +107,6 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
   ],
   faq: [
     {
-      q: 'What is the difference between Uranus quintile Chiron and Uranus bi-quintile Chiron?',
-      a: "Both belong to the fifth harmonic and point to talent. The quintile, at 72 degrees, tends to show earlier and more openly, as a craft you can practice and point to. The bi-quintile, at 144 degrees, is subtler and often ripens later in life, after years of experience have given it something to work with.",
-    },
-    {
       q: 'What does Uranus quintile Chiron mean in a birth chart?',
       a: "Uranus and Chiron were about 72 degrees apart when you were born, within 2 degrees of exact. This is a talent aspect. You have a knack for inventing original ways to ease pain, your own and other people's. The gift grows through practice and carries your personal style.",
     },
@@ -145,6 +141,10 @@ export const URANUS_QUINTILE_CHIRON: AspectCopy = {
     {
       q: 'Do I need my birth time for this aspect?',
       a: "The date is enough to show the quintile, since both bodies move slowly. A birth time adds the houses, and those show where in life the talent tends to appear, such as writing, teaching, health or creative work.",
+    },
+    {
+      q: 'What is the difference between Uranus quintile Chiron and Uranus bi-quintile Chiron?',
+      a: "Both belong to the fifth harmonic and point to talent. The quintile, at 72 degrees, tends to show earlier and more openly, as a craft you can practice and point to. The bi-quintile, at 144 degrees, is subtler and often ripens later in life, after years of experience have given it something to work with.",
     },
   ],
 };
