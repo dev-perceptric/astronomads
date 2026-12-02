@@ -47,7 +47,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
       'There is also a kind of dignity in this aspect. You can face hard news without falling apart, and you know most problems shrink once you break them into steps. Friends find you grounding. In your own heart, being dependable feels like freedom, because it means you can trust yourself when the stakes are high.',
     ],
     actions: [
-      'In action, you build in stages. You plan, you start small, you check your work. A person with this aspect might train for a marathon over eighteen months, adding one mile at a time and logging every run in a worn notebook. Progress you can measure keeps you going far longer than a burst of excitement ever would.',
+      'In action, you build in stages. You plan, you start small, you check your work. You might train for a marathon over eighteen months, adding one mile at a time and logging every run in a worn notebook. Progress you can measure keeps you going far longer than a burst of excitement ever would.',
       'You also finish what you start, which is rarer than it sounds. When others drop a project in the boring middle, you keep laying bricks. Over the years, that habit becomes a reputation. People trust your word because they have watched you keep it, season after season, through good weather and bad.',
     ],
   },
@@ -55,7 +55,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
     overview: [
       'Under strain, the weight of this aspect can arrive too early. Some people with Saturn on the North Node grow up fast, looking after a parent or a younger brother while other kids play outside. The future starts to feel like a list of chores. Growth gets tied to burden, and joy slides to the bottom of the list, where it waits for years.',
       'Fear can also block the road ahead. Saturn likes proof, and the North Node asks you to try things you have never done. Put them together and you may wait for permission that never comes, or for a perfect plan before the first step. Years can pass in careful preparing. The door stays shut only because the handle never got turned.',
-      'For the generation, strain can show as a shared feeling that the rules are stacked and the climb is too steep. In your own life, the task is to sort real limits from old fears. A real limit needs a plan. An old fear needs a kind look and a small, brave step. Saturn rewards the first step as much as the hundredth.',
+      'For the generation, strain can show as a shared feeling that the rules are stacked and the climb is too steep. Personally, the task is to sort real limits from old fears. A real limit needs a plan. An old fear needs a kind look and a small, brave step. Saturn rewards the first step as much as the hundredth.',
     ],
     lines: {
       love: 'Holding back, or treating love as one more duty.',
@@ -63,7 +63,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
       money: 'Fear of spending, or tying your worth to every dollar saved.',
     },
     love: [
-      'In love, strain can show as a guarded heart. You may keep partners at arm\'s length until they prove themselves, which can take years. Some people with this aspect choose relationships that feel safe and sensible, then wonder where the warmth went. Love starts to feel like a contract with fine print, and both people end up reading it more than living it.',
+      'In love, strain can show as a guarded heart. You may keep partners at arm\'s length until they prove themselves, which can take years. Some with this conjunction choose relationships that feel safe and sensible, then wonder where the warmth went. Love starts to feel like a contract with fine print, and both people end up reading it more than living it.',
       'You may also take on too much. Paying every bill and fixing every problem can become your way of loving. Your partner may feel shut out of the real work of the relationship. The way back is to let them help, even when you could do it faster yourself. Shared weight is lighter weight, and it builds a closeness that solo effort never will.',
       'Old fears about being left or failing can make you harsh with yourself after a breakup. You may decide you were the whole problem. Saturn asks for honesty, and honesty includes kindness. One ended relationship is one lesson, and the next love can be built on what it taught you, the way a second house goes up faster than the first.',
     ],
@@ -127,7 +127,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How common is Saturn conjunct North Node?',
-      a: 'About 3 in 100 people have it. Saturn and the North Node meet every 11 or 12 years and stay within orb for a few months, sometimes in two short windows when Saturn turns retrograde. Everyone born in that stretch shares the aspect, which is why houses and personal planets matter so much for reading yours.',
+      a: 'About 3 in 100 people have it. Saturn and the North Node meet every 11 or 12 years and stay within orb for a few months, sometimes in two short windows when Saturn turns retrograde. Everyone born in that stretch shares the aspect, so look to houses and personal planets to read your own version.',
     },
     {
       q: 'Is Saturn conjunct North Node a bad aspect?',
@@ -138,8 +138,8 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
       a: 'Often, yes. Saturn builds over decades, and when it sits on the path of growth, results tend to come after long practice. That is a strength. What you build late usually lasts, and you understand it from the inside because you put every piece in place yourself.',
     },
     {
-      q: 'Do I need my birth time for Saturn conjunct North Node?',
-      a: 'For the aspect itself, usually no. Saturn and the North Node both move slowly, so your birth date settles whether you have it. You do need a birth time to know the house, which shows the area of life where the lesson lands, such as career or home.',
+      q: 'Can I read Saturn conjunct North Node without a birth time?',
+      a: 'Yes, for the aspect itself. Saturn and the North Node both move slowly, so your birth date settles whether you have it. You do need a birth time to know the house, which shows the area of life where the lesson lands, such as career or home.',
     },
     {
       q: 'What is the difference between Saturn on the North Node and Saturn on the South Node?',

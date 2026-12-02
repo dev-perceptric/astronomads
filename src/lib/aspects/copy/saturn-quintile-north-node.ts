@@ -7,20 +7,20 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'A craftsman\'s gift for form: you grow by shaping rules and slow practice into something with your own style.',
   intro:
-    'Saturn quintile North Node links the planet of form and patience to your path of growth through a 72 degree angle, one fifth of the circle. Quintiles mark talents, the kind you build by playing with them for years. This one is a knack for structure with flair: the joiner who fits wood without nails, the poet who loves strict meter. Your growth comes through mastering a form and then making it yours. About 2 in 100 people have it, born in short windows of a few weeks.',
+    'Saturn quintile North Node ties the planet of form and patience to your point of growth through a 72 degree angle, one fifth of the circle. Quintiles mark talents, the kind you build by playing with them for years. This one is a knack for structure with flair: the joiner who fits wood without nails, the poet who loves strict meter. Your growth comes through mastering a form and then making it yours. Each run of births lasts only weeks, so just 2 in 100 people share it.',
   keywords: {
     best: ['craft with style', 'love of good form', 'patient invention', 'rules made playful', 'elegant systems', 'skill built by play', 'a signature method', 'precision with heart'],
     strained: ['perfectionism', 'stuck on technique', 'gift kept private', 'form over feeling', 'fussy about rules', 'fear of a messy draft', 'talent left raw', 'polish that never ends'],
   },
   description: [
-    'Saturn gives things their shape. It is the planet of edges and of the long practice that turns a clumsy try into a clean result. In a chart, it shows where you take care, follow rules and build slowly. It also shows where you can become an expert others trust. Saturn needs nearly three decades for one full round of the zodiac.',
-    'The North Node shows the direction your life is reaching toward. It names qualities that feel fresh and a bit unfamiliar, the ones that help you become more fully yourself. The South Node across from it holds habits you were born good at. The nodes move backward through the zodiac in a slow loop of 18.6 years.',
-    'A quintile is 72 degrees, and our charts count it only within 2 degrees, so it is a tight and fairly rare link. Aspects built on the number five are about talent and personal style, what you make with a gift once you start to play. Saturn quintile the North Node also sits 108 degrees from the South Node, another angle from the same family of fives. Picture a bonsai grower who wires a branch, waits a season, then wires again. Patience and growth turn into one art.',
+    'Saturn gives things their shape. It is the planet of edges and of the long practice that turns a clumsy try into a clean result. In a chart, Saturn marks where you take care, follow rules and build slowly. It also shows where you can become an expert others trust. Saturn needs nearly three decades for one full round of the zodiac.',
+    'The North Node shows the direction your life is reaching toward. It names qualities that feel fresh and a bit unfamiliar, the ones that help you become more fully yourself. The South Node on the far side holds habits you were born good at. The nodes move backward through the zodiac in a slow loop of 18.6 years.',
+    'A quintile is 72 degrees, and our charts use a narrow 2 degree orb, which makes it a tight and fairly rare link. Aspects built on the number five are about talent and personal style, what you make with a gift once you start to play. Saturn quintile the North Node also sits 108 degrees from the South Node, another angle from the same family of fives. Picture a bonsai grower who wires a branch, waits a season, then wires again. Patience and growth turn into one art.',
   ],
   quote: 'With Saturn quintile North Node, the rules are the clay, and your growth is what you sculpt from them.',
   best: {
     overview: [
-      'Because the quintile holds only a few weeks at a time, it marks a small slice of each generation. Those born in that slice often share a taste for well made things and clever systems. In your own life, the signs and houses of Saturn and the node show which form calls to you, whether that is music, code, cooking or carpentry.',
+      'Because the quintile holds only a few weeks at a time, it marks a small slice of each generation. Those born in that slice often love well made things and clever systems. Personally, the signs and houses of Saturn and the node show which form calls to you, whether that is music, code, cooking or carpentry.',
       'When this talent is alive, you find joy in good structure. A clean spreadsheet, a tight sonnet or a perfectly folded paper crane gives you a small thrill. You like knowing the rules well enough to bend them with grace. People sense a signature in your work, a way of doing things that feels unmistakably yours.',
       'This quintile also ties that craft to your growth. The more you practice a form, the more you become the person you are meant to be. A teenager who loves building model ships might grow into a naval architect. The hobby and the path are the same thread, pulled tighter each year.',
     ],
@@ -44,7 +44,7 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
     ],
     feelings: [
       'Inside, this quintile often feels like quiet absorption. When you practice your craft, time can slip away. Hours pass while you fit a joint or refine a melody. That state of focus feels restful, almost like meditation. It is one of the clearest signs that you are on your path.',
-      'You may also feel a deep satisfaction in finishing something well, down to the last screw. A completed project, cleanly done, can lift your mood for days. That feeling matters more than any grade or prize. It is your inner compass, pointing you toward the kind of work and growth that suit you best, and it is worth following.',
+      'Finishing something well brings a deep satisfaction, down to the last screw. A completed project, cleanly done, can lift your mood for days. That feeling matters more than any grade or prize. It is your inner compass, pointing you toward the kind of work and growth that suit you best, and it is worth following.',
     ],
     actions: [
       'In action, you practice with patience and play. You might try the same chess opening a hundred times, each with a small change, until it becomes your own. You enjoy repetition when it teaches you something. Others may find it dull, but for you, each round reveals a new detail.',
@@ -55,7 +55,7 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'Under strain, the talent can freeze into perfectionism. You may polish a project for years and never share it, fearing it falls short. The draft sits in a drawer while the seasons change outside the window. Saturn loves standards, and when it meets a creative gift, the standards can grow too high. The work stays hidden, and the growth it could bring stays hidden too.',
       'Another strain is getting stuck on technique. You may master the rules so well that you forget why you started. The joy fades, and the craft becomes a chore. Quintiles need play to stay alive. When the play leaves, the talent can feel flat, like a song played perfectly with no feeling.',
-      'Some people with this aspect never develop the gift at all. Quintiles are subtle, and Saturn can be shy. Without practice, the talent stays a vague sense that you could be good at something. The fix is simple and takes time: pick a form, and start playing with it regularly.',
+      'A fair number never develop the gift at all, and they may never know it was there. Quintiles are subtle, and Saturn can be shy. Without practice, the talent stays a vague sense that you could be good at something. The fix is simple and takes time: pick a form, and start playing with it regularly.',
     ],
     lines: {
       love: 'Rigid rituals, or love shown only through tasks.',
@@ -63,7 +63,7 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
       money: 'Undercharging for a craft you are too shy to promote.',
     },
     love: [
-      'In love, strain can show as rigid routines. Pancakes must be made one way, plans must follow a set order, and changes feel upsetting. A partner may feel boxed in. The forms that once felt loving can start to feel like rules. Loosen one ritual this month and see what happens. Often the surprise turns into a new favorite.',
+      'Love goes stiff under strain. Pancakes must be made one way, plans must follow a set order, and changes feel upsetting. A partner may feel boxed in. The forms that once felt loving can start to feel like rules. Loosen one ritual this month and see what happens. Often the surprise turns into a new favorite.',
       'You may also show love only through made things or tasks, while keeping feelings hidden. A partner gets a perfect handmade gift but rarely hears what you feel. Saying it plainly can feel clumsy, like playing an instrument you never practiced. Try anyway. Rough words still land with warmth, and a partner will treasure them more than a perfect gift.',
       'Some people with this quintile hold partners to high standards, like they hold their own work. A small mistake can feel like a flaw in the whole design. Remember that people are living beings with off days, and nobody comes with a blueprint. Love grows best when you give it the same patience you give to your craft, minus the critique.',
     ],
@@ -76,11 +76,11 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
       'Others with this quintile overthink money plans and never act. The perfect budget stays a draft. Start with a simple version and improve it over time. Saturn rewards steady effort, and a plan you actually use beats a perfect one sitting in a folder. Even a handwritten list on the fridge counts as a start.',
     ],
     feelings: [
-      'Inside, the strain can feel like frustration. You sense a talent just out of reach, or you reach it and it never feels good enough. That frustration can turn into self doubt. Remember that quintiles grow through practice, often over decades. The gap between vision and skill shrinks with every try.',
+      'Frustration is the inner sign of strain. You sense a talent just out of reach, or you reach it and it never feels good enough. That frustration can turn into self doubt. Remember that quintiles grow through practice, often over decades. The gap between vision and skill shrinks with every try.',
       'You may also feel bored when the craft becomes too easy or too strict. That boredom is a sign to play again. Try a new form or a new tool, or pick a rule and break it on purpose. The talent wakes up when it meets a fresh challenge, the way a sleepy cat perks up at a new toy.',
     ],
     actions: [
-      'In action, strain can mean starting projects and abandoning them halfway when they fall short of the picture in your head. Finish one thing, even imperfectly, like a small birdhouse with a crooked roof. Completed work teaches more than a perfect plan, and it builds the confidence to start the next piece.',
+      'You may also start projects and abandon them halfway when they fall short of the picture in your head. Finish one thing, even imperfectly, like a small birdhouse with a crooked roof. Completed work teaches more than a perfect plan, and it builds the confidence to start the next piece.',
       'You may also follow methods so strictly that you miss better ones. A routine that once helped can become a cage. Every few months, look at how you work and change one step. Fresh structure keeps the quintile creative and keeps your growth moving, the way a gardener rotates crops to keep the soil rich.',
     ],
   },
@@ -93,11 +93,11 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn quintile North Node mean in a birth chart?',
-      a: 'It means Saturn and your North Node sat 72 degrees apart, within 2 degrees, when you were born. Quintiles show talents built through practice. This one gives a gift for structure and craft that grows along your life path, so mastering a form helps you become who you are meant to be.',
+      a: 'Saturn and your North Node were 72 degrees apart at your birth, within 2 degrees. Quintiles show talents built through practice. This one gives a gift for structure and craft that grows along your life path, so mastering a form helps you become who you are meant to be.',
     },
     {
       q: 'How common is Saturn quintile North Node?',
-      a: 'About 2 in 100 people have it. The quintile forms twice in each Saturn and node cycle of about 11 or 12 years, and the tight 2 degree orb means each window lasts only a few weeks, longer when Saturn turns retrograde nearby. That makes it a fairly rare link.',
+      a: 'Roughly 2 people in 100 were born with it. The quintile comes round twice per Saturn and node cycle, and the tight 2 degree orb means each window lasts only a few weeks, longer when Saturn turns retrograde nearby. That makes it a fairly rare link.',
     },
     {
       q: 'What is a quintile aspect?',
@@ -105,11 +105,11 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Will I notice Saturn quintile North Node?',
-      a: 'Often only once you start using it. Many people with this aspect discover the gift through a hobby that grows serious over time, like woodworking or writing music. If you love making well structured things and feel more like yourself when you do, the quintile is likely at work.',
+      a: 'Often only once you start using it. Most people with this quintile discover the gift through a hobby that grows serious over time, like woodworking or writing music. If you love making well structured things and feel more like yourself when you do, the quintile is likely at work.',
     },
     {
-      q: 'Do I need my birth time for Saturn quintile North Node?',
-      a: 'Your birth date is usually enough, since both points move slowly. Because the orb is tight, though, an exact date matters. A birth time adds the houses, which show where the talent tends to express itself, such as your job or your creative life at home.',
+      q: 'Does the birth hour matter for Saturn quintile North Node?',
+      a: 'The hour matters less than the date, since both points drift so slowly. With an orb this tight, an accurate date is the key. The hour places the houses, which show where the talent tends to express itself, such as your job or your creative life at home.',
     },
   ],
 };

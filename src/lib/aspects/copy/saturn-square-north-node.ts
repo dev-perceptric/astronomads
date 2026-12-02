@@ -21,7 +21,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
   best: {
     overview: [
       'Each round of this square lasts a few months and marks a whole crop of babies, who often grow up meeting rules that seem built for another era. Many become the ones who rewrite those rules. On the personal side, the houses involved show where your skipped step lives, and aspects to your Sun or Moon bring it close to home.',
-      'At its best, this aspect makes you unusually tough in a calm way. You have met obstacles since early on, so a closed door rarely shocks you. You look for the latch, the side entrance or the person who holds the key. Problems that stop others for months become puzzles you solve over a weekend.',
+      'At its best, this square makes you unusually tough in a calm way. You have met obstacles since early on, so a closed door rarely shocks you. You look for the latch, the side entrance or the person who holds the key. Problems that stop others for months become puzzles you solve over a weekend.',
       'Once the missing step is built, the whole path steadies. Old habits stop pulling you back, and the future feels less like a gamble. People with this square often hit their stride in their late thirties or forties, after a few hard lessons. The skill they earned is real, and they never take it for granted.',
     ],
     lines: {
@@ -100,7 +100,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn square North Node mean in a birth chart?',
-      a: 'It means Saturn sat about 90 degrees from your North Node, and so from your South Node too, within 6 degrees. Astrologers call it a skipped step: a lesson in patience or responsibility that both your old habits and your new path need. The sign and house of Saturn show which lesson.',
+      a: 'Your Saturn sat about 90 degrees from your North Node, and so from your South Node too, within 6 degrees. Astrologers call it a skipped step: a lesson in patience or responsibility that both your old habits and your new path need. The sign and house of Saturn show which lesson.',
     },
     {
       q: 'How common is Saturn square North Node?',

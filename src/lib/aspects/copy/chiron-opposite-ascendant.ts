@@ -13,7 +13,7 @@ export const CHIRON_OPPOSITE_ASCENDANT: AspectCopy = {
     strained: ['rescuing partners', 'drawn to hurt people', 'blaming the other side', 'fear of being left', 'lost inside the couple', 'one lesson in many faces', 'giving more than you get', 'love kept at a distance'],
   },
   description: [
-    'Chiron is a small icy traveler between Saturn and Uranus, found in 1977 and named for the centaur healer of Greek myth. The story says he was wounded by an arrow and lived on with the pain, and he became the finest teacher of medicine in the old world. In astrology, Chiron shows where life hurt you early and where you grow a healing skill from that hurt. Its loop around the zodiac takes about 50 years, at a slow and uneven pace.',
+    'Chiron is a small icy traveler between Saturn and Uranus, first tracked in 1977 and named for the centaur healer of Greek myth. The story says he was wounded by an arrow and lived on with the pain, and he became the finest teacher of medicine in the old world. In astrology, Chiron shows where life hurt you early and where you grow a healing skill from that hurt. Its loop around the zodiac takes about 50 years, at a slow and uneven pace.',
     'The Ascendant is the sign rising in the east as you were born, and it describes how you show up and look after yourself. Directly across sits the Descendant, which shows what you seek in others and who you tend to attract. An opposition is an angle of 180 degrees, half the circle, counted within 7 degrees on our charts. It links two signs on opposite sides of the zodiac. Oppositions bring polarity, a pull between two ends that we often first notice in other people.',
     'When Chiron opposes the Ascendant, it sits close to the Descendant, usually in the 7th house or at the end of the 6th. Your sense of self points one way and the hurt waits on the far side, in the arena of partners. You might feel strong and whole alone, then feel the old ache stir the moment you commit to someone. A person with this aspect may notice that every serious partner has carried some version of the same loss. Seeing that pattern is the first step to working with it.',
   ],
@@ -43,7 +43,7 @@ export const CHIRON_OPPOSITE_ASCENDANT: AspectCopy = {
       'You may also learn about money through partnership. Sharing a budget with a partner can bring up old fears, yet working through them can heal your relationship with money. A couple who sit down once a month with coffee and their bank app can turn a sore subject into a team habit.',
     ],
     feelings: [
-      'Inside, the best of this aspect feels like a growing peace with closeness. You once felt the old hurt most strongly around others. Now you can let people in and still feel like yourself. A partner\'s bad mood stays their bad mood. You can offer care without taking it on as your own fault.',
+      'On the inside, this opposition at its best brings a growing peace with closeness. You once felt the old hurt most strongly around others. Now you can let people in and still feel like yourself. A partner\'s bad mood stays their bad mood. You can offer care without taking it on as your own fault.',
       'You may also feel a deep compassion for people in pain, mixed with a healthy sense of your own limits. You know you can walk with someone through a hard time without carrying them on your back. That knowledge brings relief. It lets you love people more fully, because you are no longer afraid of being swallowed.',
     ],
     actions: [
@@ -63,12 +63,12 @@ export const CHIRON_OPPOSITE_ASCENDANT: AspectCopy = {
       money: 'Leaning on a partner for money, or paying for others to keep the peace.',
     },
     love: [
-      'In love, the strain often shows as a repeating pattern. The faces change and the story stays. Maybe you keep choosing people with one foot out the door, or people who need you to hold them together. Each breakup feels like proof that love always hurts. The real lesson sits in the pattern, waiting to be seen.',
+      'In love, a repeating pattern is the classic sign of strain. The faces change and the story stays. Maybe you keep choosing people with one foot out the door, or people who need you to hold them together. Each breakup feels like proof that love always hurts. The real lesson sits in the pattern, waiting to be seen.',
       'You might also blame partners for pain that started long before them. A partner forgets to text, and a fear of being abandoned floods in, older than the relationship itself. You react to the old hurt, and the partner feels punished for something they never did. Learning to say, this is old, can calm many storms.',
       'Some people with this aspect avoid deep partnership altogether. Keeping love casual feels safer than risking the wound. Yet the hurt stays tender without contact. The way back is slow trust: let one person a little closer, notice what happens, and give both of you credit when the closeness holds.',
     ],
     career: [
-      'At work, the strain can look like absorbing every client\'s pain. You leave a session carrying their grief on your shoulders. Without good limits, burnout comes fast. Supervision, peer support and firm session times are essential for anyone with this aspect who works in a helping role. A short ritual after each session, like washing your hands slowly, can mark the end of the day.',
+      'On the job, the risk is absorbing every client\'s pain. You leave a session carrying their grief on your shoulders. Without good limits, burnout comes fast. Supervision, peer support and firm session times are essential for anyone with this aspect who works in a helping role. A short ritual after each session, like washing your hands slowly, can mark the end of the day.',
       'Business partnerships may also replay old dramas. A partner who reminds you of a controlling parent might set off battles that have little to do with the business. Clear contracts, regular check ins and an honest look at your own triggers can keep these partnerships healthy, or show you when to end them.',
     ],
     money: [
@@ -99,7 +99,7 @@ export const CHIRON_OPPOSITE_ASCENDANT: AspectCopy = {
     'On the Virgo and Pisces axis, one end wants order and usefulness, while the other wants compassion and escape. With Virgo rising and Chiron in Pisces, you may attract partners who seem lost or who struggle with addiction. With Pisces rising and Chiron in Virgo, partners may be critical or anxious, touching your fear of being imperfect. A person with this axis might work as a nurse on a rehab ward and learn, one patient after another, how to care without drowning.',
   ],
   outOfSign:
-    'An opposition can also form out of sign. Picture Chiron at 27 degrees of Taurus and the Ascendant at 2 degrees of Sagittarius. They sit 185 degrees apart, inside our 7 degree orb, yet Taurus and Sagittarius belong to different axes. The opposition is real, and the pull between self and partner still works, though it feels less clean. Read it through both signs: an open, restless Sagittarius manner facing a Taurus hurt about worth and safety. A person with this mix might roam freely until a partner asks them to settle, then feel an old fear of scarcity rise.',
+    'Oppositions sometimes cross the sign line too. Take Chiron at 27 degrees of Taurus and the Ascendant at 2 degrees of Sagittarius. They sit 185 degrees apart, inside our 7 degree orb, yet Taurus and Sagittarius belong to different axes. The opposition is real, and the pull between self and partner still works, though it feels less clean. Read it through both signs: an open, restless Sagittarius manner facing a Taurus hurt about worth and safety. A person with this mix might roam freely until a partner asks them to settle, then feel an old fear of scarcity rise.',
   faq: [
     {
       q: 'What does Chiron opposite Ascendant mean in a birth chart?',
@@ -107,7 +107,7 @@ export const CHIRON_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for this aspect?',
-      a: 'Yes. Both the Ascendant and the Descendant depend on the exact minute of birth, since they move about a degree every four minutes on average. A time that is off by half an hour can shift them several degrees, enough to move Chiron in or out of this opposition. Use a birth certificate or hospital record if you have one.',
+      a: 'Yes. Both the Ascendant and the Descendant depend on the exact minute of birth, since they move about a degree every four minutes on average. Thirty minutes of error can shift them several degrees, enough to move Chiron in or out of this opposition. Use a birth certificate or hospital record if you have one.',
     },
     {
       q: 'Is Chiron opposite Ascendant the same as Chiron on the Descendant?',

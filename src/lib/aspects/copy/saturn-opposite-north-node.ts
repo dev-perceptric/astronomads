@@ -43,7 +43,7 @@ export const SATURN_OPPOSITE_NORTH_NODE: AspectCopy = {
       'Over time, you can learn that money is also for sharing and enjoying. A gift to a friend in need, or a trip that broadens your view, can feel surprisingly good. You keep your solid base and add a little generosity on top. That brings a new kind of wealth, the kind measured in open doors and grateful friends.',
     ],
     feelings: [
-      'Inside, this aspect often feels like an old, calm center. You rarely panic. Even as a teen you may have felt that you had seen it all before. That calm is a gift, and it helps you stay grounded while others swing between highs and lows. People feel steadier simply sitting near you.',
+      'Inside, Saturn on the South Node often feels like an old, calm center. You rarely panic. Even as a teen you may have felt that you had seen it all before. That calm is a gift, and it helps you stay grounded while others swing between highs and lows. People feel steadier simply sitting near you.',
       'As you grow, a softer feeling joins the calm. You let yourself feel delight and even silliness, the giggle at a bad pun or the thrill of a roller coaster. Those lighter emotions balance your seriousness. Many people with this aspect say they feel younger at 50 than they did at 20, because they finally gave themselves permission to play.',
     ],
     actions: [
@@ -64,7 +64,7 @@ export const SATURN_OPPOSITE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'Strain in love often looks like playing the parent. You may take care of partners who never grow up, covering their bills or cleaning up their messes. It feels familiar, so you keep doing it. Yet it leaves little room for your own needs, and the bond can turn lonely even while you share a bed.',
-      'Some people with this aspect hold back from love out of old caution. You may test partners for years before trusting them, or stay in a cool, sensible match to avoid risk. Love on the North Node side asks for warmth and openness, which can feel like stepping off a high dive for the first time.',
+      'Others hold back from love out of old caution. You may test partners for years before trusting them, or stay in a cool, sensible match to avoid risk. Love on the North Node side asks for warmth and openness, which can feel like stepping off a high dive for the first time.',
       'A gentle first move helps. Let a partner handle one thing this week, like planning a weekend away or paying a bill. Say thank you to a compliment without brushing it off. Each small act of receiving stretches you toward the North Node and makes love feel less like a second job.',
     ],
     career: [
@@ -76,11 +76,11 @@ export const SATURN_OPPOSITE_NORTH_NODE: AspectCopy = {
       'Others with this aspect carry family money burdens, like supporting relatives long past what is fair to themselves. Generosity is good, and limits are good too. Set a clear amount you can give without harm, then hold to it kindly and firmly. Your own future deserves funding as well, and so does your peace of mind.',
     ],
     feelings: [
-      'Inside, the strain often feels like old tiredness. You may feel older than your years, worn out by roles you never chose. Joy can seem far away, something meant for other people. That heaviness is the South Node pulling you back toward old duty, and naming it is the first step out.',
+      'Inside, strain shows as old tiredness. You may feel older than your years, worn out by roles you never chose. Joy can seem far away, something meant for other people. That heaviness is the South Node pulling you back toward old duty, and naming it is the first step out.',
       'You may also feel lonely in your strength. People see you as capable, so they rarely ask how you are doing. Let someone in. Tell a friend you are tired, or that you need a hand with the move. Being seen on a weak day is part of the North Node path, and it brings real relief.',
     ],
     actions: [
-      'In action, strain can mean sticking to old methods long after they stop working. You may resist new tools or ideas because the familiar way feels safe. Try one new approach each month, whether a different app for the budget or a new route for the morning run. Small changes build trust in the unfamiliar.',
+      'Strained action means sticking to old methods long after they stop working. You may resist new tools or ideas because the familiar way feels safe. Try one new approach each month, whether a different app for the budget or a new route for the morning run. Small changes build trust in the unfamiliar.',
       'You may also hold yourself back from fun, seeing it as a waste of time. Put play on the calendar with the same care you give to chores. A Saturday with no plans, or an afternoon at the beach, can loosen the old grip. Space opens for growth the moment you stop filling every hour.',
     ],
   },
@@ -111,11 +111,11 @@ export const SATURN_OPPOSITE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn opposite North Node mean in a birth chart?',
-      a: 'It means Saturn sat about 180 degrees from your North Node, within 7 degrees, so it sits on your South Node. Discipline and caution are old, familiar strengths. Your growth lies on the other side, in the North Node sign and house, where life asks for trust and a lighter touch.',
+      a: 'Saturn sat about 180 degrees from your North Node, within 7 degrees, which puts it on your South Node. Discipline and caution are old, familiar strengths. Your growth lies on the other side, in the North Node sign and house, where life asks for trust and a lighter touch.',
     },
     {
       q: 'How common is Saturn opposite North Node?',
-      a: 'It shows up in roughly 5 of every 100 charts. Saturn meets the South Node every 11 or 12 years and lingers for several months, sometimes most of a year. Whole groups of classmates share it, which is why your houses and personal planets matter so much in reading it.',
+      a: 'It shows up in roughly 5 of every 100 charts. Saturn meets the South Node every 11 or 12 years and lingers for several months, sometimes most of a year. Whole groups of classmates share it, so your houses and personal planets carry most of the personal story.',
     },
     {
       q: 'Does Saturn on the South Node mean an old soul?',

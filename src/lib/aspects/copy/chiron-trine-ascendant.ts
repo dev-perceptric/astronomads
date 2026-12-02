@@ -14,7 +14,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
   },
   description: [
     'Chiron is a small icy body that swings around the Sun on a stretched loop between Saturn and Uranus. Its name comes from the wise centaur of Greek myth who was wounded and became the great teacher of healing. Astrologers read it as the place where life first hurt you and where you later learn to tend the same hurt in others. One trip around the zodiac takes about 50 years, so its sign is shared by everyone born over several years. Aspects to the angles make it personal.',
-    'The Ascendant is the degree of the zodiac that was rising in the east at your birth. It is the window others see you through: your look, your energy, your first move in any new place. A trine is an angle of 120 degrees, one third of the circle, and we count it within 6 degrees. It usually links two signs of one element, so the points share a basic style. Trines bring flow, a natural ease that can feel so normal you forget it is a gift.',
+    'Your Ascendant marks the zodiac degree that was rising in the east at your birth. It is the window others see you through: your look, your energy, your first move in any new place. A trine is an angle of 120 degrees, one third of the circle, and we count it within 6 degrees. It usually links two signs of one element, so the points share a basic style. Trines bring flow, a natural ease that can feel so normal you forget it is a gift.',
     'With Chiron trine the Ascendant, your old hurt and your outer manner get along. The wound has already found a way to show up as kindness. Chiron often sits near the 5th or 9th house with this aspect. In the 5th, healing flows through play, children, art and romance. In the 9th, it flows through teaching, travel and big ideas. Picture a camp counselor whose cabin of homesick ten year olds stops crying by the second night, because the way she sits on the edge of a bunk tells them they are safe.',
   ],
   quote: 'With Chiron trine Ascendant, kindness moves through you like water finding its way downhill.',
@@ -43,7 +43,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
       'You tend to have a relaxed relationship with money as well. Spending on care, like a good mattress or a weekend away to rest, feels sensible to you. You can also give generously without worry. Many people with this trine give to causes tied to their own past, such as a children\'s hospital or a reading program.',
     ],
     feelings: [
-      'Inside, the best of this trine feels like a basic sense that you are okay. Old pain shows up at times, perhaps on an anniversary or when a certain song plays in a store. It moves through you and passes. You rarely get stuck in it for long. That flow is a real blessing, and it took more than luck to earn.',
+      'When this trine works well, you carry a basic sense that you are okay. Old pain shows up at times, perhaps on an anniversary or when a certain song plays in a store. It moves through you and passes. You rarely get stuck in it for long. That flow is a real blessing, and it took more than luck to earn.',
       'You may also feel a soft joy in helping. It feels less like duty and more like breathing. When a friend calls after a hard day and hangs up laughing, you feel lighter too. Helping refills you, as long as you also take time to rest and let someone care for you once in a while.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Chiron trine Ascendant grows out of the ease itself. Because helping comes so naturally, you may never train it or value it. The gift stays a nice trait instead of becoming a real skill. It is like having a fine singing voice and only ever using it in the shower.',
+      'Trouble with Chiron trine Ascendant grows out of the ease itself. Because helping comes so naturally, you may never train it or value it. The gift stays a nice trait instead of becoming a real skill. It is like having a fine singing voice and only ever using it in the shower.',
       'Another strain is being the soft place to land for everyone, with no soft place of your own. Friends, coworkers and even strangers bring you their troubles. You listen for hours. Then you go home tired, with your own feelings untouched. Helping others can become a smooth way to avoid your own hurt.',
       'There is no crisis here, which is part of the problem. Trines rarely force change, so the drift can last for years. The way back is gentle and deliberate: start using the gift on purpose, and turn a little of that warmth back toward yourself. Small changes pay off fast with a trine.',
     ],
@@ -63,7 +63,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
       money: 'Undercharging for care, or handing out money to soothe others.',
     },
     love: [
-      'In love, the strain often shows as caring too much and asking too little. You become the partner who always listens, always forgives, always makes the tea. Your partner may love this. They may also lose track of who you are under all the care. Months go by with no one asking how you are.',
+      'Love under strain tends to mean caring too much and asking too little. You become the partner who always listens, always forgives, always makes the tea. Your partner may love this. They may also lose track of who you are under all the care. Months go by with no one asking how you are.',
       'You might also drift toward partners who need healing. It feels natural, even sweet, to be the safe harbor in someone else\'s storm. Yet a relationship built mainly on rescue can leave you lonely. The partner heals and grows and sometimes leaves, and you wonder what happened to your turn.',
       'The way back is to let yourself be the one who needs something. Ask your partner to plan the date. Say out loud that you had a hard day. Let them comfort you, even if it feels clumsy at first. Love grows when care flows both ways, and the trine makes this easier than you think.',
     ],
@@ -72,11 +72,11 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
       'You might also skip training because the work feels easy. A natural with kids may never finish the teaching degree. A gifted listener may never take the counseling course. Talent opens the door. Training lets you walk through it, and it protects you from the burnout that comes from helping with no tools.',
     ],
     money: [
-      'With money, the strain is often giving away what should be paid for. You coach friends for free, tutor a cousin\'s kids every week and run the support group with no budget. Kindness is lovely. Yet your rent still comes due, and resentment can build when the help always flows one way.',
+      'Money trouble here often means giving away what should be paid for. You coach friends for free, tutor a cousin\'s kids every week and run the support group with no budget. Kindness is lovely. Yet your rent still comes due, and resentment can build when the help always flows one way.',
       'Some people with this trine also spend to soothe others. You pay for the dinner because a friend is sad, or lend money you will likely never see again. A clear personal rule helps, such as a set amount for giving each month. Inside that limit, give freely and with joy.',
     ],
     feelings: [
-      'Inside, strain can feel like a vague flatness. Life is fine, yet you sense that something in you has gone unattended. Your own old hurts may sit under a smooth surface, never fully felt. You are so used to comforting others that comforting yourself feels strange, even selfish. A small daily check in with yourself can change that.',
+      'Emotionally, the strain often arrives as a vague flatness. Life is fine, yet you sense that something in you has gone unattended. Your own old hurts may sit under a smooth surface, never fully felt. You are so used to comforting others that comforting yourself feels strange, even selfish. A small daily check in with yourself can change that.',
       'There may also be fatigue that sneaks up on you. After a week of listening to everyone, you crash on a Sunday and barely leave the couch. That is a signal. Rest is part of the gift, and so is time alone with your own thoughts, with nobody else\'s problems in the room.',
     ],
     actions: [
@@ -97,7 +97,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
     'In water signs, the trine heals through deep feeling and simple presence. People cry around you and feel better for it. You often sense a hurt before anyone names it. Someone with a Cancer Ascendant and Chiron in Pisces might volunteer at a hospice, where a hand on a shoulder says more than any speech. Water gives the gift depth and tenderness. The strain is soaking up so much pain that you lose track of where others end and you begin, so rest and clear limits matter a great deal.',
   ],
   outOfSign:
-    'Now and then the trine forms across the sign line. Picture Chiron at 28 degrees of Pisces and the Ascendant at 2 degrees of Leo. They sit 124 degrees apart, inside our 6 degree orb, yet Pisces is water and Leo is fire. The trine is real, and the flow still runs, a little less smoothly. Read it through both signs: a Leo manner that is warm and playful, carrying a Pisces hurt about boundaries or feeling lost. A person with this mix might run a bright, silly art class for kids who had a rough year at home.',
+    'Now and then the trine forms across the sign line. Picture Chiron at 28 degrees of Pisces and the Ascendant at 2 degrees of Leo. That gap of 124 degrees falls within our 6 degree orb, though Pisces is water and Leo is fire. The trine is real, and the flow still runs, a little less smoothly. Read it through both signs: a Leo manner that is warm and playful, carrying a Pisces hurt about boundaries or feeling lost. A person with this mix might run a bright, silly art class for kids who had a rough year at home.',
   faq: [
     {
       q: 'What does Chiron trine Ascendant mean in a birth chart?',
@@ -105,7 +105,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does my birth time need to be exact for this aspect?',
-      a: 'Yes, as close as you can get. The Ascendant shifts about one degree every four minutes on average and passes through all twelve signs in a day. A birth time that is off by even half an hour can change the rising degree enough to move this trine in or out of orb. A birth certificate or hospital record is the best source.',
+      a: 'Yes, as close as you can get. The Ascendant shifts about one degree every four minutes on average and passes through all twelve signs in a day. Even half an hour of error can change the rising degree enough to move this trine in or out of orb. A birth certificate or hospital record is the best source.',
     },
     {
       q: 'Is Chiron trine Ascendant a lucky aspect?',
@@ -120,7 +120,7 @@ export const CHIRON_TRINE_ASCENDANT: AspectCopy = {
       a: 'In the conjunction, Chiron sits right on your rising degree, so the hurt shows up front and can feel exposed. In the trine, Chiron sits a third of the circle away and helps from a distance. The trine feels smoother and lighter. The conjunction is more intense and more visible.',
     },
     {
-      q: 'Which house does Chiron usually fall in with this trine?',
+      q: 'Where in the chart does Chiron tend to sit with this trine?',
       a: 'Often the 5th house or the 9th house, though house sizes change with your birthplace. In the 5th, healing tends to flow through play, children, romance and creative work. In the 9th, it tends to flow through teaching, travel, faith and study. The house shows where your easy healing touch is most often needed.',
     },
   ],

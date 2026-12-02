@@ -43,7 +43,7 @@ export const CHIRON_SEXTILE_ASCENDANT: AspectCopy = {
       'You also tend to learn about money from friends and groups. A savings tip from a coworker or a free class at the library can change your habits. You stay open to advice, and that openness protects you from the mistakes pride can cause. Asking for help with a tax form is a small act of healing too.',
     ],
     feelings: [
-      'Inside, the best of this aspect feels like a calm sense that your past was useful. The rough years still matter, yet they no longer feel like wasted time. You can look back at a lonely winter at fourteen and see what it taught you. That view brings a mild, steady peace.',
+      'Deep down, this aspect at its best brings a calm sense that your past was useful. The rough years still matter, yet they no longer feel like wasted time. You can look back at a lonely winter at fourteen and see what it taught you. That view brings a mild, steady peace.',
       'You may also feel a warm pull toward people who are struggling. It feels light, more like interest than duty. When you hear a teen in line at the store say they hate school, part of you wants to tell them it gets better. Some days you do, and the look on their face stays with you all week.',
     ],
     actions: [
@@ -76,7 +76,7 @@ export const CHIRON_SEXTILE_ASCENDANT: AspectCopy = {
       'Some people with this aspect also give help for free long past the point where it is fair. Friends of friends call for advice at all hours. A good step is to set up a simple way to say: I do this for work, and here is how to book. People who value your help will gladly pay for it.',
     ],
     feelings: [
-      'Inside, strain can feel like a mild restlessness, a sense that you could be doing more with what you know. You read a story about someone running a grief circle and feel a pinch of envy. That pinch is useful. It points straight at the gift you have been leaving on the shelf.',
+      'Under the surface, the strain shows up as a mild restlessness, a sense that you could be doing more with what you know. You read a story about someone running a grief circle and feel a pinch of envy. That pinch is useful. It points straight at the gift you have been leaving on the shelf.',
       'You may also feel a gap between your easy outer manner and an old ache inside. People see someone friendly and fine. Part of you still carries the kid who sat alone at lunch. Letting one or two close friends meet that kid can bring deep relief, and it costs far less than you fear.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const CHIRON_SEXTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Chiron sextile Ascendant is to treat your past as a resource you actively use. Make a list of the hard things you came through, and next to each one, write who you could help with that knowledge. Then reach out to one person on the list this month.',
+    'Chiron sextile Ascendant asks you to treat your past as a resource you actively use. Make a list of the hard things you came through, and next to each one, write who you could help with that knowledge. Then reach out to one person on the list this month.',
     'Learn the skills that match the gift. A weekend course in listening, a mental health first aid class or a peer support training can turn a natural ease into real competence. These classes will likely come easily to you. That is the sextile helping. The effort to sign up and show up still has to come from you.',
     'Let friends and groups be part of your own healing. Join the circle instead of always running it. Ask for advice as often as you give it. The angle between Chiron and your Ascendant works both ways, and some of your biggest healing will come from people you meet by saying yes to an invitation.',
   ],

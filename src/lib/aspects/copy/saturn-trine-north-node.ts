@@ -101,7 +101,7 @@ export const SATURN_TRINE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn trine North Node mean in a birth chart?',
-      a: 'It means Saturn sat about 120 degrees from your North Node, within 6 degrees. Discipline and your direction of growth work in harmony, so steady effort tends to move you forward. Saturn also sextiles the South Node, linking old skills to new goals in an easy way.',
+      a: 'Saturn sat about 120 degrees from your North Node at birth, within 6 degrees. Discipline and your direction of growth work in harmony, so steady effort tends to move you forward. Saturn also sextiles the South Node, linking old skills to new goals in an easy way.',
     },
     {
       q: 'How common is Saturn trine North Node?',
@@ -117,7 +117,7 @@ export const SATURN_TRINE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Does Saturn trine North Node need my birth time?',
-      a: 'Your birth date usually settles it, because Saturn and the nodes move so slowly. A birth time adds the houses, the areas of life where the trine flows. Saturn in the 6th with the North Node in the 10th, for example, would point to daily work feeding a public career.',
+      a: 'Your birth date usually settles it, because Saturn and the nodes move so slowly. The time of day fixes the houses, the areas of life where the trine flows. Saturn in the 6th with the North Node in the 10th, for example, would point to daily work feeding a public career.',
     },
     {
       q: 'How is Saturn trine North Node different from Saturn conjunct North Node?',

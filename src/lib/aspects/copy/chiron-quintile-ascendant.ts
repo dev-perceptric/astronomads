@@ -13,14 +13,14 @@ export const CHIRON_QUINTILE_ASCENDANT: AspectCopy = {
     strained: ['perfectionism', 'hiding the work', 'performing the wound', 'comparing your craft', 'style as a mask', 'talent left unpracticed', 'fear of rough drafts', 'clever over honest'],
   },
   description: [
-    'Chiron is a small, icy body found in 1977 on a long loop between Saturn and Uranus. Astrologers named its meaning after the centaur of Greek myth who was wounded beyond cure and still became the wisest healer and teacher of his age. In a chart, Chiron marks an early hurt and the healing skill that slowly grows around it. It takes about 50 years to circle the zodiac, so its sign is shared by people born over several years.',
-    'The Ascendant is the degree rising on the eastern horizon at your birth. It shows your body, your manner and your personal style: the way you enter a room and the way you begin. A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, a family of minor aspects tied to creative skill and a personal touch. Our charts count it only within 2 degrees, so it is precise. When it shows up, it tends to mark a real knack.',
+    'Found in 1977, Chiron is a chunk of ice and dust on a long loop between Saturn and Uranus. Astrologers named its meaning after the mythic centaur who was wounded beyond cure and still became the wisest healer and teacher of his age. In a chart, Chiron marks an early hurt and the healing skill that slowly grows around it. It takes about 50 years to circle the zodiac, so its sign is shared by people born over several years.',
+    'The Ascendant is the degree that sat on the eastern skyline as you were born. It shows your body, your manner and your personal style: the way you enter a room and the way you begin. A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, a family of minor aspects tied to creative skill and a personal touch. Our charts count it only within 2 degrees, so it is precise. When it shows up, it tends to mark a real knack.',
     'With Chiron quintile the Ascendant, your old hurt and your personal style meet through talent. You find creative ways to show and soothe pain, in yourself and in others. A person with this aspect might design clothing for wheelchair users after years of hunting for clothes that fit their own body. Another might do stand up comedy about a childhood hospital stay, getting a whole room to laugh and then go silent at just the right moment. The skill is personal, and it gets sharper with every try.',
   ],
   quote: 'With Chiron quintile Ascendant, the old hurt becomes material, and practice turns it into art.',
   best: {
     overview: [
-      'At its best, this quintile gives you a creative way of handling pain that others admire. You can frame a hard story so it lands gently. You know how to dress, speak or move in a way that says, I have been through things, and I am still here with my sense of humor. People find that style comforting and inspiring at once.',
+      'Working well, this quintile gives you a creative way of handling pain that others admire. You can frame a hard story so it lands gently. You know how to dress, speak or move in a way that says, I have been through things, and I am still here with my sense of humor. People find that style comforting and inspiring at once.',
       'Your talent tends to be specific. It might be the way you make a nervous client laugh before a tattoo covers their scar. It might be the songs you write, or the way you set a table for a grieving family. Quintiles point to a particular craft, and you often find yours by noticing what you do differently from everyone else.',
       'Practice is what makes this aspect shine. The first poem about your childhood may be clumsy. The fiftieth is something people frame and hang on a wall. Each round of effort sharpens the gift. Over years, the hurt becomes material you know well, the way a woodworker knows the grain of an old oak board.',
     ],
@@ -43,7 +43,7 @@ export const CHIRON_QUINTILE_ASCENDANT: AspectCopy = {
       'You may also spend wisely on tools and training. A good camera, a sewing machine or a writing course can feel like an investment in healing as much as in income. Money spent on growing a talent tends to pay back many times over, especially with an aspect built on practice.',
     ],
     feelings: [
-      'Inside, the best of this aspect feels like making peace through making things. When old pain stirs, you reach for a pen, a guitar or a lump of clay. The feeling moves out of you and into something you can look at. That gives you distance, and a sense of control over a story that once controlled you.',
+      'When this quintile works, you make peace by making things. When old pain stirs, you reach for a pen, a guitar or a lump of clay. The feeling moves out of you and into something you can look at. That gives you distance, and a sense of control over a story that once controlled you.',
       'There is also a deep satisfaction in seeing your work help others. When a stranger writes to say your song got them through a breakup, or a client cries happy tears in your chair, you feel the old hurt change shape. It becomes a gift you gave away, and giving it away feels like healing too.',
     ],
     actions: [
@@ -76,16 +76,16 @@ export const CHIRON_QUINTILE_ASCENDANT: AspectCopy = {
       'Some people with this aspect spend heavily on gear and classes and then avoid the actual practice. The expensive camera sits in its bag. The pottery wheel gathers dust in the garage. Before the next purchase, try using what you have every week for a month. The skill, more than the tool, is the treasure.',
     ],
     feelings: [
-      'Inside, strain can feel like a gap between what you sense you could make and what you actually make. That gap stings. It can stir up the old hurt, the voice that says you are never quite good enough. Naming that voice as old, and making something small anyway, is the best answer to it.',
+      'The inner strain is a gap between what you sense you could make and what you actually make. That gap stings. It can stir up the old hurt, the voice that says you are never quite good enough. Naming that voice as old, and making something small anyway, is the best answer to it.',
       'You may also feel unseen even when people praise your style. They love the polished surface and never ask what it cost. Letting one or two people see the process, the tears behind the song or the years behind the look, can bring a deep sense of being known for the whole of who you are.',
     ],
     actions: [
-      'In action, strain can look like endless preparation. You research the perfect sewing pattern for weeks and never cut the fabric. You plan the podcast and never record an episode. Planning feels safe. Making feels risky. The way through is to make something small and imperfect this week and let it count as a start.',
+      'Strain in action looks like endless preparation. You research the perfect sewing pattern for weeks and never cut the fabric. You plan the podcast and never record an episode. Planning feels safe. Making feels risky. The way through is to make something small and imperfect this week and let it count as a start.',
       'You might also chase cleverness over truth. A witty caption feels safer than an honest one. A beautiful outfit stands in for a hard talk. Style is a wonderful tool, and it works best alongside honest words. Pair the two, and your gift gains real power, because people can feel both the art and the truth in it.',
     ],
   },
   growth: [
-    'The main lesson for Chiron quintile Ascendant is to practice the gift on purpose. Choose one creative form that feels tied to your story, such as writing or photography. Give it a regular slot in your week. Track your progress over months, and let yourself be a beginner for as long as it takes.',
+    'Practice the gift on purpose. That is the heart of Chiron quintile Ascendant. Choose one creative form that feels tied to your story, such as writing or photography. Give it a regular slot in your week. Track your progress over months, and let yourself be a beginner for as long as it takes.',
     'Share rough drafts with people you trust. Quintiles grow through feedback and play. A writing group, an open studio night or a friend who loves your work can help you see what is strong and what needs another pass. Showing unfinished work also loosens the grip of perfectionism, one small risk at a time.',
     'Let your style tell the truth. Ask what your look and your humor say about where you have been. Keep what feels honest and drop what feels like hiding. Style that grows out of real experience moves people far more than style built only to impress them. Your scars can stay part of the design.',
     'Notice who your work helps. Each time someone says your art or your presence made them feel better, write it down. On days when the old voice says you are fooling everyone, read the list. The evidence is right there that your craft, born of hurt, has real healing power.',

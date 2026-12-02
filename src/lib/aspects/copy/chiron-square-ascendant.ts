@@ -7,7 +7,7 @@ export const CHIRON_SQUARE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Chiron pushes against your rising degree at a hard angle: an old hurt rubs your sense of self until you act on it.',
   intro:
-    'Chiron square Ascendant sets the wounded healer at a tight right angle to the point that shows how you meet the world. A square is friction. It feels like a pebble in your shoe on a long walk: small, sharp and impossible to forget for long. Your old hurt keeps rubbing against the way you want to come across. That rub can make you tense and quick to defend. It can also push you to grow faster than most, because the discomfort refuses to let you sit still. Many people with this square end up teaching the very thing that once tripped them.',
+    'Chiron square Ascendant sets the wounded healer at a tight right angle to the point that sets your first impression. A square is friction. It feels like a pebble in your shoe on a long walk: small, sharp and impossible to forget for long. Your old hurt keeps rubbing against the way you want to come across. That rub can make you tense and quick to defend. It can also push you to grow faster than most, because the discomfort refuses to let you sit still. Many people with this square end up teaching the very thing that once tripped them.',
   keywords: {
     best: ['growth through pressure', 'hard won confidence', 'turning triggers into tools', 'brave self repair', 'honest about weak spots', 'drive to heal', 'resilience', 'teaching what tripped you'],
     strained: ['quick to feel judged', 'defensive at hello', 'tense body', 'overcorrecting', 'old shame on repeat', 'fighting the past', 'armor that stays on', 'pushing through pain'],
@@ -86,7 +86,7 @@ export const CHIRON_SQUARE_ASCENDANT: AspectCopy = {
   },
   growth: [
     'The core task for Chiron square Ascendant is to learn your triggers by name. Keep a short note on your phone. Each time you react more strongly than a moment deserves, write what happened and what it reminded you of. Within a month, patterns appear. Patterns can be worked with.',
-    'Give your body an outlet. Squares store tension in the muscles, and an aspect to the Ascendant makes that more likely. Long walks, a boxing class, stretching before bed or a hot bath can let the pressure out before it turns into a snap at someone you love. Pick one and give it a regular slot in your week.',
+    'Give your body an outlet. Squares store tension in the muscles, and an aspect to the Ascendant makes that more likely. Long walks, a boxing class, stretching before bed or a hot bath can let the pressure out before it turns into a snap at someone you love. Pick one and book it into your week like an appointment.',
     'Turn the struggle into a skill on purpose. Ask what the hard thing taught you, then find one person to teach it to. A former bullied teen might mentor a kid at the local youth center. Teaching flips the story. The hurt stops being only a weakness and becomes a source of real knowledge.',
     'Be patient with the timeline. Squares change slowly and surely. You may feel little progress for a year, then notice one day that a remark which once ruined your week barely registers. That is the square paying off. Keep going, and let the people who love you point out the changes you miss.',
   ],
@@ -96,7 +96,7 @@ export const CHIRON_SQUARE_ASCENDANT: AspectCopy = {
     'In mutable signs (Gemini, Virgo, Sagittarius, Pisces), the square shifts shape. The hurt may show up in many small ways instead of one big one, in how you talk, learn, worry or dream. You adapt fast, which helps, though you can also dodge the real issue by staying busy. Picture a Gemini Ascendant with Chiron in Virgo, chatting easily at parties while privately fearing every small mistake, then rewriting one short email ten times. Flexibility is the gift. Focus is the medicine.',
   ],
   outOfSign:
-    'A square can also form out of sign. Picture Chiron at 27 degrees of Gemini and the Ascendant at 2 degrees of Libra. They sit 95 degrees apart, inside our 6 degree orb, yet Gemini is mutable and Libra is cardinal. The square is real and still brings friction, though it rubs at an odd angle. Read it through both signs: a Libra wish to seem graceful and fair, rubbed by a Gemini hurt about being heard. A person with this mix might over explain every opinion at dinner, just to be sure it lands.',
+    'A square can also form out of sign. Picture Chiron at 27 degrees of Gemini and the Ascendant at 2 degrees of Libra. They sit 95 degrees apart, inside our 6 degree orb, yet Gemini is mutable and Libra is cardinal. The square is real and still brings friction, though it rubs at an odd angle. Read it through both signs: a Libra wish to seem graceful and fair, rubbed by a Gemini hurt about being heard. Someone with this mix might over explain every opinion at dinner, just to be sure it lands.',
   faq: [
     {
       q: 'What does Chiron square Ascendant mean in a birth chart?',

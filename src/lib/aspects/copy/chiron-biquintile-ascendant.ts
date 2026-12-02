@@ -5,22 +5,22 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
   a: 'chiron',
   aspect: 'biquintile',
   b: 'asc',
-  essence: 'Chiron and your rising degree form a bi-quintile: a subtle healing gift that ripens slowly and often shines brightest later in life.',
+  essence: 'Chiron links to your rising degree by bi-quintile: a subtle healing gift that ripens slowly and often shines brightest later in life.',
   intro:
-    'Chiron bi-quintile Ascendant links the wounded healer and your rising degree by 144 degrees, two fifths of the circle. It is a fine, subtle aspect of the fifth harmonic, tied to talent that grows in its own time. Your early hurt plants something in the way you carry yourself, like a bulb set in the ground in autumn. For years little shows above the soil. Then, often in midlife, the gift breaks through: a calm presence, and an odd knack for helping people in one particular kind of pain. Others start to seek you out.',
+    'In Chiron bi-quintile Ascendant, the wounded healer sits 144 degrees from your rising degree, two fifths of the way around the circle. It is a fine, subtle aspect of the fifth harmonic, tied to talent that grows in its own time. Your early hurt plants something in the way you carry yourself, like a bulb set in the ground in autumn. For years little shows above the soil. Then, often in midlife, the gift breaks through: a calm presence, and an odd knack for helping people in one particular kind of pain. Others start to seek you out.',
   keywords: {
     best: ['late blooming gift', 'wisdom with age', 'subtle healing touch', 'steady in hard seasons', 'insight that ripens', 'grace earned slowly', 'mentor in midlife', 'turning back to help'],
     strained: ['feeling behind', 'doubting the gift', 'impatience with growth', 'comparing with early bloomers', 'gift used sideways', 'old hurt left buried', 'help offered too late', 'waiting for permission'],
   },
   description: [
-    'In the sky, Chiron is a small icy body on a lopsided path between Saturn and Uranus. In myth, it was the centaur who taught the great healers of Greece while living with a wound of his own. Astrologers use it to mark the place where life first hurt you and where, with time, you grow skill in easing that same pain. Chiron takes about 50 years to circle the zodiac and returns to its birth place around age 50, a moment many people feel as a turning point.',
-    'Your Ascendant is the degree that was climbing over the eastern horizon when you were born. It shapes your body, your bearing and the first impression you make. A bi-quintile is an angle of 144 degrees, twice the 72 degree quintile. Both belong to the fifth harmonic, a family of minor aspects linked with creative skill and personal style. Our charts allow only 2 degrees of orb. Bi-quintiles tend to work in the background and often take years to show their full worth.',
+    'In the sky, Chiron is a small icy body on a lopsided path between Saturn and Uranus. In myth, it was the centaur who taught the great healers of Greece while living with a wound of his own. Astrologers use it to mark your first deep hurt and the place where, with time, you grow skill in easing that same pain. Chiron takes about 50 years to circle the zodiac and returns to its birth place around age 50, a moment many people feel as a turning point.',
+    'Your Ascendant is the degree that was climbing into view in the east at the moment of your birth. It shapes your body, your bearing and the first impression you make. A bi-quintile is an angle of 144 degrees, twice the 72 degree quintile. Both belong to the fifth harmonic, the set of minor aspects astrologers read for creative skill and personal style. Our charts allow only 2 degrees of orb. Bi-quintiles tend to work in the background and often take years to show their full worth.',
     'With Chiron bi-quintile the Ascendant, the old hurt and your outer self share a hidden link. The healing gift lives in your bearing and your instincts, yet it may stay out of sight for a long time. Many people with this aspect only notice it when friends start saying, you always know what to say when someone loses a job. A retired mechanic who failed school as a boy might, at sixty, start a weekend repair class for teens who struggle in class, and find he has a rare gift for it.',
   ],
   quote: 'With Chiron bi-quintile Ascendant, the gift takes its time, and the waiting is part of what makes it wise.',
   best: {
     overview: [
-      'At its best, this aspect gives you a healing presence that deepens every decade. In your twenties you may have felt only the hurt. By your forties, people turn to you in a crisis without quite knowing why. You seem to carry a calm that says, I know this kind of pain, and it can be lived through. That calm was earned slowly.',
+      'In full bloom, this aspect gives you a healing presence that deepens every decade. In your twenties you may have felt only the hurt. By your forties, people turn to you in a crisis without quite knowing why. You seem to carry a calm that says, I know this kind of pain, and it can be lived through. That calm was earned slowly.',
       'The gift is often oddly specific. You might have a knack for helping people through one kind of loss, like a move far from home or the end of a sports career. When someone in that spot sits down next to you at a party, you find the right question almost by instinct. Fifth harmonic aspects love detail, and this one finds its own niche.',
       'Bi-quintiles also bring a sense of timing. You learn when to speak and when to wait. You may offer a single sentence that a friend carries for years, said at exactly the moment they could hear it. Some people with this aspect describe it as a radio that tunes itself, with the signal coming in clearer each year.',
     ],
@@ -43,7 +43,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
       'You may also grow wiser with money as you age. Early mistakes teach lessons you never forget. Later, you might become the person friends ask about budgeting after a divorce or saving after a layoff. Your advice comes from experience, and people trust it for exactly that reason. You speak as someone who has been there.',
     ],
     feelings: [
-      'Inside, the best of this aspect feels like a slow arrival. Old hurts that once felt sharp have softened into something closer to understanding. You may notice one day that a memory which once made you cry now makes you nod. That shift happens gradually, and it brings a deep, lasting peace.',
+      'Emotionally, the gift feels like a slow arrival. Old hurts that once felt sharp have softened into something closer to understanding. You may notice one day that a memory which once made you cry now makes you nod. That shift happens gradually, and it brings a deep, lasting peace.',
       'There is also a growing trust in your own instincts. When you sense that a friend is hurting, you have learned to act on it. Years of watching and waiting have sharpened your inner compass. You may still doubt yourself in other areas, yet when it comes to helping, your gut has earned your trust.',
     ],
     actions: [
@@ -63,7 +63,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
       money: 'Undercharging for hard won wisdom, or giving up on growth before it ripens.',
     },
     love: [
-      'In love, the strain can look like waiting. You tell yourself you will be ready for real closeness once you have healed the old hurt. Years pass. The waiting becomes its own habit. Yet much of the healing this aspect promises happens inside relationships, so holding back delays the very thing you want.',
+      'Romance under strain often looks like waiting. You tell yourself you will be ready for real closeness once you have healed the old hurt. Years pass. The waiting becomes its own habit. Yet much of the healing this aspect promises happens inside relationships, so holding back delays the very thing you want.',
       'You might also miss chances to help a partner because you doubt your instincts. You sense your partner is sinking after a job loss and say nothing, unsure if it is your place. Later you realize you were right. Trusting those subtle signals, and speaking gently, can strengthen your bond a great deal.',
       'Sometimes old pain also slips into love as criticism. You see a partner\'s weak spot clearly and point at it too bluntly. The way back is to remember how it felt when someone did the same to you. Soften the words, add warmth, and let insight serve the love instead of wounding it.',
     ],
@@ -73,10 +73,10 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, the strain can mean undervaluing hard won wisdom. You give advice for free to anyone who asks and never think of charging. Or you start a helping business and quit after a slow first year. Bi-quintiles reward patience. A practice that feels tiny in year one may be thriving by year five.',
-      'Some people with this aspect also carry old money fears from childhood, which can make paying for training feel risky. A small step helps: one affordable course, or one weekend workshop. Each step adds skill and confidence, and in time the gift starts paying its own way. Slow money is still real money.',
+      'For some people with this aspect, old money fears from childhood make paying for training feel risky. A small step helps: one affordable course, or one weekend workshop. Each step adds skill and confidence, and in time the gift starts paying its own way. Slow money is still real money.',
     ],
     feelings: [
-      'Inside, strain can feel like a buried ache that never fully surfaces. You sense that something old needs attention, yet it stays just out of reach. You may feel restless in your thirties without knowing why. That restlessness is often the gift knocking. Therapy or a regular journal can help bring it into the light.',
+      'Deep down, there may be a buried ache that never fully surfaces. You sense that something old needs attention, yet it stays just out of reach. You may feel restless in your thirties without knowing why. That restlessness is often the gift knocking. Therapy or a regular journal can help bring it into the light.',
       'There may also be grief for lost time. You may wish you had found your path sooner. That grief deserves room. It also deserves balance, since the years that felt wasted were often the years that built your skill. The doula needed her own hard birth. The mentor needed his own lonely youth.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Chiron bi-quintile Ascendant is patience with your own timeline. Your gift grows slowly, and that is part of its strength. Stop measuring yourself against people who bloomed early. Look back five years and notice how much wiser and steadier you have become. That progress is real.',
+    'Patience with your own timeline is the first lesson of Chiron bi-quintile Ascendant. Your gift grows slowly, and that is part of its strength. Stop measuring yourself against people who bloomed early. Look back five years and notice how much wiser and steadier you have become. That progress is real.',
     'Pay attention to what people bring you. Notice the kinds of pain friends and strangers share with you most often. That pattern points to your niche. Write it down. Over time, you may see a clear thread, like helping people through grief or through a fresh start in a new country.',
     'Give the gift some structure as it ripens. A class in counseling or a mentoring program can turn instinct into skill. Many people with this aspect find their training years in midlife are some of their happiest. Learning feels different when you already know exactly why it matters. Every lesson has a face attached to it.',
     'Keep an eye on the Chiron return around age 50, when Chiron comes back to the spot it held at your birth. For many people with this aspect, it marks the moment the gift fully arrives. Whatever your age now, keep tending the soil. The bloom tends to come, and it is worth the wait.',
@@ -97,7 +97,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How accurate does my birth time need to be?',
-      a: 'Very accurate. The Ascendant moves about a degree every four minutes on average, and the orb for a bi-quintile is only 2 degrees. A birth time that is off by ten minutes can make this aspect appear or vanish. Use a birth certificate or hospital record. If your time is a guess, treat this reading as a possibility.',
+      a: 'Very accurate. The Ascendant moves about a degree every four minutes on average, and the orb for a bi-quintile is only 2 degrees. Ten minutes either way can be enough to gain or lose it. Use a birth certificate or hospital record. If your time is a guess, treat this reading as a possibility.',
     },
     {
       q: 'What is the difference between a quintile and a bi-quintile?',
@@ -108,8 +108,8 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
       a: 'Bi-quintiles are subtle, so they often need years of experience before their gifts become clear. With Chiron involved, the gift also needs time to grow out of the hurt. Many people notice it in their forties or around the Chiron return near age 50, when old wounds often come back up to be healed.',
     },
     {
-      q: 'Why is there no reading by sign for this aspect?',
-      a: 'A bi-quintile spans 144 degrees, which falls between four and five signs, so it links no fixed pair of elements or modes. Read the sign of your Ascendant and the sign of Chiron on their own. The Ascendant sign shows how the gift comes across, and the Chiron sign shows the nature of the old hurt behind it.',
+      q: 'Do the signs matter for a bi-quintile?',
+      a: 'They matter, each one on its own. At 144 degrees, the aspect can join signs four or five apart, so it has no single element or mode pattern the way a trine does. Look at your rising sign to see how the gift comes across, and at the sign Chiron holds to see the nature of the old hurt behind it.',
     },
     {
       q: 'How can I tell if I have this gift?',
