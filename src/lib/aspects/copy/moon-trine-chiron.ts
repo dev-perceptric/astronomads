@@ -13,8 +13,8 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     strained: ['gift taken for granted', 'smooths over real problems', 'stays in the comfort zone', 'numbs with easy treats', 'undercharges for care', 'enables others', 'avoids hard feelings', 'coasts on charm'],
   },
   description: [
-    'The Moon is the part of you that needs to feel held. It shapes your moods, your instincts and the kind of home that lets you rest. It moves faster than any other body in the chart, crossing a sign in two or three days and the whole zodiac in about 27. It feels most natural in Cancer and Taurus, and it works harder to show its softness in Capricorn and Scorpio.',
-    'Chiron is a small, icy body discovered in 1977. It loops between Saturn and Uranus on a stretched path that takes about 50 years, so it races through some signs and lingers in others for most of a decade. Its name comes from the centaur of Greek myth who taught healing to heroes while living with a wound that never closed. In a birth chart it marks where you were hurt early and where you can later help others most.',
+    'Think of the Moon as the part of you that needs to feel held. It shapes your moods, your instincts and the kind of home that lets you rest. It moves faster than any other body in the chart, crossing a sign in two or three days and the whole zodiac in about 27. It feels most natural in Cancer and Taurus, and it works harder to show its softness in Capricorn and Scorpio.',
+    'The small, icy body called Chiron was discovered in 1977. It loops between Saturn and Uranus on a stretched path that takes about 50 years, so it races through some signs and lingers in others for most of a decade. Its name comes from the centaur of Greek myth who taught healing to heroes while living with a wound that never closed. In a birth chart it marks where you were hurt early and where you can later help others most.',
     'A trine is 120 degrees, and on our charts it counts within 6 degrees. It is the angle of flow: natural talent and ease, sometimes taken for granted. The two points usually sit in signs of the same element, so they speak the same language. The Moon forms two trines with Chiron each month, and each lasts about a day. Because of that, this aspect depends on your birth date, and twins born minutes apart will share it while a cousin born that same week may miss it.',
     'With this trine, comfort and the old hurt cooperate. Picture a little girl whose parents argued often and who found, in her grandmother\'s kitchen, a place where everything slowed down. The hurt was real, and so was the refuge. As an adult she carries both: she knows what pain feels like, and she knows in her body how to make a room feel like that kitchen. That is the trine. The healing came alongside the hurt, so it feels natural to pass it on.',
     'Both halves of what follows, the developed traits and the undeveloped ones, belong to the same trine, which carries both sets at once. Most people show some of each, often in the same week. You might calm a panicking coworker beautifully on Wednesday and spend the weekend avoiding your own grief with snacks and box sets. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. For a trine, it often just means a gift waiting to be used on purpose.',
@@ -81,7 +81,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     money: [
       'Money tends to drift. Food delivery four nights a week, soft blankets and scented candles add up without much thought. Each one is a small comfort. Together they can eat a savings plan. The spending rarely feels reckless, which is why it can go on for so long.',
       'You may lend easily and forget to ask for it back. A friend needs a few hundred for car repairs, and you hand it over without a second thought. Then another friend, then a cousin. Being generous feels good. Yet without limits, it can leave you short in a month when you need help yourself.',
-      'Some people with this aspect leave money matters to a partner or a parent because it feels easier. That can work for years, until a breakup or a death leaves you holding papers you never learned to read. Spending one hour a month with your own accounts, even when someone else manages them, keeps you safe and steady.',
+      'Handing money matters to a partner or a parent can feel easier. That can work for years, until a breakup or a death leaves you holding papers you never learned to read. Spending one hour a month with your own accounts, even when someone else manages them, keeps you safe and steady.',
     ],
     feelings: [
       'Easy comforts can numb instead of heal. A glass of wine every evening, a long scroll on your phone before bed, another episode at midnight. None of it is wrong in itself. Yet used every night, these soft habits can keep you from feeling what needs to be felt. The old hurt sits under a blanket, unexamined.',
@@ -95,7 +95,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'Moon trine Chiron grows when you name the gift. Write down three moments when someone told you that your comfort helped. Read them on a day when you doubt yourself. Seeing the pattern in writing makes it real, and a talent you can see is a talent you can grow, price fairly and offer on purpose.',
+    'Naming the gift is where growth starts for Moon trine Chiron. Write down three moments when someone told you that your comfort helped. Read them on a day when you doubt yourself. Seeing the pattern in writing makes it real, and a talent you can see is a talent you can grow, price fairly and offer on purpose.',
     'Train the instinct. Take a course in first aid, grief support, child care or massage, whatever fits. The trine gives you raw talent, and training gives it shape and reach. Many people with this aspect find that a single class opens a door they never knew was there, and the learning feels easy because the gift was already in place.',
     'Let the comfort reach you too. On hard days, give yourself what you give others: the warm drink, the kind word, the early night. Then ask someone else to give it to you. Receiving is a skill, and this aspect often neglects it because giving feels so natural. Your own healing flows best when the river runs both ways.',
     'Welcome a little difficulty. Trines can drift without a challenge. Choose one hard conversation, one stretch at work or one honest look at an old hurt each season. The ease of this aspect means you will recover well from whatever the challenge stirs up, and the challenge will keep your gift from going soft.',
@@ -107,7 +107,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     'In water signs (Cancer, Scorpio, Pisces), the trine runs deepest. Feelings and healing move together like tides, and comfort flows through touch, music and simple presence. You might swim in the cold sea every morning through a season of grief and feel it rinse you clean. Water gives you a gift for sensing pain before anyone speaks, which makes you a natural carer. Undeveloped, it can mean soaking up so much of other people\'s pain that your own heart runs dry.',
   ],
   outOfSign:
-    'Sometimes the trine forms by degree across a sign line, so the two signs belong to different elements. Picture the Moon at 29 degrees of Virgo and Chiron at 2 degrees of Aquarius: 123 degrees apart, inside the orb, yet one is earth and the other air. The trine is real, and the flow still works, though it feels a little less smooth. Read it through both signs: a practical, caring Moon meeting a hurt around being different. Someone with this mix might heal by organizing a support group for people who never felt they fit in, down to the snacks and the name tags.',
+    'Degrees and signs disagree in an out of sign trine, where the two points belong to different elements. Picture the Moon at 29 degrees of Virgo and Chiron at 2 degrees of Aquarius: 123 degrees apart, inside the orb, yet one is earth and the other air. The trine is real, and the flow still works, though it feels a little less smooth. Read it through both signs: a practical, caring Moon meeting a hurt around being different. Someone with this mix might heal by organizing a support group for people who never felt they fit in, down to the snacks and the name tags.',
   faq: [
     {
       q: 'What does Moon trine Chiron mean in a birth chart?',
@@ -139,7 +139,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'I show both sides of Moon trine Chiron. Is something wrong?',
-      a: 'Nothing is wrong. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Nothing is wrong. A single trine carries both sets of traits, and most people show some of each, often in the same week. Age, stress, the people around you and the effort you put in all tip the balance one way or the other. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does Moon trine Chiron change with age?',

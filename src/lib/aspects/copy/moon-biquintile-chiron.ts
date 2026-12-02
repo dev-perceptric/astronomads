@@ -14,7 +14,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
   },
   description: [
     'The Moon shows how you feel, what comforts you and how you learned to be looked after. It is the fastest body in the chart, moving about 13 degrees a day and circling the zodiac in roughly 27 days. It rests easily in Cancer and Taurus. In Capricorn and Scorpio it guards its tender side, and the feelings there often come out in surprising forms.',
-    'Chiron is a small, icy body found in 1977, orbiting between Saturn and Uranus on a lopsided path of about 50 years. It spends years in some signs and hurries through others. Astrologers named it after the centaur of Greek myth, a healer and teacher who carried a wound he could never close. In a birth chart, Chiron marks an early hurt and the skill of helping others that can grow from tending it.',
+    'Found in 1977, Chiron is a small, icy body on a lopsided path between Saturn and Uranus that takes about 50 years. It spends years in some signs and hurries through others. Astrologers named it after the centaur of Greek myth, a healer and teacher who carried a wound he could never close. In a birth chart, Chiron marks an early hurt and the skill of helping others that can grow from tending it.',
     'A bi-quintile is 144 degrees, two fifths of the circle, and our charts count it within 2 degrees. Like the quintile, it belongs to the fifth harmonic, the family of talent and style. Its gift is subtler, often showing later in life. The Moon forms two bi-quintiles with Chiron each month, and each lasts only about eight hours, so a precise birth time matters. Many chart programs skip this aspect entirely, which is one reason people with it often feel their gift is invisible.',
     'With this bi-quintile, feelings and the old hurt meet at an unusual slant. Picture a retired train driver who, at sixty, starts writing letters to young men in prison. He never planned it. A friend mentioned a pen pal scheme, and something clicked: he had lost his own father to prison when he was a boy. His letters are plain, funny and honest about trains, weather and grief. The men write back for years. That late, sideways healing is the bi-quintile at work.',
     'The page below sorts this aspect into developed and undeveloped traits, yet a single bi-quintile holds both. Most people show some of each, often in the same week: offering a strange and perfect comfort to a grieving neighbor on Tuesday, then doubting their whole path by Saturday. The mix changes with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With this aspect, it often just means the fruit is still ripening.',
@@ -32,7 +32,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
       money: 'Late success from odd skills, built patiently and often in unexpected ways.',
     },
     love: [
-      'In love you comfort your partner in ways that fit them exactly, even if they look strange from outside. When your partner lies awake with worry, you read the shipping forecast aloud in a deep, solemn voice until they giggle and drift off. Nobody taught you that. You simply noticed, over time, that the rhythm and the silliness together calm them more than any reassurance could.',
+      'Your comfort fits your partner exactly, even when it looks strange from outside. When your partner lies awake with worry, you read the shipping forecast aloud in a deep, solemn voice until they giggle and drift off. Nobody taught you that. You simply noticed, over time, that the rhythm and the silliness together calm them more than any reassurance could.',
       'Your love often deepens with the years. Early relationships may feel slightly off, as if you and your partner speak almost the same language. Later bonds, sometimes second marriages, can feel like coming home. One man with this aspect met his wife at fifty two in a grief group after both had lost spouses, and they built a marriage full of odd private jokes and deep care.',
       'You see your partner from an angle others miss. When they are snappy before family visits, you notice it is about their mother\'s comments on their weight, and you plan a walk afterward without saying why. The care looks small. It shows that you have studied them with patience, and partners feel known in a way they find hard to describe.',
     ],
@@ -76,7 +76,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
     career: [
       'A working life can drift for years. At thirty eight you start your fifth career, each one a little closer and still a size too small. Friends joke that you are allergic to commitment. Inside, you feel you are searching for something that has no name yet. Each job taught you something, yet the drifting can feel like failure if you miss the thread running through it all.',
       'You may hide your unusual ideas in meetings. You see a clever way to help struggling staff, perhaps a monthly walk instead of another training session, yet you keep quiet because it sounds strange. Someone else later suggests something similar and gets the credit. The sideways view is your strength, and holding it back keeps you invisible.',
-      'Some people with this aspect give up just before their gift ripens. You might spend years building toward a calling, then quit at forty five, convinced it was a mistake. The bi-quintile often needs a long runway. Asking a trusted mentor to look at the whole picture can help you see how close you really are.',
+      'Giving up just before the gift ripens is a real risk. You might spend years building toward a calling, then quit at forty five, convinced it was a mistake. The bi-quintile often needs a long runway. Asking a trusted mentor to look at the whole picture can help you see how close you really are.',
     ],
     money: [
       'Money and effort get scattered thin. You have three online shops, all started with excitement and abandoned after a few months. Handmade cards, secondhand books, a newsletter about grief. Each idea had merit. None got the steady effort that slow gifts need, and the money spent on setting them up drained away.',
@@ -90,7 +90,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
     ],
     actions: [
       'Hesitation keeps good ideas on the shelf. You have had the idea for a grief café, a cozy room where people can talk about loss over tea, in a notebook for ten years. Every year you think about it. Every year something else comes first. The idea waits, patient as the aspect itself, yet waiting forever means it never helps anyone.',
-      'You may also undervalue small actions. Because your gift is subtle, you assume it only counts when it becomes something big. So you skip the small odd kindness, the strange note, the unusual visit, because it seems too little. Yet with this aspect, small odd acts often carry the most power.',
+      'Small actions can get undervalued too. Because your gift is subtle, you assume it only counts when it becomes something big. So you skip the small odd kindness, the strange note, the unusual visit, because it seems too little. Yet with this aspect, small odd acts often carry the most power.',
       'Take one small step on the idea in the notebook. Visit a café owner and ask about renting a back room one evening a month. Write the first page of the memoir. Send the strange, kind letter. One step makes the next one easier, and with a gift that ripens slowly, steady small steps are exactly what it needs.',
     ],
   },
@@ -108,7 +108,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'What is a bi-quintile?',
-      a: 'A bi-quintile is an angle of 144 degrees, two fifths of the circle. It belongs to the same family as the quintile, linked to talent and style. Many charts leave it out because it is minor. On our charts it counts only within 2 degrees, so it is a precise link.',
+      a: 'A bi-quintile is an angle of 144 degrees, two fifths of the circle. It belongs to the same family as the quintile, linked to talent and style. Many charts leave it out because it is minor. On our charts it counts only within 2 degrees, so it is a precise link. If you have one, it tends to describe a skill you grow into slowly, often in a way that surprises the people who knew you young.',
     },
     {
       q: 'How is the bi-quintile different from the quintile?',

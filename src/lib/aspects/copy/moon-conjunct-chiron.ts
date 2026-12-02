@@ -32,12 +32,12 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
       money: 'Earns through looking after people and spends to make a home feel safe.',
     },
     love: [
-      'In love you notice the small signals. Your partner walks in after a bad shift and drops the keys on the counter a little too hard. You hear it from the next room. You run the bath, put the kettle on and ask nothing until they start talking. The care arrives before they knew they wanted it, and over the years that makes your home a place where both of you can stop performing.',
+      'Small signals rarely get past you. Your partner walks in after a bad shift and drops the keys on the counter a little too hard. You hear it from the next room. You run the bath, put the kettle on and ask nothing until they start talking. The care arrives before they knew they wanted it, and over the years that makes your home a place where both of you can stop performing.',
       'You also make room for tears. On a long drive home from the funeral of your partner\'s aunt, they start crying at a red light. You hand over the tissues, turn the radio down and keep driving. No speech, no fixing. A person who was raised to swallow sadness can finally let it out next to you, and that kind of safety lets love grow deep roots.',
       'The developed version of this aspect also lets care flow back. When you have the flu, you let your partner bring the toast and sit on the bed, and you say thank you without apologizing. One small move helps: tell the person you love about one comfort that works on you, such as a hand on your back when you are anxious. The home you build together slowly rewrites the home you grew up in.',
     ],
     career: [
-      'At work you shine wherever people show up scared. Picture an emergency room nurse at 2 in the morning. A father is shouting at the desk while his little girl clutches her arm. The nurse kneels down, asks the girl the name of her stuffed rabbit, and within a minute both of them are calmer. That instinct suits nursing, midwifery, child care, social work, hospice, counseling and any kitchen that feeds people in need.',
+      'You shine at work wherever people show up scared. Picture an emergency room nurse at 2 in the morning. A father is shouting at the desk while his little girl clutches her arm. The nurse kneels down, asks the girl the name of her stuffed rabbit, and within a minute both of them are calmer. That instinct suits nursing, midwifery, child care, social work, hospice, counseling and any kitchen that feeds people in need.',
       'You also make offices feel like home. On a new hire\'s first day you show them where the good mugs live and which printer jams, and you save them a seat at lunch. Small things, yet people remember them for years. Teams often gather around your desk when news is bad, because they sense you will listen without turning it into gossip.',
       'As a leader you manage with warmth that has a spine. During a round of layoffs, people line up at your door. You keep tissues on the desk, tell them the truth and help each one plan the next step. Staff who work for you tend to stay for a long time. Your care grows sturdier as your career goes on, and many people with this aspect move into training others in their forties.',
     ],
@@ -70,7 +70,7 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
     },
     love: [
       'Closeness itself can feel risky. Your partner is forty minutes late and their phone is dead. By the time they walk in holding flowers, you have already packed a bag in your head and planned where to sleep. Under the panic sits an old question: will anyone stay when I need them? The fear has little to do with traffic and a lot to do with an early loss.',
-      'Some people with this aspect pick partners who need rescuing. Caring for a hurt person feels familiar, and it keeps the spotlight off your own pain. Three years into dating someone whose debts you keep covering, you notice that nobody has asked about your day in months. You feel like a nurse in your own home, tired and unseen.',
+      'Partners who need rescuing can feel strangely attractive. Caring for a hurt person feels familiar, and it keeps the spotlight off your own pain. Three years into dating someone whose debts you keep covering, you notice that nobody has asked about your day in months. You feel like a nurse in your own home, tired and unseen.',
       'The way back starts small. Name one need a day and say it out loud: "Can you sit with me while I make this phone call?" Notice the rush of panic. Then notice that your partner simply sits down. Each need that gets met teaches your body that needing is allowed. With time, you can choose partners who give as much as they take.',
     ],
     career: [
@@ -90,7 +90,7 @@ export const MOON_CONJUNCT_CHIRON: AspectCopy = {
     ],
     actions: [
       'Caretaking can run on autopilot. A coworker coughs and you are already in the break room stirring honey into hot water. It looks kind, and it often is. It can also be a way to stay busy enough that you never have to notice your own sadness.',
-      'You may also refuse help when you need it. You sprain your wrist and drive yourself to urgent care with one hand rather than call a friend. Afterward you tell people, "It was nothing." Each time you do this, you teach the people around you that you need nothing, and then you feel alone when they believe you.',
+      'Help, when you need it most, tends to get refused. You sprain your wrist and drive yourself to urgent care with one hand rather than call a friend. Afterward you tell people, "It was nothing." Each time you do this, you teach the people around you that you need nothing, and then you feel alone when they believe you.',
       'Practice runs the other way. Let one person help this week, with something small. Let your neighbor carry the groceries up the stairs. Say "thank you" and stop yourself before the word "sorry." It will feel strange. The strangeness is the old hurt loosening its grip, and it gets easier each time you try.',
     ],
   },

@@ -34,7 +34,7 @@ export const SYNASTRY_SUN_CONJUNCT_NEPTUNE: AspectCopy = {
     attraction: [
       "Romance here has a soft focus. To the Neptune person, small things about the Sun person look like poetry: how they roll up their sleeves before washing a pan, how they hum the wrong words to a song. A first date at a late cinema can end with both people standing on the wet pavement afterward, unwilling to go home, talking about a film neither will remember. The evening itself becomes the story they tell for years.",
       "Desire runs through the imagination and the senses together. Music matters a great deal, along with water, dim light and slow dancing in a small kitchen. Physical closeness can feel like the borders between two bodies blur for a while, which the Neptune person often finds healing. The Sun person feels warm and powerful in that softness. A tight orb, within two degrees, can make the pull feel almost dizzy in the first months.",
-      "Any two people can hold these roles, whatever their gender. What counts is whose planet sits where. The developed Neptune person writes notes, saves ticket stubs and remembers the color of a shirt from a first meeting. The developed Sun person receives all that with real thanks and returns it in their own way, often by making plans happen. One dreams the weekend away by the sea, and the other books the cottage.",
+      "The chart decides who plays which part, and gender has no say in it. The developed Neptune person writes notes, saves ticket stubs and remembers the color of a shirt from a first meeting. The developed Sun person receives all that with real thanks and returns it in their own way, often by making plans happen. One dreams the weekend away by the sea, and the other books the cottage.",
     ],
     friendship: [
       "Between friends, this contact shows up as faith. The Neptune friend believes in the Sun friend's plans before anyone else does. When the Sun friend enters a local baking contest with a lemon tart, the Neptune friend arrives early with a homemade banner and cheers louder than the judges allow. That belief has weight. It can carry a person through a nervous first attempt and into a second and third.",
@@ -48,7 +48,7 @@ export const SYNASTRY_SUN_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     longRun: [
       "Over years, the developed conjunction ripens into faith in each other that has seen plenty of ordinary days. The Neptune person still sees something special in the Sun person, now with the wrinkles and bad moods included. The Sun person still feels lifted by that gaze and gives back steadiness. Picture two people in their sixties painting the spare room a pale blue together, arguing cheerfully about the brush strokes.",
-      "Shared meaning keeps this pair together. Many find it in art, music, faith, the sea or helping others. A couple might volunteer at a hospice choir for decades, singing to strangers on Thursday nights. When life gets hard, they lean on the same sense that their bond matters beyond the two of them. That sense of purpose is sturdier than any early romance.",
+      "Shared meaning keeps this pair together. Many find it in art, music, faith, the sea or helping others. A couple might run a Thursday night soup kitchen for decades, ladling bowls for strangers who slowly become friends. When life gets hard, they lean on the same sense that their bond matters beyond the two of them. That sense of purpose is sturdier than any early romance.",
       "Living together works best when practical tasks get clear names and owners. The dreamy side of this bond can let bills, repairs and paperwork drift. Developed pairs write things down and keep simple routines, freeing the rest of life for wonder. Early in the bond the glow does the work. Later, small habits do it: a weekly check on money, a standing date, a phone call when either runs late.",
     ],
     forA: [
@@ -105,7 +105,7 @@ export const SYNASTRY_SUN_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    "The growth path for Sun conjunct Neptune trades the halo for clear sight without losing the warmth. Learn each other's dull facts on purpose: how each person acts when tired, what they spend money on, what they avoid. A couple might each write down three ordinary habits that annoy them and swap lists over coffee. Love that survives the list is sturdier, and it still keeps a shimmer.",
+    "Trading the halo for clear sight, while keeping the warmth, is the whole task here. Learn each other's dull facts on purpose: how each person acts when tired, what they spend money on, what they avoid. A couple might each write down three ordinary habits that annoy them and swap lists over coffee. Love that survives the list is sturdier, and it still keeps a shimmer.",
     "Name things plainly, and name them early. The Neptune person can practice saying, I felt hurt when, within a day instead of a month. The Sun person can practice admitting weakness out loud: I am scared about this job interview. Each small honesty clears a bit of fog. Over a year, these small acts change the whole climate of the bond.",
     "Give the dream a shape. Neptune energy needs a place to go, or it turns into escape. Shared music, faith, art, swimming, gardening or service can hold it. One pair takes a pottery class each winter and fills their shelves with lopsided bowls. The dreaminess stays, now pointed at something real that grows over time.",
     "Keep two whole selves. Each person needs friends, interests and time that belong to them alone. A Neptune partner who keeps a weekly choir night and a Sun partner who keeps a Saturday football game come home with more to give. Fusion is lovely in moments. Over years, two distinct people who choose to meet again and again make the strongest bond this contact can offer.",
@@ -141,7 +141,7 @@ export const SYNASTRY_SUN_CONJUNCT_NEPTUNE: AspectCopy = {
     },
     {
       q: "Can we be both dreamy and messy at the same time?",
-      a: "Yes, and almost every pair is. The same conjunction carries the developed traits and the undeveloped ones. Most couples show some of each, often in the same week: a lovely evening of music, then a day of dodging a bill. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, and almost every pair is. This one conjunction holds both the developed traits and the undeveloped ones, side by side. A lovely evening of music can be followed by a day of dodging a bill, often in the same week, and that swing is ordinary. Getting older, a stressful season, the friends and family around you and how hard you both try all tip the mix. Read undeveloped as where you begin, never as a verdict.",
     },
     {
       q: "How does it show at work or with money?",
