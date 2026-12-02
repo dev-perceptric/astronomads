@@ -23,8 +23,8 @@ export const MOON_TRINE_JUPITER: AspectCopy = {
   best: {
     overview: [
       "Put to use, your natural hope becomes something others can lean on. In the waiting room after a car accident, you are the one who fetches coffee for the other family, asks their daughter about her drawing and keeps the mood steady until the doctor arrives. People remember you as the calm, warm person in the worst hour of their year.",
-      "You also bounce back. Setbacks still hurt, and you feel them fully, and then something in you turns toward the light. A rejected manuscript leads to a better draft. A canceled trip leads to a lovely week at home with a pile of library books. This resilience is a real strength, and the developed trine knows to protect it with sleep, friends and time outside.",
-      "The developed version also shares its ease. It notices that other people have to fight for what comes naturally to you, and it uses that gift to help them. You might be the coworker who walks a nervous new hire through the first week, or the neighbor who drives an elderly widow to her appointments every Thursday. The trine turns into service.",
+      "And you bounce back. Setbacks still hurt, and you feel them fully, and then something in you turns toward the light. A rejected manuscript leads to a better draft. A canceled trip leads to a lovely week at home with a pile of library books. This resilience is a real strength, and the developed trine knows to protect it with sleep, friends and time outside.",
+      "Ease gets shared. You notice that other people have to fight for what comes naturally to you, and you use that gift to help them. You might be the coworker who walks a nervous new hire through the first week, or the neighbor who drives an elderly widow to her appointments every Thursday. The trine turns into service.",
     ],
     lines: {
       love: "Warm, steady affection and a home that feels like a soft landing.",
@@ -33,8 +33,8 @@ export const MOON_TRINE_JUPITER: AspectCopy = {
     },
     love: [
       "Being loved by you feels like a warm kitchen on a cold day. You are easy to be around. You forgive small things quickly and rarely hold grudges. A partner coming home after a terrible day finds you ready to listen, a little silly if that helps, and patient if they need silence. Home with you feels safe.",
-      "You also bring hope into a relationship. When money is tight or a parent is sick, you are the one who says, \"We will figure this out,\" and somehow you do. Partners draw strength from your steady faith. Many couples with one developed trine partner describe the relationship as the calm center of a busy life.",
-      "The developed version also works at love, even though love comes easily. It plans dates, remembers anniversaries and brings up hard topics before they fester. The trine makes these talks gentle. You might sit on the back steps one evening and say, \"I have noticed we argue about money a lot. Can we make a plan?\" Ease plus effort makes a bond that lasts.",
+      "Hope comes with you into a relationship. When money is tight or a parent is sick, you are the one who says, \"We will figure this out,\" and somehow you do. Partners draw strength from your steady faith. Many couples with one developed trine partner describe the relationship as the calm center of a busy life.",
+      "Love comes easily, and you work at it anyway. You plan dates, remember anniversaries and bring up hard topics before they fester. The trine makes these talks gentle. You might sit on the back steps one evening and say, \"I have noticed we argue about money a lot. Can we make a plan?\" Ease plus effort makes a bond that lasts.",
     ],
     career: [
       "Teams lift when you join them. Jobs that involve care, teaching or hospitality suit you well: counseling, nursing, early education, travel, food service, ministry and any role where people need to feel at ease. A hotel clerk with this aspect turns a guest's lost luggage disaster into a story they tell with a laugh.",
@@ -43,8 +43,8 @@ export const MOON_TRINE_JUPITER: AspectCopy = {
     ],
     money: [
       "Money and you get along. You rarely panic, and help often arrives at the right time. A refund shows up the week the car breaks down. A friend offers a spare room just as your lease ends. This kind of luck is common with the aspect, and the developed version treats it as a gift to use well.",
-      "You also give freely. Since money feels less scary to you than to many, you share without fuss. You might cover a friend's groceries during a hard month or put a little aside each payday for a cause you love. The developed trine gives from steady ground, so giving never threatens your own safety.",
-      "The developed version also plans. It enjoys the easy luck and builds a cushion anyway. A monthly savings habit, a small emergency fund and a simple retirement account turn a relaxed attitude into real security. That way, when luck takes a break, as it sometimes does, you are still fine.",
+      "Giving flows freely. Since money feels less scary to you than to many, you share without fuss. You might cover a friend's groceries during a hard month or put a little aside each payday for a cause you love. The developed trine gives from steady ground, so giving never threatens your own safety.",
+      "Planning still matters. You enjoy the easy luck and build a cushion anyway. A monthly savings habit, a small emergency fund and a simple retirement account turn a relaxed attitude into real security. That way, when luck takes a break, as it sometimes does, you are still fine, and the calm you are known for rests on something real.",
     ],
     feelings: [
       "The inner life here resembles a mill pond on a still evening. Stones get thrown in, and ripples spread, and then the surface settles again. Feelings move through you without lodging. Sadness comes and goes. Joy comes and stays a while. You have an inner sense that life is basically good, and that sense shapes how you handle hard news.",
@@ -53,8 +53,8 @@ export const MOON_TRINE_JUPITER: AspectCopy = {
     ],
     actions: [
       "Help leaves your hands before anyone asks. You notice a neighbor struggling with groceries and carry half. You see a friend going quiet in the group chat and send a private message. These small acts flow out of you all day, and over years they build a reputation for kindness that opens doors you never knocked on.",
-      "You also make good use of ease. Since life feels less like a battle for you, you have energy to spare. The developed trine puts that energy into something that matters: a garden, a choir, a weekly meal for a friend going through chemo. Ease turned outward becomes a gift to many people.",
-      "The developed version also chooses a challenge now and then. It signs up for the hard class, takes the job that stretches it or learns an instrument from scratch. Since trines rarely push, the push has to be chosen. When it is, the natural confidence of this aspect carries you through the awkward early stage faster than most.",
+      "Ease, used well, becomes fuel. Since life feels less like a battle for you, you have energy to spare. The developed trine puts that energy into something that matters: a garden, a choir, a weekly meal for a friend going through chemo. Ease turned outward becomes a gift to many people.",
+      "Now and then you choose a challenge. You sign up for the hard class, take the job that stretches you or learn an instrument from scratch. Since trines rarely push, the push has to be chosen. When it is, the natural confidence of this aspect carries you through the awkward early stage faster than most.",
     ],
   },
   strained: {
@@ -70,28 +70,28 @@ export const MOON_TRINE_JUPITER: AspectCopy = {
     },
     love: [
       "Romance gets someone sweet and slippery. You are warm and fun, and you dodge anything heavy. When a partner wants to talk about the future, you change the subject with a joke. When something bothers you, you let it pass. Over time, the bond can feel a little like a long, friendly vacation with no destination.",
-      "You may also expect love to stay easy. Early on, everything flows, and then real life arrives with bills, in laws and different ideas about dishes. The undeveloped trine can feel surprised and even a little cheated when love takes work. A partner who loves you may feel alone in doing the hard parts.",
+      "Love is expected to stay easy. Early on, everything flows, and then real life arrives with bills, in laws and different ideas about dishes. The undeveloped trine can feel surprised and even a little cheated when love takes work. A partner who loves you may feel alone in doing the hard parts.",
       "Another pattern is soft indulgence. Lazy Sundays become lazy weekends. Takeout becomes nightly. Neither of you pushes the other to grow, since that would mean friction. The comfort is real, and so is the slow fade of energy. One shared goal, like training for a fun run or learning to cook a new dish each week, can wake things up.",
     ],
     career: [
       "Charm can carry a career for a long time. People like you, so you can get by on a smile and a kind word for years. Reports are a little late. Skills stay where they were in your first year. Then a reorganization comes, and someone who worked harder gets the role. The undeveloped trine feels blindsided, though the signs were there.",
-      "You may also avoid conflict at a cost. When a client is wrong, you smile and agree. When a team member slacks, you cover for them. Everyone likes you, and the project suffers. The developed version of you knows that kindness sometimes means saying a hard thing clearly. The undeveloped version saves the hard thing for never.",
-      "There can also be a lack of urgency. Deadlines feel soft. Goals feel optional. You trust that the right job will find you, and so you stop looking. Ten years in, you might realize you have stayed in the same comfortable role far longer than you meant to. A yearly review with yourself, asking what you want next, can break the drift.",
+      "Conflict gets dodged, at a cost. When a client is wrong, you smile and agree. When a team member slacks, you cover for them. Everyone likes you, and the project suffers. The developed version of you knows that kindness sometimes means saying a hard thing clearly. The undeveloped version saves the hard thing for never.",
+      "Urgency runs low. Deadlines feel soft. Goals feel optional. You trust that the right job will find you, and so you stop looking. Ten years in, you might realize you have stayed in the same comfortable role far longer than you meant to. A yearly review with yourself, asking what you want next, can break the drift.",
     ],
     money: [
       "Luck gets a little too much trust. Bills get paid when you remember. Savings happen when there is extra. Since help has arrived before, the plan is to wait for help again. Often it comes. The month it arrives late, you may feel shocked and unprepared, like someone caught in a storm with the umbrella still at home.",
-      "You may also spend on comfort without thinking. A nicer coffee every morning, a cozy sweater for every mood, takeout when cooking feels like work. None of it is wild. Picture a gym membership you love in theory, a streaming service for every mood and a weekly bakery run. Each one feels like a small kindness to yourself, and together they drain the account that was meant for a trip you keep talking about.",
+      "Comfort spending slips by unnoticed. A nicer coffee every morning, a cozy sweater for every mood, takeout when cooking feels like work. None of it is wild. Picture a gym membership you love in theory, a streaming service for every mood and a weekly bakery run. Each one feels like a small kindness to yourself, and together they drain the account that was meant for a trip you keep talking about.",
       "Paperwork is another weak spot. Insurance forms, tax returns, rental agreements and fine print all feel dull and easy to put off. The undeveloped trine lets them pile up, trusting things will be fine. Setting bills to pay themselves the day after payday, and keeping every form in one labeled folder, closes most of this gap with almost no effort.",
     ],
     feelings: [
       "From within, this side feels like a warm bath gone lukewarm. You are rarely anxious, and you are rarely stirred. Since moods right themselves, you may never learn to sit with a hard feeling. When a big loss finally comes, as it does for everyone, you may feel unequipped, because the usual bounce back takes far longer than you expect.",
-      "You may also avoid feelings that disturb your calm. Anger, jealousy and grief get waved away with a bright thought. A friend says you seem upset, and you say you are fine, and you mostly believe it. The feeling waits underneath and leaks out sideways, maybe as a sudden craving or a long nap on a sunny afternoon.",
-      "There can also be a hidden fear: that your luck is unearned and might run out. Since good things came easily, you may doubt you could handle hard things. That fear can keep you from trying anything difficult. The cure is gentle practice with small challenges, so you learn from experience that you can handle more than you thought.",
+      "Feelings that disturb your calm get waved off. Anger, jealousy and grief get waved away with a bright thought. A friend says you seem upset, and you say you are fine, and you mostly believe it. The feeling waits underneath and leaks out sideways, maybe as a sudden craving or a long nap on a sunny afternoon.",
+      "A hidden fear sits underneath: that your luck is unearned and might run out. Since good things came easily, you may doubt you could handle hard things. That fear can keep you from trying anything difficult. The cure is gentle practice with small challenges, so you learn from experience that you can handle more than you thought.",
     ],
     actions: [
-      "The easy road is the default. It picks the comfortable job, the familiar route and the safe hobby. The days are kind and alike. You might look back at a five year stretch and realize it all blurred together, pleasant and unremarkable, because nothing pushed you out of your groove.",
-      "You may also start things with joy and drop them when they get hard. The first three guitar lessons feel wonderful. The fourth, when your fingers hurt, feels like a sign to stop. The undeveloped trine reads difficulty as a message that the thing was never meant for you. Often it was just the normal middle part.",
-      "There can also be gentle overindulgence. One more show, one more snack, one more snooze. The trine makes comfort feel natural and harmless, and in small doses it is. Over months, the habits can settle in the body as low energy or extra weight. A daily walk at a set time is a simple way to keep comfort from sliding into sluggishness.",
+      "The easy road is the default. You pick the comfortable job, the familiar route and the safe hobby. The days are kind and alike. You might look back at a five year stretch and realize it all blurred together, pleasant and unremarkable, because nothing pushed you out of your groove.",
+      "Things get started with joy and dropped when they get hard. The first three guitar lessons feel wonderful. The fourth, when your fingers hurt, feels like a sign to stop. The undeveloped trine reads difficulty as a message that the thing was never meant for you. Often it was just the normal middle part.",
+      "Gentle overindulgence creeps in. One more show, one more snack, one more snooze. The trine makes comfort feel natural and harmless, and in small doses it is. Over months, the habits can settle in the body as low energy or extra weight. A daily walk at a set time is a simple way to keep comfort from sliding into sluggishness.",
     ],
   },
   growth: [

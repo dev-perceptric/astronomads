@@ -34,7 +34,7 @@ export const MOON_CONJUNCT_JUPITER: AspectCopy = {
     love: [
       "As a partner you give in generous portions, and you pay attention. By the second month you know your date buys the green tea with the jasmine, and a box of it sits in your cupboard. Your affection feels roomy. A partner can bring a bad mood and a messy past through the door, and you find a shelf for both without a lecture.",
       "You also believe in love itself. After a breakup you grieve hard, sometimes for weeks, and then hope comes back like a tide. Friends may call it naive. You call it faith, and the record often proves you right. Partners feel that you expect the best of them, and many rise to meet it. One partner might say they became kinder in your company without trying.",
-      "The developed version also lets love come back to you. When your partner offers to cook on your birthday, you sit down and let them, even when the onions are cut wrong. That act of receiving balances the bond. Over the years, a couple with one Moon conjunct Jupiter partner often becomes the house where friends gather, because the warmth has room for more than two.",
+      "Love gets to come back to you, as well. When your partner offers to cook on your birthday, you sit down and let them, even when the onions are cut wrong. That act of receiving balances the bond. Over the years, a couple with one Moon conjunct Jupiter partner often becomes the house where friends gather, because the warmth has room for more than two.",
     ],
     career: [
       "Jobs that care for people on a bigger scale suit this conjunction. Nursing, teaching, social work, hotel work and running a restaurant all use it. So does any role where the public needs to trust you. Old astrology links the Moon with the public, and Jupiter makes that public warm to you. At a busy pharmacy counter, customers wait an extra ten minutes to be served by you.",
@@ -54,7 +54,7 @@ export const MOON_CONJUNCT_JUPITER: AspectCopy = {
     actions: [
       "In action, this aspect makes you the one who shows up. A neighbor's power goes out in a storm, and you arrive with candles, a camping stove and your kids' board games. You think of the needs a person has before they think to ask. Help from you tends to arrive in a basket, and the basket is full.",
       "You build communities without trying. You might start a weekly potluck that runs for nine years, or turn a quiet street into one where people know each other's dogs. Your instinct is to widen the table. When you see a gap, like a newcomer with no one to call, you fill it, and the newcomer often becomes one of your closest friends.",
-      "The developed version also finishes what it starts. Jupiter loves the grand plan, and the Moon loves the cozy moment, so the danger is a garage full of half built projects. People who grow this aspect learn to pick one big thing at a time. They plant one garden well before they plan the orchard, and the garden feeds people for years.",
+      "Finishing what you start is the developed habit. Jupiter loves the grand plan, and the Moon loves the cozy moment, so the danger is a garage full of half built projects. People who grow this aspect learn to pick one big thing at a time. They plant one garden well before they plan the orchard, and the garden feeds people for years.",
     ],
   },
   strained: {
@@ -70,13 +70,13 @@ export const MOON_CONJUNCT_JUPITER: AspectCopy = {
     },
     love: [
       "In love, the undeveloped conjunction can smother. You cook, plan, fix and fuss until your partner has no room left to want anything. One partner might joke that they cannot reach the fridge without you asking what they need. Under the care sits a fear: if you stop giving, will they still stay?",
-      "Big feelings can also swamp a bond. A late text becomes a sign the relationship is ending. A good weekend becomes proof you will marry. Partners can feel dizzy riding the swings, and some step back to catch their breath. You may also promise more than you can give, like a trip to Italy for an anniversary when there is barely enough for the electric bill.",
+      "Big feelings can also swamp a bond. A late text becomes a sign the relationship is ending. A good weekend becomes proof you will marry. Partners can feel dizzy riding the swings, and some step back to catch their breath. Promises can outgrow the budget, like a trip to Italy for an anniversary when there is barely enough for the electric bill.",
       "Another snag is restlessness. Jupiter wants more, and the Moon wants home, so the undeveloped version can feel torn between a cozy life and a bigger one. You might love your partner dearly and still daydream about a version of life with more travel, more people and more space. Saying that out loud, kindly, helps far more than letting it simmer.",
     ],
     career: [
       "At work, the undeveloped version says yes to everything. You take the extra shift, the new committee and the office party planning, then wonder at midnight why you feel hollow. The urge to help is honest. The limit is missing. Colleagues come to expect the extra, and you resent them for it in a way they never see coming.",
       "Hope can also replace planning. You promise a client a deadline because it feels possible, and then the details pile up. Jupiter sees the forest. The Moon feels the mood of the room. Neither one counts the trees. A manager might say your heart is in the right place and your spreadsheet is missing.",
-      "You may also take work moods home in full. A tense meeting can color a whole evening, and one cold email can feel like a verdict on your worth. Since your feelings run large, workplace drama lands hard. The fix starts with small things, like a short walk between the office and the front door, so the day has a place to end.",
+      "Work moods can follow you home in full. A tense meeting can color a whole evening, and one cold email can feel like a verdict on your worth. Since your feelings run large, workplace drama lands hard. The fix starts with small things, like a short walk between the office and the front door, so the day has a place to end.",
     ],
     money: [
       "Money can become a mood fix. A rough week ends in an online cart full of candles, throw pillows and a bread maker you will use twice. Each purchase brings a warm rush, and then the rush fades and the bill stays. Spending to feel safe is common with this aspect, and it rarely brings the safety it promises.",
@@ -86,11 +86,11 @@ export const MOON_CONJUNCT_JUPITER: AspectCopy = {
     feelings: [
       "Inside, the undeveloped conjunction can feel like weather with no forecast. Moods arrive large and leave slowly. A sad song on the radio can tip a whole afternoon. Old hurts grow with each retelling, and self pity can set up a stage and sell tickets. You know the feeling is too big, and knowing does little to shrink it.",
       "Comfort habits can take over. Food is the classic one, since the Moon rules the stomach and Jupiter swells whatever it touches. A tub of ice cream after a hard phone call, then another the next night, can turn into a pattern. Long sleeps, endless TV and shopping all work the same way: a soft place to hide from a loud feeling.",
-      "You may also feel that you give more than you get. Since your care is so large, ordinary thanks can feel thin. That gap can sour into a sense of being used. Often the real issue is that you never said what you wanted. Others are rarely mind readers, and a clear ask lands far better than a long, wounded silence.",
+      "A sense of giving more than you get can build. Since your care is so large, ordinary thanks can feel thin. That gap can sour into a sense of being used. Often the real issue is that you never said what you wanted. Others are rarely mind readers, and a clear ask lands far better than a long, wounded silence.",
     ],
     actions: [
       "In action, the undeveloped conjunction overdoes it. You plan a birthday dinner for eight and invite twenty. You start renovating the kitchen and the bathroom in the same month. You sign up the kids for four sports. Each choice comes from love and hope, and together they leave you tired, broke and short on sleep.",
-      "You may also rescue people who never asked to be rescued. A friend vents about her job, and by morning you have rewritten her résumé and sent it to three of your contacts. She feels grateful and also a little run over. The undeveloped version confuses doing more with caring more, and the people around it pay in lost choice.",
+      "Rescues happen for people who never asked to be rescued. A friend vents about her job, and by morning you have rewritten her résumé and sent it to three of your contacts. She feels grateful and also a little run over. The undeveloped version confuses doing more with caring more, and the people around it pay in lost choice.",
       "Then there is the half finished life. Big plans start with joy and stall when the mood fades. A box of yarn, a language app, a business idea scribbled on a napkin, all waiting. The pattern is mood led action. The way back is boring and it works: pick one, set a small daily dose and keep going on the days you feel nothing.",
     ],
   },

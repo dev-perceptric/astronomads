@@ -23,7 +23,7 @@ export const MOON_OPPOSITE_JUPITER: AspectCopy = {
   best: {
     overview: [
       "Held well, this opposition turns you into a bridge. You bring the world home and carry home out into the world. A man who grew up in a small fishing town might work for years as a translator in big cities, then come back to open a café where locals and tourists share long tables. He found the place where both ends of his heart could sit together.",
-      "You also learn from people who see life differently. Since the opposition shows you your other half in others, the developed version stays curious instead of defensive. A partner who loves to spend teaches you to enjoy the moment. A friend who travels teaches you that home can be carried. You absorb these lessons and grow wider for them.",
+      "People who see life differently become your teachers. Since the opposition shows you your other half in others, the developed version stays curious instead of defensive. A partner who loves to spend teaches you to enjoy the moment. A friend who travels teaches you that home can be carried. You absorb these lessons and grow wider for them.",
       "Generosity becomes balanced. The developed opposition gives freely and also knows when to hold back. You might host a holiday meal for twelve and still keep the next morning for yourself, curled up with tea and no plans. Giving and keeping take turns, like the tides, and both feel natural.",
     ],
     lines: {
@@ -33,28 +33,28 @@ export const MOON_OPPOSITE_JUPITER: AspectCopy = {
     },
     love: [
       "Romance, for the developed opposition, often means a partner who expands your world and respects your need for home. You might fall for someone from another country, faith or field of study, and the contrast becomes a source of growth for both. Dinners turn into long talks about how things work where they grew up, and each of you leaves the table a little wiser.",
-      "You also learn to name both of your needs out loud. On a Friday evening you might say, \"I want a trip somewhere new this summer, and I also want our Sunday mornings to stay ours.\" Your partner gets a clear picture and can plan with you. The tug of war turns into a shared calendar where adventure and rest both have a slot.",
-      "The developed version also stops handing its faith to a partner. Early on you may have looked for someone who had all the answers. Now you bring your own beliefs and your own hopes to the table. The relationship becomes two people with full lives, which makes it steadier and far more interesting than a teacher and a student.",
+      "Naming both needs out loud becomes a habit. On a Friday evening you might say, \"I want a trip somewhere new this summer, and I also want our Sunday mornings to stay ours.\" Your partner gets a clear picture and can plan with you. The tug of war turns into a shared calendar where adventure and rest both have a slot.",
+      "Faith stays in your own hands. Early on you may have looked for someone who had all the answers. Now you bring your own beliefs and your own hopes to the table. The relationship becomes two people with full lives, which makes it steadier and far more interesting than a teacher and a student.",
     ],
     career: [
       "Roles that link the personal and the public are where this opposition shines on the job. Travel, international work, teaching, publishing, diplomacy, immigration law, relief work and hospitality all fit. You understand both what people need in their homes and what the wider world can offer them. A school counselor with this aspect might help first generation students apply to colleges far from home while keeping their families close to the process.",
-      "You also bring warmth into big systems. In a large organization you notice the human cost of a new policy and speak up for the people it touches. Leaders come to value your ability to hold the big plan and the small feeling in one hand. You may end up as the person who translates between the boardroom and the break room.",
+      "Big systems get warmer with you inside them. In a large organization you notice the human cost of a new policy and speak up for the people it touches. Leaders come to value your ability to hold the big plan and the small feeling in one hand. You may end up as the person who translates between the boardroom and the break room.",
       "Over a career, this opposition often swings between home based work and work that takes you far. The developed version plans the swings instead of being thrown by them. You might spend a few years abroad, then a few years close to family, and each phase feeds the other. Your résumé ends up rich and wide, and so does your heart.",
     ],
     money: [
       "Money finds a rhythm once the seesaw is understood. You know you swing between saving and splurging, so you build both into the plan. A monthly fund for travel and treats sits beside a steady savings account. When the urge to spend big arrives, it has a place to go. When the urge to hoard arrives, you know there is already a cushion.",
-      "You also learn from partners and friends about money. A thrifty friend shows you how to cut costs without feeling poor. A generous partner shows you that giving can come back in kind. The developed version takes what works from each person and builds a money style that feels like its own.",
+      "Partners and friends teach you about money. A thrifty friend shows you how to cut costs without feeling poor. A generous partner shows you that giving can come back in kind. The developed version takes what works from each person and builds a money style that feels like its own.",
       "Your giving reaches far. You might send money to family overseas, support a school in another country or fund a neighbor's trip to visit her dying sister. The developed opposition gives with a clear limit, so it never leaves your own home short. Giving across distance feels natural to you, and it builds ties that last.",
     ],
     feelings: [
       "Picture a long footbridge with good railings: that is how the balanced opposition feels from within. You can walk from one end to the other without falling off. On a day when you feel homesick, you call family and let yourself miss them. On a day when you feel trapped, you plan a trip or take a class. Each feeling has a place to go.",
-      "You also find meaning in feelings. Jupiter at the far end lends a sense of purpose to your moods, so even sadness can feel like it is teaching you something. After a hard move, you might say, \"I miss my old friends, and I am learning who I am without them.\" That ability to hold the ache and the growth together is the heart of this aspect.",
-      "The developed version also feels its own feelings instead of borrowing someone else's. Since oppositions tie your moods to other people, you once rose and fell with a partner's day. Now you can stay steady when they are stormy, and they can stay steady when you are. Two calm people across a table is a beautiful thing.",
+      "Feelings carry meaning for you. Jupiter at the far end lends a sense of purpose to your moods, so even sadness can feel like it is teaching you something. After a hard move, you might say, \"I miss my old friends, and I am learning who I am without them.\" That ability to hold the ache and the growth together is the heart of this aspect.",
+      "Your feelings stay your own instead of borrowed from someone else. Since oppositions tie your moods to other people, you once rose and fell with a partner's day. Now you can stay steady when they are stormy, and they can stay steady when you are. Two calm people across a table is a beautiful thing.",
     ],
     actions: [
       "Your days alternate on purpose. You might spend a month deep in work and travel, then a month cocooned at home. Each phase is chosen and enjoyed, without guilt. Friends learn your rhythm and stop asking why you vanished for a few weeks. They know you will be back with stories.",
-      "You also open your home to the world. Exchange students, traveling friends and new neighbors find a seat at your table. A family with this aspect might host a foreign student every school year and keep in touch with all of them for decades. The home becomes a small crossroads where many paths meet.",
-      "The developed version also keeps promises that cross distance. It writes the letter, makes the call on the birthday and sends the care package. Big plans and small kindnesses live side by side. People far away feel close to you because you put real effort into reaching them, and that effort shapes a life with friends in many places.",
+      "Your home opens to the world. Exchange students, traveling friends and new neighbors find a seat at your table. A family with this aspect might host a foreign student every school year and keep in touch with all of them for decades. The home becomes a small crossroads where many paths meet.",
+      "Promises that cross distance get kept. You write the letter, make the call on the birthday and send the care package. Big plans and small kindnesses live side by side. People far away feel close to you because you put real effort into reaching them, and that effort shapes a life with friends in many places.",
     ],
   },
   strained: {
@@ -70,13 +70,13 @@ export const MOON_OPPOSITE_JUPITER: AspectCopy = {
     },
     love: [
       "Romance turns into a tug of war. You might want a partner who is a free spirit and then resent them for traveling. Or you might be the free spirit and feel smothered by a partner who wants you home for dinner. The conflict you feel inside gets acted out between you, and both of you end up tired.",
-      "You may also look for a partner who has all the answers. A confident, worldly person can seem like the solution to your restless heart. For a while it works. Then you realize you have given away your own sense of direction. A breakup with this pattern often feels like losing a map, and rebuilding means drawing your own.",
+      "A partner who seems to have all the answers can look like rescue. A confident, worldly person can seem like the solution to your restless heart. For a while it works. Then you realize you have given away your own sense of direction. A breakup with this pattern often feels like losing a map, and rebuilding means drawing your own.",
       "Promises across the room are another undeveloped habit. You tell your partner you will move abroad together, buy a farm, start a family next year. Each promise comes from a hopeful mood. When the mood shifts, the promise fades, and your partner feels like the ground keeps moving. Smaller, firmer promises rebuild trust quickly.",
     ],
     career: [
       "A career can feel stuck between two lives. A great job offer comes from far away, and you turn it down for family, then resent the family. Or you take it and feel guilty every holiday you miss. The decision itself is rarely the problem. The problem is making it from fear instead of from a clear look at both sides.",
-      "You may also overpromise at work, especially to people you want to please. A boss who reminds you of a parent asks for a favor, and you take on twice your share. Then the Moon end wants rest and the work piles up. The cycle repeats until you learn that saying yes to everyone means saying no to yourself.",
-      "There can also be a pull toward a guru figure at work. A charming manager or mentor becomes the person whose approval you need, and your mood rises and falls with their feedback. When they leave or let you down, you feel lost. Building your own sense of what good work looks like protects you from this swing.",
+      "Overpromising at work happens most with people you want to please. A boss who reminds you of a parent asks for a favor, and you take on twice your share. Then the Moon end wants rest and the work piles up. The cycle repeats until you learn that saying yes to everyone means saying no to yourself.",
+      "A guru figure at work can take over your moods. A charming manager or mentor becomes the person whose approval you need, and your mood rises and falls with their feedback. When they leave or let you down, you feel lost. Building your own sense of what good work looks like protects you from this swing.",
     ],
     money: [
       "Spending and saving swing like a pendulum. A burst of generosity sends you buying gifts for everyone or booking a big trip. Then fear hits, and you clamp down so hard that even a coffee feels like a crime. Neither mode lasts. The swings leave you anxious and confused about whether you are good or bad with money.",
@@ -85,13 +85,13 @@ export const MOON_OPPOSITE_JUPITER: AspectCopy = {
     ],
     feelings: [
       "Some days your heart feels like a screen door banging in the wind. One moment you are content and settled. The next you feel caged and desperate for something new. Then you feel guilty for wanting more. The moods seem to come from outside, and in a way they do, because this aspect ties your feelings to the people around you.",
-      "You may also blame the other side. When you feel restless, it is your partner's fault for being boring. When you feel lonely, it is your friend's fault for traveling so much. The undeveloped opposition sees its own split in other people and tries to fix them. The real work is closer to home, inside your own two pulls.",
+      "Blame tends to land on the other side. When you feel restless, it is your partner's fault for being boring. When you feel lonely, it is your friend's fault for traveling so much. The undeveloped opposition sees its own split in other people and tries to fix them. The real work is closer to home, inside your own two pulls.",
       "There can be a hunger for meaning that nobody fully feeds. You may chase faith in a teacher, a cause or a new idea, each time hoping it will settle your heart. Each one helps a little and then fades. The undeveloped version keeps searching outside. The developed one finds that meaning grows best when it has roots at home.",
     ],
     actions: [
-      "Big starts and sudden retreats mark this side. You sign up for a year abroad, then cancel because a grandparent is ill. You plan a huge party, then hide in your room the night before. The swing between reaching out and pulling in leaves friends confused and you tired.",
-      "You may also overdo for others and underdo for yourself. You drive across town to help a friend move and forget to buy your own groceries. You plan a cousin's trip in loving detail and let your own passport expire. The undeveloped opposition gives its energy to the far end of the seesaw and leaves its own end bare.",
-      "There can also be a habit of waiting for permission. You want to travel, and you wait for a partner to agree. You want to stay home, and you wait for a boss to approve. The undeveloped version lets others decide which end of the opposition wins. Making the choice yourself, even a small one, is the first step toward balance.",
+      "Big starts and sudden retreats mark this side. You sign up for a year abroad, then cancel because a grandparent is ill. You plan a huge party, then hide in your room the night before. The swing between reaching out and pulling in leaves friends confused and you tired. After a few rounds, people stop inviting you to the big plans, and the loneliness feeds the next swing.",
+      "Others get too much, and you get too little. You drive across town to help a friend move and forget to buy your own groceries. You plan a cousin's trip in loving detail and let your own passport expire. The undeveloped opposition gives its energy to the far end of the seesaw and leaves its own end bare.",
+      "Permission becomes something you wait for. You want to travel, and you wait for a partner to agree. You want to stay home, and you wait for a boss to approve. The undeveloped version lets others decide which end of the opposition wins. Making the choice yourself, even a small one, is the first step toward balance.",
     ],
   },
   growth: [

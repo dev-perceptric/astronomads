@@ -43,7 +43,7 @@ export const MOON_TRINE_NEPTUNE: AspectCopy = {
     money: [
       "With money, the developed trine tends to follow gentle work. You earn well when your job lets you soothe, heal or make something lovely. A piano player at a hotel bar with this aspect fills his tip jar every Friday by reading the room: slow ballads for the couple who just argued, an old swing tune for the table of retirees. Money comes to the person who makes others feel better.",
       "You also spend well on calm and beauty that last. A good mattress, blackout curtains, a small fountain for the patio, a yearly week by the lake: you know these pay you back in peace. You tend to skip loud, flashy buys that look good and feel empty. When you trust what truly soothes you, your money goes into things you still enjoy ten years later.",
-      "The developed form adds a light touch of structure. Trines like ease, so build money habits that run on their own: an automatic transfer on payday, bills set to autopay, a yearly check with someone good at numbers. Once the setup is done, you can let the money work in the background while you do what you do best. Ease, used well, can build real savings over a lifetime.",
+      "Your calm is also a money skill. When a market dips or a car breaks down, you rarely panic or sell in a rush. A retired school nurse with this trine kept the same plain savings plan through three downturns while friends jumped in and out, and she ended up with the most of anyone in her circle. Her secret was simply staying still. A steady heart, paired with a sensible plan, lets money grow without drama.",
     ],
     feelings: [
       "Inside, the developed trine feels like a lake that settles fast after the wind. A bad day stirs you up, and by evening you are calm again. A woman with this aspect gets a sharp email from her boss at four, takes a slow walk past the duck pond at five and is laughing with her roommate by six. You bounce back without forcing it, and that resilience is one of the trine's best gifts.",
@@ -60,7 +60,7 @@ export const MOON_TRINE_NEPTUNE: AspectCopy = {
     overview: [
       "In its undeveloped form, this trine coasts. The gift is so easy that you never feel the push to use it. A man with a lovely singing voice sings only in the shower and at the wheel with the windows up. Friends who hear him by accident beg him to join a choir. He laughs and says he is no singer. Twenty years later, the voice is still there, heard by almost no one.",
       "The ease can also slide into avoidance. Hard things, like a tense talk, a medical test or a messy money question, feel so far from the calm you love that you simply drift past them. You change the subject, put on a show, make tea. The problem waits. Often it grows while it waits, and then arrives all at once in a way that shakes the calm you worked so hard to keep.",
-      "None of this makes you lazy or weak. Trines simply ask nothing of you, so without pressure from goals or people, it is easy to float. Many people with this aspect wake up to it after a loss or a big change that forces them to act. Others find a friend or a teacher who believes in the gift more than they do. Once the trine has a job, the undeveloped traits tend to fade.",
+      "Trines simply ask nothing of you, so without pressure from goals or people, it is easy to float. Many people with this aspect wake up to it after a loss or a big change that forces them to act. Others find a friend or a teacher who believes in the gift more than they do. Once the trine has a job, the undeveloped traits tend to fade.",
     ],
     lines: {
       love: "Keeping the peace by avoiding hard talks, and seeing partners through rosy glasses.",
@@ -94,8 +94,8 @@ export const MOON_TRINE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson of Moon trine Neptune is to use the gift on purpose. Pick one way to share your calm or your imagination every week: a choir, a volunteer shift with kids or animals, a drawing a day posted for friends. Ease grows into real skill only through steady use, and the trine rewards practice faster than almost any other aspect.",
-    "Next, add a little friction where you need it. Set dates for your dreams. Tell a friend about your plan and ask them to check in. Choose one hard task each week and do it first. Trines lack the push that harder aspects supply, so you can borrow it from calendars, goals and people who believe in you.",
+    "Moon trine Neptune asks one thing above all: use the gift on purpose. Pick one way to share your calm or your imagination every week: a choir, a volunteer shift with kids or animals, a drawing a day posted for friends. Ease grows into real skill only through steady use, and the trine rewards practice faster than almost any other aspect.",
+    "Add a little friction where you need it. Set dates for your dreams. Tell a friend about your plan and ask them to check in. Choose one hard task each week and do it first. Trines lack the push that harder aspects supply, so you can borrow it from calendars, goals and people who believe in you.",
     "In love and friendship, practice saying the hard thing kindly. When something bothers you, name it within a day, in one calm sentence. Your gift for soothing makes these talks easier for you than for most people. You can raise a problem and still keep the room calm, which is a rare and precious skill.",
     "Let yourself feel the hard feelings too. When loss or sadness comes, give it a little time before you reach for comfort. Sit with it, write about it, cry if you need to. The trine will bring you back to calm, as it always does, and you will come back deeper. A lake that holds storms as well as sunshine reflects the whole sky.",
   ],

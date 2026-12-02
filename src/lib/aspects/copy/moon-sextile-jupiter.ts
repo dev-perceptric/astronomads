@@ -24,7 +24,7 @@ export const MOON_SEXTILE_JUPITER: AspectCopy = {
     overview: [
       "Used well, the sextile gives you an ear for the knock. A barista mentions her café needs a weekend baker, and you answer, \"I would love to try, when can I come in?\" Two years later you run the pastry case. People with the developed sextile treat small chances as real. They answer the email, show up to the second meeting and send the thank you note, and those habits turn mild luck into a full life.",
       "Your moods also lean toward hope, in a steady and believable way. A bad week feels bad, and you still expect better. That calm optimism makes you easy company. People open up to you on long car rides and at hospital bedsides. They leave feeling a little lighter, and many of them remember you when they hear of something good.",
-      "The developed version also grows through learning. Classes, books, travel and wise elders all feed this aspect. You might sign up for a free evening course in pottery or Spanish and stick with it for three years. The Moon wants the comfort of routine, Jupiter wants growth, and a weekly class gives both. You become the kind of person who keeps getting better at something.",
+      "Learning is how this aspect grows. Classes, books, travel and wise elders all feed it. You might sign up for a free evening course in pottery or Spanish and stick with it for three years. The Moon wants the comfort of routine, Jupiter wants growth, and a weekly class gives both. You become the kind of person who keeps getting better at something.",
     ],
     lines: {
       love: "Warm, easy affection and a partner who helps you grow.",
@@ -34,7 +34,7 @@ export const MOON_SEXTILE_JUPITER: AspectCopy = {
     love: [
       "Romance with this sextile feels easy and kind. You make a partner feel at home without fuss. A date at your place might mean soup simmering and a blanket already on the couch. You laugh easily, forgive quickly and look for the best in the person in front of you. That trust tends to bring out their best too.",
       "Love often grows through shared learning. You might meet a partner in a language class or on a group hike, and the relationship keeps that flavor of discovery. Couples with one sextile partner tend to plan small adventures, like a new trail every month or a cooking class on anniversaries. Growth feels like something you do together.",
-      "The developed version also speaks up about needs. A sextile is gentle, and gentle people can let things slide. When you learn to say, \"I need a quiet night in,\" or \"I would love more time with you on Sundays,\" your partner gets a real chance to show up. Clear asks are how this aspect turns kindness into closeness that lasts.",
+      "Speaking up about needs is part of the growth. A sextile is gentle, and gentle people can let things slide. When you learn to say, \"I need a quiet night in,\" or \"I would love more time with you on Sundays,\" your partner gets a real chance to show up. Clear asks are how this aspect turns kindness into closeness that lasts.",
     ],
     career: [
       "At work, doors open through people. A former teacher recommends you for a role. A client you treated warmly years ago calls with a project. You may never feel you hustled, yet you keep getting asked. The developed sextile answers those calls promptly and does good work, so each door leads to the next.",
@@ -44,16 +44,16 @@ export const MOON_SEXTILE_JUPITER: AspectCopy = {
     money: [
       "Money luck with this sextile is mild and steady. You tend to find the coupon, the good used car or the apartment with the reasonable landlord. Mostly the luck comes from people who like you. A friend sells you her bike cheaply because she knows it will be loved. A neighbor lets you use his truck for the move.",
       "The developed version turns small luck into real savings. When a bonus arrives, you put half away before you plan the treat. You might open a separate account labeled \"open doors\" for courses, travel and chances that come up without warning. That way, when a friend says there is one seat left on a study trip, you can say yes.",
-      "You also give with good timing. You notice when a friend is short before rent is due and offer help before she has to ask. Since you rarely give beyond your means, giving feels joyful for everyone. Money in your hands tends to move through a circle of people, and it often comes back in kind.",
+      "Your giving has good timing. You notice when a friend is short before rent is due and offer help before she has to ask. Since you rarely give beyond your means, giving feels joyful for everyone. Money in your hands tends to move through a circle of people, and it often comes back in kind.",
     ],
     feelings: [
       "Your inner life, on good form, is a sunny room with the window cracked open. Feelings move through you without getting stuck. Sadness comes and you let it, and hope comes back on its own schedule. You rarely feel trapped by a mood for long, because some part of you trusts that things will turn.",
       "Gratitude comes naturally. You notice the good parts of an ordinary day: the bus that arrived on time, the stranger who held the elevator, the first ripe peach. That habit of noticing keeps your mood steady, and it also trains your eye to see chances other people miss. Many people with this aspect keep a simple list of good things before bed.",
-      "You also find meaning without effort. When something hard happens, you can usually see what it taught you within a few months. A breakup teaches you what you want. A failed business teaches you which part you loved. That knack keeps your heart open, so the next chance finds you ready instead of guarded.",
+      "Meaning finds you without much effort. When something hard happens, you can usually see what it taught you within a few months. A breakup teaches you what you want. A failed business teaches you which part you loved. That knack keeps your heart open, so the next chance finds you ready instead of guarded.",
     ],
     actions: [
       "A yes, and then a follow up, is the developed move. A friend mentions a community garden with an open plot, and by Saturday you have signed the form and bought seeds. You may never move fast, yet you move. Small steps taken on time are the secret engine of this aspect.",
-      "You also connect people. You remember who needs what, and you make introductions that change lives. A neighbor looking for a piano teacher hears about your cousin. A friend who wants to move to Lisbon meets your old classmate who lives there. Being a link in other people's luck tends to bring luck back to you.",
+      "Connecting people is a talent of yours. You remember who needs what, and you make introductions that change lives. A neighbor looking for a piano teacher hears about your cousin. A friend who wants to move to Lisbon meets your old classmate who lives there. Being a link in other people's luck tends to bring luck back to you.",
       "The developed version builds habits that hold the good stuff in place. A weekly call with your mother, a Sunday walk with a friend, a yearly trip somewhere new. These routines feed the Moon's need for rhythm and Jupiter's need for growth at the same time, and they keep chances flowing even in a slow year.",
     ],
   },
@@ -70,28 +70,28 @@ export const MOON_SEXTILE_JUPITER: AspectCopy = {
     },
     love: [
       "Love stays pleasant and a little shallow. You are a sweet partner, and you avoid hard talks. When something bothers you, you hope it will pass. Sometimes it does. Other times, a small issue sits for two years until it has grown roots, and the eventual talk is far harder than it needed to be.",
-      "You may also wait for love to find you. Since people like you easily, you can assume the right one will just appear. Meanwhile, a kind person from your book club keeps hinting at coffee, and you never quite make the plan. Love with this aspect rewards a small first step, and the undeveloped version rarely takes it.",
+      "Love gets left to find you. Since people like you easily, you can assume the right one will just appear. Meanwhile, a kind person from your book club keeps hinting at coffee, and you never quite make the plan. Love with this aspect rewards a small first step, and the undeveloped version rarely takes it.",
       "Another pattern is settling into comfort. A relationship that is warm and easy may stop growing. You stay in the same routine of takeout and TV long after both of you feel bored. Neither of you wants a fight, so nobody suggests a change. A single new shared plan, like a class or a trip, can wake the bond up again.",
     ],
     career: [
       "Coasting is the career risk. You are liked, you do decent work and you rarely push. When a manager mentions a training program, you nod and never sign up. Five years later, a newer colleague who did sign up becomes your boss. You feel a sting, and you also know the door was open to you first.",
-      "You may also lean too hard on goodwill. Since people like you, you can get away with late reports and missed details for a while. Then a new manager arrives who cares more about results than charm. The undeveloped version gets a shock here, and it can be a useful one if you let it wake you up.",
+      "Goodwill can get leaned on too hard. Since people like you, you can get away with late reports and missed details for a while. Then a new manager arrives who cares more about results than charm. The undeveloped version gets a shock here, and it can be a useful one if you let it wake you up.",
       "Some people with this aspect collect plans instead of acting on them. You might have a notebook full of business ideas and travel routes and courses you meant to take. Each idea is good. None has a first step on the calendar. Picking one and booking a single small action, like a call or a class, breaks the spell.",
     ],
     money: [
       "Money slips away in small, pleasant ways. A coffee here, a takeout dinner there, a cute candle at the checkout. None of it feels like much. At the end of the month, the savings account looks the same as last month. The undeveloped sextile rarely makes big money mistakes. It makes a lot of tiny comfortable ones.",
       "The real cost shows when a chance appears. A friend offers you a share in a small business, or a course you want opens a cheap early spot, and you have nothing set aside. The luck came, and you had no way to catch it. Building even a small fund for chances is the simplest fix for this pattern.",
-      "You may also trust that money will work out without checking. Bills get paid late because you forgot to look. A subscription you never use runs for a year. These are small leaks, and they come from a relaxed, hopeful attitude that skips the details. One monthly money date with yourself, with tea and a list, plugs most of them.",
+      "Money is trusted to work out, unchecked. Bills get paid late because you forgot to look. A subscription you never use runs for a year. These are small leaks, and they come from a relaxed, hopeful attitude that skips the details. One monthly money date with yourself, with tea and a list, plugs most of them.",
     ],
     feelings: [
-      "Feelings, on this side, run mild and a little flat. You are rarely miserable. You are also rarely thrilled. Since life is easy enough, there is no strong push to chase what you really want, and the wish sits in the background like a radio playing in another room.",
-      "You may also hide from heavier feelings. When grief or anger shows up, you reach for a snack, a show or a cheerful phone call. The feeling gets set aside and comes back later, often at an odd time, like crying in the cereal aisle. Letting the feeling stay for a few minutes, without fixing it, helps it pass for real.",
+      "Feelings, on this side, run mild and a little flat, like soda left open overnight. You are rarely miserable. You are also rarely thrilled. Since life is easy enough, there is no strong push to chase what you really want, and the wish sits in the background like a radio playing in another room.",
+      "Heavier feelings get dodged. When grief or anger shows up, you reach for a snack, a show or a cheerful phone call. The feeling gets set aside and comes back later, often at an odd time, like crying in the cereal aisle. Letting the feeling stay for a few minutes, without fixing it, helps it pass for real.",
       "Some people with this aspect feel a hidden guilt about how easy things seem. Friends struggle, and you mostly glide. That guilt can turn into self doubt, as if your luck were unearned. Often the healthier view is that ease is a gift with a job attached: use it, share it and build something with it.",
     ],
     actions: [
       "Waiting is the habit. You wait for the perfect time to start the course, the perfect weather for the trip, the perfect mood to call your old friend. Meanwhile the course fills, the season ends and your friend moves away. Waiting feels gentle. Over the years it costs more than any rush would.",
-      "You may also say yes and then fade. You agree to help with a neighbor's fundraiser, come to the first meeting and slowly stop answering the group chat. Nobody gets angry, and your reputation for warmth stays, yet the people counting on you learn to count a little less. Follow through is the whole game with this aspect.",
-      "There can also be a mild pull to excess. One more episode, one more slice, one more lazy morning. None of it is a crisis. Together, these choices can leave you tired and a little foggy, with less energy for the chances that do come. Small daily anchors, like a morning walk, keep the fog from settling in.",
+      "A yes can fade into silence. You agree to help with a neighbor's fundraiser, come to the first meeting and slowly stop answering the group chat. Nobody gets angry, and your reputation for warmth stays, yet the people counting on you learn to count a little less. Follow through is the whole game with this aspect.",
+      "A mild pull to excess shows up too. One more episode, one more slice, one more lazy morning. None of it is a crisis. Together, these choices can leave you tired and a little foggy, with less energy for the chances that do come. Small daily anchors, like a morning walk, keep the fog from settling in.",
     ],
   },
   growth: [

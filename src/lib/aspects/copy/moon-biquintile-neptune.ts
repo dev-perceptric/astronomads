@@ -60,7 +60,7 @@ export const MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     overview: [
       "In its undeveloped form, this bi-quintile goes unnoticed for years. Because the gift is subtle and slow, it is easy to miss. A man spends his thirties feeling vaguely out of place at his job in logistics. He has a soft, odd talent for writing condolence notes that make people cry with relief, and he thinks of it as nothing. He never connects it to the work that might truly suit him.",
       "You may also feel out of step with people your age. Friends seem to know what they want, while you feel pulled by soft, hard to name longings: a song you want to write, a place you want to live, a kind of work you have no word for. That gap can feel lonely. It is part of how this aspect works. The pearl is forming in the dark, and the dark can feel like a waste of time.",
-      "None of this means the gift is missing. The undeveloped traits are often strongest early in life, before you have lived enough to give the bi-quintile its material, or in seasons when sorrow piles up with nowhere to go. Many people find that a loss, a move, a child or a retirement opens the door. With patience and a little courage, the undeveloped side tends to give way to something rich.",
+      "The gift is still there underneath. Its undeveloped traits are often strongest early in life, before you have lived enough to give the bi-quintile its material, or in seasons when sorrow piles up with nowhere to go. Many people find that a loss, a move, a child or a retirement opens the door. With patience and a little courage, the undeveloped side tends to give way to something rich.",
     ],
     lines: {
       love: "Tender feelings kept hidden, and a gentle heart that waits too long to speak.",
@@ -94,11 +94,11 @@ export const MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    "The first step with Moon bi-quintile Neptune is to look back and find the thread. Write down the moments when you comforted someone in an unusual way, the odd little things you made in hard years, the dreams that stayed with you. Look for a pattern. Most people with this aspect find a gift hiding in plain sight, one they never thought to name.",
-    "Next, give the gift a small, regular place in your life. An hour on Sunday for painting, a weekly visit to a care home, a notebook for the songs or stories that come to you. Keep the space gentle and steady. Bi-quintiles grow slowly, and small, patient attention over years does far more than a sudden burst of effort.",
+    "Begin by looking back to find the thread. Write down the moments when you comforted someone in an unusual way, the odd little things you made in hard years, the dreams that stayed with you. Look for a pattern. Most people with this aspect find a gift hiding in plain sight, one they never thought to name.",
+    "Then give the gift a small, regular place in your life. An hour on Sunday for painting, a weekly visit to a care home, a notebook for the songs or stories that come to you. Keep the space gentle and steady. Bi-quintiles grow slowly, and small, patient attention over years does far more than a sudden burst of effort.",
     "Let your sorrows feed the work. When loss or sadness comes, give it a form: a poem, a tree planted, a letter to someone you miss, a quilt made from old shirts. This aspect turns grief into grace, but it needs you to let the grief move. Feelings that find a shape become the layers of the pearl.",
     "Share what you make, starting small. Show one piece to one kind person. Offer your comfort or your art once at a fair price. Let someone thank you, and believe them. The gift is meant to reach others, and each time it does, your confidence grows a little. A shy first showing at a library table or a church hall is plenty to begin.",
-    "Finally, trust your own timing. If you feel behind, remember that this aspect often blooms in midlife or later, once life has given it enough to work with. It is never too late to start. The pearl takes years to form, and when it finally shows, it glows in a way no rushed gift can match.",
+    "Trust your own timing. If you feel behind, remember that this aspect often blooms in midlife or later, once life has given it enough to work with. It is never too late to start. The pearl takes years to form, and when it finally shows, it glows in a way no rushed gift can match.",
   ],
   faq: [
     {

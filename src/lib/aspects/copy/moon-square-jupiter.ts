@@ -23,7 +23,7 @@ export const MOON_SQUARE_JUPITER: AspectCopy = {
   best: {
     overview: [
       "Worked with, the friction becomes fuel. You feel the gap between how life is and how it could be, and that gap gets you moving. A woman who once maxed out two credit cards might later run free money classes at her library, teaching budgeting with warmth and zero shame. She knows the pull of excess from the inside, and that is exactly why people trust her.",
-      "You also learn to give with backbone. The developed square still loves big, and it now says no when no is the kind answer. A friend asks you to cosign a car loan, and you say, \"I love you, and I will help you find a cheaper car.\" That sentence used to be impossible. Now it feels like care with a spine.",
+      "Giving gains a backbone. The developed square still loves big, and it now says no when no is the kind answer. A friend asks you to cosign a car loan, and you say, \"I love you, and I will help you find a cheaper car.\" That sentence used to be impossible. Now it feels like care with a spine.",
       "Courage is the other gift. Squares push you into growth, and this one pushes you to reach for a larger life. You might move to a new city for a job when everyone said stay, or go back to school at an age when classmates call you ma'am. The fear is real. So is the hunger. The developed version listens to both and goes anyway, with a plan.",
     ],
     lines: {
@@ -33,17 +33,17 @@ export const MOON_SQUARE_JUPITER: AspectCopy = {
     },
     love: [
       "Love gets a warmth that has been tested. You know you tend to promise too much, so you promise less and deliver more. A partner hears \"I will try to be home by seven\" and then sees you walk in at a quarter to. Those small kept promises build more trust than a hundred grand ones.",
-      "You also talk about the push between home and adventure. One night over dishes you might say, \"I love our life, and I am itching for a trip.\" Your partner can plan with you instead of guessing at your moods. Couples with one developed square partner often build in small outings, like a monthly drive to a new town, so the restlessness has somewhere to go.",
-      "The developed version also lets a partner care for it. Since your feelings run large and your giving runs larger, you once found it hard to receive. Now you let your partner rub your shoulders after a long day and simply say thanks. That balance turns a generous person into a generous couple, which is a far stronger thing.",
+      "The push between home and adventure gets talked about openly. One night over dishes you might say, \"I love our life, and I am itching for a trip.\" Your partner can plan with you instead of guessing at your moods. Couples with one developed square partner often build in small outings, like a monthly drive to a new town, so the restlessness has somewhere to go.",
+      "A partner gets to care for you, too. Since your feelings run large and your giving runs larger, you once found it hard to receive. Now you let your partner rub your shoulders after a long day and simply say thanks. That balance turns a generous person into a generous couple, which is a far stronger thing.",
     ],
     career: [
       "Drive with heart is what you bring to a job. You want to help people, and you want to help many of them, so you look for roles where your care can scale. Social work, nonprofit leadership, teaching, nursing, hospitality management and fundraising all fit. A shelter worker with this aspect might push the board for a second building and then write the grant to pay for it.",
       "Your past overreach makes you a better planner. You know the moment when hope outruns the timeline, because you have lived it. So you pad your estimates and check the details twice. Clients and bosses come to trust your warmth and your numbers. That pairing is rarer than it should be, and it opens doors.",
-      "You also make an excellent advocate. When you believe in a cause, you speak for it with feeling and faith, and people listen. The developed square has learned to tone down the sermon and lead with a story. At a town meeting, you might tell the tale of one family the new program helped, and the vote swings your way.",
+      "Advocacy suits you. When you believe in a cause, you speak for it with feeling and faith, and people listen. The developed square has learned to tone down the sermon and lead with a story. At a town meeting, you might tell the tale of one family the new program helped, and the vote swings your way.",
     ],
     money: [
       "Money is where this square carries its scars, and its wisdom. Many people with this aspect went through a stretch of overspending, often in their twenties. They came out with clear rules: a cap on treats, a fund for giving, a wait before big buys. These rules feel freeing, because they let generosity happen without guilt.",
-      "You also spend on growth in smart ways. A course that leads to a raise, a trip that changes how you see the world, a good mattress that ends years of back pain. You can tell the difference now between a purchase that feeds you and one that just fills a gap. That skill, learned through friction, is worth a great deal.",
+      "Growth gets the smart money. A course that leads to a raise, a trip that changes how you see the world, a good mattress that ends years of back pain. You can tell the difference now between a purchase that feeds you and one that just fills a gap. That skill, learned through friction, is worth a great deal.",
       "Your giving has impact. Since you give with a budget, you can give regularly. You might sponsor the same child's school fees for ten years, or stock a little free pantry at the end of your street every Saturday. Small, steady, sustainable giving does more than one big burst followed by regret.",
     ],
     feelings: [
@@ -53,7 +53,7 @@ export const MOON_SQUARE_JUPITER: AspectCopy = {
     ],
     actions: [
       "You still take big swings, now with a safety net. You start the business and keep a part time job until it pays. You sign up for the marathon and follow a training plan. The reach is still large. The steps are now sized for a real human with a real calendar.",
-      "You also turn restlessness into motion that helps. When the walls close in, you volunteer at the animal shelter, coach a youth team or plan a trip with a purpose. The itch that once led to impulse buys now leads to things that matter, and you come home tired in the good way.",
+      "Restlessness turns into motion that helps. When the walls close in, you volunteer at the animal shelter, coach a youth team or plan a trip with a purpose. The itch that once led to impulse buys now leads to things that matter, and you come home tired in the good way.",
       "Finishing is the hard won habit. The developed square has a short list of active projects and a long list of someday ideas, kept on paper and out of the way. When a shiny new plan appears, you write it down and keep going on the current one. That one simple rule doubles what you actually get done.",
     ],
   },
@@ -76,11 +76,11 @@ export const MOON_SQUARE_JUPITER: AspectCopy = {
     career: [
       "The office sign up sheet is dangerous territory. The committee, the project, the holiday party, the mentorship program. Each yes feels good in the moment. Together they bury you. You answer emails at midnight and still fall behind. Around the third missed deadline, a manager starts to wonder whether you can be trusted with the big stuff, and you feel hurt, because you were only trying to help everyone at once.",
       "Hope can stand in for planning. You tell a client the job will take two weeks because two weeks feels right. Then the details arrive and it takes six. You were honest about your feelings and wrong about the facts. Learning to count before you promise is the core work of this square on the job.",
-      "You may also get preachy when upset. When a coworker cuts corners, you might give a speech about values in the break room. You are often right on the point, and the speech still costs you allies. The undeveloped square mistakes volume for persuasion. A calm private word lands far better than a sermon in public.",
+      "Upset, you can get preachy. When a coworker cuts corners, you might give a speech about values in the break room. You are often right on the point, and the speech still costs you allies. The undeveloped square mistakes volume for persuasion. A calm private word lands far better than a sermon in public.",
     ],
     money: [
       "Spending soothes, for about a day. A tough day ends with an online order for a new coat, a nicer blender and some fancy coffee beans. The rush fades by morning. The bill arrives next month. Then guilt hits, which feels bad, which leads to another treat. The loop runs on feeling and skips the budget entirely.",
-      "You may also live a size larger than your income. The apartment with the extra bedroom, the car with the better stereo, the vacation with the nicer hotel. Each choice seems fair, since you work hard and deserve nice things. Stacked together, they leave no room for a bad month, and bad months happen.",
+      "Living a size larger than your income is common. The apartment with the extra bedroom, the car with the better stereo, the vacation with the nicer hotel. Each choice seems fair, since you work hard and deserve nice things. Stacked together, they leave no room for a bad month, and bad months happen.",
       "Generosity can backfire too. You pick up the tab for the whole birthday table, lend money to a friend who never repays and buy gifts that cost more than you can spare. People love your big heart, and some lean on it too hard. Saying, \"I can give this much,\" with a real number, protects both you and the friendship.",
     ],
     feelings: [
@@ -90,7 +90,7 @@ export const MOON_SQUARE_JUPITER: AspectCopy = {
     ],
     actions: [
       "Overreach shows up in what you do. You start a garden and plant forty tomato plants. By July you are drowning in fruit and resenting the whole idea. You adopt a large puppy while living in a studio apartment. The impulse comes from love. The follow through hits the wall of real life.",
-      "You may also bounce between all or nothing. A strict diet for two weeks, then a weekend of eating everything. A spotless house for a month, then chaos. The square makes moderation feel boring, so you swing to extremes. Each swing makes the next one feel more normal, and the middle path starts to look impossible.",
+      "All or nothing becomes the rhythm. A strict diet for two weeks, then a weekend of eating everything. A spotless house for a month, then chaos. The square makes moderation feel boring, so you swing to extremes. Each swing makes the next one feel more normal, and the middle path starts to look impossible.",
       "Lecturing is another undeveloped move. When someone you love makes a choice you dislike, you may push your view with a lot of feeling and a little too much faith in your own rightness. A sister starts dating someone new, and you send her a long text about warning signs. Asking one question first, and listening, changes everything.",
     ],
   },
