@@ -95,7 +95,7 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
     ],
     forA: [
       'As the Mercury person, you may feel like you are talking into a pleasant fog. You share an idea, and the Venus person smiles and says, "That sounds fun." Then nothing happens. You may start to wonder if they were really listening, or if your ideas bore them. Over time you share less, and the talks get shorter.',
-      'Sometimes the stall is yours. You might have dozens of ideas and follow through on almost none. The Venus person waits for you to move, and you wait for a perfect moment. Try picking one idea and asking for one specific thing: "Can you help me choose a venue by Friday?" A clear ask gets a clear yes far more often than a vague plan.',
+      'Sometimes the stall is yours. Your notes app holds a dozen plans with no dates beside them. Most of them never got past the first line. The Venus person waits for you to move, and you wait for a perfect moment. Try picking one idea and asking for one specific thing: "Can you help me choose a venue by Friday?" A clear ask gets a clear yes far more often than a vague plan.',
       'Talk can slowly turn into a stand in for doing. Describing a plan over drinks can feel almost as good as living it. That glow fades by morning, though, and the Venus person learns to expect only talk. With this person, the joy comes from shared action. Let each good conversation end with one small task and a day to do it.',
     ],
     forB: [

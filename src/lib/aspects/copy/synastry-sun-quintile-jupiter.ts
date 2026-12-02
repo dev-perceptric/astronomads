@@ -33,12 +33,12 @@ export const SYNASTRY_SUN_QUINTILE_JUPITER: AspectCopy = {
     attraction: [
       "Attraction under this quintile often grows from admiring skill. The Jupiter person watches the Sun person lead a community choir and feels a jolt of respect when forty mismatched voices suddenly lock into harmony. The Sun person watches the Jupiter person give a museum talk about old maps with such joy that the whole tour group leans in. Each sees the other in full flow, and wants more of that.",
       "Romance tends to be inventive. The pair build their own traditions, like writing each other a song every birthday, terrible lyrics and all, or planning a yearly trip around a theme such as lighthouses. Dates feel like small creative projects. The Jupiter person brings the big idea and the Sun person brings the flair. Over years, these rituals form a private style that belongs only to them.",
-      "Physical closeness has a playful, confident tone. The Sun person feels admired and free to shine, and the Jupiter person feels generous and open. Like any skill, intimacy here deepens with practice and honest talk. Couples of any gender with this contact often say the closeness got richer with time, as they learned each other the way musicians learn a piece they love.",
+      "Physical closeness has a playful, confident tone. The Sun person feels admired and free to shine, and the Jupiter person feels generous and open. Like any skill, intimacy here deepens with practice and honest talk. Many couples with this contact say the closeness got richer with time, as they learned each other the way musicians learn a piece they love.",
     ],
     friendship: [
       "These friends are natural partners in anything with an audience. They might start a youth debate club in a church basement, with the Sun friend coaching delivery and the Jupiter friend coaching ideas. Within two years their team wins the regional final. The kids remember them long after. The pair enjoy every minute of the work, including the late nights printing handouts.",
-      "In families, this quintile can link a grandmother and grandson who share a hobby, such as card tricks, and polish it together over many summers on the porch. By the time he is twelve, they perform a short show at every family reunion. The grandmother brings the patience and the big picture. The boy brings nerve and showmanship.",
-      "Inside a couple, the friendship side grows through shared crafts and classes. A pair might take a pottery course, then a printmaking one, then teach a beginners' night of their own. They enjoy learning side by side and cheering each small leap in skill. Their friends tend to call them when a party, a fundraiser or a toast needs a spark.",
+      "Relatives can share it: an aunt and a niece might take up card tricks and polish them over many summers on the porch. By the time the girl is twelve, they perform a short show at every family reunion. The aunt brings the patience and the big picture. The niece brings nerve and showmanship.",
+      "Partners grow their friendship through shared crafts and classes. A pair might take a pottery course, then a printmaking one, then teach a beginners' night of their own. They enjoy learning side by side and cheering each small leap in skill. Their friends tend to call them when a party, a fundraiser or a toast needs a spark.",
     ],
     conflict: [
       "Fights here often come from creative differences. Editing a short film together, the Sun person wants to cut a scene for pace, and the Jupiter person insists it carries the meaning. Both care deeply. The argument runs late into the night. In the developed form, it ends with a third version that keeps the meaning in half the time, and both admit it is better.",
@@ -46,17 +46,17 @@ export const SYNASTRY_SUN_QUINTILE_JUPITER: AspectCopy = {
       "With practice, the pair learn to disagree well. They might adopt a rule from improv theater: say \"yes, and\" before saying \"no.\" That small habit keeps ideas flowing even when opinions clash. Over time, their fights get shorter and more useful, and they come to see a good argument as part of how their best work gets made.",
     ],
     longRun: [
-      "In a long bond, this quintile often builds a body of shared work. A couple might write and stage a neighborhood play every summer for twenty years, with the cast growing as children become teenagers and then adults. That kind of shared project gives the relationship a spine. Each year adds a new chapter both are proud of.",
+      "Given years, this quintile often builds a body of shared work. A couple might write and stage a neighborhood play every summer for twenty years, with the cast growing as children become teenagers and then adults. That kind of shared project gives the relationship a spine. Each year adds a new chapter both are proud of.",
       "Commitment grows through the craft. The pair know their joint gift is rare, and they protect it. They make time for it even in busy years, perhaps one evening a week given over to the project. The habit keeps them close. When other parts of life feel routine, the shared work gives them something to look forward to.",
       "The bi-quintile is often called the later gift, yet this quintile can deepen in later years too. Retirement may bring the chance to teach together, run a small press or record the family's stories. The skill they built over decades becomes something they can pass on, and the bond feels as alive as it did in their first season of working together.",
     ],
     forA: [
-      "As the Sun person, you discover that your voice grows larger with the Jupiter person beside you. When you stand up to speak, they have already framed the moment so that people want to listen. You feel braver on stage, in meetings and at parties. Ideas you once kept small start to come out with confidence.",
+      "Your voice, as the Sun person, grows larger with the Jupiter person beside you. When you stand up to speak, they have already framed the moment so that people want to listen. You feel braver on stage, in meetings and at parties. Ideas you once kept small start to come out with confidence.",
       "You also find that their vision helps you choose what to shine on. Left alone, you might spread your light across too many things. The Jupiter person helps you see the one project that matters most and why. Working with them, you start to build a body of work that feels truly yours, with their faith woven into it.",
       "Over time, you may notice you have taken on some of their generosity. You begin to encourage others the way they encourage you, sharing your skill freely and cheering on beginners. That is the quintile becoming your own gift, and it stays with you in every room you walk into.",
     ],
     forB: [
-      "As the Jupiter person, you find a face for your ideas. You have always had big visions, and the Sun person gives them a voice and a presence that people respond to. When they present a plan you dreamed up, you watch the room light up and feel a deep satisfaction. Your hope finally has a stage.",
+      "Through this quintile, your Jupiter finds a face for its ideas. You have always had big visions, and the Sun person gives them a voice and a presence that people respond to. When they present a plan you dreamed up, you watch the room light up and feel a deep satisfaction. Your hope finally has a stage.",
       "You also learn to shape your ideas with more style. The Sun person has a feel for timing and impact. Working with them, you learn which of your ideas will land and how to share them so people listen. Your teaching gets sharper, and your generosity becomes more effective.",
       "With time, you may find the Sun person's confidence rubs off on you. You start to share your own voice more, stepping into the spotlight now and then instead of always working behind the scenes. The quintile teaches you both to lead and to support, and you get better at each with every project.",
     ],
@@ -65,7 +65,7 @@ export const SYNASTRY_SUN_QUINTILE_JUPITER: AspectCopy = {
     overview: [
       "Talent left idle is the main risk of the undeveloped quintile. The pair sense they could do something special together, yet life gets busy. The wedding host gig never turns into anything more. A podcast stops after two episodes. The gift waits, and both feel a faint ache when they think of it, like a guitar in the corner that nobody tunes.",
       "Ego can also creep in. The Sun person may want the credit, and the Jupiter person may want the last word. Style can start to matter more than substance, with both performing for each other's approval. A joint talk becomes a contest of who gets the bigger laugh. The audience notices, and the work suffers.",
-      "The way back is to return to the joy of the craft itself. Pick one small project, share the credit freely, and finish it. The quintile responds fast to practice. Even a single good evening of working together can remind both people why they started and what their partnership can do.",
+      "Returning to the joy of the craft itself is the remedy. Pick one small project, share the credit freely, and finish it. The quintile responds fast to practice. Even a single good evening of working together can remind both people why they started and what their partnership can do.",
     ],
     lines: {
       attraction: 'Admiration that turns into performance, with each playing to the other.',
@@ -73,13 +73,13 @@ export const SYNASTRY_SUN_QUINTILE_JUPITER: AspectCopy = {
       conflict: 'Creative rivalry, with credit and control in dispute.',
     },
     attraction: [
-      "In romance, the undeveloped quintile can feel like dating a performance. The Sun person shows only their polished side, and the Jupiter person offers only big, impressive gestures. Both enjoy the show, yet neither feels fully known. Real closeness asks for the unpolished moments too, like a bad day or a burnt dinner eaten on the floor.",
+      "An undeveloped quintile romance can feel like dating a stage act. The Sun person shows only their polished side, and the Jupiter person offers only big, impressive gestures. Both enjoy the show, yet neither feels fully known. Real closeness asks for the unpolished moments too, like a bad day or a burnt dinner eaten on the floor.",
       "The Jupiter person may also overpromise creative plans, like the band they will form or the book they will write together. When nothing happens, the Sun person feels let down. Smaller, finished projects build more trust than grand ones left half done in a drawer. One finished song beats a whole album that exists only in conversation.",
       "Sometimes the pair compete for the same spotlight. Both want to be the one who inspires. Romance cools when every success becomes a contest. Celebrating each other's wins out loud, in front of friends, brings the warmth back quickly. So does asking the other to teach you a piece of their craft.",
     ],
     friendship: [
       "Some friends with this quintile keep planning and never doing. They talk for hours about the festival they could run or the class they could teach. Months pass. A firm date, even a small test run with five friends in a living room, can turn talk into action and wake the gift up. Talent grows in use.",
-      "In families, a Jupiter elder may push a Sun child to perform, showing off their talent for guests at every gathering. The child may come to feel loved only for the act. Balance comes when the elder praises effort and the child's own choices, and lets the child play piano for the fun of it, with no audience at all.",
+      "A Jupiter elder may push a Sun child to perform, showing off their talent for guests at every gathering. The child may come to feel loved only for the act. Balance comes when the elder praises effort and the child's own choices, and lets the child play piano for the fun of it, with no audience at all.",
       "Inside a couple, shared projects can become a source of hidden rivalry. One person's pottery sells better at the market, and the other slowly stops showing up to the studio. Talking openly about envy, and finding separate lanes within the shared craft, keeps the friendship and the work alive.",
     ],
     conflict: [
@@ -89,16 +89,16 @@ export const SYNASTRY_SUN_QUINTILE_JUPITER: AspectCopy = {
     ],
     longRun: [
       "The long term risk is regret. The pair may look back at a gift they never used, or at projects that ended in rivalry. Life may feel ordinary when it could have been inspired. The bond still holds warmth, yet a sense of lost chances sits beneath it like a box of half written songs in the attic.",
-      "The way back is to start small again. Pick a modest project with an end date, like teaching one workshop at the library or making a photo book of a family trip. Finish it. The skill comes back fast, and with it the joy that first drew the pair together.",
+      "Starting small again brings it back. Pick a modest project with an end date, like teaching one workshop at the library or making a photo book of a family trip. Finish it. The skill comes back fast, and with it the joy that first drew the pair together.",
       "Some pairs find their gift again late in life, after decades of letting it sit. A grandchild asks them to help with a school play, and suddenly the old rhythm returns. It is never too late for a quintile. The talent waits patiently for anyone willing to practice it.",
     ],
     forA: [
-      "As the Sun person, you may come to feel cast in a role you never chose. The Jupiter person sees you as the face of their vision, and you may feel used or pressured to perform. Or you may hold back your gifts out of fear that you will fail their big hopes for you.",
+      "You can end up cast in a role you never chose. The Jupiter person sees you as the face of their vision, and you may feel used or pressured to perform. Or you may hold back your gifts out of fear that you will fail their big hopes for you.",
       "Choose your own projects and share them. Tell the Jupiter person what kind of work feels like you. Ask for their help, on your terms. When the shared work comes from both hearts, the old spark returns and the act feels like yours again. Joint work should feel like a duet.",
       "Notice too when you lean on their applause. If you only feel creative when they are watching, try making something on your own, just for you. Your skill is real with or without an audience, and knowing that makes you a stronger partner when you work together again.",
     ],
     forB: [
-      "As the Jupiter person, you may feel your ideas get flattened. The Sun person takes your vision and makes it about style, and the deeper meaning gets lost. Or you may notice you preach with flair, lecturing in clever ways that leave the Sun person feeling small. Either way, the duet falls out of tune.",
+      "On the Jupiter side, you may watch your ideas get flattened. The Sun person takes your vision and makes it about style, and the deeper meaning gets lost. Or you may notice you preach with flair, lecturing in clever ways that leave the Sun person feeling small. Either way, the duet falls out of tune.",
       "Share your vision, then let it change in their hands. Trust that the Sun person's touch can make your ideas land better. Keep some projects that are just yours, where you can explore without compromise. Balance between solo work and shared work keeps your generosity fresh.",
       "Watch for big promises about creative plans. Each unfinished project chips away at trust. Pick one idea, see it through with the Sun person, and celebrate together when it is done. That single finished piece will do more for the bond than a hundred plans.",
     ],
