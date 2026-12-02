@@ -33,7 +33,7 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
     },
     attraction: [
       "Attraction here often feels like recognition. Two people meet while volunteering at an animal shelter on Saturday mornings. Within a month they have a rhythm: one walks the big dogs, the other cleans the kennels, and they share coffee from a thermos afterward. Neither remembers deciding to fall for the other. It just happened, the way spring arrives without a single day you can point to.",
-      "Romance takes the shape of comfortable rituals. Pancakes on Sunday, a walk after dinner, a standing date at the same diner every Friday. Couples of any gender with this trine often say their love feels solid and safe. The Saturn person shows care through reliability. The Jupiter person shows care through warmth and small surprises. Together the rituals form a frame the relationship can grow inside.",
+      "Romance takes the shape of comfortable rituals. Pancakes on Sunday, a walk after dinner, a standing date at the same diner every Friday. Couples with this trine, in any pairing of genders, often call their love solid and safe. The Saturn person shows care through reliability. The Jupiter person shows care through warmth and small surprises. Together the rituals form a frame the relationship can grow inside.",
       "Desire grows deeper over time. The trine lacks the sharp heat of harder aspects, yet it brings a slow, lasting warmth. A couple married twenty years may feel closer than ever, because trust has piled up layer by layer. The developed pair keep things fresh by adding one new ritual each year, like a dance class every January or a trip to a new city each fall.",
     ],
     friendship: [
@@ -43,7 +43,7 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
     ],
     conflict: [
       "Conflict is rare with this trine, and when it comes, it tends to resolve fast. The pair share enough values that most disagreements turn out to be small. Picture an argument about how to train a new puppy. The Jupiter person wants to let it explore. The Saturn person wants firm rules. Within a day they agree on a mix, and the puppy grows into a calm, happy dog.",
-      "These two settle things with common sense. They tend to look at a problem together, side by side, rather than face to face. One might say, what would make sense here? and the other usually has an answer. Their shared outlook means they rarely feel truly opposed. Even big decisions, like changing jobs or moving cities, tend to land in a way both can accept.",
+      "These two settle things with common sense. They tend to look at a problem together, side by side, the way two people bend over one map. One might say, what would make sense here? and the other usually has an answer. Their shared outlook means they rarely feel truly opposed. Even big decisions, like changing jobs or moving cities, tend to land in a way both can accept.",
       "The risk is skipping hard talks because things usually work out. A developed pair learn to bring up small concerns before they grow. They might set a monthly check in, ten minutes over coffee, to ask whether anything is bothering either of them. That small habit keeps the trine from sliding into silence and makes sure both voices are heard.",
     ],
     longRun: [
@@ -81,7 +81,7 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
     friendship: [
       "Friends with an undeveloped trine can fall into easy, stale company. Two friends meet every Friday for drinks and complain about their jobs. They agree on everything, laugh at the same jokes and go home feeling fine. Years pass. Neither changes jobs, and neither pushes the other to try. The friendship feels comfortable and stuck at the same time.",
       "Help can also go one way without anyone noticing. The Saturn friend always organizes the trips, books the tables and sends the reminders. The Jupiter friend always shows up and has fun. Neither complains, yet over time the Saturn friend may feel tired and unseen. A simple swap, where the Jupiter friend plans the next outing, can restore balance.",
-      "In families, the undeveloped version can look like relatives who get along well yet never go deep. A grandfather and grandson enjoy fishing together every summer, yet never talk about anything real. When the grandfather passes, the grandson wishes he had asked more questions. Ask now, while the ease is still there to support the conversation.",
+      "A family version: relatives who get along well and never go deep. A grandfather and grandson enjoy fishing together every summer, yet never talk about anything real. When the grandfather passes, the grandson wishes he had asked more questions. Ask now, while the ease is still there to support the conversation.",
     ],
     conflict: [
       "Fights in the undeveloped trine are rare, and that can be a problem. Small concerns go unspoken because bringing them up feels unnecessary. The Saturn person worries about money but says nothing. The Jupiter person feels restless but stays quiet. The silence builds until one day a minor issue triggers a surprisingly big reaction.",
