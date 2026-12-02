@@ -113,7 +113,7 @@ export const MARS_OPPOSITE_SATURN: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Mars opposite Saturn?',
-      a: 'Your birth date usually shows whether the opposition is there. The house axis it falls across needs an exact birth time, because the houses turn with the hour. The axis shows which areas of life feel the pull, such as home and career, or self and partner.',
+      a: 'Your birth date usually shows whether the opposition is there. Placing it across a pair of houses takes an exact birth time, since the house lines move every few minutes as the Earth spins. The axis shows which areas of life feel the pull, such as home and career, or self and partner.',
     },
   ],
   bySign: [

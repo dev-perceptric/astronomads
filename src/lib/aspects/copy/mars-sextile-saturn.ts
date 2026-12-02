@@ -35,7 +35,7 @@ export const MARS_SEXTILE_SATURN: AspectCopy = {
       'Passion with this aspect tends to be steady more than wild. You may surprise a partner with how patient and attentive you are in private. Desire builds over time and holds up well through the years. A partner might say you grow more interesting with every season, like a garden that fills in a little more each spring.',
     ],
     career: [
-      'At work, this sextile is a real asset. You learn skills step by step and keep them. Trades suit you, and so do roles in project management, logistics, nursing and physical therapy. You can follow a plan and also adjust it when the ground shifts. A supervisor may notice that your projects arrive on time and in one piece, which is rarer than it should be.',
+      'At work, this sextile is a real asset. You learn skills step by step and keep them. Trades suit you, and so do roles in project management, logistics, nursing and physical therapy. You can follow a plan and also adjust it when the ground shifts. A supervisor may notice that your projects arrive on time and in one piece, a habit fewer people have than you might think.',
       'Mentors often show up in your path. An older coworker may take you under their wing, or a boss may push you toward training you would have skipped. The sextile works best when you accept those offers. Say yes to the night class or the certificate course. Small steps taken early tend to grow into a strong career by your forties.',
     ],
     money: [
@@ -92,7 +92,7 @@ export const MARS_SEXTILE_SATURN: AspectCopy = {
   faq: [
     {
       q: 'What does Mars sextile Saturn mean in a birth chart?',
-      a: 'It means Mars and Saturn were about 60 degrees apart when you were born, within 4 degrees of exact. Your drive and your discipline cooperate. When you set a goal, the steps feel clear and doable. Like all sextiles, it works best when you use it on purpose. The signs and houses show where the help is strongest.',
+      a: 'It means Mars and Saturn were about 60 degrees apart when you were born, within 4 degrees of exact. Your drive and your discipline cooperate. When you set a goal, the steps feel clear and doable. Like all sextiles, it works best when you use it on purpose. Look at the two signs and houses it links to see where the help lands.',
     },
     {
       q: 'Is Mars sextile Saturn a good aspect?',

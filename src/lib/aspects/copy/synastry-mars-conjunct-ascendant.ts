@@ -59,7 +59,6 @@ export const SYNASTRY_MARS_CONJUNCT_ASCENDANT: AspectCopy = {
     overview: [
       'Under strain, the same charge can feel like pressure. The Mars person reacts to everything the Ascendant person does, and those reactions can turn sharp. A comment about an outfit or a sigh at how slowly they get ready can sting for hours. The Ascendant person may start to feel watched in a harsh way, as if their body and style were up for review.',
       'There can also be too much energy in the room. The Mars person sets the pace, and the Ascendant person feels swept along, agreeing to the trip or the move before thinking it through. Later, resentment shows up. The way back begins when the Mars person asks before acting, and the Ascendant person gives their answer slowly.',
-      'Temper is the other risk. Mars can flare at first sight here, so early meetings may include a heated debate or a clash of wills. Some pairs with this contact start as rivals and stay that way for a while. With patience, that edge can become respect, and the friction turns into a game both enjoy.',
     ],
     lines: {
       attraction: 'Heat that crowds, with one person setting every pace.',
@@ -93,7 +92,7 @@ export const SYNASTRY_MARS_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mars conjunct Ascendant is learning to share one supply of energy without one person taking it all. The Mars person can ask before acting. The Ascendant person can say yes or no out loud, early. When both do this, the charge between them stops being a force one person aims at the other and becomes fuel for the pair.',
+    'The growth path for Mars conjunct Ascendant is learning to share one supply of energy without one person taking it all. The Mars person can ask before acting. The Ascendant person can say yes or no out loud, early. When both do this, the charge between them becomes fuel for the pair.',
     'Give the energy a place to go. Pairs with this contact thrive with a physical outlet they share, from a weekly tennis match to building a shed in the yard. Without one, the drive turns inward and becomes picking at each other. With one, it becomes teamwork, and the bickering fades on its own.',
     'Talk about bodies with care. The Ascendant is how a person lives in their skin, and Mars has a sharp edge. Praise effort and courage as much as looks. Ask about comfort before giving advice on food or fitness. A pair who learns this can stay physically close and warmly honest for many years.',
   ],

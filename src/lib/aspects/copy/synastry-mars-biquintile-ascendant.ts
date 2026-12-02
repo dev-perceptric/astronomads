@@ -88,7 +88,7 @@ export const SYNASTRY_MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
       'Slow down and watch their rhythm. Ask before you act. Your energy will find its place once you learn their timing, and the effort pays off more than you expect. The clumsiness you feel now is the first stage of a skill.',
     ],
     forB: [
-      'For the Ascendant person, strain can feel like the Mars person is always slightly out of sync with you. Their energy arrives too soon or too late. You may feel pushed when you want calm, or overlooked when you want action.',
+      'For the Ascendant person, strain can feel like the Mars person is always slightly out of sync with you. Their energy arrives too soon or too late. You may feel pushed when you want calm, or overlooked when you want action. It can feel like dancing with someone who hears a different beat.',
       'Tell them what you need and when. Be specific. The Mars person often wants to get it right and simply needs clearer signals. Over time, your clarity helps both of you find the rhythm, and the friction turns into a dance you both know.',
     ],
   },

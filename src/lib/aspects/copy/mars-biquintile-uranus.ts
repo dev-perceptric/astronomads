@@ -40,7 +40,7 @@ export const MARS_BIQUINTILE_URANUS: AspectCopy = {
     ],
     money: [
       'With money, this aspect often rewards patience followed by one bold move. You might save steadily for years, then put those savings into a venture at just the right moment. Because you have studied the ground, the risk is smaller than it looks to outsiders. Many people with this bi-quintile do their best earning after forty, sometimes well after.',
-      'You may also find value where others see junk. An old barn becomes a rental studio. A struggling local shop becomes a busy online store with your help. Your eye for reinvention can turn neglected things into income, especially once you have the experience to know which ones are worth the sweat and which ones belong in the skip.',
+      'You may also find value where others see junk. An old barn becomes a rental studio. A struggling local shop becomes a busy online store with your help. Your eye for reinvention can turn neglected things into income, especially once you have the experience to know which ones are worth the sweat and which ones belong in the trash.',
     ],
     feelings: [
       'Inside, this bi-quintile can feel like a slow fire that never goes out. Even in calm years, part of you keeps turning over ideas about what could change. That inner motion keeps you young in spirit. Many people with this aspect say they feel more alive at sixty than they did at twenty five, because they finally know what to do with the restlessness.',
@@ -88,7 +88,7 @@ export const MARS_BIQUINTILE_URANUS: AspectCopy = {
     'Patience is the first tool for Mars bi-quintile Uranus, and steady action is the second. Trust that your gift is growing, even when it feels hidden. Meanwhile, keep taking small steps. Learn one new skill a year. Try one new method at work each season. These small moves feed the larger reinvention that is on its way.',
     'Write down your ideas for change, with dates. A notebook of plans can show you patterns over time and help you see when an idea keeps coming back. Ideas that return year after year are often the ones worth acting on. The ones that fade were probably passing moods, and you can let them go.',
     'Find people who reinvented themselves later in life and learn from them. A neighbor who started painting at sixty or a relative who opened a business after retiring can show you what is possible. Ask them how they decided when to move. Their stories can give you permission to begin your own.',
-    'Finally, guide others. Your gift for thoughtful change can help younger people avoid crashing through their own big turns. Sharing what you have learned deepens your own understanding. It also spreads a calmer, wiser way of making bold moves, which the world could use more of.',
+    'Finally, guide others. Your gift for thoughtful change can help younger people avoid crashing through their own big turns. Sharing what you have learned, over coffee or in a weekend workshop, deepens your own understanding. It also spreads a calmer, wiser way of making bold moves, which the world could use more of.',
   ],
   faq: [
     {

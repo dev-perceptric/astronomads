@@ -4,6 +4,7 @@ import { SUN_SQUARE_MOON } from './sun-square-moon';
 import { SUN_TRINE_MOON } from './sun-trine-moon';
 import { SUN_OPPOSITE_MOON } from './sun-opposite-moon';
 import { SUN_QUINTILE_MOON } from './sun-quintile-moon';
+import { SUN_BIQUINTILE_MOON } from './sun-biquintile-moon';
 import { SUN_SQUARE_MERCURY } from './sun-square-mercury';
 import { SUN_CONJUNCT_MARS } from './sun-conjunct-mars';
 import { SUN_SEXTILE_MARS } from './sun-sextile-mars';
@@ -14,12 +15,14 @@ import { SUN_SEXTILE_SATURN } from './sun-sextile-saturn';
 import { SUN_SQUARE_SATURN } from './sun-square-saturn';
 import { SUN_TRINE_SATURN } from './sun-trine-saturn';
 import { SUN_OPPOSITE_SATURN } from './sun-opposite-saturn';
+import { SUN_QUINTILE_SATURN } from './sun-quintile-saturn';
 import { SUN_CONJUNCT_PLUTO } from './sun-conjunct-pluto';
 import { SUN_SEXTILE_PLUTO } from './sun-sextile-pluto';
 import { SUN_SQUARE_PLUTO } from './sun-square-pluto';
 import { SUN_TRINE_PLUTO } from './sun-trine-pluto';
 import { SUN_OPPOSITE_PLUTO } from './sun-opposite-pluto';
 import { SUN_QUINTILE_PLUTO } from './sun-quintile-pluto';
+import { SUN_BIQUINTILE_PLUTO } from './sun-biquintile-pluto';
 import { MOON_CONJUNCT_VENUS } from './moon-conjunct-venus';
 import { MOON_SEXTILE_VENUS } from './moon-sextile-venus';
 import { MOON_SQUARE_VENUS } from './moon-square-venus';
@@ -264,6 +267,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-trine-moon': SUN_TRINE_MOON,
   'sun-opposite-moon': SUN_OPPOSITE_MOON,
   'sun-quintile-moon': SUN_QUINTILE_MOON,
+  'sun-biquintile-moon': SUN_BIQUINTILE_MOON,
   'sun-square-mercury': SUN_SQUARE_MERCURY,
   'sun-conjunct-mars': SUN_CONJUNCT_MARS,
   'sun-sextile-mars': SUN_SEXTILE_MARS,
@@ -274,12 +278,14 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-square-saturn': SUN_SQUARE_SATURN,
   'sun-trine-saturn': SUN_TRINE_SATURN,
   'sun-opposite-saturn': SUN_OPPOSITE_SATURN,
+  'sun-quintile-saturn': SUN_QUINTILE_SATURN,
   'sun-conjunct-pluto': SUN_CONJUNCT_PLUTO,
   'sun-sextile-pluto': SUN_SEXTILE_PLUTO,
   'sun-square-pluto': SUN_SQUARE_PLUTO,
   'sun-trine-pluto': SUN_TRINE_PLUTO,
   'sun-opposite-pluto': SUN_OPPOSITE_PLUTO,
   'sun-quintile-pluto': SUN_QUINTILE_PLUTO,
+  'sun-biquintile-pluto': SUN_BIQUINTILE_PLUTO,
   'moon-conjunct-venus': MOON_CONJUNCT_VENUS,
   'moon-sextile-venus': MOON_SEXTILE_VENUS,
   'moon-square-venus': MOON_SQUARE_VENUS,

@@ -100,7 +100,7 @@ export const MARS_TRINE_SATURN: AspectCopy = {
     },
     {
       q: 'How common is Mars trine Saturn?',
-      a: 'About 6 in 100 people have it. In births from 1900 to 2025, Mars and Saturn made a trine within our 6 degree orb about 6.4 percent of the time. That makes it the most common major aspect between these two planets in our data.',
+      a: 'About 6 in 100 people have it. In births from 1900 to 2025, Mars and Saturn made a trine within our 6 degree orb about 6.4 percent of the time. No other aspect between these two shows up more often in our numbers.',
     },
     {
       q: 'Does Mars trine Saturn help with discipline?',

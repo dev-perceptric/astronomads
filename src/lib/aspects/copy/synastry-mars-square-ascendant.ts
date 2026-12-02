@@ -88,7 +88,7 @@ export const SYNASTRY_MARS_SQUARE_ASCENDANT: AspectCopy = {
       'Ask yourself what you are fighting for. Often it is respect, or a wish to be heard. Say that directly. Put your drive into your own goals, too, so the Ascendant person stops being your only outlet. When your energy has other places to go, your patience with them grows.',
     ],
     forB: [
-      'For the Ascendant person, strain feels like walking on gravel. Every step makes noise. You may feel your looks and choices are always under fire. Some days you shrink to avoid a fight. Other days you go on the attack yourself.',
+      'For the Ascendant person, strain feels like walking on gravel. Every step makes noise. You may feel your looks and choices are always under fire. You might even start dressing to avoid a comment. Some days you shrink to avoid a fight. Other days you go on the attack yourself.',
       'You can protect your space. Say clearly which comments are off limits, and leave the room when they come anyway. You can also see when the Mars person is right, and say so. That small credit often softens them more than any argument could.',
     ],
   },

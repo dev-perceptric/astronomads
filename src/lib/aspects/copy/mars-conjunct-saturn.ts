@@ -93,7 +93,7 @@ export const MARS_CONJUNCT_SATURN: AspectCopy = {
   faq: [
     {
       q: 'What does Mars conjunct Saturn mean in a birth chart?',
-      a: 'It means Mars and Saturn were within 8 degrees of each other when you were born, usually in the same sign. Your drive and your discipline act as one force. You tend to act with care, push with patience and finish what you start. The sign shows the style, and the house shows the area of life where this strength works hardest.',
+      a: 'It means Mars and Saturn were within 8 degrees of each other when you were born, usually in the same sign. Your drive and your discipline act as one force. You tend to act with care, push with patience and finish what you start. Its sign colors the way you push, and its house points to the part of life where you push hardest.',
     },
     {
       q: 'Is Mars conjunct Saturn a bad aspect?',
@@ -113,7 +113,7 @@ export const MARS_CONJUNCT_SATURN: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Mars conjunct Saturn?',
-      a: 'Your birth date usually settles whether the aspect is there, since both planets move slowly. The house it falls in needs an exact birth time, though, because the houses turn with the hour. The house shows where this strength does its main work, so it is worth entering your time and city on the chart page.',
+      a: 'Your birth date usually settles whether the aspect is there, since both planets move slowly. The house is another matter. Houses shift every few minutes as the Earth spins, so placing the pair in one takes an exact time. Add your time and city on the chart page to see where this strength does its main work.',
     },
   ],
   bySign: [
@@ -145,5 +145,5 @@ export const MARS_CONJUNCT_SATURN: AspectCopy = {
     'In the 12th house, where Saturn has its joy, the conjunction works out of sight. You may push hardest when nobody is watching, in private training or solitary work. A person with this placement might work in a hospital, a prison or a research lab, places behind closed doors. Anger can go underground and wear you down. The gift is deep inner strength. Journaling or long walks alone help you hear what you hold back.',
   ],
   outOfSign:
-    'An out of sign conjunction forms when Mars and Saturn sit within 8 degrees but across a sign line, such as Mars at 27 degrees Sagittarius and Saturn at 2 degrees Capricorn. It is a true conjunction, and the fusion still works. It simply blends two styles. Here, a hunger for adventure meets a need for structure. You might plan a long trek across a desert with the care of an army officer, checking every water stop twice. The force is real, with a seam you can feel.',
+    'An out of sign conjunction forms when Mars and Saturn sit within 8 degrees but across a sign line, such as Mars at 27 degrees Sagittarius and Saturn at 2 degrees Capricorn. It is a true conjunction, and the fusion still works. It simply blends two styles. Here, a hunger for adventure meets a need for structure. You might plan a long trek across a desert with the care of an army officer, checking every water stop twice. The blend works, though you may feel the two signs taking turns at the wheel.',
 };
