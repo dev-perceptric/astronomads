@@ -88,8 +88,8 @@ export const MOON_IN_VIRGO: PlacementCopy = {
     ],
     actions: [
       "In action, the undeveloped Virgo Moon can over help. At a family reunion, it cooks, cleans, sets tables and washes every dish, refusing all offers of help. By evening it feels exhausted and resentful that no one else pitched in, even though it pushed them away. Martyrdom, giving until empty and then feeling hurt, is a common trap for this side.",
-      "This pattern grows with the Moon in the 6th house, where service is central. A Saturn aspect adds a sense of duty that is hard to put down. A Mars aspect can add irritation when others fail to help. Fresh out of school, over helping may feel like kindness. With a career and a household to run, it may lead to resentment, and the fifties and beyond bring the lesson that receiving help is a gift too.",
-      "This week, accept one offer of help without arguing. If someone offers to wash the dishes or carry the bags, say 'Thank you' and let them. A Virgo Moon gives so much, and letting others give back builds balance. It also lets you rest, which your body and heart truly need.",
+      "With the Moon in the 6th house, service sits at the center of life, which makes over helping easy to fall into. Saturn adds a sense of duty that is hard to put down, even at midnight. A Mars aspect brings irritation when others fail to pitch in, and it often leaks out as loud sighs over the sink. What begins as kindness can harden into resentment, and the lesson waiting on the far side is that receiving help is a gift too.",
+      "Saying yes to help is a skill this Moon has to learn. The cousin who offers to dry dishes at the reunion is offering closeness as much as labor. When the Virgo Moon hands over the towel and says thank you, it gets a few minutes to sit, and the cousin gets to give back. That balance lets the body rest and lets the heart feel looked after for once.",
     ],
   },
   growth: [
