@@ -33,7 +33,7 @@ export const SYNASTRY_SUN_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       "Attraction under this bi-quintile is often slow and surprising. Two people might know each other for years as acquaintances, nodding hello at the dog park, before a long conversation during a power cut on their street reveals how much they think alike in odd ways. They share a flashlight and a bag of pretzels on a front step. By the time the lights come back, something between them has shifted.",
-      "Romance has an unusual flavor. These couples tend to invent their own traditions, like a yearly visit to a strange roadside museum or a private holiday held on a random date in March. With a 5th house link, play sits at the center, and the two can turn a rainy day into a game. With an 8th house link, intimacy runs deep and private, and the bond feels like a shared secret.",
+      "From the outside, their romance can look a little odd. These couples tend to invent their own traditions, like a yearly visit to a strange roadside museum or a private holiday held on a random date in March. With a 5th house link, play sits at the center, and the two can turn a rainy day into a game. With an 8th house link, intimacy runs deep and private, and the bond feels like a shared secret.",
       "Attraction deepens as they find each other's hidden gifts. The Sun person might notice the Ascendant person's uncanny knack for reading strangers. The Ascendant person might learn the Sun person has a secret talent for fixing old radios. Each discovery feels like a small treasure, and for couples of any gender, those treasures pile up into a bond that grows richer with age.",
     ],
     friendship: [
@@ -84,7 +84,7 @@ export const SYNASTRY_SUN_BIQUINTILE_ASCENDANT: AspectCopy = {
       "In families, a grandparent and grandchild with this contact might miss each other entirely if no shared craft brings them together. Visits stay polite and short. Making time for a project, even a small one like sorting old photos or building a birdhouse, can reveal the hidden link and turn an awkward relative into a favorite one.",
     ],
     conflict: [
-      "Undeveloped fights here come from misunderstanding. Each sees the problem from such a different angle that they talk past each other. A couple might argue about a holiday plan for days without realizing they want the same thing, a slow week somewhere green, only described in words that sound opposite. The heat comes from feeling unheard more than from real disagreement.",
+      "Most quarrels in this undeveloped form begin as plain misunderstanding. Each sees the problem from such a different angle that they talk past each other. A couple might argue about a holiday plan for days without realizing they want the same thing, a slow week somewhere green, only described in words that sound opposite. The heat comes from feeling unheard more than from real disagreement.",
       "Cleverness can also be turned against each other. The bi-quintile's gift for odd angles can slide into manipulation, finding sly ways to win an argument or steer a shared decision without saying so. This wears down trust fast. Once one partner suspects a trick, every clever idea starts to look like a trap.",
       "A better way is to slow down and restate. Before responding, each person repeats what they heard the other say, in their own words. This simple habit clears up many misunderstandings, sometimes within a minute, and lets the creative side of the bi-quintile get back to work on the actual problem.",
     ],

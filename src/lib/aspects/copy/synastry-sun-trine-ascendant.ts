@@ -32,9 +32,9 @@ export const SYNASTRY_SUN_TRINE_ASCENDANT: AspectCopy = {
       conflict: 'Quarrels that melt into laughter before they get going.',
     },
     attraction: [
-      "Attraction under this trine is light and happy. Two people meet at a friend's backyard wedding and stay on the dance floor long after the band switches to slow songs, laughing at their own clumsy steps on the grass. Nothing about it feels like work. The Sun person feels charming and young again. The Ascendant person feels good looking and fully at home in their body, maybe for the first time in a while.",
+      "The pull between these two is light and happy. Two people meet at a friend's backyard wedding and stay on the dance floor long after the band switches to slow songs, laughing at their own clumsy steps on the grass. Nothing about it feels like work. The Sun person feels charming and young again. The Ascendant person feels good looking and fully at home in their body, maybe for the first time in a while.",
       "Romance has a playful streak, especially when the Sun falls in the Ascendant person's 5th house. Dates feel like games, such as bowling with made up rules or a baking contest judged by the neighbor's kids. The Sun person loves making the Ascendant person laugh, and the Ascendant person loves being the one who gets the joke first. Couples with this contact often keep their silliness well into old age.",
-      "Desire grows from comfort and delight. The Ascendant person feels admired without pressure, so they open up. The Sun person feels welcomed, so they give more. With a 9th house Sun, romance often blooms on trips, in a foreign city at dusk or in long talks about what life is for. A shared adventure every year or so, even a cheap one, keeps the warmth from settling into a pleasant routine.",
+      "Comfort and delight do the work of keeping desire alive. The Ascendant person feels admired without pressure, so they open up. The Sun person feels welcomed, so they give more. With a 9th house Sun, romance often blooms on trips, in a foreign city at dusk or in long talks about what life is for. A shared adventure every year or so, even a cheap one, keeps the warmth from settling into a pleasant routine.",
     ],
     friendship: [
       "As friends, these two are natural companions. One rainy Sunday the Sun friend texts a single word, museum, and the Ascendant friend is already pulling on boots. They wander through rooms of old maps, inventing stories about the sailors who drew them, and stop for soup in the basement café. Nothing big happens. Both go home feeling lighter than they have in weeks.",
@@ -66,7 +66,7 @@ export const SYNASTRY_SUN_TRINE_ASCENDANT: AspectCopy = {
     overview: [
       "In its undeveloped form, this trine turns comfort into coasting. Everything feels fine, so nobody does anything. A couple might spend every weekend on the same couch, ordering the same noodles and watching the same kind of show. They are happy enough. Yet both feel a small itch with no name, a sense that life is passing outside the window while they doze.",
       "Ease can also hide problems. Since the bond flows so smoothly, neither person wants to spoil it with a hard topic. Debts go unspoken. A drinking habit gets laughed off. The Sun person may never mention a dream that would mean moving, and the Ascendant person may never admit they feel stuck. The trine's gift of acceptance slides into avoidance.",
-      "None of this is set in stone. Most pairs with this contact swing between coasting and growing, and the swing follows life. A demanding job or a new baby can push the pair into autopilot for a year. A shared trip or a fresh goal can wake them right up. The way back starts with choosing one small challenge together and keeping it.",
+      "Coasting is a habit, and habits change. Most pairs with this contact swing between coasting and growing, and the swing follows life. A demanding job or a new baby can push the pair into autopilot for a year. A shared trip or a fresh goal can wake them right up. The way back starts with choosing one small challenge together and keeping it.",
     ],
     lines: {
       attraction: 'Comfortable affection that slowly loses its spark.',
@@ -153,7 +153,7 @@ export const SYNASTRY_SUN_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How common is Sun trine Ascendant?',
-      a: "Our engine gives no share for contacts with the Ascendant, because they depend on two exact birth times. In rough terms it is about as common as the square, since a trine can form on either side of the rising degree with the same 6 degree orb. Having it both ways at once is rare.",
+      a: "We give no figure from our engine for Ascendant contacts, because each one hangs on two exact birth times. In rough terms it is about as common as the square, since a trine can form on either side of the rising degree with the same 6 degree orb. Having it both ways at once is rare.",
     },
   ],
 };

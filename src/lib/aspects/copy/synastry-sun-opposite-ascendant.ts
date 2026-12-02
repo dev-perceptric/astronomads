@@ -32,8 +32,8 @@ export const SYNASTRY_SUN_OPPOSITE_ASCENDANT: AspectCopy = {
       conflict: 'Debates that end in a deal both people can live with.',
     },
     attraction: [
-      "Attraction under this opposition often feels like a magnet pulling across a room. At a crowded rooftop party, the Ascendant person notices the Sun person almost at once, and the reason is hard to explain. They seem to stand the way the Ascendant person wishes they could, or to speak with an ease the Ascendant person has always admired. The pull is clear and direct. Many couples with this contact say they knew within one conversation.",
-      "Romance has a strong face to face quality. The two enjoy dinners across a small table and long talks on a couch, turned toward each other with their knees almost touching. The Sun person likes being seen as an equal partner. The Ascendant person feels drawn out of their shell, since the Sun person seems to reach exactly the part of them that wanted company all along.",
+      "With this opposition, attraction often feels like a magnet pulling across a room. At a crowded rooftop party, the Ascendant person notices the Sun person almost at once, and the reason is hard to explain. They seem to stand the way the Ascendant person wishes they could, or to speak with an ease the Ascendant person has always admired. The pull is clear and direct. Many couples with this contact say they knew within one conversation.",
+      "Their romance is a face to face affair. The two enjoy dinners across a small table and long talks on a couch, turned toward each other with their knees almost touching. The Sun person likes being seen as an equal partner. The Ascendant person feels drawn out of their shell, since the Sun person seems to reach exactly the part of them that wanted company all along.",
       "Attraction feeds on difference here. The two may be opposites in style, one loud and one soft, and that contrast keeps the spark alive. For couples of any gender, the developed version means enjoying the difference instead of trying to sand it away. A partner who loves your opposite qualities, and says so out loud, can make you feel more attractive than any mirror ever has.",
     ],
     friendship: [
@@ -84,7 +84,7 @@ export const SYNASTRY_SUN_OPPOSITE_ASCENDANT: AspectCopy = {
       "In families, the undeveloped opposition can trap a parent and child in opposite roles for years. The parent is always the cautious one and the child always the rebel, or the other way round. Each plays the part by habit. Breaking it can be as simple as one person doing the unexpected, like the cautious parent booking a wild trip and inviting the child along.",
     ],
     conflict: [
-      "Undeveloped fights here center on fairness and control. Each person feels they give more. The phrases you always and you never come up again and again. A couple might argue for an hour about who last took out the trash, while the real issue, feeling unseen and unthanked, never gets said. Both go to bed sore and sure they are right.",
+      "Fairness and control sit at the heart of the undeveloped fights. Each person feels they give more. The phrases you always and you never come up again and again. A couple might argue for an hour about who last took out the trash, while the real issue, feeling unseen and unthanked, never gets said. Both go to bed sore and sure they are right.",
       "There can be power swings. One week the Sun person seems in charge; the next, the Ascendant person grabs the wheel. Neither feels safe, since the balance keeps shifting under their feet. The relationship becomes a game of keeping score, and nobody wins it. Even good moments get filed away as points in a ledger.",
       "A better way is to name the polarity. Say, we each hold one end of this, and both ends matter. Then look for a middle path, even a temporary one, like trying it your way until spring. Writing down a simple agreement, such as who handles which bills, can calm months of quarrels in a single evening.",
     ],
@@ -155,7 +155,7 @@ export const SYNASTRY_SUN_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How common is Sun opposite Ascendant?',
-      a: "Our engine gives no share for contacts with the Ascendant, because they depend on two exact birth times. In rough terms it is about as common as the conjunction, since there is only one spot it can form, the Descendant, though the 7 degree orb gives it a little more room.",
+      a: "There is no engine share for this one: any contact with the Ascendant depends on two exact birth times. In rough terms it is about as common as the conjunction, since there is only one spot it can form, the Descendant, though the 7 degree orb gives it a little more room.",
     },
   ],
 };

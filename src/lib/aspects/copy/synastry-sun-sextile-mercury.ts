@@ -86,7 +86,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
     conflict: [
       'Fights in the undeveloped form are rare, and that is part of the problem. Small grievances get mentioned once, softly, and then dropped. The Sun person says the late night phone calls bother them. The Mercury person says sorry. Nothing changes. A month later the same topic comes up again, just as softly, and goes nowhere again.',
       'Sometimes the Mercury person solves problems too lightly. They toss off a quick fix, "Just tell your boss no," without seeing how big the issue feels to the Sun person. The Sun person feels brushed aside. The Mercury person, meanwhile, wonders why their perfectly good advice made things worse.',
-      'Better conflict starts with naming the stakes. The Sun person can say, "This matters a lot to me," before raising a topic. The Mercury person can ask, "Do you want ideas, or do you want me to listen?" Then the two can agree on one change and check back in two weeks, over the same table. Follow up is what this sextile needs most.',
+      'Better conflict starts with naming the stakes. The Sun person can say, "This matters a lot to me," before raising a topic. The Mercury person can ask, "Should I help fix this, or just hear it out?" Then the two can agree on one change and check back in two weeks, over the same table. Follow up is what this sextile needs most.',
     ],
     longRun: [
       'Years in, the undeveloped pair may look back and find a lot of talk and few stories. They meant to travel, to learn the guitar, to take a cooking class together. Life filled up, and the easy openings slid by. The bond is fine, kind even, and a little sleepy. Both feel a vague regret they find hard to explain.',
