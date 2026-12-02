@@ -15,7 +15,7 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
     "The 1st house begins at the Ascendant, the degree rising on the eastern horizon when you were born. It covers your body, your face, your health in general and the first impression you make on a stranger. It also shows how you start things: a new job, a move to a new city, the first minute of a first date. Its natural sign is Aries, and as an angular house it acts in plain view. About one person in twelve has Saturn here.",
     "With Saturn in this house, the weight lands on the self. You may feel graded even in an empty room, and you think hard before you act. Aries is the sign of Saturn's fall, and an echo of that shows here: the urge to rush forward meets an urge to wait and check. In practice this means starts feel heavy and finishes feel solid. Others often read you as calm, mature or reserved long before they know you well.",
     "Several things turn this placement up or down. Saturn within a few degrees of the Ascendant is louder than Saturn near the 2nd house cusp. Capricorn or Aquarius rising, the signs Saturn rules, makes the seriousness feel natural and even comfortable. Libra rising, where Saturn is exalted, adds grace and fairness. Aries, Cancer or Leo rising makes the fit rougher. A Jupiter aspect brings humor and hope, while hard aspects to the Sun or Moon deepen the self doubt.",
-    "The same placement carries both sets of traits on this page. Most people with Saturn in the 1st house show some developed traits and some undeveloped ones, often in the same week: a calm, clear voice in a crisis on Tuesday, a photo deleted six times on Friday. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict on who you are.",
+    "Nobody lives on only one side of this page. The developed and undeveloped traits belong to the same placement, and most people with Saturn in the 1st house show a little of each, often within one week: a calm, clear voice in a crisis on Tuesday, a photo deleted six times on Friday. Which side leads depends on age, stress, the people close to you and the work you put in. Undeveloped describes where you start. It is never a verdict on who you are.",
   ],
   quote: "Saturn in the 1st house is the kid in the oversized blazer who grows into it, and then some.",
   best: {
@@ -93,7 +93,7 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The core lesson of Saturn in the 1st house is that you are allowed to take up space. Practice it in your body first, because the body is this house. Stand with your weight on both feet when you talk. Speak at a normal volume in a meeting. Leave one photo of yourself up without editing it. These small acts teach the self that it belongs in the room, and the mind follows the body.",
+    "Saturn in the 1st house asks for one thing above all: permission to take up space. Practice it in your body first, because the body is this house. Stand with your weight on both feet when you talk. Speak at a normal volume in a meeting. Leave one photo of yourself up without editing it. These small acts teach the self that it belongs in the room, and the mind follows the body.",
     "Build structure that serves you instead of punishing you. A steady sleep time, a simple training plan you enjoy and one fixed rest day give Saturn the order it loves without turning the body into a project to fix. When the routine feels like care, the face softens and the shoulders drop. Friends often notice the change before you do, and they may say you seem lighter.",
     "Watch the big Saturn dates in your life. Near 7, 14, 21 and 36, Saturn makes hard angles to its birth place, and near 29 and again near 58 it returns to your 1st house. These years ask you to redraw who you are. Many people with this placement change their health habits, their look or their whole direction at those points. Treat each one as a renovation where you hold the plans and the hammer.",
     "Keep evidence of your growth, because Saturn in the 1st house forgets how far it has come. A photo on each birthday, a short list of things you once feared and now do without thinking, a note from someone you helped. On a hard day, read it. The slow work is working, and seeing it on paper helps you trust the developed self you are building, one ordinary day at a time.",
@@ -113,7 +113,7 @@ export const SATURN_IN_1ST_HOUSE: PlacementCopy = {
     },
     {
       q: "Can I have both the developed and undeveloped traits of Saturn in the 1st house?",
-      a: "Yes, and most people do. The same placement carries both sets of traits, often in the same week: calm authority at work, then an hour of picking apart a photo at night. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, and almost everyone does. One person can lead a tense meeting with total calm at noon and pick apart a single photo of themselves at midnight. Both belong to this placement. Age, stress, the people close to you and your own effort decide which side shows more in a given season. Undeveloped traits mark where you begin, never a verdict on you.",
     },
     {
       q: "What happens at the Saturn return with Saturn in the 1st house?",

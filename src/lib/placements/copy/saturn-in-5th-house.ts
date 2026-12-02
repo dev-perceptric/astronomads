@@ -12,10 +12,10 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
   },
   description: [
     "Saturn circles the Sun once every 29 and a half years, which makes it the slowest of the planets known since ancient times. That slowness is its message. Saturn shows where you have to wait, practice and try again. Its house in your chart is often the part of life that feels hardest when you are young and steadiest when you are old, because the skills it asks for take decades to grow.",
-    "The 5th house rules joy and self expression. Romance and dating live here, along with children, creativity, games, hobbies, parties and risks taken for fun. It is the house of the heart at play. Its natural sign is Leo, the sign of warmth and the spotlight. As a succedent house, it holds what you make from your own life force: a song, a child, a garden, a love affair. About one person in twelve has Saturn here.",
+    "The 5th house rules joy and self expression. Romance and dating live here, along with children, creativity, games, hobbies, parties and risks taken for fun. It is the house of the heart at play. Its natural sign is Leo, the sign of warmth and the spotlight. As a succedent house, it holds what you make from your own life force: a song, a child, a garden, a love affair. About one person in twelve is born with Saturn here.",
     "When Saturn moves into this house, fun meets a rulebook. Leo is the sign of Saturn's detriment, and that friction echoes here: the planet of limits sits in the house of letting go. In practice, you may take hobbies very seriously, judge your art harshly or feel nervous in romance. Children can bring big responsibility, and some people with this placement wait to have them. Joy gains depth over the years, and that depth is the reward.",
-    "The sign on the 5th house cusp changes the volume. Capricorn or Aquarius there, the signs Saturn rules, makes structured creativity feel natural, such as classical music, architecture or design. Libra on the cusp, where Saturn is exalted, brings grace and a fine sense of balance in art and love. Leo, Cancer or Aries on the cusp makes the fear of looking foolish louder. A Jupiter aspect adds playfulness and luck, while a hard Saturn aspect to the Sun or Venus deepens self doubt.",
-    "The same placement carries both sets of traits on this page. Most people with Saturn in the 5th house show some developed traits and some undeveloped ones, often in the same week: a disciplined evening at the piano on Monday, a party skipped out of fear on Saturday. The mix shifts with age, stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict on your capacity for joy.",
+    "Look at the sign on the 5th house cusp to hear how loud the rulebook plays. Saturn's home signs, Capricorn and Aquarius, make structured art feel natural there: classical music, architecture, clean design. Libra, where Saturn is exalted, gives grace in art and a fine sense of balance in love. A cusp in Aries, Cancer or Leo raises the fear of looking foolish. Jupiter in aspect brings luck and a lighter touch, while a hard angle from Saturn to the Sun or Venus deepens self doubt.",
+    "Joy and the fear of joy can share one heart. This placement holds both the developed and undeveloped traits on this page, and most people with Saturn in the 5th house show some of each, often in one week: a disciplined evening at the piano on Monday, a party skipped out of fear on Saturday. Age, stress, the people around you and how much effort you invest all move the needle. The undeveloped traits are a place to start from, and never a verdict on your capacity for joy.",
   ],
   quote: "Saturn in the 5th house learns to dance one counted step at a time, and by fifty it dances best of all.",
   best: {
@@ -31,7 +31,7 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
     },
     love: [
       "For their tenth anniversary, a partner with Saturn in the 5th house recreates the first date down to the details: the same cheap pizza place, the same corner table, the same terrible film playing at the cinema next door. They planned it for two months. In love, the developed form of this placement is loyal, thoughtful and lasting. Romance is a promise kept, renewed each year with care and memory.",
-      "Libra on the 5th cusp adds charm and a wish for a balanced partnership. Capricorn there makes love steady and practical, often with an older or more settled partner. A Venus trine to Saturn deepens loyalty, and a Jupiter aspect keeps the spark light. In early adulthood you may date little and feel awkward. In the middle years, you often settle into a deep and lasting bond. Later on, your romance may be the envy of your friends.",
+      "A Libra cusp brings grace and a wish for an evenly matched partnership. Capricorn there makes love steady and practical, often with an older or more settled partner. A Venus trine to Saturn deepens loyalty, and a Jupiter aspect keeps the spark light. In early adulthood you may date little and feel awkward. In the middle years, you often settle into a deep and lasting bond. Later on, your romance may be the envy of your friends.",
       "You treat dating as something that matters. You show up when you said, you follow through on plans, and you mean the compliments you give. A small dare for the coming days: plan a date with your partner or a friend that involves learning something new together, such as a dance class or a cooking lesson. Shared practice turns into shared joy for this placement.",
     ],
     career: [
@@ -83,7 +83,7 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "On a beach holiday, friends play volleyball in the sand, laughing and falling over. The person with undeveloped Saturn in the 5th house sits on a towel, watching the bags. They tell themselves someone has to. Inside, they feel like the adult chaperone at a party they were never invited to. This side often feels cut off from joy, as if fun belongs to other, freer people.",
-      "A hard Moon aspect from Saturn makes this feeling older and heavier. Virgo or Capricorn on the 5th cusp can turn pleasure into something to earn first. A Jupiter aspect softens it with hope and humor. At twenty, you may feel old before your time. At thirty five, a sense that life is all work. At fifty, a sudden hunger for the fun you missed.",
+      "When Saturn presses hard on the Moon, this feeling runs older and heavier. Virgo or Capricorn on the 5th cusp can turn pleasure into something to earn first. A Jupiter aspect softens it with hope and humor. At twenty, you may feel old before your time. At thirty five, a sense that life is all work. At fifty, a sudden hunger for the fun you missed.",
       "Notice the voice that says you have to earn joy first. Ask where it came from. Then try saying yes to fun before the work is done, just once. A small dare for the coming days: join in one silly group activity you would usually watch from the side. Let yourself look a bit foolish. Joy often begins on the other side of that feeling.",
     ],
     actions: [
@@ -93,9 +93,9 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
     ],
   },
   growth: [
-    "The core lesson of Saturn in the 5th house is that joy is a skill, and skills can be learned. Treat fun like practice. Pick one creative or playful activity and do it regularly for a year: a weekly dance class, a monthly game night, daily doodling. The routine gives Saturn the structure it trusts, and over time the routine turns into real pleasure.",
+    "Joy is a skill, and skills can be learned. Saturn in the 5th house rests its whole hope on that idea. Treat fun like practice. Pick one creative or playful activity and do it regularly for a year: a weekly dance class, a monthly game night, daily doodling. The routine gives Saturn the structure it trusts, and over time the routine turns into real pleasure.",
     "Let yourself be a beginner in public. Take a class where everyone is new, play a sport you have never tried, sing in a choir that welcomes all voices. Being bad at something in front of others is the medicine for this placement. Each time you survive looking clumsy, the inner critic loses a little of its power, and the freer self steps forward.",
-    "Watch the Saturn cycle. Near 29 and again near 58, Saturn returns to your 5th house, and questions about love, children and creativity come up for review. Many people with this placement start a family, commit to a partner or launch a creative project then. The squares near 7, 21 and 36 often test joy and romance. Treat these years as chances to choose fun on purpose.",
+    "Saturn's own timetable matters here. Around 29, and once more around 58, it comes back to the 5th house and puts love, children and creative work under review. Plenty of people with this placement commit to a partner, start a family or finally launch a creative project at one of those points. The squares near 7, 21 and 36 tend to test romance and play. Use each one to choose fun on purpose.",
     "Spend time with children or with playful people. Their ease with joy rubs off. Babysit, volunteer at a youth club or simply join a friend who laughs easily. Saturn in the 5th house often grows younger in spirit with age, and the company you keep helps that happen. By later life, many people with this placement are the most playful person in the room.",
   ],
   faq: [
@@ -113,7 +113,7 @@ export const SATURN_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: "Can a person show both the developed and undeveloped traits of Saturn in the 5th house?",
-      a: "Yes, most people do. The same placement carries both sets of traits, often in the same week: a disciplined creative session one night, a party skipped out of fear the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes. A disciplined two hours at the easel on Thursday and a birthday party dodged out of nerves on Saturday can both come from Saturn in the 5th house. The mix changes with age, stress, the people you spend time with and the effort you invest. Undeveloped traits are where your joy starts to grow, never a verdict on it.",
     },
     {
       q: "Can Saturn in the 5th house make you creative?",
