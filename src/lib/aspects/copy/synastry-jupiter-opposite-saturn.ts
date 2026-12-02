@@ -30,12 +30,12 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
       conflict: 'Debates where both sides are right, and the answer lies between them.',
     },
     attraction: [
-      'The pull here is the pull of the unfamiliar. The Jupiter person meets someone serious, grounded and a little mysterious. The Saturn person meets someone bright, open and a little wild. Each one wonders how the other lives that way. A first conversation might run long because both keep asking questions, curious about a life so different from their own.',
+      'What draws these two is the unfamiliar. The Jupiter person meets someone serious, grounded and a little mysterious. The Saturn person meets someone bright, open and a little wild. Each one wonders how the other lives that way. A first conversation might run long because both keep asking questions, curious about a life so different from their own.',
       'Romance thrives on the contrast. The Jupiter person plans a surprise weekend away. The Saturn person makes sure the car has new tires before the trip. Each act of love shows a different side of care. Couples of any gender with this opposition often feel that their partner completes them, as if together they make one whole person.',
       'Physical closeness can feel like meeting in the middle. The Saturn person relaxes and lets go a little. The Jupiter person slows down and stays present. Over time, the pair find a rhythm that is neither too fast nor too slow. That middle ground feels earned, which gives their closeness a deep sense of trust.',
     ],
     friendship: [
-      'As friends, these two offer each other a second pair of eyes. The Jupiter friend sees the upside of every situation. The Saturn friend sees the risks. When one faces a big choice, like whether to sign up for a costly training course, the other offers the missing view. Their advice is useful precisely because it comes from the far side.',
+      'Each friend offers the other a second pair of eyes. The Jupiter friend sees the upside of every situation. The Saturn friend sees the risks. When one faces a big choice, like whether to sign up for a costly training course, the other offers the missing view. Their advice is useful precisely because it comes from the far side.',
       'In families, the opposition often links two people with very different outlooks. An uncle who lives out of a camper van and a niece who saves every penny might find each other fascinating. Each shows the other a road they never considered. Over the years, they may trade a little of their outlook and both end up richer for it.',
     ],
     conflict: [
@@ -43,11 +43,11 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
       'Making up works best through meeting halfway. The opposition asks for compromise, and these two are good at it once they stop trying to win. A simple ritual helps, like each person naming one thing they value in the other\'s view. That reminder turns the other person from an opponent back into a partner.',
     ],
     longRun: [
-      'Over the years, this opposition can build a well balanced life. One partner invests in growth, such as travel and study. The other invests in security, such as savings and a solid home. Together they cover both bases. A couple might take one big trip every year while still paying off the mortgage ahead of schedule.',
+      'Across a lifetime, this opposition can build a well balanced life. One partner invests in growth, such as travel and study. The other invests in security, such as savings and a solid home. Together they cover both bases. A couple might take one big trip every year while still paying off the mortgage ahead of schedule.',
       'Commitment deepens as both people learn from each other. The Jupiter person becomes more patient and reliable. The Saturn person becomes more hopeful and open. By their later years, they may sound more alike than they did at the start. The opposition has done its work, pulling each person toward the center.',
     ],
     forA: [
-      'For the Jupiter person, the Saturn person feels like a mirror for the careful side you tend to skip. Their discipline fascinates you. Around them, you notice how often you start things and leave them half done. That can sting, yet it also inspires you. You begin to finish more of what you start.',
+      'As the Jupiter person, you meet a mirror for the careful side you tend to skip. Their discipline fascinates you. Around them, you notice how often you start things and leave them half done. That can sting, yet it also inspires you. You begin to finish more of what you start.',
       'You also find a steady anchor. When your hopes run wild, the Saturn person helps you sort the real chances from the fantasies. You feel safer taking risks, because someone is watching the downside. Their trust in you, once earned, feels like a prize, and it makes your faith stronger.',
     ],
     forB: [
@@ -57,7 +57,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the opposition becomes a tug of war. Each person pulls harder toward their own end, sure the other is wrong. The Jupiter person feels trapped by rules and caution. The Saturn person feels dragged toward chaos and debt. The rope grows tight, and neither wants to be the first to let go.',
+      'Pulled too hard, the opposition becomes a tug of war. Each person pulls harder toward their own end, sure the other is wrong. The Jupiter person feels trapped by rules and caution. The Saturn person feels dragged toward chaos and debt. The rope grows tight, and neither wants to be the first to let go.',
       'Projection makes it worse. Each person blames the other for a trait they refuse to see in themselves. The Jupiter person calls the Saturn person rigid, while avoiding their own fear. The Saturn person calls the Jupiter person reckless, while hiding their own wish to break free. The way back begins with owning both ends of the rope.',
     ],
     lines: {
@@ -66,33 +66,33 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
       conflict: 'A tug of war over freedom and duty where nobody lets go.',
     },
     attraction: [
-      'The pull can flip into frustration. What once fascinated now irritates. The Jupiter person\'s ease looks like laziness to the Saturn person. The Saturn person\'s care looks like coldness to the Jupiter person. Romance swings like a seesaw, one up while the other is down, and rarely level at the same time.',
+      'Fascination can flip into frustration. What once charmed now irritates. The Jupiter person\'s ease looks like laziness to the Saturn person. The Saturn person\'s care looks like coldness to the Jupiter person. Romance swings like a seesaw, one up while the other is down, and rarely level at the same time.',
       'Repair starts with curiosity. Ask the other person why they see things their way, and listen without planning a reply. Often the answer reveals a fear or a hope you share. Date nights that alternate, one planned by each person in their own style, can help both feel seen and bring the old fascination back.',
     ],
     friendship: [
-      'Between friends, the opposition can turn into constant debate. Every choice becomes a test of who is right about life. The Jupiter friend thinks the Saturn friend is wasting their youth. The Saturn friend thinks the Jupiter friend is wasting their money. The friendship can wear thin under the judging, even when the care is real.',
+      'Friends on opposite ends can fall into constant debate. Every choice becomes a test of who is right about life. The Jupiter friend thinks the Saturn friend is wasting their youth. The Saturn friend thinks the Jupiter friend is wasting their money. The friendship can wear thin under the judging, even when the care is real.',
       'In families, the gap can split a household into two camps. One parent says yes to every school trip, and the other says no to most. The children learn to ask the softer parent. Agreeing on a shared rule, discussed in private and backed in public, ends the camp war fast.',
     ],
     conflict: [
       'Fights under strain often feel like a standoff. The Jupiter person pushes for a big purchase or a move. The Saturn person digs in. Each one feels the other is the obstacle. The longer it lasts, the more each one exaggerates their own side to balance the other, and the gap only widens.',
-      'A better pattern is to switch seats. For one conversation, the Jupiter person argues for caution and the Saturn person argues for the risk. It feels odd, yet it reveals how much each person already understands the other side. From there, a real compromise that honors both ends is usually close at hand.',
+      'Try switching seats. For one conversation, the Jupiter person argues for caution and the Saturn person argues for the risk. It feels odd, yet it reveals how much each person already understands the other side. From there, a real compromise that honors both ends is usually close at hand.',
     ],
     longRun: [
-      'Years in, the danger is two people living parallel lives. The Jupiter person takes trips alone. The Saturn person stays home and works. Each feels the other has chosen a different life. The house stays standing, yet the warmth drains out of it, and both feel lonely in the same quiet rooms.',
+      'Late in a long bond, the danger is two people living parallel lives. The Jupiter person takes trips alone. The Saturn person stays home and works. Each feels the other has chosen a different life. The house stays standing, yet the warmth drains out of it, and both feel lonely in the same quiet rooms.',
       'The way back is a shared goal that needs both ends of the axis. Plan a year that holds one big adventure and one big savings target, with each person in charge of the part they love. When the Jupiter person sees the savings grow and the Saturn person enjoys the trip, both remember why the balance matters.',
     ],
     forA: [
-      'For the Jupiter person, strain feels like living with a warden. Every hope meets a list of reasons why it will fail. You may start to rebel, spending more or planning more just to prove you can. Part of you knows this only feeds the conflict, and that makes you feel stuck.',
-      'Your best move is to own your own caution. Admit the parts of the plan that worry you before the Saturn person points them out. That small act of honesty disarms them. They feel less need to play the critic, and you get to keep your hope with firmer footing beneath it.',
+      'When the rope pulls tight, you may feel, as the Jupiter person, that you live with a warden. Every hope meets a list of reasons why it will fail. You may start to rebel, spending more or planning more just to prove you can. Part of you knows this only feeds the conflict, and that makes you feel stuck.',
+      'Own your own caution. Admit the parts of the plan that worry you before the Saturn person points them out. That small act of honesty disarms them. They feel less need to play the critic, and you get to keep your hope with firmer footing beneath it.',
     ],
     forB: [
-      'For the Saturn person, strain feels like holding back a flood alone. Every plan the Jupiter person brings feels like another risk to your security. You may grow more rigid to balance them out, then feel heavy and unloved in that role. Part of you longs to be the carefree one for once.',
-      'Your best move is to own your own hope. Share a dream you have kept to yourself, even a small one, like learning to sail. When the Jupiter person sees your wish for freedom, they feel less alone at their end of the rope. You may find they become more careful once you become a little more free.',
+      'When the rope pulls tight on the Saturn side, you feel like you are holding back a flood alone. Every plan the Jupiter person brings feels like another risk to your security. You may grow more rigid to balance them out, then feel heavy and unloved in that role. Part of you longs to be the carefree one for once.',
+      'Own your own hope. Share a dream you have kept to yourself, even a small one, like learning to sail. When the Jupiter person sees your wish for freedom, they feel less alone at their end of the rope. You may find they become more careful once you become a little more free.',
     ],
   },
   growth: [
-    'The growth path for Jupiter opposite Saturn is meeting in the middle. Each person holds a real truth about life. Hope matters, and so do limits. The pair grow when they stop treating their views as enemies and start treating them as two halves of good judgment. Neither half works well alone.',
-    'Remember the generation. If the two of you were born close together, you both carry this opposition inside, and each of you may lean toward one end and project the other. Then your fights are a shared lesson. If you were born years apart, the opposition belongs to your pair, and it can be one of your best tools for balance.',
+    'Everything here comes back to meeting in the middle. Each person holds a real truth about life. Hope matters, and so do limits. The pair grow when they stop treating their views as enemies and start treating them as two halves of good judgment. Neither half works well alone.',
+    'Check how far apart you were born. If the two of you were born close together, you both carry this opposition inside, and each of you may lean toward one end and project the other. Then your fights are a shared lesson. If you were born years apart, the opposition belongs to your pair, and it can be one of your best tools for balance.',
     'Practice switching roles. Once in a while, let the Saturn person plan the adventure and the Jupiter person manage the budget. Each one learns the other\'s burden. The more you both stand in the middle, the less the rope needs to pull, and the stronger the tent stands in any weather.',
   ],
   bySign: [
@@ -119,16 +119,16 @@ export const SYNASTRY_JUPITER_OPPOSITE_SATURN: AspectCopy = {
       a: 'Jupiter and Saturn both move slowly, so people born close together often have the same angle between them. If Jupiter opposed Saturn when you were born, friends from the same year carry it too, and it links you both ways. It matters most when the two of you were born years apart, or when it touches a Sun, Moon, Venus or Ascendant.',
     },
     {
-      q: 'Does it matter who has Jupiter and who has Saturn?',
-      a: 'Yes. The Jupiter person usually carries the hopeful, expanding role, and the Saturn person the careful, holding role. Gender and age play no part in this. When each person also owns a bit of the other role, the opposition stops feeling like a tug of war.',
+      q: 'Which of us holds which end?',
+      a: 'The Jupiter person usually carries the hopeful, expanding role, and the Saturn person the careful, holding role. Gender and age play no part in this. When each person also owns a bit of the other role, the opposition stops feeling like a tug of war.',
     },
     {
       q: 'Is this a good contact for business?',
       a: 'It can be excellent. A business needs someone to push for growth and someone to guard against risk. Give each partner clear authority over their area, and agree on how to settle ties. The opposition then works like a set of scales that keeps the company steady.',
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: 'No. Birth dates are enough, since both planets move slowly. On our charts the opposition counts within 7 degrees. Birth times add houses, which show which areas of life the pull runs across, such as home and career.',
+      q: 'Can we check it without birth times?',
+      a: 'Yes. Birth dates are enough, since both planets move slowly. On our charts the opposition counts within 7 degrees. Birth times add houses, which show which areas of life the pull runs across, such as home and career.',
     },
   ],
 };

@@ -22,7 +22,7 @@ export const URANUS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     overview: [
       'At its best, this opposition gives you a private life built on your own terms. You may live in a converted van, a shared house with friends or a home full of strange inventions. Whatever shape it takes, home is where you feel free. That freedom lets you show up at work calm and ready.',
       'You also tend to grow strong roots inside yourself. If your childhood moved a lot or your family was unusual, you learned early to carry home within you. That skill lets you start over in a new city with less fear than most. Your sense of self travels well.',
-      'In public, many people with this aspect look surprisingly steady. The wild side lives at home, so the career face can be calm and dependable. A software engineer might keep regular office hours and live on a sailboat on weekends. Each side feeds the other.',
+      'In public, many people with this aspect look surprisingly steady. The wild side lives at home, so the career face can be calm and dependable. A software engineer might keep regular office hours and live on a sailboat on weekends. Each side feeds the other. Coworkers may be surprised when they finally hear about your private life, since your work self gives so little away.',
     ],
     lines: {
       love: 'A home life with room for freedom, and a partner who welcomes the unusual.',
@@ -40,7 +40,7 @@ export const URANUS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'Money with this aspect often ties to where and how you live. A smart move to a cheaper city, a home business or renting out a room can make a real difference. You may spot property chances that others miss, like an old building ripe for a new use.',
-      'You also tend to keep living costs flexible. You may prefer a smaller place with more freedom over a big house that ties you down. That choice frees money for travel, learning or the next bold move.',
+      'You also tend to keep living costs flexible. You may prefer a smaller place with more freedom over a big house that ties you down. That choice frees money for travel, learning or the next bold move. A rented flat with a short lease can feel like wealth to you, because it keeps every door open.',
     ],
     feelings: [
       'Inside, this opposition can give a deep sense of independence. You feel safe when you have the freedom to change your space, your plans or your habits. That freedom is your form of comfort.',

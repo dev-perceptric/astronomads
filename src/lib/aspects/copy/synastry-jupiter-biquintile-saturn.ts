@@ -30,12 +30,12 @@ export const SYNASTRY_JUPITER_BIQUINTILE_SATURN: AspectCopy = {
       conflict: 'Slow, thoughtful disagreements that end in surprising solutions.',
     },
     attraction: [
-      'The pull here can be easy to miss. There may be no rush at first, only curiosity. The Jupiter person notices the Saturn person\'s depth. The Saturn person notices the Jupiter person\'s warmth and odd ideas. They might meet in a night class on astronomy, sit near each other for a term, and only start dating a year later.',
+      'Attraction can be easy to miss at first. There may be no rush at first, only curiosity. The Jupiter person notices the Saturn person\'s depth. The Saturn person notices the Jupiter person\'s warmth and odd ideas. They might meet in a night class on astronomy, sit near each other for a term, and only start dating a year later.',
       'Romance shows through long attention. The Saturn person remembers a song the Jupiter person mentioned once, years ago, and plays it at their anniversary. The Jupiter person plans a trip to the town where the Saturn person grew up, so they can see it together. For couples of any gender with this aspect, love lives in the details gathered over time.',
       'Physical closeness deepens with the years. Early on, there may be some awkwardness, a sense of two different rhythms. Over time, the pair learn each other so well that touch becomes a language of its own. Many couples with this contact say their bond grew richer in their forties and fifties than it was at the start.',
     ],
     friendship: [
-      'As friends, these two often meet through shared work or study and stay in touch for decades. Their talks wander from old movies to the meaning of life. The Jupiter friend brings wide questions. The Saturn friend brings careful answers. Years later, each can point to a piece of advice from the other that changed their life.',
+      'These friendships often start through shared work or study and last for decades. Their talks wander from old movies to the meaning of life. The Jupiter friend brings wide questions. The Saturn friend brings careful answers. Years later, each can point to a piece of advice from the other that changed their life.',
       'In families, the bi-quintile often links people separated by a generation. A grandmother with Saturn bi-quintile her grandson\'s Jupiter might teach him to repair clocks, a skill he ignores as a teen and treasures as an adult. The gift lies dormant for years, then blooms when he needs it most. That pattern is typical of this aspect.',
     ],
     conflict: [
@@ -43,21 +43,21 @@ export const SYNASTRY_JUPITER_BIQUINTILE_SATURN: AspectCopy = {
       'Making up happens over time. A hurt may take weeks to fully heal, yet it heals well. A letter or a long walk often says more than a big apology. The bi-quintile values sincerity and depth, so honest repair builds lasting trust. Each mended rift makes the bond a little stronger than before.',
     ],
     longRun: [
-      'Over the years, this aspect can build a legacy. The pair may raise children, run a business or keep a family farm going through good years and bad. Their best work often comes late. A couple might write a book together in their sixties, drawing on everything they have learned side by side.',
+      'With enough time, this aspect can build a legacy. The pair may raise children, run a business or keep a family farm going through good years and bad. Their best work often comes late. A couple might write a book together in their sixties, drawing on everything they have learned side by side.',
       'Commitment feels like a long investment. The bi-quintile rewards pairs who stay the course. Money tends to grow through patient choices, such as a retirement fund started young and left alone. Looking back, the two often feel that their life together turned out better than either could have planned on day one.',
     ],
     forA: [
-      'For the Jupiter person, the Saturn person feels like an old soul who sees your future. They believe in your ideas, though they may take time to say so. Over the years, you find that their slow support carried you further than any quick cheer could. You come to trust their judgment deeply.',
+      'The Saturn person strikes you, the Jupiter person, as an old soul who sees your future. They believe in your ideas, though they may take time to say so. Over the years, you find that their slow support carried you further than any quick cheer could. You come to trust their judgment deeply.',
       'You also discover talents you never knew you had. Under the Saturn person\'s steady influence, your big hopes take root and grow into skills. Maybe you become a teacher or a builder. Later in life, you may look back and see how much of your growth came from this bond.',
     ],
     forB: [
-      'For the Saturn person, the Jupiter person feels like a light that keeps shining in the background. They lift your mood without trying. Over time, their faith rubs off on you, and you start to believe your efforts will pay off. Life feels less heavy with them around, even in hard winters.',
+      'On the Saturn side, you find the Jupiter person is a light that keeps shining in the background. They lift your mood without trying. Over time, their faith rubs off on you, and you start to believe your efforts will pay off. Life feels less heavy with them around, even in hard winters.',
       'You also find new uses for your skills. The Jupiter person\'s ideas give your patience a target. Projects you might never have tried, like building a cabin or writing a family history, become possible. In your later years, you may count this bond as one of the great gifts of your life.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the bi-quintile simply goes unseen. The pair miss the gift because it takes time to show. They may give up on each other early, sure they are a poor match. Or they stay together yet never build anything special, unaware of what they could make. The talent waits, unused.',
+      'The sad version of this contact is a gift that goes unseen. The pair miss the gift because it takes time to show. They may give up on each other early, sure they are a poor match. Or they stay together yet never build anything special, unaware of what they could make. The talent waits, unused.',
       'Timing can also feel off. One person is ready to grow while the other is busy holding things together. Their best seasons rarely line up. The way back is patience and attention. Notice the small moments when you work well together, and build on them slowly. Those moments are seeds.',
     ],
     lines: {
@@ -66,7 +66,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_SATURN: AspectCopy = {
       conflict: 'Slow simmering hurts that never get named.',
     },
     attraction: [
-      'The pull can fade before it grows. Without strong early chemistry, one person may lose interest and move on. Or the pair stay together out of habit, unaware of the deeper gift. The Jupiter person may feel bored. The Saturn person may feel taken for granted. Both sense something is missing without knowing what.',
+      'Interest can fade before it grows. Without strong early chemistry, one person may lose interest and move on. Or the pair stay together out of habit, unaware of the deeper gift. The Jupiter person may feel bored. The Saturn person may feel taken for granted. Both sense something is missing without knowing what.',
       'Repair begins with curiosity. Ask each other about long dreams, the kind that take years to reach. Start a project that will take time, like learning to sail or planting a hedge. The bi-quintile needs a long horizon to show its value. Once both see it working, the attraction often deepens.',
     ],
     friendship: [
@@ -75,24 +75,24 @@ export const SYNASTRY_JUPITER_BIQUINTILE_SATURN: AspectCopy = {
     ],
     conflict: [
       'Fights under strain tend to simmer for a long time. The pair avoid confrontation, so hurts build up in silence. The Jupiter person feels their hopes are dismissed. The Saturn person feels their efforts go unseen. When the issue finally surfaces, it carries years of weight and takes real work to untangle.',
-      'A better pattern is to talk sooner. Set a regular time to share small frustrations before they grow. Keep it gentle and specific. The bi-quintile responds well to slow, steady care, so even a short weekly talk can prevent the buildup that hurts this pair most. A cup of tea on Sunday evening is enough.',
+      'Talk sooner. Set a regular time to share small frustrations before they grow. Keep it gentle and specific. The bi-quintile responds well to slow, steady care, so even a short weekly talk can prevent the buildup that hurts this pair most. A cup of tea on Sunday evening is enough.',
     ],
     longRun: [
-      'Years in, the risk is regret. The pair may look back and see projects they never started and talents they never used. The Jupiter person may feel their dreams were too big. The Saturn person may feel their caution held both of them back. Neither is fully right, yet both feel the loss.',
+      'Far down the road, the risk is regret. The pair may look back and see projects they never started and talents they never used. The Jupiter person may feel their dreams were too big. The Saturn person may feel their caution held both of them back. Neither is fully right, yet both feel the loss.',
       'The way back is to start now, whatever your age. The bi-quintile often shows its best in later life, so it is rarely too late. Pick one long project together, such as a garden, a memoir or a small business. Give it a few years. Many pairs find their finest work begins after fifty.',
     ],
     forA: [
-      'For the Jupiter person, strain feels like waiting for a payoff that never seems to come. The Saturn person\'s slow pace tests your patience. You may wonder if the relationship holds any real future. Part of you wants to leave for something faster and brighter. Another part suspects you would miss something rare.',
-      'Your best move is to trust the long view. Look back at what you have already built together, even small things. Talk with the Saturn person about where you hope to be in ten years. Their patience may be the very thing that makes your biggest dreams possible in the end.',
+      'You, the Jupiter person, may feel you are waiting for a payoff that never seems to come. The Saturn person\'s slow pace tests your patience. You may wonder if the relationship holds any real future. Part of you wants to leave for something faster and brighter. Another part suspects you would miss something rare.',
+      'Trust the long view. Look back at what you have already built together, even small things. Talk with the Saturn person about where you hope to be in ten years. Their patience may be the very thing that makes your biggest dreams possible in the end.',
     ],
     forB: [
-      'For the Saturn person, strain feels like being undervalued. Your steady work goes unnoticed while the Jupiter person chases new ideas. You may doubt that they see your worth. Part of you wants to pull back and protect yourself from disappointment. You may also wonder if your caution has dimmed their light, and that thought weighs on you.',
-      'Your best move is to share your hopes along with your work. Tell the Jupiter person about the future you picture for both of you. Let them help shape it. When they see your vision, they often value your effort more, and the bond finds its footing again on solid ground.',
+      'You, the Saturn person, may feel undervalued. Your steady work goes unnoticed while the Jupiter person chases new ideas. You may doubt that they see your worth. Part of you wants to pull back and protect yourself from disappointment. You may also wonder if your caution has dimmed their light, and that thought weighs on you.',
+      'Share your hopes along with your work. Tell the Jupiter person about the future you picture for both of you. Let them help shape it. When they see your vision, they often value your effort more, and the bond finds its footing again on solid ground.',
     ],
   },
   growth: [
-    'The growth path for Jupiter bi-quintile Saturn is patience with the gift itself. This aspect rarely dazzles in the first months. It reveals itself over seasons and years. Pairs who stay curious about each other, and keep building small things together, often find a rare talent waiting for them in midlife and beyond.',
-    'Remember the generation. Jupiter and Saturn hold this angle for only a few months at a stretch, so friends born close together may share it in their own charts. Then the gift feels familiar, like a shared way of seeing. If you were born years apart, the bi-quintile is yours alone as a pair, and it deserves your attention.',
+    'Be patient with the gift itself. This aspect rarely dazzles in the first months. It reveals itself over seasons and years. Pairs who stay curious about each other, and keep building small things together, often find a rare talent waiting for them in midlife and beyond.',
+    'Birth years tell part of this story. Jupiter and Saturn hold this angle for only a few months at a stretch, so friends born close together may share it in their own charts. Then the gift feels familiar, like a shared way of seeing. If you were born years apart, the bi-quintile is yours alone as a pair, and it deserves your attention.',
     'Keep a record. Write down the projects you finish and the advice that proved right, with the date beside each one. Read it every few years, maybe on an anniversary. The list will show you what the bi-quintile does best: turn two very different people into a team that grows wiser and stronger together over time.',
   ],
   faq: [
@@ -113,12 +113,12 @@ export const SYNASTRY_JUPITER_BIQUINTILE_SATURN: AspectCopy = {
       a: 'Sometimes. Jupiter and Saturn move slowly, so friends born in the same few months share the same angle between their planets. If that angle was a bi-quintile, the contact links them both ways. It feels most personal when the two were born years apart, or when it touches a Sun, Moon, Venus or Ascendant.',
     },
     {
-      q: 'Does it matter who has Jupiter and who has Saturn?',
-      a: 'Somewhat. The Jupiter person tends to bring the hope and the wide view, and the Saturn person tends to bring the patience and the method. Gender and age play no part. Over the years, the roles often blend as each person learns from the other.',
+      q: 'Do the two people feel it the same way?',
+      a: 'Each feels a different side. The Jupiter person tends to bring the hope and the wide view, and the Saturn person tends to bring the patience and the method. Gender and age play no part. Over the years, the roles often blend as each person learns from the other.',
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: 'No. Birth dates are enough, since both planets move slowly. The orb is small, only 2 degrees, so check the exact positions on a chart. Birth times add houses, which show where in life the gift tends to grow, such as work, home or study.',
+      q: 'Can we find it from birth dates alone?',
+      a: 'Yes. Birth dates are enough, since both planets move slowly. The orb is small, only 2 degrees, so check the exact positions on a chart. Birth times add houses, which show where in life the gift tends to grow, such as work, home or study.',
     },
   ],
 };

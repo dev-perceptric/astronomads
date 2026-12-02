@@ -35,7 +35,7 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
       "Desire carries a soft, creative glow. The Neptune person adds fantasy and wonder, and the Mercury person adds wit and play. They might dream up a perfect weekend and then actually take it. The trine makes it easy to share wishes without fear, and that openness keeps the spark gentle and warm for years.",
     ],
     friendship: [
-      "As friends, these two can talk about anything. They might start with the weather and end up discussing dreams, faith and childhood fears. The friendship has a restful quality: no need to perform, no need to win. They can share art, films and music, and talk about each one for hours.",
+      "As friends, these two can talk about anything. They might start with the weather and end up discussing dreams, faith and childhood fears. The friendship has a restful quality. Nobody has to perform or win. They can share art, films and music, and talk about each one for hours.",
       "Creative friendships thrive here. Two friends with this trine might write a comic, start a band or run a book club. Between grandparents and grandchildren, it often shows up as shared storytelling, with the older one spinning tales and the younger one adding wild new twists.",
     ],
     conflict: [
@@ -48,10 +48,10 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Mercury person, this contact feels like your mind finally gets to relax. You can think out loud without being judged. Your words come out softer and more colorful. You may find yourself writing poems, keeping a journal or simply noticing beauty more. The Neptune person brings out the artist in your thinking.",
-      "You also feel trusted. The Neptune person values your clear mind and listens to your ideas with real care. That makes you feel useful and wise. Your words carry weight in this bond, and you learn to use them gently.",
+      "You also feel trusted. The Neptune person values your clear mind and listens to your ideas with real care. When you explain how a mortgage works or why a film ended the way it did, they hang on every word. That makes you feel useful and wise. Your words carry weight in this bond, and you learn to use them gently.",
     ],
     forB: [
-      "For the Neptune person, this contact feels like being understood without effort. Your dreams, hunches and strange ideas make sense to the Mercury person. They do more than tolerate your inner world. They enjoy it. That acceptance lets you share more of yourself.",
+      "For the Neptune person, this contact feels like being understood without effort. Your dreams, hunches and strange ideas make sense to the Mercury person. They do more than tolerate your inner world. They enjoy it. You tell them about the dream where your childhood house had an extra room, and they ask what was inside. That acceptance lets you share more of yourself.",
       "You also find your voice. Near the Mercury person, your feelings take shape as words. You may start writing, singing or speaking up more. The Mercury person helps you turn dreams into plans, and that makes your inner life feel real and solid.",
     ],
   },

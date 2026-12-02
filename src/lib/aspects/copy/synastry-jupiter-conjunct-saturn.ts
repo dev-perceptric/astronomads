@@ -10,7 +10,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_SATURN: AspectCopy = {
     'Jupiter conjunct Saturn in synastry means one person\'s Jupiter sits within a few degrees of the other person\'s Saturn. Jupiter is the planet of growth and faith. Saturn is the planet of time and commitment. Fused across two charts, they make a pact: one brings the yes, and the other brings the plan that keeps the yes alive. Both planets crawl through the zodiac, so people born in the same season often share this tie. It speaks loudest when the two were born years apart, or when it also touches a Sun, Moon, Venus or Ascendant.',
   keywords: {
     best: ['faith with a frame', 'promises kept', 'growth that holds', 'a mentor bond', 'shared long plans', 'generous structure', 'respect across ages', 'wealth built slowly'],
-    strained: ['hope versus caution', 'one dreamer, one judge', 'feeling held back', 'feeling taken for granted', 'lectures at dinner', 'money tug of war', 'duty crowding out joy', 'parent and child roles'],
+    strained: ['hope versus caution', 'one dreamer, one judge', 'feeling held back', 'feeling taken for granted', 'lectures at dinner', 'money standoffs', 'duty crowding out joy', 'parent and child roles'],
   },
   description: [
     'Jupiter is the planet of more. In a birth chart it shows where you feel lucky, what you believe and how you grow when a door swings open. It circles the zodiac in about 12 years, so it spends roughly a year in each sign. Saturn is the planet of enough. It shows where you feel tested, what you take seriously and how you build skill the slow way. It needs about 29 years to circle the sky and stays about two and a half years in each sign. Jupiter adds rooms. Saturn pours the foundation.',
@@ -30,12 +30,12 @@ export const SYNASTRY_JUPITER_CONJUNCT_SATURN: AspectCopy = {
       conflict: 'Calm, fair talks that end with a plan both people can keep.',
     },
     attraction: [
-      'The pull here grows slowly and lasts. Many pairs with this contact feel safe before they feel swept away. The Jupiter person\'s warmth thaws something guarded in the Saturn person. The Saturn person\'s steadiness gives the Jupiter person a place to land. A first date may be simple, like a walk around a reservoir, yet both go home thinking this person could be around for a long time.',
+      'Desire with this tie grows slowly and lasts. Many pairs with this contact feel safe before they feel swept away. The Jupiter person\'s warmth thaws something guarded in the Saturn person. The Saturn person\'s steadiness gives the Jupiter person a place to land. A first date may be simple, like a walk around a reservoir, yet both go home thinking this person could be around for a long time.',
       'Romance takes the shape of follow through. The Saturn person shows love by showing up, every time, at the hour they promised. The Jupiter person shows love by making the future sound bright and wide. Couples of any gender with this tie often court through plans: the trip next spring, the dog they will adopt once the lease allows pets. Each plan kept becomes a kind of love letter.',
       'Physical closeness mixes comfort with depth. Saturn brings loyalty and a slow, patient focus. Jupiter brings generosity and a sense of humor that makes it easy to relax. Desire can build over years here, where other contacts start hot and fade. A partner of ten years can still feel like the safest and most exciting place in the house.',
     ],
     friendship: [
-      'As friends, these two make an odd and very useful team. The Jupiter friend shows up with a wild idea, like running a lemonade and pie stall at the county fair. The Saturn friend asks about permits, then fills out the forms that same night. Their talks swing between big questions and small tasks, and both enjoy the swing. People often ask them for advice as a pair.',
+      'Two friends with this tie make an odd and very useful team. The Jupiter friend shows up with a wild idea, like running a lemonade and pie stall at the county fair. The Saturn friend asks about permits, then fills out the forms that same night. Their talks swing between big questions and small tasks, and both enjoy the swing. People often ask them for advice as a pair.',
       'In families, this contact often links an older and a younger relative. A grandmother with Saturn on her grandson\'s Jupiter might be the one who teaches him to drive, calm and firm in the passenger seat while he grins at the open road. Between siblings or cousins it works the same way. One brings the cheer and the other brings the rules, and the mix feels like home.',
     ],
     conflict: [
@@ -43,7 +43,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_SATURN: AspectCopy = {
       'Making up comes through fairness. Saturn wants to be taken seriously, and Jupiter wants to be trusted. A good repair gives both. The Jupiter person thanks the Saturn person for the caution, and the Saturn person admits the hope had a point. These two rarely hold grudges for long, because each one knows the other was trying to protect what they share.',
     ],
     longRun: [
-      'Over the years, this is one of the strongest contacts for staying power. Saturn binds, and Jupiter blesses what Saturn binds. Couples with this tie often build something solid together, such as a home renovated room by room or a small farm with a few goats. They mark time in finished projects. Looking back at year twenty, they can point to the walls they raised.',
+      'For staying power, few contacts beat this one. Saturn binds, and Jupiter blesses what Saturn binds. Couples with this tie often build something solid together, such as a home renovated room by room or a small farm with a few goats. They mark time in finished projects. Looking back at year twenty, they can point to the walls they raised.',
       'Money tends to grow when both planets do their jobs. The Jupiter person spots chances, like a cheap lot near a town that is starting to boom. The Saturn person makes sure every payment goes out on time. Work partnerships thrive too. Two coworkers with this tie can turn a small idea into a solid department, because one sells the vision and the other keeps the books.',
     ],
     forA: [
@@ -57,7 +57,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the fusion turns into a tug of war between hope and doubt. The Jupiter person proposes. The Saturn person objects. After enough rounds, the Jupiter person feels like they live with a strict judge, and the Saturn person feels like they live with a gambler. Both still care. Each one is trying to protect the relationship in the way they know best.',
+      'When the fusion goes wrong, it becomes a contest between hope and doubt. The Jupiter person proposes. The Saturn person objects. After enough rounds, the Jupiter person feels like they live with a strict judge, and the Saturn person feels like they live with a gambler. Both still care. Each one is trying to protect the relationship in the way they know best.',
       'Roles can harden over time. One person becomes the fun one and the other becomes the grown up, and neither likes their part. The Saturn person grows tired of always saying no. The Jupiter person grows tired of asking permission. The way back starts when each one claims a little of the other\'s job: the Jupiter person drafts a budget, and the Saturn person suggests a treat.',
     ],
     lines: {
@@ -66,32 +66,32 @@ export const SYNASTRY_JUPITER_CONJUNCT_SATURN: AspectCopy = {
       conflict: 'The same fight about risk, replayed with higher stakes each time.',
     },
     attraction: [
-      'The pull can sour when the Saturn person starts to feel like a safety net. The Jupiter person leans on their steadiness and offers little structure back. Desire fades on the Saturn side, because duty has replaced delight. On the other side, the Jupiter person may feel smothered by caution, as if every spark needs a permit first.',
+      'Romance sours when the Saturn person starts to feel like a safety net. The Jupiter person leans on their steadiness and offers little structure back. Desire fades on the Saturn side, because duty has replaced delight. On the other side, the Jupiter person may feel smothered by caution, as if every spark needs a permit first.',
       'Gaps in age or status can sharpen this. If the Saturn person is older, earns more or holds more power, romance can slide into a parent and child pattern. One hands out rules, and the other hands out excuses. Neither finds that attractive for long. Seeing each other as equals again, with equal say over money and time, brings the warmth back.',
     ],
     friendship: [
-      'Between friends, advice can turn into a lecture. The Saturn friend sees the risk in every plan and says so, again and again. The Jupiter friend stops sharing plans at all. Or the reverse happens: the Jupiter friend keeps cheering a shaky idea, and the Saturn friend feels like the only adult at the table. One simple question helps: do you want my help or my cheers today?',
+      'Advice between friends can turn into a lecture. The Saturn friend sees the risk in every plan and says so, again and again. The Jupiter friend stops sharing plans at all. Or the reverse happens: the Jupiter friend keeps cheering a shaky idea, and the Saturn friend feels like the only adult at the table. One simple question helps: do you want my help or my cheers today?',
       'In families, the strain can echo old stories. A strict uncle and a hopeful niece may replay a scene both have watched before. Holidays turn tense when college plans or a new job come up at the table. Shared tasks soften it. Painting a fence together, with no talk of the future, can repair more than a long speech.',
     ],
     conflict: [
       'Fights here tend to repeat. The topic changes, from a vacation to a car to a career move, yet the shape stays the same. Jupiter says go. Saturn says stop. Each round adds weight, because both remember the last time they were right. Soon the argument is about who gets to decide, and the actual car fades from view.',
-      'A better pattern is to set the rules of risk before the next big choice. Agree on a sum either person can spend or invest without asking, and a larger sum that needs both votes. Agree on a test period for new plans. With clear limits in place, the Saturn person relaxes and the Jupiter person feels free inside the frame.',
+      'Set the rules of risk before the next big choice. Agree on a sum either person can spend or invest without asking, and a larger sum that needs both votes. Agree on a test period for new plans. With clear limits in place, the Saturn person relaxes and the Jupiter person feels free inside the frame.',
     ],
     longRun: [
-      'Years in, the danger is a life that feels like all work. Saturn can turn a shared dream into a long list of chores. The cabin by the lake becomes a mortgage and a leaky roof. The Jupiter person mourns the joy they once felt. The Saturn person feels blamed for keeping the roof on at all. Both forget why they started.',
+      'Two decades on, the danger is a life that feels like all work. Saturn can turn a shared dream into a long list of chores. The cabin by the lake becomes a mortgage and a leaky roof. The Jupiter person mourns the joy they once felt. The Saturn person feels blamed for keeping the roof on at all. Both forget why they started.',
       'The fix is to schedule meaning as firmly as duty. Take the trip, even a short one. Celebrate each cleared debt with a dinner out. Let the Jupiter person plan one big adventure a year, with the Saturn person in charge of making it safe. When growth and structure take turns, the long run feels like a story worth living.',
     ],
     forA: [
-      'For the Jupiter person, strain feels like hope on a leash. You share an idea and watch the Saturn person frown before you finish the sentence. You may start hiding plans, or making them alone, which only deepens their worry. Part of you wonders if you are simply too much for them.',
-      'Your best move is to bring a plan along with the dream. Show the Saturn person the first steps, the cost and the way out if it fails. That respect for their worry often softens it. You keep your vision, and you gain a partner who can help it last. Their caution becomes your safety rope.',
+      'If you hold the Jupiter side, a bad stretch feels like hope on a leash. You share an idea and watch the Saturn person frown before you finish the sentence. You may start hiding plans, or making them alone, which only deepens their worry. Part of you wonders if you are simply too much for them.',
+      'Bring a plan along with the dream. Show the Saturn person the first steps, the cost and the way out if it fails. That respect for their worry often softens it. You keep your vision, and you gain a partner who can help it last. Their caution becomes your safety rope.',
     ],
     forB: [
-      'For the Saturn person, strain feels like being the only one holding the rope. The Jupiter person makes promises, and you end up keeping them. You may grow stern without meaning to, then feel lonely in that role. Part of you wishes someone else would carry the weight for a day.',
-      'Your best move is to ask for help in plain words, and to say yes to one hope at a time. Pick a dream of theirs you can back fully, and back it. Let the Jupiter person handle a few duties, even if they do them differently. Trust grows both ways when the load is shared.',
+      'If you hold the Saturn side, a bad stretch feels like being the only one holding the rope. The Jupiter person makes promises, and you end up keeping them. You may grow stern without meaning to, then feel lonely in that role. Part of you wishes someone else would carry the weight for a day.',
+      'Ask for help in plain words, and to say yes to one hope at a time. Pick a dream of theirs you can back fully, and back it. Let the Jupiter person handle a few duties, even if they do them differently. Trust grows both ways when the load is shared.',
     ],
   },
   growth: [
-    'The growth path for Jupiter conjunct Saturn is learning that hope and structure play for the same team. The Jupiter person keeps the dream alive. The Saturn person keeps it standing. Neither job outranks the other. Saying so out loud, now and then, stops the silent scorekeeping that can build up over the years.',
+    'Hope and structure play for the same team, and this pair grows by learning that in their bones. The Jupiter person keeps the dream alive. The Saturn person keeps it standing. Neither job outranks the other. Saying so out loud, now and then, stops the silent scorekeeping that can build up over the years.',
     'Remember the generation. If you two were born close together, this tie lives in both your charts, and you both wrestle with the same push between faith and caution. Then the fight is rarely about each other. It is a shared lesson you get to learn side by side. If you were born years apart, the contact belongs to the two of you alone, and it is worth tending on purpose.',
     'Build something that marks time, such as a garden, a business or a yearly trip with a photo taken in the same spot. Watching it grow shows both of you what the pair can do. Once a year, sit down and review it: what grew, what held, and what needs a firmer frame or more room.',
   ],

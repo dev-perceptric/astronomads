@@ -30,12 +30,12 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
       conflict: 'Gentle disagreements settled with fairness and good sense.',
     },
     attraction: [
-      'The pull here feels steady and sure. There may be fireworks from other contacts, yet this trine adds something rarer: the sense that the two simply fit. The Jupiter person relaxes in the Saturn person\'s company. The Saturn person feels lighter around the Jupiter person. Many couples with this contact say they knew early that this one would last.',
+      'Here the draw feels steady and sure. There may be fireworks from other contacts, yet this trine adds something rarer: the sense that the two simply fit. The Jupiter person relaxes in the Saturn person\'s company. The Saturn person feels lighter around the Jupiter person. Many couples with this contact say they knew early that this one would last.',
       'Romance shows through shared values. Both people tend to agree on what matters, from how to treat a waiter to how much to save each month. A date might be a long hike with a picnic at the top, planned by one and enjoyed by both. For couples of any gender, this agreement on the basics makes love feel safe.',
       'Physical closeness grows deeper with time. Saturn brings loyalty and patience, and Jupiter brings warmth and generosity. Nothing feels rushed. The pair can enjoy a slow evening, a long talk in bed or a lazy morning with coffee. The trine turns comfort into a kind of intimacy that many people only find after decades.',
     ],
     friendship: [
-      'As friends, these two are easy company. They can spend a whole afternoon fixing a fence or walking a trail and feel they had a great time. The Jupiter friend brings stories and laughs. The Saturn friend brings a map and the good snacks. Their friendship tends to last for decades with very little upkeep.',
+      'Friendship comes easy here. They can spend a whole afternoon fixing a fence or walking a trail and feel they had a great time. The Jupiter friend brings stories and laughs. The Saturn friend brings a map and the good snacks. Their friendship tends to last for decades with very little upkeep.',
       'At work and in families, the trine marks natural teams. A teacher with Saturn trine a student\'s Jupiter can guide them without crushing their spark, as in a pottery class where the student throws wild shapes and the teacher shows how to keep the walls standing. A brother and sister with this contact might run a family hardware store for thirty years with few hard words.',
     ],
     conflict: [
@@ -43,21 +43,21 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
       'Making up is simple. A sincere apology or a walk around the block usually does it. The trine lets the pair return to their natural ease fast. The main risk is avoiding the fight altogether, so small issues can pile up unseen. Speaking up early keeps the flow clean and the trust intact.',
     ],
     longRun: [
-      'Over the years, this trine builds a stable and rewarding life. The pair tend to make sound choices with money, health and family. They might run a bed and breakfast together, with the Jupiter person greeting guests and the Saturn person keeping the books and the boiler working. Their efforts compound like interest, slow and sure.',
+      'Year after year, this trine builds a stable and rewarding life. The pair tend to make sound choices with money, health and family. They might run a bed and breakfast together, with the Jupiter person greeting guests and the Saturn person keeping the books and the boiler working. Their efforts compound like interest, slow and sure.',
       'Commitment feels natural here. Both people value loyalty and growth, and the trine lets them have both. They tend to age well together, picking up new hobbies in their sixties and planning trips in their seventies. Looking back, they may say their life together was built with very little drama and a great deal of trust.',
     ],
     forA: [
-      'For the Jupiter person, the Saturn person feels like solid ground under a big leap. Your dreams look more possible when they are around. They never crush your hopes. Instead, they help you build a path to them, one sensible step at a time. With their support, you feel both free and safe.',
+      'As the Jupiter person, you find solid ground under every big leap. Your dreams look more possible when they are around. They never crush your hopes. Instead, they help you build a path to them, one sensible step at a time. With their support, you feel both free and safe.',
       'You also grow wiser in their company. Watching the Saturn person handle problems with patience teaches you to slow down without losing heart. Your generosity finds better targets. Over time, people start to see you as someone with good judgment, and you notice it too. That reputation feels earned, and it feels good.',
     ],
     forB: [
-      'For the Saturn person, the Jupiter person feels like sunlight on a cold morning. Your caution feels respected, and your hard work feels worthwhile. Around them, you trust that things can go well. You may find yourself saying yes to a trip or a new friend you would have turned down before.',
+      'If you are the Saturn person, they arrive like sunlight on a cold morning. Your caution feels respected, and your hard work feels worthwhile. Around them, you trust that things can go well. You may find yourself saying yes to a trip or a new friend you would have turned down before.',
       'You also feel your gifts are put to good use. Your patience and planning help the Jupiter person reach real goals, and they thank you for it. That gratitude softens the heavy feelings you often carry alone. With them, responsibility feels like teamwork, and your life feels both safe and full.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trine can make life too comfortable. These two agree so easily that they stop challenging each other. Plans grow modest. Risks get skipped. The Jupiter person loses some of their spark, and the Saturn person grows more set in their ways. Life is pleasant, yet both may sense they are coasting.',
+      'Too much comfort is the weak spot of this trine. These two agree so easily that they stop challenging each other. Plans grow modest. Risks get skipped. The Jupiter person loses some of their spark, and the Saturn person grows more set in their ways. Life is pleasant, yet both may sense they are coasting.',
       'Ease can also hide problems. Because the pair rarely fight, they may avoid hard topics like money troubles or a fading romance. The issues sit under the surface for years. The way back is to invite a little friction on purpose. Ask each other hard questions, and listen to the answers with an open mind.',
     ],
     lines: {
@@ -66,33 +66,33 @@ export const SYNASTRY_JUPITER_TRINE_SATURN: AspectCopy = {
       conflict: 'Hard talks avoided until they finally spill over.',
     },
     attraction: [
-      'The pull can fade into routine. Date nights become the same restaurant and the same order. The Jupiter person misses adventure, and the Saturn person misses feeling pursued. Neither says much, because the relationship feels fine. Fine can slowly turn into flat. Desire needs some novelty, even for this steady pair.',
+      'Sameness creeps in. Date nights become the same restaurant and the same order. The Jupiter person misses adventure, and the Saturn person misses feeling pursued. Neither says much, because the relationship feels fine. Fine can slowly turn into flat. Desire needs some novelty, even for this steady pair.',
       'The fix is easy to start and easy to forget. Plan one new thing each month, such as a cooking class or a weekend in a town neither has seen. Let the Jupiter person pick and the Saturn person plan. Small doses of newness wake up the warmth that the trine keeps safe under the surface.',
     ],
     friendship: [
-      'Between friends, the trine can become a bubble. Two friends agree on everything and rarely meet new people. They give each other the same advice they have given for years. It feels cozy, yet neither grows much. A friend who adds a new voice to the mix can shake things up in a good way.',
+      'A friendship under this trine can become a bubble. Two friends agree on everything and rarely meet new people. They give each other the same advice they have given for years. It feels cozy, yet neither grows much. A friend who adds a new voice to the mix can shake things up in a good way.',
       'In families, the ease can turn into shared blind spots. A grandmother and grandson with this contact might both believe the family business will run itself forever. Neither checks the books closely, since both trust the old way. A fresh look from outside, or one honest talk about the future, can save a lot of trouble.',
     ],
     conflict: [
       'Fights under strain are rare, and that is part of the problem. The pair avoid conflict so well that real issues never get aired. Then, one day, a small thing triggers a big reaction. The Saturn person lists years of silent grievances. The Jupiter person feels blindsided. Both wonder how they missed it.',
-      'A better pattern is to check in on purpose. Once a month, ask each other what is working and what is bothering you. Keep it short and kind. The trine makes these talks easier than they would be for most pairs, so use that gift. Small honest moments keep the big blowups away.',
+      'Check in on purpose. Once a month, ask each other what is working and what is bothering you. Keep it short and kind. The trine makes these talks easier than they would be for most pairs, so use that gift. Small honest moments keep the big blowups away.',
     ],
     longRun: [
-      'Years in, the risk is a life that feels safe and small. The pair may have stayed in the same town, the same jobs and the same habits, while their dreams slipped away. The Jupiter person may feel restless. The Saturn person may feel content, then guilty when they notice the other\'s unease.',
+      'By the twenty year mark, the risk is a life that feels safe and small. The pair may have stayed in the same town, the same jobs and the same habits, while their dreams slipped away. The Jupiter person may feel restless. The Saturn person may feel content, then guilty when they notice the other\'s unease.',
       'The way back is to set one big goal together and chase it. Maybe it is a long trip, a new business or a move to the coast. The trine makes the planning smooth. The effort wakes both people up and reminds them why they chose each other in the first place.',
     ],
     forA: [
-      'For the Jupiter person, strain feels like a cage made of comfort. Everything is fine, yet you crave more room to roam. You may feel guilty for wanting change when the Saturn person seems happy. You might turn your restlessness outward, into overspending or overworking, where it causes trouble of its own.',
-      'Your best move is to share your hunger out loud. Tell the Saturn person what you miss and what you want to try. Frame it as an adventure you want to share with them. The trine makes them more open to your ideas than you might expect, and they may surprise you with a plan.',
+      'In a stale season, you, the Jupiter person, feel caged by comfort. Everything is fine, yet you crave more room to roam. You may feel guilty for wanting change when the Saturn person seems happy. You might turn your restlessness outward, into overspending or overworking, where it causes trouble of its own.',
+      'Share your hunger out loud. Tell the Saturn person what you miss and what you want to try. Frame it as an adventure you want to share with them. The trine makes them more open to your ideas than you might expect, and they may surprise you with a plan.',
     ],
     forB: [
-      'For the Saturn person, strain feels like being comfortable and slightly stuck. You like the routine, yet you sense the Jupiter person drifting. You may tighten your hold on what works, which makes them feel more restless. Part of you worries that change will undo everything the two of you built.',
-      'Your best move is to support one change at a time. Pick a new adventure you can plan with care, so it feels safe to you and fresh to them. Your planning skills make their dreams real. When you lead the change, you stay in charge of the pace, and both of you grow.',
+      'As the Saturn person, you feel comfortable and slightly stuck in a stale season. You like the routine, yet you sense the Jupiter person drifting. You may tighten your hold on what works, which makes them feel more restless. Part of you worries that change will undo everything the two of you built.',
+      'Support one change at a time. Pick a new adventure you can plan with care, so it feels safe to you and fresh to them. Your planning skills make their dreams real. When you lead the change, you stay in charge of the pace, and both of you grow.',
     ],
   },
   growth: [
-    'The growth path for Jupiter trine Saturn is using the gift on purpose. The ease is real, and it can carry the pair a long way. It works best when the two keep setting new goals, so the smoothness has somewhere to go. A trine that gets used becomes a lifelong strength.',
-    'Think about the generation as well. If you were born close together, you both carry this trine inside, so balance between hope and caution may come naturally to both of you. You may share a calm, practical outlook on life. If you were born years apart, the trine belongs to the two of you, and it can be the backbone of your bond.',
+    'Use the gift on purpose. The ease is real, and it can carry the pair a long way. It works best when the two keep setting new goals, so the smoothness has somewhere to go. A trine that gets used becomes a lifelong strength.',
+    'Look at your birth years as well. If you were born close together, you both carry this trine inside, so balance between hope and caution may come naturally to both of you. You may share a calm, practical outlook on life. If you were born years apart, the trine belongs to the two of you, and it can be the backbone of your bond.',
     'Keep a little challenge in the mix. Learn something hard together, like a new language or a new sport. Take turns leading. The trine gives you a safe base, and growth gives you a reason to leave it now and then. That balance keeps the bond fresh and strong for decades.',
   ],
   bySign: [
