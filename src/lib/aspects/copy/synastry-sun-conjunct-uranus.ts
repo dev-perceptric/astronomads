@@ -89,7 +89,7 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
     ],
     forB: [
       'For the Uranus person, strain feels like being asked to hold still for a photo that never ends. The Sun person wants you to cheer for them and fit into their plan, and each request feels like a tighter collar. You may rebel just to prove you still can. Afterward you might feel guilty, and that guilt makes you pull away even more.',
-      'Your way back is choosing freedom with care. Tell the Sun person early when you feel boxed in, before you flee. Offer one steady promise and keep it, so they can relax. You will find that the Sun person\'s warmth gives more room than it takes, once they trust that you plan to come back.',
+      'What helps you most is choosing freedom with care. Tell the Sun person early when you feel boxed in, before you flee. Offer one steady promise and keep it, so they can relax. You will find that the Sun person\'s warmth gives more room than it takes, once they trust that you plan to come back.',
     ],
   },
   growth: [

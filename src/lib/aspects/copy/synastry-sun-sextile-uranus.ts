@@ -7,15 +7,15 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: 'Their Uranus offers your Sun a fresh door, propped open with a friendly grin. Walk through it and life gets bigger.',
   intro:
-    'Sun sextile Uranus in synastry links one person\'s Sun and the other person\'s Uranus at about 60 degrees. The Sun is who a person is at heart. Uranus is the urge to try something new. A sextile is a friendly angle that offers chances. Here the Uranus person keeps handing the Sun person small invitations to change, and the Sun person has the warmth to accept them. Nothing forces the growth. It happens when one of you says yes.',
+    'In Sun sextile Uranus synastry, your Sun and another person\'s Uranus sit about 60 degrees apart. The Sun is who a person is at heart. Uranus is the urge to try something new. A sextile is a friendly angle that offers chances. Here the Uranus person keeps handing the Sun person small invitations to change, and the Sun person has the warmth to accept them. Nothing forces the growth. It happens when one of you says yes.',
   keywords: {
     best: ['easy sparks of change', 'fresh ideas on tap', 'playful friendship', 'room to breathe', 'say yes energy', 'good teamwork', 'light, lively flirting', 'growth by invitation'],
     strained: ['chances left on the table', 'all talk', 'casual drift', 'friendly yet distant', 'boredom in calm weeks', 'flaky follow through', 'novelty as a crutch', 'skipping deep talks'],
   },
   description: [
-    'The Sun shows what a person builds their life around. It holds their pride and their core aim. In synastry, the Sun person feels any contact to their Sun right in their sense of who they are. When the contact is friendly, that sense of self gets brighter and more sure of itself, like a plant moved to a sunnier window.',
-    'Uranus is the planet of fresh starts and sudden ideas. It moves slowly, about seven years in each sign, so its sign shows a generation\'s taste for change. Its exact degree in one chart still marks where that person likes to experiment. Uranus is the voice in the back of the mind that asks, what if we did this another way?',
-    'A sextile is an angle of 60 degrees, within 4 degrees on our charts. It usually links fire with air, or earth with water, so the two styles get along well. Sextiles offer help on request. Here the Uranus person brings new ideas, and the Sun person has the confidence to try them. The more you act on it, the more it gives back.',
+    'The Sun shows what a person builds their life around. It holds their pride and their core aim. Any contact to it from another chart lands right in the Sun person\'s sense of who they are. When the contact is friendly, that sense of self gets brighter and more sure of itself, like a plant moved to a sunnier window.',
+    'Uranus rules fresh starts and sudden ideas. It moves slowly, about seven years in each sign, so its sign shows a generation\'s taste for change. Its exact degree in one chart still marks where that person likes to experiment. Uranus is the voice in the back of the mind that asks, what if we did this another way?',
+    'A sextile is an angle of 60 degrees, and our charts allow 4 degrees either side. It usually links fire with air, or earth with water, so the two styles get along well. Sextiles offer help on request. Here the Uranus person brings new ideas, and the Sun person has the confidence to try them. The more you act on it, the more it gives back.',
   ],
   quote: 'Their Uranus leaves the door ajar. Your Sun decides whether to walk through.',
   best: {
@@ -31,11 +31,11 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
     },
     attraction: [
       'Attraction here starts light. It often grows out of friendship, a shared class or a running joke at work. The Sun person feels admired for being bold. The Uranus person feels charmed by the Sun person\'s warmth. There is no rush. Interest builds over a few weeks of good talks, and one day both notice the flirting has turned real.',
-      'Romance thrives on fresh plans. A date might be a cheap flight to a town neither one knows, or learning to fold dumplings from a video. The Uranus person suggests the odd idea, and the Sun person turns it into a night to remember. Couples of any gender can swap these roles. Novelty works like kindling for them.',
+      'Romance thrives on fresh plans. A date might be a cheap flight to a town neither one knows, or learning to fold dumplings from a video. The Uranus person suggests the odd idea, and the Sun person turns it into a night to remember. Either partner can play either part. Novelty works like kindling for them.',
       'Physical closeness feels easy and unforced. The pair enjoy space as much as touch, so neither one feels smothered. A hand on the back during a busy party says plenty. Desire stays alive when they keep trying new things in small ways, like a different café on Saturdays or a new route for their evening walk.',
     ],
     friendship: [
-      'As friends, these two are made for side projects. They might start a podcast about strange museums or a tiny shop selling hand printed shirts. The Uranus friend supplies the oddball spark, and the Sun friend supplies the drive to see it through. Their talks wander into the future, and each one ends with at least one plan.',
+      'Two friends with this sextile are made for side projects. They might start a podcast about strange museums or a tiny shop selling hand printed shirts. The Uranus friend supplies the oddball spark, and the Sun friend supplies the drive to see it through. Their talks wander into the future, and each one ends with at least one plan.',
       'The friendship side also keeps a couple fresh. They can tell each other almost anything, since neither one shocks easily. They laugh at the same strange news stories. A sibling or a coworker with this contact can feel like a breath of fresh air, the person you call when you want an honest, new view on an old problem.',
     ],
     conflict: [
@@ -43,15 +43,15 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
       'Making up is simple. The Uranus person shares the honest truth without cruelty. The Sun person hears it without wounded pride. After a short cool down, they talk it through over something easy, like a walk to get ice cream. Both prefer to move on, so grudges rarely last more than a day between them.',
     ],
     longRun: [
-      'Over the years, this sextile keeps the relationship from going stale. Every so often one of them suggests a change, like new jobs or a garden that takes over the yard. The other is usually game. Long partnerships with this contact often look a little unusual from the outside, yet they feel natural to the two people inside them.',
+      'Long after the first date, this sextile keeps the relationship from going stale. Every so often one of them suggests a change, like new jobs or a garden that takes over the yard. The other is usually game. Long partnerships with this contact often look a little unusual from the outside, yet they feel natural to the two people inside them.',
       'Commitment grows through choice. These two stay because they enjoy each other, and because the relationship keeps giving them room to grow. Contacts from the Moon or Saturn add warmth and loyalty. With those, the Sun and Uranus sextile becomes a steady source of fresh air in a home that feels both safe and alive.',
     ],
     forA: [
-      'For the Sun person, this contact feels like a nudge from a good friend. You try things you might have skipped, and you like who you become. The Uranus person seems to see a braver version of you and invites it out to play. You grow more flexible without feeling pushed, which makes the change stick.',
+      'If you are the Sun person, the Uranus person works like a nudge from a good friend. You try things you might have skipped, and you like who you become. The Uranus person seems to see a braver version of you and invites it out to play. You grow more flexible without feeling pushed, which makes the change stick.',
       'You also feel free to be a little odd. Around the Uranus person, your quirks look like charm. You might dye a streak of blue in your hair, or finally tell people about the novel you are writing. Their easy acceptance helps you trust your own instincts and shine in ways that feel new.',
     ],
     forB: [
-      'For the Uranus person, the Sun person feels like a warm audience for your ideas. You toss out a strange plan, and they say, sure, let\'s go. That rare response makes you feel valued. Your restless mind finds a partner who can build on your sparks without trying to tame them or slow them down.',
+      'If you hold the Uranus, the Sun person is a warm audience for your ideas. You toss out a strange plan, and they say, sure, let\'s go. That rare response makes you feel valued. Your restless mind finds a partner who can build on your sparks without trying to tame them or slow them down.',
       'You also find it easy to stay. The Sun person rarely makes you feel caged. They give you room, and they cheer when you come back with news. Over time you may notice yourself making plans further ahead than usual, because life with them feels like a place that welcomes change.',
     ],
   },
@@ -71,28 +71,28 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
       'Freedom can also turn into distance. The Uranus person may spend more nights out with friends. The Sun person may build a life that runs fine without their partner. Both call it healthy space. Yet affection fades when it goes unspoken. Small rituals of touch and thanks keep the warmth alive between busy weeks.',
     ],
     friendship: [
-      'As friends, the pair may start projects and drop them. The band plays two gigs. The newsletter runs for a few issues. Each one is waiting for the other to lead. A shared calendar helps, and so does an honest talk about who does what. One finished small thing beats a dozen half started big ones.',
-      'In a couple, the friendship can turn into polite roommates who chat about the news. Talk stays on ideas and away from feelings. The Uranus person feels the bond going flat. The Sun person feels unseen. Asking a real question at dinner, like what scared you this week, brings depth back into the easy chatter.',
+      'Friends with this contact may start projects and drop them. The band plays two gigs. The newsletter runs for a few issues. Each one is waiting for the other to lead. A shared calendar helps, and so does an honest talk about who does what. One finished small thing beats a dozen half started big ones.',
+      'Partners can end up as polite roommates who chat about the news. Talk stays on ideas and away from feelings. The Uranus person feels the bond going flat. The Sun person feels unseen. Asking a real question at dinner, like what scared you this week, brings depth back into the easy chatter.',
     ],
     conflict: [
       'Fights here are rare, which can be a trap. Instead of arguing, the pair avoid the subject and hope it fades. The Uranus person changes the topic to something exciting. The Sun person swallows their hurt to keep the mood light. Problems grow in the dark, and later they spill out all at once.',
       'Repair means naming small issues while they are still small. Pick a calm moment once a week to ask, is anything bugging you? Keep it brief and kind. The Uranus person can offer a fresh solution. The Sun person can say what they need. That habit keeps the easy flow honest and keeps surprises small.',
     ],
     longRun: [
-      'Years in, the danger is a pleasant drift. Nothing is wrong, yet nothing is growing. The Uranus person feels restless. The Sun person feels a dull ache of missed chances. One day one of them takes a big leap alone, and the other wonders when they stopped being part of the plan.',
+      'A long partnership with this sextile can turn into a waiting room. Nothing is wrong, yet nothing moves. The Uranus person feels restless. The Sun person feels a dull ache of missed chances. One day one of them takes a big leap alone, and the other wonders when they stopped being part of the plan.',
       'To keep growing together, set shared goals that need both of you. Learn a language before a trip, or plan to rebuild a room with your own tools. Check in each season about what each of you wants next. The sextile rewards effort, and even a small push brings back the spark that drew you together.',
     ],
     forA: [
-      'For the Sun person, strain feels like watching a party through a window. The Uranus person has interesting ideas, yet they seem to share them with everyone else. You feel left out of their bright side. Or you hear their plans and say, maybe later, and later never comes. Either way, you feel your light dimming.',
-      'Your way back is to say yes once in a while, out loud and with a date. Pick one idea from their long list and commit to it. Tell the Uranus person you want in. You will find they light up when you join them, and their spark will feed your confidence again.',
+      'When this sextile sags and you are the Sun person, it can feel like watching a party through a window. The Uranus person has interesting ideas, yet they seem to share them with everyone else. You feel left out of their bright side. Or you hear their plans and say, maybe later, and later never comes. Either way, you feel your light dimming.',
+      'The cure is to say yes once in a while, out loud and with a date. Pick one idea from their long list and commit to it. Tell the Uranus person you want in. You will find they light up when you join them, and their spark will feed your confidence again.',
     ],
     forB: [
-      'For the Uranus person, strain feels like talking to someone who smiles and does nothing. You share your plans, the Sun person nods, and then the moment passes. You start to wonder if they find you tiring. So you take your ideas elsewhere, to friends or online groups, and the bond thins out.',
-      'Your way back is to invite with care. Give the Sun person a simple first step instead of a whole vision. Ask what they would love to try. Make room for their pace. When they feel invited and safe, they will show up, and the two of you can build something real.',
+      'If you are the Uranus person, your letdown is talking to someone who smiles and does nothing. You share your plans, the Sun person nods, and then the moment passes. You start to wonder if they find you tiring. So you take your ideas elsewhere, to friends or online groups, and the bond thins out.',
+      'Try inviting with care. Give the Sun person a simple first step instead of a whole vision. Ask what they would love to try. Make room for their pace. When they feel invited and safe, they will show up, and the two of you can build something real.',
     ],
   },
   growth: [
-    'The growth path for this sextile is turning ideas into action. The help is always close at hand. What matters is reaching for it. Make a habit of trying one of the Uranus person\'s ideas each month, and let the Sun person choose which one. Small acts build trust, and trust makes room for bigger leaps.',
+    'This sextile asks one thing above all: turn ideas into action. The help is always close at hand. What matters is reaching for it. Make a habit of trying one of the Uranus person\'s ideas each month, and let the Sun person choose which one. Small acts build trust, and trust makes room for bigger leaps.',
     'Use the friendship as a base for depth. Talk about fears and old hurts as well as plans. The easy mood makes this safer than you might think. A pair who share both their bright ideas and their tender spots gain a bond that stays fresh and strong through the years.',
     'Celebrate what you make together. Hang the first lopsided bowl from your pottery class on a shelf. Keep a list of everything you tried in a year. The Sun person loves to see progress, and the Uranus person loves to see change. A record of both gives the bond a story worth adding to.',
   ],
@@ -101,7 +101,7 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
     'In earth and water, the sextile works slowly and deeply. Your Sun in Taurus might meet their Uranus in Pisces, or your Sun in Scorpio might meet their Uranus in Capricorn. Change arrives in practical, caring ways. The Uranus person might help the Sun person turn a love of baking into a small market stall. Trust builds before the leap. The risk is waiting too long, so naming one brave step helps.',
   ],
   outOfSign:
-    'A sextile can also form out of sign. Say your Sun sits at 28° Cancer and their Uranus at 1° Libra. They are about 63 degrees apart, inside our 4 degree orb, yet the signs are water and air, a pair that usually clash. The help is still real, though it takes more work to spot. The Sun person wants comfort first, while the Uranus person offers a bold idea. Once they find the shared goal, the chance pays off.',
+    'Sextiles sometimes cross the usual sign lines. Picture your Sun at 28° Cancer and their Uranus at 1° Libra. They are about 63 degrees apart, inside our 4 degree orb, yet the signs are water and air, a pair that usually clash. The help is still real, though it takes more work to spot. The Sun person wants comfort first, while the Uranus person offers a bold idea. Once they find the shared goal, the chance pays off.',
   faq: [
     {
       q: 'Is a sextile too weak to matter in synastry?',
@@ -120,8 +120,8 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
       a: 'If your Sun sextiles their Uranus and their Sun sextiles your Uranus, each of you plays both roles. The flow of fresh ideas goes back and forth. It can make the relationship feel unusually free and friendly, a bond where both people keep helping each other grow.',
     },
     {
-      q: 'Do we need birth times for this?',
-      a: 'Rarely. Uranus moves so slowly that a birth date pins it down well. The Sun moves about one degree a day, so a date is enough for it too. With a 4 degree orb, only contacts right at the edge may need a birth time to confirm.',
+      q: 'Can we check this without knowing our birth times?',
+      a: 'Almost always. Uranus crawls so slowly that a birth date pins it down. The Sun covers roughly a degree each day, so the date does the job there too. With a 4 degree orb, only contacts right at the edge may need a birth time to confirm.',
     },
   ],
 };

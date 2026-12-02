@@ -93,11 +93,11 @@ export const PLUTO_QUINTILE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Pluto quintile Midheaven mean in a birth chart?',
-      a: 'It means Pluto and the Midheaven sat about 72 degrees apart when you were born, within 2 degrees of exact. You have a creative talent for shaping public work through depth: finding the core of a project, cutting what is false and giving hard truths a strong form. The talent grows with practice and often becomes a signature skill.',
+      a: 'It means Pluto and the Midheaven sat about 72 degrees apart when you were born, within 2 degrees of exact. You have a creative talent for shaping public work through depth: finding the living core of a project and giving hard truths a strong form. The talent grows with practice and often becomes a signature skill.',
     },
     {
       q: 'What is a quintile in astrology?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with creativity, skill and personal style. Quintiles are subtle. They rarely force events. Instead, they point to talents that grow stronger the more you use them, often in a way that feels uniquely yours.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with creative skill and personal style. Quintiles are subtle. They rarely force events. Instead, they point to talents that grow stronger the more you use them, often in a way that feels uniquely yours.',
     },
     {
       q: 'Why does Pluto quintile Midheaven need an exact birth time?',
