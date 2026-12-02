@@ -33,7 +33,7 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'Every year of loving makes the developed bi-quintile wiser. Early romances may feel clumsy or confusing, and the lessons stack up. By midlife, you know what you need in a partner and what you can let go. A woman who married young and divorced at 45 might meet someone at 52 and find a bond that fits like a well worn coat, because she finally knows her own shape.',
-      'You also bring a gentle artistry to long love. In a marriage of thirty years, you might keep finding small ways to make ordinary days special: a new route for the evening walk, a favorite meal cooked on a random Tuesday, a photo from their youth framed on the shelf. The developed form treats long love as something that can keep getting more beautiful.',
+      'You also bring a gentle artistry to long love. In a marriage of thirty years, you might keep finding small ways to make ordinary days special: a new route for the evening walk, a favorite meal cooked on a random Tuesday, a photo from their youth framed on the shelf. Long love, to you, is something that can keep getting more beautiful.',
       'Friends often come to you for love advice, especially as you age. You can see the shape of a relationship from the outside: who is a good match, which fights matter, when to stay and when to go. A neighbor might sit at your kitchen table and pour out a story, and you offer one calm sentence that changes how she sees it. That wisdom is a late ripening gift.',
     ],
     career: [
@@ -43,13 +43,13 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     ],
     money: [
       'Real value is something the developed bi-quintile can smell. You spot quality under dust: the solid oak table at a garage sale, the cottage with good bones on a forgotten lane. A couple with this aspect might buy a run down house no one else wanted, restore it slowly over fifteen years, and end up with a home worth far more than they paid.',
-      'Your spending ages well. You buy fewer things and choose classics that last decades. A good wool coat bought at 35 might still be your favorite at 60. The developed form ignores loud trends and invests in what will still feel right years from now. This habit saves money and builds a home full of things with stories.',
+      'Your spending ages well. You buy fewer things and choose classics that last decades. A good wool coat bought at 35 might still be your favorite at 60. Loud trends pass you by, and you invest in what will still feel right years from now. This habit saves money and builds a home full of things with stories.',
       'Late income streams often appear. A hobby that has slowly refined over decades, like restoring furniture or arranging gardens, can turn into paid work after retirement. The developed form says yes to these chances and prices fairly, knowing that its eye took a lifetime to train. Many people with this aspect earn some of their most rewarding money after 60.',
     ],
     feelings: [
       'Confidence arrives slowly with this aspect, and then it stays. You may have doubted your taste for years, and then one day you simply trust it. A man might stand in a gallery at 58, look at a painting, and know exactly why he loves it, in a way he never could at 25. That knowing is the gift ripened.',
-      'There is also deep patience. You understand that the best things grow slowly, and you stop rushing. A garden takes years; so does a marriage, and so does a style. The developed form finds peace in this. It can wait for a tree to fruit, enjoying each season along the way, and that patience makes others feel calm around you.',
-      'Gratitude for the whole path grows with age. You can see how every phase, even the dull or painful ones, fed your eye. A failed shop at 30 taught you about displays; a hard divorce taught you about love. The developed form holds all of it with tenderness, seeing a single thread running from your earliest years to now.',
+      'There is also deep patience. You understand that the best things grow slowly, and you stop rushing. A garden takes years; so does a marriage, and so does a style. There is peace in that. It can wait for a tree to fruit, enjoying each season along the way, and that patience makes others feel calm around you.',
+      'Gratitude for the whole path grows with age. You can see how every phase, even the dull or painful ones, fed your eye. A failed shop at 30 taught you about displays; a hard divorce taught you about love. You hold all of it with tenderness, seeing a single thread running from your earliest years to now.',
     ],
     actions: [
       'Your way of doing things is to refine. You adjust, tweak and polish rather than overhaul. A woman might move one chair each season, swap one print, change one bulb to a warmer tone, until her living room feels exactly right after five years and every guest wants to stay longer. The same care goes into friendships and work. Small, patient changes build a life of rare beauty.',
@@ -70,7 +70,7 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'Early ideas about romance can hold on too long. You might hold on to a picture of the perfect partner formed at 20, and dismiss people who would suit the person you have become. A man might reject a kind, steady date at 45 because she lacks the spark he chased in his twenties, missing a bond that could have ripened beautifully.',
-      'You may also doubt your own wisdom. Friends come to you for advice, yet in your own love life, you second guess every feeling. The undeveloped form has the insight and refuses to trust it. A woman might counsel a friend through a breakup with perfect clarity, then stay in her own stale relationship for years, unable to trust her own read.',
+      'You may also doubt your own wisdom. Friends come to you for advice, yet in your own love life, you second guess every feeling. The insight is there, and the trust is missing. A woman might counsel a friend through a breakup with perfect clarity, then stay in her own stale relationship for years, unable to trust her own read.',
       'Some people with this aspect give up on love too early, deciding after a few hard years that love belongs to other people. The bi-quintile, though, ripens late. Closing the door at 40 can mean missing the best chapter. The way back is to stay curious, keep meeting people, and let your growing wisdom guide new choices.',
     ],
     career: [
@@ -80,12 +80,12 @@ export const VENUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     ],
     money: [
       'Loud trends pull at the undeveloped bi-quintile. You buy what is popular this year and find it dated the next. A couple might redo their kitchen in the fashion of the moment, then feel it is tired within five years. The subtle eye that would have chosen better gets ignored in favor of the crowd.',
-      'You might also miss real value. The undeveloped form overlooks the solid old piece at the flea market and buys the shiny new one. Or it passes on a house with good bones because the wallpaper is ugly. Training yourself to look past the surface, as your Venus can, saves money and brings lasting beauty.',
+      'You might also miss real value. The eye skips over the solid old piece at the flea market and lands on the shiny new one. Or it passes on a house with good bones because the wallpaper is ugly. Training yourself to look past the surface, as your Venus can, saves money and brings lasting beauty.',
       'Some people with this aspect feel guilty spending on beauty at all, thinking it frivolous. They buy the cheapest option every time and live surrounded by things they never loved. A retired teacher might sit for a decade on a sagging sofa from a discount shop, telling herself comfort is a luxury. The bi-quintile asks for a slow, careful investment in what lasts. One good chair can bring more joy than ten cheap ones.',
     ],
     feelings: [
       'A common inner feeling in the undeveloped form is being a late starter. You watch friends find their style, their partner, their calling, and wonder why yours is slow to come. A woman might sit at a high school reunion feeling behind everyone. The truth is that her gift simply runs on a longer clock, and comparing timelines only adds pain.',
-      'Doubt about your own taste can run deep. You might second guess every choice of paint, outfit or gift, sending photos to three friends before buying a simple lamp. The undeveloped form has a fine eye and no trust in it. Each time you make a choice on your own and live with it, that trust grows a little.',
+      'Doubt about your own taste can run deep. You might second guess every choice of paint, outfit or gift, sending photos to three friends before buying a simple lamp. A fine eye with no trust behind it is the whole problem. Each time you make a choice on your own and live with it, that trust grows a little.',
       'Some people feel envy toward those with obvious, early talent. A sibling who was the family artist, a friend who always had style: their gifts seem bright next to your subtle one. That envy can sour into bitterness. Seeing your own gift as different rather than lesser can turn envy into peace. The sibling painted at twelve; you might be the one who knows, at fifty, exactly which of their paintings belongs over the fireplace.',
     ],
     actions: [
