@@ -738,6 +738,7 @@ import { SYNASTRY_SATURN_SEXTILE_ASCENDANT } from './synastry-saturn-sextile-asc
 import { SYNASTRY_SATURN_SQUARE_ASCENDANT } from './synastry-saturn-square-ascendant';
 import { SYNASTRY_SATURN_TRINE_ASCENDANT } from './synastry-saturn-trine-ascendant';
 import { SYNASTRY_SATURN_OPPOSITE_ASCENDANT } from './synastry-saturn-opposite-ascendant';
+import { SYNASTRY_SATURN_QUINTILE_ASCENDANT } from './synastry-saturn-quintile-ascendant';
 import { SYNASTRY_PLUTO_CONJUNCT_ASCENDANT } from './synastry-pluto-conjunct-ascendant';
 import { SYNASTRY_PLUTO_SEXTILE_ASCENDANT } from './synastry-pluto-sextile-ascendant';
 import { SYNASTRY_PLUTO_SQUARE_ASCENDANT } from './synastry-pluto-square-ascendant';
@@ -1489,6 +1490,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-saturn-square-ascendant': SYNASTRY_SATURN_SQUARE_ASCENDANT,
   'synastry-saturn-trine-ascendant': SYNASTRY_SATURN_TRINE_ASCENDANT,
   'synastry-saturn-opposite-ascendant': SYNASTRY_SATURN_OPPOSITE_ASCENDANT,
+  'synastry-saturn-quintile-ascendant': SYNASTRY_SATURN_QUINTILE_ASCENDANT,
   'synastry-pluto-conjunct-ascendant': SYNASTRY_PLUTO_CONJUNCT_ASCENDANT,
   'synastry-pluto-sextile-ascendant': SYNASTRY_PLUTO_SEXTILE_ASCENDANT,
   'synastry-pluto-square-ascendant': SYNASTRY_PLUTO_SQUARE_ASCENDANT,
