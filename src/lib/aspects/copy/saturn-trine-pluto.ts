@@ -53,7 +53,7 @@ export const SATURN_TRINE_PLUTO: AspectCopy = {
     ],
     actions: [
       "In action, the developed trine works steadily and finishes what it starts. A man with it decides at forty to learn woodworking from a library book. He builds a crooked bookshelf, then a sturdy table, then, over ten years of evenings in the garage, a full kitchen for his own house, one careful joint at a time. No single step looks impressive. The whole thing is beautiful, and it will outlive him.",
-      "You also know when to let things end. The developed trine can close a chapter cleanly: leave a job that no longer fits, end a friendship that has run its course, or sell the family house after the last parent dies. One woman with this aspect cleared her mother's house in three weekends, kept one box, gave the rest away and felt lighter than she had in years. Endings make room, and some part of you trusts that.",
+      "You also know when to let things end. The developed trine can close a chapter cleanly: leave a job that no longer fits, end a friendship that has run its course, or sell the family house after the last parent dies. One man with this aspect closed the shoe repair shop his grandfather opened, held a last week of free fixes for the regulars, and handed over the keys with a smile. Endings make room, and some part of you trusts that.",
       "Because this aspect comes easily, it helps to use it on purpose. Pick one heavy thing in your life or town that needs steady work, such as a relative who needs care, a food bank short of drivers or a stalled project at work, and give it a fixed slot each week. The trine gives the most when it has a target. Without one, its strength can sit unused for years, like a full tank in a parked truck.",
     ],
   },

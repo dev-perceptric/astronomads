@@ -22,7 +22,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
   quote: 'Some people you have to translate yourself for. Others already speak your language.',
   best: {
     overview: [
-      'Developed, this trine feels like talking with someone who already knows the backstory. Two people take an overnight train between two cities, planning to sleep. They start chatting in the dining car and look up to find the sky going pink. Neither can remember what they talked about for six hours. Both remember how easy it felt.',
+      'Developed, this trine feels like talking with someone who already knows the backstory. Two coworkers get stuck at an airport gate when their flight home is delayed by six hours. They start chatting by the window over bad sandwiches and look up to find the boarding call has finally come. Neither can remember what they talked about all afternoon. Both remember how easy it felt.',
       'The Mercury person\'s words help the Sun person grow without any push. A gentle comment over breakfast, "You light up when you talk about teaching," plants a seed. A year later the Sun person is taking a course to become a teacher. The Mercury person never lectured. They simply noticed and said it, and the trine carried the words home.',
       'The Sun person, in turn, gives the Mercury person confidence. Their warm interest makes the Mercury person feel that their ideas are worth sharing. A tight trine, within a degree or two, can make this feel like a lifelong friendship from the first week. A wider one feels more like a relaxed, reliable rapport that grows over time.',
     ],
