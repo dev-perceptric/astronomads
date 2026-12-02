@@ -132,7 +132,7 @@ export const VENUS_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides in myself. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might comfort a friend beautifully and then ignore your own sadness all weekend. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Very normal. The trine brings both sets of traits at once, and most people show some of each, often in the same week: perfect grace for a grieving friend on Tuesday, a weekend of ignoring your own sadness right after. Age, stress, the people close to you and the effort you make all shift the mix. Undeveloped simply marks where the training starts. It is never a verdict.',
     },
     {
       q: 'Do the signs matter for Venus trine Chiron?',

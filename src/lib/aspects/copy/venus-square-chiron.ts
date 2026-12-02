@@ -132,7 +132,7 @@ export const VENUS_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides in myself. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might defend a friend with real courage and then lash out at a partner over a small slight. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Completely. A single square carries both sets of traits, and most people with it live some of each, often in the same week. Courage for a friend and a needless fight with a partner can sit two days apart. The balance tips with age, with stress, with the people around you and with the work you put in, and squares tip toward the developed side faster than most. Undeveloped is where you begin, never a verdict on who you are.',
     },
     {
       q: 'Do the signs matter for Venus square Chiron?',

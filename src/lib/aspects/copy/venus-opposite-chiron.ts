@@ -132,7 +132,7 @@ export const VENUS_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides in myself. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might give a friend wise, balanced support and then slip into rescuing a partner a few days later. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'It is the usual picture. This opposition carries both sets of traits, and most people with it show some of each, often in the same week, swinging from balanced support to rescuing and back. The mix changes with age, with stress, with the people you are close to and with the effort you put into seeing the pattern. Undeveloped is a starting point, never a verdict, and the see saw tends to steady with practice.',
     },
     {
       q: 'Do the signs and houses matter for Venus opposite Chiron?',

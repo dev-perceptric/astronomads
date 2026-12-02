@@ -134,7 +134,7 @@ export const VENUS_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides in myself. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might write a wise note to a grieving friend one day and doubt your own taste the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'It is common, and with a slow aspect like this one, expected. The bi-quintile holds both sets of traits, and most people show some of each, often in the same week: a wise note to a grieving friend, then a sudden doubt about their own taste. The mix shifts with age, stress, the people near you and the effort you make, and it tends to lean toward the developed side as the years add up. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Do I need my birth time for Venus bi-quintile Chiron?',

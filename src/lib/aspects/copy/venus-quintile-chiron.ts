@@ -134,7 +134,7 @@ export const VENUS_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides in myself. Is that normal?',
-      a: 'Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might finish a beautiful piece one day and hide your sketchbook the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Yes, and makers know this feeling well. One quintile holds both sets of traits, and most people show some of each, often in the same week: a finished song on Sunday, a hidden sketchbook by Wednesday. The mix moves with age, stress, the people around you and above all the practice you put in. Undeveloped is only the stage before practice, never a verdict.',
     },
     {
       q: 'Does Venus quintile Chiron get stronger with age?',

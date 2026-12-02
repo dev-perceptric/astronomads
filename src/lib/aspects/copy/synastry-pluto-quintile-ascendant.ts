@@ -53,20 +53,20 @@ export const SYNASTRY_PLUTO_QUINTILE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Pluto person, the Ascendant person feels like a canvas that talks back. You see what their presence could express, and they are willing to try it. Picture yourself backstage before their first open mic night, adjusting their collar and telling them to stand like they own the room. They do. Watching them walk out under the lights feels like seeing your own vision come alive.",
-      "This bond also teaches you to share credit. Your eye may shape the Ascendant person's style, and their presence is what makes it work. The developed Pluto person learns to say we made this, and mean it. That humility keeps the creative partnership balanced and makes the Ascendant person eager to keep playing with you.",
+      "This bond also teaches you to share credit. Your eye may shape the Ascendant person's style, and their presence is what makes it work. When a friend at a gallery opening praises the Ascendant person's look and turns to you as the mastermind, the developed Pluto person smiles and says it was a team effort. You learn to say we made this, and mean it. That humility keeps the creative partnership balanced and makes the Ascendant person eager to keep playing with you.",
       "The skill grows when you practice it. Seek out projects that use your shared knack, a gallery night, a styling job, a short film. Each one sharpens your eye and deepens the bond. Many Pluto people with this contact say the Ascendant person was the first person who let them fully use their creative vision, and they treasure that trust.",
     ],
     forB: [
       "For the Ascendant person, the Pluto person feels like a stylist who sees past your habits. You might mention you feel invisible at work, and they spend an afternoon helping you rethink your look, from the cut of your jacket to the way you sit in meetings. The next week a coworker asks if you got a promotion. The answer is no, and somehow you feel one might be on its way.",
-      "Over time you may notice your presence becomes more striking. You carry yourself with more intention. People remember you after one meeting. You enjoy getting dressed, speaking up and taking up space. These changes came through play and practice, and they feel like a skill you built together instead of a costume someone handed you.",
+      "Over time you may notice your presence becomes more striking. You carry yourself with more intention. A barista you met once remembers your name and your green scarf a month later. People recall you after one meeting. You enjoy getting dressed, speaking up and taking up space. These changes came through play and practice, and they feel like a skill you built together instead of a costume someone handed you.",
       "The developed Ascendant person also brings their own vision. You suggest ideas, push back on choices that feel wrong and add your own flair. The best results come when both eyes are at work. Over the years, the knack becomes yours as much as theirs, and you may find yourself helping others shine the way the Pluto person helped you.",
     ],
   },
   strained: {
     overview: [
       "In its undeveloped form, this quintile is mostly talent left on the shelf. Two people might share a flash of creative chemistry at a friend's party, styling each other for a photo that gets fifty compliments, and then never work together again. The knack was real. Neither one followed it up. Years later, both might feel a small pang when they see that photo pop up in their memories.",
-      "Another version is style over substance. The pair may get so focused on image that they forget what lies underneath. A couple might spend every weekend curating their home and their social media, while real problems go undiscussed. Pluto's depth turns into a polish on the surface, and the quintile's gift for honest presence fades into performance.",
-      "Creative control can also become a battleground. The Pluto person may have such a strong vision for the Ascendant person's look that they stop listening. The Ascendant person may feel like a mannequin instead of a partner. This undeveloped side is common, and it shifts once both people agree that the craft belongs to both of them.",
+      "Another version is style over substance. The pair may get so focused on image that they forget what lies underneath. A couple might spend every weekend arranging shelves and shooting photos of their brunch table, while the question of whether to have a second child goes undiscussed for two years. Pluto's depth turns into a polish on the surface, and the quintile's gift for honest presence fades into performance.",
+      "Creative control can also become a battleground. The Pluto person may have such a strong vision for the Ascendant person's look that they stop listening. On the morning of a job interview, they might veto three outfits in a row while the clock ticks. The Ascendant person leaves the house late, in clothes that feel borrowed, feeling like a mannequin instead of a partner. This undeveloped side is common, and it shifts once both people agree that the craft belongs to both of them.",
     ],
     lines: {
       attraction: 'Chemistry that stays a sketch instead of becoming a painting.',
@@ -74,9 +74,9 @@ export const SYNASTRY_PLUTO_QUINTILE_ASCENDANT: AspectCopy = {
       conflict: 'Fights about image that hide deeper hurts.',
     },
     attraction: [
-      "Undeveloped attraction here can stay shallow. The pair may enjoy dressing up and looking good together without ever going deeper. At a gala, they are the most striking couple in the room. On the drive home, they have nothing to say. The quintile gave them a knack for presence, and they used it only for the surface.",
+      "Undeveloped attraction here can stay shallow. The pair may enjoy dressing up and looking good together without ever going deeper. At a charity gala, they are the most striking couple in the room, and strangers ask to take their picture. On the drive home, they stare out of opposite windows with nothing to say. The quintile gave them a knack for presence, and they used it only for the surface.",
       "The Pluto partner may also try to remake the Ascendant partner into an ideal image. Every outfit, every haircut, every pose gets a critique. The Ascendant partner may enjoy the attention at first, then feel like a project. Desire turns into direction, and the romance loses its play. The way back is letting the Ascendant partner lead some of the creative choices.",
-      "This side grows louder when the pair has no outlet for the quintile. Without a real project, the creative energy turns toward picking at each other's looks. It grows softer when they have something to make together. Even a small shared hobby, like a photo walk or a printmaking class, gives the knack a healthy place to go.",
+      "This side grows louder when the pair has no outlet for the quintile. Without a real project, the creative energy turns toward picking at each other's looks, a comment on a belt, a sigh at a sweater pulled from the laundry basket. It grows softer when they have something to make together. Even a small shared hobby, like a photo walk or a printmaking class, gives the knack a healthy place to go.",
     ],
     friendship: [
       "In friendship, the undeveloped form looks like a creative partner who wants to run the whole show. The Pluto friend insists on directing every group photo, choosing every party theme and approving every outfit for the big night out. At a friend's thirtieth, they spend twenty minutes arranging people on a staircase for one picture. The Ascendant friend goes along each time and slowly starts to feel like a prop in someone else's set.",
@@ -106,14 +106,14 @@ export const SYNASTRY_PLUTO_QUINTILE_ASCENDANT: AspectCopy = {
   },
   growth: [
     "The growth path for this quintile is practice, because fifth harmonic talents grow with use. Pick one creative project a season that puts the Ascendant person's presence at the center, such as a portrait session, a performance, a styled dinner or a new look for a job hunt. Finish it, look at the result together and talk about what worked. Each round sharpens the shared eye.",
-    "For the Pluto person, the work is sharing control. Offer your vision as a suggestion, then let the Ascendant person decide. When the result is theirs as much as yours, it carries more life. Notice the moments when their instinct beats yours, and say so out loud. That honesty builds a partnership instead of a hierarchy.",
+    "For the Pluto person, the work is sharing control. Offer your vision as a suggestion, then let the Ascendant person decide. If they pick the blue jacket over the black one you loved, help them wear the blue one well instead of sulking about it. When the result is theirs as much as yours, it carries more life. Notice the moments when their instinct beats yours, and say so out loud. That honesty builds a partnership instead of a hierarchy.",
     "For the Ascendant person, the work is bringing your own vision to the table. Arrive with ideas, sketches or pictures before the Pluto person has a chance to plan everything. Push back gently on choices that feel wrong. Your presence is the medium, so your sense of what feels true is essential. The knack works best when both eyes are open.",
     "Together, this pair thrives on making things for other people. Styling a friend's wedding, designing a poster for a local band or helping a nervous cousin get ready for a big interview gives the quintile a generous outlet. Seeing others shine through their shared skill keeps the talent pointed outward, and it brings out the very best of what this contact can do.",
   ],
   faq: [
     {
       q: 'What is a quintile in synastry?',
-      a: "A quintile is an angle of seventy two degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with talent, style and creative skill. In synastry it marks a gift the two people share and can build through practice. On our charts it counts within 2 degrees of exact, so it is tight and personal.",
+      a: "Divide the zodiac into five equal slices and each slice is seventy two degrees: that angle is the quintile. Astrologers tie this fifth harmonic to talent, craft and personal style. Between two charts it points to a skill the pair can build together through practice, more like learning an instrument than falling in love. Our charts count it only within 2 degrees of exact.",
     },
     {
       q: 'What does Pluto quintile Ascendant mean?',
@@ -121,7 +121,7 @@ export const SYNASTRY_PLUTO_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see this aspect?',
-      a: "Yes, and they need to be accurate. The Ascendant moves about one degree every four minutes, and the quintile orb is only 2 degrees, so a time off by ten minutes can make or break it. The Ascendant person's time sets the rising degree. To check the contact both ways, your Pluto to their rising degree and theirs to yours, you need both birth times.",
+      a: "Yes, and they need to be precise. The rising degree turns about one degree every four minutes, while this quintile allows only 2 degrees of play, so a birth time eight minutes off can create the aspect or erase it. A time from a birth certificate beats a family memory. To check it in both directions, your Pluto to their rising degree and theirs to yours, you need both birth times.",
     },
     {
       q: 'How common is Pluto quintile Ascendant in synastry?',
@@ -133,7 +133,7 @@ export const SYNASTRY_PLUTO_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is a quintile strong enough to matter?',
-      a: "It is softer than a conjunction or a square, and it works in a different way. A quintile shows a talent, and talent grows with use. Pairs who make things together often feel this aspect strongly. Pairs who never practice may barely notice it. Its strength depends on what you do with it.",
+      a: "It works more like a seed than a storm. A conjunction or square makes itself felt from the first day. A quintile waits to be grown. Pairs who design, perform or style things together often say it is one of the strongest threads in their bond. Pairs who never make anything together may hardly notice it. Its weight comes from use.",
     },
     {
       q: 'How does it show up in love?',

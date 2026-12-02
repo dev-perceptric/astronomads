@@ -134,7 +134,7 @@ export const VENUS_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'I see both the developed and undeveloped sides of this aspect in myself. What does that mean?',
-      a: 'It means you are normal. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might comfort a friend with great skill and then avoid your own sad feelings that same night. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'It means you are like almost everyone with this sextile. One aspect holds both sets of traits, and most people show some of each, often in the same week: skilled comfort for a coworker on Friday, a dodged phone call from your own sister on Saturday. How much of each you show moves with age, stress, the company you keep and the effort you make. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Do the signs matter for Venus sextile Chiron?',
