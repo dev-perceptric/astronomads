@@ -48,7 +48,7 @@ export const SYNASTRY_PLUTO_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Pluto person, the Ascendant person feels like a good student and a good friend in one. You see what they could become, and they actually listen. That feels rare. Many people flinch at your depth. This person leans in, asks for more and puts your words to work in their own life.",
-      "The bond also lightens you. Around the Ascendant person, you can share your intensity in a friendly way, with jokes and easy talk mixed in. You find you can be deep without being heavy. That lesson helps you in every other relationship, from the office to the family table.",
+      "The bond also lightens you. Around the Ascendant person, you can share your intensity in a friendly way, with jokes and easy talk mixed in. You find you can be deep without being heavy. That lesson helps you in every other relationship, from the office to the family table. People who knew you before may say you seem easier to be around.",
     ],
     forB: [
       "For the Ascendant person, the Pluto person feels like a mirror with good lighting. They show you your strengths without flattery, and you start to believe them. You might walk into a meeting or a first date with more calm than usual, because their words are still in your head. That borrowed confidence slowly becomes your own.",
@@ -59,7 +59,7 @@ export const SYNASTRY_PLUTO_SEXTILE_ASCENDANT: AspectCopy = {
     overview: [
       "Under strain, the main risk is a chance left on the table. Sextiles wait for effort, and this pair may never give it. They stay pleasant and a little distant. Years later one of them may wonder what could have grown if either had gone deeper. The cost here is a missed gift more than an open wound.",
       "Sometimes the help turns into steering. The Pluto person sees how the Ascendant person could improve and starts pushing the plan too hard. Advice becomes pressure, wrapped in a friendly tone. The Ascendant person may follow along to keep things smooth, then feel used. The way back is asking before advising, every time.",
-      "The Ascendant person can also lean too much. With a strong friend in their corner, they may let the Pluto person make every awkward phone call. Their own confidence stays borrowed and never takes root. The fix is small acts of courage done alone, then shared afterward over coffee.",
+      "The Ascendant person can also lean too much. With a strong friend in their corner, they may let the Pluto person make every awkward phone call. Their own confidence stays borrowed and never takes root. The fix is small acts of courage done alone, then shared afterward over coffee. Each small win makes the next one easier.",
     ],
     lines: {
       attraction: 'A spark that stays a spark, because nobody fans it.',
@@ -79,15 +79,15 @@ export const SYNASTRY_PLUTO_SEXTILE_ASCENDANT: AspectCopy = {
       "The repair is simple, though it takes nerve. Pick a calm time and say the real complaint in one sentence. Ask for one change. The sextile makes this kind of talk easier than it looks, and most pairs feel relief once the first honest words are out in the open.",
     ],
     longRun: [
-      "Over the long run, a stalled sextile can leave a relationship pleasant yet thin. The pair share a home and a calendar, and still skip the deep layer. Each may look elsewhere for the intensity they crave, through work or other friends. The bond stays polite and slowly drifts.",
+      "Over the long run, a stalled sextile can leave a relationship pleasant yet thin. The pair share a home and a calendar, and still skip the deep layer. Each may look elsewhere for the intensity they crave, through work or other friends. The bond stays polite and slowly drifts. Neither person can point to the moment it went flat.",
       "Bringing it back takes a plan. Set aside time each month for a real talk, with phones off and one big question on the table. Take a class together that stretches both people, like rock climbing or a new language. Fresh challenges give the sextile fresh fuel, and the old warmth usually returns.",
     ],
     forA: [
       "For the Pluto person, strain feels like holding back what you see. You notice the Ascendant person selling themselves short, and you bite your tongue to stay friendly. Or you push too hard and they pull away. Either way you feel unused, like a good toolbox gathering dust in the garage.",
-      "Your path is to offer once, clearly and kindly, then let them choose. Respect their pace. If they take the advice, celebrate it. If they leave it, trust that they may come back to it later. Your insight keeps its value either way, and so does your friendship.",
+      "Your path is to offer once, clearly and kindly, then let them choose. Respect their pace. If they take the advice, celebrate it. If they leave it, trust that they may come back to it later. Your insight keeps its value either way, and so does your friendship. Pressure would only teach them to hide.",
     ],
     forB: [
-      "For the Ascendant person, strain feels like getting advice you never asked for. You may feel managed, as though the Pluto person has a plan for your image. Or you may lean on them so much that you doubt yourself alone. Both leave you smaller than you are.",
+      "For the Ascendant person, strain feels like getting advice you never asked for. You may feel managed, as though the Pluto person has a plan for your image. Or you may lean on them so much that you doubt yourself alone. Both leave you smaller than you are. You may even start keeping news from them to dodge the lecture.",
       "Your strength is choice. Ask for input when you want it, and say thanks, I have this one, when you would rather go alone. Try one brave thing each week on your own, such as sending back a cold meal or speaking first at a meeting. Then tell the Pluto person about it. Shared wins build a friendship of equals.",
     ],
   },

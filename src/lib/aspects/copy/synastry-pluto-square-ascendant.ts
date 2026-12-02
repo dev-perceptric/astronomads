@@ -48,7 +48,7 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Pluto person, the Ascendant person can feel like a puzzle that pushes back. Their manner provokes you. You see the person behind the front and feel an urge to bring that person out. When they resist, you push harder, and you may surprise yourself with how much you care about the outcome.",
-      "This bond teaches you to use your power with care. You learn that the Ascendant person changes faster when you back off than when you press. That lesson can reshape how you treat everyone close to you. Slowly you become someone whose strength people trust and lean on.",
+      "This bond teaches you to use your power with care. You learn that the Ascendant person changes faster when you back off than when you press. That lesson can reshape how you treat everyone close to you. Slowly you become someone whose strength people trust and lean on. Even old rivals may start asking for your advice.",
     ],
     forB: [
       "For the Ascendant person, the Pluto person can feel like a weight on your chest at first. They question your style, your job or the way you run your home, and you feel judged. Yet something in you wakes up. You start to ask yourself whether the front you show the world is truly yours.",
@@ -59,7 +59,7 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
     overview: [
       "Under strain, this square turns into a power struggle with no end in sight. The Pluto person pushes for control over how the Ascendant person looks or acts. The Ascendant person digs in, and every small choice becomes a battle. A haircut or a new job offer can set off a fight that lasts for days.",
       "The Ascendant person may feel blocked from being themselves. Each time they step out in a new way, they brace for the Pluto person's reaction. Some shrink. Others rebel and do the opposite of what the Pluto person wants, even when it hurts them. Both responses leave the Pluto person in charge of the story.",
-      "The way back starts with naming the struggle for what it is. Both people can admit they want control and agree to share it. Small, clear deals work better than big promises. With effort, the same friction that hurt can start to polish.",
+      "The way back starts with naming the struggle for what it is. Both people can admit they want control and agree to share it. Small, clear deals work better than big promises. One person might own the calendar while the other owns the budget, and each stays out of the other lane. With effort, the same friction that hurt can start to polish.",
     ],
     lines: {
       attraction: 'Desire tangled with control, and a pull that feels like a tug of war.',
@@ -72,10 +72,10 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       "In friendship, this square can turn into rivalry with teeth. The Pluto friend may undercut the Ascendant friend in front of others, maybe with a joke about their job or their family. The Ascendant friend feels small and starts skipping group events. A friendship that once pushed both people now holds one of them back.",
-      "The fix is a frank talk and a reset. The Ascendant friend can name the joke that hurt. The Pluto friend can own it without excuses. Some friendships with this square need a break before they can return in a healthier form, and many of them do return.",
+      "The fix is a frank talk and a reset. The Ascendant friend can name the joke that hurt. The Pluto friend can own it without excuses. Some friendships with this square need a break before they can return in a healthier form, and many of them do return. Time apart often shows both friends what they miss.",
     ],
     conflict: [
-      "Fights under strain turn into standoffs. The Pluto person refuses to drop a point, and the Ascendant person refuses to give in. Silence fills the house. A fight about which city to live in might stretch over months, with neither person budging. Meanwhile resentment builds behind the walls.",
+      "Fights under strain turn into standoffs. The Pluto person refuses to drop a point, and the Ascendant person refuses to give in. Silence fills the house. A fight about which city to live in might stretch over months, with neither person budging. Meanwhile resentment builds behind the walls, and every dinner starts to feel like a chess match.",
       "Breaking a standoff takes one person going first. Offer a small give, then ask for one in return. Bring in an outside view, like a counselor or a trusted friend, when the same fight keeps looping. With this square, outside help often breaks a deadlock that two strong wills keep locked on their own.",
     ],
     longRun: [
@@ -83,18 +83,18 @@ export const SYNASTRY_PLUTO_SQUARE_ASCENDANT: AspectCopy = {
       "Couples who last with this square learn to fight fair. They set rules, such as no attacks on looks and a time out when voices rise. They also make room for each person's separate wins. A promotion or a finished project gets celebrated, even if the other person pushed against it at first.",
     ],
     forA: [
-      "For the Pluto person, strain feels like hitting a wall. You see what the Ascendant person could become, and they refuse to listen. That can feel like rejection, and it may bring out your urge to control. You might push harder and start watching every move they make.",
-      "Your way forward is to drop the rope. Let them make choices you disagree with. Put your intensity into your own goals for a season. When you stop pulling, the tug of war ends, and the Ascendant person often moves toward you on their own.",
+      "For the Pluto person, strain feels like hitting a wall. You see what the Ascendant person could become, and they refuse to listen. That can feel like rejection, and it may bring out your urge to control. You might push harder and start watching every move they make. Sleep gets harder as the worry grows.",
+      "Your way forward is to drop the rope. Let them make choices you disagree with. Put your intensity into your own goals for a season. When you stop pulling, the tug of war ends, and the Ascendant person often moves toward you on their own. Their trust grows when they feel free, and so does their respect for you.",
     ],
     forB: [
       "For the Ascendant person, strain feels like living under a heavy sky. You may doubt your own taste and second guess every choice before you make it. Or you may fight back so hard that you forget what you wanted in the first place. Either way the Pluto person shapes your life more than you would like.",
-      "Your power lies in clear choices. Decide one thing about your life alone each week, from what you wear to which offer you accept. Tell the Pluto person after, calmly. Over time you prove to yourself and to them that your life belongs to you.",
+      "Your power lies in clear choices. Decide one thing about your life alone each week, from what you wear to which offer you accept. Tell the Pluto person after, calmly. Over time you prove to yourself and to them that your life belongs to you. The Pluto person may push back at first, then slowly learn to respect the new line.",
     ],
   },
   growth: [
     "The growth path for Pluto square Ascendant is turning friction into polish. Both people can treat each clash as a chance to learn something about themselves. The Pluto person learns where their urge to control comes from, often an old fear of being powerless. The Ascendant person learns which parts of their front they truly want to keep.",
     "Give the friction a target outside the relationship. This pair often works well when they push against a shared problem, like a tough business market or an old house that needs gutting. The same energy that once went into fighting each other goes into fighting for something together, and both people feel the difference within weeks.",
-    "Make repair a habit. After each big fight, sit down and name one thing that changed for the better. Over the years that list grows long. Both people can see, in plain words, how the grinding made them stronger and how their bond earned its shine.",
+    "Make repair a habit. After each big fight, sit down and name one thing that changed for the better. Over the years that list grows long. Both people can see, in plain words, how the grinding made them stronger and how their bond earned its shine. On a bad day, reading that list out loud can calm both people down.",
   ],
   bySign: [
     "In cardinal signs, your Pluto and their Ascendant both want to lead, just in different directions. A Pluto in Capricorn child, born between 2008 and 2024, might square a parent with Libra or Aries rising. A Pluto in Libra adult, born between 1971 and 1984, might square a Cancer or Capricorn rising partner. The friction comes as a fight over who starts things and who decides. Picture a teen with Pluto in Capricorn rewriting the family's weekend plans while a Libra rising parent tries to keep everyone happy.",

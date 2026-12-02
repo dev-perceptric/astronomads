@@ -17,6 +17,7 @@ import { SUN_CONJUNCT_JUPITER } from './sun-conjunct-jupiter';
 import { SUN_SEXTILE_JUPITER } from './sun-sextile-jupiter';
 import { SUN_SQUARE_JUPITER } from './sun-square-jupiter';
 import { SUN_TRINE_JUPITER } from './sun-trine-jupiter';
+import { SUN_OPPOSITE_JUPITER } from './sun-opposite-jupiter';
 import { SUN_CONJUNCT_SATURN } from './sun-conjunct-saturn';
 import { SUN_SEXTILE_SATURN } from './sun-sextile-saturn';
 import { SUN_SQUARE_SATURN } from './sun-square-saturn';
@@ -29,6 +30,7 @@ import { SUN_SEXTILE_URANUS } from './sun-sextile-uranus';
 import { SUN_SQUARE_URANUS } from './sun-square-uranus';
 import { SUN_TRINE_URANUS } from './sun-trine-uranus';
 import { SUN_OPPOSITE_URANUS } from './sun-opposite-uranus';
+import { SUN_QUINTILE_URANUS } from './sun-quintile-uranus';
 import { SUN_CONJUNCT_NEPTUNE } from './sun-conjunct-neptune';
 import { SUN_SEXTILE_NEPTUNE } from './sun-sextile-neptune';
 import { SUN_SQUARE_NEPTUNE } from './sun-square-neptune';
@@ -160,11 +162,13 @@ import { VENUS_BIQUINTILE_PLUTO } from './venus-biquintile-pluto';
 import { VENUS_CONJUNCT_CHIRON } from './venus-conjunct-chiron';
 import { VENUS_SEXTILE_CHIRON } from './venus-sextile-chiron';
 import { VENUS_SQUARE_CHIRON } from './venus-square-chiron';
+import { VENUS_TRINE_CHIRON } from './venus-trine-chiron';
 import { VENUS_CONJUNCT_ASCENDANT } from './venus-conjunct-ascendant';
 import { VENUS_SEXTILE_ASCENDANT } from './venus-sextile-ascendant';
 import { VENUS_SQUARE_ASCENDANT } from './venus-square-ascendant';
 import { VENUS_TRINE_ASCENDANT } from './venus-trine-ascendant';
 import { VENUS_OPPOSITE_ASCENDANT } from './venus-opposite-ascendant';
+import { VENUS_QUINTILE_ASCENDANT } from './venus-quintile-ascendant';
 import { MARS_CONJUNCT_JUPITER } from './mars-conjunct-jupiter';
 import { MARS_SEXTILE_JUPITER } from './mars-sextile-jupiter';
 import { MARS_SQUARE_JUPITER } from './mars-square-jupiter';
@@ -208,6 +212,7 @@ import { JUPITER_OPPOSITE_SATURN } from './jupiter-opposite-saturn';
 import { JUPITER_CONJUNCT_PLUTO } from './jupiter-conjunct-pluto';
 import { JUPITER_SEXTILE_PLUTO } from './jupiter-sextile-pluto';
 import { JUPITER_SQUARE_PLUTO } from './jupiter-square-pluto';
+import { JUPITER_TRINE_PLUTO } from './jupiter-trine-pluto';
 import { SATURN_CONJUNCT_NEPTUNE } from './saturn-conjunct-neptune';
 import { SATURN_SEXTILE_NEPTUNE } from './saturn-sextile-neptune';
 import { SATURN_SQUARE_NEPTUNE } from './saturn-square-neptune';
@@ -402,6 +407,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-sextile-jupiter': SUN_SEXTILE_JUPITER,
   'sun-square-jupiter': SUN_SQUARE_JUPITER,
   'sun-trine-jupiter': SUN_TRINE_JUPITER,
+  'sun-opposite-jupiter': SUN_OPPOSITE_JUPITER,
   'sun-conjunct-saturn': SUN_CONJUNCT_SATURN,
   'sun-sextile-saturn': SUN_SEXTILE_SATURN,
   'sun-square-saturn': SUN_SQUARE_SATURN,
@@ -414,6 +420,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-square-uranus': SUN_SQUARE_URANUS,
   'sun-trine-uranus': SUN_TRINE_URANUS,
   'sun-opposite-uranus': SUN_OPPOSITE_URANUS,
+  'sun-quintile-uranus': SUN_QUINTILE_URANUS,
   'sun-conjunct-neptune': SUN_CONJUNCT_NEPTUNE,
   'sun-sextile-neptune': SUN_SEXTILE_NEPTUNE,
   'sun-square-neptune': SUN_SQUARE_NEPTUNE,
@@ -545,11 +552,13 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-conjunct-chiron': VENUS_CONJUNCT_CHIRON,
   'venus-sextile-chiron': VENUS_SEXTILE_CHIRON,
   'venus-square-chiron': VENUS_SQUARE_CHIRON,
+  'venus-trine-chiron': VENUS_TRINE_CHIRON,
   'venus-conjunct-ascendant': VENUS_CONJUNCT_ASCENDANT,
   'venus-sextile-ascendant': VENUS_SEXTILE_ASCENDANT,
   'venus-square-ascendant': VENUS_SQUARE_ASCENDANT,
   'venus-trine-ascendant': VENUS_TRINE_ASCENDANT,
   'venus-opposite-ascendant': VENUS_OPPOSITE_ASCENDANT,
+  'venus-quintile-ascendant': VENUS_QUINTILE_ASCENDANT,
   'mars-conjunct-jupiter': MARS_CONJUNCT_JUPITER,
   'mars-sextile-jupiter': MARS_SEXTILE_JUPITER,
   'mars-square-jupiter': MARS_SQUARE_JUPITER,
@@ -593,6 +602,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'jupiter-conjunct-pluto': JUPITER_CONJUNCT_PLUTO,
   'jupiter-sextile-pluto': JUPITER_SEXTILE_PLUTO,
   'jupiter-square-pluto': JUPITER_SQUARE_PLUTO,
+  'jupiter-trine-pluto': JUPITER_TRINE_PLUTO,
   'saturn-conjunct-neptune': SATURN_CONJUNCT_NEPTUNE,
   'saturn-sextile-neptune': SATURN_SEXTILE_NEPTUNE,
   'saturn-square-neptune': SATURN_SQUARE_NEPTUNE,
