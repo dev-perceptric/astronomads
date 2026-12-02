@@ -150,7 +150,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     },
     {
       q: 'How common is it, what orb counts, and do we need birth times?',
-      a: `On our charts, Venus square Mars counts within 6 degrees, so from 84 to 96 degrees apart. Roughly 1 pair in 15 has it one way round. Inside one birth chart, about 7 in 100 people have Venus square Mars. Both planets move about a degree a day or less, so birth dates usually settle it. A birth time helps only near a sign line or the edge of the orb.`,
+      a: `On our charts, Venus square Mars counts within 6 degrees, so from 84 to 96 degrees apart. Roughly 1 pair in 15 has it one way round. In single birth charts the figure is about 7 in 100 people. Both planets move about a degree a day or less, so birth dates usually settle it. A birth time helps only near a sign line or the edge of the orb.`,
     },
   ],
 };

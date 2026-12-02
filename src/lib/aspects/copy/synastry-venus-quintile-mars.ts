@@ -16,7 +16,7 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
     `A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within only 2 degrees of exact, so it has to be close. It belongs to the fifth harmonic, the family of angles tied to the number five and the star with five points. Astrologers link it to talent and personal style. Unlike the big aspects, it has little to do with elements. It is about craft, and it shows itself through practice more than through first impressions.`,
     `Between two charts, Venus quintile Mars makes the attraction itself creative. The Mars person courts with invention, and the Venus person answers with style. Instead of roses, a first gift might be a map drawn by hand to a secret picnic spot. Over time the two play like a pair of jazz musicians trading solos, each phrase answering the last and adding something new. Their love has a signature, something other people recognize as theirs.`,
     `The quintile carries a developed side and an undeveloped side, and most couples show some of each, often in the same week. On Saturday a pair might spend hours building a birthday surprise together, laughing the whole time. By Wednesday the same pair might bicker over whose idea was better, or drift because nothing new is on the table. The mix shifts with age, with stress, with the people around them and with the effort both put in. Undeveloped is a starting point, never a verdict.`,
-    `This aspect is subtle. Many couples feel it less as a force and more as a flavor: a playful, inventive tone to the way they flirt and plan. It grows with use. A pair who cook, write, build or perform together tend to feel it more each year. A pair who never make anything side by side may barely notice it. Inside one birth chart, Venus quintile Mars shows up in about 2 in 100 people.`,
+    `This aspect is subtle. Many couples feel it less as a force and more as a flavor: a playful, inventive tone to the way they flirt and plan. It grows with use. A pair who cook, write, build or perform together tend to feel it more each year. A pair who never make anything side by side may barely notice it. The Astronomads engine finds Venus quintile Mars in about 2 in 100 single birth charts.`,
   ],
   quote: `Your Venus hums a line, their Mars answers it, and over the years the two of you write a whole song.`,
   best: {
@@ -63,7 +63,7 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      `The undeveloped quintile leaves its talent sitting on a shelf. The pair feel a spark, yet nothing much gets made. Two people who once dreamed about opening a tiny bakery together still talk about it at every dinner, ten years on. The recipes are scribbled in a notebook. The sign was sketched once on a napkin. The gift is real, and it waits.`,
+      `The undeveloped quintile leaves its talent sitting on a shelf. The pair feel a spark, yet nothing much gets made. A couple who once dreamed about opening a tiny bakery together still talk about it at every dinner, ten years on. The recipes are scribbled in a notebook. The sign was sketched once on a napkin. The gift is real, and it waits.`,
       `Cleverness can also replace closeness. The undeveloped pair may flirt through games and wit, always performing for each other, never quite relaxing. Every date has to be special, and plain evenings feel like failure. The effort to impress can crowd out simple warmth, like holding hands on a walk with no plan at all. Some of the best evenings involve no surprise of any kind.`,
       `Most couples with this quintile show both sides, often in the same week. A wonderful creative weekend can sit next to a few dull days where neither has an idea worth sharing. The mix shifts with age, with stress and with the effort each person puts in. Nothing here is fixed. The talent wakes up as soon as the two start making something again.`,
     ],
@@ -83,7 +83,7 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
       `In families, the undeveloped quintile can show up as a parent who pushes a child's talent too hard. A father with Mars quintile his son's Venus might insist on daily violin practice, turning a shared love into a battle. The son quits at sixteen. Years later, playing together again for fun at a family wedding, they find the old joy waiting.`,
     ],
     conflict: [
-      `Fights in the undeveloped form often center on taste and control. Two people redecorating a living room argue for a month about one shade of green. The Venus person insists on the softer tone and the Mars person on the bolder one. Underneath, each feels the other dismisses their eye. The paint matters less than the respect. Saying I trust your eye ends the standoff.`,
+      `Fights in the undeveloped form often center on taste and control. A pair redecorating a living room argue for a month about one shade of green. The Venus person insists on the softer tone and the Mars person on the bolder one. Underneath, each feels the other dismisses their eye. The paint matters less than the respect. Saying I trust your eye ends the standoff.`,
       `Criticism can sting here. The quintile links love and craft, so a comment about a project can feel like a comment about the person. When the Venus person says the dinner was a bit salty, the Mars person hears that they failed. Learning to separate the work from the worker makes a big difference. One couple made it a running joke: each meal gets two scores, one for the dish and one for the cook, and the cook always gets a ten.`,
       `Some couples avoid conflict by avoiding projects. They stop making things together because they fear the fights that come with it. That keeps the peace and loses the spark. A better path is clear roles, like one person leads the design and the other leads the build, with a promise to praise before critiquing. A pair redoing a bathroom might agree that the Venus person picks the tiles and the Mars person lays them, and that every complaint arrives after one honest compliment.`,
     ],
@@ -145,7 +145,7 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
     },
     {
       q: 'How common is it, and why is the orb so small?',
-      a: `On our charts, a quintile counts within 2 degrees, so from 70 to 74 degrees apart. About 1 pair in 45 has it one way round. Inside one birth chart, about 2 in 100 people have Venus quintile Mars. Minor aspects get small orbs because their effect is subtle and fades quickly as the angle widens.`,
+      a: `On our charts, a quintile counts within 2 degrees, so from 70 to 74 degrees apart. About 1 pair in 45 has it one way round. Within one person's chart, the figure is about 2 in 100. Minor aspects get small orbs because their effect is subtle and fades quickly as the angle widens.`,
     },
     {
       q: 'Do we need birth times to check it?',

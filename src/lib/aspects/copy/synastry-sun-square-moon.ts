@@ -73,7 +73,7 @@ export const SYNASTRY_SUN_SQUARE_MOON: AspectCopy = {
       conflict: "The same argument on repeat, louder each time.",
     },
     attraction: [
-      "In romance, the undeveloped square can feel like a seesaw. One week the pair feels wildly drawn together, and the next they can barely stand to share a room. The Moon person wants closeness when the Sun person wants space, and the timing never lines up. Passion runs high and so does exhaustion. Both start to wonder if love is supposed to feel this tiring.",
+      "In romance, the undeveloped square can feel like a light switch flicked on and off. One week the pair feels wildly drawn together, and the next they can barely stand to share a room. The Moon person wants closeness when the Sun person wants space, and the timing never lines up. Passion runs high and so does exhaustion. Both start to wonder if love is supposed to feel this tiring.",
       "Hurt can creep into the bedroom too. The Sun person may push for what they want without reading the mood. The Moon person may withdraw affection as a way to make a point. Neither feels truly wanted. A plain conversation about what each needs to feel close, held at a calm moment instead of in bed, helps more than any grand gesture.",
       "Jealousy and insecurity can flare. The Moon person sees the Sun person laughing with a coworker and feels a stab of fear. The Sun person sees the Moon person's sulk and feels controlled. Both are scared of the same thing: losing the other. Naming that fear out loud, without blame, often softens it a great deal.",
     ],

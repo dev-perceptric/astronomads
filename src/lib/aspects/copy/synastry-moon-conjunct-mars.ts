@@ -54,12 +54,12 @@ export const SYNASTRY_MOON_CONJUNCT_MARS: AspectCopy = {
     forA: [
       "For the Moon person, this contact feels like being held by someone strong. Your feelings get a response, often right away. At the vet with a sick dog, you go blank with worry, and the Mars person asks the hard questions about cost and options while you stroke the dog's ears. You feel looked after without having to ask. That is a rare feeling, and it sinks in deep.",
       "You also feel awake. Old moods that sat still for years start to move. The Mars person may push you to say what you feel, or to finally answer a bossy aunt at a holiday dinner. When you do, your voice shakes, and the Mars person grins at you across the table. It can feel bracing, like jumping into a cold lake. You come out warmer than you went in.",
-      "Over time you learn that your needs are worth acting on. You start to ask for things directly, and you notice that asking works. Even if the bond changes shape one day, the bravery you grew in these years tends to stay. Some of that nerve stays with you, like a coat you keep wearing long after the gift was given.",
+      "Over time you learn that your needs are worth acting on. You start to ask for things directly, and you notice that asking works. A request for a quiet birthday, said plainly, gets you exactly that. Even if the bond changes shape one day, some of that nerve stays with you, like a coat you keep wearing long after the gift was given.",
     ],
     forB: [
       "For the Mars person, the Moon person feels like home base. You have a reason to fight and a place to rest afterward. After a rough shift, you walk in and drop your keys in the bowl, and the Moon person reads the whole day from that sound. 'Sit. I will heat something up.' Your drive starts to work for someone you love, and that makes the hard days feel worth it.",
       "You also feel deeply felt. Most people react to what you do. The Moon person reacts to why you do it. When you snap at a delivery driver, they ask later if you are scared about money, and they are right. That can feel exposed at first, as if someone has seen behind your armor. Then it feels like relief. You no longer have to carry every worry as anger.",
-      "Slowly you learn to read your own moods through their face. You start to pause before you act, because you can see how the act will land. That small pause makes you stronger, since your moves begin to hit their mark. You may notice you got gentler without getting any softer. They kept their fire and gained a better aim.",
+      "Slowly you learn to read your own moods through their face. You start to pause before you act, because you can see how the act will land. That small pause makes you stronger, since your moves begin to hit their mark. You may notice you got gentler without getting any softer. You keep your fire and gain a better aim.",
     ],
   },
   strained: {
