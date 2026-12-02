@@ -93,7 +93,13 @@ export function checkReport(product: ReportKey, text: string, brief: string): st
         issues.push(`Banned word or mark in: "${s.slice(0, 220)}"`);
         if (issues.length > 60) return issues;
       }
+  // A pair is known when the data says "Mars in Leo", or names the planet and the sign on one line (tables).
   const known = pairs(brief);
+  for (const line of brief.split('\n')) {
+    const pts = line.match(new RegExp(`\\b(${POINTS})\\b`, 'g'));
+    const sgs = line.match(new RegExp(`\\b(${SIGNS})\\b`, 'g'));
+    if (pts && sgs) for (const p of pts) for (const s of sgs) (known.get(p) ?? known.set(p, new Set()).get(p)!).add(s);
+  }
   for (const [point, signs] of pairs(body)) {
     const ok = known.get(point);
     if (ok) for (const s of signs) if (!ok.has(s)) issues.push(`The report says "${point} in ${s}", but the chart data has ${point} in ${[...ok].join(' or ')}.`);
