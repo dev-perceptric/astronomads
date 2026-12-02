@@ -14,8 +14,8 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
   },
   description: [
     'Saturn is your inner builder. It likes routines, ledgers, deadlines and things that last. It teaches through time, often by making you wait or repeat a thing until it holds. Uranus is your inner alarm clock. It rings at odd hours with a new idea, an urge to quit something stale, or a sudden interest in a tool nobody else has tried. Saturn guards the old. Uranus pushes for the next version.',
-    'A sextile is a 60 degree angle, a sixth of the circle. Our charts count it within 4 degrees. Its nature is opportunity: easy help that pays off when you use it. Think of a side door left on the latch. Nothing forces you through it, and if you try the handle, it swings open onto a shorter road. For these two planets, that door leads to change you can build on, the kind that keeps working after the excitement fades.',
-    'Because both planets move slowly, whole groups share this aspect. The engine dates recent waves to 1934 to 1936, 1947 to 1949, 1979 and 1980, 1995 to 1997, and 2025 into early 2026. The 1995 to 1997 children watched the home internet go from a squealing modem to always on, and they learned to add new tools to old habits without much fuss. Each wave carries a talent for steady upgrades. Your houses and ties to personal planets make it your own.',
+    'A sextile is a 60 degree angle, a sixth of the circle. On our charts it needs to fall within 4 degrees of exact. Its nature is opportunity: easy help that pays off when you use it. Think of a side door left on the latch. Nothing forces you through it, and if you try the handle, it swings open onto a shorter road. For these two planets, that door leads to change you can build on, the kind that keeps working after the excitement fades.',
+    'Because both planets move slowly, whole groups share this aspect. Our engine finds it in 1934 to 1936, 1947 to 1949, 1979 and 1980, 1995 to 1997, and again from 2025 into early 2026. The 1995 to 1997 children watched the home internet go from a squealing modem to always on, and they learned to add new tools to old habits without much fuss. Each wave carries a talent for steady upgrades. Your houses and ties to personal planets make it your own.',
     'In one life, this sextile works like a good pair of hands in a busy kitchen. A line cook with it might notice that the walk in fridge loses a tray of herbs each week, try a new labeling system on a slow Tuesday, and see it adopted by every shift within a month. Nobody calls it a revolution. It simply works, and it keeps working. That is the signature of this aspect: change that slips in and stays.',
     'Every trait on this page, developed or undeveloped, belongs to one and the same aspect. Most people who have it live a bit of both, often inside one week. On Tuesday you act on a good idea at once. By Friday three good chances sit unopened in your inbox. Which side leads depends on your age, how stressed you are, who you spend time with and how much effort you give it. Undeveloped is where you start, never a verdict, and with a sextile the step across is often small.',
   ],
@@ -79,7 +79,7 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
       'Another trap is starting many small upgrades and finishing few. You sign up for a certificate course, do half, then sign up for another. Each one looked like a good door. Picking one and seeing it through is what turns the sextile\'s chances into real results. Saturn needs the finish line as much as Uranus needs the start.',
     ],
     money: [
-      'With money, the undeveloped sextile can mean sound habits with no fresh thinking. Savings sit in an account that pays almost nothing for years because moving them never feels urgent. You hear of a better plan and mean to look into it. The money stays put, and the chance passes.',
+      'With money, the undeveloped sextile can mean sound habits with no fresh thinking. Savings sit in an account that pays almost nothing for years because moving them never feels urgent. You hear of a better plan and mean to look into it. The money stays put, and the chance passes. A bus mechanic might keep her savings in the same account her parents opened for her at sixteen, earning almost nothing, simply because the bank form looks long.',
       'You might also have a skill that could earn extra income and leave it unused. A talent for fixing bikes, editing photos or baking bread stays a hobby because selling it feels awkward. A small first step, like one post offering the service to neighbors, could open a door you have been staring at for years.',
       'The opposite pattern can show too: a burst of interest in a new money idea that fades before you act. You read about it late into the night, then lose interest in a week. Write down one money change each season and give yourself a date to make it. Small, finished changes are where this sextile pays off.',
     ],
@@ -89,9 +89,9 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
       'Some people with this aspect feel a quiet fear of looking foolish. Trying a new way might fail in front of others, so they stick with what they know. That fear fades fast once you try a few small things and see that most of them work. Confidence here grows through action far more than through thinking.',
     ],
     actions: [
-      'In action, the undeveloped sextile tends to wait. You know the next step and you put it off. A bag of tulip bulbs sits in the shed past planting season. A guitar gathers dust after three lessons. None of this is laziness. It is a habit of letting ease lull you into delay.',
+      'In action, the undeveloped sextile tends to wait. You know the next step and you put it off. A bag of tulip bulbs sits in the shed past planting season. A guitar gathers dust after three lessons. None of this is laziness. It is a habit of letting ease lull you into delay. Because nothing bad happens when you wait, waiting starts to feel safe, and the gift sits on the shelf beside the bulbs.',
       'You may also act only when pushed. A deadline, a crisis or a nagging friend gets you moving, and then you do good work. Without that push, the same skills sit unused. Building your own small deadlines, like telling a friend you will finish a project by the end of the month, can supply the push from inside.',
-      'Sometimes you take the easy part of a chance and skip the hard part. You download the new app and never set it up. You join the club and never go to a meeting. The sextile pays out only after a little effort. Ten minutes of real follow through can be the difference.',
+      'Sometimes you take the easy part of a chance and skip the hard part. You download the new app and never set it up. You join the club and never go to a meeting. The sextile pays out only after a little effort. Ten minutes of real follow through can be the difference. Open the app tonight, set up the first screen, and let tomorrow handle the rest.',
     ],
   },
   growth: [
@@ -113,7 +113,7 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'How common is Saturn sextile Uranus?',
-      a: 'Roughly 1 person in 22 has it. Our engine checked every birth date from 1900 to 2025 and found the sextile within 4 degrees on about 4.5 percent of them. Recent waves were born from 1934 to 1936, 1947 to 1949, in 1979 and 1980, from 1995 to 1997, and in 2025 and early 2026. The next comes from 2038 to 2040.',
+      a: 'Roughly 1 person in 22 has it. Our engine checked every birth date from 1900 to 2025 and found the sextile within 4 degrees on about 4.5 percent of them. The babies of 2025 and early 2026 are the latest to carry it, and the next group arrives from 2038 to 2040.',
     },
     {
       q: 'Is Saturn sextile Uranus good or bad?',
@@ -140,8 +140,8 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
       a: 'It often does, because the gift grows through use. Young people with it may let chances pass without noticing. With experience, they learn to spot the open doors and act faster. By midlife, many have built a career or a home life on a long chain of small, smart changes.',
     },
     {
-      q: 'Do I need my birth time for Saturn sextile Uranus?',
-      a: 'Your birth date is enough to know if you have it, since both planets move slowly. Your birth time shows which houses the two planets fall in, which tells you where the chances show up: work, home, friends or money. It also shows any tie to your Ascendant or Midheaven.',
+      q: 'Does my birth time matter for Saturn sextile Uranus?',
+      a: 'A birth date alone tells you whether the sextile is there, because these two planets crawl. The time shows which houses the two planets fall in, which tells you where the chances show up: work, home, friends or money. It also shows any tie to your Ascendant or Midheaven.',
     },
   ],
 };

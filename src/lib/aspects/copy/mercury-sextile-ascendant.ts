@@ -16,7 +16,7 @@ export const MERCURY_SEXTILE_ASCENDANT: AspectCopy = {
     'Mercury is the planet of the working mind. It covers how you notice things, how you put them into words and how you pass them along. It rules speech, letters, messages, reading, short trips and the people you see every day, from a brother to the person behind the deli counter. Mercury rules Gemini and Virgo. It is quick and flexible, and it takes on the color of the sign it sits in, the way water takes the shape of a glass.',
     'The Ascendant is the degree that was rising on the eastern horizon at your birth. It shapes your body, your pace and the first impression you make before anyone knows your name. A sextile is an angle of 60 degrees, used within 4 degrees on our charts. It is the aspect of opportunity. It links signs whose elements get along, fire with air or earth with water, and it offers easy help. That help pays off once you reach for it, and it can sit idle for years if you never do.',
     'With Mercury sextile your Ascendant, your thinking and your manner work as a good team. Mercury usually sits near the 3rd house, where it shapes daily talk, errands and learning, or near the 11th, where it shapes friendships and groups. Either way, a short chat can turn into a lead, an invitation or a new friend. A man waiting for his bike to be fixed mentions his long commute and leaves with an invitation to a Saturday riding club.',
-    'This page shows a developed side and an undeveloped side, yet the same sextile carries both sets of traits. Most people show some of each, often in the same week. You might send a bright, timely message to an old colleague on Monday and then let a perfect chance to speak slide by on Thursday. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. This aspect rewards use more than almost any other.',
+    'Below, the sextile is described twice, once developed and once undeveloped. Both portraits belong to the same aspect, and most people show some of each, often in the same week. You might send a bright, timely message to an old colleague on Monday and then let a perfect chance to speak slide by on Thursday. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. This aspect rewards use more than almost any other.',
   ],
   quote: 'A sextile is a door left ajar; Mercury sextile Ascendant opens it with a sentence.',
   best: {
@@ -119,8 +119,8 @@ export const MERCURY_SEXTILE_ASCENDANT: AspectCopy = {
       a: 'It is a helpful aspect, though a gentle one. It gives you easy, friendly speech and a knack for turning chats into chances. The catch is that it never forces anything. Used, it brings jobs, friends and good deals. Ignored, it leaves you with ideas in a drawer and chances you watched go by.',
     },
     {
-      q: 'Can I have both the developed and the undeveloped traits?',
-      a: 'Yes, and most people do. The same sextile carries both sets of traits, and you may show each in the same week: a perfect follow up note on Tuesday, a missed chance to speak on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do I speak up easily some days and freeze on others?',
+      a: 'Because one sextile holds both the developed and the undeveloped traits, and most people show some of each, often in the same week: a perfect follow up note on Tuesday, a missed chance to speak on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Is Mercury sextile Ascendant a strong aspect?',

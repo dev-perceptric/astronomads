@@ -59,7 +59,7 @@ export const JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'Left undeveloped, this bi-quintile feels like a gift that never arrives. You sense you have something to offer and you cannot see what it is. A thirty year old might watch friends with flashier talents race ahead, feeling stuck and ordinary. The gift is there. It simply needs more years and more reflection than she has given it yet.',
+      'Left undeveloped, this bi-quintile feels like a gift that never arrives. You sense you have something to offer and you cannot see what it is. A woman of thirty might watch friends with flashier talents race ahead, feeling stuck and ordinary. The gift is there. It simply needs more years and more reflection than she has given it yet.',
       'Impatience can make it worse. Because the talent works slowly, you may give up on it, or try to force it into a faster shape. Someone might quit a counseling program at twenty three because he feels too young to help anyone, then wonder at fifty what would have happened if he had stayed. Timing is part of this aspect. Starting early still helps.',
       'A cool distance is the other undeveloped shape. You see the big picture so clearly that you stand back from the messy middle. People feel judged or kept at arm\'s length. A wide orb can make the gift harder to reach, and stress can push you further into detachment. A retired professor who answers every family question with a lecture may wonder why the grandkids drift off. Warmth is the missing piece, and it can be practiced.',
     ],

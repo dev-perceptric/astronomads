@@ -17,7 +17,7 @@ export const MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     'The Ascendant is the degree rising in the east at your birth. It is the outer layer of a chart, the look and manner a stranger notices first: your posture, your pace, the expression your face settles into while you wait for a bus. Because it changes so quickly, it is the most personal point in a chart. Two babies born in the same hospital an hour apart can have very different rising signs and very different first impressions.',
     'A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts within 2 degrees, so it is tight and specific. Astrologers link the number five with creativity, form and personal style. A quintile shows a talent you build by working at it, more like a craft than a blessing. It is the nature of this aspect to reward the hours you put in, the way a pianist\'s hands grow surer with every scale.',
     'With Mercury quintile the Ascendant, your mind lends your outer manner a sense of design. You care how a sentence sounds, how a story is paced and how a gesture lands. People may say you have a way with words, or that you could make a grocery list sound interesting. The gift rarely appears fully formed in childhood. It shows up as a knack, then grows into real skill, often in a craft that joins mind and hand.',
-    'This page describes a developed side and an undeveloped side, yet the same quintile carries both sets of traits. Most people with it show some of each, often in the same week: a beautifully worded card for a friend on Monday, an hour lost fussing over one sentence on Wednesday. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Of all the aspects, quintiles respond most clearly to practice.',
+    'The developed and undeveloped portraits that follow describe one quintile, and one person usually wears both. Most people with it show some of each, often in the same week: a beautifully worded card for a friend on Monday, an hour lost fussing over one sentence on Wednesday. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Of all the aspects, quintiles respond most clearly to practice.',
   ],
   quote: 'With Mercury quintile Ascendant, the way you say it becomes part of what you say.',
   best: {
@@ -119,8 +119,8 @@ export const MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
       a: 'It is a gift, though a subtle one that needs work. Developed, it gives a memorable style, good timing and skilled hands. Undeveloped, it can bring fussiness, polishing without finishing or a talent left unused. The aspect rewards practice more than almost any other.',
     },
     {
-      q: 'Can I show both the developed and undeveloped traits?',
-      a: 'Yes, most people do. The same quintile carries both sets of traits, and you may show each in the same week: a perfectly phrased toast one day, an hour stuck on one email the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why does my style shine one day and stall the next?',
+      a: 'A single quintile holds both the developed and the undeveloped traits, and most people with it show some of each, often within one week: a perfectly phrased toast one day, an hour stuck on one email the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Is Mercury quintile Ascendant a strong aspect?',

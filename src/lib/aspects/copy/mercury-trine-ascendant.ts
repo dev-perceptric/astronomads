@@ -16,7 +16,7 @@ export const MERCURY_TRINE_ASCENDANT: AspectCopy = {
     'Mercury is the planet of the thinking, talking mind. It shapes how you learn, how you speak, how you write and how you handle the small traffic of a day: texts, forms, directions and chats in line at the bank. Mercury rules Gemini and Virgo, and in Virgo it is also exalted. It changes color with its sign. In fire it is bold, in earth it is practical, in air it is quick and in water it is tender.',
     'The Ascendant is the degree that was climbing over the eastern horizon when you were born. It shapes your body, your pace and the impression you leave before a word is spoken. A trine is an angle of 120 degrees, used within 6 degrees on our charts. It is the aspect of flow. Two points in a trine usually sit in signs of the same element, so they understand each other without effort. What flows needs no push, and that is both the blessing and the catch.',
     'With Mercury trine your Ascendant, your mind and your manner agree. Your face looks like it believes what your mouth is saying, so people trust you sooner. Mercury usually sits around the 5th house, where talk turns playful and creative, or the 9th house, where it reaches toward travel, study and big questions. Either way, ideas leave you without friction. A tour boat guide with this trine can point out herons, old warehouses and the best ice cream stand on the river in one easy breath, and the passengers feel like they are out with a friend.',
-    'This page sets out a developed side and an undeveloped side, but the same trine carries both sets of traits. Most people with it show some of each, often in the same week. You might give a warm, clear talk at a club meeting on Tuesday, then wing an important report on Thursday because winging it usually works. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Trines grow most when you choose to put them to work.',
+    'Further down, the trine appears in two forms, developed and undeveloped, and one person can hold both. Most people with this trine show some of each, often in the same week. You might give a warm, clear talk at a club meeting on Tuesday, then wing an important report on Thursday because winging it usually works. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Trines grow most when you choose to put them to work.',
   ],
   quote: 'Mercury trine Ascendant gives you a fine voice; practice decides what it sings.',
   best: {
@@ -121,8 +121,8 @@ export const MERCURY_TRINE_ASCENDANT: AspectCopy = {
       a: 'It is one of the easier aspects to have. It gives clear speech, quick learning and a manner people trust. The only catch is that ease can turn into coasting. Developed, it makes a fine teacher, writer or guide. Undeveloped, it leaves talent sitting in the closet.',
     },
     {
-      q: 'Can I show both the developed and undeveloped sides?',
-      a: 'Yes, nearly everyone does. The same trine carries both sets of traits, and you may show each in the same week: a lovely, clear talk one day and a rushed, last minute job the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Some days the gift works and some days I coast. Why?',
+      a: 'That swing is normal. The same trine carries both the developed and the undeveloped traits, and nearly everyone with it shows each in the same week: a lovely, clear talk one day and a rushed, last minute job the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Which houses does Mercury fall in with this trine?',

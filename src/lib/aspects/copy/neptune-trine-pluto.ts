@@ -13,8 +13,8 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
     strained: ['comfortable beliefs', 'gifts taken for granted', 'drifting through big changes', 'power left unchecked', 'passive faith', 'avoiding the hard look', 'easy escapes', 'depth kept private'],
   },
   description: [
-    'Neptune is the part of life that longs and imagines. It rules art, music, faith, mercy and dreams, and it can also blur facts until a wish looks like a plan. In a chart, Neptune shows where a person softens toward the world and feels part of something larger. It gives grace, and it gives a taste for escape when life feels too hard.',
-    'Pluto is the part of life that ends and renews. It rules power, buried things and the deep changes that clear space for new growth, the way a forest fire opens pine cones. Where Pluto sits, a person meets endings they cannot skip. Neptune melts walls and Pluto rebuilds from the foundation. Each asks for depth, and each can feel heavy without help.',
+    'Neptune is the part of life that longs and imagines. It rules art, music, faith, mercy and dreams, and it can also blur facts until a wish looks like a plan. A strong Neptune makes a person soften toward the world and feel part of something larger. It gives grace, and it gives a taste for escape when life feels too hard.',
+    'Pluto is the part of life that ends and renews. It rules power, buried things and the deep changes that clear space for new growth, the way a forest fire opens pine cones. Its place in a chart shows the endings a person has to walk all the way through. Neptune melts walls and Pluto rebuilds from the foundation. Each asks for depth, and each can feel heavy without help.',
     'A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. It usually joins signs of one element, so both planets share a basic style. Trines bring flow. Their gifts arrive with little friction, which makes them easy to use and just as easy to overlook. Pluto travels an oval path, and near its closest point to the Sun it moves about as fast as Neptune.',
     'That is why the trine of the 1700s held on and off for a whole century, passing through all four elements on the way. The angle between the two planets barely changed for decades. With these two in a trine, dreams and deep change help each other along. Loss turns into new life without a long fight, and imagination finds the strength to last. The next long trine, from 2187 to 2286, will do the same.',
     'The same trine carries both the developed and the undeveloped traits on this page. Most people show some of each, often in the same week, and the mix shifts with age, stress, the people around them and the effort they put in. A woman might comfort a grieving friend with great wisdom one evening and avoid her own grief with a novel the next. Undeveloped is a starting point, never a verdict.',
@@ -70,7 +70,7 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
     },
     love: [
       'Undeveloped love under this trine can drift. Problems get smoothed over because the bond feels deep enough to survive anything. Years pass, and small hurts pile up unspoken. A couple might live side by side for decades, kind and polite, and one day realize they have stopped really talking. The trine made the silence feel peaceful.',
-      'Some people with this aspect also keep their depth private. They feel a great deal and share very little, trusting a partner to sense it. A husband might grieve his brother for a year without saying a word, while his wife wonders why he seems far away. The feelings are deep. The partner simply cannot see them without words.',
+      'Some people with this aspect also keep their depth private. They feel a great deal and share very little, trusting a partner to sense it. A husband might grieve his brother for a year without saying a word, while his wife wonders why he seems far away. The feelings are deep. Without words, the partner has no way to see them.',
       'The way back is to bring the depth to the surface on purpose. Pick a regular time, such as a Sunday walk, to talk about what each of you is feeling and wanting. Ask one real question each week. The trine makes these talks easier than most people expect, once the habit begins.',
     ],
     career: [
@@ -85,7 +85,7 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
     ],
     feelings: [
       'Inside, the undeveloped trine can slide into easy escapes. Feelings flow so smoothly that hard ones get washed away before they are faced. A person might drift into long novels, sweet wine or daydreams whenever a painful memory rises. The relief is real. The memory waits underneath, and it comes back in dreams.',
-      'There can also be a habit of avoiding the hard look. The trine trusts renewal so much that it skips the grief. A woman might move house right after a loss and throw herself into decorating, never pausing to mourn. Months later, a song in a shop makes her sob, and she cannot say why.',
+      'There can also be a habit of avoiding the hard look. The trine trusts renewal so much that it skips the grief. A woman might move house right after a loss and throw herself into decorating, never pausing to mourn. Months later, a song in a shop makes her sob, and she has no idea why.',
       'Feelings this deep deserve a little time. Sit with a hard feeling for ten minutes before reaching for comfort. Write about it, or tell a friend. The trine makes this easier than for most people, since the feeling usually moves once it is seen. Age often brings this lesson naturally, as people learn their losses need honoring.',
     ],
     actions: [
