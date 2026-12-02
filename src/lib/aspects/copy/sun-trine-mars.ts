@@ -72,7 +72,7 @@ export const SUN_TRINE_MARS: AspectCopy = {
       'Some people with this trine also lose interest once a job becomes routine. The energy that made you shine at the start drifts elsewhere. Setting personal goals inside the job, like learning a new skill each quarter, keeps your Mars engaged. Look for work that keeps raising the bar, so the flow always has somewhere new to run.',
     ],
     money: [
-      'With money, the strain is usually comfort that turns into a plateau. You earn enough, so you stop pushing. Years pass, and your income stays flat while your skills grow. Asking for more may feel unnecessary until you look back and see what you left on the table.',
+      'With money, the strain is usually comfort that turns into a plateau. You earn enough, so you stop pushing. Years pass, and your income stays flat while your skills grow. Asking for more may feel unnecessary until you look back and see what you left on the table. A yearly check on what your skills earn elsewhere keeps the plateau honest.',
       'Overconfidence can also cost you. Because things usually work out, you may skip the research on a big purchase or trust a handshake deal that needed a contract. A little caution goes a long way. Read the fine print, even when you feel sure. Your instincts are good, and good instincts still benefit from facts.',
     ],
     feelings: [

@@ -87,7 +87,7 @@ export const SYNASTRY_SUN_CONJUNCT_SATURN: AspectCopy = {
     ],
     forB: [
       "For the Saturn person, strain feels like worry with nowhere to go. You see the risks in the Sun person's plans and feel responsible for them. When they ignore your advice, it stings. You may feel envy too, because they seem to get attention so easily, while you work hard for every bit of respect you have.",
-      "Your way back is to trust them a little more and steer a little less. Praise out loud, even small things. Let them make a mistake and learn from it. Share your own fears plainly. When the Sun person sees the soft heart under your caution, they lean in, and your care finally feels like care to them.",
+      "Trust them a little more and steer a little less. Praise out loud, even small things. Let them make a mistake and learn from it. Share your own fears plainly. When the Sun person sees the soft heart under your caution, they lean in, and your care finally feels like care to them.",
     ],
   },
   growth: [

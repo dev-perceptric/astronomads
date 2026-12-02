@@ -83,11 +83,11 @@ export const SYNASTRY_SUN_TRINE_SATURN: AspectCopy = {
     ],
     forA: [
       "For the Sun person, strain feels like being wrapped in a warm blanket that slowly gets too heavy. You are safe and loved, yet something in you feels sleepy. Bold dreams fade into someday. You may blame yourself for wanting more when you have so much.",
-      "Your way back is to wake your own fire. Take a class or start a project that is fully yours. Bring that energy home and share it. The Saturn person will usually support you once they see how alive it makes you.",
+      "Wake your own fire. Take a class or start a project that is fully yours. Bring that energy home and share it. The Saturn person will usually support you once they see how alive it makes you.",
     ],
     forB: [
       "For the Saturn person, strain feels like doing everything right and still sensing something missing. You keep the house running and the bills paid. Yet the Sun person seems restless. You may feel hurt that your steady love seems to fall short.",
-      "Your way back is to add a little surprise. Plan something new, even small, like a picnic in an odd spot. Ask the Sun person what they dream about and help them chase it. Your support means the most when it lifts their light, and keeping them safe is only part of it.",
+      "A little surprise goes a long way. Plan something new, even small, like a picnic in an odd spot. Ask the Sun person what they dream about and help them chase it. Your support means the most when it lifts their light, and keeping them safe is only part of it.",
     ],
   },
   growth: [

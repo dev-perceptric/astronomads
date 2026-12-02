@@ -83,11 +83,11 @@ export const SYNASTRY_SUN_SQUARE_SATURN: AspectCopy = {
     ],
     forA: [
       "For the Sun person, strain feels like being blocked at every turn. You suggest a trip, and you hear why it is a bad idea. Over time you may start to doubt yourself, or you may rebel just to feel free. Either way, you lose touch with what you truly want.",
-      "Your way back is to stand firm with kindness. Hear the concern, thank them for it, and decide for yourself. Make a plan that answers their main worry. You show maturity, which the Saturn person respects, and you keep your light, which you need.",
+      "Standing firm with kindness works best. Hear the concern, thank them for it, and decide for yourself. Make a plan that answers their main worry. You show maturity, which the Saturn person respects, and you keep your light, which you need.",
     ],
     forB: [
       "For the Saturn person, strain feels like watching someone you care about walk toward a cliff. Your warnings go unheard. You may feel disrespected. Their ease in a crowd may also stir up an old feeling that you have to earn your place, while they seem to be handed theirs.",
-      "Your way back is to trade some control for trust. Pick the one or two risks that truly matter and let the rest go. Say what you fear plainly, without a lecture. Praise them often, and mean it. When the Sun person feels backed, they listen to your warnings far more.",
+      "Trading some control for trust helps most. Pick the one or two risks that truly matter and let the rest go. Say what you fear plainly, without a lecture. Praise them often, and mean it. When the Sun person feels backed, they listen to your warnings far more.",
     ],
   },
   growth: [

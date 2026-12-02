@@ -83,11 +83,11 @@ export const SYNASTRY_SUN_SEXTILE_SATURN: AspectCopy = {
     ],
     forA: [
       "For the Sun person, strain can feel like being managed. The Saturn person's tips start to sound like corrections. You may tune them out, even when they are right. Or you may lean on them so much that you lose faith in your own judgment. Both leave you feeling a bit smaller than you want to be.",
-      "Your way back is to use the help on your own terms. Ask for advice when you want it, and say thanks when it works. Then make the choice yourself. The Saturn person respects someone who takes ownership, and you will feel your own strength return as you do.",
+      "Use the help on your own terms. Ask for advice when you want it, and say thanks when it works. Then make the choice yourself. The Saturn person respects someone who takes ownership, and you will feel your own strength return as you do.",
     ],
     forB: [
       "For the Saturn person, strain feels like being underused or overused. Your advice gets ignored, or you become the default fixer of every problem. You may feel taken for granted. You might pull back and stop offering, which leaves the bond cooler than either of you wants.",
-      "Your way back is to say what you need. Tell the Sun person you love to help and also need help in return, maybe with fun, maybe with feelings. Let them cheer you on for once. The sextile works both ways, and the Sun person has more to give you than you may think to ask for.",
+      "Say what you need. Tell the Sun person you love to help and also need help in return, maybe with fun, maybe with feelings. Let them cheer you on for once. The sextile works both ways, and the Sun person has more to give you than you may think to ask for.",
     ],
   },
   growth: [
