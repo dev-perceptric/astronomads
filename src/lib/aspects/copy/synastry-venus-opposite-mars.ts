@@ -83,7 +83,7 @@ export const SYNASTRY_VENUS_OPPOSITE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being pushed from across the room. The Mars person\'s wants seem loud and demanding, and you may retreat into charm or silence to keep the peace. Inside, you may feel unseen, valued for how you look or what you give and little else.',
-      'Step toward the middle with your own wants. Tell the Mars person what you need in a direct way, the way they would say it. You may be surprised how well they respond to plain speech. Owning a bit of Mars yourself helps restore the balance between you.',
+      'Step toward the middle, carrying your own wants with you. Tell the Mars person what you need in a direct way, the way they would say it. You may be surprised how well they respond to plain speech. Owning a bit of Mars yourself helps restore the balance between you and gives them something solid to answer.',
     ],
     forB: [
       'For the Mars person, strain can feel like reaching for someone who keeps drifting out of reach. The Venus person seems to give warmth and then hold it back. You may push harder, and the harder you push, the further away they seem. Frustration builds, and it can come out as blame.',

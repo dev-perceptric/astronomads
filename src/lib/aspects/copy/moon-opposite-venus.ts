@@ -5,7 +5,7 @@ export const MOON_OPPOSITE_VENUS: AspectCopy = {
   a: 'moon',
   aspect: 'opposition',
   b: 'venus',
-  essence: 'Your needs and your loves face each other across the chart, and you often meet the far side of yourself in the people you choose.',
+  essence: 'Your needs and your loves face each other across the chart, and you meet the far side of yourself in the people you choose.',
   intro:
     'Moon opposite Venus puts your emotional needs and your sense of love on opposite sides of the zodiac. It works like a seesaw. When one end rises, the other drops, until you learn to balance in the middle. People with this aspect often meet one half of the pair in a partner, a friend or a parent. About 4 in 100 people are born with it. The pull can feel tiring at times. It also teaches a rare skill: seeing both sides of a heart, your own included.',
   keywords: {

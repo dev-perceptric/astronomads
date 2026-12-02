@@ -83,7 +83,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being pushed or judged. The Mars person\'s wants may seem to clash with your values, and their style can feel rough. You may shut down to protect yourself, or give in and resent it later. Neither choice leaves you feeling loved, and both make the next evening harder.',
-      'What helps most is naming the kind of attention you do want, in clear and kind words. Then notice when you get it and say so. A simple "I loved that" teaches faster than any complaint. You deserve love that fits you, and the Mars person can learn it.',
+      'What helps most is naming the kind of attention you do want, in clear and kind words. Then notice when you get it and say so. A simple "I loved that" teaches faster than any complaint, and it feels good to say. You deserve love that fits you, and the Mars person can learn it.',
     ],
     forB: [
       'For the Mars person, strain often feels like being turned away. You reach and the Venus person stiffens. You try harder and it gets worse. Frustration builds, and you may go cold or say something sharp to end the tension. Afterward you feel worse, and the Venus person feels further away.',

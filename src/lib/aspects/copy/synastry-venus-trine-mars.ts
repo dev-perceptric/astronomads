@@ -83,11 +83,11 @@ export const SYNASTRY_VENUS_TRINE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being taken for granted. The courting stopped somewhere along the way, and you feel more like furniture than a partner. You may grow resentful without saying so, or pour your affection into friends and pets instead of the person who shares your bed.',
-      'Ask for romance plainly. Tell the Mars person you miss being pursued. Better yet, plan a date yourself and invite them. Most Mars people respond fast to a clear request. They often had no idea the courting had slipped, and they are glad to pick it back up.',
+      'Ask for romance plainly. Tell the Mars person you miss being pursued and you miss the little surprises. Better yet, plan a date yourself and invite them. Most Mars people respond fast to a clear request. They often had no idea the courting had slipped, and they are glad to pick it back up.',
     ],
     forB: [
       'For the Mars person, strain can feel like restless boredom. Things are good, yet your drive has nothing to push against. Your energy may drift into long hours at work or a crush that goes nowhere. Then you may feel guilty for wanting more excitement from a bond that is this kind.',
-      'Point your drive back home. Plan an adventure with the Venus person instead of without them. Court them again, the way you did at the start. Your energy is the spark this trine needs, and it works best when you aim it at the person you chose.',
+      'Point your drive back home, where it does the most good. Plan an adventure with the Venus person instead of without them. Court them again, the way you did at the start. Your energy is the spark this trine needs, and it works best when you aim it at the person you chose.',
     ],
   },
   growth: [
@@ -114,7 +114,7 @@ export const SYNASTRY_VENUS_TRINE_MARS: AspectCopy = {
     },
     {
       q: 'Is it different for the Venus person and the Mars person?',
-      a: 'It is. The Venus person usually feels courted in just the right way, and the Mars person usually feels welcome and confident. Who is a man or a woman makes no difference here. When the trine runs both ways, with each person\'s Venus trine the other\'s Mars, both get to pursue and both get to be pursued.',
+      a: 'It is. The Venus person usually feels courted in just the right way, and the Mars person usually feels welcome and confident. This works the same for couples of any gender. When the trine runs both ways, with each person\'s Venus trine the other\'s Mars, both get to pursue and both get to be pursued.',
     },
     {
       q: 'How does it compare with Venus conjunct or square Mars?',

@@ -87,7 +87,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_MARS: AspectCopy = {
     ],
     forB: [
       'For the Mars person, strain can feel like effort that never quite lands. You try, and the Venus person seems puzzled instead of pleased. You may grow impatient and push harder, or give up and turn your drive elsewhere. Both leave you feeling unsure of where you stand, and a little lonely inside the bond.',
-      'Ask questions and listen closely to the answers. Watch what makes the Venus person light up and do more of it. Accept that this bond moves at its own speed. Your patience is part of the gift, and the payoff for staying the course can be rare and deep.',
+      'Ask questions and listen closely to the answers, even the vague ones. Watch what makes the Venus person light up and do more of it. Accept that this bond moves at its own speed. Your patience is part of the gift, and the payoff for staying the course can be rare and deep.',
     ],
   },
   growth: [

@@ -36,10 +36,10 @@ export const SATURN_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, you shine in roles that link two worlds. A film producer stands between the artist and the studio. A nurse manager stands between patients and hospital rules. You understand what the visionary wants and what the budget allows. Teams lean on you to keep both sides talking when tempers run high.',
-      'Partnerships suit you well. You may do your best work beside a cofounder or close colleague who carries the opposite strength. A practical baker and a dreamy designer might open a small cafe together and make it last ten years, each one covering what the other forgets.',
+      'Partnerships suit you well. You may do your best work beside a cofounder or close colleague who carries the opposite strength. A practical baker and a dreamy designer might open a small cafe together and make it last ten years, each one covering what the other forgets. Credit is shared, and so is the stress.',
     ],
     money: [
-      'With money, you learn balance through experience. Perhaps one parent hoarded and the other spent, and you chose a middle road. You save for a rainy day and also give to the shelter down the street. Your budget keeps a line for dreams beside the line for duty.',
+      'With money, you learn balance through experience. Perhaps one parent hoarded and the other spent, and you chose a middle road. You save for a rainy day and also give to the shelter down the street. Your budget keeps a line for dreams beside the line for duty. Both lines get paid, and that steadies you.',
       'Shared money can go well when roles are clear. You might handle the bills while a partner handles the big plans, or the other way around. Written agreements help a great deal. Many people with this aspect build steady savings over time because they learned to check their hopes and their fears side by side.',
     ],
     feelings: [
@@ -48,14 +48,14 @@ export const SATURN_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     actions: [
       'In action, you work in seasons. A stretch of hard focus, then a stretch of rest, art or retreat. When you honor both, you get a lot done and avoid burnout. A writer with this aspect might keep office hours for nine months, then spend each summer at a lake cabin writing poems.',
-      'You also help others find their balance. You might coach a worn out friend to set limits, or nudge a stuck friend to dream bigger. Because you know both ends from the inside, your advice lands. People leave a talk with you feeling steadier on their feet.',
+      'You also help others find their balance. You might coach a worn out friend to set limits, or nudge a stuck friend to dream bigger. Because you know both ends from the inside, your advice lands. People leave a talk with you feeling steadier on their feet, as if someone had finally handed them both oars.',
     ],
   },
   strained: {
     overview: [
       'Under strain, the opposition becomes a tug of war you lose to one side, then the other. You may work far too hard for months, then collapse into escape. Or you may see the world in harsh terms one week and through rosy glasses the next. The swinging itself wears you out.',
       'Projection is a big theme. You may meet your own Saturn in critical bosses and cold partners, and your own Neptune in people who lie, drift or need saving. It can feel like life keeps sending you judges or lost souls. Some of that is real, and some is a part of you looking for a home.',
-      'Younger people with this aspect may feel it as pressure between a polished image and a hazy ideal. At any age, the way back is to own both ends. Let yourself be practical and dreamy at once, and stop asking others to carry one half of you for you.',
+      'Younger people with this aspect may feel it as pressure between a polished image and a hazy ideal. At any age, the way back is to own both ends. Let yourself be practical and dreamy at once, and stop asking others to carry one half of you for you. A person who holds both ends needs nobody to complete them.',
     ],
     lines: {
       love: 'Partners who disappoint, or roles stuck as rescuer and rescued.',
@@ -65,30 +65,30 @@ export const SATURN_OPPOSITE_NEPTUNE: AspectCopy = {
     love: [
       'In love, you may cast a partner in a single role. They become the cold critic, or the sweet and unreliable dreamer. Then you resent them for being exactly that. A partner may feel they can only ever be half a person around you, frozen in the part you gave them.',
       'Rescue patterns can show up too. You may pour care into someone who drinks, lies or drifts, hoping your steadiness will save them. Or you hope a strong partner will rescue you from your own confusion. Either way, love turns into an uneven trade, and both people end up exhausted.',
-      'The way back is to bring both ends home. Practice being the planner and the dreamer yourself. Invite a partner to try the opposite role now and then. When each person holds a bit of both, the seesaw levels out, and love finally gets to rest.',
+      'The way back is to bring both ends home. Practice being the planner and the dreamer yourself. Invite a partner to try the opposite role now and then. When each person holds a bit of both, the seesaw levels out, and love finally gets to rest. Two whole people make a far easier pair than two halves.',
     ],
     career: [
       'At work, the swing can look like jumping between a safe job you dislike and a dream that falls apart. Two years in an office, then a leap into art, then back again. Each move feels like a rescue from the last one. Over time, the zigzag can stall real growth.',
       'You may also feel trapped between rules and ideals. A nurse who cares deeply and drowns in paperwork, a teacher with a mission and a rigid test calendar. Instead of choosing a side, look for the small spaces where both can live, like five minutes of honest talk tucked inside the routine.',
     ],
     money: [
-      'With money, you may swing between tight control and careless spending. A month of strict budgets, then a splurge on something that promised meaning: a retreat, an online course, a gift that stretched the budget. The guilt that follows starts the strict phase over again.',
-      'Shared money can bring blame. One partner hides spending while the other polices every cent. Write a simple shared plan with room for fun and room for safety. A short, kind money talk once a month keeps both planets calm and both people honest.',
+      'With money, you may swing between tight control and careless spending. A month of strict budgets, then a splurge on something that promised meaning: a retreat, an online course, a gift that stretched the budget. The guilt that follows starts the strict phase over again. A modest monthly fund for meaning, set aside on purpose, breaks that loop.',
+      'Shared money can bring blame. One partner hides spending while the other polices every cent. Write a simple shared plan with room for fun and room for safety. A short, kind money talk once a month keeps both planets calm and both people honest. Make it a coffee date, with the numbers on one page.',
     ],
     feelings: [
-      'Inside, the strain can feel like being pulled apart. One voice says be realistic, and another says let go. You may feel guilty whatever you pick. Some people with this aspect live through cycles of heavy duty followed by lost, foggy sadness, each one a reaction to the other.',
+      'Inside, the strain can feel like being pulled apart. One voice says be realistic, and another says let go. You may feel guilty whatever you pick. Some people with this aspect live through cycles of heavy duty followed by lost, foggy sadness, each one a reaction to the other. Naming the swing as it starts can soften it.',
       'Letdowns in people can pile up. Leaders disappoint you, friends drift off, a partner turns out different from the person you pictured. Grief is natural here. Let it come, then look for one solid good thing to stand on, like the friend who has shown up for you every single time.',
     ],
     actions: [
       'In action, the opposition can lead to all or nothing effort. You run five days in a row, then skip a month. You scrub the whole house, then let it go for weeks. A steady middle pace feels strangely hard to find, and that is the very skill to practice.',
-      'You may also wait for someone else to move: a boss to set the plan, a partner to dream for you. Then you feel let down when they fall short. Take one small step on each side yourself, a practical task and a dreamy one, every day.',
+      'You may also wait for someone else to move: a boss to set the plan, a partner to dream for you. Then you feel let down when they fall short. Take one small step on each side yourself, a practical task and a dreamy one, every day. Fold the laundry, then write one line of a song.',
     ],
   },
   growth: [
-    'The lesson of this opposition is to hold both ends at once. Each week, give time to a practical goal and to something that feeds your spirit. Pay a bill, then play the piano. Balance comes from small daily acts far more than from a grand plan.',
+    'The lesson of this opposition is to hold both ends at once. Each week, give time to a practical goal and to something that feeds your spirit. Pay a bill, then play the piano. Balance comes from small daily acts far more than from a grand plan. A week with both in it feels whole.',
     'Pay attention to what you see in others. When a person seems too cold or too lost, ask how that trait lives in you. It is a gentle practice. It frees the people you love from carrying your half of the seesaw, and it gives you back a missing piece.',
-    'Build bridges where you live and work. You are made to translate between dreamers and realists. Join a local board, or step in to calm a family argument over the holidays. The tension in your chart becomes a gift when it helps other people meet in the middle.',
-    'Over time, this opposition ripens. Many people with it find that midlife brings a new balance. They stop swinging and start standing in the middle, one foot on the shore and one toe in the sea, at ease with both.',
+    'Build bridges where you live and work. You are made to translate between dreamers and realists. Join a local board, or step in to calm a family argument over the holidays. The tension in your chart becomes a gift when it helps other people meet in the middle. Few people can hear both sides the way you do.',
+    'Over time, this opposition ripens. Many people with it find that midlife brings a new balance. They stop swinging and start standing in the middle, one foot on the shore and one toe in the sea, at ease with both. The people around them feel that calm and borrow it. What once felt like a split becomes a wide view.',
   ],
   bySign: [
     'Across Aries and Libra, the opposition pulls between self and partner. Aries wants to act alone and start fresh, while Libra longs for harmony and fairness with another. It formed in 1792 and 1863 and returns around 2115. A person with this axis might face a hard choice between chasing their own art career and backing a spouse\'s dream. The balance comes from building a partnership where both people get a turn to lead.',

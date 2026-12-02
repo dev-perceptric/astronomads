@@ -10,7 +10,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_JUPITER: AspectCopy = {
     'Venus bi-quintile Jupiter in synastry links one person\'s Venus and the other person\'s Jupiter at 144 degrees, two fifths of the circle. Like the quintile, it belongs to the fifth harmonic, the family of aspects tied to talent and style. The bi-quintile is the shyer sibling. Its gift often hides for years, then shows up in a form nobody planned, like a couple who find in their sixties that they make wonderful hosts for a small inn. The Venus person brings grace. The Jupiter person brings vision. Time brings the rest.',
   keywords: {
     best: ['a gift that ripens', 'late blooming talent', 'offbeat shared taste', 'patient warmth', 'surprising teamwork', 'personal rituals', 'second chances', 'the best still ahead'],
-    strained: ['a hidden gift', 'mismatched timing', 'lukewarm fondness', 'gifts that miss', 'impatience', 'drifting apart', 'confusing clashes', 'quiet regret'],
+    strained: ['a hidden gift', 'mismatched timing', 'lukewarm fondness', 'gifts that miss', 'impatience', 'drifting apart', 'confusing clashes', 'late regret'],
   },
   description: [
     'Venus is how we love and what we treasure. It shows the beauty we reach for and the way we soften toward people. Jupiter is how we grow and what we believe. It shows our generosity and our hope that tomorrow holds more. When the two meet in any way, the result leans toward kindness and good things shared.',
