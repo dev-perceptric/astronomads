@@ -44,11 +44,11 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, this square can feel like a strong engine with a rough idle. There is always some tension. On good days, that tension becomes drive. You wake up with a clear sense of what needs fixing and the will to fix it. Small victories feel big, because you know how much effort they took.',
-      'You also have deep respect for pain. When someone tells you they are hurting, you believe them. You know that a smile can hide a lot. That makes you a trusted friend in hard times, the one people call at midnight when they are sure nobody else would understand.',
+      'You also have deep respect for pain. When someone tells you they are hurting, you believe them. You know that a smile can hide a lot. That makes you a trusted friend in hard times, the one people call at midnight when they are sure nobody else would understand or stay on the line.',
     ],
     actions: [
       'In action, you push through. When a goal matters, you train for it, fail at it and train again. A person with this square might learn to swim at forty after a near drowning as a child, taking lessons in a pool full of six year olds and laughing about it. The fear stayed. The skill grew bigger than the fear.',
-      'You also step up in a crisis. When others freeze, you move. You call the ambulance and keep pressure on the wound, then deal with your own shaking hands later. That steadiness under fire comes from years of facing hard things, and others feel safer with you nearby.',
+      'You also step up in a crisis. When others freeze, you move. You call the ambulance and keep pressure on the wound, then deal with your own shaking hands later. That steadiness under fire comes from years of facing hard things, and others feel safer with you nearby when the news is bad.',
     ],
   },
   strained: {
@@ -73,7 +73,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, the strain can feel like constant pressure. You may feel short of money even with a healthy account. Some people with this square take on second jobs or risky projects to prove they can make it, then crash when the stress catches up. The drive is real. So is the cost.',
-      'Try setting a clear finish line. Decide what enough looks like, in real numbers, and write it down. When you reach it, stop and enjoy it before setting the next goal. Money becomes a tool again instead of a test, and the pressure in your chest eases a notch.',
+      'Try setting a clear finish line. Decide what enough looks like, in real numbers, and write it down. When you reach it, stop and enjoy it before setting the next goal. Money becomes a tool again instead of a test, and the pressure you feel in your chest eases a notch or two.',
     ],
     feelings: [
       'Inside, the strain can feel like a tight knot that never fully loosens. Many people with this square carry stress in the body, like a clenched jaw or shoulders that live up near the ears. The tension is old. It started when you first learned to brace against pressure, long before you had words for it.',
@@ -95,7 +95,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     'In mutable signs, the square shows as worry and scattered effort. Gemini, Virgo, Sagittarius and Pisces adapt, and the friction can turn into a mind that spins on old hurts and new duties at once. You may jump between fixes without finishing one. The gift is flexibility under pressure. Picture someone with a learning difference who tried six study methods in college, kept the two that worked, and now coaches students who learn the same way.',
   ],
   outOfSign:
-    'Sometimes Saturn and Chiron square each other by degree from signs of different modes. Picture Saturn at 29 degrees of Leo and Chiron at 1 degree of Sagittarius. They sit 92 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable. This out of sign square is real and still brings friction, though it can feel a little less sharp. Read it through the two signs it touches. Here a Leo hurt around being seen might press against Sagittarius beliefs, like a proud performer who has to rebuild faith in their talent after one cruel review.',
+    'Sometimes Saturn and Chiron square each other by degree from signs of different modes. Picture Saturn at 29 degrees of Leo and Chiron at 1 degree of Sagittarius. They sit 92 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable. This out of sign square is real and still brings friction, though it feels a little less sharp. Read it through the two signs it touches. Here a Leo hurt around being seen might press against Sagittarius beliefs, like a proud performer who must rebuild faith in their talent after one cruel review.',
   faq: [
     {
       q: 'What does Saturn square Chiron mean in a birth chart?',

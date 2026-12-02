@@ -43,7 +43,7 @@ export const SATURN_TRINE_CHIRON: AspectCopy = {
       'You also know what money can fix and what it leaves untouched. You spend on health, time with family and things that last. Flashy purchases hold little appeal. That clear view saves you a lot over a lifetime, and it frees you to give generously when someone you love is in a bind.',
     ],
     feelings: [
-      'Inside, this trine feels like a deep, settled patience. Old hurts still visit, especially on anniversaries or with certain songs. They come and go like weather. You know the clouds will pass, because they always have. That knowledge lets you feel sad without fearing you will drown in it.',
+      'Inside, this trine feels like a deep, settled patience. Old hurts still visit, especially on anniversaries or with certain songs. They come and go like weather. You know the clouds will pass, because they always have. That knowledge lets you feel sad for a while without fearing you will drown in it.',
       'Many people with this aspect also feel an early wisdom, as if they were born a little old. As children, they may have been the calm one in the family. As adults, they grow into that role with ease. The calm is real, though it helps to remember that you are allowed to fall apart sometimes too.',
     ],
     actions: [
