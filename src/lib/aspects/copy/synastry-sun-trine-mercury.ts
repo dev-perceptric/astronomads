@@ -127,7 +127,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     },
     {
       q: 'How close does the trine need to be?',
-      a: 'Our charts count it within 6 degrees of exact, and closer trines feel stronger. Birth dates usually place both planets closely enough, though an exact birth time helps when one planet sits near the edge of a sign or the angle sits near the edge of the orb.',
+      a: 'Our charts count it within 6 degrees of exact, and closer trines feel stronger. Birth dates usually place both planets closely enough. An exact birth time helps when one planet sits near the edge of a sign, or when the angle sits near the edge of the orb.',
     },
   ],
 };

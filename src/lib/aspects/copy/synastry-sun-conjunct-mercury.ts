@@ -120,7 +120,7 @@ export const SYNASTRY_SUN_CONJUNCT_MERCURY: AspectCopy = {
     },
     {
       q: 'Who feels it more, the Sun person or the Mercury person?',
-      a: 'Both feel it, in different ways. The Sun person usually feels understood and encouraged. The Mercury person usually feels clever and useful. If the contact runs both ways, with your Sun on their Mercury and their Sun on your Mercury, the understanding flows in both directions and the two take turns being the one who explains.',
+      a: 'Both feel it, in different ways. The Sun person usually feels understood and encouraged. The Mercury person usually feels clever and useful. Sometimes the contact runs both ways, with your Sun on their Mercury and their Sun on your Mercury. Then the understanding flows in both directions, and the two take turns being the one who explains.',
     },
     {
       q: 'Lots of people have the Sun and Mercury together in their own chart. Is this the same thing?',

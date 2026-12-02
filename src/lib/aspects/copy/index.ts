@@ -323,6 +323,7 @@ import { SATURN_QUINTILE_CHIRON } from './saturn-quintile-chiron';
 import { SATURN_BIQUINTILE_CHIRON } from './saturn-biquintile-chiron';
 import { SATURN_CONJUNCT_ASCENDANT } from './saturn-conjunct-ascendant';
 import { SATURN_SEXTILE_ASCENDANT } from './saturn-sextile-ascendant';
+import { SATURN_SQUARE_ASCENDANT } from './saturn-square-ascendant';
 import { NEPTUNE_CONJUNCT_ASCENDANT } from './neptune-conjunct-ascendant';
 import { NEPTUNE_SEXTILE_ASCENDANT } from './neptune-sextile-ascendant';
 import { NEPTUNE_SQUARE_ASCENDANT } from './neptune-square-ascendant';
@@ -894,6 +895,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-biquintile-chiron': SATURN_BIQUINTILE_CHIRON,
   'saturn-conjunct-ascendant': SATURN_CONJUNCT_ASCENDANT,
   'saturn-sextile-ascendant': SATURN_SEXTILE_ASCENDANT,
+  'saturn-square-ascendant': SATURN_SQUARE_ASCENDANT,
   'neptune-conjunct-ascendant': NEPTUNE_CONJUNCT_ASCENDANT,
   'neptune-sextile-ascendant': NEPTUNE_SEXTILE_ASCENDANT,
   'neptune-square-ascendant': NEPTUNE_SQUARE_ASCENDANT,

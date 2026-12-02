@@ -52,7 +52,7 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
     ],
     forB: [
       'In this pairing, the Mercury person finds a muse. Your mind wakes up around the Sun person. Ideas flow and words come easily. The Sun person gives your skills a stage and a purpose, which makes you want to keep practicing long after a lesson would have ended. Practice stops feeling like a chore and starts feeling like a date.',
-      'You also gain appreciation for your talent. The Sun person admires your cleverness and tells others about it. That recognition feels deeply satisfying. Over time you take your own gifts more seriously, and you may chase creative goals you once kept to yourself, like a novel in a drawer or a song you hummed only in the car. The Sun person wants to hear it.',
+      'You also gain appreciation for your talent. The Sun person admires your cleverness and tells others about it. That recognition feels deeply satisfying. Over time you take your own gifts more seriously. You may chase creative goals you once kept to yourself, like a novel in a drawer or a song you hummed only in the car. The Sun person wants to hear it.',
     ],
   },
   strained: {
@@ -67,7 +67,7 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
     },
     attraction: [
       'In love, the strain can show as wit replacing warmth. The pair trade clever lines and avoid saying anything tender. Romance becomes a show. Each impresses the other, yet neither feels truly close. The Sun person may wonder whether the Mercury person sees them or only their talent. The Mercury person may wonder the same thing.',
-      'Perfectionism can also creep in. A date or a gift has to be original and impressive. The pressure takes the fun away. Simple acts of love, like holding hands on the couch, start to feel too ordinary for this stylish pair, so they happen less, and both miss them without quite knowing why.',
+      'Perfectionism can also creep in. A date or a gift has to be original and impressive. The pressure takes the fun away. Simple acts of love, like holding hands on the couch, start to feel too ordinary for this stylish pair. So they happen less, and both miss them without quite knowing why.',
       'Let love be simple. Some moments need only a hug. Say the plain words: I like you, I missed you. The quintile\'s talent can rest for an evening, and the bond will feel warmer for it. Ordinary affection, given freely, often feeds this pair more than any grand creative gesture.',
     ],
     friendship: [

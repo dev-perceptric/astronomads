@@ -43,7 +43,7 @@ export const SYNASTRY_SUN_BIQUINTILE_MERCURY: AspectCopy = {
       'Making up often involves humor. One person makes an odd joke, and the other laughs despite themselves. Or a long walk turns the talk in a fresh direction. The bi-quintile rewards patience, so giving a disagreement a day to settle often helps more than pushing for an answer before bed.',
     ],
     longRun: [
-      'Over the years, this bi-quintile tends to grow stronger. What began as a curious fit becomes a deep creative partnership. Couples with it often find a shared project in their later years, like restoring an old house or starting a tiny publishing press, that draws on talents they developed side by side over decades.',
+      'Over the years, this bi-quintile tends to grow stronger. What began as a curious fit becomes a deep creative partnership. Couples with it often find a shared project in their later years, like restoring an old house or starting a tiny publishing press. The project draws on talents they developed side by side over decades.',
       'Commitment deepens through patience. The bond rewards those who stay and keep exploring. Many pairs with this aspect say their relationship got better every decade, as each grew into gifts the other had spotted long ago. Looking back, they can trace a line from an early remark to a whole new chapter of life.',
     ],
     forA: [
@@ -76,25 +76,25 @@ export const SYNASTRY_SUN_BIQUINTILE_MERCURY: AspectCopy = {
     ],
     conflict: [
       'Fights under strain come from minds on different tracks. The Mercury person explains something in an unusual way, and the Sun person misunderstands. The Sun person reacts, and the Mercury person feels unheard. The fight ends up less about the issue and more about two styles of thinking that have yet to learn each other.',
-      'Slow down. Repeat back what you heard before answering. Ask for an example when something seems unclear. Over time, the pair learn each other\'s mental language, and the mix ups grow rarer. A shared phrase, like "say it another way," can become a gentle signal both trust.',
+      'Slow down. Repeat back what you heard before answering. Ask for an example when something seems unclear. Over time, the pair learn each other\'s mental language, and the mix ups grow rarer. A shared phrase, like "say it another way," can become a gentle signal both trust. It saves many evenings from going sour.',
     ],
     longRun: [
-      'Years in, the risk is that the gift stays unused. Life gets busy, and the pair never explore what they could build together. They may feel a vague sense of missed promise, like an unopened letter in a drawer that both walk past every day and neither picks up.',
+      'Years in, the risk is that the gift stays unused. Life gets busy, and the pair never explore what they could build together. They may feel a vague sense of missed promise, like an unopened letter in a drawer. Both walk past it every day, and neither picks it up. The longer it waits, the heavier it feels.',
       'Coming back to the bond helps. Later life often brings more time and freedom, and that is when the bi-quintile shines. A retirement project or a long trip can finally let the talent bloom. It is rarely too late for this aspect, which seems to wait patiently for its moment.',
     ],
     forA: [
-      'The strained version can leave the Sun person feeling studied without being understood. The Mercury person seems to see something in you, yet their words come out strange or badly timed. You may feel confused or a bit exposed. Or you may wave off their insights too quickly.',
-      'Give their remarks time. Write down what they say and look at it again in a few months. Some insights take years to make sense. Tell the Mercury person when a comment helped, even long after, so they know their effort mattered and keep offering their odd, useful view.',
+      'The strained version can leave the Sun person feeling studied without being understood. The Mercury person seems to see something in you, yet their words come out strange or badly timed. You may feel confused or a bit exposed. Or you may wave off their insights too quickly, then find yourself thinking about them at odd hours.',
+      'Give their remarks time. Write down what they say and look at it again in a few months. Some insights take years to make sense. Tell the Mercury person when a comment helped, even long after, so they know their effort mattered and keep offering their odd, useful view. One thank you can keep them talking for years.',
     ],
     forB: [
-      'The strained version can leave the Mercury person seeing something clearly and failing to explain it. Your insights about the Sun person get missed or misread. You may feel unheard, or start to doubt your own eye. Or you may stop sharing your unusual ideas altogether.',
-      'Keep sharing, gently and with patience. Find simpler words for complex insights. Choose calm moments to speak. Trust that the Sun person will catch up to your view in time. The bi-quintile is a slow gift, and your patience is part of the talent.',
+      'The strained version can leave the Mercury person seeing something clearly and failing to explain it. Your insights about the Sun person get missed or misread. You may feel unheard, or start to doubt your own eye. Or you may stop sharing your unusual ideas altogether, which leaves both of you poorer.',
+      'Keep sharing, gently and with patience. Find simpler words for complex insights. Choose calm moments to speak. Trust that the Sun person will catch up to your view in time. The bi-quintile is a slow gift, and your patience is part of the talent. Some of your best remarks will land years after you make them.',
     ],
   },
   growth: [
     'Patience is the main practice here. This bond shows its gifts slowly, and the pair must give it time. Stay curious about each other across the years. The talent often blooms later, and the wait makes it sweeter. Think of it as planting a pear tree whose first real fruit arrives in the fifth summer.',
     'Look for the unusual. The bi-quintile works best with odd projects and offbeat ideas. Try a hobby neither of you would normally pick, like learning to bind books or tracking the phases of the Moon from your yard. These detours often reveal the pair\'s true creative strength, the one hiding in plain sight.',
-    'Write things down. The Mercury person\'s insights about the Sun person are easy to forget. A shared journal or a folder of notes keeps them safe. Rereading them years later often shows how much the two have grown, and it can point toward the next step neither saw coming.',
+    'Write things down. The Mercury person\'s insights about the Sun person are easy to forget. A shared journal or a folder of notes keeps them safe. Rereading them years later often shows how much the two have grown, and it can point toward the next step neither saw coming. A page of notes from one autumn can become the plan for the next ten years.',
   ],
   faq: [
     {

@@ -22,7 +22,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
     overview: [
       'The best version of this sextile feels like a good tip from a friend who knows you. The Sun person mentions wanting a new job. The next morning, the Mercury person forwards a listing that fits, with a note about who to email. Help like this arrives without fuss or pressure. It simply makes the next step easy to see.',
       'The exchange feels light and fair. The Mercury person enjoys being useful and gets a warm thank you in return. The Sun person enjoys support that respects their own choices. Nobody feels managed. The tone is that of good neighbors who lend each other ladders and swap news over the fence on a Sunday afternoon.',
-      'This pair also learns well together. A shared class or a shared book becomes a source of long talks and new plans. Each time they turn a conversation into a small action, like signing up for the pottery course they kept mentioning, the bond gets a little stronger and the next idea comes a little easier.',
+      'This pair also learns well together. A shared class or a shared book becomes a source of long talks and new plans. Sometimes they turn a conversation into a small action, like signing up for the pottery course they kept mentioning. Each time, the bond gets a little stronger and the next idea comes a little easier.',
     ],
     lines: {
       attraction: 'A friendly spark that grows through easy talk and small shared plans.',

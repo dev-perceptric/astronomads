@@ -130,7 +130,7 @@ export const SYNASTRY_SUN_OPPOSITE_MERCURY: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see it?',
-      a: 'Usually birth dates are enough. The Sun moves about a degree a day, and Mercury at most about two. Our orb for the opposition is 7 degrees, so a birth time matters most when the angle sits near that edge or a planet sits right at the end of a sign.',
+      a: 'Usually birth dates are enough. The Sun moves about a degree a day, and Mercury at most about two. Our orb for the opposition is 7 degrees. A birth time matters most when the angle sits near that edge, or when a planet sits right at the end of a sign.',
     },
   ],
 };
