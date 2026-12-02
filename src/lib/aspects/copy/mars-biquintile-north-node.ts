@@ -7,7 +7,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'An unusual kind of courage ripens slowly in you, and it tends to carry you toward your growth in the second half of life.',
   intro:
-    'Mars bi-quintile North Node sets your drive 144 degrees from your direction of growth, two fifths of the circle. Like the quintile, it points to talent. This one is subtler and often slower to show. Your way of acting on your future may look odd to others for years, then suddenly make sense, like an apple tree that gives little fruit until its eighth summer and then bends with it. About 2 in 100 people carry this aspect.',
+    'Mars bi-quintile North Node sets your drive 144 degrees from your direction of growth, two fifths of the circle. It is a talent aspect, a cousin of the quintile. This one is subtler and often slower to show. Your way of acting on your future may look odd to others for years, then suddenly make sense, like an apple tree that gives little fruit until its eighth summer and then bends with it. About 2 in 100 people carry this aspect.',
   keywords: {
     best: ['courage that ripens', 'a late bloomer\'s drive', 'odd angles that work', 'patient boldness', 'refined effort', 'a second wind', 'skill that deepens with age', 'growth by an unusual road'],
     strained: ['doubting the slow gift', 'comparing with fast starters', 'quitting before the harvest', 'feeling out of step', 'drive kept hidden', 'odd for its own sake', 'waiting too long', 'restless and unsure why'],
@@ -31,7 +31,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'Partnerships tend to improve with time under this aspect. The early years may hold some fumbling, as you learn how to ask for what you want. Later, you become a skilled partner who knows how to fight fair and how to keep desire alive. Many couples with this pattern say their fifteenth year was better than their first.',
-      'Some people with this bi-quintile find their great love later than friends do. A person might meet the right partner at fifty, at a pottery class, after decades of near misses. That late love often feels worth the wait. You bring a lifetime of learning to it, and you know what you value.',
+      'A number of people with this bi-quintile find their great love later than friends do. A person might meet the right partner at fifty, at a pottery class, after decades of near misses. That late love often feels worth the wait. You bring a lifetime of learning to it, and you know what you value.',
       'You may also show love in unusual ways. Instead of the classic gestures, you do something only your partner would understand, like learning to make their grandmother\'s soup from a stained recipe card. These odd, careful acts of love land deeply. Your partner feels known in a way that few people ever manage.',
     ],
     career: [
@@ -39,7 +39,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'Your approach at work may look unusual. You solve problems from strange angles, and at first people may doubt you. Over time, your results speak. Bosses come to trust the person who sees what others miss. The respect you earn later in a career often runs deeper than early praise ever did.',
     ],
     money: [
-      'With money, this aspect tends to favor slow building. You may earn modestly for years while learning and experimenting. Then, often in your forties or fifties, the pieces come together. A small craft business started on weekends might grow into your main income just as friends start talking about retirement.',
+      'Slow building is the money style here, more tortoise than hare. You may earn modestly for years while learning and experimenting. Then, often in your forties or fifties, the pieces come together. A small craft business started on weekends might grow into your main income just as friends start talking about retirement.',
       'You also tend to make smarter money moves with age. The impulsive buys of youth give way to patient choices. You learn to wait for the right time to buy a house or start a venture. That patience, joined with a late burst of nerve, can lead to a comfortable later life.',
     ],
     feelings: [
@@ -54,7 +54,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   strained: {
     overview: [
       'The trouble with a slow gift is that it can feel like a present you never get to open. Because it develops slowly, you may doubt it exists. Friends move fast and win early. You feel behind. The temptation is to give up on your odd way of doing things and copy someone else. That can cost you the very talent that would carry you forward.',
-      'You may also feel out of step for a long time. Your timing seems off, your methods strange. People question your choices, and you begin to question them too. The way back starts with patience. Looking back, many with this aspect find that the years of feeling out of step were years of quiet building.',
+      'Feeling out of step can last a long time. Your timing seems off, your methods strange. People question your choices, and you begin to question them too. The way back starts with patience. Looking back, many with this aspect find that the years of feeling out of step were years of quiet building.',
       'There is also a risk of waiting too long. Slow ripening can turn into endless delay. You keep saying you will act when you are ready, and readiness keeps moving. At some point the fruit is ripe and needs picking. Watch for the moment and trust it when it comes.',
     ],
     lines: {
@@ -63,12 +63,12 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       money: 'Slow early earning that tempts you to quit right before it grows.',
     },
     love: [
-      'Hesitation is the usual strain in love. You sense what you want and hold back, unsure if the timing is right. Years can pass while you wait. Friends marry and settle, and you wonder what is wrong with you. Usually the answer is gentle: your love life simply runs on a slower clock.',
+      'Hesitation is the usual strain in love. You sense what you want and hold back, unsure if the timing is right. Years can pass while you wait. Friends marry and settle, and you wonder what is wrong with you. Usually the answer is gentle: your love life just keeps a slower clock.',
       'You might also compare your relationship to others. Other couples seem more passionate or more settled. That comparison can make you doubt a good partner. Every couple grows at its own pace. Give your relationship the same patience you would give a young tree, and watch how it changes over time.',
       'Hidden desire is another pattern. You may feel your wants are strange or too much, so you keep them private. A partner may sense the hidden fire and feel shut out. Sharing even one small wish, like wanting a weekend away with just the two of you, can open the door to more.',
     ],
     career: [
-      'At work, strain can look like years of doubt. You may feel you never found your thing while others build steady careers. That can lead to job hopping or settling for work that feels empty. The answer is often to keep going, collecting skills, and trust that your path will make sense later.',
+      'Years of doubt can shadow a career with this aspect. You may feel you never found your thing while others build steady careers. That can lead to job hopping or settling for work that feels empty. The answer is often to keep going, collecting skills, and trust that your path will make sense later.',
       'You may also get overlooked early on. Your unusual approach might be mistaken for confusion. Bosses favor the fast, obvious worker. It helps to show your results clearly, with numbers when you can, and find one mentor who sees what you bring. Over time, the right people tend to notice, and they remember who solved the strange problem.',
     ],
     money: [
@@ -80,7 +80,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also feel lonely in your way of doing things. Few people seem to understand your approach. That can make you hide your talent or give it up, and both choices leave you lonelier. Look for even one person who gets it, such as a teacher or an old friend. Being seen helps the gift grow, the way a plant leans toward a window.',
     ],
     actions: [
-      'In action, strain can look like rare moves that come too late. You think and plan for so long that the chance passes. Or you act only in private, never letting the world see what you can do. Try small public steps, like sharing a project with a few friends.',
+      'Rare moves that come too late are the action trap here. You think and plan for so long that the chance passes. Or you act only in private, never letting the world see what you can do. Try small public steps, like sharing a project with a few friends.',
       'Being odd for its own sake is another trap. You choose the strange path because it feels like yours, even when the simple path would serve growth better. Ask whether the unusual move truly helps your future or simply sets you apart. Sometimes the plain road is the brave one, and the odd angle can wait for a better use.',
     ],
   },
@@ -108,7 +108,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How is a bi-quintile different from a quintile?',
-      a: 'Both belong to the fifth harmonic and point to talent. The quintile tends to show earlier and more openly, often as a clever, recognizable style. The bi-quintile is subtler and slower. It may look odd at first and turn into real mastery later.',
+      a: 'Both come from dividing the circle by five, and both mark talent. Quintiles usually surface earlier and more openly, often as a clever, recognizable style. The bi-quintile is subtler and slower. It may look odd at first and turn into real mastery later.',
     },
     {
       q: 'What does this mean for the South Node?',

@@ -13,7 +13,7 @@ export const JUPITER_OPPOSITE_MIDHEAVEN: AspectCopy = {
     strained: ['home against career', 'family pulling you back', 'a house too big to keep', 'putting off the public step', 'living out family plans', 'restless roots', 'overspending on home', 'guilt in both directions'],
   },
   description: [
-    "Jupiter is the planet of plenty in astrology. Wherever it lands, it tends to bring more of whatever that part of life holds. It also points to faith, teachers and the big questions people ask late at night. Jupiter needs about twelve years to circle the zodiac, so it spends roughly a year in each sign and shares that sign with everyone born in the same year.",
+    "Jupiter is the planet of plenty in astrology. Wherever it lands, it tends to bring more of whatever that part of life holds. It also points to faith, teachers and the big questions people ask late at night. It spends roughly a year in each sign, so a full lap of the zodiac takes about twelve years, and everyone born within the same year shares its sign.",
     "The Midheaven is the highest point of the zodiac in your birth chart, where the Sun's path crossed the meridian above you. It marks career and public life. The IC sits exactly opposite, at the bottom of the chart, where that same path crossed the meridian below your feet. The IC begins the 4th house in most house systems, and it speaks of home and the private self you return to each night. The two form one axis, like the mast and the keel of a ship.",
     "An opposition is an angle of 180 degrees, counted within 7 degrees on our charts. Its nature is polarity: two ends pulling on one rope. When Jupiter opposes the Midheaven, it sits on or near the IC, usually in the 4th house or the 3rd. At your birth the planet was under the Earth, below your feet. Its gifts land first in your home life. Your public life then feels the tug, and you spend years learning how each end can feed the other.",
   ],
@@ -63,7 +63,7 @@ export const JUPITER_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'A house that eats the budget, and family money with strings attached.',
     },
     love: [
-      "In love, the strain often shows as a tug of war over where your time goes. A partner may want more of you at home, while your work asks you to travel or stay late. Or you may be the one pulling them home. Fights about the calendar are often fights about which end of the axis matters more.",
+      "Romance under this strain turns into a tug of war over where your time goes. A partner may want more of you at home, while your work asks you to travel or stay late. Or you may be the one pulling them home. Fights about the calendar are often fights about which end of the axis matters more.",
       "You may also see Jupiter's gifts only in others. A partner seems to own the big career and the bold faith, while you keep the house running. That can feel fine for years, then sour into resentment. Ask yourself which of their gifts you secretly want, and start growing your own version of it.",
       "Family can crowd a relationship, too. A parent who drops by daily, or a sibling who lives in your spare room for a year, can leave little space for two. Generous homes still need doors that close. Set gentle limits, and protect a few evenings each week for just the two of you.",
     ],
@@ -76,7 +76,7 @@ export const JUPITER_OPPOSITE_MIDHEAVEN: AspectCopy = {
       "Family money can also come with strings. A parent's loan may bring opinions about how you live. An inheritance may stir old rivalries among siblings. Talk openly about terms, write things down when the sums are large and keep savings of your own, so the choice of path stays yours.",
     ],
     feelings: [
-      "Inside, the strain can feel like being pulled two ways at once. Part of you wants to nest, and part of you wants to climb. You may feel restless in both places, wondering if you chose wrong. Both wants are real. Making peace with them works better than picking one and cutting off the other.",
+      "In your own heart, the strain is a pull two ways at once. Part of you wants to nest, and part of you wants to climb. You may feel restless in both places, wondering if you chose wrong. Both wants are real. Making peace with them works better than picking one and cutting off the other.",
       "Old family patterns can surface too. Jupiter at the IC can magnify what you learned at home, the good and the hard alike. A parent's big promises that fell through may have left you wary of hoping. Talking it through with a counselor or a trusted friend can help you keep the gifts and set down the rest.",
     ],
     actions: [
@@ -91,11 +91,11 @@ export const JUPITER_OPPOSITE_MIDHEAVEN: AspectCopy = {
     "Notice who plays Jupiter for you. If a partner or parent always seems to hold the growth and the faith, take some of it back. Sign up for the class. Plan the trip. The more of Jupiter's gifts you own yourself, the easier the balance becomes with the people you love.",
   ],
   bySign: [
-    "Across Aries and Libra, the axis pulls between self and partnership. Aries wants to act alone and fast, while Libra wants fairness and company. With Jupiter in Aries at the IC and the Midheaven in Libra, home is lively and independent, while your career grows through law, design or diplomacy. With Jupiter in Libra at the base, home is graceful and shared, and an Aries career pushes ahead. A person with this axis might run a mediation practice from a sunny converted garage.",
-    "Across Taurus and Scorpio, the axis pulls between owning and sharing. Taurus wants comfort and steady ground, while Scorpio wants depth and change. Jupiter in Taurus at the IC often brings a comfortable family home, perhaps with a big garden, beneath a Scorpio career in finance, research or healing. Jupiter in Scorpio at the base brings intense family bonds and a Taurus career built slowly. A person with this axis might use an inherited farmhouse as the base for a counseling practice.",
-    "Across Gemini and Sagittarius, the axis pulls between the near and the far. Gemini wants talk, errands and the local street, while Sagittarius wants big ideas and distant places. Jupiter in Sagittarius at the IC sits in its home sign, filling the house with books and lively debate, under a Gemini career in writing or media. Jupiter in Gemini at the base brings a chatty, busy home and a Sagittarius career abroad. A person with this axis might grow up among travelers and become a local reporter.",
-    "Across Cancer and Capricorn, the axis pulls between family and duty. Cancer wants care and belonging, while Capricorn wants structure and standing. Jupiter in Cancer at the IC is exalted, and home can feel like a true blessing, under a Capricorn career built on hard work and rank. Jupiter in Capricorn at the base is in fall, so home may be run like a tight ship, with a Cancer career in care or food. A person with this axis might grow a family restaurant into a local landmark.",
-    "Across Leo and Aquarius, the axis pulls between the heart and the group. Leo wants play, children and a chance to shine, while Aquarius wants ideals, friends and the future. Jupiter in Leo at the IC fills the home with laughter, pets and parties, under an Aquarius career in science, technology or community work. Jupiter in Aquarius at the base turns home into a meeting place for friends and causes, with a Leo career on a stage. A person with this axis might host the street's summer movie nights.",
+    "Across Aries and Libra, the axis pulls between self and partnership. Aries wants to act alone and fast, while Libra wants fairness and company. With Jupiter in Aries at the IC and the Midheaven in Libra, home is lively and independent, while your career grows through law, design or diplomacy. With Jupiter in Libra at the base, home is graceful and shared, and an Aries career pushes ahead. You might run a mediation practice from a sunny converted garage.",
+    "Across Taurus and Scorpio, the axis pulls between owning and sharing. Taurus wants comfort and steady ground, while Scorpio wants depth and change. Jupiter in Taurus at the IC often brings a comfortable family home, perhaps with a big garden, beneath a Scorpio career in finance, research or healing. Jupiter in Scorpio at the base brings intense family bonds and a Taurus career built slowly. One heir with this axis might use an inherited farmhouse as the base for a counseling practice.",
+    "Across Gemini and Sagittarius, the axis pulls between the near and the far. Gemini wants talk, errands and the local street, while Sagittarius wants big ideas and distant places. Jupiter in Sagittarius at the IC sits in its home sign, filling the house with books and lively debate, under a Gemini career in writing or media. Jupiter in Gemini at the base brings a chatty, busy home and a Sagittarius career abroad. Someone might grow up among travelers and become a local reporter.",
+    "Across Cancer and Capricorn, the axis pulls between family and duty. Cancer wants care and belonging, while Capricorn wants structure and standing. Jupiter in Cancer at the IC is exalted, and home can feel like a true blessing, under a Capricorn career built on hard work and rank. Jupiter in Capricorn at the base is in fall, so home may be run like a tight ship, with a Cancer career in care or food. A family with this axis might grow its restaurant into a local landmark.",
+    "Across Leo and Aquarius, the axis pulls between the heart and the group. Leo wants play, children and a chance to shine, while Aquarius wants ideals, friends and the future. Jupiter in Leo at the IC fills the home with laughter, pets and parties, under an Aquarius career in science, technology or community work. Jupiter in Aquarius at the base turns home into a meeting place for friends and causes, with a Leo career on a stage. Picture the house that hosts the street's summer movie nights.",
     "Across Virgo and Pisces, the axis pulls between order and surrender. Virgo wants useful work and tidy systems, while Pisces wants compassion, rest and dreams. Jupiter in Pisces at the IC holds its old rulership, making home a gentle refuge, under a Virgo career in health, editing or a skilled trade. Jupiter in Virgo at the base brings a practical, well run home and a Pisces career in art or charity. A nurse with this axis might come home each evening to paint in a garden studio.",
   ],
   outOfSign:
@@ -111,15 +111,15 @@ export const JUPITER_OPPOSITE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Jupiter opposite Midheaven?',
-      a: 'Yes. The Midheaven and the IC move together, about one degree every four minutes on average, and they make a full circle each day. A clock time off by thirty minutes could slide the axis about as far as this aspect\'s whole 7 degree orb. Look for the time on a birth certificate or a hospital record.',
+      a: 'Yes. The Midheaven and the IC move together, and they make a full circle each day. A clock time off by thirty minutes could slide the axis about as far as this aspect\'s whole 7 degree orb. Look for the time on a birth certificate or a hospital record.',
     },
     {
       q: 'Is Jupiter opposite Midheaven bad for my career?',
       a: 'It tends to shape a career more than block it. Many people with this aspect build careers tied to home, property, food, care or family business. Others bloom later, once their private life is settled. The strain comes from guilt and a tug between the two ends. Treat home as your launch pad, and the career often grows strong.',
     },
     {
-      q: 'Which house is Jupiter in with this aspect?',
-      a: 'Usually the 4th house or the 3rd. In the 4th, Jupiter was still sinking toward the lowest point under the Earth at your birth, and its gifts center on home, family and property. In the 3rd, it had just passed that point, and growth comes through siblings, neighbors, learning and local life.',
+      q: 'Which house holds Jupiter in this aspect?',
+      a: 'Most often the 4th, sometimes the 3rd. In the 4th, Jupiter was still sinking toward the lowest point under the Earth at your birth, and its gifts center on home, family and property. In the 3rd, it had just passed that point, and growth comes through siblings, neighbors, learning and local life.',
     },
     {
       q: 'How do I balance home and career with this aspect?',

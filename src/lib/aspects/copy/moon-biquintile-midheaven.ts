@@ -44,18 +44,18 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'Over the years, you may feel things slowly click into place. For years, parts of your life may seem unrelated. Then one day you see the pattern, how each hard season trained you for the work you do now. That moment of recognition can bring a deep and lasting peace.',
-      'You may also feel a growing calm as you age. Feelings that once overwhelmed you become familiar, and you learn to work with them. Younger people may come to you for advice because you seem steady. That steadiness was built slowly, one hard season at a time, and it is yours to share.',
+      'A growing calm comes with age. Feelings that once overwhelmed you become familiar, and you learn to work with them. Younger people may come to you for advice because you seem steady. That steadiness was built slowly, one hard season at a time, and it is yours to share. Pass it on freely.',
     ],
     actions: [
       'You tend to move when the time is right, which may be later than others expect. You might wait years to start a project, gathering experience without knowing it. When you finally act, you often act with surprising skill, as if you had been practicing all along. In a sense, you had.',
-      'You also act from lived understanding. When a friend faces a crisis you have been through, you know exactly what helps, like bringing groceries instead of advice. Your actions carry the weight of experience. People remember the help you gave long after they forget what everyone else said. That is how your reputation grows.',
+      'Lived understanding guides what you do. When a friend faces a crisis you have been through, you know exactly what helps, like bringing groceries instead of advice. Your actions carry the weight of experience. People remember the help you gave long after they forget what everyone else said. That is how your reputation grows.',
     ],
   },
   strained: {
     overview: [
       'For years, the gift of Moon bi-quintile Midheaven can stay hidden. Because it works at a slant, you may never connect your inner life with your career. You might spend decades in work that feels slightly off, sensing that something better fits you without knowing what it is. Friends may spot it before you do.',
-      'You may also doubt a late start. When the calling finally appears at forty or sixty, a voice may say, "It is too late for this." That voice is wrong. The bi-quintile is built for late blooming. Plenty of people with it do their best work in the second half of life.',
-      'Another strain is keeping a wall between home and work. You may feel your private life has nothing to do with your career, and keep the two far apart. Yet the bi-quintile wants them to meet. Hiding what you have lived through can keep your best skill out of view, even from yourself.',
+      'Doubt about a late start can creep in. When the calling finally appears at forty or sixty, a voice may say, "It is too late for this." That voice is wrong. The bi-quintile is built for late blooming. Plenty of people with it do their best work in the second half of life.',
+      'A wall between home and work causes trouble too. You may feel your private life has nothing to do with your career, and keep the two far apart. Yet the bi-quintile wants them to meet. Hiding what you have lived through can keep your best skill out of view, even from yourself.',
     ],
     lines: {
       love: 'Holding back old lessons from a partner, or keeping love and life work in separate boxes.',
@@ -69,7 +69,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'Your working life may include a long stretch of jobs that feel almost right. You do well enough, yet something is missing. You may switch roles often, or stay put out of habit. Pay attention to the moments when you feel most alive at work, like comforting a coworker or training someone new. Those moments hold clues.',
-      'You may also fear starting over. When the real calling appears, it might mean going back to school or taking a pay cut. That can feel frightening, especially with a family to support. Plan the change in steps. Take one class, volunteer a few hours a month and build toward the new path gradually.',
+      'Starting over is a big ask. When the real calling appears, it might mean going back to school or taking a pay cut. That can feel frightening, especially with a family to support. Plan the change in steps. Take one class, volunteer a few hours a month and build toward the new path gradually.',
     ],
     money: [
       'Uneven income during the years of searching can strain your money. You try one path, then another, and savings stay thin. That can create worry about money that lingers long after things improve. A simple safety fund, even a small one, helps you explore without panic each time a job ends.',
@@ -81,7 +81,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'The biggest stall is waiting too long. You tell yourself you will start the new path once the kids are grown or once the mortgage is paid. Some waiting is wise. Too much can let the chance slip by while you prepare. Set a date for a first small step, and keep it like a doctor visit.',
-      'You may also undervalue what life has taught you. You think, "Anyone could do this," about skills that took you decades of lived experience to build. That modesty can keep you from stepping forward. Make a list of what your hardest years taught you. The list is often longer, and more useful, than you expect.',
+      'It is easy to undervalue what life has taught you. You think, "Anyone could do this," about skills that took you decades of lived experience to build. That modesty can keep you from stepping forward. Make a list of what your hardest years taught you. The list is often longer, and more useful, than you expect.',
     ],
   },
   growth: [

@@ -58,7 +58,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
       'A different trap is saying yes to too many small things, because each one feels like a chance. Their energy spreads thin across favors and side projects, and the one opening that mattered gets their leftover time. The way back is choosing on purpose: fewer yeses, each given your full effort.',
     ],
     lines: {
-      love: 'Waiting for the other person to move first, and missing the moment.',
+      love: 'Holding back until someone else moves, and watching the moment pass.',
       career: 'Talent kept on the bench while bolder people take the chances.',
       money: 'Side gigs that eat time without building toward anything bigger.',
     },
@@ -94,7 +94,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     'With earth and water, the sextile works slowly and through care. Mars in an earth sign with the North Node in water, or the reverse, links steady effort to feeling and trust. Picture Mars in Capricorn with the North Node in Pisces, and the South Node in Virgo trine Mars. An exact, careful worker might grow by doing free tax returns at a shelter each spring. Chances here come through quiet usefulness and grow over time, like roots under a garden bed.',
   ],
   outOfSign:
-    'Signs and degrees can disagree. Take Mars at 28 degrees of Aries and the North Node at 1 degree of Cancer. They sit 63 degrees apart, within the 4 degree orb, though Aries and Cancer usually form a square. This out of sign sextile is real. It brings openings with a bit more friction, mixing Aries push with Cancer growth. A bold person might find their chance to grow through family, like stepping up to care for a younger sibling.',
+    'Signs and degrees can disagree. Take Mars at 27 degrees of Leo and the North Node at 1 degree of Scorpio. They sit 64 degrees apart, inside the 4 degree orb, though Leo and Scorpio usually square each other. The sextile still works. It brings openings with a bit more friction, mixing Leo pride with Scorpio growth. A proud performer might find the chance to grow through trust, like sharing both credit and money on a joint project.',
   faq: [
     {
       q: 'What does Mars sextile North Node mean?',
@@ -114,7 +114,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Do the houses matter for this sextile?',
-      a: 'Yes. The houses show where the openings appear. Mars in the 6th sextile a North Node in the 8th might bring chances through work that lead to deeper trust and shared money. You need an exact birth time to know the houses, while the aspect itself is usually clear from the date.',
+      a: 'Yes. The houses show where the openings appear. With Mars in the 6th and the North Node in the 8th, chances might come through daily work and lead toward deeper trust and shared money. You need an exact birth time to know the houses, while the aspect itself is usually clear from the date.',
     },
   ],
 };

@@ -40,7 +40,7 @@ export const URANUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     money: [
       'With money, patience is your friend. You tend to do best with slow, steady gains. A savings plan begun young, or a small business that grows over decades, suits you. You may find that your most profitable years come later, once your skill and your good name have ripened.',
-      'You may also earn from knowledge few others have. Late in life, you might teach a rare craft or sell work in a style you spent years refining. People pay for what took you a lifetime to learn, and they often come back for more.',
+      'Knowledge few others have can also pay. Late in life, you might teach a rare craft or sell work in a style you spent years refining. People pay for what took you a lifetime to learn, and they often come back for more. A retired potter who teaches glazes on weekends can earn more than she did at forty.',
     ],
     feelings: [
       'Inside, this aspect feels like a slow, steady wonder. You may sense that life is leading you somewhere, even when the path seems winding. That faith helps you stay patient. Each experience, good or bad, gets stored away as material for a gift still forming.',
@@ -55,7 +55,7 @@ export const URANUS_BIQUINTILE_NEPTUNE: AspectCopy = {
     overview: [
       'Under strain, this aspect can go unnoticed for most of a life. Because the gift is subtle, you may never realize you have it. You might dismiss your odd ideas as daydreams and keep them to yourself. Without attention, the talent can stay a seed in a drawer.',
       'Timing can also feel off. You may feel out of step with people your age, either ahead of your time or behind it. Friends settle into careers while you keep searching. That can be lonely. The bi-quintile often runs on a slower clock, and the clock is still ticking.',
-      'Restless vagueness is another strain. You sense a creative calling without knowing its shape. You try one thing, then another, and none fits quite right. Patience and small experiments, kept up over years, help the true shape appear.',
+      'Restless vagueness is another strain. You sense a creative calling without knowing its shape. You try one thing, then another, and none fits quite right. Patience and small experiments, kept up over years, help the true shape appear. Think of a sculptor who walks around a block of stone for a year before the first cut.',
     ],
     lines: {
       love: 'Waiting for perfect timing in love, or feeling out of step with partners.',
@@ -63,31 +63,31 @@ export const URANUS_BIQUINTILE_NEPTUNE: AspectCopy = {
       money: 'Impatience with slow gains, or late plans made in a rush.',
     },
     love: [
-      'In love, you may feel out of sync. You want depth when others want fun, or freedom when others want to settle. Relationships can stall because the timing feels wrong. Honest talk about where you are in life helps partners meet you there.',
-      'You may also hide your stranger dreams from a partner, fearing they will seem silly. The partner then loves only part of you. Sharing the odd vision, like your wish to build a houseboat at seventy, invites them into your real inner world.',
-      'Some people with this aspect wait for the perfect moment to commit or to leave. The moment keeps slipping away. Love asks for choices made in real time. A small step, taken today, often brings more clarity than years of waiting.',
+      'In love, you may feel out of sync. You want depth when others want fun, or freedom when others want to settle. Relationships can stall because the timing feels wrong. Honest talk about where you are in life helps partners meet you there. A partner who knows you are still unfolding can give you room to grow.',
+      'Some people hide their stranger dreams from a partner, fearing they will seem silly. The partner then loves only part of you. Sharing the odd vision, like your wish to build a houseboat at seventy, invites them into your real inner world. They may even pick up a hammer and help.',
+      'Others wait for the perfect moment to commit or to leave. The moment keeps slipping away. Love asks for choices made in real time. A small step, taken today, often brings more clarity than years of waiting. Even a wrong turn shows you something true about what you want.',
     ],
     career: [
       'At work, the strain often looks like a gift mistaken for no gift. Because the bi-quintile ripens slowly, early efforts can seem average. You may give up too soon. Remember that some talents need years of layering before they shine, and yours may be one of them.',
-      'You may also stay in old forms too long. You learned one way to work and fear starting over. Yet this aspect often blooms through change. A late career shift, or a class at sixty, can wake what has been sleeping.',
+      'Old forms can also hold you too long. You learned one way to work and fear starting over. Yet this aspect often blooms through change. A late career shift, or a class at sixty, can wake what has been sleeping. Many with this aspect look back on a late change as the moment life truly began.',
     ],
     money: [
-      'With money, impatience can hurt. Seeing others gain quickly, you may chase fast schemes that clash with your slow nature. Most of them fail. Your strength is the long game, so give your money the same patience you give your craft.',
-      'You may also leave planning too late. Because life feels like it is still unfolding, retirement savings can wait and wait. Start small and early, and let time do the heavy lifting while you get on with your work.',
+      'With money, impatience can hurt. Seeing others gain quickly, you may chase fast schemes that clash with your slow nature. Most of them fail. Your strength is the long game, so give your money the same patience you give your craft. Slow money grows the way an orchard grows, one season at a time.',
+      'Planning can also come too late. Because life feels like it is still unfolding, retirement savings can wait and wait. Start small and early, and let time do the heavy lifting while you get on with your work. Even a modest monthly amount, set aside from an early paycheck, becomes a cushion for the late bloom.',
     ],
     feelings: [
       'Inside, the strain can feel like a vague ache of unfulfilled promise. You sense more in you than you have shown. Years can pass with that ache in the background. Naming the dream, and taking one step toward it, often turns the ache into energy.',
       'You may also feel out of place in your own era. The world moves too fast, or too slow, for the ideas in your head. Finding even a small circle of kindred spirits, perhaps through a club or a class, eases that loneliness and gives your ideas an audience.',
     ],
     actions: [
-      'In action, strain shows as endless preparation. You read about painting for years and never buy the brushes. You plan the book and never write the first page. Start before you feel ready. This aspect learns by doing.',
-      'You may also scatter your gift across too many small interests. A little poetry here, a little woodwork there. Each one is lovely, yet none grows deep. Choosing one, at least for a season, lets the talent gather strength.',
+      'In action, strain shows as endless preparation. You read about painting for years and never buy the brushes. You plan the book and never write the first page. Start before you feel ready. This aspect learns by doing. Buy the cheapest brushes today, and let the first ugly painting be your teacher.',
+      'Scattering is the last risk, with your gift spread across too many small interests. A little poetry here, a little woodwork there. Each one is lovely, yet none grows deep. Choosing one, at least for a season, lets the talent gather strength. The other hobbies will wait for you, and they may even feed the one you chose.',
     ],
   },
   growth: [
     'The main lesson of Uranus bi-quintile Neptune is patience with purpose. Choose one craft or field and commit to it for the long haul. Keep a simple log of what you try. Years later, you will see a pattern of growth you could never feel day to day.',
-    'Stay open to late chances. Many people with this aspect find their best work after fifty. Say yes to the class or the odd invitation, at any age. The bi-quintile rewards curiosity that never retires.',
-    'Pass the gift along. Share your methods and your strange ideas with younger people. What took you decades to learn can spark something in them overnight. That handoff is one of the deepest joys this aspect offers.',
+    'Stay open to late chances. Many people with this aspect find their best work after fifty. Say yes to the class or the odd invitation, at any age. The bi-quintile rewards curiosity that never retires. A ninety year old who learns to make short films on a tablet is living this aspect at its best.',
+    'Pass the gift along. Share your methods and your strange ideas with younger people. What took you decades to learn can spark something in them overnight. That handoff is one of the deepest joys this aspect offers. Record a short video of your method, or sit with a grandchild at the workbench. The lens you ground can help someone else see the stars.',
   ],
   faq: [
     {

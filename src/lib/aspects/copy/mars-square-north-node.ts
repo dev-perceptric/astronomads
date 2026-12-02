@@ -5,9 +5,9 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
   a: 'mars',
   aspect: 'square',
   b: 'nnode',
-  essence: 'Mars stands at the bend between your past and your future, and the friction there trains a fighter who learns balance.',
+  essence: 'Mars stands at the corner where your past and your future meet, and the friction there trains a fighter who learns balance.',
   intro:
-    'Mars square North Node puts your drive at right angles to the line between where you come from and where you are headed. Mars squares both nodes at once. Astrologers call this a skipped step: some lesson about anger or courage got passed over, and life keeps circling back so you can learn it. The pressure can feel like a pebble in your shoe on a long walk. It also builds real strength. About 7 in 100 people are born with this square.',
+    'Mars square North Node puts your drive at right angles to the line between where you come from and where you are headed. Mars squares both nodes together, which astrologers call a skipped step: some lesson about anger or courage got passed over, and life keeps circling back so you can learn it. The pressure can feel like a drawer that sticks every time you open it. It also builds real strength. About 7 in 100 people are born with this square.',
   keywords: {
     best: ['problems faced head on', 'grit under pressure', 'the missing step learned', 'a fixer\'s instinct', 'honest friction', 'strength from detours', 'balance after struggle', 'courage earned the hard way'],
     strained: ['pulled two ways', 'fights on the side road', 'old anger replayed', 'stuck at the crossroads', 'pushing too hard', 'quitting at the bend', 'blaming the obstacle', 'restless detours'],
@@ -35,7 +35,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
       'Desire can run strong with this square, sometimes with a bit of a charge from tension. That spark can keep a long relationship alive, as long as it stays playful. You may love a partner who teases you and holds their ground. Respect matters to you as much as romance does.',
     ],
     career: [
-      'At work, you tend to shine in a crisis. When a deadline blows up or a system crashes, you get clear and fast. Repair work suits this aspect, from fixing cars to fixing broken teams. Many people with this square end up in jobs where they are paid to solve the problem nobody else wants to touch.',
+      'At work, you tend to shine in a crisis. When a deadline blows up or a system crashes, you get clear and fast. Repair work suits this aspect, from fixing cars to fixing broken teams. Plenty of people with this square land in jobs where they are paid to solve the problem nobody else wants to touch.',
       'Your path may zigzag. You might start in one field, hit a wall, and swerve into another. Each wall teaches something. A teacher who clashes with the school board might go back to study law, then return as an advocate for students. The career makes sense in hindsight, even when it felt random at the time.',
     ],
     money: [
@@ -63,7 +63,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
       money: 'Swings between tight fists and sudden splurges until the missing skill is learned.',
     },
     love: [
-      'In love, the strain often shows as the same fight on repeat. The topic changes, from dishes to holidays, yet the feeling stays the same. You may feel unheard or controlled. Often the partner is standing in for an older hurt. Naming that out loud, gently, can take the heat out of the next round.',
+      'The same fight on repeat is the classic strain in love. The topic changes, from dishes to holidays, yet the feeling stays the same. You may feel unheard or controlled. Often the partner is standing in for an older hurt. Naming that out loud, gently, can take the heat out of the next round.',
       'Some people with this square avoid fights entirely until they explode. Others start fights to feel alive. Neither works for long. You might leave a good relationship over a small fight because the tension felt unbearable. Staying long enough to repair is part of the step this aspect asks you to learn.',
       'Partners who block your growth can hold a strange pull, as if fighting them is easier than facing the next step alone. A partner who mocks your plan to go back to school can become the target of all your anger. Sometimes the real work is to go to school anyway and let the argument go.',
     ],
@@ -92,7 +92,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
   bySign: [
     'In cardinal signs, Mars and the nodes sit in Aries, Cancer, Libra or Capricorn, and the friction comes from starting. Say the nodes lie on the Cancer and Capricorn axis, home and career, with Mars in Aries. You may keep launching new things to dodge the home versus work question. A parent torn between family and job might open a side business, then feel stretched three ways. The skipped step is learning to finish one start before the next.',
     'In fixed signs, Mars and the nodes sit in Taurus, Leo, Scorpio or Aquarius, and the friction comes from holding on. Picture the nodes on the Taurus and Scorpio axis, with Mars in Leo. Pride may lock you into fights you could let go. Someone might keep a feud with a brother alive for ten years over an old loan. The skipped step is learning when to dig in and when to release, so stubborn strength serves growth.',
-    'In mutable signs, Mars and the nodes sit in Gemini, Virgo, Sagittarius or Pisces, and the friction comes from scattering. Say the nodes fall on the Gemini and Sagittarius axis, with Mars in Virgo. You may fuss over details while the big questions wait. A student might change majors four times, always fixing the plan instead of following it. The skipped step is learning to pick a direction and stay with it long enough to see results.',
+    'In mutable signs, Mars and the nodes sit in Gemini, Virgo, Sagittarius or Pisces, and the friction comes from scattering. Say the nodes fall on the Gemini and Sagittarius axis, with Mars in Virgo. You may fuss over details while the big questions wait. A student might change majors four times, always fixing the plan instead of following it. The skipped step is learning to pick a direction and keep at it until results show.',
   ],
   outOfSign:
     'Now and then this square straddles a sign line. Say Mars sits at 28 degrees of Taurus, the North Node at 2 degrees of Virgo and the South Node at 2 degrees of Pisces. Mars sits 94 degrees from the North Node and 86 from the South, both inside the orb. Taurus and Virgo usually form a trine, so this square feels earthier and softer. It still asks for the missing step. A patient builder might learn to speak up about details they once let slide.',
@@ -111,7 +111,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How common is Mars square North Node?',
-      a: 'About 7 in 100 people have it, which makes it one of the more common Mars and node aspects. The square has two chances to form in each cycle, one on each side of the node line, which is part of why it shows up more often than the conjunction or opposition.',
+      a: 'About 7 in 100 people have it, so it ranks among the more common Mars and node aspects. The square has two chances to form in each cycle, one on each side of the node line, which is part of why it shows up more often than the conjunction or opposition.',
     },
     {
       q: 'How can I work with Mars square North Node?',

@@ -55,7 +55,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
     overview: [
       'The trouble with Moon sextile Midheaven is that its gifts are easy to miss. The chances it brings are small and friendly, so they slip by if you are waiting for a big sign. A friend mentions a job, you mean to ask about it, and then a month passes. The door closes softly while you were busy.',
       'Comfort can also hold you back. When home feels good and work feels fine, there is little push to reach further. You may stay in a role that suits your mood for years after it stops stretching you. Pleasant can turn into stuck, and stuck takes a long time to notice from the inside.',
-      'Another strain is letting mood decide how hard you try. On good days you shine. On low days you hang back and let others take the lead. Over time, your best work depends on how you feel when you wake up. A little routine can carry you across the gray mornings until the light comes back.',
+      'Mood can also decide how hard you try. On good days you shine. On low days you hang back and let others take the lead. Over time, your best work depends on how you feel when you wake up. A little routine can carry you across the gray mornings until the light comes back.',
     ],
     lines: {
       love: 'Leaning on a partner to make career moves for you, or keeping things easy to avoid a hard talk.',
@@ -69,7 +69,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'Waiting is the main career trap. You wait to feel ready, wait for a sign, wait for someone to notice. Meanwhile a coworker with half your instinct but more nerve applies for the job and gets it. The sextile gives you a head start, and a head start only helps when you run.',
-      'You may also hide behind helpers. Because people like you and offer support, you might let them make the calls you should make yourself. A mentor sets up the meeting, and you arrive unprepared. Use the help, then add your own effort on top. Doors open for you, and walking through is your part.',
+      'Helpers can become a place to hide. Because people like you and offer support, you might let them make the calls you should make yourself. A mentor sets up the meeting, and you arrive unprepared. Use the help, then add your own effort on top. Doors open for you, and walking through is your part.',
     ],
     money: [
       'With money, strain often looks like missed chances. A friend tells you about a good deal on a used car, and you think about it for too long. Someone else buys it. You meant to open a retirement account three years ago and still have the form on your desk. Small delays cost more than they seem.',
@@ -81,7 +81,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'Ideas can pile up in a notebook. You jot down a plan for a home bakery or a community class, feel excited for a day, then file it away. Months later you find the page and feel a pang. Pick one idea and give it one small step this week.',
-      'You may also wait for perfect conditions. The kids need to be older, the savings bigger, the timing better. Some caution is wise. Too much of it, and the years slide by while you prepare. Most good moves start before you feel fully ready, then improve as you go along.',
+      'Perfect conditions can become the excuse. The kids need to be older, the savings bigger, the timing better. Some caution is wise. Too much of it, and the years slide by while you prepare. Most good moves start before you feel fully ready, then improve as you go along. Ready tends to arrive halfway through.',
     ],
   },
   growth: [

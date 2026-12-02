@@ -7,14 +7,14 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Jupiter gives your public role a signature touch: a talent for growth and meaning that sharpens with every year of practice.',
   intro:
-    "Jupiter quintile Midheaven links the planet of growth to the top of your chart by an angle of 72 degrees, one fifth of the circle. Quintiles are aspects of talent. They point to a skill with its own style, one that grows the more you use it. Here the talent lies in how you shape your work and your public role. You may have a gift for teaching, for presenting a big idea or for seeing where a project could grow. The orb is very tight, so this aspect needs an exact birth time.",
+    "With Jupiter quintile Midheaven, the planet of growth sits 72 degrees, one fifth of the circle, from the highest point of your chart. Quintiles are aspects of talent. They point to a skill with its own style, one that grows the more you use it. Here the talent lies in how you shape your work and your public role. You may have a gift for teaching, for presenting a big idea or for seeing where a project could grow. With an orb of just 2 degrees, it shows up only when the birth time is known closely.",
   keywords: {
     best: ['a signature style at work', 'teaching with flair', 'big ideas made clear', 'inventive growth', 'craft that improves', 'playful wisdom', 'a talent for framing', 'generous creativity'],
     strained: ['talent kept as a hobby', 'style over substance', 'waiting for inspiration', 'clever shortcuts', 'showing off', 'restless reinvention', 'gifts left unpracticed', 'needing applause'],
   },
   description: [
-    "Jupiter stands for growth, faith and meaning. In a chart it shows where life feels roomy and hopeful, and where you reach for something larger than yourself. It rules learning and teaching, travel, law and the search for a philosophy to live by. The planet takes about twelve years to circle the Sun, so its sign is shared by everyone born in the same year or so.",
-    "The Midheaven marks the top of your birth chart, the degree of the zodiac that crossed the meridian overhead as you were born. It speaks of career and the role you play in the wider world. Because it turns through the whole zodiac every day, it is one of the most personal points in a chart. Two people born on the same day in the same town can have Midheavens in different signs.",
+    "Jupiter stands for growth, faith and meaning. In a chart it shows where life feels roomy and hopeful, and where you reach for something larger than yourself. It rules teachers and students, and the long search for a philosophy to live by. The planet orbits the Sun once every twelve years or so, which means you share its sign with most of your class at school.",
+    "The Midheaven marks the top of your birth chart, the point of the zodiac sitting on the meridian, the north to south line across the sky, as you were born. It speaks of career and the role you play in the wider world. Because it turns through the whole zodiac every day, it is one of the most personal points in a chart. Two people born on the same day in the same town can have Midheavens in different signs.",
     "A quintile is an angle of 72 degrees. Cut a circle into five equal slices and each one spans 72 degrees, the same angle found between the points of a five pointed star. Astrologers link the number five with skill, play and the urge to make something your own. On our charts a quintile counts within 2 degrees, so it is a fine, precise aspect. With the Midheaven, Jupiter usually sits in the upper half of the chart, between the top and the horizon. It works like a talent you sharpen by hand.",
   ],
   quote: 'Jupiter quintile Midheaven is a craft. The more you practice it, the more your work starts to look like you.',
@@ -43,7 +43,7 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
       "You may also find creative ways to earn. A talent for teaching can become an online course. A gift for storytelling can turn a hobby into paid talks at libraries and conferences. Jupiter here suggests that growth in income comes from finding new uses for what you already do well.",
     ],
     feelings: [
-      "Inside, this aspect often feels like joy in making things. You light up when a project lets you put your own stamp on it. Even small tasks, like arranging a shop window, can give you a lift when you get to do them your way. That pleasure keeps you practicing long after others would have stopped.",
+      "The feeling at the core of this aspect is joy in making things. You light up when a project lets you put your own stamp on it. Even small tasks, like arranging a shop window, can give you a lift when you get to do them your way. That pleasure keeps you practicing long after others would have stopped.",
       "You may also feel a deep satisfaction when your work helps people understand something. Watching a student finally get it, or seeing a client's face clear when the plan makes sense, feels like the best reward. Meaning and craft meet in those moments, and the memory stays with you for years.",
     ],
     actions: [
@@ -63,7 +63,7 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Undercharging for a gift that feels like play, or chasing clever schemes.',
     },
     love: [
-      "In love, the strain can show as performing. You plan the perfect date, write the clever card and stage the big surprise. Your partner enjoys it, and sometimes wishes you would simply sit with them on the couch. Creativity is a gift in love. Presence matters more, and it costs nothing to give.",
+      "The hard side in love is performing. You plan the perfect date, write the clever card and stage the big surprise. Your partner enjoys it, and sometimes wishes you would simply sit with them on the couch. Creativity is a gift in love. Presence matters more, and it costs nothing to give.",
       "You may also try to improve a partner. You see their potential so clearly that you keep nudging them toward it. A suggestion for their portfolio turns into a weekly lecture. Ask whether they want your coaching. Love grows best when your partner sets the pace of their own growth.",
       "Some people with this quintile get bored when a relationship stops feeling like a creative project. Calm stretches feel flat. Try bringing play into ordinary days, like cooking with whatever is left in the fridge and giving the dish a silly name. Creativity can live in the small moments of a steady life.",
     ],
@@ -72,15 +72,15 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
       "You may also wait for inspiration in place of building habits. Some days the ideas flow, and some days they hide. A daily practice, even twenty minutes, keeps the skill warm. Professionals with this aspect learn to show up on the dull days, since that is when the craft grows most.",
     ],
     money: [
-      "With money, the strain often means undercharging for a skill that feels like play. Because the work is fun, putting a high price on it feels strange. Remember that your style took years to build, and clients come to you for exactly that. Price it like the rare thing it is, and raise the price as it improves.",
+      "The money mistake to watch is undercharging for a skill that feels like play. Because the work is fun, a big invoice feels strange to send. Remember that your style took years to build, and clients come to you for exactly that. Price it like the rare thing it is, and raise the price as it improves.",
       "There can also be a pull toward clever schemes. A new idea for a business arrives every month, each one more exciting than the last. Some deserve a test. Most deserve a note in a notebook and a second look in six months. Money grows when one good idea gets years of steady care.",
     ],
     feelings: [
-      "Inside, the strain can feel like a hunger for applause. Praise for your talent feels wonderful, and its absence can feel like failure. You may tie your mood to how a talk went or how many people liked a post. Learn to judge your work by your own standards first, then enjoy the praise as a bonus.",
-      "You might also doubt the gift because it feels so natural. If something comes easily, can it really count? That doubt can stall your growth. A teacher, a coach or a trusted friend can help you see your talent clearly, and give you the push to practice it until it shines.",
+      "Emotionally, the hard side is a craving for applause. Praise for your talent feels wonderful, and its absence can feel like failure. You may tie your mood to how a talk went or how many people liked a post. Learn to judge your work by your own standards first, then enjoy the praise as a bonus.",
+      "You might also doubt the gift because it feels so natural. If something comes easily, can it really count? That doubt can stall your growth for years, especially when others need years of study to do what you do by feel. A good coach can help you see your talent clearly, and give you the push to practice it until it shines.",
     ],
     actions: [
-      "In action, the strain shows as many sparks and few fires. You start a podcast, a blog and a workshop series in one season, then drop them all when the novelty fades. Pick the project that excites you most and give it a full year. Let the others wait on a list taped inside a cupboard door.",
+      "Many sparks and few fires: that is how the strain tends to look in action. You start a podcast, a blog and a workshop series in one season, then drop them all when the novelty fades. Pick the project that excites you most and give it a full year. Let the others wait on a list taped inside a cupboard door.",
       "You may also skip the boring steps. The creative part thrills you, and the paperwork bores you. Projects stall in the gap. Find a partner who enjoys the details, or build simple routines to handle them. The craft shines brightest when the practical side is solid underneath it. Even a weekly hour for invoices and email can free the rest of your week to create.",
     ],
   },
@@ -93,7 +93,7 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What is a quintile in astrology?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with talent, style and creative skill. On our charts it counts within 2 degrees. Quintiles are minor aspects, so they speak softly, and their gifts tend to grow through practice and use.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with talent, style and creative skill. Our charts allow 2 degrees of orb. Quintiles are minor aspects, so they speak softly, and their gifts tend to grow through practice and use.',
     },
     {
       q: 'What does Jupiter quintile Midheaven mean in a birth chart?',
@@ -101,7 +101,7 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Jupiter quintile Midheaven?',
-      a: 'Yes, even more than for most aspects. The quintile counts only within 2 degrees, and the Midheaven moves about one degree every four minutes on average. A time off by ten minutes can be enough to lose it. Trust this aspect only if your birth time comes from a reliable record, such as a hospital note.',
+      a: 'Yes, even more than for most aspects. The quintile counts only within 2 degrees, and the Midheaven gains roughly fifteen degrees an hour. A time off by ten minutes can be enough to lose it. Trust this aspect only if your birth time comes from a reliable record, such as a hospital note.',
     },
     {
       q: 'Is a quintile weaker than a major aspect?',
@@ -112,7 +112,7 @@ export const JUPITER_QUINTILE_MIDHEAVEN: AspectCopy = {
       a: 'Treat it like a craft. Practice the skill on purpose, whether that is teaching, speaking, writing or leading. Study people whose style you admire. Pair your flair with solid homework, so it rests on real knowledge. Then share what you learn with others, since teaching sharpens the gift faster than anything else.',
     },
     {
-      q: 'What is the difference between Jupiter quintile and Jupiter bi-quintile Midheaven?',
+      q: 'Quintile or bi-quintile: what sets the two Jupiter talent aspects to the Midheaven apart?',
       a: 'Both are fifth harmonic aspects of talent. The quintile, at 72 degrees, tends to show earlier and more openly, as a style you can practice and display. The bi-quintile, at 144 degrees, is subtler. It often surfaces later in life, as wisdom or an unusual angle on your work that ripens with experience.',
     },
   ],

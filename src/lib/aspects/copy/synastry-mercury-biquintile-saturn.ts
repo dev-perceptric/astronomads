@@ -7,15 +7,15 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
   b: 'saturn',
   essence: 'A slow, odd gift between your words and their wisdom: the shared knack takes years to show, then surprises you both.',
   intro:
-    'Mercury bi-quintile Saturn in synastry places one person\'s Mercury 144 degrees from the other person\'s Saturn, two fifths of the circle, within 2 degrees on our charts. Like the quintile, it is a talent aspect, though a subtler one. It often shows its gift later, after years of knowing each other. Here the gift is a shared way of turning experience into clear, useful words. Think of a sourdough starter: fed a little each day, it seems like nothing for months, and then one morning the bread is perfect.',
+    'In synastry, Mercury bi-quintile Saturn sets one person\'s Mercury 144 degrees away from the other person\'s Saturn. That is two fifths of the circle, and our charts allow just 2 degrees of leeway. Like the quintile, it is a talent aspect, though a subtler one. It often shows its gift later, after years of knowing each other. Here the gift is a shared way of turning experience into clear, useful words. Think of a sourdough starter: fed a little each day, it seems like nothing for months, and then one morning the bread is perfect.',
   keywords: {
     best: ['late blooming skill', 'wisdom in words', 'patient mentoring', 'unusual insight', 'letters and records', 'shared long view', 'craft that ripens', 'surprising teamwork'],
     strained: ['missed potential', 'awkward timing', 'feeling unseen', 'old roles that stick', 'slow to connect', 'odd misreadings', 'critique without context', 'giving up too early'],
   },
   description: [
-    'Mercury is how a person gathers and passes on knowledge. It shows what they notice, how they explain things and which questions they keep asking. In synastry, your Mercury describes the kind of conversation that helps you learn, from quick chats to slow exchanges that stretch across months.',
-    'Saturn is time made visible. It shows what a person builds slowly and the authority they grow into with age. A bi-quintile is a 144 degree angle, two fifths of the circle. Like the quintile, it belongs to the fifth harmonic of skill and style. Its gifts tend to be quirky, and they often appear later in life, once both people have some years behind them.',
-    'When your Mercury bi-quintiles their Saturn, the two of you share a talent that hides at first. You may know each other for years before it shows. Then one day you write a eulogy together, or plan a hard family meeting, and the words come out exactly right. The skill was growing the whole time, under the surface.',
+    'Mercury is how a person gathers and passes on knowledge. It shows what they notice, how they explain things and which questions they keep asking. In synastry, your Mercury describes the kind of conversation that helps you learn, from quick chats to slow exchanges that stretch across months or even years.',
+    'Saturn is time made visible. It shows what a person builds slowly and the authority they grow into with age. A bi-quintile is a 144 degree angle, two fifths of the circle. Like the quintile, it comes from the fifth harmonic of skill and style. Its gifts tend to be quirky, and they often appear later in life, once both people have some years behind them.',
+    'With this contact between you, a shared talent hides at first. You may know each other for years before it shows. Then one day you write a eulogy together, or plan a hard family meeting, and the words come out exactly right. The skill was growing the whole time, under the surface.',
   ],
   quote: 'Some talks take ten years to finish. These two keep the notes, and the last page is worth the wait.',
   best: {
@@ -36,11 +36,11 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
     ],
     friendship: [
       'As friends, these two often become lifelong confidants. They may lose touch for a few years and pick up exactly where they left off. Their talks get better with age. In their sixties, they may joke that they finally understand what they were arguing about in their twenties, and both find that very funny.',
-      'In families, this bi-quintile often appears between generations. A grandparent and grandchild might share little at first, then bond deeply once the child is grown, over family stories or a shared hobby like fishing. Aunts and nephews, or older and younger cousins, can also find this slow, rich connection.',
+      'In families, this bi-quintile often appears between generations. A grandparent and grandchild might share little at first, then bond deeply once the child is grown, over family stories or a shared hobby like fishing. Aunts and nephews, or older and younger cousins, can also find this slow, rich connection over time.',
     ],
     conflict: [
       'Arguments with this contact are often slow to resolve and slow to start. These two may disagree about something for years, in small ways, without a big fight. Then one day, an old story or a new event shows them a way through. The answer feels earned, and the old tension simply fades.',
-      'Making up tends to happen with perspective. The Saturn person may say, "I see now what you meant back then." The Mercury person may say, "You were trying to protect me." These late apologies carry great weight. They show how much both have grown, and they heal old knots.',
+      'Making up tends to happen with perspective. The Saturn person may say, "I see now what you meant back then." The Mercury person may say, "You were trying to protect me." These late apologies carry great weight. They show how much both have grown, and they heal old knots that both had stopped noticing.',
     ],
     longRun: [
       'The long run is where this contact truly lives. Pairs with Mercury bi-quintile Saturn often find their best years together come later, after the hard work of building a life. With more free time, they may write a family history or mentor younger people. Their shared talent finally gets room to show.',
@@ -52,13 +52,13 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
     ],
     forB: [
       'For the Saturn person, the Mercury person is a window that opens slowly. At first, their chatter may seem light or even distracting. Over time, you see the sharp mind under it. Their questions help you put your life lessons into words, something you may have struggled to do alone.',
-      'You also get the joy of watching someone grow with your help. The Mercury person carries pieces of your wisdom into their own life. Seeing that, years later, gives you a deep sense of meaning. It answers an old doubt about whether anyone was really listening all those years.',
+      'You also get the joy of watching someone grow with your help. The Mercury person carries pieces of your wisdom into their own life. Seeing that, years later, gives you a deep sense of meaning. It answers an old doubt about whether anyone was really listening all those years. Someone was.',
     ],
   },
   strained: {
     overview: [
       'Under strain, this bi-quintile simply never gets the chance to bloom. Two people may give up on each other too early, before the slow gift appears. The Saturn person seems too cold at first, or the Mercury person seems too flighty. They drift apart, and neither knows what they might have built with more time.',
-      'Odd misreadings can also happen. The bi-quintile works at an unusual angle, so the two may misjudge each other\'s tone. A joke lands as criticism. A pause feels like rejection. The way back is patience and plain questions, with a willingness to give the bond more seasons than usual.',
+      'Odd misreadings can also happen. The bi-quintile works at an unusual angle, so the two may misjudge each other\'s tone. A joke lands as criticism. A pause feels like rejection. The way back is patience and plain questions, with a willingness to give the bond more seasons than most bonds need.',
     ],
     lines: {
       attraction: 'A slow attraction that fades before it has time to grow.',
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
       conflict: 'Old misunderstandings that linger for years without being named.',
     },
     attraction: [
-      'In romance, the strain can feel like bad timing. The two meet when one is ready and the other is still busy with work or recovering from a breakup. The Saturn person may move too slowly for the Mercury person, who reads the caution as low interest. A chance slips by, and both wonder later what might have been.',
+      'Romance under strain often comes down to bad timing. The two meet when one is ready and the other is still busy with work or recovering from a breakup. The Saturn person may move too slowly for the Mercury person, who reads the caution as low interest. A chance slips by, and both wonder later what might have been.',
       'In a settled couple, the gift may stay hidden under daily routine. They work, raise kids and pay bills, and never find time for the deep talks that would wake the bi-quintile. The fix is simple and slow: carve out time each week for real conversation, and give the bond years to show what it can do.',
     ],
     friendship: [
@@ -74,7 +74,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
       'Old roles can also get stuck. The Saturn friend may keep treating the Mercury friend like the young one long after they have grown up. The Mercury friend may resent the old advice. Updating the friendship, by sharing what has changed in each life, lets the slow gift move forward again.',
     ],
     conflict: [
-      'Conflict under strain often hides as lingering distance. A remark made years ago still stings. A disagreement about a family decision never got fully talked through. These old splinters sit between the two, making every new talk a little awkward. Neither wants to bring it up, so it stays.',
+      'Conflict under strain often hides as lingering distance. A remark made years ago still stings. A disagreement about a family decision never got fully talked through. These old splinters sit between the two, making every new talk a little awkward. Neither wants to bring it up, so it stays, year after year.',
       'Name the old hurt directly, with kindness. Say, "I have thought about that day for years. Can we talk about it?" The bi-quintile responds well to late repair. Many pairs find that a single honest talk clears years of tension, and the slow gift starts to show itself at last.',
     ],
     longRun: [
@@ -98,7 +98,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
   faq: [
     {
       q: 'What is a bi-quintile in synastry?',
-      a: 'A bi-quintile is a 144 degree angle, two fifths of the circle. On our charts it counts within 2 degrees. It belongs to the fifth harmonic, linked with skill and style. In synastry it shows a subtle shared talent that tends to show itself later, after the two have known each other for years.',
+      a: 'A bi-quintile is a 144 degree angle, two fifths of the circle. Our charts give it a tight 2 degree orb. Like its cousin the quintile, it is part of the fifth harmonic, the family of aspects tied to skill and style. In synastry it shows a subtle shared talent that tends to show itself later, after the two have known each other for years.',
     },
     {
       q: 'How is a bi-quintile different from a quintile?',
@@ -110,11 +110,11 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
     },
     {
       q: 'Is Mercury bi-quintile Saturn good for a marriage?',
-      a: 'It can be a lasting strength. It rarely creates instant attraction, yet it adds depth and wisdom over time. Couples with this contact often find their talks get richer with each decade. Pair it with warmer contacts, like Moon or Venus ties, for daily comfort.',
+      a: 'It can be a lasting strength. It rarely creates instant attraction, yet it adds depth and wisdom over time. Couples with this contact often find their talks get richer with each decade. For daily comfort, look for Moon or Venus ties between you as well.',
     },
     {
-      q: 'Do we need birth times to see this aspect?',
-      a: 'It helps a great deal. With only 2 degrees of leeway, the aspect can come and go within one day of Mercury\'s motion. A chart made from dates alone may show it when it is absent, or miss it when it is there. Exact times settle the question.',
+      q: 'Can we trust this aspect without birth times?',
+      a: 'Times help a great deal here. With only 2 degrees of leeway, the aspect can come and go within one day of Mercury\'s motion. A chart made from dates alone may show it when it is absent, or miss it when it is there. Exact times settle the question.',
     },
     {
       q: 'Can this contact show up between friends or coworkers?',

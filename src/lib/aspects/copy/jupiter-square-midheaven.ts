@@ -14,7 +14,7 @@ export const JUPITER_SQUARE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     "In astrology, Jupiter is the urge to grow. It widens whatever it touches, from a hope to a bank balance. It rules learning, travel, law and the search for meaning. The planet itself is a striped giant that circles the Sun in about twelve years, so it lingers in each sign for roughly a year. Its shadow side is excess, the habit of taking a good thing and making it too big to carry.",
-    "The Midheaven is the point of the zodiac that stood highest overhead, on the meridian, at the minute of your birth. Most house systems use it as the start of the 10th house. It shows your public role: the work you do and the reputation that follows you, along with how you handle authority. Its partner below the horizon is the IC, which shows home. A square to one of them is also a square to the other.",
+    "The Midheaven is the point of the zodiac that crossed the meridian, the line running overhead from north to south, at the minute of your birth. Most house systems use it as the start of the 10th house. It shows your public role: the work you do and the reputation that follows you, along with how you handle authority. Its partner below the horizon is the IC, which shows home. A square to one of them is also a square to the other.",
     "A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. It is the aspect of friction. Two forces meet at a corner, and each has to change course a little to get by. With the Midheaven, Jupiter often sits near the Ascendant or Descendant, in the 12th or 1st house on the east side, or the 6th or 7th on the west. Your own growth, or your partners, push hard on your career, and the push asks for action.",
   ],
   quote: 'Jupiter square Midheaven keeps a career on the move. Every job becomes a room you will someday outgrow.',
@@ -63,7 +63,7 @@ export const JUPITER_SQUARE_MIDHEAVEN: AspectCopy = {
       money: 'Big bets placed on faith, and swings that leave the savings thin.',
     },
     love: [
-      "In love, the strain often shows when career gambles land on the household. You quit a steady job to chase a dream, and your partner hears about it after the fact. Even a good leap feels scary to someone left out of the choice. Talk first. Big moves go smoother when two people have planned them together.",
+      "Trouble in love often starts when career gambles land on the household. You quit a steady job to chase a dream, and your partner hears about it after the fact. Even a good leap feels scary to someone left out of the choice. Talk first. Big moves go smoother when two people have planned them together.",
       "If Jupiter sits near your Descendant, you may pick partners who are larger than life. Their confidence thrills you, and then their promises outrun their follow through. Or you may play that role yourself. Either way, a relationship can swing from big plans to big letdowns. Steady, small kindnesses build more trust than grand speeches.",
       "You may also preach at home. When you feel strongly about a path, you can push a partner to see it your way, and they end up feeling flattened. Ask more questions than you answer. Treat your partner's caution as useful information, since it often spots the holes in a plan you love.",
     ],
@@ -72,15 +72,15 @@ export const JUPITER_SQUARE_MIDHEAVEN: AspectCopy = {
       "You may also clash with the people above you. Jupiter's sense of right meets the Midheaven's world of rank, and sparks fly. You might call out a bad policy in an open meeting when a private chat would have worked better. Pick the right room for hard truths. Change goes easier when the boss can save face.",
     ],
     money: [
-      "With money, strain looks like big bets placed on hope. You may put savings into a venture before testing it, or borrow against a raise you only expect. When the bet fails, the loss hurts twice, in cash and in pride. A simple rule helps: risk only the money you could lose and still sleep well.",
+      "Money trouble here usually comes from big bets placed on hope. You may put savings into a venture before testing it, or borrow against a raise you only expect. When the bet fails, the loss hurts twice, in cash and in pride. A simple rule helps: risk only the money you could lose and still sleep well.",
       "Spending to match an image can also creep in. A new job title seems to call for a new car and a sharper suit. The bills climb with the ambition. Keep your costs a step behind your income, so each new success grows your savings and leaves your lifestyle where it was.",
     ],
     feelings: [
-      "Inside, the strain can feel like you are always behind where you should be. Friends celebrate your wins, and you only see the next mountain. That gap can turn into private shame. Learn to stop at each milestone and count it. A small dinner after every win teaches your heart that progress is real.",
+      "The inner side of this strain is a sense of always running behind where you should be. Friends celebrate your wins, and you only see the next mountain. That gap can turn into private shame. Learn to stop at each milestone and count it. A small dinner after every win teaches your heart that progress is real.",
       "You might also swing between big hope and sharp doubt. One week you feel unstoppable. The next week you feel like a fraud. Both moods tell only part of the story. A short journal of what you actually did each month gives you firm ground when your feelings start to tilt.",
     ],
     actions: [
-      "In action, the strain shows as leaping before looking. You sign the lease, announce the launch or quit the job in a single rush of faith. Some leaps succeed and become stories you tell at parties. Others leave a long cleanup. A wait of two days before any big move filters out the worst of them.",
+      "The classic misstep here is leaping before looking. You sign the lease, announce the launch or quit the job in a single rush of faith. Some leaps succeed and become stories you tell at parties. Others leave a long cleanup. A wait of two days before any big move filters out the worst of them.",
       "You may also push so hard that others push back. Coworkers can feel run over by your speed. Slow down enough to bring people along. Ask for input before you decide, and give credit freely afterward. Allies make the climb far easier than a solo sprint up the hill. They also catch you when a leap falls short.",
     ],
   },
@@ -91,8 +91,8 @@ export const JUPITER_SQUARE_MIDHEAVEN: AspectCopy = {
     "Turn your sense of right into skill. Learn how your workplace makes decisions, who holds the budget and how to build support. Then your principles can change things, rather than just causing friction. A wise reformer gets far more done than a loud one, and you have it in you to be brave and wise at once.",
   ],
   bySign: [
-    "In cardinal signs, the square pushes you to start things. Picture a Midheaven in Capricorn with Jupiter rising in Aries, or a Midheaven in Libra with Jupiter in Cancer, where Jupiter is exalted. Initiative meets authority head on. You may feel the urge to launch your own project the moment a boss says wait. A person with this blend might pitch a new program three times, then leave and build it as a small business. The lesson is timing: start boldly, and finish what you start.",
-    "In fixed signs, the square builds pressure slowly and holds it. Picture a Midheaven in Aquarius with Jupiter in Taurus, or a Midheaven in Leo with Jupiter in Scorpio. You dig in on your beliefs, and so does the workplace. A person with this blend might argue for one big change at the same firm for ten years, then see it adopted and get asked to lead it. The gift is staying power. The risk is a standoff that drags on long after it has stopped serving anyone.",
+    "In cardinal signs, the square pushes you to start things. Picture a Midheaven in Capricorn with Jupiter rising in Aries, or a Midheaven in Libra with Jupiter in Cancer, where Jupiter is exalted. Initiative meets authority head on. You may feel the urge to launch your own project the moment a boss says wait. Someone with this blend might pitch a new program three times, then leave and build it as a small business. The lesson is timing: start boldly, and finish what you start.",
+    "In fixed signs, the square builds pressure slowly and holds it. Picture a Midheaven in Aquarius with Jupiter in Taurus, or a Midheaven in Leo with Jupiter in Scorpio. You dig in on your beliefs, and so does the workplace. An engineer with this blend might argue for one big change at the same firm for ten years, then see it adopted and get asked to lead it. The gift is staying power. The risk is a standoff that drags on long after it has stopped serving anyone.",
     "In mutable signs, the square scatters energy across many paths. Picture a Midheaven in Virgo with Jupiter in Sagittarius, or a Midheaven in Pisces with Jupiter in Gemini. Big ideas clash with small details, and options multiply. A teacher with this blend might change schools four times, then write a textbook drawing on all of them. Variety feeds your wisdom. The trouble is starting fresh too often, so let one path run long enough to bear fruit.",
   ],
   outOfSign:
@@ -100,7 +100,7 @@ export const JUPITER_SQUARE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Jupiter square Midheaven mean in a birth chart?',
-      a: 'It means Jupiter sat about 90 degrees from your Midheaven when you were born, within 6 degrees of exact. Your urge to grow presses against your career path. That pressure can bring bold moves, fast learning and a strong sense of right, along with overreach and restless job changes. How you aim the push decides how it plays out.',
+      a: 'It means Jupiter sat about 90 degrees from your Midheaven when you were born, with no more than 6 degrees of slack. Your urge to grow presses against your career path. That pressure can bring bold moves, fast learning and a strong sense of right, along with overreach and restless job changes. How you aim the push decides how it plays out.',
     },
     {
       q: 'Do I need an exact birth time for Jupiter square Midheaven?',

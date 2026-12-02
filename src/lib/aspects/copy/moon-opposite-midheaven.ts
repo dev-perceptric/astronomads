@@ -13,8 +13,8 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
     strained: ['torn between home and work', 'hiding from public view', 'guilt when leaving home', 'a parent\'s voice in every choice', 'a career on hold', 'others carry the ambition', 'moods rule public plans', 'stuck in the past'],
   },
   description: [
-    'The Moon stands for your inner life: needs, moods and the deep sense of where you belong. It remembers. It holds the smell of the house you grew up in and the way your family handled a crisis. When you feel unsafe, the Moon is the part of you that reaches for comfort, like a child reaching for a familiar hand. It changes sign about every two and a half days.',
-    'The Midheaven is the top of your chart, the point of career and public standing. Straight across from it lies the IC, the bottom of the chart, which stands for home, family roots and private life. An opposition spans 180 degrees, half the circle, and our charts count it within 7 degrees. So a Moon opposite the Midheaven sits on or near the IC. Oppositions work like a seesaw: two ends that pull, balance and trade places.',
+    'The Moon stands for your inner life: your needs and the deep sense of where you belong. It remembers. It holds the smell of the house you grew up in and the way your family handled a crisis. When you feel unsafe, the Moon is the part of you that reaches for comfort, like a child reaching for a familiar hand. It changes sign about every two and a half days.',
+    'The Midheaven is the top of your chart, the point of career and public standing. Straight across from it lies the IC, the bottom of the chart, which stands for home and family roots. An opposition spans 180 degrees, half the circle, and our charts count it within 7 degrees. So a Moon opposite the Midheaven sits on or near the IC. Oppositions work like a seesaw: two ends that pull and trade places.',
     'With this aspect, the Moon was under your feet when you were born, on the far side of the Earth. A person born near noon at a full Moon, or near midnight at a new Moon, often has it. The Moon at the root of the chart makes home your engine room. Career still matters, yet it works best when your private life is steady. If the Moon sits just before the IC, in the 3rd house, roots tie to siblings and the neighborhood. Just past it, in the 4th, they tie to the house and the family itself.',
   ],
   quote: 'With the Moon opposite the Midheaven, the deeper your roots go, the higher your branches can reach.',
@@ -22,7 +22,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
     overview: [
       'When this opposition works well, you stand on a strong inner base. You know where you come from and what you need to feel steady. That security travels with you into public life. A person with this aspect might walk into a tense job interview calm, because they spent the morning making breakfast for the family and feel anchored.',
       'You also make home a source of power. Your best ideas often come at the kitchen table or on a walk around your block. Careers that grow from home suit you, like a design business run from the attic or a family restaurant with the kids doing homework in the back booth.',
-      'Your loyalty runs deep. You stand by family, old friends and the place you grew up, and that loyalty shapes your public role too. People trust you because you clearly care about something beyond the next promotion. Coworkers often sense that your private life gives you ballast, the weight low in a boat that keeps it upright.',
+      'Your loyalty runs deep. You stand by family and the place you grew up, and that loyalty shapes your public role too. People trust you because you clearly care about something beyond the next promotion. Coworkers often sense that your private life gives you ballast, the weight low in a boat that keeps it upright.',
     ],
     lines: {
       love: 'A partner who becomes home, and who shares the work of keeping it.',
@@ -32,29 +32,29 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
     love: [
       'You look for a partner who feels like home. Sparks matter less to you than the sense of being safe and known. You may fall for someone the moment they make you laugh in your own kitchen. Once you choose a partner, you put down roots together, often literally, by buying a house or planting a garden.',
       'You also share the balance between home and career with your partner. One of you may lean toward public work while the other leans toward home, then switch over the years. A couple with this aspect might take turns, with one finishing a degree while the other works, then trading places. The seesaw keeps moving, and the love stays steady.',
-      'Your partner often meets your family early and becomes part of it. Holidays, traditions and family stories matter to you. A partner who loves your grandmother\'s recipes or joins the yearly lake trip wins a deep place in your heart. You give the same warmth back, learning the ways of their family with real care.',
+      'Your partner often meets your family early and becomes part of it. Holidays and family stories matter to you. A partner who loves your grandmother\'s recipes or joins the yearly lake trip wins a deep place in your heart. You give the same warmth back, learning the ways of their family with real care.',
     ],
     career: [
       'Fields tied to home and roots often suit this aspect. Real estate, interior design, architecture, family therapy, elder care and genealogy all fit, and so does any family business. You understand why people care about home, and clients feel that. A real estate agent with this aspect might sell houses by helping buyers picture their own holidays in the dining room.',
       'Your career may also build slowly from a strong base. You might spend early years focused on home or family, then rise in public life later, standing on that foundation. Some start a career after raising children and climb faster than they ever expected. Roots take time, and then the tree grows fast.',
     ],
     money: [
-      'Wealth often builds through home and land. Buying a house, fixing it up and staying for decades can be your best investment. Property or old family items may come down to you, carrying both money and memory. Someone might keep a grandfather\'s workshop tools and use them to restore old furniture for sale.',
+      'Wealth often builds through home and land. Buying a house and staying for decades can be your best investment. Property or old family items may come down to you, carrying both money and memory. Someone might keep a grandfather\'s workshop tools and use them to restore old furniture for sale.',
       'You also save with family in mind. Money feels most meaningful when it protects the people at home. You might put aside a fund for a parent\'s care or a child\'s schooling before you buy anything for yourself. That habit brings deep peace. You sleep well knowing the base is secure.',
     ],
     feelings: [
-      'In your inner world, there is a deep well to draw from. When public life gets loud, you can go home, close the door and refill. Solitude and family time restore you. You know your own private needs well, and meeting them keeps you strong for the world outside your door.',
-      'The past feels close and rich to you. Family history, old photos and stories about ancestors often matter to you. Knowing where you come from helps you know where you are going. Tracing your family tree might bring real meaning, a long line of people standing behind you. Their stories steady you.',
+      'In your inner world, there is a deep well to draw from. When public life gets loud, you can go home and refill behind a closed door. Solitude and family time restore you. You know your own private needs well, and meeting them keeps you strong for the world outside your door.',
+      'The past feels close and rich to you. Old photos and stories about ancestors often matter to you. Knowing where you come from helps you know where you are going. Tracing your family tree might bring real meaning, a long line of people standing behind you. Their stories steady you.',
     ],
     actions: [
       'Your actions start from a secure base. You do your best when home is in order. Before a big push at work, you might clean the house and stock the fridge, so the private side runs smoothly while you are busy. Then you can give public life your full energy without worrying about what waits at home.',
-      'You also act to protect your roots. When something threatens your family or your neighborhood, you step forward in public, even if you usually avoid the spotlight. You might speak at a city council meeting to save a local park. Home gives you a reason to be brave in front of a crowd.',
+      'Protecting your roots can make you bold. When something threatens your family or your neighborhood, you step forward in public, even if you usually avoid the spotlight. You might speak at a city council meeting to save a local park. Home gives you a reason to be brave in front of a crowd.',
     ],
   },
   strained: {
     overview: [
       'When this opposition strains, it becomes a pull between staying and going. Career calls you out into the world, and home calls you back. You may feel you have to choose, and each choice leaves an ache. A person with this aspect might turn down a dream job in another city to stay near family, then wonder about it for years.',
-      'You may also hide in private life. Public attention can feel exposing, so you stay behind the scenes even when you have a lot to offer. Others with less skill step forward and get the credit. The spotlight is uncomfortable, yet hiding from it forever can leave a part of you unlived.',
+      'Private life can turn into a hiding place. Public attention can feel exposing, so you stay behind the scenes even when you have a lot to offer. Others with less skill step forward and get the credit. The spotlight is uncomfortable, yet hiding from it forever can leave a part of you unlived.',
       'As with many oppositions, the pull often shows up in other people. A partner may push you toward a bigger career while you want home. Or a parent may have demanded public success while you longed for a simple life. You end up fighting them, when the real tug of war is inside you. Owning both ends brings peace.',
     ],
     lines: {
@@ -76,7 +76,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
       'There may also be old money patterns from childhood. If money was tight, you may cling to it and refuse to invest in your career. If money was loose, you may spend on home comforts and leave little for the future. Notice which pattern you learned, and choose your own on purpose.',
     ],
     feelings: [
-      'Your inner life can get stuck in the past. Old family hurts, childhood homes and lost traditions may pull at you more than present goals. You might replay a parent\'s words for decades. Memory is a gift, and it can also become a weight. A counselor or a trusted friend can help you set some of it down.',
+      'Your inner life can get stuck in the past. Old family hurts and lost traditions may pull at you more than present goals. You might replay a parent\'s words for decades. Memory is a gift, and it can also become a weight. A counselor or a trusted friend can help you set some of it down.',
       'Some people with this aspect feel guilty whenever they leave home, even for a short work trip. The guilt can be so strong that they stay put and miss chances. Remind yourself that going out into the world and coming back is a healthy rhythm. The roots stay put while the branches reach.',
     ],
     actions: [
@@ -91,18 +91,18 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
   ],
   bySign: [
     'On the Aries and Libra axis, one end pulls toward independence and quick action, and the other toward partnership and fairness. With an Aries Moon at the root, you need freedom at home while your career asks for tact and teamwork. With a Libra Moon there, you need peace at home while public life calls for courage. A person with a Libra Moon and an Aries Midheaven might keep a calm, pretty home and then lead a fire crew into danger.',
-    'On the Taurus and Scorpio axis, one end pulls toward comfort and simple security, and the other toward depth, change and shared power. The Moon is exalted in Taurus and in fall in Scorpio, so a Taurus Moon at the root feels solid, while a Scorpio Moon there feels intense and private. A person with a Taurus Moon and a Scorpio Midheaven might tend a cozy home garden while working as a fraud investigator. Each end can feed the other.',
-    'On the Gemini and Sagittarius axis, one end pulls toward local news, siblings and daily talk, and the other toward travel, big beliefs and wide horizons. With a Gemini Moon at the root, home is full of chatter while your career reaches far away. With a Sagittarius Moon there, home feels like a base camp and work keeps you local and busy. A person with this axis might teach languages online from a house crowded with maps and books.',
+    'On the Taurus and Scorpio axis, one end pulls toward comfort and simple security, and the other toward depth and shared power. The Moon is exalted in Taurus and in fall in Scorpio, so a Taurus Moon at the root feels solid, while a Scorpio Moon there feels intense and private. A person with a Taurus Moon and a Scorpio Midheaven might tend a cozy home garden while working as a fraud investigator. Each end can feed the other.',
+    'On the Gemini and Sagittarius axis, one end pulls toward local news and daily talk, and the other toward travel and wide horizons. With a Gemini Moon at the root, home is full of chatter while your career reaches far away. With a Sagittarius Moon there, home feels like a base camp and work keeps you local and busy. A person with this axis might teach languages online from a house crowded with maps and books.',
     'On the Cancer and Capricorn axis, one end pulls toward family and feeling, and the other toward duty and public standing. This is the classic home and career axis. The Moon rules Cancer, so a Cancer Moon at the root feels completely at home, while a Capricorn Moon there feels serious and responsible. A person with a Cancer Moon and a Capricorn Midheaven might run a large company and still be home for Sunday dinner without fail.',
-    'On the Leo and Aquarius axis, one end pulls toward personal pride and creative joy, and the other toward groups, causes and the common good. With a Leo Moon at the root, home is warm and dramatic while your career serves the community. With an Aquarius Moon there, home is unusual and free while public life asks you to shine. A person with this axis might host lively family talent shows at home and work for a charity by day.',
-    'On the Virgo and Pisces axis, one end pulls toward order, health and useful work, and the other toward dreams, compassion and letting go. With a Virgo Moon at the root, you need a tidy, organized home while your career calls for imagination. With a Pisces Moon there, home is soft and dreamy while work demands detail. A person with this axis might keep a calm, candlelit home and spend the day as a precise hospital lab technician.',
+    'On the Leo and Aquarius axis, one end pulls toward personal pride and creative joy, and the other toward groups and the common good. With a Leo Moon at the root, home is warm and dramatic while your career serves the community. With an Aquarius Moon there, home is unusual and free while public life asks you to shine. A person with this axis might host lively family talent shows at home and work for a charity by day.',
+    'On the Virgo and Pisces axis, one end pulls toward order and useful work, and the other toward dreams and compassion. With a Virgo Moon at the root, you need a tidy, organized home while your career calls for imagination. With a Pisces Moon there, home is soft and dreamy while work demands detail. A person with this axis might keep a calm, candlelit home and spend the day as a precise hospital lab technician.',
   ],
   outOfSign:
     'An out of sign opposition forms when the Moon and Midheaven sit about 180 degrees apart in signs one step off from the usual pair. Picture the Moon at 28 degrees Gemini and the Midheaven at 3 degrees Capricorn, 185 degrees apart and inside the 7 degree orb. Instead of the usual Gemini and Sagittarius pairing, airy chatter at home meets Capricorn duty at work. The pull is real and a little less tidy. A person with this might write a lively family blog while running a strict office.',
   faq: [
     {
       q: 'What does Moon opposite Midheaven mean in a birth chart?',
-      a: 'Your Moon sat roughly across the chart from your Midheaven, 180 degrees away within 7 degrees. That puts the Moon on or near the IC, the root of your chart. Home, family and private life form the base of everything you do in public. The pull between roots and career is a lifelong balancing act.',
+      a: 'Your Moon sat roughly across the chart from your Midheaven, 180 degrees away within 7 degrees. That puts the Moon on or near the IC, the root of your chart. Home and family form the base of everything you do in public. The pull between roots and career is a lifelong balancing act.',
     },
     {
       q: 'Is Moon opposite Midheaven the same as Moon conjunct the IC?',

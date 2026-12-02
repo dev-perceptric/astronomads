@@ -13,7 +13,7 @@ export const JUPITER_SEXTILE_MIDHEAVEN: AspectCopy = {
     strained: ['missed openings', 'waiting to be asked', 'too many maybes', 'coasting on contacts', 'favors left unreturned', 'gifts half used', 'comfort over climbing', 'scattered leads'],
   },
   description: [
-    "Jupiter is the planet of growth in astrology. It is the giant of the solar system, so wide that more than a thousand Earths could fit inside it, and astrology treats it as a source of plenty. It points to teachers and travel, to law and belief, and to the places where life feels generous. It takes about twelve years to circle the zodiac, spending roughly a year in each sign.",
+    "Jupiter is the planet of growth in astrology. It is the giant of the solar system, so wide that more than a thousand Earths could fit inside it, and astrology treats it as a source of plenty. It points to teachers and travel, to law and belief, and to the places where life feels generous. One lap of the zodiac takes it about twelve years, so it lingers close to a year in each sign.",
     "The Midheaven sits at the top of your chart. It is the degree of the zodiac that crossed the line overhead when you were born, and in most house systems it begins the 10th house. It speaks of career and reputation, and of the kind of authority you grow into over the years. Because the sky turns once a day, the Midheaven changes sign about every two hours on average. Only an exact birth time pins it down.",
     "A sextile is an angle of 60 degrees, one sixth of the circle, counted within 4 degrees on our charts. It usually links signs of friendly elements, fire with air or earth with water. Its nature is opportunity. Jupiter here tends to sit in the 11th or 12th house on one side of the Midheaven, or the 8th or 9th on the other. From there it hands your career a steady trickle of chances. A sextile needs a yes. Left alone, the offers just pile up in the inbox.",
   ],
@@ -43,7 +43,7 @@ export const JUPITER_SEXTILE_MIDHEAVEN: AspectCopy = {
       "You also tend to get good money advice from the right people. A coworker explains how the retirement plan works. An aunt shows you how she saved for her first house. You listen, act on it and watch your savings climb. Luck with money, for you, looks a lot like learning from others and doing the homework.",
     ],
     feelings: [
-      "Inside, this aspect often feels like a gentle trust that help exists. You expect that if you ask, someone will answer. That belief makes you willing to reach out, and reaching out is how sextiles do their work. On a rough day at the office you might text a mentor, and their quick reply settles your nerves.",
+      "Deep down, you tend to trust that help exists. You expect that if you ask, someone will answer. That belief makes you willing to reach out, and reaching out is how sextiles do their work. On a rough day at the office you might text a mentor, and their quick reply settles your nerves.",
       "There is a light optimism about your future, too. Rather than one big dream, you may hold a handful of hopeful options. That keeps you calm when one plan stalls. You can say, well, that door closed, and turn to the next one with your good mood mostly intact. Friends often borrow that calm when their own plans wobble.",
     ],
     actions: [
@@ -76,11 +76,11 @@ export const JUPITER_SEXTILE_MIDHEAVEN: AspectCopy = {
       "There can also be a habit of loose spending on networking. Drinks after work, conference fees and gifts for contacts all feel like investments. Some are. Track which ones lead somewhere and cut the rest. A careful budget turns goodwill into savings, and keeps it from turning into debt. Once a season, look back at what each expense actually brought you.",
     ],
     feelings: [
-      "Inside, the strain can feel like vague restlessness. You know you have more to give, and you sense doors around you, yet you hesitate to open any of them. The waiting breeds a low hum of regret. Naming one small step for today breaks the spell faster than any grand plan.",
+      "Emotionally, the strain often arrives as vague restlessness. You know you have more to give, and you sense doors around you, yet you hesitate to open any of them. The waiting breeds a low hum of regret. Naming one small step for today breaks the spell faster than any grand plan.",
       "You might also feel guilt when others work harder for less. Things come to you through friends, and part of you wonders if you deserve them. Use that feeling well. Pass chances along, mentor someone newer and let gratitude turn into action. Guilt fades fast once luck gets shared. You earned your place by showing up, too.",
     ],
     actions: [
-      "In action, the strain shows as soft follow through. You get the business card and lose it in a coat pocket. You start the online course and stop after the second lesson. Try a simple habit: act on every new lead within two days, even if all you send is a short email.",
+      "Day to day, the trouble is soft follow through. You get the business card and lose it in a coat pocket. You start the online course and stop after the second lesson. Try a simple habit: act on every new lead within two days, even if all you send is a short email.",
       "You may also wait for the ideal moment. The sextile gives many good moments and few perfect ones. Applying before you feel ready often works out better than you expect. Treat each chance as practice, and let the habit of answering build its own luck over time. The first try rarely counts for much, and the fifth often does.",
     ],
   },
@@ -91,8 +91,8 @@ export const JUPITER_SEXTILE_MIDHEAVEN: AspectCopy = {
     "Finally, practice asking. Many people with this aspect wait to be offered. Asking a mentor for advice, or a boss for a stretch project, turns a soft aspect into a strong one. Most people like being asked. Your request gives them a chance to be generous, and it puts your name at the front of their mind.",
   ],
   bySign: [
-    "When the sextile links fire and air, chances travel through talk and enthusiasm. Picture a Midheaven in Libra with Jupiter in Leo, or a Midheaven in Aries with Jupiter in Aquarius. Ideas spread fast, and your career grows through events, pitches and lively friends. A person with this blend might mention a dream at a party and have a job offer by Monday. The risk is moving on before an idea takes root, so finish the first project before the next spark catches.",
-    "When the sextile links earth and water, help arrives through trust built over time. Picture a Midheaven in Capricorn with Jupiter in Pisces, or a Midheaven in Cancer with Jupiter in Taurus. Your career grows through loyal clients, family ties and caring work done well. A person with this blend might help a neighbor with bookkeeping and, years later, end up running the neighbor's growing business. The risk is waiting too long to ask for more, so name your worth out loud.",
+    "When the sextile links fire and air, chances travel through talk and enthusiasm. Picture a Midheaven in Libra with Jupiter in Leo, or a Midheaven in Aries with Jupiter in Aquarius. Ideas spread fast, and your career grows through events, pitches and lively friends. You might mention a dream at a party and have a job offer by Monday. The risk is moving on before an idea takes root, so finish the first project before the next spark catches.",
+    "When the sextile links earth and water, help arrives through trust built over time. Picture a Midheaven in Capricorn with Jupiter in Pisces, or a Midheaven in Cancer with Jupiter in Taurus. Your career grows through loyal clients, family ties and caring work done well. Someone with this blend might help a neighbor with bookkeeping and, years later, end up running the neighbor's growing business. The risk is waiting too long to ask for more, so name your worth out loud.",
   ],
   outOfSign:
     "An out of sign sextile forms when Jupiter and the Midheaven sit about 60 degrees apart, within 4 degrees, yet in signs that usually clash or simply sit side by side. Picture the Midheaven at 2 degrees Aries and Jupiter at 28 degrees Taurus, 56 degrees apart. The help still comes, with a little more friction. Here a bold Aries career gets support from slow, practical Taurus resources, like a patient investor backing a fast young founder. Read both signs, and expect the offers to need some adjusting.",

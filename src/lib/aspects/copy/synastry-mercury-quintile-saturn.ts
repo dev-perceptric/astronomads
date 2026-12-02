@@ -7,7 +7,7 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
   b: 'saturn',
   essence: 'Your quick wit and their dry precision make a skilled double act: a shared knack for clever, well built words that grows with practice.',
   intro:
-    'Mercury quintile Saturn in synastry links one person\'s Mercury and the other person\'s Saturn at 72 degrees, a fifth of the circle, within 2 degrees on our charts. Quintiles are talent aspects. They point to a shared skill that grows with practice. Here the skill is shaping words and ideas: the Mercury person brings speed and wit, and the Saturn person brings timing and restraint. Think of a comedy double act, where one sets up the joke and the other lands it deadpan. Few pairs have this contact, and it rarely shouts.',
+    'Mercury quintile Saturn in synastry means your Mercury and their Saturn sit 72 degrees apart. That is a fifth of the circle, with a tight 2 degree orb on our charts. Quintiles are talent aspects. They point to a shared skill that grows with practice. Here the skill is shaping words and ideas: the Mercury person brings speed and wit, and the Saturn person brings timing and restraint. Think of a comedy double act, where one sets up the joke and the other lands it deadpan. Few pairs have this contact, and it rarely shouts.',
   keywords: {
     best: ['shared craft', 'dry humor', 'precise words', 'teaching each other', 'creative discipline', 'well built plans', 'perfect timing', 'skill through practice'],
     strained: ['perfectionism', 'harsh editing', 'competing over cleverness', 'work over warmth', 'jokes with an edge', 'stalled projects', 'talent left unused', 'cold critique'],
@@ -15,7 +15,7 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
   description: [
     'Mercury is the mind\'s quick hand. It shows how a person plays with words, solves problems and picks up new skills. A lively Mercury loves wordplay and fast exchanges. In synastry, your Mercury shows how you think alongside another person, and what kind of mental partner brings out your best.',
     'Saturn is the master craftsman of the chart. It shows where a person practices and accepts limits in order to make something good. Saturn is the voice that says "again, and better." A quintile is a 72 degree angle, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link with creative skill and personal style, and with the urge to make things by hand or by mind.',
-    'When your Mercury quintiles their Saturn, the two of you can build things with words that hold up. Picture a woodworker cutting a dovetail joint. The pieces lock together with no nails, because each cut was measured and remeasured. That is how this pair works at its best. Quick ideas meet careful structure, and the result fits snugly.',
+    'When your Mercury and their Saturn form this angle, you can build things with words that hold up. Picture a woodworker cutting a dovetail joint. The pieces lock together with no nails, because each cut was measured and remeasured. That is how this pair works at its best. Quick ideas meet careful structure, and the result fits snugly.',
   ],
   quote: 'One of you sets up the line. The other lands it with a straight face. Years of practice make it look like luck.',
   best: {
@@ -35,7 +35,7 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
       'Whoever the two are, this contact adds a layer of shared purpose to love. They enjoy making things together, from a home renovation to a wedding playlist. Working side by side feels intimate. Many pairs with this quintile say their best dates involve building or learning something, more than dinner and a movie.',
     ],
     friendship: [
-      'As friends, these two make an excellent creative team. They might run a podcast or draw a comic strip together. The Mercury friend brings fresh ideas every week. The Saturn friend keeps the schedule and the quality high. Over time, their shared projects become something others admire, and sometimes copy.',
+      'As friends, these two make an excellent creative team. They might run a podcast or draw a weekly comic strip together. The Mercury friend brings fresh ideas every week. The Saturn friend guards the deadlines and the quality. Over time, their shared projects become something others admire, and sometimes copy.',
       'Family members with this quintile often share a craft. A grandparent might teach a grandchild to play chess, one patient move at a time, until the child can beat them. Siblings might start a small business together, like a baking stall, with one handling the talk and the other the recipes. The skill passes back and forth.',
     ],
     conflict: [
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
       conflict: 'Fights about doing it right that forget why it mattered.',
     },
     attraction: [
-      'In romance, the strain can make love feel like a performance review. The Mercury person may feel they need to be clever all the time to keep the Saturn person interested. The Saturn person may hold back warmth until the Mercury person gets it right. Both start to feel judged, and tenderness slips away.',
+      'Love under strain can start to feel like a performance review. The Mercury person may think they must be clever all the time to keep the Saturn person interested. The Saturn person may hold back warmth until the Mercury person gets it right. Both start to feel judged, and tenderness slips away.',
       'The fix is to love each other for more than talent. Spend time together doing nothing useful. Laugh at bad jokes. Make something badly on purpose, like a lopsided cake or an awful poem, just for fun. Remind each other that the bond came first and the craft came second.',
     ],
     friendship: [
@@ -78,7 +78,7 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
       'Agree on what matters before you start. Is this a draft or a final version? Is speed or quality the goal today? Naming this helps the Saturn person relax on drafts and helps the Mercury person slow down on finals. It turns each fight back into teamwork, where both can win.',
     ],
     longRun: [
-      'Late in a long bond, the risk is a relationship that lives only through shared work. The two are great at projects and lost without them. When the kids leave or the business closes, they may find they have forgotten how to talk about feelings or simply enjoy each other. The craft filled every gap.',
+      'Late in a long bond, shared work can become the only thing holding the two together. The two are great at projects and lost without them. When the kids leave or the business closes, they may find they have forgotten how to talk about feelings or simply enjoy each other. The craft filled every gap.',
       'Make room for plain closeness. Take walks with no goal. Ask about each other\'s hopes and fears, apart from any project. The quintile is a gift, yet the bond needs more than one gift to last. When warmth sits beside the work, both feel loved for who they are as well as what they make.',
     ],
     forA: [
@@ -98,7 +98,7 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
   faq: [
     {
       q: 'What is a quintile in synastry?',
-      a: 'A quintile is a 72 degree angle, one fifth of the 360 degree circle. On our charts it counts within 2 degrees, so it is a tight contact. It belongs to the fifth harmonic, linked with talent and style. Between two people, it shows a shared skill that grows stronger with practice.',
+      a: 'A quintile is a 72 degree angle, one fifth of the 360 degree circle. Our charts count it within 2 degrees, which makes it a tight contact. It belongs to the fifth harmonic, linked with talent and style. Between two people, it shows a shared skill that grows stronger with practice.',
     },
     {
       q: 'Is Mercury quintile Saturn a strong contact?',

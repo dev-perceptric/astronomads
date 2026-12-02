@@ -14,7 +14,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     'The Moon is your feeling nature. It shows what soothes you, what you crave when life gets hard and how you look after the people you love. It also shapes your instincts, the hunches that arrive before thought. In a chart, the Moon is the most personal point of all, the part of you that home and memory built.',
-    'The Midheaven is the highest point of your chart and stands for career, reputation and what you are known for. Quintiles measure 72 degrees, one fifth of the circle. Our charts allow only 2 degrees of orb, so this is a tight, precise link. Astrologers tie the number five to creativity, play and craft. Quintiles show talents that have a personal style and grow through practice, much like a musician\'s ear.',
+    'The Midheaven is the highest point of your chart and stands for career and what you are known for. Quintiles measure 72 degrees, one fifth of the circle. Our charts allow only 2 degrees of orb, so this is a tight, precise link. Astrologers tie the number five to play and craft. Quintiles show talents that have a personal style and grow through practice, much like a musician\'s ear.',
     'Put the Moon and Midheaven in a quintile and your feelings become raw material for your public work. You sense what people need and find an inventive way to give it to them. Picture a baker who makes a cake taste like a childhood birthday, or a teacher who turns a hard lesson into a game. The talent is real, yet it rarely arrives finished. It sharpens each time you use it, and it carries your own unmistakable touch.',
   ],
   quote: 'With the Moon quintile the Midheaven, your feelings become a craft, and your craft becomes your name.',
@@ -36,7 +36,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'At work, Moon quintile Midheaven favors any job where feeling meets craft. Writing, design, cooking, music, styling and event planning all reward someone who knows how to move people. You might be the planner who makes a retirement party feel like a love letter to the person leaving. Your work has a mood, and people feel it.',
-      'You may also have a talent for making public roles more human. A manager with this aspect might start meetings by asking about weekend plans, then use what she hears to shape assignments. A store owner might design a shop window that makes people smile on a gray morning. You turn ordinary work into something with warmth.',
+      'A related talent is making public roles more human. A manager with this aspect might start meetings by asking about weekend plans, then use what she hears to shape assignments. A store owner might design a shop window that makes people smile on a gray morning. You turn ordinary work into something with warmth.',
     ],
     money: [
       'Your income often grows from a personal style. Clients pay extra for work that feels made for them. A photographer with this aspect might charge more than average because families love how the photos capture their real moods, laughter and tears included. Your signature becomes your value in the market.',
@@ -48,14 +48,14 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'You tend to work by experiment. You try a new approach, watch how people respond and adjust. A teacher with this aspect might test several ways of explaining fractions until one makes the whole class light up. That willingness to tinker is how the quintile grows. Each experiment adds a little more to your skill.',
-      'You also act with timing and flair. You know when a joke will ease a tense meeting, or when a small gift will mend a rift between friends. These moves look effortless to others, yet they come from years of watching people closely. Your actions carry a personal stamp that makes them memorable.',
+      'Timing and flair mark your moves. You know when a joke will ease a tense meeting, or when a small gift will mend a rift between friends. These moves look effortless to others, yet they come from years of watching people closely. Your actions carry a personal stamp that makes them memorable.',
     ],
   },
   strained: {
     overview: [
       'The weak spot of Moon quintile Midheaven is a talent left sitting on the shelf. Quintiles rarely push you the way squares do. If you never practice, the gift stays a faint knack, the thing friends say you are good at that you never take seriously. Years go by, and the skill stays at hobby level.',
-      'You may also turn perfectionist about your style. Because your work feels personal, every flaw feels like a flaw in you. You redo the cake three times or rewrite the speech until midnight. Care is good. Too much of it stalls you, and the work never reaches the people it was made for.',
-      'Another strain is performing feelings for the public. You know what will move people, so you may start using that skill to please or impress. The work turns polished yet empty. People sense the difference, even when they struggle to name it. Your best work comes from real feeling, shared with real care.',
+      'Perfectionism about your style can creep in. Because your work feels personal, every flaw feels like a flaw in you. You redo the cake three times or rewrite the speech until midnight. Care is good. Too much of it stalls you, and the work never reaches the people it was made for.',
+      'Performing feelings for the public is a subtler trap. You know what will move people, so you may start using that skill to please or impress. The work turns polished yet empty. People sense the difference, even when they struggle to name it. Your best work comes from real feeling, shared with real care.',
     ],
     lines: {
       love: 'Clever gestures that stand in for honest talk, or care offered mainly for praise.',
@@ -69,7 +69,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'Treating your gift as a side note is the big career mistake. You may take a steady job that ignores your talent and keep the creative part for weekends. That can work for a while. Yet the quintile grows through public use, and keeping it private can leave you restless at your desk.',
-      'You may also chase a polished image over honest work. In fields like media or marketing, it is easy to learn what moves people and use it without meaning it. Over time, that can feel hollow. Return to what you truly feel, and let your public work carry that truth, even if it feels a little rough.',
+      'A polished image can start to replace honest work. In fields like media or marketing, it is easy to learn what moves people and use it without meaning it. Over time, that can feel hollow. Return to what you truly feel, and let your public work carry that truth, even if it feels a little rough.',
     ],
     money: [
       'Undercharging is a common money problem with this aspect. Personal touches take time, and you may give them away for free because charging feels awkward. The handwritten notes and custom details add up to hours each month. Count that time and price it in. Clients who value your style will pay for it.',
@@ -80,14 +80,14 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
       'Some people with this aspect depend on praise to keep creating. A kind comment fuels a week of work. A silence or a harsh review stops them cold. Learning to create for the joy of it, with praise as a bonus, makes the gift far more stable. Keep a private sketchbook just for you.',
     ],
     actions: [
-      'Projects may get dropped the moment the first try disappoints. You buy the paints, try once, dislike the result and quit. The paint dries in the jar. Quintiles need patience. The first ten tries are practice, and the gift starts to appear in the next ten. Stay with it longer than feels comfortable.',
-      'You may also change your style too often, chasing whatever feels new. One month it is candles, the next it is podcasts. Variety can feed creativity. Yet a signature style needs time to form. Pick one craft for a full year and see how deep it can go before you switch to the next.',
+      'Projects may get dropped the moment the first try disappoints. You buy the paints, try once and quit. The paint dries in the jar. Quintiles need patience. The first ten tries are practice, and the gift starts to appear in the next ten. Stay with it longer than feels comfortable.',
+      'You might change your style too often, chasing whatever feels new. One month it is candles, the next it is podcasts. Variety can feed creativity. Yet a signature style needs time to form. Pick one craft for a full year and see how deep it can go before you switch to the next.',
     ],
   },
   growth: [
     'Practice is the whole secret of Moon quintile Midheaven. Choose the craft that most often lets your feelings reach people, and work at it every week. Take a class or set a monthly goal you can see on the calendar. The talent is real. Practice is what turns it into a career people know you for.',
     'Keep your work honest, too. Before you make something public, ask, "Do I feel this, or am I only performing it?" Real feeling gives your work its pull. When you share what you truly feel, with skill and care, people respond in a way that polish alone can never earn.',
-    'And let yourself play. Quintiles grow best in a spirit of fun. Try new forms, mix ideas and make silly things no one will see. Some of your best public work may come from experiments you made just for the joy of it, like a song written for your dog that later grows into a children\'s book.',
+    'And let yourself play. Quintiles grow best in a spirit of fun. Try new forms and make silly things no one will see. Some of your best public work may come from experiments you made just for the joy of it, like a song written for your dog that later grows into a children\'s book.',
   ],
   faq: [
     {
@@ -96,7 +96,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'What is a quintile aspect?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link to creativity, skill and personal style. Quintiles are minor aspects, so they work more subtly than squares or trines. They often show a gift that needs practice to come into its own.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link to skill and personal style. Quintiles are minor aspects, so they work more subtly than squares or trines. They often show a gift that needs practice to come into its own.',
     },
     {
       q: 'Do I need an exact birth time for Moon quintile Midheaven?',

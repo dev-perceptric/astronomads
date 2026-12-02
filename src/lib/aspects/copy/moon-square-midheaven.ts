@@ -7,14 +7,14 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Home and career meet at a sharp corner in your chart: the push between them builds a life with room for both.',
   intro:
-    'Moon square Midheaven sets your private needs at a right angle to your public goals. The Moon wants comfort, family and time to feel things. The Midheaven wants a career and a name. In a square, each one bumps into the other. A late meeting lands on the night of your kid\'s school play. A family voice questions the job you love. This friction is tiring, yet it also works like a motor. Many people with this aspect build a life where home and career finally fit together, and they get very good at it.',
+    'Moon square Midheaven sets your private needs at a right angle to your public goals. The Moon wants comfort and time to feel things. The Midheaven wants a career and a name. In a square, each one bumps into the other. A late meeting lands on the night of your kid\'s school play. A family voice questions the job you love. This friction is tiring, yet it also works like a motor. Many people with this aspect build a life where home and career finally fit together, and they get very good at it.',
   keywords: {
     best: ['drive born from feeling', 'grit under pressure', 'a life built on purpose', 'fierce about family', 'honest about needs', 'stress turned into action', 'sharp work instincts', 'growth through change'],
     strained: ['home against work', 'moods leak into meetings', 'quitting in a huff', 'guilt about ambition', 'clashes with bosses', 'old family rules at work', 'feeling unseen', 'burnout from caring'],
   },
   description: [
     'The Moon is your emotional base. It shows how you react when tired or scared, what comfort looks like to you, and the family patterns you soaked up before you could talk. Think of it as the part of you that wants a warm kitchen and someone who asks about your day. It moves through all twelve signs in about a month.',
-    'At the top of the chart sits the Midheaven, the doorway to public life: work, status and the example you set. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares usually link signs of the same mode, such as two cardinal signs, which share a style but want different things. The result is friction that asks for action.',
+    'At the top of the chart sits the Midheaven, the doorway to public life: work and the example you set. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares usually link signs of the same mode, such as two cardinal signs, which share a style but want different things. The result is friction that asks for action.',
     'Put the Moon square the Midheaven and your private life and public life keep stepping on each other\'s toes. The Moon often sat near the horizon when you were born, rising or setting, so it lands close to the Ascendant or the Descendant. Near the Ascendant, your feelings show in your face and body. Near the Descendant, they play out through partners. Either way, the pull between home and work stays active. Over the years, the struggle turns into skill: you learn to build structure around feeling.',
   ],
   quote: 'With the Moon square the Midheaven, the kitchen table and the office desk both call your name, and answering both makes you strong.',
@@ -22,7 +22,7 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
     overview: [
       'Put to good use, this square becomes a powerful drive. The tension between what you feel and what you want to achieve keeps you moving. A person with this aspect might grow up in a home with little money and decide, at twelve, to build a different life. That feeling becomes fuel, and the fuel lasts for decades.',
       'You also learn to work through hard feelings. Others might freeze when a project falls apart. You have felt pressure since you were small, so you know how to keep going while your stomach churns. Coworkers notice that you stay steady in a crisis, even if you go home and cry afterward. That is real strength.',
-      'Over time, many people with this aspect become experts at balance. They design schedules, homes and jobs that fit real human needs, because they have felt the cost of ignoring those needs. A manager with this square might set up flexible hours for the parents on her team after years of juggling it all herself.',
+      'Over time, many people with this aspect become experts at balance. They design schedules and jobs that fit real human needs, because they have felt the cost of ignoring those needs. A manager with this square might set up flexible hours for the parents on her team after years of juggling it all herself.',
     ],
     lines: {
       love: 'A partner who becomes a true teammate in juggling home and work.',
@@ -48,7 +48,7 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'Pressure gets you moving. A deadline or a doubter can light a fire under you. You might decide to finish a degree the very week a relative says you never will. Pressure focuses you, and you often do your best work when the stakes feel personal and the clock is ticking.',
-      'You also act to protect your own. When work threatens your family, you push back. You might turn down a transfer that would uproot your kids, or ask for a schedule that lets you care for an aging parent. These choices take courage. They also show everyone around you what you value most.',
+      'Protecting your own comes first. When work threatens your family, you push back. You might turn down a transfer that would uproot your kids, or ask for a schedule that lets you care for an aging parent. These choices take courage. They also show everyone around you what you value most.',
     ],
   },
   strained: {
@@ -81,7 +81,7 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'Sudden moves made in strong feeling are the classic misstep here. You might walk out of a job after one bad day, or move across the country to escape a family tangle. Some of these leaps turn out well. Others leave you starting over. Give big choices a cooling period of at least a week.',
-      'You may also burn out by trying to be perfect at home and perfect at work. Nobody can carry that load for long. Pick what matters most this season and let the rest be good enough. A messy kitchen during a big work push simply shows your priorities, and that is fine.',
+      'Burnout comes from trying to be perfect at home and perfect at work. Nobody can carry that load for long. Pick what matters most this season and let the rest be good enough. A messy kitchen during a big work push simply shows your priorities, and that is fine. The dishes will wait.',
     ],
   },
   growth: [
@@ -107,7 +107,7 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Is Moon square Midheaven bad for my career?',
-      a: 'No aspect is bad on its own, and this one often fuels great effort. It can bring emotional clashes at work or guilt about time away from home. It also brings drive, grit and a deep wish to make work fit real life. Many people with this square build careers that help others find that balance.',
+      a: 'No aspect is bad on its own, and this one often fuels great effort. It can bring emotional clashes at work or guilt about time away from home. It also brings grit and a deep wish to make work fit real life. Many people with this square build careers that help others find that balance.',
     },
     {
       q: 'Does Moon square Midheaven affect family relationships?',

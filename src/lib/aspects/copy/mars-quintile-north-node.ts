@@ -15,14 +15,14 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   description: [
     'Mars is the planet of action and desire, the part of you that reaches for a prize and squares up to a rival. Some people with a strong Mars charge straight ahead. Others plan a careful attack. Mars also shapes how you handle anger and competition, from a friendly board game to a tense job interview.',
     'The North Node marks the direction your life is learning to grow toward. Picture two tilted hoops, the Moon\'s orbit and the Sun\'s yearly path. The North Node is where the Moon\'s hoop rises across the Sun\'s, and that crossing slides backward through the zodiac every 18.6 years. Growth there feels new and meaningful. The South Node, straight across, holds habits you already know by heart.',
-    'Quintiles measure 72 degrees, a fifth of the circle, and our charts count them only within 2 degrees. They belong to the fifth harmonic, which astrologers link to creative skill and personal style. Quintiles rarely show up on their own. They grow through practice, like a craft. With Mars quintile the North Node, the craft is bold, inventive action in service of your growth.',
+    'Quintiles measure 72 degrees, a fifth of the circle, and our charts count them only within 2 degrees. They come from the fifth harmonic, an old signature of creative skill and personal style. Quintiles rarely show up on their own. They grow through practice, like a craft. With Mars quintile the North Node, the craft is bold, inventive action in service of your growth.',
   ],
   quote: 'Mars quintile North Node turns courage into a craft, and every practiced move brings your future a little closer.',
   best: {
     overview: [
       'The gift here is a talent for the smart bold move. When a door to growth appears, you find a creative way through it. You might land a job by building a small sample project instead of sending a plain resume. People remember your moves because they carry your style.',
       'You often think like a strategist. Where others push harder, you look for the angle. A chess player who knows exactly when to sacrifice a piece has this kind of mind. You see a few moves ahead, and you enjoy the puzzle of getting from here to there in the fewest steps.',
-      'The talent grows with practice. Many people with this aspect look back and see years of small experiments that built their skill. A teen who taught themselves to skateboard by trying the same trick two hundred times might later bring that same patience to building a business. The early craft becomes a model for growth.',
+      'The talent grows with practice. Plenty of people with this quintile look back and see years of small experiments that built their skill. A teen who taught themselves to skateboard by trying the same trick two hundred times might later bring that same patience to building a business. The early craft becomes a model for growth.',
     ],
     lines: {
       love: 'Courtship with wit and invention, and a flair for keeping love fresh.',
@@ -92,11 +92,11 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Mars quintile North Node mean?',
-      a: 'When you were born, Mars and your North Node were one fifth of the circle apart, 72 degrees, within a tight 2 degree orb. Your drive has a creative link to your direction of growth. You tend to find bold, inventive ways to move forward, and that talent grows stronger with practice.',
+      a: 'When you were born, Mars and your North Node were one fifth of the circle apart, 72 degrees, within a tight 2 degree orb. Your drive carries an inventive streak that serves your growth. You tend to find bold, inventive ways to move forward, and that talent grows stronger with practice.',
     },
     {
       q: 'What is a quintile in astrology?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of a circle. It belongs to the fifth harmonic, which many astrologers link to talent and personal style. Quintiles are minor aspects, and they often show gifts that need practice to come out fully.',
+      a: 'Cut a circle into five equal slices and each one spans 72 degrees: that is a quintile. Astrologers tie this fifth harmonic to talent and personal style. Quintiles are minor aspects, and they often show gifts that need practice to come out fully.',
     },
     {
       q: 'How common is Mars quintile North Node?',

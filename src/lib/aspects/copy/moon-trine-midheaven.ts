@@ -14,14 +14,14 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     'Your Moon speaks for your needs and your reactions. It shows your moods, your sense of home and the small rituals that settle you, like a cup of tea before bed or a call to your sister on Sundays. It also shows how you care for others and how you like to be cared for. The Moon is the fastest mover in the chart, changing sign every couple of days.',
-    'The Midheaven sits at the top of your chart. It marks your career, your public role and the reputation that follows you into rooms. Trines measure 120 degrees, a third of the circle, and our charts count one within 6 degrees of exact. Trines usually join two signs of the same element, so the points share a basic nature and help each other without effort.',
+    'The Midheaven sits at the top of your chart. It marks your career and the reputation that follows you into rooms. Trines measure 120 degrees, a third of the circle, and our charts count one within 6 degrees of exact. Trines usually join two signs of the same element, so the points share a basic nature and help each other without effort.',
     'With the Moon trine the Midheaven, your inner life and your public life run on the same current. What comforts you also tends to serve you at work. The Moon often sits near the 2nd house of money or the 6th house of daily work, two practical corners of the chart. That gives the trine a down to earth flavor, with feelings that flow into paychecks and routines. Picture a well worn path from your front door to your workplace, smooth enough to walk in the dark.',
   ],
   quote: 'With the Moon trine the Midheaven, the work that fits your heart tends to find its way to your door.',
   best: {
     overview: [
       'The bright side of Moon trine Midheaven is a sense of belonging in your work. You walk into a job and feel at home within weeks. People relax around you, and that ease spreads through a team. A new hire at a busy restaurant might have this aspect and, within a month, be the one everyone asks to train the next new hire.',
-      'You also handle public life with calm. Others may sweat before a presentation or an interview. You feel some nerves, yet your voice stays warm and your face stays open. Listeners sense that you mean what you say. This makes you a natural at work where trust matters, such as health care, teaching or customer care.',
+      'You also handle public life with calm. Others may sweat before a presentation or an interview. You feel some nerves, yet your voice stays warm and your face stays open. Listeners sense that you mean what you say. This makes you a natural at work where trust matters, such as health care or teaching.',
       'Your home and career also support each other in a gentle loop. A peaceful home gives you energy for work, and satisfying work makes you better company at home. The classic tug of war between the two may never touch you. Your days seem to have one rhythm, like a song with a steady beat.',
     ],
     lines: {
@@ -48,14 +48,14 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'You move through tasks with a natural sense of timing. You know when to ask for a raise and when to wait. You rarely force things. Instead, you sense the tide and ride it, which saves you energy and spares you many needless fights. Others sometimes wonder how you make it look so easy.',
-      'You also act from care. When a coworker is going through a divorce, you cover a shift without being asked. When a neighbor gets sick, you set up a meal schedule for the street. These acts build a web of goodwill around you. Years later, that web often catches you when you need help yourself.',
+      'Care drives your actions. When a coworker is going through a divorce, you cover a shift without being asked. When a neighbor gets sick, you set up a meal schedule for the street. These acts build a web of goodwill around you. Years later, that web often catches you when you need help yourself.',
     ],
   },
   strained: {
     overview: [
       'Trouble with Moon trine Midheaven usually starts with comfort. When work fits this well, there is little reason to stretch. You may stay in a pleasant job long after it has taught you all it can. Years slide by in a soft blur, and one day you wonder what you might have tried.',
       'This trine can also make you shy of risk. Because things usually work out, you may avoid anything that feels unsure, like a new field or a bold pitch. Safety becomes the main goal. Yet some of the best growth needs a little fear, the kind that makes your hands shake before a big step.',
-      'Another strain is taking your gift for granted. You may assume everyone reads people as easily as you do, so you undervalue the skill. You charge too little or accept less credit than you deserve. A talent this smooth is still a talent, and it deserves a fair price and some pride.',
+      'A third risk is taking your gift for granted. You may assume everyone reads people as easily as you do, so you undervalue the skill. You charge too little or accept less credit than you deserve. A talent this smooth is still a talent, and it deserves a fair price and some pride.',
     ],
     lines: {
       love: 'A cozy routine that slowly turns flat when neither person brings anything new.',
@@ -69,11 +69,11 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'Staying put too long is the career risk here. You are liked, you are good at the job, and the routine is comfortable. Meanwhile, chances to grow pass by. A coworker who is less skilled but more restless gets the promotion. Ask yourself every year or so whether the job still stretches you.',
-      'You may also undersell your skills. Reading people and calming a room feel so natural that you forget they have value. When review time comes, you talk about tasks and skip the trust you build. Write down the times you saved a client or eased a team conflict, and bring that list to the meeting.',
+      'Underselling your skills is common. Reading people and calming a room feel so natural that you forget they have value. When review time comes, you talk about tasks and skip the trust you build. Write down the times you saved a client or eased a team conflict, and bring that list to the meeting.',
     ],
     money: [
       'With money, comfort can slowly eat into savings. Takeout on busy nights and small upgrades to the house each feel reasonable. Together they add up. A light budget that sets aside a fixed amount for comfort keeps your nest egg growing while you still enjoy your home. Comfort stays a pleasure that way.',
-      'You may also charge too little for your work. If you run a small business, you might keep prices low because you like your customers and dislike asking for more. Your kindness is real. So are your bills. Raising prices a little each year is fair to you, and it rarely costs you loyal clients.',
+      'Your rates can end up too low as well. If you run a small business, you might keep prices low because you like your customers and dislike asking for more. Your kindness is real. So are your bills. Raising prices a little each year is fair to you, and it rarely costs you loyal clients.',
     ],
     feelings: [
       'On the inside, there may be a faint boredom you can barely name. Life is good, and you feel guilty for wanting more. You may wonder whether you have settled. That small ache is worth listening to. It is often the first sign that a new chapter is ready to begin.',
@@ -90,10 +90,10 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     'Keep your home life fresh as well. The ease between home and work is a blessing, and it stays a blessing when you tend it. Try a new tradition each season, like a summer porch dinner or a winter game night. Small changes like these keep the comfort warm instead of stale.',
   ],
   bySign: [
-    'With fire on both ends, your public life turns warm, bold and full of heart. The Moon and Midheaven share an element in Aries, Leo or Sagittarius, so your feelings fuel your ambition directly. A person with this mix might coach a youth soccer team for fun and turn it into a career in sports. You inspire people with your enthusiasm. The risk is burning bright and fast, so pace yourself between big projects.',
+    'With fire on both ends, your public life turns warm and full of heart. The Moon and Midheaven share an element in Aries, Leo or Sagittarius, so your feelings fuel your ambition directly. A person with this mix might coach a youth soccer team for fun and turn it into a career in sports. You inspire people with your enthusiasm. The risk is burning bright and fast, so pace yourself between big projects.',
     'Earth grounds this trine in practical work. With the Moon and Midheaven in Taurus, Virgo or Capricorn, you feel safest when you are building something real. A person with this mix might run a family farm stand that grows into a beloved local market. The Moon is exalted in Taurus, so a Taurus Moon here adds extra steadiness. The risk is getting so settled that change starts to feel like a threat.',
-    'Through air, feelings travel as words and ideas. With the Moon and Midheaven in Gemini, Libra or Aquarius, your career often involves talking, writing or connecting people. A person with this mix might work as a school counselor who helps students talk through hard days. You make people feel heard. The risk is thinking about feelings more than feeling them, so leave room for still moments.',
-    'Water turns this trine deep and caring. With the Moon and Midheaven in Cancer, Scorpio or Pisces, your work often involves emotional support, healing or art made from feeling. A person with this mix might be a labor and delivery nurse who stays calm through every long night. The Moon rules Cancer, so a Cancer Moon here feels especially at home. The risk is soaking up the pain of others, so rest well between shifts.',
+    'Through air, feelings travel as words and ideas. With the Moon and Midheaven in Gemini, Libra or Aquarius, your career often involves talking or connecting people. A person with this mix might work as a school counselor who helps students talk through hard days. You make people feel heard. The risk is thinking about feelings more than feeling them, so leave room for still moments.',
+    'Water turns this trine deep and caring. With the Moon and Midheaven in Cancer, Scorpio or Pisces, your work often involves emotional support or healing. A person with this mix might be a labor and delivery nurse who stays calm through every long night. The Moon rules Cancer, so a Cancer Moon here feels especially at home. The risk is soaking up the pain of others, so rest well between shifts.',
   ],
   outOfSign:
     'Now and then this trine crosses element lines, with the Moon and Midheaven about 120 degrees apart in signs that belong to different elements. Take the Moon at 28 degrees Pisces and the Midheaven at 2 degrees Leo, a gap of 124 degrees that still fits the 6 degree orb. Water meets fire. The flow is real, just a little bumpier. You might feel deep compassion and show it through bold public work, like a nurse who also stars in community theater. Let both signs speak.',
@@ -116,7 +116,7 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Where does the Moon sit in the chart with this aspect?',
-      a: 'The Moon often sits near the start of the 2nd house or the 6th house, though house sizes vary with your birthplace. Near the 2nd, the trine links feelings to income and the things you own. Near the 6th, it links feelings to daily work, health and routines. Check your own chart to see which side yours is on.',
+      a: 'The Moon often sits near the start of the 2nd house or the 6th house, though house sizes vary with your birthplace. Near the 2nd, the trine links feelings to income and the things you own. Near the 6th, it links feelings to daily work and health. Check your own chart to see which side yours is on.',
     },
     {
       q: 'Why does my Moon trine Midheaven feel weak?',
