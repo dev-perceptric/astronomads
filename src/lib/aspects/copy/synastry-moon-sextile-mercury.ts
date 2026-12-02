@@ -32,12 +32,12 @@ export const SYNASTRY_MOON_SEXTILE_MERCURY: AspectCopy = {
       conflict: "Disagreements that cool down fast once someone opens the conversation.",
     },
     attraction: [
-      "Attraction with this sextile often starts in a helpful setting. Two people meet on a Saturday shift at a food bank, sorting cans side by side. The Mercury person makes the work funny with a running joke about expiry dates. The Moon person feels at ease, laughs, and offers a ride home. Nothing is rushed. The attraction grows from feeling comfortable, which for the Moon person is a strong pull.",
-      "Romance here grows through invitation. The Moon person says “I made too much soup, come over,” and the Mercury person shows up with bread and a story. The Mercury person flirts by being useful and curious, asking about the Moon person's family and actually following up. These small offers matter. Each one accepted moves the bond a step closer, and both people tend to remember the early ones fondly.",
-      "Desire with this contact is gentle and builds on talk. Couples of any gender who have it often find that a long conversation on the couch slides into closeness without any clear moment of change. The Moon person relaxes when the Mercury person's voice is calm and interested. The Mercury person feels wanted when the Moon person leans in to hear more. A tight orb, under 1 degree, makes the pull more noticeable.",
+      "Sparks often fly in a helpful setting. Two people meet on a Saturday shift at a food bank, sorting cans side by side. The Mercury person makes the work funny with a running joke about expiry dates. The Moon person feels at ease, laughs, and offers a ride home. Nothing is rushed. The attraction grows from feeling comfortable, which for the Moon person is a strong pull.",
+      "Invitations build the romance. The Moon person says “I made too much soup, come over,” and the Mercury person shows up with bread and a story. The Mercury person flirts by being useful and curious, asking about the Moon person's family and actually following up. These small offers matter. Each one accepted moves the bond a step closer, and both people tend to remember the early ones fondly.",
+      "Desire comes gently and builds on talk. For many pairs with this sextile, men and women alike, a long conversation on the couch slides into closeness without any clear moment of change. The Moon person relaxes when the Mercury person's voice is calm and interested. The Mercury person feels wanted when the Moon person leans in to hear more. A tight orb, under 1 degree, makes the pull more noticeable.",
     ],
     friendship: [
-      "As friends, these two are easy company. Picture two coworkers who started talking at the coffee machine and now save each other a seat at every meeting. The Mercury friend knows the office gossip and the shortcut in the expense system. The Moon friend knows when the other is having a bad week and brings a muffin. The friendship runs on small, kind exchanges that both people count on.",
+      "Friendship comes easily. Think of two coworkers who met at the coffee machine and now save each other a seat at every meeting. The Mercury friend knows the office gossip and the shortcut in the expense system. The Moon friend knows when the other is having a bad week and brings a muffin. The friendship runs on small, kind exchanges that both people count on.",
       "This sextile is also good for study partners and project buddies. Before a big exam, the Mercury friend explains the hard chapter in plain words, while the Moon friend keeps the mood calm and the snacks coming. Both do better together than alone. Many friends with this contact first bond over a shared task and only later realize they also share a lot of feeling.",
       "In families, the contact often links cousins, an aunt and a niece, or a parent and grown child. A cousin might help a younger one fill out college forms, explaining each box with patience, while the younger one shares worries they would hide from a parent. These bonds feel low pressure and steady. They often become the go to call when life gets confusing in the twenties and thirties.",
     ],
@@ -47,7 +47,7 @@ export const SYNASTRY_MOON_SEXTILE_MERCURY: AspectCopy = {
       "Many pairs with this sextile make up on the move. A walk to the corner shop or a drive to get takeout gives them a reason to be side by side, and the talk flows better that way. Sitting face to face can feel too formal for this contact. Side by side, the Moon person feels safe, and the Mercury person can think out loud without pressure.",
     ],
     longRun: [
-      "Living together, this pair often settle into a weekly talk without planning it. Sunday evening, the Mercury person runs through the week's calendar while the Moon person says which days already feel heavy. They shift a few things around. That little meeting heads off a lot of trouble, because both know what is coming and how the other feels about it.",
+      "Sharing a home, the pair often settle into a weekly talk without planning it. Sunday evening, the Mercury person runs through the week's calendar while the Moon person says which days already feel heavy. They shift a few things around. That little meeting heads off a lot of trouble, because both know what is coming and how the other feels about it.",
       "Big shared projects go well with this contact. A pair renovating a kitchen can argue about tile and still enjoy the process, because the Mercury person handles the research and the Moon person decides what will feel like home. The help flows both ways. Years in, they often say their best memories come from building something together, room by room.",
       "Raising children or caring for pets can show the sextile at work too. When a teenager goes silent, the Mercury parent finds a casual way into a talk, maybe in the car, while the Moon parent senses what is really wrong. They compare notes later. This kind of teamwork deepens with time, and couples often say the contact feels stronger at fifteen years than it did at one.",
     ],
@@ -94,14 +94,14 @@ export const SYNASTRY_MOON_SEXTILE_MERCURY: AspectCopy = {
       "A useful fix is a short ritual. Some couples ask each other one real question every night, like “what was the best and worst part of today?” It takes five minutes. Over months, it rebuilds the channel the sextile offers. The Moon person feels known again, and the Mercury person gets to be the curious, helpful partner they like being.",
     ],
     forA: [
-      "For the undeveloped Moon person, this contact can feel like help that is close and still out of reach. You sense that the Mercury person could help with your worry, and you still hesitate to ask. Maybe you fear being a burden. Maybe you hope they will guess. Then you feel let down when they talk about something else, and they have no idea why.",
+      "Undeveloped, the sextile can leave you, the Moon person, with help that is close and still out of reach. You sense that the Mercury person could help with your worry, and you still hesitate to ask. Maybe you fear being a burden. Maybe you hope they will guess. Then you feel let down when they talk about something else, and they have no idea why.",
       "You may also feel managed when help does come. The Mercury person jumps to fixes, and you wanted to be heard. Instead of saying so, you might go quiet and keep future problems to yourself. That protects you in the short run and leaves the bond thinner. Saying “I just need you to listen for a minute” gives them a clear way to help.",
-      "Your growth is in asking out loud. It feels risky at first. Start with something small, like “can you help me word this text?” and notice how gladly they help. Each small ask builds trust that the next, bigger ask will be welcome. The Mercury person usually wants to be useful. Your clear request is a gift to them, too.",
+      "Ask out loud. It feels risky at first, especially if you grew up being the one who never needed anything. Start with something small, like “can you help me word this text?” and notice how gladly they help. Each small ask builds trust that the next, bigger ask will be welcome. The Mercury person usually wants to be useful. Your clear request is a gift to them, too.",
     ],
     forB: [
-      "For the undeveloped Mercury person, this contact can feel confusing. You like the Moon person and want to help, yet they rarely tell you what is wrong. You notice moods and guess at causes, and your guesses miss. Or you offer advice and get a polite thanks and a closed face. You may start to hold back your ideas just to avoid the awkward moment, and then feel shut out of a life you would gladly help with.",
-      "You might also keep things light on purpose. Deep feelings can feel messy to you, and jokes and news feel safer. The Moon person picks up on this and stays on the surface too. The friendship stays pleasant and never gets close. If you want more, you may need to show a feeling of your own first.",
-      "Your growth is in asking before fixing. One good question, like “what would help right now?”, does more than five suggestions. Wait through the silence after you ask. The Moon person often needs a few seconds to find words. When they do share, thank them before you offer anything. That small thanks makes the next talk easier for both of you, and over a few months it changes how freely they come to you.",
+      "As the Mercury person, you may find the undeveloped version confusing. You like the Moon person and want to help, yet they rarely tell you what is wrong. You notice moods and guess at causes, and your guesses miss. Or you offer advice and get a polite thanks and a closed face. You may start to hold back your ideas just to avoid the awkward moment, and then feel shut out of a life you would gladly help with.",
+      "You might also keep things light on purpose. Deep feelings can feel messy to you, and jokes and news feel safer. The Moon person picks up on this and stays on the surface too, saving their real worries for a sister or an old friend. The friendship stays pleasant and never gets close. If you want more, you may need to show a feeling of your own first.",
+      "Ask before you fix. One good question, like “what would help right now?”, does more than five suggestions. Wait through the silence after you ask. The Moon person often needs a few seconds to find words. When they do share, thank them before you offer anything. That small thanks makes the next talk easier for both of you, and over a few months it changes how freely they come to you.",
     ],
   },
   growth: [
@@ -111,7 +111,7 @@ export const SYNASTRY_MOON_SEXTILE_MERCURY: AspectCopy = {
     "Go one layer deeper than usual, once a week. If the talk is always about plans, ask about a memory. If it is always about work, ask about a fear or a hope. The sextile makes these deeper talks surprisingly easy once they start. Most pairs find that the first deep talk is the hardest, and every one after it comes more naturally.",
   ],
   bySign: [
-    "With your Moon in fire and their Mercury in air, or your Moon in air and their Mercury in fire, talk feels bright and quick. Fire brings eagerness and warmth, and air brings ideas and a light touch. The Mercury person's words feed the Moon person's spirit like wind on a campfire. One pair might plan a surprise party in a single evening, laughing the whole time. The weak spot is depth. Feelings can get skipped in the rush, so a slower check in now and then keeps the warmth honest.",
+    "With your Moon in fire and their Mercury in air, or your Moon in air and their Mercury in fire, talk feels bright and quick. Fire brings eagerness and warmth, and air brings ideas and a light touch. The Mercury person's words feed the Moon person's spirit like wind on a campfire. One pair might write and rehearse a karaoke duet for a friend's wedding in a single evening, laughing the whole time. The weak spot is depth. Feelings can get skipped in the rush, so a slower check in now and then keeps the warmth honest.",
     "With your Moon in earth and their Mercury in water, or your Moon in water and their Mercury in earth, talk feels grounded and caring. Earth brings practical sense, and water brings feeling and memory. The Mercury person might offer a calm, useful plan while the Moon person shares the worry behind it, or the reverse. One pair might sort out a sick parent's care schedule over coffee, both feeling steadier after. The weak spot is slowness. Both may wait too long to bring up a hurt.",
   ],
   outOfSign:
@@ -131,14 +131,14 @@ export const SYNASTRY_MOON_SEXTILE_MERCURY: AspectCopy = {
     },
     {
       q: "Does it matter who has the Moon?",
-      a: "Yes. The Moon person usually feels helped and calmed by the talk. The Mercury person usually feels useful and welcome. Gender plays no part. If the contact runs both ways, both people get to give and receive this easy support, which makes for a very steady friendship.",
+      a: "Yes. The Moon person usually feels helped and calmed by the talk. The Mercury person usually feels useful and welcome. Gender has nothing to do with which role you play. If the contact runs both ways, both people get to give and receive this easy support, which makes for a very steady friendship.",
     },
     {
       q: "Do we need birth times for this aspect?",
       a: "They help. The Moon moves about 12 to 15 degrees a day, and the orb for a sextile is only 4 degrees. Without a birth time, the Moon's degree can be off by around 7 degrees, which can make or break the aspect. With both birth times, you can trust the result.",
     },
     {
-      q: "We see both the developed and undeveloped sides. Is that normal?",
+      q: "We have great talks and then weeks of only logistics. Is that normal?",
       a: "Completely. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. You might have a great talk on Tuesday and a week of nothing but logistics after. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.",
     },
     {

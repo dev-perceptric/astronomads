@@ -5,40 +5,53 @@ export const MERCURY_OPPOSITE_VENUS: AspectCopy = {
   a: 'mercury',
   aspect: 'opposition',
   b: 'venus',
-  essence: 'Mercury opposite Venus never forms in one birth chart: the two never face each other across the sky. Here is what does.',
-  intro:
-    'An opposition puts two planets across the sky from each other, one rising as the other sets. Mercury and Venus never manage that in a single chart. Both stay near the Sun, so they spend their whole lives in the same part of the sky. The search is still a fair one, since this opposition shows up between two people and in a few other places. Here is the plain astronomy, and what to read in its place.',
+  essence: `Mercury opposite Venus is impossible in a birth chart: the two never stand across the sky from each other. Here is why, and where to look.`,
+  intro: `Mercury opposite Venus would put the planet of words and the planet of love at two ends of the sky, one rising while the other sets. It sounds dramatic, and you will find it described online. Yet it has never appeared in a real birth chart and never will. Both planets stay tucked close to the Sun, and an opposition asks them to stand half a circle apart. Here is the sky behind that, and the real contacts between these two that do turn up.`,
   why: [
-    'An opposition is 180 degrees, half the circle. In the sky, it would mean Venus rising in the east just as Mercury sinks in the west. You will never see that happen. Mercury shows up low near sunrise or sunset, at most about 28 degrees from the Sun. Venus, the bright morning or evening star, reaches about 47 degrees. Both always rise and set within a few hours of the Sun.',
-    'The widest Mercury and Venus can spread is when one sits on each side of the Sun, both near their limits. That tops out at about 74 degrees, the largest gap in our engine\'s scan of births from 1900 to 2025. An opposition, even with our 7 degree orb, needs 173 degrees. The pair would have to stretch more than twice as far as it ever does.',
-    'So no one has ever been born with this aspect, anywhere. If you see Mercury opposite Venus listed, check whether the chart is a composite. A composite chart averages two charts, and that math can flip one planet to the far side of the wheel, creating an aspect that no real sky could show.',
+    `An opposition is half the circle: 180 degrees. Think of a full Moon. It rises in the east just as the Sun sets in the west, because the two stand on opposite sides of the Earth. For Mercury and Venus to oppose each other, one would have to climb the eastern sky at dusk while the other sank in the west. Our charts allow 7 degrees of orb, so the smallest gap that would count is 173 degrees.`,
+    `Mercury and Venus can never manage it. Both circle the Sun inside the orbit of Earth, so from here they always appear near the Sun. Mercury reaches at most about 28 degrees away from it, and Venus about 47. You have seen this yourself if you have spotted Venus: it shows as a bright point in the twilight, low in the west after sunset or low in the east before dawn. You will never find it high in the south at midnight, and Mercury even less so.`,
+    `The widest these two ever get is when they pull to opposite sides of the Sun at once. The Astronomads engine checked every birth from 1900 to 2025 and found the gap never went past about 74 degrees. That is less than half of what an opposition needs. Even the two at their farthest are closer to each other than either one is to the point opposite.`,
+    `This shows up in the signs as well. Opposite signs sit six apart, like Aries and Libra or Gemini and Sagittarius. Mercury and Venus can be at most three signs apart, and three only rarely. So a chart can never show Mercury in Taurus with Venus in Scorpio, or any other pairing across the wheel.`,
   ],
   instead: [
-    'Between your own Mercury and Venus, the aspects that do form are the conjunction (about 13 in 100 people), the sextile (about 8 in 100) and the rare quintile (about 1 in 100). None of them is a tug of war. If you feel a real pull between thinking and loving, look at oppositions from other planets. Venus opposite Saturn can set love against duty. Mercury opposite Neptune can set clear facts against hopeful dreams. Those often tell the story people expect from this one.',
-    'Between two people, Mercury opposite Venus is real and often charming. Your words face their heart from across the table. You may be the talker and they the one with taste, or you argue facts while they weigh feelings. A couple might bicker about which film to see and end up loving the debate as much as the film. The work is to listen for what the other person values beneath the words.',
-    'Mercury in the sky opposes your birth Venus about once a year, and up to three times when a retrograde lands near that point. Venus in the sky opposes your birth Mercury about once a year on average as well. These days can bring a talk where someone else voices the view you have been avoiding. A friend might name a truth about your love life over coffee. Listen. The passes last a few days and often clear the air.',
-    'Composite charts are another place this aspect appears. A composite blends two charts by midpoints, and Mercury or Venus can land on the far side, so a couple might see Mercury opposite Venus in their shared chart. Read it as a bond where talk and affection pull two ways and need balance. Other searchers simply feel torn between honesty and harmony, and want a name for that feeling.',
+    `In one chart, Mercury and Venus make three real aspects. The conjunction, in about 13 in 100 people, blends thinking and loving into one warm voice. The sextile, in about 8 in 100, places them on opposite sides of the Sun at 60 degrees, an opportunity to let words and taste help each other. The quintile, in about 1 in 100, sits at the edge of their reach and shows a talent for graceful words. Each one has its own page.`,
+    `Between two people, the opposition is common and full of life. When your Mercury sits across the wheel from someone's Venus, you each see what the other lacks. A couple might be a history teacher who argues every point and a florist who simply knows what looks right. Over dinner, he lays out reasons and she says, "But do you like it?" On a tired night they talk past each other. On a good one, each rounds the other out, and their home ends up both sensible and lovely.`,
+    `As a transit, Mercury in the sky opposes your birth Venus about once a year, and Venus in the sky opposes your birth Mercury about once a year as well. On those days, someone else's opinion about your taste can sting, or a friend's choice of words about money can grate. A retired couple might bicker over the wording of a party invitation for an afternoon, then laugh about it by dinner. The contact passes in a day or two, sometimes longer when a retrograde slows things.`,
+    `People who search for Mercury opposite Venus often feel torn between thinking and feeling, or keep meeting partners whose views seem to oppose their tastes. That pattern is real. It tends to come from other oppositions in the chart, such as Mercury or Venus opposite Mars, Saturn or the Moon, or from planets in the 7th house, which shows what we see in partners. Those are the places to read next.`,
+    `If a chart shows Mercury opposite Venus for you, look at what kind of chart it is. Synastry wheels, composite charts and transit lists can all carry it honestly. A birth chart with this opposition has an error in the date or the year, and fixing the data will make it disappear.`,
   ],
   faq: [
     {
-      q: 'Can Mercury be opposite Venus in a natal chart?',
-      a: 'Never. The two planets stay within about 74 degrees of each other, and an opposition needs at least 173 with our orb. In one chart they can make the conjunction, the sextile or the quintile.',
+      q: `Can Mercury be opposite Venus in a natal chart?`,
+      a: `Never. Mercury and Venus stay within about 74 degrees of each other in every birth chart, and an opposition needs at least 173 with our orb. Their real aspects in one chart are the conjunction, the sextile and the quintile.`,
     },
     {
-      q: 'Why does my composite chart show Mercury opposite Venus?',
-      a: 'A composite chart takes the midpoint of each planet in two charts. Mercury and Venus are each averaged on their own, so one of them can land across the wheel from where any real sky would place it. The aspect still counts in a composite reading, as a sign of a couple balancing talk and affection.',
+      q: `Why can I never see Mercury and Venus at midnight?`,
+      a: `Both planets circle the Sun inside our orbit, so they stay near the Sun in the sky. Mercury stays within about 28 degrees of it, and Venus within about 47. When the Sun sits far below the horizon at midnight, both planets have set with it.`,
     },
     {
-      q: 'What does Mercury opposite Venus mean in synastry?',
-      a: 'One person\'s Mercury sits across from the other person\'s Venus. Talk and taste face each other. The pull can be magnetic, with lively debates about likes and dislikes. It works best when the talker listens for feelings and the Venus person speaks up about what they value.',
+      q: `What does Mercury opposite Venus mean in synastry?`,
+      a: `It means one person's Mercury sits about 180 degrees from the other person's Venus. One brings words and reasons, the other brings taste and values, and each sees what the other misses. It can spark debate and strong attraction at once. Patience with different styles keeps it sweet.`,
     },
     {
-      q: 'Will I ever see Mercury and Venus on opposite sides of the sky?',
-      a: 'No. Both always appear near the Sun, in the morning or evening sky. They can sit on opposite sides of the Sun, one at dawn and one at dusk, yet even then they are at most about 74 degrees apart.',
+      q: `How often does Mercury in the sky oppose my birth Venus?`,
+      a: `About once a year. When Mercury turns retrograde near that point, it can cross the spot up to three times within a few weeks. Each pass lasts a day or two. It is a good time to listen closely before you defend your taste.`,
     },
     {
-      q: 'How often does Venus oppose my natal Mercury by transit?',
-      a: 'About once a year on average, with extra passes when Venus turns retrograde near that point. Each opposition lasts a few days. It can bring useful feedback about how your words land with the people you care about.',
+      q: `My Mercury is in Leo and my Venus is in Aquarius. Is that possible?`,
+      a: `It is impossible in one birth chart, since Leo and Aquarius sit six signs apart and Mercury and Venus are never more than three signs apart. Check the birth date, and check whether the chart on screen compares two people. One of those two things will explain it.`,
+    },
+    {
+      q: `What are the most signs apart Mercury and Venus can be?`,
+      a: `Three, and only rarely. Most of the time they share a sign or sit in neighbor signs. Two signs apart often means a sextile. Three signs apart happens only when both swing to the far edges of their range on opposite sides of the Sun.`,
+    },
+    {
+      q: `Does a retrograde Mercury or Venus change this?`,
+      a: `Retrograde only changes the direction a planet seems to move against the stars. It never takes Mercury or Venus farther from the Sun than their usual limits. In fact, both planets turn retrograde while passing between us and the Sun, when they sit closest to it in the sky.`,
+    },
+    {
+      q: `Where should I look if I feel a pull between my head and my heart?`,
+      a: `Start with your Mercury sign and your Venus sign side by side, since different elements can make them want different things. Then look for oppositions or squares from Mars, Saturn or the Moon to either planet. Those contacts often explain the inner tug people hope to find in this aspect.`,
     },
   ],
 };
