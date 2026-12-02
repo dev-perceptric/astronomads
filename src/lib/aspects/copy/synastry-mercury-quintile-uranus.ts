@@ -35,65 +35,65 @@ export const SYNASTRY_MERCURY_QUINTILE_URANUS: AspectCopy = {
       "Desire stays bright through invention. A shared hobby, such as learning card tricks or designing a garden in an unusual pattern, gives the pair a steady source of fun. Each new skill they learn together adds a layer to the bond. The more they practice their shared craft, the more the spark grows.",
     ],
     friendship: [
-      "As friends, these two are natural collaborators. They might design a board game, run a puzzle hunt for the neighborhood or build a website full of strange facts. The Uranus friend dreams up the wild concept, and the Mercury friend writes the rules and polishes every detail. Their projects carry a recognizable flair.",
+      "As friends, these two are natural collaborators. They might run a puzzle hunt for the whole neighborhood, with clues hidden in library books and lamp posts. The Uranus friend dreams up the wild concept, and the Mercury friend writes the rules and polishes every detail. Their projects carry a recognizable flair.",
       "In a family, this quintile might show between a parent and child who love building things. A father and daughter might spend years making stop motion films with clay figures, each one teaching the other a trick. Inside a couple, the friendship side thrives on shared projects. Talent grows through use, so the pair who keep making things keep growing closer.",
     ],
     conflict: [
       "Disputes under this quintile often become creative challenges. When the pair disagree about how to arrange a room, they may sketch three odd layouts and pick the cleverest. The Uranus person brings surprise, and the Mercury person brings care. The fight turns into a contest of ideas that both enjoy more than the original quarrel.",
-      "Making up comes through play. A silly note, a clever compromise or a shared laugh at how seriously they took the argument can clear the air. A good habit is to name the feeling behind the dispute too, so the play heals the hurt instead of covering it.",
+      "Making up comes through play. A silly note left on the kettle, or a shared laugh at how seriously they took the argument, can clear the air. A good habit is to name the feeling behind the dispute too, so the play heals the hurt instead of covering it. Play is their language for peace, and it works best with honest words beside it.",
     ],
     longRun: [
-      "Over the years, this quintile becomes a body of shared work. The pair may have a shelf of projects they built together, a long list of inside jokes and a home filled with odd fixes and inventions. The talent matures with time. What began as play becomes a real skill that others admire and sometimes ask to borrow.",
+      "Over the years, this quintile becomes a body of shared work. The pair may have a shelf of projects they built together and a home filled with odd fixes, like a cat door that opens with a chime. The talent matures with time. What began as play becomes a real skill that others admire and sometimes ask to borrow.",
       "Commitment grows when the pair keep creating. A long term project, like restoring an old boat or writing a series of children's books, gives the bond a steady thread. Each finished piece becomes a memory and a sign of what the two can do together. Couples who honor this gift often say their best years were the busiest ones at the workbench.",
     ],
     forA: [
-      "For the Mercury person, this contact feels like finding the perfect creative partner. The Uranus person hands you strange ideas that wake up your skill. You discover talents you never knew you had, from writing clever lyrics to fixing machines in new ways. Your mind feels sharp and playful.",
-      "You also feel proud of what you make together. Your careful craft shapes their wild sparks into something real. That gives you a sense of mastery and joy. You may find yourself practicing more, learning new tools and taking pride in a style that carries your shared signature.",
+      "For the Mercury person, this contact feels like finding the perfect creative partner. The Uranus person hands you strange ideas that wake up your skill. You discover talents you never knew you had, from writing clever lyrics to fixing machines in new ways. Your mind feels sharp and playful. Ordinary chores start to look like puzzles you might solve with a twist.",
+      "You also feel proud of what you make together. Your careful craft shapes their wild sparks into something real. That gives you a sense of mastery and joy. You may find yourself practicing more and taking pride in a style that carries your shared signature. People start to recognize your joint work, and that recognition feels sweet.",
     ],
     forB: [
-      "For the Uranus person, the Mercury person is the craftsman your ideas have been waiting for. Your strange visions finally take form. The Mercury person listens, tinkers and builds, and the result often surprises even you. You feel your genius respected and put to use.",
-      "You also enjoy the play. The Mercury person matches your wit and adds their own clever twists. Together you create things neither could imagine alone. That shared flow makes you feel at home in your originality, and you may find yourself sharing more ideas than ever before.",
+      "For the Uranus person, the Mercury person is the craftsman your ideas have been waiting for. Your strange visions finally take form. The Mercury person listens, tinkers and builds, and the result often surprises even you. You feel your genius respected and put to use. For years your best ideas lived only in notebooks. Now they live on a shelf, in a song or on a screen.",
+      "You also enjoy the play. The Mercury person matches your wit and adds their own clever twists. Together you create things neither could imagine alone. That shared flow makes you feel at home in your originality, and you may find yourself sharing more ideas than ever before. Even the ones you once thought too strange to say out loud.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the quintile's talent can turn into showing off. The pair may use their cleverness to impress others or to win small contests between them. Wit becomes a weapon. The playful edge sharpens into sarcasm, and the private language starts to feel like a wall that keeps everyone else out.",
-      "Another strain is talent left idle. Because quintiles need practice to shine, the gift can sit unused. The pair may sense a creative spark between them yet never build anything. Years pass with only talk of what they might make. The way back starts with one small project and a promise to finish it.",
+      "Under strain, the talent of this quintile turns into a sharp little blade. The pair use their wit to score points. A dinner with friends becomes a show where the two trade clever jabs, and the guests laugh a bit too loudly. The private language that once felt like a treehouse starts to feel like a locked door, even to the two people inside it.",
+      "Another strain is the gift that never gets picked up. Quintiles need practice, and practice takes time that busy lives rarely offer. The pair may sense a creative charge between them and keep saying they should make something someday. Someday stays on the calendar for years. The way back is one small project with a real deadline, like a handmade card for a friend's birthday next week.",
     ],
     lines: {
       attraction: 'A clever spark that turns into a contest of wits.',
       friendship: 'Inside jokes that leave everyone else outside.',
-      conflict: 'Fights where cleverness matters more than kindness.',
+      conflict: 'Fights where the smartest line wins and the heart loses.',
     },
     attraction: [
-      "The common trouble here is competition. The pair may start trying to outdo each other with clever remarks, better gifts or smarter ideas. Desire can cool when every exchange feels like a test. The Mercury person may feel judged on wit. The Uranus person may feel their ideas get picked apart for small flaws.",
-      "Warmth returns when the pair remember to play together rather than against each other. A shared project with no winner, such as building a birdhouse or planting a strange garden, can bring back the joy. Praise each other's skill out loud. That simple habit softens the edge and lets desire grow again.",
+      "The common trouble is rivalry dressed up as flirting. Each person tries to top the last clever remark. At first it feels like fun. Over time, every exchange starts to feel like an exam, and desire hates being graded. The Mercury person may feel judged on wit. The Uranus person may feel their bright ideas get picked apart over tiny flaws.",
+      "Warmth returns when the pair build something with no winner. Plant a strange garden together, with seeds chosen by one and rows planned by the other. Cook a dish from a recipe neither understands. Praise each other's skill out loud, in front of people, without a joke attached. That plain praise softens the edge and lets the spark feel tender again.",
     ],
     friendship: [
-      "As friends, strain shows up as exclusion. The pair's private jokes and clever games can leave others feeling small. Friends may stop inviting them because the pair seem to live in their own world. The friendship stays strong between the two, but the wider circle shrinks.",
-      "Inside a couple, the friendship side can turn into endless tinkering. One keeps changing the plan, the other keeps fixing small flaws. Projects never finish because each sees a better way. Agreeing on when something is done, even if it is imperfect, helps the pair enjoy their shared work again.",
+      "As friends, strain shows up as a closed loop. The pair's games and code words leave others feeling slow. Friends may stop inviting them, since the two seem to live in a world with its own rules. The bond between them stays strong, yet the circle around them shrinks, and both lose the fresh input that fed their creativity in the first place.",
+      "Inside a couple, the friendship side can sink into endless tinkering. One keeps changing the design, and the other keeps fixing tiny flaws. A shelf they started building in spring still lacks its last board at Christmas. Agreeing on when a thing counts as done, even if it is a little crooked, lets the pair enjoy their work and move on to the next idea.",
     ],
     conflict: [
-      "Fights here can be clever and cutting. Each person knows how to land a sharp line. The Uranus person may mock the Mercury person's careful approach. The Mercury person may pick apart the Uranus person's wild idea with precise criticism. Both feel stung, and the wit leaves marks.",
-      "A better pattern is to set the cleverness aside during a real fight. Speak plainly about what hurt and what you need. Save the wit for after, when it can help heal rather than wound. This pair has the skill to repair beautifully once they choose kindness over winning.",
+      "Fights here can sting in a very specific way. Each person knows exactly which clever line will land. The Uranus person may make fun of the Mercury person's careful lists. The Mercury person may take apart the Uranus person's wild plan with surgical precision. Neither raises their voice. The wounds come from wit, and they last longer than a shout would.",
+      "During a real fight, put the cleverness in a drawer. Use short, plain sentences: what happened, how it felt, what you need. Bring the wit back after, when it can make you both laugh at how tangled things got. This pair has a rare gift for playful repair, and that gift works best once the hurt has been said in simple words.",
     ],
     longRun: [
-      "Years in, the risk is a gift that never fully blooms. The pair may look back and see many half finished ideas and few completed works. Regret can creep in. Or the cleverness may harden into a habit of mocking ordinary life, which leaves both people feeling apart from the world around them.",
-      "What helps is committing to practice. Choose a craft and stay with it for a season. Celebrate each small finish. Invite others into the work, such as friends to a puzzle night you designed. When the talent grows and gets shared, the bond grows with it.",
+      "Years in, the risk is a closet full of almost. Half a novel sits in one drawer. A gadget that nearly worked sits in another. The pair may look back and feel a pang about all they meant to make. Or the cleverness may harden into scorn for ordinary life, so that both feel set apart from the neighbors and even from family.",
+      "Practice is the cure, and it can start small. Choose one craft and give it one evening a week for a season. Keep a jar of finished things, even tiny ones, like a limerick or a fixed lamp. Invite friends to see the results. A talent that gets used and shared grows warmer with age, and the bond grows warmer along with it.",
     ],
     forA: [
-      "For the Mercury person, strain can feel like being stuck in a contest you never chose. The Uranus person's sharp wit or constant new ideas may leave you feeling behind. You might start doubting your own skill or holding back your best work to avoid criticism.",
-      "What helps is stepping out of the contest. Share your work without needing to win. Ask the Uranus person to build something with you, side by side, rather than judge it. Your craft has real value, and naming that to yourself restores your confidence.",
+      "For the Mercury person, strain can feel like being stuck in a contest you never signed up for. The Uranus person seems to have a new idea every hour, each one stranger and brighter than the last. You may start to feel slow beside them. You might hold back your own work, afraid it will look dull or get picked apart.",
+      "Step out of the contest on purpose. Show your work without needing it to win. Ask the Uranus person to build next to you, hands busy, instead of judging from across the room. Your craft is the thing that turns their sparks into objects. Say that to yourself often, because it is true, and it brings your confidence back.",
     ],
     forB: [
-      "For the Uranus person, strain can feel like your ideas get dissected before they can breathe. The Mercury person's careful questions or edits may feel like criticism. You might stop sharing your wild thoughts, or share them only to provoke.",
-      "What helps is asking for a different kind of response. Tell the Mercury person when you want play and when you want feedback. Offer them the same choice. That small agreement lets both of you feel safe to create, and the talent between you can flourish again.",
+      "For the Uranus person, strain can feel like your ideas get taken apart before they can stand up. The Mercury person asks how, why and what if, one careful question after another. You hear criticism. They mean interest. Either way, you may stop sharing the strange thoughts that matter most, or share them only to get a rise.",
+      "Ask for the kind of response you want. Say \"I just want to play with this\" when an idea is fresh, and \"tear it apart\" when you want feedback. Offer the Mercury person the same choice for their work. That small signal keeps both of you safe to create, and it lets the old delight between you come back.",
     ],
   },
   growth: [
-    "The growth path for Mercury quintile Uranus is practice. The talent is real, yet it needs use to shine. Choose a shared craft, from writing to woodwork to puzzle design, and keep at it. Each project makes the bond more skilled and more joyful.",
-    "Share the gift with others. Invite friends into your games and projects. Teach a class or host a puzzle night. When the talent reaches beyond the pair, it gains meaning and keeps the private language from becoming a wall.",
-    "Keep kindness at the center. Cleverness is fun, and it can also cut. Use your wit to lift each other up. When both people feel safe to try, fail and try again, this quiet quintile becomes one of the most delightful and creative parts of the relationship.",
+    "The growth path for Mercury quintile Uranus is practice, steady and a little stubborn. The talent between these two is real, yet it sleeps until it gets used. Pick one shared craft, like puzzle design or furniture repair, and give it a regular slot in the week. Skill builds slowly. The joy of watching it build is part of the gift.",
+    "Let the gift out of the house. Host a game night with a puzzle you made together. Teach the neighbor kids how to build a simple circuit. Post your odd little films for friends. When the talent reaches past the pair, it gains purpose, and the private language turns into an open invitation instead of a wall.",
+    "Keep kindness at the center of the craft. Wit is a fine tool and a poor master. Use it to lift each other, and drop it when one of you is hurting. When both feel safe to try and fail, the quintile does its best work. This small angle can become one of the most delightful threads in the whole relationship.",
   ],
   faq: [
     {
