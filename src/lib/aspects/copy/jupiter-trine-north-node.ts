@@ -7,7 +7,7 @@ export const JUPITER_TRINE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'Growth comes easy when you follow your North Node, like stepping onto a moving walkway that carries you toward who you are becoming.',
   intro:
-    'Jupiter trine North Node joins the planet of faith and good fortune to your life direction in a smooth 120 degree angle. Growth feels natural. When you move toward your North Node, things tend to go right, and wise people seem to turn up on schedule. Jupiter also sextiles the South Node, so old gifts help instead of holding you back. It turns up in about one chart in twenty, among people born across the same few months. Like every trine, it works best when you notice it and use it on purpose.',
+    'Jupiter trine North Node joins the planet of faith and good fortune to your life direction in a smooth 120 degree angle. Growth feels natural. When you move toward your North Node, things tend to go right, and wise people seem to turn up on schedule. Jupiter also sextiles the South Node, so old gifts lend a hand on the way forward. It turns up in about one chart in twenty, among people born across the same few months. Like every trine, it works best when you notice it and use it on purpose.',
   keywords: {
     best: ['growth that flows', 'trust in the path', 'easy wisdom', 'well timed luck', 'cheerful learning', 'mentors on cue', 'natural teacher', 'faith without strain'],
     strained: ['coasting on luck', 'growth on autopilot', 'too comfortable to stretch', 'unused gifts', 'easy answers', 'smug optimism', 'dodging hard lessons', 'drifting with the current'],
@@ -73,7 +73,7 @@ export const JUPITER_TRINE_NORTH_NODE: AspectCopy = {
     ],
     money: [
       'With money, the trine can breed a relaxed attitude that costs you. Since money has always turned up, you may skip saving in good years. Then a lean year arrives, and the cushion is thin. The luck was real. It was simply never meant to replace a plan.',
-      'A little structure goes far. Set up a monthly transfer to savings so you never have to decide. Review your spending twice a year with a cup of coffee and a pen. These small habits let Jupiter\'s luck pile up instead of slipping through your fingers.',
+      'A little structure goes far. Set up a monthly transfer to savings so you never have to decide. Review your spending twice a year with a cup of coffee and a pen. These small habits let Jupiter\'s luck pile up where you can reach it on a rainy day.',
     ],
     feelings: [
       'Inside, you may notice a faint boredom with your own good fortune. Life works, and still you feel a little hollow. You may wonder why you are restless when nothing is wrong. Often the answer is that the soul wants a challenge, and the trine rarely supplies one on its own.',
@@ -112,7 +112,7 @@ export const JUPITER_TRINE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Does it matter that Jupiter also sextiles the South Node?',
-      a: 'Yes. A planet trine one node always sextiles the other. Here that means your old habits and skills are friendly helpers. You can bring what you already know into new territory, as long as you keep moving forward instead of staying where things feel easy.',
+      a: 'Yes. A planet trine one node always sextiles the other. Here that means your old habits and skills are friendly helpers. You can bring what you already know into new territory, as long as you keep stepping toward the new and leave a little room for surprise.',
     },
     {
       q: 'Do I need my birth time for Jupiter trine North Node?',

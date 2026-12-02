@@ -74,6 +74,7 @@ import { SUN_SQUARE_NORTH_NODE } from './sun-square-north-node';
 import { SUN_TRINE_NORTH_NODE } from './sun-trine-north-node';
 import { SUN_OPPOSITE_NORTH_NODE } from './sun-opposite-north-node';
 import { SUN_QUINTILE_NORTH_NODE } from './sun-quintile-north-node';
+import { SUN_BIQUINTILE_NORTH_NODE } from './sun-biquintile-north-node';
 import { SUN_CONJUNCT_ASCENDANT } from './sun-conjunct-ascendant';
 import { SUN_SEXTILE_ASCENDANT } from './sun-sextile-ascendant';
 import { SUN_SQUARE_ASCENDANT } from './sun-square-ascendant';
@@ -490,6 +491,7 @@ import { SYNASTRY_SUN_CONJUNCT_URANUS } from './synastry-sun-conjunct-uranus';
 import { SYNASTRY_SUN_SEXTILE_URANUS } from './synastry-sun-sextile-uranus';
 import { SYNASTRY_SUN_SQUARE_URANUS } from './synastry-sun-square-uranus';
 import { SYNASTRY_SUN_TRINE_URANUS } from './synastry-sun-trine-uranus';
+import { SYNASTRY_SUN_OPPOSITE_URANUS } from './synastry-sun-opposite-uranus';
 import { SYNASTRY_SUN_CONJUNCT_NEPTUNE } from './synastry-sun-conjunct-neptune';
 import { SYNASTRY_SUN_SEXTILE_NEPTUNE } from './synastry-sun-sextile-neptune';
 import { SYNASTRY_SUN_SQUARE_NEPTUNE } from './synastry-sun-square-neptune';
@@ -783,6 +785,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-trine-north-node': SUN_TRINE_NORTH_NODE,
   'sun-opposite-north-node': SUN_OPPOSITE_NORTH_NODE,
   'sun-quintile-north-node': SUN_QUINTILE_NORTH_NODE,
+  'sun-biquintile-north-node': SUN_BIQUINTILE_NORTH_NODE,
   'sun-conjunct-ascendant': SUN_CONJUNCT_ASCENDANT,
   'sun-sextile-ascendant': SUN_SEXTILE_ASCENDANT,
   'sun-square-ascendant': SUN_SQUARE_ASCENDANT,
@@ -1199,6 +1202,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-sextile-uranus': SYNASTRY_SUN_SEXTILE_URANUS,
   'synastry-sun-square-uranus': SYNASTRY_SUN_SQUARE_URANUS,
   'synastry-sun-trine-uranus': SYNASTRY_SUN_TRINE_URANUS,
+  'synastry-sun-opposite-uranus': SYNASTRY_SUN_OPPOSITE_URANUS,
   'synastry-sun-conjunct-neptune': SYNASTRY_SUN_CONJUNCT_NEPTUNE,
   'synastry-sun-sextile-neptune': SYNASTRY_SUN_SEXTILE_NEPTUNE,
   'synastry-sun-square-neptune': SYNASTRY_SUN_SQUARE_NEPTUNE,
