@@ -114,11 +114,11 @@ export const LILITH_IN_TAURUS: PlacementCopy = {
     },
     {
       q: 'Can I show both sides of Lilith in Taurus?',
-      a: 'Yes, almost everyone does. The same placement carries both sets of traits. You might handle money calmly one day and binge on comfort food the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: "Yes, almost everyone does. The same placement carries both sets of traits. You might handle money calmly one day and binge on comfort food the next. Which side leads on a given day depends on age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'How long does Lilith stay in Taurus?',
-      a: 'Mean Lilith stays in each sign for about nine months. It takes just under nine years to move through all twelve signs, so it returns to Taurus roughly every nine years. Many people born within a few months of each other share it. The house and aspects in each chart make it personal.',
+      a: "Roughly nine months at a time. Mean Lilith travels the full zodiac in about eight years and ten months, so Taurus comes around again near every ninth year. A whole season of births can share it, which is why the house it lands in and the planets it touches matter so much for a personal reading.",
     },
     {
       q: 'How does Lilith in Taurus work with my Venus sign?',
@@ -134,7 +134,7 @@ export const LILITH_IN_TAURUS: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Taurus in the 2nd house mean?',
-      a: 'Taurus is the natural sign of the 2nd house, so this pairing doubles the theme of money, possessions and worth. Your wild self is deeply tied to what you earn and own. Developed, it brings a strong sense of value and smart money habits. Undeveloped, it can bring fear of loss and money swings.',
+      a: "This is a double dose of Taurus themes, since the 2nd house covers money, possessions and self worth. Your wild self is deeply tied to what you earn and own. Developed, it brings a strong sense of value and smart money habits. Undeveloped, it can bring fear of loss, money swings and a tight grip on belongings.",
     },
   ],
 };

@@ -10,11 +10,11 @@ export const LILITH_IN_10TH_HOUSE: PlacementCopy = {
     strained: ['fear of exposure', 'fights with authority', 'sabotage near the top', 'impostor feelings', 'burned bridges', 'status anxiety', 'career over love', 'reckless public moves'],
   },
   description: [
-    `Black Moon Lilith is the averaged far point of the Moon's orbit, the place where the Moon swings widest from the Earth. It is a point worked out by math, with no light of its own. Astrologers read it as the part of you that was exiled for being too much: untamed desire, anger at being ruled, and shamed traits that held on anyway. Lilith takes about nine months to cross a sign. Its house comes from your birth time and shows where the world tends to meet your wild side.`,
+    `Black Moon Lilith is a spot on the Moon's path, the average place where its orbit reaches farthest from us. Astronomers find it with math; there is no light to see. Astrologers read it as the part of you that was exiled for being too much: untamed desire, anger at being ruled, and shamed traits that held on anyway. Lilith lingers about nine months in each sign. Its house comes from your birth time and shows where the world tends to meet your wild side.`,
     `The 10th house begins at the Midheaven, the highest point the zodiac reached overhead at your birth. It rules career, status, reputation and public life, along with the parent who most shaped your sense of success. It is the most visible part of the chart, the stretch of sky where everyone can see you. It is an angular house, and Capricorn is its natural sign, which ties it to Saturn, the planet of hard work, rank and time.`,
     `With Lilith here, the exiled self wants to be seen, and it also fears being seen. Many people with this placement grew up around a parent who pushed hard for achievement, or one who buried a big dream and carried the bitterness. Some get known for breaking rules in their field. Others feel a strong pull toward work that society frowns on or misunderstands. When developed, this Lilith builds a career that fits its true nature. In its undeveloped form, it battles authority or freezes on the edge of its own success.`,
     `The sign on the Midheaven, which in Placidus is the sign on the 10th cusp, colors the whole picture. Aries or Leo there makes the push for recognition bold and public. Pisces or Cancer on the cusp often brings a career in care or the arts, with a hidden fierce streak. Virgo there may hide ambition behind service. Saturn matters most here: a soft Saturn aspect gives staying power and a slow, solid rise, while a hard one brings early setbacks with bosses. A Jupiter aspect can bring sudden visibility, welcome or otherwise.`,
-    `The same person carries both sides of this placement. Most people with Lilith in the 10th house show some developed and some undeveloped traits, often in the same week: a brave pitch to the board on Wednesday, then a sharp, regretted email to a manager on Friday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Roughly one person in twelve has Lilith here, and every one of them can grow into a public life that fits.`,
+    `Nobody with a 10th house Lilith lives on one side only: the placement carries both sets of traits, and most people show some of each in any given week. A brave pitch to the board on Wednesday and a sharp, regretted email to a manager on Friday can come from the same desk. The ratio moves over a career, pushed by age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Roughly one person in twelve has Lilith here, and every one of them can grow into a public life that fits.`,
   ],
   quote: `Lilith in the 10th house climbs in its own boots and plants its own flag at the top.`,
   best: {
@@ -31,7 +31,7 @@ export const LILITH_IN_10TH_HOUSE: PlacementCopy = {
     love: [
       `On a Friday night, a person with a developed 10th house Lilith brings their laptop to dinner and then, halfway through the appetizer, closes it with a grin. "That launch can wait until Monday." This placement loves a partner who respects its drive and still pulls it back into private life. It wants someone with their own work and their own goals, someone who would never ask it to shrink its dreams to fit the relationship.`,
       `The shape of love shifts with the details. Libra on the Midheaven often brings a partner met through work, and the two may build a business together. Scorpio there wants a private, intense bond kept far from public view. Venus in contact with Lilith adds charisma, so admirers appear at every conference. A Saturn aspect may bring a partner who is older or more established, while a Jupiter aspect brings someone who boosts the person's public life.`,
-      `In the twenties, love may take a back seat to building a career, and that can be a fair choice. By the mid thirties, the developed side often learns to protect time for a partner the way it protects a big meeting. Past fifty, many people with this placement find that love and work finally fit together, sometimes through a shared project. This week, schedule one evening with a partner or close friend and leave work out of it.`,
+      `In the twenties, love may take a back seat to building a career, and that can be a fair choice. Once the career finds its feet, the developed side guards a date night as fiercely as a board meeting. Past fifty, many people with this placement find that love and work finally fit together, sometimes through a shared project. This week, schedule one evening with a partner or close friend and leave work out of it.`,
     ],
     career: [
       `In a crowded conference room, a young founder pitches a product that every investor first dismisses. The founder with a developed 10th house Lilith answers each objection calmly and leaves with two offers. This placement shines in leadership, entrepreneurship, politics, media, law, design, fashion and any field it can shake up. It does especially well where outsiders are rare, because it knows how to stand out without asking permission.`,
@@ -56,7 +56,7 @@ export const LILITH_IN_10TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      `In its undeveloped form, Lilith in the 10th house turns every boss into an enemy. Picture an employee who rolls their eyes at every new manager, sends sharp emails late at night, and quits in a blaze after six months. Or picture the opposite: someone with real talent who freezes the moment a promotion is offered and finds a reason to turn it down. Both come from the same wound around power and being seen.`,
+      `Left undeveloped, the 10th house Lilith casts every boss as the villain. Picture an employee who rolls their eyes at every new manager, sends sharp emails late at night, and quits in a blaze after six months. Or picture the opposite: someone with real talent who freezes the moment a promotion is offered and finds a reason to turn it down. Both come from the same wound around power and being seen.`,
       `This wound often traces back to a parent who held big expectations or bigger disappointments. Aries on the Midheaven can make the fights with authority fast and public. Pisces there may hide ambition entirely, out of fear of being judged. A hard Saturn aspect often brings a run of harsh bosses or a career that stalls for years. A hard Jupiter aspect can bring a rise that is too fast, followed by a public stumble.`,
       `In the first jobs, the undeveloped side may show as a string of dramatic exits. In the middle years, it can look like a career built to please a parent, with a buried ache underneath. Later in life, it may become bitterness about recognition that never came. Undeveloped is a starting point, never a verdict. This week, name one authority figure who still lives rent free in your head.`,
     ],
@@ -72,7 +72,7 @@ export const LILITH_IN_10TH_HOUSE: PlacementCopy = {
     ],
     career: [
       `A week before a big promotion, the person with an undeveloped 10th house Lilith picks a public fight with the department head over a minor policy. The promotion goes to someone else. Self sabotage near the top is common in this pattern. So are battles with every authority figure, burned bridges and a reputation for being brilliant and difficult. Some people with it hide in roles far below their talent.`,
-      `Certain contacts sharpen the trouble. Mars square Lilith can bring explosive clashes with bosses. Mercury contacts may turn a careless post into a public mess. Gemini on the Midheaven can scatter the career across too many paths. Virgo there may keep a person stuck in a support role, afraid to lead. A hard Saturn aspect can bring a long stretch of feeling stuck, while a Jupiter square may push reckless public moves.`,
+      `A few contacts raise the stakes. Mars in a square can turn a routine review into a standoff. Mercury contacts may turn a careless post into a public mess. Gemini on the Midheaven can scatter the career across too many paths. Virgo there may keep a person stuck in a support role, afraid to lead. A hard Saturn aspect can bring a long stretch of feeling stuck, while a Jupiter square may push reckless public moves.`,
       `Early on, the pattern may be quitting every job after a clash. In the middle of a career, it could be a public mistake that damages a name. Later, it may be resentment toward younger people who rise faster. The way back starts with seeing the pattern. This week, write down the last three times you clashed with a boss and look for what they had in common.`,
     ],
     money: [
@@ -101,7 +101,7 @@ export const LILITH_IN_10TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: `What does Lilith in the 10th house mean?`,
-      a: `With Lilith in the 10th house, your untamed self shows up in your career, reputation and public life. You may break rules at work, carry a striking public image or feel pressure from a parent about success. When developed, this placement brings bold leadership and a career built on your own terms, with a name that stands for something real.`,
+      a: `Your untamed self takes the public stage: it shows up in your career, reputation and public life. You may break rules at work, carry a striking public image or feel pressure from a parent about success. When developed, this placement brings bold leadership and a career built on your own terms, with a name that stands for something real.`,
     },
     {
       q: `Is Lilith in the 10th house good for career?`,
@@ -125,11 +125,11 @@ export const LILITH_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: `Can Lilith in the 10th house show both developed and undeveloped traits?`,
-      a: `Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week: a brave public stand on Monday, a sharp clash with a boss on Thursday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `It does for most people. A brave public stand on Monday and a sharp clash with a boss on Thursday both belong to this one placement. How often each shows up depends on age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `What jobs suit Lilith in the 10th house?`,
-      a: `Leadership roles, entrepreneurship, media, politics, law, design and any field ripe for change suit this placement. It does well where it can set its own rules or lead outsiders. The sign on the Midheaven shapes the style, and aspects from Saturn or Jupiter show whether the rise comes slowly through mastery or quickly through a lucky break.`,
+      a: `Leadership roles, entrepreneurship, media, politics, law, design and any field ripe for change suit this placement. It does well where it can set its own rules or lead outsiders. Look at the Midheaven sign for the kind of work, then at Saturn and Jupiter to see whether the rise is a slow climb or a sudden lift.`,
     },
     {
       q: `Does Lilith in the 10th house affect love life?`,

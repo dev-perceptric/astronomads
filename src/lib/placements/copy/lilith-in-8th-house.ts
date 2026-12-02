@@ -14,7 +14,7 @@ export const LILITH_IN_8TH_HOUSE: PlacementCopy = {
     `The 8th house covers what you share with other people: joint money, loans, taxes, insurance and inheritance. It also holds sex, deep intimacy, death, grief and the kind of change that closes a chapter for good. It is a succedent house, and Scorpio is its natural sign. Old astrologers counted it among the harder houses, since it held death and other people's money. Modern readers add a second meaning: this is also where people rebuild after a loss and come back changed.`,
     `Many astrologers feel Lilith is at home here, because both deal in the hidden and the taboo. Lilith has no official rulership in the old tables, so this is a felt link more than a rule. In this house the wild self lives in your sexuality, your relationship to power and the way you handle loss. People with this placement often absorbed early lessons that desire was dangerous or that money meant control, and they carry those lessons into every bedroom and every bank account.`,
     `The sign on the 8th house cusp sets the tone. Scorpio or Capricorn there makes this Lilith private and strategic. Gemini or Sagittarius lets it talk about taboo subjects with surprising ease. Leo on the cusp adds pride, so asking for help with money or grief can feel like defeat. A hard Saturn aspect often brings early losses or debts that take years to clear, while a Jupiter aspect can bring gifts, inheritances or generous partners, along with a habit of overspending what is shared.`,
-    `This placement holds both sets of traits at once. Most people with Lilith in the 8th house show some developed and some undeveloped behavior, often in the same week: steady and wise at a friend's hospital bed on Tuesday, hiding a credit card bill from a partner on Saturday. The mix shifts with age, with stress, with the people close by and with the effort they put in. Undeveloped is a starting point, never a verdict. Roughly one person in twelve carries Lilith here, and each has a full path toward the developed side.`,
+    `Think of the two sides as roommates sharing one body: one placement, both sets of traits. A person with Lilith in the 8th house can sit steady and wise at a friend's hospital bed on Tuesday, then hide a credit card bill from a partner on Saturday. Most people with this placement carry some of each, often within a single week, and the balance moves with age, with stress, with the people close by and with the effort they put in. Undeveloped is a starting point, never a verdict. Roughly one person in twelve carries Lilith here, and each has a full path toward the developed side.`,
   ],
   quote: `Lilith in the 8th house has looked at endings up close, so it rarely wastes a beginning.`,
   best: {
@@ -56,7 +56,7 @@ export const LILITH_IN_8TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      `In its undeveloped form, Lilith in the 8th house holds power with a clenched fist. Picture someone who refuses to give a partner the password to the joint savings account, or who keeps a secret credit card in the glovebox. Control feels like safety here. The person fears that any opening will be used against them, so they guard money, body and feelings like treasure in a locked room with one key.`,
+      `Undeveloped, this Lilith holds power with a clenched fist. Picture someone who refuses to give a partner the password to the joint savings account, or who keeps a secret credit card in the glovebox. Control feels like safety here. The person fears that any opening will be used against them, so they guard money, body and feelings like treasure in a locked room with one key.`,
       `This guarded stance often grows from early experience: a betrayal, a sudden death, a household where money was used to punish. Scorpio on the 8th cusp can deepen the secrecy. Leo there may hide shame behind pride. A hard Saturn aspect can freeze grief for years, while a hard Jupiter aspect may push risky bets with shared money. Lilith near Pluto, when it happens, makes the swings between control and collapse even sharper.`,
       `The undeveloped side looks different at each stage. In the early twenties, it may show as sexual shame or a string of secretive affairs. In the late thirties, it may be a marriage locked in silent money battles. Past fifty, it can be an inheritance fight that splits a family down the middle. Undeveloped is a starting point, never a verdict. Start this week by telling one trusted person one thing you have kept hidden.`,
     ],
@@ -72,12 +72,12 @@ export const LILITH_IN_8TH_HOUSE: PlacementCopy = {
     ],
     career: [
       `At work, an undeveloped 8th house Lilith may hoard information. It keeps the client list on a private drive, or knows a colleague's secret and hints at it in meetings. Power games feel natural, even when they backfire. The person may brace for betrayal so hard that they betray first, quitting suddenly or going over a boss's head before anyone can push them out of the room.`,
-      `Certain contacts sharpen the trouble. Mars square Lilith can bring explosive office conflicts. Mercury contacts may turn gossip into a weapon. Capricorn on the 8th cusp can make a person cling to control of a budget or a team. Gemini there may share too much in the wrong room. A hard Saturn aspect often brings work tied to debt, such as a job taken only to pay off a loan and hated every day.`,
+      `Some contacts pour fuel on this. A Mars square can turn a budget meeting into a shouting match. Mercury contacts may turn gossip into a weapon. Capricorn on the 8th cusp can make a person cling to control of a budget or a team. Gemini there may share too much in the wrong room. A hard Saturn aspect often brings work tied to debt, such as a job taken only to pay off a loan and hated every day.`,
       `Early in a career, the pattern may be a string of short jobs that end in a dramatic exit. Mid career, it could be a power struggle with a partner over who controls the money. Late in a career, it might be holding onto a role long after it stopped fitting, out of fear of what comes next. This week, share one useful piece of information with a coworker freely, without keeping score.`,
     ],
     money: [
       `A spouse opens the mail and finds a past due notice from a card they never knew existed. That moment is common in the undeveloped 8th house pattern. Debt hides here, and so does shame about it. Money may become a weapon in a relationship: one partner pays the rent and reminds the other every month. Inheritances can split families when old hurts get poured into who gets the house.`,
-      `The cusp sign shapes how money goes wrong. Taurus on the 8th cusp may cling to a family property long after it drains every account. Sagittarius there may gamble shared savings on a hopeful tip. A Jupiter square can lead to big loans for big dreams. A Saturn opposition can make money feel scarce no matter how much there is, so the person hoards even when hoarding hurts the people they love.`,
+      `Here the cusp sign decides where the money slips away. With Taurus there, a person may hold onto a family property long after it drains every account. Sagittarius there may gamble shared savings on a hopeful tip. A Jupiter square can lead to big loans for big dreams. A Saturn opposition can make money feel scarce no matter how much there is, so the person hoards even when hoarding hurts the people they love.`,
       `In the early twenties, it might be student loan letters left unopened in a drawer. In the late thirties, a home loan both partners fear to discuss. After fifty, an estate with no will and siblings who stop speaking. Clear paperwork and honest talks turn shared money into stability. This week, list every debt you have on one page, with the balance and the rate, and look at it in daylight.`,
     ],
     feelings: [
@@ -125,7 +125,7 @@ export const LILITH_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: `Can Lilith in the 8th house be developed and undeveloped at the same time?`,
-      a: `Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week: wise and calm in a friend's crisis, then secretive about their own debt. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `It can, and it usually is. One chart, one Lilith, two ways of living it: a person may be calm in a friend's crisis and secretive about their own debt within the same seven days. Which side leads depends on age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `Does Lilith in the 8th house cause jealousy?`,
@@ -133,7 +133,7 @@ export const LILITH_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: `What careers suit Lilith in the 8th house?`,
-      a: `Jobs that look beneath the surface or help people through crisis suit it well. Think forensic accounting, estate law, insurance, tax work, emergency medicine, hospice care, psychology, research, investigations and debt counseling. The sign on the 8th cusp and aspects from Saturn or Jupiter shape which one fits best, from steady finance roles to healing work.`,
+      a: `Picture any desk where someone has to open the locked drawer. Forensic accounting, estate law, insurance, tax work, emergency medicine, hospice care, psychology, research, investigations and debt counseling all fit. The sign on the 8th cusp and aspects from Saturn or Jupiter shape which one fits best, from steady finance roles to healing work.`,
     },
   ],
 };

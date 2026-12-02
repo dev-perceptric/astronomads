@@ -4,7 +4,7 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
   point: 'lilith',
   house: 11,
   essence: `The misfit who gathers the misfits: friendships, causes and big hopes that make room for every odd and wild part of you.`,
-  intro: `Lilith in the 11th house brings the untamed self into friendship, groups, causes and dreams for the future. People with this placement often felt like outsiders in a crowd. Maybe they ate lunch alone in middle school, got pushed out of a friend group, or sensed that clubs wanted only a polished version of them. The wild self learned to watch groups from the edge. When developed, this Lilith gathers a crew of fellow misfits and fights for causes that matter. In its undeveloped form, it shrinks to fit in or leaves every group before it can be rejected.`,
+  intro: `Lilith in the 11th house lets the untamed self loose among friends, groups, causes and dreams for the future. People with this placement often felt like outsiders in a crowd. Maybe they ate lunch alone in middle school, got pushed out of a friend group, or sensed that clubs wanted only a polished version of them. The wild self learned to watch groups from the edge. When developed, this Lilith gathers a crew of fellow misfits and fights for causes that matter. In its undeveloped form, it shrinks to fit in or leaves every group before it can be rejected.`,
   keywords: {
     best: ['found family', 'loyal to outsiders', 'bold causes', 'honest friendship', 'big future dreams', 'community builder', 'room for the odd ones', 'shared purpose'],
     strained: ['feeling left out', 'leaving before rejection', 'shrinking to fit', 'group drama', 'cynical about hope', 'lone wolf pride', 'used by a crowd', 'fickle allies'],
@@ -14,7 +14,7 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
     `The 11th house covers friends, groups, networks, clubs, causes and your hopes for the future. It is also, in older astrology, the house of income from your work, the reward that follows the effort of the 10th. It is a succedent house, and Aquarius is its natural sign. In tradition it is Jupiter's joy, the good spirit, a place of allies, gifts and help from others. It shows the people who stand beside you when a family of birth falls short.`,
     `Lilith in Jupiter's house of joy brings an outsider into the party. People with this placement often learned early that groups can wound as well as welcome. Some were teased or left out. Others fit in by hiding who they were and felt hollow inside the crowd. When developed, this Lilith builds a chosen family and lends its fire to causes that make room for people on the edges. In its undeveloped form, it keeps one foot out of every circle, ready to leave first.`,
     `The sign on the 11th house cusp tunes this pattern. Aquarius or Aries there makes the outsider proud and ready to start its own group. Cancer or Pisces on the cusp turns it tender, so friendships run deep and hurt hard. Capricorn there builds networks slowly and carefully. Jupiter matters a lot here: a soft Jupiter aspect brings generous friends and luck through people, while a hard one can bring big promises from groups that fade. A Saturn aspect means fewer friends, each one tested and loyal for years.`,
-    `Both sides of this placement live in one person. Most people with Lilith in the 11th house show some developed and some undeveloped traits, often in the same week: hosting a warm game night for the newcomers on Thursday, then muting the friend group chat in a sulk on Sunday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. About one person in twelve has Lilith here, and each can grow into the friend they once needed.`,
+    `The welcoming host and the sulking loner share one address, since both sets of traits come with this placement. Someone with Lilith in the 11th house may throw a warm game night for newcomers on Thursday and mute the friend group chat in a sulk by Sunday. Most people with it hold some of each, and the share moves with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Around one chart in twelve puts Lilith here, and any of them can grow into the friend they once needed.`,
   ],
   quote: `Lilith in the 11th house never found the right table, so it built a bigger one and set out extra chairs.`,
   best: {
@@ -30,17 +30,17 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
     },
     love: [
       `At a friend's birthday party, two people find themselves arguing happily in the kitchen about a strange old movie. A year later, they are a couple. People with a developed 11th house Lilith often find love through friends or groups, and they want a partner who is first a friend. They value a lover who gets along with their chosen family and who has their own wide circle too.`,
-      `The details shift the style. Taurus on the 11th cusp wants a slow, loyal bond that grows from years of friendship. Sagittarius there may fall for someone met through a cause or on a group trip. Venus in contact with Lilith brings charm in social settings, and friends often play matchmaker. A Saturn aspect may mean love comes later, often with someone from an older crowd, while a Jupiter aspect brings a partner who expands the friend group.`,
-      `In the twenties, love may grow out of a group house or a shared hobby. By the mid thirties, the developed side often builds a home that doubles as a gathering spot, with an open door for friends. Past fifty, many couples with this placement share a cause, such as running a food bank together. This week, plan one outing that mixes your partner, or a date, with a few close friends.`,
+      `The romance takes its color from the chart. Taurus on the 11th cusp wants a slow, loyal bond that grows from years of friendship. Sagittarius there may fall for someone met through a cause or on a group trip. Venus in contact with Lilith brings charm in social settings, and friends often play matchmaker. A Saturn aspect may mean love comes later, often with someone from an older crowd, while a Jupiter aspect brings a partner who expands the friend group.`,
+      `In the twenties, love may grow out of a group house or a shared hobby. After a decade or so, the developed side tends to set up a home that doubles as the place everyone drops by. Past fifty, many couples with this placement share a cause, such as running a food bank together. This week, plan one outing that mixes your partner, or a date, with a few close friends.`,
     ],
     career: [
       `In a small nonprofit office, the volunteer coordinator with a developed 11th house Lilith turns a list of fifty strangers into a crew that shows up every Saturday. This placement shines in community work, organizing, nonprofits, social enterprise, technology, science and any job that brings people together for a shared goal. It also earns well through its network, since the 11th house is tied to income from work.`,
       `The cusp sign shapes the path. Aquarius on the 11th cusp points toward tech, research or reform work. Virgo there may lead to health care networks or public service. Libra can bring a career in social causes or the arts. A Jupiter aspect often brings luck through contacts, such as a job offer from a friend of a friend. A Saturn aspect means the network grows slowly, and each connection tends to last.`,
-      `Early on, the work might be a volunteer role that turns into a paid job. In the middle of a career, many people with this placement start a group, a platform or a company that serves an overlooked crowd. Later, they often serve on boards or mentor young organizers. This week, reach out to one person in your field you admire and ask a short, specific question.`,
+      `Early on, the work might be a volunteer role that turns into a paid job. Somewhere in the long middle of working life, many start a group, a platform or a company that serves an overlooked crowd. Later, they often serve on boards or mentor young organizers. This week, reach out to one person in your field you admire and ask a short, specific question.`,
     ],
     money: [
       `A group of friends wants to rent a cabin for a long weekend, and the one with a developed 11th house Lilith sets up a simple shared fund so everyone pays what they can and no one feels shy. This placement treats money as something to pool and share. It often gives to causes, backs friends' projects, and earns through teams and networks more than through solo grinding.`,
-      `The cusp sign changes the habits. Capricorn on the 11th cusp keeps careful records of group money and builds long term savings with partners. Pisces there may give generously to anyone in need. A Jupiter trine can bring income through friends, grants or crowdfunding. A Saturn aspect asks for clear rules around shared money, which protects friendships from the fights that money can bring.`,
+      `Different cusps, different wallets. Capricorn on the 11th cusp keeps careful records of group money and builds long term savings with partners. Pisces there may give generously to anyone in need. A Jupiter trine can bring income through friends, grants or crowdfunding. A Saturn aspect asks for clear rules around shared money, which protects friendships from the fights that money can bring.`,
       `At 20, the developed side may chip in for a friend's rent when times are tough. At 35, it often joins or starts a giving circle, a credit union or an investing club. At 50, it may fund a scholarship or donate to a cause it has backed for years. This week, give a small amount to a cause or a friend's project that matters to you.`,
     ],
     feelings: [
@@ -56,9 +56,9 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      `In its undeveloped form, Lilith in the 11th house keeps one foot out the door of every group. Picture someone who joins a club with real excitement, then drifts away after a month, sure that the others never liked them anyway. Or picture someone who hides their real interests to fit into a popular crowd and feels empty at every party. Both come from the same old wound of being left out.`,
+      `The undeveloped 11th house Lilith keeps one foot out the door of every group. Picture someone who joins a club with real excitement, then drifts away after a month, sure that the others never liked them anyway. Or picture someone who hides their real interests to fit into a popular crowd and feels empty at every party. Both come from the same old wound of being left out.`,
       `The roots often lie in school years or a family that moved often. Aquarius on the 11th cusp can turn the wound into lone wolf pride. Cancer there may make every slight from a friend feel like a family betrayal. A hard Saturn aspect can bring long stretches of loneliness or friends who let the person down. A hard Jupiter aspect may bring groups that promise much and deliver little, such as a scheme dressed up as a community.`,
-      `In the teen years, the undeveloped side may show as a desperate push to fit in. In the thirties, it can look like a life with many acquaintances and no close friends. Later in life, it may harden into cynicism about people and the future. Undeveloped is a starting point, never a verdict. This week, notice one moment when you expect rejection, and ask what evidence you really have.`,
+      `For a teenager, the undeveloped side can mean bending into any shape the popular table wants. In the thirties, it can look like a life with many acquaintances and no close friends. Later in life, it may harden into cynicism about people and the future. Undeveloped is a starting point, never a verdict. This week, notice one moment when you expect rejection, and ask what evidence you really have.`,
     ],
     lines: {
       love: `Friends and lovers kept at a distance, or love lost to group drama.`,
@@ -72,16 +72,16 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
     ],
     career: [
       `In a team meeting, the person with an undeveloped 11th house Lilith keeps their best idea to themselves, sure the group will dismiss it. Later, someone else suggests the same idea and gets the credit. Isolation at work is common in this pattern. So are fickle allies, office cliques and causes that start with passion and collapse after a few months of infighting.`,
-      `Certain contacts sharpen the trouble. Mars square Lilith can bring explosive clashes inside a team. Mercury contacts may turn group chats into gossip. Gemini on the 11th cusp can spread the person too thin across many networks. Scorpio there may hold grudges against colleagues for years. A hard Jupiter aspect can bring a career built on a network that collapses, while a Saturn aspect can make teamwork feel like a burden.`,
+      `Some contacts stir the pot. A Mars square can split a team into camps. Mercury contacts may turn group chats into gossip. Gemini on the 11th cusp can spread the person too thin across many networks. Scorpio there may hold grudges against colleagues for years. A hard Jupiter aspect can bring a career built on a network that collapses, while a Saturn aspect can make teamwork feel like a burden.`,
       `Early on, the pattern may be working alone and refusing help. In the middle of a career, it could be joining a movement or a startup that ends in a bitter split. Later, it may be resentment toward a field that never welcomed outsiders. This week, offer one small piece of help to a colleague and see what comes back.`,
     ],
     money: [
       `A friend asks for a loan of a few hundred dollars, and the person with an undeveloped 11th house Lilith says yes at once, afraid to lose the friendship. The money never comes back, and the friend drifts away anyway. This pattern repeats. Some people with this placement spend to buy a place in a crowd, picking up every tab or joining expensive clubs to feel included.`,
-      `The cusp sign shapes the leak. Pisces on the 11th cusp may give to anyone with a sad story. Leo there may spend lavishly to look generous in front of friends. A Jupiter square can bring investments in group ventures that promise too much. A Saturn aspect may cause the opposite: refusing to share at all, out of fear of being used, and losing friends over it.`,
+      `Where the money drains depends on the cusp. Pisces there gives to anyone with a sad story. Leo there may spend lavishly to look generous in front of friends. A Jupiter square can bring investments in group ventures that promise too much. A Saturn aspect may cause the opposite: refusing to share at all, out of fear of being used, and losing friends over it.`,
       `At 20, the pattern might be paying for friends who never pay back. At 35, it may be an investment in a friend's business that fails and ends the friendship. At 50, it can be giving to a cause that turns out to be poorly run. This week, set one clear rule for lending money to friends, and write it down.`,
     ],
     feelings: [
-      `Late on a Saturday, scrolling past photos of a party they were never invited to, a person with an undeveloped 11th house Lilith feels a familiar ache. Loneliness hits hard here. So does the belief that everyone else belongs somewhere and they never will. This placement can carry a deep sense of being on the outside of life looking in, even when surrounded by people.`,
+      `Late on a Saturday, someone with an undeveloped 11th house Lilith sees photos of a party they never heard about, and the old ache comes back. Loneliness hits hard here. So does the belief that everyone else belongs somewhere and they never will. This placement can carry a deep sense of being on the outside of life looking in, even when surrounded by people.`,
       `Contacts shape the weight. A Moon square can make friendships feel unsafe, with every silence read as rejection. A Saturn aspect can bring long periods of isolation that feel permanent. Jupiter may cover the pain with a busy social calendar that never feeds the heart. Capricorn on the 11th cusp may hide loneliness behind work. Aries there may push people away before they can leave.`,
       `In youth, it may feel like never quite fitting with any group. In midlife, it can feel like having many contacts and no one to call at a hard moment. Later, it may become a bitter belief that people always let you down. A support group or a counselor can help. This week, reach out to one old friend you miss, with a simple message asking how they are.`,
     ],
@@ -101,7 +101,7 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: `What does Lilith in the 11th house mean?`,
-      a: `This placement puts your untamed self in the house of friends, groups, causes and future hopes. You may have felt like an outsider in crowds, or struggled to fit into groups without hiding part of yourself. When developed, it builds a chosen family of fellow misfits and fights for causes that make room for people on the edges.`,
+      a: `Your untamed self lives among friends, groups, causes and hopes for the future. You may have felt like an outsider in crowds, or struggled to fit into groups without hiding part of yourself. When developed, it builds a chosen family of fellow misfits and fights for causes that make room for people on the edges.`,
     },
     {
       q: `Why do I feel like an outsider with Lilith in the 11th house?`,
@@ -121,19 +121,19 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: `What if Lilith is near the cusp of the 12th house?`,
-      a: `If Lilith sits late in the 11th house, near the 12th house cusp, it can also color solitude, dreams and hidden parts of life. You may need regular time alone after group activities, or carry a private spiritual side. Check your birth time carefully, since a few minutes can move Lilith from one house into the next.`,
+      a: `Lilith in the last degrees of the 11th leans toward the 12th, so solitude, dreams and private life get a share of its charge. You may need a quiet evening after every group outing, or keep a spiritual side few friends know. Confirm your birth time, because the line between these houses is easy to cross.`,
     },
     {
       q: `Can I have both developed and undeveloped traits of Lilith in the 11th house?`,
-      a: `Yes, and most people do. The same placement carries both sets of traits, often in the same week: warm and welcoming at a group event, then cutting off a friend after one small slight. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `Almost everyone with it has both. You might be the warmest person at a group event and then cut off a friend over one small slight a few days later. Both come from the same Lilith, and the balance tilts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `What careers suit Lilith in the 11th house?`,
-      a: `Work that brings people together suits it best. Community organizing, nonprofits, social enterprise, technology, science, public service and any role built on networks are common fits. The sign on the 11th cusp shapes the style, and aspects from Jupiter or Saturn show whether success comes through lucky contacts or slow, loyal teamwork.`,
+      a: `Think of roles where the main tool is a phone full of contacts. Community organizing, nonprofits, social enterprise, technology, science and public service are common fits. Jupiter aspects tend to bring help through friends of friends; Saturn aspects reward a small, loyal team built over years.`,
     },
     {
       q: `How do I know which house my Lilith is in?`,
-      a: `You need a birth chart made with your exact birth time, date and place. Lilith stays in one sign for months, but the house changes every couple of hours. A birth certificate or hospital record gives the most reliable time. Even a short error can move Lilith across a house line, so check carefully before reading too much into it.`,
+      a: `Start with the time on your birth certificate or hospital record, plus the date and place, and make a chart. Lilith holds one sign for months, while the houses wheel past in a day. Even a short error can move Lilith across a house line, so check carefully before reading too much into it.`,
     },
   ],
 };

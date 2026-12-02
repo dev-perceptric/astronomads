@@ -97,7 +97,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     'Practice receiving praise. When someone compliments you, take a breath and say, "Thank you." Skip the shrug, the joke or the list of flaws. Let the warm feeling land in your chest for a few seconds. Each time you do this, you teach yourself that being seen is safe. A Saturn contact to Lilith can make this feel painfully awkward at first. Keep going anyway.',
     "Give praise freely. Tell a friend what you love about their work. Name a coworker's win in a meeting, with a detail that shows you paid attention. Write a kind note to a teacher from your past. When you shine a light on others, you prove to yourself that there is plenty of light to go around. Envy loosens its grip once generosity becomes a habit, and the habit takes only a few minutes a day.",
     "Share one creative thing with the world each month. Post a photo, read a poem at an open mic, show a friend your sketchbook or enter a local contest. Start small and build up over the year. Each time you share, the old fear of being too much shrinks a little more. The novel in the drawer, if there is one, deserves at least one reader before the year is out.",
-    'Finally, give your inner child the attention it missed. Put on music and dance. Wear the bright color. Take yourself on a solo date to a show. When your wild Leo self knows it is seen and loved by you, it stops begging for attention from others, and the people around you get the warm, generous light you have always had inside.',
+    "Last of all, give the child you were the attention it missed. Put on music and dance. Wear the bright color. Take yourself on a solo date to a show and clap as loud as you like. A Leo Lilith that feels seen by its own eyes stops begging for attention from others, and its light gets warmer, steadier and much easier to share.",
   ],
   faq: [
     {
@@ -122,7 +122,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     },
     {
       q: 'How long does Lilith stay in Leo?',
-      a: 'Mean Lilith stays in each sign for about nine months. It moves through all twelve signs in just under nine years, so it returns to Leo roughly every nine years. Many people born within a few months of each other share it. The house and aspects make it personal.',
+      a: "Mean Lilith lingers in Leo for around nine months before moving into Virgo. Its full lap of the zodiac takes just under nine years, so a fresh Leo stretch arrives about once a decade. Everyone born in that window shares the sign, and the house it falls in makes each story different.",
     },
     {
       q: 'Is Lilith in Leo good or bad?',
@@ -130,11 +130,11 @@ export const LILITH_IN_LEO: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Leo in the 5th house mean?',
-      a: 'Leo is the natural sign of the 5th house, so this pairing doubles the theme of creativity, romance, play and children. Your wild self is deeply tied to how you create and have fun. Developed, it brings bold creative work and joyful romance. Undeveloped, it can bring drama or a fear of being seen.',
+      a: "The 5th house is where Leo feels most at home: creativity, romance, play and children. Lilith here makes those themes loud. Your wild self is tied to how you create and how you have fun. Developed, it brings bold creative work and joyful romance. Undeveloped, it can bring drama, a constant need for applause or a deep fear of being seen.",
     },
     {
       q: 'How do I find my Lilith sign and house?',
-      a: 'You need a birth chart made from your birth date, time and place. Mean Lilith stays about nine months in each sign, so the date usually gives the sign. The birth time shows the house, which tells you the part of life where your wild self shows up most.',
+      a: "Use a birth chart drawn from your birth date, time and place. The date usually fixes the sign, since mean Lilith stays in one sign for about nine months. The time places it in a house. For Leo, the house shows where you most want to shine, whether at work, at home, with friends or in love.",
     },
   ],
 };

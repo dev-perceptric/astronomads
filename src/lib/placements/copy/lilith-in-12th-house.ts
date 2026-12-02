@@ -14,7 +14,7 @@ export const LILITH_IN_12TH_HOUSE: PlacementCopy = {
     `The 12th house covers solitude, rest, retreat, dreams, the unconscious, endings and the hidden side of life. Hospitals, prisons, monasteries, shelters and any place set apart from daily life belong here, along with secrets and spiritual practice. It is a cadent house, and Pisces is its natural sign. In tradition it is Saturn's joy, the bad spirit, a place of hidden trouble and also of deep inner work. It sits just behind the Ascendant, like the dark backstage before the curtain rises.`,
     `With Lilith in the 12th, the wild self hides even from its owner. Its anger may show up only in dreams. Its desire may live in a secret crush or a private hobby nobody knows about. Many people with this placement grew up around a family secret, an illness, an addiction or a grief that no one named, and they learned to tuck their own big feelings away. When developed, this Lilith turns that hidden world into wisdom and healing. In its undeveloped form, it works against the person from behind the scenes.`,
     `The sign on the 12th house cusp shapes how the hidden self behaves. Pisces or Cancer there makes the inner world tender and full of images. Scorpio on the cusp adds intensity, so buried feelings carry real heat. Gemini or Virgo can turn the hidden self into a busy, worried mind at night. A hard Saturn aspect often deepens loneliness and makes rest feel earned, never given. A Jupiter aspect can bring a protective feeling, as if unseen help arrives at the right time. Lilith near the Ascendant brings the hidden side close to the surface.`,
-    `This placement holds both sets of traits in the same person. Most people with Lilith in the 12th house show some developed and some undeveloped behavior, often in the same week: a calm, healing hour of meditation on Monday, then a secret bender of junk food and old movies on Thursday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. About one person in twelve has Lilith here, and each one can bring the hidden self into the light.`,
+    `Both versions live behind the same curtain, because the placement carries both sets of traits. A person with Lilith in the 12th house can sit through a calm, healing hour of meditation on Monday and vanish into a secret bender of junk food and old movies on Thursday. Most carry a share of each, and that share drifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Lilith lands in this house for roughly a twelfth of all births, and each of those people can bring the hidden self into the light.`,
   ],
   quote: `Lilith in the 12th house learned to speak in dreams, and it is waiting for you to wake up and listen.`,
   best: {
@@ -31,16 +31,16 @@ export const LILITH_IN_12TH_HOUSE: PlacementCopy = {
     love: [
       `On a rainy Sunday, a couple sits in the same room, one reading and one painting, saying almost nothing for three hours. The person with a developed 12th house Lilith feels deeply loved in that silence. This placement needs a partner who understands solitude and who can sit close without demanding talk. When it feels safe, it shares its hidden world: old dreams, private fears and longings it has never told anyone.`,
       `The details shift the style. Cancer on the 12th cusp wants a gentle, protective bond. Aquarius there may need a lot of space and a partner who respects odd hours. Venus in contact with Lilith can bring a secret crush that turns into a real love story. A Saturn aspect may bring love later in life, often after years of inner work. A Jupiter aspect tends to bring a kind partner who feels like a guardian.`,
-      `In the twenties, love may stay hidden in crushes or private letters. By the mid thirties, the developed side often learns to name its needs, such as a quiet hour after work. Past fifty, many couples with this placement share a spiritual practice, a garden or a long habit of evening walks. This week, tell a partner or close friend one thing you have kept to yourself.`,
+      `In the twenties, love may stay hidden in crushes or private letters. With some years and some practice, the developed side starts to name its needs, such as a quiet hour after work. Past fifty, many couples with this placement share a spiritual practice, a garden or a long habit of evening walks. This week, tell a partner or close friend one thing you have kept to yourself.`,
     ],
     career: [
       `In a hospital at night, a nurse on the psychiatric ward sits with a frightened patient until sunrise, speaking softly and asking nothing. The nurse with a developed 12th house Lilith does this work with patience few people have. This placement thrives in hospitals, shelters, prisons, mental health care, research labs, archives, film editing, music production and any role done out of the spotlight with real care.`,
       `The cusp sign shapes the path. Pisces on the 12th cusp often leads to art therapy, music or film. Scorpio there may point toward psychology, addiction recovery or research into hidden causes. Virgo can bring careful lab work or health care. A Jupiter aspect may bring a calling in spiritual work or charity. A Saturn aspect suits long, solitary projects, such as writing a book over many years or caring for one patient at a time.`,
-      `Early on, the work might be a night shift or a role nobody notices. In the middle of a career, many people with this placement find a calling in healing or creative work that draws on their inner world. Later, they often lead retreats or train others in care. This week, give yourself one hour of focused solo work with no phone and see what you create.`,
+      `Early on, the work might be a night shift or a role nobody notices. Partway through working life, many find a calling in healing or creative work that draws on their inner world. Later, they often lead retreats or train others in care. This week, give yourself one hour of focused solo work with no phone and see what you create.`,
     ],
     money: [
       `Every month, a person with a developed 12th house Lilith sends a small amount to an animal rescue, with no name attached. Giving without credit feels right here. This placement uses money for rest, healing and quiet good works. It builds a cushion so it can take time off when it needs to, and it values a calm life over a flashy one.`,
-      `The cusp sign changes the habits. Capricorn on the 12th cusp builds steady savings in the background. Sagittarius there may spend on retreats, spiritual study or travel to sacred places. A Jupiter trine can bring unexpected help in money crises, such as a grant or an anonymous gift. A Saturn aspect asks for careful planning, so hidden costs such as health care are covered ahead of time.`,
+      `A Capricorn 12th cusp builds steady savings in the background. Sagittarius there may spend on retreats, spiritual study or travel to sacred places. A Jupiter trine can bring unexpected help in money crises, such as a grant or an anonymous gift. A Saturn aspect asks for careful planning, so hidden costs such as health care are covered ahead of time.`,
       `At 20, the developed side might live simply to protect time for art or study. At 35, it often builds a rest fund for burnout or retreat. At 50, it may give without fanfare to causes that help people in hospitals, prisons or shelters. This week, set aside a small amount in a separate account labeled "rest," and let it grow.`,
     ],
     feelings: [
@@ -56,9 +56,9 @@ export const LILITH_IN_12TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      `In its undeveloped form, Lilith in the 12th house works against the person from the shadows. Picture someone who lands a great job, then keeps oversleeping until they lose it, without knowing why. Or someone who drinks alone every night and tells no one. The hidden self has needs it never voiced, and those needs leak out as self sabotage, secret habits or long stretches of retreat from life.`,
+      `When it stays undeveloped, this Lilith works against its owner from the wings. Picture someone who lands a great job, then keeps oversleeping until they lose it, without knowing why. Or someone who drinks alone every night and tells no one. The hidden self has needs it never voiced, and those needs leak out as self sabotage, secret habits or long stretches of retreat from life.`,
       `The roots often lie in a home full of secrets. Pisces on the 12th cusp can make escape through screens, substances or fantasy very tempting. Gemini there may bring racing thoughts at night. A hard Saturn aspect can bring deep loneliness and a belief that one is meant to suffer alone. A hard Jupiter aspect may push escapes to excess. Lilith near Neptune, when it happens, can blur the line between dream and reality.`,
-      `In the teen years, the undeveloped side may show as hiding in a bedroom for days. In the middle years, it can look like a secret habit that slowly drains life. Later, it may become a sense of being invisible to everyone. Undeveloped is a starting point, never a verdict. This week, name one habit you keep hidden, and tell one safe person about it.`,
+      `A teenager with this pattern may vanish into a bedroom for days. In the middle years, it can look like a secret habit that slowly drains life. Later, it may become a sense of being invisible to everyone. Undeveloped is a starting point, never a verdict. This week, name one habit you keep hidden, and tell one safe person about it.`,
     ],
     lines: {
       love: `Secret crushes, hidden affairs or longing for someone forever out of reach.`,
@@ -72,16 +72,16 @@ export const LILITH_IN_12TH_HOUSE: PlacementCopy = {
     ],
     career: [
       `At work, the person with an undeveloped 12th house Lilith stays late every night doing tasks nobody notices, then feels bitter when someone else gets promoted. Unseen effort and self sabotage are common in this pattern. They may miss deadlines for reasons they struggle to explain, avoid the spotlight that their work deserves, or take jobs that drain them because they feel they deserve no better.`,
-      `Certain contacts sharpen the trouble. Mars square Lilith can bring hidden conflicts with colleagues that simmer for years. Mercury contacts may cause anxiety that blocks clear work. Leo on the 12th cusp may hide real talent out of fear of being seen. Capricorn there can make work an escape from feelings. A hard Saturn aspect can bring jobs in bleak settings, while a Jupiter square may bring burnout from giving too much.`,
+      `Hidden friction grows under some contacts. A Mars square can bring silent feuds with colleagues that simmer for years. Mercury contacts may cause anxiety that blocks clear work. Leo on the 12th cusp may hide real talent out of fear of being seen. Capricorn there can make work an escape from feelings. A hard Saturn aspect can bring jobs in bleak settings, while a Jupiter square may bring burnout from giving too much.`,
       `Early on, the pattern may be working in a role far below one's talent. In the middle of a career, it could be burnout from caretaking that never ends. Later, it may be regret over gifts that stayed hidden. This week, share one piece of your work with someone whose opinion you respect, and ask for honest feedback.`,
     ],
     money: [
       `A person with an undeveloped 12th house Lilith opens their banking app and finds dozens of small charges for late night online shopping they barely remember. Money leaks here, often into escapes: shopping, gambling, streaming services, takeout, substances. Some people with this placement hide debts from partners or family. Others give money away to anyone with a sad story and leave nothing for themselves.`,
-      `The cusp sign shapes the leak. Pisces on the 12th cusp may spend to soothe moods. Aries there may make impulse purchases in a rush of feeling. A Jupiter square can bring big secret spending sprees. A Saturn aspect may bring the opposite: hoarding money in fear of disaster and never enjoying it. Lilith near Venus can bring spending on hidden pleasures.`,
+      `A Pisces 12th cusp spends to soothe moods. Aries there may make impulse purchases in a rush of feeling. A Jupiter square can bring big secret spending sprees. A Saturn aspect may bring the opposite: hoarding money in fear of disaster and never enjoying it. Lilith near Venus can bring spending on hidden pleasures.`,
       `At 20, the pattern might be secret credit card debt. At 35, it may be money drained by a habit that stays hidden. At 50, it can be savings spent on escape instead of rest. This week, look at your last month of spending and circle anything bought to escape a feeling, without judging yourself.`,
     ],
     feelings: [
-      `At three in the morning, wide awake and staring at the ceiling, a person with an undeveloped 12th house Lilith feels a vague dread with no clear cause. Night anxiety is common here. So are buried anger, shame and a sense of being unseen even by close friends. The hidden self carries feelings that never found words, and they surface in odd moods and restless nights.`,
+      `At three in the morning, wide awake and staring at the ceiling, someone with an undeveloped 12th house Lilith lies still under a dread with no clear cause. Night anxiety is common here. So are buried anger, shame and a sense of being unseen even by close friends. The hidden self carries feelings that never found words, and they surface in odd moods and restless nights.`,
       `Contacts shape the weight. A Moon square can bring floods of feeling that seem to come from nowhere. A Saturn aspect can make loneliness feel permanent. Jupiter may cover pain with fantasy and big hopes that never touch the ground. Sagittarius on the 12th cusp may run from feelings through constant motion. Taurus there may cling to comfort habits that dull everything.`,
       `In youth, it may feel like carrying a secret sadness no one sees. In midlife, buried grief or anger can surface during an ordinary week, perhaps set off by a dream. Later in life, it may become a deep sense of being alone. A therapist or a support group can help. This week, write down one dream or night thought and look at it in daylight.`,
     ],
@@ -113,7 +113,7 @@ export const LILITH_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: `Why is the 12th house Saturn's joy?`,
-      a: `In traditional astrology, Saturn rejoices in the 12th house, which old texts call the house of the bad spirit. Saturn, a planet of limits and solitude, feels at home in this house of retreat and hidden trouble. With Lilith here too, the wild self meets a place of isolation, which can bring both loneliness and deep inner strength.`,
+      a: `Old texts name the 12th the bad spirit, and they say Saturn rejoices there. Saturn, a planet of limits and solitude, feels at home in this house of retreat and hidden trouble. With Lilith here too, the wild self meets a place of isolation, which can bring both loneliness and deep inner strength.`,
     },
     {
       q: `What if Lilith is in the 12th house close to my Ascendant?`,
@@ -125,15 +125,15 @@ export const LILITH_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: `Can Lilith in the 12th house be both developed and undeveloped?`,
-      a: `Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week: calm and wise in a quiet hour, then lost in a secret escape habit a few days later. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `Usually it is both. A calm, wise hour and a secret escape a few days later can come from the very same Lilith. The proportion moves with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `What careers suit Lilith in the 12th house?`,
-      a: `Work done behind the scenes or in places set apart from daily life suits it well. Hospitals, mental health care, shelters, prisons, research labs, archives, music, film editing and spiritual work are common fits. The sign on the 12th cusp shapes the style, and aspects from Saturn or Jupiter show whether the path is slow and solitary or guided by lucky help.`,
+      a: `Work done behind the scenes or in places set apart from daily life suits it well. Hospitals, mental health care, shelters, prisons, research labs, archives, music, film editing and spiritual work are common fits. A Saturn aspect favors long solo work such as research or writing; a Jupiter aspect tends to bring helpers and a calling in care.`,
     },
     {
-      q: `How do I find which house my Lilith is in?`,
-      a: `Make a birth chart with your exact birth date, time and place. Lilith stays in one sign for months, while the house changes every couple of hours. A birth certificate gives the most reliable time. Lilith near the Ascendant is especially sensitive to small errors, so a few minutes can decide whether it sits in the 12th house or the 1st.`,
+      q: `Do I need a birth time to know if my Lilith is in the 12th house?`,
+      a: `Yes. Your sign for Lilith comes from the date alone, but the house needs the time and place as well, ideally from a birth certificate. Lilith near the Ascendant is especially sensitive to small errors, so a few minutes can decide whether it sits in the 12th house or the 1st.`,
     },
   ],
 };

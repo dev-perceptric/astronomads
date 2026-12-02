@@ -14,7 +14,7 @@ export const LILITH_IN_9TH_HOUSE: PlacementCopy = {
     `The 9th house covers long trips, foreign lands, higher education, religion, philosophy, law, publishing and the search for meaning. It is the house of the passport, the lecture hall and the holy book, and also of the questions you ask at midnight under a sky full of stars. It is a cadent house, and Sagittarius is its natural sign. In tradition it is the Sun's joy, called the house of the god, a place of faith, wisdom and the long view.`,
     `Lilith in the Sun's house of joy brings a rebel into the temple. People with this placement often question what they were taught, and they may pay a price for it with family or community. Some leave a religion. Others leave a country. Many build a path that mixes ideas other people keep apart, such as science and prayer, or two cultures at one dinner table. When developed, this Lilith speaks its truth with courage and lets others find theirs. In its undeveloped form, it can grow as rigid as the beliefs it fled.`,
     `The sign on the 9th house cusp changes the voice. Sagittarius or Aries there makes the rebellion loud, restless and fond of airports. Virgo or Capricorn turns it scholarly, so the challenge to old beliefs arrives with footnotes. Pisces on the cusp leans toward a private, mystical faith. Jupiter, the natural ruler of this house, matters a great deal: a soft Jupiter aspect brings mentors, scholarships and lucky trips, while a hard one inflates opinions. A Saturn aspect slows the search and makes the final beliefs very solid.`,
-    `One person carries both sides of this placement. Most people with Lilith in the 9th house show some developed and some undeveloped traits, often in the same week: a generous, curious talk with a stranger on Tuesday, a smug lecture to a cousin on Sunday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. About one person in twelve has Lilith here, and every one of them can grow toward the open, honest version.`,
+    `A 9th house Lilith rarely picks one side and stays there, because this single placement carries both sets of traits. The same traveler who has a generous, curious talk with a stranger on a Tuesday can give a smug lecture to a cousin by Sunday. Most people with this placement swing between the two, and the swing changes with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. About one person in twelve has Lilith here, and every one of them can grow toward the open, honest version.`,
   ],
   quote: `Lilith in the 9th house would rather wander honestly than kneel at a door it never chose.`,
   best: {
@@ -30,8 +30,8 @@ export const LILITH_IN_9TH_HOUSE: PlacementCopy = {
     },
     love: [
       `On a night train between two countries, two strangers start talking about books and are still talking at sunrise. People with a developed 9th house Lilith often meet partners this way, or at least fall for people who feel like a new country. They want someone with a different view who can argue without anger. A shared bucket list matters to them more than a shared hometown, and curiosity is the main spark.`,
-      `The details shift the style. Taurus on the 9th cusp wants a partner who shares a slow, grounded faith, even if it is unusual. Aquarius there may build a bond around a cause or a strange idea. Venus in contact with Lilith brings attraction to people from far away or very different backgrounds. A Saturn aspect may mean love with an older partner or a teacher, while a Jupiter aspect tends to bring a generous partner who loves to travel.`,
-      `In the early twenties, love may come through a semester abroad or a long distance romance kept alive by video calls. By the mid thirties, the developed side often builds a home where two cultures or faiths live side by side. Past fifty, many couples with this placement plan the trip they always talked about and actually take it. This week, ask your partner or a date about the belief they changed most in their life.`,
+      `Small chart details change the romance. With Taurus on the 9th cusp, the person wants a partner who shares a slow, grounded faith, even if it is unusual. Aquarius there may build a bond around a cause or a strange idea. Venus in contact with Lilith brings attraction to people from far away or very different backgrounds. A Saturn aspect may mean love with an older partner or a teacher, while a Jupiter aspect tends to bring a generous partner who loves to travel.`,
+      `In the early twenties, love may come through a semester abroad or a long distance romance kept alive by video calls. Ten or fifteen years on, the developed side often keeps a home where two cultures or faiths share the shelves and the holidays. Past fifty, many couples with this placement plan the trip they always talked about and actually take it. This week, ask your partner or a date about the belief they changed most in their life.`,
     ],
     career: [
       `An immigration lawyer sits with a family across a cluttered desk, explaining a visa process in their first language. The lawyer with a developed 9th house Lilith fights hard for them because the work touches a deep belief about freedom and fairness. This placement thrives in teaching, law, publishing, translation, journalism, travel, ministry, international business and research. It needs work that lets it think big and cross lines that others treat as walls.`,
@@ -56,7 +56,7 @@ export const LILITH_IN_9TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      `In its undeveloped form, Lilith in the 9th house turns belief into a battleground. Picture a holiday dinner where one person keeps steering the talk back to religion or politics, sure that everyone else is foolish. Or picture the opposite: someone who mocks every belief, including the people who hold them. Both are the same wound. The wild mind felt silenced once, and now it either shouts or refuses to believe in anything at all.`,
+      `Undeveloped, the 9th house Lilith treats belief like a battlefield. Picture a holiday dinner where one person keeps steering the talk back to religion or politics, sure that everyone else is foolish. Or picture the opposite: someone who mocks every belief, including the people who hold them. Both are the same wound. The wild mind felt silenced once, and now it either shouts or refuses to believe in anything at all.`,
       `The roots often lie in a strict or mocking environment. Sagittarius on the 9th cusp can turn the wound into endless travel that never settles. Virgo there may turn it into nitpicking every teacher. A hard Jupiter aspect can blow opinions up into crusades. A hard Saturn aspect may bring harsh teachers or a faith that felt like a cage. Lilith near the Sun can make the person feel their whole identity rests on being right.`,
       `As a teenager, the undeveloped side may rebel against every class and teacher. In the middle years, it can look like a string of half finished degrees and abandoned causes. Later in life, it may harden into cynicism or a rigid creed that leaves no room for questions. Undeveloped is a starting point, never a verdict. This week, listen to one person with a different view for ten minutes without interrupting.`,
     ],
@@ -77,11 +77,11 @@ export const LILITH_IN_9TH_HOUSE: PlacementCopy = {
     ],
     money: [
       `A credit card statement shows three flights booked in one month, each one bought after a hard week. In its undeveloped form, this Lilith spends to escape. Travel, courses, retreats and gurus can all drain the bank account, especially when they promise answers. Some people with this placement give large sums to causes or teachers who turn out to be less than honest.`,
-      `The cusp sign shapes the leak. Pisces on the 9th cusp may give money to anyone with a moving story. Leo there may spend on status, such as a fancy degree or a luxury trip to impress others. A Jupiter square can bring a habit of overspending in the name of growth. A Saturn aspect may cause the opposite: refusing to spend on any learning at all, out of fear or bitterness.`,
+      `Each cusp sign opens a different hole in the pocket. Pisces there hands money to anyone with a moving story. Leo there may spend on status, such as a fancy degree or a luxury trip to impress others. A Jupiter square can bring a habit of overspending in the name of growth. A Saturn aspect may cause the opposite: refusing to spend on any learning at all, out of fear or bitterness.`,
       `At 20, the pattern might be student debt for a degree left unfinished. At 35, it may be money spent on a string of workshops that promised a new life. At 50, it can be a retirement fund dipped into for one more escape. This week, list every learning or travel expense from the past year and mark which ones truly helped you grow.`,
     ],
     feelings: [
-      `Late at night, scrolling through travel photos, a person with an undeveloped 9th house Lilith feels a sharp ache of restlessness. Wherever they are, they want to be somewhere else. Underneath, there is often an old wound around belief: shame from a faith that judged them, or anger at a teacher who mocked a question. These feelings can turn into cynicism, a hard shell around a soft hope.`,
+      `Late at night, flicking through photos of places they have never been, someone with an undeveloped 9th house Lilith aches with restlessness. Wherever they are, they want to be somewhere else. Underneath, there is often an old wound around belief: shame from a faith that judged them, or anger at a teacher who mocked a question. These feelings can turn into cynicism, a hard shell around a soft hope.`,
       `Contacts shape the weight. A Moon contact can make religious wounds feel raw for decades. A Saturn aspect can bring a heavy sense that life has no meaning. Jupiter may cover the pain with big talk and grand plans. Scorpio on the 9th cusp can bring intense spiritual crises. Cancer there may make leaving a family faith feel like leaving the family itself.`,
       `A young person may feel lost after walking away from a childhood faith. In midlife, the restlessness can turn into a feeling of being behind, as if everyone else found their path. Later, cynicism may settle in for good unless something softens it. A counselor who understands religious wounds can help. This week, write a short letter to the teacher or leader who hurt you, and keep it unsent.`,
     ],
@@ -101,7 +101,7 @@ export const LILITH_IN_9TH_HOUSE: PlacementCopy = {
   faq: [
     {
       q: `What does Lilith in the 9th house mean?`,
-      a: `This placement puts your untamed self in the house of travel, higher learning, faith and philosophy. You likely question the beliefs you were raised with and need to find your own truth. When developed, it gives a bold mind and a fearless love of exploring. In its undeveloped form, it can bring restlessness, cynicism or rigid views.`,
+      a: `Your untamed self lives where travel, higher learning, faith and philosophy meet. You likely question the beliefs you were raised with and need to find your own truth. When developed, it gives a bold mind and a fearless love of exploring. In its undeveloped form, it can bring restlessness, cynicism or rigid views.`,
     },
     {
       q: `Does Lilith in the 9th house mean leaving religion?`,
@@ -125,11 +125,11 @@ export const LILITH_IN_9TH_HOUSE: PlacementCopy = {
     },
     {
       q: `Can I show both developed and undeveloped Lilith in the 9th house traits?`,
-      a: `Yes, nearly everyone does. The same placement carries both sets of traits, and most people show some of each, often in the same week: open and curious with a stranger, then preachy with a sibling. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      a: `Nearly everyone with it does. Picture a scale with open curiosity on one pan and preaching on the other: a stranger gets the first, a sibling gets the second, sometimes on the same day. The weight moves with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
     },
     {
       q: `What careers suit Lilith in the 9th house?`,
-      a: `Work built on ideas, distance or belief suits it well. Teaching, law, publishing, translation, journalism, travel, ministry, research and international business are common choices. The sign on the 9th cusp shapes the style, and aspects from Jupiter or Saturn show whether success comes through lucky breaks or long, patient study.`,
+      a: `Any job with a map, a lectern or a printing press nearby tends to suit it. Teaching, law, publishing, translation, journalism, travel, ministry, research and international business are common choices. Read the 9th cusp sign for the flavor, then look at Jupiter for open doors and Saturn for the long apprenticeship.`,
     },
     {
       q: `What if my Lilith is near the cusp of the 10th house?`,

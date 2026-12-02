@@ -122,7 +122,7 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'How long does Lilith stay in Cancer?',
-      a: 'Mean Lilith stays in each sign for about nine months. It moves through all twelve signs in just under nine years, so it returns to Cancer roughly every nine years. Many people born within a few months of each other share it, and the house and aspects make it personal.',
+      a: "Close to nine months. Mean Lilith needs just under nine years to pass through every sign, so a Lilith in Cancer stretch comes back roughly once a decade. Babies born across one long run of seasons share the sign. What sets your version apart is the house it falls in and the planets that touch it.",
     },
     {
       q: 'Is Lilith in Cancer good or bad?',
@@ -130,11 +130,11 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Cancer in the 4th house mean?',
-      a: 'Cancer is the natural sign of the 4th house, so this pairing doubles the theme of home, family and roots. Your wild self is deeply tied to your childhood home and your parents. Developed, it brings a safe, warm home and strong family bonds. Undeveloped, it can bring old family wounds that flare often.',
+      a: "Here Lilith sits in the house that Cancer naturally rules: home, family and roots. Your wild self is deeply tied to your childhood home and your parents, often more than you admit. Developed, it brings a safe, warm home and strong family bonds. Undeveloped, it can bring old family wounds that flare each time you walk through the old front door.",
     },
     {
       q: 'How do I find my Lilith sign and house?',
-      a: 'You need a birth chart made from your birth date, time and place. Mean Lilith stays about nine months in each sign, so the date usually gives the sign. The birth time shows the house, which tells you the area of life where your wild self shows up most.',
+      a: "Make a birth chart with your date, time and place of birth. The date alone usually settles the sign, because mean Lilith spends about nine months in each one. The time decides the house. In Cancer, the house often shows which part of life carries the family story most strongly, such as work, love or friendship.",
     },
   ],
 };
