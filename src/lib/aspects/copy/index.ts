@@ -633,6 +633,8 @@ import { ASCENDANT_SEXTILE_MIDHEAVEN } from './ascendant-sextile-midheaven';
 import { ASCENDANT_SQUARE_MIDHEAVEN } from './ascendant-square-midheaven';
 import { ASCENDANT_TRINE_MIDHEAVEN } from './ascendant-trine-midheaven';
 import { ASCENDANT_OPPOSITE_MIDHEAVEN } from './ascendant-opposite-midheaven';
+import { ASCENDANT_QUINTILE_MIDHEAVEN } from './ascendant-quintile-midheaven';
+import { ASCENDANT_BIQUINTILE_MIDHEAVEN } from './ascendant-biquintile-midheaven';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -1001,6 +1003,7 @@ import { SYNASTRY_NEPTUNE_CONJUNCT_PLUTO } from './synastry-neptune-conjunct-plu
 import { SYNASTRY_NEPTUNE_SEXTILE_PLUTO } from './synastry-neptune-sextile-pluto';
 import { SYNASTRY_NEPTUNE_SQUARE_PLUTO } from './synastry-neptune-square-pluto';
 import { SYNASTRY_NEPTUNE_TRINE_PLUTO } from './synastry-neptune-trine-pluto';
+import { SYNASTRY_NEPTUNE_OPPOSITE_PLUTO } from './synastry-neptune-opposite-pluto';
 import { SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT } from './synastry-neptune-conjunct-ascendant';
 import { SYNASTRY_NEPTUNE_SEXTILE_ASCENDANT } from './synastry-neptune-sextile-ascendant';
 import { SYNASTRY_NEPTUNE_SQUARE_ASCENDANT } from './synastry-neptune-square-ascendant';
@@ -1654,6 +1657,8 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'ascendant-square-midheaven': ASCENDANT_SQUARE_MIDHEAVEN,
   'ascendant-trine-midheaven': ASCENDANT_TRINE_MIDHEAVEN,
   'ascendant-opposite-midheaven': ASCENDANT_OPPOSITE_MIDHEAVEN,
+  'ascendant-quintile-midheaven': ASCENDANT_QUINTILE_MIDHEAVEN,
+  'ascendant-biquintile-midheaven': ASCENDANT_BIQUINTILE_MIDHEAVEN,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
@@ -2022,6 +2027,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-neptune-sextile-pluto': SYNASTRY_NEPTUNE_SEXTILE_PLUTO,
   'synastry-neptune-square-pluto': SYNASTRY_NEPTUNE_SQUARE_PLUTO,
   'synastry-neptune-trine-pluto': SYNASTRY_NEPTUNE_TRINE_PLUTO,
+  'synastry-neptune-opposite-pluto': SYNASTRY_NEPTUNE_OPPOSITE_PLUTO,
   'synastry-neptune-conjunct-ascendant': SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT,
   'synastry-neptune-sextile-ascendant': SYNASTRY_NEPTUNE_SEXTILE_ASCENDANT,
   'synastry-neptune-square-ascendant': SYNASTRY_NEPTUNE_SQUARE_ASCENDANT,

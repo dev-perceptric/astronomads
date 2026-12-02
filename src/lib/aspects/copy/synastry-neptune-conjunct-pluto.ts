@@ -7,7 +7,7 @@ export const SYNASTRY_NEPTUNE_CONJUNCT_PLUTO: AspectCopy = {
   b: "pluto",
   essence: "One person's dream sinks straight into the other person's depths: a rare fusion of longing and power, usually between people born decades apart.",
   intro:
-    "Neptune conjunct Pluto in synastry means one person's Neptune sits within a few degrees of the other person's Pluto. Neptune is the dream, the soft pull toward something finer than daily life. Pluto is the deep root, the force that breaks things down and grows them back. Both planets crawl, so huge groups of people share each position. Among people alive today, this tie usually links an older Neptune person with a Pluto person born some twenty to thirty years later. It speaks loudest when it also lands on a personal planet or an angle in either chart.",
+    "Neptune conjunct Pluto in synastry means one person's Neptune sits within a few degrees of the other person's Pluto. Neptune is the dream, the soft pull toward something finer than daily life. Pluto is the deep root, the force that breaks things down and grows them back. Both planets crawl, so huge groups of people share each position. Among people alive today, this tie usually links an older Neptune person with a Pluto person born some twenty to thirty five years later. It speaks loudest when it also lands on a personal planet or an angle in either chart.",
   keywords: {
     best: ["a dream with roots", "deep devotion", "a shared calling", "healing old wounds", "soul recognition", "art that changes people", "faith in each other", "a bond across the years"],
     strained: ["blurred power", "secret longing", "rescue and control", "spiritual pressure", "shared escape", "obsession dressed as love", "losing yourself", "old grief stirred up"],
@@ -116,7 +116,7 @@ export const SYNASTRY_NEPTUNE_CONJUNCT_PLUTO: AspectCopy = {
   faq: [
     {
       q: "How common is Neptune conjunct Pluto in synastry?",
-      a: "Among living people it needs an age gap, usually about twenty to thirty years, with the Neptune person older. People born from 1885 to 1898 had Neptune and Pluto fused in their own charts, so they shared it freely with peers. The next generation to do so will be born from 2378 to 2391.",
+      a: "Among living people it needs an age gap, usually about twenty to thirty five years, with the Neptune person older. People born from 1885 to 1898 had Neptune and Pluto fused in their own charts, so they shared it freely with peers. The next generation to do so will be born from 2378 to 2391.",
     },
     {
       q: "Do we need birth times to see this contact?",
