@@ -59,7 +59,7 @@ export const SYNASTRY_MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       'Under strain, the bi-quintile\'s slowness becomes frustration. The pair feel a hint of something special, yet it refuses to show up on demand. The Mars person wants results now. The Ascendant person feels rushed or misread. The gift stays buried under impatience, and both start to doubt it was ever there.',
       'There can also be a lingering sense of being out of step. Jokes land wrong, and one reaches out just when the other needs space. Neither person does anything wrong, exactly, yet the rhythm keeps slipping. The way back starts with accepting that this contact takes time to learn, like an instrument with an unusual tuning.',
-      'Sometimes the pair give up before the gift appears. They part ways, and years later one of them realizes what they might have built. Staying with the awkward stretch a little longer is often the whole secret of this contact.',
+      'Sometimes the pair give up before the gift appears. They part ways, and years later one of them realizes what they might have built. Staying with the awkward stretch a little longer is often the whole secret of this contact, since the grace tends to arrive just after the point where most people quit.',
     ],
     lines: {
       attraction: 'Interest that flickers on and off and never quite settles.',
@@ -80,7 +80,7 @@ export const SYNASTRY_MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
       'The fix is to name the rhythm difference out loud. Agree on how decisions get made and how much time each person needs. This contact rewards structure. Once the pair know each other\'s pace, the odd friction fades and the teamwork underneath starts to show.',
     ],
     longRun: [
-      'Years in, a strained bi-quintile can leave a couple feeling like they never fully clicked. They get along, yet something feels slightly off, like a picture frame hanging a degree crooked. The shared gift they sensed early never came to life.',
+      'Years in, a strained bi-quintile can leave a couple feeling like they never fully clicked. They get along, yet something feels slightly off, like a picture frame hanging a degree crooked. The shared gift they sensed early never came to life. On some days they feel more like polite roommates than partners.',
       'The road back is a long shared practice. Take up a craft or a project that needs years to master. This contact needs a long road to show its value. Many couples find the gift once they commit to something slow together and stop measuring progress by the week.',
     ],
     forA: [
@@ -96,7 +96,7 @@ export const SYNASTRY_MARS_BIQUINTILE_ASCENDANT: AspectCopy = {
     'The growth path for Mars bi-quintile Ascendant is patience. This contact is a slow gift, so give it time. Commit to a shared practice that takes years, such as a martial art or a stubborn old garden, and watch the skill grow season by season.',
     'Learn each other\'s timing. Talk about pace openly. See when the Mars person needs to act and when the Ascendant person needs to wait. Respecting both rhythms turns the odd angle into a graceful one, and it makes every shared task smoother.',
     'Celebrate small wins. When the pair handle a crisis well or finish a hard project together, name it out loud. Over time, those wins add up to a deep confidence in the partnership, the sense that together you can handle what comes.',
-    'Look for the gift later in life. Many pairs with this contact find their best teamwork in middle age or beyond. A couple who stay together through the awkward early years often discover a rare grace waiting on the other side.',
+    'Look for the gift later in life. Many pairs with this contact find their best teamwork in middle age or beyond. Some find it at sixty, building a cabin by hand or learning to sail a small boat in a windy bay. A couple who stay together through the awkward early years often discover a rare grace waiting on the other side.',
   ],
   faq: [
     {

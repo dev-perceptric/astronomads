@@ -59,7 +59,7 @@ export const SYNASTRY_MARS_QUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       'Under strain, the quintile\'s gift for style can turn into showing off. The pair may care more about how they look together than how they feel together. Photos online look perfect while private evenings feel hollow. The Mars person may push for a certain image, and the Ascendant person may start to feel like a project.',
       'Perfectionism is another risk. Because this contact is about craft, the pair can become harsh critics of each other\'s performance. Every misstep gets spotted. What began as fun turns into a test. The way back starts with remembering that practice always includes mistakes, and that mistakes are where the skill grows.',
-      'Sometimes the talent simply goes unused. The pair feel a spark of creative potential, yet they never act on it. Years later they wonder what they might have built together, and the wondering itself can feel like a small loss.',
+      'Sometimes the talent simply goes unused. The pair feel a spark of creative potential, yet they never act on it. Years later they wonder what they might have built together, and the wondering itself can feel like a small loss. Picking even one small shared project brings the talent back into the light.',
     ],
     lines: {
       attraction: 'A pull that turns into performance, with style over feeling.',
@@ -80,7 +80,7 @@ export const SYNASTRY_MARS_QUINTILE_ASCENDANT: AspectCopy = {
       'The fix is to drop the clever lines and speak plainly. Say what hurt and what you need, with no wit at all. This pair has a gift for words, and using it for honesty in place of attack turns conflict into repair. Plain words feel awkward at first, then they feel like relief.',
     ],
     longRun: [
-      'Years in, a strained quintile can leave a couple polished on the outside and distant on the inside. Their home looks great and their shared projects get admired, yet they rarely talk about feelings. The style has crowded out the connection.',
+      'Years in, a strained quintile can leave a couple polished on the outside and distant on the inside. Their home looks great and their shared projects get admired, yet they rarely talk about feelings. The style has crowded out the connection. Guests leave a dinner party impressed, and the two hosts go to bed feeling oddly alone.',
       'The road back is to make something just for the two of them, with no audience. Cook a meal nobody else will see, or dance in the kitchen with the blinds closed. Finding that private joy again brings the warmth back to their shared talent.',
     ],
     forA: [

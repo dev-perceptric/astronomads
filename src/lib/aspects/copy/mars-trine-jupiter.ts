@@ -86,9 +86,9 @@ export const MARS_TRINE_JUPITER: AspectCopy = {
   },
   growth: [
     'The main lesson for Mars trine Jupiter is to use the gift on purpose. Choose one thing you love and give it real, steady practice. Treat it like a job. Ease will carry you far, and discipline will carry you the rest of the way. The people who do this often rise to the top of their field.',
-    'Seek out challenges. Sign up for the harder race, or take the trip to the place that makes you a little nervous. This trine grows when it stretches. Without a challenge, it stays comfortable and small. With one, it can carry you farther than you ever pictured.',
-    'Share your strength. Coach a kids team, or mentor a younger coworker who reminds you of yourself. Your energy and hope can lift others, and helping them gives your own life meaning. Many people with this trine find their deepest joy in teaching others what came easily to them.',
-    'Stay humble about luck. Much of your good fortune comes from effort and outlook, and some comes from chance. Being thankful for both keeps you grounded and generous. When luck turns, as it does for everyone now and then, gratitude helps you ride out the storm.',
+    'Seek out challenges. Sign up for the harder race, or take the trip to the place that makes you a little nervous. This trine grows when it stretches. Without a challenge, it stays comfortable and small. With one, it can carry you farther than you ever pictured, and the view from there is worth the sweat.',
+    'Share your strength. Coach a kids team, or mentor a younger coworker who reminds you of yourself. Your energy and hope can lift others, and helping them gives your own life meaning. Many people with this trine find their deepest joy in teaching others what came easily to them, and in watching a nervous beginner find their feet.',
+    'Stay humble about luck. Much of your good fortune comes from effort and outlook, and some comes from chance. Being thankful for both keeps you grounded and generous. When luck turns, as it does for everyone now and then, gratitude helps you ride out the storm and wait for the current to swing back your way.',
   ],
   faq: [
     {

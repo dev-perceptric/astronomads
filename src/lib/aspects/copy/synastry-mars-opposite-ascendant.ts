@@ -85,7 +85,7 @@ export const SYNASTRY_MARS_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       'For the Mars person, strain feels like pushing against a wall that pushes back. Every move you make meets resistance. You may start to feel like the villain, the aggressive one, even when you are trying to help. That role can harden if nobody names it.',
-      'Try softening your approach. Ask before you push. Watch how the Ascendant person receives your energy, and adjust. You may find they meet you halfway once they feel less confronted, and that the fight you expected never comes.',
+      'Try softening your approach. Ask before you push. Watch how the Ascendant person receives your energy, and adjust. You may find they meet you halfway once they feel less confronted, and that the fight you expected never comes. A question like "what would help here?" can turn a standoff into a plan.',
     ],
     forB: [
       'For the Ascendant person, strain feels like having someone always in your face. The Mars person reacts to everything you do, and you feel you must defend yourself constantly. You may also find that their boldness stirs up feelings in you that you would rather avoid.',

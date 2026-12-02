@@ -94,7 +94,7 @@ export const MOON_SEXTILE_JUPITER: AspectCopy = {
     'When the sextile links earth and water signs, chances come through care and steady work. A Moon in Cancer with Jupiter in Virgo, or a Moon in Capricorn with Jupiter in Pisces, finds luck in looking after people well. You might start babysitting for a neighbor and end up running a small daycare a few years later. Water brings feeling, and earth makes it practical. The risk is staying so snug in a safe routine that a bigger offer goes unanswered.',
   ],
   outOfSign:
-    'A sextile can also form across the usual sign line. Picture the Moon at 28 degrees of Taurus and Jupiter at 1 degree of Leo. They sit 63 degrees apart, inside the 4 degree orb, yet Taurus is earth and Leo is fire, two signs that usually clash. This out of sign sextile is real and still opens doors, though it feels a little less smooth. Read it through the two signs it touches. Here the Moon wants calm comfort and Jupiter wants a big show, so chances might come from turning a cozy hobby, like baking, into a stall at the summer fair.',
+    'A sextile can also form across the usual sign line. Picture the Moon at 28 degrees of Taurus and Jupiter at 1 degree of Leo. They sit 63 degrees apart, inside the 4 degree orb, yet Taurus is earth and Leo is fire, two signs that usually clash. This out of sign sextile is real and still opens doors, though it feels a little less smooth. Read it through both signs. Here the Moon wants calm comfort and Jupiter wants a big show, so chances might come from turning a cozy hobby, like baking, into a stall at the summer fair.',
   faq: [
     {
       q: 'What does Moon sextile Jupiter mean in a birth chart?',

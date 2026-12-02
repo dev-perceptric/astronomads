@@ -48,18 +48,18 @@ export const SYNASTRY_MARS_TRINE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       'For the Mars person, being with the Ascendant person feels like finally having room to stretch. Your energy is welcome. You can be your bold, active self without being told to calm down. That acceptance makes you kinder and more generous with your drive.',
-      'You also enjoy seeing the Ascendant person thrive. When they try something new because you encouraged them, you feel proud. Supporting them never feels like work. It feels like part of who you are when you are with them.',
+      'You also enjoy seeing the Ascendant person thrive. When they try something new because you encouraged them, you feel proud. Supporting them never feels like work. It feels like part of who you are when you are with them. Even small moments, like watching them nail a parallel park you coached them through, leave you glowing for the rest of the day.',
     ],
     forB: [
       'For the Ascendant person, the Mars person feels like a friendly current carrying you forward. You feel more confident and more alive in your body. You try new things, from a bold haircut to a new hobby, because their energy makes it feel easy.',
-      'Their support also feels safe. They encourage you without pressure and admire you without wanting to change you. That lets you show up as yourself, in rooms where you might usually hide. Over time, you carry that confidence everywhere.',
+      'Their support also feels safe. They encourage you without pressure and admire you without wanting to change you. That lets you show up as yourself, in rooms where you might usually hide. You might wear the bright coat you once saved for special days, or speak first at a meeting, and feel at home doing it. Over time, you carry that confidence everywhere.',
     ],
   },
   strained: {
     overview: [
       'Under strain, the trouble with a trine is usually too much comfort. Things flow so well that the pair stop trying. The Mars person\'s drive goes into the couch and the remote. The Ascendant person enjoys the ease and loses the spark that once came with it. Nothing is wrong, exactly. Something is missing.',
       'Trines can also make it easy to dodge hard talks. Why risk the good mood? So a worry about money or a feeling of being taken for granted goes unspoken for months. When it finally comes out, both people are surprised by how long it has been building.',
-      'The way back is to add a little friction on purpose. A shared goal or a friendly contest can wake the Mars energy up. The trine responds fast to effort, and the old warmth returns.',
+      'The way back is to add a little friction on purpose. A shared goal or a friendly contest can wake the Mars energy up. The trine responds fast to effort, and the old warmth returns. Even one new plan, like a Saturday spent learning to rock climb, can remind both people how good they are as a team.',
     ],
     lines: {
       attraction: 'Comfort that softens into habit, and desire that dozes off.',
@@ -85,16 +85,16 @@ export const SYNASTRY_MARS_TRINE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       'For the Mars person, strain can feel like your energy is fading. Things are easy, so you stop reaching. You may feel bored, then guilty for feeling bored, since nothing is wrong. Your drive needs a target, and comfort alone gives it nothing to aim at.',
-      'Pick a goal that excites you and share it. Invite the Ascendant person along. When your energy has a direction, it lifts both of you, and the relationship comes alive again.',
+      'Pick a goal that excites you and share it. Invite the Ascendant person along. It might be a long bike tour or a plot at the community garden. The goal matters less than the shared motion. When your energy has a direction, it lifts both of you, and the relationship comes alive again.',
     ],
     forB: [
       'For the Ascendant person, strain can feel like being loved and overlooked at the same time. The Mars person is kind, yet they no longer seem to see you the way they once did. You might stop putting in effort too, and the distance grows.',
-      'Ask for attention in a light way. Plan a date, or tell them you miss the way they used to chase you. Most Mars people respond fast when they see a clear invitation.',
+      'Ask for attention in a light way. Plan a date, or tell them you miss the way they used to chase you. You can also show your own spark first, by suggesting something new and a little daring. Energy tends to answer energy, and most Mars people respond fast when they see a clear invitation.',
     ],
   },
   growth: [
     'The growth path for Mars trine Ascendant is using the ease on purpose. Flow is a gift, and gifts work best when you use them. Pick a goal together, such as running a half marathon or opening a small business, and let the trine carry you toward it.',
-    'Add some healthy challenge. A friendly contest or a new skill keeps the Mars energy awake. The Ascendant person benefits too, gaining confidence from each new step they take with a willing partner beside them.',
+    'Add some healthy challenge. A friendly contest or a new skill keeps the Mars energy awake. Sign up for a charity bike ride, or race each other to finish a huge jigsaw puzzle. The Ascendant person benefits too, gaining confidence from each new step they take with a willing partner beside them.',
     'Say the hard things kindly and early. This contact makes difficult talks easier than they would be with most people. Use that. A couple who speak up gently while things are good will keep the ease that drew them together for many years.',
   ],
   bySign: [

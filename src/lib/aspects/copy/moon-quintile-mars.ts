@@ -65,19 +65,19 @@ export const MOON_QUINTILE_MARS: AspectCopy = {
     love: [
       'In love, the strain can show up as drama. You may enjoy the intensity of big fights and big makeups, because they feel creative and alive. Over time, a partner may tire of the roller coaster. Steady love can feel dull at first. Bringing your creative flair to calm days keeps the spark without the chaos.',
       'You may also use grand gestures to skip simple talks. A huge bouquet might stand in for an honest apology. A surprise trip might cover a problem that needs discussing. The gestures are real care, and they still need words. Saying "I was wrong, and I am sorry" matters more than any show.',
-      'Sometimes you may feel misunderstood when a partner misses your effort. You put feeling and work into something, and they barely notice. That can sting. Asking what makes them feel loved helps you aim your gift where it lands best.',
+      'Sometimes you may feel misunderstood when a partner misses your effort. You put feeling and work into something, and they barely notice. That can sting. Asking what makes them feel loved helps you aim your gift where it lands best. Some partners light up at a grand surprise. Others feel more loved when you remember to refill their coffee before they ask.',
     ],
     career: [
       'At work, you may rely on raw talent and skip the slow practice. You can impress in a single performance and then stall when the work needs steady improvement. A coworker with less flair who trains every day may overtake you. Treat your gift the way an athlete treats theirs, with daily drills.',
-      'You may also work in bursts, inspired for a week and then flat for a month. This can make you seem unreliable. A simple routine, like practicing at the same hour each day, smooths out the peaks and valleys and lets the talent grow.',
+      'You may also work in bursts, inspired for a week and then flat for a month. This can make you seem unreliable. A simple routine, like practicing at the same hour each day, smooths out the peaks and valleys and lets the talent grow. Showing up on the flat days is what turns a flash of brilliance into a name people trust.',
     ],
     money: [
-      'With money, income may rise and fall with your inspiration. A great month of commissions might be followed by a dry spell. That can feel stressful. Saving during good months and building a steady side income helps balance the swings.',
+      'With money, income may rise and fall with your inspiration. A great month of commissions might be followed by a dry spell. That can feel stressful. Saving during good months and building a steady side income helps balance the swings. A teacher who also performs, or a chef who also runs cooking classes, has a floor under the highs and lows.',
       'You may also undervalue your skill, giving work away or charging too little because it feels like fun. Your talent took years to build. Price it fairly. People who value your work will pay for it, and they often respect it more when the price is honest.',
     ],
     feelings: [
       'Inside, strain can feel like frustration when the talent refuses to show up on command. You remember a moment when everything clicked, and you expect it every time. When it stays away, you may feel like a fraud. Talent grows unevenly, and patience with the slow days is part of the craft.',
-      'You may also feel restless without a creative outlet. Feelings and energy build up with nowhere to go. You might snap at loved ones or feel moody for days. A regular practice, even twenty minutes a day, gives that energy a home.',
+      'You may also feel restless without a creative outlet. Feelings and energy build up with nowhere to go. You might snap at loved ones or feel moody for days. A regular practice, even twenty minutes a day, gives that energy a home. Think of it as a pressure valve you open on purpose, before the steam finds its own way out at the dinner table.',
     ],
     actions: [
       'In action, you may show off when you feel insecure. A need to prove yourself can turn your style into a show for others. You might try a risky jump at the skate park to impress a crowd and end up hurt. Choose challenges for your own growth, and the style will follow.',

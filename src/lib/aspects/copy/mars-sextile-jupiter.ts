@@ -31,7 +31,7 @@ export const MARS_SEXTILE_JUPITER: AspectCopy = {
     },
     love: [
       'In love, Mars sextile Jupiter tends to meet people by doing things. You might fall for someone on a hiking club trip, or on the trivia team that meets on Tuesdays at the pub. Attraction grows out of shared fun. You flirt with good humor and make the first move without turning it into a big drama.',
-      'Partners enjoy your sense of adventure, and they also enjoy how easy you are to be around. You suggest plans, and you are happy to try theirs. A weekend might hold a bike ride you picked and a pottery class they picked, and you have a good time at both. Love, for you, feels best when it keeps growing.',
+      'Partners enjoy your sense of adventure, and they also enjoy how easy you are to be around. You suggest plans, and you are happy to try theirs. A weekend might hold a bike ride you picked and a cooking class they picked, and you have a good time at both. Love, for you, feels best when it keeps growing.',
       'When trouble comes, you look for the open door. You might suggest a walk to talk things over, or a fresh plan to fix the thing you keep fighting about. You rarely sulk for long. This aspect gives you faith that most problems in love can be solved, and that faith helps a worried partner relax.',
     ],
     career: [
