@@ -83,7 +83,7 @@ export const SYNASTRY_PLUTO_BIQUINTILE_ASCENDANT: AspectCopy = {
       "The cure is to say it now. Tell each other what you have learned and how you have grown. Write it in an anniversary card, or share it on a long walk by the water. The bi-quintile's gift is easier to enjoy when both people see it in the open, while there is still plenty of time to enjoy it together.",
     ],
     forA: [
-      "For the Pluto person, strain feels like planting seeds and seeing bare ground season after season. You give insight and depth, and the Ascendant person seems unchanged. You may grow frustrated and push harder, or give up and pull away, sure your effort was wasted on them.",
+      "For the Pluto person, strain feels like planting seeds and seeing bare ground season after season. You give insight and depth, and the Ascendant person seems unchanged. You may grow frustrated and push harder, or give up and pull away, sure your effort was wasted on them. The silence can feel like a verdict on your worth.",
       "Your way forward is to trust the slow clock. Keep offering your presence without demanding results. Let the change happen in its own time. One day you may get a call or a letter saying how much you mattered. That day often comes, and it tends to arrive when you least expect it.",
     ],
     forB: [

@@ -44,7 +44,7 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, this aspect feels like a pull to make sense of pain through making. When something hurts, your hands want to get busy. You might sketch, build, write or rearrange the garden. The act of shaping something calms you, and the result often helps you see the hurt in a new light.',
-      'There is also a deep satisfaction in good work. When a piece comes out right, you feel something settle inside. It is less about praise and more about knowing you turned something hard into something whole. That feeling keeps you practicing through the dull middle stretches of any project.',
+      'There is also a deep satisfaction in good work. When a piece comes out right, you feel something settle inside. It is less about praise and more about knowing you turned something hard into something whole. That feeling keeps you practicing through the dull middle stretches of any project, long after the first thrill fades.',
     ],
     actions: [
       'In action, you practice. You return to the same skill again and again, refining it a little each time. A person with this quintile might play the same difficult piece of music for months until it sounds effortless. The repetition looks boring from outside. For you, each round reveals a new detail.',
@@ -54,8 +54,8 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
   strained: {
     overview: [
       'Under strain, the talent in Saturn quintile Chiron can stay hidden. Quintiles are subtle aspects, and Saturn adds caution. You may sense that you have a gift for turning pain into something good, and still keep it in a drawer. The notebook stays closed. The idea for the program stays in your head for years.',
-      'Perfectionism is another strain. Saturn wants every detail right before anyone sees it. Chiron makes showing your work feel risky, since it often touches your own hurt. Together they can trap you in endless polishing. The song gets one more rewrite, then another, and it never gets sung.',
-      'These blocks ease with small, regular steps. Share one piece with one trusted person. Take one class. Each time you show your work, the fear shrinks a little and the skill grows. The talent is real. It only needs room to breathe and an audience of at least one.',
+      'Perfectionism is another strain. Saturn wants every detail right before anyone sees it. Chiron makes showing your work feel risky, since it often touches your own hurt. Together they can trap you in endless polishing. The song gets one more rewrite, then another, and it never gets sung for anyone outside the room.',
+      'These blocks ease with small, regular steps. Share one piece with one trusted person. Take one class. Each time you show your work, the fear shrinks a little and the skill grows. The talent is real. It only needs room to breathe and an audience of at least one kind person.',
     ],
     lines: {
       love: 'Fixing a partner\'s pain with technique while holding back your own heart.',
@@ -73,11 +73,11 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, you may undervalue your craft. Because the skill grew from something painful, charging for it can feel wrong. You might teach for free for years or price your work far below its worth. Friends who see the quality wonder why you charge so little, and they may say so.',
-      'Try setting a fair price based on your hours of practice, then add a little more. Watch who pays without blinking. Many people with this aspect discover a market that values their careful work. Earning from your gift can free you to spend more of your week on it.',
+      'Try setting a fair price based on your hours of practice, then add a little more. Watch who pays without blinking. Many people with this aspect discover a market that values their careful work. Earning from your gift can free you to spend more of your week on it, which makes the work better still.',
     ],
     feelings: [
       'Inside, the strain can feel like frustration with yourself. You know what you could make, and you keep falling short of your own picture. The gap between taste and skill feels painful. It is normal, though, and every craftsperson lives with it for years. The gap closes through practice, never through waiting.',
-      'Some people with this quintile also feel lonely in their work. Their way of seeing pain and form can feel hard to explain. Finding even one fellow maker who understands, through a class or an online group, can ease that loneliness and spark new growth.',
+      'Some people with this quintile also feel lonely in their work. Their way of seeing pain and form can feel hard to explain. Finding even one fellow maker who understands, through a class or an online group, can ease that loneliness and spark new growth. Two people trading drafts each month can carry each other a long way.',
     ],
     actions: [
       'In action, the strain shows as rehearsal without performance. You practice in private for years and avoid any setting where others might judge the work. Saturn says it is too early. Chiron says it might hurt. Both voices mean well. Neither one will ever tell you that you are ready.',
@@ -86,7 +86,7 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
   },
   growth: [
     'The main lesson of Saturn quintile Chiron is to treat your gift as a craft. Set a regular practice time, even thirty minutes twice a week. Keep a log of what you made and what you learned. Over a year, you will see the method forming, and you will trust it more.',
-    'Show your work. Pick one small piece and share it with someone who cares about the subject. Ask for one thing that works and one thing to improve. The feedback will sting less than you fear and help more than you expect. Quintiles grow in the light.',
+    'Show your work. Pick one small piece and share it with someone who cares about the subject. Ask for one thing that works and one thing to improve. The feedback will sting less than you fear and help more than you expect. Quintiles grow in the light, one shared draft at a time.',
     'Use your own story as raw material, at a pace that feels safe. You can keep the details private and still let the shape show. A song about loss can help strangers without naming whose loss it was. That balance of privacy and honesty is part of your style, and people will come to recognize it.',
   ],
   faq: [
