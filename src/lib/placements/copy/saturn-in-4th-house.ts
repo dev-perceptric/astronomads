@@ -5,7 +5,7 @@ export const SATURN_IN_4TH_HOUSE: PlacementCopy = {
   house: 4,
   essence: "A home built by hand. Saturn in the 4th house turns a hard or serious start into roots that hold for life.",
   intro:
-    "Picture a front room with plastic covers on the sofa, kept for guests who rarely came, while the family lived in the cramped kitchen. Many people with Saturn in the 4th house grew up in a home with rules like that, spoken or unspoken. A parent may have been strict, worried or often away, or love was real but seldom said out loud. Saturn sits at the very bottom of the chart here, under the floorboards of the whole life. The work is slow, and the reward is large: a home and an inner life with walls that truly hold.",
+    "There is a front room with plastic covers on the sofa, kept for guests who rarely came, while the family lives in the cramped kitchen. Many people with Saturn in the 4th house grew up in a home with rules like that, spoken or unspoken. A parent may have been strict, worried or often away, or love was real but seldom said out loud. Saturn sits at the very bottom of the chart here, under the floorboards of the whole life. The work is slow, and the reward is large: a home and an inner life with walls that truly hold.",
   keywords: {
     best: ['deep roots', 'a safe home', 'family loyalty', 'emotional stamina', 'care for elders', 'lasting property', 'private strength', 'a peaceful later life'],
     strained: ['a cold home', 'family duty as weight', 'hiding feelings', 'fear of belonging', 'rigid house rules', 'avoiding home', 'old family patterns', 'clinging to the past'],

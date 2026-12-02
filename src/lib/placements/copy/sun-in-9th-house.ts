@@ -89,7 +89,7 @@ export const SUN_IN_9TH_HOUSE: PlacementCopy = {
     actions: [
       "A group chat about politics heats up, and the undeveloped 9th house Sun posts a long paragraph, then another, then sends links until the others go silent. This side oversells and overreaches. You may promise too much, push your views too hard or charge into a cause without checking the facts. The fire that makes you inspiring can also burn the people near you.",
       "Mars makes the fights loud and Jupiter makes the promises big, while Saturn can turn you into a stern judge of others. A Sun in Leo or Aries may need to win the argument more than find the truth. The fix is the same for each: slow down, ask more questions and remember that the world is bigger than one view of it.",
-      "A crusade can turn into a reputation as the one who always has an opinion, and then into a stiff set of rules for everyone else. The cure fits on a sticky note. Before you post or send a strong opinion, wait one hour and read it again, then ask whether it opens a door or slams one.",
+      "A crusade can turn into a reputation as the one who always has an opinion, and then into a stiff set of rules for everyone else. One rule helps, and it fits on a sticky note. Before you post or send a strong opinion, wait one hour and read it again, then ask whether it opens a door or slams one.",
     ],
   },
   growth: [
