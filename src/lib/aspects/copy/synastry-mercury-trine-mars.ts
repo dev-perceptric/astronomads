@@ -52,7 +52,7 @@ export const SYNASTRY_MERCURY_TRINE_MARS: AspectCopy = {
     ],
     forB: [
       'For the Mars person, the Mercury person feels like a clear signal in fog. You often feel energy without direction. Their words point your drive toward good targets. You act with more purpose and less wasted effort, and that feels great in your body as well as your mind.',
-      'You also feel respected. The Mercury person never tries to slow you down for its own sake. They help you aim, then trust you to fire. That trust lets you relax. Your temper cools, because you feel understood instead of managed.',
+      'You also feel respected. The Mercury person never tries to slow you down for its own sake. They help you aim, then trust you to fire. That trust lets you relax, and even your restless days feel welcome. Your temper cools, because you feel understood instead of managed.',
     ],
   },
   strained: {
@@ -71,14 +71,14 @@ export const SYNASTRY_MERCURY_TRINE_MARS: AspectCopy = {
     ],
     friendship: [
       'In a friendship, the trine can stay shallow. The two have fun but rarely talk about anything deep. When a real crisis hits, like a job loss or a death in the family, they may feel lost about how to support each other, since they never practiced talking about hard things.',
-      'Friends may also take each other for granted. The help is always there, so nobody says thank you. Over years, that missing gratitude can sour the bond. A simple habit of naming what you appreciate keeps the friendship fresh and both people willing.',
+      'Friends may also take each other for granted. The help is always there, so nobody says thank you. Over years, that missing gratitude can sour the bond. A text that says "thanks for Saturday" takes ten seconds. A simple habit of naming what you appreciate keeps the friendship fresh and both people willing.',
     ],
     conflict: [
       'Fights under strain are rare, and that is the problem. Conflict gets avoided. Each person swallows small irritations to keep the peace. Then one day, over something small like a forgotten birthday, the pressure releases all at once, and both are shocked at the heat.',
-      'The cure is gentle honesty on a regular schedule. Once a month, each person names one small thing that bothered them. The trine makes these talks go smoothly, so use it. Clearing small stuff early keeps the big blowups away for good.',
+      'The cure is gentle honesty on a regular schedule. Once a month, each person names one small thing that bothered them. Keep it light, with tea and the phones in another room. The trine makes these talks go smoothly, so use it. Clearing small stuff early keeps the big blowups away for good.',
     ],
     longRun: [
-      'Over the years, the danger is drift. The pair run the household well and stop growing together. Each pursues interests alone. Talk stays friendly and thin. They may wake up one day feeling like good roommates more than partners or close friends.',
+      'Over the years, the danger is drift. The pair run the household well and stop growing together. Each pursues interests alone, and weekends fill with separate plans. Talk stays friendly and thin. They may wake up one day feeling like good roommates more than partners or close friends.',
       'The fix is shared challenge. Pick something hard to do together, like a long trek or a new language. The trine shines brightest when it has real work to do. Effort wakes it up, and it repays effort generously, often with a second honeymoon feeling.',
     ],
     forA: [
@@ -87,7 +87,7 @@ export const SYNASTRY_MERCURY_TRINE_MARS: AspectCopy = {
     ],
     forB: [
       'For the Mars person, strain can feel like coasting. Everything is easy, so your drive has nowhere to go. You may get restless and look for challenge elsewhere, in risky hobbies or in arguments with other people. The calm at home can start to feel like a cage.',
-      'Bring your restlessness into the open. Tell the Mercury person you need a goal. Plan something together that asks real effort from both of you. Your energy is a gift to this bond, and it thrives when it has a target worth hitting.',
+      'Bring your restlessness into the open. Tell the Mercury person you need a goal. Plan something together that asks real effort from both of you. Even a monthly challenge, like a new trail or a new recipe from scratch, helps. Your energy is a gift to this bond, and it thrives when it has a target worth hitting.',
     ],
   },
   growth: [

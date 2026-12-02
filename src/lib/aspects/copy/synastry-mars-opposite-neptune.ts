@@ -84,7 +84,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Mars person, strain feels like pouring energy into a bottomless well. You try to help and protect, and little seems to change. You may feel used, or angry at yourself for caring so much. Underneath, you may also feel lost, unsure what you want for yourself once the rescue work is done.",
-      "Your path back is to trade rescuing for partnering. Ask the Neptune person what help they want, and let them do their share. Put some of your energy into your own goals. You will find that your love feels lighter when it no longer has to save anyone.",
+      "Your path back is to trade rescuing for partnering. Ask the Neptune person what help they want, and let them do their share. Put some of your energy into your own goals. You will find that your love feels lighter when it no longer has to save anyone, and that the Neptune person stands taller when you step back.",
     ],
     forB: [
       "For the Neptune person, strain feels like being overpowered. The Mars person's drive can feel like a wave that knocks you over. You may give in, then feel resentful. Or you may hide behind vagueness and small fibs to avoid a clash. Later, you may feel guilty and unsure how to fix it.",
@@ -94,7 +94,7 @@ export const SYNASTRY_MARS_OPPOSITE_NEPTUNE: AspectCopy = {
   growth: [
     "The growth path for Mars opposite Neptune is owning both halves. Each of you can learn what the other does best. The Mars person can practice rest and trust. The Neptune person can practice choosing and saying no. The more each grows, the less the bond depends on projection, and the more it rests on two whole people who like each other.",
     "Use the polarity as a team. Pick projects where the two roles fit naturally, like the Neptune person writing a song and the Mars person booking the gigs. Then switch roles on a smaller project, just to stretch. Teams that can trade jobs tend to last, because neither partner becomes a stranger to the other's work.",
-    "Keep reality checks gentle and regular. Every few months, sit down and ask what each of you has been carrying, and what you have been hoping the other would carry for you. Honest answers keep the pictures from taking over, and let real love grow in their place.",
+    "Keep reality checks gentle and regular. Every few months, sit down and ask what each of you has been carrying, and what you have been hoping the other would carry for you. Honest answers keep the pictures from taking over, and let real love grow in their place. A long walk is a good setting for this talk.",
   ],
   bySign: [
     "On the Aries and Libra axis, your Mars and their Neptune pull between self and partner. Aries pulls toward bold action on your own terms. Libra pulls toward harmony and a dream of perfect partnership. Take your Mars in Aries and their Neptune in Libra, born between October 1942 and August 1957. Picture a young volunteer who charges into fixing up a senior center, while an older resident with Neptune in Libra dreams of the dances it once held. Each teaches the other, and courage learns some grace.",

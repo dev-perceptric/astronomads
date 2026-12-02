@@ -78,7 +78,7 @@ export const SYNASTRY_MERCURY_SQUARE_MARS: AspectCopy = {
       'To break the cycle, slow everything down. Use a timer: each person speaks for two minutes while the other listens, then repeats back what they heard. It feels awkward at first. It works because the Mars person feels heard and the Mercury person feels understood, and both bodies calm down.',
     ],
     longRun: [
-      'Over the years, constant friction can wear a relationship thin. Small daily clashes add up. The pair may stay together and feel more like opponents than partners. Kids or roommates learn to tiptoe around them. The love is real, and so is the fatigue.',
+      'Over the years, constant friction can wear a relationship thin. Small daily clashes add up. The pair may stay together and feel more like opponents than partners. Kids or roommates learn to tiptoe around them. Even good news gets delivered with a brace for impact. The love is real, and so is the fatigue.',
       'The fix is to pick your fights. Agree on a few topics that matter enough to argue about, and let the rest slide. Laugh at the small stuff, like the right way to load the dishwasher. Spend time doing things that need no debate at all, like a swim at the lake. Peace grows in those gaps.',
     ],
     forA: [
@@ -93,7 +93,7 @@ export const SYNASTRY_MERCURY_SQUARE_MARS: AspectCopy = {
   growth: [
     'The growth path for Mercury square Mars is learning to argue well. This pair will disagree often, and that is fine. The work is turning fights into debates, where both people win by finding a better answer. Ground rules help. So does humor, the kind that laughs with each other.',
     'Use the friction as fuel. Give it a target outside the relationship, like a steep hike or a tricky business problem. When the pressure points outward, it turns into teamwork. Many square pairs find they work brilliantly together once they share an opponent, even if the opponent is a broken boiler.',
-    'Practice repair often. Say sorry quickly and clearly. Name what you learned from the fight. Over the years, these two can become the pair who trust each other most, because they have seen each other at their sharpest and chosen to stay kind.',
+    'Practice repair often. Say sorry quickly and clearly. Name what you learned from the fight. A hug after a hard talk counts, and so does a kind note tucked into a lunch bag. Over the years, these two can become the pair who trust each other most, because they have seen each other at their sharpest and chosen to stay kind.',
   ],
   bySign: [
     'In cardinal signs, the square is about who leads. Your Mercury in Aries and their Mars in Cancer, or your Mercury in Libra and their Mars in Capricorn, both want to start things their own way. Arguments break out over who calls the landlord or who books the trip. Each wants to take charge. The upside is huge energy. Splitting roles clearly, with one person owning each job, turns the clash into a strong team.',
