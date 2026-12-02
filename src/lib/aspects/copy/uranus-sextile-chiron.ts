@@ -7,7 +7,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Small doors keep opening toward healing, often through new people and new ideas. Walk through them and old hurts start to lift.',
   intro:
-    'Uranus sextile Chiron links the planet of change and the wounded healer at a friendly angle of 60 degrees. A sextile is an open invitation. Here it brings chances to heal through something new, like a class you almost skipped or a stranger who says the right thing at the bus stop. The help is real, and it waits for you to pick it up. Both bodies move slowly, so a whole stretch of births shares this aspect. Your houses and any ties to personal planets show where the invitations land for you.',
+    'Uranus sextile Chiron links the planet of surprise with the centaur of old hurts at a friendly angle of 60 degrees. A sextile is an open invitation. Here it brings chances to heal through something new, like a class you almost skipped or a stranger who says the right thing at the bus stop. The help is real, and it waits for you to pick it up. Neither body moves fast, so babies born across a long stretch all carry it. Your houses and any ties to personal planets show where the invitations land for you.',
   keywords: {
     best: ['open doors to healing', 'helpful strangers', 'new tools for old pain', 'curious about change', 'friendly rebel', 'healing in good company', 'a light touch', 'ready for a fresh start'],
     strained: ['missed chances', 'waiting to be rescued', 'big talk about change', 'scattered help', 'shrugging off hurt', 'too cool to ask', 'half finished fixes', 'drifting past the door'],
@@ -21,7 +21,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
   best: {
     overview: [
       'At its best, this sextile gives a group of people born close together an easy bond with new ways to heal. They tend to try the new app or the unusual therapy without much fear. Many of them see asking for help as a smart move. That openness spreads, and it shifts what feels normal for the people around them, parents and coworkers included.',
-      'In your own chart, the houses of the two points show where the chances come from. With Uranus in the 11th, help might arrive through a friend of a friend. With Chiron in the 3rd, a sibling or a neighbor may hold a key. A link to your Moon or Venus makes these doors feel warm and personal.',
+      'Your houses tell you where the chances come from. With Uranus in the 11th, help might arrive through a friend of a friend. With Chiron in the 3rd, a sibling or a neighbor may hold a key. A link to your Moon or Venus makes these doors feel warm and personal.',
       'The everyday feel is lucky timing. You hit a low point and, within days, someone mentions a book or a walking group. You tend to say yes. Over the years those small yeses add up to real change, and people around you wonder how you bounce back so well from things that flatten others.',
     ],
     lines: {
@@ -36,7 +36,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
     ],
     career: [
       'At work, Uranus sextile Chiron often brings chances to help people in new ways. A nurse might be asked to test a new app for patients. A teacher might start an after school robot club that pulls in the shy kids. These chances rarely knock loudly. They show up as an email or a passing remark, and you notice them.',
-      'Side projects matter for you. Many people with this aspect find their real work through something they did for free, like running a peer support chat on weekends. Two years later it becomes a paid role. You do well in teams that welcome odd ideas, and you can pitch change in a way that sounds friendly to cautious ears.',
+      'Side projects matter for you. Plenty of people with this aspect stumble into their real work through something they did for free, like running a peer support chat on weekends. Two years later it becomes a paid role. You do well in teams that welcome odd ideas, and you can pitch change in a way that sounds friendly to cautious ears.',
     ],
     money: [
       'With money, this sextile favors small smart experiments. You might try selling handmade candles online for a month just to see what happens. If it works, you build on it. If it flops, you shrug and learn. That light touch keeps money worries from turning into old wounds about your worth.',
@@ -76,7 +76,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
       'The fix is to make the first step tiny and automatic. Set up a transfer of a small sum every payday tonight, while the idea is fresh. Small moves suit this aspect well. Once one works, the next idea feels easier to try, and your confidence with money grows along with the balance.',
     ],
     feelings: [
-      'Inside, the strain can feel like knowing what would help and staying stuck anyway. You can name the old hurt and even the cure, yet something holds you back. Part of you may fear that healing would change you too much. Another part may treat the hurt as a familiar old friend.',
+      'From the inside, strain here means knowing what would help and staying stuck anyway. You can name the old hurt and even the cure, yet something holds you back. Part of you may fear that healing would change you too much. Another part may treat the hurt as a familiar old friend.',
       'You may also play it cool. Shrugging off pain with a joke can feel safer than admitting it stings. Friends see the light side and miss the heavy one. Letting one trusted person see both is a small risk that tends to pay off fast, often within the same conversation.',
     ],
     actions: [
@@ -98,15 +98,15 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
   faq: [
     {
       q: 'What does Uranus sextile Chiron mean in a birth chart?',
-      a: 'It means Uranus and Chiron sat about 60 degrees apart when you were born, within 4 degrees of exact. Change and healing work together. You tend to heal through new people, new tools and fresh ideas, and chances to do so show up often. The gift grows when you act on those chances.',
+      a: 'Your chart shows Uranus and Chiron roughly 60 degrees apart, no more than 4 degrees from exact. Change and healing work together. You tend to heal through new people, new tools and fresh ideas, and chances to do so show up often. The gift grows when you act on those chances.',
     },
     {
       q: 'Is Uranus sextile Chiron a generational aspect?',
-      a: 'Yes. Both bodies move slowly, so everyone born over a span of months or years shares it. As a group, they tend to be open to new ways of healing. Your own version depends on the houses the two points sit in and on any aspects they make to your Sun, Moon or other personal planets.',
+      a: 'Yes. Neither body hurries, so a long run of birthdays shares it. As a group, they tend to be open to new ways of healing. Your own version depends on the houses the two points sit in and on any aspects they make to your Sun, Moon or other personal planets.',
     },
     {
       q: 'How common is Uranus sextile Chiron?',
-      a: 'Our birth count table covers the planets only, so we give no exact share. A sextile forms twice in each long cycle between these two, once as they pull apart and once as they close in again. Chiron speeds up and slows down so much that one sextile can last a short while and another several years.',
+      a: 'Chiron sits outside the planet table behind our birth counts, so this page gives no exact share. The sextile turns up twice per long cycle of these two, once as they pull apart and once as they close in again. Chiron speeds up and slows down so much that one sextile can last a short while and another several years.',
     },
     {
       q: 'Is a sextile a weak aspect?',

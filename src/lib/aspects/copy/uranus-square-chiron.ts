@@ -7,7 +7,7 @@ export const URANUS_SQUARE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Freedom keeps bumping the bruise. The urge to break away rubs an old hurt raw, and the friction pushes you to grow.',
   intro:
-    'Uranus square Chiron sets the planet of change and the wounded healer at a tense right angle. Picture a pebble in your shoe on a long walk. You can keep limping, or you can stop and deal with it. This square keeps handing you that choice. The wish to break free presses on an old sore spot, and the sore spot pushes back. Since both bodies move slowly, a whole wave of births shares this tension. In your own chart, the houses involved and any links to personal planets show where it rubs.',
+    'Uranus square Chiron sets the rebel planet against the wounded healer at a tense right angle. Picture a pebble in your shoe on a long walk. You can keep limping, or you can stop and deal with it. This square keeps handing you that choice. The wish to break free presses on an old sore spot, and the sore spot pushes back. Since both bodies move slowly, a whole wave of births shares this tension. In your own chart, the houses involved and any links to personal planets show where it rubs.',
   keywords: {
     best: ['change that heals', 'brave honesty', 'fighting for fair care', 'breaking bad patterns', 'restless courage', 'growth under pressure', 'the reformer\'s edge', 'scars turned into tools'],
     strained: ['reopening old wounds', 'rebellion that hurts', 'restless and raw', 'sudden blowups', 'distrust of helpers', 'change for its own sake', 'nervous tension', 'pushing people away'],
@@ -53,8 +53,8 @@ export const URANUS_SQUARE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Uranus square Chiron can feel like a wound that keeps getting reopened. Just as it starts to close, a sudden change rips it open again. A generation born with this square may share a raw, restless edge and a deep distrust of anyone who says "trust me, this will help." Many grew up with upheaval at home or in the wider world.',
-      'In one chart, the strain shows in the houses involved. With Uranus in the 7th, partners may bring the shocks. With Chiron in the 2nd, money worries may flare each time life changes. You can feel stuck between the need to move and the fear of getting hurt again, pulled both ways at once.',
+      'When this square goes sour, it feels like a wound that keeps getting reopened. Just as it starts to close, a sudden change rips it open again. A generation born with this square may share a raw, restless edge and a deep distrust of anyone who says "trust me, this will help." Many grew up with upheaval at home or in the wider world.',
+      'Look to the houses for where this bites hardest. With Uranus in the 7th, partners may bring the shocks. With Chiron in the 2nd, money worries may flare each time life changes. You can feel stuck between the need to move and the fear of getting hurt again, pulled both ways at once.',
       'The square can also turn friction into a habit. Some people with it start fights or make big changes just to feel in control. Others freeze, afraid any move will hurt. Both reactions make sense. Both also keep the wound open. The way back is learning to change slowly and on purpose.',
     ],
     lines: {
@@ -63,7 +63,7 @@ export const URANUS_SQUARE_CHIRON: AspectCopy = {
       money: 'Sudden money moves made in a rush of stress or anger.',
     },
     love: [
-      'In love, the strain often looks like testing. You push a partner to see if they will stay, maybe by picking a fight over nothing or going silent for a day. Part of you expects to be left. When a partner bends under the pressure, it seems to prove the fear, and the old wound throbs again.',
+      'Strained love here turns into testing. You push a partner to see if they will stay, maybe by picking a fight over nothing or going silent for a day. Part of you expects to be left. When a partner bends under the pressure, it seems to prove the fear, and the old wound throbs again.',
       'You may also swing between wanting closeness and needing space. One week you want to move in together. The next, you feel trapped and book a solo trip. Partners get whiplash. You mean it sincerely each time, and that makes it confusing for everyone, you included. A steady weekly date night can give both needs a home.',
       'The way back is naming the pattern out loud. Try saying, "I feel the urge to run, and I know it comes from old stuff." That one sentence lowers the heat. A partner who hears it can help you stay. Each time you stay through the itch, the old wound heals a little more.',
     ],
@@ -80,7 +80,7 @@ export const URANUS_SQUARE_CHIRON: AspectCopy = {
       'You may also distrust help. Therapists, doctors and well meaning friends can feel like one more system that might fail you. You test them hard. That caution has roots, and it deserves respect. It also keeps good help at arm\'s length longer than you need, and the wound waits for you.',
     ],
     actions: [
-      'In action, strain can look like burning things down. You cut off a friend or move across the country after one bad night. Change feels like relief for a week. Then the old feeling catches up, and you are in a new place with the same ache, unpacking boxes alone.',
+      'Burning things down is the square at its worst. You cut off a friend or move across the country after one bad night. Change feels like relief for a week. Then the old feeling catches up, and you are in a new place with the same ache, unpacking boxes alone.',
       'Others freeze instead, staying in a painful spot because every exit looks risky. The square asks for a middle path made of small brave steps. Change one habit at a time. Tell one person the truth. Let each step settle before taking the next, and the friction turns from a wildfire into a forge.',
     ],
   },
@@ -100,15 +100,15 @@ export const URANUS_SQUARE_CHIRON: AspectCopy = {
   faq: [
     {
       q: 'What does Uranus square Chiron mean in a birth chart?',
-      a: 'It means Uranus and Chiron sat about 90 degrees apart when you were born, within 6 degrees of exact. Your urge for freedom and change rubs against an old hurt. The friction can reopen wounds, and it can also push you to heal in bold and original ways. The houses involved show where the tension lives.',
+      a: 'At your birth, Uranus and Chiron stood roughly a quarter circle apart, within 6 degrees of an exact 90. Your urge for freedom and change rubs against an old hurt. The friction can reopen wounds, and it can also push you to heal in bold and original ways. The houses involved show where the tension lives.',
     },
     {
       q: 'Is Uranus square Chiron a generational aspect?',
-      a: 'Yes. Both bodies move slowly, so everyone born over months or years shares the square. The generation tends to push hard against the ways pain was handled before them. Your personal version comes from the houses and from aspects to your Sun, Moon or other fast points.',
+      a: 'Yes. These two crawl along, so the square covers months or years of births. The generation tends to push hard against the ways pain was handled before them. Your personal version comes from the houses and from aspects to your Sun, Moon or other fast points.',
     },
     {
       q: 'How common is Uranus square Chiron?',
-      a: 'Our birth count table covers the planets only, so we give no exact share. A square forms twice in each long cycle between these two. Chiron\'s speed changes a lot over its orbit, so one square can pass in a year or two while another lingers for several.',
+      a: 'We leave out an exact share, because Chiron is missing from the planet table our birth counts come from. Each long cycle of these two holds two squares, one as they pull apart and one as they close in. Chiron\'s speed changes a lot over its orbit, so one square can pass in a year or two while another lingers for several.',
     },
     {
       q: 'Is Uranus square Chiron a bad aspect?',

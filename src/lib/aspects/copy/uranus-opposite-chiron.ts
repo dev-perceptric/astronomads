@@ -7,7 +7,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Freedom sits at one end of the seesaw and the old hurt at the other, and other people keep tipping the balance.',
   intro:
-    'Uranus opposite Chiron puts the planet of change and the wounded healer on opposite sides of your chart, 180 degrees apart. An opposition is a pull between two ends. Here one end wants freedom and surprise, and the other holds an old hurt that wants care. You often meet one end in other people, like a partner who lives wild while you carry the worry. Both bodies move slowly, so a whole stretch of births shares this pull. Learning to hold both ends yourself is the work, and also the reward.',
+    'Uranus opposite Chiron puts the great disrupter of the sky and the wounded healer on opposite sides of your chart, 180 degrees apart. An opposition is a pull between two ends. Here one end wants freedom and surprise, and the other holds an old hurt that wants care. You often meet one end in other people, like a partner who lives wild while you carry the worry. Both bodies move slowly, so a whole stretch of births shares this pull. Learning to hold both ends yourself is the work, and also the reward.',
   keywords: {
     best: ['balance of freedom and care', 'healing through others', 'a clear view of both sides', 'helping rebels heal', 'honest mirrors', 'fair in relationships', 'learning from contrast', 'a bridge between worlds'],
     strained: ['blaming others for shocks', 'drawn to chaos', 'rescuing the wild ones', 'all or nothing swings', 'seeing the wound only in others', 'freedom versus closeness', 'sudden partings', 'stuck on the seesaw'],
@@ -20,7 +20,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
   quote: 'With Uranus opposite Chiron, the person across the room often shows you the half of yourself you forgot.',
   best: {
     overview: [
-      'At its best, this opposition marks a generation that sees the link between freedom and healing. People born under it often feel torn between breaking old rules and caring for old wounds, and many learn to do both. When Chiron moves slowly through Pisces or Aries while Uranus sits across the wheel, the pull can hold for years, so a long run of births shares the lesson.',
+      'The best of this opposition shows in a generation that grasps how freedom and healing feed each other. People born under it often feel torn between breaking old rules and caring for old wounds, and many learn to do both. When Chiron moves slowly through Pisces or Aries while Uranus sits across the wheel, the pull can hold for years, so a long run of births shares the lesson.',
       'In your own chart, the opposition lights up the two houses it spans. With Uranus in the 7th and Chiron in the 1st, partners may wake you up to a hurt you carry in your body or your self image. With Uranus in the 10th and Chiron in the 4th, career leaps may stir old family pain. The axis shows which life areas ride the seesaw.',
       'The gift is a wide view. You can see both sides of a conflict because you live on both sides. You understand the friend who needs to leave home and the parent who fears losing them. People often bring you their tugs of war, and you help them find a middle place that honors each end.',
     ],
@@ -35,7 +35,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
       'Fairness matters a lot to you in love. You want room to be yourself and you want care when you hurt, and you give the same in return. A relationship that holds both feels like home. Many people with this aspect describe a partner who felt like a mirror, showing them a part of themselves they had never met.',
     ],
     career: [
-      'At work, Uranus opposite Chiron often shines in one on one roles. Counselors, coaches, physical therapists and lawyers deal with people at turning points, and you handle those moments well. Clients bring you their shocks and their old hurts, and you help them see the link. You also do well in partnerships, where each person brings a different strength.',
+      'One on one roles are where this opposition shines at work. Counselors, coaches, physical therapists and lawyers deal with people at turning points, and you handle those moments well. Clients bring you their shocks and their old hurts, and you help them see the link. You also do well in partnerships, where each person brings a different strength.',
       'You are often the bridge between two camps. You might work between a hospital and the families of its patients, or between the tech team and the people who use the software. You understand the urge for change and the fear of it. That balance makes you a skilled go between when two sides stop listening.',
     ],
     money: [
@@ -47,13 +47,13 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
       'You also learn a lot about yourself through others. When someone annoys you deeply, you ask what part of you they reflect. A wild friend may show you your own hunger for freedom. A hurting friend may show you a wound you hid. Each mirror makes you a little more whole.',
     ],
     actions: [
-      'In action, you are a balancer. You might plan a bold move, like starting your own business, and also build a support system before you leap. You weigh both ends before you act. Others see you as brave and sensible at once, which is a rare mix and a trusted one.',
+      'You act as a balancer. You might plan a bold move, like starting your own business, and also build a support system before you leap. You weigh both ends before you act. Others see you as brave and sensible at once, which is a rare mix and a trusted one.',
       'You also step in between people. When two friends fall out, one craving space and one feeling abandoned, you can speak to both. You help each see the other side. Small peace deals like these come naturally to you, and they heal a little of your own split as well.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Uranus opposite Chiron can feel like being stuck on a seesaw that never settles. One month you crave total freedom. The next you feel the old hurt so strongly that you cling. A generation born with this opposition may share a sense of being pulled apart by change, torn between wanting to break rules and needing to feel safe.',
+      'The hard version of this opposition is a seesaw that never settles. One month you crave total freedom. The next you feel the old hurt so strongly that you cling. A generation born with this opposition may share a sense of being pulled apart by change, torn between wanting to break rules and needing to feel safe.',
       'In one chart, the strain shows along the axis it spans. With Uranus in the 7th, partners may bring sudden shocks or leave without warning. With Chiron in the 7th, you may keep choosing people who press the same old spot. Either way, the pattern plays out with other people, so it can feel like it is simply happening to you.',
       'Projection is the main trap. You may see your own wildness only in others and blame them for the chaos. Or you may see your own wound only in others and spend your life rescuing them. Both keep half of you out of reach. The way back starts with owning both ends.',
     ],
@@ -63,7 +63,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
       money: 'Swings between a partner\'s risks and your own fears.',
     },
     love: [
-      'In love, the strain often looks like a repeat pattern. You fall for someone thrilling and free, and they disappear just when you need them. Or you fall for someone deeply hurt, and pour yourself into fixing them while your own needs fade. Each time it feels new. Each time it ends in the same sore place.',
+      'Romance under strain runs on a loop. You fall for someone thrilling and free, and they disappear just when you need them. Or you fall for someone deeply hurt, and pour yourself into fixing them while your own needs fade. Each time it feels new. Each time it ends in the same sore place.',
       'You may also swing between clinging and running. When a partner gets close, you feel trapped and pull away. When they step back, the old fear of being left flares and you chase. Partners feel confused, and so do you. The seesaw keeps both of you from resting, even on good days.',
       'The way back is to notice which role you hand your partner. Ask yourself, "What part of me are they carrying?" Then take a little of it back. If they always bring the excitement, plan the next adventure yourself. If they always carry the hurt, share one of your own. Balance starts inside.',
     ],
@@ -80,12 +80,12 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
       'You may also feel that other people cause your pain or your chaos. It is easier to see the problem across the room than inside. That view brings short relief and long frustration, since others rarely change on request. The shift comes when you see the pattern as yours to work with, which gives you real power over it.',
     ],
     actions: [
-      'In action, strain can look like all or nothing swings. You quit the job and move away in one week, then spend the next month calling home every day. Big leaps and big retreats follow each other. Others find you hard to predict, and you may find yourself hard to trust.',
+      'All or nothing swings mark the strained version in action. You quit the job and move away in one week, then spend the next month calling home every day. Big leaps and big retreats follow each other. Others find you hard to predict, and you may find yourself hard to trust.',
       'You may also act through others, pushing a friend to take the risk you secretly want, or nursing someone else\'s wound to avoid your own. The way back is to act for yourself in small steps. Take one risk of your own this month. Tend one old hurt of your own as well.',
     ],
   },
   growth: [
-    'The main lesson for Uranus opposite Chiron is to hold both ends of the rope. When you feel pulled toward freedom, ask what the hurt needs. When you feel pulled toward the hurt, ask what freedom would offer it. A simple journal with two columns, one for each pull, can make this practice real.',
+    'Hold both ends of the rope. When you feel pulled toward freedom, ask what the hurt needs. When you feel pulled toward the hurt, ask what freedom would offer it. A simple journal with two columns, one for each pull, can make this practice real.',
     'Use relationships as mirrors on purpose. When someone sets you off, write down what they show you about yourself. Over time you will see that the free spirits and the wounded ones in your life each hold a piece of you. Taking those pieces back makes you steadier and kinder.',
     'Find a middle path that honors both. Maybe that means a career with freedom built in, like contract work, along with a steady support group for old wounds. Or a relationship with clear time apart and clear time together. Balance for you is a design, built on purpose and adjusted often.',
   ],
@@ -110,15 +110,15 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
   faq: [
     {
       q: 'What does Uranus opposite Chiron mean in a birth chart?',
-      a: 'It means Uranus and Chiron sat about 180 degrees apart when you were born, within 7 degrees of exact. You feel a pull between freedom and an old hurt that wants care. The pattern often plays out through other people, especially partners. Learning to hold both ends yourself turns the pull into balance.',
+      a: 'When you were born, Uranus and Chiron faced each other across the zodiac, within 7 degrees of a straight line. You feel a pull between freedom and an old hurt that wants care. The pattern often plays out through other people, especially partners. Learning to hold both ends yourself turns the pull into balance.',
     },
     {
       q: 'Is Uranus opposite Chiron a generational aspect?',
-      a: 'Yes. Both bodies move slowly, so everyone born over months or years shares it. When Chiron is slow in Pisces or Aries while Uranus sits across the wheel, the opposition can hold for a long time. Your personal version depends on the houses and on aspects to your Sun, Moon or Venus.',
+      a: 'Yes. Everyone born while the two stood across from each other shares it, often a span of years. When Chiron is slow in Pisces or Aries while Uranus sits across the wheel, the opposition can hold for a long time. Your personal version depends on the houses and on aspects to your Sun, Moon or Venus.',
     },
     {
       q: 'How common is Uranus opposite Chiron?',
-      a: 'Our birth count table covers the planets only, so we give no exact share. The opposition forms once in each long cycle between these two. Chiron\'s uneven speed means some oppositions pass in a year or two, while others stretch over many years of births.',
+      a: 'Since our birth statistics track only the planets, Chiron gets no exact figure on this page. The opposition forms once in each long cycle between these two. Chiron\'s uneven speed means some oppositions pass in a year or two, while others stretch over many years of births.',
     },
     {
       q: 'Why do I keep meeting this pattern in partners?',
