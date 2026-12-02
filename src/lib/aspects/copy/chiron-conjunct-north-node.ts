@@ -53,7 +53,7 @@ export const CHIRON_CONJUNCT_NORTH_NODE: AspectCopy = {
     ],
     actions: [
       "In action, you move toward healing in small, brave steps. You book the first appointment, call the brother you stopped speaking to, or show up at the community pool after years of fearing deep water. Each step feels huge from the inside. Looking back after a few years, those steps draw a clear line toward the life you wanted all along.",
-      "You also act for others in a hands on way. You set up the meal list for a neighbor after surgery, or drive a friend to the clinic and wait in the parking lot with a crossword. You know what helps because you remember what you needed. Your help arrives without a lecture, and people feel the difference right away.",
+      "You also act for others in a hands on way. You set up the meal list for a neighbor after surgery, or drive a friend to the clinic and wait in the parking lot with a paperback. You know what helps because you remember what you needed. Your help arrives without a lecture, and people feel the difference right away.",
       "A tight orb, within two or three degrees, makes the drive stronger and more obvious to everyone around you. With a wide orb near 8 degrees, the pull feels softer, more like a recurring hint than a summons. Either way, the developed person acts before feeling ready. A writer with this aspect might send the first chapter of her memoir to a friend while still unsure it is any good.",
     ],
   },

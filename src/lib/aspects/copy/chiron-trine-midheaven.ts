@@ -80,7 +80,7 @@ export const CHIRON_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'Money can stay small because the gift feels too easy to charge for. You help neighbors for free and earn modestly elsewhere. A retired nurse with this aspect might spend hours every week helping neighbors understand their medications, and never think to offer it as a paid service, even in the months when her pension feels tight.',
-      'When Chiron sits near the 2nd house, the undeveloped form can tie money to old feelings of worthlessness. You may feel uneasy earning well, as if good pay belongs to other people. A graphic designer with this placement might quote half the going rate and feel relieved when the client says yes, missing the sign that she could have asked for much more.',
+      'When Chiron sits near the 2nd house, the undeveloped form can tie money to old feelings of worthlessness. You may feel uneasy earning well, as if good pay belongs to other people. A freelance copy editor with this placement might quote half the going rate and feel relieved when the client says yes, missing the sign that she could have asked for much more.',
       'One step is to track the free help you give for a month. Write down each favor, the time it took and what a professional would charge. Many people with this trine are stunned by the total. That number makes it easier to start charging for some of it, or to move into a job that pays for the gift you already have.',
     ],
     feelings: [

@@ -60,7 +60,7 @@ export const URANUS_OPPOSITE_NORTH_NODE: AspectCopy = {
   strained: {
     overview: [
       "When this opposition is undeveloped, the old gift becomes a hiding place. You lean so hard on independence that you never let anyone close. A woman in her late thirties looks around and sees a life full of interesting projects, many past addresses and very few people who know her well. She is proud of her freedom. She is also lonely, and she rarely admits it. The South Node keeps offering the familiar exit, and the North Node keeps waiting.",
-      "There can also be a habit of rebellion on autopilot. Rules, routines and expectations trigger an automatic no, even when the rule makes sense. You resist the group simply because it is a group. This kept you safe once, maybe in a home or school where fitting in meant losing yourself. Now it keeps you from the belonging that would help you grow. Noticing the reflex is the first step out of it.",
+      "Rebellion can also run on autopilot. Rules, routines and expectations trigger an automatic no, even when the rule makes sense. You resist the group simply because it is a group. This kept you safe once, maybe in a home or school where fitting in meant losing yourself. Now it keeps you from the belonging that would help you grow. Noticing the reflex is the first step out of it.",
       "As a generation, people with the undeveloped opposition can see other people as cages. Partners, bosses and families look like threats to freedom. They meet the North Node lesson in others and fight it. The way back is slow and simple: choose one bond, one team or one place, and stay with it through one hard season. Let it show you that commitment can widen your world instead of shrinking it.",
     ],
     lines: {
@@ -75,7 +75,7 @@ export const URANUS_OPPOSITE_NORTH_NODE: AspectCopy = {
     ],
     career: [
       "At work, the undeveloped opposition goes solo even when a team would help. You would rather do everything yourself than explain your ideas or compromise. An illustrator turns down a staff job at a studio she admires because she fears losing control, then struggles for years to find enough freelance work. The independence feels safe. It also limits how far your talent can travel.",
-      "You may also clash with groups by reflex. Meetings bore you, team rules irritate you, and it shows on your face. Colleagues see you as brilliant and difficult. Promotions go to people who are less gifted and more cooperative. The North Node lesson is that the people skills you skipped are real skills, worth learning as seriously as any technical one you ever mastered.",
+      "Groups can set off a reflex of their own. Meetings bore you, team rules irritate you, and it shows on your face. Colleagues see you as brilliant and difficult. Promotions go to people who are less gifted and more cooperative. The North Node lesson is that the people skills you skipped are real skills, worth learning as seriously as any technical one you ever mastered.",
       "Another pattern is living on past brilliance. You were the gifted kid, the early adopter, the one with the odd idea that worked. Years later you are still running on that reputation, and the world has moved on. The South Node talent needs new soil. Join a team, take a class, work under someone you respect. Your old spark grows brighter when it meets other minds.",
     ],
     money: [
@@ -86,12 +86,12 @@ export const URANUS_OPPOSITE_NORTH_NODE: AspectCopy = {
     feelings: [
       "Inside, the undeveloped opposition can feel like a cold wind around the heart. You keep feelings at a distance, analyzing them instead of feeling them. When someone gets close, you notice a pull to step back and observe. That habit protected you once. Now it can make life feel thin, like watching your own story through a window from the sidewalk.",
       "You may also feel restless and isolated at the same time. You want freedom, yet freedom alone leaves you empty. You want closeness, yet closeness makes you itch. Caught between, you keep moving, hoping the next place or person will finally feel right. The real answer lies in staying long enough to let one place or one person become home.",
-      "There may be a deep fear of needing anyone. Needing feels weak, and weakness feels dangerous. Maybe you learned early that people were unreliable. The fear made sense then. It may be outdated now. Start small: let a friend help with a minor task and notice how it feels afterward. Each small act of trust is a step toward the North Node.",
+      "Underneath it all sits a deep fear of needing anyone. Needing feels weak, and weakness feels dangerous. Maybe you learned early that people were unreliable. The fear made sense then. It may be outdated now. Start small: let a friend help with a minor task and notice how it feels afterward. Each small act of trust is a step toward the North Node.",
     ],
     actions: [
       "In action, the undeveloped opposition reaches for the exit by reflex. A plan gets complicated, a group gets demanding, a relationship asks for more, and you are already halfway out the door. A volunteer who loved helping at an animal shelter leaves the week she is asked to join the board. More responsibility felt like a cage. Notice the urge to leave and ask whether it is wisdom or habit.",
       "You may also turn down help even when you need it. You struggle through a move alone, fix the car yourself and refuse a ride to the airport. Each refusal keeps you independent and a little more isolated. Accept one offer of help this month, and let the person see that you need it. That simple act can begin to shift a lifelong pattern.",
-      "There can also be a habit of rebelling for its own sake. Someone suggests a plan, and you push back before you have thought about it. This makes you seem difficult, even when your ideas are good. When you feel the urge to resist, count to five and ask whether the plan is truly bad or simply someone else's. Often it is fine, and joining in costs little.",
+      "Rebelling for its own sake is the last trap. Someone suggests a plan, and you push back before you have thought about it. This makes you seem difficult, even when your ideas are good. When you feel the urge to resist, count to five and ask whether the plan is truly bad or simply someone else's. Often it is fine, and joining in costs little.",
     ],
   },
   growth: [
@@ -117,7 +117,7 @@ export const URANUS_OPPOSITE_NORTH_NODE: AspectCopy = {
     "On the 6th and 12th house axis, the 6th pulls toward daily work, health and routine, the 12th toward rest, solitude and spirit. With Uranus on a 6th house South Node, odd routines and constant fixes feel familiar. Growth lies in surrender and inner life. A line cook who keeps reinventing the prep station finds peace through a weekly silent retreat and long walks without a phone. Reversed, the lesson moves from scattered dreaming toward steady daily habits.",
   ],
   outOfSign:
-    "Sometimes the opposition forms by degree across the usual sign line. Take Uranus at 29 degrees of Pisces and the North Node at 2 degrees of Libra, about 177 degrees apart. An opposition usually links two signs on the same axis, yet here Pisces faces Libra, and the South Node sits in early Aries, just across the line from Uranus. The aspect is real, and the pull is still there, though it feels a little less clean. Read it through the signs it touches: a dreamy, inventive streak that must learn the give and take of partnership.",
+    "An opposition can also slip across the sign line by degree. Take Uranus at 29 degrees of Pisces and the North Node at 2 degrees of Libra, about 177 degrees apart. An opposition usually links two signs on the same axis, yet here Pisces faces Libra, and the South Node sits in early Aries, just across the line from Uranus. The aspect is real, and the pull is still there, though it feels a little less clean. Read it through the signs it touches: a dreamy, inventive streak that must learn the give and take of partnership.",
   faq: [
     {
       q: 'What does Uranus opposite North Node mean in a birth chart?',

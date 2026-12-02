@@ -13,11 +13,11 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
     strained: ['coasting on ease', 'talk that skims the surface', 'shared blind spots', 'smug private jokes', 'unused gifts', 'restless drifting', 'avoiding hard topics', 'two minds in an echo'],
   },
   description: [
-    "Mercury is the mind at work in daily life. It shows how a person reads a letter, follows a story, solves a small problem and finds the right word. Mercury moves fast and keeps close to the Sun. In a pairing, it shows how the two trade thoughts: whether talk feels like a game of catch or a game of chess, and whether each feels understood when they explain a messy idea at the end of a long day.",
-    "Uranus is the planet of the unexpected. It stands for invention, independence and the sudden insight that changes how you see a problem. It takes about seven years to cross one sign, so people born within a few years of each other share its sign. Its house and the personal planets it touches show where it lights up a single life. In synastry it acts like a spark plug for whatever planet of the other person it reaches.",
-    "A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees. Trines usually join signs of the same element: fire with fire, earth with earth, air with air, water with water. Its nature is flow: natural talent and ease, sometimes taken for granted. Trines rarely push. They make things easy, which is a gift if you build on it and a trap if you let it carry you.",
+    "Mercury is the mind at work in daily life. You can see it when a person reads a letter, follows a story, solves a small problem or hunts for the right word. Mercury moves fast and keeps close to the Sun. In a pairing, it shows how the two trade thoughts: whether talk feels like a game of catch or a game of chess, and whether each feels understood when they explain a messy idea at the end of a long day.",
+    "Uranus is the planet of the unexpected. Its themes are invention, independence and the sudden insight that turns a problem upside down. It takes about seven years to cross one sign, so people born within a few years of each other share its sign. Its house and the personal planets it touches show where it lights up a single life. In synastry it acts like a spark plug for whatever planet of the other person it reaches.",
+    "A trine is an angle of 120 degrees, one third of the circle. Our orb for it is 6 degrees. Trines usually join signs of the same element: fire with fire, earth with earth, air with air, water with water. Its nature is flow: natural talent and ease, sometimes taken for granted. Trines rarely push. They make things easy, which is a gift if you build on it and a trap if you let it carry you.",
     "Mercury trine Uranus is the pair who finish each other's odd thoughts. Picture two coworkers at a trade show, both bored by a talk on spreadsheets. The Uranus person whispers a wild idea for a product. The Mercury person nods, adds a detail, and by the coffee break they have a page of notes. Nobody argued. Nobody had to explain twice. The idea simply passed from one mind to the other and grew on the way.",
-    "The same trine carries both developed and undeveloped traits. Most pairs show some of each, often in the same week: a long evening of inspired talk followed by a lazy weekend of nothing but small chatter and screens. The mix shifts with age, with stress, with the people around the two of them and with the effort they put in. Undeveloped is a starting point, never a verdict. The sections below show how the ease looks when it is used and when it is left to drift.",
+    "Developed and undeveloped traits live inside this one trine, and most pairs drift between them, often inside a week: an inspired Thursday night talk, then a weekend of small chatter and screens. Where the balance sits depends on age, stress, the people around the two of them and the effort they bring. Undeveloped is a starting point, never a verdict. The sections below show how the ease looks when it is used and when it is left to drift.",
   ],
   quote: "Their Uranus throws a strange idea into the air. Your Mercury catches it without looking, as if you had practiced for years.",
   best: {
@@ -33,23 +33,23 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
     },
     attraction: [
       "The attraction often feels like recognition. Two people meet at a friend's rooftop party and start talking about something odd, like whether bees could be trained to find lost keys. Within minutes, they feel like they have known each other for years. The Mercury person finds the Uranus person original without being exhausting. The Uranus person finds the Mercury person quick without being judgmental. The pull is easy, warm and curious.",
-      "Romance grows out of play. The pair invent games, swap stories and take turns planning surprise dates. The Uranus person might plan a night of stargazing on a hill with a borrowed telescope. The Mercury person might write a short story starring both of them and read it aloud by flashlight. Couples of any gender feel this easy rhythm, and the roles slide back and forth without anyone keeping score.",
+      "Romance grows out of play. The pair invent games, swap stories and take turns planning surprise dates. The Uranus person might plan a night of stargazing on a hill with a borrowed telescope. The Mercury person might write a short story starring both of them and read it aloud by flashlight. Gay, straight or anywhere between, couples with this trine fall into the rhythm, and the roles slide back and forth without anyone keeping score.",
       "Desire stays fresh because talk stays fresh. Even after years together, the two can still surprise each other with a new idea or a strange question at breakfast. Physical closeness often follows mental closeness here. A long talk on the couch turns into something more. Younger pairs tend to feel this as constant excitement, and older pairs often describe it as a deep comfort that never gets boring.",
     ],
     friendship: [
-      "As friends, these two are easy company. They can sit side by side doing a jigsaw puzzle at a rented cabin for three hours, trading odd thoughts and never running dry. One mentions a dream, the other connects it to an article, and the talk drifts somewhere neither expected. Friends with this trine often call each other first when they have a strange idea, knowing it will land well.",
-      "Inside a couple, the friendship side gives the bond a steady base. The two enjoy each other's minds year after year. They keep a running list of books, films and podcasts, and they actually get through it. A trip to a farmers market turns into a long talk about how food reaches the city. They disagree on plenty, and they still enjoy the way the other one thinks.",
+      "Easy company is the first thing friends notice. They can sit side by side doing a jigsaw puzzle at a rented cabin for three hours, trading odd thoughts and never running dry. One mentions a dream, the other connects it to an article, and the talk drifts somewhere neither expected. Friends with this trine often call each other first when they have a strange idea, knowing it will land well.",
+      "For partners, that friendship gives the bond a steady base. The two enjoy each other's minds year after year. They keep a running list of books, films and podcasts, and they actually get through it. A trip to a farmers market turns into a long talk about how food reaches the city. They disagree on plenty, and they still enjoy the way the other one thinks.",
       "In families, this trine often links an uncle and a niece, or a grandparent and grandchild, through a shared hobby. Picture the two of them taking apart old radios on a workbench in the garage, the Uranus niece suggesting wild modifications and the Mercury uncle reading the old manuals aloud. Years later, she works in electronics, and he still keeps the first radio she rewired on his shelf.",
     ],
     conflict: [
-      "Disagreements are rare and usually mild. When they happen, the pair often see the same solution at once. Picture a couple arguing over how to spend a free weekend. The Mercury person wants to stay home and rest. The Uranus person wants an adventure. Within five minutes one of them suggests a short day trip with an early night, and both relax. The trine hands them a shared answer.",
+      "Disagreements are rare and usually mild. When they happen, the pair often see the same solution at once. Two friends are asked to give a toast at a mutual friend's wedding. The Mercury friend drafts a neat speech with three stories. The Uranus friend wants to turn the whole thing into a song. Within five minutes they land on the speech with one sung line at the end, and the room loves it. The trine hands them a shared answer before the disagreement can harden.",
       "The developed pair also fight fairly. Neither feels deeply threatened by the other's ideas, so they can disagree without drama. The Uranus person respects the Mercury person's logic. The Mercury person respects the Uranus person's vision. A habit of asking 'what would make this work for both of us?' keeps small issues from turning into big ones.",
       "These two make up easily too. A joke, a fresh idea or a simple apology usually clears the air. The danger is skipping the hard feelings beneath a fight because the fix came so fast. The developed pair learn to pause after solving a problem and check in: 'Are you still upset?' That one question keeps the ease from covering over real hurt.",
     ],
     longRun: [
       "Over years, this trine keeps a relationship lively and easy at the same time. The pair change together without much friction. They might move to a new city, start a family business or take up a new hobby every few years. Each change comes from a shared idea, talked through with ease. Life together keeps growing without wearing either person out.",
       "Commitment feels natural rather than forced. The two simply like being together, and they keep finding new things to share. A couple who started a beekeeping hobby in their thirties might, by their fifties, run a small honey stall at the weekend market, with the Uranus person designing odd labels and the Mercury person handling sales and chatting with every customer.",
-      "The long run gift is a lifelong conversation. Older couples with this trine often say they never ran out of things to talk about. They still swap ideas over breakfast, still laugh at the same strange jokes, still surprise each other now and then. The trine turned their partnership into a shared mind, steady and open, that grew richer with every passing year.",
+      "The long run gift is a lifelong conversation. Ask a long married pair with this trine what kept them going, and many say they simply never ran out of things to talk about. They still swap ideas over breakfast, still laugh at the same strange jokes, still surprise each other now and then. The trine turned their partnership into a shared mind, steady and open, that grew richer with every passing year.",
     ],
     forA: [
       "For the Mercury person, the trine feels like finally being understood. You share a half formed idea, and the Uranus person gets it at once and adds a twist that makes it better. Picture yourself at the kitchen table, describing a work problem, and the Uranus person offers a fix so simple and odd that you laugh out loud and write it down.",
@@ -64,9 +64,9 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      "Undeveloped, the ease turns into an echo. The two agree so fast that nobody tests anything. Picture a couple sitting at a laptop late on a Sunday, egging each other on about a timeshare in a town neither has visited. The Uranus person loves the novelty, the Mercury person writes a glowing list of reasons, and the deposit goes in before midnight. Monday brings the fine print.",
-      "The undeveloped pair often mistake agreement for wisdom. The Uranus person's wildest notion gets a cheerful nod. The Mercury person's quick reasoning goes unchecked. Each one assumes the other did the careful part. Over the years this can lead to shared blind spots: a lopsided view of a mutual friend, a pet theory about money, a plan for the kids that nobody else was asked about.",
-      "The trine also makes it easy to skip effort. Talk is fun, so they never need to work at it, and the gift sits unused like a good guitar under a bed. Comfort and fatigue both push the pair this way. A wide orb makes the habit easier to fall into. The way back starts with one simple act: asking the other person to poke a hole in your favorite idea.",
+      "Undeveloped, the ease turns into an echo. The two agree so fast that nobody tests anything. Imagine two partners at a laptop late on a Sunday, egging each other on about a timeshare in a town neither has visited. The Uranus person loves the novelty, the Mercury person writes a glowing list of reasons, and the deposit goes in before midnight. Monday brings the fine print.",
+      "Agreement starts to pass for wisdom. The Uranus person's wildest notion gets a cheerful nod. The Mercury person's quick reasoning goes unchecked. Each one assumes the other did the careful part. Over the years this can lead to shared blind spots: a lopsided view of a mutual friend, a pet theory about money, a plan for the kids that nobody else was asked about.",
+      "The trine also makes it easy to skip effort. Talk is fun, so they never need to work at it, and the gift sits unused like a good guitar under a bed. Comfort and fatigue both push the pair this way. A wide orb makes the habit easier to fall into. One simple act begins the way back: asking the other person to poke a hole in your favorite idea.",
     ],
     lines: {
       attraction: 'A cozy pull that coasts on charm and forgets to keep learning.',
@@ -79,7 +79,7 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
       "Desire comes back when the pair treat the bond as worth learning again. Ask a question you think you know the answer to and listen for the answer you missed. Plan a date around something only one of you understands, like a jazz club or a coding meetup, and let the other be the beginner. Being new in front of each other wakes the trine faster than any grand gesture.",
     ],
     friendship: [
-      "As friends, the undeveloped pair can become a closed loop. Their jokes are so tight and their shorthand so quick that other people feel shut out. Picture a wedding reception where these two spend the whole night in a corner, riffing on the speeches in their own private code, while the friend who invited them wonders why they came at all.",
+      "A friendship like this can close into a loop. Their jokes are so tight and their shorthand so quick that other people feel shut out. Picture a wedding reception where these two spend the whole night in a corner, riffing on the speeches in their own private code, while the friend who invited them wonders why they came at all.",
       "Smugness can creep in too. Because the pair feel clever together, they may start to look down on people who think more slowly or more traditionally. A comment at a family gathering about how 'nobody else gets it' lands badly with a cousin who overhears. The trine meant to widen their world can shrink it to a room for two.",
       "Opening the loop is the cure. Bring a third person into the shared hobby. Explain the inside joke to the friend at the table. Ask someone outside the pair for an opinion on your latest scheme and take it seriously. These small acts keep the friendship generous, and they give the two fresh material to play with, which the trine always loves.",
     ],
@@ -89,7 +89,7 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
       "A better habit is to slow down after the fix. Once a plan is made, pause and ask, 'Is there anything left over?' Give the answer room. It may take five minutes or an hour. The trine still helps, because once the feeling is named, the pair talk it through with their usual ease. The hard part is remembering that feelings need a turn too.",
     ],
     longRun: [
-      "Years in, the undeveloped trine can harden into a shared set of opinions that nobody revisits. The pair settle on a view of the world early and polish it together for decades. Picture a couple in their sixties who still judge the neighborhood by the way it looked when they moved in, finishing each other's complaints about every new café on the block.",
+      "Over decades, the undeveloped trine can harden into a shared set of opinions that nobody revisits. The pair settle on a view of the world early and polish it together for decades. A pair in their sixties still judge the neighborhood by the way it looked the year they moved in, finishing each other's complaints about every new café on the block.",
       "Big choices can also go wrong in tandem. The Uranus person proposes a bold move, the Mercury person backs it with fast reasoning, and neither invites an outside view. A sudden house swap, an odd investment, a home school plan launched in a weekend: some of these work out, and some leave the pair wondering why no one said wait.",
       "What helps is building an outside voice into the bond. Pick one trusted friend for each big decision and agree to listen to them. Read one book a year from a view you both dislike and talk about it fairly. These habits keep the shared mind from sealing itself shut, and they give the easy flow fresh water to carry.",
     ],
@@ -117,19 +117,19 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
     "In water signs, the trine links Cancer, Scorpio or Pisces. Ideas come with feeling and intuition. Picture Mercury in Pisces and Uranus in Scorpio: the Mercury person thinks in images and dreams, and the Uranus person brings sudden deep insights about trust or change. These two might write poems together or share long late night talks about life's mysteries. The risk is vagueness. Writing down one clear idea after each deep talk keeps the water trine flowing toward something real.",
   ],
   outOfSign:
-    "Sometimes a Mercury and Uranus trine forms across signs of different elements. Say one person's Mercury sits at 28° Libra and the other person's Uranus at 1° Pisces. They are 123 degrees apart, so our charts count the trine, even though Libra is air and Pisces is water. The flow is real, a little less smooth than a same element trine. The Mercury person thinks with Libra's balance and charm, while the Uranus person brings Pisces' dreamy, intuitive insight. Each may need a moment to tune in, and that small effort can make the connection richer.",
+    "A trine by degree can link signs of two elements. Mercury at 28° Libra and Uranus at 1° Pisces are 123 degrees apart, so our charts count it, even though Libra is air and Pisces is water. The ease is there, with a small ripple in the current. The Mercury person thinks with Libra's balance and charm, while the Uranus person brings Pisces' dreamy, intuitive insight. Each may need a moment to tune in, and that small effort can make the connection richer.",
   faq: [
     {
       q: 'Is Mercury trine Uranus in synastry a good sign?',
-      a: "Yes, it is one of the easiest and most stimulating mind contacts two people can share. Talk flows, ideas click, and both feel understood. The only caution is that ease can turn into coasting. On its own the trine says little about deep emotional comfort or long term loyalty, so read it alongside Moon, Venus and Saturn contacts too.",
+      a: "Very good for the mind. Talk flows, ideas click, and both people feel understood. The only caution is that ease can slide into coasting. Emotional comfort and loyalty come from other contacts, so a full synastry chart tells you more about the whole bond.",
     },
     {
       q: 'How common is Mercury trine Uranus?',
-      a: "Within one birth chart, the Astronomads engine finds Mercury trine Uranus in about 6.6 in 100 people born from 1900 to 2025. Between two charts the chance of one person's Mercury trining the other's Uranus within 6 degrees comes out at a similar level. That makes it a fairly common contact. Many people share it with at least one friend, partner or relative.",
+      a: "Common enough that you probably know a pair with it. About 6.6 in 100 people born from 1900 to 2025 carry Mercury trine Uranus in their own chart, by the Astronomads engine. Between two charts, with a 6 degree orb on either side, the rate is about the same.",
     },
     {
       q: 'Does it matter whose Mercury and whose Uranus?',
-      a: "Yes. The Mercury person usually feels their thinking freed and refreshed. The Uranus person usually feels their ideas understood and shaped into plans. Gender plays no part. If the trine runs both ways, with each person's Mercury trine the other's Uranus, both share the roles of idea giver and idea shaper, which can make the bond feel very balanced.",
+      a: "A little. If it is your Mercury, expect your thinking to loosen and grow bolder. If it is your Uranus, expect to feel your ideas caught and shaped. Gender has no say in it. Sometimes both Mercuries trine both Uranuses, and then the two of you pass the roles back and forth without noticing.",
     },
     {
       q: 'Can a contact this easy ever feel flat?',
@@ -137,7 +137,7 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'How does Mercury trine Uranus show in love?',
-      a: "In love it often feels like recognition. Two people meet and feel like they have known each other for years. Romance grows out of play and shared ideas. The developed couple keep the talk fresh and bring real questions to it. The undeveloped couple let it settle into comfortable habit. Most couples move between both, often in the same month.",
+      a: "It often feels like recognition. Two people meet and feel like they have known each other for years. Romance grows out of play and shared ideas. The developed couple keep the talk fresh and bring real questions to it. The undeveloped couple let it settle into comfortable habit. Most couples move between both, often in the same month.",
     },
     {
       q: 'Can this trine help at work or with shared money?',
@@ -145,11 +145,11 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Does it fade with age?',
-      a: "The trine stays in both charts for life. What changes is how the pair use it. Young pairs often enjoy the easy talk without building much on it. Pairs who keep feeding the trine with real questions and shared projects tend to feel it grow stronger over time. Many older couples with this contact say their talks got richer with each passing decade.",
+      a: "Nothing in the charts fades. What fades, or grows, is use. Young pairs often enjoy the easy talk without building much on it. Pairs who keep feeding the trine with real questions and shared projects tend to feel it grow stronger over time. Some of the richest talks these pairs have come in their sixties and seventies.",
     },
     {
       q: 'We see both sides of this trine. What does that mean?',
-      a: "It means the contact is working as contacts do. The same trine carries both developed and undeveloped traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Noticing when the ease turns into drift tells you where to put your attention.",
+      a: "It means you are a normal pair. Any trine carries a developed and an undeveloped set of traits, and most couples and friends show both, sometimes on the same day. The mix moves with age, stress, the people around you and the effort you make. Undeveloped is a starting point, never a verdict. Noticing when the ease turns into drift tells you where to put your attention.",
     },
     {
       q: 'What does this trine look like between a parent and child?',
@@ -157,7 +157,7 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'How close does it need to be, and do we need birth times?',
-      a: "On our charts a trine counts within 6 degrees of exact, and the closer it is, the stronger it feels. Uranus moves very slowly and Mercury about a degree or two a day, so birth dates alone usually place both well. An exact birth time helps when a planet sits near a sign edge, and it shows which houses are involved, which tells you where in life the flow appears.",
+      a: "Our charts allow 6 degrees either side of 120. Tight trines feel almost telepathic; wide ones feel like an easy rapport that deepens with years. You rarely need birth times to spot it, because Uranus barely moves and Mercury moves slowly enough. Times do add the houses, which show where in daily life the flow runs.",
     },
   ],
 };
