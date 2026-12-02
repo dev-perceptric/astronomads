@@ -145,12 +145,12 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
       a: 'Oppositions often show us parts of ourselves we have pushed away. The Saturn person may carry the caution you prefer to ignore in yourself. The Mercury person may carry the freedom the Saturn person keeps locked up. So each one feels like an old acquaintance and an irritation at once. The frustration is a clue. Following it can help both people grow more whole, and it usually softens the irritation too.',
     },
     {
-      q: 'We see both sides of this opposition. Is that normal?',
-      a: 'Completely. The same aspect carries the developed traits and the undeveloped ones. Most pairs show some of each, often in the same week: a balanced decision on Monday, a tug of war by Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      q: 'One week we balance each other, the next we pull apart. Why?',
+      a: 'That swing is the opposition itself. The aspect contains both the balance and the tug of war, and nearly every pair shows some of each, sometimes within days. Tired, stressed or surrounded by people who take sides, you pull apart. Rested and making an effort, you meet in the middle. Age tends to help. Undeveloped is a starting point, never a verdict, and the middle gets easier to find with practice.',
     },
     {
-      q: 'Does this contact get easier with time?',
-      a: 'Usually. Oppositions tend to soften as both people grow toward the middle. The Mercury person becomes more patient, and the Saturn person becomes more open. Many long couples with this contact say the early years felt like a tug of war and the later years feel like a well balanced partnership.',
+      q: 'Does the gap between us shrink with age?',
+      a: 'Usually. Each person tends to drift a little toward the middle. The Mercury person picks up patience after a few costly rushes, and the Saturn person finds that a few spontaneous trips went fine. The pull never fully disappears, and it should stay, since it keeps the pair honest. What fades is the blame. Many pairs in their sixties joke about the arguments that once felt like the end of the world.',
     },
     {
       q: 'Will birth dates alone show this opposition?',

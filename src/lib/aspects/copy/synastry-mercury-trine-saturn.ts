@@ -143,12 +143,12 @@ export const SYNASTRY_MERCURY_TRINE_SATURN: AspectCopy = {
       a: 'Yes. The pair communicate clearly and respect each other\'s strengths. One brings ideas and quick thinking, the other brings structure and follow through. Business partners and coworkers with this trine often build steady, lasting projects. They may need an outside voice now and then to shake up old habits and test fresh ideas.',
     },
     {
-      q: 'We show both sides of this trine. Is that normal?',
-      a: 'Yes. The same aspect carries the developed traits and the undeveloped ones. Most pairs show some of each, often in the same week: a deep talk on Monday, autopilot by Thursday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      q: 'How can such an easy contact also feel so flat?',
+      a: 'Because the ease and the flatness are two sides of one trine. Most pairs feel both, often in the same week: a deep talk on the drive home Monday, autopilot at dinner by Thursday. The mix shifts with age, stress, the people around you and the effort you spend on fresh questions. Comfort is the default, so depth takes a little effort. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does this contact fade with age?',
-      a: 'Rarely. Saturn contacts tend to grow stronger over time, and this trine is no exception. The ease may feel less exciting than in the early days, and it often feels deeper. Many long couples and old friends with this trine say the bond became the steadiest thing in their lives, a source of calm through every change.',
+      a: 'Rarely. Saturn contacts tend to grow stronger over time, and this trine follows the rule. The ease may feel less thrilling than in the first months, and it often feels deeper. A couple married forty years might still plan each week over the same pot of tea, and still find something new to say. The main risk with age is routine, and routine yields to fresh questions.',
     },
     {
       q: 'Do we need birth times?',

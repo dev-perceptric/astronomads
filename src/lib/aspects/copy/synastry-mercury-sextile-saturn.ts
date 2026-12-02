@@ -141,8 +141,8 @@ export const SYNASTRY_MERCURY_SEXTILE_SATURN: AspectCopy = {
       a: 'Money talk tends to go smoothly. The Mercury person spots deals and new options, and the Saturn person checks the numbers and sets limits. Together they make sound choices, like a savings plan that both can stick to. The undeveloped version avoids money talk until a bill arrives. A short monthly check in keeps the developed version running.',
     },
     {
-      q: 'We see both sides of this contact. Is that normal?',
-      a: 'Yes. The same sextile carries the developed traits and the undeveloped ones. Most pairs show some of each, often in the same week: easy teamwork on Monday, polite distance by Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict, and one clear request can tip it back.',
+      q: 'Sometimes we help each other and sometimes we drift. Is that normal?',
+      a: 'Yes. The same sextile holds the easy teamwork and the polite distance, and most pairs live with some of each, often inside one week. A busy month at work, a new baby or friends who pull you elsewhere can tip you toward drifting. Age, stress and effort all move the mix. One clear request for help usually tips it back. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Why does this contact feel so mild?',

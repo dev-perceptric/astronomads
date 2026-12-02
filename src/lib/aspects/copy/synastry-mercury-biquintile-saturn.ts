@@ -135,8 +135,8 @@ export const SYNASTRY_MERCURY_BIQUINTILE_SATURN: AspectCopy = {
       a: 'Often. Between grandparents and grandchildren, or parents and grown children, it can show as a late blooming bond of stories and wisdom. The Saturn person shares memories, and the Mercury person records or passes them on. Many families treasure the projects that come from this contact, like written histories or recorded interviews.',
     },
     {
-      q: 'We see both sides of this contact. Is that normal?',
-      a: 'Yes. The same aspect carries the developed traits and the undeveloped ones. Most pairs show some of each, often in the same week: a deep talk one evening, a misreading the next. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why does our bond feel wise one day and awkward the next?',
+      a: 'Because one aspect holds both sets of traits. Most pairs show some of each, often within a single week: a long, rich talk on Sunday, a clumsy misreading by Wednesday. Which side leads depends on age, stress, the people around you and the effort you both make. With a slow contact like this one, the developed side usually grows over years. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How does it show at work or with money?',

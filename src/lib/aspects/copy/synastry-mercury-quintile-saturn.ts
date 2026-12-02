@@ -135,8 +135,8 @@ export const SYNASTRY_MERCURY_QUINTILE_SATURN: AspectCopy = {
       a: 'Yes. Between parents and children, or grandparents and grandchildren, it often shows up as a skill passed down, like baking bread or writing letters. The Saturn person often teaches the method, and the Mercury person adds a fresh twist. The bond grows through the shared work and often lasts a lifetime.',
     },
     {
-      q: 'We see both sides of this talent. Is that normal?',
-      a: 'Yes. The same aspect carries the developed traits and the undeveloped ones. Most pairs show some of each, often in the same week: a great creative session on Monday, a harsh edit by Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Some days we create beautifully and some days we only criticize. Is that normal?',
+      a: 'Yes. This talent carries both faces, and most pairs show some of each in the same week, a lovely evening of writing on Tuesday and a sharp, petty edit on Friday. Stress, age, the people around you and the effort you put into kind feedback all tip the balance. A finished project usually pulls you toward the developed side. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does the talent grow over time?',

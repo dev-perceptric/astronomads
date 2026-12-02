@@ -152,11 +152,11 @@ export const SYNASTRY_MERCURY_CONJUNCT_SATURN: AspectCopy = {
     },
     {
       q: 'We show both sides of this. Is that normal?',
-      a: 'Completely. The same aspect carries the developed traits and the undeveloped ones, and most pairs show some of each, often in the same week. A calm month brings out the patient teacher. A stressful month can bring out the critic. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Completely. One conjunction carries the patient teacher and the harsh critic at once, and most pairs meet both, often in the same week. A calm month brings out the teacher. A month of deadlines and sick kids can bring out the critic. The balance shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does this contact get easier with time?',
-      a: 'Usually it does. Saturn ties tend to improve as both people grow older and more sure of themselves. The Mercury person finds their own voice, and the Saturn person relaxes. Many long couples and old friends with this tie say the early years felt like school and the later years feel like a partnership between two people who know each other well.',
+      a: 'Usually it does. Saturn ties tend to improve as both people grow older and more sure of themselves. The Mercury person finds their own voice, and the Saturn person relaxes their grip on being right. A pair who began as boss and assistant may, twenty years on, run a shop together as equals. The respect stays, and the grading fades.',
     },
     {
       q: 'Do we need birth times to see this aspect?',
