@@ -72,15 +72,15 @@ export const MARS_SEXTILE_MIDHEAVEN: AspectCopy = {
       'You may also scatter your effort. Side projects and a course you keep meaning to finish can drain energy that could lift your main path. Pick one opening and stay with it until it pays. A finished small project beats five brilliant ones sitting half built in a folder, and it gives a boss something real to point at.',
     ],
     money: [
-      'With money, the strain is a flat line. Your pay stays the same year after year because you never asked for a raise or chased the bigger client. Steady can be good. Stuck costs more than it looks, since prices keep rising while your income stands still. The gap grows a little each year until it hurts.',
+      'Money tells the story as a flat line. Your pay stays the same year after year because you never asked for a raise or chased the bigger client. Steady can be good. Stuck costs more than it looks, since prices keep rising while your income stands still. The gap grows a little each year until it hurts.',
       'Set a yearly money date with yourself. Look at your rate, your role and what others in your field earn. Write down one ask you will make in the next month, and then make it. People with this sextile are often surprised by how easily the answer comes back yes.',
     ],
     feelings: [
-      'Inside, the strain can feel like a low hum of boredom. You know you could do more. You can even picture it. Still, Sunday nights bring a soft dread about another week of the same. That feeling is a message from Mars, and the message is simple: give me a real job to do.',
+      'The inner weather here is a low hum of boredom. You know you could do more. You can even picture it. Still, Sunday nights bring a soft dread about another week of the same. That feeling is a message from Mars, and the message is simple: give me a real job to do.',
       'There can also be guilt about wanting more when things are fine. You may tell yourself to be grateful and leave it there. Gratitude and ambition can share a home, though. Wanting a bigger role says nothing bad about the one you have. It says your drive has grown and needs more room.',
     ],
     actions: [
-      'In action, the strain looks like busy work. You clean the inbox, rename files and answer every small message, yet the big task waits. The energy is there. It just flows to the easy jobs. By Friday you feel tired and oddly behind, with little to show for a full week.',
+      'Busy work is how this strain shows up day to day. You clean the inbox, rename files and answer every small message, yet the big task waits. The energy is there. It just flows to the easy jobs. By Friday you feel tired and oddly behind, with little to show for a full week.',
       'Try one brave task first thing each morning. Send the pitch or ask the hard question before the inbox opens. Fifteen minutes is enough. Over a month, those small acts of nerve add up, and the career that felt parked starts to roll again. Track them on a sticky note so you can see the streak grow.',
     ],
   },

@@ -47,7 +47,7 @@ export const NEPTUNE_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       "You may also feel a deep peace with the pace of your life. While others rush, you sense that your timing follows its own clock. That patience lets you enjoy each stage. The late bloom, when it comes, feels earned and steady, free of the burnout that early success sometimes brings.",
     ],
     actions: [
-      "The bi-quintile asks for slow, faithful steps. You might keep a sketchbook for thirty years, filling it with bus stops and sleeping cats, long before you show anyone. That habit is the real work. When you finally share, the pages show a mastery that only time could build.",
+      "The bi-quintile asks for slow, faithful steps. You might keep a sketchbook for thirty years, filling it with bus stops and sleeping cats, long before you show anyone. That habit is the real work. When you finally share, the pages show a mastery that only time could build. Friends turn them slowly and fall silent.",
       "You also act well as a guide for others who bloom late. Once your own gift appears, you may encourage friends who feel their chance has passed. A truck driver who starts recording bedtime stories online in his fifties might inspire a whole crowd of listeners to try their own late dreams. Your example becomes part of your gift.",
     ],
   },

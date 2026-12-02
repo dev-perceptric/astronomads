@@ -30,7 +30,7 @@ export const NEPTUNE_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'Money tied to home and family, kept clear with simple written agreements.',
     },
     love: [
-      "You long for a partner who can share a sanctuary. The right person understands that home is sacred to you. They enjoy slow Sundays and the kind of long silence that feels full. With them, the outside world fades for a while, and you both return to it stronger.",
+      "You long for a partner who can share a sanctuary. The right person understands that home is sacred to you. They enjoy slow Sundays and the kind of long silence that feels full. With them, the outside world fades for a while, and you both return to it stronger. Even a shared pot of soup on a rainy night can feel like a small holiday.",
       "You bring deep tenderness to family life. A partner and children may feel held by you in a way that is hard to describe. You keep old photos in careful albums and make holidays feel magical. Many people with this aspect become the heart of their family, the one everyone calls when they need comfort at two in the morning.",
       "Because oppositions often show up through other people, a partner may carry some of Neptune's colors. You might fall for a musician or someone with a strong faith, and the home you build together takes on an artistic or spiritual feel. Their dreams and yours mix, and the house becomes a place where both of you can grow.",
     ],
@@ -80,7 +80,7 @@ export const NEPTUNE_OPPOSITE_MIDHEAVEN: AspectCopy = {
       "You may also retreat too far into your inner world. Long days alone with the curtains drawn can feel safe and slowly cut you off. Notice when retreat stops refreshing you and starts hiding you. A short walk outside or a call to a friend can pull you back toward the light.",
     ],
     actions: [
-      "Strain may look like waiting for home to feel perfect before you step out. The apartment needs one more change, and the career move waits another year. A foundation matters, yet no foundation is ever finished. Pick a date to act, even if the kitchen still needs paint.",
+      "Strain may look like waiting for home to feel perfect before you step out. The apartment needs one more change, and the career move waits another year. A foundation matters, yet no foundation is ever finished. Pick a date to act, even if the kitchen still needs paint. The walls can wait a month.",
       "You may also avoid public roles that would expose you. Staying behind the scenes feels safer, especially if your family taught you to keep things private. Yet your gifts need some light. Try small steps into view, like sharing work with a local group or speaking at a small meeting, and notice how kind the world can be.",
     ],
   },

@@ -20,7 +20,7 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
   quote: 'With Mars opposite the Midheaven, the fire is lit in the basement, and the whole house feels its heat.',
   best: {
     overview: [
-      'At its best, Mars opposite Midheaven gives you a powerful engine below the surface. Others may only see the calm person at work. They miss the grit you built at home, in the hours nobody watches. When your career finally needs that grit, it is there in full, and people are often surprised by how much fight you have.',
+      'The best of Mars opposite Midheaven is a powerful engine below the surface. Others may only see the calm person at work. They miss the grit you built at home, in the hours nobody watches. When your career finally needs that grit, it is there in full, and people are often surprised by how much fight you have.',
       'You are fiercely loyal to your roots. Family, home and the people who knew you first matter deeply, and you will defend them hard. You might drive across the state to help a sibling move, or spend a summer rebuilding a parent\'s porch. That loyalty grounds your ambition. You work for a reason, and the reason usually has a name.',
       'This aspect also gives a gift for building from the ground up. Many people with it start businesses at the kitchen table or in the garage. A furniture maker might sand chairs in a cramped basement for years before opening a showroom. The base comes first. Once it is solid, the public part of the career rises on top of it.',
     ],
@@ -48,7 +48,7 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'In action, you prefer to prepare in private. You practice the speech in the living room until it is perfect. You train in the garage before entering the race. Then, when you step out, you are ready. People see the result and assume it was easy. Only you know about the hundred evenings that came before.',
-      'You also have great energy for work around the house. Many people with this aspect love building, gardening, cooking big meals or moving furniture around. Physical work at home clears your head. An afternoon spent splitting firewood can solve a problem that a week of meetings left untouched. The answer often arrives with the last log on the pile.',
+      'You also have great energy for work around the house. Building, gardening and cooking big meals all appeal to many people with this aspect, and so does moving furniture around. Physical work at home clears your head. An afternoon spent splitting firewood can solve a problem that a week of meetings left untouched. The answer often arrives with the last log on the pile.',
     ],
   },
   strained: {
@@ -63,7 +63,7 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'Money drained by home repairs, moves or family conflicts.',
     },
     love: [
-      'In love, the strain can be fights that feel bigger than the topic. An argument about dishes turns into a fight about respect, and the heat feels familiar. Often it is old heat, carried from a childhood home where anger ran loud. Your partner gets the echo of a battle that began long before they met you.',
+      'Some fights feel bigger than their topic, and with this aspect that is a clue. An argument about dishes turns into a fight about respect, and the heat feels familiar. Often it is old heat, carried from a childhood home where anger ran loud. Your partner gets the echo of a battle that began long before they met you.',
       'You may also become controlling about the home. Where the couch goes and who sets the house rules can turn into power struggles. Home matters so much to you that small changes feel like threats. Your partner may start to feel like a guest in a house you run, tiptoeing around rules they never agreed to.',
       'The way back begins with naming the old story. Tell your partner what home felt like growing up. Notice when a fight feels older than the issue in front of you. Then decide the house rules together, out loud. When home becomes a shared project, the heat turns back into warmth.',
     ],
@@ -72,20 +72,20 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
       'Another trap is hiding your ambition. You may tell yourself you prefer to stay home or behind the scenes, while part of you wants to step out. The drive goes underground and comes back as restlessness. Try one public step, like applying for the role or showing your work at a local fair, and notice how alive it makes you feel.',
     ],
     money: [
-      'With money, the strain can show up as a home that eats your income. Constant repairs or frequent moves drain the account. You may also lend family members money you never see again, or fight over an inheritance. Home and family can become a hole that money pours into without a sound.',
+      'A home that eats your income is a common money strain here. Constant repairs or frequent moves drain the account. You may also lend family members money you never see again, or fight over an inheritance. Home and family can become a hole that money pours into without a sound.',
       'Set limits with love. Make a budget for the house and keep to it. Put family loans in writing, even with people you trust. When a family money fight starts, take a breath and wait a day before you answer. Clear rules protect the relationship and the bank account at once.',
     ],
     feelings: [
-      'Inside, the strain can feel like anger with no clear source. You may wake up irritated for no reason, or feel a hot flash of rage at a small family comment. Often this anger is very old. It may belong to a younger you who had no power to fight back, and it is still waiting to be heard.',
+      'Deep down, you may carry anger that seems to come from nowhere. You may wake up irritated for no reason, or feel a hot flash of rage at a small family comment. Often this anger is very old. It may belong to a younger you who had no power to fight back, and it is still waiting to be heard.',
       'There can also be a deep restlessness at home. Even in a lovely house, you may feel unsettled, as if something needs fixing or moving. That restlessness is Mars wanting a job. Give it one. A garden bed to dig or a hard talk that is long overdue can settle the inner noise faster than you expect.',
     ],
     actions: [
-      'In action, the strain can look like energy spent in circles. You start home projects and leave them half done. The garage fills with tools for jobs you meant to finish. Meanwhile, the work goal you care about waits. It is as if the drive keeps circling the house instead of heading out the door.',
+      'Energy spent in circles is the outward sign. You start home projects and leave them half done. The garage fills with tools for jobs you meant to finish. Meanwhile, the work goal you care about waits. It is as if the drive keeps circling the house instead of heading out the door.',
       'Pick one home project and one career project each season, and finish both. Give each a deadline. When the home project tempts you away from work, ask which one moves your life forward right now. Balance is hard with this aspect. It gets easier with clear choices made ahead of time.',
     ],
   },
   growth: [
-    'The lesson of Mars opposite Midheaven is to claim your fire. The drive you see in pushy bosses and fierce parents lives in you too. Once you own it, you can use it on purpose. Ask yourself what you would do in your career if you fully trusted your own strength. Then take one step toward that this month.',
+    'Claim your fire. That is the first step for anyone with Mars opposite the Midheaven. The drive you see in pushy bosses and fierce parents lives in you too. Once you own it, you can use it on purpose. Ask yourself what you would do in your career if you fully trusted your own strength. Then take one step toward that this month.',
     'Make peace with your roots. Old family anger can heal, though it takes time. A counselor can help, and so can one honest talk with a parent or sibling. Each step turns old heat into warmth that fuels you instead of burning you, and the fights at home start to cool.',
     'Build a strong base, then step out. Your home is your training ground, so set it up to serve your goals, with a tidy workspace and a calm routine. When the base is secure, you can turn outward with confidence. Many people with this aspect find their public career takes off once home finally feels settled.',
     'Let others help at home. You may feel you have to carry the household alone and defend it single handed. Share the load with a partner, a sibling or paid help. Freeing even a few hours a week gives your career room to grow, and it lets the people you love show their love back.',

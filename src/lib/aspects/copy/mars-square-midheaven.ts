@@ -76,11 +76,11 @@ export const MARS_SQUARE_MIDHEAVEN: AspectCopy = {
       'Build a buffer so anger never has to make your money choices. Save enough to cover three months before you change jobs. Line up the next role before you leave the current one. With a cushion in place, you can still walk away from a bad boss, only now on your own schedule.',
     ],
     feelings: [
-      'Inside, the strain can feel like constant pressure. You may carry tension in your shoulders or jaw and wake up already planning a defense. Some people with this square feel they have to prove themselves over and over, as if one mistake would undo every win. That pressure is tiring, and it can wear on sleep.',
+      'Pressure that never lets up is the inner cost. You may carry tension in your shoulders or jaw and wake up already planning a defense. Some people with this square feel they have to prove themselves over and over, as if one mistake would undo every win. That pressure is tiring, and it can wear on sleep.',
       'Under the anger there is often an old hurt. Maybe a parent was hard to please, or a teacher said you would never amount to much. Part of you is still arguing with that voice. Naming it helps. When you know who you are really fighting, today\'s boss shrinks back to normal size.',
     ],
     actions: [
-      'In action, the strain looks like rash moves. You quit on a Friday afternoon, or send a sharp email to the whole team. In each case the heat made the choice, and the cool head had to clean up after. Rash moves feel like strength for an hour and like a mess for a month.',
+      'Rash moves are the outward sign. You quit on a Friday afternoon, or send a sharp email to the whole team. In each case the heat made the choice, and the cool head had to clean up after. Rash moves feel like strength for an hour and like a mess for a month.',
       'Give yourself a cooling rule. Any big work decision waits twenty four hours. Any angry message waits until after a walk. These rules feel slow at first. They save you from the costly kind of fast, and they let your real strength, which is persistence, do its job. Write the rules on a card by your desk.',
     ],
   },

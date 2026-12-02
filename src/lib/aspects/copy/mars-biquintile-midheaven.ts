@@ -20,7 +20,7 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   quote: 'With Mars bi-quintile the Midheaven, every detour adds an edge to the blade you will carry later.',
   best: {
     overview: [
-      'At its best, Mars bi-quintile Midheaven gives you a sharp sense of strategy that grows over the years. Like a knife on a whetstone, your skill gets keener with every pass. Early jobs may feel scattered. Later, you see that each one taught you something you now use every day. The career looks planned only in hindsight.',
+      'Like a knife on a whetstone, the skill this aspect gives gets keener with every pass. At its best, Mars bi-quintile Midheaven brings a sharp sense of strategy that grows over the years. Early jobs may feel scattered. Later, you see that each one taught you something you now use every day. The career looks planned only in hindsight.',
       'You develop a feel for the angle of a situation. Where others push straight ahead, you spot a side approach. A union rep with this aspect might win a contract by finding the one clause both sides care about. A coach might beat a stronger team by changing the pace at halftime. Your force lands where it counts.',
       'Many people with this aspect bloom late at work. They may change fields once or twice, or take years to find the right role. When they find it, they move with a calm skill that younger coworkers admire. A former paramedic might become head of training at fifty and redesign how a whole region runs its drills.',
     ],
@@ -43,7 +43,7 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'You also tend to make smart money moves once you have learned from your mistakes. An early loss teaches you more than a lucky win. You may become careful in a clever way, investing in your own skills and in ventures you understand deeply. That patience pays, often more than the bold bets your friends made at twenty five.',
     ],
     feelings: [
-      'Inside, this aspect often feels like growing into yourself. Each decade, you feel a little more sure of how to use your strength. Old frustrations start to make sense. That slow clarity brings deep peace. Many people with a bi-quintile say their fifties feel better than their twenties ever did.',
+      'The inner story of this aspect is one of growing into yourself. Each decade, you feel a little more sure of how to use your strength. Old frustrations start to make sense. That slow clarity brings deep peace. Many people with a bi-quintile say their fifties feel better than their twenties ever did.',
       'There is also a calm pleasure in knowing your craft from the inside out. You know why a method works, because you tried the ones that failed. That knowledge feels solid, like an old tool worn smooth in the exact shape of your hand. Nobody can take it from you.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mars bi-quintile Midheaven can feel like being out of step in early life. Friends land good jobs while you drift between odd roles. Your talent is there, though it has yet to find its shape. You may feel behind, or wonder if you missed your chance. That worry is common with this aspect, and it usually fades with time.',
+      'The hard side of this bi-quintile often shows first, as a feeling of being out of step in early life. Friends land good jobs while you drift between odd roles. Your talent is there, though it has yet to find its shape. You may feel behind, or wonder if you missed your chance. That worry is common with this aspect, and it usually fades with time.',
       'Your methods can also be misread. Because you act at odd angles, others may see your choices as strange or careless. A boss might question why you spend time on a side task, then later see that it saved the project. Until the results show, you may feel unseen, and explaining your reasons ahead of time can feel like pushing a boulder uphill.',
       'Some people with this aspect grow bitter about slow recognition. They watch others get credit for simpler work, and anger builds. Left unused, that anger turns sour. The way through is to keep sharpening the skill and to trust that the bi-quintile pays late, sometimes very late. The people who keep going are the ones who collect.',
     ],
@@ -63,16 +63,16 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Lean early years, and impatience that leads to costly shortcuts.',
     },
     love: [
-      'In love, the strain can be career frustration landing at home. During the years when work feels stuck, you may be short tempered or withdrawn. A partner who asks how the job search is going might get a sharp answer. They mean well. You feel judged by the very question.',
+      'Career frustration often lands at home during the lean years. During the years when work feels stuck, you may be short tempered or withdrawn. A partner who asks how the job search is going might get a sharp answer. They mean well. You feel judged by the very question.',
       'You may also compare yourself to a partner who seems further along. If they earn more or have a clear path, you might feel small or competitive. That feeling can leak into small fights about money or chores. The real issue is your own impatience with a slow bloom, and your partner has little to do with it.',
-      'The way back is to share the long view. Tell your partner what you are building, even if it looks messy now. Let them see the plan behind the zigzag. Celebrate small steps together. A partner who understands the shape of your path becomes your best ally through the lean years.',
+      'Sharing the long view helps. Tell your partner what you are building, even if it looks messy now. Let them see the plan behind the zigzag. Celebrate small steps together. A partner who understands the shape of your path becomes your best ally through the lean years.',
     ],
     career: [
       'At work, the strain can look like a string of jobs that each fit only halfway. You may get restless every year or two. Each move feels like starting over. In truth, you are collecting skills, though that is hard to see from inside. Keep a record of what each job taught you. The pattern shows up on paper.',
       'Impatience is the other trap. You may try to force a breakthrough early, pushing for a promotion before your skills have caught up. The push fails and stings. Bi-quintile gifts ripen like pears on a tree. Picking early gives you a hard, sour fruit. Waiting gives you something sweet, and worth far more at market.',
     ],
     money: [
-      'With money, the strain can be lean early years that tempt you toward shortcuts. You might chase a get rich quick scheme or take a risky loan to speed things up. These moves rarely work for this aspect. The real wealth comes from slow skill, and shortcuts often set you back by years.',
+      'The money side of this strain is a run of lean early years that tempt you toward shortcuts. You might chase a get rich quick scheme or take a risky loan to speed things up. These moves rarely work for this aspect. The real wealth comes from slow skill, and shortcuts often set you back by years.',
       'Protect your future self. Build small savings even in the lean years, and spend on training that will pay later. Keep your costs low while the skill grows. When your income finally rises, you will be glad you never sold off your future for a fast fix. The lean years then become the base of a strong second half.',
     ],
     feelings: [
@@ -80,12 +80,12 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'There can also be a habit of hiding your hard won skill. After years of being overlooked, you may stop showing what you know. Why bother if no one notices? That silence keeps the gift in the dark. Share it anyway, a little at a time, with people who are ready to hear it.',
     ],
     actions: [
-      'In action, the strain looks like force used at odd angles. You push hard on things that matter little and hold back on things that matter a lot. You might spend a week perfecting a side project while the main deadline slips. The energy is real. Its aim drifts, and the work that would move your career sits waiting on the desk.',
+      'Force used at odd angles marks this strain in daily life. You push hard on things that matter little and hold back on things that matter a lot. You might spend a week perfecting a side project while the main deadline slips. The energy is real. Its aim drifts, and the work that would move your career sits waiting on the desk.',
       'Before each big push, ask what you are really trying to achieve. Then aim your effort straight at that. Over time, this habit turns odd angles into clever ones. You start to see the side route that works, and you skip the one that only burns energy. Colleagues start to call it a gift for finding the clever route.',
     ],
   },
   growth: [
-    'The lesson of Mars bi-quintile Midheaven is to trust the long arc. Your gift grows slowly, like a bonsai pruned over decades. Each cut and each wait shapes something rare. When you feel behind, look at how far you have come in ten years, and ignore how far someone else came in one.',
+    'Trust the long arc. That is the lesson of Mars bi-quintile Midheaven. Your gift grows slowly, like a bonsai pruned over decades. Each cut and each wait shapes something rare. When you feel behind, look at how far you have come in ten years, and ignore how far someone else came in one.',
     'Write down your lessons. After each job, setback or success, note what it taught you about using your drive. Over the years, that notebook becomes a manual for your own style. Many people with this aspect end up teaching from it, and the pages they wrote at thirty become the lessons they give at sixty.',
     'Mentor early, even before you feel like an expert. Teaching what you know sharpens your grasp of it and shows you where your strengths lie. A young worker you help today may open a door for you years from now. The bi-quintile often pays back through the people you lift.',
     'Be patient with your own anger. It carries real news about where you want to go. Instead of swallowing it or spraying it, use it to choose your next move. Asked the right questions, your frustration can point straight to the career you were built for. Many late bloomers trace their best move back to one angry week.',

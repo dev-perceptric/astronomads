@@ -7,7 +7,7 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Your energy and your career run in the same direction, so hard work feels natural and progress comes with a tailwind.',
   intro:
-    'Mars trine Midheaven joins the planet of drive to the top of your chart by a smooth 120 degree angle. Mars is the part of you that pushes and acts. The Midheaven, or MC, is the career you build and the name you earn. In a trine, the two share an element and a rhythm. Effort feels good, and the work you choose tends to suit your energy. Many people with this aspect seem to have stamina to spare. The catch with any trine is ease itself. This one also depends on an exact birth time.',
+    'Mars trine Midheaven joins the planet of drive to the top of your chart by a smooth 120 degree angle. Mars carries your push and your will to act. The Midheaven, or MC, is the career you build and the name you earn. In a trine, the two share an element and a rhythm. Effort feels good, and the work you choose tends to suit your energy. Many people with this aspect seem to have stamina to spare. The catch with any trine is ease itself. This one also depends on an exact birth time.',
   keywords: {
     best: ['stamina for the work', 'effort that feels natural', 'a steady rise', 'confidence without bluster', 'a strong work rhythm', 'trusted to deliver', 'healthy competition', 'skill in the hands'],
     strained: ['coasting on stamina', 'ambition left idle', 'too comfortable to stretch', 'overwork that feels easy', 'skipping the push for promotion', 'talent taken for granted', 'a body worn by routine', 'drifting past chances'],
@@ -43,7 +43,7 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
       'You also earn well when you use your hands or your body. Many people with this trine find their best income in skilled work that others find tiring. An electrician who loves the job might take every weekend call and grow a business from the referrals. Money comes from work you enjoy, so it rarely feels like a grind.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a steady glow of confidence. You trust your own energy. When a hard task appears, your first thought is "I can do that," and you are usually right. That trust gives you calm in busy seasons. You know your engine will start, even on a cold Monday morning.',
+      'Deep inside sits a steady glow of confidence. You trust your own energy. When a hard task appears, your first thought is "I can do that," and you are usually right. That trust gives you calm in busy seasons. You know your engine will start, even on a cold Monday morning.',
       'There is also a healthy link between effort and mood. A good day\'s work leaves you content in a deep way. You may sleep well after a hard shift and wake ready for more. People with this trine often say work is where they feel most like themselves, relaxed and useful at the same time.',
     ],
     actions: [
@@ -72,20 +72,20 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
       'You may also take your gift for granted. Because hard work comes easily, you might assume everyone works this way and get impatient with slower people. That can make you a tough manager. Try teaching what comes naturally to you. Putting it into words helps others, and it helps you see your own strength clearly.',
     ],
     money: [
-      'With money, the strain is a ceiling you never test. Your pay is fair and you feel fine about it, so you stop asking. Meanwhile, others in your field with less stamina earn more because they negotiate. Over twenty years, that gap can grow into the price of a house deposit.',
+      'Your pay may sit under a ceiling you never test. Your pay is fair and you feel fine about it, so you stop asking. Meanwhile, others in your field with less stamina earn more because they negotiate. Over twenty years, that gap can grow into the price of a house deposit.',
       'Make one money move each year. Research what your role pays elsewhere. Then ask for a raise or apply for the next level up. With a trine, the ask often goes smoothly, and the answer is often yes. The hard part is remembering to make the ask at all, so set a reminder for the same week every year.',
     ],
     feelings: [
-      'Inside, the strain can feel like being stuck in a good place. Work is fine and your energy is fine. Yet some part of you wonders what you could have done with a bigger challenge. That wondering can grow into regret if you leave it alone too long. Pay attention when it shows up, often on a birthday.',
+      'Feeling stuck in a good place is the odd inner mark of this strain. Work is fine and your energy is fine. Yet some part of you wonders what you could have done with a bigger challenge. That wondering can grow into regret if you leave it alone too long. Pay attention when it shows up, often on a birthday.',
       'There can also be a habit of treating work as the main source of calm. When life at home gets hard, you may throw yourself into your job because it always feels good. That works for a while. Feelings you skip at home tend to come back stronger, so give them a little time too.',
     ],
     actions: [
-      'In action, the strain looks like the same routine on autopilot. You do the job well, the same way, every day. New tools may pass you by because the old way works. Comfort can slowly turn into a rut, and ruts get deeper with each passing year. One day the job you mastered starts to change without you.',
+      'Day to day, the strain shows as the same routine on autopilot. You do the job well, the same way, every day. New tools may pass you by because the old way works. Comfort can slowly turn into a rut, and ruts get deeper with each passing year. One day the job you mastered starts to change without you.',
       'Shake up your routine on purpose. Take a course that scares you a little. Volunteer for the project nobody understands yet, or train for a race longer than any you have run. Your trine will help you meet the new challenge. It only needs you to pick one and sign up before the doubt sets in.',
     ],
   },
   growth: [
-    'The main lesson of Mars trine Midheaven is to aim your easy energy at a hard goal. Write down where you want to be in five years, then pick one big step toward it. Put the step on the calendar with a date. The trine will carry you a long way once it knows the direction.',
+    'Aim your easy energy at a hard goal. That is the main lesson of Mars trine Midheaven. Write down where you want to be in five years, then pick one big step toward it. Put the step on the calendar with a date. The trine will carry you a long way once it knows the direction.',
     'Ask for what your work is worth. Each year, look at your role, your pay and your title, and ask for one change. Your track record will speak for you, and your calm way of asking will help. People with this aspect often gain more from one confident request than from years of silent effort.',
     'Look after the engine. Rest, stretch and see a doctor when your body starts to complain. A trine can make you feel strong long after you should have slowed down. Treat your health as part of your career, because for you it truly is, and a sore back can end a working life early.',
     'Pass the gift on. Mentor someone who struggles to get moving. Coach a youth team or train a new hire. Teaching what comes easily to you turns a private talent into a public good, and it often opens the next door in your own career. Many people with this trine find their best years begin when they start to teach.',

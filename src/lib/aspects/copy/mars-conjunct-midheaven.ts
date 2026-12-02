@@ -76,7 +76,7 @@ export const MARS_CONJUNCT_MIDHEAVEN: AspectCopy = {
       'A few rules help. Keep six months of costs in a separate account you agree to leave alone. Before a big career gamble, sleep on it for three nights and talk it over with someone calm. Treat money like stamina. Spend it on the race you actually want to run, and keep enough in reserve to finish.',
     ],
     feelings: [
-      'Inside, the strain can feel like anger with no clear owner. A slow coworker or a red light can set you off when the real issue is a stalled career. When work goes badly, your whole sense of worth can drop with it. A bad review might feel like a verdict on your entire life.',
+      'Anger with no clear owner is the inner side of this strain. A slow coworker or a red light can set you off when the real issue is a stalled career. When work goes badly, your whole sense of worth can drop with it. A bad review might feel like a verdict on your entire life.',
       'There can be a fear of being ordinary under all that push. If you stop, will anyone still see you? That fear keeps the motor running long after the tank is empty. It helps to build a sense of self outside of rank, like a friend who knew you before the title, or a hobby you are bad at and love anyway.',
     ],
     actions: [
