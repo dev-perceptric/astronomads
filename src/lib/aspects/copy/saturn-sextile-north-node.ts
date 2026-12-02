@@ -47,7 +47,7 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
       'There is also a calm about time. You may feel less rushed than your friends, trusting that good things arrive in their season. That patience has warmth in it. It lets you enjoy the middle of a project, the long stretch where most people get bored, and that is where your best work happens.',
     ],
     actions: [
-      'In action, you prepare and then move. You read the manual, ask one expert, and then try. Someone with this sextile might spend a winter with sailing books and a spring taking lessons, then buy a small used boat by July. Each step is clear, and each one opens the next.',
+      'In action, you prepare and then move. You read the manual and ask one expert before you try. Someone with this sextile might spend a winter with sailing books and a spring taking lessons, then buy a small used boat by July. Each step is clear, and each one opens the next.',
       'You are also good at showing up. Regular attendance sounds dull until you see what it builds. Being at every school board meeting for two years can lead to a seat at the table. With this sextile, simply returning week after week, rain or shine, turns into a path forward that others can see.',
     ],
   },

@@ -68,7 +68,7 @@ export const SATURN_TRINE_NORTH_NODE: AspectCopy = {
       'Some people with this trine take on a parent role in love, always the steady one. A partner may lean on you without giving back. Ask for what you need. The North Node path includes letting others care for you, which can feel strange at first and then deeply good.',
     ],
     career: [
-      'At work, the strain often looks like staying too long in a safe job. You know the work by heart, the pay is fine, and the stress is low. Meanwhile, a part of you knows you could do more. Comfort can keep you parked while the road keeps going without you.',
+      'At work, the strain often looks like staying too long in a safe job. You know the work by heart, and the pay is fine. Meanwhile, a part of you knows you could do more. Comfort can keep you parked while the road keeps going without you, and five years can pass in what feels like one.',
       'You may also assume promotions will come on their own, since they always have. Then one year they stop. Trines need effort too, especially in the middle of a career. Ask for the bigger project or the new training. Your natural discipline will carry you once you choose to move.',
     ],
     money: [

@@ -7,14 +7,14 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Your taste and your career move in the same direction: work you enjoy tends to find you, and people like what you put out.',
   intro:
-    'Venus trine Midheaven links the planet of love and beauty with the top of your chart through a wide, easy angle. The Midheaven shows your career and public image. Venus brings charm and a feel for what people enjoy. In a trine, the two work in harmony with very little effort from you. Bosses tend to like you. Your reputation stays warm through good years and lean ones. The only real danger is treating such an easy gift as nothing special.',
+    'Venus trine Midheaven is an easy line of 120 degrees between the planet of beauty and the highest point of your chart. The Midheaven shows your career and public image. Venus brings charm and a feel for what people enjoy. In a trine, the two work in harmony with very little effort from you. Bosses tend to like you. Your reputation stays warm through good years and lean ones. The only real danger is treating such an easy gift as nothing special.',
   keywords: {
     best: ['natural goodwill', 'work that feels right', 'a graceful reputation', 'taste that pays', 'kind bosses', 'easy teamwork', 'artistic flow', 'love and work in balance'],
     strained: ['coasting on charm', 'staying too long', 'underpricing your gift', 'fear of rocking the boat', 'talent left unpushed', 'comfort over growth', 'taken for granted', 'dodging competition'],
   },
   description: [
-    'Venus is the planet of what you love. It shows your sense of beauty, your social grace and how you handle money and pleasure. Venus rules Taurus and Libra, and it is exalted in Pisces. Where Venus sits, people tend to soften and enjoy themselves. It is the part of you that draws others in simply by being pleasant to be around.',
-    'The Midheaven is the highest point of your chart, the zodiac degree at the top of the sky when you were born. It marks your career, your standing and the work you are known for. A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. Trines usually link two signs of the same element, so the points share a style. With this trine, Venus often sits around your 2nd or 6th house, the zones of earning and daily work.',
+    'Venus is the planet of what you love. It shows your sense of beauty and how you handle money and pleasure. Its home signs are Taurus and Libra, and it reaches its peak in Pisces. Where Venus sits, people tend to soften and enjoy themselves. It is what draws others in, simply because you are pleasant company.',
+    'The Midheaven is the highest point of your chart, the place where the zodiac crossed the meridian, the line over the top of your local sky, as you were born. It marks your standing and the work you are known for. A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. Trines usually link two signs of the same element, so the points share a style. With this trine, Venus often sits around your 2nd or 6th house, the zones of earning and daily work.',
     'Put Venus in a trine to the Midheaven and your love of beauty slides straight into your public life. Picture a small shop on a sunny corner with the door propped open in spring. People wander in without a sign telling them to. With this trine, chances drift toward you in the same way, because what you enjoy and what the world wants from you line up. You still have to run the shop. The foot traffic, though, comes easily.',
   ],
   quote: 'With Venus trine Midheaven, the work you love and the name you earn grow from the same soil.',
@@ -31,8 +31,8 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       'In love, this trine tends to bring partners who get along with your work world. Your boss likes your partner at the holiday party. Your partner likes the friends you made at the studio. Love and career mix like ingredients in a good soup, each one adding flavor to the other without fighting for the spoon.',
-      'You also bring the same grace to romance that you bring to work. You are thoughtful, fair and easy to be around. Small kindnesses come naturally, like leaving a note in a lunch bag or remembering the name of a partner\'s favorite teacher. Love feels smooth with you, and partners tend to stay a long time.',
-      'A partner may also help your career with no strain at all, simply by being proud of you. They mention your work to friends and show up to your events. Some couples with this aspect run a business together, and it works because both sides trust each other. Love and money flow in the same channel.',
+      'You also bring the same grace to romance that you bring to work. You are thoughtful and easy to be around. Small kindnesses come naturally, like leaving a note in a lunch bag or remembering the name of a partner\'s favorite teacher. Love feels smooth with you, and partners tend to stay a long time.',
+      'A partner may also lift your career with no strain at all, simply by being proud of you. They mention your work to friends and show up to your events. Some couples with this aspect run a business together, and it works because both sides trust each other. Love and money flow in the same channel.',
     ],
     career: [
       'At work, Venus trine Midheaven fits fields where beauty or people skills are part of the product. Design, music, fashion, hair styling, hospitality, counseling, real estate and finance all use it. So do roles that face the public, such as front desk work or customer care. You make clients feel welcome, and they come back.',
@@ -48,13 +48,13 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'In action, you move toward goals with grace. You might plan a product launch as if it were a dinner party, with good music and a warm welcome for every guest. People remember how your events and projects felt. That feeling becomes part of your reputation, and it travels further than any ad.',
-      'You also handle tense moments with a light touch. When a client complains, you listen, smile and fix the problem without making anyone feel small. Coworkers come to you when a conversation needs smoothing. Your ease in those moments is a real skill, even when it feels like second nature to you.',
+      'You also handle tense moments with a light touch. When a client complains, you listen and fix the problem without making anyone feel small. Coworkers come to you when a conversation needs smoothing. Your ease in those moments is a real skill, even when it feels like second nature to you.',
     ],
   },
   strained: {
     overview: [
       'The weak spot of Venus trine Midheaven is ease itself. When work feels this pleasant, there is little push to grow. You may stay in a comfortable job for ten years, liked by everyone and stretched by nothing. The talent stays at the same level while others with rougher charts keep climbing past you.',
-      'Trines can also make you avoid friction at all costs. You may skip the tough talk, dodge the competitive bid or shy away from a role where people might dislike you. That keeps the peace. It also keeps you small. Some of your best work may be waiting on the far side of a little discomfort.',
+      'Trines can also make you avoid friction at all costs. You may skip the tough talk or shy away from a role where people might dislike you. That keeps the peace. It also keeps you small. Some of your best work may be waiting on the far side of a little discomfort.',
       'The gift is still there, ready. It simply needs a goal bigger than comfort. Think of a fine piano in a living room that only ever plays the same few songs. The instrument is lovely. It could do so much more if someone sat down each day and practiced something harder.',
     ],
     lines: {
@@ -68,7 +68,7 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
       'Some people with this aspect also choose partners for how well they fit the public picture. The match looks lovely at events and feels a little flat at home. Ask whether the person excites you when no one is watching. Love can be easy and still need a spark to keep it warm.',
     ],
     career: [
-      'At work, the main risk is coasting. People like you, so you can get by on charm and decent work. Then a new boss arrives who wants hard numbers and bold ideas, and suddenly the old ease runs out. Keep learning even when nobody asks you to. Take the class and try the scary project.',
+      'At work, coasting is the trap. People like you, so you can get by on charm and decent work. Then a new boss arrives who wants hard numbers and bold ideas, and suddenly the old ease runs out. Keep learning even when nobody asks you to. Take the class and try the scary project.',
       'You may also avoid competition. Applying for a top role where you might lose feels unpleasant, so you let someone else go for it. Remember that being liked and being chosen are different things. Put your name forward. Your track record of goodwill will help, and the push will stretch your talent in ways comfort never could.',
     ],
     money: [
@@ -76,7 +76,7 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
       'You may also spend on pleasant things without much thought, since money has usually come back. A nice lunch here and a new lamp there can eat a good salary over a year. A simple monthly plan keeps the comfort and builds a cushion for leaner times, which come to everyone sooner or later.',
     ],
     feelings: [
-      'Inside, the strain can feel like vague boredom. Work is fine, love is fine, and yet something seems to be missing. You might scroll job listings at night without ever applying. That itch is a message. It means your gift is ready for a bigger stage than the one you stand on now.',
+      'Some evenings the strain shows up as vague boredom. Work is fine, love is fine, and yet something seems to be missing. You might scroll job listings at night without ever applying. That itch is a message. It means your gift is ready for a bigger stage than the one you stand on now.',
       'Some people with this trine also feel guilty about how easy their career has been. They play down their success or assume others will resent them. Gratitude is a better answer than guilt. Thank the people who helped, then use your ease to lift someone else, perhaps by mentoring a new hire who is struggling.',
     ],
     actions: [
@@ -86,29 +86,29 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
   },
   growth: [
     'The task for Venus trine Midheaven is to treat ease as a starting point. Your gift for goodwill and good taste can take you very far, if you aim it at something bigger than comfort. Set one goal each year that makes you a little nervous, like pitching your work to a bigger client or entering a juried show.',
-    'Value what comes naturally. Charge a fair price for it and protect a few hours each week to practice it. A gift that feels easy to you looks like magic to someone else. Let it be worth something in your own eyes first. Clients tend to follow your lead on what your work is worth, so set the tone with calm confidence.',
+    'Value what comes naturally. Charge a fair price for it and set aside steady practice time for it. A gift that feels easy to you looks like magic to someone else. Let it be worth something in your own eyes first. Clients tend to follow your lead on what your work is worth, so set the tone with calm confidence.',
     'Share the flow. Use your warm reputation to open doors for people who have it harder. Recommend a shy colleague for the role you turned down. Hire the newcomer with talent and no contacts. A trine shared becomes a ripple, and your public name grows richer for every person you lift.',
   ],
   bySign: [
-    'In fire signs, the trine gives your public charm warmth and confidence. Venus and the Midheaven sit in Aries, Leo or Sagittarius, so your career glows with energy and a bit of showmanship. You may shine in performance, sport, coaching or any role where enthusiasm sells. A person with this placement might run a dance studio where every recital feels like a party. The risk is losing interest once the excitement fades. Give each project a second wind on purpose.',
-    'In earth signs, the trine turns taste into steady, practical success. Venus and the Midheaven sit in Taurus, Virgo or Capricorn, and your career grows like an orchard: slowly at first, then with a lot of fruit. Food, design, finance, craft and property suit you. A person with this placement might build a furniture business known for pieces that last three generations. The risk is getting so comfortable in a safe role that you never test a bigger one.',
-    'In air signs, the trine makes charm and talk your career tools. Venus and the Midheaven sit in Gemini, Libra or Aquarius, so ideas, writing and people link up with ease. Media, law, design, social causes and teaching fit well. A person with this placement might become the podcast host whose guests always seem to relax and share more than they planned. The risk is staying in your head. Turn the clever plan into real work on a real calendar.',
-    'In water signs, the trine gives your public life a soft, caring touch. Venus and the Midheaven sit in Cancer, Scorpio or Pisces, so people feel safe with you. Healing, the arts, family businesses and hospitality suit you. A person with this placement might run a small inn where guests leave notes thanking the host for making them feel at home. Venus in Pisces is exalted. The risk is soaking up other people\'s moods at work, so keep a little time each day that is just yours.',
+    'In fire signs, the trine gives your public charm warmth and confidence. Venus and the Midheaven sit in Aries, Leo or Sagittarius, so your career glows with energy and a bit of showmanship. You may shine in performance, sport, coaching or any role where enthusiasm sells. Picture a dance studio where every recital feels like a party, with you at the door greeting families. The risk is losing interest once the excitement fades. Give each project a second wind on purpose.',
+    'In earth signs, the trine turns taste into steady, practical success. Venus and the Midheaven sit in Taurus, Virgo or Capricorn, and your career grows like an orchard: slowly at first, then with a lot of fruit. Food, design, finance, craft and property suit you. Think of a furniture maker whose chairs last three generations and whose waiting list runs a year. The risk is getting so comfortable in a safe role that you never test a bigger one.',
+    'In air signs, the trine makes charm and talk your career tools. Venus and the Midheaven sit in Gemini, Libra or Aquarius, so ideas, writing and people link up with ease. Media, law, design, social causes and teaching fit well. You could be the podcast host whose guests always seem to relax and share more than they planned. The risk is staying in your head. Turn the clever plan into real work on a real calendar.',
+    'In water signs, the trine gives your public life a soft, caring touch. Venus and the Midheaven sit in Cancer, Scorpio or Pisces, so people feel safe with you. Healing, the arts, family businesses and hospitality suit you. An innkeeper with this trine might find thank you notes on the pillows from guests who felt at home. Venus in Pisces is exalted. The risk is soaking up other people\'s moods at work, so keep a little time each day that is just yours.',
   ],
   outOfSign:
-    'Sometimes Venus trines the Midheaven by degree from signs of two different elements. Picture the Midheaven at 29 degrees of Virgo and Venus at 1 degree of Aquarius. They sit 122 degrees apart, inside the orb, yet earth meets air. This out of sign trine is real and still brings flow, though it feels a little less smooth. Read it through both signs. Here it might mean a careful, useful Virgo career softened by friendly Aquarius charm, like a pharmacist who runs a free health talk for neighbors every month.',
+    'Now and then the trine forms by degree across an element line. Picture the Midheaven at 29 degrees of Virgo and Venus at 1 degree of Aquarius. They sit 122 degrees apart, inside the orb, yet earth meets air. The trine is real, and the flow is still there, only with a small hitch in it, like a song with one odd chord. Both signs speak. Here it might mean a careful, useful Virgo career softened by friendly Aquarius charm, like a pharmacist who runs a free health talk for neighbors every month.',
   faq: [
     {
       q: 'What does Venus trine Midheaven mean in a birth chart?',
-      a: 'It means Venus and the Midheaven sat about 120 degrees apart when you were born, within 6 degrees of exact. Your taste and charm flow easily into your career. People tend to like your work and your manner, and fields involving beauty, people or money often feel natural.',
+      a: 'It means Venus and the Midheaven stood about a third of the circle apart at your birth, near 120 degrees and within 6 degrees of exact. Your taste and charm flow easily into your career. People tend to like your work and your manner, and fields involving beauty or money often feel natural.',
     },
     {
       q: 'Do I need an exact birth time for Venus trine Midheaven?',
-      a: 'Yes. The Midheaven moves about a degree every four minutes, so a birth time off by half an hour can push it seven or eight degrees. That is enough to make this trine appear or vanish. Use a time from a birth certificate or hospital record. A rounded guess makes the aspect a theory to test.',
+      a: 'Yes. A birth time off by half an hour can push the Midheaven seven or eight degrees, since it moves about a degree every four minutes. That is enough to make this trine appear or vanish. Use a time from a birth certificate or hospital record. A rounded guess makes the aspect a theory to test.',
     },
     {
       q: 'Is Venus trine Midheaven good for career?',
-      a: 'Yes, it is one of the easiest aspects for a pleasant working life. Goodwill, good taste and a warm reputation come naturally. The main risk is coasting. People with this trine do best when they set goals that stretch them, so the gift keeps growing instead of resting.',
+      a: 'Yes, it is one of the easiest aspects for a pleasant working life. Goodwill and a warm reputation come naturally. The main risk is coasting. People with this trine do best when they set goals that stretch them, so the gift keeps growing instead of resting.',
     },
     {
       q: 'What careers suit Venus trine Midheaven?',
@@ -120,7 +120,7 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Can Venus trine Midheaven make you lazy at work?',
-      a: 'It can tempt you to coast, since work and goodwill come easily. Laziness is still a choice. Many people with this aspect use the ease to aim higher, knowing doors open for them. Set yearly goals, ask for fair pay and take one brave step each season.',
+      a: 'It can tempt you to coast, since work and goodwill come easily. Laziness is still a choice. Many people with this aspect use the ease to aim higher, knowing doors open for them. Set yearly goals and take one brave step each season.',
     },
   ],
 };

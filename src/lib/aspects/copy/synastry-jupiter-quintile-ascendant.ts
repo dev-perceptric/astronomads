@@ -66,35 +66,35 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
       conflict: 'Clever jabs that wound more than either intended.',
     },
     attraction: [
-      'In romance, strain can make the attraction feel performed. The Jupiter person loves the Ascendant person\'s style and wants them to keep shining. The Ascendant person starts to feel they must always look good and be charming. Desire becomes tied to presentation, and the real person underneath feels overlooked.',
+      'In romance, strain can make the attraction feel performed. The Jupiter person loves the Ascendant person\'s style and wants them to keep shining. The Ascendant person starts to feel they must always look good and be charming. Desire becomes tied to presentation, and the real person underneath, in old sweatpants on a Sunday, feels overlooked.',
       'There can also be competition. Both may want to be the one with the most flair in the room. In place of making art together, they try to outdo each other. The way back is to return to shared projects where the goal is the work itself, and where both names go on the finished piece.',
     ],
     friendship: [
-      'Between friends, the strain is often unfinished projects. The Jupiter friend dreams up grand creative plans, and the Ascendant friend loves the idea. Then neither follows through. The sketchbooks fill up and the studio stays empty. Over time the friendship can feel full of promise and short on results.',
+      'Between friends, the strain is often unfinished projects. The Jupiter friend dreams up grand creative plans, and the Ascendant friend loves the idea. Then neither follows through. The sketchbooks fill up and the studio stays empty. Over time the friendship can feel full of promise and short on results, and each new idea lands with a little less excitement.',
       'A friendship like this can also slip into showing off together. The pair become a performance at parties, trading clever lines for an audience. It is fun until one feels used as a prop. The fix is time alone together, with no audience, doing something just for the joy of it.',
     ],
     conflict: [
       'Fights under strain can turn sharp. The same wit that makes the pair fun can cut deep when aimed at each other. The Jupiter person might mock the Ascendant person\'s style in a teasing way that stings more than intended. The Ascendant person may answer with a cutting joke of their own, and the evening goes cold.',
-      'Repair starts with dropping the cleverness. Say the hurt plainly, without a joke to soften it. "That comment about my outfit hurt me" goes further than any witty reply. This pair have the creative skill to fix almost anything, once they agree to use it for the bond.',
+      'Repair starts with dropping the cleverness. Say the hurt plainly, without a joke to soften it. "That comment about my outfit hurt me" goes further than any witty reply. This pair have the creative skill to fix almost anything, once they agree to use it for the bond and leave the jokes for later.',
     ],
     longRun: [
       'Years in, the danger is a talent left behind. The couple who once painted together now only watch television. The friends who once wrote songs now only text about work. The quintile still sits in the charts, yet the pair have forgotten it. Both may feel a vague sense that something precious slipped away.',
-      'The way back is to pick up the craft again, even badly. Sign up for a class together. Clear a corner of the house for a shared project. The quintile responds to practice, and a few weeks of effort can bring the old creative spark back to life.',
+      'The way back is to pick up the craft again, even badly. Sign up for a class together. Clear a corner of the house for a shared project. The quintile responds to practice, and a few weeks of clumsy effort can bring the old creative spark back to life. The first try only has to happen.',
     ],
     forA: [
       'For the Jupiter person, strain can feel like a muse who no longer listens. You keep offering ideas, and the Ascendant person brushes them off or feels pressured. You may feel your creative gifts are unwelcome. Or you may push harder, trying to shape them into the vision you hold in your head.',
       'Your way back is to let go of the vision and follow their lead. Ask what they want to make. Offer support for their ideas, even if they differ from yours. The quintile flows when both people create freely, and your role is to fan the spark and let them tend the fire.',
     ],
     forB: [
-      'For the Ascendant person, strain can feel like being treated as a project. The Jupiter person has ideas about your style and your voice, and you feel like a canvas for their vision. You may resist and lose a real gift, or you may go along and lose yourself.',
+      'For the Ascendant person, strain can feel like being treated as a project. The Jupiter person has ideas about your style and your voice, and you feel like a canvas for their vision. You may resist and lose a real gift, or you may go along and lose yourself. Neither choice feels good for long.',
       'Your best move is to claim the creative work as your own. Take the skills you learned with them and add your own twist. Tell them which ideas inspire you and which ones feel like costumes. When the style you build feels like yours, the quintile becomes a true partnership.',
     ],
   },
   growth: [
     'The growth path for Jupiter quintile Ascendant is practice. This contact holds a creative gift that only shines with use. Pick a craft you both enjoy, whether that is cooking or building furniture, and set aside regular time for it. Treat it like a standing date. The skill will grow, and so will the bond.',
-    'Keep the creative flow running both ways. The Jupiter person can learn from the Ascendant person\'s natural style, and the Ascendant person can offer ideas back. A quintile shared this way becomes a true duet, two voices making one sound, like jazz players trading solos on a small stage.',
+    'Keep the creative flow running both ways. The Jupiter person can learn from the Ascendant person\'s natural style, and the Ascendant person can offer ideas back. A quintile shared this way becomes a true duet, two voices making one sound, like jazz players trading solos on a small stage, each one making the other sound better.',
     'Bring the craft into private life. The pair\'s style can dazzle in public, and it can also warm the home. Cook a beautiful meal for just the two of you. Dance in the living room with no one watching. The quintile\'s gift belongs to the relationship first, and to the audience second.',
-    'Be patient. Fifth harmonic gifts often take years to ripen. A couple might feel little from this contact in their twenties and find it blooming in their forties, when they finally have time to make things together. Trust that the talent is there, and keep showing up for it.',
+    'Be patient. Fifth harmonic gifts often take years to ripen. A couple might feel little from this contact in their twenties and find it blooming in their forties, when they finally have time to make things together. Trust that the talent is there, and keep showing up for it, even in the seasons when it seems to sleep.',
   ],
   faq: [
     {
@@ -111,7 +111,7 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What kind of talent does Jupiter quintile Ascendant bring?',
-      a: 'Usually a talent for style, presence and generous creativity. The pair may excel at hosting, performing, teaching or anything where personal flair matters. The Jupiter person brings vision and encouragement, and the Ascendant person brings the body and the presence that carry it into the world.',
+      a: 'Usually a talent for style and generous creativity. The pair may excel at hosting, performing, teaching or anything where personal flair matters. The Jupiter person brings vision and encouragement, and the Ascendant person brings the body and the presence that carry it into the world.',
     },
     {
       q: 'Does it matter whose Jupiter and whose Ascendant?',

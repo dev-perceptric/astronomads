@@ -47,7 +47,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
       'There is also a kind of dignity in this aspect. You can face hard news without falling apart, and you know most problems shrink once you break them into steps. Friends find you grounding. In your own heart, being dependable feels like freedom, because it means you can trust yourself when the stakes are high.',
     ],
     actions: [
-      'In action, you build in stages. You plan, you start small, you check your work. You might train for a marathon over eighteen months, adding one mile at a time and logging every run in a worn notebook. Progress you can measure keeps you going far longer than a burst of excitement ever would.',
+      'In action, you build in stages. You plan first and start small. You might train for a marathon over eighteen months, adding one mile at a time and logging every run in a worn notebook. Progress you can measure keeps you going far longer than a burst of excitement ever would.',
       'You also finish what you start, which is rarer than it sounds. When others drop a project in the boring middle, you keep laying bricks. Over the years, that habit becomes a reputation. People trust your word because they have watched you keep it, season after season, through good weather and bad.',
     ],
   },
@@ -80,7 +80,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
       'Loneliness can come with the territory too. Carrying responsibility makes you feel apart from others, as if no one sees how much you hold. Saying it out loud to one trusted friend can ease that a great deal. You were built to be strong, and strong people need rest and company as much as anyone does.',
     ],
     actions: [
-      'In action, strain can show as over planning. You map every step of a new venture and then never launch it. Or you start, hit one setback, and read it as proof you should quit. Saturn wants patience, and patience includes patience with your own mistakes. A stumble on step three is simply part of step three.',
+      'In action, strain can show as over planning. You map every step of a new venture and then never launch it. Or one early setback reads to you as proof you should quit. Saturn wants patience, and patience includes patience with your own mistakes. A stumble on step three is simply part of step three.',
       'Sometimes control takes over. You try to manage every detail at work and at home, because a loose thread feels dangerous. Others may find you rigid. Practice letting one small thing go each week, like who loads the dishwasher or which route the family takes to the lake. The world keeps turning, and you learn the road has room to bend.',
     ],
   },

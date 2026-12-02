@@ -80,13 +80,13 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
       'Guilt can also creep in. When you choose your own growth, you may feel you are dodging a duty. When you choose duty, you may feel you are wasting your life. Both feelings point to the same skipped step: learning that duty and growth can share one calendar if you plan it.',
     ],
     actions: [
-      'In action, the strain shows as starts and stops. You commit hard, hit a wall, and drop the plan for a new one. Or you freeze, waiting for the right moment that never feels right. Break big goals into steps small enough to finish in a day. Saturn respects finished pieces, however small.',
-      'You may also push too hard at the wrong time. Squares want action, and Saturn wants timing, so forcing a door before it is ready can bruise your shoulder. Pause, gather what you need, and try again next month. Persistence with good timing beats force every single time, and it saves your energy for the push that counts.',
+      'In action, the strain shows as starts and stops. You commit hard, then drop the plan at the first wall and pick up a new one. Or you freeze, waiting for the right moment that never feels right. Break big goals into steps small enough to finish in a day. Saturn respects finished pieces, however small.',
+      'You may also push too hard at the wrong time. Squares want action, and Saturn wants timing, so forcing a door before it is ready can bruise your shoulder. Pause and gather what you need, then try again next month. Persistence with good timing beats force every single time, and it saves your energy for the push that counts.',
     ],
   },
   growth: [
     'The main lesson for Saturn square North Node is to find and build the missing step. Look at the sign and house Saturn is in. That area of life holds the skill both your past and your future need. Make it a long term project, with a weekly hour set aside, the way you might tend a slow growing hedge.',
-    'Treat obstacles as teachers. When a door closes, ask what it would take to open it next year. Often the answer is a skill or a credential you can start on today. Write it down, give it a first step, and begin. The door rarely stays closed for someone who keeps returning prepared.',
+    'Treat obstacles as teachers. When a door closes, ask what it would take to open it next year. Often the answer is a skill or a credential you can start on today. Write it down and begin with the smallest first step. The door rarely stays closed for someone who keeps returning prepared.',
     'Learn to balance the two ends of the nodes. Keep what serves you from the South Node, and stretch toward the North Node in small, regular ways. Saturn in the middle is the bridge between them. When you feel torn, look for the choice that keeps faith with both, even if it moves more slowly.',
     'Last, honor how far you have come. People with this square are often hard on themselves, forgetting the walls they already climbed. Write down the tests you have passed, on paper you can find. On a hard day, read it. The list will grow, and so will your trust that the next step can be built too.',
   ],

@@ -13,7 +13,7 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     strained: ['doubting the gift', 'feeling too late', 'talent kept hidden', 'odd taste misread', 'impatience with slow growth', 'comparing to early stars', 'stuck in the wrong field', 'work kept private'],
   },
   description: [
-    'Venus is the planet of love, beauty and value. It shows what you are drawn to, how you seek harmony with others and what you find worth paying for. In a chart it marks where life feels sweetest. Venus rules Taurus and Libra, and it is exalted in Pisces, the sign of art and dreams, where its love of beauty runs deepest.',
+    'Venus is the planet of love and value. It shows what you are drawn to, how you seek harmony with others and what you find worth paying for. In a chart it marks where life feels sweetest. Venus rules Taurus and Libra, and it finds its finest form in Pisces, the sign of art and dreams, where its love of beauty runs deepest.',
     'The Midheaven is the top of your chart, the zodiac degree at the high point of the sky at your birth. It shows your career and the reputation you build over a lifetime. A bi-quintile is an angle of 144 degrees, counted within 2 degrees on our charts. It is two quintiles added together, part of the fifth harmonic that astrologers tie to craft and style. The bi-quintile tends to work in a more hidden, unusual way, and it often shows its full strength later.',
     'Put Venus in a bi-quintile to the Midheaven and your taste takes the long road into your career. Picture an old violin. When new, it sounds fine. After decades of playing, the wood settles and the tone grows warm and rich. With this aspect, your sense of beauty matures in a similar way, gaining depth with every year of use. People may only hear its full sound in your forties or fifties, and by then it is unmistakably yours.',
   ],
@@ -36,10 +36,10 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'At work, Venus bi-quintile Midheaven shines in fields that reward a seasoned eye. Restoration, curating, editing, appraisal, interior design, landscape design and teaching art all fit. These are jobs where judgment improves with time. A person with this aspect might restore old houses and become known for an uncanny sense of what each room once looked like.',
-      'Your career may include a turn later in life. Many people with this aspect start in one field and move toward beauty, art or harmony in their thirties, forties or later. The earlier work is rarely wasted. A former banker who becomes a gallery owner knows how to price art and keep the books, a rare and useful mix.',
+      'Your career may include a turn later in life. Many people with this aspect start in one field and move toward beauty or harmony in their thirties or later. The earlier work is rarely wasted. A former banker who becomes a gallery owner knows how to price art and keep the books, a rare and useful mix.',
     ],
     money: [
-      'With money, this aspect often brings value that grows with time. Your taste can spot items, places or skills that will rise in worth. A person with this bi-quintile might buy an unloved old chair, restore it and sell it years later for ten times the price. Patience pays off, sometimes in ways nobody else predicted.',
+      'With money, this aspect often brings value that grows with time. Your taste can spot things that will rise in worth. A person with this bi-quintile might buy an unloved old chair, restore it and sell it years later for ten times the price. Patience pays off, sometimes in ways nobody else predicted.',
       'Earnings may also climb in later decades. Since your talent matures slowly, so does your income from it. The forties and fifties can bring the best pay of your life, especially if you keep practicing. Think of your career like a savings plan, building interest as your eye grows sharper each year.',
     ],
     feelings: [
@@ -68,7 +68,7 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'Impatience can strain love too. If your career feels slow, you may take it out on a partner or blame them for holding you back. Remember that your gift runs on a longer clock. A loving partner can be the steady base that lets your slow talent grow at its own pace.',
     ],
     career: [
-      'At work, the main risk is staying in the wrong field because a change feels too late. You might think, "I am forty, and it is far too late to start design school." Yet this aspect favors late starts. Many people with it find their real career after a first one has run its course.',
+      'At work, the biggest trap is staying in the wrong field because a change feels too late. You might think, "I am forty, and it is far too late to start design school." Yet this aspect favors late starts. Many people with it find their real career after a first one has run its course.',
       'You may also undervalue experience that seems unrelated. Years in sales or nursing can feed a later creative career in surprising ways. Make a list of what each job taught you about people and beauty. The list often shows a path that was forming all along, hidden in plain sight.',
     ],
     money: [
@@ -76,8 +76,8 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also feel anxious that money from your talent comes too slowly. Early years may pay little. Keep a steady job while the gift ripens if you need to. There is no shame in a slow build. Many fine careers grow this way, one client and one year at a time.',
     ],
     feelings: [
-      'Inside, the strain can feel like a fear that you missed your chance. You see the years pass and wonder if your talent will ever matter. That fear is common with this aspect. Remind yourself that bi-quintile gifts often bloom late by their nature. The ripening is part of the gift.',
-      'You may also feel out of step with your peers. While friends seem settled in careers, you may still be searching. That can feel lonely. Find a few people who also started late, in books, classes or online groups. Their stories can steady you while your own unfolds at the pace it needs.',
+      'A fear that you missed your chance can sit under everything. You see the years pass and wonder if your talent will ever matter. That fear is common with this aspect. Remind yourself that bi-quintile gifts often bloom late by their nature. The ripening is part of the gift.',
+      'You may also feel out of step with your peers. While friends seem settled in careers, you may still be searching. That can feel lonely. Find a few people who also started late, in books or online groups. Their stories can steady you while your own unfolds at the pace it needs.',
     ],
     actions: [
       'In action, you might give up on a project before it has time to mature. A shop that struggles in its first year may close when two more years would have made it thrive. Bi-quintile talents need time. Set goals in years instead of months, and judge progress by the season.',
@@ -85,22 +85,22 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    'Trust the slow clock. Your taste and grace will grow richer with time, as long as you keep using them. Practice a little each week, even when it seems to lead nowhere. Decades of small steps can lead to a career that feels deeply yours, built from the inside out.',
+    'Trust the slow clock. Your taste and grace will grow richer with time, if you keep using them. Practice a little each week, even when it seems to lead nowhere. Decades of small steps can lead to a career that feels deeply yours, built from the inside out.',
     'Value your unusual eye. The things you find beautiful that others overlook are often the seeds of your future work. Keep a notebook or a photo album of what catches your eye. Over years, patterns appear, and those patterns point toward the work you were made for. Many late careers begin with a box of clippings like that.',
     'Welcome a second act. If your first career feels wrong, let it teach you what it can, then turn toward beauty and harmony when the time feels right. Many people with this aspect do their best work after fifty. A late bloom is still a bloom, and often the loveliest one in the garden.',
   ],
   faq: [
     {
       q: 'What does Venus bi-quintile Midheaven mean in a birth chart?',
-      a: 'It means Venus and the Midheaven sat about 144 degrees apart when you were born, within 2 degrees of exact. You have a subtle talent for bringing taste and grace into your career, one that often grows slowly and shows its full strength later in life.',
+      a: 'It means the two points stood about 144 degrees apart at your birth, within 2 degrees of exact. You have a subtle talent for bringing taste and grace into your career, one that often grows slowly and shows its full strength later in life.',
     },
     {
       q: 'What is a bi-quintile?',
-      a: 'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Like the quintile, it belongs to the fifth harmonic, which astrologers link with creative skill. The bi-quintile tends to work in more hidden and unusual ways, and its gifts often surface after years of practice.',
+      a: 'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Like the quintile, it comes from the fifth harmonic, the family of angles tied to creative skill. The bi-quintile tends to work in more hidden and unusual ways, and its gifts often surface after years of practice.',
     },
     {
       q: 'Does Venus bi-quintile Midheaven need an exact birth time?',
-      a: 'Yes. The Midheaven moves about one degree every four minutes, and this aspect only counts within 2 degrees. A birth time off by ten minutes can make it appear or vanish. Use a time from a birth certificate or hospital record if possible. If your time is rounded, treat the aspect as a possibility.',
+      a: 'Yes. The Midheaven moves about one degree every four minutes, and this aspect only counts within 2 degrees. Ten minutes of error in your birth time can be enough to gain or lose it. A birth certificate or hospital record gives the best time. If yours is rounded, treat the aspect as a possibility.',
     },
     {
       q: 'Is it too late to use Venus bi-quintile Midheaven?',

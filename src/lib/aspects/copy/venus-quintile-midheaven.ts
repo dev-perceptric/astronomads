@@ -13,8 +13,8 @@ export const VENUS_QUINTILE_MIDHEAVEN: AspectCopy = {
     strained: ['talent left raw', 'perfectionism', 'style over substance', 'hiding the gift', 'fussing over looks', 'shy of showing work', 'restless tinkering', 'waiting for inspiration'],
   },
   description: [
-    'Venus is the planet of taste. It shows what you find lovely, how you dress a room or a plate and how you charm others. It also links to money and value, since beauty often shapes what people will pay. In any chart, Venus marks where you crave harmony and grace. It rules Taurus and Libra, and it is exalted in Pisces.',
-    'The Midheaven is the high point of your chart, the zodiac degree at the top of the sky at your birth. It shows your career, your reputation and the public role you grow into. A quintile is an angle of 72 degrees, counted within 2 degrees on our charts. It belongs to the fifth harmonic, which astrologers link with craft and personal style. Quintiles are subtle. They rarely make events happen. They point to gifts that grow with use.',
+    'Venus is the planet of taste. It shows what you find lovely, how you dress a room or a plate and how you charm others. It also links to money and value, since beauty often shapes what people will pay. In any chart, Venus marks where you crave harmony and grace. It rules Taurus and Libra.',
+    'The Midheaven is the spot where the zodiac crossed the top of your sky at birth. It shows the public role you grow into over a working life. A quintile is an angle of 72 degrees, counted within 2 degrees on our charts. It belongs to the fifth harmonic, which astrologers link with craft and personal style. Quintiles are subtle. They rarely make events happen. They point to gifts that grow with use.',
     'Put Venus in a quintile to the Midheaven and your sense of beauty becomes a craft you can bring to your public life. Think of a calligrapher\'s pen. Anyone can hold it, yet years of practice turn plain letters into something people frame and hang on a wall. With this aspect, your taste works like that pen. The more you use it, the more it turns ordinary work into something with a mark that is clearly yours.',
   ],
   quote: 'With Venus quintile Midheaven, your style is a skill, and every year of practice signs your name a little clearer.',
@@ -35,12 +35,12 @@ export const VENUS_QUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also bring style to romance itself. A date planned by you tends to have a mood and a few surprising details, like candles in jars on a rooftop or a picnic set out on a real tablecloth. Partners remember these moments for years. The same gift that shapes your career can make love feel like a well made film.',
     ],
     career: [
-      'At work, Venus quintile Midheaven fits jobs where presentation is part of the product. Graphic design, branding, fashion styling, photography, set design, food styling and curating all use it. So do roles in marketing and sales where a good story sells. You see how to make something appealing, and you know how to show it to the public.',
+      'At work, Venus quintile Midheaven fits jobs where presentation is part of the product. Graphic design, branding, fashion styling, photography, set design, food styling and curating all draw on it, and so do marketing and sales roles where a good story sells. You see how to make something appealing, and you know how to show it to the public.',
       'Your career often grows as your style becomes known. Early on you may do general work and slip your taste in at the edges. Later, people hire you for that taste above all. A junior designer with this aspect might start by fixing other people\'s layouts and end up leading the look of a whole brand.',
     ],
     money: [
       'With money, this aspect adds value through polish. Your touch can raise the price of almost anything. A used bookshop you style might charge more because browsing there feels like a treat. Many people with this quintile learn that taste is a skill clients will pay for, once they stop giving it away.',
-      'You may also find that money grows as your craft deepens. The first years of practice pay little. Then word spreads and rates climb. Patience matters here. The talent behaves like a good cheese, getting better and worth more with time, as long as you keep tending it. Raise your rates a little each year to match.',
+      'You may also find that money grows as your craft deepens. The first years of practice pay little. Then word spreads and rates climb. Patience matters here. The talent behaves like a good cheese, getting better and worth more with time, provided you keep tending it. Raise your rates a little each year to match.',
     ],
     feelings: [
       'Inside, this aspect often feels like joy in getting things just right. Picking the perfect word or finding the color that ties a room together gives you a small thrill. That pleasure is the engine of your talent. It keeps you practicing long after others would stop and call it good enough.',
@@ -54,7 +54,7 @@ export const VENUS_QUINTILE_MIDHEAVEN: AspectCopy = {
   strained: {
     overview: [
       'Under strain, Venus quintile Midheaven can leave a real talent unused. Because quintiles are subtle, you may never notice the gift, or you may treat it as a hobby with no link to your career. Years pass in jobs that ignore your eye. The talent stays raw, like a sketchbook full of first drafts.',
-      'Perfectionism is another strain. When you care this much about how things look, it is hard to call anything finished. A project can sit at ninety percent for months while you adjust the font. Meanwhile others with rougher work ship it and get the credit, the client and the next job.',
+      'Perfectionism is another strain. When you care this much about how things look, it is hard to call anything finished. A project can sit at ninety percent for months while you adjust the font. Meanwhile others with rougher work ship it and get the client and the next job.',
       'There is also a risk of style without substance. A gift for presentation can make weak ideas look strong for a while. Clients or bosses may later feel let down. The way back is to pair your polish with real content, so the beautiful wrapping holds something worth opening. Ask what the idea does before you ask how it looks.',
     ],
     lines: {
@@ -68,7 +68,7 @@ export const VENUS_QUINTILE_MIDHEAVEN: AspectCopy = {
       'Some people with this quintile hide their creative side from partners, afraid it will seem silly. That hiding costs both of you. Show your partner the sketchbook. Let them see what lights you up. Love that knows your talent can help you grow it, and may even become its first fan.',
     ],
     career: [
-      'At work, the main risk is keeping your talent as a side thing. You may work in a job that ignores your eye while your best ideas stay in a notebook. The gift needs a real outlet to grow. Look for one task at your current job where taste matters, and volunteer for it before someone else does.',
+      'At work, the danger is keeping your talent as a side thing. You may work in a job that ignores your eye while your best ideas stay in a notebook. The gift needs a real outlet to grow. Look for one task at your current job where taste matters, and volunteer for it before someone else does.',
       'You might also polish when you should push. Endless tweaks to a pitch deck can replace the harder work of calling clients. Set a limit on revisions, like a few rounds and done. Then put the work in front of people. Their response teaches you more than another hour with the font menu.',
     ],
     money: [
@@ -76,11 +76,11 @@ export const VENUS_QUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also spend heavily on looks before the work earns. A fancy camera or a pricey studio can feel like the key to success. Tools help. Skill comes first. Practice with simple tools until your style is strong, then upgrade as clients pay for the better gear. A phone camera in skilled hands beats a costly one in a closet.',
     ],
     feelings: [
-      'Inside, the strain can feel like frustration with yourself. You see the beauty in your mind, and your hands fall short. That gap is normal for any craft. Every skilled artist felt it for years. Keep practicing, and the gap will shrink. Look at your work from a few years ago when the doubt hits, and notice how far you have come.',
-      'You may also feel shy about showing work to the public. Sharing your style feels personal, so criticism can feel like a verdict on you. Start with friendly eyes. Share with a small group, then a larger one. Each time, the fear shrinks a little and your confidence grows a little more.',
+      'Frustration with yourself is the most common inner strain. You see the beauty in your mind, and your hands fall short. That gap is normal for any craft. Every skilled artist felt it for years. Keep practicing, and the gap will shrink. Look at your work from a few years ago when the doubt hits, and notice how far you have come.',
+      'Showing work to the public can also feel frightening. Sharing your style feels personal, so criticism can feel like a verdict on you. Start with friendly eyes. Share with a small group, then a larger one. Each time, the fear shrinks a little and your confidence grows a little more.',
     ],
     actions: [
-      'In action, you may wait for inspiration before you start. Some days the muse arrives. Many days it stays home. Quintile talents grow on routine more than mood. Set a small daily practice, like one sketch or one photo, and do it on the dull days too. The dull days are where the real skill gets built.',
+      'Waiting for inspiration is a common trap. Some days the muse arrives. Many days it stays home. Quintile talents grow on routine more than mood. Set a small daily practice, like one sketch or one photo, and do it on the dull days too. The dull days are where the real skill gets built.',
       'You might also tinker with many styles and never settle. Trying things is good early on. Later, depth matters more. Pick one area where your eye is strongest and stay with it for a few years. That focus is how a knack becomes a name, and how a name becomes a living.',
     ],
   },

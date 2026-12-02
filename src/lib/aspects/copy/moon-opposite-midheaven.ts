@@ -20,7 +20,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
   quote: 'With the Moon opposite the Midheaven, the deeper your roots go, the higher your branches can reach.',
   best: {
     overview: [
-      'At its best, Moon opposite Midheaven gives you a strong inner base. You know where you come from and what you need to feel steady. That security travels with you into public life. A person with this aspect might walk into a tense job interview calm, because they spent the morning making breakfast for the family and feel anchored.',
+      'When this opposition works well, you stand on a strong inner base. You know where you come from and what you need to feel steady. That security travels with you into public life. A person with this aspect might walk into a tense job interview calm, because they spent the morning making breakfast for the family and feel anchored.',
       'You also make home a source of power. Your best ideas often come at the kitchen table or on a walk around your block. Many people with this aspect build careers that grow from home, like a design business run from the attic or a family restaurant with the kids doing homework in the back booth.',
       'Your loyalty runs deep. You stand by family, old friends and the place you grew up, and that loyalty shapes your public role too. People trust you because you clearly care about something beyond the next promotion. Coworkers often sense that your private life gives you ballast, the weight low in a boat that keeps it upright.',
     ],
@@ -43,7 +43,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
       'You also save with family in mind. Money feels most meaningful when it protects the people at home. You might put aside a fund for a parent\'s care or a child\'s schooling before you buy anything for yourself. That habit brings deep peace. You sleep well knowing the base is secure.',
     ],
     feelings: [
-      'Inside, Moon opposite Midheaven often feels like having a deep well to draw from. When public life gets loud, you can go home, close the door and refill. Solitude and family time restore you. You know your own private needs well, and meeting them keeps you strong for the world outside your door.',
+      'In your inner world, there is a deep well to draw from. When public life gets loud, you can go home, close the door and refill. Solitude and family time restore you. You know your own private needs well, and meeting them keeps you strong for the world outside your door.',
       'You may also feel connected to the past in a rich way. Family history, old photos and stories about ancestors often matter to you. Knowing where you come from helps you know where you are going. Some people with this aspect trace their family tree and find real meaning in the long line behind them.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon opposite Midheaven is the pull between staying and going. Career calls you out into the world, and home calls you back. You may feel you have to choose, and each choice leaves an ache. A person with this aspect might turn down a dream job in another city to stay near family, then wonder about it for years.',
+      'When this opposition strains, it becomes a pull between staying and going. Career calls you out into the world, and home calls you back. You may feel you have to choose, and each choice leaves an ache. A person with this aspect might turn down a dream job in another city to stay near family, then wonder about it for years.',
       'You may also hide in private life. Public attention can feel exposing, so you stay behind the scenes even when you have a lot to offer. Others with less skill step forward and get the credit. The spotlight is uncomfortable, yet hiding from it forever can leave a part of you unlived.',
       'As with many oppositions, the pull often shows up in other people. A partner may push you toward a bigger career while you want home. Or a parent may have demanded public success while you longed for a simple life. You end up fighting them, when the real tug of war is inside you. Owning both ends brings peace.',
     ],
@@ -63,7 +63,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'Tying money up in the house or family needs and leaving too little for your own goals.',
     },
     love: [
-      'In love, the strain can show as roles that get stuck. One partner carries all the career drive, and the other carries all the home life. At first it feels balanced. Over time, the one at home may feel invisible, and the one at work may feel lonely. Swapping some tasks, even small ones, keeps both people whole.',
+      'Between partners, roles can get stuck. One partner carries all the career drive, and the other carries all the home life. At first it feels balanced. Over time, the one at home may feel invisible, and the one at work may feel lonely. Swapping some tasks, even small ones, keeps both people whole.',
       'Family ties can also crowd a relationship. Your parents may expect a lot of your time, or you may compare every partner to the ways of your family. A partner might feel they married your whole clan. Set some boundaries, like one weekend each month that belongs only to the two of you.',
       'Some people with this aspect pick partners who need looking after, then feel drained. You make a home for them and fix whatever breaks. They lean in. The care is real, yet you also need someone who makes a home for you. Let your partner take the stove some nights, and let yourself be fed.',
     ],
@@ -76,18 +76,18 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
       'There may also be old money patterns from childhood. If money was tight, you may cling to it and refuse to invest in your career. If money was loose, you may spend on home comforts and leave little for the future. Notice which pattern you learned, and choose your own on purpose.',
     ],
     feelings: [
-      'Inside, the strain can feel like being stuck in the past. Old family hurts, childhood homes and lost traditions may pull at you more than present goals. You might replay a parent\'s words for decades. Memory is a gift, and it can also become a weight. A counselor or a trusted friend can help you set some of it down.',
+      'Your inner life can get stuck in the past. Old family hurts, childhood homes and lost traditions may pull at you more than present goals. You might replay a parent\'s words for decades. Memory is a gift, and it can also become a weight. A counselor or a trusted friend can help you set some of it down.',
       'Some people with this aspect feel guilty whenever they leave home, even for a short work trip. The guilt can be so strong that they stay put and miss chances. Remind yourself that going out into the world and coming back is a healthy rhythm. The roots stay put while the branches reach.',
     ],
     actions: [
-      'In action, private moods can steer public choices. A bad night at home can lead you to cancel a big meeting or skip a networking event. Over time, the habit adds up. Try a simple rule: keep public commitments unless there is a true emergency, and handle the feeling once you get home.',
+      'Private moods can steer public choices. A bad night at home can lead you to cancel a big meeting or skip a networking event. Over time, the habit adds up. Try a simple rule: keep public commitments unless there is a true emergency, and handle the feeling once you get home.',
       'You may also let others take the public steps for you. A partner gives the toast, and a sibling runs the family business. You stay in the back room. That can feel safe, yet your voice deserves air. Step forward once a month, perhaps with a short speech or a pitch, and see how the room responds.',
     ],
   },
   growth: [
-    'The main lesson for Moon opposite Midheaven is that roots and reach belong together. You can love home and still build a public life. Picture a tree. The deeper the roots go, the higher the branches can climb. Instead of choosing one, ask how your home life can feed your career and how your career can protect your home.',
-    'Next, notice when other people are carrying your ambition or your homesickness for you. If you keep clashing with a partner over career, ask whether part of you agrees with them. Owning both ends of the seesaw lets you make choices from the center instead of from a fight. The argument at home often softens once you do.',
-    'Finally, bring your private gifts into public life in small doses. Share a family recipe at a work potluck, or tell a story from your childhood in a presentation. These moments let people see where your strength comes from. Over time, the line between home and work softens, and both feel more like you.',
+    'Roots and reach belong together, and learning that is the work of Moon opposite Midheaven. You can love home and still build a public life. Picture a tree. The deeper the roots go, the higher the branches can climb. Instead of choosing one, ask how your home life can feed your career and how your career can protect your home.',
+    'Watch for the moments when other people are carrying your ambition or your homesickness for you. If you keep clashing with a partner over career, ask whether part of you agrees with them. Owning both ends of the seesaw lets you make choices from the center instead of from a fight. The argument at home often softens once you do.',
+    'Bring your private gifts into public life in small doses. Share a family recipe at a work potluck, or tell a story from your childhood in a presentation. These moments let people see where your strength comes from. Over time, the line between home and work softens, and both feel more like you.',
   ],
   bySign: [
     'On the Aries and Libra axis, one end pulls toward independence and quick action, and the other toward partnership and fairness. With an Aries Moon at the root, you need freedom at home while your career asks for tact and teamwork. With a Libra Moon there, you need peace at home while public life calls for courage. A person with a Libra Moon and an Aries Midheaven might keep a calm, pretty home and then lead a fire crew into danger.',
@@ -102,7 +102,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Moon opposite Midheaven mean in a birth chart?',
-      a: 'It means the Moon sat about 180 degrees from your Midheaven when you were born, within 7 degrees of exact. That puts the Moon on or near the IC, the root of your chart. Home, family and private life form the base of everything you do in public. The pull between roots and career is a lifelong balancing act.',
+      a: 'Your Moon sat roughly across the chart from your Midheaven, 180 degrees away within 7 degrees. That puts the Moon on or near the IC, the root of your chart. Home, family and private life form the base of everything you do in public. The pull between roots and career is a lifelong balancing act.',
     },
     {
       q: 'Is Moon opposite Midheaven the same as Moon conjunct the IC?',

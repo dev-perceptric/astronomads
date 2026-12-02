@@ -7,7 +7,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
   b: 'saturn',
   essence: 'Your quick mind and their careful rules pull from opposite ends, like a kite and its string: held right, the pair rises.',
   intro:
-    'Mercury opposite Saturn in synastry puts one person\'s Mercury straight across the zodiac from the other person\'s Saturn, 180 degrees apart, within 7 degrees on our charts. Mercury wants to talk and move on to the next thought. Saturn wants to wait and get it right. An opposition is a pull between two ends. Each person tends to see the other as the extreme: too chatty, or too stern. Yet each also holds what the other lacks. Like a kite and its string, the two need the tension to fly.',
+    'In synastry, Mercury opposite Saturn means one person\'s Mercury faces the other person\'s Saturn from straight across the zodiac. The two sit 180 degrees apart, and our charts allow 7 degrees of leeway. Mercury wants to talk and move on to the next thought. Saturn wants to wait and get it right. An opposition is a pull between two ends. Each person tends to see the other as the extreme: too chatty, or too stern. Yet each also holds what the other lacks. Like a kite and its string, the two need the tension to fly.',
   keywords: {
     best: ['balance of speed and care', 'learning from difference', 'fair debate', 'seeing both sides', 'grounded ideas', 'respect across a gap', 'honest mirrors', 'steady growth together'],
     strained: ['talking past each other', 'cast as the strict one', 'cast as the flighty one', 'power struggles over words', 'silent treatment', 'blame for the gap', 'projection', 'tug of war over plans'],
@@ -21,7 +21,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
   best: {
     overview: [
       'At its best, this opposition gives a couple or friendship real balance. The Mercury person brings ideas and options. The Saturn person brings judgment and a sense of what lasts. When each respects the other\'s end, decisions come out stronger than either could make alone. Their choices have both imagination and staying power, and both people can feel the difference.',
-      'This contact also works like a mirror. The Mercury person sees in the Saturn person the patience they wish they had. The Saturn person sees in the Mercury person the lightness they lost along the way. At first, each may find the other annoying. Over time, each starts to borrow a little of the other\'s nature, and both grow more whole.',
+      'This contact also works like a mirror. The Mercury person sees in the Saturn person the patience they wish they had. The Saturn person sees in the Mercury person the lightness they lost along the way. At first, each may find the other annoying. Over time, each starts to pick up some of the other\'s habits, and both grow more whole.',
       'Debates here can be thrilling. The two often stand on opposite sides of a question, from politics to how to raise a puppy. When they argue with respect, they learn a lot. Friends often bring them a hard question just to hear both sides laid out. Few pairs can disagree this clearly and still enjoy each other.',
     ],
     lines: {
@@ -43,11 +43,11 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
       'Making up means meeting halfway, literally. Agree on a middle path, like talking for twenty minutes now and finishing tomorrow. The Mercury person gets heard. The Saturn person gets time. When each feels their need is respected, the fight ends with both feeling closer, and they learn a pattern that works next time.',
     ],
     longRun: [
-      'Over years, this opposition can turn two very different people into a balanced team. The Mercury person keeps the household curious and open to change. The Saturn person keeps it stable enough to survive change. Big choices, like moving abroad or starting a business, get both the dream and the plan.',
-      'Long couples with this contact often say their differences became their strength. They learned to hand each other the right job: the Mercury person handles calls and negotiations, and the Saturn person handles budgets and deadlines. They stop seeing the other as too much of anything. They see a partner who covers their blind side.',
+      'Over years, this opposition can turn two very different people into a balanced team. The Mercury person keeps the household curious and open to change. The Saturn person makes sure the roof holds when change arrives. Big choices, like moving abroad or starting a business, get both the dream and the plan.',
+      'Many pairs who last with this contact say their differences became their strength. They learned to hand each other the right job: the Mercury person handles calls and negotiations, and the Saturn person handles budgets and deadlines. They stop seeing the other as too much of anything. They see a partner who covers their blind side.',
     ],
     forA: [
-      'For the Mercury person, this contact feels like finally having someone to hold the string. Your mind races, and the Saturn person helps you land your ideas safely. You may resist at first, feeling slowed down. Over time you notice that your plans work better when they pass through the Saturn person\'s careful hands.',
+      'The Mercury person often feels relief: at last, someone is holding the string. Your mind races, and the Saturn person helps you land your ideas safely. You may resist at first, feeling slowed down. Over time you notice that your plans work better when they pass through the Saturn person\'s careful hands.',
       'You also learn to respect a different kind of mind. The Saturn person thinks slowly and deeply, and that depth can teach you to finish a thought before starting the next. Their few words carry weight, and you start choosing your own words with more care. You become a better listener and keep your spark.',
     ],
     forB: [
@@ -67,7 +67,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
       conflict: 'Two people pulling hard in opposite directions, neither willing to give.',
     },
     attraction: [
-      'In romance, the strain can feel like a parent and child dynamic. The Saturn person becomes the rule setter, checking texts or frowning at spending. The Mercury person becomes the rebel, staying out late or hiding small things to avoid a lecture. Neither role feels sexy. Desire fades under the weight of these old patterns.',
+      'Romance under strain can slide into a parent and child dynamic. The Saturn person becomes the rule setter, checking texts or frowning at spending. The Mercury person becomes the rebel, staying out late or hiding small things to avoid a lecture. Neither role feels sexy. Desire fades under the weight of these old patterns.',
       'The opposite can happen too. The Mercury person may talk so much, so fast, that the Saturn person feels unheard and shuts down. The Mercury person then talks even more to fill the silence. Both end up lonely in the same room. Slowing down, with long pauses and real questions, helps the Saturn person open again.',
       'Sometimes the attraction itself becomes the battleground. One person wants to label the relationship and plan the future. The other wants to keep things loose and see what happens. The timing never matches. An honest talk about pace, with a real date for checking in again, can stop the push and pull.',
     ],
@@ -106,7 +106,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
     'Across Virgo and Pisces, the pull is between precision and imagination. A Virgo Mercury, very strong in its own sign, checks every detail, while a Pisces Saturn tries to give shape to dreams and fears. Flip it, and a Pisces Mercury drifts in images while a Virgo Saturn demands a clear list. Picture a pair writing a wedding speech, one fixing commas, the other adding poetry. The middle is a story with both heart and order.',
   ],
   outOfSign:
-    'This opposition can also form out of sign, such as your Mercury at 29° Cancer and their Saturn at 3° Aquarius. They sit 184 degrees apart, within our 7 degree orb, yet Cancer and Aquarius are a different pair from the usual axis. The tension is real and a bit harder to read. The Mercury person speaks from Cancer feeling, and the Saturn person answers with Aquarius detachment. Neither one sees a clear mirror, so patience with each other\'s style matters more.',
+    'An out of sign opposition happens too. Take your Mercury at 29° Cancer and their Saturn at 3° Aquarius: 184 degrees apart, within our 7 degree orb, yet Cancer and Aquarius are a different pair from the usual axis. The tension is real and a bit harder to read. The Mercury person speaks from Cancer feeling, and the Saturn person answers with Aquarius detachment. Neither one sees a clear mirror, so patience with each other\'s style matters more.',
   faq: [
     {
       q: 'Is Mercury opposite Saturn hard in synastry?',
@@ -125,7 +125,7 @@ export const SYNASTRY_MERCURY_OPPOSITE_SATURN: AspectCopy = {
       a: 'Yes, and it often does. Between friends, it creates a fun and useful balance of serious and silly. Between parents and children, it can teach patience on both sides. The key is to avoid locking anyone into one role for life.',
     },
     {
-      q: 'Do we need birth times to check this aspect?',
+      q: 'Will birth dates alone show this opposition?',
       a: 'Usually the dates settle it. The orb for an opposition is 7 degrees, wide enough that a day of Mercury motion, a degree or two at most, rarely changes the result. Saturn moves even less. Check birth times when the angle sits right at the edge.',
     },
     {

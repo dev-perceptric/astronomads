@@ -7,14 +7,14 @@ export const VENUS_SQUARE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Your heart and your career rub against each other, and the friction pushes you to build work that fits what you truly value.',
   intro:
-    'Venus square Midheaven sets the planet of love and pleasure at a tense right angle to the top of your chart. The Midheaven stands for career and public standing. Venus stands for what you enjoy, who you love and what you find beautiful. In a square, the two pull across each other. Love life and work life may compete for the same evening. A well paid job may clash with your taste. That rub is uncomfortable. Over the years it often shapes a career built on your own values.',
+    'Venus square Midheaven sets the planet of love and pleasure at a tense right angle to the top of your chart. The Midheaven stands for career and public standing. Venus stands for who you love and what you find beautiful. In a square, the two pull across each other. Love life and work life may compete for the same evening. A well paid job may clash with your taste. That rub is uncomfortable. Over the years it often shapes a career built on your own values.',
   keywords: {
     best: ['values at work', 'charm under pressure', 'beauty with grit', 'love that grows you', 'fair fights', 'creative drive', 'standing up for kindness', 'hard won style'],
     strained: ['love versus career', 'liked or respected', 'office romance trouble', 'pleasing the boss', 'money clashes', 'image anxiety', 'resentful compromise', 'pleasure as escape'],
   },
   description: [
-    'Venus is the planet of attraction. It shows what you love, what you call beautiful and how you make peace with others. It also has a say in money, since what we value is what we pay for. Venus rules Taurus and Libra. In a chart it marks where life feels sweet and where you want harmony most, even when the world around you is loud.',
-    'The Midheaven is the high point of your chart, the zodiac degree at the top of the sky when you were born. It shows your career, your public role and the reputation you build. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares link signs of the same mode, such as two cardinal signs, and they bring friction that asks you to act. With this square, Venus often lands near the horizon of your chart, around the Ascendant or the Descendant.',
+    'Venus is the planet of attraction. It shows what you call beautiful and how you make peace with others. It also has a say in money, since what we value is what we pay for. Venus rules Taurus and Libra. In a chart it marks the places where you crave harmony most, even when the world around you is loud.',
+    'The Midheaven is the peak of your chart, the degree of the zodiac that stood highest in the sky at your birth. It shows your public role and the reputation you build. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares link signs of the same mode, such as two cardinal signs, and they bring friction that asks you to act. With this square, Venus often lands near the horizon of your chart, around the Ascendant or the Descendant.',
     'Put Venus at a square to the Midheaven and your private loves keep bumping into your public path. Picture two radios playing different songs in one small kitchen. One plays the tune of your heart, the other the tune of your job. You can switch one off for a while, yet the clash returns. Over time you learn to write a third song that uses both. That is the gift of the square: pressure that leads you toward a career with your own taste in it.',
   ],
   quote: 'With Venus square Midheaven, the rub between heart and work is where your best career gets made.',
@@ -73,10 +73,10 @@ export const VENUS_SQUARE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'With money, stress at work can turn into spending at night. After a hard day you might order new clothes or a fancy dinner to feel better. The comfort lasts an hour. The bill lasts a month. Notice the link between a bad shift and a full cart, and find a cheaper way to soothe, like a long walk or a call with a friend.',
-      'Money can also become a battleground in love. You may argue with a partner about who earns, who spends and whose career gets the savings. Those fights are often about values more than numbers. Sit down and name what each of you wants money to do, such as buy freedom or build safety. Then the budget gets easier.',
+      'Money can also become a battleground in love. You may argue with a partner about who spends and whose career gets the savings. Those fights are often about values more than numbers. Sit down and name what each of you wants money to do, such as buy freedom or build safety. Then the budget gets easier.',
     ],
     feelings: [
-      'Inside, the strain can feel like a hum of guilt. When you work, you feel you are failing at love. When you rest with a partner, you feel you are failing at work. That loop is exhausting. Remind yourself that a full life has seasons. Some years tilt toward career, and some tilt toward the heart.',
+      'Underneath it all there may be a hum of guilt. When you work, you feel you are failing at love. When you rest with a partner, you feel you are failing at work. That loop is exhausting. Remind yourself that a full life has seasons. Some years tilt toward career, and some tilt toward the heart.',
       'You may also worry about how you look in public. A bad haircut before a big meeting can feel like a disaster. That fear often comes from an old message that your worth lives in your appearance. Your skill and your kindness count far more. Practice letting people see you on an ordinary day, in ordinary clothes.',
     ],
     actions: [
@@ -95,11 +95,11 @@ export const VENUS_SQUARE_MIDHEAVEN: AspectCopy = {
     'In mutable signs, the square feels like constant shifting between love and work. Venus and the Midheaven sit in two of Gemini, Virgo, Sagittarius and Pisces, signs that adapt and change. You may change jobs for love, then change love for a job. A person with Venus in Pisces and the Midheaven in Sagittarius might follow a partner overseas and find a teaching post there by chance. The gift is flexibility. The risk is drifting, so keep one goal fixed while the rest moves.',
   ],
   outOfSign:
-    'Sometimes Venus squares the Midheaven by degree from signs of two different modes. Picture Venus at 28 degrees of Taurus and the Midheaven at 1 degree of Virgo. They sit 93 degrees apart, inside the orb, yet one sign is fixed and the other mutable. This out of sign square is real and still brings friction, though it feels a little less sharp. Read it through both signs. Here that might mean a love of rich comfort rubbing against a career of careful service, like a chef who works long shifts in a hospital kitchen.',
+    'Sometimes Venus squares the Midheaven by degree from signs of two different modes. Picture Venus at 28 degrees of Taurus and the Midheaven at 1 degree of Virgo. They sit 93 degrees apart, inside the orb, yet one sign is fixed and the other mutable. This out of sign square still works as a square, with friction that feels a bit blunter. Each sign adds its own color. Here that might mean a love of rich comfort rubbing against a career of careful service, like a chef who works long shifts in a hospital kitchen.',
   faq: [
     {
       q: 'What does Venus square Midheaven mean in a birth chart?',
-      a: 'It means Venus and the Midheaven sat about 90 degrees apart when you were born, within 6 degrees of exact. Your love life and your taste rub against your career and public role. The friction can feel hard, yet it often pushes you toward work that matches what you truly care about.',
+      a: 'It means the two points formed a right angle, about 90 degrees, at the moment of your birth, within 6 degrees of exact. Your love life and your taste rub against your career and public role. The friction can feel hard, yet it often pushes you toward work that matches what you truly care about.',
     },
     {
       q: 'Is Venus square Midheaven bad for career?',
@@ -107,11 +107,11 @@ export const VENUS_SQUARE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Why do I need an exact birth time for Venus square Midheaven?',
-      a: 'The Midheaven moves about one degree every four minutes, and this square only counts within 6 degrees. A birth time off by half an hour can make the aspect appear, vanish or turn into something else. Check your birth certificate or a hospital record. If the time was rounded, read this page as a possibility to test.',
+      a: 'Every four minutes of clock time moves the Midheaven by roughly a degree, and this square only counts within 6 degrees. Thirty minutes of error can move it far enough to undo the aspect or create one that was never there. Check your birth certificate or a hospital record. If the time was rounded, read this page as a possibility to test.',
     },
     {
       q: 'Does Venus square Midheaven mean office romance?',
-      a: 'It can raise the chance that love and work collide, and some people with it do date coworkers. More often it shows up as a pull between partner and career for your time. The aspect asks you to set clear lines. When you do, love and work can both thrive.',
+      a: 'It can raise the chance that love and work collide, and a few people with it do end up dating coworkers. More often it shows up as a pull between partner and career for your time. The aspect asks you to set clear lines. When you do, love and work can both thrive.',
     },
     {
       q: 'Where is Venus usually placed with Venus square Midheaven?',

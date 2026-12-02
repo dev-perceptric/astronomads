@@ -83,7 +83,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       'For the Jupiter person, strain can feel like being put on a pedestal you never asked for. The Ascendant person expects you to always know the answer and always be cheerful. That is heavy. You may start to feel more like a parent than a partner, and you may miss being cared for in return.',
-      'Your way back is to show your doubts. Let the Ascendant person see that you, too, have days without faith. Ask for their support, and accept it when it comes. When they get to give to you, the balance shifts, and the partnership feels like two equals again.',
+      'Your way back is to show your doubts. Let the Ascendant person see that you, too, have days without faith. Ask for their support, and accept it when it comes. When they get to give to you, the balance shifts, and the partnership feels like two equals again, each one holding up an end.',
     ],
     forB: [
       'For the Ascendant person, strain can feel like living in someone else\'s shadow. The Jupiter person\'s confidence seems so large that yours fades beside it. You may defer to their judgment even when your gut disagrees. Or you may feel that all the good things in your life came from them, which can leave you anxious about losing them.',

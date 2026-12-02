@@ -14,13 +14,13 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     'The Moon holds your emotional memory. It stores how you were comforted as a child, what your family did on hard days and the habits that help you feel safe now. It is the part of you that learns through living, slowly, the way a wooden spoon darkens and smooths after years of stirring the same pot.',
-    'The Midheaven is the peak of your chart: your career, your public role and the reputation that grows around you. A bi-quintile is an angle of 144 degrees, two fifths of the circle, and on our charts it counts within 2 degrees. It belongs to the same family as the quintile, the fifth harmonic, which astrologers link to talent and personal style. The bi-quintile version is subtler, and it often needs time before it shows.',
+    'Up at the peak of your chart, the Midheaven holds your career, your public role and the reputation that grows around you. Two fifths of the circle, or 144 degrees, makes a bi-quintile, and our charts allow 2 degrees of orb. It belongs to the same family as the quintile, the fifth harmonic, which astrologers link to talent and personal style. The bi-quintile version is subtler, and it often needs time before it shows.',
     'Join the Moon and Midheaven by bi-quintile and your inner life slowly becomes a resource for your public work. The link is indirect. You might spend years in a job that seems unrelated to your feelings, then discover that what you learned caring for a sick parent makes you a gifted hospice volunteer. The talent hides inside experience. Once you see it, it often reshapes your career in a lasting way.',
   ],
   quote: 'With the Moon bi-quintile the Midheaven, the lessons of the heart ripen slowly, then feed many people.',
   best: {
     overview: [
-      'At its best, Moon bi-quintile Midheaven gives you a gift that grows richer with age. The things you have lived through, from a move across the country to raising a child alone, turn into wisdom that others value. A person with this aspect might start leading a support group at fifty and find that every hard year taught them something worth sharing.',
+      'Once it ripens, Moon bi-quintile Midheaven offers a gift that grows richer with age. The things you have lived through, from a move across the country to raising a child alone, turn into wisdom that others value. A person with this aspect might start leading a support group at fifty and find that every hard year taught them something worth sharing.',
       'You also see emotional needs from an unusual angle. Where others offer the standard answer, you notice the small, odd detail that makes the difference. A hospital volunteer with this aspect might realize that patients sleep better when someone reads the local news to them, and start a program around it. Your insight often surprises people.',
       'Your public authority tends to be gentle and earned. You rarely shout for attention. People come to you because you seem to understand something about life that they are still learning. Over time, that calm authority becomes your reputation. It often arrives later than you expected, and then it stays for good.',
     ],
@@ -32,7 +32,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     love: [
       'In love, this aspect often deepens with time. Early relationships may teach hard lessons, and you carry them into later ones with grace. A person with this aspect might meet a lasting partner at forty and bring a kind of patience that only comes from having learned what matters. The love feels calm and earned.',
       'You also notice a partner\'s needs in unexpected ways. You might realize your partner feels most loved when you sit with them while they cook, without helping or talking. Small, odd forms of care like this mean a lot to you. Partners feel understood at a level that surprises them, and they tend to stay.',
-      'Your home life often becomes part of what you offer the world later. Some people with this aspect turn family traditions into public work, like a couple who open their kitchen for community suppers once their kids leave home. Love and career braid together slowly. In later years, it can be hard to tell where one ends.',
+      'Your home life often becomes part of what you offer the world later. Some people with this aspect turn family traditions into public work, like two retirees who open their kitchen for community suppers once their kids leave home. Love and career braid together slowly. In later years, it can be hard to tell where one ends.',
     ],
     career: [
       'At work, Moon bi-quintile Midheaven often brings a second career or a late calling. You may start in one field, gather years of life experience, then shift into work that uses what you learned. A former accountant might become a grief counselor after losing a spouse, and find that both careers sharpened the skills she uses now.',
@@ -43,7 +43,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'You also handle money with feeling. You save for things that protect your peace and your family, and you spend on experiences that teach you something. A cooking class or a trip to see where your grandparents lived feels like money well spent. Often those choices feed your later career in ways you could never have planned.',
     ],
     feelings: [
-      'Inside, the bi-quintile often feels like a slow sense of things clicking into place. For years, parts of your life may seem unrelated. Then one day you see the pattern, how each hard season trained you for the work you do now. That moment of recognition can bring a deep and lasting peace.',
+      'Over the years, you may feel things slowly click into place. For years, parts of your life may seem unrelated. Then one day you see the pattern, how each hard season trained you for the work you do now. That moment of recognition can bring a deep and lasting peace.',
       'You may also feel a growing calm as you age. Feelings that once overwhelmed you become familiar, and you learn to work with them. Younger people may come to you for advice because you seem steady. That steadiness was built slowly, one hard season at a time, and it is yours to share.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon bi-quintile Midheaven is that the gift can stay hidden for a long time. Because it works at a slant, you may never connect your inner life with your career. You might spend decades in work that feels slightly off, sensing that something better fits you without knowing what it is.',
+      'For years, the gift of Moon bi-quintile Midheaven can stay hidden. Because it works at a slant, you may never connect your inner life with your career. You might spend decades in work that feels slightly off, sensing that something better fits you without knowing what it is.',
       'You may also doubt a late start. When the calling finally appears at forty or sixty, a voice may say, "It is too late for this." That voice is wrong. The bi-quintile is built for late blooming. Many people with this aspect do their best work in the second half of life.',
       'Another strain is keeping a wall between home and work. You may feel your private life has nothing to do with your career, and keep the two far apart. Yet the bi-quintile wants them to meet. Hiding what you have lived through can keep your best skill out of view, even from yourself.',
     ],
@@ -63,7 +63,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Uneven income while searching, and fear of paying for a late career change.',
     },
     love: [
-      'In love, the strain can show as carrying old hurts without sharing what they taught you. You may have learned a lot from a hard first marriage or a lonely childhood, yet you keep it locked away. A partner senses the depth and feels kept outside it. Share a story or two. Your lessons can become a gift between you.',
+      'You may carry old hurts in love without sharing what they taught you. You may have learned a lot from a hard first marriage or a lonely childhood, yet you keep it locked away. A partner senses the depth and feels kept outside it. Share a story or two. Your lessons can become a gift between you.',
       'You may also feel that a partner misses your hidden gifts. They know you as the person who does the taxes, and overlook the one who could counsel a whole room. That can feel lonely. Tell them about the work you dream of. A partner who knows can become your best cheerleader.',
       'Some people with this aspect delay love the way they delay their calling, waiting until life feels settled. That wait can stretch for years. Love can grow alongside your search for meaningful work, and it often helps the search. Let someone join you before everything feels finished. A good partner enjoys being part of the build.',
     ],
@@ -76,23 +76,23 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also hesitate to pay for your own late change. A training course or a small studio costs money, and part of you asks whether it is worth it at your age. Think of it as planting a tree you will enjoy for decades. Late investments in a real calling often pay back well.',
     ],
     feelings: [
-      'Inside, the strain can feel like a vague restlessness that follows you for years. You sense that your life has a deeper purpose, yet you struggle to name it. That feeling can turn into frustration or low moods. Journaling about what moved you each week can slowly reveal the pattern you keep missing.',
+      'A vague restlessness can follow you for years. You sense that your life has a deeper purpose, yet you struggle to name it. That feeling can turn into frustration or low moods. Journaling about what moved you each week can slowly reveal the pattern you keep missing.',
       'Some people with this aspect hide their feelings at work, fearing they would seem unprofessional. Yet those feelings are the root of their best skill. Keeping them hidden can leave you drained by Friday. Find one safe place at work, like a trusted coworker or a small team, where you can be more fully yourself.',
     ],
     actions: [
-      'In action, the strain shows as waiting too long. You tell yourself you will start the new path once the kids are grown or once the mortgage is paid. Some waiting is wise. Too much can let the chance slip by while you prepare. Set a date for a first small step, and keep it like a doctor visit.',
-      'You may also undervalue what life has taught you. You think, "Anyone could do this," about skills that took you decades of lived experience to build. That modesty can keep you from stepping forward. Write down what you have learned from your hardest years. The list is often longer, and more useful, than you expect.',
+      'The biggest stall is waiting too long. You tell yourself you will start the new path once the kids are grown or once the mortgage is paid. Some waiting is wise. Too much can let the chance slip by while you prepare. Set a date for a first small step, and keep it like a doctor visit.',
+      'You may also undervalue what life has taught you. You think, "Anyone could do this," about skills that took you decades of lived experience to build. That modesty can keep you from stepping forward. Make a list of what your hardest years taught you. The list is often longer, and more useful, than you expect.',
     ],
   },
   growth: [
-    'The main lesson for Moon bi-quintile Midheaven is to trust the slow bloom. Your gift needs time and experience to ripen, the way a pear tree may take years before its first fruit. Stop comparing your timeline to others. What looks like a late start is often the exact moment your talent is ready.',
-    'Next, look for the thread between your inner life and your work. Ask what you know about feelings, home or hard times that most people around you never learned. That knowledge is your raw material. Find a role, paid or unpaid, where you can offer it, and watch how people respond.',
-    'Finally, let home and work talk to each other. Bring a little of your private wisdom into public life, and let your career teach you about your own heart. Over time, the two can braid together into one strong line, like a quilt pieced from old family clothes that keeps many people warm.',
+    'Trust the slow bloom. Your gift needs time and experience to ripen, the way a pear tree may take years before its first fruit. Stop comparing your timeline to others. What looks like a late start is often the exact moment your talent is ready.',
+    'Look for the thread between your inner life and your work. Ask what you know about feelings, home or hard times that most people around you never learned. That knowledge is your raw material. Find a role, paid or unpaid, where you can offer it, and watch how people respond.',
+    'In time, let home and work talk to each other. Bring a little of your private wisdom into public life, and let your career teach you about your own heart. Over time, the two can braid together into one strong line, like a quilt pieced from old family clothes that keeps many people warm.',
   ],
   faq: [
     {
       q: 'What does Moon bi-quintile Midheaven mean in a birth chart?',
-      a: 'It means the Moon sat about 144 degrees from your Midheaven when you were born, within 2 degrees of exact. It is a subtle talent aspect that links your inner life with your career. What you learn through feeling and experience becomes a skill you can offer in public, often later in life.',
+      a: 'When you were born, the Moon stood about 144 degrees from your Midheaven, within a tight 2 degree orb. It is a subtle talent aspect that links your inner life with your career. What you learn through feeling and experience becomes a skill you can offer in public, often later in life.',
     },
     {
       q: 'What is a bi-quintile aspect?',
@@ -100,7 +100,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Moon bi-quintile Midheaven?',
-      a: 'Yes. With an orb of only 2 degrees and a Midheaven that moves about one degree every four minutes, a birth time off by even ten minutes can change whether this aspect exists. Use a time from a birth certificate or hospital record. A time rounded to the hour is too loose to rely on here.',
+      a: 'Yes. With an orb of only 2 degrees and a Midheaven that moves about one degree every four minutes, a birth time off by even ten minutes can change whether this aspect exists. Look for the time on official papers. A time rounded to the hour is too loose to rely on here.',
     },
     {
       q: 'Why does Moon bi-quintile Midheaven bloom later in life?',

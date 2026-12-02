@@ -32,7 +32,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     love: [
       'In love, you show care with imagination. You might plan a date around a partner\'s favorite childhood memory, like a picnic with the same sandwiches their father used to make. Small creative gestures matter to you, and you remember the details that make them land. Partners feel known in a way that goes beyond words.',
       'You also read a partner\'s moods with skill and respond in fresh ways. When they are tired, you may know to put on a certain old movie and make popcorn. When they are anxious, you might take them on a long drive with the windows down. Your care has range. It rarely feels like the same old routine.',
-      'Some people with this aspect build creative work with a partner, like a couple who run a small pottery studio or write songs together. Shared craft deepens the bond. Even without a shared project, you tend to bring play into love, such as inventing silly family traditions the kids will still talk about at forty.',
+      'Some people with this aspect build creative work with a partner, such as two partners who run a small pottery studio or write songs together. Shared craft deepens the bond. Even without a shared project, you tend to bring play into love, such as inventing silly family traditions the kids will still talk about at forty.',
     ],
     career: [
       'At work, Moon quintile Midheaven favors any job where feeling meets craft. Writing, design, cooking, music, styling and event planning all reward someone who knows how to move people. You might be the planner who makes a retirement party feel like a love letter to the person leaving. Your work has a mood, and people feel it.',
@@ -43,7 +43,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also find money in a skill others see as a hobby. Baking, sewing or flower arranging can turn into income once you practice it seriously. Start small, like a booth at a weekend market. If people keep coming back, you have found something worth building on, and the market will tell you how far it can go.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a creative itch. Feelings pile up, and you want to do something with them, like write a page or rearrange a room. Making things helps you process emotions. A hard week might end with you baking bread at midnight, and you feel calmer by the time the loaf cools on the counter.',
+      'Your feelings tend to pile up like clay waiting for hands. You want to do something with them, like write a page or rearrange a room. Making things helps you process emotions. A hard week might end with you baking bread at midnight, and you feel calmer by the time the loaf cools on the counter.',
       'You may also feel a deep satisfaction when your work touches someone. A thank you note from a client or a child laughing at your puppet show can carry you for weeks. That feedback loop matters. It tells you that the private feelings you poured into the work reached someone outside your own walls.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon quintile Midheaven is that the talent can sit unused. Quintiles rarely push you the way squares do. If you never practice, the gift stays a faint knack, the thing friends say you are good at that you never take seriously. Years go by, and the skill stays at hobby level.',
+      'The weak spot of Moon quintile Midheaven is a talent left sitting on the shelf. Quintiles rarely push you the way squares do. If you never practice, the gift stays a faint knack, the thing friends say you are good at that you never take seriously. Years go by, and the skill stays at hobby level.',
       'You may also turn perfectionist about your style. Because your work feels personal, every flaw feels like a flaw in you. You redo the cake three times or rewrite the speech until midnight. Care is good. Too much of it stalls you, and the work never reaches the people it was made for.',
       'Another strain is performing feelings for the public. You know what will move people, so you may start using that skill to please or impress. The work turns polished yet empty. People sense the difference, even when they struggle to name it. Your best work comes from real feeling, shared with real care.',
     ],
@@ -63,7 +63,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Undercharging for personal touches, or overspending on perfect materials.',
     },
     love: [
-      'In love, the strain can show as using creativity to dodge hard talks. You plan a beautiful dinner to smooth over a fight, yet the fight itself never gets discussed. The gesture is lovely, and the problem stays. A partner may come to feel that your creative care is a way of keeping them at a distance.',
+      'With a partner, creativity can become a way to dodge hard talks. You plan a beautiful dinner to smooth over a fight, yet the fight itself never gets discussed. The gesture is lovely, and the problem stays. A partner may come to feel that your creative care is a way of keeping them at a distance.',
       'You may also expect a partner to notice every detail of your effort. When they miss the handmade card or the special meal, it stings, and you feel unseen. Tell them what the gesture means to you. Most partners want to notice, and a little guidance helps them see what you see.',
       'Some people with this aspect put on a good show in love while hiding real feelings. You are charming and thoughtful, yet your own needs stay tucked away. Let a partner see the rough draft of you, with the messy moods and uncertain days. Real closeness grows in that unedited space.',
     ],
@@ -76,18 +76,18 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also overspend on materials in search of the perfect result, like the finest flour or the priciest camera lens. Some quality matters. Yet skill matters more than gear. Many of your best pieces will come from simple tools used with care and practice, so spend on lessons before equipment.',
     ],
     feelings: [
-      'Inside, the strain can feel like a creative itch you never scratch. Feelings build up with nowhere to go, and you feel restless or low. You might sense that you were meant to make something, yet you keep putting it off. Even ten minutes a day of creative work can ease that pressure a great deal.',
+      'Left unused, the gift turns into a creative itch you never scratch. Feelings build up with nowhere to go, and you feel restless or low. You might sense that you were meant to make something, yet you keep putting it off. Even ten minutes a day of creative work can ease that pressure a great deal.',
       'Some people with this aspect depend on praise to keep creating. A kind comment fuels a week of work. A silence or a harsh review stops them cold. Learning to create for the joy of it, with praise as a bonus, makes the gift far more stable. Keep a private sketchbook just for you.',
     ],
     actions: [
-      'In action, the strain shows as starting projects and dropping them when the first try disappoints. You buy the paints, try once, dislike the result and quit. Quintiles need patience. The first ten tries are practice, and the gift starts to appear in the next ten. Stay with it longer than feels comfortable.',
+      'Projects may get dropped the moment the first try disappoints. You buy the paints, try once, dislike the result and quit. Quintiles need patience. The first ten tries are practice, and the gift starts to appear in the next ten. Stay with it longer than feels comfortable.',
       'You may also change your style too often, chasing whatever feels new. One month it is candles, the next it is podcasts. Variety can feed creativity. Yet a signature style needs time to form. Pick one craft for a full year and see how deep it can go before you switch to the next.',
     ],
   },
   growth: [
-    'The main lesson for Moon quintile Midheaven is to practice the gift on purpose. Choose the craft that most often lets your feelings reach people, and work at it every week. Take a class or set a monthly goal you can see on the calendar. The talent is real. Practice is what turns it into a career people know you for.',
-    'Next, keep your work honest. Before you make something public, ask, "Do I feel this, or am I only performing it?" Real feeling gives your work its pull. When you share what you truly feel, with skill and care, people respond in a way that polish alone can never earn.',
-    'Finally, let yourself play. Quintiles grow best in a spirit of fun. Try new forms, mix ideas and make silly things no one will see. Some of your best public work may come from experiments you made just for the joy of it, like a song written for your dog that later grows into a children\'s book.',
+    'Practice is the whole secret of Moon quintile Midheaven. Choose the craft that most often lets your feelings reach people, and work at it every week. Take a class or set a monthly goal you can see on the calendar. The talent is real. Practice is what turns it into a career people know you for.',
+    'Keep your work honest, too. Before you make something public, ask, "Do I feel this, or am I only performing it?" Real feeling gives your work its pull. When you share what you truly feel, with skill and care, people respond in a way that polish alone can never earn.',
+    'And let yourself play. Quintiles grow best in a spirit of fun. Try new forms, mix ideas and make silly things no one will see. Some of your best public work may come from experiments you made just for the joy of it, like a song written for your dog that later grows into a children\'s book.',
   ],
   faq: [
     {

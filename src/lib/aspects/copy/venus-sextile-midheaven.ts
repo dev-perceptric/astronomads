@@ -7,21 +7,21 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Venus lends your career a friendly hand: chances arrive through people you like, and they pay off when you reach for them.',
   intro:
-    'Venus sextile Midheaven links the planet of love and taste with the top of your chart through a light, helpful angle of 60 degrees. The Midheaven shows your career and your public name. Venus brings charm and an eye for what people enjoy. In a sextile, these two help each other whenever you give them a nudge. Introductions come easily. A hobby you love can open a side door into paid work. The help is real, and it waits for you to knock.',
+    'Venus sextile Midheaven links the planet of love and taste with the top of your chart through a light, helpful angle of 60 degrees. The Midheaven shows the work you are known for. Venus brings charm and an eye for what people enjoy. In a sextile, these two help each other whenever you give them a nudge. Introductions come easily. A hobby you love can open a side door into paid work. The help is real, and it waits for you to knock.',
   keywords: {
     best: ['open doors', 'friendly contacts', 'a hobby that pays', 'goodwill at work', 'well timed introductions', 'a pleasant workplace', 'taste that gets noticed', 'help from mentors'],
     strained: ['chances left unused', 'waiting to be asked', 'too comfortable', 'social life over work', 'leaning on favors', 'half finished projects', 'shy about selling', 'scattered goals'],
   },
   description: [
     'Venus is the part of you that enjoys. It holds your taste in music and clothes, the way you make friends and the value you place on money and comfort. It rules Taurus and Libra. In any chart, Venus shows where life feels sweet and where you attract good things without a fight. It works through liking: people warm to you, and you warm to them.',
-    'The Midheaven is the top of your chart, the zodiac degree that crossed the high point of your sky as you were born. It marks your career, your reputation and the work you hope to be known for. A sextile is an angle of 60 degrees, one sixth of the circle, counted within 4 degrees on our charts. It usually links signs of friendly elements: fire with air, or earth with water. Sextiles act like an offer. Nothing happens until you say yes.',
+    'The Midheaven is the top of your chart, the point of the zodiac that sat highest in your sky as you were born. It marks the work you hope to be known for and the name that grows around it. A sextile is an angle of 60 degrees, one sixth of the circle, counted within 4 degrees on our charts. It usually links signs of friendly elements: fire with air, or earth with water. Sextiles act like an offer. Nothing happens until you say yes.',
     'Put Venus in a sextile to the Midheaven and your career gains a helpful friend. Picture a neighbor who mentions a job opening over the garden fence. You still have to send the letter and show up to the interview. Yet the tip itself came from being kind on a Saturday morning. With this aspect, the people you enjoy and the things you love keep pointing you toward work that fits. The skill lies in noticing the hints and acting on them.',
   ],
   quote: 'With Venus sextile Midheaven, the open door is often one friendly chat away.',
   best: {
     overview: [
       'Used with intent, Venus sextile Midheaven turns everyday kindness into career chances. You chat with the person beside you at a cooking class, and six weeks later they ask if you want to help with their catering firm. These moments keep happening because you meet people with real warmth. The aspect rewards a wide circle and a curious heart.',
-      'This sextile also links what you enjoy with what you do for a living. Many people with it turn a hobby into part of their income, a little at a time. You might knit hats for friends, sell a few at a winter fair, then open an online shop by spring. The steps feel small. Looking back, they form a clear path toward work you love.',
+      'This sextile also links what you enjoy with how you pay the bills. Many people with it turn a hobby into part of their income, a little at a time. You might knit hats for friends, sell a few at a winter fair, then open an online shop by spring. The steps feel small. Looking back, they form a clear path toward work you love.',
       'Workplaces tend to feel friendlier with you in them. You know how to make a new hire welcome or bring cake on a long Friday. Bosses notice that teams run smoother around you. That goodwill turns into offers, like a trip to the trade show or a seat at the client lunch. Each one is a small stage you can grow into.',
     ],
     lines: {
@@ -31,7 +31,7 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       'In love, this aspect helps romance and ambition get along. You tend to choose partners who are glad you have goals. A partner might proofread your cover letter at midnight or show up to your first gallery opening with a bunch of tulips. You return the favor gladly. Love feels like a team that helps each person rise.',
-      'You may also meet people you date through work, school or a group you join for your career. A networking night might lead to a long talk with someone who becomes much more than a contact. Since a sextile is gentle, these links tend to start as friendship. The slow, warm build gives love a strong base.',
+      'You may also meet people you date through work or a group you join for your career. A networking night might lead to a long talk with someone who becomes much more than a contact. Since a sextile is gentle, these links tend to start as friendship. The slow, warm build gives love a strong base.',
       'Your public life and your private life can sit side by side without much strain. You can bring a partner to a work party and feel relaxed, and you can leave work at the door when you get home. That balance is a gift. It keeps love from becoming a rival to your career, or a ladder for climbing it.',
     ],
     career: [
@@ -68,7 +68,7 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
       'Some people with this sextile also wait for a partner to make the big moves. You let them choose the city and the plan, and you fit your career around the gaps. That can feel easy for years. Later you may wonder what you would have built with a little more say. Speak up while the choices are still open.',
     ],
     career: [
-      'At work, the main risk is waiting to be asked. You may assume that if you do good work and stay pleasant, someone will notice and promote you. Sometimes they do. Often the job goes to the person who raised a hand. Tell your manager what you want next. A five minute talk can change a whole year.',
+      'At work, the trap is waiting to be asked. You may assume that if you do good work and stay pleasant, someone will notice and promote you. Sometimes they do. Often the job goes to the person who raised a hand. Tell your manager what you want next. A five minute talk can change a whole year.',
       'You might also spread your energy across too many friendly projects. You help plan the office party and draw a logo for a friend, and your own big task sits waiting. Pick one goal per season that is just for your career. Protect a few hours each week for it, the way you would protect a lunch with a dear friend.',
     ],
     money: [
@@ -76,7 +76,7 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
       'You may also feel shy about asking for help. A contact could open a door for you, yet asking feels like using them. Remember that people with this aspect give freely, and others enjoy giving back. Ask clearly and thank warmly. That trade is how a network of goodwill keeps working for everyone in it.',
     ],
     feelings: [
-      'Inside, the strain often feels like low level regret. You see a friend land the job you once talked about, and you wonder why you never sent that portfolio. Envy can flash for a moment. Use it as a compass. It points to what you want and still have plenty of time to chase.',
+      'The strain often shows up inside as low level regret. You see a friend land the job you once talked about, and you wonder why you never sent that portfolio. Envy can flash for a moment. Use it as a compass. It points to what you want and still have plenty of time to chase.',
       'You may also doubt that your hobbies count as real work. Painting or baking can feel too fun to deserve pay. That belief keeps your gifts small. Joy in a task is a sign of fit. Many people earn a fine living doing what they would gladly do for free on a Sunday afternoon.',
     ],
     actions: [
@@ -86,12 +86,12 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
   },
   growth: [
     'Growth with this sextile starts with treating every friendly offer as a real door. When someone says "you should do this for a living," write it down and take one step that same week. The aspect brings the chances. You bring the follow up. Keep a small notebook of people and ideas that light you up, and read it at the start of each month.',
-    'Turn your hobbies into small experiments. Set a price, make a simple page and tell ten people. You may find that the thing you do for fun on weekends is the work you were meant to grow. If it stays a hobby, you still gained skill, stories and a few new friends along the way.',
+    'Turn your hobbies into small experiments. Set a price and tell ten people. You may find that the thing you do for fun on weekends is the work you were meant to grow. If it stays a hobby, you still gained skill and a few new friends along the way.',
     'Give as freely as you receive. Introduce two friends who could help each other, or recommend a coworker for a role. Goodwill grows when it flows both ways. Over the years, the circle you build becomes your strongest career asset, and it will be full of people you truly like.',
   ],
   bySign: [
-    'When Venus and the Midheaven link fire and air signs, the sextile turns chances into quick, lively talk. One point sits in Aries, Leo or Sagittarius, the other in Gemini, Libra or Aquarius. Ideas spark fast, and contacts come through parties, classes and clever posts online. A person with Venus in Leo and the Midheaven in Gemini might land a radio job after a funny speech at a friend\'s wedding. The risk is chasing every new spark. Pick the chance that still excites you a month later.',
-    'When the sextile links earth and water, chances grow slowly through trust and care. One point sits in Taurus, Virgo or Capricorn, the other in Cancer, Scorpio or Pisces. Help often comes from family, old friends or loyal clients who stick with you for years. A person with Venus in Cancer and the Midheaven in Virgo might turn a habit of baking for sick neighbors into a small meal delivery firm. The risk is moving too slowly. Say yes before the door gently swings shut.',
+    'When Venus and the Midheaven link fire and air signs, the sextile turns chances into quick, lively talk. One point sits in Aries, Leo or Sagittarius, the other in Gemini, Libra or Aquarius. Ideas spark fast, and contacts come through parties and clever posts online. A person with Venus in Leo and the Midheaven in Gemini might land a radio job after a funny speech at a friend\'s wedding. The risk is chasing every new spark. Pick the chance that still excites you a month later.',
+    'When the sextile links earth and water, chances grow slowly through trust and care. One point sits in Taurus, Virgo or Capricorn, the other in Cancer, Scorpio or Pisces. Help often comes from old friends or loyal clients who stick with you for years. A person with Venus in Cancer and the Midheaven in Virgo might turn a habit of baking for sick neighbors into a small meal delivery firm. The risk is moving too slowly. Say yes before the door gently swings shut.',
   ],
   outOfSign:
     'Sometimes Venus and the Midheaven form a sextile by degree across the usual sign line. Picture Venus at 29 degrees of Aries and the Midheaven at 1 degree of Cancer. They sit 62 degrees apart, inside the orb, yet fire meets water here, a pair that usually clashes. This out of sign sextile is real and still brings openings, though they may feel a little clumsy at first. Read it through both signs: bold Aries charm pointing toward a caring Cancer career, like a fearless midwife who runs the birth center.',
