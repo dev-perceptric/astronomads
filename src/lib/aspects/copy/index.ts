@@ -616,7 +616,9 @@ import { NORTH_NODE_QUINTILE_ASCENDANT } from './north-node-quintile-ascendant';
 import { NORTH_NODE_BIQUINTILE_ASCENDANT } from './north-node-biquintile-ascendant';
 import { NORTH_NODE_CONJUNCT_MIDHEAVEN } from './north-node-conjunct-midheaven';
 import { NORTH_NODE_SEXTILE_MIDHEAVEN } from './north-node-sextile-midheaven';
+import { NORTH_NODE_SQUARE_MIDHEAVEN } from './north-node-square-midheaven';
 import { ASCENDANT_CONJUNCT_MIDHEAVEN } from './ascendant-conjunct-midheaven';
+import { ASCENDANT_SEXTILE_MIDHEAVEN } from './ascendant-sextile-midheaven';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -936,6 +938,7 @@ import { SYNASTRY_SATURN_CONJUNCT_NEPTUNE } from './synastry-saturn-conjunct-nep
 import { SYNASTRY_SATURN_SEXTILE_NEPTUNE } from './synastry-saturn-sextile-neptune';
 import { SYNASTRY_SATURN_SQUARE_NEPTUNE } from './synastry-saturn-square-neptune';
 import { SYNASTRY_SATURN_TRINE_NEPTUNE } from './synastry-saturn-trine-neptune';
+import { SYNASTRY_SATURN_OPPOSITE_NEPTUNE } from './synastry-saturn-opposite-neptune';
 import { SYNASTRY_SATURN_CONJUNCT_PLUTO } from './synastry-saturn-conjunct-pluto';
 import { SYNASTRY_SATURN_SEXTILE_PLUTO } from './synastry-saturn-sextile-pluto';
 import { SYNASTRY_SATURN_SQUARE_PLUTO } from './synastry-saturn-square-pluto';
@@ -1601,7 +1604,9 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'north-node-biquintile-ascendant': NORTH_NODE_BIQUINTILE_ASCENDANT,
   'north-node-conjunct-midheaven': NORTH_NODE_CONJUNCT_MIDHEAVEN,
   'north-node-sextile-midheaven': NORTH_NODE_SEXTILE_MIDHEAVEN,
+  'north-node-square-midheaven': NORTH_NODE_SQUARE_MIDHEAVEN,
   'ascendant-conjunct-midheaven': ASCENDANT_CONJUNCT_MIDHEAVEN,
+  'ascendant-sextile-midheaven': ASCENDANT_SEXTILE_MIDHEAVEN,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
@@ -1921,6 +1926,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-saturn-sextile-neptune': SYNASTRY_SATURN_SEXTILE_NEPTUNE,
   'synastry-saturn-square-neptune': SYNASTRY_SATURN_SQUARE_NEPTUNE,
   'synastry-saturn-trine-neptune': SYNASTRY_SATURN_TRINE_NEPTUNE,
+  'synastry-saturn-opposite-neptune': SYNASTRY_SATURN_OPPOSITE_NEPTUNE,
   'synastry-saturn-conjunct-pluto': SYNASTRY_SATURN_CONJUNCT_PLUTO,
   'synastry-saturn-sextile-pluto': SYNASTRY_SATURN_SEXTILE_PLUTO,
   'synastry-saturn-square-pluto': SYNASTRY_SATURN_SQUARE_PLUTO,
