@@ -80,7 +80,7 @@ export const VENUS_SEXTILE_CHIRON: AspectCopy = {
       'You may be waiting for a sign before you heal, some big moment that makes the choice obvious. The sextile seldom sends thunder. It sends invitations, flyers on a cafe board and a friend saying "you should come." Learning to treat those small things as the sign can change the whole picture.',
     ],
     actions: [
-      'In action, strain looks like drift. You sign up for the class and cancel the night before. You buy the good paints and leave them in their plastic wrap for a year. The plan was sincere. The follow through faded because nothing pushed hard enough to keep you going.',
+      'In action, the strain shows up as stalled starts. You sign up for the class and cancel the night before. You buy the good paints and leave them in their plastic wrap for a year. The plan was sincere. The follow through faded because nothing pushed hard enough, and each stalled start makes the next one harder to begin.',
       'Another pattern is helping others take steps while skipping your own. You drive a friend to every appointment and never book one for yourself. A simple fix is to put your own appointment on the calendar first, then fit everyone else around it. It can feel selfish at first. It is closer to fair.',
     ],
   },
@@ -88,7 +88,7 @@ export const VENUS_SEXTILE_CHIRON: AspectCopy = {
     'The main lesson for Venus sextile Chiron is to treat invitations as the aspect at work. When a friend offers a class, a contact or a seat at their table, take it. Notice how often help appears once you start looking. You may find you have been surrounded by open doors for years.',
     'Choose one Venus remedy and give it eight weeks. It could be dancing, singing in a group, painting or tending a few pots of herbs on a balcony. Go every week, including the week you feel silly. Pleasure practiced on purpose has a way of reaching places that talk alone rarely touches.',
     'Tell one trusted person about the tender spot. Say it plainly, in two or three sentences. Sextiles move through connection, and saying the thing out loud to someone kind is often enough to shrink it. You may be surprised by how ordinary they find it, and how much that helps.',
-    'Then offer your gift openly. Put a price on it, teach it, or volunteer it somewhere it is needed. A gift used in the world grows stronger, and so does your sense of worth. The help you once found close at hand becomes the help you hand to others.',
+    'Then offer your gift openly. Put a price on it, or volunteer it at a place that needs it, such as a shelter or a youth center. A gift used in the world grows stronger, and so does your sense of worth. The help you once found close at hand becomes the help you hand to others.',
   ],
   faq: [
     {

@@ -32,7 +32,7 @@ export const VENUS_TRINE_CHIRON: AspectCopy = {
     love: [
       'In love, you accept a partner\'s flaws with ease. A messy kitchen or a past they feel ashamed of rarely scares you off. Partners often feel that they can finally relax and be themselves around you. That acceptance gives love room to grow, like a plant moved into a bigger pot by a sunny window.',
       'Forgiveness comes fairly easily to you. After a fight, you can let go once the hurt has been named. You rarely keep score. A partner who forgot an anniversary might get a gentle "that stung" and then a hug, followed by a rescheduled dinner. Love with you feels forgiving, and it still has a backbone.',
-      'You also help partners heal their own old hurts. Someone who grew up feeling unloved may feel safe with you for the first time. Over years, your steady tenderness can soften a hard partner\'s edges. Friends notice the change in them and sometimes ask what your secret is.',
+      'You also help partners heal their own old hurts. Someone who grew up feeling unloved may feel safe with you for the first time. Over years, your steady tenderness can soften a hard partner\'s edges. Friends notice the change in them and sometimes ask what your secret is. You usually just shrug and say that you listen.',
     ],
     career: [
       'At work, you have a natural bedside manner. Midwives, pediatric nurses, vets, music teachers and portrait photographers often show this kind of gift. A photographer with this aspect might coax a smile from a teenager who hates every picture of themselves, then hand over a print the teen frames with pride.',
@@ -44,11 +44,11 @@ export const VENUS_TRINE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, there is a basic trust that hurt can heal. You have felt your own heart mend, sometimes faster than you expected. That trust gives you calm when life wobbles. On a bad day you might run a warm bath and play an old record, and by the time the water cools you feel like yourself again.',
-      'You also tend to like yourself in a gentle, steady way. Compliments land softly, and criticism rarely knocks you flat. You know your worth without needing to shout it. That calm self regard helps others relax, because there is no contest in the room when you are in it.',
+      'You also tend to like yourself in a gentle, steady way. Compliments land softly, and criticism rarely knocks you flat. You know your worth without needing to shout it. That calm self regard helps others relax, because there is no contest in the room when you are in it. People often say an hour with you feels like a deep breath.',
     ],
     actions: [
       'In action, you heal through beauty and care. You might plant a little garden by a hospital entrance, or sing in a choir that visits nursing homes on Sundays. Your actions tend to make spaces softer. Even small things count, like the handwritten card you mail to a friend who is grieving.',
-      'You also move through conflict with grace. When two friends fight, you find the kind words that let them both save face. You do it so smoothly that they may forget you helped. That is the trine at work, an ease so complete that it hides its own skill.',
+      'You also move through conflict with grace. When two friends fight, you find the kind words that let them both save face. You do it so smoothly that they may forget you helped. That is the trine at work, an ease so complete that it hides its own skill. Ask either friend later and they will say the fight simply fizzled out.',
     ],
   },
   strained: {

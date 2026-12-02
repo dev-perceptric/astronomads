@@ -55,7 +55,7 @@ export const VENUS_SQUARE_CHIRON: AspectCopy = {
     overview: [
       'Under strain, Venus square Chiron can make love feel like a test you might fail. You scan for signs of rejection the way a smoke alarm scans for smoke, and it goes off at burnt toast. A partner who needs a night alone can set off alarms that belong to an older hurt. The reaction comes fast, before your thinking mind catches up.',
       'Patterns tend to repeat until they are faced. You may keep choosing partners who keep you at arm\'s length, or who praise you one week and pick at you the next. Each new person looks different at first. Six months in, the story feels familiar, like a song you know every word of and wish you could stop humming.',
-      'This sounds hard, and it can be. Squares are also the aspects that move people most. The friction is a signal that growth is ready. With support and a few new habits, the same pressure that hurts can push you toward a love life that feels safe and real.',
+      'This sounds hard, and it can be. Squares are also the aspects that move people most. The friction is a signal that growth is ready. With support and a few new habits, the same pressure that hurts can push you toward a love life that feels safe and real. Many people with this square look back and call it the reason they grew up in love.',
     ],
     lines: {
       love: 'Testing partners and reading rejection into small silences.',
