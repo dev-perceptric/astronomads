@@ -22,7 +22,7 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
   quote: "Saturn sextile Ascendant leaves the ladder leaning on the wall: climb it, and every rung holds.",
   best: {
     overview: [
-      "Developed, this sextile gives you a manner people trust within minutes. In a community choir, a tenor with this aspect never pushed for any role. He came early, learned his part at home and sat in the same seat every Thursday for two years. When the section leader moved away, the director asked him to take over, and nobody in the room was surprised. Steady showing up became quiet leadership.",
+      "Developed, this sextile gives you a manner people trust within minutes. In a community choir, one tenor never pushed for any role. He came early, learned his part at home and sat in the same seat every Thursday for two years. When the section leader moved away, the director asked him to take over, and nobody in the room was surprised. Steady showing up became quiet leadership.",
       "You also have a gift for learning from people further down the road. You ask good questions and remember the answers. An older coworker mentions how she plans her year each January, and you try it the next week. Because you act on advice, people enjoy giving it to you. Over time you collect a circle of wise friends who are glad to see you do well.",
       "The tone is calm and sensible without being heavy. Saturn here works more like a good coach than a strict judge. You plan just enough, keep your promises and leave room for fun. Friends see you as the grounded one who still says yes to the road trip, as long as someone has checked the tires and packed a spare.",
     ],
@@ -48,13 +48,13 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     feelings: [
       "Your own head often holds a calm voice that says you can handle this. When a hard week comes, you break it into steps and get through one at a time. A nurse with Saturn sextile Ascendant writes three small tasks on a sticky note each morning and crosses them off by lunch. That simple ritual keeps her steady through long shifts.",
-      "You also find comfort in steady company. Many people with this aspect have one older friend or relative they turn to, someone who has seen a lot and stays calm. A Thursday walk with a retired neighbor might be the best part of your week. Talking things over with someone patient helps you sort your feelings without drama.",
+      "You also find comfort in steady company. Often there is one older friend or relative you turn to, someone who has seen a lot and stays calm. A Thursday walk with a retired neighbor might be the best part of your week. Talking things over with someone patient helps you sort your feelings without drama.",
       "Your confidence grows slowly and stays. Each small success becomes proof you can trust yourself. In your twenties you might doubt your choices a lot. By your forties, you have a long record of good calls, and that record speaks louder than old worries. People often notice that you seem more at ease each time they see you.",
     ],
     actions: [
       "You act with a light touch of planning. On the fridge in one busy house hangs a whiteboard with the week's meals and pickups, which the father updates every Sunday night. It takes ten minutes and saves hours of confusion. You rarely make huge plans, yet the small structures you build keep your days smooth and leave space for surprises.",
       "When you take on something new, you start with the basics. Learning to swim, you take lessons with a coach. Starting a garden, you test the soil first. That patience pays off, because your skills grow on a firm base. Friends who rushed in often hit a wall, while you keep improving steadily season after season.",
-      "Your body tends to respond well to routine. A regular walk, a set bedtime or a weekly yoga class does more for you than wild bursts of effort. Many people with this aspect find that their health actually improves with age, because the small habits they started at thirty are still running at sixty. Consistency is your quiet superpower.",
+      "Your body tends to respond well to routine. A regular walk, a set bedtime or a weekly yoga class does more for you than wild bursts of effort. Health often improves with age under this sextile, because the small habits they started at thirty are still running at sixty. Consistency is your quiet superpower.",
     ],
   },
   strained: {

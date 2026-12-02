@@ -41,7 +41,7 @@ export const MOON_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       `Money tends to reach you through people. A friend from your old job hears of a freelance gig and thinks of you first. A neighbor selling a nearly new couch offers it to you at half price because you once watered her plants. This sextile builds a web of goodwill, and the developed version treats that web with care. It sends thanks, returns favors and shows up for other people's good news.`,
-      `You also talk about money more easily than many people. You can ask a friend how she negotiated her rent, or tell a partner plainly that you are nervous about a big purchase. Those talks bring useful facts, and they keep money worries from festering. One practical move is to ask one person you trust a money question each month. The answers add up faster than any budgeting app.`,
+      `You also talk about money more easily than many people. You can ask a friend how she negotiated her rent, or tell a partner plainly that you are nervous about a big purchase. Those talks bring useful facts, and they keep money worries from festering. Ask one person you trust a single money question each month, such as how they chose their bank. The answers add up faster than any budgeting app.`,
       `Your spending ties closely to your moods and your social life. Dinners out, gifts for friends and tickets to see a band together feel like money well spent, and often they are, because connection is what keeps you steady. The developed version sets a monthly social budget it enjoys without guilt, then lets savings sit in a separate account where daily moods have a harder time reaching them.`,
     ],
     feelings: [
