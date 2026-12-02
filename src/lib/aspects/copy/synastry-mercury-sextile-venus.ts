@@ -13,8 +13,8 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
     strained: ['missed chances', 'staying polite', 'waiting to be asked', 'small talk only', 'lazy plans', 'ease taken for granted', 'texting instead of meeting', 'pleasant but thin'],
   },
   description: [
-    'Mercury is the part of a person that notices, names and connects. It decides how they learn, what makes them curious and how they explain themselves. Venus is the part that enjoys. It holds their taste in people and places, and it shows how they like to give and receive care. One planet trades in ideas. The other trades in pleasure and worth.',
-    'A sextile is an angle of 60 degrees, counted within 4 degrees on our charts. It usually links signs of friendly elements, fire with air or earth with water, so the two planets speak related dialects. Astrologers call it the aspect of opportunity. It works like a garden gate left open: anyone can walk through, and nothing happens until somebody does.',
+    'Mercury notices, names and connects. It decides how they learn, what makes them curious and how they explain themselves. Venus is the part that enjoys. It holds their taste in people and places, and it shows how they like to give and receive care. One planet trades in ideas. The other trades in pleasure and worth.',
+    'Sextiles measure 60 degrees, and on our charts they count within 4. The signs they join are usually good neighbors, an air sign beside a fire sign or a water sign beside an earth sign, so the two planets speak related dialects. Astrologers call it the aspect of opportunity. It works like a garden gate left open: anyone can walk through, and nothing happens until somebody does.',
     'Across two charts, Mercury sextile Venus means the Mercury person\'s way of thinking supports the Venus person\'s sense of what is lovely, and the other way round. Talk about art, money, plans or love comes easily, yet it rarely rushes in on its own. Picture two neighbors with gardens side by side. They could share seeds and tips all summer. The ones who lean on the fence and start talking end up with the best tomatoes.',
   ],
   quote: 'The door between your words and their heart stands open. Walk through it often.',
@@ -78,15 +78,15 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
       'The fix fits the aspect: act on the opening. Choose a calm moment and name one small issue. Keep it light and specific. "You said you would call the landlord, and I felt let down" works far better than a long silence. These two handle direct, kind words well once someone dares to speak them.',
     ],
     longRun: [
-      'Years in, the risk is a relationship that coasts. Both are pleasant and polite, and the house runs fine, yet the shared dreams have gone still. The Venus person may miss being courted with words. The Mercury person may miss having someone excited by their ideas. Neither says so, because nothing is really wrong.',
+      'A decade on, the relationship may simply coast. Both are pleasant and polite, and the house runs fine, yet the shared dreams have gone still. The Venus person may miss being courted with words. The Mercury person may miss having someone excited by their ideas. Neither says so, because nothing is really wrong.',
       'A yearly plan can wake the sextile up. Sit down each new year and write one goal for the two of you, like learning to dance or saving for a porch swing. Then set a first step with a date beside it. The aspect responds fast to effort. Within weeks, the old easy warmth tends to come back.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like talking into a pleasant fog. The Venus person smiles at your ideas, yet nothing comes of them. You may stop sharing your bigger plans, sure they will drift away. Or you may chatter about small things to fill a gap you can feel and struggle to name.',
-      'Your best move is to turn one idea into a real invitation. Skip "someday we could" and try "Saturday at ten, the flea market, are you in?" Clear, specific plans give the Venus person something easy to say yes to. You may find they were waiting for exactly that kind of question all along.',
+      'For the Mercury person, this stall feels like talking into a pleasant fog. The Venus person smiles at your ideas, yet nothing comes of them. You may stop sharing your bigger plans, sure they will drift away. Or you may chatter about small things to fill a gap you can feel and struggle to name.',
+      'The fix in your hands is turning one idea into a real invitation. Skip "someday we could" and try "Saturday at ten, the flea market, are you in?" Clear, specific plans give the Venus person something easy to say yes to. You may find they were waiting for exactly that kind of question all along.',
     ],
     forB: [
-      'For the Venus person, strain can feel like being liked politely. The Mercury person is kind and chatty, yet you wonder if they see what truly matters to you. You may hint at a wish, like a weekend away, and watch the hint float right past them. Over time you may start to keep your wishes to yourself.',
+      'For the Venus person, a stalled sextile feels like being liked politely. The Mercury person is kind and chatty, yet you wonder if they see what truly matters to you. You may hint at a wish, like a weekend away, and watch the hint float right past them. Over time you may start to keep your wishes to yourself.',
       'Your part is to say what you want in clear words. The Mercury person responds well to direct requests, and they enjoy helping once they know the goal. Tell them about the cabin you saw online. Ask them to help plan it. Speaking up turns a vague longing into a shared project, which is exactly where this contact thrives.',
     ],
   },
@@ -107,7 +107,7 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
       a: 'It is gentle more than strong. It shows two people who find it easy to talk about love, beauty and money, and who can build pleasant things together. Its power grows with use. Pairs who act on it often find this contact behind their best shared projects, from a wedding plan to a family business.',
     },
     {
-      q: 'What is the difference between a sextile and a trine here?',
+      q: 'How does a sextile differ from a trine here?',
       a: 'Both are friendly. A trine flows on its own, like a talent you barely notice. A sextile asks for a small push before it pays off. With Mercury sextile Venus, the talks and plans are easy once started, yet someone has to start them. Many people find that the push makes the bond feel earned.',
     },
     {

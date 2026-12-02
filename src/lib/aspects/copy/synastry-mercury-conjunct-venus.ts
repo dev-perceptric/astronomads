@@ -83,11 +83,11 @@ export const SYNASTRY_MERCURY_CONJUNCT_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, trouble here feels like skating on a polished floor in socks. You know how to please the Venus person with words, and you fear what happens if you say something blunt. So you edit yourself before you speak. Over time you may feel liked for a version of you that never argues back.',
-      'Your best move is to trust the bond with a little honesty. Say the thing you have been rounding off. Start small, with an honest view of a film they love or a worry about a plan. You may find the Venus person respects you more for it, and your words gain their weight again.',
+      'Try trusting the bond with a little honesty. Say the thing you have been rounding off. Start small, with an honest view of a film they love or a worry about a plan. You may find the Venus person respects you more for it, and your words gain their weight again.',
     ],
     forB: [
-      'For the Venus person, strain can feel like being handled. The Mercury person\'s words are lovely, yet you sense they are steering you, or saying whatever keeps you calm. You may start to doubt compliments you once treasured. Or you may notice that you only reward pleasant talk, and wonder why the truth so rarely reaches you.',
-      'Your part is to make honesty safe. Thank the Mercury person when they bring you a hard truth, even if it stings. Tell them you would rather hear the real answer than the pretty one. When they see that plain words keep your love steady, they stop sanding every sentence down before handing it to you.',
+      'For the Venus person, the hard version feels like being handled. The Mercury person\'s words are lovely, yet you sense they are steering you, or saying whatever keeps you calm. You may start to doubt compliments you once treasured. Or you may notice that you only reward pleasant talk, and wonder why the truth so rarely reaches you.',
+      'What helps most is making honesty safe. Thank the Mercury person when they bring you a hard truth, even if it stings. Tell them you would rather hear the real answer than the pretty one. When they see that plain words keep your love steady, they stop sanding every sentence down before handing it to you.',
     ],
   },
   growth: [
