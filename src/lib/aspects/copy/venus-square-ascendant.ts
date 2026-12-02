@@ -5,7 +5,7 @@ export const VENUS_SQUARE_ASCENDANT: AspectCopy = {
   a: 'venus',
   aspect: 'square',
   b: 'asc',
-  essence: 'Venus pushes against your rising degree, so what you love and how you come across keep rubbing, and the friction shapes a style all your own.',
+  essence: 'Venus pushes against your rising degree, so what you love and how you come across keep rubbing, and that friction shapes your own style.',
   intro:
     'Venus square Ascendant sets the planet of love and taste at a sharp right angle to your rising degree. The Ascendant is how you meet the world. Venus is what you find lovely and want close. At 90 degrees, the two pull in different directions, like a new shoe that pinches until you break it in. You may feel awkward about your looks, or fall for people who seem to clash with your image. That pressure pushes you to build taste and grace on purpose. Confirming it takes an exact birth time.',
   keywords: {

@@ -99,7 +99,7 @@ export const SYNASTRY_MOON_QUINTILE_MERCURY: AspectCopy = {
   faq: [
     {
       q: 'What is a quintile in synastry?',
-      a: 'A quintile is a minor aspect of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link to talent and creative style. In synastry, it shows a shared creative knack between two people that grows with practice. On our charts it counts within 2 degrees.',
+      a: 'A quintile is a minor aspect of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers link to talent and creative style. In synastry, it shows a shared creative knack between two people that grows with practice. Its window is narrow, just 2 degrees either side of exact.',
     },
     {
       q: 'Is Moon quintile Mercury a strong aspect?',
@@ -107,11 +107,11 @@ export const SYNASTRY_MOON_QUINTILE_MERCURY: AspectCopy = {
     },
     {
       q: 'Do we need exact birth times for a quintile?',
-      a: 'Yes, more than for most contacts. The orb is only 2 degrees, and the Moon moves about 13 degrees a day. Without birth times, the Moon\'s position could be off enough to make or miss the quintile. Mercury moves slowly, so a birth date usually places it well.',
+      a: 'Yes, more than for most contacts. The orb is only 2 degrees, and the Moon moves about 13 degrees a day. A few hours of difference in a birth time can make the quintile appear or vanish. Mercury barely shifts in that time, so the Moon is the planet to pin down.',
     },
     {
-      q: 'Does it matter whose Moon and whose Mercury?',
-      a: 'A little. The Moon person usually brings the feeling and the raw material. The Mercury person usually brings the words and the polish. In practice both share the craft, and the roles often blur as the pair grow together.',
+      q: 'Who brings what to this quintile?',
+      a: 'The Moon person usually brings the feeling and the raw material. The Mercury person usually brings the words and the polish. In practice both share the craft, and the roles often blur as the pair grow together.',
     },
     {
       q: 'Can this quintile show up between friends or family?',

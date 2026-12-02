@@ -113,8 +113,8 @@ export const SYNASTRY_MOON_SQUARE_MERCURY: AspectCopy = {
       a: 'With this square, the Mercury person\'s words and the Moon person\'s feelings arrive from different angles. A comment meant as a fact lands as a judgment, or a mood gets read as an attack. Slowing down to check what the other meant helps a lot, and so does talking face to face.',
     },
     {
-      q: 'Does it matter whose Moon and whose Mercury?',
-      a: 'Yes. The Moon person usually feels the sting of misread words. The Mercury person usually feels confused by moods that seem to come from nowhere. If the square runs both ways, with each Moon square the other person\'s Mercury, the two take turns in each role.',
+      q: 'Who feels this square more, the Moon person or the Mercury person?',
+      a: 'Both feel it, in different ways. The Moon person usually feels the sting of misread words. The Mercury person usually feels confused by moods that seem to come from nowhere. If the square runs both ways, with each Moon square the other person\'s Mercury, the two take turns in each role.',
     },
     {
       q: 'Can Moon square Mercury work for friends or family?',
@@ -122,7 +122,7 @@ export const SYNASTRY_MOON_SQUARE_MERCURY: AspectCopy = {
     },
     {
       q: 'Do we need birth times to check this square?',
-      a: 'They help. The Moon moves about 13 degrees a day, and a square counts within 6 degrees on our charts. Without birth times, the Moon could sit several degrees away from where a noon chart shows it. Mercury moves slowly, so a birth date usually places it well.',
+      a: 'They help. The Moon moves about 13 degrees a day, and a square counts within 6 degrees on our charts. Without birth times, the Moon could sit several degrees away from where a noon chart shows it. Mercury is the easy one to place, since it moves a degree or two a day at most.',
     },
     {
       q: 'How do we make this square easier?',

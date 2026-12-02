@@ -117,7 +117,7 @@ export const SYNASTRY_MOON_SEXTILE_MERCURY: AspectCopy = {
     },
     {
       q: 'Do we need birth times for this aspect?',
-      a: 'They help. The Moon moves about 13 degrees a day, and the orb for a sextile is only 4 degrees on our charts. Without a birth time, the Moon could sit several degrees away from where a noon chart puts it. Mercury moves slowly enough that a birth date usually places it well.',
+      a: 'They help. The Moon moves about 13 degrees a day, and the orb for a sextile is only 4 degrees on our charts. Without a birth time, the Moon could sit several degrees away from where a noon chart puts it. Mercury drifts only a degree or so a day, sometimes less, so its spot is easier to trust.',
     },
     {
       q: 'Can this aspect help a struggling relationship?',

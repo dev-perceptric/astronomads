@@ -116,12 +116,12 @@ export const SYNASTRY_MOON_OPPOSITE_MERCURY: AspectCopy = {
       a: 'With this opposition, the Mercury person views the Moon person\'s feelings from the far side of the circle. That view can be accurate in a way that feels exposing, or it can miss the inner experience. Telling them how it feels from the inside helps them see the whole picture.',
     },
     {
-      q: 'Does it matter whose Moon and whose Mercury?',
-      a: 'Yes. The Moon person tends to feel seen, or at times studied. The Mercury person tends to feel fascinated by the Moon person\'s inner world, or at times frustrated by it. If the opposition runs both ways, each person gets a turn at both ends.',
+      q: 'Which of us plays which part in this opposition?',
+      a: 'The Moon person tends to feel seen, or at times studied. The Mercury person tends to feel fascinated by the Moon person\'s inner world, or at times frustrated by it. If the opposition runs both ways, each person gets a turn at both ends.',
     },
     {
       q: 'Do we need exact birth times for this opposition?',
-      a: 'They help a lot. The Moon moves around 13 degrees a day, so a birth date alone can place it several degrees off. An opposition counts within 7 degrees on our charts. Mercury moves slowly enough that a birth date usually places it well.',
+      a: 'They help a lot. The Moon moves around 13 degrees a day, so a birth date alone can place it several degrees off. An opposition counts within 7 degrees on our charts, so a wide one may fall away once the real times go in. Mercury is steadier, and a birth date alone tends to pin it down.',
     },
     {
       q: 'Can this aspect work for friends and coworkers?',

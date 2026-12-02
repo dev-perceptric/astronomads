@@ -86,7 +86,7 @@ export const MERCURY_TRINE_MARS: AspectCopy = {
   },
   growth: [
     'The main lesson of Mercury trine Mars is to train the talent. Choose one thing you already do well, maybe speaking or a sport, and go for real mastery. Get a coach. Enter a contest. Record yourself and watch it back. The flow you were born with can carry you a long way once you add effort to it.',
-    'Use your gift to teach. You explain clearly and act calmly, which makes you a natural mentor. Coach a kids\' team, or help a younger coworker learn the ropes. Teaching also shows you the steps you do without thinking, and that makes you even better at them.',
+    'Use your gift to teach. You explain clearly and act calmly, which makes you a natural mentor. Coach a kids\' team, or help a younger coworker learn the ropes. Teaching also shows you the steps you do without thinking. Once you can name them, you get even better at them, and your student walks away with a skill for life.',
     'Bring your clear voice to the hard moments. This trine avoids friction, yet some of the most useful talks are uncomfortable. When something needs to change at home or at work, say it plainly and soon. You have the gift of fair, steady words. Trust it in the places where it matters most.',
   ],
   bySign: [
@@ -96,7 +96,7 @@ export const MERCURY_TRINE_MARS: AspectCopy = {
     'In water signs, Cancer, Scorpio and Pisces, the trine follows feeling and acts on hunches. You often know what to say because you sense what a person needs. You might show up at a friend\'s door with dinner the day they lose a job, and know exactly which words will help. Action comes from care. The risk is letting moods steer your choices, and going silent when feelings run high.',
   ],
   outOfSign:
-    'Sometimes Mercury and Mars form a trine by degree from signs of two different elements. Picture Mercury at 28 degrees of Sagittarius and Mars at 2 degrees of Taurus. They are 124 degrees apart, inside our 6 degree orb, though one sits in fire and the other in earth. The trine is real, and the flow still runs, with a slight bump in it. Read it through both signs: big Sagittarius ideas carried out with slow Taurus effort, like dreaming up a world trip and saving for it one paycheck at a time.',
+    'Sometimes Mercury and Mars form a trine by degree from signs of two different elements. Picture Mercury at 28 degrees of Sagittarius and Mars at 2 degrees of Taurus. They are 124 degrees apart, inside our 6 degree orb, though one sits in fire and the other in earth. The trine is real, and the flow still runs, with a slight bump in it. Read it through both signs. Big Sagittarius ideas get carried out with slow Taurus effort, like dreaming up a world trip and saving for it one paycheck at a time.',
   faq: [
     {
       q: 'What does Mercury trine Mars mean in a birth chart?',

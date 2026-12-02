@@ -114,8 +114,8 @@ export const SYNASTRY_MOON_TRINE_MERCURY: AspectCopy = {
       a: 'A conjunction fuses the two, so words and feelings feel like one thing, with extra intensity. A trine keeps some space between them. The flow is calmer, with less risk of words hitting raw nerves. It also carries a little less charge, so it can fade into the background.',
     },
     {
-      q: 'Does it matter whose Moon and whose Mercury?',
-      a: 'Somewhat. The Moon person tends to feel soothed and understood. The Mercury person tends to feel welcomed and well received. With a trine, both sides feel easy, so the difference is gentle. If the trine runs both ways, the flow goes in both directions.',
+      q: 'Do both people feel this trine the same way?',
+      a: 'Mostly. The Moon person tends to feel soothed and understood. The Mercury person tends to feel welcomed and well received. With a trine, both sides feel easy, so the difference is gentle. If the trine runs both ways, the flow goes in both directions.',
     },
     {
       q: 'Do we need exact birth times to see this trine?',

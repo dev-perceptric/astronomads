@@ -70,7 +70,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
       'Desire can also turn into a quiet power game about who needs whom more. One withholds affection to feel safe, and the other chases harder. The fix is building two full lives that overlap. Separate friends and hobbies make the time together feel like a gift instead of a lifeline.',
     ],
     friendship: [
-      'Friends can get stuck in fixed roles. One always talks and one always listens. One always plans and one always follows. Over the years the listener grows tired and starts to feel invisible, while the talker wonders why the friend has gone so distant.',
+      'Friends can get stuck in fixed roles. One always talks and one always listens. One always plans and one always follows. Over the years the listener grows tired and starts to feel invisible, while the talker wonders why the friend has gone so distant. Neither one set out to build such a lopsided bond. It grew one evening at a time.',
       'The fix is a deliberate switch. Let the Moon friend pick the plan and lead the evening. Let the Ascendant friend ask the questions and hold the space. It can feel awkward at first. Most friends find it refreshing, like rearranging the furniture in a room that had grown dull.',
     ],
     conflict: [
@@ -78,21 +78,21 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
       'The way back is naming both needs as fair. The Ascendant person needs room to be themselves. The Moon person needs a steady place to land. Look for a plan that serves both, such as a trial period for the new job with weekend visits, then talk again in three months with fresh eyes.',
     ],
     longRun: [
-      'Years in, one person may feel eclipsed. Either the Moon person\'s needs fill the whole house, or the Ascendant person\'s public life takes over every calendar. The relationship slowly becomes about one person, and the other fades into a supporting role. Resentment grows in the shadow.',
-      'The way back is taking turns. Give each person a season of focus, such as a year where one goes back to school while the other holds the home, then switch. Keep separate interests alive the whole time, so each person has a place that belongs only to them.',
+      'Years in, one person may feel eclipsed. Either the Moon person\'s needs fill the whole house, or the Ascendant person\'s public life takes over every calendar. The relationship slowly becomes about one person, and the other fades into a supporting role. Resentment grows in the shadow, and small comments start to carry a bitter edge.',
+      'The way back is taking turns. Give each person a season of focus, such as a year where one goes back to school while the other holds the home, then switch. Keep separate interests alive the whole time, so each person has a place that belongs only to them. A pottery wheel in the garage counts. So does a Tuesday choir.',
     ],
     forA: [
-      'For the Moon person, strain can feel like being the only one who feels anything. You carry the emotional load of the whole relationship, remembering birthdays and soothing every bad mood. Behind their bright public face, you start to feel unseen and a little used.',
-      'What helps is asking them to share their feelings too, and giving them time to find the words. Reclaim some of your own boldness as well. Step forward at the next party or lead the next big decision. You hold both ends inside you, just like they do.',
+      'For the Moon person, strain can feel like being the only one who feels anything. You carry the emotional load of the whole relationship, remembering birthdays and soothing every bad mood. Behind their bright public face, you start to feel unseen and a little used. You may wonder who would hold you if you ever let go.',
+      'What helps is asking them to share their feelings too, and giving them time to find the words. Reclaim some of your own boldness as well. Step forward at the next party or lead the next big decision. You hold both ends inside you, just like they do, and both deserve daylight.',
     ],
     forB: [
-      'For the Ascendant person, strain can feel like being blamed for every mood in the house. Wanting your own space starts to feel like a crime. You may pull further away to escape the weight, which only makes the Moon person hold on harder.',
-      'What helps is owning your own feelings and sharing them, even the messy ones. Show the Moon person that your independence and their closeness can both win. A simple sentence helps: I need a night to myself, and I will be home by ten and glad to see you.',
+      'For the Ascendant person, strain can feel like being blamed for every mood in the house. Wanting your own space starts to feel like a crime. You may pull further away to escape the weight, which only makes the Moon person hold on harder. The more you pull, the more they grip, and both of you end up worn out.',
+      'What helps is owning your own feelings and sharing them, even the messy ones. Show the Moon person that your independence and their closeness can both win. A simple sentence helps: I need a night to myself, and I will be home by ten and glad to see you. Then keep that promise.',
     ],
   },
   growth: [
-    'The growth path for Moon opposite Ascendant is becoming two whole people who choose each other. Oppositions teach through the other person. Whatever you admire or resent in them is often a part of you waiting for your attention.',
-    'Practice switching ends. Let the Ascendant person tend the feelings for a week, checking in and remembering the small things. Let the Moon person lead in public, choosing the restaurant and making the toast. Each switch makes both people more complete and the bond more flexible.',
+    'The growth path for Moon opposite Ascendant is becoming two whole people who choose each other. Oppositions teach through the other person. Whatever you admire or resent in them is often a part of you waiting for your attention. The Moon person may be holding your tenderness for you. The Ascendant person may be holding your courage. Each of you can learn to carry a little of both.',
+    'Practice switching ends. Let the Ascendant person tend the feelings for a week, checking in and remembering the small things. Let the Moon person lead in public, choosing the restaurant and making the toast. Each switch makes both people more complete and the bond more flexible. Laugh at the clumsy moments, since nobody gets good at a new role in a week.',
     'When a fight flares, ask one quiet question inside your own head: is this mine? Often the trait that bothers you most in your partner is one you carry too. Naming it with humor and honesty takes the sting out, and it turns the seesaw back into a dance where both people get to lead.',
   ],
   bySign: [
