@@ -17,12 +17,12 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     "Chiron is a small icy body found in 1977, moving on an uneven orbit of about 50 years between Saturn and Uranus. Astrologers call it the wounded healer. It marks an old hurt that stays a little tender, and the skill for helping others that grows from living with it. Chiron returns to its birth place around age 50, a time many people feel as a turning point for old wounds and late callings.",
     "A bi-quintile is an angle of 144 degrees, two fifths of the circle. On our charts it counts within 2 degrees, so it is tight. Like the quintile, it belongs to the fifth harmonic, which astrologers tie to talent and personal style. The bi-quintile is the shyer sibling: its gifts are less showy and often appear later, once life experience has given them something to work with. Many people notice a bi-quintile only in midlife.",
     "With Neptune bi-quintile Chiron, imagination works on the wound slowly, the way the sea works on driftwood. Over years, sharp edges turn smooth and the grain shows through. What emerges is a gift for helping people see their pain from a wider angle. You might say one sentence to a struggling friend that they still repeat to themselves ten years later. Because both bodies are slow, this ripening belongs to a generation first, then to you through your houses and personal planets.",
-    "This one aspect carries a developed side and an undeveloped side, and most people show some of each, often in the same week. You might give a younger colleague wise, steady perspective on Monday and feel lost and behind your peers on Thursday. The mix shifts with age, with stress, with the people around you and with the effort you put in. The undeveloped side is a starting point, never a verdict. With a bi-quintile, time itself is one of the teachers.",
+    "The developed and undeveloped sides sit inside this one aspect together, and most people show some of each, often in the same week. You might give a younger colleague wise, steady perspective on Monday and feel lost and behind your peers on Thursday. Age moves the mix more than usual here, along with stress, the people around you and the effort you put in. The undeveloped side is a starting point, never a verdict. With a bi-quintile, time itself is one of the teachers.",
   ],
   quote: "With Neptune bi-quintile Chiron, the wound becomes driftwood: shaped by years of tide, smooth enough to hold, and beautiful in its own grain.",
   best: {
     overview: [
-      "When this bi-quintile is developed, it gives a generation a slow gift for perspective. Its members often become the elders others seek out, the ones who have seen enough to stay calm in a storm. A retired bus mechanic with this aspect might open a community workshop where older men fix bicycles together, and find that over the clatter of spanners, the men begin talking about their divorces, their sons and their fears. He listens, offers a word here and there, and the shed becomes a place of healing.",
+      "Developed, this bi-quintile hands its generation a slow gift for perspective. Its members often become the elders others seek out, the ones who have seen enough to stay calm in a storm. A retired bus mechanic with this aspect might open a community workshop where older men fix bicycles together, and find that over the clatter of spanners, the men begin talking about their divorces, their sons and their fears. He listens, offers a word here and there, and the shed becomes a place of healing.",
       "In a single life, the developed gift is a wide, gentle view of pain. You help people step back from their hurt and see it as one part of a long story. A woman in her late fifties with this aspect teaches swimming to adults who are terrified of water. She never rushes them. She tells them that her own fear took thirty years to fade, and that they can take as long as they need. People who have avoided pools all their lives float for the first time in her class.",
       "The gift shows strongest when the orb is tight and when it links to the Moon, Mercury or Saturn, which add feeling, words or patience. Because the bi-quintile works subtly, many people with it are surprised when others say they helped. The developed person learns to trust that their slow, steady presence matters, and to offer it on purpose rather than by accident.",
     ],
@@ -59,7 +59,7 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this aspect feels like waiting for a parcel that never comes. You sense you have something to give, and the years roll by with little sign of it. Friends who bloomed early seem to have their lives sorted by thirty, and you feel behind. Across the generation, this can show as a group restless through its twenties and thirties, unsure where its depth belongs, late to its own wisdom.",
+      "The undeveloped bi-quintile feels like waiting for a parcel that never comes. You sense you have something to give, and the years roll by with little sign of it. Friends who bloomed early seem to have their lives sorted by thirty, and you feel behind. Across the generation, this can show as a group restless through its twenties and thirties, unsure where its depth belongs, late to its own wisdom.",
       "In everyday terms, the undeveloped side may look like drifting. You try one job, then another, searching for meaning. A woman with this aspect might move cities four times in ten years, each time hoping the new place will reveal her purpose. Each move brings fresh hope and then the same vague restlessness by the second winter. The calling is real. It simply needs more time and more lived experience before it can surface.",
       "This side is often gentle and confusing rather than dramatic. Nothing is wrong, exactly. You just feel out of step, as if everyone else got a map you missed. The way forward is patience combined with action: gather experience, heal your own wounds and stay open. The bi-quintile rewards people who keep living fully while they wait.",
     ],
@@ -95,8 +95,8 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    "The first step with Neptune bi-quintile Chiron is patience with structure. Accept that your gift may ripen slowly, and give it something to grow on. Build a simple routine of learning, reflection and small acts of service. Read, journal, volunteer. Each piece adds to the store of wisdom that will feed your later calling, even when progress feels invisible.",
-    "Next, gather experience on purpose. Travel, change jobs if you need to, take on new challenges and meet people unlike yourself. The bi-quintile draws on lived experience, so the richer your life, the deeper your eventual gift. Treat restless years as research rather than failure. Every chapter teaches you something you will one day pass on.",
+    "Patience comes first with Neptune bi-quintile Chiron, and it works best with some structure around it. Accept that your gift may ripen slowly, and give it something to grow on. Build a simple routine of learning, reflection and small acts of service. Read, journal, volunteer. Each piece adds to the store of wisdom that will feed your later calling, even when progress feels invisible.",
+    "Gather experience on purpose. Travel, change jobs if you need to, take on new challenges and meet people unlike yourself. The bi-quintile draws on lived experience, so the richer your life, the deeper your eventual gift. Treat restless years as research rather than failure. Every chapter teaches you something you will one day pass on.",
     "Heal your own wound along the way. Work with a counselor, write about your past or join a support group. The bi-quintile helps others see their pain from a wider angle, and that view comes most clearly to those who have done their own work. Your healing can stay unfinished. It only needs to be honest and ongoing.",
     "Start sharing your perspective in small ways now. Mentor a younger colleague, write a letter to a friend in crisis or offer to listen at a local support group. These small acts build confidence and let you see how your words land. Over time, they grow into a role that feels natural and meaningful, often well before you expected.",
     "Look ahead to your later years as a season of giving and prepare for it now. Many people with this aspect do their richest work after 50, often around the Chiron return. Keep your body strong, build some savings and write down the stories you gather. When the season comes, you will have a deep well to draw from, and the people who need your perspective will find their way to you.",
@@ -112,7 +112,7 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune bi-quintile Chiron?',
-      a: "Chiron sits outside the birth statistics on our site, so there is no exact share to quote. The bi-quintile forms twice in each long cycle between the two bodies and uses a tight 2 degree orb. That makes it rarer than most major aspects, though everyone born in its window shares it.",
+      a: "Since our birth statistics leave out Chiron, this page gives no exact share. The bi-quintile forms twice in each long cycle between the two bodies and uses a tight 2 degree orb. That makes it rarer than most major aspects, though everyone born in its window shares it.",
     },
     {
       q: 'What is a bi-quintile in astrology?',
@@ -132,11 +132,11 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Can I show both the developed and undeveloped sides of Neptune bi-quintile Chiron?',
-      a: "Yes, most people do. The same aspect carries both sets of traits, often in the same week. You might offer wise perspective to a friend and then feel lost about your own path. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, most people do. The same aspect carries both sets of traits, often in the same week. You might offer wise perspective to a friend and then feel lost about your own path. The balance shifts with age, stress, the people around you and the effort you put in, and for this aspect, age matters most. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'Do I need my birth time for Neptune bi-quintile Chiron?',
-      a: "Your birth date is enough to know whether you have it, since both bodies move slowly. The houses need an exact birth time. They show which areas of life the slow wisdom touches, such as work, home or relationships. Without a time, look at the signs and any aspects to faster planets.",
+      a: "You can confirm the bi-quintile from your birth date alone, since both bodies barely move in a day. The houses need an exact birth time. They show which areas of life the slow wisdom touches, such as work, home or relationships. Without a time, look at the signs and any aspects to faster planets.",
     },
   ],
 };

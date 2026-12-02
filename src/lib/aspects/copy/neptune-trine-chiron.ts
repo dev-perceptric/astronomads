@@ -17,12 +17,12 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     "Chiron is a small icy body found in 1977, traveling a long, lopsided orbit of about 50 years between Saturn and Uranus. Astrologers call it the wounded healer. It marks the place where you were hurt and the gift for helping others that grows from tending that hurt over time. Chiron races through Virgo and Libra and lingers in Pisces and Aries, so its timing varies from one generation to the next.",
     "A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees. Its nature is flow: natural talent and ease, sometimes taken for granted. The two points usually sit in signs of the same element, fire, earth, air or water, so they share a style and support each other without effort. Trines are gifts you are born with. Their only real danger is that ease can make you lazy about them.",
     "When Neptune makes a trine to Chiron, compassion and the old wound move in harmony. The hurt is still there, yet it rarely feels like a locked room. Dreams, music, prayer and art reach it gently, and healing tends to happen in small, natural moments. You also carry a soothing quality that others feel at once. Because both bodies are slow, this is first a mark of a generation, a group with an easy feel for healing, and then personal through your houses and any links to faster planets.",
-    "This one aspect carries a developed side and an undeveloped side, and most people show some of each, often in the same week. You might calm a panicking stranger on Tuesday and then float past your own grief all weekend. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. With a trine, the main step is simply to notice the gift and put it to work.",
+    "One trine holds two sets of traits, developed and undeveloped, and most people with it show some of each, often in the same week. You might calm a panicking stranger on Tuesday and then float past your own grief all weekend. Your age, your stress, the people you spend time with and the effort you make all change the mix. Undeveloped is a starting point, never a verdict. With a trine, the main step is simply to notice the gift and put it to work.",
   ],
   quote: "With Neptune trine Chiron, healing moves through you like a warm current, and the work is learning to swim with it on purpose.",
   best: {
     overview: [
-      "When this trine is developed, a generation carries an easy, natural feel for healing. People born under it often grow up treating breathing exercises, music for sleep and talking about feelings as ordinary parts of life. In one exam hall, a teenager notices a classmate starting to panic. She leans over, taps the desk in a slow rhythm and whispers to breathe along with it. Nobody taught her that. It simply arrived, the way this trine tends to work across the group.",
+      "Across the generation that shares it, the developed trine shows as an easy, natural feel for healing. People born under it often grow up treating breathing exercises, music for sleep and talking about feelings as ordinary parts of life. In one exam hall, a teenager notices a classmate starting to panic. She leans over, taps the desk in a slow rhythm and whispers to breathe along with it. Nobody taught her that. It simply arrived, the way this trine tends to work across the group.",
       "In daily life, the developed gift shows as a soothing presence. A nursery teacher with this aspect can calm a room of twelve sobbing toddlers on the first day of term within minutes, mostly by sitting on the floor and humming. Parents ask her secret and she shrugs, because it feels like nothing. Developed, she has learned to value that nothing, to train it, and to teach it to younger staff who struggle.",
       "The trine sings louder with a tight orb near 120 degrees, and louder still when it links to your Moon, Venus or Ascendant. Then the healing touch becomes part of how people describe you. With a wider orb near the 6 degree edge, the gift is softer and more private, something that shows mostly with close friends. In either case, practice turns a pleasant talent into a real skill.",
     ],
@@ -59,7 +59,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this trine lets you coast. The gift is so natural that you never develop it. You comfort people without thinking, then go home and forget about it. As a generation, people with this aspect may treat healing as something that just happens, and skip the slow work that makes it last. Many in the group speak the language of wellbeing fluently and still avoid hard conversations with their own families.",
+      "An undeveloped trine lets you coast. The gift is so natural that you never develop it. You comfort people without thinking, then go home and forget about it. As a generation, people with this aspect may treat healing as something that just happens, and skip the slow work that makes it last. Many in the group speak the language of wellbeing fluently and still avoid hard conversations with their own families.",
       "In one person's life, the undeveloped side can mean skipping past pain. A trine can let you float over the wound. When a friend is grieving, you might say \"everything happens for a reason\" or \"at least she is at peace now\" when what they need is to cry with someone. Those soft phrases feel kind to say. They often leave the other person feeling unheard, and they leave your own hurt untouched too.",
       "The undeveloped trine rarely brings crisis, which is why it lingers. Life feels pleasant enough. The gift sits unused, like a piano in a front room that nobody plays. The way forward is gentle: notice the talent, give it some practice and let yourself feel the hard feelings fully. A trine responds well to small efforts, because the flow is already there.",
     ],
@@ -96,10 +96,10 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
   },
   growth: [
     "Your first task with Neptune trine Chiron is to notice your gift. What feels ordinary to you is rare. Ask three or four friends how you help them, and listen closely to the answers. You may find that your calm, your timing or your way with grief means more than you knew. Seeing the gift clearly is the first step to using it well.",
-    "Next, train it. Take a class in counseling, music, bodywork or art therapy. Volunteer one evening a week somewhere your soothing touch is needed, such as a hospice, a children's ward or a refugee center. Practice turns a soft talent into a skill that can help many people. The flow is already yours. Training gives it direction and depth.",
+    "Then train it. Take a class in counseling, music, bodywork or art therapy. Volunteer one evening a week somewhere your soothing touch is needed, such as a hospice, a children's ward or a refugee center. Practice turns a soft talent into a skill that can help many people. The flow is already yours. Training gives it direction and depth.",
     "Feel your own pain fully. A trine can let you skip past it, and the skipping keeps old hurt in place. Set aside time to grieve, write or talk about what wounded you. Sit with a counselor who will gently refuse your easy answers. The goal is to let the hurt move through you rather than float over it, so the healing you offer others comes from a healed place.",
     "Add some structure to the ease. Trines thrive with a little discipline: a regular practice, a budget, a calendar that holds your plans. These small frames keep the natural flow from drifting. A weekly routine for creative work, rest and service, even a loose one, can turn a pleasant talent into a life of real contribution.",
-    "Finally, share the gift without waiting to be asked. When you sense someone struggling, offer help in a concrete way. Teach what comes naturally to you, perhaps by mentoring a nervous trainee or leading a workshop. Each time you give your gift on purpose, it grows stronger, and you find that the ease you were born with can touch far more people than you imagined.",
+    "Share the gift without waiting to be asked. When you sense someone struggling, offer help in a concrete way. Teach what comes naturally to you, perhaps by mentoring a nervous trainee or leading a workshop. Each time you give your gift on purpose, it grows stronger, and you find that the ease you were born with can touch far more people than you imagined.",
   ],
   bySign: [
     "In fire signs, the trine heals through spirit, warmth and courage. Your comfort carries hope, and you can lift a whole group out of gloom. A coach with this placement runs a youth football team in a neighborhood that has just lost a teenager, and keeps the kids playing, laughing and grieving together through a hard season. The developed gift is inspiring faith in recovery. The undeveloped form rushes past grief with cheerful pep talks and leaves the sadness unspoken.",
@@ -120,7 +120,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune trine Chiron?',
-      a: "Chiron sits outside the birth statistics on our site, so there is no exact share to quote. The trine forms twice in each long cycle between the two bodies. Because both move slowly, each stretch covers many births, so the aspect is common in certain generations and missing in others.",
+      a: "We have no exact share to quote, since our birth statistics cover the planets and the North Node and leave Chiron out. The trine forms twice in each long cycle between the two bodies. Because both move slowly, each stretch covers many births, so the aspect is common in certain generations and missing in others.",
     },
     {
       q: 'Is Neptune trine Chiron a good aspect?',
@@ -136,7 +136,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'Can someone show both the developed and undeveloped sides of Neptune trine Chiron?',
-      a: "Yes, most people do. The same aspect carries both sets of traits, often in the same week. You might comfort a stranger beautifully and then avoid your own grief. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, most people do. The same aspect carries both sets of traits, often in the same week. You might comfort a stranger beautifully and then avoid your own grief. The mix moves with age, stress, the company you keep and the effort you make. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'Does Neptune trine Chiron change over a lifetime?',
@@ -144,7 +144,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Neptune trine Chiron?',
-      a: "Your birth date is enough to know whether you have the aspect, since both bodies move slowly. The houses need an exact birth time. They show which parts of life the healing flow touches most, such as home, work or friendships. Without a time, look at the signs and any aspects to faster planets.",
+      a: "For the aspect itself, a birth date does the job, because both bodies move so slowly. The houses need an exact birth time. They show which parts of life the healing flow touches most, such as home, work or friendships. Without a time, look at the signs and any aspects to faster planets.",
     },
   ],
 };

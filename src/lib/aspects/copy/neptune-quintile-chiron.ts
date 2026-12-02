@@ -17,12 +17,12 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     "Chiron is a small icy body found in 1977, traveling an uneven orbit of about 50 years between Saturn and Uranus. Astrologers call it the wounded healer. It marks the hurt that stays a little open and the skill for helping others that grows from tending it. Chiron hurries through Virgo and Libra and lingers for years in Pisces and Aries, so the aspects it makes to Neptune come and go at an uneven pace.",
     "Divide the circle by five and you get the quintile, an angle of 72 degrees. Our charts count it only within 2 degrees, which makes it tight and specific. Quintiles belong to the fifth harmonic, linked by astrologers to talent, play and personal style. They behave differently from the big aspects. They seldom arrive as finished gifts at birth. They grow the way a cook's palate grows, through years of tasting and adjusting, and they leave a recognizable signature on whatever a person makes.",
     "With Neptune quintile Chiron, imagination hands the wound a set of tools. Over time you learn how to take something painful and build it into something that soothes. Stained glass is the clearest image. Sharp, broken pieces of colored glass, set with patience and skill, turn plain daylight into a window people cross a city to stand under. The breakage supplied the color. The craft made it beautiful. Because both bodies move slowly, this talent runs through a generation, and your houses and personal planets show the form it takes in you.",
-    "This one aspect carries a developed side and an undeveloped side, and most people show some of each, often in the same week. You might finish a piece on Sunday that makes a friend cry with relief, then hide your next three sketches out of fear. The mix shifts with age, with stress, with the people around you and with the effort you put in. The undeveloped side is a starting point, never a verdict. With a quintile, practice is the bridge, and every hour on it counts.",
+    "A quintile like this one carries developed and undeveloped traits at once, and most people show some of each, sometimes in the same week. You might finish a piece on Sunday that makes a friend cry with relief, then hide your next three sketches out of fear. How the two mix depends on age, stress, the people around you and the hours you put in. The undeveloped side is a starting point, never a verdict. With a quintile, practice is the bridge, and every hour on it counts.",
   ],
   quote: "With Neptune quintile Chiron, the broken pieces become stained glass, and practice is the lead that holds them together.",
   best: {
     overview: [
-      "When this quintile is developed, a generation shows a flair for creative healing. Its members tend to make things that help people carry pain: songs about grief, games about illness, calm rooms in clinics, picture books for anxious children. A teenager with this aspect might edit short videos about her younger brother's seizures, mixing humor and honesty, and watch them spread through her school until classmates stop staring at him in the corridor. That instinct for crafted comfort marks the group.",
+      "Spread across a generation, the developed quintile looks like a flair for creative healing. Its members tend to make things that help people carry pain: songs about grief, games about illness, calm rooms in clinics, picture books for anxious children. A teenager with this aspect might edit short videos about her younger brother's seizures, mixing humor and honesty, and watch them spread through her school until classmates stop staring at him in the corridor. That instinct for crafted comfort marks the group.",
       "For the individual, the developed gift is a skilled kind of empathy. You do more than feel for people. You know how to make something that helps them. A potter with this aspect mends cracked bowls with seams of gold, a Japanese repair method she learned from a library book. She now runs an evening class for widows, who bring the chipped mugs and plates of their marriages and leave with them whole again, shining along every break.",
       "Style matters here. Your healing has a signature that people learn to recognize, whether it lives in your photographs, your stitching or the way you light a room. Because the orb is so tight, this aspect rarely shouts. It shows mostly when you work at it, and it grows louder when it links to Venus, the Moon or the Sun. The more hours you give it, the more clearly your own hand shows in the result.",
     ],
@@ -59,7 +59,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, the talent sits on a shelf. A quintile needs practice, and without it the gift fades to a faint hunch. Many people with this aspect sense they could make something healing and never begin. Across the generation, this can look like a crowd of people who say \"I used to draw\" or \"I always meant to write a song about my dad,\" and leave it there. The talent is real, waiting behind a door nobody opens.",
+      "Before it is developed, the talent sits on a shelf. A quintile needs practice, and without it the gift fades to a faint hunch. Many people with this aspect sense they could make something healing and never begin. Across the generation, this can look like a crowd of people who say \"I used to draw\" or \"I always meant to write a song about my dad,\" and leave it there. The talent is real, waiting behind a door nobody opens.",
       "Perfectionism can freeze the work. Because each piece touches an old hurt, you may want it flawless before anyone sees it. A writer with this aspect might rework the first page of a memoir about her mother for six years. Every draft improves and none gets shared. The fear of showing your pain badly keeps the gift locked inside, where it comforts nobody, including you.",
       "The studio can also turn into a bunker. You might spend a whole evening on a painting to dodge a hard conversation, or put headphones on when a friend needs to talk. The craft is meant to help you face pain, and it works best when it does. When it becomes a way around feeling, the results turn pretty and hollow. The undeveloped side is simply the craft before it learns to be honest.",
     ],
@@ -99,7 +99,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     "Treat your pain as raw material and keep a safe distance from it while you work. You can make art about hurt without reliving every detail. Symbols, colors and invented stories hold the feeling at arm's length. A quilt in storm colors can carry a divorce without a single word about the lawyers. That distance gives you room to shape the piece, and it gives others room to bring their own story to it.",
     "Show your work in small, safe rooms first. Share a piece with one trusted friend, then a small group, then a wider circle. Each step builds confidence and teaches you how your work lands. You will find that imperfect pieces often help people more than polished ones, because they feel honest. The quintile grows through being seen.",
     "Find feedback and community. A mentor, a class or a peer group gives your talent direction and helps it grow faster. They also help with the emotional weight of making art from pain. Choose people who are kind and honest at the same time. Their support can carry you through the slow early years when the craft feels clumsy.",
-    "Finally, balance making with rest and living. The craft feeds on life experience, so go out and live: travel, love, take walks, have long talks with friends. Rest between projects so the well can refill. A craft built on a full, balanced life will carry more depth and heal more people than one built on endless hours alone in a studio.",
+    "Balance making with rest and plain living. The craft feeds on life experience, so go out and live: travel, love, take walks, have long talks with friends. Rest between projects so the well can refill. A craft built on a full, balanced life will carry more depth and heal more people than one built on endless hours alone in a studio.",
   ],
   faq: [
     {
@@ -112,7 +112,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune quintile Chiron?',
-      a: "Chiron sits outside the birth statistics on our site, so there is no exact share to quote. The quintile forms twice in each long cycle between the two bodies, and its tight 2 degree orb makes it rarer than the major aspects. Still, everyone born in its window shares it.",
+      a: "No exact share is listed, because Chiron falls outside our birth statistics. The quintile forms twice in each long cycle between the two bodies, and its tight 2 degree orb makes it rarer than the major aspects. Still, everyone born in its window shares it.",
     },
     {
       q: 'What is a quintile in astrology?',
@@ -132,7 +132,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Can I show both the developed and undeveloped sides of Neptune quintile Chiron?',
-      a: "Yes, most people do. The same aspect carries both sets of traits, often in the same week. You might finish a healing piece one day and hide your work the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and practice moves you forward.",
+      a: "Yes, most people do. The same aspect carries both sets of traits, often in the same week. You might finish a healing piece one day and hide your work the next. The blend shifts with age, stress, the people around you and the practice you put in. Undeveloped is a starting point, never a verdict, and practice moves you forward.",
     },
     {
       q: 'Does Neptune quintile Chiron get stronger with age?',
@@ -140,7 +140,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Neptune quintile Chiron?',
-      a: "Your birth date is enough to know whether you have it, since both bodies move slowly. The houses need an exact birth time. They show which areas of life the creative healing talent touches, such as work, home or relationships. Without a time, focus on the signs and any aspects to faster planets.",
+      a: "A birth date is all it takes to confirm the quintile, because Neptune and Chiron shift so little in a day. The houses need an exact birth time. They show which areas of life the creative healing talent touches, such as work, home or relationships. Without a time, focus on the signs and any aspects to faster planets.",
     },
   ],
 };

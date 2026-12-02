@@ -17,12 +17,12 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     "Chiron is a small icy body found in 1977, circling the Sun on a tilted orbit of about 50 years between Saturn and Uranus. It marks the wound that stays a little raw, and the wisdom that comes from caring for that wound over many years. Chiron moves fast through Virgo and Libra and slowly through Pisces and Aries, so different generations hold it in one sign for very different spans.",
     "An opposition is an angle of 180 degrees, half the circle. On our charts it counts within 7 degrees. Its nature is polarity: a pull between two ends, often seen in other people. The two points usually sit in opposite signs, such as Virgo and Pisces, which share a theme from two angles. Oppositions are relationship aspects. They tend to show up through the people around you, who act out one end while you carry the other.",
     "With Neptune opposite Chiron, the dream of healing sits across from the hurt that needs it. You may find that you play the healer for others while your own wound waits, or that you look to someone else to heal you while ignoring your own gifts. One woman spends years nursing a fragile friend through crisis after crisis, then sees that the friend's loneliness looks exactly like her own. Since both bodies are slow, this pull marks a generation first and a personal story second.",
-    "This one aspect carries a developed side and an undeveloped side, and most people show some of each, often in the same week. You might offer wise, balanced support to a colleague on Tuesday and fall into the rescuer role with an old flame on Friday. The mix shifts with age, with stress, with the people around you and with the effort you put in. The undeveloped side is a starting point, never a verdict. With an opposition, the work is learning to hold both ends yourself.",
+    "The same opposition carries a developed side and an undeveloped side, and nearly everyone with it shows some of each, often in the same week. You might offer wise, balanced support to a colleague on Tuesday and fall into the rescuer role with an old flame on Friday. The balance tilts with age, with stress, with the people in your life and with the effort you put in. The undeveloped side is a starting point, never a verdict. With an opposition, the work is learning to hold both ends yourself.",
   ],
   quote: "With Neptune opposite Chiron, the wound you tend in others is a mirror, and the healing starts when you look into it.",
   best: {
     overview: [
-      "When this opposition is developed, it marks a generation that heals through relationship. Its members tend to learn about their own pain by caring for others, and about faith by being cared for. Peer support, mentoring and close partnerships carry great weight for them. Two neighbors on a terraced street show the pattern. One drives the other to chemotherapy every week for a year. Five years later, when the driver loses her husband, the neighbor she once helped moves in for a month. That kind of give and take runs through this group.",
+      "The developed opposition marks a generation that heals through relationship. Its members tend to learn about their own pain by caring for others, and about faith by being cared for. Peer support, mentoring and close partnerships carry great weight for them. Two neighbors on a terraced street show the pattern. One drives the other to chemotherapy every week for a year. Five years later, when the driver loses her husband, the neighbor she once helped moves in for a month. That kind of give and take runs through this group.",
       "In one person, the developed opposition lets you see yourself in other people without getting lost in them. A man with this aspect notices that he keeps befriending people in crisis. One night, after another long call, he asks himself why. He realizes he has always wanted someone to look after him the way he looks after them. So he does something new: he asks a friend to sit with him at the hospital before his own minor surgery. The friend says yes at once.",
       "The pull grows stronger when the orb is tight, close to exactly 180 degrees, and when one end touches your Sun, Moon or Ascendant. Then the seesaw can shape major relationships. A wider orb near the 7 degree edge makes it more of a background pattern, noticed mostly in certain friendships. Either way, the developed person learns to sit in the middle of the seesaw, where both ends can be felt and neither has to crash.",
     ],
@@ -32,7 +32,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
       money: 'Fair, clear arrangements for shared money that protect both people.',
     },
     love: [
-      "A partner becomes a mirror that helps you heal once this opposition is developed. Her new partner has panic attacks on crowded trains. Helping him through them, one reader of this aspect begins to remember her own childhood fear of school assemblies, a fear she had pushed aside for decades. Instead of only nursing him, she books a few counseling sessions for herself. Both of them grow calmer, and the bond becomes a shared project rather than a one way rescue.",
+      "A partner becomes a mirror that helps you heal once this opposition is developed. One woman's new partner has panic attacks on crowded trains. Helping him through them, she begins to remember her own childhood fear of school assemblies, a fear she had pushed aside for decades. Instead of only nursing him, she books a few counseling sessions for herself. Both of them grow calmer, and the bond becomes a shared project rather than a one way rescue.",
       "Roles flow back and forth. One year you are the carer, after your partner's knee surgery. The next year your partner carries you, after you lose your job. A developed couple with this aspect might even name it with a smile: \"Your turn to be the patient.\" Because neither person is stuck in one role, resentment has less room to grow, and both feel seen.",
       "You also bring rare insight to love. Having met your own hurt in others, you can recognize a partner's projections gently. When your partner blames you for something that clearly belongs to an older wound, you might say, \"I think this is about your dad, and I am here for that conversation.\" That kind of clear, kind sight helps a partner heal too, and it keeps fights from spiraling.",
     ],
@@ -59,7 +59,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this opposition pushes the wound outside of you. You may see the hurt in everyone else and miss it in yourself. Across the generation that shares it, people may swing between blaming others for their pain and trying to fix the whole world, often within the same year. In one life, the seesaw lands in the houses the pair occupies, and it can tilt hard from one end to the other.",
+      "Undeveloped, this opposition pushes the wound outside of you. You may see the hurt in everyone else and miss it in yourself. Across the generation that shares it, people may swing between blaming others for their pain and trying to fix the whole world, often within the same year. In one life, the seesaw lands in the houses the pair occupies, and it can tilt hard from one end to the other.",
       "Between two people, the undeveloped side often shows as fixed roles. You may always play the rescuer, choosing friends and partners who need saving, then feel exhausted and unseen. Or you may always play the one who needs saving, hoping each new partner or healer will finally fix the old ache. Some people have five relationships in ten years, each one beginning with a dramatic rescue and ending in tears and resentment.",
       "These patterns are common and they can shift. The opposition asks you to notice which end you usually take and to start carrying the other end yourself. A rescuer learns to receive care. A seeker of rescue learns to tend their own wound. It sounds simple, and it takes practice. The undeveloped side is where the practice begins.",
     ],
@@ -69,7 +69,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
       money: 'Money tangled in rescue: paying others\' debts or expecting someone to fix yours.',
     },
     love: [
-      "The undeveloped opposition often falls for wounded people. One man keeps dating partners in crisis. One was drinking heavily, the next was grieving a parent, the next was deep in debt. Each time, he poured himself into helping. Each time, the relationship ended with him drained and the partner feeling smothered. He wonders why he keeps choosing the same story.",
+      "The undeveloped opposition often falls for wounded people. A man with this aspect keeps dating partners in crisis. One was drinking heavily, the next was grieving a parent, the next was deep in debt. Each time, he poured himself into helping. Each time, the relationship ended with him drained and the partner feeling smothered. He wonders why he keeps choosing the same story.",
       "Other people with this aspect reverse the roles. You may idealize a partner as your healer, the one who will finally soothe the old ache. When they fail to do so, because no one can, you feel betrayed. You might blame them for your sadness, or drift into a fog of disappointment. The partner, meanwhile, feels a pressure they never agreed to carry.",
       "The way back is to notice the roles. Ask yourself honestly which end you usually take: helper or helped. Then try the other end in small ways. If you always rescue, let a partner cook for you when you are tired. If you always wait to be rescued, take one step toward healing on your own, such as booking a counseling session. Balance changes love from a seesaw into a partnership.",
     ],
@@ -96,10 +96,10 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
   },
   growth: [
     "Neptune opposite Chiron asks you, above all, to take back your projections. When someone triggers your rescuer urge or your longing to be saved, ask what part of you they reflect. Write it down. You may find that the friend you keep fixing carries a loneliness you know well. That question turns every relationship into a teacher, and it makes your love far less tangled.",
-    "Next, practice both ends of the seesaw. If you usually give, learn to receive: accept help, compliments and care without deflecting. If you usually wait to be helped, learn to give to yourself: book the appointment, take the walk, write in the journal. Holding both roles yourself is the heart of healing this opposition, and it frees others from carrying your half.",
+    "Practice both ends of the seesaw. If you usually give, learn to receive: accept help, compliments and care without deflecting. If you usually wait to be helped, learn to give to yourself: book the appointment, take the walk, write in the journal. Holding both roles yourself is the heart of healing this opposition, and it frees others from carrying your half.",
     "Choose relationships with balance in mind. Notice whether a friendship or partnership flows in both directions. If one person always rescues and the other always needs rescue, gently shift the pattern. Talk about it openly. Many relationships can rebalance once both people see the roles. Some may need to change or end, and that too can be part of healing.",
     "Find healing through partnership on purpose. Work with a therapist, join a support group or find a mentor who can mirror you clearly and kindly. This aspect heals through relationship, so choose relationships that help. A good counselor can show you your projections without judgment, and a support group can show you that others carry the same pull.",
-    "Finally, use your gift for seeing both sides. You understand the helper and the helped from the inside. That makes you valuable in mediation, therapy, care work and any role that bridges two parties. Each time you help others find balance, you strengthen your own. The opposition becomes a source of deep wisdom about how people heal together.",
+    "Put your gift for seeing both sides to work. You understand the helper and the helped from the inside. That makes you valuable in mediation, therapy, care work and any role that bridges two parties. Each time you help others find balance, you strengthen your own. The opposition becomes a source of deep wisdom about how people heal together.",
   ],
   bySign: [
     "Aries and Libra stretch this opposition between standing alone and leaning on a partner. The Aries end wants to tend the wound in private and fight through it. The Libra end wants healing through love, fairness and company. A man with this axis might refuse all help through a long illness, then fall headlong into a romance that promises to fix everything at once. Balance looks like going to the clinic on your own two feet and still letting someone hold your hand in the waiting room.",
@@ -130,7 +130,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune opposite Chiron?',
-      a: "Chiron sits outside the birth statistics on our site, so there is no exact share to quote. The opposition forms once in each long cycle between the two bodies, and each stretch can cover a year or more of births. It is common in some generations and absent in others.",
+      a: "Chiron is outside the engine that counts births on our site, so no exact percentage is given. The opposition forms once in each long cycle between the two bodies, and each stretch can cover a year or more of births. It is common in some generations and absent in others.",
     },
     {
       q: 'Is Neptune opposite Chiron difficult?',
@@ -146,7 +146,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'Can I have both the developed and undeveloped traits of Neptune opposite Chiron?',
-      a: "Yes, most people do. The same aspect carries both sets of traits, often showing in the same week. You might support a colleague with balance and then fall into rescuing an old friend. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, most people do. The same aspect carries both sets of traits, often showing in the same week. You might support a colleague with balance and then fall into rescuing an old friend. The mix changes with age, stress, the people close to you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: 'Does Neptune opposite Chiron change with age?',
@@ -154,7 +154,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for Neptune opposite Chiron?',
-      a: "Your birth date is enough to know whether you have the aspect, since both bodies move slowly. The house axis needs an exact birth time. It shows which two areas of life hold the ends of the pull, such as home and career, or self and partner. Without a time, read the sign axis and any aspects to faster planets.",
+      a: "The date alone tells you whether the opposition is in your chart, since both bodies are slow. The house axis needs an exact birth time. It shows which two areas of life hold the ends of the pull, such as home and career, or self and partner. Without a time, read the sign axis and any aspects to faster planets.",
     },
   ],
 };

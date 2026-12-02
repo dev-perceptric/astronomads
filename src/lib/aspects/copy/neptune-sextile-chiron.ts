@@ -17,12 +17,12 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
     "Chiron is a small icy body found in 1977, moving on a long, tilted orbit of about 50 years between Saturn and Uranus. Astrologers call it the wounded healer. It marks the hurt that stays a little open all your life, and the skill for helping others that you grow by tending that hurt. Chiron runs quickly through Virgo and Libra and slowly through Pisces and Aries, so its sign periods vary a great deal.",
     "A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. Its nature is opportunity: easy help that pays off when you use it. The two points usually sit in signs that get along, fire with air or earth with water, so they cooperate with little friction. The catch is that a sextile offers and then waits. Nothing forces the issue, so its rewards go to people who act on its hints.",
     "When Neptune makes a sextile to Chiron, imagination and the old wound are on speaking terms. A sad memory can turn into a poem without much fuss. A hard season can lead you to a teacher, a group or a practice that fits you exactly. Neptune soothes and Chiron teaches, and neither swamps the other, so you can feel pain and still cook dinner. Both bodies are slow, so this is first a shared mark of a generation, then personal through the houses involved.",
-    "This one aspect carries a developed side and an undeveloped side, and most people show some of each, often in the same week. You might pass a friend exactly the right book on Wednesday and ignore your own doctor's advice on Thursday. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. With a sextile, the move from one side to the other often begins with one small yes.",
+    "Everyone with this sextile holds both its developed and its undeveloped traits, and most show a little of each, often within a single week. You might pass a friend exactly the right book on Wednesday and ignore your own doctor's advice on Thursday. Age, stress, the company you keep and the effort you make all tip the balance. Undeveloped is a starting point, never a verdict. With a sextile, the move from one side to the other often begins with one small yes.",
   ],
   quote: "With Neptune sextile Chiron, healing waits by the door like a coat on a hook, warm the moment you put it on.",
   best: {
     overview: [
-      "When this sextile is developed, a generation finds bridges between the soul and the practical world. People born under it tend to bring art into hospitals, breathing classes into schools and music into care homes, and to treat these as normal parts of looking after people. At one fire station, the crew now does a short stretch and a guided rest after a hard call, because a firefighter with this aspect asked for it and the chief said yes. That sort of gentle, workable change runs through this group.",
+      "Developed across a generation, this sextile builds bridges between the soul and the practical world. People born under it tend to bring art into hospitals, breathing classes into schools and music into care homes, and to treat these as normal parts of looking after people. At one fire station, the crew now does a short stretch and a guided rest after a hard call, because a firefighter with this aspect asked for it and the chief said yes. That sort of gentle, workable change runs through this group.",
       "One person at a time, the developed gift shows as good timing with care. A barber with this aspect notices that a regular has gone very still in the chair. He keeps cutting, mentions that his own father struggled after a divorce, and slips him the card of a men's group he keeps in the drawer. Nothing dramatic happens. Three months later the man comes back and says the group helped. The sextile works through small, well placed offers like that one.",
       "The aspect also lets your own hurt become useful without much drama. You can turn a painful year into a song, a sketchbook or a talk at a local library, and the work flows once you start. A tighter orb, close to an exact 60 degrees, makes these chances more frequent and easier to spot. A wider orb near the 4 degree edge feels more like a faint signal you have to tune into on purpose.",
     ],
@@ -59,7 +59,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, this sextile leaves the door to healing closed. A sextile only offers, and if the offer gets ignored, little happens. A generation with this aspect may talk a great deal about wellbeing, download every mindfulness app and still put off the actual work. Plenty of them own a shelf of five self help books, each with a bookmark around page thirty. Each one was bought with real hope, and each was set aside when life got busy.",
+      "Left undeveloped, this sextile keeps the door to healing shut. A sextile only offers, and if the offer gets ignored, little happens. A generation with this aspect may talk a great deal about wellbeing, download every mindfulness app and still put off the actual work. Plenty of them own a shelf of five self help books, each with a bookmark around page thirty. Each one was bought with real hope, and each was set aside when life got busy.",
       "Close to home, the undeveloped side can feel like living next to a garden you never enter. You sense you have a gift for comforting people, and you keep it small. You sense that therapy would help, and you keep meaning to call. The chances keep coming, gently, and you keep letting them pass. Because nothing dramatic goes wrong, years can slip by before you notice how much was on offer.",
       "This side is mild, which is both its kindness and its trap. There is rarely a crisis to force change. The fix is usually simple: pick one invitation and take it. A sextile responds fast once you move, so even a small step, like one phone call, can shift a great deal. The way back is short. It just needs a first stride.",
     ],
@@ -96,10 +96,10 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
   },
   growth: [
     "The heart of Neptune sextile Chiron is learning to say yes. Make a list of every healing invitation you have brushed aside in the last year: the course, the group, the friend who offered to listen, the doctor's referral. Pick the one that feels lightest and take it this month. A sextile grows through use. Each yes makes the next one easier, and the gift starts to show itself.",
-    "Next, give your gift a small, real outlet. If you comfort people well, volunteer for one shift a week at a hospice or a helpline. If you make art, offer one piece to a hospital, a shelter or a friend in grief, with care and on purpose. The outlet should be modest enough to keep up. Over a year, it shows you what your healing talent can do in the world.",
+    "Give your gift a small, real outlet. If you comfort people well, volunteer for one shift a week at a hospice or a helpline. If you make art, offer one piece to a hospital, a shelter or a friend in grief, with care and on purpose. The outlet should be modest enough to keep up. Over a year, it shows you what your healing talent can do in the world.",
     "Use your elements. In fire and air, the sextile heals through action, talk and ideas, so classes, groups and writing suit you. In earth and water, it heals through the body and feeling, so gardening, cooking, swimming and touch suit you. Choosing a practice that matches your signs makes it feel natural, and a practice that feels natural is one you will keep.",
     "Find someone a few steps ahead. A mentor who has turned their own hurt into a healing career can show you the plain, practical stages: the training, the first paying client, the way they protect their energy. Many people with this aspect move much faster once they see a real path laid out. The sextile responds to example. One good model can save you years of guessing.",
-    "Finally, keep track of what helps. A simple note on your phone, listing each thing you tried and how you felt after, turns vague hope into knowledge. Over months, you will see that a long walk works better than a long bath, or that writing works better than talking. That record becomes your own personal medicine cabinet, built from experience rather than wishes.",
+    "Keep a record of what helps. A simple note on your phone, listing each thing you tried and how you felt after, turns vague hope into knowledge. Over months, you will see that a long walk works better than a long bath, or that writing works better than talking. That record becomes your own personal medicine cabinet, built from experience rather than wishes.",
   ],
   bySign: [
     "In fire and air signs, the sextile heals through action, ideas and people. Fire gives the courage to try something new, and air gives words and connections. Neptune and Chiron here might lead you to start a peer support group, write a blog about recovery or teach a workshop on creative healing. A young accountant with this placement turns his own anxiety into a free monthly walking and talking club in the park, and watches it grow from four people to forty. The undeveloped form talks about healing with great energy and skips the slower inner work.",
@@ -118,7 +118,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune sextile Chiron?',
-      a: "Chiron sits outside the birth statistics on our site, so there is no exact share to quote. The sextile forms twice in each long cycle between the two bodies, and because both move slowly, each stretch covers many births. It is common across certain generations and absent in others.",
+      a: "Our birth statistics leave Chiron out, so this page gives no exact share. The sextile forms twice in each long cycle between the two bodies, and because both move slowly, each stretch covers many births. It is common across certain generations and absent in others.",
     },
     {
       q: 'Is Neptune sextile Chiron a good aspect?',
@@ -134,7 +134,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'What if I see both the developed and undeveloped sides of Neptune sextile Chiron in myself?',
-      a: "That is normal. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With a sextile, small steps move you quickly toward the developed side.",
+      a: "That is normal. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The balance moves with age, stress, the people around you and the effort you make. Undeveloped is a starting point, never a verdict. With a sextile, small steps move you quickly toward the developed side.",
     },
     {
       q: 'Does Neptune sextile Chiron get stronger with age?',
@@ -142,7 +142,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Do I need a birth time for Neptune sextile Chiron?',
-      a: "Your birth date is enough to know whether you have the aspect, since both bodies move slowly. The houses need an exact birth time. They show which areas of life the healing opportunities touch, such as work, home or friendships. Without a time, focus on the signs and any aspects to faster planets.",
+      a: "For the aspect itself, no. A birth date settles it, because both bodies move so slowly. The houses need an exact birth time. They show which areas of life the healing opportunities touch, such as work, home or friendships. Without a time, focus on the signs and any aspects to faster planets.",
     },
   ],
 };
