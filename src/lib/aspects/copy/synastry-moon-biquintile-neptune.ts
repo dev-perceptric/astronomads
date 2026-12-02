@@ -133,7 +133,7 @@ export const SYNASTRY_MOON_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Why does this aspect show later in life?',
-      a: 'The bi-quintile is linked to wisdom that comes with experience. Its gift of comfort often appears only after the pair has faced loss or hardship together. Time and shared seasons bring it out.',
+      a: 'The bi-quintile is linked to wisdom that comes with experience. Its gift of comfort often appears only after the pair has faced loss or hardship together, such as a parent\'s death or a long illness. Two people who barely felt it at twenty five may feel it strongly at fifty. Time and shared seasons bring it out, and it tends to keep growing with age.',
     },
     {
       q: 'Can Moon bi-quintile Neptune help a family?',

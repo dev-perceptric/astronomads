@@ -66,7 +66,7 @@ export const SYNASTRY_SUN_QUINTILE_NEPTUNE: AspectCopy = {
     overview: [
       "An undeveloped quintile leaves the talent sitting unused. Two people feel a creative spark between them and never act on it. They talk about starting a podcast, a band or a craft stall for years. The ideas are lovely. The microphone stays in its box. The undeveloped quintile is less a problem than a missed gift, a song left unwritten.",
       "Neptune's haze can make the undeveloped quintile drift. Plans stay vague. Projects start with excitement and fade halfway. The Sun person may lose interest when the work gets hard, and the Neptune person may wander off to the next dream. A shared sketchbook might sit on a shelf with five pages filled and the rest blank, a quiet reminder of what could have been.",
-      "Plenty of pairs start here, and it changes quickly once they begin practicing. Many pairs with this quintile never realize they have a creative link until someone suggests a project. The undeveloped form is a beginning, never an end. The first small project, finished and shared, often shows both people a talent they had no idea they held together.",
+      "Plenty of pairs start here, and it changes quickly once they begin practicing. Many pairs with this quintile never realize they have a creative link until someone suggests a project. The undeveloped form is a beginning, never an end. The first small project, finished and shared, often shows both people a talent they had no idea they held together. Small and finished beats grand and imagined every time.",
     ],
     lines: {
       attraction: "A creative spark that waits to be used.",

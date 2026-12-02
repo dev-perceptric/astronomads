@@ -47,7 +47,7 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
       "Your network also helps your wallet. A friend tips you off about a good apartment before it goes online. A former teacher recommends you for paid tutoring. These small doors add up. The sextile rewards you for keeping in touch, so a holiday card or a short catch up call can pay back in ways you would never expect when you send it.",
     ],
     feelings: [
-      "Inside, this aspect often feels like a calm voice that says you can handle this. When a hard week comes, you break it into steps and get through one at a time. A nurse with Saturn sextile Ascendant writes three small tasks on a sticky note each morning and crosses them off by lunch. That simple ritual keeps her steady through long shifts.",
+      "Your own head often holds a calm voice that says you can handle this. When a hard week comes, you break it into steps and get through one at a time. A nurse with Saturn sextile Ascendant writes three small tasks on a sticky note each morning and crosses them off by lunch. That simple ritual keeps her steady through long shifts.",
       "You also find comfort in steady company. Many people with this aspect have one older friend or relative they turn to, someone who has seen a lot and stays calm. A Thursday walk with a retired neighbor might be the best part of your week. Talking things over with someone patient helps you sort your feelings without drama.",
       "Your confidence grows slowly and stays. Each small success becomes proof you can trust yourself. In your twenties you might doubt your choices a lot. By your forties, you have a long record of good calls, and that record speaks louder than old worries. People often notice that you seem more at ease each time they see you.",
     ],
@@ -84,7 +84,7 @@ export const SATURN_SEXTILE_ASCENDANT: AspectCopy = {
       "Some people with this aspect feel a vague worry about money without ever looking at the numbers. Looking away feels easier than facing a balance. Yet Saturn rewards clear sight. Set a recurring reminder to check your accounts every Friday for ten minutes. Once the numbers are familiar, the fear tends to shrink to its real size.",
     ],
     feelings: [
-      "Inside, this can feel like lonely competence. You handle things well on the surface, so nobody offers support, and you never ask. One shy engineer read every message in his old school friends' group chat for months and posted nothing. He missed them badly. He just felt he had nothing useful to add, so he stayed a silent name at the bottom of the list.",
+      "Lonely competence is a common feeling here. You handle things well on the surface, so nobody offers support, and you never ask. One shy engineer read every message in his old school friends' group chat for months and posted nothing. He missed them badly. He just felt he had nothing useful to add, so he stayed a silent name at the bottom of the list.",
       "You might also feel stuck in a low hum of dissatisfaction. Life is fine but flat. You sense there is more you could do, yet nothing pushes you hard enough to change. That flatness is a signal. Saturn is waiting for you to set a goal, even a small one, and start building toward it.",
       "There can be a fear of being a burden too. You picture asking for help and imagine the other person sighing. So you keep problems to yourself until they grow heavy. Most people are glad to help someone they respect. Try asking for one small favor and notice how warmly it is often received.",
     ],

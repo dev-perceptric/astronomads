@@ -34,7 +34,7 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
     love: [
       "Romance with this trine tends to move at an easy, steady pace. One couple met in a graduate seminar on old maps, where he had Saturn in the 9th and she sat across the table. They traded notes for a semester, then letters for a summer, then planted a hedge together in front of their first house. Twenty years later the hedge is taller than the porch, and so is their trust.",
       "You bring calm to a relationship. When your partner panics about a bill or a family drama, you help them breathe, list the options and pick one. Partners often say you make them feel safe. You remember the small promises and keep them, like picking up their favorite bread every Friday on the way home.",
-      "With Saturn in the 5th, you may also be a patient, devoted parent or mentor to young people. You set clear rules with a warm tone. Children tend to respect you without fearing you. Many people with this placement say becoming a parent, an aunt or a coach was one of the most natural roles they ever took on.",
+      "With Saturn in the 5th, you may also be a patient, devoted parent or mentor to young people. You set clear rules with a warm tone. Children tend to respect you without fearing you. Becoming a parent, an aunt or a coach often turns out to be one of the most natural roles of your life.",
     ],
     career: [
       "Authority comes to you without much fuss. In a furniture shop, the newest hire with this trine spent his first month sanding table legs without complaint. By the end of the year the owner trusted him with the custom orders. Five years on he ran the shop. He never pushed for promotion. His steady work simply made the choice obvious.",
@@ -44,17 +44,17 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
     money: [
       "Money habits come easily. At twenty five, one quiet graphic artist with this trine put a small sum into a broad index fund and simply left it there. She added a little each month and checked it twice a year. By fifty that fund paid for her daughter's college and part of a cabin by a lake. She never felt she was doing anything special. To her it was as ordinary as brushing her teeth, which is exactly why it worked.",
       "You tend to avoid big money mistakes. You read contracts, compare prices and sleep on big purchases. Debt rarely gets out of hand, because you notice early when spending starts to drift. This calm approach lets you take smart risks later, like buying a duplex to rent out or starting a small business, from a position of strength.",
-      "Your money also tends to grow with age. Saturn rewards time, and the trine lets that reward come smoothly. Many people with this aspect feel more secure in their fifties and sixties than they ever expected. They often share that security, helping family members with a down payment or paying for a grandchild's lessons.",
+      "Your money also tends to grow with age. Saturn rewards time, and the trine lets that reward come smoothly. Security in the fifties and sixties often outruns what you expected at thirty. They often share that security, helping family members with a down payment or paying for a grandchild's lessons.",
     ],
     feelings: [
-      "Inside, this trine often feels like a steady keel. Storms come, and you rock, yet you rarely tip over. A hiker with this aspect describes walking alone through thick fog on a mountain trail. Others might panic. She simply slowed down, watched the trail markers and enjoyed the silence. That is how many hard moments feel to you: slow down, watch the markers, keep going.",
+      "This trine often feels like a steady keel under a small boat. Storms come, and you rock, yet you rarely tip over. A hiker with this aspect describes walking alone through thick fog on a mountain trail. Others might panic. She simply slowed down, watched the trail markers and enjoyed the silence. That is how many hard moments feel to you: slow down, watch the markers, keep going.",
       "You also have a healthy relationship with time. You know good things take a while, so you rarely feel rushed or behind. While friends worry about hitting milestones by a certain age, you trust your own pace. That trust gives you a peace that many people spend years trying to find.",
       "Your emotional life can be deep, even if it looks calm on the surface. You feel things fully and process them slowly. A loss might take you a long time to grieve, and you do it with care. That steady way of feeling lets you be a solid support for friends going through their own hard seasons.",
     ],
     actions: [
       "When you start something, you usually see it through. A potter with Saturn in the 5th threw fifty bowls in her first year and kept only three. She never felt discouraged. Each bowl taught her something. By her tenth year her work sold out at every craft fair. The trine gave her the patience to enjoy the slow climb.",
       "You also move with a calm, efficient grace. You rarely waste motion. In a busy kitchen or a crowded airport, you are the one who stays steady and gets where you are going. That calm in your body often comes from good habits started early, like walking every day or keeping a regular sleep schedule.",
-      "Your health tends to be sturdy. Saturn rules bones and joints, and the trine often supports them. Many people with this aspect stay active and strong into old age. They keep the same morning walk for decades or swim laps three times a week. The steady care pays off in a body that keeps working well.",
+      "Your health tends to be sturdy. Saturn rules bones and joints, and the trine often supports them. Staying active and strong into old age is common with this trine. They keep the same morning walk for decades or swim laps three times a week. The steady care pays off in a body that keeps working well.",
     ],
   },
   strained: {
@@ -84,7 +84,7 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
       "Talking to a good financial planner can help. So can setting one money goal each year that stretches you a bit, like investing a small amount in something new or saving for a big trip. The trine gives you the steady hand. The growth comes when you point that hand at something larger.",
     ],
     feelings: [
-      "Inside, the undeveloped trine can feel like a flat calm. Nothing is wrong, yet nothing stirs you deeply. You may notice that you rarely feel strong joy or strong sorrow. That evenness is protective. It can also keep you from fully living. Some people with this aspect describe it as watching their life from behind a clean pane of glass.",
+      "Undeveloped, the trine can feel like a flat calm on a windless lake. Nothing is wrong, yet nothing stirs you deeply. You may notice that you rarely feel strong joy or strong sorrow. That evenness is protective. It can also keep you from fully living. Some people with this aspect describe it as watching their life from behind a clean pane of glass.",
       "You might also feel a little superior to people who struggle more. When a friend misses deadlines or spends too much, you feel a flash of judgment. That reaction is natural, but it can harden. Remember that your ease is partly a gift. Others are climbing hills you were never asked to climb.",
       "Sometimes the trine hides old fears too. You may stay in safe routines because a part of you is afraid of failing. Since you rarely fail, you never test the fear. Trying something where you are a beginner, like a dance class or a new language, can help. It shows you that failing is survivable and even fun.",
     ],
@@ -95,7 +95,7 @@ export const SATURN_TRINE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    "Choose one hard thing and commit to it for a year. It could be a marathon, a language, a new job or a creative project you share in public. The trine gives you the patience to stick with it. The challenge gives the patience something worthy to do. Many people with this aspect discover their deepest pride only after they push past the easy zone.",
+    "Choose one hard thing and commit to it for a year. It could be a marathon, a language, a new job or a creative project you share in public. The trine gives you the patience to stick with it. The challenge gives the patience something worthy to do. The deepest pride tends to arrive only after you push past the easy zone.",
     "Teach what you know. Your calm, steady skills are rare, and younger people can learn a lot from you. Mentor a new coworker, coach a kids team or teach a weekend class. With Saturn in the 5th or 9th, teaching often feels natural and rewarding. Sharing the gift also keeps it growing.",
     "Travel or study in ways that stretch you. With Saturn in the 9th especially, a long trip to an unfamiliar place or a deep course of study can open new doors. With Saturn in the 5th, a creative class where you start as a beginner can do the same. The goal is to step outside the comfortable lane now and then.",
     "Watch for moments of judgment toward others, and turn them into curiosity. When a friend struggles with something that comes easily to you, ask what makes it hard for them. You will learn a lot, and your friendships will deepen. The developed trine is calm and generous, sharing its steadiness instead of using it to measure others.",

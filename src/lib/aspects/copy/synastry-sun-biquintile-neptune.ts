@@ -38,7 +38,7 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     friendship: [
       "Friends with this bi-quintile often share a bond of quiet wisdom. The two may talk only a few times a year, and when they do, it goes straight to what matters. A Sun friend going through a divorce at forty might call a Neptune friend they see once a year, and within ten minutes feel deeply understood. The Neptune friend has a way of saying exactly what the Sun friend needs to hear.",
-      "Their pleasures are gentle and reflective. They might spend a slow afternoon in a museum, standing in front of one painting for half an hour. Or they might learn bookbinding together in a village class, stitching small journals by hand. Neither needs excitement. The pleasure lies in shared attention, and that kind of pleasure lasts a lifetime.",
+      "Their pleasures are gentle and reflective. They might spend a slow afternoon in a museum, standing in front of one painting for half an hour. Or they might learn bookbinding together in a village class, stitching small journals by hand. Neither needs excitement. The pleasure lies in shared attention, and that kind of pleasure lasts a lifetime. The little journals end up holding their notes from every visit.",
       "A grandparent and a grandchild are a classic home for the developed bi-quintile. A Neptune grandfather might share old family stories with a Sun granddaughter, who records them and, years later, writes them into a book. The gift passes between generations slowly. When she reads it aloud at his ninetieth birthday, the whole family understands what the two of them built.",
     ],
     conflict: [
@@ -101,7 +101,7 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     forB: [
       "An undeveloped Neptune person may feel they carry a gift no one sees. They carry deep compassion, art or wisdom, but the Sun person never draws it out. A Neptune person might keep a box of paintings in the attic for decades, never showing them. The talent waits in the dark, patient and unused. Even the Sun person, living in the same house, has never climbed the ladder to look.",
       "The Neptune person may also drift away from the bond. Feeling unseen, they retreat into their own inner world and stop reaching out. A Neptune friend might let a once close friendship fade, telling themselves the Sun friend is too busy. The Sun friend, meanwhile, wonders why the Neptune friend stopped calling. Both lose something they valued, and each assumes the other chose to let it go.",
-      "Doubt leads some Neptune people to hide their gifts. They feel their sensitivity is a weakness. The Sun person's bright confidence can make them feel smaller. Sharing one small piece of their inner world, a poem or a sketch, opens the way. When the Sun person responds with warmth, the Neptune person finds courage to share more.",
+      "Doubt leads some Neptune people to hide their gifts. They feel their sensitivity is a weakness. The Sun person's bright confidence can make them feel smaller. Sharing one small piece of their inner world, a poem or a sketch, opens the way. When the Sun person responds with warmth, the Neptune person finds courage to share more. A second poem follows the first, then a folder of them.",
     ],
   },
   growth: [
