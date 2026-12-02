@@ -134,7 +134,7 @@ export const VENUS_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: "How do I know if Venus is in my 8th house?",
-      a: "House placement needs your exact birth time as well as date and place. Enter them in the free Astronomads birth chart and look for the Venus symbol in the section marked 8, just above the western horizon on the chart wheel. If your birth time is a guess, the house may be wrong, so check a birth certificate or ask a parent.",
+      a: "House placement needs your exact birth time as well as date and place. Enter them in the free Astronomads birth chart and look for the Venus symbol in the section marked 8, in the upper right of the wheel just above the 7th. If your birth time is a guess, the house may be wrong, so check a birth certificate or ask a parent.",
     },
   ],
 };
