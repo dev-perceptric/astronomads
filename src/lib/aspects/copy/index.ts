@@ -19,6 +19,7 @@ import { SUN_SQUARE_JUPITER } from './sun-square-jupiter';
 import { SUN_TRINE_JUPITER } from './sun-trine-jupiter';
 import { SUN_OPPOSITE_JUPITER } from './sun-opposite-jupiter';
 import { SUN_QUINTILE_JUPITER } from './sun-quintile-jupiter';
+import { SUN_BIQUINTILE_JUPITER } from './sun-biquintile-jupiter';
 import { SUN_CONJUNCT_SATURN } from './sun-conjunct-saturn';
 import { SUN_SEXTILE_SATURN } from './sun-sextile-saturn';
 import { SUN_SQUARE_SATURN } from './sun-square-saturn';
@@ -121,6 +122,7 @@ import { MERCURY_CONJUNCT_JUPITER } from './mercury-conjunct-jupiter';
 import { MERCURY_SEXTILE_JUPITER } from './mercury-sextile-jupiter';
 import { MERCURY_SQUARE_JUPITER } from './mercury-square-jupiter';
 import { MERCURY_TRINE_JUPITER } from './mercury-trine-jupiter';
+import { MERCURY_OPPOSITE_JUPITER } from './mercury-opposite-jupiter';
 import { MERCURY_CONJUNCT_SATURN } from './mercury-conjunct-saturn';
 import { MERCURY_SEXTILE_SATURN } from './mercury-sextile-saturn';
 import { MERCURY_SQUARE_SATURN } from './mercury-square-saturn';
@@ -435,6 +437,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-trine-jupiter': SUN_TRINE_JUPITER,
   'sun-opposite-jupiter': SUN_OPPOSITE_JUPITER,
   'sun-quintile-jupiter': SUN_QUINTILE_JUPITER,
+  'sun-biquintile-jupiter': SUN_BIQUINTILE_JUPITER,
   'sun-conjunct-saturn': SUN_CONJUNCT_SATURN,
   'sun-sextile-saturn': SUN_SEXTILE_SATURN,
   'sun-square-saturn': SUN_SQUARE_SATURN,
@@ -537,6 +540,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-sextile-jupiter': MERCURY_SEXTILE_JUPITER,
   'mercury-square-jupiter': MERCURY_SQUARE_JUPITER,
   'mercury-trine-jupiter': MERCURY_TRINE_JUPITER,
+  'mercury-opposite-jupiter': MERCURY_OPPOSITE_JUPITER,
   'mercury-conjunct-saturn': MERCURY_CONJUNCT_SATURN,
   'mercury-sextile-saturn': MERCURY_SEXTILE_SATURN,
   'mercury-square-saturn': MERCURY_SQUARE_SATURN,
