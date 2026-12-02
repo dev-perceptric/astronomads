@@ -63,9 +63,9 @@ export const MARS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Lean early years, and impatience that leads to costly shortcuts.',
     },
     love: [
-      'Career frustration often lands at home during the lean years. During the years when work feels stuck, you may be short tempered or withdrawn. A partner who asks how the job search is going might get a sharp answer. They mean well. You feel judged by the very question.',
+      'Career frustration often lands at home. While work feels stuck, you may be short tempered or withdrawn, and the smallest question can sound like a test. A partner who asks how the job search is going might get a sharp answer. They mean well. You feel judged by the very question.',
       'You may also compare yourself to a partner who seems further along. If they earn more or have a clear path, you might feel small or competitive. That feeling can leak into small fights about money or chores. The real issue is your own impatience with a slow bloom, and your partner has little to do with it.',
-      'Sharing the long view helps. Tell your partner what you are building, even if it looks messy now. Let them see the plan behind the zigzag. Celebrate small steps together. A partner who understands the shape of your path becomes your best ally through the lean years.',
+      'Sharing the long view helps more than any apology after a sharp word. Tell your partner what you are building, even if it looks messy now. Let them see the plan behind the zigzag. Celebrate small steps together. A partner who understands the shape of your path becomes your best ally through the lean years.',
     ],
     career: [
       'At work, the strain can look like a string of jobs that each fit only halfway. You may get restless every year or two. Each move feels like starting over. In truth, you are collecting skills, though that is hard to see from inside. Keep a record of what each job taught you. The pattern shows up on paper.',
