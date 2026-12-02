@@ -121,7 +121,7 @@ export const PLUTO_IN_LEO: PlacementCopy = {
       a: "Both, like any placement. Pluto has no classic dignity in Leo, so it acts as a guest wearing the sign's bright colors. Developed, it brings a generous heart and creative power. Undeveloped, it brings ego battles and fear of being ignored. The rest of the chart, and the choices a person makes, decide which side shows more.",
     },
     {
-      q: 'Can someone with Pluto in Leo have both the developed and undeveloped traits?',
+      q: 'Is a person with Pluto in Leo always one side or the other?',
       a: "Almost everyone with it does. One person can host the warmest party of the year on Saturday and nurse a bruised ego by Monday. Both sets of traits live in the same placement, and the balance moves with age, stress, the people around them and the effort they put in. Undeveloped describes where someone starts, never who they must stay.",
     },
     {
@@ -129,7 +129,7 @@ export const PLUTO_IN_LEO: PlacementCopy = {
       a: "Largely, yes. Most baby boomers born from 1946 to 1958 have Pluto in Leo, along with people born from late 1937 to 1945. This generation grew up with television and rock music, and they changed the world by putting personal freedom and self expression at the center of life, which fits Leo's focus on the self and the heart.",
     },
     {
-      q: 'What house is Pluto in Leo in?',
+      q: 'Which house matters for Pluto in Leo?',
       a: "You need an exact birth time and place to know. Pluto in Leo in the 5th house makes creativity, romance or children the central drama of life. In the 10th, it drives a public career. In the 1st, it shapes a powerful personal presence. A birth chart made from a known time and city shows the house right away.",
     },
     {

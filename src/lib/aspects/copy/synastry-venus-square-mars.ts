@@ -15,7 +15,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     `Venus is the planet of what you value in love. It shows the style of affection that feels right to you and the kind of person you find beautiful. Mars is the planet of appetite and action. It shows how you pursue, how fast you move and how your temper flares when something stands in the way. Everyone carries both, at any gender. In synastry, the question is how one person's Venus and the other person's Mars get along.`,
     `A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees of exact. It usually links signs of the same mode, which share a tempo and want different things. Squares bring friction, the kind of pressure that forces action and growth. Picture a grinding wheel. It throws sparks, and it also puts the edge on a dull blade.`,
     `When one person's Venus squares another person's Mars, desire and taste meet at an awkward angle. The Mars person wants in a way the Venus person finds thrilling and a little off key. The Venus person attracts in a way that draws the Mars person in and frustrates them too. One may show love with soft words while the other shows it by picking playful fights. The mismatch itself becomes the spark.`,
-    `This square carries a developed side and an undeveloped side, and most couples show some of each, often in the same week. A pair might have a glorious Saturday of teasing and closeness, then spend Monday night in a cold war over a forgotten text. The mix shifts with age, with stress, with the friends and family around them and with the effort both put in. The undeveloped side is a starting point, never a verdict on the bond.`,
+    `This square carries a developed side and an undeveloped side, and most couples show some of each, often in the same week. A pair might have a glorious Saturday of teasing and closeness, then spend Monday night in a cold war over a forgotten text. The mix shifts with age, with stress, with the friends and family around them and with the effort both put in. Think of the undeveloped side as a place to begin, never a final judgment on the pair.`,
     `A few things turn the volume up. A tight orb, within a degree or two, makes both the heat and the rows louder. Fixed signs add stubborn staying power. A square that runs both ways, with each Venus square the other's Mars, doubles the dance. Life stage matters as well. Young couples often feel the square as drama, while pairs who have been together for decades tend to feel it as banter with a warm edge.`,
   ],
   quote: `The angle that makes you argue is the same angle that makes you look twice.`,
@@ -32,7 +32,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     },
     attraction: [
       `The spark often starts with a clash. Two strangers both reach for the last parking spot outside a busy farmers market. The Mars person honks. The Venus person rolls down the window with a cool look and a sharp line. Both laugh despite themselves. Twenty minutes later they are arguing about peaches at the same stall, and by noon they have swapped numbers.`,
-      `The pull feels like a dare. The Mars person courts in a way the Venus person never ordered, too bold and too soon. The Venus person finds it maddening and keeps looking anyway. Either role fits anyone, of any gender. Each meeting feels like a small contest where both win something, and that sense of challenge keeps the chemistry crackling far longer than an easy match would.`,
+      `The pull feels like a dare. The Mars person courts in a way the Venus person never ordered, too bold and too soon. The Venus person finds it maddening and keeps looking anyway. Any gender can carry either planet here. Each meeting feels like a small contest where both win something, and that sense of challenge keeps the chemistry crackling far longer than an easy match would.`,
       `Physical closeness has an edge. Touch can carry a little push and pull, like a playful wrestle on the couch over the remote or a slow dance that turns into a debate about who leads. When both feel safe, that edge is pure fun. The developed couple know where the line sits and keep the game on the right side of it, checking in with a look or a word.`,
     ],
     friendship: [
@@ -130,7 +130,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     },
     {
       q: 'Some weeks we are wonderful and some weeks we clash. Does that fit this square?',
-      a: `Yes. The same square carries both sets of traits, and most couples show some of each, often in the same week. A tender Sunday can follow a sharp Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict, and many pairs move toward the developed side as they learn each other.`,
+      a: `Yes. The same square carries both sets of traits, and most couples show some of each, often in the same week. A tender Sunday can follow a sharp Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is where you begin, never a verdict, and many pairs move toward the developed side as they learn each other.`,
     },
     {
       q: 'Can a couple with Venus square Mars last?',

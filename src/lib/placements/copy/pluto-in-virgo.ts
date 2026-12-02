@@ -121,7 +121,7 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
       a: "It can be. Undeveloped, Pluto in Virgo can drive harsh perfectionism and constant self criticism. Developed, the same energy becomes skill, care and the patience to fix things well. The difference lies in whether the sharp eye is aimed with kindness or cruelty. Many people with this placement grow gentler with themselves over time.",
     },
     {
-      q: 'Can someone with Pluto in Virgo have both the developed and undeveloped traits?',
+      q: 'Do people with Pluto in Virgo swing between the developed and undeveloped sides?',
       a: "Most people do, and often in the same week. A calm, skilled helper at a friend's bedside on Tuesday can be found redoing a perfectly good spreadsheet at midnight on Friday. Both sets of traits belong to the one placement, and the balance moves with age, stress, the people around them and the effort they put in. Undeveloped marks a starting place, never a sentence.",
     },
     {
@@ -129,7 +129,7 @@ export const PLUTO_IN_VIRGO: PlacementCopy = {
       a: "In the mid 1960s, Uranus and Pluto met in Virgo, and many people born from 1962 to 1968 carry that meeting in their charts. It adds a restless, inventive streak to the careful Virgo style. This group grew up during big social changes and often brought new ideas about health, technology and work into ordinary life.",
     },
     {
-      q: 'What house is Pluto in Virgo in?',
+      q: 'How do I find the house of my Pluto in Virgo?',
       a: "Only a birth time and place can answer that. Pluto in Virgo in the 6th house makes daily work and health the central drama of life. In the 10th, it drives a public career built on skill. In the 2nd, it shapes how money and resources are managed. A birth chart made from a known time and city shows the house right away.",
     },
     {
