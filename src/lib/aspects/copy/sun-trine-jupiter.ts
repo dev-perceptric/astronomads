@@ -97,7 +97,7 @@ export const SUN_TRINE_JUPITER: AspectCopy = {
     'In water signs, the trine runs warm and deep. Cancer, Scorpio and Pisces feel first, and Jupiter is exalted in Cancer and rules Pisces by tradition, so this is a strong mix. Kindness and intuition grow large. You might be the friend who senses trouble from a single text and shows up with soup before anyone asks. Your faith feels personal and heartfelt. The risk is drifting with moods, or giving so much that you lose your shape.',
   ],
   outOfSign:
-    'Sometimes the Sun and Jupiter form a trine by degree from signs of different elements. Picture the Sun at 29 degrees of Gemini and Jupiter at 3 degrees of Scorpio. They sit 124 degrees apart, inside our 6 degree orb, yet one is air and the other is water. This out of sign trine is real and still brings flow, though it runs a little less smoothly. Read it through the signs it actually touches. Here a curious Gemini self meets Scorpio depth, so luck might come through research or through holding hard secrets with care. One person with it might become a reporter known for finding the stories others miss.',
+    'Sometimes the Sun and Jupiter form a trine by degree from signs of different elements. Picture the Sun at 29 degrees of Gemini and Jupiter at 3 degrees of Scorpio. They sit 124 degrees apart, inside the orb, yet one is air and the other water. This trine is real and still brings flow, though it runs a little less smoothly. Read it through the signs it touches: a curious Gemini self meets Scorpio depth, so luck might come through research. One person with it might become a reporter known for finding the stories others miss.',
   faq: [
     {
       q: 'What does Sun trine Jupiter mean in a birth chart?',
