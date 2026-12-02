@@ -44,7 +44,7 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, this aspect often feels like hope with a practical edge. Even when an old hurt flares, part of you is already curious about what might help. You might feel sad about a family rift and, the same evening, look up a group for people in the same spot. Feeling and fixing sit close together for you.',
-      'You also tend to feel lighter after change. A new haircut or a new route to work can lift a heavy mood. Small doses of novelty work like medicine. Knowing that gives you an easy tool for hard days, one you can reach for at any hour.',
+      'You also tend to feel lighter after change. A new haircut or a new route to work can lift a heavy mood. Small doses of novelty work like medicine. Knowing that gives you an easy tool for hard days, one you can reach for at any hour, even on a gray Sunday night.',
     ],
     actions: [
       'In action, you are quick to try. When a friend says "there is a free class on Tuesday," you show up. You may drop it after a month, yet you take something useful home every time. Your life fills up with small skills picked up along the way, and each one makes the next try easier.',
@@ -80,8 +80,8 @@ export const URANUS_SEXTILE_CHIRON: AspectCopy = {
       'You may also play it cool. Shrugging off pain with a joke can feel safer than admitting it stings. Friends see the light side and miss the heavy one. Letting one trusted person see both is a small risk that tends to pay off fast, often within the same conversation.',
     ],
     actions: [
-      'In action, strain looks like starting and scattering. You try yoga for a week, then switch to journaling. Each one might help with time. Spread this thin, neither gets the chance. Pick the one you liked best and give it a full season before you judge it.',
-      'You might also wait for perfect timing. The right moment to call the support line or try the new therapy keeps sliding to next month. Sextiles reward action more than readiness. Set a date, tell a friend and go, even if you feel only half ready on the day.',
+      'In action, strain looks like starting and scattering. You try yoga for a week, then switch to journaling. Each one might help with time. Spread this thin, neither gets the chance. Pick the one you liked best and give it a full season before you judge it. Depth is where this sextile pays out.',
+      'You might also wait for perfect timing. The right moment to call the support line or try the new therapy keeps sliding to next month. Sextiles reward action more than readiness. Set a date, tell a friend and go, even if you feel only half ready on the day. Readiness tends to show up after you start.',
     ],
   },
   growth: [
