@@ -52,7 +52,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
     ],
     forB: [
       'To the Mercury person, the Sun person is a worthy opponent. Your mind feels awake in their company. You notice things and say them, and the Sun person takes your words seriously enough to argue. That sharpens your thinking. You may find you become a better writer or speaker through these talks.',
-      'You also learn to speak with care. The Sun person\'s pride teaches you that how you say something matters as much as what you say. Over time your words gain both edge and warmth. That skill serves you everywhere, from the office to the holiday table with your in laws.',
+      'You also learn to speak with care. The Sun person\'s pride teaches you that how you say something matters as much as what you say. Over time your words gain both edge and warmth. That skill serves you everywhere, from the office to a crowded holiday table.',
     ],
   },
   strained: {

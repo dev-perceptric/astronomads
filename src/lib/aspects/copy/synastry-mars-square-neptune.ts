@@ -20,7 +20,7 @@ export const SYNASTRY_MARS_SQUARE_NEPTUNE: AspectCopy = {
   quote: "Your Mars wants a straight answer. Their Neptune speaks in weather. Learning each other's language is the whole adventure.",
   best: {
     overview: [
-      "At its best, this square is a growth contract. The friction is real, and both people decide it is worth working with. The Mars person learns that some truths come out slowly, like a photograph developing in a tray. The Neptune person learns that clear words can be kind. Over time, each one picks up a skill they lacked before they met.",
+      "At its best, this square is a growth contract. The friction is real, and both people decide it is worth working with. The Mars person learns that some truths come out slowly, like frost clearing from a windshield one patch at a time. The Neptune person learns that clear words can be kind. Over time, each one picks up a skill they lacked before they met.",
       "There is often a strong creative charge here. Tension makes art, and many pairs with this square write, perform or build together. The Mars person brings urgency and edge. The Neptune person brings mood and meaning. Picture two bandmates who argue over every chorus for a month, then play the finished song at a small club and both get chills.",
       "The square can also deepen compassion. When the Mars person sees the Neptune person struggle with a tangle of feelings, they learn to wait. When the Neptune person sees the Mars person's frustration, they learn that anger often hides hurt. Each grows gentler with the other's weak spot. Friends notice the change and say the pair have softened each other in good ways.",
     ],

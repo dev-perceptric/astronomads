@@ -340,6 +340,7 @@ import { SYNASTRY_SUN_BIQUINTILE_MOON } from './synastry-sun-biquintile-moon';
 import { SYNASTRY_SUN_CONJUNCT_MERCURY } from './synastry-sun-conjunct-mercury';
 import { SYNASTRY_SUN_SEXTILE_MERCURY } from './synastry-sun-sextile-mercury';
 import { SYNASTRY_SUN_SQUARE_MERCURY } from './synastry-sun-square-mercury';
+import { SYNASTRY_SUN_TRINE_MERCURY } from './synastry-sun-trine-mercury';
 import { SYNASTRY_SUN_CONJUNCT_VENUS } from './synastry-sun-conjunct-venus';
 import { SYNASTRY_SUN_SEXTILE_VENUS } from './synastry-sun-sextile-venus';
 import { SYNASTRY_SUN_SQUARE_VENUS } from './synastry-sun-square-venus';
@@ -889,6 +890,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-conjunct-mercury': SYNASTRY_SUN_CONJUNCT_MERCURY,
   'synastry-sun-sextile-mercury': SYNASTRY_SUN_SEXTILE_MERCURY,
   'synastry-sun-square-mercury': SYNASTRY_SUN_SQUARE_MERCURY,
+  'synastry-sun-trine-mercury': SYNASTRY_SUN_TRINE_MERCURY,
   'synastry-sun-conjunct-venus': SYNASTRY_SUN_CONJUNCT_VENUS,
   'synastry-sun-sextile-venus': SYNASTRY_SUN_SEXTILE_VENUS,
   'synastry-sun-square-venus': SYNASTRY_SUN_SQUARE_VENUS,
