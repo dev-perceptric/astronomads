@@ -85,7 +85,7 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'Treat your gift as a craft, with a schedule and a log. Set a regular practice time, even thirty minutes twice a week. Keep a log of what you made and what you learned. Over a year, you will see the method forming, and you will trust it more.',
+    'Treat your gift as a craft, with a schedule and a log. Set a regular practice time, even thirty minutes twice a week. Keep a log of what you made and what you learned. Over a year, you will see the method forming, and you will trust it more each month.',
     'Show your work. Pick one small piece and share it with someone who cares about the subject. Ask for one thing that works and one thing to improve. The feedback will sting less than you fear and help more than you expect. Quintiles grow in the light, one shared draft at a time.',
     'Use your own story as raw material, at a pace that feels safe. You can keep the details private and still let the shape show. A song about loss can help strangers without naming whose loss it was. That balance of privacy and honesty is part of your style, and people will come to recognize it.',
   ],

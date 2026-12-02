@@ -65,7 +65,7 @@ export const SATURN_BIQUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain can show as carrying old hurts into new relationships. A partner does something that echoes an ex, and you react to the ex. Over time, they may feel they are paying for someone else\'s mistakes. The past starts to feel more real than the person sitting across the table from you.',
       'You may also hold back from love while you wait to feel ready. Because your gift ripens slowly, you might believe you need to fix every flaw before you deserve a partner. Years pass while you prepare. Meanwhile, the right person may be willing to grow alongside you, flaws and all.',
-      'Let love be one of the things that ripens you. Tell a partner, "I am still working on this," and let them see the work. Most people find that honesty more attractive than a finished picture, and it gives them room to show their own unfinished parts.',
+      'Let love be one of the things that ripens you, instead of a prize for when you are done. Tell a partner, "I am still working on this," and let them see the work. Most people find that honesty more attractive than a finished picture, and it gives them room to show their own unfinished parts.',
     ],
     career: [
       'At work, the strain often shows as feeling behind. You may compare yourself to peers who got promoted early and wonder what is wrong with you. You might change jobs often, searching for the right fit. The truth is that your best work may still be ahead. Late bloomers bloom, given time and care.',

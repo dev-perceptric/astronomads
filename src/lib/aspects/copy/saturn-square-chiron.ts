@@ -65,7 +65,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain often shows in fights that hit the old bruise. A partner says something small, maybe about being late, and it lands like a punch from childhood. You react to the old pain, and the partner wonders why a minor comment caused a storm. Both of you end up confused and tired.',
       'You may also hide your soft side. You keep up a tough front because showing hurt once got you mocked. A partner reaches for you, and you joke it off or change the subject. Over years, that can leave them feeling locked out of the most important part of you.',
-      'It helps to name the bruise out loud. Try saying, "When you said that, it touched an old sore spot. It is mostly about my past." That sentence takes the heat out of a fight fast. Partners usually respond with care once they understand what they stepped on.',
+      'It helps to name the bruise out loud. Try saying, "When you said that, it touched an old sore spot. It is mostly about my past." That sentence takes the heat out of a fight fast. Partners usually respond with care once they understand what they stepped on, and next time they tread more gently.',
     ],
     career: [
       'At work, you may run into one harsh boss after another. Or you may become the harsh boss, pushing your team the way you were pushed. The pattern feels normal because it is familiar. Notice when a meeting leaves you shaking or furious. That reaction often says more about an old wound than about the meeting.',
@@ -85,7 +85,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'Start by softening the drill sergeant without losing the strength. Talk to yourself the way a good coach talks to an injured player: firm and on your side. Push when it helps. Rest when the body asks. Both choices take courage, and both build you.',
+    'Start by softening the drill sergeant inside you without losing the strength it gave you. Talk to yourself the way a good coach talks to an injured player: firm and on your side. Push when it helps. Rest when the body asks. Both choices take courage, and both build you.',
     'Get to know your triggers. Keep a short note each time a clash leaves you shaken. After a few months, patterns will show: maybe it is criticism in public, maybe it is being rushed. Once you see the pattern, you can plan for it, like asking your boss for feedback in private.',
     'Use the friction for something bigger. Your square gives you the drive to change what hurt you. Join the parent group fighting for better school support, or train to become the kind of mentor you never had. The old pain becomes fuel when it serves people who are still where you once stood.',
   ],
