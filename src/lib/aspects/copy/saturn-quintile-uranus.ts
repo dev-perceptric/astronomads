@@ -86,18 +86,18 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     feelings: [
       'Inside, the undeveloped quintile can feel like frustration with yourself. You know you have a gift, and you sense you are wasting it. Each unfinished project becomes a small weight. Over time, that pile of half done work can turn into a low, steady sense of failure that colors even good days. You might walk past a box of unfinished embroidery in the hall and feel a small sting every single time. Finishing just one piece from the pile often lifts more weight than starting three new ones.',
       'You may also feel lonely in your way of thinking. Others seem to miss the patterns you see, or find your ideas odd. Rather than explain, you may withdraw. A brilliant idea gets mentioned once in a meeting, meets a blank look and never comes up again. Finding even one person who enjoys your mind can change everything.',
-      'Perfectionism brings anxiety. Before you share anything, you worry it is wrong, and after you share it, you replay every flaw at night. Learning to call something good enough and let it go is a real skill. Practice on small things: a birthday card, a quick sketch, a short email sent without the third reread.',
+      'Perfectionism brings anxiety. Before you share anything, you worry it is wrong, and after you share it, you replay every flaw at night. Learning to call something good enough and let it go is a real skill. Practice on small things: a birthday card, a quick sketch, a short email sent without the third reread. Each small release teaches your nerves that imperfect work can still be welcomed, and that lesson slowly carries over to the big projects.',
     ],
     actions: [
-      'In action, the undeveloped quintile may start many clever things and finish few. A garage fills with prototypes. A computer fills with folders named "new idea." Each start comes with a burst of energy, and the energy fades as soon as the work turns repetitive. The talent is clear to anyone who looks. The follow through is missing.',
+      'In action, the undeveloped quintile may start many clever things and finish few. A garage fills with prototypes. A computer fills with folders named "new idea." Each start comes with a burst of energy, and the energy fades as soon as the work turns repetitive. The talent is clear to anyone who looks. The follow through is missing. A friend visiting the garage might say, "Any one of these could be something," and you feel both proud and caught out.',
       'You might also resist the basic practice a skill demands. A would be guitarist wants to write clever songs and skips the scales. A would be coder wants to build an app and skips learning how data is stored. Uranus wants the leap, and Saturn wants the groundwork. Without the groundwork, the leap never quite lands.',
-      'A helpful habit is a daily dose of dull practice. Ten minutes of scales, ten minutes of drawing straight lines, ten minutes on one small piece of code. These minutes feel unglamorous. Over months they build the foundation your inventions need, and the leaps start landing in a way that surprises even you.',
+      'A helpful habit is a daily dose of dull practice. Ten minutes of scales, ten minutes of drawing straight lines, ten minutes on one small piece of code. These minutes feel unglamorous. Over months they build the foundation your inventions need, and the leaps start landing in a way that surprises even you. Tie the minutes to something you already do, like the kettle boiling, so the habit has a hook.',
     ],
   },
   growth: [
     'The main lesson of Saturn quintile Uranus is that talent grows through practice. Choose one craft that uses both rules and invention, such as music, code, carpentry, puzzle design or cooking. Give it regular time, even twenty minutes a day. Track your progress in a notebook. Over a year, you will see the knack turn into real skill.',
-    'Finish things. Set a deadline for every project and stick to it, even if the result feels imperfect. Share the finished piece with someone. Every completed work teaches you more than ten unfinished ones, and the world gets to enjoy what you make. The second project always goes faster than the first.',
-    'Design for people as much as for puzzles. Before you build a system, ask who will use it and what they need. Test a rough version with them. Let their feedback shape the final design. Your cleverness becomes far more valuable when it makes someone else\'s life easier.',
+    'Finish things. Set a deadline for every project and stick to it, even if the result feels imperfect. Share the finished piece with someone. Every completed work teaches you more than ten unfinished ones, and the world gets to enjoy what you make. A woman who finally sends her first board game to a small publisher, flaws and all, learns more from one reply letter than from five years of private tweaking. The second project always goes faster than the first.',
+    'Design for people as much as for puzzles. Before you build a system, ask who will use it and what they need. Test a rough version with them. Let their feedback shape the final design. Your cleverness becomes far more valuable when it makes someone else\'s life easier. A rota built for a busy care home is a success only if the night staff find it simple at 4 in the morning.',
     'Find others who share your love of clever craft. A club for puzzle makers, a local makers\' space, an online group for your instrument. Talking shop with people who see the same patterns can lift your work and ease the loneliness of an unusual mind. Teaching what you know to a beginner can deepen your own skill as well.',
   ],
   faq: [
@@ -127,11 +127,15 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'I finish clever things and also abandon them. Which side is mine?',
-      a: 'Both. One quintile holds the developed and the undeveloped traits, and most people with it swing between them, sometimes within a single week. You may design something lovely on Tuesday and tinker without end on Thursday. Getting older, feeling pressed, the people you work beside and the hours of practice you log all shift the balance. Undeveloped is a starting point, never a verdict on your talent.',
+      a: 'Both. One quintile holds the developed and the undeveloped traits, and most people with it swing between them, sometimes within a single week. You may design something lovely on Tuesday and tinker without end on Thursday. Getting older, feeling pressed, the people you work beside and the hours of practice you log all shift the balance. The undeveloped list shows unpracticed skill, never a verdict on your talent.',
     },
     {
       q: 'Does Saturn quintile Uranus grow with age?',
       a: 'Yes, quintiles reward practice, so they often become stronger over time. In youth the gift may show only as a love of puzzles. With years of use, it can become a real craft that people seek out.',
+    },
+    {
+      q: 'Will my birth time change anything for Saturn quintile Uranus?',
+      a: 'Your birth date is usually enough, but a quintile has a tight orb, so babies born near the edge of a window may need a careful check. A birth time also shows the houses Saturn and Uranus sit in, which hint at where the design talent is most likely to show, such as at work, at home or in a hobby.',
     },
     {
       q: 'Why does Saturn quintile Uranus have no sign or house readings?',
