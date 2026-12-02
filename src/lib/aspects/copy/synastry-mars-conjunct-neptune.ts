@@ -43,7 +43,7 @@ export const SYNASTRY_MARS_CONJUNCT_NEPTUNE: AspectCopy = {
       "Healthy repair comes from naming things. Neptune's gift is forgiveness, and Mars's gift is directness. When both bring their gift, a quarrel ends with a clear sentence and a long hug. A good ritual: after any argument, each person says out loud what they wanted, in ten words or fewer. The fog lifts fast when wants are spoken.",
     ],
     longRun: [
-      "Years in, this bond tends to center on a shared purpose. Couples with Mars on Neptune often build a life around a calling: a small theater, a family farm, a home that takes in foster kids. The dream keeps them moving through hard seasons, because both feel the work matters beyond the two of them.",
+      "Years in, this bond tends to center on a shared purpose. Couples with Mars on Neptune often build a life around a calling: a small theater, a family farm, a home with a spare room for any kid who needs one. The dream keeps them moving through hard seasons, because both feel the work matters beyond the two of them.",
       "Daily life asks for a little structure around the magic. A shared calendar and an honest budget keep the dream from turning into drift. Couples who add that structure often find the tenderness lasts. Twenty years on, the Mars person still brings coffee to the Neptune person's studio, and the Neptune person still leaves little notes in the Mars person's coat pocket.",
     ],
     forA: [
@@ -84,7 +84,7 @@ export const SYNASTRY_MARS_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Mars person, strain feels like running in sand. You try hard and get less done. You may feel responsible for the Neptune person's moods, then resent it. You might doubt your own instincts, because every clear want seems to blur when you bring it home. Some Mars people start to feel guilty for having needs at all.",
-      "Your way back is to reclaim your edges. Keep one goal that belongs only to you, like a race you train for or a skill you practice alone. Say no without a long excuse. When you return to the bond with your strength intact, you can give without disappearing.",
+      "Your way back is to reclaim your edges. Keep one goal that belongs only to you, like a race you train for or a skill you practice alone. Say no without a long excuse. When you return to the bond with your strength intact, you can give without disappearing. That version of you is the one the Neptune person fell for.",
     ],
     forB: [
       "For the Neptune person, strain can feel like being pushed or judged. The Mars person's directness may land like a door slammed in a sleeping house. You might hide your real feelings to keep the peace, or tell a small fib to avoid a scene. Then you feel guilty and drift further away.",
@@ -111,11 +111,11 @@ export const SYNASTRY_MARS_CONJUNCT_NEPTUNE: AspectCopy = {
     "In Pisces, your Mars meets the Neptune of children born from April 2011 to January 2026. Neptune rules Pisces, so the dream is strong and pure, and a Mars in Pisces acts from compassion and gut feeling. Today this mostly links an adult with a child or a teen. Picture a swim coach with Mars in Pisces who sees a shy twelve year old light up in the pool and fights for her place on the team. Clear rules help, because both can drift.",
   ],
   outOfSign:
-    "Mars and Neptune can also be conjunct across a sign line, such as your Mars at 28° Sagittarius and their Neptune at 2° Capricorn. Our charts count it, since the two sit four degrees apart. The fusion is real, a little less seamless, because it mixes two styles. Your Mars chases the dream with Sagittarius hope and a taste for adventure. Their Neptune dreams in Capricorn terms, of something lasting and well built. Picture one partner booking the flight while the other drafts the five year plan. Learning each other's tone makes the bond richer.",
+    "Mars and Neptune can also be conjunct across a sign line, such as your Mars at 28° Sagittarius and their Neptune at 2° Capricorn. Our charts count it, since the two sit four degrees apart. The fusion is real, a little less smooth, because it mixes two styles. Your Mars chases the dream with Sagittarius hope and a taste for adventure. Their Neptune dreams in Capricorn terms, of something lasting and well built. Picture one partner booking the flight while the other drafts the five year plan. Learning each other's tone makes the bond richer.",
   faq: [
     {
       q: 'Is Mars conjunct Neptune in synastry a good sign?',
-      a: 'It can be a beautiful one. It brings tenderness, shared ideals and a romantic, almost magical pull. It also blurs lines, so honesty matters more here than with most contacts. Look at Saturn and Mercury links between the charts too. They show how well the pair can keep the dream grounded and talk plainly.',
+      a: 'It can be a beautiful one. It brings tenderness, shared ideals and a romantic, almost dreamlike pull. It also blurs lines, so honesty matters more here than with most contacts. Look at Saturn and Mercury links between the charts too. They show how well the pair can keep the dream grounded and talk plainly.',
     },
     {
       q: 'Which person feels it more?',

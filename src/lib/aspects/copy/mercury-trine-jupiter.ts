@@ -17,7 +17,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
     'A trine is an angle of 120 degrees, a third of the circle. On our charts it counts within 6 degrees of exact. It usually joins signs of the same element, so both planets share a basic temperament: fire, earth, air or water. Trines describe flow. They mark talents that work almost on their own, which makes them easy to rely on and just as easy to neglect.',
     'With Mercury trine Jupiter, the facts you learn fit naturally into a bigger story. You hear one lecture about ancient Rome and somehow link it to your town council and your grandfather\'s farm. Judgment tends to be sound. You know when a plan is good, often before you can say why. People sense that good sense and come to you when they need a calm, clear opinion.',
   ],
-  quote: 'Mercury trine Jupiter thinks the way a river runs: smooth, steady and always heading somewhere wider.',
+  quote: 'Mercury trine Jupiter thinks the way a river runs: smooth and steady, always heading somewhere wider.',
   best: {
     overview: [
       'At its best, Mercury trine Jupiter gives you a calm, wise mind. You can listen to a messy problem and find the simple truth at its center. A friend rambles for twenty minutes about a fight with a sister, and you say one sentence that makes them laugh with relief. That knack for clear, kind insight is the heart of this trine.',
@@ -25,7 +25,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
       'This trine also gives you a hopeful way of seeing. You rarely panic. When plans fall through, you find another path without much fuss. That steady optimism is catching. In a group facing bad news, you may be the voice that says "here is what we can still do," and people breathe easier.',
     ],
     lines: {
-      love: 'Easy talks, shared laughs and a partner who feels wiser for knowing you.',
+      love: 'Easy talks with a partner who feels wiser for knowing you.',
       career: 'A natural for teaching, writing, law, travel, publishing and giving counsel.',
       money: 'Sound judgment about deals, and a calm, hopeful long view.',
     },
@@ -92,7 +92,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
   bySign: [
     'In fire signs, Mercury trine Jupiter speaks with warmth and conviction. Aries, Leo and Sagittarius give the mind courage and a love of big ideas. Jupiter is at home in Sagittarius, so a planet there adds extra faith and humor, though Mercury in that sign can rush past details. Picture a camp counselor who tells the scariest, funniest campfire story of the summer and slips in a lesson about courage. The risk is preaching once the crowd is listening.',
     'In earth signs, the trine turns wisdom into practical skill. Taurus, Virgo and Capricorn want ideas that work in real life. Mercury is strong in Virgo, while Jupiter is weaker in Virgo and Capricorn, so the mind leads and the faith grows careful. Picture the relative who explains taxes and mortgages to the whole family every spring, with patience and a plate of homemade cookies. The gift is useful wisdom. The risk is shrinking big dreams to fit a spreadsheet.',
-    'In air signs, the trine lives in conversation, writing and ideas. Gemini, Libra and Aquarius give the mind a social, curious streak. Mercury is at home in Gemini, while Jupiter there grows restless and scattered. Picture someone who runs a lively book club and keeps every voice in the talk, even the shy one in the corner. The gift is fair, clear thinking that connects people. The risk is endless talk about ideas that never land in action.',
+    'In air signs, the trine lives in conversation and writing. Gemini, Libra and Aquarius give the mind a social, curious streak. Mercury is at home in Gemini, while Jupiter there grows restless and scattered. Picture someone who runs a lively book club and keeps every voice in the talk, even the shy one in the corner. The gift is fair, clear thinking that connects people. The risk is endless talk about ideas that never land in action.',
     'In water signs, the trine understands through feeling. Cancer, Scorpio and Pisces give the mind empathy and a sense for what goes unsaid. Jupiter is exalted in Cancer and at home in Pisces, so faith runs deep, while Mercury in Pisces thinks in images more than lists. Picture a friend who knows exactly what to say at a funeral, a few soft words that everyone remembers for years. The gift is healing speech. The risk is letting moods blur the facts.',
   ],
   outOfSign:
@@ -112,7 +112,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
     },
     {
       q: 'Does Mercury trine Jupiter bring luck?',
-      a: 'It often brings a kind of mental luck: good timing, sound guesses and a knack for being in the right conversation. Much of that luck comes from clear thinking and an open, hopeful attitude. It helps in exams, travel and deals, especially when you back it up with real preparation.',
+      a: 'It often brings a kind of mental luck: good timing and a knack for being in the right conversation. Much of that luck comes from clear thinking and an open, hopeful attitude. It helps in exams and deals, especially when you back it up with real preparation.',
     },
     {
       q: 'What is the difference between Mercury trine Jupiter and Mercury sextile Jupiter?',
@@ -120,7 +120,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
     },
     {
       q: 'Do the elements matter for Mercury trine Jupiter?',
-      a: 'Yes. A trine usually links two signs of one element. In fire, the mind inspires and teaches with enthusiasm. In earth, it turns wisdom into practical skill. In air, it shines in ideas, writing and talk. In water, it understands people through feeling. The houses show where the flow is strongest.',
+      a: 'Yes. A trine usually links two signs of one element. In fire, the mind inspires and teaches with enthusiasm. In earth, it turns wisdom into practical skill. In air, it shines in writing and talk. In water, it understands people through feeling. The houses show where the flow is strongest.',
     },
   ],
 };

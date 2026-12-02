@@ -7,7 +7,7 @@ export const MERCURY_SQUARE_JUPITER: AspectCopy = {
   b: 'jupiter',
   essence: 'Your quick mind and your big beliefs pull at each other, and that tug is what teaches you to think for real.',
   intro:
-    'Mercury square Jupiter sets the planet of facts against the planet of faith at a sharp 90 degree angle. One part of your mind wants proof. Another part wants a grand answer, and it wants it now. They argue, and you feel it as restless ideas, big claims and the odd moment of saying more than you meant. About 7 in 100 people are born with this square. It can be noisy. It is also a fine engine for a mind that keeps growing, because every clash forces a sharper thought.',
+    'Mercury square Jupiter sets the planet of facts against the planet of faith at a sharp 90 degree angle. One part of your mind wants proof. Another part wants a grand answer, and it wants it now. They argue, and you feel it as restless ideas and the odd moment of saying more than you meant. About 7 in 100 people are born with this square. It can be noisy. It is also a fine engine for a mind that keeps growing, because every clash forces a sharper thought.',
   keywords: {
     best: ['bold thinking', 'sharp debater', 'growing beliefs', 'restless curiosity', 'questions authority', 'big ambitions', 'learns from mistakes', 'tested opinions'],
     strained: ['leaping to conclusions', 'speaking too soon', 'arguing to win', 'exaggeration', 'skipped details', 'stubborn beliefs', 'overload', 'rash bets'],
@@ -25,7 +25,7 @@ export const MERCURY_SQUARE_JUPITER: AspectCopy = {
       'Friction gives you drive. Where a smooth aspect might coast, this one keeps reaching. You may sign up for a hard course just to prove you can pass it, then fall in love with the subject. Many people with this square end up experts in the very thing that once tripped them up, from public speaking to statistics.',
     ],
     lines: {
-      love: 'Lively debates, honest growth and a partner who can hold their own in an argument.',
+      love: 'Lively debates with a partner who can hold their own.',
       career: 'Big ideas sharpened by hard questions: research, law, teaching, new ventures.',
       money: 'Bold plans that pay off once the numbers have been tested twice.',
     },
@@ -59,7 +59,7 @@ export const MERCURY_SQUARE_JUPITER: AspectCopy = {
     ],
     lines: {
       love: 'Debates that turn into lectures, and certainty that crowds out a partner\'s view.',
-      career: 'Big claims, missed details and deadlines bent by too much ambition.',
+      career: 'Big claims with missed details, and deadlines bent by ambition.',
       money: 'Bold bets made on a hunch, then defended long after the facts turned.',
     },
     love: [
@@ -73,7 +73,7 @@ export const MERCURY_SQUARE_JUPITER: AspectCopy = {
     ],
     money: [
       'With money, overconfidence is the big risk. You get excited about a plan and skip the fine print, sure that it will work out. A franchise deal or a friend\'s new company looks perfect from the front. Then the back page has the catch. Read every contract twice, once for the dream and once for the details.',
-      'You may also spend on ideas instead of results. Books, courses and gear for big plans can pile up while the plan itself waits. A garage full of woodworking tools and zero finished chairs is a classic picture of this square. Set a rule: no new gear until the last project is done and in use.',
+      'You may also spend on ideas instead of results. Books and gear for big plans can pile up while the plan itself waits. A garage full of woodworking tools and zero finished chairs is a classic picture of this square. Set a rule: no new gear until the last project is done and in use.',
     ],
     feelings: [
       'Inside, this square can feel like a crowded mind that rarely settles on a single answer. Each thought starts a bigger one, and the bigger one starts an argument. At night you may replay a conversation, adding all the clever lines you missed. The noise can make rest hard and choices slow.',
@@ -99,7 +99,7 @@ export const MERCURY_SQUARE_JUPITER: AspectCopy = {
   faq: [
     {
       q: 'What does Mercury square Jupiter mean in a birth chart?',
-      a: 'It means Mercury and Jupiter were about 90 degrees apart when you were born, within 6 degrees of exact. Your mind feels a pull between facts and big beliefs. That can lead to rash claims and restless thinking. It can also drive deep learning, strong debate skills and a habit of growing your views over time.',
+      a: 'It means Mercury and Jupiter were about 90 degrees apart when you were born, within 6 degrees of exact. Your mind feels a pull between facts and big beliefs. That can lead to rash claims and restless thinking. It can also drive deep learning and a habit of growing your views over time.',
     },
     {
       q: 'Is Mercury square Jupiter a bad aspect?',

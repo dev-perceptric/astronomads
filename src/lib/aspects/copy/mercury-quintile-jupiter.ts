@@ -13,8 +13,8 @@ export const MERCURY_QUINTILE_JUPITER: AspectCopy = {
     strained: ['showing off', 'wit as a shield', 'talent left in a drawer', 'endless polishing', 'style over substance', 'dabbling', 'preaching in parables', 'doubting the gift'],
   },
   description: [
-    'Mercury is your inner translator. It turns what you see into words, numbers and sketches, and it hands ideas from one mind to another. Jupiter is your inner horizon. It holds the large questions, the beliefs you live by and the sense that life has a shape. Mercury makes things clear. Jupiter makes them matter. Put the two together and you get a mind that wants to make big truths easy to hold.',
-    'A quintile is an angle of 72 degrees. Divide the circle into five equal slices and each slice is one quintile wide. On our charts it counts within 2 degrees of exact, which keeps it rare. Astrologers link the number five with skill, play and making things. So a quintile describes a way of working more than a set of events. Think of it like a good ear for music: present from the start, and worth something once you practice your scales.',
+    'Mercury is your inner translator. It turns what you see into words and sketches, and it hands ideas from one mind to another. Jupiter is your inner horizon. It holds the large questions, the beliefs you live by and the sense that life has a shape. Mercury makes things clear. Jupiter makes them matter. Put the two together and you get a mind that wants to make big truths easy to hold.',
+    'A quintile is an angle of 72 degrees. Divide the circle into five equal slices and each slice is one quintile wide. On our charts it counts within 2 degrees of exact, which keeps it rare. Astrologers link the number five with play and making things. So a quintile describes a way of working more than a set of events. Think of it like a good ear for music: present from the start, and worth something once you practice your scales.',
     'Mercury quintile Jupiter is the talent of the bright comparison. You find the small picture that holds a big idea. A child asks why the sea has tides, and you fill a bathtub, slosh the water with your hand and explain the Moon in two minutes. A friend feels lost after a breakup, and you tell a story about a ship changing course that they still repeat years later. Your mind builds bridges out of images.',
   ],
   quote: 'Mercury quintile Jupiter can fit the whole sky into a teacup and hand it to you without spilling a drop.',
@@ -30,7 +30,7 @@ export const MERCURY_QUINTILE_JUPITER: AspectCopy = {
       money: 'Earns through a signature way of explaining, selling or teaching.',
     },
     love: [
-      'In love, Mercury quintile Jupiter speaks in a language of its own making. Couples with this energy often build private jokes, nicknames and little sayings that nobody else understands. You might call a hard week "a Tuesday in February," and your partner knows exactly what you mean. That shared language becomes a home inside the relationship.',
+      'In love, Mercury quintile Jupiter speaks in a language of its own making. Couples with this energy often build private jokes and little sayings that nobody else understands. You might call a hard week "a Tuesday in February," and your partner knows exactly what you mean. That shared language becomes a home inside the relationship.',
       'You also court with imagination. A date with you might be a scavenger hunt across town with clues written as riddles, ending at a favorite bakery. Your partner feels both entertained and seen, because every clue is about them. Romance, for you, is a chance to make something clever and kind at the same time.',
       'When hard talks come, your gift can help. You can find words that soften a painful truth without hiding it. Instead of saying "you never listen," you might say "I feel like a radio playing in an empty room." The picture lands, and the talk opens instead of closing. Words become a bridge back to each other.',
     ],
@@ -73,7 +73,7 @@ export const MERCURY_QUINTILE_JUPITER: AspectCopy = {
     ],
     money: [
       'With money, the quintile under strain is a talent left unpaid. You may give away clever ideas for free, or wait years to charge for a skill people already ask you for. A friend says "you should sell these," and you laugh it off. Try putting a price on one small thing and see what happens.',
-      'You may also spend on tools for your craft more than you use them. Fancy notebooks, software and writing courses can pile up while the actual writing waits. Set a simple rule: one finished piece before one new purchase. The craft grows from the work itself, rarely from the gear around it.',
+      'You may also spend on tools for your craft more than you use them. Fancy notebooks and writing courses can pile up while the actual writing waits. Set a simple rule: one finished piece before one new purchase. The craft grows from the work itself, rarely from the gear around it.',
     ],
     feelings: [
       'Inside, the strain can feel like a gift that stays just out of reach. You sense a special talent in how you think, yet you doubt it is worth much. You might compare yourself to famous writers and feel small. Every distinct voice starts out sounding odd. Keep using yours, and it grows into itself.',
@@ -86,7 +86,7 @@ export const MERCURY_QUINTILE_JUPITER: AspectCopy = {
   },
   growth: [
     'The main lesson for Mercury quintile Jupiter is to practice the gift on purpose. Set aside a small, regular time to write, draw or explain something. Treat it like scales on a piano. Ten minutes a day of turning big ideas into small pictures will sharpen your voice more than any single burst of inspiration.',
-    'Aim your cleverness at the listener. Before you reach for a metaphor, ask who it is for and what they need. A good comparison makes someone else feel smart. The best explainers disappear behind their pictures, leaving the other person with a clear idea, a smile and the urge to tell a friend.',
+    'Aim your cleverness at the listener. Before you reach for a metaphor, ask who it is for and what they need. A good comparison makes someone else feel smart. The best explainers disappear behind their pictures, leaving the other person with a clear idea and the urge to tell a friend.',
     'Share your work before it feels ready. Read a poem at an open mic, or teach a free class at the library. Each time, notice what lands and what falls flat. This quintile grows through contact with real people, one small audience at a time, and it grows fast once it starts.',
   ],
   faq: [
@@ -112,7 +112,7 @@ export const MERCURY_QUINTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'Can Mercury quintile Jupiter help in school?',
-      a: 'It can, especially in subjects that reward clear explanation, such as writing, history and science. Students with this aspect often remember lessons by turning them into stories or images. They may also be the classmate who explains the homework better than the textbook. Steady practice turns that knack into strong grades.',
+      a: 'It can, especially in subjects that reward clear explanation, such as writing and science. Students with this aspect often remember lessons by turning them into stories or images. They may also be the classmate who explains the homework better than the textbook. Steady practice turns that knack into strong grades.',
     },
   ],
 };

@@ -13,7 +13,7 @@ export const MERCURY_SEXTILE_JUPITER: AspectCopy = {
     strained: ['missed chances', 'vague promises', 'coasting on charm', 'waiting for luck', 'telling people what they want', 'ideas left in the notebook', 'easy distraction', 'shallow study'],
   },
   description: [
-    'Mercury is the messenger in your chart. It handles how you learn, speak, write, bargain and get around your own town. Jupiter is the planet of more: more room, more meaning and more faith that life is going somewhere good. Where Mercury reads the street signs, Jupiter looks at the whole map. One is the student taking notes. The other is the teacher who explains why the notes matter.',
+    'Mercury is the messenger in your chart. It handles how you learn, speak, write, bargain and get around your own town. Jupiter is the planet of more: more room and more faith that life is going somewhere good. Where Mercury reads the street signs, Jupiter looks at the whole map. One is the student taking notes. The other is the teacher who explains why the notes matter.',
     'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees of exact. It usually joins signs that get along, fire with air or earth with water, so the two planets speak in friendly tones. Astrologers call the sextile an aspect of opportunity. It offers help, and the help grows when you act on it. Left alone, it can stay a pleasant hum in the background of your life.',
     'With Mercury sextile Jupiter, your daily thoughts have a direct line to your bigger hopes. A note scribbled on a napkin can connect to a dream you have carried for years. You hear about a scholarship at the right moment, or a stranger on a bus mentions the exact book you needed. These moments feel like luck. They pay off most for people who keep a pen handy and follow up the next morning.',
   ],
@@ -25,8 +25,8 @@ export const MERCURY_SEXTILE_JUPITER: AspectCopy = {
       'This aspect brings a light kind of wisdom. You rarely lecture. Instead, you drop the right word at the right time, like suggesting a nervous friend practice a speech on the dog first. People remember those little tips for years. Your hope feels practical, and that makes it easy for others to trust it and borrow it.',
     ],
     lines: {
-      love: 'Easy talk, kind advice and a bond that grows through shared plans.',
-      career: 'Chances that arrive through contacts, classes and well timed questions.',
+      love: 'Kind advice, and a bond that grows through shared plans.',
+      career: 'Chances that arrive through friends of friends and well timed questions.',
       money: 'Small tips and side gigs that add up when you follow them through.',
     },
     love: [
@@ -90,8 +90,8 @@ export const MERCURY_SEXTILE_JUPITER: AspectCopy = {
     'Let your honesty be as generous as your hope. Tell friends the truth kindly, even when it is less fun to hear. Follow every bright idea with one practical question, such as "what would this cost?" Your words will carry more weight, and the lucky breaks will find you ready for them.',
   ],
   bySign: [
-    'When one planet sits in fire and the other in air, the sextile crackles with talk and big ideas. Air feeds fire, so a clever thought quickly turns into an inspiring plan. Picture Mercury in Gemini and Jupiter in Leo: you might mention a podcast idea at a party and record the first episode that weekend with two new friends. Opportunities come through debate, travel and lively groups. The risk is talking a plan into the ground before it ever gets built.',
-    'With one planet in earth and the other in water, the sextile turns patient and caring. Ideas grow slowly, and they grow with roots. Picture Mercury in Virgo and Jupiter in Cancer, where Jupiter is exalted: you might help a neighbor\'s child with reading every Thursday, and a year later the school asks you to run a program. Chances come through service, family and steady work. The risk is staying too cautious to say yes when a bigger door opens.',
+    'When one planet sits in fire and the other in air, the sextile crackles with talk and big ideas. Air feeds fire, so a clever thought quickly turns into an inspiring plan. Picture Mercury in Gemini and Jupiter in Leo: you might mention a podcast idea at a party and record the first episode that weekend with two new friends. Opportunities come through debate and lively groups. The risk is talking a plan into the ground before it ever gets built.',
+    'With one planet in earth and the other in water, the sextile turns patient and caring. Ideas grow slowly, and they grow with roots. Picture Mercury in Virgo and Jupiter in Cancer, where Jupiter is exalted: you might help a neighbor\'s child with reading every Thursday, and a year later the school asks you to run a program. Chances come through family and steady work. The risk is staying too cautious to say yes when a bigger door opens.',
   ],
   outOfSign:
     'Now and then Mercury and Jupiter make a sextile by degree from signs that usually rub. Picture Mercury at 28 degrees of Gemini and Jupiter at 1 degree of Virgo: 63 degrees apart, inside the 4 degree orb. Gemini is air and Virgo is earth, and Mercury rules both. The chance is still real, with a slight wobble, since each planet takes on the mood of the sign it sits in. Quick, chatty ideas meet a need for careful detail. You might turn a fun group chat into a tidy shared budget for a trip.',

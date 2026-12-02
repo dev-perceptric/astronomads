@@ -13,9 +13,9 @@ export const SYNASTRY_MOON_SEXTILE_JUPITER: AspectCopy = {
     strained: ['chances left on the table', 'coasting', 'polite distance', 'cheer on autopilot', 'advice nobody asked for', 'restless plans', 'help taken for granted', 'feelings kept light'],
   },
   description: [
-    'The Moon is the part of a person that needs. It holds mood and memory, and it knows what helps you sleep after a rough day. Jupiter is the part that believes. It shows where you feel lucky, where you teach and where your view of life opens wide. Anyone can carry either planet strongly, whatever their gender.',
+    'The Moon is the part of a person that needs. It holds mood and memory, and it knows what helps you sleep after a rough day. Jupiter is the part that believes. It shows where you feel lucky and where your view of life opens wide. Anyone can carry either planet strongly, whatever their gender.',
     'A sextile is an angle of 60 degrees, counted within 4 degrees on our charts. It usually links signs of friendly elements, fire with air or earth with water. The sextile works like a gift card: it holds real value, and the value shows up once you spend it. The Moon moves quickly, so a birth time helps confirm the contact.',
-    'Across two charts, Jupiter offers the Moon person a bigger world in small, safe steps. The Jupiter person mentions a pottery class and offers a ride to the first session. The Moon person goes, loves it and keeps going for years. In return, the Moon person tells the Jupiter person honestly what feels good, which helps Jupiter aim its generosity well.',
+    'Across two charts, Jupiter offers the Moon person a bigger world in small, safe steps. The Jupiter person mentions a pottery class and offers a ride to the first session. The Moon person goes and keeps going for years. In return, the Moon person tells the Jupiter person honestly what feels good, which helps Jupiter aim its generosity well.',
   ],
   quote: 'You held the gate open. I walked through, and the field was wider than I thought.',
   best: {
@@ -31,7 +31,7 @@ export const SYNASTRY_MOON_SEXTILE_JUPITER: AspectCopy = {
     },
     attraction: [
       'Attraction here is a warm breeze more than a wildfire. The Moon person feels at ease from the start, and the Jupiter person enjoys bringing out their smile. A first meeting at a friend\'s barbecue turns into a second meeting at the farmers market, and then a standing walk on Saturday mornings.',
-      'Romance grows through outings. A canoe on a still lake, a weekend in a town neither has seen, a cooking class where both burn the sauce. Each new adventure adds a layer of warmth. The Jupiter person loves to plan, and the Moon person loves to feel included, so dates rarely run dry.',
+      'Romance grows through outings. A canoe on a still lake, or a cooking class where both burn the sauce and laugh about it all the way home. Each new adventure adds a layer of warmth. The Jupiter person loves to plan, and the Moon person loves to feel included, so dates rarely run dry.',
       'Physical closeness feels comfortable and playful. Jupiter\'s humor eases any shyness, and the Moon person\'s softness invites Jupiter to slow down and stay a while. This part of the bond also rewards effort. Couples who set aside real time for each other find the spark grows steadily, like a fire fed one log at a time.',
     ],
     friendship: [
@@ -43,8 +43,8 @@ export const SYNASTRY_MOON_SEXTILE_JUPITER: AspectCopy = {
       'Repair comes through humor and a new idea. The Jupiter person might suggest a fresh start over breakfast, and the Moon person warms to it. A good habit is for Jupiter to check feelings before jumping to fixes, with a simple question like "how are you doing with all this?" That small pause makes the plan land well.',
     ],
     longRun: [
-      'Over the years, this contact builds a life that grows in steady steps. A move to a brighter flat. A second language picked up for a trip. A garden plot that slowly fills with herbs. Looking back after ten years, the pair are often surprised at how far they have come, one easy yes at a time.',
-      'Commitment stays friendly and kind. The bond deepens most when the pair keep choosing shared goals, since the sextile works best with something to aim at. Harder contacts elsewhere in the charts add weight and staying power, and this aspect keeps those harder places from feeling grim.',
+      'Over the years, this contact builds a life that grows in steady steps. A move to a brighter flat. A garden plot that slowly fills with herbs. Looking back after ten years, the pair are often surprised at how far they have come, one easy yes at a time.',
+      'Commitment stays friendly and kind. The bond deepens most when the pair keep choosing shared goals, since the sextile works best with something to aim at. A savings jar for a trip counts. Harder contacts elsewhere in the charts add weight and staying power, and this aspect keeps those harder places from feeling grim.',
     ],
     forA: [
       'For the Moon person, this contact feels like being believed in. The Jupiter person sees what you could do and says so, kindly and without pressure. You start to try things you once filed under "someday," such as a writing group or a solo trip. Each small success makes the next one easier.',
@@ -52,7 +52,7 @@ export const SYNASTRY_MOON_SEXTILE_JUPITER: AspectCopy = {
     ],
     forB: [
       'For the Jupiter person, the Moon person feels like fertile ground. Your ideas and offers actually get used here, and that is a deep pleasure. You feel your faith in people paying off. The Moon person\'s thanks, often shown through small acts like a packed lunch or a warm note, keeps you going.',
-      'You also gain a home base. The Moon person gives your restless optimism a place to rest at the end of the day. Through them you learn what real comfort looks like, and you start to offer it more wisely to everyone else in your life.',
+      'You also gain a home base. The Moon person gives your restless optimism a place to rest at the end of the day. Through them you learn what real comfort looks like, and you start to offer it more wisely to everyone else in your life. On nights when your plans feel too big for the world, their calm reminds you that you already have a good life.',
     ],
   },
   strained: {
@@ -78,15 +78,15 @@ export const SYNASTRY_MOON_SEXTILE_JUPITER: AspectCopy = {
       'The way back is simple. Feelings first, then plans. The Moon person can say "I just need you to listen for a bit." The Jupiter person can ask "what would help right now?" These small scripts feel awkward at first, yet they turn a near miss into real closeness.',
     ],
     longRun: [
-      'Years in, the risk is drift. The pair settle into a pleasant routine, and the open doors that once excited them fade into the background. Or one person keeps growing while the other stays put, and they slowly start to feel like kind roommates more than partners.',
+      'Years in, the risk is drift. The pair settle into a pleasant routine, and the open doors that once excited them fade into the background. Or one person keeps growing while the other stays put, and they slowly start to feel like kind roommates more than partners. Nobody did anything wrong. The spark simply went unfed.',
       'What helps is a yearly check in. Sit down each January and list three things you want to try together, then book the first one before the month ends. A sextile thrives on use. Even one shared new thing a season keeps the bond lively and reminds both people why they chose each other.',
     ],
     forA: [
       'For the Moon person, strain can feel like a steady stream of suggestions that skip over how you feel. You may start to wonder if the Jupiter person likes you as you are or only the version you could become. Or you may lean on their luck and stop building your own.',
-      'Your best move is to choose. Say a warm yes to the offers that fit you, and a clear no to the rest. Tell the Jupiter person what you need today, even if it is just company on the sofa. Your honesty helps them help you better.',
+      'Your best move is to choose. Say a warm yes to the offers that fit you, and a clear no to the rest. Tell the Jupiter person what you need today, even if it is just company on the sofa. You can also start a plan of your own and invite them in, which delights them. Your honesty helps them help you better.',
     ],
     forB: [
-      'For the Jupiter person, strain can feel like running a travel agency nobody books with. You offer plans and contacts and get a polite smile. Frustration builds, and you may start to feel that your gifts are unwanted, or push harder to get a yes.',
+      'For the Jupiter person, strain can feel like running a travel agency nobody books with. It stings, because giving is how you show love. You offer plans and contacts and get a polite smile. Frustration builds, and you may start to feel that your gifts are unwanted, or push harder to get a yes.',
       'Your best move is to offer less and ask more. Find out what the Moon person dreams about, then help with that dream in particular. Let them give to you too, since a home cooked meal from them can mean as much as any door you open. Balance keeps your generosity from wearing thin.',
     ],
   },
@@ -108,7 +108,7 @@ export const SYNASTRY_MOON_SEXTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'What does it mean that a sextile needs effort?',
-      a: 'A sextile opens a door, and someone has to walk through it. The goodwill between Moon and Jupiter is always there, yet it turns into real growth only when the pair act on it, by planning the trip, taking the class or making the call. Left alone, it becomes a pleasant friendship that stays the same.',
+      a: 'A sextile opens a door, and someone has to walk through it. The goodwill between Moon and Jupiter is always there, yet it turns into real growth only when the pair act on it, by booking the trip or making the call. Left alone, it becomes a pleasant friendship that stays the same.',
     },
     {
       q: 'Who feels what in this contact?',
