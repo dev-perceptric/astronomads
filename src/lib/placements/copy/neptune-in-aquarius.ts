@@ -11,9 +11,9 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
     strained: ['lost in the feed', 'lonely in a crowd', 'herd thinking', 'ghosting', 'online pile ons', 'detached from the body', 'idealized strangers', 'burnout from causes'],
   },
   description: [
-    'Neptune is the planet of the dissolving boundary. Where it falls, the line between you and everything else gets soft. It rules empathy, imagination, faith, music and the sense of belonging to something huge, and it also rules confusion, escape and the stories we tell ourselves to feel better. Neptune takes about fourteen years to pass through a sign, so it gives a whole generation its shared dream. In one person, the house it sits in and its links to the Sun, Moon and Venus show how much of that dream is personal.',
+    'Think of Neptune as the eraser of boundaries. Where it falls, the line between you and everything else gets soft. It rules empathy, imagination, faith, music and the sense of belonging to something huge, and it also rules confusion, escape and the stories we tell ourselves to feel better. Neptune takes about fourteen years to pass through a sign, so it gives a whole generation its shared dream. In one person, the house it sits in and its links to the Sun, Moon and Venus show how much of that dream is personal.',
     'Aquarius is a fixed air sign, ruled by Saturn in the old tradition and by Uranus in the modern one. Its symbol is the water bearer, a figure pouring water out for everyone to share. It rules friends, groups, networks, inventions, science, social causes and the future. Aquarius cares about the many and the fair rule more than the private exception. Neptune holds no classic dignity here. The two do share a love of the collective, so the dream in this sign is about a world where everyone is linked, and the cost is a blur between the self and the group.',
-    'With Neptune in Aquarius, the generational dream grew up on a screen. The oldest members of this group got smartphones in middle school; the youngest have never known a world without them. Many spent part of their school years learning from a laptop at the kitchen table during the pandemic. They built friendships in games, fandoms and group chats with people across oceans. They led climate strikes, raised money for strangers online and pushed for wider acceptance of every kind of identity. Now in their teens and twenties, they are starting careers in a world that runs on networks.',
+    'This generation\'s dream grew up on a screen. The oldest members of this group got smartphones in middle school; the youngest have never known a world without them. Many spent part of their school years learning from a laptop at the kitchen table during the pandemic. They built friendships in games, fandoms and group chats with people across oceans. They led climate strikes, raised money for strangers online and pushed for wider acceptance of every kind of identity. Now in their teens and twenties, they are starting careers in a world that runs on networks.',
     'In a single chart, this Neptune gets louder or softer depending on placement. Neptune in the 11th house makes friends, groups and causes the center of the dream. Neptune near the Ascendant gives a hard to read, shifting presence and strong empathy for crowds. A link to the Moon can make moods swing with the mood of the internet. Saturn in tense contact can bring an early shock, such as a friend group falling apart or a cause that disappoints, followed by a sturdier sense of community. Jupiter in harmony tends to bring lucky connections and real faith in people.',
     'Every person with this placement carries both the developed and the undeveloped traits on this page. Most show some of each, often in the same week. The same young woman who rallied six friends to help a classmate move house can lose six hours to a scroll hole the next day and feel hollow afterward. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. This is a young generation, and most of them are still deciding which side they will grow.',
   ],
@@ -106,7 +106,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'What does Neptune in Aquarius mean?',
-      a: 'It points to a generation that dreams of a connected, fair world where every voice counts. People with this placement often have wide compassion, a welcome for outsiders and faith in what groups can do together. In the undeveloped form, it can bring loneliness in a crowd, herd thinking and too much screen time. Neptune\'s house shows where it matters most.',
+      a: 'It marks a generation that dreams of a connected, fair world where every voice counts. People with this placement often have wide compassion, a welcome for outsiders and faith in what groups can do together. In the undeveloped form, it can bring loneliness in a crowd, herd thinking and too much screen time. Neptune\'s house shows where it matters most.',
     },
     {
       q: 'Does everyone with Neptune in Aquarius show both sides?',
@@ -130,7 +130,7 @@ export const NEPTUNE_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'What does Neptune in Aquarius mean in love?',
-      a: 'It brings a wish for love that grows out of friendship and respects each person\'s freedom. People with this placement tend to be open minded and accepting partners. In the undeveloped form, they may stay stuck in texting, ghost when things get hard or fall for someone they know only online.',
+      a: 'Love here tends to grow out of friendship and to respect each person\'s freedom. People with this placement tend to be open minded and accepting partners. In the undeveloped form, they may stay stuck in texting, ghost when things get hard or fall for someone they know only online.',
     },
     {
       q: 'What careers suit Neptune in Aquarius?',

@@ -128,11 +128,11 @@ export const PLUTO_IN_5TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Is Pluto in the 5th house the same as Pluto in Leo?',
-      a: 'They share themes, since Leo is the natural sign of the 5th house. Pluto in Leo is a generational placement shared by everyone born from 1937 to 1958. Pluto in the 5th house is personal and set by your birth time. It shows that your own romances, art and children carry Pluto\'s deep change, whatever your generation.',
+      a: 'Leo rules the 5th house by nature, so the two overlap in themes like pride, romance and the stage. The difference is scale. Everyone born from 1937 to 1958 has Pluto in Leo, a mark on a whole generation. Pluto in the 5th house belongs to you alone, set by your birth hour, and it points at your own love affairs, art and children.',
     },
     {
       q: 'What if Pluto is near my 6th house cusp?',
-      a: 'Then it can color the 6th house too, the house of daily work, health and habits. Your creative drive may show up in your job, or your work routines may shape your love life. A planet within a few degrees of a cusp is often read as part of both houses, so read the 6th house page as well.',
+      a: 'Pluto in the late degrees of the 5th house often brings its fire into daily work and health. You might turn a hobby into your job, or meet a lover through your workplace. Astrologers give a planet a few degrees of leeway before the next cusp, so if the 6th house page also rings true, trust that feeling.',
     },
     {
       q: 'Why do I need a birth time for Pluto in the 5th house?',

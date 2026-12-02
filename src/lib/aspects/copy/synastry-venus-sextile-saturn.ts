@@ -100,7 +100,7 @@ export const SYNASTRY_VENUS_SEXTILE_SATURN: AspectCopy = {
     forB: [
       'For the undeveloped Saturn person, the Venus person can feel lovely and a little risky. You enjoy their company and fear looking foolish or overstepping. So you wait for certainty. You draft a message and delete it. You plan to offer help and decide they probably have it handled. Meanwhile the Venus person wonders whether you care at all. A whole season of almost can slip by this way.',
       'You may also keep your feelings so private that the Venus person never hears them. You think that showing up on time and remembering the details says it all. To you it does. To them, without words, it can look like politeness. A short note in their coat pocket can say what months of kept appointments leave unsaid. Love that stays unspoken can fade from lack of light.',
-      'Your move is to make one small offer each week and say one warm sentence out loud. You might feel exposed at first. Start with a lunch invitation, a ride to the airport or praise for their cooking. Notice what happens: the Venus person opens up, and the bond starts to move. Saturn grows by steady practice, and this kind of courage gets easier every time you use it.',
+      'Your move is to make one small offer each week and say one warm sentence out loud. You might feel exposed at first. Start with a lunch invitation, a ride to the airport or praise for their cooking. Notice what happens: the Venus person opens up, and the bond starts to move. The offers that once took a week of nerve begin to come out over breakfast.',
     ],
   },
   growth: [
@@ -142,7 +142,7 @@ export const SYNASTRY_VENUS_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'How common is Venus sextile Saturn between two people?',
-      a: 'Our engine finds Venus and Saturn sextile in about 4 or 5 in 100 birth charts, and the odds for two people picked at random land close to that. It is common enough to show up in plenty of friendships and couples. Because Saturn moves slowly, people born a few years apart often share the link.',
+      a: 'Within one birth chart, about 4 or 5 people in 100 have Venus sextile Saturn, by our engine\'s count. Between two charts the chance is much the same, because each planet can sit anywhere. It is common enough to show up in plenty of friendships and couples. Because Saturn moves slowly, people born a few years apart often share the link.',
     },
     {
       q: 'How close does the sextile need to be?',
