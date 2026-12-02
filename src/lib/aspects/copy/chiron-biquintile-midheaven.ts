@@ -53,7 +53,7 @@ export const CHIRON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'You act with careful timing and rarely rush. A swimming instructor who was terrified of water until his thirties teaches nervous adults to swim, and he never pushes. He can tell the exact moment a student is ready to let go of the pool wall, and he waits for it, sometimes for weeks, with a steady smile.',
-      'You also refine. You take a good idea and polish it over years. A eulogy writer with this aspect might keep a notebook of phrases that comforted grieving families, revising each one, until her small book of words for funerals becomes a steady seller among funeral directors and the people who lead memorial services.',
+      'You also refine. You take a good idea and polish it over years. A eulogy writer with this aspect might keep a notebook of phrases that comforted grieving families, revising each one, until her small book of words for funerals becomes a steady seller among funeral directors and the people who lead memorial services. She never set out to write a book. The book grew from twenty years of listening closely.',
       'Your developed actions often include mentoring late in life. You pass on what took you decades to learn, with endless patience for beginners. A bonsai grower with this aspect might teach a weekly class at a rehab clinic for stroke patients, where the slow work of shaping tiny trees helps people regain fine hand movement and patience with themselves.',
     ],
   },
@@ -85,19 +85,19 @@ export const CHIRON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'Inside, the undeveloped bi-quintile can feel like a faint sense of something unfinished. You may sense a deeper purpose without knowing its shape. A farmer with this aspect who writes songs about the land late at night might keep them secret for decades, feeling proud and embarrassed at once each time he plays one alone in the barn.',
-      'There can also be regret. Looking back, you may feel you wasted years. That regret is understandable, yet it misses something. The bi-quintile uses those years. The waiting and the side roads become material for the gift when it finally comes forward, much as old wood makes the best guitars.',
+      'There can also be regret. Looking back, you may feel you wasted years. That regret is understandable, yet it misses something. The bi-quintile uses those years. The waiting and the side roads become material for the gift when it finally comes forward, much as old wood makes the best guitars. Try listing what each lost year taught you, and the list often turns out longer than the regret.',
       'You may also feel that your sensitivity is a weakness. The fine, careful attention that marks this aspect can make loud offices and rough people hard to bear. Seeing that sensitivity as a tool, the same way a tuner values a good ear, changes how it feels and where you choose to work.',
     ],
     actions: [
       'In action, the undeveloped bi-quintile hesitates too long. You wait for a certainty that never comes. An amateur astronomer with this aspect who gives wonderful, gentle star talks to anxious kids at a summer camp might put off offering them to schools for years, waiting until she feels expert enough to deserve a bigger room.',
-      'You may also rush when you should wait. Impatience with the slow pace can lead to forcing the craft before it is ready, then giving up when the results disappoint. The bi-quintile rewards steady, unhurried effort far more than bursts of pressure, the way bread rewards a long rise.',
+      'You may also rush when you should wait. Impatience with the slow pace can lead to forcing the craft before it is ready, then giving up when the results disappoint. The bi-quintile rewards steady, unhurried effort far more than bursts of pressure, the way bread rewards a long rise. Set a pace you could keep for ten years, and keep it even in the weeks it feels like nothing is happening.',
       'A good move is a long view habit. Once a year, on your birthday, write down how your craft has grown and where you hope it will be in five years. The long view matches the bi-quintile\'s clock and keeps you going through the slow middle years, when progress is real and hard to see.',
     ],
   },
   growth: [
-    'Growth with Chiron bi-quintile Midheaven starts with patience. Accept that this talent works on a longer clock than most, and stop measuring yourself against early bloomers. A former soldier who took up ballroom dancing at forty seven now teaches couples coping with grief, and he still marvels that his best work began so late.',
-    'Next, look for the subtle gift. Ask people what they come to you for in delicate moments. Notice what you do without thinking when someone is hurting. That pattern is the seed. Write it down and give it a name you can build on, such as "I know when to speak and when to wait."',
-    'Then practice gently. Choose one craft or skill linked to the gift and give it regular, modest time. Progress may feel invisible for months. Keep a record anyway, with dates and small notes. Over the years, the record shows the growth plainly, and that proof keeps you going when doubt returns.',
+    'Growth with Chiron bi-quintile Midheaven starts with patience. Accept that this talent works on a longer clock than most, and stop measuring yourself against early bloomers. A former soldier who took up ballroom dancing at forty seven now teaches couples coping with grief, and he still marvels that his best work began so late. His students, many of them past sixty, find his late start more encouraging than any lesson.',
+    'Next, look for the subtle gift. Ask people what they come to you for in delicate moments. Notice what you do without thinking when someone is hurting. That pattern is the seed. Write it down and give it a name you can build on, such as "I know when to speak and when to wait." A parking attendant who always seems to know which driver just left the cancer ward, and offers the right small word through the window, has already found his seed.',
+    'Then practice gently. Choose one craft or skill linked to the gift and give it regular, modest time. Progress may feel invisible for months. Keep a record anyway, with dates and small notes. Over the years, the record shows the growth plainly, and that proof keeps you going when doubt returns. A retired machinist who began carving spoons kept each year\'s batch in its own box, and when he opened the boxes side by side, he could see his hands learning.',
     'Finally, offer the gift late without apology. If the chance to use it in public arrives at fifty or at seventy, take it. The bi-quintile often saves its finest work for later life. A grandmother who records audio stories about her childhood might find them played in memory care homes across her region, bringing comfort she never pictured when she first sat down with a cheap microphone.',
   ],
   faq: [
@@ -136,6 +136,10 @@ export const CHIRON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     {
       q: 'Is it too late to use this aspect if I am older?',
       a: 'Almost never. The bi-quintile is one of the most patient aspects in astrology, and many people begin their most meaningful work with it after fifty. The years before are rarely wasted, because they supply the experience the gift needs to come through fully.',
+    },
+    {
+      q: 'Where does Chiron sit in my chart with this aspect?',
+      a: 'Because the bi-quintile is 144 degrees from the Midheaven, Chiron often falls late in the 2nd house or early in the 5th, though house sizes vary with the birth place and time. In the 2nd, the gift tends to touch money, the body and self worth. In the 5th, it leans toward play, children and art made for joy.',
     },
   ],
 };
