@@ -5,7 +5,7 @@ export const ASCENDANT_CONJUNCT_MIDHEAVEN: AspectCopy = {
   a: 'asc',
   aspect: 'conjunction',
   b: 'mc',
-  essence: 'Your rising degree and your Midheaven stay far apart wherever most people are born. Here is the sky behind that, and what to read in its place.',
+  essence: 'Your rising degree and Midheaven stay far apart wherever most people are born. Here is why, and what to read instead.',
   intro:
     'Maybe you hoped your rising sign and your career point sat fused in one spot. The idea makes sense on paper: the face you show and the work you are known for, joined at a single degree. The sky keeps them apart. The Ascendant lives on the eastern horizon and the Midheaven near the top of the chart. For births between 60 degrees south and 60 degrees north, a wide gap always stays between them, so this page explains the gap and points you to the contacts that do carry the feeling you were looking for.',
   why: [
