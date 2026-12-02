@@ -70,7 +70,7 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     love: [
       'Undeveloped, the opposition brings the fight home. Small things set you off: a towel on the floor, a late text, a change of plans. Your partner may feel they live with two people, the calm one the world sees and the tense one behind the front door. Over time, they may start walking on eggshells, careful never to trigger you.',
       'Power struggles over the household are common. Who decides how the money is spent, how the kids are raised, where the furniture goes? Each choice can turn into a contest. A couple with this aspect might argue for a full week about whether to paint the living room. The paint is never what the fight is about. The real issue is who gets to lead at home.',
-      'Healing starts with naming the pattern. Tell your partner you know you bring stress home and that you want to change it. Find a physical outlet before you walk in the door, like a fast walk or ten minutes in the car with loud music. Then ask your partner what they need. Small changes in how you enter the house can shift the whole mood of a home.',
+      'Healing starts with naming the pattern. Tell your partner you know you bring stress home and that you want to change it. Find a physical outlet before you walk in the door, like five minutes in the parked car with the music turned up. Then ask your partner what they need. Small changes in how you enter the house can shift the whole mood of a home.',
     ],
     career: [
       'Undeveloped, the opposition often feels held back at work. Family duties seem to block every chance. A woman with this opposition might turn down a promotion because it would mean longer hours, then resent her family for the choice she made. The duties may be real. The resentment, though, grows from a decision she never fully owned. Talking the choice through with her family, and making it together, would have turned a burden into a plan.',
@@ -96,7 +96,7 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
   growth: [
     'Own your ambition. The central lesson of Mars opposite Midheaven is to stop waiting for permission. If you keep meeting pushy bosses, ask whether part of what you see in them is your own drive asking to be used. Then take one bold step at work: pitch the idea, ask for the role, start the side business. The clashes tend to ease once you claim your own fire.',
     'Turn your home into a launch pad instead of a hiding place. Set up a space where you can plan and work with focus. Use quiet hours for your biggest goals. Let your family know what you are building and why, so they feel part of it. A strong home base is your greatest asset when you treat it as the starting point for a public life.',
-    'Draw clear lines between work and home. Set hours, and a door that closes. Keep work phones out of the bedroom. Mark the end of the workday with a short ritual, like changing clothes or a walk around the block. Those borders protect both ends of the opposition and let each one get your full attention. The people at home will notice the difference within a few weeks.',
+    'Give each end of the chart its own territory. If you work from home, let one room, or even one corner, belong to work and nothing else. Put the laptop in a drawer at a set hour. Let the dog\'s evening walk, or the first pot going on the stove, mark the shift from public self to private one. Those borders protect both ends of the opposition and let each one get your full attention. The people at home will notice the difference within a few weeks.',
     'Settle accounts with your roots. Look honestly at the family patterns you carry, the good ones and the painful ones. Talk with a counselor if old anger runs deep. Thank the people who gave you strength. As the past settles, the energy that once went into fighting at home becomes free to build the career you want. Many people find their strongest working years arrive right after they make peace with the past.',
   ],
   bySign: [
@@ -108,15 +108,15 @@ export const MARS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     'The Virgo and Pisces axis pulls between order and surrender. Mars in Virgo at the IC keeps the home tidy and full of small fixes. A Pisces Midheaven draws the career toward art, healing or service. You might be a music therapist who labels every jar in the pantry. With Mars in Pisces at the IC, home feels dreamy and sometimes messy, while a Virgo career rewards precision. Each end teaches the other a new way to care for people.',
   ],
   outOfSign:
-    'An opposition can also form across sign lines. Picture Mars at 2 degrees Taurus near the IC and the Midheaven at 28 degrees Libra. They sit 176 degrees apart, inside the 7 degree orb, though Taurus and Libra are five signs apart. The opposition is real. It feels less like a clean tug of war and more like an uneven pull. Read the two signs it touches. Here both belong to Venus, so the struggle centers on beauty and comfort: a home you labor over, and a career in design or law.',
+    'An opposition can also form across sign lines. Imagine Mars at 2 degrees Taurus near the IC and the Midheaven at 28 degrees Libra. They sit 176 degrees apart, inside the 7 degree orb, though Taurus and Libra are five signs apart. The opposition is real. It feels less like a clean tug of war and more like an uneven pull. Read the two signs it touches. Here both belong to Venus, so the struggle centers on beauty and comfort: a home you labor over, and a career in design or law.',
   faq: [
     {
       q: 'What does Mars opposite Midheaven mean in a birth chart?',
-      a: 'It means Mars sat about 180 degrees from the Midheaven when you were born, within 7 degrees of exact. That puts Mars near the IC, the bottom of the chart. Your drive starts at home and in private life, and it pushes up into your career from below. It can bring fierce family loyalty and a career built from a strong base.',
+      a: 'Mars stood about 180 degrees from the Midheaven when you were born, within 7 degrees of exact. That puts Mars near the IC, the bottom of the chart. Your drive starts at home and in private life, and it pushes up into your career from below. It can bring fierce family loyalty and a career built from a strong base.',
     },
     {
       q: 'Do I need an exact birth time for Mars opposite Midheaven?',
-      a: 'Yes. The Midheaven and the IC move about one degree every four minutes. A birth time off by thirty minutes can shift them seven degrees or more, which is the full width of our orb. A recorded time from a birth certificate or hospital file is best. If your time is a family guess, treat this aspect as a strong maybe.',
+      a: 'You do. The Midheaven and the IC move about one degree every four minutes. A birth time off by thirty minutes can shift them seven degrees or more, which is the full width of our orb. A recorded time from a birth certificate or hospital file is best. If your time is a family guess, treat this aspect as a strong maybe.',
     },
     {
       q: 'Is Mars opposite Midheaven the same as Mars conjunct the IC?',

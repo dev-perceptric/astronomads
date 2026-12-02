@@ -14,7 +14,7 @@ export const MARS_SQUARE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     'Force and motion belong to Mars. It shows how you go after goals, how you handle anger and how much fight you have in you. Mars rules Aries and, in older astrology, Scorpio. It is exalted in Capricorn, weaker in Libra and Taurus, and in its fall in Cancer. It takes about two years to travel the zodiac, spending around two months in a sign and longer when it turns retrograde.',
-    'The Midheaven is the top of the chart, the point of the zodiac that crossed the overhead meridian at your birth. It opens the 10th house in most systems and speaks of reputation and career. Its partner below, the IC, opens the 4th house, the house of home and family. Together they form one line from your roots to your public role, so an aspect to one end touches the other. A square to the Midheaven is always a square to the IC as well.',
+    'The top of the chart is the Midheaven, the point of the zodiac that crossed the overhead meridian at your birth. It opens the 10th house in most systems and speaks of reputation and career. Its partner below, the IC, opens the 4th house, the house of home and family. Together they form one line from your roots to your public role, so an aspect to one end touches the other. A square to the Midheaven is always a square to the IC as well.',
     'A square is a 90 degree angle, a quarter of the circle, counted within 6 degrees on our charts. It usually links signs of the same mode, which share a pace but want different things. Squares make friction, and friction makes heat you can use. Here, Mars sits near the horizon of the chart, often in the 1st or 12th house, or the 6th or 7th. It rubs against your public life and your home at once, which is why this aspect so often shows up as a tug of war between the two.',
     'Below, the square appears in a developed form and an undeveloped one. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might rescue a failing project on Wednesday and slam a door on your manager on Friday. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Squares, more than most aspects, tend to improve with practice.',
   ],
@@ -90,7 +90,7 @@ export const MARS_SQUARE_MIDHEAVEN: AspectCopy = {
     actions: [
       'Forcing things is the undeveloped habit. You push a project through before the team agrees, then spend weeks handling the fallout. You knock down a wall at home before checking where the pipes run. The impulse to act is healthy. The missing step is a short pause to look at the whole picture before you swing. Ask one person who knows the terrain what you might be missing.',
       'Tearing down before you build is another. Frustrated with a job, you burn the bridge on the way out instead of leaving well. Frustrated with a plan, you scrap it entirely instead of fixing one part. Starting over feels clean to Mars, though it often wastes good work that only needed a repair. Leaving well also keeps references and contacts you may need in five years.',
-      'Practice a pause. When you feel the urge to act in anger, count to a slow ten, then write down the move you want to make. Read it an hour later. Often you will still want to act, and that is fine, since the action will be sharper. Sometimes you will laugh and tear up the note. Either way, the pause has done its job and the choice is now yours instead of your temper\'s.',
+      'Practice a pause. When you feel the urge to act in anger, count to a slow ten, then write down the move you want to make. Look at it again after your next meal. Often you will still want to act, and that is fine, since the action will be sharper. Sometimes you will laugh and tear up the note. Either way, the pause has done its job and the choice is now yours instead of your temper\'s.',
     ],
   },
   growth: [
@@ -105,15 +105,15 @@ export const MARS_SQUARE_MIDHEAVEN: AspectCopy = {
     'In mutable signs, the square shows up as restless shifts. Gemini, Virgo, Sagittarius and Pisces all adapt, so the friction spreads out over many small changes. Mars in Sagittarius square a Virgo Midheaven might crave adventure while the job asks for careful detail work. You could switch roles four times in ten years, each time trading a little stability for freedom. Scattered energy is the risk. The strength is a rare ability to adjust when the ground moves.',
   ],
   outOfSign:
-    'Mars can square the Midheaven across signs of different modes. Picture the Midheaven at 28 degrees Gemini and Mars at 2 degrees Libra. The angle is 94 degrees, inside our 6 degree orb, yet Gemini is mutable and Libra is cardinal. The friction is real, though it feels less like a head on clash and more like two people walking at different speeds. A flexible Gemini career meets a Libra Mars that wants to set the terms. You might switch fields often, then settle once you find a partner to lead with.',
+    'Now and then the square crosses a mode line. Take a Midheaven at 28 degrees Gemini with Mars at 2 degrees Libra. The angle is 94 degrees, inside our 6 degree orb, yet Gemini is mutable and Libra is cardinal. The friction is real, though it feels less like a head on clash and more like two people walking at different speeds. A flexible Gemini career meets a Libra Mars that wants to set the terms. You might switch fields often, then settle once you find a partner to lead with.',
   faq: [
     {
       q: 'What does Mars square Midheaven mean in a birth chart?',
-      a: 'It means Mars sat about 90 degrees from the Midheaven when you were born, within 6 degrees of exact. Your drive and your career pull in different directions, which creates friction. That friction can show up as clashes with bosses or a pull between work and home. Handled well, it builds a strong, self made career.',
+      a: 'In your birth chart, Mars sat about 90 degrees from the Midheaven, within 6 degrees of exact. Your drive and your career pull in different directions, which creates friction. That friction can show up as clashes with bosses or a pull between work and home. Handled well, it builds a strong, self made career.',
     },
     {
       q: 'Do I need an exact birth time for Mars square Midheaven?',
-      a: 'Yes. The Midheaven shifts about one degree every four minutes, so a birth time that is half an hour off can move it seven or eight degrees. That is more than our 6 degree orb. A birth certificate or hospital record gives the best time. If your time is a guess, treat this aspect as possible rather than certain.',
+      a: 'It does. The Midheaven shifts about one degree every four minutes, so a birth time that is half an hour off can move it seven or eight degrees. That is more than our 6 degree orb. A birth certificate or hospital record gives the best time. If your time is a guess, treat this aspect as possible rather than certain.',
     },
     {
       q: 'Is Mars square Midheaven bad?',

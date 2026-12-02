@@ -106,19 +106,19 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
     'In water signs, the trine runs deep and steady. Your drive comes from feeling, and your career often serves or protects others. Scorpio is a traditional home for Mars, so a Scorpio Mars adds real force. With Mars in Scorpio and the Midheaven in Pisces, intense focus feeds a career in healing or the arts. You might be the midwife whose calm voice families remember for years. The weak spot is mood, since your energy can rise and fall with your heart.',
   ],
   outOfSign:
-    'Mars can trine the Midheaven across an element line. Picture the Midheaven at 28 degrees Virgo and Mars at 2 degrees Aquarius. The angle is 124 degrees, inside our 6 degree orb, yet Virgo is earth and Aquarius is air. The flow is real, though it feels less seamless than a same element trine. A careful Virgo career meets an inventive Aquarius drive. You might work as a lab technician for years, then design a new testing method that the whole field adopts.',
+    'A trine can also bridge two elements. Suppose the Midheaven sits at 28 degrees Virgo and Mars at 2 degrees Aquarius. The angle is 124 degrees, inside our 6 degree orb, yet Virgo is earth and Aquarius is air. The flow is real, though it feels less seamless than a same element trine. A careful Virgo career meets an inventive Aquarius drive. You might work as a lab technician for years, then design a new testing method that the whole field adopts.',
   faq: [
     {
       q: 'What does Mars trine Midheaven mean in a birth chart?',
-      a: 'It means Mars sat about 120 degrees from the Midheaven when you were born, within 6 degrees of exact. Your energy and your career flow together. Hard work tends to feel natural, and the work you choose suits your drive. The main challenge is ease, since a trine can make you comfortable enough to stop reaching.',
+      a: 'Your Mars sat about 120 degrees from the Midheaven at the moment of birth, within 6 degrees of exact. Your energy and your career flow together. Hard work tends to feel natural, and the work you choose suits your drive. The main challenge is ease, since a trine can make you comfortable enough to stop reaching.',
     },
     {
       q: 'Do I need an exact birth time for Mars trine Midheaven?',
-      a: 'Yes. The Midheaven moves about one degree every four minutes, so a small error in birth time can shift it a lot. Thirty minutes can move it seven degrees or more, which is beyond our 6 degree orb. Use a time from a birth certificate or hospital record. A time your family remembers as "around dinner" is too loose to rely on.',
+      a: 'Very much so. The Midheaven moves about one degree every four minutes, so a small error in birth time can shift it a lot. Thirty minutes can move it seven degrees or more, which is beyond our 6 degree orb. Use a time from a birth certificate or hospital record. A time your family remembers as "around dinner" is too loose to rely on.',
     },
     {
       q: 'Is Mars trine Midheaven a sign of success?',
-      a: 'It is a helpful sign for a working life. It gives stamina, a healthy competitive streak and good instincts about timing. Success still depends on using it. People with this trine who set clear goals often rise far. Those who coast may simply have a pleasant, steady job and wonder later what else was possible.',
+      a: 'For a working life, it is a helpful sign. It gives stamina, a healthy competitive streak and good instincts about timing. Success still depends on using it. People with this trine who set clear goals often rise far. Those who coast may simply have a pleasant, steady job and wonder later what else was possible.',
     },
     {
       q: 'What careers suit Mars trine Midheaven?',
@@ -126,7 +126,7 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'How does Mars trine Midheaven affect love and money?',
-      a: 'In love, it brings warm teamwork and easy support for a partner\'s goals. The risk is taking the relationship for granted. With money, it brings steady earnings from skill and stamina. The risk is spending as fast as you earn. In both areas, a little planned effort turns the trine\'s ease into lasting results.',
+      a: 'Romantically, it brings warm teamwork and easy support for a partner\'s goals. The risk is taking the relationship for granted. With money, it brings steady earnings from skill and stamina. The risk is spending as fast as you earn. In both areas, a little planned effort turns the trine\'s ease into lasting results.',
     },
     {
       q: 'Which houses does Mars fall in with this trine?',
@@ -142,7 +142,7 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'How is Mars trine Midheaven different from Mars conjunct Midheaven?',
-      a: 'In the conjunction, Mars sits at the top of the chart, so your drive is loud and public, and it can clash with bosses. In the trine, Mars sits elsewhere, often in the 2nd or 6th house, and sends energy toward your career from a friendly angle. The trine is smoother and steadier. The conjunction is hotter and more visible.',
+      a: 'With the conjunction, Mars sits at the top of the chart, so your drive is loud and public, and it can clash with bosses. In the trine, Mars sits elsewhere, often in the 2nd or 6th house, and sends energy toward your career from a friendly angle. The trine is smoother and steadier. The conjunction is hotter and more visible.',
     },
   ],
 };

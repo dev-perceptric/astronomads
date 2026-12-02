@@ -38,7 +38,7 @@ export const MARS_QUINTILE_MIDHEAVEN: AspectCopy = {
     career: [
       'Careers that blend skill with strategy suit this quintile. Trial law, surgery, coaching, game design, competitive sports, stage combat and fine trades are all good fits. What matters most is room to build your own method. A debate coach with this aspect might invent an unusual opening style that wins three state titles, and other coaches start teaching it within a few years.',
       'Your reputation tends to rest on how you work as much as on what you produce. Clients say they hire you because of your approach. A sales rep with this quintile might use a pitch so personal and well crafted that it becomes a training video for new hires. People remember the style, and the style keeps bringing them back. A method that feels like you is hard for a rival to copy well.',
-      'This aspect also suits leaders who teach by example. Once your method is strong, you can pass it on. Many people with this quintile end up running workshops, writing guides or training younger staff in their way of doing things. Seeing your craft live on in others can be one of the deepest rewards of a working life. A former trainee calling to say your method saved a project can make a whole year feel worth it.',
+      'Leaders who teach by example do well with this quintile. Once your method is strong, you can pass it on. Many people with this quintile end up running workshops, writing guides or training younger staff in their way of doing things. Seeing your craft live on in others can be one of the deepest rewards of a working life. A former trainee calling to say your method saved a project can make a whole year feel worth it.',
     ],
     money: [
       'Distinctive skill can earn premium pay. A barber with this aspect develops a fade so sharp and clean that clients book weeks ahead and happily pay more. His chair is never empty. The money comes because nobody else in town does it quite the same way, and people will pay for that difference. Word of mouth does his marketing for free, and he raises his price a little each spring without losing anyone.',
@@ -102,7 +102,7 @@ export const MARS_QUINTILE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Mars quintile Midheaven mean in a birth chart?',
-      a: 'It means Mars sat about 72 degrees from the Midheaven when you were born, within 2 degrees of exact. It points to a talent in how you act at work. You tend to develop a clever, personal style of competing and solving problems. Like all quintiles, it grows stronger through practice and shows most clearly once you have put in the hours.',
+      a: 'In your chart, Mars sat about 72 degrees from the Midheaven at birth, within 2 degrees of exact. It points to a talent in how you act at work. You tend to develop a clever, personal style of competing and solving problems. Like all quintiles, it grows stronger through practice and shows most clearly once you have put in the hours.',
     },
     {
       q: 'Do I need an exact birth time for Mars quintile Midheaven?',
@@ -122,7 +122,7 @@ export const MARS_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'How does Mars quintile Midheaven show up in love and money?',
-      a: 'In love, it brings play, wit and friendly rivalry, along with a gift for clever, handmade acts of care. The risk is turning love into a contest. With money, it can earn premium rates for a distinctive skill. The risk is overspending on gear or underpricing work that feels like fun.',
+      a: 'For love, it brings play, wit and friendly rivalry, along with a gift for clever, handmade acts of care. The risk is turning love into a contest. With money, it can earn premium rates for a distinctive skill. The risk is overspending on gear or underpricing work that feels like fun.',
     },
     {
       q: 'Do the signs matter for Mars quintile Midheaven?',

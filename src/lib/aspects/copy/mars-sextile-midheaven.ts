@@ -104,15 +104,15 @@ export const MARS_SEXTILE_MIDHEAVEN: AspectCopy = {
     'Earth and water signs mix like soil and rain. Mars in Taurus, Virgo or Capricorn with a water sign Midheaven, or Mars in water with an earth Midheaven, gives a career built on care and steady work. You tend to grow things slowly and well. A person with this pairing might start as a nursing aide and, step by step, open a small home care agency known for kindness. The risk is waiting too long for a sure thing, so act once the ground feels firm.',
   ],
   outOfSign:
-    'Mars can sextile the Midheaven across an unusual sign pair. Picture the Midheaven at 29 degrees Taurus and Mars at 1 degree Leo. The angle is 62 degrees, inside our 4 degree orb, yet Taurus is earth and Leo is fire, a pair that rarely mixes this way. The help is real, though it asks for a bit more effort. Your steady Taurus career gets a boost from a bolder Leo drive. You might run a family bakery for years, then win a televised baking contest that grows the business.',
+    'Sometimes a sextile skips the usual element match. Say the Midheaven sits at 29 degrees Taurus and Mars at 1 degree Leo. The angle is 62 degrees, inside our 4 degree orb, yet Taurus is earth and Leo is fire, a pair that rarely mixes this way. The help is real, though it asks for a bit more effort. Your steady Taurus career gets a boost from a bolder Leo drive. You might run a family bakery for years, then win a televised baking contest that grows the business.',
   faq: [
     {
       q: 'What does Mars sextile Midheaven mean in a birth chart?',
-      a: 'It means Mars sat about 60 degrees from the Midheaven when you were born, within 4 degrees of exact. Your drive and your career help each other. Effort you put in tends to come back as progress, and chances show up when you take a step toward them. The aspect is gentle, so it rewards action more than waiting.',
+      a: 'Mars sat about 60 degrees from the Midheaven when you were born, within 4 degrees of exact. Your drive and your career help each other. Effort you put in tends to come back as progress, and chances show up when you take a step toward them. The aspect is gentle, so it rewards action more than waiting.',
     },
     {
       q: 'Do I need an exact birth time for Mars sextile Midheaven?',
-      a: 'Yes. The Midheaven moves about one degree every four minutes, and our orb for a sextile is only 4 degrees. A birth time off by a quarter of an hour can move the Midheaven far enough to make or break the aspect. Use the time on a birth certificate or hospital record if you have one, and treat a round number with care.',
+      a: 'Yes, and a precise one. The Midheaven moves about one degree every four minutes, and our orb for a sextile is only 4 degrees. A birth time off by a quarter of an hour can move the Midheaven far enough to make or break the aspect. Use the time on a birth certificate or hospital record if you have one, and treat a round number with care.',
     },
     {
       q: 'Is Mars sextile Midheaven a good aspect?',

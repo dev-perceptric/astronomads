@@ -118,35 +118,35 @@ export const SYNASTRY_JUPITER_SQUARE_NEPTUNE: AspectCopy = {
   faq: [
     {
       q: `Is Jupiter square Neptune in synastry good or bad?`,
-      a: `It is a challenging contact with real rewards. It brings friction over promises, money and faith, and can cause disappointment if ignored. When worked with, it makes both people wiser, more honest and more grounded in their dreams. Check other contacts too, especially the Moon and Saturn, for the full picture of the bond.`,
+      a: `It is a demanding contact with real rewards. It stirs friction over promises, money and faith, and it can bring a run of let downs if the pair ignore it. Worked with, it makes both people more honest about what they hope for and more careful about what they promise. Read it beside the Moon and Saturn contacts for the full picture of the bond.`,
     },
     {
       q: `How common is Jupiter square Neptune?`,
-      a: `In single birth charts, about 7 in 100 people are born with Jupiter square Neptune, from our engine's count. Between two charts it depends on birth years. People born a year or two apart often mirror what they each carry, so the square may be a shared generational note.`,
+      a: `Squares are the most frequent of the major angles between these two. Our engine finds about 7 in 100 people born with Jupiter square Neptune in their own chart. Across two charts, the odds hang on birth years: a pair born within a year or two usually echo their natal pattern, while a pair born far apart line up only at certain gaps in age.`,
     },
     {
       q: `How does this square show up in love?`,
-      a: `Love under this square starts with big hope and can fall into disappointment. Partners may idealize each other and then feel let down. The developed couple learns to promise less, ask clearly and check facts together. The undeveloped couple loops through grand gestures and hurt feelings. Honesty and small kept promises make the difference.`,
+      a: `Love under this square opens with big hope and can sag into disappointment. Each may fall for a picture of the other and then feel misled. The developed couple learns to promise less, ask clearly and check facts side by side. The undeveloped couple loops through grand gestures and hurt feelings. Small kept promises are what break the loop.`,
     },
     {
       q: `What about money and work together?`,
-      a: `Be careful. This square can lead to risky investments, loose loans and plans that sound better than they are. Agree on clear rules for shared money, such as talking before any large purchase. At work, the friction can be useful: one dreams, one questions, and the final plan is stronger.`,
+      a: `Go slowly. This square can lead to risky investments, loose loans and plans that sound better than they are. Agree on house rules for shared money, such as a talk before any purchase over an amount you both name. At work the friction can be useful: one person dreams, the other asks hard questions, and the final plan comes out stronger.`,
     },
     {
-      q: `We were born the same year. Does this square matter?`,
-      a: `It may describe your generation more than your bond. People born close together often share it. It becomes personal when it touches a Sun, Moon, Venus, Mars or Ascendant in either chart, or when the two of you were born years apart.`,
+      q: `We are only a year apart. Should we take this square seriously?`,
+      a: `Take it lightly on its own. Friends born that close often share the same Jupiter and Neptune pattern, so the square may speak more about your age group than about the two of you. Look at whether either planet also lands on a Sun, Moon, Venus, Mars or Ascendant. If so, the friction gets personal. Between people born many years apart, it always carries more weight.`,
     },
     {
-      q: `What if we see both the developed and undeveloped sides?`,
-      a: `That is normal. The same square carries both sets of traits, and most pairs show some of each, often in the same week. You might have a wise money talk one day and an impulse splurge the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.`,
+      q: `Some days we get it right and some days we fall back. Why?`,
+      a: `Because one square holds both sets of traits. Most pairs show some of each, often in the same week: a wise money talk on Sunday and a wild splurge on Wednesday. The balance tips with age, stress, the people around you and how much effort you both bring. Undeveloped is a starting point, never a verdict, and every good talk moves the needle.`,
     },
     {
       q: `Does Jupiter square Neptune get easier with time?`,
-      a: `Often, yes. Pairs who learn to speak plainly and keep small promises find the friction softens into a useful habit of checking each other. Pairs who avoid the issues may find the let downs pile up. Effort, more than time alone, is what changes this square.`,
+      a: `Often, yes, and effort matters more than the years. Pairs who learn to speak plainly and keep small promises find the friction turns into a useful habit of checking each other's hopes. Pairs who dodge the issues may find the let downs pile up. Saturn transits to either planet often mark seasons when the pair have to make their promises real.`,
     },
     {
       q: `Do we need birth times to see this aspect?`,
-      a: `Birth dates are enough to see the square, since both planets move slowly. Birth times add the houses, which show where in life the friction lands, such as home, money or friendships, and whether it touches an Ascendant, which can make it much louder.`,
+      a: `No. Both planets move slowly, so dates are enough to find the square. Times add the houses, which show where in life the friction lands, perhaps in shared money, in the home or in friendships. They also show whether either planet sits near an Ascendant, which can turn a background itch into something both people feel every day.`,
     },
   ],
 };
