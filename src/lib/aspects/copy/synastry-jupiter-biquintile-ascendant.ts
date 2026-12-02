@@ -79,7 +79,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       'Over time, the biggest risk is giving up too soon. The bi-quintile\'s gift ripens late, and some pairs part before it blooms. Others stay together yet never tap the contact, living side by side with a talent they never explored. Later, one may feel a pang of regret for what might have been.',
-      'Give the bond time and attention. Revisit old dreams together. Ask the Jupiter person what they once saw in the Ascendant person, and ask the Ascendant person what they have grown into since. Often the gift is closer than either thought, waiting to be named.',
+      'Give the bond time and attention. Revisit old dreams together. Ask the Jupiter person what they once saw in the Ascendant person, and ask the Ascendant person what they have grown into since. Often the gift is closer than either thought, waiting to be named. Saying it out loud can turn an old regret into a new start.',
     ],
     forA: [
       'For the Jupiter person, strain can feel like shouting into the wind. You see so clearly what the Ascendant person could become, and they seem uninterested. You may push harder, or you may give up and pull away. Each response leaves you feeling misunderstood and a little lonely in your faith.',

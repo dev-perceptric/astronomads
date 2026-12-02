@@ -367,6 +367,7 @@ import { MARS_CONJUNCT_MIDHEAVEN } from './mars-conjunct-midheaven';
 import { MARS_SEXTILE_MIDHEAVEN } from './mars-sextile-midheaven';
 import { MARS_SQUARE_MIDHEAVEN } from './mars-square-midheaven';
 import { MARS_TRINE_MIDHEAVEN } from './mars-trine-midheaven';
+import { MARS_OPPOSITE_MIDHEAVEN } from './mars-opposite-midheaven';
 import { JUPITER_CONJUNCT_SATURN } from './jupiter-conjunct-saturn';
 import { JUPITER_SEXTILE_SATURN } from './jupiter-sextile-saturn';
 import { JUPITER_SQUARE_SATURN } from './jupiter-square-saturn';
@@ -513,9 +514,11 @@ import { NEPTUNE_SEXTILE_MIDHEAVEN } from './neptune-sextile-midheaven';
 import { NEPTUNE_SQUARE_MIDHEAVEN } from './neptune-square-midheaven';
 import { NEPTUNE_TRINE_MIDHEAVEN } from './neptune-trine-midheaven';
 import { NEPTUNE_OPPOSITE_MIDHEAVEN } from './neptune-opposite-midheaven';
+import { NEPTUNE_QUINTILE_MIDHEAVEN } from './neptune-quintile-midheaven';
 import { PLUTO_CONJUNCT_CHIRON } from './pluto-conjunct-chiron';
 import { PLUTO_SEXTILE_CHIRON } from './pluto-sextile-chiron';
 import { PLUTO_SQUARE_CHIRON } from './pluto-square-chiron';
+import { PLUTO_TRINE_CHIRON } from './pluto-trine-chiron';
 import { PLUTO_CONJUNCT_NORTH_NODE } from './pluto-conjunct-north-node';
 import { PLUTO_SEXTILE_NORTH_NODE } from './pluto-sextile-north-node';
 import { PLUTO_SQUARE_NORTH_NODE } from './pluto-square-north-node';
@@ -1212,6 +1215,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-sextile-midheaven': MARS_SEXTILE_MIDHEAVEN,
   'mars-square-midheaven': MARS_SQUARE_MIDHEAVEN,
   'mars-trine-midheaven': MARS_TRINE_MIDHEAVEN,
+  'mars-opposite-midheaven': MARS_OPPOSITE_MIDHEAVEN,
   'jupiter-conjunct-saturn': JUPITER_CONJUNCT_SATURN,
   'jupiter-sextile-saturn': JUPITER_SEXTILE_SATURN,
   'jupiter-square-saturn': JUPITER_SQUARE_SATURN,
@@ -1358,9 +1362,11 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-square-midheaven': NEPTUNE_SQUARE_MIDHEAVEN,
   'neptune-trine-midheaven': NEPTUNE_TRINE_MIDHEAVEN,
   'neptune-opposite-midheaven': NEPTUNE_OPPOSITE_MIDHEAVEN,
+  'neptune-quintile-midheaven': NEPTUNE_QUINTILE_MIDHEAVEN,
   'pluto-conjunct-chiron': PLUTO_CONJUNCT_CHIRON,
   'pluto-sextile-chiron': PLUTO_SEXTILE_CHIRON,
   'pluto-square-chiron': PLUTO_SQUARE_CHIRON,
+  'pluto-trine-chiron': PLUTO_TRINE_CHIRON,
   'pluto-conjunct-north-node': PLUTO_CONJUNCT_NORTH_NODE,
   'pluto-sextile-north-node': PLUTO_SEXTILE_NORTH_NODE,
   'pluto-square-north-node': PLUTO_SQUARE_NORTH_NODE,

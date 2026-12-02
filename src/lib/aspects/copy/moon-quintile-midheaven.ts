@@ -14,13 +14,13 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     'The Moon is your feeling nature. It shows what soothes you, what you crave when life gets hard and how you look after the people you love. It also shapes your instincts, the hunches that arrive before thought. In a chart, the Moon is the most personal point of all, the part of you that home and memory built.',
-    'The Midheaven is the highest point of your chart and stands for career, reputation and what you are known for. A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees, so it is a tight, precise link. Astrologers tie the number five to creativity, play and craft. Quintiles show talents that have a personal style and grow through practice, much like a musician\'s ear.',
+    'The Midheaven is the highest point of your chart and stands for career, reputation and what you are known for. Quintiles measure 72 degrees, one fifth of the circle. Our charts allow only 2 degrees of orb, so this is a tight, precise link. Astrologers tie the number five to creativity, play and craft. Quintiles show talents that have a personal style and grow through practice, much like a musician\'s ear.',
     'Put the Moon and Midheaven in a quintile and your feelings become raw material for your public work. You sense what people need and find an inventive way to give it to them. Picture a baker who makes a cake taste like a childhood birthday, or a teacher who turns a hard lesson into a game. The talent is real, yet it rarely arrives finished. It sharpens each time you use it, and it carries your own unmistakable touch.',
   ],
   quote: 'With the Moon quintile the Midheaven, your feelings become a craft, and your craft becomes your name.',
   best: {
     overview: [
-      'At its best, Moon quintile Midheaven gives you a creative feel for people. You know what will move them, and you find fresh ways to do it. A florist with this aspect might build a bouquet for a grieving family that seems to say what no card could. Customers come back because your work feels personal to them.',
+      'Practiced well, Moon quintile Midheaven gives you a creative feel for people. You know what will move them, and you find fresh ways to do it. A florist with this aspect might build a bouquet for a grieving family that seems to say what no card could. Customers come back because your work feels personal to them.',
       'Your public style carries a signature. People recognize your touch, the way they recognize a voice on the phone. It might be the handwritten notes you tuck into orders, or the way you open every class with a small story. These details are part of the gift. Over time, they become what people remember you for.',
       'This aspect also rewards practice. The first attempts may feel clumsy, like early sketches in a notebook. Each year the skill grows sharper. Many people with this quintile look back at forty and see a clear line from childhood play, like staging puppet shows for cousins, to the public work they do now.',
     ],
@@ -92,7 +92,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Moon quintile Midheaven mean in a birth chart?',
-      a: 'It means the Moon sat about 72 degrees from your Midheaven when you were born, within 2 degrees of exact. Quintiles are talent aspects, and this one links feeling with public work. You have a creative way of reaching people emotionally through what you do. Like all quintiles, it grows strongest with steady practice.',
+      a: 'Your Moon and Midheaven formed a 72 degree angle at birth, inside a 2 degree orb. Quintiles are talent aspects, and this one links feeling with public work. You have a creative way of reaching people emotionally through what you do. Like all quintiles, it grows strongest with steady practice.',
     },
     {
       q: 'What is a quintile aspect?',

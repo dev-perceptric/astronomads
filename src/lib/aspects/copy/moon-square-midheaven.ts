@@ -80,7 +80,7 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
       'Some people with this aspect feel unseen by their family for what they achieve, or unseen at work for who they are. That can sting for years. The way back starts with seeing yourself fully. Write down what you have built at home and at work, and let both lists count.',
     ],
     actions: [
-      'Sudden moves made in strong feeling are the classic misstep here. You might quit a job after one bad day, or move across the country to escape a family tangle. Some of these leaps turn out well. Others leave you starting over. Give big choices a cooling period of at least a week.',
+      'Sudden moves made in strong feeling are the classic misstep here. You might walk out of a job after one bad day, or move across the country to escape a family tangle. Some of these leaps turn out well. Others leave you starting over. Give big choices a cooling period of at least a week.',
       'You may also burn out by trying to be perfect at home and perfect at work. Nobody can carry that load for long. Pick what matters most this season and let the rest be good enough. A messy kitchen during a big work push simply shows your priorities, and that is fine.',
     ],
   },
@@ -92,10 +92,10 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
   bySign: [
     'In cardinal signs, the square turns into a fight over who leads. The Moon and Midheaven might sit in Cancer and Aries, or Libra and Capricorn, and each wants to start something its own way. Home pulls toward family plans, and career pulls toward bold moves. A person with this mix might launch a business the same year they start a family, and handle both with fierce energy. The work is choosing which project gets the lead each month.',
     'In fixed signs, the square becomes a standoff. The Moon and Midheaven might sit in Taurus and Leo, or Scorpio and Aquarius, and both dig in. Your need for security can clash with your public pride, and neither wants to bend first. A person with this mix might stay in a stable job for years while longing for the spotlight. Loyalty is the gift here. The work is letting small changes in before pressure forces a big one.',
-    'In mutable signs, the square feels restless and scattered. The Moon and Midheaven might sit in Gemini and Virgo, or Sagittarius and Pisces, and each keeps changing its mind. Moods shift, and career plans shift with them. A person with this mix might switch majors three times, then build a career that blends all of them. Flexibility is the gift. The work is picking a direction long enough to see what it can become.',
+    'Mutable signs make the square restless and scattered. The Moon and Midheaven might sit in Gemini and Virgo, or Sagittarius and Pisces, and each keeps changing its mind. Moods shift, and career plans shift with them. A person with this mix might switch majors three times, then build a career that blends all of them. Flexibility is the gift. The work is picking a direction long enough to see what it can become.',
   ],
   outOfSign:
-    'An out of sign square forms by degree across the usual sign line. Imagine the Moon at 27 degrees Cancer and the Midheaven at 1 degree Scorpio, 94 degrees apart, well inside the 6 degree orb. Both signs are water, which normally get along, so the friction feels softer and harder to spot. You might feel deeply loyal to family while your career asks for intense, private work, like a crisis counselor on night shifts. Read the two signs it actually touches.',
+    'An out of sign square forms by degree across the usual sign line. Imagine the Moon at 27 degrees Cancer and the Midheaven at 1 degree Scorpio, 94 degrees apart, well inside the 6 degree orb. Both signs are water, which normally get along, so the friction feels softer and harder to spot. You might feel deeply loyal to family while your career asks for intense, private work, like a crisis counselor on night shifts. Read both signs to see the full picture.',
   faq: [
     {
       q: 'What does Moon square Midheaven mean in a birth chart?',

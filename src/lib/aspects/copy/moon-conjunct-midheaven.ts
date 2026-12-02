@@ -20,7 +20,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
   quote: 'With the Moon on the Midheaven, your heart hangs in the front window for the whole street to see.',
   best: {
     overview: [
-      'At its best, Moon conjunct Midheaven makes you easy to trust in public. People feel looked after when they deal with you, even in small ways. A cashier with this aspect might remember that a regular customer just lost her dog and ask how she is holding up. That kind of care gets noticed, and over time it becomes your reputation.',
+      'Used well, this conjunction makes you easy to trust in public. People feel looked after when they deal with you, even in small ways. A cashier with this aspect might remember that a regular customer just lost her dog and ask how she is holding up. That kind of care gets noticed, and over time it becomes your reputation.',
       'You also have a feel for what people need right now. You sense the mood of a room, a town or a whole season before others put a name to it. That instinct helps in any job where timing matters. Picture a shop owner who stocks soup and wool socks a week before the first cold snap, then sells out by Friday.',
       'Your career can grow in phases, the way the Moon grows from a thin curve to a full circle. One chapter might be raising children, the next running a daycare, the next training daycare workers. Each phase builds on the feelings of the last. People with this aspect often find that their work makes the most sense when they look back at it as a whole.',
     ],
@@ -35,25 +35,25 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
       'Your relationships can also become part of your public story. Some of you meet a partner at work or build a business together, like a couple who run a bed and breakfast and greet every guest as a pair. Shared purpose deepens the bond. When home and work feel connected, you feel whole.',
     ],
     career: [
-      'At work, this aspect shines in any job that meets a basic human need. Cooking, nursing, real estate, childcare, counseling and hotel work all reward a person who makes others feel safe. You do well where people arrive tired, hungry or worried and leave feeling better. Your warmth is your strongest skill, and clients remember it long after they forget the details.',
+      'Jobs that meet a basic human need bring out the best in this conjunction. Cooking, nursing, real estate, childcare, counseling and hotel work all reward a person who makes others feel safe. You do well where people arrive tired, hungry or worried and leave feeling better. Your warmth is your strongest skill, and clients remember it long after they forget the details.',
       'You may also be good with the public as a whole. You might end up as the face of something, like a local news host, a beloved coach or the voice on a community radio show. Strangers feel they know you. That gift brings loyalty, and loyal people stay with you through slow years.',
     ],
     money: [
-      'With money, this aspect often earns through trust. Customers return because they feel cared for, and word of mouth does most of your advertising. A hairdresser with this aspect might keep the same clients for twenty years, through weddings, new babies and a few divorces. Steady relationships turn into steady income over time.',
+      'Trust is your best earner. Customers return because they feel cared for, and word of mouth does most of your advertising. A hairdresser with this aspect might keep the same clients for twenty years, through weddings, new babies and a few divorces. Steady relationships turn into steady income over time.',
       'You also link money with safety. A full pantry and a paid rent feel like a warm coat in January. A home of your own often comes before every other savings goal. Spending on family comes easily too. You might pay for a niece\'s school shoes without a second thought, and feel richer for it.',
     ],
     feelings: [
-      'Inside, Moon conjunct Midheaven often feels like having no wall between your heart and your work. When you believe in what you do, you feel lit up and alive. A good day at work can carry you through a hard week at home. Feeling useful to others sits close to the center of who you are.',
+      'For you, there is almost no wall between your heart and your work. When you believe in what you do, you feel lit up and alive. A good day at work can carry you through a hard week at home. Feeling useful to others sits close to the center of who you are.',
       'Your parents may show up in your career too, especially the one who raised you most. Some people follow a mother into her trade. Others build the career she wished she had. Knowing whose dream you carry helps you hold on to the parts that feel like yours and set down the parts that never fit.',
     ],
     actions: [
-      'In action, you move by instinct. You often know what to do before you can explain why, like calling a friend at the exact moment they needed it. At work this looks like good timing. You launch the bake sale the week everyone feels generous, and you pitch the idea when the boss is in a good mood.',
+      'Instinct drives what you do. You often know what to do before you can explain why, like calling a friend at the exact moment they needed it. At work this looks like good timing. You launch the bake sale the week everyone feels generous, and you pitch the idea when the boss is in a good mood.',
       'You also act on behalf of others. Hand you a cause with a face on it, like a family who lost their home in a fire, and you will gather meals, clothes and a fundraiser by the weekend. Caring moves you to act fast. Your energy rises the moment someone needs you, and it stays high until the job is done.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Moon conjunct Midheaven is exposure. Your feelings sit where everyone can see them, and some days you wish they had a door to hide behind. A rough morning at home shows on your face at the staff meeting. People read your mood before you have even decided whether to share it.',
+      'Exposure is the price of Moon conjunct Midheaven. Your feelings sit where everyone can see them, and some days you wish they had a door to hide behind. A rough morning at home shows on your face at the staff meeting. People read your mood before you have even decided whether to share it.',
       'Another strain is needing the public to love you back. Because your heart is in your work, criticism of the work can feel like criticism of you. One bad online review can ruin a whole weekend. You may also chase approval, saying yes to every request so that nobody feels let down, until you are the one let down.',
       'Your career can also swing with your moods. A burst of feeling might send you away from a good job, or into a new one that looked cozy from the outside. This is the gift asking for a frame. Feelings need some structure around them, the way a river needs banks to reach the sea.',
     ],
@@ -63,7 +63,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
       money: 'Spending to soothe a hard day, or giving too much away to anyone who asks.',
     },
     love: [
-      'In love, the trouble can start when your work gets the best of your caring. You spend the day listening to patients or customers, then come home with nothing left. Your partner gets the tired version, the one who wants silence and toast for dinner. Over time they may feel like a lower priority than strangers.',
+      'Romance suffers when your work gets the best of your caring. You spend the day listening to patients or customers, then come home with nothing left. Your partner gets the tired version, the one who wants silence and toast for dinner. Over time they may feel like a lower priority than strangers.',
       'Work moods can also follow you through the front door. A cold word from your boss turns into a sharp word to your partner over the dishes. Partners learn to read your face as you walk in. Say what happened at work out loud, even briefly, so the feeling has somewhere to go besides the person you love.',
       'There can be a pull toward partners who look good on paper, the kind of match a parent or a small town would approve. The public picture matters a lot to you. Yet a relationship chosen for its image can feel lonely inside. Ask yourself who makes you laugh when you are in your pajamas, and give that more weight.',
     ],
@@ -76,7 +76,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
       'You may also give money away too freely, especially to family. A brother asks for help with rent, then again, then again, and you say yes each time because a refusal feels cruel. Kindness works best with limits. Decide ahead of time how much you can give, and you can give it with a clear heart.',
     ],
     feelings: [
-      'Inside, the strain can feel like living with no private room. Every feeling seems to be on display, and you get tired of being the warm one. You might build a thick public mask for protection, then feel that nobody knows the real person behind it. The mask helps for a while. Then it starts to pinch.',
+      'It can feel like living in a house with no private room. Every feeling seems to be on display, and you get tired of being the warm one. You might build a thick public mask for protection, then feel that nobody knows the real person behind it. The mask helps for a while. Then it starts to pinch.',
       'There may also be old pressure from a parent who wanted you to look good to the neighbors. You learned early that your behavior reflected on the family. As an adult, that can turn into a fear of embarrassment. The way back is small and steady: let a few people see you on a bad day, and notice that they stay.',
     ],
     actions: [
@@ -85,9 +85,9 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon conjunct Midheaven is to give your feelings a home of their own. Your heart already lives in your work, so build a private place where it can rest. That could be a Sunday morning walk with the phone left behind, or a journal kept in a drawer. A rested heart serves the public far better than a worn out one.',
-    'Next, learn to separate the work from your worth. Write down what you did well each week, even small things like calming a scared kid at the clinic. When criticism comes, read the list. Your value as a person was set long before the review came in, and it stays put after it.',
-    'Finally, use your phases on purpose. Instead of quitting in a rush, treat each change as a new chapter in one long story. Ask what the last job taught you about caring for people, and carry that lesson forward. Over the years, your career can look like the Moon across a month: always changing shape, always the same light.',
+    'Start by giving your feelings a home of their own, apart from the job. Your heart already lives in your work, so build a private place where it can rest. That could be a Sunday morning walk with the phone left behind, or a journal kept in a drawer. A rested heart serves the public far better than a worn out one.',
+    'Then learn to separate the work from your worth. Write down what you did well each week, even small things like calming a scared kid at the clinic. When criticism comes, read the list. Your value as a person was set long before the review came in, and it stays put after it.',
+    'Last, use your phases on purpose. Instead of quitting in a rush, treat each change as a new chapter in one long story. Ask what the last job taught you about caring for people, and carry that lesson forward. Over the years, your career can look like the Moon across a month: always changing shape, always the same light.',
   ],
   bySign: [
     'Moon conjunct Midheaven in Aries puts a quick, brave heart on public display. You react fast and lead with feeling, and people see your courage in a crisis. Picture the first nurse to run toward the ambulance doors. Career choices come in bursts, often starting something new before the old thing is finished. The gift is fearless care. The work is cooling down before you answer a boss who hurt your pride.',
@@ -96,7 +96,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     'In Cancer, the Moon rules, and Cancer is the sign of home and family. Your public role and your caring nature become one and the same. Some with this placement run a foster home, or become the teacher every shy child runs to at recess. The public often sees you as a parent figure, whatever your age. The risk is guarding your career like a nest and taking every change at work as a threat to the family.',
     'In Leo, the Moon on the Midheaven wants to shine and be loved for it. Your feelings are big and warm, and the public tends to enjoy the show. One version is the head of a children\'s theater who cries openly at every opening night. Pride and heart run together in your career, and praise feeds you. The strain comes when the applause stops, so learn to feel proud of good work with no audience at all.',
     'In Virgo, care turns practical. You show feeling through useful work done well, and the public trusts you for your skill. This is the pharmacist who spots a risky mix of pills and calls the doctor right away. Health, food and service jobs often suit you. The strain is worry. You may fret over small mistakes in public, so give yourself the same patience you give the people you serve.',
-    'In Libra, the conjunction brings grace and fairness to your public life. You care about how people treat each other, and you sense a tense room the moment you enter. A person with this placement might work as a mediator, helping two parents agree on a holiday schedule for their kids. Partnerships often shape your career. The risk is hiding real feelings to keep the peace, so your reputation stays smooth while your heart gets tired.',
+    'In Libra, the conjunction brings grace and fairness to your public life. You care about how people treat each other, and you sense a tense room the moment you enter. Mediation suits it well, such as helping two parents agree on a holiday schedule for their kids. Partnerships often shape your career. The risk is hiding real feelings to keep the peace, so your reputation stays smooth while your heart gets tired.',
     'In Scorpio, the Moon is in fall, so feelings run deep and guarded even at the top of the chart. Your public role often deals with intense moments, like grief, crisis or money in trouble. You could be the hospice nurse, calm beside a family on the hardest night of their lives. People trust your strength. The strain is control, so let a few people see your soft side before it hardens.',
     'In Sagittarius, the conjunction gives your public life a hopeful, roaming heart. You feel most at home when you are learning or exploring. A tour leader with this placement makes every nervous traveler feel safe on the first day. Teaching, travel and belief often shape your career, and people enjoy your honesty and your laugh. The strain is restlessness, so give your roots some care between trips and big plans.',
     'In Capricorn, the Moon is in detriment, so feelings take a serious, careful shape in public. You often hold responsibility young and wear it well. It fits the young adult who takes over a parent\'s hardware store at 22 and keeps it running through lean years. People see you as strong and reliable. The strain is coldness at the top. Let your team see that you care, since warmth gives your authority staying power.',
@@ -104,7 +104,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     'In Pisces, the Moon on the Midheaven turns your public life soft, kind and full of imagination. You soak up the moods of others like a sponge takes up water. You might paint murals in children\'s hospitals or play piano in a nursing home on Sundays. Art, healing and charity often call. The strain is blurry boundaries, so you need rest and quiet to wring out the feelings you absorb.',
   ],
   outOfSign:
-    'An out of sign conjunction forms when the Moon and Midheaven sit within 8 degrees of each other but on two sides of a sign line. Picture the Moon at 27 degrees Virgo and the Midheaven at 2 degrees Libra. The fusion is real, with a mixed flavor. Here, careful Virgo service meets Libra charm. You might be the clinic worker who fixes the paperwork and then calms the angry patient with a kind word. Read both signs, and expect the blend to feel a little uneven at the seam.',
+    'Sometimes the conjunction straddles a sign line. Picture the Moon at 27 degrees Virgo and the Midheaven at 2 degrees Libra, only 5 degrees apart yet in two different signs. The bond still counts in full. It just speaks with two accents. Careful Virgo service meets Libra charm, so you might be the clinic worker who fixes the paperwork and then calms the angry patient with a kind word. Read both signs, and expect the blend to feel a little uneven at the seam.',
   faq: [
     {
       q: 'What does Moon conjunct Midheaven mean in a birth chart?',
@@ -116,7 +116,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Does Moon conjunct Midheaven make you famous?',
-      a: 'It often brings public warmth and a face people remember, which can lead to fame in some lives. More often it means being well known in your own world, like the town doctor or the teacher everyone had in fourth grade. The rest of the chart, especially the Sun and the ruler of the 10th house, shows how big the stage gets.',
+      a: 'It often brings public warmth and a face people remember, which can lead to fame in some lives. More often it means being well known in your own world, like the town doctor or the teacher everyone had in fourth grade. Other factors, such as the Sun and the ruler of the 10th house, show how big the stage gets.',
     },
     {
       q: 'What careers suit Moon conjunct Midheaven?',

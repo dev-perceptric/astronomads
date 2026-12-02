@@ -40,7 +40,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'Money tends to build slowly. Early income may feel modest or uneven while you search for your real work. Later, once your skill ripens, steadier money often follows. A person with this aspect might open a small sewing studio in their fifties and find it pays better than any job they held before.',
-      'You also handle money with feeling. You save for things that protect your peace and your family, and you spend on experiences that teach you something. A cooking class or a trip to see where your grandparents lived feels like money well spent. Often those choices feed your later career in ways you could never have planned.',
+      'You also handle money with feeling. You save for things that protect your peace and your family, and you spend on experiences that teach you something. A cooking class or a trip to see where your grandparents lived is money you never regret. Often those choices feed your later career in ways you could never have planned.',
     ],
     feelings: [
       'Over the years, you may feel things slowly click into place. For years, parts of your life may seem unrelated. Then one day you see the pattern, how each hard season trained you for the work you do now. That moment of recognition can bring a deep and lasting peace.',
