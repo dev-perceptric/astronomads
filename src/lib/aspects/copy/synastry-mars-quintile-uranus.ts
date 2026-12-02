@@ -105,7 +105,7 @@ export const SYNASTRY_MARS_QUINTILE_URANUS: AspectCopy = {
       a: 'It is subtler. Trines and squares show up as feelings and events. Quintiles show up as skill, the things two people can make or solve together. Many pairs with this aspect never notice it until they start a project side by side. Then the gift becomes clear.',
     },
     {
-      q: 'Does it matter whose Mars and whose Uranus?',
+      q: 'Who plays which part in this quintile?',
       a: 'Yes. The Mars person tends to bring the energy and the follow through. The Uranus person tends to bring the strange idea. Gender plays no part. Both roles matter, and the best results come when each respects the other\'s part and the two sometimes swap.',
     },
     {
@@ -118,7 +118,7 @@ export const SYNASTRY_MARS_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see it?',
-      a: 'Usually no. Uranus moves very slowly and Mars moves less than a degree a day, so birth dates place both planets closely enough to check a 2 degree orb. If the two sit right at the edge of that orb, a birth time helps confirm it.',
+      a: 'Usually no. Mars travels less than a degree in a day, and Uranus hardly shifts in a week, so two birth dates are precise enough for a 2 degree orb. When the gap sits right at the edge of that orb, a birth time settles it.',
     },
   ],
 };

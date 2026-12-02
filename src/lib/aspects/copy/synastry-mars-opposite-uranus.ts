@@ -111,7 +111,7 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
       a: 'It is a challenging and exciting sign. It brings strong attraction and a push and pull between drive and freedom. Pairs who learn to balance closeness and space often find it keeps their bond alive for years. Pairs who keep fighting for their own end can wear each other out. The rest of both charts shows how much steadiness the pair can lean on.',
     },
     {
-      q: 'Does it matter whose Mars and whose Uranus?',
+      q: 'Which of us feels it more, the Mars person or the Uranus person?',
       a: 'Yes. The Mars person usually feels drawn to chase and sometimes shut out. The Uranus person usually feels excited and sometimes crowded. Gender has nothing to do with it. When the opposition runs both ways, each person plays both roles at different times, which can make the cycle stronger and the lessons richer.',
     },
     {
@@ -128,7 +128,7 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'Do we need birth times, and how close does it need to be?',
-      a: 'On our charts, the opposition counts within 7 degrees, and closer means stronger. Birth dates are usually enough, since Uranus moves very slowly and Mars moves less than a degree a day. Birth times add the houses, which show where in life the pull plays out.',
+      a: 'Our charts count the opposition within 7 degrees, and the closer it is, the stronger the pull. You can usually check it from birth dates, because Uranus creeps along and Mars gains well under a degree from one sunrise to the next. With birth times you also get the houses, which show the arena where the push and pull plays out.',
     },
   ],
 };

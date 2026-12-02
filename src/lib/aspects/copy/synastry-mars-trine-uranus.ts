@@ -109,7 +109,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
       a: 'Yes. It is one of the easiest ways for these two planets to meet. It brings shared excitement and a natural respect for each other\'s freedom. The main risk is taking it for granted. Couples and friends who keep using the gift, with new plans and honest talks, feel its benefits for decades.',
     },
     {
-      q: 'Does it matter whose Mars and whose Uranus?',
+      q: 'Does it matter which of us has the Mars?',
       a: 'A little. The Mars person tends to feel energized and free to be bold. The Uranus person tends to feel accepted and given room. Gender has no part in it. When the trine runs both ways, the flow of energy and freedom goes in both directions, and both people feel it.',
     },
     {
@@ -126,7 +126,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see this aspect?',
-      a: 'Usually no. Uranus moves very slowly, and Mars moves less than a degree a day, so birth dates show this trine well within the 6 degree orb we use. Birth times add the houses, which show where in life the easy energy flows, such as travel or home.',
+      a: 'Most of the time, birth dates do the job. Uranus can sit near one degree for weeks, and Mars shifts by about half a degree in a day, so the trine shows up clearly within our 6 degree orb. A birth time adds the houses, which tell you which parts of life the easy energy fills, such as travel or home.',
     },
   ],
 };

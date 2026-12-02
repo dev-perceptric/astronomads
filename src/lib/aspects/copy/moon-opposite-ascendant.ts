@@ -5,7 +5,7 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
   a: 'moon',
   aspect: 'opposition',
   b: 'asc',
-  essence: 'The Moon was setting in the west as you arrived, so your feelings come alive in the company of others, above all one close partner.',
+  essence: 'The Moon was setting in the west as you arrived, so your feelings come alive around others, above all one close partner.',
   intro:
     'Moon opposite Ascendant means the Moon sat near the western horizon, close to setting, when you were born. In a chart, it lies on the Descendant, the point of partners and close bonds. Your feelings tend to wake up around other people. You may feel most like yourself sitting across from a partner or a best friend. That gives you a rare gift for closeness and care. It also means your mood can rise and fall with the people near you. The work is finding your own center while keeping your heart open to others.',
   keywords: {
