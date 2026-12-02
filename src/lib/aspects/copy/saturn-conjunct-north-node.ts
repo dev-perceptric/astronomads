@@ -33,7 +33,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
     },
     love: [
       'In love, Saturn on the North Node grows through commitment. You may come to romance late or with care, testing each step before you put your weight on it. Once you choose someone, you mean it. The relationship that changes you most often asks for real work, like staying close through a long illness or a move across the country for the other person\'s job.',
-      'Picture a couple on their fifth anniversary, sitting at the kitchen table with the list of promises they wrote on the back of a pizza box the night they moved in. One of them, the one with this conjunction, kept it in a folder. They read it out loud and laugh at the line about never owning a cat. Then they add two new promises. That folder is how this person says "I am staying."',
+      'On their fifth anniversary, a couple sits at the kitchen table with the list of promises they wrote on the back of a pizza box the night they moved in. One of them, the one with this conjunction, kept it in a folder. They read it out loud and laugh at the line about never owning a cat. Then they add two new promises. That folder is how this person says "I am staying."',
       'You may be drawn at first to an older or settled partner, someone who seems to have the map. Over time the roles often flip and you become the steady one. The growth comes from learning to share the load. A developed Saturn here knows that being strong for someone and leaning on them can happen in the same evening, and that both count as love.',
     ],
     career: [
@@ -70,7 +70,7 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
     },
     love: [
       'In love, the undeveloped side can show as a guarded heart. You may keep partners at arm\'s length until they prove themselves, which can take years. Some people with this conjunction pick relationships that look sensible on paper, then wonder where the warmth went. Love starts to feel like a contract with fine print, and both people spend more time reading it than living it.',
-      'Picture a partner asking, over takeout on a Thursday, "Where is this going?" The person with this aspect answers with a timeline: lease ends in March, savings goal by fall, maybe a ring next spring. Every word is sincere. The partner hears a project plan and wanted a hand on the knee. The undeveloped Saturn mistakes structure for tenderness, and both are needed.',
+      'Over takeout on a Thursday, a partner asks, "Where is this going?" The person with this aspect answers with a timeline: lease ends in March, savings goal by fall, maybe a ring next spring. Every word is sincere. The partner hears a project plan and wanted a hand on the knee. The undeveloped Saturn mistakes structure for tenderness, and both are needed.',
       'You may also take on too much. Paying every bill and fixing every problem can become your way of loving, and your partner may feel shut out of the real work of the bond. Old fears about failing can make you harsh with yourself after a breakup, as if you were the whole problem. One ended love is one lesson. The next can be built on what it taught you.',
     ],
     career: [
@@ -80,12 +80,12 @@ export const SATURN_CONJUNCT_NORTH_NODE: AspectCopy = {
     ],
     money: [
       'With money, fear of scarcity can grip hard. You may save every spare dollar and still feel poor. A dinner out brings a wave of guilt. Some people with this aspect check the bank app five times a day, as if the number might vanish. Security becomes a fence that keeps out pleasure along with risk, and the fence keeps getting taller with every raise.',
-      'Picture someone standing in a store holding a warm winter coat that is on sale. It fits. They need it. They stand there for twenty minutes doing math in their head, then hang it back on the rack and walk out into the cold in last year\'s thin jacket. That small moment is the undeveloped Saturn: safety bought at the price of comfort.',
-      'Others swing the opposite way and avoid money tasks because they feel heavy. Bills pile up unopened in a kitchen drawer. The fix is the same for both: a simple written plan with a set amount for safety and a set amount for joy. Once the rules are clear and written down, Saturn can relax and let you enjoy what you earned without a lecture.',
+      'Someone stands in a store holding a warm winter coat that is on sale. It fits. They need it. They stand there for twenty minutes doing math in their head, then hang it back on the rack and walk out into the cold in last year\'s thin jacket. That small moment is the undeveloped Saturn: safety bought at the price of comfort.',
+      'Others swing the opposite way and avoid money tasks because they feel heavy. Bills pile up unopened in a kitchen drawer. Both habits loosen with the same tool: a simple written plan with a set amount for safety and a set amount for joy. Once the rules are clear and written down, Saturn can relax and let you enjoy what you earned without a lecture.',
     ],
     feelings: [
       'Inside, the undeveloped side often sounds like a critic with a clipboard. You may judge yourself for being behind, as if life ran on a train timetable and you missed your stop. Comparing yourself with peers can feel crushing. Remember that this aspect blooms late by design. People who start slow often end strong, and they tend to keep what they build.',
-      'Picture someone at midnight scrolling past a classmate\'s post about a big promotion. They put the phone face down. They pick it up again. They open their own résumé and stare at it. Nothing about their actual life has changed in the last five minutes, and yet they feel like they failed a test. That is the old fear, wearing Saturn\'s clothes.',
+      'At midnight, someone scrolls past a classmate\'s post about a big promotion. They put the phone face down. They pick it up again. They open their own résumé and stare at it. Nothing about their actual life has changed in the last five minutes, and yet they feel like they failed a test. That is the old fear, wearing Saturn\'s clothes.',
       'Loneliness can come with the territory too. Carrying responsibility can make you feel set apart, as if no one sees how much you hold. Saying it out loud to one trusted friend eases a great deal of it. You were built to be strong, and strong people need rest and company as much as anyone does. Asking for both is part of the growth.',
     ],
     actions: [

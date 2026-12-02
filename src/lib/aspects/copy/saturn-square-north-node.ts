@@ -61,7 +61,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
     overview: [
       'In its undeveloped form, this square can feel like hitting the same wall again and again. Every time you try to move toward your goals, something blocks you: a rule, a gatekeeper or a missing skill. It is easy to feel that life is unfair, or that you are cursed with bad timing. The real message is usually simpler: there is a step to go back and take.',
       'A man of 27 has switched majors four times, from engineering to business to graphic design to nursing. Each time, he hits the first truly hard class and decides the field was wrong for him. His friends graduated years ago. When he finally sits with an advisor, she points out that every switch happened right before a math requirement. The skipped step was a single math class all along.',
-      'For the generation, the undeveloped side can show as frustration with institutions that seem to block progress. Personally, the danger is swinging between the nodes: running back to old comfort when the future feels hard, then rushing ahead when the past feels dull. Neither end solves the square. Facing the skipped step in the middle does, and it is usually smaller than it looks.',
+      'People born in these windows can share a frustration with institutions that seem to block progress. Personally, the danger is swinging between the nodes: running back to old comfort when the future feels hard, then rushing ahead when the past feels dull. Neither end solves the square. Facing the skipped step in the middle does, and it is usually smaller than it looks.',
     ],
     lines: {
       love: 'Hitting the same wall in love until the old lesson is learned.',
@@ -91,7 +91,7 @@ export const SATURN_SQUARE_NORTH_NODE: AspectCopy = {
     actions: [
       'In action, the undeveloped square can show as stop and start effort. You begin with energy, hit the first obstacle and freeze. Or you try to leap over the hard part and pay for it later. Either way, the same gap keeps tripping you, and you start to believe the gap is part of you. It is a missing board in the floor, and boards can be cut and nailed in.',
       'In one excited weekend, someone launches an online shop selling hand poured candles. They never priced out shipping. By the third week, boxes of returns are stacked in the hallway, half the candles cracked in transit, and the profit is gone. They had skipped the boring week of testing packaging. The candles were lovely. The foundation under them was missing.',
-      'The way out is to slow down and find the missing piece. Before your next big move, ask what basic skill or step you might be skipping. Then take that step first, even if it feels small. With this square, patience at the foundation saves years of frustration later, and the speed you thought you were losing comes back twice over.',
+      'Slowing down to find the missing piece is the whole remedy. Before your next big move, ask what basic skill or step you might be skipping. Then take that step first, even if it feels small. With this square, patience at the foundation saves years of frustration later, and the speed you thought you were losing comes back twice over.',
     ],
   },
   growth: [
