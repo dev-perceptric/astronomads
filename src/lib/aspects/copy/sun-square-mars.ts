@@ -81,7 +81,7 @@ export const SUN_SQUARE_MARS: AspectCopy = {
     money: [
       "With money, anger can drive spending. After a rough day, you might buy something big to feel powerful again, like a new phone or a weekend trip charged to a card. The relief lasts an hour. The bill lasts months. Many people with this square find their worst money choices happen right after a fight.",
       "There can also be risky bets made to prove a point. A brother says your business idea will fail, so you pour your savings into it out of spite. Sometimes that works. Often the spite clouds your judgment, and you skip steps a calmer person would take, like testing the idea small first.",
-      "The way back is to separate feelings from purchases. Some people with this square freeze their credit card in a block of ice, literally, so any big spend needs an hour of waiting. It sounds silly. It works. The square needs time between spark and action, and money is one of the best places to practice.",
+      "Separating feelings from purchases helps most. Some people with this square freeze their credit card in a block of ice, literally, so any big spend needs an hour of waiting. It sounds silly. It works. The square needs time between spark and action, and money is one of the best places to practice.",
     ],
     feelings: [
       "Inside, the undeveloped square can feel like living with a rattle in the engine. Something is always slightly off. You may feel restless at night, replaying an argument from three days ago and writing better comebacks in your head. That loop steals sleep and keeps the fight alive long after the other person forgot it.",

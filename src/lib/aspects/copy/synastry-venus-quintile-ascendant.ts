@@ -5,7 +5,7 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
   a: 'venus',
   aspect: 'quintile',
   b: 'asc',
-  essence: 'Your Venus sits a fifth of the circle from their rising degree: a shared eye for style that sharpens every time you use it together.',
+  essence: 'Your Venus sits a fifth of the circle from their rising degree: a shared eye for style that sharpens each time you use it.',
   intro:
     "Venus quintile Ascendant in synastry means one person's Venus sits about 72 degrees from the other person's Ascendant, one fifth of the zodiac wheel. Small aspects like this hide in plain sight on a chart, and this one holds a real gift. Venus brings an eye for beauty and a wish to make things lovely. The Ascendant is the body, the face and the way a person enters a room. Together they make the Venus person something like a gifted portrait artist for the Ascendant person. The two find a style together, and it sharpens each time they work at it.",
   keywords: {
@@ -96,7 +96,7 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
     forA: [
       "For the Venus person, the undeveloped side can feel like a constant itch to improve. You see what could be better, and holding back feels hard. You may feel frustrated when the Ascendant person ignores your advice, or guilty when you see them shrink under it. Either way, your gift starts to feel like a burden.",
       "It helps to remember that the Ascendant person is a person first and a muse second. Your eye is a gift, and it is meant to serve love. Ask yourself before each suggestion: 'Will this make them feel more loved, or more judged?' That one question can change the whole feel of the bond within weeks.",
-      "Your move is to praise what you see before you suggest anything. Notice what already works. Say it. Then offer ideas only when asked. Many Venus people who keep to this find the Ascendant person asks for their input more often, because it finally feels safe to hear it.",
+      "Your move is to praise what you see before you suggest anything. Notice what already works. Say it. Then offer ideas only when asked. Many Venus people who keep to this find the Ascendant person asks for their input more often, because it finally feels safe to hear it. Your eye stays just as sharp, and it starts to feel welcome again.",
     ],
     forB: [
       "For the Ascendant person, the undeveloped side can feel like being someone's project. You feel seen, yet only in parts. Some days you feel like a doll being dressed for a show. You may start to resent the Venus person's eye, even when their ideas are good, simply because there are so many of them.",
@@ -107,9 +107,9 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
   growth: [
     "The growth path for Venus quintile Ascendant is learning to use a creative gift with love. The talent between you is real and specific. The work is making sure it serves the bond instead of ruling it. When warmth comes first and craft second, the quintile becomes one of the most delightful contacts two people can share.",
     "Practice the gift on purpose. Plan a creative project together, such as redecorating a room, putting together outfits for a trip or making a photo book of the past year. The quintile grows with use, and shared projects build both skill and closeness. Finish them, too: a completed project gives the pair something to point at and be proud of.",
-    "Balance the roles. Let the Ascendant person direct some projects while the Venus person plays the muse. Swapping roles keeps the exchange fair and fresh, and it reminds both people that each has taste and each has presence. The Venus person may find being styled is harder, and more fun, than they thought.",
-    "Leave room for the unstyled self. Make a habit of enjoying each other in old clothes, with messy hair, on slow days with nowhere to go. Beauty lives there too. That habit keeps the bond warm under the polish, and it tells the Ascendant person they are loved with or without the finishing touches.",
-    "Expect both sides to show. Quintile gifts often grow over years, and so do the habits around them. In a stressful season, the critique may come back. When it does, return to praise first and ask before advising, and the creative joy usually comes back with it, often stronger than before.",
+    "Balance the roles. Let the Ascendant person direct some projects while the Venus person plays the muse. Swapping roles keeps the exchange fair and fresh, and it reminds both people that each has taste and each has presence. The Venus person may find being styled is harder, and more fun, than they thought, and the Ascendant person may reveal an eye nobody had noticed before.",
+    "Leave room for the unstyled self. Make a habit of enjoying each other in old clothes, with messy hair, on slow days with nowhere to go. Beauty lives there too. That habit keeps the bond warm under the polish, and it tells the Ascendant person they are loved with or without the finishing touches. A Sunday spent in pajamas, eating toast and doing nothing, counts as part of the craft.",
+    "Expect both sides to show. Quintile gifts often grow over years, and so do the habits around them. In a stressful season, the critique may come back. When it does, return to praise first and ask before advising, and the creative joy usually comes back with it, often stronger than before. A rough patch is a pause in the practice, never the end of the gift.",
   ],
   faq: [
     {

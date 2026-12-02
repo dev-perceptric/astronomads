@@ -91,7 +91,7 @@ export const SUN_OPPOSITE_MARS: AspectCopy = {
     actions: [
       "In action, the undeveloped opposition may wait for others to move first. You hang back in groups, let others lead and then feel frustrated that nobody asked what you wanted. A volunteer with this aspect might go along with every plan at the community center for a year, then quit suddenly in anger.",
       "You may also get pulled into other people's fights. A friend's feud, a family quarrel or an online argument can draw you in, and you end up fighting battles that were never yours. It feels easier to fight for someone else than to fight for yourself, which is a sign of fire still waiting to be claimed.",
-      "The way back is practice in small doses. Say what you want first, before anyone else speaks. Disagree out loud, once a day, about something small. Each small act claims a little more of your own fire, and over time you need other people less to carry it for you.",
+      "Small doses of practice change this. Say what you want first, before anyone else speaks. Disagree out loud, once a day, about something small. Each small act claims a little more of your own fire, and over time you need other people less to carry it for you.",
     ],
   },
   growth: [

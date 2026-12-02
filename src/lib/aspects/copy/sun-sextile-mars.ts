@@ -39,7 +39,7 @@ export const SUN_SEXTILE_MARS: AspectCopy = {
     career: [
       "At work you rise by saying yes to the right things. When the manager asks who wants to lead the new client account, your hand goes up, and you deliver. Your drive and your sense of self agree, so effort feels like an honest expression of who you are. Bosses tend to trust you with growing responsibility because you are both willing and steady.",
       "You work well in teams. You can push a project forward without running over people, and you can take a hit in a meeting without sulking. A project coordinator with this sextile might notice the shipping team is drowning, offer two hours of help, and end up rebuilding their whole schedule. Chances often come sideways like this, through helping.",
-      "The developed form also keeps learning. Someone with this aspect might pick up a weekend course in welding, then a second in design, and ten years later run a small shop making custom railings. None of it was planned as a grand scheme. Each step opened the next one, and they kept walking through.",
+      "Learning never stops for the developed sextile. Someone with this aspect might pick up a weekend course in welding, then a second in design, and ten years later run a small shop making custom railings. None of it was planned as a grand scheme. Each step opened the next one, and they kept walking through.",
     ],
     money: [
       "Money grows when you act on leads. A friend mentions that a local cafe needs someone to handle its online orders, and you pitch them a simple plan that week. The sextile rewards that kind of follow up. Over years, small side gigs and well timed asks for raises add up to real security.",
@@ -91,7 +91,7 @@ export const SUN_SEXTILE_MARS: AspectCopy = {
     actions: [
       "In action, the undeveloped form starts strong and stalls. You buy running shoes, run three times and then the rain comes. You join the community choir and miss the fourth rehearsal. Each stall feels small, yet together they teach a story that you are someone who quits. That story is false, and you can rewrite it.",
       "You may also avoid real tests. You play the easy level, take the beginner class twice, stick to routes you already know. It keeps you safe from failing. It also keeps you from finding out what you could do. A carpool driver might take the same road for six years just to avoid one tricky merge.",
-      "The fix is to pick one test a month that scares you a little. Sign up for the open mic. Enter the chili cook off. Ask the shop owner if you can apprentice on Saturdays. The sextile lights up under that kind of gentle pressure, and confidence follows action much more reliably than the other way around.",
+      "Pick one test a month that scares you a little. Sign up for the open mic. Enter the chili cook off. Ask the shop owner if you can apprentice on Saturdays. The sextile lights up under that kind of gentle pressure, and confidence follows action much more reliably than the other way around.",
     ],
   },
   growth: [
