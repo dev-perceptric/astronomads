@@ -32,14 +32,14 @@ export const URANUS_SQUARE_NEPTUNE: AspectCopy = {
     love: [
       'In love, this square teaches you to love a real person over a dream. Early on you may idealize partners, then feel a jolt when they turn out human. Each jolt teaches you something. Over time you learn to see clearly and still feel tender, which makes your later loves deep and honest.',
       'You bring energy and change into relationships. You might suggest moving across the country on a whim, or rethinking who handles the money at home. Partners rarely get bored. The best matches for you enjoy a little shake up and can talk openly about what each of you wants from the bond.',
-      'You also defend the people you love against unfair rules. If a family tradition hurts your partner, you speak up at the holiday table. That takes courage. Partners feel protected by your honesty, even on the nights when it makes the gravy go cold.',
+      'You also defend the people you love against unfair rules. If a family tradition hurts your partner, you speak up at the holiday table. That takes courage. Partners feel protected by your honesty, even on the nights when it makes the gravy go cold. Over time, your family learns that your fire comes from love.',
     ],
     career: [
       'At work, this square fuels reform. You notice what is broken in a system and feel a strong urge to fix it. Journalism, social work, public health, research and protest art all suit the mix. You can picture a better way, and you have the push to fight for it while others shrug.',
-      'You also bring fresh energy to creative fields. Music with an edge, or a film that unsettles its audience, can grow out of this friction. Colleagues may find you intense. They also notice that projects you touch tend to wake up and move.',
+      'You also bring fresh energy to creative fields. Music with an edge, or a film that unsettles its audience, can grow out of this friction. Colleagues may find you intense. They also notice that projects you touch tend to wake up and move. A sleepy team meeting can turn lively the moment you ask why things are done the old way.',
     ],
     money: [
-      'With money, the square gives you a sharp nose for scams. When a deal sounds too dreamy, you start asking questions. Friends may call you before they sign anything. That habit saves you, and them, from many costly mistakes over the years.',
+      'With money, the square gives you a sharp nose for scams. When a deal sounds too dreamy, you start asking questions. Friends may call you before they sign anything. That habit saves you, and them, from many costly mistakes over the years. You might be the one who spots that the dream cabin listing has no photos of the roof.',
       'You can also back new ideas once they prove themselves. You might invest in a friend\'s solar business after reading every page of the plan twice. Caution and boldness work together here. The result is money that grows in sudden steps, guided by what you truly believe in.',
     ],
     feelings: [
@@ -69,7 +69,7 @@ export const URANUS_SQUARE_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, the strain can look like disillusion on repeat. You join a company because of its mission, then find the mission is mostly a slogan. You quit in a burst of anger. The next job starts the same way. Over the years, the pattern can leave a patchy work history and a tired heart.',
-      'You may also rebel against bosses without a clear goal. The urge to shake things up can turn into constant clashing over small things. Pick your battles. Ask which single change would matter most, then aim all that energy at it.',
+      'You may also rebel against bosses without a clear goal. The urge to shake things up can turn into constant clashing over small things. Pick your battles. Ask which single change would matter most, then aim all that energy at it. One fight won does more good than ten fought halfway.',
     ],
     money: [
       'With money, this square can bring sudden shocks. A dreamy scheme collapses, or a market you trusted crashes overnight. Some people with this aspect swing between ignoring money and panicking about it. A middle path, with a small emergency fund and a calm look at the numbers each month, takes the drama out of it.',
@@ -80,14 +80,14 @@ export const URANUS_SQUARE_NEPTUNE: AspectCopy = {
       'You may also carry old disappointment. Promises from childhood or youth that never came true can sit like stones in the chest. Naming them helps. Talking with a counselor or an old friend about what you hoped for, and what happened, can lift a weight you have carried for decades.',
     ],
     actions: [
-      'In action, the strain shows as rebellion without a plan. You may quit, move or cut ties on impulse, then wonder why. Sudden moves feel like freedom in the moment. Later they can look like running from the slow, hard work of change.',
+      'In action, the strain shows as rebellion without a plan. You may quit, move or cut ties on impulse, then wonder why. Sudden moves feel like freedom in the moment. Later they can look like running from the slow, hard work of change. Before a big move, sleep on it for three nights and talk it over with one calm friend.',
       'Escape can follow the shock. After a big letdown, you might lose yourself in drinking or endless shows. These numb the friction without using it. A better outlet is physical, like a hard swim or a long bike ride, where the jumpy energy has somewhere to go.',
     ],
   },
   growth: [
     'The main lesson of Uranus square Neptune is to test dreams without killing them. When a new ideal grabs you, ask one practical question: what would it look like on a Tuesday? If the answer still excites you, go ahead. If it falls apart, you learned something cheaply.',
-    'Give your restlessness a target. Pick one cause or one craft and stay with it for at least a year. The friction will push you to quit at times. Stay anyway, and you will watch the square turn from noise into power.',
-    'Care for your nerves. Water, sleep and time outdoors matter more for you than for most. A daily habit of stillness, even five minutes of slow breathing, helps you hear what you truly believe beneath the static.',
+    'Give your restlessness a target. Pick one cause or one craft and stay with it for at least a year. The friction will push you to quit at times. Stay anyway, and you will watch the square turn from noise into power. Think of a potter whose first hundred bowls wobble, and whose next hundred sing.',
+    'Care for your nerves. Water, sleep and time outdoors matter more for you than for most. A daily habit of stillness, even five minutes of slow breathing, helps you hear what you truly believe beneath the static. Swimming, a warm bath or rain on the window can settle you faster than talk. Treat rest as part of the work.',
     'In love, allow people to be both flawed and precious. Each time a partner disappoints you, look for one thing about them that is still good and true. This practice heals the swing between idealizing and rejecting. It turns the square into a source of deep, clear eyed love.',
   ],
   bySign: [

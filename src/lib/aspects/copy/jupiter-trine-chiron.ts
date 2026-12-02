@@ -13,7 +13,7 @@ export const JUPITER_TRINE_CHIRON: AspectCopy = {
     strained: ['glossing over pain', 'too easy answers', 'gift left idle', 'skipping your own healing', 'cheerful avoidance', 'coasting on luck', 'advice on autopilot', 'comfort over growth'],
   },
   description: [
-    'Jupiter is the giant of the planets, the largest body in the sky after the Sun, and in astrology it rules generosity, faith and learning. It asks what life means and where you can grow. Chiron is tiny by comparison, a lump of ice and rock found in 1977 between Saturn and Uranus, taking about 50 years to circle the Sun. Astrologers link it to the centaur healer of myth: the place where you were hurt, and the gift that hurt leaves behind.',
+    'Jupiter is the giant of the planets, the largest world in the solar system after the Sun, and in astrology it rules generosity, faith and learning. It asks what life means and where you can grow. Chiron is tiny by comparison, a lump of ice and rock found in 1977 between Saturn and Uranus, taking about 50 years to circle the Sun. Astrologers link it to the centaur healer of myth: the place where you were hurt, and the gift that hurt leaves behind.',
     'A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees. Trines usually join signs of the same element, so the two points share a basic style. Their nature is flow. Think of water finding its way downhill. It moves easily, and it shapes the land along the way, often without anyone noticing the change until years later.',
     'With Jupiter in a trine to Chiron, hope and healing cooperate. Your sense of meaning helps your old hurts close, and your old hurts deepen your sense of meaning. In myth, the centaur taught heroes and healers on a mountain, and the king of the gods gave him a place among the stars. That is the mood here: a teacher honored for what he learned through pain. Picture someone who lost a parent young and became the friend everyone calls when grief hits.',
   ],
@@ -22,7 +22,7 @@ export const JUPITER_TRINE_CHIRON: AspectCopy = {
     overview: [
       'At its best, Jupiter trine Chiron gives you a gentle, natural gift for comfort. You know what to say at a funeral, and when to say nothing at all. People feel lighter after talking with you, even if you only listened. Many with this trine discover the gift as kids, when friends start bringing their troubles to the swings at recess.',
       'As a generation, people born under this trine tend to meet pain with a certain openness. They talk about therapy at the dinner table and joke about their scars. Many grow up treating healing as a normal part of a good life, something you return to the way you return to a favorite hiking trail every fall.',
-      'In your own chart, the houses show where this flow runs. Jupiter\'s house is where your faith and luck tend to gather. Chiron\'s house is the old soft spot. When either one touches a personal planet, the gift becomes something friends name out loud about you, often before you notice it yourself.',
+      'For you personally, the houses show where this flow runs. Jupiter\'s house is where your faith and luck tend to gather. Chiron\'s house is the old soft spot. When either one touches a personal planet, the gift becomes something friends name out loud about you, often before you notice it yourself.',
     ],
     lines: {
       love: 'Easy warmth and patient care that help partners heal without fuss.',
@@ -80,7 +80,7 @@ export const JUPITER_TRINE_CHIRON: AspectCopy = {
       'You may also feel a little guilty about how easily you heal. Others struggle for years with things you got past in months. That guilt can make you hide your own pain, as if you have no right to it. Every hurt counts, including the ones that heal fast.',
     ],
     actions: [
-      'In action, strain can look like taking the easy road. You pick the gentle choice every time, even when a harder one would help you grow. You avoid the tough talk and the class that scares you. The trine likes comfort, and growth sometimes needs a push from somewhere else.',
+      'Day to day, the strained trine takes the easy road. You pick the gentle choice every time, even when a harder one would help you grow. You avoid the tough talk and the class that scares you. The trine likes comfort, and growth sometimes needs a push from somewhere else.',
       'It can also look like helping others as a way to dodge helping yourself. You show up for every friend in need while your own doctor visits and hard questions wait. Turn a little of that care inward. Put your own name on the list of people you check on this week.',
     ],
   },
@@ -113,7 +113,7 @@ export const JUPITER_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Jupiter trine Chiron?',
-      a: 'Chiron sits outside the count our engine makes, so this page has no exact share. Similar slow pairs with a 6 degree trine land around 6 in 100 births. That makes the trine one of the more common ways Jupiter and Chiron link up.',
+      a: 'We have no exact figure, because our engine counts the planets and leaves Chiron out. Going by other slow pairs, a trine within 6 degrees turns up in roughly 6 births out of 100. That makes the trine one of the more common ways Jupiter and Chiron link up.',
     },
     {
       q: 'How is the trine different from the conjunction of Jupiter and Chiron?',

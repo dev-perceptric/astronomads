@@ -36,7 +36,7 @@ export const VENUS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       'At work, Venus opposite Midheaven does well in fields linked to home, comfort and care. Interior design, real estate, architecture, cooking, gardening, childcare, elder care and family businesses all fit. So does any job you can do from a lovely space of your own. A person with this aspect might run a design firm out of a converted barn and win clients who fall in love with the setting.',
-      'Your career may also bloom later. In early years, family or love may take center stage. Once that base is secure, your public life often grows with surprising strength. People trust you because you seem grounded. Your reputation rests on the same warmth people feel in your living room.',
+      'Your career may also bloom later. In early years, family or love may take center stage. Once that base is secure, your public life often grows with surprising strength. People trust you because you seem grounded. Your reputation rests on the same warmth people feel in your living room, and it grows a little every year you keep it.',
     ],
     money: [
       'With money, this aspect often spends with love. You may pour savings into a home or into help for family members. These choices can build lasting value, since a well kept house tends to grow in worth. Property and land are often good friends to people with this opposition, and a garden can be a bank of its own.',
@@ -73,7 +73,7 @@ export const VENUS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'With money, love for home can drain your career savings. You may spend on renovations or gifts for family before putting anything aside for training or your own business. A home can be lovely and still eat the budget for your future. Give your own goals a line in the monthly plan, and pay it first.',
-      'Family money ties can also get tangled. A loan to a sibling or an inheritance shared unevenly can stir up old feelings. Be generous, and also be clear. Written agreements, even with people you love, protect both the money and the relationship from years of quiet hurt.',
+      'Family money ties can also get tangled. A loan to a sibling or an inheritance shared unevenly can stir up old feelings. Be generous, and also be clear. Written agreements, even with people you love, protect both the money and the relationship from years of silent hurt at holiday dinners.',
     ],
     feelings: [
       'Inside, the strain can feel like guilt about wanting more. You may love your home and family and still dream of a bigger public life, then feel selfish for it. That inner fight wears you down. Both wishes are healthy. A person can tend a garden and still want to be known for the roses.',

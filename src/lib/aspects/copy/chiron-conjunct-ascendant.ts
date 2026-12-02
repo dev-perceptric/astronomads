@@ -39,7 +39,7 @@ export const CHIRON_CONJUNCT_ASCENDANT: AspectCopy = {
       'You may also turn your own story into your work. Someone who struggled with acne as a teen might become a skin care expert with endless patience. A person who stammered might coach others to speak. Your history gives you a credibility that a diploma alone can never buy, and clients feel it in the first five minutes.',
     ],
     money: [
-      'With money, your approachable manner tends to build loyal customers. People come back to the barber, tutor or mechanic who made them feel respected, and they tell their friends. A small business run by someone with Chiron rising often grows by word of mouth far more than by ads.',
+      'With money, your approachable manner tends to build loyal customers. People come back to the barber, tutor or mechanic who made them feel respected, and they tell their friends. A small business run by someone with Chiron rising often grows by word of mouth far more than by ads. Trust, once earned, keeps paying for years.',
       'You also tend to spend on things that help the body feel at home. Good shoes for a sore foot, a class that rebuilds strength after an injury, clothes that fit the body you have today. These purchases are smart. They pay you back each morning when you step outside feeling ready for the day.',
     ],
     feelings: [
@@ -68,7 +68,7 @@ export const CHIRON_CONJUNCT_ASCENDANT: AspectCopy = {
       'The way back starts small. Share one true thing you usually hide, and watch what happens. A good partner will meet it with care. If a partner meets it with scorn, that tells you something useful too. Love that lasts can hold the whole of you, including the parts you once covered with long sleeves.',
     ],
     career: [
-      'At work, you may avoid roles that put you in front of people, even when you would shine in them. The pitch goes to someone else. The promotion that needs a presentation feels like too much. Your skills stay backstage while louder coworkers take the credit and the raise.',
+      'At work, you may avoid roles that put you in front of people, even when you would shine in them. The pitch goes to someone else. The promotion that needs a presentation feels like too much. Your skills stay backstage while louder coworkers take the credit and the raise. Over time, that hiding costs real money and real joy.',
       'If you work in a helping field, the risk changes shape. You may give clients endless patience and give yourself none. You stay late, take the hard cases, and come home with their stories stuck to your skin. Clear hours and a person to talk with after a heavy day protect your gift.',
     ],
     money: [

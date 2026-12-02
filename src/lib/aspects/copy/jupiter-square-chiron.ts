@@ -22,7 +22,7 @@ export const JUPITER_SQUARE_CHIRON: AspectCopy = {
     overview: [
       'At its best, Jupiter square Chiron gives you grit with heart. You have been told no, you have been let down, and you kept going. That makes your hope tougher than most. When you say a thing can get better, you mean it as a plan with steps, and you are willing to do the steps yourself.',
       'People born under this square tend to share a restless streak about how the world heals and teaches. As a group they question the experts and push hard on rules that hurt people. They grew up seeing big promises crack, and many of them set out to rebuild those promises with their own hands, one clinic or classroom at a time.',
-      'In your own chart, the houses show where the friction burns hottest. Jupiter\'s house is where you reach. Chiron\'s house is where it stings. A tight link to your Moon or Ascendant makes the push and pull feel daily and personal. Without that, the square works more like weather in the background of your life.',
+      'Your houses show where the friction burns hottest. Jupiter\'s house is where you reach. Chiron\'s house is where it stings. A tight link to your Moon or Ascendant makes the push and pull feel daily and personal. Without that, the square works more like weather in the background of your life.',
     ],
     lines: {
       love: 'Love that grows through honest fights and patient repair.',
@@ -43,7 +43,7 @@ export const JUPITER_SQUARE_CHIRON: AspectCopy = {
       'You can also earn well by tackling problems others avoid. Turning around a failing clinic, or starting a business that serves people everyone else ignores, is square territory. The work is hard, and the pay often follows the difficulty. Clients trust someone who has clearly been through the fire.',
     ],
     feelings: [
-      'Inside, this aspect can feel like a strong engine with a rattle. You want to grow, and something keeps catching. Over time you learn the rattle has a message: slow down here, look at this. People with this square often grow very honest with themselves, because the friction makes hiding uncomfortable.',
+      'Inside, the square can feel like a strong engine with a rattle. You want to grow, and something keeps catching. Over time you learn the rattle has a message: slow down here, look at this. People with this square often grow very honest with themselves, because the friction makes hiding uncomfortable.',
       'There is also a fierce kind of faith here. It has been tested, so it is real. You may have doubted everything once, and then rebuilt a belief from the pieces that held. That faith holds up in a storm. Friends notice it when their own world shakes, and they come to you for something solid.',
     ],
     actions: [
@@ -80,7 +80,7 @@ export const JUPITER_SQUARE_CHIRON: AspectCopy = {
       'There can also be shame about still hurting. You may feel you should be over it by now, since you have read the books and done the work. Healing from a deep wound comes in waves. A bad week is part of the pattern. It says nothing about your worth.',
     ],
     actions: [
-      'In action, strain can look like pushing through pain. You run on the sore ankle and work through the flu long after your body has asked you to stop. The square loves effort, and it needs a brake. Learn to listen to the first whisper before it becomes a shout.',
+      'When strain takes over your actions, you push through pain. You run on the sore ankle and work through the flu long after your body has asked you to stop. The square loves effort, and it needs a brake. Learn to listen to the first whisper before it becomes a shout.',
       'It can also look like taking on too much at once. You start the new diet, the night class, the side business and a move across town in the same month. Then everything wobbles. Pick one change, give it a season, and add the next only when the first feels easy.',
     ],
   },

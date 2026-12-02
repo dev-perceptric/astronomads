@@ -44,10 +44,10 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     ],
     feelings: [
       'Inside, the trine feels like a calm faith in the future. You trust that things tend to work out, and that trust helps you rest. When bad news arrives, you feel it, and then you look for what might grow from it. Hope comes back to you faster than it does for many.',
-      'You may also have vivid dreams and easy intuition. An answer to a question can float up while you wash dishes or watch the rain. You learn to trust these hints. They rarely shout, and they often turn out right.',
+      'You may also have vivid dreams and easy intuition. An answer to a question can float up while you wash dishes or watch the rain. You learn to trust these hints. They rarely shout, and they often turn out right. Keep a small notebook by the bed, and read it back once a month to see how often you knew.',
     ],
     actions: [
-      'In action, you move with a smooth rhythm. You rarely force change. You nudge things along, one small improvement at a time, until the whole picture looks different. A garden, a club or a family can transform under your care without anyone feeling pushed.',
+      'In action, you move with a smooth rhythm. You rarely force change. You nudge things along, one small improvement at a time, until the whole picture looks different. A garden, a club or a family can transform under your care without anyone feeling pushed. Years later, people look back and wonder when it all changed.',
       'You also inspire others to try new things. Your calm makes big changes feel less scary. You might be the one who gets an anxious friend onto a first flight, chatting the whole way about the shapes of the clouds. People feel braver next to you.',
     ],
   },
@@ -64,29 +64,29 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     love: [
       'In love, the strain often looks like drift. Things feel fine, so you stop paying attention. Date nights fade and talks turn practical. One day you realize you and your partner live like kind roommates. The fix is simple and needs a decision: plan something new together this month.',
-      'You may also avoid hard talks. Because you dislike friction, you let small problems float by, hoping they will dissolve. Some do. Others sink and gather weight. Speaking up early, even gently, keeps the easy flow honest.',
+      'You may also avoid hard talks. Because you dislike friction, you let small problems float by, hoping they will dissolve. Some do. Others sink and gather weight. Speaking up early, even gently, keeps the easy flow honest. Try a weekly check in over tea, where each of you names one small thing that bugged you.',
       'Some people with this trine picture love as calm and dreamy, then feel lost when a partner needs a firm answer. Love sometimes asks for a clear yes or no. You can give it kindly. That clarity makes your easy warmth feel safe as well as sweet.',
     ],
     career: [
       'At work, talent can turn into coasting. Ideas come easily, so you may skip the boring steps that turn them into results. A coworker with fewer ideas and more follow through might take your concept and run with it. The trine rewards those who finish.',
-      'You may also drift between jobs without a clear aim, always finding something pleasant enough. Over time, the lack of direction can feel empty. Choose one craft and go deep. The ease you feel in many fields can become mastery in one.',
+      'You may also drift between jobs without a clear aim, always finding something pleasant enough. Over time, the lack of direction can feel empty. Choose one craft and go deep. The ease you feel in many fields can become mastery in one. Ten years in one field can make you the person everyone calls.',
     ],
     money: [
-      'With money, the trine under strain can mean too much trust that things will work out. You skip the budget and the retirement plan because life has usually been kind. Then a surprise bill arrives. A little structure protects the calm you enjoy.',
-      'You may also drift with money fads, trying each new app or scheme because it seems fun and easy. Most of them do little harm. A few can drain your savings. Keep your wild money small and your steady money boring.',
+      'With money, the trine under strain can mean too much trust that things will work out. You skip the budget and the retirement plan because life has usually been kind. Then a surprise bill arrives. A little structure protects the calm you enjoy. Set up an automatic transfer to savings, so the plan runs even while you daydream.',
+      'You may also drift with money fads, trying each new app or scheme because it seems fun and easy. Most of them do little harm. A few can drain your savings. Keep your wild money small and your steady money boring. A jar for experiments and a separate account for the rent works well.',
     ],
     feelings: [
       'Inside, the strain can feel like a vague contentment that hides a longing. Life is fine, yet you wonder what you could have built. Daydreams fill the gap with pleasant pictures. Turning one of them into a plan, however small, can bring a new spark.',
       'You may also avoid strong feelings by floating above them. When grief or anger comes, you drift into a book or a show and wait for it to pass. Letting yourself feel it fully, perhaps with a friend beside you, helps it move through faster and cleaner.',
     ],
     actions: [
-      'In action, strain shows as waiting for the right moment. You plan to start the project when things calm down, or when the weather turns. The right moment keeps moving further off. With this trine, almost any moment works once you begin.',
+      'In action, strain shows as waiting for the right moment. You plan to start the project when things calm down, or when the weather turns. The right moment keeps moving further off. With this trine, almost any moment works once you begin. Start on a rainy Tuesday and see how fast the wind picks up.',
       'You may also follow the crowd too easily. A new trend comes along and you glide into it without asking whether it fits you. Pause now and then to check your own compass. The trine gives you grace, and you get to choose the direction.',
     ],
   },
   growth: [
     'The main lesson of Uranus trine Neptune is to use the flow on purpose. Pick one dream and give it a schedule. If you have always wanted to build a small studio in the shed, set a date for the first shelf. The current will carry you once you start rowing.',
-    'Lean into a little friction. Have the honest talk you keep putting off, or take the class that scares you a little. The trine makes you resilient, so these steps cost less than you fear. Each one turns ease into strength.',
+    'Lean into a little friction. Have the honest talk you keep putting off, or take the class that scares you a little. The trine makes you resilient, so these steps cost less than you fear. Each one turns ease into strength. Over a year, those small brave steps add up to a life that feels chosen.',
     'Share your calm with people who struggle with change. Many around you find new times frightening. You can be the bridge, the person who says, "Let me show you," and makes the future feel kind. That gift may be the truest use of this generational trine.',
   ],
   bySign: [

@@ -7,14 +7,14 @@ export const SYNASTRY_MERCURY_TRINE_SATURN: AspectCopy = {
   b: 'saturn',
   essence: 'Your thoughts and their patience share a groove, so talk feels easy and each person\'s word holds up over years.',
   intro:
-    'Mercury trine Saturn in synastry places one person\'s Mercury about 120 degrees from the other person\'s Saturn, within 6 degrees on our charts. Mercury rules thinking and conversation. Saturn rules time and the long view. A trine is the angle of flow, and here it gives the pair an easy, steady way of talking. The Saturn person finds the Mercury person sensible. The Mercury person finds the Saturn person calm and fair. Plans made together tend to stick. The only catch is that ease can turn into habit, and habit can turn into silence.',
+    'Mercury trine Saturn in synastry places one person\'s Mercury about 120 degrees from the other person\'s Saturn, and our charts allow 6 degrees either way. Mercury rules thinking and conversation. Saturn rules time and the long view. A trine is the angle of flow, and here it gives the pair an easy, steady way of talking. The Saturn person finds the Mercury person sensible. The Mercury person finds the Saturn person calm and fair. Plans made together tend to stick. The only catch is that ease can turn into habit, and habit can turn into silence.',
   keywords: {
     best: ['easy serious talk', 'steady advice', 'shared routines', 'trust in words', 'patient learning', 'plans that last', 'calm decisions', 'loyal friendship'],
     strained: ['talk on autopilot', 'too comfortable to grow', 'avoiding hard topics', 'dull routine', 'wisdom taken for granted', 'set in old ways', 'flat evenings', 'unspoken boredom'],
   },
   description: [
     'Mercury is the part of a person that reads, chats and figures things out. It decides how fast they learn and how they share news. In synastry, it shows how one person\'s mind lands on another person. Some pairs need to work hard to understand each other. With a trine to Mercury, much of that work is already done.',
-    'Saturn is the part that builds. It holds a person\'s sense of duty and their respect for time, along with the fears that make them careful. Saturn rewards patience and punishes shortcuts. A trine is a 120 degree angle, a third of the circle, and it usually links signs of the same element. That shared element gives the two planets a common language.',
+    'Saturn is the part that builds. It holds a person\'s sense of duty and their respect for time, along with the fears that make them careful. Saturn rewards patience and punishes shortcuts. A trine is a 120 degree angle, a third of the circle, and most trines join signs of a single element. That shared element gives the two planets a common language.',
     'With your Mercury trine their Saturn, your ideas meet their sense of order with very little friction. Picture two people folding a big bedsheet. They walk toward each other, match the corners and step back, again and again, without a word. That is how talk feels here. It works so well that both people may forget it is a gift.',
   ],
   quote: 'Like two people folding a big sheet, you meet in the middle without counting the steps.',
@@ -32,7 +32,7 @@ export const SYNASTRY_MERCURY_TRINE_SATURN: AspectCopy = {
     attraction: [
       'Attraction with this trine grows like trust: slowly, then all at once. These two may know each other for months as coworkers or neighbors before anything sparks. Then one evening, a long talk on the porch runs past midnight, and both realize how much they look forward to these chats. Desire grows from that comfort.',
       'Romance here feels mature, even for young couples. The Saturn person shows love by remembering details, such as the name of a childhood dog or the date of a hard anniversary. The Mercury person shows love by keeping the Saturn person laughing and curious. Small kindnesses and steady attention matter more to this pair than big gestures.',
-      'Couples of any gender with this contact tend to feel safe being themselves. The Mercury person can share odd thoughts without fear. The Saturn person can admit doubts without losing face. That safety lets closeness deepen. Many pairs with this trine say their partner is the one person they can tell anything to, and they mean it.',
+      'Whatever their genders, partners with this contact tend to feel safe being themselves. The Mercury person can share odd thoughts without fear. The Saturn person can admit doubts without losing face. That safety lets closeness deepen. Many pairs with this trine say their partner is the one person they can tell anything to, and they mean it.',
     ],
     friendship: [
       'As friends, these two have a rare easy rhythm. They can talk for hours on a long drive, reading signs aloud and debating the best route, or they can ride in comfortable silence. Long phone calls feel short. The Saturn friend gives grounded advice. The Mercury friend makes the advice fun to hear.',
@@ -75,24 +75,24 @@ export const SYNASTRY_MERCURY_TRINE_SATURN: AspectCopy = {
     ],
     conflict: [
       'Conflict under strain is often missing, which is its own problem. These two can go years without a real argument. That sounds nice, yet it may mean real issues are buried. A resentment about chores or a long wish for a move sits under the calm, and one day it spills out all at once.',
-      'Make room for small honest disagreements. Pick a weekly check in, even fifteen minutes, where each person names one thing that bugged them. Keep it light and specific. This keeps the trine\'s natural ease from turning into avoidance, and it means no big surprise is waiting down the road.',
+      'Make room for small honest disagreements. Pick a weekly check in, even fifteen minutes, where each person names one thing that bugged them. Keep it light and specific. This keeps the trine\'s natural ease from turning into avoidance, and it means no big surprise is waiting down the road for either of you.',
     ],
     longRun: [
-      'Years in, the risk is a slow fade of curiosity. Each person thinks they know what the other will say, and often they are right. Questions stop. The Mercury person may pour their curiosity into a podcast habit or a new circle of friends, while the Saturn person settles deeper into routine and calls it contentment.',
+      'Ten years on, curiosity can fade. Each person thinks they know what the other will say, and often they are right. Questions stop. The Mercury person may pour their curiosity into a podcast habit or a new circle of friends, while the Saturn person settles deeper into routine and calls it contentment.',
       'Renewal starts with treating each other as a mystery again. Take a class together in something neither of you knows. Read each other\'s favorite childhood book and talk about it. This trine rewards fresh input, and a little effort brings back the long talks that made the bond feel special at the start.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like talking into a pillow. The Saturn person nods along, and somehow nothing new happens. You may miss being challenged. You may start to feel your bright ideas are being filed away instead of used. Boredom creeps in, and you feel guilty about it, since nothing is actually wrong.',
+      'When this trine sags, the Mercury person may feel they are talking into a pillow. The Saturn person nods along, and somehow nothing new happens. You may miss being challenged. You may start to feel your bright ideas are being filed away instead of used. Boredom creeps in, and you feel guilty about it, since nothing is actually wrong.',
       'Ask for more. Tell the Saturn person you want them to push back sometimes, or to dream with you. Bring a wild idea and ask for help making it real, like a trip abroad or a new skill. Most Saturn people enjoy a project. Giving them one wakes up the bond for both of you.',
     ],
     forB: [
-      'For the Saturn person, strain can feel like being taken for granted. You keep things steady, and the Mercury person seems to forget it takes effort. Or you may feel the Mercury person drifting toward people with more novelty to offer. That can stir an old fear of being too dull to hold anyone\'s interest.',
-      'Share more of yourself. Tell the Mercury person something you have never told anyone. Suggest an adventure before they do. Your steadiness is a gift, and it shines brighter next to a little surprise. When you show a new side, the Mercury person leans in, curious all over again.',
+      'For the Saturn person, the hard version of this trine is feeling taken for granted. You keep things steady, and the Mercury person seems to forget it takes effort. Or you may feel the Mercury person drifting toward people with more novelty to offer. That can stir an old worry that steady people are easy to overlook.',
+      'Share more of yourself. Tell the Mercury person something you have never told anyone. Suggest an adventure before they do. Your steadiness is a gift, and it shines brighter next to a little surprise. When you show a new side, the Mercury person leans in, curious all over again, and asks for more.',
     ],
   },
   growth: [
     'The growth path for Mercury trine Saturn is keeping an easy bond awake. Ease is a gift, and gifts can sit unused in a drawer. Choose to use it. Talk about big questions as well as daily tasks. Plan something together that stretches both of you, like writing a family history or learning a hard instrument.',
-    'Let each person teach the other. The Saturn person can teach patience and long term planning. The Mercury person can teach curiosity and the joy of a good question. Trading roles on purpose keeps the trine from settling into one person always guiding. Both grow, and talk stays fresh.',
+    'Let each person teach the other. The Saturn person can teach patience and long term planning. The Mercury person can teach curiosity and the joy of a good question. Trading roles on purpose keeps the trine from settling into one person always guiding. Both grow, and the talk between them stays fresh for years.',
     'Say thank you for the ease. Many couples with this trine forget how rare it is to talk without fighting. Naming it out loud, on an anniversary or after a good day, reminds both people that the calm between them is something they built together, day by day, and can keep building.',
   ],
   bySign: [
@@ -109,7 +109,7 @@ export const SYNASTRY_MERCURY_TRINE_SATURN: AspectCopy = {
       a: 'It is one of the most supportive mental contacts. It brings easy, serious talk and trust in each other\'s word. It is calm more than exciting, so passion has to come from elsewhere in the charts. As a base for a long relationship or friendship, it is excellent.',
     },
     {
-      q: 'Does it matter who has Mercury and who has Saturn?',
+      q: 'Is the Saturn person always the steady one?',
       a: 'A little. The Saturn person usually plays the steady role, and the Mercury person usually brings the ideas and questions. With a trine, the roles feel gentle and fair. If you share the contact both ways, with each Mercury trine the other\'s Saturn, the give and take feels even more balanced.',
     },
     {
@@ -122,10 +122,10 @@ export const SYNASTRY_MERCURY_TRINE_SATURN: AspectCopy = {
     },
     {
       q: 'Do we need birth times?',
-      a: 'Rarely. Saturn shifts only a small fraction of a degree in a day, and even fast Mercury moves about two degrees at most. Your birth dates place this trine well. A birth time helps when the angle sits near the 6 degree edge of the orb.',
+      a: 'Rarely. Saturn shifts only a small fraction of a degree in a day, and even fast Mercury moves about two degrees at most. Your birth dates place this trine well. You would want a birth time only when the angle sits near the 6 degree edge of the orb.',
     },
     {
-      q: 'Is this a good contact for working together?',
+      q: 'Can we work well together with this trine?',
       a: 'Yes. The pair communicate clearly and respect each other\'s strengths. One brings ideas and quick thinking, the other brings structure and follow through. Business partners and coworkers with this trine often build steady, lasting projects. They may need an outside voice now and then to shake up old habits.',
     },
   ],

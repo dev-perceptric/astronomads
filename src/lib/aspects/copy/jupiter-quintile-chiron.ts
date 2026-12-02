@@ -22,7 +22,7 @@ export const JUPITER_QUINTILE_CHIRON: AspectCopy = {
     overview: [
       'At its best, this quintile gives you a creative, personal way of helping. Your advice comes with stories. Your lessons come with pictures. Even your jokes carry a little medicine. People remember what you said years later, because you said it in a way only you could.',
       'Since the quintile holds for only a short time, it marks a smaller group than most slow aspects. Those born under it often share a taste for making healing creative. They may favor art therapy, storytelling circles, music groups and other hands on ways to work through pain. As they grow up, they tend to leave behind books, songs and programs that help the next generation.',
-      'In your own chart, the houses and any link to a personal planet show where the talent wants to live. Mercury makes it verbal. Venus makes it artistic. A tie to Mars makes it physical, like coaching or dance. Without those links, the quintile still works, often as a hobby that slowly becomes something more.',
+      'Where the talent wants to live depends on your houses and on any link to a personal planet. Mercury makes it verbal. Venus makes it artistic. A tie to Mars makes it physical, like coaching or dance. Without those links, the quintile still works, often as a hobby that slowly becomes something more.',
     ],
     lines: {
       love: 'Love expressed through thoughtful, handmade gestures that help old hurts heal.',
@@ -54,7 +54,7 @@ export const JUPITER_QUINTILE_CHIRON: AspectCopy = {
   strained: {
     overview: [
       'Under strain, the biggest risk with Jupiter quintile Chiron is the gift left in a drawer. Quintiles are subtle, and this one needs practice. Without it, you may sense you could help people in a special way and never find out how. The talent feels like a rumor about yourself.',
-      'There can also be a habit of turning pain into a clever line and stopping there. You shape hurt into a witty remark or a pretty metaphor, people laugh, and the real feeling stays hidden. Craft can be a shield. The best healing art lets some rawness show through.',
+      'Another trap is turning pain into a clever line and stopping there. You shape hurt into a witty remark or a pretty metaphor, people laugh, and the real feeling stays hidden. Craft can be a shield. The best healing art lets some rawness show through.',
       'The way back is steady practice with an honest heart. Make something about the hurt every week, even if it is small and rough. Show it to one trusted person. Over time, the craft and the feeling grow together, and the work starts to heal you as well as others.',
     ],
     lines: {
@@ -63,7 +63,7 @@ export const JUPITER_QUINTILE_CHIRON: AspectCopy = {
       money: 'Waiting for the big creative break while bills pile up.',
     },
     love: [
-      'In love, strain can look like performing your healing. You tell your story beautifully, and a partner falls for the story. Later, the messy parts come out, and both of you feel surprised. Let a partner see the drafts, the unfinished feelings, along with the polished version.',
+      'Romance under strain can turn into performing your healing. You tell your story beautifully, and a partner falls for the story. Later, the messy parts come out, and both of you feel surprised. Let a partner see the drafts, the unfinished feelings, along with the polished version.',
       'You may also use humor to dodge hard talks. A partner raises a real concern and gets a joke. It works once or twice. Then it starts to feel like a wall. Laughter is one of your gifts. Save some room for plain, serious words too, said while looking them in the eye.',
       'Some people with this quintile expect a partner to treasure their creative way of caring, and feel hurt when a simple thank you is all they get. Remember that people receive love in different ways. Sometimes the best gift is the one they asked for, plain and on time.',
     ],
@@ -80,7 +80,7 @@ export const JUPITER_QUINTILE_CHIRON: AspectCopy = {
       'Perfectionism can also creep in. You want the poem or the lesson to be just right before anyone sees it. So no one sees it. Rough work shared helps more people than perfect work hidden. Let the first version be ugly, and let someone read it anyway.',
     ],
     actions: [
-      'In action, strain can look like waiting for inspiration. You make things only when the mood strikes, and the mood is rare. Quintiles grow through routine. Twenty minutes of practice each morning will do more than a burst of work once a season. Treat it like brushing your teeth: small, daily and simply done.',
+      'In practice, the strain shows up as waiting for inspiration. You make things only when the mood strikes, and the mood is rare. Quintiles grow through routine. Twenty minutes of practice each morning will do more than a burst of work once a season. Treat it like brushing your teeth: small, daily and simply done.',
       'It can also look like hiding behind the work. You make art about healing and teach classes on healing while your own hurt sits untouched. The craft becomes a way to stay busy. Now and then, set the tools down and simply feel what you have been shaping.',
     ],
   },
@@ -101,7 +101,7 @@ export const JUPITER_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Jupiter quintile Chiron?',
-      a: 'Chiron sits outside the count our engine makes, so this page shows no exact share. Similar slow pairs with a 2 degree quintile land around 2 or 3 births in 100. The angle forms twice in each long cycle and holds for a few weeks to a couple of months each time.',
+      a: 'There is no exact share on this page, since Chiron sits outside our engine. As a rough guide, slow pairs like this one make a quintile within 2 degrees in 2 or 3 births per 100. The angle comes around twice per long cycle and holds for a few weeks to a couple of months each time.',
     },
     {
       q: 'Do I need to be an artist to use this aspect?',

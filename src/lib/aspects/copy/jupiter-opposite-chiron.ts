@@ -43,7 +43,7 @@ export const JUPITER_OPPOSITE_CHIRON: AspectCopy = {
       'Shared money can work well for you once trust is built. A business with a partner or a joint account with a spouse can bring real growth. The key is honest talks about money hurts from the past, so neither of you carries the other\'s fears without knowing it.',
     ],
     feelings: [
-      'Inside, this aspect can feel like a balance scale that keeps settling. Some days hope weighs more. Some days the old hurt does. Over the years, the swings get smaller, and you learn to hold both at once. That steadiness is earned, and you can feel the difference between your twenties and your forties.',
+      'Inside, you may feel like a balance scale that keeps settling. Some days hope weighs more. Some days the old hurt does. Over the years, the swings get smaller, and you learn to hold both at once. That steadiness is earned, and you can feel the difference between your twenties and your forties.',
       'There is often a deep sense of fairness about healing. You believe everyone deserves help, and that everyone has something to give. That belief keeps you humble when you help others, and open when you need help yourself. You know it could be you in the other chair next week.',
     ],
     actions: [
@@ -80,7 +80,7 @@ export const JUPITER_OPPOSITE_CHIRON: AspectCopy = {
       'There can also be a feeling of being let down by life\'s teachers. Parents, schools, faith leaders or doctors may have failed you somehow, and that disappointment lingers. It can make you cynical or overly trusting, sometimes both. Telling the story of who let you down, and what you needed back then, is the start of healing.',
     ],
     actions: [
-      'In action, strain can look like chasing answers out there. You sign up for workshop after workshop and follow one expert and then another, and each time the answer feels almost within reach. The search can become a way to avoid the hurt. Try sitting with what you already know for a month.',
+      'Out in the world, the strain sends you chasing answers. You sign up for workshop after workshop and follow one expert and then another, and each time the answer feels almost within reach. The search can become a way to avoid the hurt. Try sitting with what you already know for a month.',
       'It can also look like stepping in where nobody asked. You see someone hurting and rush to help, sometimes before they are ready. They pull back, and you feel rejected. Ask first, then offer. Respecting their pace is part of the healing for both of you.',
     ],
   },
@@ -123,7 +123,7 @@ export const JUPITER_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Jupiter opposite Chiron?',
-      a: 'Chiron is left out of the engine we use to count births, so we show no exact share. Similar slow pairs with a 7 degree opposition land near 3 or 4 births in 100. It comes in waves, since the opposition happens only once per long cycle.',
+      a: 'Our birth counts cover the planets and the North Node only, so Chiron gets no exact share here. Other slow pairs suggest an opposition within 7 degrees in about 3 or 4 births out of 100. It comes in waves, since the opposition happens only once per long cycle.',
     },
     {
       q: 'Why does this aspect show up through other people?',

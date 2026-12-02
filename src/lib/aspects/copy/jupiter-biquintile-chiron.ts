@@ -22,7 +22,7 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
     overview: [
       'At its best, this bi-quintile gives you a wise, unusual way of looking at hurt. Where others see only damage, you see a turning point. You can hold someone\'s worst news and gently show them a door they had missed. You do it lightly, often with a bit of humor, so it feels like a gift.',
       'Because the angle is tight, only a small group shares it. People born under it tend to become, as a group, the elders who make sense of what their generation went through. Many find their voice after fifty, writing memoirs or simply being the one at reunions who helps old friends see their lives with kinder eyes.',
-      'In your own chart, the houses show where this perspective is most needed. A link to your Sun or Moon brings it forward, so people notice it sooner. A link to Saturn may delay it and deepen it. Without strong links, it may work like a secret talent, showing up in the moments when a friend is at their lowest.',
+      'Your houses show where this perspective is most needed. A link to your Sun or Moon brings it forward, so people notice it sooner. A link to Saturn may delay it and deepen it. Without strong links, it may work like a secret talent, showing up in the moments when a friend is at their lowest.',
     ],
     lines: {
       love: 'A partner who grows wiser and gentler with each passing decade.',
@@ -43,7 +43,7 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
       'You also give money advice from hard won perspective. A younger relative in debt gets no lecture from you, just the story of your own bad loan and how you climbed out. That honesty helps. Your mistakes become a map for others, and a good map is worth a great deal.',
     ],
     feelings: [
-      'Inside, this aspect can feel like a slow dawn. For years, the old hurt may seem senseless. Then, little by little, you start to see its shape and its lessons. It is like looking at a painting up close and then stepping back across the room. The picture finally makes sense.',
+      'From the inside, the gift can feel like a slow dawn. For years, the old hurt may seem senseless. Then, little by little, you start to see its shape and its lessons. It is like looking at a painting up close and then stepping back across the room. The picture finally makes sense.',
       'There is often a gentle humor here about fate. You can laugh at the strange turns your life has taken, without bitterness. That lightness comes from seeing the long arc. It also helps others relax, since they feel that if you can laugh about your scars, they might laugh about theirs one day.',
     ],
     actions: [
@@ -54,7 +54,7 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
   strained: {
     overview: [
       'Under strain, the main risk with Jupiter bi-quintile Chiron is impatience with a slow gift. In youth, you may sense you have something wise to offer and feel frustrated that nobody listens. You may doubt yourself, or push your views too early. The gift needs life experience to ripen, and rushing it rarely works.',
-      'There can also be a habit of detachment. Seeing the big picture is useful, and it can turn into distance. A friend in pain may want comfort, and you give them a lesson about growth. They feel unheard. The bi-quintile works best when perspective comes after empathy.',
+      'Detachment is the other risk. Seeing the big picture is useful, and it can turn into distance. A friend in pain may want comfort, and you give them a lesson about growth. They feel unheard. The bi-quintile works best when perspective comes after empathy.',
       'The way back is to trust the timing and stay close to feeling. Let your wisdom grow with your years. In the meantime, practice listening more than advising. Each time you sit with someone fully, your perspective gets deeper and kinder. Ten years of good listening will teach you more than any book on wisdom.',
     ],
     lines: {
@@ -63,7 +63,7 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
       money: 'Slow starts and impatience for the later payoff.',
     },
     love: [
-      'In love, strain can look like being wise about everyone\'s pain but your own. You can explain a partner\'s wounds with great insight, then go blank about yours. Partners may feel studied more than held. Try sharing a feeling before an observation, even a small one like "I felt sad today."',
+      'In love, the strained side may leave you wise about everyone\'s pain but your own. You can explain a partner\'s wounds with great insight, then go blank about yours. Partners may feel studied more than held. Try sharing a feeling before an observation, even a small one like "I felt sad today."',
       'Young love may also feel confusing. You may pick partners who echo your old hurts, and only see the pattern years later. That is part of how this aspect learns. Be gentle with your younger self. The insight you have now came from those hard lessons.',
       'Some people with this bi-quintile give cryptic advice. They hint at a lesson and expect a partner to catch it. Plain words help more. Say what you see, kindly and clearly, and then ask what your partner thinks. A real conversation teaches you both, and it keeps your insight honest and grounded.',
     ],
@@ -80,7 +80,7 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
       'There may also be a sense of being out of step with people your age. You think in decades while friends think in weekends. That can feel lonely. Look for older friends, or younger ones who want a mentor. In the right company, your view fits better than you expect.',
     ],
     actions: [
-      'In action, strain can look like holding back. You wait until you feel wise enough to help, and so you help no one. Start small now. Share one story, or listen to one friend for a whole evening. The gift grows by use, even in its early form.',
+      'The strained bi-quintile often holds back. You wait until you feel wise enough to help, and so you help no one. Start small now. Share one story, or listen to one friend for a whole evening. The gift grows by use, even in its early form.',
       'It can also look like teaching when no one asked. Once you find your voice, you may want to share every insight. Read the room. Wisdom lands best when someone is ready for it, often after they have tried their own way first and come back with questions.',
     ],
   },

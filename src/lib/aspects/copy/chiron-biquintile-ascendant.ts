@@ -40,7 +40,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, this aspect can mean steady growth that peaks later. Skills built from lived experience may take years to turn into income. A woman who survived a hard birth might train as a doula in her forties and build a full practice by fifty. Patience pays off here, often more than it does for people with faster aspects.',
-      'You may also grow wiser with money as you age. Early mistakes teach lessons you never forget. Later, you might become the person friends ask about budgeting after a divorce or saving after a layoff. Your advice comes from experience, and people trust it for exactly that reason.',
+      'You may also grow wiser with money as you age. Early mistakes teach lessons you never forget. Later, you might become the person friends ask about budgeting after a divorce or saving after a layoff. Your advice comes from experience, and people trust it for exactly that reason. You speak as someone who has been there.',
     ],
     feelings: [
       'Inside, the best of this aspect feels like a slow arrival. Old hurts that once felt sharp have softened into something closer to understanding. You may notice one day that a memory which once made you cry now makes you nod. That shift happens gradually, and it brings a deep, lasting peace.',
@@ -73,7 +73,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, the strain can mean undervaluing hard won wisdom. You give advice for free to anyone who asks and never think of charging. Or you start a helping business and quit after a slow first year. Bi-quintiles reward patience. A practice that feels tiny in year one may be thriving by year five.',
-      'Some people with this aspect also carry old money fears from childhood, which can make paying for training feel risky. A small step helps: one affordable course, or one weekend workshop. Each step adds skill and confidence, and in time the gift starts paying its own way.',
+      'Some people with this aspect also carry old money fears from childhood, which can make paying for training feel risky. A small step helps: one affordable course, or one weekend workshop. Each step adds skill and confidence, and in time the gift starts paying its own way. Slow money is still real money.',
     ],
     feelings: [
       'Inside, strain can feel like a buried ache that never fully surfaces. You sense that something old needs attention, yet it stays just out of reach. You may feel restless in your thirties without knowing why. That restlessness is often the gift knocking. Therapy or a regular journal can help bring it into the light.',
@@ -87,7 +87,7 @@ export const CHIRON_BIQUINTILE_ASCENDANT: AspectCopy = {
   growth: [
     'The main lesson for Chiron bi-quintile Ascendant is patience with your own timeline. Your gift grows slowly, and that is part of its strength. Stop measuring yourself against people who bloomed early. Look back five years and notice how much wiser and steadier you have become. That progress is real.',
     'Pay attention to what people bring you. Notice the kinds of pain friends and strangers share with you most often. That pattern points to your niche. Write it down. Over time, you may see a clear thread, like helping people through grief or through a fresh start in a new country.',
-    'Give the gift some structure as it ripens. A class in counseling or a mentoring program can turn instinct into skill. Many people with this aspect find their training years in midlife are some of their happiest. Learning feels different when you already know exactly why it matters.',
+    'Give the gift some structure as it ripens. A class in counseling or a mentoring program can turn instinct into skill. Many people with this aspect find their training years in midlife are some of their happiest. Learning feels different when you already know exactly why it matters. Every lesson has a face attached to it.',
     'Keep an eye on the Chiron return around age 50, when Chiron comes back to the spot it held at your birth. For many people with this aspect, it marks the moment the gift fully arrives. Whatever your age now, keep tending the soil. The bloom tends to come, and it is worth the wait.',
   ],
   faq: [
