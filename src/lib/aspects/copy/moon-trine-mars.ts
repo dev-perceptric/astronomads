@@ -14,13 +14,13 @@ export const MOON_TRINE_MARS: AspectCopy = {
   },
   description: [
     'The Moon governs your feelings, needs and gut reactions. It is the part of you that flinches at a loud bang and relaxes at a familiar voice. It also shapes how you nurture others and yourself. Mars governs drive and courage. It is the part that pushes a stalled car off the road and goes after what you want. Mars also holds your anger, the heat that rises when something feels wrong.',
-    'A trine is an angle of 120 degrees, a third of the circle. On our charts it counts within 6 degrees. Trines usually join signs of the same element, so both planets speak a similar language, fire with fire or water with water. A trine brings flow. The energy moves with little resistance, like water through a clear pipe, and that ease can hide how much of a gift it is.',
+    'Astrologers call the 120 degree angle a trine, since it cuts the circle into thirds. Our charts count it within 6 degrees of exact. The two planets usually sit in signs of one element, so they share a temperament, the way two cousins can share a laugh. A trine brings flow. The energy moves with little resistance, like water through a clear pipe, and that ease can hide how much of a gift it is.',
     'With the Moon trine Mars, your heart and your muscles cooperate. You feel something and you know what to do about it, often before you could explain why. Picture a lifeguard who spots a struggling swimmer from far down the beach and is already in the water. Noticing and moving happen as one smooth act. You keep your soft side and your strong side close at hand, and you switch between them with ease.',
   ],
   quote: 'With the Moon trine Mars, the heart sets the rhythm and the body keeps the beat.',
   best: {
     overview: [
-      'At its best, Moon trine Mars gives you a calm, ready confidence. Emergencies rarely freeze you. When a toddler wanders toward a busy street, you are already moving. When a friend calls in tears, you know whether to talk or to drive over. Your instincts point the way and your energy follows without a fight. People feel safe around you, often without knowing why.',
+      'In good form, Moon trine Mars gives you a calm, ready confidence. Emergencies rarely freeze you. When a toddler wanders toward a busy street, you are already moving. When a friend calls in tears, you know whether to talk or to drive over. Your instincts point the way and your energy follows without a fight. People feel safe around you, often without knowing why.',
       'Your temper tends to be healthy. You get angry when something is truly wrong, you say so clearly, and then you let it go. Anger rarely lingers or turns sour. This makes you easy to live with and fair in a dispute. A friend might bring their roommate drama to you because you can be honest and kind in the same breath.',
       'There is also a natural balance between caring and doing. You can soothe a crying child with one arm and stir the pasta sauce with the other. Softness and strength come as a pair for you. That mix makes you a steady presence in families and on teams, the one who holds things together when life gets bumpy.',
     ],
@@ -53,7 +53,7 @@ export const MOON_TRINE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon trine Mars comes from ease. When instinct and action flow this well, you may rarely stop to think. Most of the time, your gut is right. Sometimes it is wrong, and because you act so fast, you skip the step where you check. A hasty choice that felt obvious can turn out to need more care.',
+      'Ease is the trouble spot for Moon trine Mars. When instinct and action flow this well, you may rarely stop to think. Most of the time, your gut is right. Sometimes it is wrong, and because you act so fast, you skip the step where you check. A hasty choice that felt obvious can turn out to need more care.',
       'Trines also lack pressure. Without inner friction, you may coast. The gift for courage and care sits ready, yet you may only use it when life forces you to. Years can pass with the talent half used, like a strong swimmer who only ever wades in the shallow end.',
       'You may also struggle to understand people whose feelings and actions fight each other. You may wonder why they freeze, or why they take a week to say what bothers them. Your ease can make you impatient. Seeing your smooth path as a rare gift opens a deeper kind of kindness toward people who find it harder.',
     ],
@@ -85,7 +85,7 @@ export const MOON_TRINE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon trine Mars is to use the gift on purpose. Your instincts and your courage work well together, so put them to work. Volunteer as a youth coach, train in first aid or take on a role at work that needs a steady hand. Talents grow when they are stretched.',
+    'Moon trine Mars asks you to put an easy gift to deliberate use. Your instincts and your courage already cooperate, so give them real work. Volunteer as a youth coach, train in first aid or take on a role at work that needs a steady hand. Talents grow when they are stretched.',
     'Make room for slower feelings. Sit with sadness for an evening without fixing anything. Listen to a friend without offering a plan. Let a disappointment sink in before you jump to the next goal. It may feel strange at first, like sitting still in a moving car. These moments teach you parts of yourself that action alone never reaches, and they make your quick instincts wiser.',
     'Share what comes easily to you. Many people struggle to turn feelings into helpful action. You can teach by example, showing a nervous friend how to make the hard phone call or a teen how to stand up for themselves kindly. Helping others find this flow deepens your own.',
   ],
@@ -96,7 +96,7 @@ export const MOON_TRINE_MARS: AspectCopy = {
     'In water signs, the trine runs deep and protective. Feelings are strong, and action serves the people you love. You might sense your child had a hard day before they say a word, and have their favorite meal waiting. The Moon is at home in Cancer and Mars is at home in Scorpio, so either placement adds power. The risk is moodiness, since deep feelings need regular airing out.',
   ],
   outOfSign:
-    'Sometimes the Moon and Mars form a trine by degree from signs of two different elements. Picture the Moon at 29 degrees of Pisces and Mars at 2 degrees of Leo. They sit 123 degrees apart, inside the orb, yet one sign is water and the other fire. This out of sign trine is real and still flows, with a little more bump in the ride. It mixes Pisces softness that soaks up moods with a bold Leo urge to step forward. Someone with this might feel a friend\'s sadness from across the room, then throw them a joyful party.',
+    'The trine can also slip across a sign line and join two different elements. Picture the Moon at 29 degrees of Pisces and Mars at 2 degrees of Leo. They sit 123 degrees apart, inside the orb, yet one sign is water and the other fire. This out of sign trine is real and still flows, with a little more bump in the ride. It mixes Pisces softness that soaks up moods with a bold Leo urge to step forward. Someone with this might feel a friend\'s sadness from across the room, then throw them a joyful party.',
   faq: [
     {
       q: 'What does Moon trine Mars mean in a birth chart?',

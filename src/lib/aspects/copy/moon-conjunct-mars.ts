@@ -14,7 +14,7 @@ export const MOON_CONJUNCT_MARS: AspectCopy = {
   },
   description: [
     'The Moon is your inner weather. It holds your moods, your habits and the things that make you feel safe, like a favorite blanket or the smell of a certain soup. It also shows how you were cared for as a child and how you care for others now. Mars is your engine and your armor. It carries anger, courage, desire and the urge to win. Where the Moon asks "how do I feel?", Mars asks "what do I do about it?"',
-    'A conjunction means two planets sit at nearly the same degree of the zodiac. On our charts it counts within 8 degrees, and the closer the two, the stronger the blend. This is fusion. The planets stop working as separate voices and start acting as one. The Moon moves fast, about 13 degrees a day, so it meets Mars once a month and stays in range for roughly a day and a third.',
+    'When two planets share nearly the same degree, astrologers call it a conjunction. Our charts count it within 8 degrees, and a tighter gap means a stronger blend. This is fusion. The planets stop working as separate voices and start acting as one. The Moon moves fast, about 13 degrees a day, so it meets Mars once a month and stays in range for roughly a day and a third.',
     'When the Moon joins Mars, your feelings come with their own muscles. Sadness wants to scrub the bathroom floor. Joy wants to jump in the lake. There is a raw honesty to this blend, since your face and your hands show what you feel almost at once. Old astrology saw these two as an uneasy pair: Mars is weak in Cancer, the Moon\'s own sign, and the Moon is weak in Scorpio, a sign Mars rules. Joined in one spot, they learn to share a single body.',
   ],
   quote: 'With the Moon conjunct Mars, every feeling arrives already wearing its running shoes.',
@@ -119,7 +119,7 @@ export const MOON_CONJUNCT_MARS: AspectCopy = {
     'In the 12th house, the conjunction works behind the scenes. Feelings and anger may stay hidden, even from yourself. A person with this placement might seem calm for weeks, then surprise everyone with a sudden outburst. Private outlets help, like journaling or running alone before sunrise. The gift is a strong urge to help people who are hurting, often in hospitals or shelters.',
   ],
   outOfSign:
-    'Sometimes the Moon and Mars make a conjunction by degree from two different signs. Picture the Moon at 28 degrees of Gemini and Mars at 3 degrees of Cancer. They sit 5 degrees apart, inside the orb, yet on either side of a sign line. This out of sign conjunction is real and still fuses feeling with action, though the blend feels a little less seamless. Read it through both signs. Here, worry might come out first in fast Gemini words, then turn into a Cancer urge to guard the home, like calling every relative and then checking every lock.',
+    'A conjunction can also straddle a sign line. Picture the Moon at 28 degrees of Gemini and Mars at 3 degrees of Cancer. They sit 5 degrees apart, inside the orb, yet on either side of a sign line. This out of sign conjunction is real and still fuses feeling with action, though the blend feels a little less seamless. Read it through both signs. Here, worry might come out first in fast Gemini words, then turn into a Cancer urge to guard the home, like calling every relative and then checking every lock.',
   faq: [
     {
       q: 'What does Moon conjunct Mars mean in a birth chart?',

@@ -20,7 +20,7 @@ export const MOON_SQUARE_MARS: AspectCopy = {
   quote: 'With the Moon square Mars, every inner clash is one more rep at the gym, and you walk out stronger.',
   best: {
     overview: [
-      'At its best, Moon square Mars turns inner friction into fuel. Each clash between what you need and what you want teaches you something about yourself. Over the years, you build real emotional strength. People with this aspect often become the ones who can handle a crisis at work or sit with a grieving friend, because they have practiced facing tough feelings for most of their lives.',
+      'When you work with it, Moon square Mars turns inner friction into fuel. Each clash between what you need and what you want teaches you something about yourself. Over the years, you build real emotional strength. People with this aspect often become the ones who can handle a crisis at work or sit with a grieving friend, because they have practiced facing tough feelings for most of their lives.',
       'You also have an engine that rarely quits. Hurt makes you work harder. Doubt makes you train longer. A person with this square might get cut from the high school team and come back the next year as captain. The friction inside becomes a reason to prove something, first to others and later, more wisely, to yourself.',
       'You fight for people who need it. Unfairness hits you in the gut, and you act. You may be the friend who calls out a rude comment at a party, or the coworker who goes to bat for a new hire who got blamed for a mistake. Your tenderness has a tough shell, and the people you protect can feel both layers.',
     ],
@@ -53,7 +53,7 @@ export const MOON_SQUARE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Moon square Mars can feel like a screen door banging in the wind. Feelings flare without warning. A small comment can spark a big reaction, and you may say something sharp before you know you are upset. Afterward, regret sets in, and you wonder why you blew up over something so minor.',
+      'When the friction wins, Moon square Mars can feel like a screen door banging in the wind. Feelings flare without warning. A small comment can spark a big reaction, and you may say something sharp before you know you are upset. Afterward, regret sets in, and you wonder why you blew up over something so minor.',
       'There is often a struggle between needing comfort and refusing to ask for it. Part of you wants a hug. Another part sees that need as weakness and pushes people away. You may pick a fight with the very person you wish would hold you. That push and pull can leave you feeling alone in a room full of people who love you.',
       'Stress also tends to land in the body, as a stiff neck or a night of tossing and turning. These are signs that your feelings need a safer outlet, and they ease when you give them one. The square is hard. It is also one of the best teachers in any chart.',
     ],
@@ -85,7 +85,7 @@ export const MOON_SQUARE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon square Mars is to make friends with your own feelings. They are messengers. When anger rises, look for the hurt under it. When you feel the urge to push someone away, ask for what you actually need. These small shifts turn friction into understanding.',
+    'Growth with Moon square Mars starts when you make friends with your own feelings. They are messengers. When anger rises, look for the hurt under it. When you feel the urge to push someone away, ask for what you actually need. These small shifts turn friction into understanding.',
     'Give your energy a daily outlet. Exercise is one of the best tools for this aspect. A morning run or an evening at the gym lets the pressure out before it builds. Many people with this square find their mood steadies within a few weeks of regular movement.',
     'Practice repair. After a fight, go back and say, "I am sorry I snapped. I was scared." Repair builds trust faster than never fighting at all. Over the years, each repair makes you better at love and better at handling your own heat.',
     'Look at what the friction has built. Many people with this aspect look back in their forties and see that the hardest years shaped the best parts of who they became. The grit, the courage and the soft heart under the armor all came from the same place.',
@@ -96,7 +96,7 @@ export const MOON_SQUARE_MARS: AspectCopy = {
     'In mutable signs (Gemini, Virgo, Sagittarius and Pisces), the square is restless and changeable. Feelings shift fast, and actions scatter. A Moon in Virgo square Mars in Gemini might fret over details while the urge to talk and react runs ahead. Arguments can be quick and wordy, then forgotten by supper. The gift is flexibility, since you adapt to setbacks fast. The risk is nervous energy, so a daily routine helps.',
   ],
   outOfSign:
-    'Sometimes the Moon and Mars form a square by degree from signs of two different modes. Picture the Moon at 28 degrees of Leo and Mars at 1 degree of Sagittarius. They sit 93 degrees apart, inside the orb, though Leo and Sagittarius usually make a trine. This out of sign square is real and still brings friction, with a softer edge, since both signs are fire. Read it through the signs it touches: Leo pride and Sagittarius restlessness. Someone with this might feel stung when friends forget a birthday, then book a solo road trip to blow off steam.',
+    'A square can also form across the usual sign lines, linking two different modes. Picture the Moon at 28 degrees of Leo and Mars at 1 degree of Sagittarius. They sit 93 degrees apart, inside the orb, though Leo and Sagittarius usually make a trine. This out of sign square is real and still brings friction, with a softer edge, since both signs are fire. Read it through the signs it touches: Leo pride and Sagittarius restlessness. Someone with this might feel stung when friends forget a birthday, then book a solo road trip to blow off steam.',
   faq: [
     {
       q: 'What does Moon square Mars mean in a birth chart?',

@@ -20,7 +20,7 @@ export const SUN_SEXTILE_MOON: AspectCopy = {
   quote: 'Sun sextile Moon leaves the garden gate unlatched. The garden is yours as soon as you push.',
   best: {
     overview: [
-      'At its best, Sun sextile Moon gives you a friendly inner life. Your goals and your moods rarely fight for long. You can want something big and still sleep well at night. People notice that you seem settled without seeming stuck, like a boat tied loose enough to rise with the tide.',
+      'On a good day, Sun sextile Moon feels like a friendly inner life. Your goals and your moods rarely fight for long. You can want something big and still sleep well at night. People notice that you seem settled without seeming stuck, like a boat tied loose enough to rise with the tide.',
       'This aspect is good at spotting chances. A chat at a bus stop turns into a job lead. A class you took for fun grows into a side business. You tend to say yes to the right small things, and those small yeses stack up over the years into a life that fits you well.',
       'You also get along with all kinds of people. Since your own head and heart cooperate, you know how to help others cooperate too. At a family reunion, you might be the one who gets the teenagers and the grandparents playing the same card game before the sun goes down.',
     ],
@@ -43,19 +43,19 @@ export const SUN_SEXTILE_MOON: AspectCopy = {
       'Your feelings help your money choices. You know what makes you feel secure, and you aim your spending at that. A small emergency fund lets you sleep. A yearly trip with friends lets you breathe. Both feel worth it, and you plan for each without much stress.',
     ],
     feelings: [
-      'Inside, this aspect feels like having a good friend in your own head. When you are hard on yourself, another part of you speaks up with something kind. When you feel lazy, a part of you nudges you out the door for a walk. The inner talk is mostly helpful and calm.',
+      'Emotionally, it feels like having a good friend in your own head. When you are hard on yourself, another part of you speaks up with something kind. When you feel lazy, a part of you nudges you out the door for a walk. The inner talk is mostly helpful and calm.',
       'Moods move through you without taking over. You can have a bad morning and a good afternoon. Small comforts work well for you, like a hot shower or ten minutes of sun on the back step. You know your own reset buttons, and you use them before a mood digs in.',
     ],
     actions: [
-      'In action, Sun sextile Moon works in steady, friendly steps. You set a goal, then build habits that feel good enough to keep. If you want to get fit, you might find a walking buddy so the exercise doubles as catch up time. Effort and comfort travel together for you.',
+      'When you act, you tend to work in steady, friendly steps. You set a goal, then build habits that feel good enough to keep. If you want to get fit, you might find a walking buddy so the exercise doubles as catch up time. Effort and comfort travel together for you.',
       'You also act well with others. You can lead without bossing and follow without sulking. At a community garden, you might be the one who sets up the watering schedule and also brings lemonade on hot days. People like working beside you, and the work gets done.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Sun sextile Moon is that its help is easy to ignore. A sextile offers an open door and then waits. If you never walk through, nothing happens. Some people with this aspect drift for years, with good chances passing by like buses they never wave down.',
+      'The trouble with Sun sextile Moon is that its help is easy to ignore. A sextile offers an open door and then waits. If you never walk through, nothing happens. Some people with this aspect drift for years, with good chances passing by like buses they never wave down.',
       'Comfort can also win too often. Since your will and your needs get along, there is little inner pressure to push. You may stay in a job that is fine and a routine that is fine, when a bit of effort could make life far better than fine.',
-      'Another strain is keeping things light. This aspect likes harmony, and deep, messy feelings can seem like a threat to the peace. You may change the subject when talk gets heavy. None of this does serious harm. It is a gift kept on standby, waiting for you to switch it on.',
+      'Another strain is keeping things light. This aspect likes harmony, and deep, messy feelings can seem like a threat to the peace. You may change the subject when talk gets heavy. The cost is mild, more missed chance than real damage. Think of a gift kept on standby, waiting for you to switch it on.',
     ],
     lines: {
       love: 'Keeping love pleasant and light, and skipping the deeper talks.',
@@ -65,7 +65,7 @@ export const SUN_SEXTILE_MOON: AspectCopy = {
     love: [
       'In love, the strain can be a relationship that is nice and a little shallow. You talk about the day, the dog and the weekend plans, while the big fears and hopes stay unsaid. Years can pass this way. One day you realize you know your partner\'s coffee order better than their dreams.',
       'You may also wait for love to arrive on its own. You like the idea of meeting someone, yet you skip the party or leave the dating app closed for months. A sextile rewards one small move. Saying yes to one dinner invite a month can change more than you expect.',
-      'When conflict comes, you may smooth it over too fast. A joke or a hug can end a fight before it gets real. The way back is to stay one minute longer in the hard talk. Ask, "Is there anything else?" Then wait. The answer often holds the real issue.',
+      'When conflict comes, you may smooth it over too fast. A joke or a hug can end a fight before it gets real. Try staying one minute longer in the hard talk. Ask, "Is there anything else?" Then wait. The answer often holds the real issue.',
     ],
     career: [
       'At work, the risk is coasting. You get along with everyone, and your job is fine, so there is little reason to stretch. A coworker with less charm and more grit might take the promotion you could have had. The talent is there. The push has to come from you.',
@@ -76,23 +76,23 @@ export const SUN_SEXTILE_MOON: AspectCopy = {
       'Small steps fix this, which suits the aspect well. Set up an automatic transfer to savings on payday. Check one bill each month for a better deal. Each step takes ten minutes and pays back for years. The sextile loves this kind of steady, easy effort once you begin.',
     ],
     feelings: [
-      'Inside, the strain can feel like a mild restlessness. Life is pleasant, yet something seems to be waiting. You may sense that you have more to give, without knowing where to start. That feeling is the sextile tapping on your shoulder, asking you to try one new thing this week.',
+      'The inner strain is a mild restlessness. Life is pleasant, yet something seems to be waiting. You may sense that you have more to give, without knowing where to start. That feeling is the sextile tapping on your shoulder, asking you to try one new thing this week.',
       'You may also dodge hard feelings by staying busy or cheerful. A sad mood gets a quick distraction, like a show or a snack. Over time, the unfelt feelings stack up like unopened mail. Give them a short, safe time each week, such as a long walk alone or a page in a journal.',
     ],
     actions: [
-      'In action, strain looks like waiting for a sign. You may hold off on a plan until the timing feels perfect, and perfect never comes. The cooking class fills up. The friend you meant to visit moves away. Learn to act at good enough, then adjust as you go.',
+      'Waiting for a sign is the classic stall. You may hold off on a plan until the timing feels perfect, and perfect never comes. The cooking class fills up. The friend you meant to visit moves away. Learn to act at good enough, then adjust as you go.',
       'You may also start well and then settle for halfway. A home project reaches the point where it looks okay, and the last steps sit undone for months. Set a small finish line, like hanging the final picture by Sunday, and celebrate when you cross it, even if only with a slice of cake.',
     ],
   },
   growth: [
-    'The main lesson for Sun sextile Moon is to use the door. Each week, say yes to one small chance you might usually skip, like coffee with a new coworker or a call to an old friend. Sextiles grow by use. The more you act, the more doors seem to open on their own.',
+    'Use the door. That is the whole lesson of Sun sextile Moon. Each week, say yes to one small chance you might usually skip, like coffee with a new coworker or a call to an old friend. Sextiles grow by use. The more you act, the more doors seem to open on their own.',
     'Give the inner team harder work. Your head and heart already cooperate on easy things. Hand them something real, such as a career change or a move to a new town, and watch how well they handle it. You may surprise yourself with how much you can carry.',
     'Make room for deep talk. Once a month, ask a partner or close friend a bigger question than usual, like what they hope for in five years. Share your own answer too. The ease you have with people turns into a real bond when it goes below the surface.',
-    'Watch the crescent moons. A few days after each new moon, a thin crescent shows in the west after sunset, and a few days before the next one, another rises ahead of dawn. Many people with this aspect find those days good for first steps and fresh plans.',
+    'The crescent moons can be your cue. A few days after each new moon, a thin crescent shows in the west after sunset, and a few days before the next one, another rises ahead of dawn. Many people with this aspect find those days good for first steps and fresh plans.',
   ],
   bySign: [
     'When one light sits in fire and the other in air, the sextile runs on ideas and spark. Picture the Sun in Leo and the Moon in Libra: a proud heart with a need for grace and good company. Air feeds fire, so your feelings fan your goals the way a breeze feeds a campfire. A person with this mix might pitch a plan at breakfast and have a few friends signed on by lunch. The watch point is follow through, since talk and excitement can outrun the work.',
-    'When one light sits in earth and the other in water, the sextile turns patient and caring. Picture the Sun in Taurus and the Moon in Cancer: a steady will joined to a tender need for home. Water softens earth, and earth gives water a shape, like spring rain on a plowed field. A person with this mix might run a small daycare where every child has a cubby with their name painted on it. The watch point is caution, since both elements like safety and may wait too long to try something new.',
+    'When one light sits in earth and the other in water, the sextile turns patient and caring. Take the Sun in Taurus with the Moon in Cancer: a steady will joined to a tender need for home. Water softens earth, and earth gives water a shape, like spring rain on a plowed field. Someone with this blend might run a small daycare where every child has a cubby with their name painted on it. The watch point is caution, since both elements like safety and may wait too long to try something new.',
   ],
   outOfSign:
     'Now and then the Sun and Moon form a sextile by degree from signs that usually make a square. Picture the Sun at 29 degrees of Aries and the Moon at 1 degree of Cancer. They sit 62 degrees apart, inside the orb, yet Aries is fire and Cancer is water. The help is still real, though it comes with a bit more friction. Read it through the two signs it actually links. Here a bold will meets a need for home, like someone who starts a business so they can work close to their family.',

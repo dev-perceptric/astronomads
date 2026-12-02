@@ -40,7 +40,7 @@ export const MARS_QUINTILE_PLUTO: AspectCopy = {
     ],
     money: [
       'With money, this aspect favors smart timing. You can sense when to invest and when to wait. A person with this quintile might buy an old car, restore it with care and sell it at the right auction for three times what they paid. Small resources, handled with skill, grow steadily under your hands.',
-      'You also enjoy money as a puzzle. Budgets, investments and deals can feel like games of strategy. That interest pays off when you study it. Reading about markets or taking a night class in finance can turn a natural knack into real expertise, and expertise compounds the same way interest does.',
+      'You also enjoy money as a puzzle. Budgets and deals can feel like games of strategy. That interest pays off when you study it. Reading about markets or taking a night class in finance can turn a natural knack into real expertise, and expertise compounds the same way interest does.',
     ],
     feelings: [
       'Inside, you often feel a strong pull toward mastery. You like to get good at things, especially hard things. That drive can give life deep meaning. A long project, like learning a difficult instrument, may feel more like play than work, even in the frustrating middle months when progress seems to stall.',
@@ -92,7 +92,7 @@ export const MARS_QUINTILE_PLUTO: AspectCopy = {
   faq: [
     {
       q: 'What does Mars quintile Pluto mean in a birth chart?',
-      a: 'It means Mars and Pluto were about 72 degrees apart when you were born, within 2 degrees of exact. Astrologers read it as a talent for using force with skill: strategy, and the ability to turn intense energy into crafted results. Like other quintiles, it grows strongest through practice and creative use.',
+      a: 'It means Mars and Pluto were about 72 degrees apart when you were born, within 2 degrees of exact. Astrologers read it as a talent for using force with skill, turning intense energy into crafted results through strategy and timing. Like other quintiles, it grows strongest through practice and creative use.',
     },
     {
       q: 'What is a quintile aspect?',

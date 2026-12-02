@@ -20,7 +20,7 @@ export const MOON_OPPOSITE_MARS: AspectCopy = {
   quote: 'With the Moon opposite Mars, the porch light and the open road both call your name, and wisdom means answering both.',
   best: {
     overview: [
-      'At its best, Moon opposite Mars gives you a wide view of feelings. You know what it is like to want safety and what it is like to want a fight, so you understand people on both sides of a conflict. That makes you good at helping others find middle ground. Friends might ask you to settle an argument because you can explain each side to the other.',
+      'Balanced, Moon opposite Mars gives you a wide view of feelings. You know what it is like to want safety and what it is like to want a fight, so you understand people on both sides of a conflict. That makes you good at helping others find middle ground. Friends might ask you to settle an argument because you can explain each side to the other.',
       'This aspect also builds a brave kind of tenderness. You learn, often the hard way, that you can protect what you love and still stay soft. A parent with this opposition might stand firm with a school principal in the morning and read bedtime stories in silly voices that night. Both roles feel real, and both feel like you.',
       'Relationships are your great teacher. Through partners, relatives and even rivals, you learn about your own anger and your own needs. Each clash shows you something new. Many people with this aspect grow wise about conflict over the years, because they have seen it from so many angles. They become the steady, fair people others turn to when tempers flare.',
     ],
@@ -85,7 +85,7 @@ export const MOON_OPPOSITE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon opposite Mars is to own both ends of the rope. Your need for comfort and your urge to fight both belong to you. When you notice that someone else seems to carry all the anger, or all the softness, ask what part of that is yours. Taking it back gives you more choices.',
+    'With Moon opposite Mars, growth begins when you own both ends of the rope. Your need for comfort and your urge to fight both belong to you. When you notice that someone else seems to carry all the anger, or all the softness, ask what part of that is yours. Taking it back gives you more choices.',
     'Learn to switch modes on purpose. Give yourself time to nest and time to act, and plan them. A Sunday of rest and a Monday of hard work can live side by side. When each gets its turn, neither has to grab the wheel. You might even mark them on the calendar, with one color for home days and another for push days.',
     'Use relationships as mirrors. The people who push your buttons often show you something you need to see. Get curious about them. What does their anger show you about your own? What does their calm show you that you could use more of? These questions turn conflict into growth.',
     'Be patient with yourself. Oppositions take years to balance, and progress comes in small steps, like one fight that ends sooner than the last. Many people with this aspect find that by middle age they can hold their ground and stay warm in the same conversation.',

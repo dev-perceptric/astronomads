@@ -7,7 +7,7 @@ export const MOON_BIQUINTILE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'A slow ripening gift for handling hot feelings with skill, so anger and care turn into wise, steady protection over the years.',
   intro:
-    'Moon bi-quintile Mars links the planet of feelings and the planet of action through a wide creative angle of 144 degrees. Bi-quintiles are subtle talents that tend to ripen with age. This one is a gift for working with heat, both your own temper and other people\'s storms. In your twenties it may look like a quick temper with good aim. By middle age, people may call on you when tempers flare, because you seem to know exactly what to do. About 2 in 100 people have it, and most grow into it slowly.',
+    'Moon bi-quintile Mars sets your feelings and your fire 144 degrees apart, two fifths of the way around the zodiac. Bi-quintiles are subtle talents that tend to ripen with age. This one is a gift for working with heat, both your own temper and other people\'s storms. In your twenties it may look like a quick temper with good aim. By middle age, people may call on you when tempers flare, because you seem to know exactly what to do. About 2 in 100 people have it, and most grow into it slowly.',
   keywords: {
     best: ['tempered strength', 'calm in a storm', 'wise protector', 'a late blooming gift', 'skill with anger', 'courage with care', 'settling fights', 'steady mentoring'],
     strained: ['a gift unseen for years', 'temper before wisdom', 'old anger stored away', 'doubting your strength', 'holding back too long', 'fighting old battles', 'shrugging off talent', 'tired of being the calm one'],
@@ -53,7 +53,7 @@ export const MOON_BIQUINTILE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon bi-quintile Mars is that the gift can stay hidden for a long time. In youth, it may look like plain temper or plain sensitivity, with little sign of the skill to come. You may judge yourself harshly for early outbursts, never guessing they are part of the training. The talent is real long before it is visible.',
+      'For a long time, the gift of Moon bi-quintile Mars can stay hidden. In youth, it may look like plain temper or plain sensitivity, with little sign of the skill to come. You may judge yourself harshly for early outbursts, never guessing they are part of the training. The talent is real long before it is visible.',
       'Some people with this aspect store old anger in place of working through it. They push it down, hoping it will fade. Instead, it hardens. Years later, it may come out at odd moments, like snapping over a spilled drink. Tempering needs both heat and cooling, and skipping the heat stalls the whole process.',
       'There is also a risk of growing tired of being the calm one. Once people learn you can handle a storm, they may bring you every storm. You may end up holding everyone else\'s anger and none of your own. Making time for your own feelings keeps the gift from turning into a burden.',
     ],
@@ -85,7 +85,7 @@ export const MOON_BIQUINTILE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon bi-quintile Mars is patience with your own growth. Each fight you work through, each hurt you heal, tempers you a little more. Treat your past outbursts as early drafts. You are still writing the final version, and it gets better with every year you keep at it.',
+    'Moon bi-quintile Mars rewards patience with your own growth. Each fight you work through, each hurt you heal, tempers you a little more. Treat your past outbursts as early drafts. You are still writing the final version, and it gets better with every year you keep at it.',
     'Look for chances to use your gift. Volunteer at a crisis line, coach a youth team or train in conflict resolution. These roles let your talent grow, and they show you what you can really do. Many people find the skill only becomes clear once they put it to work for someone else.',
     'Keep your own fire healthy. Let yourself feel anger, then work it through with movement or honest words. The goal is a flame that burns steady, warm enough to protect and calm enough to guide. Many people with this aspect find their best years come later, once the steel has been fully tempered.',
   ],

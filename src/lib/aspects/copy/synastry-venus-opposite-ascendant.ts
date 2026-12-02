@@ -76,7 +76,7 @@ export const SYNASTRY_VENUS_OPPOSITE_ASCENDANT: AspectCopy = {
       "In a couple, the friendship side can shrink to the roles. One handles the social calendar, the other handles the money, and they rarely meet in the middle. The fun fades. Doing something where both are beginners, like learning to cook a new cuisine, puts them back on equal footing.",
     ],
     conflict: [
-      "Fights under strain often turn into score keeping. 'I gave in last time' becomes a common line. The Venus person may give in to keep the peace, then resent it. The Ascendant person may push to win, then feel lonely in the win. The opposition magnifies whatever balance is missing.",
+      "Fights under strain often turn into score keeping. 'I gave in last time' becomes a common line. The Venus person may bend to keep things calm, then stew about it later. The Ascendant person may push to win, then feel lonely in the win. The opposition magnifies whatever balance is missing.",
       "Better repair means aiming for fairness out loud. Try asking, 'What would feel fair to both of us?' and really listening to the answer. The Venus person's gift for harmony can help here, as long as it serves both people. The Ascendant person can show respect by bending first now and then.",
     ],
     longRun: [

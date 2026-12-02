@@ -7,7 +7,7 @@ export const MOON_QUINTILE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'You have a knack for shaping strong feelings into bold, skilled action, a style of courage that sharpens every time you practice.',
   intro:
-    'Moon quintile Mars links the planet of feelings and the planet of action through a rare creative angle of 72 degrees. Quintiles point to talent, the kind you build by doing something over and over until it carries your own stamp. Here the talent is giving emotion a forceful, graceful form. You might turn a rough week into a drum solo, or rally a tired team with words that land at the perfect second. About 2 in 100 people have it. It tends to stay hidden until you start working it.',
+    'Moon quintile Mars is a rare creative link, 72 degrees wide, between your emotional life and your fighting spirit. Quintiles point to talent, the kind you build by doing something over and over until it carries your own stamp. Here the talent is giving emotion a forceful, graceful form. You might turn a rough week into a drum solo, or rally a tired team with words that land at the perfect second. About 2 in 100 people have it. It tends to stay hidden until you start working it.',
   keywords: {
     best: ['feeling turned to craft', 'courage with style', 'perfect timing', 'expressive movement', 'rallying others', 'skill under pressure', 'passion in performance', 'a signature move'],
     strained: ['talent saved for bad moods', 'showing off', 'skipping practice', 'drama as fuel', 'impatient learning', 'a gift left untrained', 'performing feelings', 'bursts that burn out'],
@@ -53,7 +53,7 @@ export const MOON_QUINTILE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon quintile Mars is that talent can sit idle. Quintiles need practice to shine. Without it, the gift shows up only in flashes, like one brilliant moment at a karaoke night that never turns into singing lessons. You may sense you have something special and still leave it undeveloped for years.',
+      'Left unpracticed, the talent in Moon quintile Mars can sit idle. Quintiles need practice to shine. Without it, the gift shows up only in flashes, like one brilliant moment at a karaoke night that never turns into singing lessons. You may sense you have something special and still leave it undeveloped for years.',
       'Some people with this aspect use their talent only when upset. They create best when angry or hurt, so they may stir up drama to feel inspired. That cycle can wear out relationships. The gift works best when fed by steady practice, with strong feelings as a bonus instead of a requirement.',
       'There can also be a habit of performing feelings in place of feeling them. You know how to make an emotion look powerful, and that skill can hide what is really going on inside. Letting yourself feel something messy, with no audience at all, keeps the talent honest.',
     ],
@@ -85,7 +85,7 @@ export const MOON_QUINTILE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon quintile Mars is practice. Pick a craft that turns feeling into action, like boxing or acting, and give it steady time each week. Quintiles bloom through repetition. The more you work at it, the more your style comes through, until people can spot your work from across a room.',
+    'Practice is the whole secret of Moon quintile Mars. Pick a craft that turns feeling into action, like boxing or acting, and give it steady time each week. Quintiles bloom through repetition. The more you work at it, the more your style comes through, until people can spot your work from across a room.',
     'Use your feelings as fuel without needing drama. Practice on calm days too. A steady routine teaches your talent to show up even when life feels ordinary. Then, when strong feelings arrive, you have the skill to use them well instead of being swept away by them.',
     'Share your gift. Teach a class, coach a team or perform for friends in your backyard. Sharing sharpens skill and keeps you honest about growth. It also lets others feel the energy you pour into your work, and their response often shows you what makes your style worth keeping.',
   ],

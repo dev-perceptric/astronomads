@@ -7,7 +7,7 @@ export const MOON_SEXTILE_MARS: AspectCopy = {
   b: 'mars',
   essence: 'Your feelings give your courage a friendly nudge: a ready chance to act on what you care about, whenever you take it.',
   intro:
-    'Moon sextile Mars links the planet of feelings and the planet of action through a friendly angle of 60 degrees. A sextile works like a door left open a crack. Your moods and your drive get along, and each can help the other, as long as you walk through. When you feel uneasy, a brisk walk fixes it. When you want something, your heart tells you which way to run. About 4 in 100 people have this aspect. Its gifts are real and modest, and they grow each time you use them.',
+    'In Moon sextile Mars, the planet of feelings and the planet of action sit 60 degrees apart, close enough to lend each other a hand. A sextile works like a door left open a crack. Your moods and your drive get along, and each can help the other, as long as you walk through. When you feel uneasy, a brisk walk fixes it. When you want something, your heart tells you which way to run. About 4 in 100 people have this aspect. Its gifts are real and modest, and they grow each time you use them.',
   keywords: {
     best: ['feelings that spark action', 'everyday courage', 'healthy outlets', 'steady energy', 'friendly directness', 'small brave steps', 'good timing', 'helping with your hands'],
     strained: ['chances left unused', 'waiting for a push', 'low grumbling', 'comfort over effort', 'letting others fight', 'half finished plans', 'restless evenings', 'speaking up too late'],
@@ -20,7 +20,7 @@ export const MOON_SEXTILE_MARS: AspectCopy = {
   quote: 'With the Moon sextile Mars, a feeling is an invitation, and action is how you say yes.',
   best: {
     overview: [
-      'At its best, Moon sextile Mars gives you a handy link between your gut and your feet. You notice how you feel and you know what to do about it. Lonely? You text a friend and set up dinner. Stressed? You go for a swim. This sounds simple, and it is. Many people spend years learning what comes to you with only a little practice.',
+      'Used well, Moon sextile Mars gives you a handy link between your gut and your feet. You notice how you feel and you know what to do about it. Lonely? You text a friend and set up dinner. Stressed? You go for a swim. This sounds simple, and it is. Many people spend years learning what comes to you with only a little practice.',
       'You also stand up for yourself without drama. When a neighbor\'s dog keeps you awake, you walk over and talk about it kindly and clearly. The problem gets solved, and the friendship survives. Your courage tends to be the everyday kind, like asking a question in a crowded class or speaking up when a friend gets left out of plans.',
       'People find you easy to work with and easy to lean on. You bring warmth and energy in balanced amounts. A team with you on it tends to keep moving, because you notice when spirits sag and know how to lift them, maybe with a joke, maybe with a box of doughnuts at just the right moment.',
     ],
@@ -85,7 +85,7 @@ export const MOON_SEXTILE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon sextile Mars is to answer the nudge. Your feelings point to chances all the time. When you feel the pull to call a friend or sign up for a class, act within a day. The more often you do, the louder and clearer that inner voice becomes.',
+    'Answer the nudge. That is the heart of growth with Moon sextile Mars. Your feelings point to chances all the time. When you feel the pull to call a friend or sign up for a class, act within a day. The more often you do, the louder and clearer that inner voice becomes.',
     'Build a small set of actions for your moods. When anxious, walk. When angry, write it down first, then decide what to say. Having these ready makes it easy to turn feelings into helpful steps. Over time, you stop needing to think about it, and the right move just shows up.',
     'Practice speaking up in low stakes moments. Tell the barista your order was wrong. Tell a friend you would rather see a different movie. These small acts train your courage for bigger talks. You already have the warmth to say things kindly. The sextile simply asks you to say them.',
   ],

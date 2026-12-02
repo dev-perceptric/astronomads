@@ -7,14 +7,14 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your Venus and their rising degree share an element: affection moves between you as easily as two people falling into step.',
   intro:
-    "Venus trine Ascendant in synastry means one person's Venus sits about 120 degrees from the other person's Ascendant, usually in a sign of the same element. Venus is what we find lovely. The Ascendant is how a person looks, moves and greets the world. A trine lets the two work in harmony. The Venus person enjoys the Ascendant person's whole manner, and the Ascendant person feels graceful and at ease around them. Time together tends to feel light. The gift is real, and like most easy things, it shines brightest when both people notice it and tend it.",
+    "Venus trine Ascendant in synastry means one person's Venus sits about 120 degrees from the other person's Ascendant, usually in a sign of the same element. Venus is what we find lovely. The Ascendant is how a person looks, moves and greets the world. A trine is the angle of easy cooperation. The Venus person enjoys the Ascendant person's whole manner, and the Ascendant person feels graceful and at ease around them. Time together tends to feel light. The gift is real, and like most easy things, it shines brightest when both people notice it and tend it.",
   keywords: {
     best: ['natural ease', 'relaxed affection', 'feeling graceful', 'shared rhythm', 'fun that comes easily', 'gentle attraction', 'pleasure in small things', 'comfort in public'],
-    strained: ['coasting', 'ease taken for granted', 'dodging hard talks', 'lazy romance', 'praise on autopilot', 'a pleasant rut', 'too much indulgence', 'growth that stalls'],
+    strained: ['drifting along', 'ease taken for granted', 'dodging hard talks', 'lazy romance', 'praise on autopilot', 'a pleasant rut', 'too much indulgence', 'growth that stalls'],
   },
   description: [
     "Venus describes the things and people that delight you. It also shows how you share affection, whether through gifts, time or touch. The Ascendant is the sign that was rising in the east when you were born. It shapes your body language and your style, the part of you a stranger sees first from across a room.",
-    "A trine is an angle of 120 degrees, a third of the circle. On our charts it counts within 6 degrees. It usually links signs of the same element, both fire, both earth, both air or both water. Two points in a trine share a basic style. Astrologers see it as flow: a natural talent that works without much effort, and one that is easy to forget you have.",
+    "A trine spans 120 degrees, so three of them would close a full circle. On our charts it counts within 6 degrees. It usually joins two signs of one element, which gives the two points a shared accent. Astrologers read it as flow: a talent that works with little effort, and one that is easy to forget you have.",
     "When one person's Venus trines the other's Ascendant, the Venus person likes the way the Ascendant person simply is. Venus often falls in the Ascendant person's 5th or 9th house, the parts of a chart tied to fun and to travel and learning. So affection often grows through play and adventure. The pair find their rhythm fast, like two people who fall into step on a long walk without counting.",
   ],
   quote: 'With you, ease arrives on its own, like the first warm evening of spring.',
@@ -30,7 +30,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
       conflict: 'Disagreements that dissolve in a shared laugh.',
     },
     attraction: [
-      "Attraction under the trine is warm and steady. The Venus person likes the way the Ascendant person leans on a kitchen counter or tilts their head to listen. Very little about it shouts. It grows like bread dough in a warm kitchen, slow and sure, until one day it fills the whole bowl.",
+      "Desire with this trine builds at an easy, even pace. The Venus person likes the way the Ascendant person leans on a kitchen counter or tilts their head to listen. Very little about it shouts. It grows like bread dough in a warm kitchen, slow and sure, until one day it fills the whole bowl.",
       "For the Ascendant person, being wanted this way feels natural. There is little worry in it. They sense that the Venus person likes them as they are, on good hair days and bad ones. That trust lets desire bloom without fear. Many couples with this contact say the first kiss felt like something they had already agreed on.",
       "Romance often has a playful side, since Venus here touches the Ascendant person's house of fun or of adventure. These two might plan dates around music or travel. A weekend in a new city, or a night of bowling in borrowed shoes, can become a favorite memory. Pleasure comes easily, and both share it.",
     ],
@@ -39,11 +39,11 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
       "In a couple, the friendship side runs on shared fun. They like the same kind of outing, maybe a lazy breakfast and a stroll through a flea market. Talk flows without effort. Cousins or siblings with this contact tend to be the ones who organize the family trips and make them feel like holidays for everyone.",
     ],
     conflict: [
-      "Fights are rare and mild under the trine. When the two disagree, they tend to find a middle path fast. The Venus person softens the mood, and the Ascendant person feels safe enough to say what they need. A spat about who forgot to buy milk ends in a shrug and a walk to the corner store together.",
-      "Making up feels almost automatic. A warm look or a hand on the shoulder can clear the air in seconds. The goodwill runs so deep that small hurts fade on their own. The trick is making sure bigger concerns still get said out loud, because the trine makes it tempting to let everything slide.",
+      "Quarrels between these two tend to be small and few. When the two disagree, they tend to find a middle path fast. The Venus person softens the mood, and the Ascendant person feels safe enough to say what they need. A spat about who forgot to buy milk ends in a shrug and a walk to the corner store together.",
+      "Repair comes almost on its own. A warm look or a hand on the shoulder can clear the air in seconds. The goodwill runs so deep that small hurts fade on their own. The trick is making sure bigger concerns still get said out loud, because the trine makes it tempting to let everything slide.",
     ],
     longRun: [
-      "Over the years, the trine makes for a gentle, steady partnership. Living together tends to feel easy, with similar ideas about comfort and fun. The Venus person keeps finding the Ascendant person pleasing to be around, even through the dull stretches of jobs and bills. That steady liking is a treasure many couples never find.",
+      "As the years pile up, this contact keeps a partnership gentle and steady. Living together tends to feel easy, with similar ideas about comfort and fun. The Venus person keeps finding the Ascendant person pleasing to be around, even through the dull stretches of jobs and bills. That steady liking is a treasure many couples never find.",
       "Commitment grows best when the pair keep adding new shared experiences. Since Venus often touches the Ascendant person's 5th or 9th house, trips and classes and a child's school play can all deepen the bond. A couple who take a trip together each spring might, decades on, have a wall map dotted with pins for every place they went.",
     ],
     forA: [
@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      "Under strain, the trine can turn into coasting. Things feel so easy that neither person puts in much effort. Compliments fade because affection is assumed. Date nights slip off the calendar. The bond still feels pleasant, yet it stops growing, like a garden that blooms once and then gets left to the weeds.",
+      "Under strain, this easy contact starts to drift. Life together runs so smoothly that effort begins to look optional. Praise thins out, since both assume it. The calendar fills with errands and leaves no room for dates. The bond still feels pleasant, yet it stops growing, like a garden that blooms once and then gets left to the weeds.",
       "The ease can also hide real issues. Because the mood stays sunny, hard topics get pushed aside. Money worries and different hopes for the future stay unspoken. Then a crisis arrives, and the pair find they have little practice at tough talks. The way back is to use the trine's goodwill to have those talks early, while the sky is clear.",
     ],
     lines: {
@@ -98,7 +98,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
   ],
   bySign: [
     "In fire signs, your Venus and their Ascendant both burn bright, like Venus in Sagittarius with a Leo Ascendant, or Venus in Aries with a Sagittarius Ascendant. The ease here is playful and bold. The Venus person loves the Ascendant person's confident energy, and the Ascendant person feels cheered on. These two might decide at midnight to drive two hours to watch a meteor shower, and call it one of their best nights. The risk is restlessness, so some calm time together helps.",
-    "In earth signs, your Venus and their Ascendant share a love of comfort and steady pleasure, like Venus in Taurus with a Capricorn Ascendant, or Venus in Virgo with a Taurus Ascendant. The flow feels solid and sensual. The Venus person admires the Ascendant person's calm, capable manner. Love shows through practical care and touch. Picture a pair spending Saturdays restoring an old wooden table, sanding side by side in the garage. The risk is a rut, so new outings keep the pleasure fresh.",
+    "In earth signs, your Venus and their Ascendant share a love of comfort and steady pleasure, like Venus in Taurus with a Capricorn Ascendant, or Venus in Virgo with a Taurus Ascendant. The flow feels solid and sensual. The Venus person admires the Ascendant person's calm, capable manner. Love shows through practical care and touch. Picture a pair spending Saturdays restoring an old wooden table, sanding side by side in the garage. Routine is the danger, so a new trail or a new recipe keeps the pleasure fresh.",
     "In air signs, your Venus and their Ascendant meet through talk and ideas, like Venus in Gemini with an Aquarius Ascendant, or Venus in Libra with a Gemini Ascendant. The ease is social and bright. The Venus person loves the Ascendant person's wit and friendly manner, and the Ascendant person feels clever and charming around them. These two might start a podcast for fun or swap books every week. The risk is staying in the head, so touch and feeling words help keep it warm.",
     "In water signs, your Venus and their Ascendant share deep feeling, like Venus in Cancer with a Pisces Ascendant, or Venus in Scorpio with a Cancer Ascendant. The flow is tender and intuitive. The Venus person senses the Ascendant person's moods and knows how to comfort them. One might bring the other a blanket and their favorite tea before a word is said about a bad day. The risk is sinking into moods together, so gentle plans and fresh air help.",
   ],

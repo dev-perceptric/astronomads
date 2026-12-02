@@ -7,15 +7,15 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: "Your Venus sits two fifths of the circle from their rising degree: a gift for seeing each other's beauty that ripens with the years.",
   intro:
-    "Venus bi-quintile Ascendant in synastry means one person's Venus sits about 144 degrees from the other person's Ascendant, two fifths of the way around the zodiac. It is a minor aspect and a subtle one. Venus brings taste and affection. The Ascendant is the body and the first impression. The bi-quintile links them through a talent that tends to show up late. The Venus person sees a beauty in the Ascendant person that others may overlook, and with time, the pair grow a shared grace that surprises everyone, sometimes even themselves.",
+    "Venus bi-quintile Ascendant in synastry means one person's Venus sits about 144 degrees from the other person's Ascendant, twice the angle of a quintile. Few people look for it on a chart, and its touch is gentle. Venus brings taste and affection. The Ascendant is the body and the first impression. The bi-quintile links them through a talent that tends to show up late. The Venus person sees a beauty in the Ascendant person that others may overlook, and with time, the pair grow a shared grace that surprises everyone, sometimes even themselves.",
   keywords: {
     best: ['beauty others miss', 'a gift that ripens', 'unusual attraction', 'grace with age', 'patient admiration', 'growing into yourself', 'a late bloom', 'a style refined over years'],
     strained: ['feeling unseen at first', 'impatience', 'odd timing', 'admiration left unsaid', 'comparing to flashier couples', 'giving up too soon', 'taste that seems mismatched', 'a gift brushed aside'],
   },
   description: [
     "Venus describes your taste and the way you show love. It points to the faces, colors and manners that make you feel warm inside. The Ascendant is the degree that was rising in the east at your birth. It describes your body and your outward style, the part of you that walks into a room ahead of your words.",
-    "A bi-quintile is an angle of 144 degrees, two fifths of the circle. On our charts it counts within only 2 degrees. Like the quintile, it belongs to the fifth harmonic, the family of angles tied to talent and craft. The bi-quintile is the subtler sibling. Its gifts tend to show up later, often after years of practice or plain living side by side.",
-    "Between two charts, Venus bi-quintile Ascendant creates an unusual kind of attraction. The two signs involved often have little in common, so the pull can feel unlikely at first. The Venus person notices something in the Ascendant person that others walk past. Over time, that eye helps the Ascendant person grow into their own looks and manner, the way a glaze on a pot changes in the heat of the kiln and comes out richer.",
+    "A bi-quintile spans 144 degrees, which is two of five even pie slices laid side by side. We count it only within 2 degrees of exact. It shares the quintile's link to creative skill, yet its gifts tend to work below the surface. They often show up later, after years of practice or plain living side by side.",
+    "Across two charts, Venus bi-quintile Ascendant makes for an unusual kind of attraction. The two signs involved often have little in common, so the pull can feel unlikely at first. The Venus person notices something in the Ascendant person that others walk past. Over time, that eye helps the Ascendant person grow into their own looks and manner, the way a glaze on a pot changes in the heat of the kiln and comes out richer.",
   ],
   quote: 'Some beauty takes years to show. Your Venus saw it on the first day and waited.',
   best: {
