@@ -58,7 +58,7 @@ export const PART_OF_FORTUNE_IN_GEMINI: PlacementCopy = {
     overview: [
       "In its undeveloped form, this Gemini fortune spreads itself too thin. Picture a notes app holding three hundred and twelve entries, most of them titled 'idea', and a stack of books by the bed, each with a bookmark stuck at page forty. The mind that usually finds luck starts to chase every bright thought, and the real chances slip past while you are busy with something else. You feel busy all day and still end the week with little to show.",
       "Worry can also take over. A busy mind can spin in circles at night, replaying a conversation or imagining the worst version of tomorrow's meeting. Too much news and too much screen time can leave you wired and tired, far from the light, curious state where your fortune lives. A Mercury in a hard aspect to Saturn can make this worry louder; a Mercury that touches Jupiter can push you toward overcommitting instead.",
-      "There can also be a habit of talking around things. You discuss the problem with six friends instead of the one person it concerns. Each chat feels like progress, and none of them changes anything. This often shows most in the late teens and twenties, when the mind is fast and the patience is short. It tends to ease once you notice that one direct conversation saves you a dozen sideways ones.",
+      "Talking around things is another habit to watch. You discuss the problem with six friends instead of the one person it concerns. Each chat feels like progress, and none of them changes anything. This often shows most in the late teens and twenties, when the mind is fast and the patience is short. It tends to ease once you notice that one direct conversation saves you a dozen sideways ones.",
     ],
     lines: {
       love: 'Mixed signals and talk that skims the surface of real feeling.',
@@ -77,7 +77,7 @@ export const PART_OF_FORTUNE_IN_GEMINI: PlacementCopy = {
     ],
     money: [
       "Small leaks are the money problem to watch. A language app you used for nine days, two streaming services, a meditation app and a cloud storage plan for photos you never look at can add up fast. Because no single cost feels big, it is easy to miss the total until the statement arrives. Then the number feels like a surprise, and the surprise feels like bad luck.",
-      "There can also be a pull toward the next new thing. You watch one glowing review of a pair of headphones and order them before the video ends, though your current pair works fine. Information is your gift, and in its undeveloped form it turns into a stream of ads disguised as advice. The more you scroll, the more you want, and the less you keep.",
+      "The next new thing pulls hard, too. You watch one glowing review of a pair of headphones and order them before the video ends, though your current pair works fine. Information is your gift, and in its undeveloped form it turns into a stream of ads disguised as advice. The more you scroll, the more you want, and the less you keep.",
       "Once a month, sit down and read your statement line by line. Cancel what you no longer use. Treat it like a puzzle, which your mind enjoys, and you will often find money you forgot you had. Before buying something you just learned about, write it on a list and wait a week. Most items fall off the list on their own, and the ones that stay are usually worth it.",
     ],
     feelings: [
@@ -87,7 +87,7 @@ export const PART_OF_FORTUNE_IN_GEMINI: PlacementCopy = {
     ],
     actions: [
       "In its undeveloped form, you may talk instead of act. You describe the podcast you plan to start to five different friends, buy a microphone and record nothing. Or you start, change your mind, start again and end up right back where you began. Talking about the plan gives you a little of the reward of doing it, which is exactly why it can replace the doing.",
-      "There is also a habit of saying yes to everything. You agree to help with the bake sale, the moving day and the work committee in the same week, then cancel two of them at the last minute. People remember the cancellations more than the yeses. Your energy is real, and it still has limits. Spreading it across too many promises leaves each one with too little.",
+      "Saying yes to everything causes its own trouble. You agree to help with the bake sale, the moving day and the work committee in the same week, then cancel two of them at the last minute. People remember the cancellations more than the yeses. Your energy is real, and it still has limits. Spreading it across too many promises leaves each one with too little.",
       "Pick one task and give it twenty minutes with your phone in another room. Small finished pieces build momentum. Before you say yes to a new request, check your calendar and say 'let me get back to you tonight.' Each completed step tells your mind that follow through can be just as interesting as starting, and each kept promise adds to the trust that carries your luck.",
     ],
   },

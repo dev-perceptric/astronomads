@@ -77,7 +77,7 @@ export const PART_OF_FORTUNE_IN_ARIES: PlacementCopy = {
     ],
     money: [
       "With money, the undeveloped side often shows as impulse. After one spin class you buy a nine hundred dollar road bike that ends up holding coats in the hallway. On a lunch break you put money into a coin you heard about in a video that morning. Both moves chase the rush of luck instead of building it. Afterward the bank app becomes something you avoid opening.",
-      "There can also be a pattern of fast gains and fast losses. A good month at work turns into a weekend of spending, and a bad month brings panic and a loan you would rather forget. The swings feel exciting until they feel exhausting. People with this placement often mistake speed for skill with money, when the luck they need here is a slower, steadier kind.",
+      "Fast gains and fast losses can chase each other here. A good month at work turns into a weekend of spending, and a bad month brings panic and a loan you would rather forget. The swings feel exciting until they feel exhausting. People with this placement often mistake speed for skill with money, when the luck they need here is a slower, steadier kind.",
       "A simple rule helps: wait one full night before any purchase over a set amount, perhaps a hundred dollars. If the urge is still there after you sleep, buy with a clear head. If it fades, you just saved your future self some money. A separate account for bold bets, capped at a sum you can lose without fear, lets you keep the thrill and protect the rent at the same time.",
     ],
     feelings: [
@@ -87,7 +87,7 @@ export const PART_OF_FORTUNE_IN_ARIES: PlacementCopy = {
     ],
     actions: [
       "In its undeveloped form, you may act first and think much later. You take the dare at the quarry, send the angry text or floor the gas on an empty road at night. Afterward you may feel shame, and that shame can feed the urge to rush into the next thing so you never have to sit with it. The cycle spins faster the less you look at it.",
-      "There is also the habit of quitting at the first wall. You sign up for the half marathon, train hard for three weeks, hit a tough long run and drop out with a story about being too busy. The truth is that the middle bored you. Many people with this placement have a closet full of gear from abandoned sports, each one a fresh start that never reached race day.",
+      "Quitting at the first wall is another trap. You sign up for the half marathon, train hard for three weeks, hit a tough long run and drop out with a story about being too busy. The truth is that the middle bored you. Many people with this placement have a closet full of gear from abandoned sports, each one a fresh start that never reached race day.",
       "Count to ten before any big move made in heat. Ask yourself one question: will this still feel brave next week? If the answer is yes, go for it with your whole heart. If the answer is no, wait until the fire settles and the real choice becomes clear. For the long projects, line up one person who will ask how it is going every Sunday. A small outside nudge carries you through the middle.",
     ],
   },

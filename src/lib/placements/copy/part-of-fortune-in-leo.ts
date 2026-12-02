@@ -78,7 +78,7 @@ export const PART_OF_FORTUNE_IN_LEO: PlacementCopy = {
     ],
     money: [
       "Money trouble here often comes from spending to look the part. Before his high school reunion, one man rents a sports car for the weekend and buys a new suit on credit. The night is fun, and the bill takes six months to pay off. The round of drinks for the whole table, or the designer bag bought for a single party, can feel like luck at first. It turns into stress when the statement arrives.",
-      "There can also be a habit of giving lavish gifts to win love. You buy a friend a far too expensive birthday present, partly from kindness and partly hoping it will prove how much you care. When the thanks feels small, the hurt feels big. Generosity is one of your gifts, and in its undeveloped form it gets tangled with a need to be adored.",
+      "Lavish gifts given to win love are a related habit. You buy a friend a far too expensive birthday present, partly from kindness and partly hoping it will prove how much you care. When the thanks feels small, the hurt feels big. Generosity is one of your gifts, and in its undeveloped form it gets tangled with a need to be adored.",
       "Give yourself a fun budget that covers real joy, and protect it. Then look for ways to shine that cost less, like hosting a potluck instead of picking up a restaurant bill for eight. Before a big purchase, ask who it is really for. Your warmth is the real treasure, and it is free. People remember how you made them feel far longer than what you spent.",
     ],
     feelings: [

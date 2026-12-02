@@ -78,7 +78,7 @@ export const PART_OF_FORTUNE_IN_CANCER: PlacementCopy = {
     ],
     money: [
       "Money stress for you often comes from fear. You may save every penny for a rainy day that never seems to end, turning down a trip with friends even though the money sits safely in the bank. Or you may lend to a sibling again and again, though the last three loans were never paid back, because saying no feels like betraying the family.",
-      "There is also emotional spending. After a lonely week, you order takeout for the whole office, buy your niece an expensive toy and pick up a second set of baking pans for a kitchen that already has plenty. In the moment, all of it feels like care. In truth it is a way to feel loved by giving. The receipts pile up, and the warm feeling fades by the next weekend.",
+      "Emotional spending is the other side of it. After a lonely week, you order takeout for the whole office, buy your niece an expensive toy and pick up a second set of baking pans for a kitchen that already has plenty. In the moment, all of it feels like care. In truth it is a way to feel loved by giving. The receipts pile up, and the warm feeling fades by the next weekend.",
       "Set up a plan that covers both safety and pleasure. A steady amount into savings each month, and a small amount for treats, lets your heart relax. With family loans, decide on a limit before the next request arrives, so you can say yes or no from a calm place. Feeling safe is the goal, and a clear plan makes you feel safer than any pile of cash.",
     ],
     feelings: [

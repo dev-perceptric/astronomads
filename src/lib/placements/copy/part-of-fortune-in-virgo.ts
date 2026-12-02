@@ -68,7 +68,7 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
     },
     love: [
       "When things get hard in love, you may slip into critic mode. You notice the wet towel on the bedroom floor and the late reply more than the coffee your partner brought you that morning. At dinner with friends, your partner tells a story, and you correct the date in front of everyone. They laugh it off, and on the drive home the car is very quiet. Your partner may feel judged, even when you mean to help.",
-      "There can also be a habit of holding back affection until things are perfect. You plan to say something loving once the house is clean, the bills are paid and the week calms down. That moment rarely arrives. Meanwhile your partner wonders whether you still feel the same. The undeveloped form treats love like a task to schedule after the important work is done.",
+      "Some people with this placement hold back affection until things are perfect. You plan to say something loving once the house is clean, the bills are paid and the week calms down. That moment rarely arrives. Meanwhile your partner wonders whether you still feel the same. The undeveloped form treats love like a task to schedule after the important work is done.",
       "Try a simple swap: for every critique, name two things you appreciate, and say them out loud. Let the towel go once a week. When you feel the urge to correct a small detail in public, wait until you are home and ask yourself if it still matters. Love feels lucky again when your sharp eye looks for what is good as well as what needs fixing.",
     ],
     career: [
@@ -78,7 +78,7 @@ export const PART_OF_FORTUNE_IN_VIRGO: PlacementCopy = {
     ],
     money: [
       "Worry is the usual shape of money trouble for you. You may check your bank app five times a day, as if the balance might vanish while you look away. That stress can make even a healthy balance feel scary. Some people with this placement put off the dentist for two years to save money, then face a much bigger bill. Others wear a coat with a broken zipper through a whole winter.",
-      "There can also be guilt about every treat. You buy a nice sandwich for lunch and spend the afternoon feeling bad about it. A friend invites you to a concert, and you decline because the ticket feels like a waste. Over time, careful saving turns into a life with little pleasure in it. The money is safe, and the joy it was meant to buy never arrives.",
+      "Guilt about every treat follows close behind. You buy a nice sandwich for lunch and spend the afternoon feeling bad about it. A friend invites you to a concert, and you decline because the ticket feels like a waste. Over time, careful saving turns into a life with little pleasure in it. The money is safe, and the joy it was meant to buy never arrives.",
       "Build a buffer you trust, write down the number that means safe, then give yourself a small, guilt free amount to spend each week. Check your accounts once a week at a set time. Book the dentist. Knowing the numbers is your strength. Letting the numbers rest for a while is your growth, and spending on health and joy is a smart use of money too.",
     ],
     feelings: [
