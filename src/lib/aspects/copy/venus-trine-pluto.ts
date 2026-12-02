@@ -60,7 +60,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       "An undeveloped Venus trine Pluto lets its gifts sit idle. Depth and charm come so easily that you may never learn to work at love. You may drift through relationships on magnetism alone, and drift out again when they need effort. The talent is real. It simply waits for you to pick it up.",
-      "Picture someone who has never had trouble finding a partner. He meets people easily at parties and on apps, and each new romance starts with a glow. Then, around the eight month mark, when the first real disagreement comes, he finds a reason to move on. He blames the other person or bad timing. The pattern repeats, and he wonders why love never seems to last.",
+      "Take a man who has never had trouble finding a partner. He meets people easily at parties and on apps, and each new romance starts with a glow. Then, around the eight month mark, when the first real disagreement comes, he finds a reason to move on. He blames the other person or bad timing. The pattern repeats, and he wonders why love never seems to last.",
       "The way back is simple, though it takes effort. Stay a little longer when things get hard. Have the conversation you would rather skip. The trine supports you once you try, so the work usually goes better than you expect. Most people with this aspect find that a little effort opens up far more depth than they knew was there.",
     ],
     lines: {
@@ -69,7 +69,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
       money: "Easy money spent easily, or leaning on others to fund comfort.",
     },
     love: [
-      "A bond can go stale under this trine without anyone noticing. Picture a couple who used to talk late into the night and now eat dinner in front of the TV every evening, saying little. Nothing is wrong exactly. Both are comfortable. Yet the depth that once drew them together has gone underground. The trine makes it easy to coast, and coasting slowly drains a relationship.",
+      "A bond can go stale under this trine without anyone noticing. Think of a couple who used to talk late into the night and now eat dinner in front of the TV every evening, saying little. Nothing is wrong exactly. Both are comfortable. Yet the depth that once drew them together has gone underground. The trine makes it easy to coast, and coasting slowly drains a relationship.",
       "Your magnetism can also be used lazily. You might keep a few exes on a friendly hook, replying warmly to their messages so they stay interested, without meaning anything by it. Or you may let a new person fall for you before you know how you feel. It feels harmless. For the other person, it can hurt a great deal.",
       "You may assume your partner knows how you feel without telling them. You show up, you are loyal, you stay. Still, years can pass without you saying the words or naming what you love about them. A partner may start to wonder. A small, regular practice of saying one specific thing you appreciate can keep the bond alive and growing.",
     ],
@@ -107,7 +107,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
     "In water signs, Venus trine Pluto is at its most intuitive. Water feels deeply, so love here is tender, healing and profound. Someone born between 1983 and 1995 with Pluto in Scorpio and Venus in Pisces might sense a partner's sadness from across a room and know exactly how to comfort them. Emotional bonds run deep and loyal. Developed, water gives the gift of healing love. Undeveloped, it drifts into long moods, or clings to a partner while insisting it is perfectly relaxed.",
   ],
   outOfSign:
-    "An out of sign trine forms when Venus and Pluto sit 120 degrees apart by degree but in signs of different elements. Picture Venus at 29 degrees of Aries and Pluto at 1 degree of Virgo. Fire meets earth instead of fire. The flow is real, and it feels a little less smooth. You might notice that the gift works well once you translate between bold desire and careful practicality, as if the two planets speak related languages with different accents.",
+    "An out of sign trine forms when Venus and Pluto sit 120 degrees apart by degree but in signs of different elements. Take Venus at 29 degrees of Aries and Pluto at 1 degree of Virgo. Fire meets earth instead of fire. The flow is real, and it feels a little less smooth. You might notice that the gift works well once you translate between bold desire and careful practicality, as if the two planets speak related languages with different accents.",
   faq: [
     {
       q: "What does Venus trine Pluto mean in a birth chart?",

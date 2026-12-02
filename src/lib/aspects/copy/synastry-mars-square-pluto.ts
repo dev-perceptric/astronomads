@@ -13,8 +13,8 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
     strained: ['power struggles', 'stubborn standoffs', 'provoking each other', 'jealousy', 'revenge moves', 'explosive anger', 'control and defiance', 'keeping score'],
   },
   description: [
-    "Mars is the drive in a chart. It shows how a person acts, how they chase a goal, how they flirt and how they get angry. In synastry your Mars is your push toward the other person and toward the world. When it lands at a hard angle to someone's planet, your push meets resistance. You feel it as friction, a sense that every move you make gets checked, questioned or met with a counter move.",
-    "Pluto moves slowly enough that everyone born over many years shares its sign. In synastry the sign tells you about a generation, and the exact degree and house tell you about the person. Pluto shows where someone holds their deepest power and where they fear losing control. It does nothing halfway. When it feels threatened, it digs in. When it feels safe, it can help another person change in ways that last for life.",
+    "Mars is the planet of wanting and doing. It shows how a person chases a goal, how they flirt and what happens when they get angry. In synastry your Mars is your push toward the other person and toward the world. When it lands at a hard angle to someone's planet, your push meets resistance. You feel it as friction, a sense that every move you make gets checked, questioned or met with a counter move.",
+    "Pluto lingers in each sign for over a decade, so a sign alone describes a generation. The exact degree and house are what make it personal in synastry. Pluto marks the place where someone keeps their strongest hold on life, and where losing that hold frightens them most. It does nothing halfway. When it feels threatened, it digs in. When it feels safe, it can help another person change in ways that last for life.",
     "A square is an angle of 90 degrees, counted within 6 degrees on our charts. It usually links signs of the same mode, such as two cardinal signs, which want to act in different ways. The square is the aspect of friction. Picture a whetstone and a knife. The stone pushes back against the blade with every stroke, and the blade comes away sharp. Without that resistance it would stay dull. With too much pressure, it chips.",
     "When one person's Mars squares the other's Pluto, will meets will. The Mars person acts fast and expects to be free. The Pluto person moves slowly and expects to have a say. Each one pokes at the other's sore spot. Yet each also holds what the other lacks. The Mars person brings nerve and speed. The Pluto person brings depth and staying power. The friction, used well, turns both into tougher, wiser people.",
     "This square has a developed side and an undeveloped side, and the same pair carries both sets of traits. Most pairs show some of each, often in the same week: a hard, honest talk that clears the air on Monday, a standoff over holiday plans by Friday. The mix shifts with age, stress, the people around them and the effort both put in. The undeveloped side is a starting point, never a verdict on the bond.",
@@ -24,7 +24,7 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
     overview: [
       "When this square is developed, it works like a tough coach who believes in you. Two medical residents share a cramped apartment and study for the same board exam. They argue over every practice question at one in the morning, each refusing to back down until the right answer is clear. Both pass in the top tier. Years later they still call each other before any big decision, because nobody else asks such hard questions.",
       "The friction drives action. A developed pair uses the pressure between them to break habits each one could never shake alone. One couple quits smoking on the same day, both swearing and snapping for a week, each too proud to light up first. Another pair finally confronts a family secret that has sat in the dark for decades. The square gives them the push to face what is hard and finish it.",
-      "Respect is the prize. These two rarely flatter each other. When the Pluto person says, 'That plan is strong,' the Mars person knows it is true, because they have heard the Pluto person tear apart weaker ones. A tight orb, within two degrees, makes all of this louder and more constant. A wider one near 6 degrees shows up more in bursts, during big choices and hard seasons.",
+      "Respect is the prize. These two rarely flatter each other. When the Pluto person says, 'That plan is strong,' the Mars person knows it is true, because they have heard the Pluto person tear apart weaker ones. Exactness raises the stakes. Two planets one degree from a perfect square rub every day, over coffee and in traffic. Five or six degrees apart, the friction mostly flares when a big choice lands on the table, like a job offer in another city.",
     ],
     lines: {
       attraction: "A charged pull with an edge of challenge that keeps both awake.",
@@ -57,7 +57,7 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
       "Being around the Pluto person can also teach patience, the one skill most Mars people lack. You learn that some things take years and that pushing harder rarely speeds them up. Your energy starts to come in steady waves instead of one burst. People around you notice you are tougher, calmer and much harder to knock off course.",
     ],
     forB: [
-      "The Mars person challenges a Pluto person's control head on, and if that is you, you feel it. They move fast, ask few permissions and refuse to be steered. That can feel threatening at first. Yet it also wakes you up. You find yourself letting go of plans that no longer fit and acting on things you have held back for years, like a long buried career change.",
+      "The Mars person challenges a Pluto person's control head on, and if that is you, you feel it. They move fast and ask few permissions. Your first reaction may be to tighten your grip. Give it a few months, and something in you wakes up instead. You find yourself letting go of plans that no longer fit and acting on things you have held back for years, like a long buried career change.",
       "You also feel respected in a rare way. The Mars person never tiptoes around your intensity. They meet it head on. That lets you stop hiding your power and use it openly. A Pluto person who has always worked behind the scenes may step forward and lead a project, with the Mars person's challenge ringing in their ears.",
       "Over time, the bond can loosen your grip. You learn that you can lose an argument and still be safe. You learn that someone can disagree with you fiercely and still love you. That lesson often changes how you handle every close bond, and it tends to make you both stronger and gentler at once.",
     ],
@@ -66,7 +66,7 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
     overview: [
       "In its undeveloped form, this square becomes a long power struggle. The pair fights over where to spend the holidays, how to raise the kids, whose career comes first. Neither will give an inch. The Mars person pushes and the Pluto person digs in. A small choice turns into a test of who will break first, and both end up tired, hurt and feeling misunderstood.",
       "The friction can turn sour. The Mars person may lash out with sharp words or slammed doors. The Pluto person may go cold and wait for a chance to get even. Jealousy can flare, and so can secret moves, like hidden spending or a quiet campaign to turn friends against the other person. What could have sharpened both people starts to wear them down instead.",
-      "Peace usually begins with one person calling a truce. Saying 'I am tired of fighting you, and I want to fight for us' can lower the temperature fast. The undeveloped square is common and often fixable. It mostly needs both people to stop trying to win and start trying to understand the fear on the other side.",
+      "Peace usually begins with one person calling a truce. Saying 'I am tired of fighting you, and I want to fight for us' can lower the temperature fast. The undeveloped square is common and often fixable. It mostly needs both people to drop the scoreboard and get curious about the fear on the other side.",
     ],
     lines: {
       attraction: "Desire tangled with resentment, hot one week and hostile the next.",
@@ -74,7 +74,7 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
       conflict: "Explosions and cold wars, with neither willing to give ground.",
     },
     attraction: [
-      "The undeveloped attraction is strong and confusing. The pull is real, yet it comes mixed with irritation. One evening the pair can barely keep their hands off each other. The next morning they are fighting over a parking ticket. The Mars person may chase hard, then feel trapped. The Pluto person may want closeness, then feel threatened by how much they want it.",
+      "The undeveloped attraction is strong and confusing. The pull is real, yet it comes mixed with irritation. One evening the pair can barely keep their hands off each other. The next morning they are fighting over a parking ticket. The Mars person pursues with full force, then bristles at the first sign of a leash. The Pluto person may want closeness, then feel threatened by how much they want it.",
       "Desire can become a weapon. One partner withholds affection to win a point, and the other responds with coldness or flirting with someone else. The bedroom turns into a place to keep score. This pattern is common with hard Mars and Pluto contacts. It eases when the pair agree to keep power fights out of physical closeness and to talk about anger outside it.",
       "Jealousy is another trigger. The Pluto person notices every glance the Mars person gives, and the Mars person hates feeling watched. A harmless message from an old friend can set off an hour of questions. Clear agreements about what feels okay, made on a calm day, can save many hard nights. So can the Pluto person saying the fear out loud before it turns into a question.",
     ],
@@ -108,7 +108,7 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
     "Aim the friction outward first. Find a shared opponent that is bigger than your fights. One couple joins a tug of war team at the county fair. Another takes on a stubborn landlord over a broken boiler and wins. A pair of friends enters a cooking contest. When the two of you push against the same wall, the pressure turns into results instead of wounds.",
     "Set fight rules on a calm day. Decide together what is off limits in an argument, how long a break lasts and how you will signal that you need one. Some couples use a code word. Others agree to talk only while walking side by side. These rules feel silly at first and save a lot of pain over time.",
     "Learn each other's fear. Under the Mars person's anger, there is often a fear of being trapped or held back. Under the Pluto person's control, there is often a fear of loss or betrayal. Talk about these fears when nobody is upset. Knowing them makes it easier to see what a fight is really about.",
-    "Certain seasons turn this square up. Money stress, big moves, health scares and family pressure often push this pair into the undeveloped side. On those weeks, lower the stakes on small choices and give each other more room. Age can help too. Many pairs find that the square softens over time as both learn to pick their battles.",
+    "Certain seasons turn this square up. Money stress, big moves, health scares and family pressure often push this pair into the undeveloped side. During those stretches, let small choices go and give each other wider margins. Age can help too. Many pairs find that the square softens over time as both learn to pick their battles.",
   ],
   bySign: [
     "In cardinal signs, your Mars and their Pluto both want to start and lead, just in different directions. With Pluto in Libra, born from 1971 to 1984, the Mars person may have Mars in Cancer or Capricorn. With Pluto in Capricorn, born from 2008 to 2024, Mars may sit in Aries or Libra. The fight is over who sets the course. Picture two siblings who each want to run the family business their way and both start a new branch without asking.",
@@ -116,7 +116,7 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
     "In mutable signs, your Mars and their Pluto shift and adapt, and the friction comes through words and plans. With Pluto in Virgo, born from 1956 to 1972, the Mars person may have Mars in Gemini or Sagittarius. With Pluto in Sagittarius, born from 1995 to 2008, Mars may sit in Virgo or Pisces. The pair can argue in circles. Picture two friends who debate a move abroad over a hundred dinners and keep changing their minds.",
   ],
   outOfSign:
-    "A square can also form out of sign, by degree across the usual sign line. Say the Pluto person has Pluto at 29° Scorpio and the Mars person has Mars at 3° Pisces. The two sit about 94 degrees apart, inside our 6 degree orb, yet Scorpio and Pisces form a trine by sign. The square is real, though it feels a little softer and stranger. The friction comes wrapped in some shared feeling, so the pair may clash hard and still sense a deep, wordless bond underneath.",
+    "A square can also form out of sign, by degree across the usual sign line. Say the Pluto person has Pluto at 29° Scorpio and the Mars person has Mars at 3° Pisces. The two sit about 94 degrees apart, inside our 6 degree orb, yet Scorpio and Pisces form a trine by sign. It still counts, with an odd softness mixed in. The friction comes wrapped in some shared feeling, so the pair may clash hard and still sense a deep, wordless bond underneath.",
   faq: [
     {
       q: "Is Mars square Pluto in synastry bad?",
@@ -140,14 +140,14 @@ export const SYNASTRY_MARS_SQUARE_PLUTO: AspectCopy = {
     },
     {
       q: "Does it get easier with age?",
-      a: "Often, yes. Young pairs tend to feel the square as raw conflict. Older pairs often learn to pick their battles and use the friction for shared goals. Life events can stir it up again, such as a move or a family crisis. Pairs who keep working on it tend to feel it soften into lively respect.",
+      a: "Often, yes. In the first years, many pairs feel the square as raw conflict. Older pairs often learn to pick their battles and use the friction for shared goals. Life events can stir it up again, such as a move or a family crisis. Pairs who keep working on it tend to feel it soften into lively respect.",
     },
     {
       q: "Can it work between friends or coworkers?",
       a: "Yes. Between friends it often shows as tough love and friendly rivalry. At work it can make a strong team if both people respect each other's skill. Clear roles and fair credit help. Without those, it can turn into office politics. Turning the rivalry outward, toward a shared goal, keeps it healthy.",
     },
     {
-      q: "Do we need birth times to see it?",
+      q: "Does a birth time matter for this square?",
       a: "In most cases, no. Pluto crawls so slowly that its position hardly changes in a day, and Mars shifts by less than one degree. A birth time earns its keep only when the square sits right at the edge of our 6 degree orb, or when Mars sits at the very end of a sign, which can change the mode reading.",
     },
     {

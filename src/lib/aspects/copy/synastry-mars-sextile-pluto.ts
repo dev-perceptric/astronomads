@@ -14,7 +14,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
   },
   description: [
     "Mars is the part of a chart that moves. It shows how a person acts, competes, flirts and gets angry. In synastry, your Mars is your push, and whatever it touches in the other chart gets a jolt of energy. Around someone whose planets welcome your Mars, you feel more able to start things and finish them. Around someone whose planets block it, you feel clumsy or restless and can never quite say why.",
-    "Pluto moves so slowly that a whole generation shares its sign. In synastry the sign speaks of the era a person was born into, while the exact degree speaks of the person. Pluto shows where someone holds deep power, where they fear losing control and where they keep reshaping their life. It is patient. It can sit on a plan for ten years and then act all at once, with surprising force.",
+    "Pluto moves so slowly that a whole generation shares its sign. In synastry the sign speaks of the era a person was born into, while the exact degree speaks of the person. Pluto points to the place where someone hides their strongest drive, guards it closely and keeps reshaping their life around it. It is patient. It can sit on a plan for ten years and then act all at once, with surprising force.",
     "A sextile is an angle of 60 degrees, and on our charts it counts within 4 degrees. It usually links signs of friendly elements, fire with air or earth with water. The sextile is the aspect of opportunity. It works like a spare key left under the mat: easy to use, simple to forget, and worth a lot the day you finally need it. It rewards people who act on it and does little for people who wait.",
     "When one person's Mars sextiles the other's Pluto, action and depth cooperate. The Mars person brings energy and a willingness to try. The Pluto person brings focus, nerve under pressure and a sense of where the real leverage lies. Each one helps the other aim. Mars gets a deeper reason, and Pluto gets someone who will actually make the first call. The pair can get far more done together than either could alone.",
     "Like every contact, this sextile has a developed side and an undeveloped side, and the same two people carry both sets of traits. Most pairs show some of each, often in the same week: a shared project moving fast on Tuesday, a missed chance and a sulk by Sunday. The mix shifts with age, stress, the people around them and the effort both put in. The undeveloped side is a starting point, never a verdict.",
@@ -24,7 +24,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
     overview: [
       "When this sextile is developed, the pair feel like good teammates from the first week. Two neighbors stand by an empty lot full of weeds and broken glass. One has a truck and a free Saturday. The other has spent three years picturing a garden there and knows exactly which city office signs the permit. By June there are tomato plants, a hose and a hand painted sign, and both stand back on the sidewalk, proud of it.",
       "The gift is easy help that turns into real results. The Pluto person sees the opening, and the Mars person walks through it. A lead on a job, a tip about a cheap apartment, a nudge to finally ask for the raise: the Pluto person passes these along, and the Mars person acts. Neither has to push hard. The current between them makes effort feel lighter, and progress comes in steady steps.",
-      "This contact also gives a calm kind of courage. With the Pluto person nearby, the Mars person takes risks that are smart instead of wild. With the Mars person nearby, the Pluto person stops waiting for the perfect moment. A tight orb, within a degree, makes the teamwork feel almost automatic. A wider one near 4 degrees works more like a good habit that takes some effort to keep going.",
+      "This contact also gives a calm kind of courage. With the Pluto person nearby, the Mars person takes risks that are smart instead of wild. With the Mars person nearby, the Pluto person stops waiting for the perfect moment. A sextile within a degree of exact can make the teamwork feel automatic, as if the two of them share one set of hands. Near the 4 degree limit it acts more like a gym habit: strong when kept up, fading fast when skipped.",
     ],
     lines: {
       attraction: "A steady pull that grows warmer the more you do together.",
@@ -49,7 +49,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
     longRun: [
       "Decade by decade, this contact keeps opening doors. The pair might rent out a basement unit together, start a side business selling refinished furniture, or help each other through second careers in their forties. The Pluto person keeps spotting the opening. The Mars person keeps acting on it. Over a decade, those small moves add up to a life that both built on purpose.",
       "Living together tends to be workable. They split chores by strength, with the Mars person tackling the heavy, fast jobs and the Pluto person handling the deep cleans and the long term planning. When a crisis hits, such as a job loss or a sick child, they slip into a calm, focused mode and divide the work without much talk. People around them notice how well they handle hard weeks.",
-      "Friends sometimes tease that this pair act more like business partners than sweethearts. The teasing misses the point. Pairs who stay together for decades with this sextile often say they still like working on things together, from a jigsaw puzzle to a family move. Their desire stays alive because they keep doing new things side by side, and each shared win adds fresh warmth.",
+      "Friends sometimes tease that this pair act more like business partners than sweethearts. The teasing misses the point. Ask a pair forty years in what keeps them close and they often point at a half built birdhouse on the workbench or the family move they planned like a military campaign. Their desire stays alive because they keep doing new things side by side, and each shared win adds fresh warmth.",
     ],
     forA: [
       "Your Mars gets something rare from this contact: good aim. Your energy usually goes in many directions. With the Pluto person nearby, it finds the target that matters. You mention wanting to switch careers, and they ask three sharp questions that show you which move to make first. You leave the talk with a plan, and you actually follow it.",
@@ -138,7 +138,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
       a: "That is the undeveloped side of the sextile. It offers a chance, and chances need action. Pick one small shared project with a clear end date and start it this month. The contact tends to wake up once you use it, and the second project often comes much easier than the first.",
     },
     {
-      q: "We see both sides in ourselves. Is that normal?",
+      q: "We use it well some weeks and waste it others. Is that normal?",
       a: "Completely. This one aspect holds both sets of traits, and most pairs drift between them, sometimes from one weekend to the next. Age, stress, the friends around you and the effort you both make all tip the balance. A season of missed chances is a starting point, never a verdict. One finished project tends to swing the whole contact toward its developed side.",
     },
     {
@@ -146,7 +146,7 @@ export const SYNASTRY_MARS_SEXTILE_PLUTO: AspectCopy = {
       a: "It often improves. In their twenties, many pairs treat the sextile like a pleasant bonus and forget it is there. Later in life they tend to lean on it on purpose, using it for second careers, a shared allotment, a grandchild's college fund or a big move. A contact that rewards effort fits well with the patience that tends to arrive with age.",
     },
     {
-      q: "Do we need birth times to see it?",
+      q: "Can we check it with birth dates only?",
       a: "Birth dates are nearly always enough. Over a single day Pluto hardly shifts at all, and Mars travels well under one degree. A time of birth becomes useful only when the sextile sits close to the 4 degree edge of our orb, or when one person's Mars is in the last degree of its sign, which changes the element reading.",
     },
     {

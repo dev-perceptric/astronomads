@@ -16,7 +16,7 @@ export const SYNASTRY_VENUS_SQUARE_JUPITER: AspectCopy = {
     "Venus is the planet of value in the widest sense. It shows what you love, what you find beautiful and what you will spend your money and hours on. Jupiter is the planet of belief and growth. It shows what you hope for, what you think life is about and where you tend to stretch too far. Astrologers call both of them benefics, the helpful planets, and both enjoy pleasure. They simply measure it in different sizes, like a jeweler and a landscape painter.",
     "A square is a 90 degree angle, a quarter of the circle, counted within 6 degrees on our charts. It usually links signs of the same mode that want different things, such as Taurus and Leo. Squares bring pressure. In synastry that pressure sits between two people, so each feels pushed by the other. The push can annoy, and it can also get things moving that would otherwise sit still for years. A tight square, within a degree or two, makes the friction loud and frequent. A wide one shows up mostly around money and big choices.",
     "With Venus square Jupiter, the push comes from a mismatch in taste and size. A couple goes shopping for a sofa. The Venus person falls for a small velvet loveseat in a deep green. The Jupiter person is already sitting on a huge sectional, saying it could seat the whole book club. Each finds the other a little ridiculous. Yet each also senses the other has something they need. Venus can teach Jupiter about quality. Jupiter can teach Venus about faith and room to breathe.",
-    "Like every aspect, this square carries developed and undeveloped traits, and the same couple shows both. Most pairs swing between them, often in the same week: a lively, loving debate on Tuesday, a sulky standoff over a receipt on Friday. The mix shifts with age, with stress, with the friends and family around them and with the effort they put in. Undeveloped is a starting point, never a verdict. Friction is simply energy that has yet to find its job.",
+    "Like every aspect, this square carries developed and undeveloped traits, and the same couple shows both. Couples tend to swing between them, sometimes inside a few days: a lively, loving debate on Tuesday, a sulky standoff over a new pair of boots on Friday. Age, stress, the friends and relatives around them and the work they put in all move the needle. Undeveloped is a starting point, never a verdict. Friction is simply energy that has yet to find its job.",
     "This square shows up between friends and relatives as well. A father with Jupiter square his daughter's Venus might push her toward big universities while she longs for a small art school near home. Two business partners with it might argue for months over whether to open a second shop or perfect the first. In each case the tension carries a hidden gift: it forces both people to say out loud what they really want.",
   ],
   quote: "Their Jupiter wants the whole sky. Your Venus wants one perfect star. Between the two of you, you learn to look up together.",
@@ -28,7 +28,7 @@ export const SYNASTRY_VENUS_SQUARE_JUPITER: AspectCopy = {
     ],
     lines: {
       attraction: 'A pull that comes from difference, warm and a little restless.',
-      friendship: 'A friend who argues with you and makes you better for it.',
+      friendship: 'Honest pushback from someone who wants you to win.',
       conflict: 'Fights that end in a fair deal and a laugh.',
     },
     attraction: [
@@ -70,7 +70,7 @@ export const SYNASTRY_VENUS_SQUARE_JUPITER: AspectCopy = {
     ],
     lines: {
       attraction: 'A pull toward each other that keeps snagging on taste and size.',
-      friendship: 'A friend who judges your choices and preaches about theirs.',
+      friendship: 'Sniping about taste, and sermons about how to live.',
       conflict: 'Money fights that loop without an end.',
     },
     attraction: [
@@ -140,7 +140,7 @@ export const SYNASTRY_VENUS_SQUARE_JUPITER: AspectCopy = {
     },
     {
       q: 'Can this aspect work between friends or family?',
-      a: "Yes. Between friends, it often brings honest feedback and lively debates. Between a parent and child, it may show different ideas about what the child should aim for. Between business partners, it can mean one pushes growth and the other pushes quality, which can be a strong mix if they respect each other.",
+      a: "It does, with some sparks. Two friends with it trade blunt feedback and enjoy a good debate. A parent and child may clash over what the child should aim for, a famous school or a happy small life. Business partners often split into one who pushes growth and one who guards quality, a strong mix when each respects the other.",
     },
     {
       q: 'What helps most with this aspect?',

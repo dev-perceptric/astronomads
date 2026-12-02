@@ -60,7 +60,7 @@ export const VENUS_SEXTILE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       "Undeveloped, Venus sextile Pluto mostly looks like opportunity left on the table. The door to deeper love and smarter money is right there, and you walk past it. You keep things light and pleasant, and you avoid the conversations that would take a bond to the next level. Life stays comfortable, yet some part of you knows it could be richer.",
-      "Picture someone who goes to the same Friday trivia night for years with the same group, laughing every week, while never once telling any of them about the hard year she had. The friends are kind. They would listen. The undeveloped sextile simply never makes the first move. Over time this can leave a person feeling lonely in a crowd of good people.",
+      "Think of a woman who goes to the same Friday trivia night for years with the same group, laughing every week, while never once telling any of them about the hard year she had. The friends are kind. They would listen. The undeveloped sextile simply never makes the first move. Over time this can leave a person feeling lonely in a crowd of good people.",
       "There can also be small uses of Pluto's power that slip under the radar. A little charm used to steer a decision, a secret kept to stay in control, a feeling held back to keep the upper hand. These habits are mild, and they still cost trust. The way forward is gentle. Say one true thing a week to someone who matters, and watch what opens.",
     ],
     lines: {
@@ -105,7 +105,7 @@ export const VENUS_SEXTILE_PLUTO: AspectCopy = {
     "In earth and water signs, the sextile builds depth through care and patience. One planet seeks safety and solid things, and the other feels deeply. Love grows slowly, through acts of service and shared meals and years of showing up. Someone with Venus in Virgo and Pluto in Scorpio might fall for the neighbor who brings soup every time they are sick and realize, on the third pot, that this is home. Used well, it makes a loyal, nourishing partner. Unused, it clings to the comfort of the soup and never says the words.",
   ],
   outOfSign:
-    "An out of sign sextile forms when Venus and Pluto sit 60 degrees apart by degree but cross the usual sign line, so the elements clash a little. Picture Venus at 29 degrees of Cancer and Pluto at 1 degree of Libra. Water meets air instead of earth. The link is real and still offers help, though it feels a little less smooth. You might notice the openings later, or need to translate between feeling and thinking before you can act on them.",
+    "An out of sign sextile forms when Venus and Pluto sit 60 degrees apart by degree but cross the usual sign line, so the elements clash a little. Say Venus sits at 29 degrees of Cancer and Pluto at 1 degree of Libra. Water meets air instead of earth. The link is real and still offers help, though it feels a little less smooth. You might notice the openings later, or need to translate between feeling and thinking before you can act on them.",
   faq: [
     {
       q: "What does Venus sextile Pluto mean in a birth chart?",

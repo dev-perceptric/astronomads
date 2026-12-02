@@ -7,14 +7,14 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
   b: 'pluto',
   essence: "One person's drive faces the other's deep power from across the zodiac, and each sees in the other a strength they hide in themselves.",
   intro:
-    "Mars opposite Pluto in synastry means one person's Mars sits about 180 degrees from the other person's Pluto. Mars is how we act, chase and fight for what we want. Pluto is the buried power that holds on and changes things at the root. An opposition puts them face to face, like two people at either end of a rope. The pull is strong and magnetic. Each person sees in the other a force they find thrilling and a little frightening, and often it is a force they carry inside themselves without knowing it.",
+    "Mars opposite Pluto in synastry means one person's Mars sits about 180 degrees from the other person's Pluto. Mars is how we act, chase and fight for what we want. Pluto is the hidden strength that refuses to let go and changes whatever it grips. An opposition puts them face to face, like two people at either end of a rope. The pull is strong and magnetic. Each person sees in the other a force they find thrilling and a little frightening, and often it is a force they carry inside themselves without knowing it.",
   keywords: {
     best: ['magnetic attraction', 'a mirror for growth', 'balanced power', 'respect between equals', 'honest challenge', 'shared courage', 'owning your own strength', 'deep loyalty'],
     strained: ['tug of war', 'blame', 'chase and retreat', 'jealousy', 'control and rebellion', 'seeing the worst in each other', 'on again, off again', 'standoffs'],
   },
   description: [
     "Mars is the drive in a chart. It shows how a person moves toward what they want, how they compete, how they flirt and how they handle anger. In synastry, your Mars is the push you bring into the bond. When it faces another person's planet head on, your push meets a mirror. Whatever you aim at the other person seems to come right back, sometimes softened and sometimes doubled in force.",
-    "Pluto moves so slowly that everyone born over a span of years shares its sign. In synastry the sign speaks of a generation, and the exact degree speaks of the person. Pluto shows where someone holds their deepest power and where they fear losing control. It wants to understand things to the bottom. When it meets resistance, it holds on harder. When it trusts, it can help another person change in lasting ways.",
+    "Pluto moves so slowly that everyone born over a span of years shares its sign. In synastry the sign speaks of a generation, and the exact degree speaks of the person. It marks the spot where a person keeps their deepest power and where any loss of control feels like a threat. It wants to understand things to the bottom. When it meets resistance, it holds on harder. When it trusts, it can help another person change in lasting ways.",
     "An opposition is an angle of 180 degrees, counted within 7 degrees on our charts. It usually links signs across an axis, like Aries and Libra, which want opposite things and complete each other. The opposition is the aspect of polarity. Picture a suspension bridge. Its two towers pull against each other through the cables, and that pull is exactly what holds the road up. Take one tower away and the whole span drops. The tension is the support.",
     "When one person's Mars opposes the other's Pluto, action faces depth. The Mars person sees the Pluto person as intense, deep and maybe controlling. The Pluto person sees the Mars person as bold, fast and maybe reckless. Often each is seeing a part of themselves they keep hidden. The Mars person holds more depth than they show, and the Pluto person holds more raw drive. The bond helps both reclaim what they gave away.",
     "This opposition has a developed side and an undeveloped side, and the same pair carries both sets of traits. Most pairs show some of each, often in the same week: a real meeting in the middle on Tuesday, a tug of war over the weekend plans by Saturday. The mix shifts with age, stress, the people around them and the effort both put in. The undeveloped side is a starting point, never a verdict.",
@@ -24,7 +24,7 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
     overview: [
       "When this opposition is developed, it brings two strong people into balance. They meet at a neighborhood zoning meeting, each the loudest voice for opposite sides of a plan to build a parking garage. They argue in front of fifty people. Afterward, in the parking lot, one says, 'You made some good points.' Six months later they are dating and still teasing each other about that night.",
       "The gift is a mirror. Each person sees their own hidden strength in the other. The Mars person, who acts fast, learns from the Pluto person how to wait and dig deep. The Pluto person, who holds back, learns from the Mars person how to act boldly. Over time, both become more whole. Exactness turns this up: a Mars sitting one degree off the Pluto point feels the mirror almost daily, while one near 7 degrees off feels it mainly at turning points.",
-      "Respect grows between equals. Neither person can dominate the other for long, since the opposition keeps pulling the balance back toward the middle. In the developed form, the pair stop trying to win and start trying to meet. A couple who once fought over every choice may learn to say, 'You lead on this one, I will lead on the next,' and keep that promise for years.",
+      "Respect grows between equals. Neither person can dominate the other for long, since the opposition keeps pulling the balance back toward the middle. In the developed form, the pair put down the scorecards and walk toward the middle. A couple who once fought over every choice may learn to say, 'You lead on this one, I will lead on the next,' and keep that promise for years.",
     ],
     lines: {
       attraction: "A pull across the room that feels like meeting your own reflection.",
@@ -57,7 +57,7 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
       "Slowly you may grow more balanced. You still act fast, though now you also know when to wait. A coworker might comment that you seem steadier in meetings. A friend might notice you listen longer before answering. The Pluto person helped you reclaim a part of yourself you had left on the other side of the room, and you carry it with you now.",
     ],
     forB: [
-      "If yours is the Pluto, the Mars person lands like a jolt of fire. They act boldly, say what they think and refuse to be steered. That can feel threatening at first. Yet it also wakes up your own buried drive. You may finally pitch the plan you have kept in a notebook for years, borrowing a little of their nerve to say it out loud.",
+      "If yours is the Pluto, the Mars person lands like a jolt of fire. They act boldly and say what they think, and part of you bristles. Another part leans in, because their nerve wakes up your own buried drive. You may finally pitch the plan you have kept in a notebook for years, borrowing a little of their nerve to say it out loud.",
       "You may also see your own power more clearly. The Mars person reflects back the force you carry, and you realize you have more energy and courage than you thought. A Pluto person who always worked behind the scenes may run for a seat on a local board or lead a team for the first time, with the Mars person in the front row grinning.",
       "The bond can soften your need for control. You learn that someone can push back hard and still love you, and that losing a round does nothing to your safety. One small sign of change: you let the Mars person plan an entire weekend and find you enjoyed the surprise. That lesson tends to spread through every close bond in your life.",
     ],
@@ -123,7 +123,7 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
   faq: [
     {
       q: "Is Mars opposite Pluto in synastry bad?",
-      a: "It is challenging and powerful, which is different from bad. It brings strong attraction and a mirror for growth. It can also bring power struggles and blame, especially early on. How it plays out depends on whether each person owns their own part. Many pairs with this contact grow into a deep, balanced bond that both describe as the most honest of their lives.",
+      a: "Hard, yes. Bad, rarely. It brings a magnetic pull and a mirror that shows each person what they hide. It can also bring power struggles and blame, especially early on. How it plays out depends on whether each person owns their own part. Many pairs with this contact grow into a deep, balanced bond that both describe as the most honest of their lives.",
     },
     {
       q: "How common is it?",
@@ -146,8 +146,8 @@ export const SYNASTRY_MARS_OPPOSITE_PLUTO: AspectCopy = {
       a: "Very normal. One contact carries both sets of traits, and most pairs swing between them, often within a single week. Age, stress, the people around you and the effort you both make all change the mix. A rough patch after a move or a loss says more about the season than the bond. Undeveloped is a starting point, never a verdict.",
     },
     {
-      q: "Does it change with age?",
-      a: "It often softens. Young pairs tend to feel the opposition as a tug of war over freedom and control. Pairs who stay together into middle age often learn to take turns and value the balance. Big life changes, such as retirement or a child leaving home, can stir the old pull for a while before it settles again.",
+      q: "Does the tug of war ease over time?",
+      a: "It often softens. Couples in their twenties often feel the opposition as a tug of war over freedom and control. Pairs who stay together into middle age often learn to take turns and value the balance. Big life changes, such as retirement or a child leaving home, can stir the old pull for a while before it settles again.",
     },
     {
       q: "Do we need birth times to check it?",

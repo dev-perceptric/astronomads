@@ -60,7 +60,7 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       "Left undeveloped, Venus quintile Pluto keeps its talent in a drawer. You may have a gift for turning darkness into beauty and never use it, or use it only in private. The sketchbooks fill up and stay hidden. The songs get written and never sung. The talent is real, and it waits for you to give it time and courage.",
-      "Picture someone who writes poems late at night, intense and honest, then deletes them in the morning because they feel too raw. Years go by. A friend finds one by accident and is moved to tears, and the writer feels a mix of pride and terror. That moment can become a turning point, if the writer lets it.",
+      "One woman writes poems late at night, intense and honest, then deletes them in the morning because they feel too raw. Years go by. A friend finds one by accident and is moved to tears, and the writer feels a mix of pride and terror. That moment can become a turning point, if the writer lets it.",
       "Sometimes the undeveloped quintile turns its skill toward control. The same talent for reading desire can become a tool for getting what you want without honesty. The way back is to pair your skill with care. Make things that serve, love in ways that heal and let your talent work for others as well as yourself.",
     ],
     lines: {

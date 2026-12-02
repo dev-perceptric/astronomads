@@ -60,7 +60,7 @@ export const VENUS_SQUARE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       "Love can feel like a battle while Venus square Pluto is still undeveloped. You may be drawn to people who make you work for their affection, or who pull away just when you get close. The chase feels electric. Easy, kind partners may seem boring by comparison. Over time this pattern can leave you exhausted, chasing intensity and mistaking it for love.",
-      "Fear of betrayal can run your behavior. Picture someone checking a boyfriend's phone while he showers, heart pounding, looking for proof of something she half expects to find. Even when she finds nothing, the relief lasts only a day. The checking is really about an old fear of being left or fooled, and no amount of searching will quiet it.",
+      "Fear of betrayal can run your behavior. A woman checks her boyfriend's phone while he showers, heart pounding, looking for proof of something she half expects to find. Even when she finds nothing, the relief lasts only a day. The checking is really about an old fear of being left or fooled, and no amount of searching will quiet it.",
       "These patterns usually start early, often in a home where love felt unsafe, conditional or tangled with power. Stress, loneliness and a tight orb make them louder. They are a starting point, never a life sentence. Many people with this square find that naming the pattern, often with the help of a counselor, takes much of its heat away within a few months.",
     ],
     lines: {
@@ -107,7 +107,7 @@ export const VENUS_SQUARE_PLUTO: AspectCopy = {
     "In mutable signs, the square shifts and searches. Mutable signs adapt, so the friction shows through change, doubt and restless longing. Someone with Venus in Pisces and Pluto in Sagittarius, born between 1995 and 2008, might fall hard for someone overseas and rebuild their life around a love that keeps changing shape. With practice, these people move through change with grace. Without it, they hop from one intense feeling to the next, unsure what they want.",
   ],
   outOfSign:
-    "An out of sign square forms when Venus and Pluto sit 90 degrees apart by degree but in signs of different modes. Picture Venus at 28 degrees of Gemini and Pluto at 1 degree of Libra. Mutable meets cardinal. The tension is real, though it acts a little less predictably. You might feel restless doubts in love one month and then a sudden urge to make a big move the next, as the two styles take turns.",
+    "An out of sign square forms when Venus and Pluto sit 90 degrees apart by degree but in signs of different modes. Imagine Venus at 28 degrees of Gemini and Pluto at 1 degree of Libra. Mutable meets cardinal. The tension is real, though it acts a little less predictably. You might feel restless doubts in love one month and then a sudden urge to make a big move the next, as the two styles take turns.",
   faq: [
     {
       q: "What does Venus square Pluto mean in a birth chart?",

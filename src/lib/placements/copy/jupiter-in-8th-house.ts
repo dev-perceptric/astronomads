@@ -88,8 +88,8 @@ export const JUPITER_IN_8TH_HOUSE: PlacementCopy = {
     ],
     actions: [
       'A project at work died two years ago, and you still keep the files open on your desktop, rewriting the pitch at night in case someone changes their mind. In the undeveloped form, this Jupiter holds on too long. It refuses to let a bond, a plan or a grudge end. It can also dig into secrets, reading a sibling\'s diary or searching a partner\'s past, because knowing everything feels like protection.',
-      'Holding on gets stronger with Jupiter in Taurus or Scorpio, the signs of keeping and depth, and weaker in Gemini or Sagittarius, which like to move on. A Pluto aspect raises the stakes. At 20, it might be a friendship you keep chasing. At 35, a marriage or business you keep alive out of fear. At 50, a family feud that has outlasted the people who started it. Each time, letting go frees energy for something new.',
-      'An action for this week: pick one thing you are holding past its time and take one concrete step to release it. Delete the old files, return the gift, write the goodbye letter you never send. Then do something fresh with the freed time, even something small, like a new walking route. This placement grows when endings are allowed to finish, because every finished ending makes space for the next rebirth.',
+      'Holding on gets stronger with Jupiter in Taurus or Scorpio, the signs of keeping and depth, and weaker in Gemini or Sagittarius, which like to move on. A Pluto aspect raises the stakes. It might be a friendship you keep chasing, a marriage or business kept alive out of fear, or a family feud that has outlasted the people who started it. Each time, letting go frees energy for something new.',
+      "Release tends to happen in small, physical acts. The old files get deleted, the gift goes back, the goodbye letter gets written and never sent. Then the freed hours need a job, even a small one, like a new walking route or a class on Tuesday nights, or the old thing creeps back in. This placement grows when endings are allowed to finish, because every finished ending makes space for the next rebirth.",
     ],
   },
   growth: [

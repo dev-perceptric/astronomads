@@ -7,16 +7,16 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
   b: 'pluto',
   essence: "One person's drive flows straight into the other's deep power, and together they move with a strength that feels natural to both.",
   intro:
-    "Mars trine Pluto in synastry means one person's Mars sits about 120 degrees from the other person's Pluto. Mars is how we act, compete and chase what we want. Pluto is the deep power that digs to the root and changes things for good. A trine lets them work together with ease. The Mars person feels strong and steady near the Pluto person. The Pluto person feels safe letting their power show. Things that would be hard for either alone feel almost simple together, which is a gift, and also something easy to take for granted.",
+    "Mars trine Pluto in synastry means one person's Mars sits about 120 degrees from the other person's Pluto. Mars is our get up and go, the urge to act and to win. Pluto is the slow, deep force that reaches the root of a thing and changes it for good. A trine lets them work together with ease. The Mars person feels strong and steady near the Pluto person. The Pluto person feels safe letting their power show. Things that would be hard for either alone feel almost simple together, which is a gift, and also something easy to take for granted.",
   keywords: {
     best: ['natural teamwork', 'calm strength', 'deep trust', 'steady desire', 'shared stamina', 'grace under pressure', 'power used well', 'change without drama'],
     strained: ['taking each other for granted', 'complacency', 'enabling bad habits', 'us against the world', 'avoiding hard talks', 'desire on autopilot', 'hidden influence', 'drifting'],
   },
   description: [
-    "Mars is the engine of a chart. It shows how a person moves, flirts, competes and handles anger. In synastry your Mars is your push toward the other person and toward shared goals. When it meets someone's planet at an easy angle, your effort lands smoothly. You feel capable and clear, as if a headwind you never noticed has died down and the road ahead is suddenly open.",
-    "Pluto moves so slowly that a whole generation shares its sign. In synastry the sign speaks of an era, and the exact degree and house speak of the person. Pluto shows where someone holds deep power, where they fear losing control and where they keep reshaping their life. When it feels safe, it can lend another person great strength. When it feels threatened, it can be heavy and controlling.",
+    "Think of Mars as the legs of a chart, the part that carries a person toward what they want. It shows how they move, flirt, compete and handle anger. In synastry your Mars is your push toward the other person and toward shared goals. When it meets someone's planet at an easy angle, your effort lands smoothly. You feel capable and clear, as if a headwind you never noticed has died down and the road ahead is suddenly open.",
+    "Pluto takes about two and a half centuries to circle the zodiac, so its sign marks an era more than a person. What makes it personal in synastry is the exact degree and the house it falls in. It points to the place where someone guards their power, dreads losing their grip and keeps rebuilding their life from the ground up. When it feels safe, it can lend another person great strength. When it feels threatened, it can be heavy and controlling.",
     "A trine is an angle of 120 degrees, counted within 6 degrees on our charts. It usually links signs of the same element, so the two people already speak a similar language. The trine is the aspect of flow. Picture a canoe on a river with a steady current. The paddlers barely need to work, and the boat moves fast. The only risk is drifting, since an easy current can carry you somewhere you never chose to go.",
-    "When one person's Mars trines the other's Pluto, action and depth move in step. The Mars person brings energy and nerve. The Pluto person brings focus, endurance and a sense of what really matters. Neither has to fight the other for space. Mars feels backed, and Pluto feels its power put to good use. The result is a pair that can handle pressure and big changes with surprising calm.",
+    "When one person's Mars trines the other's Pluto, the two forces move in step. The Mars person supplies the get up and go. The Pluto person supplies endurance and a sharp sense of what really matters. Neither has to fight the other for space. Mars feels backed, and Pluto feels its power put to good use. The result is a pair that can handle pressure and big changes with surprising calm.",
     "This trine has a developed side and an undeveloped side, and the same pair carries both sets of traits. Most pairs show some of each, often in the same week: a calm, shared push through a hard deadline on Wednesday, a lazy weekend that lets an important talk slide by Sunday. The mix shifts with age, stress, the people around them and the effort both put in. The undeveloped side is a starting point, never a verdict.",
   ],
   quote: "Your Mars and their Pluto pull on the same oar, and the boat moves faster than either of you expected.",
@@ -24,7 +24,7 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
     overview: [
       "When this trine is developed, the pair move like two people who have practiced together for years, even if they just met. A couple running a small moving company carry an upright piano down a narrow stairwell. Neither says much. One tilts, the other shifts, and the piano lands on the truck without a scratch. Their crew calls them the dream team, and the two of them just shrug.",
       "The gift is calm power. When a crisis hits, like a burst pipe at midnight or a sudden layoff, these two stay level. The Mars person acts at once, and the Pluto person sees what needs to change for the long term. They split the work without a fight. People around them notice how little drama they make out of hard things and start coming to them for help.",
-      "The trine also lets real change happen gently. The Pluto person helps the Mars person grow without pushing, and the Mars person helps the Pluto person act without fear. A tight orb, within two degrees, makes this flow feel almost automatic. A wider one near 6 degrees works more like a warm breeze that helps when the pair notice it and lean into it.",
+      "The trine also lets real change happen gently. The Pluto person helps the Mars person grow without pushing, and the Mars person helps the Pluto person act without fear. The closer the two planets sit to an exact 120 degrees, the more the flow runs on its own. Out near the 6 degree limit, it behaves like a tailwind on a bike ride: always helping, though you only notice it when you stop pedaling and keep rolling.",
     ],
     lines: {
       attraction: "A deep, steady pull that feels safe and strong at once.",
@@ -121,7 +121,7 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
   faq: [
     {
       q: "Is Mars trine Pluto in synastry good?",
-      a: "Yes, it is one of the easiest ways for these two planets to meet. It brings calm strength, deep trust and steady attraction. It can handle pressure and big changes well. The only risk is taking it for granted. Pairs who use it on purpose tend to feel its full value for years.",
+      a: "It is among the gentlest ways for these two planets to meet. It brings calm strength, deep trust and steady attraction. It can handle pressure and big changes well. The only risk is taking it for granted. Pairs who use it on purpose tend to feel its full value for years.",
     },
     {
       q: "How common is it?",
@@ -129,7 +129,7 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
     },
     {
       q: "How does the trine affect desire?",
-      a: "It makes desire deep and steady. The trine is less dramatic than the conjunction or the square, yet many couples find it lasts longer. Desire grows from trust and stays warm over years, even through tired seasons like a new baby or a hard job. Keeping date nights and talking openly about wants helps it stay fresh.",
+      a: "It makes desire deep and steady. There are fewer fireworks than with the harder contacts, and many couples find the warmth outlasts them. Desire grows from trust and stays warm over years, even through tired seasons like a new baby or a hard job. Keeping date nights and talking openly about wants helps it stay fresh.",
     },
     {
       q: "Is it good for business partners?",
@@ -137,15 +137,15 @@ export const SYNASTRY_MARS_TRINE_PLUTO: AspectCopy = {
     },
     {
       q: "Why does our bond feel so easy but a little flat?",
-      a: "That is the undeveloped side of the trine. Easy contacts can drift without a goal, and comfort slowly turns into numbness. Pick a shared challenge with real stakes, like a long trip on a budget or a garden that has to feed you through the summer. The trine usually wakes up once it has something worth carrying.",
+      a: "You are feeling the undeveloped trine. Easy contacts can drift without a goal, and comfort slowly turns into numbness. Pick a shared challenge with real stakes, like a long trip on a budget or a garden that has to feed you through the summer. The trine usually wakes up once it has something worth carrying.",
     },
     {
-      q: "We see both sides in ourselves. Is that normal?",
+      q: "Some months we coast and some months we shine. Is that normal?",
       a: "It is what most pairs see. The trine holds both sets of traits, so a smooth, strong week can sit right next to a lazy, drifting one. Age, stress, the people around you and the effort you put in all shift the mix. A sleepy winter says little about the bond as a whole. Undeveloped is a starting point, never a verdict.",
     },
     {
-      q: "Does it change with age?",
-      a: "Often it gets richer. Young pairs may enjoy the ease and forget to use it. Older pairs often lean on it more, through big life changes such as retirement, a late move or caring for grandchildren. The trine's steady strength fits well with the patience that tends to come with time.",
+      q: "Will it get better with time?",
+      a: "It tends to grow richer. In the early years, many pairs coast on the ease and barely notice it. Later, big life changes such as retirement, a late move or helping raise grandchildren put the trine to real use, and both people start to see how much strength the bond has been holding in reserve all along. Calm power ages well.",
     },
     {
       q: "Do we need birth times?",

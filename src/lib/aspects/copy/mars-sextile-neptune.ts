@@ -89,7 +89,7 @@ export const MARS_SEXTILE_NEPTUNE: AspectCopy = {
       'Some people with this aspect carry a faint guilt about wanting more. Life seems good enough, so why ask for a bigger dream? That modesty can hold you back from projects that would light you up. One retired mail carrier with this aspect finally joined a watercolor group at sixty eight and said she wished someone had told her it was allowed decades sooner.',
     ],
     actions: [
-      'In action, the undeveloped form hides behind "maybe." Maybe you will come to the beach cleanup. Maybe you will try out for the choir. Friends learn that your maybe means no, and they stop inviting you. The fix is a quick, honest answer: yes or no, said kindly, within a day of the ask.',
+      'In action, the undeveloped form hides behind "maybe." Maybe you will come to the beach cleanup. Maybe you will try out for the choir. Friends learn that your maybe means no, and they stop inviting you. The fix is a quick, honest answer: yes or no, said kindly, within a day of the ask. A clear no keeps friendships warmer than a hopeful maybe that never arrives.',
       'Procrastination here wears nice clothes. You tidy the desk before starting the grant form. You research the perfect running shoes for a month before the first run. Each step feels useful. The real move keeps sliding. A timer set for fifteen minutes and a promise to start badly can break that spell faster than any pep talk.',
       'You may also let others steer when you have a better idea. On a group hike, you sense the trail on the left is shorter and safer, yet you follow the loud friend to the right. Two hours later the group is lost and you finally speak. Trusting your hunch out loud, early, is the action this sextile most needs.',
     ],

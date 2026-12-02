@@ -16,7 +16,7 @@ export const SYNASTRY_VENUS_TRINE_JUPITER: AspectCopy = {
     "Venus is the part of a chart that knows what it likes. It rules affection, taste, pleasure and the small rituals that make a person feel cared for, like a warm mug handed over without asking. Jupiter is the part that believes life is good and wants more of it. It rules hope, learning, generosity and the urge to widen the circle. Both are called benefics, the friendly planets. Whatever a person's gender or age, both are in their chart doing these jobs.",
     "A trine is a 120 degree angle, a third of the circle, and our charts count it within 6 degrees. It usually joins two signs of the same element, fire, earth, air or water, so the planets share a basic temperament. Astrologers call it the aspect of flow. Things move between the two points without much effort, the way a canoe moves with a river. A tight trine, inside two degrees, feels almost uncanny in its ease. A wide one is softer, more like a pleasant background hum.",
     "Across two charts, Venus trine Jupiter makes affection and generosity feel natural. Two people are making jam on an August afternoon. One stirs and tastes, the other hulls berries and tells stories, and neither checks the clock. Nobody planned it as a date. It simply turned into one. That is the trine in action. The Jupiter person's good cheer meets the Venus person's warmth, and both feel more themselves. Because they share an element, they also share a style of enjoying life, whether that means bonfires or bookshops.",
-    "This trine has a developed side and an undeveloped side, and the same pair carries both. Most couples show some of each, often in the same week: a Saturday so easy it feels like a gift, then a Wednesday where both eat dinner half watching the news and say little. The mix shifts with age, with stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. For a trine, the main risk is simply forgetting how rare this ease is.",
+    "This trine has a developed side and an undeveloped side, and the same pair carries both. Most couples taste both in a single week: a Saturday so easy it feels like a gift, then a Wednesday where both eat dinner half watching the news and say little. How much of each they show changes with age and stress, with the people near them and with the care they bring. Undeveloped is a starting point, never a verdict. For a trine, the main risk is simply forgetting how rare this ease is.",
     "Friends and family can share this contact too. A godparent with Jupiter trine a child's Venus might be the adult who always seems to know the right birthday gift. Two old college roommates with it might go years without talking and pick up mid joke the moment they meet. In each case the bond runs on goodwill, and it grows richer when both people take the time to tend it.",
   ],
   quote: "With their Jupiter beside your Venus, an ordinary afternoon starts to feel like a holiday nobody had to plan.",
@@ -28,7 +28,7 @@ export const SYNASTRY_VENUS_TRINE_JUPITER: AspectCopy = {
     ],
     lines: {
       attraction: 'A warm, easy pull that feels like coming home.',
-      friendship: 'A friend who makes every errand feel like an outing.',
+      friendship: 'Errands that turn into outings when you go together.',
       conflict: 'Rare fights that end in a hug and a shared joke.',
     },
     attraction: [
@@ -137,7 +137,7 @@ export const SYNASTRY_VENUS_TRINE_JUPITER: AspectCopy = {
     },
     {
       q: 'Can this aspect work between friends or family?',
-      a: "Beautifully. Between friends it often marks the one you can call after years apart and pick right up again. Between a parent and child, it can show a warm, generous bond where the parent delights in the child. Between siblings, it often brings shared laughter that lasts a lifetime.",
+      a: "Beautifully. It marks the friend you can call after years apart and pick right up again. Parents with Jupiter on a child's Venus this way tend to delight in that child without spoiling the fun with pressure. Siblings who share it often keep the same private jokes from the back seat of the family car to their own grandchildren's birthdays.",
     },
     {
       q: 'Does it fade with age?',

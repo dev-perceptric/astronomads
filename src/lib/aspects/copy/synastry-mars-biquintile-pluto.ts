@@ -7,16 +7,16 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
   b: 'pluto',
   essence: "A slow, unusual gift between one person's drive and the other's deep power, one that often ripens years after the two first meet.",
   intro:
-    "Mars bi-quintile Pluto in synastry means one person's Mars sits about 144 degrees from the other person's Pluto, within 2 degrees. Mars is how we act, compete and chase what we want. Pluto is the deep power that holds on and changes things at the root. The bi-quintile is a fifth harmonic aspect, a cousin of the quintile, linked with talent and style. It works at an odd, sideways angle. Between two people it often hides for years, then shows up as a shared skill for handling power, pressure and change in ways nobody saw coming.",
+    "Mars bi-quintile Pluto in synastry means one person's Mars sits about 144 degrees from the other person's Pluto, within 2 degrees. Mars is the will to move, to try and to win. Pluto is the patient power underneath, the part of a person that endures and transforms. The bi-quintile is a fifth harmonic aspect, a cousin of the quintile, linked with talent and style. It works at an odd, sideways angle. Between two people it often hides for years, then shows up as a shared skill for handling power, pressure and change in ways nobody saw coming.",
   keywords: {
     best: ['late blooming teamwork', 'unusual solutions', 'patient strength', 'timing that improves', 'deep respect', 'a gift for hard moments', 'skill built over years', 'calm intensity'],
     strained: ['missed timing', 'odd friction', 'misreading each other', 'sideways power plays', 'a gift left asleep', 'envy', 'obsessive projects', 'regret over lost chances'],
   },
   description: [
-    "Mars is the part of a chart that moves first. It shows how a person goes after a goal, how they compete, how they flirt and how they react when someone blocks their path. In synastry your Mars is the push you bring to the other person. Most links to it are easy to feel right away. A bi-quintile link is different. It works like a side door you only find after living in a house for years.",
-    "Pluto moves so slowly that people born across many years share its sign. In synastry the sign speaks of an era, while the exact degree speaks of the person. Pluto shows where someone holds their deepest power, where they fear losing control and where life keeps asking them to let go and begin again. It is patient. It is also slow to trust, which suits an aspect that takes its time.",
+    "Mars is the first spark of motion in a chart. It shows how a person goes after a goal, how they compete, how they flirt and how they react when someone blocks their path. In synastry your Mars is the push you bring to the other person. Most links to it are easy to feel right away. A bi-quintile link is different. It works like a side door you only find after living in a house for years.",
+    "Pluto moves so slowly that people born across many years share its sign. In synastry the sign speaks of an era, while the exact degree speaks of the person. Pluto marks the ground where someone stores their deepest power, the grip they fear to lose and the endings life keeps asking them to accept. It is patient. It is also slow to trust, which suits an aspect that takes its time.",
     "A bi-quintile is an angle of 144 degrees, two fifths of the circle. On our charts it counts within 2 degrees, so it is always tight. Like the quintile, it belongs to the fifth harmonic, tied to talent and personal style. The bi-quintile is the subtler of the two, and it tends to show later in life. Think of a new violin. It sounds thin at first. Played every day for years, the wood opens up and the tone turns rich and deep.",
-    "When one person's Mars forms a bi-quintile to the other's Pluto, action and depth meet at an unusual slant. The Mars person brings energy and nerve. The Pluto person brings focus and an eye for what lies hidden. The two rarely clash head on, and they rarely click at once either. Instead, they slowly develop a strange, useful skill together, often for crises, turning points and hard choices that would freeze other pairs in place.",
+    "When one person's Mars forms a bi-quintile to the other's Pluto, action and depth meet at an unusual slant. The Mars person offers momentum. The Pluto person offers an eye for what lies hidden. The two rarely clash head on, and they rarely click at once either. Instead, they slowly develop a strange, useful skill together, often for crises, turning points and hard choices that would freeze other pairs in place.",
     "This bi-quintile has a developed side and an undeveloped side, and the same pair carries both sets of traits. Most pairs show some of each, often in the same week: a clever, calm answer to a family crisis on Monday, a puzzling chill over nothing at all by Thursday. The mix shifts with age, stress, the people around them and the effort both put in. The undeveloped side is a starting point, never a verdict.",
   ],
   quote: "Your Mars and their Pluto meet at a slant, and the gift between you takes years to find its full voice.",
@@ -64,7 +64,7 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, the bi-quintile mostly sleeps. Two coworkers sit at neighboring desks for fifteen years, polite and a little distant. When one retires, the other finds a folder of plans in a shared drawer and realizes they both had the same idea for fixing the department. Neither ever said a word. The gift was real, and it stayed asleep because neither reached for it.",
+      "Undeveloped, the bi-quintile mostly sleeps. Two coworkers sit at neighboring desks for fifteen years, polite and a little distant. When one retires, the other finds a folder of plans in a shared drawer and realizes they both had the same idea for fixing the department. Neither ever said a word. The gift was real, and it stayed asleep because neither reached for it.",
       "Odd friction can also show up. The two people seem to miss each other at strange angles. One makes a joke, and the other hears an insult. One offers help, and the other feels managed. Nothing big goes wrong, yet nothing quite clicks either. Over time this can turn into sideways power plays: small refusals, delays and silent resistance that are hard to name.",
       "Patience and curiosity turn this side around. Ask questions instead of assuming. Try one small project together and see what happens. The bi-quintile is a slow gift, and its undeveloped form is often just the early stage of something that has yet to find its moment. Many pairs who give it time are surprised by what grows.",
     ],
@@ -100,7 +100,7 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     forB: [
       "As the undeveloped Pluto person, you may be tempted to wait forever. You hold the plan, the insight, the perfect moment, and you keep waiting for the Mars person to prove themselves first. Years pass. The Mars person drifts, and you feel a quiet bitterness about all that might have been.",
-      "You may also use silence as a weapon. When the Mars person pushes, you go still and wait them out. It works in the moment and builds a wall over time. Saying what you want, even if it feels too early or too exposed, gives the Mars person something real to work with.",
+      "You may also use silence as a weapon. When the Mars person pushes, you go still and wait them out. It works in the moment and builds a wall over time. Saying what you want, even if it feels too early or too exposed, hands the Mars person a map instead of a locked door.",
       "Notice whether old fears are holding you back. Many Pluto people learned that showing their power led to trouble. With this person, that story may no longer fit. Taking one small risk, like sharing a long held plan, can be the first step toward finding out what you two can really build.",
     ],
   },
@@ -114,11 +114,11 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
   faq: [
     {
       q: "What is a bi-quintile?",
-      a: "A bi-quintile is an angle of 144 degrees, two fifths of the full circle. It belongs to the fifth harmonic, which astrologers tie to talent and personal style. On our charts it counts within 2 degrees. It is subtler than the quintile and tends to show later in life, often after years of shared practice.",
+      a: "A bi-quintile is an angle of 144 degrees, two fifths of the full circle. Dividing the circle by five links it to skill, craft and a personal signature. On our charts it counts within 2 degrees. It is subtler than the quintile and tends to show later in life, often after years of shared practice.",
     },
     {
       q: "How common is Mars bi-quintile Pluto between two people?",
-      a: "It is one of the rarer links between these planets. About 2 in 100 people have Mars bi-quintile Pluto in their own chart, by our engine's count. For two people, your Mars sitting 144 degrees from their Pluto turns up at a similar rate, and checking both directions roughly doubles it. Its tight 2 degree orb is what keeps the number low.",
+      a: "It is one of the rarer links between these planets. Our engine puts Mars bi-quintile Pluto in about 2 of every 100 birth charts. Between two people, the odds that your Mars lands 144 degrees from their Pluto are much the same, and checking both directions roughly doubles it. Its tight 2 degree orb is what keeps the number low.",
     },
     {
       q: "Why do we barely feel this contact?",
@@ -141,8 +141,8 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
       a: "Yes. This one contact carries both the developed and undeveloped traits, and most pairs show some of each, often within the same week. Age, stress, the people around you and the effort you put in all move the balance. A puzzling month says little about the bond as a whole. Undeveloped is a starting point, never a verdict.",
     },
     {
-      q: "Does it change with age?",
-      a: "It usually grows stronger. The bi-quintile is known for late blooming, so many pairs feel it most in their later decades. Younger pairs may sense only a faint, odd ease in a crisis. Starting a shared project after the busy years, such as a small press or a community garden, can wake the gift up fully.",
+      q: "Is it true this aspect blooms late?",
+      a: "For most pairs, yes. The bi-quintile is known for late blooming, so many pairs feel it most in their later decades. Younger pairs may sense only a faint, odd ease in a crisis. Starting a shared project after the busy years, such as a small press or a community garden, can wake the gift up fully.",
     },
     {
       q: "Do we need birth times?",

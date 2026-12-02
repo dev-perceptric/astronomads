@@ -7,7 +7,7 @@ export const SYNASTRY_MARS_QUINTILE_PLUTO: AspectCopy = {
   b: 'pluto',
   essence: "One person's drive and the other's deep power share a rare creative knack: together they turn raw intensity into something skilled and striking.",
   intro:
-    "Mars quintile Pluto in synastry means one person's Mars sits about 72 degrees from the other person's Pluto, within 2 degrees. Mars is how we act, compete and go after what we want. Pluto is the deep power that digs to the root and remakes what it touches. The quintile is a fifth harmonic aspect, linked with talent, style and craft. Between two people it works like a shared knack for shaping force. Neither person may notice it at first. It shows up when they make, build or solve something together, and it grows sharper every time they practice.",
+    "Mars quintile Pluto in synastry means one person's Mars sits about 72 degrees from the other person's Pluto, within 2 degrees. Mars is our nerve and our appetite for action. Pluto is the deep, private power that digs to the root and remakes what it touches. The quintile is a fifth harmonic aspect, linked with talent, style and craft. Between two people it works like a shared knack for shaping force. Neither person may notice it at first. It shows up when they make, build or solve something together, and it grows sharper every time they practice.",
   keywords: {
     best: ['creative teamwork', 'skill under pressure', 'a shared style', 'clever strategy', 'playful intensity', 'bold ideas made real', 'practice that pays off', 'dark humor shared'],
     strained: ['mind games', 'clever cruelty', 'one upping each other', 'perfectionism', 'a gift left unused', 'scheming', 'power as performance', 'teasing that cuts'],
@@ -48,13 +48,13 @@ export const SYNASTRY_MARS_QUINTILE_PLUTO: AspectCopy = {
     ],
     longRun: [
       "As the years go by, this quintile tends to produce a shared body of work. A couple might restore old motorcycles in their garage, each bike better than the last, until people bring them machines from three counties away. Or a pair of friends might put together a family cookbook over a decade, testing and arguing over every recipe. The craft becomes part of who they are together.",
-      "Living together works best when the pair keep making things. They might take turns planning a themed dinner each month, or work on a long project like a garden with hidden paths and a pond. When life gets busy and the projects stop, the bond can feel flat. Starting a new one, even a small one, often brings the old spark right back.",
+      "At home, the bond hums whenever something is being made. They might take turns planning a themed dinner each month, or work on a long project like a garden with hidden paths and a pond. When life gets busy and the projects stop, the bond can feel flat. Starting a new one, even a small one, often brings the old spark right back.",
       "This contact rewards patience. The skill it offers takes years to develop, and pairs who stay together often find it keeps growing into their fifties and sixties. A couple might look back and see a long line of things they built: a business, a home, a reputation for throwing the best parties in town. Each one carries the mark of both of them, heat and depth together.",
     ],
     forA: [
       "For the Mars person, this quintile brings out style. Your energy usually comes out raw and fast. With the Pluto person nearby, it takes on shape and skill. A Mars person who has always worked hard without much finesse may find themselves crafting a pitch, a performance or a piece of furniture with real elegance. You start to see that force and grace can live together.",
       "You may also find your courage gets smarter. The Pluto person shows you where the real leverage lies, so you stop wasting energy on small battles and start aiming at the ones that count. You might take on a big rival at work with a careful plan instead of a loud protest, and win. That kind of win feels sweeter and lasts longer.",
-      "Around this person, you can also learn to play with your own intensity. Your anger becomes something you can joke about, study and use. Instead of fearing your temper, you start to treat it like a tool in a kit. That shift can change how you handle every hard moment, at home and far beyond it.",
+      "Around this person, you can also learn to play with your own intensity. Your anger becomes something you can joke about, study and use. Instead of fearing your temper, you start to treat it like a tool in a kit. That shift tends to spill into your work, your friendships and the way you talk to yourself.",
     ],
     forB: [
       "For the Pluto person, the Mars person offers a way to put your depth to work. You see things others miss, yet you often keep those insights to yourself. With the Mars person, your ideas turn into action. You might sketch a dark, strange plan for a short film, and a month later they have found a camera, a cast and a weekend to shoot it.",
@@ -105,7 +105,7 @@ export const SYNASTRY_MARS_QUINTILE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    "Make something together, on a schedule. Choose a shared project with a clear finish line, like a short film, a garden bed or a weekend event for friends. Set a date and work toward it together. The talent in this contact only shows through practice, so the more you make, the stronger it gets.",
+    "Make something together, on a schedule. Choose something with an opening night, like a short film, a backyard concert or a pop up dinner for twelve friends. Set a date and work toward it together. The talent in this contact only shows through practice, so the more you make, the stronger it gets.",
     "Agree on how you will use your wit. This pair is clever and quick, and that can go either way. Set a few fair fight rules, such as no jokes about past partners or family wounds, and stick to them. Save the sharpest lines for your shared work, where they can make something better instead of hurting someone.",
     "Celebrate finished things. Each time you complete a project, mark it with a small ritual: a dinner at the place you went the first night, a photo stuck to the fridge, a note in a shared journal. These moments remind both people what they can do together. They also build the trust that keeps the creative partnership going through the slow, dull middle of the next one.",
     "Notice when cleverness turns into control. If either person starts testing the other, scheming or holding back ideas, name it gently, maybe with a private code word you both agreed on. Then say what you really want instead. The quintile responds well to plain honesty, since honesty frees the talent to work for both of you instead of against one of you.",
@@ -129,18 +129,18 @@ export const SYNASTRY_MARS_QUINTILE_PLUTO: AspectCopy = {
     },
     {
       q: "Is it good for business or creative partners?",
-      a: "Very good. This is one of the better contacts for building something together. The Mars person brings drive and action, and the Pluto person brings depth and strategy. Together they can create work with real style and power, from a product launch to a gallery show. Clear roles and shared credit, with both names on the door, keep it healthy.",
+      a: "Very good. Few contacts suit a creative partnership as well as this one. The Mars person brings drive and action, and the Pluto person brings depth and strategy. Together they can create work with real style and power, from a product launch to a gallery show. Clear roles and shared credit, with both names on the door, keep it healthy.",
     },
     {
-      q: "We see both sides of this quintile. Is that normal?",
+      q: "One week we create, the next we snipe. Is that normal?",
       a: "That is how it usually goes. The quintile holds both sets of traits, so a pair can build something brilliant on Saturday and trade cutting jokes by Monday. Age, stress, the people around you and the effort you both make all shift the mix. Undeveloped is a starting point, never a verdict, and a shared project with a deadline often tips the balance.",
     },
     {
-      q: "Does it change with age?",
+      q: "Does the talent grow over the years?",
       a: "Often it grows stronger. Fifth harmonic talents take practice, so many pairs feel this contact more as the years go on, once they have built a few things together and learned each other's rhythm. Young pairs may sense only a spark of shared cleverness. A long shared craft, kept up through busy decades, can keep the gift growing well into old age.",
     },
     {
-      q: "Do we need birth times to see it?",
+      q: "Will we need exact birth times?",
       a: "Sometimes. The quintile has a tight 2 degree orb, and Mars can move more than half a degree in a single day. If the contact sits near the edge of that orb, a birth time helps confirm it is really there. Pluto barely moves, so the birth date alone places it well enough for this check.",
     },
     {

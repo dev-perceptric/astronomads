@@ -94,7 +94,7 @@ export const SATURN_SEXTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'Use what you already have. The gift is real, and it waits for an invitation. Start by naming one dream that has followed you for years, the one that comes back on long drives. Write it on a card and tape it inside a kitchen cupboard, where you will see it every morning while you reach for a mug.',
+    'Use what you already have. The gift is real, and it waits for an invitation, like a bicycle in the shed with good tires and a dusty seat. Start by naming one dream that has followed you for years, the one that comes back on long drives. Write it on a card and tape it inside a kitchen cupboard, where you will see it every morning while you reach for a mug.',
     'Next, give that dream one fixed slot of time each week. Two hours on Saturday morning, the same chair, the same cup of coffee. Treat it as an appointment with someone you respect. The sextile loves a steady rhythm, and within a few months you will feel the two planets start to work together, like two hands learning a piece on the piano.',
     'Learn to say a kind no to some of the requests that eat your free hours. Every yes to someone else\'s plan is a no to your own. You can still help people, and you will. Just protect the slot you gave your dream. People with this aspect often find that once they guard their own time, they help others with more joy and less quiet resentment.',
     'Use your gift for translation on purpose. Offer to turn a friend\'s vague idea into a one page plan, or help a local group write a grant. Each time you do it, the bridge between Saturn and Neptune gets stronger in you. Over the years, this skill can become a real career or a much loved role in your community.',

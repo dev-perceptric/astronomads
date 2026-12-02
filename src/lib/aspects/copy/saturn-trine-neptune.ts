@@ -90,7 +90,7 @@ export const SATURN_TRINE_NEPTUNE: AspectCopy = {
     actions: [
       'In action, you may drift with routines that no longer serve you. The same walk, the same meals, the same weekend plans, year after year. They are comfortable, and they ask nothing new of you. A retired teacher has wanted to learn the cello for twenty years. Every Sunday she plays the same recording, eyes closed, and every Monday the music shop down the road still has a rental cello in the window.',
       'You might also avoid challenges that would help you grow. A friend invites you to join a community project, and you decline because it sounds like work. A chance to lead a small team comes up, and you let someone else take it. The trine makes ease feel natural, so effort can feel strange. Yet the right effort is what turns this gift into something real.',
-      'Choose one thing that stretches you, and commit for a season. Rent the cello. Join the project. Lead the team. Give yourself a gentle structure, like one practice session a week, and keep it. The trine will make the effort feel lighter than you expect, and soon you will wonder why you waited so long.',
+      'Choose one thing that stretches you, and commit for a season, say from the first frost to the first warm weekend. Rent the cello. Join the project. Lead the team. Give yourself a gentle structure, like one practice session a week, and keep it. The trine will make the effort feel lighter than you expect, and soon you will wonder why you waited so long.',
     ],
   },
   growth: [

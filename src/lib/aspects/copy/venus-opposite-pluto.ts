@@ -60,7 +60,7 @@ export const VENUS_OPPOSITE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       "In its undeveloped form, Venus opposite Pluto gives away its power. You may keep meeting partners who are controlling, jealous or secretive, and feel like the helpless one each time. The pattern seems to come from outside. In truth, it often reflects a strength in you that you have yet to claim, so it keeps showing up in other people.",
-      "Picture a woman in her third relationship with a man who checks her phone and questions her friends. Each time, she swears the next partner will be different. Then she meets someone charming and intense, and within a year the same pattern appears. She is drawn to intensity because she has hidden her own. Until she owns it, others will keep carrying it for her.",
+      "Consider a woman in her third relationship with a man who checks her phone and questions her friends. Each time, she swears the next partner will be different. Then she meets someone charming and intense, and within a year the same pattern appears. She is drawn to intensity because she has hidden her own. Until she owns it, others will keep carrying it for her.",
       "The other version is the seesaw. Sometimes you are the one being controlled, and sometimes you swing to the other end and control a partner in turn. Neither feels good. The way back is to notice the seesaw, step off it and start building balance. Counseling, honest talk and small agreements about shared power can change the pattern within a year or two.",
     ],
     lines: {

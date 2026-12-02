@@ -44,7 +44,7 @@ export const MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     money: [
       'With money, the developed opposition keeps shared accounts clear. A couple with this aspect might save for a sailboat with a dream board on the fridge and a detailed spreadsheet on the laptop. Every month they review both together. The picture keeps them motivated. The numbers keep them honest. Five years later, they launch the boat with no debt.',
       'You also learn to ask for your worth. Many people with this opposition spend early years underpaid, giving their effort to employers who praise their heart. Developed, you research what the job pays elsewhere and walk into the review with a number. One nurse with this aspect did exactly that at thirty eight and got a raise she had been owed for years.',
-      'Giving works best through partnership. You might join a giving circle where friends pool money and vote on causes, or pair your donation with an employer match. Shared giving fits this aspect, because it turns the pull between self and others into teamwork. Your money goes further, and you see where it lands.',
+      'Giving works best through partnership. You might join a giving circle where friends pool money and vote on causes, or pair your donation with an employer match. Shared giving fits this aspect, because it turns the pull between self and others into teamwork. Your money goes further, and you see where it lands. A yearly dinner where the circle hears back from the causes it funded can become a favorite night.',
     ],
     feelings: [
       'Inside, the developed opposition can spot its own projections. You feel furious at a roommate for being lazy, then pause and notice how tired you are and how much you want a day off. The anger shifts into a plan: you ask for a lighter week at work. Catching that turn, from blaming others to seeing your own need, is the heart of this aspect.',
@@ -85,7 +85,7 @@ export const MARS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     feelings: [
       'Inside, the undeveloped opposition can leave you unsure who you are around other people. You become loud and bold with one friend, soft and agreeable with another. After a party you feel scattered, as if pieces of you stayed behind with each conversation. A quiet hour alone afterward, a walk or a long shower, helps you gather yourself back.',
-      'Trust can swing between extremes. For a while you believe everyone, then one betrayal flips you into suspecting everyone. Both ends hurt. The middle path is trust that grows with evidence: you give a little, watch what happens, then give more. That steady approach protects you without closing your heart.',
+      'Trust can swing between extremes. For a while you believe everyone, then one betrayal flips you into suspecting everyone. Both ends hurt. The middle path is trust that grows with evidence: you give a little, watch what happens, then give more. That steady approach protects you without closing your heart. A new friend earns a spare key after a year of showing up, never after one magical evening.',
       'Social life may drain you more than it should. You absorb the moods of others and carry them home. A tense family visit can take three days to shake off. Planning recovery time after big social events, like an empty Sunday morning, keeps you from running on empty and snapping at the people you love.',
     ],
     actions: [
