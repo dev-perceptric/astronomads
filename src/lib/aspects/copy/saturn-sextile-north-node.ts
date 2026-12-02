@@ -20,7 +20,7 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
   quote: 'Saturn sextile North Node hands you the right tool at the right time, then waits to see if you pick it up.',
   best: {
     overview: [
-      'People born in the months this sextile lasts tend to share a practical streak about the future. As a group they often treat growth as a skill to train, through courses and plans. In your own chart, the houses that hold Saturn and the node show where this help lands, and contacts to your Sun, Moon or Venus make it personal.',
+      'People born in the months this sextile lasts tend to share a practical streak about the future. As a group they often treat growth as a skill to train, through courses and plans. On a personal level, the houses that hold Saturn and the node show where this help lands, and contacts to your Sun, Moon or Venus make it personal.',
       'At its best, this aspect lines up effort with opportunity. Just as you finish the training, the job posting appears. Just as your savings reach the goal, the right apartment comes on the market. From the outside it looks like luck. From the inside, you know you have been getting ready for a long while.',
       'You also tend to draw helpful older people. A former teacher writes the letter that gets you in. A neighbor who ran a bakery for thirty years shows you how to price your cakes. Saturn works through mentors here, and they seem to notice you because you show up on time and listen well.',
     ],
@@ -43,12 +43,12 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
       'Chances to earn often come through steady work more than bold bets. A raise follows a year of solid reviews. A side job grows from a skill you have practiced for ages, like sewing or bookkeeping. You do best when you treat money as a slow tide that you help along.',
     ],
     feelings: [
-      'Inside, Saturn sextile North Node often feels like confidence that grows from practice. You know you can learn hard things because you have done it before. That memory makes new challenges less scary. Facing a new role, you may think, "I will figure this out," and you mean it.',
+      'Inside, Saturn sextile North Node often feels like confidence that grows from practice. You know you can learn hard things because you have done it before. That memory makes new challenges less scary. Facing a new role at work or a new stage of life, you may think, "I will figure this out," and you mean it.',
       'There is also a calm about time. You may feel less rushed than your friends, trusting that good things arrive in their season. That patience has warmth in it. It lets you enjoy the middle of a project, the long stretch where most people get bored, and that is where your best work happens.',
     ],
     actions: [
       'In action, you prepare and then move. You read the manual, ask one expert, and then try. A person with this aspect might spend a winter with sailing books and a spring taking lessons, then buy a small used boat by July. Each step is clear, and each one opens the next.',
-      'You are also good at showing up. Regular attendance sounds dull until you see what it builds. Being at every school board meeting for two years can lead to a seat at the table. With this sextile, simply returning week after week turns into a path forward.',
+      'You are also good at showing up. Regular attendance sounds dull until you see what it builds. Being at every school board meeting for two years can lead to a seat at the table. With this sextile, simply returning week after week, rain or shine, turns into a path forward that others can see.',
     ],
   },
   strained: {
@@ -73,7 +73,7 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
     ],
     money: [
       'With money, strain often shows as hoarding. Your savings grow, and you never use them to invest in yourself. The course you wanted and the tools for the side business stay on the wish list for years. Money held too tight can stall the very growth it was saved for.',
-      'Others coast on steady pay and stop looking for better options. Check once a year. Are your rates current? Is there a raise to ask for? A small push at the right moment fits this aspect perfectly. The opening is usually there, waiting for one polite email.',
+      'Others coast on steady pay and stop looking for better options. Check once a year. Are your rates current? Is there a raise to ask for? A small push at the right moment fits this aspect perfectly. The opening is usually there already, waiting for one polite email that you keep meaning to send.',
     ],
     feelings: [
       'Inside, the strain can feel like being stuck in a good enough life. Everything works, and something is missing. You might feel restless on Sunday nights without knowing why. That restlessness is often the North Node asking for a little more reach, and it fades once you take a step.',
@@ -102,7 +102,7 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How common is Saturn sextile North Node?',
-      a: 'About 4 in 100 people have it. Saturn and the North Node form a sextile twice in each cycle of about 11 or 12 years, and each window lasts a few months. Everyone born in that stretch shares it, so the houses involved and contacts to personal planets make it yours.',
+      a: 'About 4 in 100 people have it. Saturn and the North Node form a sextile twice in each cycle of about 11 or 12 years, and each window lasts a few months. Your classmates from that season likely have it too, so the houses involved and contacts to personal planets are what make it yours.',
     },
     {
       q: 'Is Saturn sextile North Node a good aspect?',
@@ -113,8 +113,8 @@ export const SATURN_SEXTILE_NORTH_NODE: AspectCopy = {
       a: 'When Saturn sextiles the North Node, it trines the South Node on the other side. Your old, practiced discipline flows with ease, almost like muscle memory. That is useful, and it can also make familiar routines too comfortable. The sextile asks you to point that old skill toward something new.',
     },
     {
-      q: 'Do I need my birth time for Saturn sextile North Node?',
-      a: 'For the aspect itself, usually no, since both points move slowly and your birth date settles it. A birth time shows the houses, which tell you where the help shows up. Saturn in the 10th and the North Node in the 12th, for one, would read very differently from Saturn in the 4th.',
+      q: 'Does my birth time matter for Saturn sextile North Node?',
+      a: 'Your birth date is usually enough to know you have the aspect, since both points crawl along. A birth time adds the houses, which tell you where the help shows up. Saturn in the 10th and the North Node in the 12th, for one, would read very differently from Saturn in the 4th.',
     },
     {
       q: 'How is Saturn sextile North Node different from Saturn trine North Node?',

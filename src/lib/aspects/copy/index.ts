@@ -320,6 +320,7 @@ import { MARS_CONJUNCT_CHIRON } from './mars-conjunct-chiron';
 import { MARS_SEXTILE_CHIRON } from './mars-sextile-chiron';
 import { MARS_SQUARE_CHIRON } from './mars-square-chiron';
 import { MARS_TRINE_CHIRON } from './mars-trine-chiron';
+import { MARS_OPPOSITE_CHIRON } from './mars-opposite-chiron';
 import { MARS_CONJUNCT_ASCENDANT } from './mars-conjunct-ascendant';
 import { MARS_SEXTILE_ASCENDANT } from './mars-sextile-ascendant';
 import { MARS_SQUARE_ASCENDANT } from './mars-square-ascendant';
@@ -716,6 +717,7 @@ import { SYNASTRY_SATURN_OPPOSITE_PLUTO } from './synastry-saturn-opposite-pluto
 import { SYNASTRY_SATURN_QUINTILE_PLUTO } from './synastry-saturn-quintile-pluto';
 import { SYNASTRY_SATURN_BIQUINTILE_PLUTO } from './synastry-saturn-biquintile-pluto';
 import { SYNASTRY_SATURN_CONJUNCT_ASCENDANT } from './synastry-saturn-conjunct-ascendant';
+import { SYNASTRY_SATURN_SEXTILE_ASCENDANT } from './synastry-saturn-sextile-ascendant';
 import { SYNASTRY_PLUTO_CONJUNCT_ASCENDANT } from './synastry-pluto-conjunct-ascendant';
 import { SYNASTRY_PLUTO_SEXTILE_ASCENDANT } from './synastry-pluto-sextile-ascendant';
 import { SYNASTRY_PLUTO_SQUARE_ASCENDANT } from './synastry-pluto-square-ascendant';
@@ -1049,6 +1051,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-sextile-chiron': MARS_SEXTILE_CHIRON,
   'mars-square-chiron': MARS_SQUARE_CHIRON,
   'mars-trine-chiron': MARS_TRINE_CHIRON,
+  'mars-opposite-chiron': MARS_OPPOSITE_CHIRON,
   'mars-conjunct-ascendant': MARS_CONJUNCT_ASCENDANT,
   'mars-sextile-ascendant': MARS_SEXTILE_ASCENDANT,
   'mars-square-ascendant': MARS_SQUARE_ASCENDANT,
@@ -1445,6 +1448,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-saturn-quintile-pluto': SYNASTRY_SATURN_QUINTILE_PLUTO,
   'synastry-saturn-biquintile-pluto': SYNASTRY_SATURN_BIQUINTILE_PLUTO,
   'synastry-saturn-conjunct-ascendant': SYNASTRY_SATURN_CONJUNCT_ASCENDANT,
+  'synastry-saturn-sextile-ascendant': SYNASTRY_SATURN_SEXTILE_ASCENDANT,
   'synastry-pluto-conjunct-ascendant': SYNASTRY_PLUTO_CONJUNCT_ASCENDANT,
   'synastry-pluto-sextile-ascendant': SYNASTRY_PLUTO_SEXTILE_ASCENDANT,
   'synastry-pluto-square-ascendant': SYNASTRY_PLUTO_SQUARE_ASCENDANT,
