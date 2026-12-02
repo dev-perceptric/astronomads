@@ -22,7 +22,7 @@ export const JUPITER_BIQUINTILE_SATURN: AspectCopy = {
     overview: [
       'At its best, this bi-quintile gives you a feel for time that few people have. You can sense when a plan needs ten years instead of one. You also know how to keep a long project alive through its dull middle stretch. People who knew you young are often amazed by how much you have built by sixty.',
       'You have a gift for renewal too. Where others see something worn out, you see something waiting for a second life. A run down family shop or a choir that lost half its singers can come back under your care. You keep the heart of the old thing and add just enough new growth to help it thrive again.',
-      'Because this aspect is tight and brief, it marks small groups of people born within the same few weeks. They share a sense of long time. In one life, that might look like the person who plants walnut trees at forty, knowing the best harvests will come at seventy, and enjoys every year of the wait.',
+      'Because this aspect is tight and brief, it marks small groups of people born within the same few weeks. They share a sense of long time. One of them might plant walnut trees at forty, knowing the best harvests will come at seventy, and enjoy every year of the wait.',
     ],
     lines: {
       love: 'Love that deepens with the years, and a talent for renewing an old bond.',
@@ -53,7 +53,7 @@ export const JUPITER_BIQUINTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Jupiter bi-quintile Saturn is that the gift can hide for years. In youth, you may feel behind. Friends race ahead with quick success while you seem to move slowly. You may wonder whether you have any special talent at all. Your talent simply runs on a longer clock, and it needs time to show.',
+      'With Jupiter bi-quintile Saturn, the first strain is that the gift can hide for years. In youth, you may feel behind. Friends race ahead with quick success while you seem to move slowly. You may wonder whether you have any special talent at all. Your talent simply runs on a longer clock, and it needs time to show.',
       'Another strain is living too far in the future. Because you sense long arcs so clearly, you may skip the joys of the present. You save for a retirement forty years away and forget to enjoy this summer. The long view is a gift. It works best when it sits beside a real love for today.',
       'This aspect is subtle, so the strain is too. It rarely brings a crisis. It brings a low hum of doubt, a sense of being out of step with your age. Most people with this bi-quintile find the doubt fades once their work starts to bear fruit. Until then, a little faith in your own timing goes a long way.',
     ],
@@ -65,7 +65,7 @@ export const JUPITER_BIQUINTILE_SATURN: AspectCopy = {
     love: [
       'In love, the strain can show up as impatience in your early years. You may want the deep, settled bond before you have built it. Early relationships may feel like failures when they were really lessons. Comparing your love life to friends who married young can sting. Your best love may simply run on a later schedule.',
       'Later on, the risk is holding onto an old form too long. You value tradition, so you may keep a relationship running on habits that stopped feeding either of you years ago. The bi-quintile is a gift for renewal, and renewal takes effort. Leaving things as they are can feel safer than reworking them.',
-      'The way back is to use your gift on purpose. Look at your relationship the way you would look at an old house you love. What still holds? What needs fresh paint? Talk about it with your partner, one room at a time. Small renewals, done steadily, can make a long bond feel new again.',
+      'Use your gift on purpose here too. Look at your relationship the way you would look at an old house you love. What still holds? What needs fresh paint? Talk about it with your partner, one room at a time. Small renewals, done steadily, can make a long bond feel new again.',
     ],
     career: [
       'At work, the strain often comes early. You may feel stuck in junior roles while others get promoted. You may doubt that your slow, careful style will ever pay. Some people with this aspect leave a field just before it would have rewarded them. Patience is hard when the payoff is still out of sight.',
@@ -85,7 +85,7 @@ export const JUPITER_BIQUINTILE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Jupiter bi-quintile Saturn is to trust your own clock. Your talent works over decades. Stop comparing your progress to people on a faster track. Keep a record of what you build each year, even small things. Looking back over ten years of notes, you will see the shape of a real gift.',
+    'Trust your own clock. Your talent works over decades. Stop comparing your progress to people on a faster track. Keep a record of what you build each year, even small things. Looking back over ten years of notes, you will see the shape of a real gift.',
     'Practice renewal on purpose. Find something old that matters to you, like a family recipe book or a neglected garden, and give it new life. Each time you do this, the skill grows stronger. Over time, people will start bringing you their tired projects, because they know you can revive them.',
     'Enjoy the present while you build for the future. Set aside one day a week with no long plans, only living. Your long view will still be there on Monday. A life that balances the harvest with the planting feels rich at every age, and it gives your later years even more to draw on.',
     'Mentor someone. Your sense of long arcs is rare and valuable. Share it with a younger person who is impatient, the way you once were. Help them see that slow growth is still growth. Teaching often shows you how much you have learned, and it passes the gift down the line.',

@@ -35,7 +35,7 @@ export const SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
       'Many people with this aspect find their deepest love later in life, after earlier bonds taught them what they truly need. The second marriage, or the late romance after loss, often carries a tenderness the first one lacked. You love with the wisdom of someone who has been through the fire and kept their heart soft anyway.',
     ],
     career: [
-      'At work, the bi-quintile favors careers where depth and subtlety matter. Therapists, translators, memoir writers, music teachers, art therapists and documentary makers all draw on this kind of gift. Your best work may come in your forties, fifties or later, when life has handed you enough material to work with and enough patience to shape it.',
+      'At work, the bi-quintile favors careers where depth and subtlety matter. Therapists, translators, memoir writers, music teachers, art therapists and documentary makers all draw on this kind of gift. Your best work may come in your fifties or later, when life has handed you enough material to work with and enough patience to shape it.',
       'You also have a talent for seeing what others miss. An editor with this aspect might find the one sentence buried in a draft that holds the whole book together. A teacher might sense the hidden gift in a struggling student and coax it out over a school year. That eye for the hidden is rare and valuable.',
     ],
     money: [

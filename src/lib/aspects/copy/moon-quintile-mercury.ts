@@ -20,7 +20,7 @@ export const MOON_QUINTILE_MERCURY: AspectCopy = {
   quote: 'Moon quintile Mercury is a craft of feeling and phrase, sharpened one draft at a time.',
   best: {
     overview: [
-      'At its best, Moon quintile Mercury gives your words a signature. People recognize your texts and cards and stories because they sound like you. You find a phrase for a mood that others only shrug at. A friend might say, "That is exactly how it felt," after you describe their first week at a new job better than they could.',
+      'Moon quintile Mercury gives your words a signature. People recognize your texts and cards and stories because they sound like you. You find a phrase for a mood that others only shrug at. A friend might say, "That is exactly how it felt," after you describe their first week at a new job better than they could.',
       'This aspect also gives you an ear. You notice how people speak, their pauses and pet phrases, and you can echo them with affection. Many people with this quintile do great voices when reading to kids. Some go on to voice acting or radio, where a feeling has to travel through sound alone.',
       'The quintile rewards practice in a special way. Each story you tell or poem you draft seems to teach you more than it should. Someone who starts by writing silly birthday poems for coworkers might, years later, write greeting cards for a living. The talent was there from the start. The practice made it a trade.',
     ],
@@ -53,9 +53,9 @@ export const MOON_QUINTILE_MERCURY: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon quintile Mercury often looks like perfectionism. Because you know how good words can feel, you may hold back until you find perfect ones. The card stays unsigned. The poem stays in the drawer. The talent waits, and so do the people who would have loved to hear from you.',
+      'Perfectionism is the usual trouble with Moon quintile Mercury. Because you know how good words can feel, you may hold back until you find perfect ones. The card stays unsigned. The poem stays in the drawer. The talent waits, and so do the people who would have loved to hear from you.',
       'Another strain is style over feeling. You can make a mood sound lovely, and sometimes the loveliness becomes a mask. A clever, polished text may hide that you are hurting. Friends admire your words and still miss what you meant.',
-      'None of this is a flaw in the gift. A quintile is a craft, and every craft has a learning curve. People with this aspect who share rough drafts and keep practicing tend to find that the gift deepens with age.',
+      'The gift itself is sound. A quintile is a craft, and every craft has a learning curve. People with this aspect who share rough drafts and keep practicing tend to find that the gift deepens with age.',
     ],
     lines: {
       love: 'Polished words that hide a hurt, and love notes left unsent.',
@@ -85,7 +85,7 @@ export const MOON_QUINTILE_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon quintile Mercury is to practice on purpose. Pick one form, such as short stories or letters, and work at it a little each week. Read writers you love and notice how they handle feeling. Over a year, you will hear the difference in your own voice.',
+    'Practice on purpose. That habit is the engine of Moon quintile Mercury. Pick one form, such as short stories or letters, and work at it a little each week. Read writers you love and notice how they handle feeling. Over a year, you will hear the difference in your own voice.',
     'Share before you feel ready. Post the poem, or read the story aloud at a family dinner. The quintile grows through exchange, and each reader teaches you something about what your words do to people.',
     'Keep honesty at the center of the craft. Style is a gift, and its best use is to carry true feeling. When you catch yourself polishing a hurt into something pretty, stop and write the plain version first. The plain version is often where the real power lives.',
     'Remember that fifth harmonic talents often flower with time. The knack for funny voices you had at eight may become a career in audiobooks at forty. Keep a box of old notebooks. Reading them years later shows how far the craft has come.',

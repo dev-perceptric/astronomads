@@ -85,7 +85,7 @@ export const MOON_OPPOSITE_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main skill for Moon opposite Mercury is giving both sides a turn. Before a big choice, write two lists, one for what you feel and one for what you think. Read both. Often the best path honors something from each list, and seeing them side by side makes that path clear.',
+    'Growth for Moon opposite Mercury starts with giving both sides a turn. Before a big choice, write two lists, one for what you feel and one for what you think. Read both. Often the best path honors something from each list, and seeing them side by side makes that path clear.',
     'Own both halves. When a partner seems too emotional or too cold, ask where that same trait lives in you. Growing your own missing side makes relationships calmer, because you stop needing the other person to carry it for you.',
     'Use your bridge for others. You have a gift for turning feelings into words and words into feelings. Train as a volunteer mediator at a community center, or simply become the friend who helps two others make peace. Each time you do, your own two halves get better at talking.',
   ],

@@ -20,7 +20,7 @@ export const MOON_TRINE_MERCURY: AspectCopy = {
   quote: 'With Moon trine Mercury, the heart speaks and the mind understands it on the first try.',
   best: {
     overview: [
-      'At its best, Moon trine Mercury gives you an easy rapport with almost anyone. You find the right tone for a toddler and for a grumpy boss without thinking about it. People relax when you talk. Hairdressers and bartenders with this aspect often hear a life story before the first coffee goes cold.',
+      'Working well, Moon trine Mercury gives you an easy rapport with almost anyone. You find the right tone for a toddler and for a grumpy boss without thinking about it. People relax when you talk. Hairdressers and bartenders with this aspect often hear a life story before the first coffee goes cold.',
       'Your mind and memory work well together. You might pick up a language by ear on a summer abroad, or remember a recipe after watching it once. Stories stick to you. Years later, you can retell what your uncle said at a wedding, with his exact pauses, and the whole table laughs again.',
       'There is also a natural common sense here. You can weigh a choice with both head and heart, and the two usually agree. Friends ask your opinion because it feels balanced. When you say, "I think you will regret this," they listen, because you are rarely wrong about how something will feel.',
     ],
@@ -55,7 +55,7 @@ export const MOON_TRINE_MERCURY: AspectCopy = {
     overview: [
       'The hard side of Moon trine Mercury comes from its ease. When words and feelings flow this smoothly, you may never learn to push through the rough parts. A talk that needs real conflict might get smoothed into something pleasant and empty. The flow carries you around the rock instead of over it.',
       'You may also take the gift for granted. Because explaining feelings comes naturally, you might assume everyone can do it and grow impatient with people who struggle. Or you might leave the gift at small talk and kind texts, while a real talent for writing or teaching sits unused.',
-      'None of this makes the trine a problem. It simply means flow needs direction. A river with no mill on its banks grinds no grain. People with this aspect who give their gift some structure, such as a class or a daily habit, find it grows into something remarkable.',
+      'The trine is still a blessing. Flow simply needs direction. A river with no mill on its banks grinds no grain. People with this aspect who give their gift some structure, such as a class or a daily habit, find it grows into something remarkable.',
     ],
     lines: {
       love: 'Keeping things pleasant and skipping the talks that would go deeper.',
@@ -85,7 +85,7 @@ export const MOON_TRINE_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon trine Mercury is to give your gift some work to do. Take a writing class, or volunteer to read to kids at the library every Saturday. A trine grows strong when it meets a challenge. Pick one, and stick with it through the dull middle.',
+    'Moon trine Mercury grows when you hand it real work. Take a writing class, or volunteer to read to kids at the library every Saturday. A trine grows strong when it meets a challenge. Pick one, and stick with it through the dull middle.',
     'Practice honest words. Your warmth makes hard truths easier to hear, so use it. Tell a friend you felt hurt, or give a coworker real feedback on a draft. People trust a kind voice even more when it is also an honest one.',
     'Step outside your comfort zone of thought now and then. Learn a skill that feels clumsy at first, like chess or a language with strange grammar. Feeling slow for a while teaches patience with people who find words hard. That patience turns your easy gift into a generous one.',
   ],

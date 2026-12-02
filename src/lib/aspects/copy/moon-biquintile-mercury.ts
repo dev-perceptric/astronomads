@@ -20,7 +20,7 @@ export const MOON_BIQUINTILE_MERCURY: AspectCopy = {
   quote: 'Moon bi-quintile Mercury is a slow gift: the long listening that one day turns into words people never forget.',
   best: {
     overview: [
-      'At its best, Moon bi-quintile Mercury gives you insight into people. You see why a coworker snaps every Monday, or why a friend keeps dating the same kind of person. You rarely say it bluntly. You find a gentle way to name it, and the person often feels relief at being understood.',
+      'In full bloom, Moon bi-quintile Mercury gives you insight into people. You see why a coworker snaps every Monday, or why a friend keeps dating the same kind of person. You rarely say it bluntly. You find a gentle way to name it, and the person often feels relief at being understood.',
       'This aspect also gives a gift for memory with meaning. You remember family stories and see the threads running through them. At a holiday dinner, you might notice that your grandmother and your mother both handled grief by cleaning, and say so with kindness. That kind of insight can help a whole family heal.',
       'The bi-quintile rewards patience. A teenager with this aspect may feel their gift is invisible. By forty or fifty, they may find that people seek them out for advice, or that their writing has a depth that surprises them. The talent was growing all along, like a sourdough starter that needed time to rise.',
     ],
@@ -53,7 +53,7 @@ export const MOON_BIQUINTILE_MERCURY: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Moon bi-quintile Mercury often comes from how subtle it is. You may sense things about people long before you can explain them, and that can feel lonely. You know a friend is unhappy in her marriage before she does, and you have no idea what to say. The insight sits in you like a sealed letter.',
+      'Subtlety is both the gift and the trouble of Moon bi-quintile Mercury. You may sense things about people long before you can explain them, and that can feel lonely. You know a friend is unhappy in her marriage before she does, and you have no idea what to say. The insight sits in you like a sealed letter.',
       'You may also doubt the gift for years. Because it grows slowly, the younger you might feel ordinary next to friends with flashier talents. You may wonder if you have any knack at all. Meanwhile, the slow work of listening goes on underneath.',
       'There is a way through, and it mostly asks for trust and patience. People with this aspect who study what they notice and practice saying it kindly tend to find the gift grows clear in time. The tree adds its rings whether you count them or forget to.',
     ],
@@ -85,7 +85,7 @@ export const MOON_BIQUINTILE_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon bi-quintile Mercury is patience with your own gift. It grows like a stew left on low heat, rich and deep, and it needs time. Keep noticing, and write down what you learn about people. Years from now, you will see how far you came.',
+    'Be patient with your own gift. Moon bi-quintile Mercury grows like a stew left on low heat, rich and deep, and it needs time. Keep noticing, and write down what you learn about people. Years from now, you will see how far you came.',
     'Practice sharing what you see, kindly and clearly. Start with small insights and gentle words. Ask questions more than you give answers. Each time you share, you learn how your gift lands, and you grow more confident in it.',
     'Give your insight a form that can last. Record a grandparent\'s stories, or keep a notebook of what you have learned about grief and courage. Bi-quintile gifts often find their fullest form in work that outlives the moment.',
     'Finally, trust the timing. If your gift feels faint now, it may be gathering strength. Many people with this aspect do their best work after 50, and some only find it at 70. The years of listening are the training. Your voice is ripening.',

@@ -22,7 +22,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
     overview: [
       'At its best, this quintile gives you a designer\'s eye for growth. You can look at a messy situation and see the structure hiding inside it. A cluttered garage becomes a workshop with a hook for every tool. A chaotic club becomes a group with clear roles and room for new members. People are often surprised how simple your solutions look once they are done.',
       'You also enjoy the craft of planning. Where others find schedules dull, you find them satisfying, even beautiful. You might spend a happy evening mapping out a year of savings goals, or a reading list that builds from easy to hard. The pleasure comes from watching all the pieces click into place, like a well made puzzle.',
-      'Because the quintile is tight, slow planets hold it for only a few weeks at a time, so it marks small groups born in the same season. They tend to share a feel for elegant systems. In one life, that might look like the kid who invents the rules for a new playground game, and every class after theirs keeps playing it.',
+      'Because the quintile is tight, slow planets hold it for only a few weeks at a time, so it marks small groups born in the same season. They tend to share a feel for elegant systems. Think of the kid who invents the rules for a new playground game, and every class after theirs keeps playing it.',
     ],
     lines: {
       love: 'Builds a relationship with care, giving it a shape that lets it grow.',
@@ -53,7 +53,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Jupiter quintile Saturn is perfectionism. When you can see how something should look, every flaw stands out. You may redesign a plan ten times and never launch it. The talent becomes a trap. Friends who started with rougher ideas finish first, simply because they were willing to share something imperfect.',
+      'Perfectionism is the shadow side of Jupiter quintile Saturn. When you can see how something should look, every flaw stands out. You may redesign a plan ten times and never launch it. The talent becomes a trap. Friends who started with rougher ideas finish first, simply because they were willing to share something imperfect.',
       'Another strain is cleverness that loses its warmth. You may love the system more than the people in it. A schedule might be elegant on paper and miserable to live with. Others may feel managed instead of cared for. A design is only as good as the life it holds, and people can tell when they are an afterthought.',
       'Since quintiles are talents, they need practice to show. Some people with this aspect never use it, because no one ever asked them to plan anything. The gift sits idle, and they feel a vague itch to build. Giving it a real outlet, even a small one like planning a family reunion, often brings a surprising sense of relief.',
     ],
@@ -65,7 +65,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
     love: [
       'In love, the strain can look like over planning. You may map out the relationship in your head, from first date to wedding, and feel upset when life goes off script. A partner may sense that they are part of a design. Love needs some mess. The best moments often come from the plans that fall apart.',
       'You may also try to fix a partner. You see what they could become with a little structure, and you offer advice they never asked for. You mean it as love. They may hear it as criticism. Asking "do you want ideas or a hug?" before you start can save a lot of hurt on both sides.',
-      'The way back is to design the relationship together. Ask what your partner wants and build from their answers as well as your own. Leave some blank space in the calendar on purpose. A love with room for both people\'s ideas grows in shapes you could never have drawn alone.',
+      'Try designing the relationship together. Ask what your partner wants and build from their answers as well as your own. Leave some blank space in the calendar on purpose. A love with room for both people\'s ideas grows in shapes you could never have drawn alone.',
     ],
     career: [
       'At work, the strain often looks like endless revision. You keep refining the plan when the team needs you to deliver it. Deadlines slip. Others may see you as slow or fussy, even though your work is excellent. A simple rule, like "version three goes out on Friday," can break the loop.',
@@ -85,7 +85,7 @@ export const JUPITER_QUINTILE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Jupiter quintile Saturn is to practice the gift on real things. Pick a project where structure and growth both matter, like a community garden or a small side business. Design it, launch it and keep improving it. Each round sharpens your eye. The talent grows the way a muscle grows: through use.',
+    'Practice the gift on real things. Pick a project where structure and growth both matter, like a community garden or a small side business. Design it, launch it and keep improving it. Each round sharpens your eye. The talent grows the way a muscle grows: through use.',
     'Learn to finish. Give every project a version that is good enough to share, then improve it later. A plan in use teaches you more than a perfect plan in a drawer. Many skilled designers say their best ideas came from watching real people use their rough first drafts. Feedback is the fuel this quintile runs on.',
     'Keep people at the center. A system should make life easier and richer for the humans inside it. Ask the people who will live with your design what they need, then build for them. Your gift is strongest when elegance and kindness meet in the same plan, and people thank you for a structure they barely notice.',
     'Watch the gift ripen. Many people with this aspect find their style in their thirties, after years of practice. Keep a folder of past plans and look back through it once a year. You will see your skill growing, and that view can carry you through the stretches when progress feels slow.',

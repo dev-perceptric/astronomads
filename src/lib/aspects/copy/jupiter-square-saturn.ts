@@ -22,7 +22,7 @@ export const JUPITER_SQUARE_SATURN: AspectCopy = {
     overview: [
       'At its best, this square makes you resilient. You have stumbled, picked yourself up and tried again more times than most people your age. Each round taught you something real. You know how much you can carry and how fast you can climb. That knowledge is hard to get any other way, and it makes your later wins solid.',
       'Think of a sailboat heading into the wind. A straight line is impossible, so it tacks, zigzagging back and forth and gaining ground with each turn. Your progress often looks like that. Others may see detours and false starts. You know each turn moved you a little closer to the harbor you had in mind.',
-      'As a generation, people born under this square arrive at turning points, when the hopes of one era are running into its costs. Many grow up with a strong sense that systems need fixing. In one life, that can look like a teenager who spots the flaw in a school rule, writes a fairer version and argues it through three meetings until it passes.',
+      'People born under this square arrive at turning points, when the hopes of one era are running into its costs. Many grow up with a strong sense that systems need fixing. You might see it in a teenager who spots the flaw in a school rule, writes a fairer version and argues it through three meetings until it passes.',
     ],
     lines: {
       love: 'A love that grows stronger each time it survives a hard season.',
@@ -85,7 +85,7 @@ export const JUPITER_SQUARE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Jupiter square Saturn is to make friction useful. When you feel the pull between hope and caution, stop and write both sides down. What does your hopeful side want? What is your careful side afraid of? Often there is a plan that gives each side part of what it needs. That plan is usually the right one.',
+    'Friction is fuel, once you know where to point it. When you feel the pull between hope and caution, stop and write both sides down. What does your hopeful side want? What is your careful side afraid of? Often there is a plan that gives each side part of what it needs. That plan is usually the right one.',
     'Learn your own rhythm. You may work best in strong pushes with real rest between them. Plan for that. Schedule a hard sprint for six weeks, then a lighter month. Fighting your nature wastes energy. Working with it lets the square turn into steady progress over the years. Put the rest weeks on the calendar first, so the busy weeks never swallow them.',
     'Be kind about your past swings. The spending spree and the class you dropped both taught you something. People with this square often become the wisest guides for others, because they have lived through the ups and downs. Your story can help someone younger find the middle sooner than you did.',
   ],

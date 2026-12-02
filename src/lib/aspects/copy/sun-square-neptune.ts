@@ -81,7 +81,7 @@ export const SUN_SQUARE_NEPTUNE: AspectCopy = {
     ],
     actions: [
       'In action, the square can look like saying yes and backing out. You agree to help a friend move, then wake up that morning with no energy and send a vague text. You mean well. You simply guessed wrong about what you had to give. Over time, people may stop counting on you, which hurts more than any lost Saturday.',
-      'There is also a pull toward escape when things get hard. Any habit that numbs, from wine to endless shows, can take hold here. If one has, talk to a doctor or find a recovery group near you. You are far from alone. Neptune softens in good company, and help often works faster than you dare to hope.',
+      'There is also a pull toward escape when things get hard. Any habit that numbs, from wine to endless shows, can take hold here. If one has, talk to a doctor or find a recovery group near you. You are far from alone, and help often works faster than you dare to hope.',
     ],
   },
   growth: [

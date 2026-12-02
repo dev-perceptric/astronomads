@@ -85,7 +85,7 @@ export const MOON_CONJUNCT_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main skill for Moon conjunct Mercury is telling feelings from facts. When a big thought hits, label it. Say "I feel scared that I will fail" in place of "I will fail." The change in words is small. The change in how the day goes can be large.',
+    'Your first task with Moon conjunct Mercury is telling feelings from facts. When a big thought hits, label it. Say "I feel scared that I will fail" in place of "I will fail." The change in words is small. The change in how the day goes can be large.',
     'Give your words a home. A journal or a weekly call with a good friend gives the stream a channel. People with this conjunction often feel better after ten minutes of writing than after an hour of stewing. You make sense of life by putting it into words, so make regular room for that.',
     'Learn to listen as well as you talk. Your gift for reading moods works best when you leave space for the other person to finish. Count to three before you answer a hard question. That small pause turns a quick reply into a thoughtful one.',
     'Then use the gift for others. Write the card for the friend who lost a parent, or explain the confusing tax letter to the neighbor who keeps putting it off. Your mix of heart and words can make a hard day easier for someone else, and helping them often settles your own mind too.',

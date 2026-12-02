@@ -85,7 +85,7 @@ export const JUPITER_CONJUNCT_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Jupiter conjunct Saturn is timing. Learn when to push and when to wait. Ask two questions before any big move: "What could this grow into?" and "What will it cost?" When both answers feel clear, act. When one is foggy, give it a week. This simple check uses both planets on purpose.',
+    'Timing is the skill this conjunction asks you to master. Learn when to push and when to wait. Ask two questions before any big move: "What could this grow into?" and "What will it cost?" When both answers feel clear, act. When one is foggy, give it a week. This simple check uses both planets on purpose.',
     'Make room for joy that builds nothing at all. Take a dance class you will never master. Read a novel for the story alone, with no plan to learn from it. Your chart wants to turn everything into a project, and some things are better left as play. Rest refills the well that your long plans draw from.',
     'Be as patient with yourself as you are with your goals. A plan that takes ten years will have bad months. Every Great Conjunction marks the start of a 20 year chapter, and your life has room for several chapters. You have time, which is Saturn\'s best gift. You have faith, which is Jupiter\'s. Use both on yourself.',
   ],

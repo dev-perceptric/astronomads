@@ -20,7 +20,7 @@ export const MOON_SQUARE_MERCURY: AspectCopy = {
   quote: 'Moon square Mercury is a corner where heart and mind collide, and where a strong voice gets built.',
   best: {
     overview: [
-      'At its best, Moon square Mercury gives you a voice with edges. You say true things about feelings that others smooth over. When a friend asks if a breakup was their fault, you can give a kind, honest answer that actually helps. People come to you for real talk, and they leave with something useful.',
+      'When it works, Moon square Mercury gives you a voice with edges. You say true things about feelings that others smooth over. When a friend asks if a breakup was their fault, you can give a kind, honest answer that actually helps. People come to you for real talk, and they leave with something useful.',
       'This aspect also turns pain into humor. Many people with this square are funny in a sharp, knowing way. You might tell the story of your worst job interview so well that your friends cry laughing. The joke works because you lived it and thought it over hard. Comedy is often friction that found a door.',
       'The square also makes you a fast learner under pressure. A tense moment forces your mind to move. You may think more clearly in an emergency than on a calm afternoon. Reporters on deadline and teachers in a rowdy classroom both use this kind of nerve, and you may find you have plenty of it.',
     ],
@@ -53,7 +53,7 @@ export const MOON_SQUARE_MERCURY: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Moon square Mercury feels like an inner argument with no referee. You feel one thing and think another, and both shout. You might say "I\'m fine" in a sharp voice that tells everyone you are far from fine. Mixed signals confuse people, and they confuse you too.',
+      'On a bad day, Moon square Mercury feels like an inner argument with no referee. You feel one thing and think another, and both shout. You might say "I\'m fine" in a sharp voice that tells everyone you are far from fine. Mixed signals confuse people, and they confuse you too.',
       'Timing is the other trouble. Words come too fast when you are upset and too slow when you are calm. You blurt the hurtful thing in the heat of the moment. Then, hours later in the shower, you find the gentle sentence you meant to say. The gap between feeling and speech can seem unfair.',
       'This square has a way back, and it usually starts with slowing down. A pause or a written draft gives your heart and mind a chance to meet. People who learn that skill often end up wiser about feelings than those born with easier aspects.',
     ],
@@ -85,7 +85,7 @@ export const MOON_SQUARE_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main skill for Moon square Mercury is the pause between feeling and speech. When you feel the heat rise, take a breath and ask, "What do I feel right now?" before you ask, "What do I want to say?" That one swap changes how most hard talks end.',
+    'Everything starts with the pause between feeling and speech. When you feel the heat rise, take a breath and ask, "What do I feel right now?" before you ask, "What do I want to say?" That one swap changes how most hard talks end.',
     'Writing is a strong tool for this square. A journal gives your feelings and thoughts a safe place to argue. Write the angry letter and keep it in a drawer. Read it the next day. Often the real message, softer and clearer, is hiding in the last paragraph.',
     'Learn to laugh at the inner debate. Some days your head and heart will bicker like an old married couple. Give them names if it helps. Humor turns friction into play, and play makes it easier to hear both sides.',
     'Give the pressure a job you care about. Join a debate club or take an improv class at the community center. Squares want work to do. When the friction has a task, it stops grinding on you and starts building something real.',

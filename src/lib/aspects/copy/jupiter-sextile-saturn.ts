@@ -22,7 +22,7 @@ export const JUPITER_SEXTILE_SATURN: AspectCopy = {
     overview: [
       'At its best, this sextile gives you a knack for spotting the useful chance. You notice the flyer for the free class and the job posting that fits. You also know which ones to skip. Life seems to hand you ladders at the right moment, and you have the sense to climb them one rung at a time.',
       'This aspect makes effort feel worthwhile. You can see where a small step leads, so the step feels easy to take. Learning a trade or saving for a down payment feels less like sacrifice and more like planting a seed. You trust the harvest because you have watched it come before, in your own life and in the lives of people you admire.',
-      'People born under this sextile arrived in a stretch when change ran smoothly for a while. New ideas found practical homes without too much fight. In one life, that can look like a person who joins a growing company early, learns every department and rises with it. The times and the person keep step with each other.',
+      'People born under this sextile arrived in a stretch when change ran smoothly for a while. New ideas found practical homes without too much fight. Picture a person who joins a growing company early, learns every department and rises with it. The times and the person keep step with each other.',
     ],
     lines: {
       love: 'Love that grows through shared plans and small promises kept.',
@@ -53,7 +53,7 @@ export const JUPITER_SEXTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Jupiter sextile Saturn is that it waits for you. A sextile offers, and it never insists. So chances can drift by while you think them over. The scholarship deadline passes. The friend who wanted a business partner finds someone else. Nothing went wrong, exactly. You simply left the door half open and walked past it.',
+      'Here is the catch with Jupiter sextile Saturn: it waits for you. A sextile offers, and it never insists. So chances can drift by while you think them over. The scholarship deadline passes. The friend who wanted a business partner finds someone else. Nothing went wrong, exactly. You simply left the door half open and walked past it.',
       'Comfort is the other risk. Because things tend to work out, you may settle for a decent life when a great one was within reach. A good job turns into a cozy rut. You tell yourself next year is the year for the big move, and next year looks a lot like this one.',
       'This is a gentle strain, and it has a gentle cure. You need a nudge more than a rescue. A friend who asks "did you apply yet?" can make all the difference. So can a reminder on your phone every Sunday night. The help is still there, waiting for you. It only needs you to reach for it.',
     ],
@@ -85,7 +85,7 @@ export const JUPITER_SEXTILE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Jupiter sextile Saturn is to say yes on purpose. Keep a running list of open doors, like classes, contacts and offers. Once a month, pick one and act on it. Your chart gives you a steady stream of chances. The ones you use become your life. The ones you skip become stories about what might have been.',
+    'Say yes on purpose. That is most of the art of this sextile. Keep a running list of open doors, like classes, contacts and offers. Once a month, pick one and act on it. Your chart gives you a steady stream of chances. The ones you use become your life. The ones you skip become stories about what might have been.',
     'Find mentors, and then become one. Ask someone ten years ahead of you for coffee twice a year. Later, offer the same to someone ten years behind. This aspect is about help that flows both ways. Passing it on keeps it moving toward you too, and it reminds you how far you have come.',
     'Let a little risk in. Your Saturn side keeps you safe, and safe is good. Every few years, though, try something with an uncertain outcome. Apply for the reach job or pitch the odd idea. The sextile makes risks gentler than they look, and you may be surprised how often the gamble pays off.',
   ],

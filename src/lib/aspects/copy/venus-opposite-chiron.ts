@@ -55,7 +55,7 @@ export const VENUS_OPPOSITE_CHIRON: AspectCopy = {
     overview: [
       'Under strain, Venus opposite Chiron can lock you into a seesaw with partners. One person is the wounded one and the other is the healer, and the roles rarely switch. You might keep finding partners who need rescuing, or keep needing rescue yourself. The seesaw feels familiar, even comforting, until one person gets tired of carrying the weight.',
       'Projection is the other strain. It is easier to see the hurt in someone else than to feel it in yourself. You might judge a partner for being insecure about their looks while hiding your own worry under careful clothes. Or you blame the mirror: they made you feel this way, so they must fix it.',
-      'Oppositions answer to awareness. Once you see the seesaw, you can step toward the middle. Each insight about yourself makes your relationships lighter. The pull may never vanish entirely, and it can become a gentle sway instead of a jolt that throws one person to the ground.',
+      'Oppositions answer to awareness. Once you see the seesaw, you can step toward the middle. Each insight about yourself makes your relationships lighter. The pull may never vanish entirely, and it can become a gentle sway instead of a jolt that throws one person to the ground. One honest talk about the roles you both play can shift more than months of guessing.',
     ],
     lines: {
       love: 'Stuck in the roles of rescuer and rescued, with little room to swap.',

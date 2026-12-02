@@ -22,7 +22,7 @@ export const JUPITER_OPPOSITE_SATURN: AspectCopy = {
     overview: [
       'At its best, this opposition makes you a person of balance. You can see why someone wants to take a leap and why someone else wants to wait. You weigh both before you decide. Friends bring you their big choices because you never push them one way. You help them hear both voices in their own head.',
       'You also grow wise through contrast. Each time you swing too far toward risk or too far toward caution, you learn a little more about where the middle sits. By your thirties, you often have a fine sense of timing. You can tell when a deal is ripe and when it is smarter to sit tight and let it ripen further.',
-      'As a generation, people born under this opposition arrive at the peak of a social cycle. The hopes of the era are on full display, and so are their costs. Many grow up seeing both sides of every public fight. In one life, that can look like the student who joins the debate team and wins by arguing the side they personally disagree with.',
+      'Born under this opposition, a generation arrives at the peak of a social cycle. The hopes of the era are on full display, and so are their costs. Many grow up seeing both sides of every public fight. Your own version might be the student who joins the debate team and wins by arguing the side they personally disagree with.',
     ],
     lines: {
       love: 'Partners who balance you, and love that teaches you to meet in the middle.',
@@ -65,7 +65,7 @@ export const JUPITER_OPPOSITE_SATURN: AspectCopy = {
     love: [
       'In love, the strain often shows up as fixed roles. You become the saver and your partner the spender, or the other way round. Each fight pushes you further into your corner. You may forget that you also have a spender inside you. The relationship turns into a debate where neither side can ever win.',
       'Some people with this aspect pick partners who carry the side they reject in themselves. A careful person falls for a wild one, then spends years trying to tame them. A free spirit falls for a stable partner, then feels caged. The attraction was real. The lesson was to grow the missing trait yourself.',
-      'The way back is to trade roles on purpose. Let the careful partner plan a surprise trip. Let the bold partner run the budget for three months. You will each find that the other side was never as foreign as it seemed. Meeting in the middle gets easier once you have stood at both ends.',
+      'Trading roles on purpose helps. Let the careful partner plan a surprise trip. Let the bold partner run the budget for three months. You will each find that the other side was never as foreign as it seemed. Meeting in the middle gets easier once you have stood at both ends.',
     ],
     career: [
       'At work, you may clash with authority. A boss seems to say no to every good idea, and you start to see them as the enemy. Or you become the one who says no, and younger staff see you as the obstacle. Either way, the opposition is playing out between people instead of inside you.',
@@ -85,7 +85,7 @@ export const JUPITER_OPPOSITE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Jupiter opposite Saturn is to own both ends. When you catch yourself blaming someone for being too careful or too wild, ask what that trait might offer you. The answer is usually useful. You need some of the very thing that bothers you. Taking it in calms the swing and frees the people around you.',
+    'Own both ends of the seesaw. When you catch yourself blaming someone for being too careful or too wild, ask what that trait might offer you. The answer is usually useful. You need some of the very thing that bothers you. Taking it in calms the swing and frees the people around you.',
     'Practice the middle. Before any big choice, write down what your hopeful side wants and what your careful side wants. Then look for a step that honors both, like a small test run or a safety net under a bold move. The middle path is rarely dull. It is simply the path that holds.',
     'Value the people who show you your other half. The strict teacher and the reckless friend are each holding up a mirror. You can learn from them without becoming them. Over the years, you may find you need them less and enjoy them more, because you carry a bit of each of them inside.',
   ],

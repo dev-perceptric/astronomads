@@ -20,7 +20,7 @@ export const MOON_SEXTILE_MERCURY: AspectCopy = {
   quote: 'Moon sextile Mercury hands you the words for your feelings. All you have to do is pick them up.',
   best: {
     overview: [
-      'At its best, Moon sextile Mercury makes you easy to talk to. People open up around you without quite knowing why. You listen for the feeling under the words and answer it in plain language. A stranger at the bus stop might tell you about a new grandchild, and ten minutes later you both feel better about the day.',
+      'Used well, Moon sextile Mercury makes you easy to talk to. People open up around you without quite knowing why. You listen for the feeling under the words and answer it in plain language. A stranger at the bus stop might tell you about a new grandchild, and ten minutes later you both feel better about the day.',
       'This aspect also gives you a practical way with moods. When you feel off, you know to grab a pen and jot it down, or to call the friend who always gets it. You learned early that sorting a feeling into words helps it settle. Using that skill is like switching on a lamp in a cluttered room.',
       'The sextile rewards a little effort with a lot of ease. A short note to a grieving friend might take you five minutes and mean the world to them. Signing up for a writing class or a support group can open more doors than you expect. The door already stands open a crack. You only need to push.',
     ],
@@ -55,7 +55,7 @@ export const MOON_SEXTILE_MERCURY: AspectCopy = {
     overview: [
       'The hard side of Moon sextile Mercury comes from how gentle it is. The help is always there, so it is easy to leave it on the shelf. You might know exactly what you need to say to a friend and put it off for months. The words sit ready, and the moment passes.',
       'Another strain is staying on the surface. Because talk comes easily, you can fill a whole evening with pleasant chat and never touch the thing that hurts. Friends may feel close to you and still know little about your real worries. Easy words can turn into a polite fence.',
-      'None of this does serious harm. It simply means the gift goes partly unused. A sextile is a seed, and a seed needs planting. People with this aspect who make a small habit of honest talk, one real sentence a day, often find their whole life gets lighter.',
+      'The harm here is small. The gift simply goes partly unused. A sextile is a seed, and a seed needs planting. People with this aspect who make a small habit of honest talk, one real sentence a day, often find their whole life gets lighter.',
     ],
     lines: {
       love: 'Pleasant chat that skips the real talk, and needs left unsaid too long.',
@@ -85,7 +85,7 @@ export const MOON_SEXTILE_MERCURY: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Moon sextile Mercury is to use the bridge on purpose. Set a small daily habit that joins feeling and words, such as a voice note to yourself on the walk home. The aspect does the rest. Within weeks, you may find moods pass faster and sleep comes easier.',
+    'Moon sextile Mercury asks you to use the bridge on purpose. Set a small daily habit that joins feeling and words, such as a voice note to yourself on the walk home. The aspect does the rest. Within weeks, you may find moods pass faster and sleep comes easier.',
     'Practice going one level deeper in talks. When a friend asks how you are, add one honest sentence after "fine." You might say, "Fine, though work has me worried." Most people are glad to meet you there. Real closeness grows from those small steps past the surface.',
     'Offer the gift to others. You could volunteer on a helpline or mentor a teenager who struggles to say what they feel. Using the sextile for someone else tends to strengthen it in you. Each time the bridge gets used, it grows a little wider.',
   ],
