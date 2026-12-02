@@ -92,23 +92,24 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
     ],
   },
   growth: [
-    `Find your Jupiter, which rules your Midheaven. Its sign and house show where your career growth and luck tend to flow. Jupiter in the 9th doubles the love of travel and learning. Jupiter in the 2nd brings money skills into the picture. Jupiter in the 6th points to growth through daily work and service. Look up yours and ask how your current job uses it.`,
-    `Pair every vision with a plan. Your gift is seeing far, and your growth is in the steps between here and there. Use a simple tool: one goal, five steps, and a date for the first step. Check it every Sunday. Over time, you will find that your dreams start arriving on schedule, and your reputation shifts from dreamer to builder.`,
-    `Feed your Gemini IC. At home, you need talk, books, siblings, friends and small adventures. A lively home keeps your mind fresh for your big public work. Weekly calls with a sibling, a book club or a regular walk with a friend can give your roots the variety they crave, so you stop looking for escape in your career.`,
-    `Teach what you know. Your growth often comes through sharing your learning. Mentor a younger colleague, give a talk, start a blog or volunteer to train new staff. Teaching deepens your own knowledge and builds a public name as the person who opens doors. Many people with this placement find their true calling when they start teaching others.`,
+    `Look up your Jupiter, the ruler of your Midheaven, and treat it as the engine of your career. Its sign shows the style of your growth, and its house shows where luck tends to knock. Jupiter in the 11th grows your path through friends and groups. Jupiter in the 6th favors steady daily work that expands over time. Jupiter in the 1st makes you the walking advertisement for your own ideas. Write down where yours sits and ask whether your current job feeds it or starves it.`,
+    `Pair every vision with a plan you can see. Your gift is seeing far, and your growth lives in the steps between here and there. Try one goal, five steps and a date for the first step, written on a card you keep in your wallet. Check it every Sunday evening. Within a few months, dreams start arriving on schedule, and your reputation shifts from the person with ideas to the person who delivers them.`,
+    `Feed your Gemini IC so your career is free to stay put long enough to grow. At home you need talk, books, siblings, friends and small outings. A weekly call with a brother or sister, a book club, a Saturday market walk or a crossword with a partner gives your roots the variety they crave. When home feels lively, you stop looking for escape at work, and the undeveloped urge to bolt fades.`,
+    `Teach what you know, early and often. Mentor a younger colleague, give a lunchtime talk, write a guide for new staff or start a small newsletter. Teaching sharpens your own knowledge, and it builds a public name as the person who opens doors. Many people with this placement find their true calling the first time they stand in front of a room and watch someone understand.`,
+    `Practice kindness in your honesty. Before you speak a hard truth, picture the person hearing it at the end of a long day. Choose the words that help them most, and choose the moment with care. The developed Sagittarius Midheaven is known for honesty that people are glad to hear, and that kind of trust carries a career further than any single bold remark.`,
   ],
   faq: [
     {
       q: 'What does a Sagittarius Midheaven mean?',
-      a: `Sagittarius on the Midheaven gives your career a sense of meaning, adventure and growth. People often see you as honest, hopeful and wise beyond your years. You do well in work that lets you learn, teach, travel or share ideas. Your path may wind, and the side roads often lead to your best opportunities.`,
+      a: `Sagittarius on the Midheaven ties your public life to learning, honesty and growth. People tend to see you as hopeful, frank and wise beyond your years, the one with the bigger view. You do well in work that lets you teach, travel, publish or share ideas. Your path may wind through several fields, and the side roads often lead to your best chances.`,
     },
     {
       q: 'What careers suit a Sagittarius Midheaven?',
-      a: `Teaching, university work, publishing, journalism, law, coaching, travel, tourism, religion, philosophy, foreign trade, translation, sports, outdoor guiding and podcasting all fit. Any work that widens minds or crosses borders can suit you. Look for roles with freedom to grow and a mission that feels meaningful.`,
+      a: `Teaching, university work, publishing, journalism, law, coaching, travel and tourism, religion, philosophy, foreign trade, translation, sports, outdoor guiding and podcasting all fit. Any work that widens minds or crosses borders can suit you. Look for roles with freedom to grow and a mission that feels meaningful. A strong Saturn favors law and academia, while Mercury in aspect favors writing and broadcasting.`,
     },
     {
       q: 'Is a Sagittarius Midheaven lucky?',
-      a: `It often brings career luck, since Jupiter, the planet of growth, rules Sagittarius. Opportunities may come through travel, teaching, publishing or people from other countries. Luck works best when you prepare for it and follow through once it arrives. A strong Saturn in your chart helps you hold on to the chances Jupiter brings.`,
+      a: `Many people with this placement do seem to land on their feet. Jupiter, the planet of growth, rules your Midheaven, so chances often arrive through teaching, travel, publishing or people from far away. That luck pays most when you are ready for it. Keep a plan, keep your skills sharp and finish what you start, and the doors that open tend to stay open.`,
     },
     {
       q: 'Can a Sagittarius Midheaven be both developed and undeveloped?',
@@ -116,11 +117,11 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'What does a Gemini IC mean?',
-      a: `A Gemini IC sits at the bottom of every chart with Sagittarius on top. It shows roots full of talk, siblings, books and short trips. At home you need variety, conversation and mental play. A lively home keeps your mind fresh, and it often gives you the stories and ideas you share in your public work.`,
+      a: `A Gemini IC sits at the bottom of every chart with Sagittarius on top. Your roots may be full of talk, siblings, cousins, books and short trips. At home you need variety, conversation and mental play. A lively home keeps your mind fresh, and it often supplies the stories and questions you later share in your public work.`,
     },
     {
       q: 'Should a Sagittarius Midheaven work abroad?',
-      a: `Many people with this placement feel drawn to work abroad or with other cultures, and it can be very rewarding. It is a common theme, though far from required. A career close to home can still feed this Midheaven if it includes learning, big ideas and room to grow. Teaching, writing and online work can cross borders without a passport.`,
+      a: `It can be a great fit, and many people with this placement spend at least a season working or studying in another country. It is a strong theme, though far from a rule. A career close to home can still feed this Midheaven if it keeps you learning and widening your view. Teaching online, translating and writing all cross borders without a passport.`,
     },
     {
       q: 'How common is a Sagittarius Midheaven?',
@@ -128,7 +129,11 @@ export const SAGITTARIUS_MIDHEAVEN: PlacementCopy = {
     },
     {
       q: 'How does a Sagittarius Midheaven work with a Virgo or Pisces Sun?',
-      a: `Both signs square Sagittarius, which adds friction and drive. A Virgo Sun brings the detail and care that a Sagittarius Midheaven tends to skip, so the pair can build big ideas that actually work. A Pisces Sun adds imagination and compassion, though it may blur the plan. In both cases, the tension pushes you to grow.`,
+      a: `Both signs square Sagittarius, which adds friction and drive. A Virgo Sun brings the detail and care that a Sagittarius Midheaven tends to skip, so the pair can build big ideas that actually work. A Pisces Sun adds imagination and compassion, though it may blur the plan. In both cases, the tension pushes you to grow, and the growth shows in your work.`,
+    },
+    {
+      q: 'What kind of partner suits a Sagittarius Midheaven?',
+      a: `A curious, independent partner who loves to talk suits you best. Your Gemini IC wants a home full of conversation, and your Midheaven wants room to roam. Look for someone with their own interests who will cheer when you sign up for a course or a trip, and who will also ask the practical questions you tend to skip.`,
     },
   ],
 };
