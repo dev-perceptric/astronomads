@@ -3,6 +3,7 @@ import { headers } from 'next/headers';
 import { notFound } from 'next/navigation';
 import { CATALOG, SAMPLE_A, SAMPLE_B, SAMPLE_CHILD, SAMPLE_FROM, type ReportKey } from '@/lib/reports/catalog';
 import { orderForBrief } from '@/lib/server/reportJobs';
+import { workerKey } from '@/lib/server/workerKey';
 import BriefDoc from './BriefDoc';
 
 /*
@@ -21,7 +22,8 @@ export default async function BriefPage({ searchParams }: { searchParams: Promis
     return <BriefDoc product={sample.key} people={people} from={SAMPLE_FROM.toISOString()} />;
   }
   const key = (await headers()).get('x-worker-key');
-  if (!process.env.WORKER_KEY || key !== process.env.WORKER_KEY || !sp.order) notFound();
+  const secret = workerKey();
+  if (!secret || key !== secret || !sp.order) notFound();
   const o = await orderForBrief(sp.order);
   if (!o) notFound();
   return <BriefDoc product={o.product as ReportKey} people={o.people} from={o.from} />;

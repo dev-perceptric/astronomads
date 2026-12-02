@@ -7,6 +7,7 @@ import { dbConfigured, query } from './db';
 import { siteUrl } from './google';
 import { mailConfigured, sendOrderReceived, sendReportReady, supportInbox, trySend } from './mail';
 import { loadOrder, pendingTokens, reportFrom, type Order } from './orders';
+import { workerKey } from './workerKey';
 import { batchResults, submitBatch, writeNow, writerConfigured, type WriteRequest, type WriteResult } from './reportWriter';
 
 /*
@@ -62,7 +63,7 @@ export async function startJob(order: Order): Promise<void> {
 const names = (o: Order) => o.people.map((p) => p.name);
 
 async function readBrief(token: string): Promise<string> {
-  const res = await fetch(`${siteUrl()}/brief?order=${encodeURIComponent(token)}`, { headers: { 'x-worker-key': process.env.WORKER_KEY ?? '' }, cache: 'no-store' });
+  const res = await fetch(`${siteUrl()}/brief?order=${encodeURIComponent(token)}`, { headers: { 'x-worker-key': workerKey() ?? '' }, cache: 'no-store' });
   if (!res.ok) throw new Error(`brief ${res.status}`);
   const brief = htmlToBrief(await res.text());
   if (brief.length < 500) throw new Error('brief too short');

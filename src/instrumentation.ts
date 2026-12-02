@@ -4,7 +4,7 @@
  */
 export async function register() {
   if (process.env.NEXT_RUNTIME !== 'nodejs') return;
-  if (!process.env.ANTHROPIC_API_KEY || !process.env.WORKER_KEY) return;
+  if (!process.env.ANTHROPIC_API_KEY) return;
   const { runReportWorker } = await import('./lib/server/reportJobs');
   const every = Number(process.env.REPORT_WORKER_MINUTES || 5) * 60_000;
   setTimeout(() => void runReportWorker(), 30_000);
