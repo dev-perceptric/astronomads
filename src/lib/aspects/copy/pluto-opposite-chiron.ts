@@ -32,7 +32,7 @@ export const PLUTO_OPPOSITE_CHIRON: AspectCopy = {
       money: 'Fair with shared money, and good at balancing what you give with what you get.',
     },
     love: [
-      "Partners become mirrors under this opposition, and the developed version uses that well. A partner shows you parts of yourself you might never see alone. Say a woman with this aspect keeps noticing how controlling her boyfriend seems about their weekends. One evening, folding laundry, she realizes she controls their money just as tightly. She says so out loud, he laughs with relief, and they start to share both.",
+      "Partners become mirrors under this opposition, and the developed version uses that well. A partner shows you parts of yourself you might never see alone. Say a woman with this aspect keeps noticing how controlling her boyfriend seems about their weekends. One evening, walking the dog, she realizes she controls their money just as tightly. She says so out loud, he laughs with relief, and they start to share both.",
       "You also bring balance to a relationship's power. You watch for the moments when one person starts to take over, and you speak up early. 'I notice I have picked every restaurant this month. Your turn,' sounds small. Over years, a habit like that keeps a bond even, and it lets old hurts about being controlled, or about controlling others, settle down.",
       "Partnership can become one of the main ways this aspect heals. Many people with the opposition describe a long relationship that changed them, where each person held the other's wound with care. Early in love you may swing between leading and following. Later, you find a steady middle where both people have a say, and the old tug of war quietens into teamwork.",
     ],

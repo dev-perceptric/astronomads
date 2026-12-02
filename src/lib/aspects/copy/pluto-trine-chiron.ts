@@ -38,7 +38,7 @@ export const PLUTO_TRINE_CHIRON: AspectCopy = {
     ],
     career: [
       "Jobs that others find too heavy are where this trine shines. Grief counseling, hospice, addiction recovery, trauma therapy and funeral work all suit it. A hairdresser with this aspect may find that clients tell her about their divorces and diagnoses while she trims their bangs. She has never trained as a counselor. People simply feel safe in her chair, and they keep coming back.",
-      "Calm when things fall apart is another strength. If a company announces layoffs, you are the one helping coworkers update their resumes in the break room instead of spreading panic. Bosses tend to trust you with sensitive matters, like telling a team about a colleague's illness. You have a feel for how to handle hard news with care.",
+      "Calm when things fall apart is another strength. If a company announces layoffs, you are the one helping coworkers update their resumes at the lunch tables instead of spreading panic. Bosses tend to trust you with sensitive matters, like telling a team about a colleague's illness. You have a feel for how to handle hard news with care, and people remember how you made a bad day bearable.",
       "Your career may grow most when you claim the gift openly. Many people with this trine spend years in an ordinary job, helping colleagues on the side, before they realize it could be their work. A bus driver who has calmed hundreds of upset riders might train as a crisis counselor in midlife and find the switch feels like coming home.",
     ],
     money: [
