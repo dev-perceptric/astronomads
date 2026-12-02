@@ -15,14 +15,14 @@ export const SYNASTRY_VENUS_CONJUNCT_NEPTUNE: AspectCopy = {
   description: [
     'Venus is the part of a chart that knows what it finds lovely. It shapes a person\'s taste and the kind of affection that makes them feel cherished. Neptune moves so slowly that it marks a whole generation, yet its exact degree still matters between two people. It rules dreams and mercy, along with the urge to melt into something larger. It also rules fog, so it can hide as much as it shows.',
     'A conjunction joins two points at the same place in the zodiac, within 8 degrees on our charts. Across two charts it works like two inks dropped on wet paper. They run into each other and make a third shade that belongs to neither person alone. The closer the degrees, the stronger the blend. Within two degrees, the first months can feel almost like a spell.',
-    'Astrologers have long paired these two planets. Venus is exalted in Pisces, the sign Neptune rules, which means love reaches its most giving form in Neptune\'s home waters. In synastry, the Neptune person looks at the Venus person and sees an ideal of beauty made real. The Venus person feels that soft gaze and starts to glow under it. Many pairs say they felt they had known each other before. That sense of fate is the gift, and it is also the risk.',
+    'Venus is exalted in Pisces, the sign Neptune rules, which means love reaches its most giving form in Neptune\'s home waters. In synastry, the Neptune person looks at the Venus person and sees an ideal of beauty made real. The Venus person feels that soft gaze and starts to glow under it. Many pairs say they felt they had known each other before. That sense of fate is the gift, and it is also the risk.',
   ],
   quote: 'Their Neptune had been dreaming of someone for years. Then your Venus walked in and fit the dream exactly.',
   best: {
     overview: [
       'At its best, this conjunction feels like hearing a song you somehow already know. Two people meet at a friend\'s wedding or in a night class, and within an hour the talk turns to things they rarely share: a childhood wish, a favorite painting, the sound of rain on a tin roof. Both leave feeling understood in a way that seems almost too easy.',
       'The Neptune person brings a soft focus that makes the Venus person feel beautiful. Small things get noticed and treasured, like the way the Venus person hums while cooking or tucks wildflowers into a jar on the windowsill. The Venus person, in turn, gives the Neptune person a real face to love. Dreams that floated for years finally have somewhere to land.',
-      'This contact also carries great kindness. Each person tends to forgive the other\'s rough edges and see the best version first. Pairs with it often share a love of the sea or of old films, and they can sit together for an hour without needing to fill the silence. Love here has a spiritual flavor, as if two people met to soften each other.',
+      'This contact also carries great kindness. Each person tends to forgive the other\'s rough edges and see the best version first. Pairs with it often share a love of the sea, and they can sit together for an hour without needing to fill the silence. Love here has a spiritual flavor, as if two people met to soften each other.',
     ],
     lines: {
       attraction: 'A dreamy, fated pull, as if you were written into each other\'s story.',
@@ -30,12 +30,12 @@ export const SYNASTRY_VENUS_CONJUNCT_NEPTUNE: AspectCopy = {
       conflict: 'Gentle quarrels that end in forgiveness before anyone keeps score.',
     },
     attraction: [
-      'Romance is the heart of this contact. The Neptune person tends to court with poetry in some form, like a playlist made at midnight or a walk timed to catch the sunset on the pier. The Venus person feels wooed in exactly the way they always pictured love. Even a rainy Tuesday dinner at a cheap diner takes on the glow of a film.',
+      'Romance is the heart of this contact. The Neptune person tends to court with poetry in some form, like a playlist made at midnight or a walk timed to catch the sunset on the pier. The Venus person feels wooed in exactly the way they always pictured love. Even a rainy Tuesday dinner takes on the glow of a film.',
       'Physical closeness leans tender and wordless. Touch feels like a way of talking, and many pairs say the line between them seems to melt. Swaying to an old record in a dim hallway can feel more intimate to this pair than any grand night out. Desire grows out of feeling safe and understood, so every bit of trust deepens the spark.',
-      'The attraction can also feel sacred. Some pairs meet through a choir or a volunteer shift at a hospice, and the love starts as a shared sense of something holy. For couples of any gender, the tone stays the same: two people who see the soul first and the surface second, and come to treasure both. Art or nature often sits at the center of their dates.',
+      'The attraction can also feel sacred. Some pairs meet through a choir or a volunteer shift at a hospice, and the love starts as a shared sense of something holy. For couples of any gender, the tone stays the same: two people who see the soul first and the surface second, and come to treasure both.',
     ],
     friendship: [
-      'As friends, a Venus person and a Neptune person with this conjunction share taste in a deep way. They trade books and records and cry at the same scenes in films. A weekend away might be planned around one famous garden. Between siblings or cousins, it often shows up as the one relative who truly gets your art and never laughs at your dreams.',
+      'As friends, a Venus person and a Neptune person with this conjunction share taste in a deep way. They trade books and records and cry at the same scenes in films. Between siblings or cousins, it often shows up as the one relative who truly gets your art and never laughs at your dreams.',
       'In a couple, the friendship side keeps things soft. The pair like making beautiful things together, from a painted nursery wall to a backyard strung with lights for summer dinners. Talk drifts easily from silly to deep. Each feels like the other\'s safe harbor, the first person to call after a strange dream or a hard day at work.',
     ],
     conflict: [
@@ -51,7 +51,7 @@ export const SYNASTRY_VENUS_CONJUNCT_NEPTUNE: AspectCopy = {
       'You may also feel invited into a larger world. The Neptune person shows you a kind of music, faith or art you never tried, and you find your heart has more room than you knew. Love starts to feel generous. It becomes less like a trade of favors and more like a gift you get to keep giving.',
     ],
     forB: [
-      'For the Neptune person, the Venus person can feel like an answer to a long prayer. Your daydreams about love suddenly have a real laugh and a real way of holding a coffee cup. That can bring deep joy, along with a wish to give everything you have to make this one person happy, morning and night.',
+      'For the Neptune person, the Venus person can feel like an answer to a long prayer. Your daydreams about love suddenly have a real laugh and a real way of holding a coffee cup. That can bring deep joy, along with a wish to give everything you have to make this one person happy.',
       'You also feel your own gifts wake up. Near the Venus person, you finally write the song or plan the surprise that sat in your head for years. Their warmth makes your imagination feel welcome. Over time you learn that loving a real person, with real moods and habits, can be even better than loving the dream of one.',
     ],
   },
@@ -78,7 +78,7 @@ export const SYNASTRY_VENUS_CONJUNCT_NEPTUNE: AspectCopy = {
       'A better pattern is a short, honest talk on a set day, with each person naming one thing that bothered them and one thing they need. Facts matter here: who said what, and what was agreed. Writing agreements down may feel unromantic, yet it protects the trust this dreamy contact depends on.',
     ],
     longRun: [
-      'Years in, the risk is drift. The pair may live side by side in a gentle haze, each assuming the other is happy. Big decisions get put off for a better season. One day someone wakes up and realizes they have no idea what their partner wants from the next ten years. The love is still there. The map has gone missing.',
+      'Years in, the risk is drift. The pair may live side by side in a gentle haze, each assuming the other is happy. One day someone wakes up and realizes they have no idea what their partner wants from the next ten years. The love is still there. The map has gone missing.',
       'What helps is a regular reality check, done with kindness. Sit down each season and ask plain questions about money and hopes. Keep some separate ground too, such as friends and hobbies of your own, so neither person dissolves into the other. Couples who do this often find the old magic returns, now with clear eyes.',
     ],
     forA: [
