@@ -117,7 +117,7 @@ export const SYNASTRY_SATURN_TRINE_ASCENDANT: AspectCopy = {
     "In water signs, your Saturn in Scorpio might trine their Pisces rising, or your Saturn in Cancer might trine their Scorpio rising. The Ascendant person shows feelings right on the surface, and the Saturn person gives them a safe container. A Saturn parent sits with a teenage son through his first heartbreak, saying little and making toast at two in the morning. The bond runs deep and private. The risk is holding on to old hurts in silence, so clear the air before small wounds harden.",
   ],
   outOfSign:
-    "A trine can also form across the usual sign line, such as your Saturn at 29° Aquarius and their rising at 2° Cancer. The degrees sit about 120 apart, so our charts count it, even though Aquarius and Cancer share no element. The flow is real, with a little more effort. The Saturn person brings cool Aquarian order, and the Ascendant person meets the world with Cancer softness. Each may need a few months to read the other's way of caring, and once they do, the ease sets in.",
+    "A trine can also form across the usual sign line, such as your Saturn at 29° Aquarius and their rising at 2° Cancer. The degrees sit about 120 apart, so our charts count it, even though Aquarius and Cancer share no element. The flow is real, with a little more effort. Your Saturn brings cool Aquarian order, a spreadsheet for everything, and their rising meets the world with Cancer softness and a full fridge. Each may need a few months to read the other's way of caring. Once they do, the ease sets in and stays.",
   faq: [
     {
       q: 'Is Saturn trine Ascendant good in synastry?',

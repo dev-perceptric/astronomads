@@ -59,7 +59,7 @@ export const CHIRON_QUINTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'In its undeveloped form, Chiron quintile Ascendant hides its gift. You may sense you have a talent for turning pain into art or style, yet the work stays in a drawer. A shoebox under the bed holds forty songs about your teenage years, scribbled on receipts and the backs of envelopes. Each one has a beautiful line. None feels ready. You tell friends you only write for fun, and you change the subject.',
+      'The undeveloped quintile hides its gift. You may sense you have a talent for turning pain into art or style, yet the work stays in a drawer. A shoebox under the bed holds forty songs about your teenage years, scribbled on receipts and the backs of envelopes. Each one has a beautiful line. None feels ready. You tell friends you only write for fun, and you change the subject.',
       'Another undeveloped pattern is perfectionism. Because the craft is so tied to your hurt, every flaw in the work feels like a flaw in you. You redo the same drawing ten times, tear up the essay, refuse to show the photos. The standard keeps rising faster than your skill. Meanwhile, people with less talent and more nerve share their work and grow.',
       'There is also a risk of using style as armor. A sharp wit, a striking look or a polished manner can keep people from noticing the hurt underneath. It works for a while. Then you feel lonely behind the clever surface. The quintile asks you to let the craft reveal you, at least a little, instead of only hiding you.',
     ],
@@ -91,15 +91,15 @@ export const CHIRON_QUINTILE_ASCENDANT: AspectCopy = {
     actions: [
       'In action, the undeveloped form often starts and stops. You begin a mural, a novel or a clothing line with huge energy, then drop it at the difficult middle stage. Unfinished projects pile up in a spare room. Each one holds real talent. The habit of stopping when it gets hard keeps the talent from ever reaching people.',
       'You may also polish endlessly instead of finishing. A short video takes months because you keep fixing tiny details nobody else would notice. The perfect version keeps slipping away. A firm deadline helps break that loop. So does showing work in progress to one trusted friend, and calling a piece done when it reaches ninety percent. The last ten percent is usually invisible to everyone except you.',
-      'A useful move: pick one small creative project tied to your story and finish it within a month. It could be a single poem, a sketch, a short recipe card. Share it with someone. Notice their response. That small cycle of making, finishing and sharing is the muscle this quintile needs, and it grows quickly with use.',
+      'Set yourself one small creative project tied to your story, with a finish line a month away. It could be a single poem, a sketch, a short recipe card. Share it with someone. Notice their response. That small cycle of making, finishing and sharing is the muscle this quintile needs, and it grows quickly with use.',
     ],
   },
   growth: [
-    'The main task with Chiron quintile Ascendant is practice. Quintiles are talents that grow through steady work. Choose a craft that feels tied to your story and give it regular time, even twenty minutes a day. Keep a sketchbook, a notebook or a folder of attempts. Over months, you will see your style emerge, and the healing will deepen with it.',
+    'Practice is the whole secret of Chiron quintile Ascendant. Quintiles are talents that grow through steady work. Choose a craft that feels tied to your story and give it regular time, even twenty minutes a day. Keep a sketchbook, a notebook or a folder of attempts. Over months, you will see your style emerge, and the healing will deepen with it.',
     'Share before it feels perfect. Perfectionism is the biggest block for this aspect. Show a friend a rough draft. Post a work in progress. Sell a piece with a small flaw. Each time you share imperfect work and the world stays kind, the fear shrinks. You will also get feedback that helps you grow faster than working alone ever could.',
     'Let the craft reveal you a little. Your style can protect you, and that is fine. Yet the most powerful quintile work usually carries a thread of real feeling. Try one project where you let the hurt show more plainly. A song with a line you would usually cut. A photo of yourself without a filter. That honesty often becomes your best work.',
     'Find a community of makers. A writing group, a craft circle, a band, an open studio: being among others who make things keeps you practicing and helps you see your talent clearly. It also eases the loneliness that can come with personal art. Many people with this aspect find their confidence grows fastest in the company of fellow creatives.',
-    'Watch how the gift changes over time. Quintile talents often grow richer with age as skill catches up with feeling. The Chiron return around age 50 can bring a new burst of creative work tied to old themes. Keep a record of what you make over the years. Looking back, you may be surprised at how much healing is stored in those pages.',
+    'Quintile talents often grow richer with age as skill catches up with feeling. The Chiron return around age 50 can bring a new burst of creative work tied to old themes. Keep a record of what you make over the years. Looking back, you may be surprised at how much healing is stored in those pages.',
   ],
   faq: [
     {

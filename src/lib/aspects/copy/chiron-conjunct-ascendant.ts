@@ -43,7 +43,7 @@ export const CHIRON_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, your easy manner builds loyal customers. People come back to the barber, tutor or mechanic who treated them with respect, and they tell their friends. Picture a barber with Chiron rising whose Saturday chair is booked months ahead, mostly by men who once hated haircuts because of a birthmark or thinning hair. He never mentions it. He simply cuts with care. Trust like that pays for years and costs nothing in ads.',
-      'You also spend wisely on what helps the body feel at home. Good shoes for a sore heel, a strength class after an injury, clothes that fit the body you have today instead of the one you hoped for last year. These choices pay you back every morning you step outside feeling ready. A useful move: next time you shop, buy one thing for the body as it is right now, and notice how it changes your walk.',
+      'You also spend wisely on what helps the body feel at home. Good shoes for a sore heel, a strength class after an injury, clothes that fit the body you have today instead of the one you hoped for last year. These choices pay you back every morning you step outside feeling ready. Next time you shop, buy one thing for the body as it is right now, and notice how it changes your walk.',
       'Developed, you charge fair prices for care. A massage therapist with this aspect might raise her rates after five years, braced for complaints, and find that her regulars stay because what she offers is rare. Seeing your gentleness as skilled work changes your bank balance. Clients who pay properly also tend to show up on time and respect the work, which protects your energy for the people who need it most.',
     ],
     feelings: [
@@ -91,7 +91,7 @@ export const CHIRON_CONJUNCT_ASCENDANT: AspectCopy = {
     actions: [
       'In action, the undeveloped form often looks like holding back. You let the bus go by because the free seat faces everyone. You skip the beach trip and say you have work. You hover at the edge of the dance floor all night, holding a drink like a shield. Each skipped moment feels small. Together they shrink your world one invitation at a time, until friends stop asking.',
       'Others push too hard to look fine. They train through a knee injury, hide a rash under makeup until it spreads, or refuse the wheelchair at the airport. This aspect lives in the body, so the body needs care more than force. Rest when you are hurt. Ask for the chair. Accepting help in public often heals more of the old shame than any show of toughness.',
-      'A helpful move is to pick one place you avoid and go there with a friend: the swimming pool, the gym, the karaoke bar. Stay twenty minutes. Notice who looked at you, and how long. Usually it is fewer people, for less time, than the alarm predicted. That gap between fear and fact is where the undeveloped side starts to turn toward the developed one.',
+      'Pick one place you avoid and go there with a friend: the swimming pool, the gym, the karaoke bar. Stay twenty minutes. Notice who looked at you, and how long. Usually it is fewer people, for less time, than the alarm predicted. That gap between fear and fact is where the undeveloped side starts to turn toward the developed one.',
     ],
   },
   growth: [
