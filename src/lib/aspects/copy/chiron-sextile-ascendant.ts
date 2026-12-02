@@ -94,7 +94,7 @@ export const CHIRON_SEXTILE_ASCENDANT: AspectCopy = {
     'When the link runs between earth and water, the gift grows through care you can touch and feelings you can share. One point builds, the other soothes. Healing shows up as a warm meal, a steady routine or a long hug at the right moment. Picture a Virgo Ascendant with Chiron in Cancer, setting up a weekly dinner rota for a neighbor home from the hospital. The help is patient and real. The strain is caring so hard for others that your own feelings sink under the chore list.',
   ],
   outOfSign:
-    'A sextile can also form across the usual sign line. Picture Chiron at 29 degrees of Taurus and the Ascendant at 1 degree of Leo. They sit 62 degrees apart, inside our 4 degree orb, yet Taurus is earth and Leo is fire, a pair that rarely shares a sextile. The aspect is real, though it feels a little less smooth. Read it through the signs it touches: a Leo manner that loves to cheer people on, linked to a Taurus hurt about worth or the body. A person with this mix might coach friends to feel proud of how they look.',
+    'A sextile can also form across the usual sign line. Picture Chiron at 29 degrees of Taurus and the Ascendant at 1 degree of Leo. They sit 62 degrees apart, inside our 4 degree orb, yet Taurus is earth and Leo is fire, a pair that rarely shares a sextile. The aspect is real, though it feels a little less smooth. Read it through the signs it touches: a Leo manner that loves to cheer people on, linked to a Taurus hurt about worth or the body. Such a person might coach friends to feel proud of their looks.',
   faq: [
     {
       q: 'What does Chiron sextile Ascendant mean in a birth chart?',

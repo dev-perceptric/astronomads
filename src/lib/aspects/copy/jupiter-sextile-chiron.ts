@@ -81,7 +81,7 @@ export const JUPITER_SEXTILE_CHIRON: AspectCopy = {
     ],
     actions: [
       'In action, strain looks like starting and stopping. You go to two meetings of a support group, then skip the third because work got busy. You download the app, use it for a week and forget it. A small, fixed slot in your calendar, the same day and hour, keeps the habit from slipping.',
-      'It can also look like waiting for the perfect chance: the right teacher, the right price, the right month. Meanwhile, a good enough chance is sitting in your inbox. Take the good one. You can always switch later, and moving at all is what sets the sextile going.',
+      'It can also look like waiting for the perfect chance, with the right teacher at the right price in the right month. Meanwhile, a good enough chance is sitting in your inbox. Take the good one. You can always switch later, and moving at all is what sets the sextile going.',
     ],
   },
   growth: [
