@@ -12,6 +12,7 @@ import { SUN_SQUARE_MARS } from './sun-square-mars';
 import { SUN_TRINE_MARS } from './sun-trine-mars';
 import { SUN_OPPOSITE_MARS } from './sun-opposite-mars';
 import { SUN_QUINTILE_MARS } from './sun-quintile-mars';
+import { SUN_BIQUINTILE_MARS } from './sun-biquintile-mars';
 import { SUN_CONJUNCT_SATURN } from './sun-conjunct-saturn';
 import { SUN_SEXTILE_SATURN } from './sun-sextile-saturn';
 import { SUN_SQUARE_SATURN } from './sun-square-saturn';
@@ -106,6 +107,7 @@ import { MARS_SQUARE_JUPITER } from './mars-square-jupiter';
 import { MARS_TRINE_JUPITER } from './mars-trine-jupiter';
 import { MARS_OPPOSITE_JUPITER } from './mars-opposite-jupiter';
 import { MARS_QUINTILE_JUPITER } from './mars-quintile-jupiter';
+import { MARS_BIQUINTILE_JUPITER } from './mars-biquintile-jupiter';
 import { MARS_CONJUNCT_SATURN } from './mars-conjunct-saturn';
 import { MARS_SEXTILE_SATURN } from './mars-sextile-saturn';
 import { MARS_SQUARE_SATURN } from './mars-square-saturn';
@@ -184,6 +186,7 @@ import { SYNASTRY_SUN_OPPOSITE_PLUTO } from './synastry-sun-opposite-pluto';
 import { SYNASTRY_SUN_QUINTILE_PLUTO } from './synastry-sun-quintile-pluto';
 import { SYNASTRY_SUN_BIQUINTILE_PLUTO } from './synastry-sun-biquintile-pluto';
 import { SYNASTRY_MOON_CONJUNCT_MERCURY } from './synastry-moon-conjunct-mercury';
+import { SYNASTRY_MOON_SEXTILE_MERCURY } from './synastry-moon-sextile-mercury';
 import { SYNASTRY_MOON_CONJUNCT_VENUS } from './synastry-moon-conjunct-venus';
 import { SYNASTRY_MOON_SEXTILE_VENUS } from './synastry-moon-sextile-venus';
 import { SYNASTRY_MOON_SQUARE_VENUS } from './synastry-moon-square-venus';
@@ -300,6 +303,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-trine-mars': SUN_TRINE_MARS,
   'sun-opposite-mars': SUN_OPPOSITE_MARS,
   'sun-quintile-mars': SUN_QUINTILE_MARS,
+  'sun-biquintile-mars': SUN_BIQUINTILE_MARS,
   'sun-conjunct-saturn': SUN_CONJUNCT_SATURN,
   'sun-sextile-saturn': SUN_SEXTILE_SATURN,
   'sun-square-saturn': SUN_SQUARE_SATURN,
@@ -394,6 +398,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-trine-jupiter': MARS_TRINE_JUPITER,
   'mars-opposite-jupiter': MARS_OPPOSITE_JUPITER,
   'mars-quintile-jupiter': MARS_QUINTILE_JUPITER,
+  'mars-biquintile-jupiter': MARS_BIQUINTILE_JUPITER,
   'mars-conjunct-saturn': MARS_CONJUNCT_SATURN,
   'mars-sextile-saturn': MARS_SEXTILE_SATURN,
   'mars-square-saturn': MARS_SQUARE_SATURN,
@@ -472,6 +477,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-quintile-pluto': SYNASTRY_SUN_QUINTILE_PLUTO,
   'synastry-sun-biquintile-pluto': SYNASTRY_SUN_BIQUINTILE_PLUTO,
   'synastry-moon-conjunct-mercury': SYNASTRY_MOON_CONJUNCT_MERCURY,
+  'synastry-moon-sextile-mercury': SYNASTRY_MOON_SEXTILE_MERCURY,
   'synastry-moon-conjunct-venus': SYNASTRY_MOON_CONJUNCT_VENUS,
   'synastry-moon-sextile-venus': SYNASTRY_MOON_SEXTILE_VENUS,
   'synastry-moon-square-venus': SYNASTRY_MOON_SQUARE_VENUS,

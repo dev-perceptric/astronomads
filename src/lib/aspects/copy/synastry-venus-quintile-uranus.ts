@@ -13,7 +13,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     strained: ['talent left unused', 'style over substance', 'clever distance', 'performing love', 'restless perfectionism', 'novelty for show', 'competing to be original', 'creative burnout'],
   },
   description: [
-    'Venus is the planet of beauty and affection. It shows your taste, your charm and the way you make life pleasant for others. Uranus is the planet of invention and surprise. It sits in each sign for about seven years and marks where a person breaks the mold. In synastry, one person\'s Venus meets the other person\'s Uranus, and the angle between them sets the tone of the contact.',
+    'Venus is the planet of beauty and affection. It shows your taste, your charm and the way you make life pleasant for others. Uranus stands for invention and surprise. It sits in each sign for about seven years and marks where a person breaks the mold. In synastry, one person\'s Venus meets the other person\'s Uranus, and the angle between them sets the tone of the contact.',
     'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within only 2 degrees, so it needs to be close. Quintiles belong to the fifth harmonic, the family of the five pointed star. Astrologers link them with talent and the urge to make things. A quintile works like a skill: it grows stronger the more you use it.',
     'With Venus quintile Uranus, love and invention form a creative team. The Venus person brings taste and warmth. The Uranus person brings odd, brilliant ideas. Together they make things neither could make alone, like a garden planted by the phases of the Moon or a wedding held on a ferry. The pair often develop a style as a couple that friends recognize at once.',
   ],
@@ -35,19 +35,19 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
       'Desire draws on imagination too. The pair enjoy bringing play into their private life, from new settings to little stories they make up together. They feel safe to experiment, because their bond rests on trust and fun. Over time, closeness itself becomes a craft they keep refining, one evening at a time.',
     ],
     friendship: [
-      'As friends, these two are natural collaborators. They might start a zine about their neighborhood or invent a board game with absurd rules. The Uranus friend brings the wild concept. The Venus friend makes it look good and keeps everyone smiling. Their projects tend to draw a crowd, and people ask what they will make next.',
-      'In a couple, friendship thrives on shared creation. The pair enjoy sketching ideas on napkins over breakfast and turning the best ones into weekend plans. They admire each other\'s gifts. That admiration keeps respect alive, and respect keeps the friendship warm through busy seasons and slow ones.',
+      'Friends with this quintile are natural collaborators. They might start a zine about their neighborhood or invent a board game with absurd rules. The Uranus friend brings the wild concept. The Venus friend makes it look good and keeps everyone smiling. Their projects tend to draw a crowd, and people ask what they will make next.',
+      'Lovers with this aspect stay friends by making things. The pair enjoy sketching ideas on napkins over breakfast and turning the best ones into weekend plans. They admire each other\'s gifts. That admiration keeps respect alive, and respect keeps the friendship warm through busy seasons and slow ones.',
     ],
     conflict: [
       'Disagreements often get solved creatively. When the pair clash, the Uranus person may suggest an unusual fix, and the Venus person shapes it into something fair and pleasant. A fight about clutter might end with a clever wall of shelves they build together. Both feel proud of the solution, and the fight becomes a story.',
       'Making up can be playful. A handmade card or a doodle left on the fridge often does it. These two speak through creation. Even after a sharp word, a small creative gesture can say "I\'m sorry" better than a long talk. The bond grows through these little works of art.',
     ],
     longRun: [
-      'Over the years, this quintile can shape a life full of shared projects. The couple may restore an old house room by room or run a small creative business from the garage. Their life together feels like an ongoing collaboration. Each year adds a new chapter, and the house fills with things they made.',
-      'Commitment grows through making. The pair stay together partly because they love building things side by side. With Moon and Saturn contacts adding comfort and loyalty, this contact gives a long relationship its spark and its style. Old couples with it still surprise each other with clever gifts at eighty.',
+      'Given time, this quintile shapes a life full of shared projects. The couple may restore an old house room by room or run a small creative business from the garage. Their life together feels like an ongoing collaboration. Each year adds a new chapter, and the house fills with things they made.',
+      'Commitment grows through making. The pair stay together partly because they love building things side by side. Where comfort and loyalty come from other contacts, this one gives a long relationship its spark and its style. Old couples with it still surprise each other with clever gifts at eighty.',
     ],
     forA: [
-      'For the Venus person, this contact feels like your taste getting a new instrument to play. The Uranus person shows you fresh ways to make beauty. You might find yourself painting a door bright orange or mixing patterns you once avoided. Your creativity grows bolder, and you like who you become.',
+      'If you hold the Venus, your taste gets a new instrument to play. The Uranus person shows you fresh ways to make beauty. You might find yourself painting a door bright orange or mixing patterns you once avoided. Your creativity grows bolder, and you like who you become.',
       'You also feel your gifts seen. The Uranus person admires your eye and asks for your help shaping their ideas. That trust feels good. You learn that your sense of beauty is a real skill, one that can turn a wild idea into something people love and use.',
     ],
     forB: [
@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the quintile\'s talent goes unused. The pair sense a creative spark, yet life gets busy, and they never act on it. Years go by without a single shared project. The relationship feels pleasant and a bit hollow, and neither person can say what is missing.',
+      'The most common failure here is talent left on the shelf. The pair sense a creative spark, yet life gets busy, and they never act on it. Years go by without a single shared project. The relationship feels pleasant and a bit hollow, and neither person can say what is missing.',
       'The other risk is style over substance. The pair may focus on clever gestures and forget plain warmth. A wild anniversary plan does little to replace a simple hug on a bad day. The way back is to balance creativity with everyday care, so the art rests on something solid.',
     ],
     lines: {
@@ -71,24 +71,24 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
       'Some pairs feel attraction to each other\'s talent and little else. When the projects end, the spark fades. The work is to see each other as whole people, with fears and needs beyond the work. Talking about those keeps the bond grounded when the studio goes dark.',
     ],
     friendship: [
-      'Between friends, the strain is competition. Each wants to be the clever one. Ideas get claimed, credit gets argued over, and the fun drains out of shared projects. Agreeing at the start who does what, and celebrating each other\'s parts, keeps the creative friendship healthy.',
+      'Among friends, competition is the trap. Each wants to be the clever one. Ideas get claimed, credit gets argued over, and the fun drains out of shared projects. Agreeing at the start who does what, and celebrating each other\'s parts, keeps the creative friendship healthy.',
       'Inside a couple, friendship can fade when creating stops. The pair may lose the habit of making things together, and with it, much of their spark. Reviving one small joint project, like a photo book of the year, can bring the friendship back faster than either expects.',
     ],
     conflict: [
-      'Fights under strain can turn sharp and witty. The Uranus person may use cutting humor. The Venus person may answer with polite coldness. Both are clever enough to wound. The real feeling, often hurt or loneliness, gets lost under the wordplay, and the fight drags on.',
-      'A better approach is to drop the cleverness in conflict. Speak simply. Say "I feel hurt" or "I miss you." Save the wit for play. When fights stay plain and honest, the pair can return to their creative bond with clear hearts and fresh energy.',
+      'When they fight badly, the words turn sharp and witty. The Uranus person may use cutting humor. The Venus person may answer with polite coldness. Both are clever enough to wound. The real feeling, often hurt or loneliness, gets lost under the wordplay, and the fight drags on.',
+      'Try dropping the cleverness in conflict. Speak simply. Say "I feel hurt" or "I miss you." Save the wit for play. When fights stay plain and honest, the pair can return to their creative bond with clear hearts and fresh energy.',
     ],
     longRun: [
-      'Years in, the risk is creative burnout. Life fills with chores and bills, and the shared art fades. The couple may feel they lost what made them special. Resentment can grow if one keeps creating and the other stops, since the one still making things may feel alone.',
+      'In later years, creative burnout is the risk. Life fills with chores and bills, and the shared art fades. The couple may feel they lost what made them special. Resentment can grow if one keeps creating and the other stops, since the one still making things may feel alone.',
       'What helps is making room for play on purpose. Set aside one evening a month for a shared creative project, however small. Cook a strange new dish or rearrange a room. The quintile responds to practice, and the old spark often returns after a single fun evening.',
     ],
     forA: [
       'For the Venus person, strain can feel like being admired for your taste while your heart goes unseen. The Uranus person loves your eye yet seems to overlook your feelings. You may wonder if they value you or just your style, and that doubt can sting.',
-      'Your best move is to ask for plain affection. Tell the Uranus person you need simple care, like a hug or a check in, along with the creative fun. Most Uranus people respond well to clear requests, and they often feel relieved to know exactly what helps.',
+      'Ask for plain affection. Tell the Uranus person you need simple care, like a hug or a check in, along with the creative fun. Most Uranus people respond well to clear requests, and they often feel relieved to know exactly what helps.',
     ],
     forB: [
-      'For the Uranus person, strain can feel like pressure to keep being brilliant. The Venus person enjoys your ideas so much that you may fear you are loved only for them. You might hide your ordinary or anxious side, and that hiding gets tiring.',
-      'Your best move is to show up as yourself, ideas or no ideas. Let the Venus person see you tired or unsure. That honesty deepens the bond. The creative spark comes back on its own once you feel loved for who you are on a plain Tuesday.',
+      'As the Uranus person, you may feel pressure to keep being brilliant. The Venus person enjoys your ideas so much that you may fear you are loved only for them. You might hide your ordinary or anxious side, and that hiding gets tiring.',
+      'Show up as yourself, ideas or no ideas. Let the Venus person see you tired or unsure. That honesty deepens the bond. The creative spark comes back on its own once you feel loved for who you are on a plain Tuesday.',
     ],
   },
   growth: [
@@ -111,7 +111,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what in this contact?',
-      a: 'The Venus person usually feels their taste valued and stretched. The Uranus person usually feels their ideas welcomed and shaped. Gender plays no part. If it runs both ways, the pair trade roles as idea maker and editor from one project to the next.',
+      a: 'The Venus person usually feels their taste valued and stretched. The Uranus person usually feels their ideas welcomed and shaped. Anyone can hold either side. If it runs both ways, the pair trade roles as idea maker and editor from one project to the next.',
     },
     {
       q: 'Can this quintile help friends or business partners?',

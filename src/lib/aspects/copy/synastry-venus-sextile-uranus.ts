@@ -13,7 +13,7 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
     strained: ['missed chances', 'a friend zone nobody chose', 'lazy routines', 'polite distance', 'flirting with no follow through', 'keeping options open', 'low commitment', 'shrugging it off'],
   },
   description: [
-    'Venus is the planet of affection and enjoyment. It shows who you warm to and the small pleasures that make a day good, like a perfect cup of coffee on a cold porch. Uranus is the planet of change and invention. It sits in each sign for about seven years and shows where a person wants freedom and fresh air. In synastry, one person brings the Venus and the other brings the Uranus.',
+    'Venus is the planet of affection and enjoyment. It shows who you warm to and the small pleasures that make a day good, like a perfect cup of coffee on a cold porch. Uranus rules change and invention. It sits in each sign for about seven years and shows where a person wants freedom and fresh air. In synastry, one person brings the Venus and the other brings the Uranus.',
     'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. Sextiles usually join signs of friendly elements, fire with air or earth with water. This is the aspect of opportunity. It offers help, yet it waits for you to reach out and take it, much like a key left on the kitchen table.',
     'When Venus meets Uranus this way, the Uranus person keeps handing the Venus person small chances to try something new. A strange film here, a salsa class there. The Venus person enjoys these and gives back warmth and good company. Nothing about it feels like pressure. The pull is mild at first, and it grows each time both people act on it.',
   ],
@@ -47,7 +47,7 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
       'Commitment grows best when both use the sextile on purpose. Put new experiences on the calendar, even small ones. Try a different recipe every Friday or learn a few words of a new language together. These little steps add up. Couples who keep saying yes to each other\'s odd ideas often feel closer at year ten than at year one.',
     ],
     forA: [
-      'For the Venus person, this contact feels like fresh air through a cracked window. Life opens up a little. You hear about books and places you would never have found alone. Your taste gets wider, and you enjoy the stretch. The Uranus person makes the new feel safe and fun.',
+      'If you are the Venus person, life with them is fresh air through a cracked window. Things open up a little. You hear about books and places you would never have found alone. Your taste gets wider, and you enjoy the stretch. The Uranus person makes the new feel safe and fun.',
       'You also feel free to be a little odd yourself. Around the Uranus person, you can admit you want to learn the accordion or live on a houseboat. They never laugh at the idea. They ask how to make it happen. That support helps you grow into a braver version of yourself.',
     ],
     forB: [
@@ -71,7 +71,7 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
       'In long relationships, desire can go flat once the novelty stops. The Uranus person needs fresh input, and the Venus person may stop offering it out of habit. The fix is small and steady, like a new place or a new kind of date. The sextile responds fast once someone acts, and the old warmth returns.',
     ],
     friendship: [
-      'Between friends, the strain is often flakiness on both sides. Each person waits for the other to set the plan. Months pass between meetups, and each time they wonder why they let so long go by. One person stepping up and booking the next date keeps this easy friendship alive.',
+      'Among friends, flakiness tends to show up on both sides. Each person waits for the other to set the plan. Months pass between meetups, and each time they wonder why they let so long go by. One person stepping up and booking the next date keeps this easy friendship alive.',
       'Inside a couple, the friendship can turn polite. The pair stop sharing the odd thoughts that once made them laugh. The Uranus person saves the weird ideas for friends, and the Venus person saves the warmth for others. Bringing back one silly ritual, like a weekly game of made up trivia, can restore the old fun.',
     ],
     conflict: [
@@ -79,16 +79,16 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
       'A better pattern is to speak up while things are small. Pick a regular time, maybe Sunday breakfast, to ask, "Anything bugging you this week?" The sextile makes these talks easy once they start. A few honest minutes now saves a big blowup later and keeps the air between you clear.',
     ],
     longRun: [
-      'Years in, the risk is a comfortable rut. The couple love each other, yet life has shrunk to work and sleep. The Uranus person may start to look elsewhere for freshness, whether in a hobby that leaves the partner out or a new friend who feels exciting. The Venus person senses the distance and feels unsure how to close it.',
+      'A decade on, the danger is a comfortable rut. The couple love each other, yet life has shrunk to work and sleep. The Uranus person may start to look elsewhere for freshness, whether in a hobby that leaves the partner out or a new friend who feels exciting. The Venus person senses the distance and feels unsure how to close it.',
       'What helps is treating new experiences as part of caring for the bond. Plan one new thing a month, even something tiny, like a different walking route home. Ask each other what you feel curious about lately. These small steps wake up the sextile, and the easy warmth from the early days usually comes back.',
     ],
     forA: [
       'For the Venus person, strain can feel like waiting at a door that someone keeps opening a crack. You sense the Uranus person\'s interest, yet it never quite turns into action. You may hold back too, to avoid looking eager. Over time, you may start to feel a little invisible around them.',
-      'Your best move is to make the first plan yourself. Invite the Uranus person to something new that you choose. Show your interest clearly and kindly. The sextile works for both of you, and it often needs only one brave yes to wake it up again.',
+      'So make the first plan yourself. Invite the Uranus person to something new that you choose. Show your interest clearly and kindly. The sextile works for both of you, and it often needs only one brave yes to wake it up again.',
     ],
     forB: [
       'For the Uranus person, strain can feel like boredom with no clear cause. You like the Venus person, yet the spark has gone dim. You may drift toward new people or projects without saying why. Or you may hold back your odd ideas, afraid they will be judged as silly.',
-      'Your best move is to bring your ideas back to the Venus person. Share the strange plan you were saving for someone else. Ask them to join you in it. Their warmth meets your newness better than you might expect, and the bond brightens as soon as you lean in.',
+      'Try bringing your ideas back to the Venus person. Share the strange plan you were saving for someone else. Ask them to join you in it. Their warmth meets your newness better than you might expect, and the bond brightens as soon as you lean in.',
     ],
   },
   growth: [
@@ -113,15 +113,15 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what, the Venus person or the Uranus person?',
-      a: 'The Venus person usually feels refreshed and curious, as if life got a little bigger. The Uranus person usually feels accepted and inspired. Gender plays no part. If the contact runs both ways, with each Venus on the other\'s Uranus, each person plays both roles at different times.',
+      a: 'The Venus person usually feels refreshed and curious, as if life got a little bigger. The Uranus person usually feels accepted and inspired. Who is which has nothing to do with gender. If the contact runs both ways, with each Venus on the other\'s Uranus, each person plays both roles at different times.',
     },
     {
       q: 'Is this contact good for friendship?',
       a: 'It is one of the best. Friends with Venus sextile Uranus tend to share odd interests and enjoy each other\'s surprises. They rarely get bored together. The friendship often lasts for years, because it leaves plenty of room for each person to change and grow.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
-      a: 'On our charts a sextile counts within 4 degrees of 60. The closer it is, the more you notice it. Venus moves about a degree a day and Uranus barely moves, so birth dates alone usually show this contact. A birth time matters only when Venus sits near the edge of the orb.',
+      q: 'Do we need birth times to see this sextile?',
+      a: 'Usually no. Our charts count a sextile within 4 degrees of 60, and the nearer to exact, the more you notice it. Uranus crawls through the zodiac while Venus covers about a degree a day, so two birth dates are usually enough. Check birth times only when Venus sits right at the edge of that range.',
     },
     {
       q: 'Can this contact keep a long relationship fresh?',

@@ -84,11 +84,11 @@ export const SYNASTRY_VENUS_CONJUNCT_URANUS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like loving the weather. One day is bright and warm, and the next brings a cold front out of nowhere. You may start to doubt your own appeal or wonder what you did wrong. You may even change your style just to keep the Uranus person interested.',
-      'Your best move is to keep your own center. Fill your days with friends and pleasures that belong to you alone. Ask for what you need in plain words. When you stop chasing, the Uranus person often comes closer, because they feel your freedom and respect it.',
+      'Keep your own center. Fill your days with friends and pleasures that belong to you alone. Ask for what you need in plain words. When you stop chasing, the Uranus person often comes closer, because they feel your freedom and respect it.',
     ],
     forB: [
       'For the Uranus person, strain can feel like a door swinging shut by inches. The Venus person\'s wish for plans and promises may start to feel like a cage. You may push back by going silent or by making big plans without them. Part of you wants the closeness, and part of you wants to bolt.',
-      'Your best move is to ask for space before you grab it. Say how long you need and when you will be back. Show warmth in your own odd ways, like a surprise note or a playlist made at two in the morning. When the Venus person feels secure, the cage you feared turns out to have an open door.',
+      'What helps most is asking for space before you grab it. Say how long you need and when you will be back. Show warmth in your own odd ways, like a surprise note or a playlist made at two in the morning. When the Venus person feels secure, the cage you feared turns out to have an open door.',
     ],
   },
   growth: [

@@ -44,7 +44,7 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     ],
     longRun: [
       'Years in, this square can keep a couple sharp and alive. They rarely take each other for granted, since the friction reminds them that love is a choice. Many build a life with freedom built in, such as one night a week each with friends and a big shared calendar for the rest. The variety keeps the bond fresh.',
-      'Commitment is possible and often strong, though it looks different. The pair may marry late or skip the wedding entirely. What holds them is respect for each other\'s growth. When Moon and Saturn contacts add steadiness, the square becomes a source of energy instead of a source of worry.',
+      'Commitment is possible and often strong, though it looks different. The pair may marry late or skip the wedding entirely. What holds them is respect for each other\'s growth. Steady contacts elsewhere, like a Moon trine or a Saturn link, turn the square into a source of energy instead of a source of worry.',
     ],
     forA: [
       'For the Venus person, this contact feels like being shaken out of comfort. Old tastes start to feel small. You find yourself drawn to a life with more risk in it and fewer rules. It can be unnerving. It also makes you feel more alive than you have in years.',
@@ -84,11 +84,11 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like loving someone who might vanish any day. You may find yourself checking your phone and rereading old texts. Your sense of worth can wobble. You might even blame yourself for the Uranus person\'s moods, which belong to them.',
-      'Your best move is to stand on your own feet. Build a life that holds you up on the days the Uranus person goes silent. Say clearly what you need and what you will no longer accept. Calm strength draws the Uranus person closer far more than chasing ever could.',
+      'Stand on your own feet. Build a life that holds you up on the days the Uranus person goes silent. Say clearly what you need and what you will no longer accept. Calm strength draws the Uranus person closer far more than chasing ever could.',
     ],
     forB: [
       'For the Uranus person, strain can feel like being pulled into a room with the walls closing in. The Venus person\'s questions and plans may feel like control. You may lash out or disappear to get breathing room. Afterward, you might feel guilty and come back, starting the loop again.',
-      'Your best move is to name your need before it bursts out. Say, "I need two days to myself, and I will be back Sunday." Then come back Sunday. That simple honesty builds trust faster than anything else. The Venus person can give you space more easily once they know you will return.',
+      'Name your need before it bursts out of you. Say, "I need two days to myself, and I will be back Sunday." Then come back Sunday. That simple honesty builds trust faster than anything else. The Venus person can give you space more easily once they know you will return.',
     ],
   },
   growth: [
@@ -102,7 +102,7 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     'In mutable signs, the square feels restless and changeable. One person\'s Venus and the other\'s Uranus sit in signs like Gemini and Virgo, or Sagittarius and Pisces, and both shift moods easily. Plans change by the hour. The pair may break up over text and make up over coffee the same day. Picture two friends who start a podcast, quit, then start a newsletter instead. The risk is scattered energy, so pick a few shared goals and finish them.',
   ],
   outOfSign:
-    'A square can also form across the usual sign line, such as one person\'s Venus at 28° Gemini and the other person\'s Uranus at 2° Libra. That is 94 degrees, within our 6 degree orb, yet Gemini and Libra are both air signs that usually trine. The friction is real, softened by a shared love of talk. The Venus person likes light, witty affection, while the Uranus person wants new rules for partnership. They may fight less often, and their fights tend to end in fair compromise.',
+    'Squares sometimes cross the expected sign line. Take one person\'s Venus at 28° Gemini and the other person\'s Uranus at 2° Libra. That is 94 degrees, within our 6 degree orb, yet Gemini and Libra are both air signs that usually trine. The friction is real, softened by a shared love of talk. The Venus person likes light, witty affection, while the Uranus person wants new rules for partnership. They may fight less often, and their fights tend to end in fair compromise.',
   faq: [
     {
       q: 'Is Venus square Uranus bad for a relationship?',
@@ -114,7 +114,7 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels the strain more, the Venus person or the Uranus person?',
-      a: 'Both feel it in different ways. The Venus person often feels anxious and unsure of where they stand. The Uranus person often feels crowded and judged. Gender plays no part. Each needs to see that the other is scared too, just of the opposite thing.',
+      a: 'Both feel it in different ways. The Venus person often feels anxious and unsure of where they stand. The Uranus person often feels crowded and judged. Gender makes no difference here. Each needs to see that the other is scared too, just of the opposite thing.',
     },
     {
       q: 'Can this square work in a friendship?',
@@ -122,7 +122,7 @@ export const SYNASTRY_VENUS_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'How exact does it need to be, and do we need birth times?',
-      a: 'On our charts a square counts within 6 degrees of 90, and tighter squares feel stronger. Uranus moves very slowly, and Venus moves about a degree a day, so birth dates alone usually show it. An exact time matters only when Venus sits near the edge of the orb or of a sign.',
+      a: 'Our charts count a square within 6 degrees either side of 90, and tighter squares bite harder. Venus travels roughly a degree a day and Uranus hardly moves, so two birth dates usually settle the question. An exact time matters only when Venus sits near the edge of the orb or of a sign.',
     },
     {
       q: 'Does this square ever calm down?',

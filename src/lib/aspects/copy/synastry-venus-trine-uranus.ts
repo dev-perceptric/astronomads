@@ -5,7 +5,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
   a: 'venus',
   aspect: 'trine',
   b: 'uranus',
-  essence: 'Your Venus and their Uranus share a natural rhythm: love feels free and easy, with surprises that land softly.',
+  essence: 'Love and freedom share one easy rhythm when your Venus meets their Uranus, with surprises that land softly.',
   intro:
     'Venus trine Uranus in synastry links one person\'s Venus with the other person\'s Uranus at about 120 degrees, usually in signs of the same element. Venus is how we love and what we find lovely. Uranus is our need for freedom and our flair for the new. In a trine, these two get along without effort. The Venus person relaxes into a love that feels light and modern. The Uranus person feels free to stay. The ease is real, and like most gifts, it works best when nobody takes it for granted.',
   keywords: {
@@ -13,7 +13,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     strained: ['taking it for granted', 'drifting apart', 'too casual', 'avoiding depth', 'separate lives', 'coasting', 'cool when warmth is needed', 'missed signals'],
   },
   description: [
-    'Venus is the planet of love and beauty. It shows the kind of affection that makes you feel at home and the things you find lovely enough to keep. Uranus is the planet of freedom and invention. It moves slowly, about seven years per sign, and it marks where a person refuses to follow the herd. In synastry, the Venus comes from one chart and the Uranus from the other.',
+    'Venus governs love and beauty. It shows the kind of affection that makes you feel at home and the things you find lovely enough to keep. Uranus is the planet of freedom and invention. It moves slowly, about seven years per sign, and it marks where a person refuses to follow the herd. In synastry, the Venus comes from one chart and the Uranus from the other.',
     'A trine is an angle of 120 degrees, a third of the circle. On our charts it counts within 6 degrees. Trines usually link signs of the same element, so the two planets share a basic style. The trine is flow. Things move between the two points like water running downhill. The risk is that ease feels so normal that people forget to value it.',
     'When Venus trines Uranus, love and freedom stop arguing. The Venus person enjoys the Uranus person\'s odd ideas, and the Uranus person feels at ease with the Venus person\'s affection. Neither has to give up much to make it work. The pair often feel like old friends from day one, with a fresh charge that keeps the friendship from going flat.',
   ],
@@ -35,7 +35,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       'In private, this trine allows openness. The pair can talk about wants and fantasies with little fear of judgment. The Uranus person feels free to be honest, and the Venus person feels safe to explore. That trust lets their closeness change over the years while keeping its glow.',
     ],
     friendship: [
-      'As friends, these two click fast. They might meet at a coding weekend or a swing dance class and end up talking about everything from space travel to the best dumplings in town. The friendship feels light and real at once. They can go months apart and pick up exactly where they left off.',
+      'Friendship clicks fast here. Two people with this trine might meet at a coding weekend or a swing dance class and end up talking about everything from space travel to the best dumplings in town. The friendship feels light and real at once. They can go months apart and pick up exactly where they left off.',
       'In a couple, friendship is the backbone. The pair like each other\'s company and respect each other\'s oddness. Inside jokes pile up. They enjoy doing nothing together as much as doing something wild. That mix of ease and fun makes home feel like a place both people want to be.',
     ],
     conflict: [
@@ -43,11 +43,11 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       'Making up feels natural. These two rarely hold grudges, because they see each other clearly. A simple "I was wrong" or a funny text is often enough. The trine helps them move on, and the bond feels a little stronger after each small storm.',
     ],
     longRun: [
-      'Over the years, this trine supports a relationship that keeps changing shape. The pair may switch homes or careers, and the bond adapts. They often build an unusual life, such as working from a van for a year or living in an old warehouse with a bathtub in the kitchen, and it suits them both.',
-      'Commitment grows from respect. These two stay because they want to, and each one feels free to go, which oddly makes them stay. With Moon and Saturn contacts adding comfort and staying power, this trine keeps a long bond fresh and friendly well into old age.',
+      'Decade by decade, this trine supports a relationship that keeps changing shape. The pair may switch homes or careers, and the bond adapts. They often build an unusual life, such as working from a van for a year or living in an old warehouse with a bathtub in the kitchen, and it suits them both.',
+      'Commitment grows from respect. These two stay because they want to, and each one feels free to go, which oddly makes them stay. If the two charts also share Moon or Saturn ties, this trine keeps a long bond fresh and friendly well into old age.',
     ],
     forA: [
-      'For the Venus person, this contact feels like breathing easier. You can love without holding on too tight. The Uranus person shows you new tastes in music and travel, and you take them in without strain. You may find your style shifting toward something more daring and more truly yours.',
+      'As the Venus person, you breathe easier here. You can love without holding on too tight. The Uranus person shows you new tastes in music and travel, and you take them in without strain. You may find your style shifting toward something more daring and more truly yours.',
       'You also feel trusted. The Uranus person gives you room, and you discover how good that feels. You start to enjoy your own independence, like taking a class alone or flying out to see an old friend. Each return home feels warm, because the love waiting there never felt like a cage.',
     ],
     forB: [
@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the trine\'s ease turns into drift. Everything feels fine, so nobody tends the bond. Weeks pass with friendly chats and little depth. The Venus person starts to wonder if the Uranus person truly cares. The Uranus person feels the coolness and assumes it is normal. Both mistake comfort for closeness.',
+      'When this trine goes wrong, ease turns into drift. Everything feels fine, so nobody tends the bond. Weeks pass with friendly chats and little depth. The Venus person starts to wonder if the Uranus person truly cares. The Uranus person feels the coolness and assumes it is normal. Both mistake comfort for closeness.',
       'The other risk is staying casual forever. The freedom feels so good that nobody wants to define anything. One person may want more and feel shy to ask. The way back is simple: talk about where things stand, and choose each other on purpose.',
     ],
     lines: {
@@ -71,7 +71,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       'In long relationships, routine can creep in unnoticed. The trine makes everything run smoothly, so nobody shakes things up. The Uranus person may seek novelty elsewhere, in a hobby or a new crowd. The Venus person may feel left behind. Planning fresh experiences together brings the spark back.',
     ],
     friendship: [
-      'Between friends, the strain is drift. The friendship is easy, so it gets little attention. Months pass without contact, and each assumes the other is fine. One day they realize a whole year has slipped by. A quick call or a shared trip can revive it, because the ease is still there underneath.',
+      'For friends, the trouble is drift. The friendship is easy, so it gets little attention. Months pass without contact, and each assumes the other is fine. One day they realize a whole year has slipped by. A quick call or a shared trip can revive it, because the ease is still there underneath.',
       'Inside a couple, the friendship can go flat. The pair stop sharing their odd thoughts and simply live side by side. Evenings become two screens glowing on one couch. Bringing back one shared curiosity, like a weekly walk to explore a new street, can wake up the old friendship.',
     ],
     conflict: [
@@ -79,16 +79,16 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       'A better pattern is a regular check in. Once a month, ask each other how things feel. Name one thing you love and one thing you want to change. The trine makes these talks easy, so use that ease to go deeper. Honest words now keep the flow healthy.',
     ],
     longRun: [
-      'Years in, the risk is parallel lives. Each person has a full world of friends and projects, and the shared space shrinks. The couple may still get along well, yet feel more like roommates. Many pairs with this trine say the breakup, if it comes, feels gentle, almost like a shrug.',
+      'After many years, the danger is parallel lives. Each person has a full world of friends and projects, and the shared space shrinks. The couple may still get along well, yet feel more like roommates. Many pairs with this trine say the breakup, if it comes, feels gentle, almost like a shrug.',
       'What helps is choosing shared adventures on purpose. Plan a trip neither of you has taken, or start a joint project like a balcony garden. Make time to talk about dreams. The trine responds quickly to effort, and couples who invest in it often find the warmth returns stronger than before.',
     ],
     forA: [
-      'For the Venus person, strain can feel like loving someone who is always a little far away. The Uranus person is kind and easy, yet you may long for more depth or a clearer promise. You might hold back from asking, afraid to disturb the peace.',
-      'Your best move is to ask. Say what you need, warmly and clearly. The Uranus person usually responds well to honesty. The trine makes it easier than you think to deepen the bond, once someone takes the first step and says the true thing out loud.',
+      'On a bad stretch, you may feel you love someone who stays a little far away. The Uranus person is kind and easy, yet you may long for more depth or a clearer promise. You might hold back from asking, afraid to disturb the peace.',
+      'So ask. Say what you need, warmly and clearly. The Uranus person usually responds well to honesty. The trine makes it easier than you think to deepen the bond, once someone takes the first step and says the true thing out loud.',
     ],
     forB: [
       'For the Uranus person, strain can feel like comfort turning into boredom. Everything is fine, yet you crave something new. You may pull back without realizing it, or seek excitement outside the relationship. The Venus person may feel the shift before you do.',
-      'Your best move is to bring the excitement home. Suggest a new adventure together. Share the ideas that light you up. The Venus person is often more open than you expect, and the spark that drew you together can grow again with very little effort.',
+      'Bring the excitement home. Suggest a new adventure together. Share the ideas that light you up. The Venus person is often more open than you expect, and the spark that drew you together can grow again with very little effort.',
     ],
   },
   growth: [
@@ -103,7 +103,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     'In water signs, the trine brings a gentle, intuitive kind of surprise. The Venus person loves with depth and care, and the Uranus person stirs up feelings in a healing way. Change comes through the heart. A couple might find that a sudden move to a seaside town brings them closer than ever. The bond feels tender and alive. The risk is moodiness, so check in often and give each other space to feel.',
   ],
   outOfSign:
-    'A trine can also form across the usual sign line, such as one person\'s Venus at 29° Virgo and the other person\'s Uranus at 1° Aquarius. That is 122 degrees, inside our orb, yet Virgo is earth and Aquarius is air. The flow is real, with a small bump. The Venus person loves through small practical acts, while the Uranus person rebels with Aquarius ideals. They may need a moment to understand each other\'s style, and that effort can make the ease feel earned.',
+    'Now and then a trine slips past the usual element match, as with one person\'s Venus at 29° Virgo and the other person\'s Uranus at 1° Aquarius. That is 122 degrees, inside our orb, yet Virgo is earth and Aquarius is air. The flow is real, with a small bump. The Venus person loves through small practical acts, while the Uranus person rebels with Aquarius ideals. They may need a moment to understand each other\'s style, and that effort can make the ease feel earned.',
   faq: [
     {
       q: 'Is Venus trine Uranus a good sign in synastry?',
@@ -115,7 +115,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what in Venus trine Uranus?',
-      a: 'The Venus person often feels refreshed and free to grow. The Uranus person often feels accepted and relaxed. Gender plays no part. If the contact runs both ways, each person feels both sides, and the bond feels balanced and easy.',
+      a: 'The Venus person often feels refreshed and free to grow. The Uranus person often feels accepted and relaxed. Either role can belong to anyone. If the contact runs both ways, each person feels both sides, and the bond feels balanced and easy.',
     },
     {
       q: 'Why does our relationship feel so easy and yet sometimes distant?',
@@ -126,8 +126,8 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
       a: 'Very good. Friends with this trine enjoy each other\'s quirks and never feel pressure to be the same. A parent and child with it often share an easy bond, with a parent who welcomes the child\'s unusual path. The common thread is love that makes room for change.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
-      a: 'On our charts a trine counts within 6 degrees of 120. The closer it is, the stronger it feels. Venus moves about a degree a day and Uranus moves very slowly, so birth dates alone usually show it. A birth time matters only near the edge of the orb or of a sign.',
+      q: 'How close must the trine be, and do birth times matter?',
+      a: 'The trine needs to fall within 6 degrees of 120 on our charts, and it grows stronger as it nears exact. Uranus shifts very little from one week to the next, and Venus moves about a degree a day, so birth dates usually do the job. Look up birth times when Venus sits near a sign edge or the edge of the orb.',
     },
   ],
 };

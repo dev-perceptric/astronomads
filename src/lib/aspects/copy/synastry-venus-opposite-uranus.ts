@@ -5,7 +5,7 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
   a: 'venus',
   aspect: 'opposition',
   b: 'uranus',
-  essence: 'Your Venus faces their Uranus across the chart: a magnetic pull between closeness and freedom, where each sees in the other what they lack.',
+  essence: 'Facing each other across the chart, one person\'s Venus and the other\'s Uranus pull between closeness and freedom like two ends of a rope.',
   intro:
     'Venus opposite Uranus in synastry means one person\'s Venus sits across the zodiac from the other person\'s Uranus, about 180 degrees apart. Venus seeks connection and the comfort of being loved. Uranus seeks independence and the thrill of the new. Facing each other, they pull like the two ends of a kite string. The Venus person is drawn to the Uranus person\'s freedom. The Uranus person is drawn to the Venus person\'s warmth. Each holds a piece the other needs, and finding the balance between them is the work.',
   keywords: {
@@ -35,16 +35,16 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
       'In private, the opposition keeps things interesting. The pair see each other as a bit of a mystery even years in. The Uranus person brings new ideas, and the Venus person brings tenderness. Talking openly about wants keeps the pull a source of delight, and each night together feels a little like meeting again.',
     ],
     friendship: [
-      'As friends, these two widen each other\'s worlds. The Venus friend introduces the Uranus friend to slow dinners and good wine. The Uranus friend drags the Venus friend to a midnight swim in a cold lake. Each tries things they would never have tried alone, and both come home glad they went.',
-      'In a couple, friendship thrives on difference. The pair may disagree on music or money, yet they find each other fascinating. Learning to enjoy the debate, instead of trying to win it, makes the friendship side rich and lively. Some of their best evenings are long, friendly arguments over a kitchen table.',
+      'Friendship here widens both worlds. The Venus friend introduces the Uranus friend to slow dinners and good wine. The Uranus friend drags the Venus friend to a midnight swim in a cold lake. Each tries things they would never have tried alone, and both come home glad they went.',
+      'Inside the couple, difference feeds the friendship. The pair may disagree on music or money, yet they find each other fascinating. Learning to enjoy the debate, instead of trying to win it, makes the friendship side rich and lively. Some of their best evenings are long, friendly arguments over a kitchen table.',
     ],
     conflict: [
       'Fights tend to circle one theme: how much togetherness is enough. The Venus person wants another evening in, and the Uranus person wants to see friends. At its best, the opposition makes both people say their needs clearly. Then they look for a middle, like two nights in and one out.',
       'Making up means meeting halfway. The Venus person agrees to give a little more space, and the Uranus person agrees to stay a little closer. Each learns that the other\'s need is real and fair. Over time, these trades turn the tug of war into something more like a dance.',
     ],
     longRun: [
-      'Over the years, this contact can create a balanced and lively home. The Venus person brings comfort and beauty, and the Uranus person brings change and fresh air. They may keep a calm base and plan one big adventure every year. Friends often admire how they make such different needs fit.',
-      'Commitment grows as both people own both needs. When the Venus person finds their own wish for freedom and the Uranus person finds their own wish for warmth, the push and pull eases. With Moon and Saturn contacts adding steadiness, the opposition becomes a lasting partnership of equals.',
+      'Given a few years, this contact can build a balanced and lively home. The Venus person brings comfort and beauty, and the Uranus person brings change and fresh air. They may keep a calm base and plan one big adventure every year. Friends often admire how they make such different needs fit.',
+      'Commitment grows as both people own both needs. When the Venus person finds their own wish for freedom and the Uranus person finds their own wish for warmth, the push and pull eases. Add a few steady contacts elsewhere in the two charts, and the opposition becomes a lasting partnership of equals.',
     ],
     forA: [
       'For the Venus person, this contact feels like meeting the wild side you have kept locked away. The Uranus person lives the freedom you secretly crave. At first you may admire it from a distance. Over time you start to try it yourself, maybe with a solo trip or a bold change of style.',
@@ -71,7 +71,7 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
       'Attraction can also turn into judgment. The Venus person may start to see the Uranus person as unreliable. The Uranus person may see the Venus person as dull or needy. The very traits that drew them together become the things they criticize. Remembering what first sparked the pull can soften the edge.',
     ],
     friendship: [
-      'Between friends, the strain is judgment. The Venus friend thinks the Uranus friend is reckless. The Uranus friend thinks the Venus friend is stuck. Each gives advice nobody asked for. The friendship can fade under the weight of silent disapproval, until a simple apology clears the air.',
+      'Friends with this contact can slide into judgment. The Venus friend thinks the Uranus friend is reckless. The Uranus friend thinks the Venus friend is stuck. Each gives advice nobody asked for. The friendship can fade under the weight of silent disapproval, until a simple apology clears the air.',
       'In a couple, friendship can turn into a contest of lifestyles. Each defends their way of living as the right one. Curiosity helps. Asking "What do you love about how you live?" turns a debate into a discovery and brings back the fun of being so different.',
     ],
     conflict: [
@@ -79,16 +79,16 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
       'A better approach is to describe needs instead of faults. The Venus person can say, "I feel close when we spend Sunday together." The Uranus person can say, "I feel free when I have Saturday to myself." Now there is something to work with. Both can be true at once.',
     ],
     longRun: [
-      'Years in, the risk is a hardened split. Each person settles into a role, one always wanting more and one always wanting less. Resentment builds. The Venus person may feel lonely inside the relationship, and the Uranus person may feel guilty and trapped. Some pairs end it suddenly after years of this.',
+      'Left alone for years, the split hardens. Each person settles into a role, one always wanting more and one always wanting less. Resentment builds. The Venus person may feel lonely inside the relationship, and the Uranus person may feel guilty and trapped. Some pairs end it suddenly after years of this.',
       'What helps is each person growing toward the middle on their own. The Venus person can build a full life of friends and interests. The Uranus person can practice staying present and offering warmth. When both meet halfway, the opposition turns from a battle into a balance.',
     ],
     forA: [
       'For the Venus person, strain can feel like always being the one who wants more. You may feel needy or rejected. You might start to doubt your worth or wonder why the Uranus person keeps their distance. It hurts to love someone who seems to need you less.',
-      'Your best move is to find your own freedom. Fill your life with joy that has nothing to do with the Uranus person. Take the pottery class. Visit the friend three states away. When you stop pulling, the rope goes slack, and the Uranus person often moves closer on their own.',
+      'Find your own freedom. Fill your life with joy that has nothing to do with the Uranus person. Take the pottery class. Visit the friend three states away. When you stop pulling, the rope goes slack, and the Uranus person often moves closer on their own.',
     ],
     forB: [
-      'For the Uranus person, strain can feel like being pinned down. The Venus person\'s need for closeness may feel heavy. You might pull away or act cold to protect your freedom. Later you may feel guilty, sensing you hurt someone you care about.',
-      'Your best move is to find your own warmth. Notice the part of you that wants closeness, even if it scares you. Offer small signs of care without being asked, like a call on your way home. When you give warmth freely, the Venus person relaxes, and you get the space you need without a fight.',
+      'If you hold the Uranus, the strain feels like being pinned down. The Venus person\'s need for closeness may feel heavy. You might pull away or act cold to protect your freedom. Later you may feel guilty, sensing you hurt someone you care about.',
+      'Look for your own warmth. Notice the part of you that wants closeness, even if it scares you. Offer small signs of care without being asked, like a call on your way home. When you give warmth freely, the Venus person relaxes, and you get the space you need without a fight.',
     ],
   },
   growth: [
@@ -105,7 +105,7 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
     'On the Virgo and Pisces axis, the pull is between order and dreams. Virgo wants routine and useful care, while Pisces wants flow and imagination. With Venus in Pisces and Uranus in Virgo, the Venus person loves with soft, boundless feeling, and the Uranus person shakes up daily habits in clever ways. A couple might clash over a messy art corner in the middle of a tidy kitchen. The work is blending structure and inspiration so each feeds the other.',
   ],
   outOfSign:
-    'An opposition can also form across the usual sign line, such as one person\'s Venus at 28° Leo and the other person\'s Uranus at 3° Pisces. That is 175 degrees, inside our 7 degree orb, yet Leo and Pisces sit on different axes. The polarity is real, with a softer edge. The Venus person loves with Leo warmth, while the Uranus person rebels in a dreamy Pisces way. The pull feels less like a tug of war and more like two people learning each other\'s language of love.',
+    'Picture one person\'s Venus at 28° Leo and the other person\'s Uranus at 3° Pisces, an opposition that crosses the usual sign line. That is 175 degrees, inside our 7 degree orb, yet Leo and Pisces sit on different axes. The polarity is real, with a softer edge. The Venus person loves with Leo warmth, while the Uranus person rebels in a dreamy Pisces way. The pull feels less like a tug of war and more like two people learning each other\'s language of love.',
   faq: [
     {
       q: 'Is Venus opposite Uranus good or bad in synastry?',
@@ -117,7 +117,7 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'Is it the same if my Uranus opposes their Venus?',
-      a: 'The roles swap. Whoever has the Venus usually feels the pull toward closeness, and whoever has the Uranus usually feels the pull toward freedom. Gender plays no part. If it runs both ways, both people feel both sides, and the pull can be very strong.',
+      a: 'The roles swap. Whoever has the Venus usually feels the pull toward closeness, and whoever has the Uranus usually feels the pull toward freedom. Any gender can hold either planet. If it runs both ways, both people feel both sides, and the pull can be very strong.',
     },
     {
       q: 'Can this opposition work for friends or family?',
@@ -128,8 +128,8 @@ export const SYNASTRY_VENUS_OPPOSITE_URANUS: AspectCopy = {
       a: 'It can bring sudden starts and stops, yet many lasting couples have it. What decides the length is how the pair handle the push and pull. Couples who plan time together and time apart, and who talk openly about needs, often last for decades.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
-      a: 'On our charts an opposition counts within 7 degrees of 180. The closer it is, the stronger the pull. Venus moves about a degree a day and Uranus moves very slowly, so birth dates alone usually show this contact. A birth time matters only near the edge of the orb.',
+      q: 'What orb counts, and do birth times matter?',
+      a: 'An opposition on our charts falls within 7 degrees of 180, and closer means a stronger pull. Venus moves about a degree a day, while Uranus barely shifts in a month, so birth dates alone usually show it. A birth time becomes important only near the edge of the orb.',
     },
   ],
 };
