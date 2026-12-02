@@ -53,7 +53,7 @@ paragraph in them at least 45 words, and the page has at least 8 questions. The 
 
 ## Detail
 
-More detail means more that a reader can picture and use, never padding. In each section:
+More detail means more that a reader can picture and use, never padding. Draw on these:
 
 - One everyday scene: a person at a specific moment (a first date, a pay review, a group chat, a Sunday with
   family) and what this placement makes them say or do there.
@@ -61,6 +61,8 @@ More detail means more that a reader can picture and use, never padding. In each
   on the cusp (for houses), and how that shifts the picture.
 - How it moves through a life: how it tends to show at 20, at 35 and at 50.
 - One practical move the reader can try this week.
+
+The scene is required in every section; use the other three where they fit, never all of them every time. No stock frames that repeat across sections or pages ("At 20," "By 35," "This week, try"). Vary the shape by hand.
 
 ## Copy rules (the test fails a page that breaks the first four)
 

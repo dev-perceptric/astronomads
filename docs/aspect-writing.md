@@ -104,13 +104,15 @@ in them at least 45 words, and at least 8 questions. The test checks all of it.
 
 ## Detail
 
-More detail means more that a reader can picture and use, never padding. In each section:
+More detail means more that a reader can picture and use, never padding. Draw on these:
 
 - One everyday scene: a person at a specific moment (a Sunday phone call, a pay review, the second year of a
   lease, a group chat after a fight) and what this aspect makes them say or do there.
 - What changes it: the signs, houses or a tight orb that make it louder, and what a wide orb feels like.
 - How it moves through a life: how it tends to show at 20, at 35 and at 50, or early and late in a bond.
 - One practical move the reader can try this week.
+
+The scene is required in every section; use the other three where they fit, never all of them every time. No stock frames that repeat across sections or pages ("At 20," "By 35," "This week, try"). Vary the shape by hand.
 
 The questions answer what people really search: how common it is (from the table below only), whether it is
 good or bad, how it shows in love, at work and with money, whether it fades with age, and what it means if the
