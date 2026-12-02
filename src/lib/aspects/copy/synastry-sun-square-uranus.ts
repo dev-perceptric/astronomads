@@ -65,7 +65,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     overview: [
       "When this square is undeveloped, the friction wears both people down. The Uranus person upends plans without warning, changes their mind about the move, the wedding or the job, and the Sun person feels like their life is being rewritten by someone else. The Sun person reacts with control and pride, which makes the Uranus person rebel even harder. The cycle tightens.",
       "The undeveloped square often feels like a power struggle neither can win. Each person reads the other's needs as a threat. The Sun person thinks, they want to tear down everything I built. The Uranus person thinks, they want to put me in a box. Both are partly right and mostly scared. The fights pile up, and real closeness slips away.",
-      "This form is louder under stress, during big life changes and when the orb is tight. It is also more common early in a bond, before either person has learned what the other actually needs. The way back is to see the friction as information. Each clash points to a part of life that one person feels is being ignored.",
+      "This form is louder under stress, during big life changes and when the orb is tight. It is also more common early in a bond, before either person has learned what the other actually needs. The way back is to see the friction as information. Each clash points to a part of life that one person feels is being ignored. Picture a pair who fight every December about whose family gets Christmas. The fight is rarely about turkey. It is about the Sun person feeling unseen and the Uranus person feeling bound by a tradition they never chose.",
     ],
     lines: {
       attraction: "A thrill that turns into a fight, again and again.",
@@ -98,9 +98,9 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
       "Your way back is to strengthen your own center. Some Sun people do it with a morning run that happens no matter what the day brings. Others keep one evening a week with an old friend. With something solid of your own, you can meet the Uranus person's changes from a steadier place. You can ask, before you react, which part of this is a real problem and which part just feels unfamiliar.",
     ],
     forB: [
-      "For the undeveloped Uranus person, the Sun person can feel like a jailer. Every plan feels like a cage, every request like a demand. You may rebel by canceling, disappearing or picking a fight just to feel free. Afterward, you might feel guilty, which makes you want to escape even more.",
+      "For the undeveloped Uranus person, the Sun person can feel like a jailer. Every plan feels like a cage, every request like a demand. You may rebel by canceling, disappearing or picking a fight just to feel free. Picture yourself on the morning of their sister's wedding, suddenly announcing you have a migraine, then spending the afternoon alone at the cinema. Afterward, you feel guilty, which makes you want to escape even more.",
       "Some of that restlessness comes from inside you. Uranus people often feel trapped by any commitment, even ones they chose. The Sun person can become a convenient target for a feeling that would show up with anyone. Asking yourself, would I feel this way with someone else? can help you see what is truly about the relationship.",
-      "What helps most is to rebel in advance. Tell the Sun person early when you feel the urge to change something. Offer options instead of announcements. When they see that you are including them rather than overriding them, they will relax. Your freedom feels much less threatening when it comes with a heads up.",
+      "What helps most is to rebel in advance. Tell the Sun person early when you feel the urge to change something. Offer options instead of announcements. When they see that you are including them rather than overriding them, they will relax. Your freedom feels much less threatening when it comes with a heads up, and you may find the Sun person surprising you by saying yes to more of your plans than you expected.",
     ],
   },
   growth: [

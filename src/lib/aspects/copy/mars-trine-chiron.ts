@@ -53,7 +53,7 @@ export const MARS_TRINE_CHIRON: AspectCopy = {
       "Anger tends to come and go without wrecking anything. You feel it, you say it, you move on. Friends notice that you rarely hold grudges. That ease keeps your relationships healthy and your body relaxed. It also makes you a calming presence in tense rooms, often without saying much at all.",
     ],
     actions: [
-      "You move with smooth confidence. You see someone with a flat tire on the side of the road, pull over and have the spare on in fifteen minutes, chatting the whole time. Physical help comes naturally. You rarely stop to wonder if you can do it. You just start.",
+      "You move with smooth confidence. You see someone with a flat tire on the side of the road, pull over and have the spare on in fifteen minutes, chatting the whole time. Physical help comes naturally. You rarely stop to wonder if you can do it. You just start. The driver, a young mother with two kids in car seats, asks how you learned. You shrug and say your dad taught you after you got stranded once as a teen.",
       "Recovery from setbacks tends to go well too. After an injury, you follow the plan, rest when needed and return steadily. A runner with this trine who tears a calf muscle might cross train on a bike for six weeks without much fuss and come back stronger. Patience feels natural.",
       "You also inspire action in others. Your calm example says 'you can do this too.' A friend who is scared to start at the gym might ask you to come along the first few times. You show them the machines, keep it light, and by week four they are going without you.",
     ],
@@ -85,14 +85,14 @@ export const MARS_TRINE_CHIRON: AspectCopy = {
       "Money talks can feel too awkward to start. Asking for a raise or naming a fee feels like it would break the easy mood. Practice saying your rate out loud to a mirror or a friend. The words get easier, and people usually respect a clear price more than you expect.",
     ],
     feelings: [
-      "A deep ache can hide under a calm surface. You seem fine. Everyone says you are so easygoing. Yet late at night, an old memory of being picked on or shamed floats up, and you push it back down. It never gets fully felt, so it never fully heals.",
+      "A deep ache can hide under a calm surface. You seem fine. Everyone says you are so easygoing. Yet late at night, an old memory of being picked on or shamed floats up, and you push it back down. It never gets fully felt, so it never fully heals. A sad movie scene about a kid left out at recess can bring sudden tears, and you blame it on being tired.",
       "A kind of flatness can set in. Life is pleasant, yet nothing much stirs you. The fire of Mars needs some challenge to stay lit. Without it, you can drift. Picking one thing that scares you a little, like a public talk or a tough hiking trail, can wake the fire back up.",
-      "Guilt can show up when you struggle, because you are supposed to be the strong, easy one. That guilt keeps you from asking for help. Letting a friend know you are having a rough week is a small act of courage, and it often brings unexpected relief.",
+      "Guilt can show up when you struggle, because you are supposed to be the strong, easy one. That guilt keeps you from asking for help. Letting a friend know you are having a rough week is a small act of courage, and it often brings unexpected relief. When a teacher with this trine finally tells her best friend she has been crying in the car before school, the friend shows up the next morning with coffee and walks her in.",
     ],
     actions: [
       "Drift sets in. You start projects with enthusiasm, then lose interest once they stop feeling effortless. A guitar sits in the corner, half learned. A garden plan never gets past the seed catalog. The gift of flow needs a structure to grow into skill, like a weekly lesson, a set practice time or a friend who expects to see the progress.",
       "The body can get neglected because it usually recovers well. You skip warm ups and ignore a nagging knee, trusting it will sort itself out. Sometimes it does. Other times the small problem grows into a big one. A yearly checkup and a few minutes of stretching each day go a long way.",
-      "Taking the easy road every time leaves you wondering later what you missed. A cousin invites you to train for a mountain climb, and you say maybe. The trip happens without you. Saying yes to one hard adventure a year keeps the trine from turning into a comfortable rut.",
+      "Taking the easy road every time leaves you wondering later what you missed. A cousin invites you to train for a mountain climb, and you say maybe. The trip happens without you, and the photos of your cousin grinning on the summit show up in the family chat for weeks. Saying yes to one hard adventure a year keeps the trine from turning into a comfortable rut.",
     ],
   },
   growth: [

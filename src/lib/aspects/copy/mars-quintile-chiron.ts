@@ -56,7 +56,7 @@ export const MARS_QUINTILE_CHIRON: AspectCopy = {
     actions: [
       "Practiced precision shapes every move. A woman takes up archery after a hard breakup. At first her arrows scatter across the hay bales. She practices three evenings a week, writing her scores in a notebook. By the end of the year, she lands a tight cluster in the gold. Her breathing is slow, and her hands are steady.",
       "You also like to invent your own methods. Standard ways of doing things often feel clumsy to you, so you tweak them. A home cook might invent a one handed way to chop onions after a shoulder injury, then film it for friends with the same problem. The trick spreads.",
-      "A practice log or a sketchbook often becomes a lifelong habit. Seeing progress on paper matters. It turns slow growth into visible proof, and it keeps you going on days when the work feels stuck. Over years, those notebooks become a quiet record of how much you have built.",
+      "A practice log or a sketchbook often becomes a lifelong habit. A stunt performer might jot down every fall she rehearses, the height, the mat, the angle of her shoulder. Seeing progress on paper matters. It turns slow growth into visible proof, and it keeps you going on days when the work feels stuck. Over years, those notebooks become a quiet record of how much you have built.",
     ],
   },
   strained: {
@@ -73,13 +73,13 @@ export const MARS_QUINTILE_CHIRON: AspectCopy = {
     },
     love: [
       "Fights bring out a sharp tongue in the undeveloped quintile. You know exactly which words will land. In an argument about chores, you say something precise and cutting about your partner's mother. It hits the target. Your partner goes silent. You win the moment and lose the evening, and the guilt lingers for days.",
-      "Feelings can turn into projects instead of words. When something hurts in the relationship, you reorganize the garage or start a new painting. Your partner feels shut out. They want to talk, and you want to build. Learning to say the feeling first, then build, helps both of you.",
+      "Feelings can turn into projects instead of words. When something hurts in the relationship, you reorganize the garage or start a new painting. One Saturday your partner finds you rebuilding a bookshelf at midnight after a tense dinner with their parents. Your partner feels shut out. They want to talk, and you want to build. Learning to say the feeling first, then build, helps both of you.",
       "Desire can become a performance. You focus on technique and getting it right instead of being present. Partners may feel impressed and still a bit lonely. One partner finally says, 'It feels like you are taking a test.' It stings, and it is true. Letting go of the need to be skilled, just for a night, with the lights low and no plan at all, can bring a closeness that no technique can match.",
       "Fear of being seen mid flaw can hold love at arm's length. Only the polished parts get shown. A man might cook elaborate dinners for every date and never once let a partner see him burn the toast. Real closeness asks for the rough edges too. Letting one person watch you fumble something, and laugh with you about it, can be a big step.",
     ],
     career: [
       "Perfectionism hides a lot of skill at work. You have a portfolio of great work, yet you never send it out. A graphic designer might have twenty strong pieces ready and still turn down every chance to show them, sure that the next one will be the one worth sharing. Years go by.",
-      "Jobs that ignore your craft breed restlessness. Desk work with no creative outlet drains you, and the anger can leak out as snippy emails or eye rolls in meetings. Finding even one small creative task at work, like redesigning a form or leading a training, can help a lot.",
+      "Jobs that ignore your craft breed restlessness. Desk work with no creative outlet drains you, and the anger can leak out as snippy emails or eye rolls in meetings. Finding even one small creative task at work, like redesigning a clumsy intake form or leading a training, can help a lot. A bank teller who builds a clever new layout for the safety drill finds her whole week feels lighter.",
       "Collecting skills without mastering any is a common detour. A glassblowing class comes first, then a welding course, then a sudden switch to photography. Each one starts with a spark, then fades when the hard practice begins. Picking one craft and sticking with it for a full year can change everything.",
     ],
     money: [

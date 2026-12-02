@@ -80,7 +80,7 @@ export const MARS_SQUARE_CHIRON: AspectCopy = {
       "Some people overwork to prove they are strong. They take every extra shift, skip lunch and never admit they are tired. Then one day the body forces a stop with a bad back or a flu that lasts a month. Rest is part of the work. Planning it ahead is a sign of skill.",
     ],
     money: [
-      "Spending to prove a point tempts the undeveloped square. After a fight with your father about your career, you buy expensive gear for a hobby you barely know. It feels like freedom for a week. Then the credit card bill arrives, and the old shame returns, louder now.",
+      "Spending to prove a point tempts the undeveloped square. After a fight with your father about your career, you put a deposit on a jet ski at the lake marina, though you have been on one exactly once. It feels like freedom for a week. Then the credit card bill arrives, and the old shame returns, louder now. The jet ski spends most of the summer under a tarp beside the garage.",
       "Risky money moves can also feel like proof of courage. A friend's 'sure thing' investment, a big bet on a game, or a business started in a rush can all appeal when you feel cornered. Before any big risk, wait three days. If it still looks good once the heat cools, it may be worth a second look.",
       "Pride can make you refuse help with money. A relative offers to cover a gap in rent, and you turn it down, then take on a high interest loan instead. Accepting help can feel like losing. Over time, you learn that taking a fair offer is a strong move, and it can save you a lot.",
     ],
