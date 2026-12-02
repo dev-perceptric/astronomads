@@ -7,7 +7,7 @@ export const SATURN_SEXTILE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Discipline offers a hand to your old hurt: small steady habits open a door to healing, once you choose to walk through it.',
   intro:
-    'Saturn sextile Chiron links the planet of structure with the wounded healer through a friendly 60 degree angle. The tone is helpful. Your sore spots and your capacity for hard work sit in signs that get along, so a little effort goes a long way toward mending old pain. Help tends to show up as a good teacher or a class that starts at the right time. The catch is that a sextile waits for you to act. Both bodies move slowly, so people born across many months share this link, and your houses make it personal.',
+    'Saturn sextile Chiron links the planet of structure with the wounded healer through a friendly 60 degree angle. The tone is helpful. Your sore spots and your capacity for hard work sit in signs that get along, so a little effort goes a long way toward mending old pain. Help tends to show up as a good teacher or a class that starts at the right time. The catch is that a sextile waits for you to act. Since Saturn and Chiron crawl along, people born across many months share this link, and your houses make it personal.',
   keywords: {
     best: ['help that arrives on time', 'practical healing', 'habits that mend', 'teachable heart', 'steady progress', 'wise use of rules', 'mentor and student', 'small steps forward'],
     strained: ['chances left on the table', 'waiting to be fixed', 'half finished courses', 'shrugging off help', 'comfort over growth', 'low grade self doubt', 'routine without heart', 'putting it off'],
@@ -65,7 +65,7 @@ export const SATURN_SEXTILE_CHIRON: AspectCopy = {
     love: [
       'In love, strain often looks like comfort that turns into avoidance. You and your partner may both know an old hurt needs a talk. Maybe it is the way you shut down when they raise their voice. Yet the evening is pleasant, so you leave it for another night. The other night rarely comes.',
       'You may also lean on a partner to do the healing work for you. They find the therapist and book the couples session, then remind you of the exercises. Over time, they can feel like a coach more than a lover. Love works better when each of you carries your own half of the load.',
-      'The way back is simple and a little uncomfortable. Pick one night this month to talk about the thing you both avoid. Set a timer for thirty minutes and a rule that nobody storms off. Many couples with this aspect find the talk easier than they feared, and they feel closer on the other side.',
+      'The fix is simple and a little uncomfortable. Pick one night this month to talk about the thing you both avoid. Set a timer for thirty minutes and a rule that nobody storms off. Many couples with this aspect find the talk easier than they feared, and they feel closer on the other side.',
     ],
     career: [
       'At work, the strain is often unused potential. You took the course and never applied for the job it qualified you for. You have a good idea for fixing a broken process and never bring it up in the meeting. The skill is real. It sits on the shelf, gathering dust beside the certificate.',
@@ -106,11 +106,11 @@ export const SATURN_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Who has Saturn sextile Chiron?',
-      a: 'Since both bodies move slowly, the sextile is shared by everyone born across several months, sometimes a year or more. That makes it partly a generational aspect. The houses Saturn and Chiron occupy in your chart, and any aspects to your Sun or Moon, decide how strongly you feel it.',
+      a: 'Since Saturn and Chiron both travel slowly, the sextile is shared by everyone born across several months, sometimes a year or more. That makes it partly a generational aspect. The houses Saturn and Chiron occupy in your chart, and any aspects to your Sun or Moon, decide how strongly you feel it.',
     },
     {
       q: 'How common is Saturn sextile Chiron?',
-      a: 'Our birth count table covers the planets only, so this page gives no exact share. Over the long run, a 4 degree sextile on either side of the circle covers about 16 of 360 degrees, so a little over 4 in 100 people is a fair estimate. Chiron\'s uneven speed through the signs shifts that from one decade to the next.',
+      a: 'We have no exact share for this one, because our birth counts cover only the ten planets. Over the long run, a 4 degree sextile on either side of the circle covers about 16 of 360 degrees, so a little over 4 in 100 people is a fair estimate. Chiron\'s uneven speed through the signs shifts that from one decade to the next.',
     },
     {
       q: 'How is a sextile different from a trine between Saturn and Chiron?',

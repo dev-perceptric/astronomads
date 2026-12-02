@@ -310,6 +310,7 @@ import { SYNASTRY_SUN_OPPOSITE_PLUTO } from './synastry-sun-opposite-pluto';
 import { SYNASTRY_SUN_QUINTILE_PLUTO } from './synastry-sun-quintile-pluto';
 import { SYNASTRY_SUN_BIQUINTILE_PLUTO } from './synastry-sun-biquintile-pluto';
 import { SYNASTRY_SUN_CONJUNCT_ASCENDANT } from './synastry-sun-conjunct-ascendant';
+import { SYNASTRY_SUN_SEXTILE_ASCENDANT } from './synastry-sun-sextile-ascendant';
 import { SYNASTRY_MOON_CONJUNCT_MERCURY } from './synastry-moon-conjunct-mercury';
 import { SYNASTRY_MOON_SEXTILE_MERCURY } from './synastry-moon-sextile-mercury';
 import { SYNASTRY_MOON_SQUARE_MERCURY } from './synastry-moon-square-mercury';
@@ -757,6 +758,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-sun-quintile-pluto': SYNASTRY_SUN_QUINTILE_PLUTO,
   'synastry-sun-biquintile-pluto': SYNASTRY_SUN_BIQUINTILE_PLUTO,
   'synastry-sun-conjunct-ascendant': SYNASTRY_SUN_CONJUNCT_ASCENDANT,
+  'synastry-sun-sextile-ascendant': SYNASTRY_SUN_SEXTILE_ASCENDANT,
   'synastry-moon-conjunct-mercury': SYNASTRY_MOON_CONJUNCT_MERCURY,
   'synastry-moon-sextile-mercury': SYNASTRY_MOON_SEXTILE_MERCURY,
   'synastry-moon-square-mercury': SYNASTRY_MOON_SQUARE_MERCURY,

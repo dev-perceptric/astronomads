@@ -7,7 +7,7 @@ export const SATURN_BIQUINTILE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'A slow ripening gift: with the years, you learn to read the meaning in old pain and offer that wisdom to others.',
   intro:
-    'Saturn bi-quintile Chiron links the planet of time with the wounded healer at 144 degrees, two fifths of the circle. Like the quintile, it belongs to the family of talent aspects, yet its gift is softer and slower to show. Many people with it feel ordinary in youth and find, somewhere in their forties or fifties, that they have grown wise about pain. Friends start calling for advice. Strangers tell them their life stories on long bus rides. Both bodies move slowly, so people born across a few months share it, and the rest of your chart decides how it ripens.',
+    'Saturn bi-quintile Chiron links the planet of time with the wounded healer at 144 degrees, two fifths of the circle. Like the quintile, it belongs to the family of talent aspects, yet its gift is softer and slower to show. Many people with it feel ordinary in youth and find, somewhere in their forties or fifties, that they have grown wise about pain. Friends start calling for advice. Strangers tell them their life stories on long bus rides. Babies born across a few months all share it, since both bodies move slowly, and the rest of your chart decides how it ripens.',
   keywords: {
     best: ['late blooming wisdom', 'the long view', 'meaning from old pain', 'elder in the making', 'gentle perspective', 'stories that heal', 'patience with yourself', 'insight over time'],
     strained: ['feeling like a late bloomer', 'doubting the gift', 'comparing to peers', 'bitterness that lingers', 'wisdom kept to yourself', 'overthinking old pain', 'preaching from hindsight', 'impatient youth'],
@@ -35,7 +35,7 @@ export const SATURN_BIQUINTILE_CHIRON: AspectCopy = {
       'You also help a partner make peace with their past. You might listen to the same story about a cold father many times over the years, and each time you find a new angle on it. Slowly, the partner softens toward their own history. That patient listening is one of your greatest gifts in love.',
     ],
     career: [
-      'At work, this bi-quintile often points to a calling that arrives later. You may try several paths before finding the one that fits. Counseling, chaplaincy, mentoring programs, memoir writing and teaching adults all draw on this gift. Experience is your main credential, and it grows more valuable every year.',
+      'At work, this bi-quintile often points to a calling that arrives later. You may try several paths before finding the one that fits. Counseling, chaplaincy, mentoring programs, memoir writing and teaching adults all draw on this gift. Experience is your main credential, and it grows more valuable with every year you put in.',
       'You also become an elder in your field. Younger colleagues seek your view on hard decisions because you have seen how things play out over time. A nurse with this aspect might become the unofficial mentor on a busy ward, the one new hires go to after their first patient dies. Your calm comes from long practice.',
     ],
     money: [
@@ -65,7 +65,7 @@ export const SATURN_BIQUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain can show as carrying old hurts into new relationships. A partner does something that echoes an ex, and you react to the ex. Over time, they may feel they are paying for someone else\'s mistakes. The past starts to feel more real than the person sitting across the table from you.',
       'You may also hold back from love while you wait to feel ready. Because your gift ripens slowly, you might believe you need to fix every flaw before you deserve a partner. Years pass while you prepare. Meanwhile, the right person may be willing to grow alongside you, flaws and all.',
-      'The way back is to let love be one of the things that ripens you. Tell a partner, "I am still working on this," and let them see the work. Most people find that honesty more attractive than a finished picture, and it gives them room to show their own unfinished parts.',
+      'Let love be one of the things that ripens you. Tell a partner, "I am still working on this," and let them see the work. Most people find that honesty more attractive than a finished picture, and it gives them room to show their own unfinished parts.',
     ],
     career: [
       'At work, the strain often shows as feeling behind. You may compare yourself to peers who got promoted early and wonder what is wrong with you. You might change jobs often, searching for the right fit. The truth is that your best work may still be ahead. Late bloomers bloom, given time and care.',
@@ -77,17 +77,17 @@ export const SATURN_BIQUINTILE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, the strain can feel like a heavy cloud of old regret. You may replay mistakes from years ago and wonder how your life would look if things had gone differently. Some reflection helps. Too much keeps you stuck in rooms you have already left, rearranging furniture that no longer matters.',
-      'You may also overthink your pain. Because this aspect seeks meaning, you might study an old hurt from every angle and still feel it. Sometimes a wound needs care more than explanation. A long walk or a good cry can reach places that another hour of thinking leaves untouched.',
+      'You may also overthink your pain. Because this aspect seeks meaning, you might study an old hurt from every angle and still feel it. Sometimes a wound needs care more than explanation. A long walk or a good cry can reach places that another hour of careful thinking leaves untouched.',
     ],
     actions: [
       'In action, the strain shows as waiting. You may put off sharing your gifts until you feel wise enough. That day keeps moving further off, like a horizon. Start sharing now, in small ways, and let the gift grow in use. A short note to a struggling friend counts, and so does one honest answer at work.',
-      'You may also preach once the wisdom arrives. Hindsight can make you impatient with younger people still making the mistakes you made. Remember how it felt to be lost. Offer your story as a gift, never as a verdict, and the people you help will come back for more.',
+      'You may also preach once the wisdom arrives. Hindsight can make you impatient with younger people still making the mistakes you made. Remember how it felt to be lost. Offer your story as a gift, never as a verdict, and the people you help will keep coming back for more.',
     ],
   },
   growth: [
-    'The main lesson of Saturn bi-quintile Chiron is patience with your own timing. Your gift ripens slowly, and that slowness is part of its strength. Stop measuring yourself against people on faster clocks. Each birthday, write a short note about what you understand now that puzzled you a year ago. The list will grow.',
+    'Growth here begins with patience for your own timing. Your gift ripens slowly, and that slowness is part of its strength. Stop measuring yourself against people on faster clocks. Each birthday, write a short note about what you understand now that puzzled you a year ago. The list will grow.',
     'Tend the old hurts so they soften instead of harden. Therapy, or simply telling your story to someone kind, can keep the wound from turning into a grudge. Each time you revisit it with care, the meaning comes a little clearer and the sting fades. Think of it as watering the tree.',
-    'Watch for the milestones. Chiron returns near age 50, and Saturn makes its second return near 58. Many people with this aspect find their calling around those years. Prepare for them by staying curious and open. The gift often arrives fully when you have lived enough to recognize it.',
+    'Watch for the milestones. Chiron returns near age 50, and Saturn makes its second return near 58. Many people with this aspect find their calling around those years. Prepare for them by staying curious and open. The gift often arrives in full once you have lived enough to recognize it for what it is.',
   ],
   faq: [
     {
@@ -100,7 +100,7 @@ export const SATURN_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Saturn bi-quintile Chiron?',
-      a: 'Our birth count table covers the planets only, so this page gives no exact share. A 2 degree bi-quintile on either side of the circle covers about 8 of 360 degrees, so roughly 2 in 100 people is a fair estimate. Since both bodies move slowly, people born over a few months share it.',
+      a: 'Chiron is missing from our birth count table, so this page has no exact share. A 2 degree bi-quintile on either side of the circle covers about 8 of 360 degrees, so expect about 2 people in every 100 to have it. Since both bodies move slowly, people born over a few months share it.',
     },
     {
       q: 'When does Saturn bi-quintile Chiron start to show?',

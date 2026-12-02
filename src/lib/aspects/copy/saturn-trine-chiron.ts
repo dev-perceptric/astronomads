@@ -7,7 +7,7 @@ export const SATURN_TRINE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Patience and old pain get along: you heal at a natural pace and help others do the same, often without trying.',
   intro:
-    'Saturn trine Chiron joins the planet of time and structure with the wounded healer in a smooth 120 degree angle. These two cooperate. Your capacity for patience and your oldest hurt sit in signs of the same element, so healing tends to follow a natural rhythm. Hard seasons still come. You simply move through them with a steadiness that others find calming, like a nurse on a busy ward who never seems rushed. Both bodies move slowly, so many people born over a year or so share this trine, and your houses show where its gift lands.',
+    'Saturn trine Chiron joins the planet of time and structure with the wounded healer in a smooth 120 degree angle. These two cooperate. Your capacity for patience and your oldest hurt sit in signs of the same element, so healing tends to follow a natural rhythm. Hard seasons still come. You simply move through them with a steadiness that others find calming, like a nurse on a busy ward who never seems rushed. Saturn and Chiron travel slowly, so many people born over a year or so share this trine, and your houses show where its gift lands.',
   keywords: {
     best: ['natural patience', 'calm presence', 'healing with time', 'wise beyond your years', 'steady helper', 'trust in the process', 'gentle authority', 'care that comes easy'],
     strained: ['gift taken for granted', 'rock for everyone', 'hiding behind fine', 'skipping the deeper work', 'resigned to old pain', 'helper burnout', 'too comfortable to change', 'suffering in silence'],
@@ -65,7 +65,7 @@ export const SATURN_TRINE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain often looks like one sided care. You tend to a partner\'s wounds and keep your own out of sight. They may love you deeply and still feel they barely know you. Without meaning to, you can build a relationship where you are always the helper and never the one who gets held.',
       'You may also stay too long in a relationship that has stopped growing. Patience is your gift, and it can turn into putting up with things that need a hard talk. A partner keeps forgetting your birthday, and you shrug it off for years. The calm feels kind. Underneath, resentment can pile up out of sight.',
-      'The way back is to let yourself be the patient sometimes. Tell your partner about a hurt and ask for comfort. Let them make the soup this time. It may feel awkward at first. Most partners are glad for the chance, and the love grows more even, with care flowing both ways.',
+      'Healing here means letting yourself be the patient sometimes. Tell your partner about a hurt and ask for comfort. Let them make the soup this time. It may feel awkward at first. Most partners are glad for the chance, and the love grows more even, with care flowing both ways.',
     ],
     career: [
       'At work, ease can turn into coasting. You may stay in a comfortable caring job long after it stopped challenging you. The skills are strong, so you never have to stretch. Meanwhile, a part of you knows you could train for something bigger, like running the clinic instead of working the front desk.',
@@ -85,14 +85,14 @@ export const SATURN_TRINE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn trine Chiron is to use your gift on yourself. Set aside one hour a week for your own healing, the same way you would show up for a friend. Walk, write, see a counselor or simply rest. The patience you give others is the very medicine your old hurt needs.',
+    'Turn your gift around and use it on yourself. Set aside one hour a week for your own healing, the same way you would show up for a friend. Walk, write, see a counselor or simply rest. The patience you give others is the very medicine your old hurt needs.',
     'Test the gift. Trines grow strongest when you push them a little. Take on a role that stretches you, like training to lead a support group or going back to school for a counseling license. The flow will carry you further than you expect, as long as you point it somewhere.',
     'Let people in. Share one hurt with a trusted friend this month and let them help. You may find that receiving care is its own skill, and that practicing it makes you an even better helper. The strongest healers know how to be healed too, and they let it show.',
   ],
   bySign: [
     'In fire signs, the trine heals through courage and spirit. Aries, Leo and Sagittarius bring warmth and a willingness to try again. Saturn and Chiron in fire help you bounce back with humor and a bold next step. You might laugh at your own old wounds in a way that frees others to laugh at theirs. Picture a cancer survivor who leads a charity bike ride every summer, out in front in a bright orange helmet. Watch for impatience with people who heal more slowly.',
     'In earth signs, the trine heals through the body and practical care. Taurus, Virgo and Capricorn trust what they can touch and measure. Saturn rules Capricorn, so this element suits it well. You might heal through gardening or work with your hands, and help others the same way. Picture a retired carpenter who teaches woodworking to veterans in a church basement, one birdhouse at a time. The risk is getting stuck in routines that helped once and have stopped helping now.',
-    'In air signs, the trine heals through talk and connection. Gemini, Libra and Aquarius process pain by putting it into words or sharing it with a group. Saturn is exalted in Libra and at home in Aquarius, so this element gives it a steady, fair voice. You might find healing in writing or in a well run support circle. Picture someone who wrote a monthly letter to friends about life after divorce and later turned it into a small book. The risk is thinking about feelings instead of feeling them.',
+    'In air signs, the trine heals through talk and connection. Gemini, Libra and Aquarius process pain by putting it into words or sharing it with a group. Saturn is exalted in Libra and at home in Aquarius, so this element gives it a steady, fair voice. You might find healing in writing or in a well run support circle. Think of someone who wrote a monthly letter to friends about life after divorce and later turned it into a small book. The risk is thinking about feelings instead of feeling them.',
     'In water signs, the trine heals through empathy and emotional depth. Cancer, Scorpio and Pisces feel pain deeply and hold space for others with ease. Saturn sits in its detriment in Cancer, so care and duty can blur there, yet the trine smooths the edges. You might be the friend who stays up through a whole night of grief. Picture a hospice nurse who hums softly to patients and remembers every family\'s name. The risk is soaking up the pain of others until you lose track of your own.',
   ],
   outOfSign:
@@ -112,7 +112,7 @@ export const SATURN_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Saturn trine Chiron?',
-      a: 'Our birth count table covers the planets only, so this page gives no exact share. A 6 degree trine on either side of the circle covers about 24 of 360 degrees, so close to 7 in 100 people is a fair estimate, give or take what Chiron\'s uneven pace does in a given era.',
+      a: 'Our share of births table skips Chiron, so we give no exact figure here. A 6 degree trine on either side of the circle covers about 24 of 360 degrees, so the long run figure lands near 7 in 100 people, give or take what Chiron\'s uneven pace does in a given era.',
     },
     {
       q: 'What jobs suit Saturn trine Chiron?',

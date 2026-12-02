@@ -7,7 +7,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Duty presses right on the sore spot: the friction can feel harsh, and it builds grit that few people earn any other way.',
   intro:
-    'Saturn square Chiron sets the planet of rules and pressure at a sharp 90 degree angle to the wounded healer. The two rub. Demands from the outside world seem to land on exactly the place that already hurts, whether that means a coach who mocked a weak swing or a deadline in the middle of a family crisis. The friction is uncomfortable, and it pushes you to act. Over time, people with this square tend to grow tough in a useful way. Both bodies move slowly, so a whole span of births shares it, and your houses decide where you feel it.',
+    'Saturn square Chiron sets the planet of rules and pressure at a sharp 90 degree angle to the wounded healer. The two rub. Demands from the outside world seem to land on exactly the place that already hurts, whether that means a coach who mocked a weak swing or a deadline in the middle of a family crisis. The friction is uncomfortable, and it pushes you to act. Over time, people with this square tend to grow tough in a useful way. A whole span of births shares it, since Saturn and Chiron are both slow movers, and your houses decide where you feel it.',
   keywords: {
     best: ['grit under pressure', 'hard won confidence', 'turning points', 'fighting for the hurt', 'strength through practice', 'honest toughness', 'rule changer', 'comeback energy'],
     strained: ['inner drill sergeant', 'pressing on bruises', 'clashes with authority', 'burnout cycles', 'tight jaw and shoulders', 'proving yourself forever', 'harsh with weakness', 'old hurt reopened'],
@@ -65,7 +65,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain often shows in fights that hit the old bruise. A partner says something small, maybe about being late, and it lands like a punch from childhood. You react to the old pain, and the partner wonders why a minor comment caused a storm. Both of you end up confused and tired.',
       'You may also hide your soft side. You keep up a tough front because showing hurt once got you mocked. A partner reaches for you, and you joke it off or change the subject. Over years, that can leave them feeling locked out of the most important part of you.',
-      'The way back is to name the bruise out loud. Try saying, "When you said that, it touched an old sore spot. It is mostly about my past." That sentence takes the heat out of a fight fast. Partners usually respond with care once they understand what they stepped on.',
+      'It helps to name the bruise out loud. Try saying, "When you said that, it touched an old sore spot. It is mostly about my past." That sentence takes the heat out of a fight fast. Partners usually respond with care once they understand what they stepped on.',
     ],
     career: [
       'At work, you may run into one harsh boss after another. Or you may become the harsh boss, pushing your team the way you were pushed. The pattern feels normal because it is familiar. Notice when a meeting leaves you shaking or furious. That reaction often says more about an old wound than about the meeting.',
@@ -85,14 +85,14 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn square Chiron is to soften the drill sergeant without losing the strength. Talk to yourself the way a good coach talks to an injured player: firm and on your side. Push when it helps. Rest when the body asks. Both choices take courage, and both build you.',
+    'Start by softening the drill sergeant without losing the strength. Talk to yourself the way a good coach talks to an injured player: firm and on your side. Push when it helps. Rest when the body asks. Both choices take courage, and both build you.',
     'Get to know your triggers. Keep a short note each time a clash leaves you shaken. After a few months, patterns will show: maybe it is criticism in public, maybe it is being rushed. Once you see the pattern, you can plan for it, like asking your boss for feedback in private.',
     'Use the friction for something bigger. Your square gives you the drive to change what hurt you. Join the parent group fighting for better school support, or train to become the kind of mentor you never had. The old pain becomes fuel when it serves people who are still where you once stood.',
   ],
   bySign: [
     'In cardinal signs, the square plays out through action and new starts. The cardinal signs are Aries, Cancer, Libra and Capricorn, and between them they cover the self, home, partners and career. The friction may pit duties at home against duties at work, or your own needs against a partner\'s. You learn by acting. Picture someone who took over a family shop at twenty two after a parent fell ill, made every rookie mistake, and turned it around by thirty.',
     'In fixed signs, the square digs in. Taurus, Leo, Scorpio and Aquarius hold on, and here the old hurt and the old rules can both get stuck in place. You may repeat a painful pattern for years before you see it. Once you change, though, the change lasts. Picture a person who stayed in a job with a cruel manager for nine years, finally left, and built a career where no one ever spoke to them that way again.',
-    'In mutable signs, the square shows as worry and scattered effort. Gemini, Virgo, Sagittarius and Pisces adapt, and the friction can turn into a mind that spins on old hurts and new duties at once. You may jump between fixes without finishing one. The gift is flexibility under pressure. Picture someone with a learning difference who tried six study methods in college, kept the two that worked, and now coaches students who learn the same way.',
+    'In mutable signs, the square shows as worry and scattered effort. Gemini, Virgo, Sagittarius and Pisces adapt, and the friction can turn into a mind that spins on old hurts and new duties at once. You may jump between fixes without finishing one. The gift is flexibility under pressure. Take someone with a learning difference who tried six study methods in college, kept the two that worked, and now coaches students who learn the same way.',
   ],
   outOfSign:
     'Sometimes Saturn and Chiron square each other by degree from signs of different modes. Picture Saturn at 29 degrees of Leo and Chiron at 1 degree of Sagittarius. They sit 92 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable. This out of sign square is real and still brings friction, though it feels a little less sharp. Read it through the two signs it touches. Here a Leo hurt around being seen might press against Sagittarius beliefs, like a proud performer who must rebuild faith in their talent after one cruel review.',
@@ -111,7 +111,7 @@ export const SATURN_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Saturn square Chiron?',
-      a: 'Our birth count table covers the planets only, so this page shows no exact share. A 6 degree square on either side of the circle covers about 24 of 360 degrees, so close to 7 in 100 people is a fair estimate. Chiron\'s uneven speed makes some squares last longer than others.',
+      a: 'Chiron sits outside our birth count table, so this page gives no exact number. A 6 degree square on either side of the circle covers about 24 of 360 degrees, so you can expect close to 7 in 100 people to have it. Chiron\'s uneven speed makes some squares last longer than others.',
     },
     {
       q: 'How do I work with Saturn square Chiron?',

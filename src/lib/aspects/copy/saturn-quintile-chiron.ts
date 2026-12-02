@@ -7,7 +7,7 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'A rare craft for shaping pain into something useful and well made, polished by years of patient practice.',
   intro:
-    'Saturn quintile Chiron links the planet of craft and discipline with the wounded healer at 72 degrees, one fifth of the circle. Quintiles are talent aspects. They point to a personal style and a skill you build by doing. Here the skill is shaping hurt into form, such as a lesson plan, a song, a sturdy routine or a building that welcomes people who were once shut out. The gift is subtle at first and grows with every year of practice. Both bodies move slowly, so people born over a few months share it, and your chart shows where it lives.',
+    'Saturn quintile Chiron links the planet of craft and discipline with the wounded healer at 72 degrees, one fifth of the circle. Quintiles are talent aspects. They point to a personal style and a skill you build by doing. Here the skill is shaping hurt into form, such as a lesson plan, a song, a sturdy routine or a building that welcomes people who were once shut out. The gift is subtle at first and grows with every year of practice. Saturn and Chiron move at a crawl, so people born over a few months share it, and your chart shows where it lives.',
   keywords: {
     best: ['craft from hurt', 'healing by design', 'a signature method', 'skill through practice', 'patient artistry', 'useful beauty', 'teaching with structure', 'mending as an art'],
     strained: ['talent left in a drawer', 'perfectionist polish', 'art kept too private', 'cold technique', 'fear of showing the scar', 'endless rehearsal', 'gift used only for others', 'waiting to be ready'],
@@ -85,7 +85,7 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Saturn quintile Chiron is to treat your gift as a craft. Set a regular practice time, even thirty minutes twice a week. Keep a log of what you made and what you learned. Over a year, you will see the method forming, and you will trust it more.',
+    'Treat your gift as a craft, with a schedule and a log. Set a regular practice time, even thirty minutes twice a week. Keep a log of what you made and what you learned. Over a year, you will see the method forming, and you will trust it more.',
     'Show your work. Pick one small piece and share it with someone who cares about the subject. Ask for one thing that works and one thing to improve. The feedback will sting less than you fear and help more than you expect. Quintiles grow in the light, one shared draft at a time.',
     'Use your own story as raw material, at a pace that feels safe. You can keep the details private and still let the shape show. A song about loss can help strangers without naming whose loss it was. That balance of privacy and honesty is part of your style, and people will come to recognize it.',
   ],
@@ -100,7 +100,7 @@ export const SATURN_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Saturn quintile Chiron?',
-      a: 'Our birth count table covers the planets only, so this page gives no exact share. A 2 degree quintile on either side of the circle covers about 8 of 360 degrees, so roughly 2 in 100 people is a fair estimate. Both bodies move slowly, so people born across a few months share it.',
+      a: 'Our birth statistics stop at the ten planets, so Chiron pairs carry no exact share. A 2 degree quintile on either side of the circle covers about 8 of 360 degrees, so the rough figure is 2 in 100 people. Both bodies move slowly, so people born across a few months share it.',
     },
     {
       q: 'Why does Saturn quintile Chiron have no sign or house readings?',
