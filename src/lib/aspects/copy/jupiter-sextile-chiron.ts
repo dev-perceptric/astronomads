@@ -32,7 +32,7 @@ export const JUPITER_SEXTILE_CHIRON: AspectCopy = {
       money: 'Good tips, fair advice and real help with a money hurt, once you ask.',
     },
     love: [
-      'Partners tend to arrive who help you heal without making a project of it. Maybe you were left waiting at a bus station once, for a parent who showed up hours late. Years later, a date notices you check the time a lot and says, "I will always text if I am running behind." Simple and kind, and it lands. You agree to a second date before the check comes.',
+      'Romantic partners who help you heal without making a project of it tend to find you. Maybe you were left waiting at a bus station once, for a parent who showed up hours late. Years later, a date notices you check the time a lot and says, "I will always text if I am running behind." Simple and kind, and it lands. You agree to a second date before the check comes.',
       'That kind of help flows back from you too. Your partner mentions a fear of highway driving, and instead of a speech, you find an empty mall parking lot on a Sunday morning and hand over the keys. The sextile works through small, well timed offers. Over years, a stack of them builds a love that feels safe enough to grow in.',
       'Friends often play matchmaker for people with this aspect, and it tends to work. A coworker invites you to a pottery class "just to fill the car," and the person at the next wheel becomes your partner. The trick is to say yes to the invite. Love here arrives through open doors, and the developed version keeps walking through them, even after a breakup has made you wary.',
     ],
@@ -52,7 +52,7 @@ export const JUPITER_SEXTILE_CHIRON: AspectCopy = {
       'Feelings tend to soften through talk. When a hurt flares, you call someone, and the call opens a new angle on it. In air and fire signs this happens fast, over one long phone call. In earth and water signs it takes a few weeks of slow talking. Either way, the developed form trusts that sharing a feeling helps it move along.',
     ],
     actions: [
-      'The developed sextile fills in forms. It sounds dull, and it changes lives. You apply for the grant before the deadline and book the appointment while you are still thinking about it. Picture someone with a childhood stutter who finally emails a speech therapist at eleven at night, then hits send before doubt can talk her out of it.',
+      'The developed sextile fills in forms. It sounds dull, and it changes lives. You apply for the grant before the deadline and book the appointment while you are still thinking about it. A woman with a childhood stutter finally emails a speech therapist at eleven at night, then hits send before doubt can talk her out of it.',
       'Offers flow outward from you as well. You notice a new parent at the playground looking lost, and you mention the free drop in group at the library on Wednesdays. You do it lightly, with no pressure, the way help once came to you. The sextile turns you into a small, steady source of chances for others, which keeps more chances flowing back.',
       'Travel and study are strong doors here. A weekend workshop in another city or a summer course tends to bring a new view of an old hurt. Many people with this aspect can point to one trip or one class that turned things around. The move is to keep booking them, even when life feels fine, so the door is already open when you need it.',
     ],
@@ -91,7 +91,7 @@ export const JUPITER_SEXTILE_CHIRON: AspectCopy = {
     actions: [
       'This side waits for a sign. You want to go back to school, and you keep waiting for the perfect moment, a calmer month or a clearer head. The application window opens and closes three autumns running. Meanwhile, the chances that do come feel too small to count, so you let them pass too.',
       'It can also look like doing everything alone. You fix the leaking sink with a video at midnight rather than call the neighbor who is a plumber and has offered twice. You carry every box yourself. Being self reliant is a fine trait, until it means turning away the very help this aspect keeps sending your way.',
-      'Healing projects get started and abandoned. A journal with four entries and a yoga mat still in its plastic sit in the closet. Each start was real. Picking one, finishing it and noticing how that feels can break the pattern faster than any burst of fresh plans.',
+      'Healing projects get started and abandoned. A journal with four entries and a yoga mat still in its plastic sit in the closet. Each start was real. Picking one, finishing it and noticing how that feels can break the pattern faster than any burst of fresh plans. One woman finishes all eight weeks of a free grief course, prints the certificate for her fridge, and finds the next start comes easier.',
     ],
   },
   growth: [
@@ -102,8 +102,8 @@ export const JUPITER_SEXTILE_CHIRON: AspectCopy = {
     'Watch the years when Jupiter in the sky crosses your natal Jupiter or Chiron, or forms a fresh sextile to either. Those seasons tend to bring a burst of offers. Plan for them by clearing a little time and money ahead. When the door opens, you will have the room to walk through it.',
   ],
   bySign: [
-    'With Jupiter and Chiron in fire and air, say Jupiter in Leo and Chiron in Gemini, the offers come fast and out loud. Help arrives through talk, travel and bold friends. Fire brings the nerve to try, and air brings the words and the contacts. Picture someone who mentions an old fear of public speaking at a party and leaves with an invitation to a Thursday storytelling night. The risk is chasing too many leads and finishing none, so choose one and stay with it for a season.',
-    'With the pair in earth and water, say Jupiter in Taurus and Chiron in Cancer, help shows up slowly, through the body, the home and close people. Earth offers practical tools and water offers comfort. Picture a man who finally takes his aunt up on her offer to teach him bread after his divorce, and finds the weekly kneading steadies him more than talk. The risk is waiting too long for help to feel safe enough to accept.',
+    'With Jupiter and Chiron in fire and air, say Jupiter in Leo and Chiron in Gemini, the offers come fast and out loud. Help arrives through talk, travel and bold friends. Fire brings the nerve to try, and air brings the words and the contacts. A man mentions an old fear of public speaking at a party and leaves with an invitation to a Thursday storytelling night. The risk is chasing too many leads and finishing none, so choose one and stay with it for a season.',
+    'With the pair in earth and water, say Jupiter in Taurus and Chiron in Cancer, help shows up slowly, through the body, the home and close people. Earth offers practical tools and water offers comfort. After his divorce, one man finally takes his aunt up on her offer to teach him bread, and finds the weekly kneading steadies him more than talk. The risk is waiting too long for help to feel safe enough to accept.',
   ],
   outOfSign:
     'Now and then the sextile forms across the usual sign line. Picture Jupiter at 29 degrees of Aries and Chiron at 2 degrees of Cancer: 63 degrees apart and within orb, yet Aries and Cancer normally square each other. The help is real, though it comes mixed with a little friction. Bold Aries meets a tender Cancer hurt about home, so the offer might be a cousin\'s spare room in a new city, a fresh start that also stirs old homesickness. Read each point through the sign it sits in.',

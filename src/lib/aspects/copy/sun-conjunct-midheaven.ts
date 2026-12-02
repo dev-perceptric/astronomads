@@ -32,7 +32,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
       money: "Income that rises with your reputation, one trusted job at a time.",
     },
     love: [
-      "Romance with this aspect calls for someone who sees the whole of you, work included. Your career is part of who you are, so a date who asks how the big pitch went wins more of your heart than a dozen roses. Picture a partner showing up at your first gallery show with a cheap bottle of sparkling wine and a grin. That kind of attention tells you they love the real you, the one with a calling.",
+      "Romance with this aspect calls for someone who sees the whole of you, work included. Your career is part of who you are, so a date who asks how the big pitch went wins more of your heart than a dozen roses. When a partner turns up at your first gallery show with a cheap bottle of sparkling wine and a grin, you notice. That kind of attention tells you they love the real you, the one with a calling.",
       "You tend to be a proud and loyal partner in public. You like being seen together, and you praise the people you love when they are out of earshot. Your spouse might hear about their own patience from a stranger who sat next to you at a conference dinner. Being chosen by you can feel like standing in good light, with someone pointing at you and saying, look who I get to come home to.",
       "You also bring purpose into a shared life. Many couples with one partner like this build around a goal, such as a family vineyard, a dance school or a house where the neighborhood kids always end up after practice. Love grows strongest when both people have something to aim at. When your partner has an ambition of their own, the balance stays fair and neither of you ends up as the audience.",
     ],
@@ -60,7 +60,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
   strained: {
     overview: [
       "Every trouble here grows from the same fusion that gives this aspect its power. When who you are and what you do become one thing, a sharp email from a client can feel like a verdict on your whole worth. A missed promotion lands like a personal wound. The thin wall between self and role, which protects most people on a bad workday, runs very thin here, and small hits go deep.",
-      "Another early pattern is the hunger for an audience. The Sun likes to be seen, and parked on the Midheaven it can start to need it. Picture a man refreshing the company newsletter page to see if his project got a mention, then sulking all afternoon when his name was missing. Titles and followers can turn into fuel you burn just to feel normal, long after they stop bringing any joy.",
+      "Another early pattern is the hunger for an audience. The Sun likes to be seen, and parked on the Midheaven it can start to need it. One man with this conjunction refreshes the company newsletter page to see if his project got a mention, then sulks all afternoon when his name is missing. Titles and followers can turn into fuel you burn just to feel normal, long after they stop bringing any joy.",
       "Rest is the third sore spot. With your self sitting at the top of the chart, stepping down for a season can feel like losing your place forever. Vacation days pile up. You answer a work text from the beach and call it nothing. None of this makes you a bad person. The light simply needs a dimmer switch, and learning to find it is part of growing into the gift.",
     ],
     lines: {
@@ -84,7 +84,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
       "The fix starts with pulling worth and income apart. For one month, write down every dollar you spend on how things look. Keep the spending that truly supports your work and question the rest. Set savings to move on payday before you see them. A lean year at work then feels like a lean year, without also feeling like a fall from grace in front of everyone you know.",
     ],
     feelings: [
-      "Privately, it can feel like living on a stage with no wings to step into. Even alone, you may hear an inner crowd judging your progress. When a project fails, the shame runs deep, because it touches the self. Picture someone lying awake at two in the morning, replaying one awkward pause in a sales pitch, rewriting the sentence again and again until the alarm goes off.",
+      "Privately, it can feel like living on a stage with no wings to step into. Even alone, you may hear an inner crowd judging your progress. When a project fails, the shame runs deep, because it touches the self. Some nights end at two in the morning with you wide awake, replaying one awkward pause in a sales pitch, rewriting the sentence again and again until the alarm goes off.",
       "A loss of role can hit hard too. A layoff, a long illness or retirement may leave you asking who you are without the title. A retired fire chief wanders the hardware store on a Tuesday morning, unsure what to do with his hands. That question is painful, and it is also useful. It asks you to find the parts of you that shine with no audience at all.",
       "Envy can creep in when someone near you rises. A friend gets the book deal, the award or the corner office, and your congratulations come out a beat too late. You feel ashamed of the sting, which makes it worse. Naming it helps. Say to yourself, plainly, that you wanted that too. The feeling loosens once it is spoken, and real warmth for your friend has room to return.",
     ],
@@ -115,7 +115,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
     "In Pisces, the Sun on the Midheaven blends your public role with art, healing or faith. Musicians, nurses, photographers and chaplains often have this placement. Your name may rest on kindness more than on titles. A hospice worker with it becomes the person families mention at funerals years later. The risk is a fuzzy direction, drifting from role to role, so clear limits help your gifts reach people without draining you dry.",
   ],
   outOfSign:
-    "Sometimes the Sun and Midheaven fall in two different signs and still sit within 8 degrees. Picture the Sun at 27 degrees of Virgo and the Midheaven at 2 degrees of Libra. The conjunction is real and still strong by degree. It reads as a blend of the two signs it actually touches: a Sun with careful Virgo habits steering toward a Libra public role. Think of a meticulous bookkeeper who becomes known as the fair one in every partnership deal. The fusion feels a little less seamless, with two styles to bring together.",
+    "Sometimes the Sun and Midheaven fall in two different signs and still sit within 8 degrees. Put the Sun at 27 degrees of Virgo and the Midheaven at 2 degrees of Libra. The conjunction is real and still strong by degree. It reads as a blend of the two signs it actually touches: a Sun with careful Virgo habits steering toward a Libra public role. Think of a meticulous bookkeeper who becomes known as the fair one in every partnership deal. The fusion feels a little less seamless, with two styles to bring together.",
   faq: [
     {
       q: "What does Sun conjunct Midheaven mean in a birth chart?",
