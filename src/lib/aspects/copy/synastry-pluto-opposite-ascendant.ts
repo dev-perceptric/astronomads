@@ -71,7 +71,7 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
       "Healing starts when both see the pattern. The pull is real, and both people still get a say in how it plays out. Space helps, even a weekend apart. Clear agreements about freedom, such as nights out with friends and a private phone, rebuild trust. The bond grows healthier as it grows freer.",
     ],
     friendship: [
-      "In friendship, strain can turn allies into rivals. When one friend gains power, like a promotion or a bigger social circle, the other may feel threatened. The partnership that worked so well starts to compete. Old jokes turn into barbs, and group dinners get tense.",
+      "In friendship, strain can turn allies into rivals. When one friend gains power, like a promotion or a bigger social circle, the other may feel threatened. The partnership that worked so well starts to compete. Old jokes turn into barbs, and group dinners get tense. Mutual friends start picking sides without being asked.",
       "The fix is to name the shift. Talk about how roles have changed and what each person needs now. Some friends with this contact need new roles to stay close. A business might need a new contract. A friendship might need a new routine, like a monthly dinner where work stays off the table.",
     ],
     conflict: [
@@ -80,15 +80,15 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Over the long run, an unbalanced opposition can leave one person lost in the other. The Ascendant person may forget their own wants after years of following the Pluto person's lead. Or the pair may lock into roles, one strong and one weak, that leave both of them unhappy and stuck.",
-      "Couples who thrive with this contact keep rebalancing. They check in about power every year or so. Who makes the big calls now? Who feels heard? Small changes, like trading who plans the holidays, keep the seesaw moving. A partnership that keeps shifting stays alive.",
+      "Couples who thrive with this contact keep rebalancing. They check in about power every year or so. Who makes the big calls now? Who feels heard? Small changes, like trading who plans the holidays, keep the seesaw moving. A partnership that keeps shifting stays alive, and both people keep growing inside it.",
     ],
     forA: [
-      "For the Pluto person, strain feels like a fear of loss so strong it turns into control. You may watch the Ascendant person closely, worried they will leave. Every step they take toward independence can feel like a threat, and you may react before you think.",
+      "For the Pluto person, strain feels like a fear of loss so strong it turns into control. You may watch the Ascendant person closely, worried they will leave. Every step they take toward independence can feel like a threat, and you may react before you think. A late text or a new friend can set off hours of worry.",
       "Your way forward is trust. Let them have a full life outside the bond. Put some of your intensity into your own work and growth. When the Ascendant person feels free, they choose you again and again, and that choice means more than any hold you could keep on them.",
     ],
     forB: [
-      "For the Ascendant person, strain feels like disappearing into the partnership. You may lose track of your own wants. Or you may resent the Pluto person for holding power you handed them yourself. Either way, you feel smaller than you did before you met.",
-      "Your strength comes back when you reclaim your half. Make choices for yourself, small and big. Name your needs out loud. Notice the strength you see in the Pluto person and look for it in yourself. It is there. As you stand taller, the partnership finds its balance again.",
+      "For the Ascendant person, strain feels like disappearing into the partnership. You may lose track of your own wants. Or you may resent the Pluto person for holding power you handed them yourself. Either way, you feel smaller than you did before you met. Old friends may say they miss the person you used to be.",
+      "Your strength comes back when you reclaim your half. Make choices for yourself, small and big. Name your needs out loud. Notice the strength you see in the Pluto person and look for it in yourself. It is there. As you stand taller, the partnership finds its balance again, and the Pluto person often respects you more for it.",
     ],
   },
   growth: [

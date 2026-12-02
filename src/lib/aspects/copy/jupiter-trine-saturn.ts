@@ -65,7 +65,7 @@ export const JUPITER_TRINE_SATURN: AspectCopy = {
     love: [
       'In love, the risk is routine. Your relationship works, so you stop putting in effort. The same dinner, the same show, the same talk about the weekend. Your partner may feel loved and also invisible. A trine rarely creates a crisis, so the drift can go on for years before anyone names it out loud.',
       'You may also expect a partner to follow your sensible plan. You have thought it through, so why change it? A partner with a wilder streak can feel boxed in. They may want to move abroad or take a risky job. Your instinct is to explain why it is a bad idea. Try listening to the dream first.',
-      'A little surprise goes a long way. Plan one new thing each season, like a weekend in a town you have never visited. Ask your partner a question you have never asked before. Love that has a steady base can afford some adventure, and adventure keeps it awake.',
+      'A little surprise goes a long way. Plan one new thing each season, like a weekend in a town you have never visited. Ask your partner a question you have never asked before. Love that has a steady base can afford some adventure, and adventure keeps it awake. Your partner will notice the effort, and that alone warms things up.',
     ],
     career: [
       'At work, the strain is staying too comfortable. You know your job well, and it pays fairly. Meanwhile, your field is changing, and you have skipped the new training because the old way still works. Then one day the old way stops working, and you find yourself behind. Steady skill needs regular updates.',
@@ -85,7 +85,7 @@ export const JUPITER_TRINE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'Keep using the gift. Ease is a starting point. Set yourself a real challenge every year or two, like a new skill or a move to a new city. Your steady habits will carry you through it. The challenge keeps the trine from turning into a comfortable rut.',
+    'Keep using the gift. That is the first lesson of Jupiter trine Saturn. Ease is a starting point. Set yourself a real challenge every year or two, like a new skill or a move to a new city. Your steady habits will carry you through it. The challenge keeps the trine from turning into a comfortable rut.',
     'Share what you know. You have a natural sense of how to build things slowly and well, and most people have to learn that the hard way. Mentor a young coworker, or help a friend set up a first budget. Your calm wisdom does the most good when it flows out to people who are still learning.',
     'Stay curious about the future. Read about new ideas, even the ones that seem silly at first. Spend time with people younger than you. The best use of this trine is to bring old wisdom and new energy together. You are one of the few people who can make that bridge feel natural.',
   ],

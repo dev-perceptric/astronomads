@@ -85,7 +85,7 @@ export const JUPITER_BIQUINTILE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'Trust your own clock. Your talent works over decades. Stop comparing your progress to people on a faster track. Keep a record of what you build each year, even small things. Looking back over ten years of notes, you will see the shape of a real gift.',
+    'Trust your own clock. This is the heart of Jupiter bi-quintile Saturn. Your talent works over decades. Stop comparing your progress to people on a faster track. Keep a record of what you build each year, even small things. Looking back over ten years of notes, you will see the shape of a real gift.',
     'Practice renewal on purpose. Find something old that matters to you, like a family recipe book or a neglected garden, and give it new life. Each time you do this, the skill grows stronger. Over time, people will start bringing you their tired projects, because they know you can revive them.',
     'Enjoy the present while you build for the future. Set aside one day a week with no long plans, only living. Your long view will still be there on Monday. A life that balances the harvest with the planting feels rich at every age, and it gives your later years even more to draw on.',
     'Mentor someone. Your sense of long arcs is rare and valuable. Share it with a younger person who is impatient, the way you once were. Help them see that slow growth is still growth. Teaching often shows you how much you have learned, and it passes the gift down the line.',
