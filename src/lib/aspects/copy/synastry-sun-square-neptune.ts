@@ -15,12 +15,12 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
   description: [
     'The Sun is the will in a birth chart. It holds a person\'s sense of who they are and where they are headed, and it wants to be recognized for it. Neptune is the dissolver. It softens edges and opens a person to music, mercy and longing. It also blurs facts, so what one person calls a promise, Neptune may remember as a lovely idea.',
     'A square is an angle of 90 degrees, a quarter of the circle, and our charts count it within 6 degrees. It usually joins signs of the same mode and different elements, so the two planets want things at the same pace in clashing ways. Picture heat haze on a summer highway. Up ahead the road shines as if covered in water. Drive toward it, and the water slides away.',
-    'Across two charts, the Sun person keeps driving toward the shimmer, and the Neptune person keeps seeing a lake. The Neptune person may hang a dream on the Sun person, then feel let down when the real person differs. The Sun person may feel judged by a standard they never agreed to, or lost in the Neptune person\'s vague answers. About 7 in 100 pairs carry this square one way.',
+    'Between the two of them, the Sun person keeps driving toward the shimmer, and the Neptune person keeps seeing a lake. The Neptune person may hang a dream on the Sun person, then feel let down when the real person differs. The Sun person may feel judged by a standard they never agreed to, or lost in the Neptune person\'s vague answers. About 7 in 100 pairs carry this square one way.',
   ],
   quote: 'The road ahead shines like water. Keep driving and keep talking, and you learn which parts are real.',
   best: {
     overview: [
-      'At its best, this square keeps both people honest and growing. Friction becomes motivation. Two roommates might start out at war over chores, one wanting a clear list, the other living by mood. After a rough few months they make a chore chart covered in silly cartoons. The Neptune person drew it. The Sun person made sure it got followed.',
+      'Handled well, this square keeps both people honest and growing. Friction becomes motivation. Two roommates might start out at war over chores, one wanting a clear list, the other living by mood. After a rough few months they make a chore chart covered in silly cartoons. The Neptune person drew it. The Sun person made sure it got followed.',
       'Each person learns something they could hardly learn alone. The Sun person learns compassion, and that some things open only when you stop forcing them. The Neptune person learns to show up on time and say what they mean, and to turn a dream into steps. Neither lesson comes free. Both are worth having.',
       'Mystery feeds the bond too. The Sun person never fully figures the Neptune person out, and that keeps them curious for years. The Neptune person finds the Sun person\'s certainty maddening on Monday and thrilling by Friday. This tension can keep a long friendship or marriage awake long after easier bonds have dozed off.',
     ],
@@ -32,10 +32,10 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
     attraction: [
       'Attraction here comes laced with mystery. The Sun person feels drawn to something elusive in the Neptune person, who speaks in pictures and seldom shows every card. They might meet at a late jazz set, where the Neptune person slips out between songs and comes back with a story about the drummer that might even be true.',
       'The Neptune person feels pulled toward the Sun person\'s brightness. They feel a little in awe of it and a little unsettled by it. Desire grows through push and pull: a close evening, then a step back to breathe, then a rush of missing each other. That rhythm can feel thrilling, as long as both stay kind inside it.',
-      'Romance that lasts through the first confusions grows rich. The Sun person learns to read the Neptune person\'s moods like weather. The Neptune person learns that the Sun person needs plain words and shows love best when they know where they stand. Couples of any gender can hold either role. The planets decide who brings the light and who brings the haze.',
+      'Romance that lasts through the first confusions grows rich. The Sun person learns to read the Neptune person\'s moods like weather. The Neptune person learns that the Sun person needs plain words and shows love best when they know where they stand. Any couple can carry this square. The planets, never gender, decide who brings the light and who brings the haze.',
     ],
     friendship: [
-      'As friends, this pair challenge each other in useful ways. The Sun friend calls out vague promises. The Neptune friend softens the Sun friend\'s pride and sees the fear under it. Before a big job interview, the Neptune friend might notice the Sun friend\'s shaking hands and say exactly the right thing to calm them.',
+      'Friendship between these two runs on useful challenge. The Sun friend calls out vague promises. The Neptune friend softens the Sun friend\'s pride and sees the fear under it. Before a big job interview, the Neptune friend might notice the Sun friend\'s shaking hands and say exactly the right thing to calm them.',
       'In families, a parent\'s Sun square a child\'s Neptune can be a teacher for both. The parent wants clear goals, and the child drifts into stories and songs. Parents who learn to listen to the dreaming child often raise an artist with a work ethic. Friends who weather one big misunderstanding often turn fiercely loyal afterward.',
     ],
     conflict: [
@@ -57,7 +57,7 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the haze thickens. Each person feels misread. The Neptune person may feel crushed by the Sun person\'s force, or dismissed as dreamy. The Sun person may feel undermined, misled or slowly drained of confidence without knowing why. Small doubts gather like fog on a windshield until neither one can see the road.',
+      'When things go badly, the haze thickens. Each person feels misread. The Neptune person may feel crushed by the Sun person\'s force, or dismissed as dreamy. The Sun person may feel undermined, misled or slowly drained of confidence without knowing why. Small doubts gather like fog on a windshield until neither one can see the road.',
       'Disappointment is the big theme. The Neptune person may have hoped the Sun person would rescue them or complete them. When the Sun person turns out ordinary, or busy with their own goals, the letdown can feel like betrayal. The Sun person, in turn, may feel lied to by promises that were only ever wishes.',
       'The way back is plain honesty with a soft voice. Each person can name what they hoped for, out loud, and what actually happened. Facts get agreed on before feelings get argued. Compassion for each other\'s limits does the rest. Pairs who manage this often find the fog lifts faster than they feared.',
     ],
@@ -83,23 +83,23 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
       'Repair needs clear agreements about money and time, written down if needed. Outside help is a strength here. So is reviving a shared dream with real steps attached, like saving a set amount each month for a trip you both have wanted for years. Small kept promises rebuild what big broken ones tore down.',
     ],
     forA: [
-      'For the Sun person, strain can feel like being slowly worn down. Doubts creep in. You wonder if you are too much, or if you are being told the whole story. You may push harder and demand facts, and then dislike the person you become while doing it. Some nights you lie awake replaying a talk, sure that a piece is missing.',
-      'Your way back is to lower the force and raise the curiosity. Ask, then listen to the full answer. Trust your gut on facts, and say so calmly. Let compassion in without giving up the truth. Your light helps most when it warms instead of glares, and this person needs warmth more than a spotlight.',
+      'You, the Sun person, may feel slowly worn down when this square grinds. Doubts creep in. You wonder if you are too much, or if you are being told the whole story. You may push harder and demand facts, and then dislike the person you become while doing it. Some nights you lie awake replaying a talk, sure that a piece is missing.',
+      'Lower the force and raise the curiosity. Ask, then listen to the full answer. Trust your gut on facts, and say so calmly. Let compassion in without giving up the truth. Your light helps most when it warms instead of glares, and this person needs warmth more than a spotlight.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like being steamrolled or unseen. Your sensitivity gets brushed aside as drama. You may retreat into daydreams, or say whatever keeps the peace, and then feel lonely inside your own home or friendship. A plan gets made for you, and you nod along while part of you floats away.',
-      'Your way back is to speak up early, even with a shaky voice. Tell the truth while it is still small and easy to say. Keep one dream of your own and take one real step toward it each week. The more solid you feel, the less the Sun person can overwhelm you.',
+      'You, the Neptune person, may feel steamrolled or unseen. Your sensitivity gets brushed aside as drama. You may retreat into daydreams, or say whatever keeps the peace, and then feel lonely inside your own home or friendship. A plan gets made for you, and you nod along while part of you floats away.',
+      'Speak up early, even with a shaky voice. Tell the truth while it is still small and easy to say. Keep one dream of your own and take one real step toward it each week. The more solid you feel, the less the Sun person can overwhelm you.',
     ],
   },
   growth: [
-    'The growth path for Sun square Neptune is honesty with kindness. The Sun person practices gentle truth. The Neptune person practices clear truth. Both sound simple, and both take years. Each honest talk that ends well becomes proof that the bond can hold the real story, even the parts that feel awkward to say.',
+    'Honesty with kindness is the whole assignment for Sun square Neptune. The Sun person practices gentle truth. The Neptune person practices clear truth. Both sound simple, and both take years. Each honest talk that ends well becomes proof that the bond can hold the real story, even the parts that feel awkward to say.',
     'Turn friction into making. This square loves a shared mission with a deadline, like a play to stage or a fundraiser to run. Give the Neptune energy a vision to dream and the Sun energy a goal to chase. When the tension has work to do, it stops turning on the two of you.',
     'Build a habit of checking reality together. Try saying, "What I heard was this. Is that what you meant?" It feels clumsy at first. Soon it becomes a private shorthand that heads off whole weeks of hurt. Clear seeing is the prize this square offers, and both people can win it.',
   ],
   bySign: [
     'In cardinal signs, your Sun and their Neptune both want to lead, and they pull toward different goals. An Aries Sun with Neptune in Capricorn, from the generation born 1984 to 1998, may want to start now while the Neptune person dreams of a perfect plan. A Cancer Sun with Neptune in Libra wants home first, while Neptune longs for ideal harmony. Picture a couple stuck on who steers a kitchen remodel. Taking turns at the wheel, with clear handoffs, eases this square.',
-    'In fixed signs, the friction digs in and lasts. A Taurus Sun with Neptune in Aquarius, from the generation born 1998 to 2012, wants something steady and concrete, while the Neptune person dreams of a changed world. A Leo Sun with Neptune in Scorpio wants to shine in the open, while Neptune longs for deep and private union. Picture a long standoff about moving to a new city. Small, early compromises work better here than one big surrender.',
-    'In mutable signs, the friction shifts shape and blurs. A Virgo Sun with Neptune in Sagittarius, from the generation born 1970 to 1984, wants details sorted, while the Neptune person chases a big meaning. A Gemini parent with a child born under Neptune in Pisces, from 2011 to 2026, may hear "later" about homework every single night. Plans change often with this pair. A shared calendar and short, regular check ins keep the drift from turning into distrust.',
+    'In fixed signs, the friction digs in and lasts. A Taurus Sun paired with someone born 1998 to 2012, under Neptune in Aquarius, wants something steady and concrete, while the Neptune person dreams of a changed world. A Leo Sun with Neptune in Scorpio wants to shine in the open, while Neptune longs for deep and private union. Picture a long standoff about moving to a new city. Small, early compromises work better here than one big surrender.',
+    'In mutable signs, the friction shifts shape and blurs. A Virgo Sun with Neptune in Sagittarius, from the generation born 1970 to 1984, wants details sorted, while the Neptune person chases a big meaning. A Gemini parent raising a child from the Neptune in Pisces years, 2011 to 2026, may hear "later" about homework every single night. Plans change often with this pair. A shared calendar and short, regular check ins keep the drift from turning into distrust.',
   ],
   outOfSign:
     'This square can also form across the usual sign line, such as one person\'s Sun at 28° Aries and the other person\'s Neptune at 1° Aquarius. That is 87 degrees, inside our 6 degree orb, even though Aries and Aquarius usually sit in a friendly sextile. The square is real and a little less harsh, since fire and air get along. It mixes Aries drive with Aquarian dreams of a better future. Two friends like this might argue fiercely about a cause and still march side by side at the rally.',
@@ -114,7 +114,7 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Who feels this square more?',
-      a: 'Both feel it in different ways. The Sun person often feels confused, doubted or drained. The Neptune person often feels pushed, judged or let down by a dream. Gender plays no part in who holds which role. The person who speaks up about it first usually helps both.',
+      a: 'Both feel it in different ways. The Sun person often feels confused, doubted or drained. The Neptune person often feels pushed, judged or let down by a dream. Anyone can hold either planet, whatever their gender. The person who speaks up about it first usually helps both.',
     },
     {
       q: 'Can Sun square Neptune be a strong attraction?',
@@ -122,7 +122,7 @@ export const SYNASTRY_SUN_SQUARE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Is this like having Sun square Neptune in my own chart?',
-      a: 'It can be. Neptune moves only about two degrees a year, so people close in age have Neptune in nearly the same place. If your Sun squares their Neptune, it may square your own as well. In that case this person brings a familiar inner tension to the surface, where you can both work on it.',
+      a: 'It can be. Two people born within a few years of each other have Neptune at almost the same degree, since it crawls along at roughly two degrees a year. So a Sun that squares their Neptune may square your own as well. This person then brings a familiar inner tension out where you can both see it.',
     },
     {
       q: 'How can we make this square work?',

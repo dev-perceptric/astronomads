@@ -15,7 +15,7 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
   description: [
     'The Sun is a person\'s vitality and sense of self, the part that wants to shine and keeps growing all life long. Neptune is the sea inside a chart. It is wide and deep and hard to hold in your hands. It carries compassion and the hunger for art and faith, and it also carries the wish to escape when life feels too sharp.',
     'A trine is an angle of 120 degrees, a third of the circle, and our charts count it within 6 degrees. It usually links signs of the same element, so the two planets share a basic nature. Think of sunlight through stained glass in an old chapel. The sun simply shines. The glass simply holds its colors. The floor fills with color, and neither one had to strain to make it happen.',
-    'Across two charts, the Sun person\'s light passes through the Neptune person\'s imagination and comes out tinted with something lovely. The Neptune person feels their inner world lit up and taken seriously. This link blurs less than the conjunction and rubs less than the square. About 7 in 100 pairs carry it one way, and those pairs often say they felt at ease from the first hello.',
+    'Between two people, the Sun person\'s light passes through the Neptune person\'s imagination and comes out tinted with something lovely. The Neptune person feels their inner world lit up and taken seriously. This link blurs less than the conjunction and rubs less than the square. About 7 in 100 pairs carry it one way, and those pairs often say they felt at ease from the first hello.',
   ],
   quote: 'Sunlight touches old colored glass, and the whole floor turns to color. Neither one had to try.',
   best: {
@@ -32,10 +32,10 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
     attraction: [
       'Attraction here tends to build slowly and without drama. The Neptune person finds the Sun person radiant in an everyday way, glowing over a grocery list. The Sun person finds the Neptune person soothing and a little mysterious. They might meet at a friend\'s art show, both stuck in front of the same strange painting, and start guessing what it means.',
       'Romance carries an artistic shimmer. One writes a short song for the other\'s birthday. They take photos of each other in the golden light of late afternoon. They dance in the living room to a record that skips. Desire is tender and generous, and touch often feels like coming home after a long trip.',
-      'Couples of any gender can hold either role here. The Sun person feels admired for who they already are, and the Neptune person feels free to dream out loud. Few grand gestures are needed, since small ones land so well. A warm note left on the bathroom mirror can carry this pair through a whole hard week.',
+      'Who plays which part depends on the planets alone, so any couple can have it either way round. The Sun person feels admired for who they already are, and the Neptune person feels free to dream out loud. Few grand gestures are needed, since small ones land so well. A warm note left on the bathroom mirror can carry this pair through a whole hard week.',
     ],
     friendship: [
-      'As friends, this pair share an easy rapport. They can talk about everything or nothing, and silence between them feels comfortable. Picture two friends who drive to the same lake every August, float on inner tubes for hours and come home sunburned and calm, with barely a hundred words spoken all day.',
+      'Friends with this trine share an easy rapport. They can talk about everything or nothing, and silence between them feels comfortable. Picture two friends who drive to the same lake every August, float on inner tubes for hours and come home sunburned and calm, with barely a hundred words spoken all day.',
       'This trine also suits creative and caring teamwork. Two friends might run a community garden or a small art class for kids at the library. In families, a grandparent whose Sun trines a grandchild\'s Neptune may share music with them, and the child may grow up hearing the world in that grandparent\'s favorite melodies.',
     ],
     conflict: [
@@ -43,21 +43,21 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
       'Because conflict is uncommon, healthy repair takes practice. One partner might say gently, "Saturday\'s plan bothered me, and I want to talk about it." The other thanks them for saying so. That small habit keeps the easy flow honest, and it stops little hurts from settling to the bottom like silt in still water.',
     ],
     longRun: [
-      'Over the years, this trine works like a soft cushion under the whole relationship. In hard seasons, such as a job loss or a parent\'s long illness, the pair meet each other with patience and a kind of grace. Neither one has to explain much. The understanding is already there, waiting.',
+      'As time goes on, this trine works like a soft cushion under the whole relationship. In hard seasons, such as a job loss or a parent\'s long illness, the pair meet each other with patience and a kind of grace. Neither one has to explain much. The understanding is already there, waiting.',
       'Lasting couples use the trine on purpose. They make art together, travel to the sea, or give time to a cause they share. Saturn contacts elsewhere add backbone, so the softness has something to lean on. With both in place, this link can carry a couple gently through decades, still finding each other lovely.',
     ],
     forA: [
-      'For the Sun person, this contact feels like acceptance. Their gaze is kind, and you can be soft in front of them without losing face. You get to put your pride down for a while, like a heavy bag at the end of a long day, and still feel admired.',
+      'If you hold the Sun, you get the gift of acceptance. Their gaze is kind, and you can be soft in front of them without losing face. You get to put your pride down for a while, like a heavy bag at the end of a long day, and still feel admired.',
       'You also feel inspired. Your own creativity grows near them. The Neptune person\'s imagination opens new colors in your life, from music you never would have tried to a sense that ordinary days can hold wonder. You may surprise yourself by picking up a paintbrush or a guitar for the first time in years.',
     ],
     forB: [
-      'For the Neptune person, this contact feels like being lit up from inside. Your dreams get warmth and attention instead of eye rolls. You feel brave enough to share the strange, lovely ideas you usually keep to yourself, and the Sun person treats them like treasures worth polishing. For once, your inner world has a guest.',
+      'If you hold the Neptune, you feel lit up from inside. Your dreams get warmth and attention instead of eye rolls. You feel brave enough to share the strange, lovely ideas you usually keep to yourself, and the Sun person treats them like treasures worth polishing. For once, your inner world has a guest.',
       'You also feel safe. Their steady presence gives your sensitive nature a home base. You can drift into your inner world and find them still there when you come back, reading on the couch, glad to see you. That steadiness lets your gifts grow without fear, and it lets you rest in a way you rarely can elsewhere.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the ease turns into drift. The bond gets so comfortable that neither person grows. Hard topics stay off the table, since bringing them up would spoil a nice evening. The rose tint stays on because nothing forces anyone to take it off, and slowly both people stop seeing each other clearly.',
+      'When it sours, the ease turns into drift. The bond gets so comfortable that neither person grows. Hard topics stay off the table, since bringing them up would spoil a nice evening. The rose tint stays on because nothing forces anyone to take it off, and slowly both people stop seeing each other clearly.',
       'Enabling is the other risk. The Neptune person may excuse the Sun person\'s faults again and again. The Sun person may indulge the Neptune person\'s escapes, from late night shopping to a third glass of wine. The bond feels pleasant and a little sleepy. The way back is gentle honesty plus a shared purpose that wakes both people up.',
     ],
     lines: {
@@ -82,16 +82,16 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
       'Repair starts with a shared goal that stretches both people. Take a class together, plan a long trip, or volunteer at a shelter on Saturdays. Ask each other what dream got shelved, then make room for it. The trine responds fast when you give it something real to carry, and the old glow comes back with it.',
     ],
     forA: [
-      'For the Sun person, strain can feel like coasting. Praise comes so easily that you stop stretching. You may drift from your own goals, since this bond rewards you for simply being there. Some days you feel adored and also a bit stuck, like a boat that floats well and never leaves the harbor.',
-      'Your best move is to ask for honest feedback and keep your own fire lit. Set a goal that has nothing to do with the relationship and chase it. Your warmth matters most to the Neptune person when it has somewhere to go, so keep moving and invite them along.',
+      'When the trine goes slack, you may start to coast as the Sun person. Praise comes so easily that you stop stretching. You may drift from your own goals, since this bond rewards you for simply being there. Some days you feel adored and also a bit stuck, like a boat that floats well and never leaves the harbor.',
+      'Ask for honest feedback and keep your own fire lit. Set a goal that has nothing to do with the relationship and chase it. Your warmth matters most to the Neptune person when it has somewhere to go, so keep moving and invite them along.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like dreaming instead of doing. You may idealize the Sun person and look away from problems that friends can see clearly. Comfort becomes a hiding place. You might put your own projects on hold for years because life with them already feels lovely enough.',
-      'Your way back is to name what you see, gently and out loud. Take one real step toward a dream of your own this month. Let your famous compassion include yourself. The Sun person will cheer you on once they know what you want. Hints rarely reach them, and plain words always do.',
+      'As the Neptune person, you may slip into dreaming instead of doing. You may idealize the Sun person and look away from problems that friends can see clearly. Comfort becomes a hiding place. You might put your own projects on hold for years because life with them already feels lovely enough.',
+      'Name what you see, gently and out loud. Take one real step toward a dream of your own this month. Let your famous compassion include yourself. The Sun person will cheer you on once they know what you want. Hints rarely reach them, and plain words always do.',
     ],
   },
   growth: [
-    'The growth path for Sun trine Neptune is using the gift on purpose. Make something together that needs both your light and their imagination, such as a short film or a holiday tradition for the whole family. Ease turns into real talent the moment you give it work to do.',
+    'Sun trine Neptune grows when you use the gift on purpose. Make something together that needs both your light and their imagination, such as a short film or a holiday tradition for the whole family. Ease turns into real talent the moment you give it work to do.',
     'Add a pinch of friction. Agree that honesty counts as kindness in this bond. Hold a monthly talk where each person shares one thing that bothers them and one thing they want more of. A little grit keeps the flow clear, the way stones in a creek bed keep the water moving and fresh.',
     'Share the light outward. Pairs with this trine often make wonderful teachers, helpers and hosts. Open your home for a monthly music night, or read stories at the children\'s hospital. Giving the softness away keeps it from turning stale, and it reminds both of you why the bond feels so good.',
   ],
@@ -102,7 +102,7 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
     'In water signs, your Sun and their Neptune share feeling at its softest. A Cancer parent with a child born under Neptune in Pisces, from 2011 to 2026, may feel the child understands their moods better than any adult. A Pisces Sun with Neptune in Scorpio, from the generation born 1955 to 1970, can share a deep and wordless bond. Picture two people building sandcastles at low tide, saying almost nothing and feeling perfectly understood. Moods that merge with no edges are the risk.',
   ],
   outOfSign:
-    'A trine can also form across the usual sign line, such as one person\'s Sun at 29° Virgo and the other person\'s Neptune at 2° Aquarius. That is 123 degrees, inside our 6 degree orb, even though Virgo and Aquarius share no element. The flow is real and a little less smooth. It mixes Virgo\'s care for useful details with an Aquarian dream of a better world. A manager and a young coworker like this might build a recycling program at work that actually runs.',
+    'Now and then this trine forms out of sign: one person\'s Sun at 29° Virgo, say, and the other person\'s Neptune at 2° Aquarius. The gap is 123 degrees, well inside our 6 degree orb, yet Virgo and Aquarius share no element. The flow holds, with a few more ripples in it. It mixes Virgo\'s care for useful details with an Aquarian dream of a better world. A manager and a young coworker like this might build a recycling program at work that actually runs.',
   faq: [
     {
       q: 'Is Sun trine Neptune good in synastry?',
@@ -125,8 +125,8 @@ export const SYNASTRY_SUN_TRINE_NEPTUNE: AspectCopy = {
       a: 'Beautifully. A parent\'s Sun trine a child\'s Neptune often brings deep patience and a shared love of stories or music. Between friends it makes for restful, creative company. In every pairing, the same gentle advice applies: say the hard things kindly, and keep making things together.',
     },
     {
-      q: 'Do we need birth times to see this trine?',
-      a: 'Usually no. Neptune barely moves in a day, and the Sun moves about a degree a day, so birth dates are enough. Our charts count the trine within 6 degrees. A birth time helps only when the gap sits right at that edge.',
+      q: 'Can we check this trine without birth times?',
+      a: 'Almost never. Birth dates do the job, because Neptune shifts a tiny amount in a day and the Sun about one degree. With a 6 degree orb on our charts, a birth time settles only the rare pair right at the limit.',
     },
   ],
 };

@@ -32,7 +32,7 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
     attraction: [
       'Attraction with this contact may be faint at first. Two neighbors wave at each other across a fence for years and barely talk. Then a storm knocks out the power on the whole street. They end up sharing candles on a porch and talk until the birds start singing, wondering how they missed each other for so long.',
       'Romance deepens slowly and steadily. The Neptune person sees the Sun person\'s inner light more clearly with each passing year, the way your eyes adjust to a dim room and find more and more detail. The Sun person feels the Neptune person\'s tenderness settle around them like a familiar sweater, soft from years of wear.',
-      'This aspect often supports love that arrives later in life, or love that rekindles after a long gap. Couples of any gender can hold either role. Two people who dated briefly as teenagers might meet again at a reunion forty years later and find that something between them finally makes sense.',
+      'This aspect often supports love that arrives later in life, or love that rekindles after a long gap. Gender has no say in who holds which planet. Two people who dated briefly as teenagers might meet again at a reunion forty years later and find that something between them finally makes sense.',
     ],
     friendship: [
       'Friendships with this bi-quintile tend to ripen like good fruit. Two pen pals might write letters across an ocean for forty years, sharing recipes and small worries. One day a grandchild reads the stack of letters and realizes they hold a whole life of wisdom, written by two people who barely met in person.',
@@ -47,17 +47,17 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
       'Creative and spiritual gifts often bloom later. A couple might take up watercolor painting after retirement and find their joint work hanging in a local café within two years. Or two old friends might start a weekly meditation group in a church basement. The talent was there all along, waiting for the right season.',
     ],
     forA: [
-      'For the Sun person, this contact feels like being slowly polished. Over the years, the Neptune person softened your sharp edges without ever lecturing you. You became kinder and more patient, and you may barely notice the change until an old friend points it out at a party, laughing at how much you have mellowed.',
+      'If yours is the Sun, you feel slowly polished by this bond. Over the years, the Neptune person softened your sharp edges without ever lecturing you. You became kinder and more patient, and you may barely notice the change until an old friend points it out at a party, laughing at how much you have mellowed.',
       'Later in life, you see clearly what they gave you. Your confidence grew a gentle side. Your way of leading became more about lifting others up. You feel a deep gratitude, the kind that has no rush to it, for the person who helped your light grow warm and stay that way.',
     ],
     forB: [
-      'For the Neptune person, this contact feels like being seen, slowly and then fully. At first the Sun person may have seemed too bright or too busy to notice your inner world. Over the years, they became the steady light that showed your gifts their true color, the way sun finds the green in old glass.',
+      'If yours is the Neptune, you feel seen, slowly and then fully. At first the Sun person may have seemed too bright or too busy to notice your inner world. Over the years, they became the steady light that showed your gifts their true color, the way sun finds the green in old glass.',
       'Your imagination often finds its form later in life because of them. You might publish your poems at sixty or finally open the small art studio you dreamed of at twenty. The Sun person cheers you on with a faith that grew deeper every year, and their belief makes the late bloom possible.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the gift simply goes unnoticed. In youth, the pair may shrug off the faint pull and drift apart, never knowing what time could have built. Or they stay close yet treat the connection as ordinary, so its talent sleeps through the years without anyone waking it. Both people sense something unused and rarely talk about it.',
+      'The usual trouble is that the gift goes unnoticed. In youth, the pair may shrug off the faint pull and drift apart, never knowing what time could have built. Or they stay close yet treat the connection as ordinary, so its talent sleeps through the years without anyone waking it. Both people sense something unused and rarely talk about it.',
       'Patience can also slide into putting things off. "Someday" becomes the favorite word. Shared escapes, such as long evenings of television, can settle in as the years go by. The Neptune person\'s haze may blur the Sun person\'s path so slowly that nobody notices for a decade. The way back is to tend the slow gift on purpose.',
     ],
     lines: {
@@ -82,16 +82,16 @@ export const SYNASTRY_SUN_BIQUINTILE_NEPTUNE: AspectCopy = {
       'Repair is always possible with this aspect, because it is built for late blooms. Two people in their seventies can start a joint project and find the talent waiting for them, fully formed. Pick one thing, like a shared memoir for the grandchildren, and begin. The gift responds to time spent.',
     ],
     forA: [
-      'For the Sun person, strain can feel like slowly losing your direction. Somewhere along the way, your goals went soft and blurry, and you could never say exactly when. You may feel a vague sadness about plans that faded, and wonder whether the gentle comfort of this bond made you settle.',
-      'Your way back is to name clear goals again and chase them with your partner or friend beside you. Thank them for the softness they brought, and invite them to share your new direction. Your light still has plenty of warmth to give, at any age, and this bond can carry it far.',
+      'When this bond stalls, your Sun side can slowly lose its direction. Somewhere along the way, your goals went soft and blurry, and you could never say exactly when. You may feel a vague sadness about plans that faded, and wonder whether the gentle comfort of this bond made you settle.',
+      'Name clear goals again and chase them with your partner or friend beside you. Thank them for the softness they brought, and invite them to share your new direction. Your light still has plenty of warmth to give, at any age, and this bond can carry it far.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like your gifts stayed hidden in someone else\'s shadow for years. You supported the Sun person\'s path and set your own dreams aside. Now you feel time pressing on you, and you are unsure whether it is too late to begin. Some days the old dream feels like it belongs to a stranger.',
-      'Your way back is to claim your gifts now. This aspect favors late starts, so the timing may be better than you think. Tell the Sun person what you want to make, and let them light the way for once. Your work can bloom in its own season, and that season may be starting right now.',
+      'When it stalls on the Neptune side, your gifts can stay hidden in someone else\'s shadow for years. You supported the Sun person\'s path and set your own dreams aside. Now you feel time pressing on you, and you are unsure whether it is too late to begin. Some days the old dream feels like it belongs to a stranger.',
+      'Claim your gifts now. This aspect favors late starts, so the timing may be better than you think. Tell the Sun person what you want to make, and let them light the way for once. Your work can bloom in its own season, and that season may be starting right now.',
     ],
   },
   growth: [
-    'The growth path for Sun bi-quintile Neptune is patience with a purpose. Tend the gift like an orchard. Plant slow things together, such as a long creative project or a habit of caring for others. Expect little at first, and trust that the fruit will come in its own time.',
+    'Patience with a purpose is how Sun bi-quintile Neptune grows. Tend the gift like an orchard. Plant slow things together, such as a long creative project or a habit of caring for others. Expect little at first, and trust that the fruit will come in its own time.',
     'Look back together on purpose. Once a year, maybe on an anniversary or a long winter evening, talk about what you have made as a pair. Name the moments when one of you helped the other at just the right time. Seeing the pattern makes the gift easier to use going forward.',
     'Offer the gift to others. Pairs with this bi-quintile often make wonderful mentors, caregivers and gentle guides for younger people. Volunteer at a care home, coach a youth art club or simply open your door to friends going through hard times. The more you share the softness, the brighter it glows.',
   ],

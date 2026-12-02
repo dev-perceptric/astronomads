@@ -15,12 +15,12 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
   description: [
     'The Sun is the "I am" of a birth chart. It is the spark that wants to be noticed and to steer its own course. Neptune is the "we are." It holds the urge to dissolve into love or art or something holy, and to feel the walls between people melt. Neptune\'s sign marks a whole generation. Its exact degree still speaks between two people.',
     'An opposition is an angle of 180 degrees, half the circle, and our charts count it within 7 degrees. It usually joins two signs across one axis, such as Aries and Libra. Picture a lighthouse and the sea. The lighthouse stands firm and throws a clear beam. The sea stretches out, shifting and often misty. Without the sea, a lighthouse has no reason to stand. Without the light, the sea can wreck ships.',
-    'Across two charts, the Neptune person sees in the Sun person the focus and confidence they long for. The Sun person sees in the Neptune person the softness and faith they have kept at arm\'s length. Projection runs strong here. Each may love, or blame, the other for traits they carry themselves. About 4 in 100 pairs carry this opposition one way.',
+    'Here the Neptune person sees in the Sun person the focus and confidence they long for. The Sun person sees in the Neptune person the softness and faith they have kept at arm\'s length. Projection runs strong here. Each may love, or blame, the other for traits they carry themselves. About 4 in 100 pairs carry this opposition one way.',
   ],
   quote: 'The lighthouse needs the sea to matter, and the sea needs the light to be crossed safely.',
   best: {
     overview: [
-      'At its best, this opposition feels like finding a missing half. Two travelers meet on a slow ferry between islands. One has every stop planned on a printed sheet. The other came with a backpack and no plan at all. By the time the boat docks, they have decided to see the next island together, using half of each approach.',
+      'When it works, this opposition feels like finding a missing half. Two travelers meet on a slow ferry between islands. One has every stop planned on a printed sheet. The other came with a backpack and no plan at all. By the time the boat docks, they have decided to see the next island together, using half of each approach.',
       'Each person grows by learning from the other end of the line. The Sun person learns to soften, to trust a hunch and to take faith seriously. The Neptune person learns to stand up, take up space and be seen without apology. Over years, each grows into the part they first admired from across the room.',
       'The pull between them keeps things lively. There is always more to discover on the other side. This opposition can be wonderful for creative partners, too. One steps into the spotlight and the other writes the songs, or one leads the company while the other dreams up what it should become.',
     ],
@@ -32,7 +32,7 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
     attraction: [
       'Attraction here is often strong and fast, felt across a crowded room. The Sun person seems bright and sure of themselves. The Neptune person seems deep and hard to read. At a big wedding, the Sun person gives a toast that makes everyone laugh, and the Neptune person, standing by the window, gets teary. Later they find each other out on the terrace.',
       'Desire runs on fascination. Each wants to understand the other, and that hunger keeps romance alive long after the first months. The Neptune person often adores the Sun person openly. The Sun person feels like a star in that gaze and still longs to reach the hidden rooms of the Neptune person\'s inner world.',
-      'Couples of any gender can hold either end. The healthiest version takes turns. Some nights the Sun person lets themselves be soft and led, maybe crying at a sad film with no embarrassment. Other nights the Neptune person takes charge and plans the whole evening. Swapping ends keeps the line between them flexible and alive.',
+      'Either partner can stand at either end, whatever their gender. The healthiest version takes turns. Some nights the Sun person lets themselves be soft and led, maybe crying at a sad film with no embarrassment. Other nights the Neptune person takes charge and plans the whole evening. Swapping ends keeps the line between them flexible and alive.',
     ],
     friendship: [
       'As friends, these two balance each other well. The Sun friend helps the Neptune friend make decisions and stick to them. The Neptune friend helps the Sun friend handle feelings they would rather skip. When one of them loses a parent, the Neptune friend helps write the eulogy and the Sun friend organizes the whole reception.',
@@ -47,11 +47,11 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
       'Commitment does well when the pair share a purpose larger than themselves, such as healing work or a family farm with animals to care for. Saturn contacts help hold the line steady. With a shared purpose, the pull between light and sea turns into teamwork, each end serving the same shore.',
     ],
     forA: [
-      'For the Sun person, this contact feels like fascination mixed with humility. The Neptune person lives in a world just past your reach, full of feeling and symbols and strange wisdom. You want to understand it. Each time they let you in a little further, you feel trusted with something rare.',
+      'If your Sun is the one involved, you feel fascination mixed with humility. The Neptune person lives in a world just past your reach, full of feeling and symbols and strange wisdom. You want to understand it. Each time they let you in a little further, you feel trusted with something rare.',
       'You also meet your own hidden softness in them. Near the Neptune person, you find faith or art or tenderness you locked away years ago. At first you may feel that belongs to them. Over time you notice it was always yours, waiting for someone to show you the door.',
     ],
     forB: [
-      'For the Neptune person, this contact feels like standing near a warm, steady fire. The Sun person seems to know exactly who they are, and that steadies you. Your scattered thoughts gather into shape around their clear light. You make decisions faster when they are nearby, and you like the person you become.',
+      'If your Neptune is the one involved, being near them feels like standing by a warm, steady fire. The Sun person seems to know exactly who they are, and that steadies you. Your scattered thoughts gather into shape around their clear light. You make decisions faster when they are nearby, and you like the person you become.',
       'You also meet your own hidden light in them. Their confidence shows you what you could claim. Over time, you speak up in meetings, put your name on your work and take credit you once gave away. The light you admired in them starts to shine from you as well.',
     ],
   },
@@ -83,16 +83,16 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
       'Repair starts with swapping roles in small ways. The Neptune person handles a bill. The Sun person asks for comfort and accepts it. A counselor can help untangle old projections. Each person can also build a strength of their own, like a class or a new job, so the bond rests on two whole people.',
     ],
     forA: [
-      'For the Sun person, strain can feel like carrying the whole relationship on your back. You may feel used or drained, or misled about money or plans. Or you may start feeling superior and lonely, the only grown up in the room. None of these roles fits for long, and all of them wear you down.',
-      'Your way back is to admit your own needs and soft spots. Let them help you for a change, even with something small like a hard phone call. Show them your fear. When you stop being the lighthouse every hour of every day, they get the chance to be strong for you.',
+      'On the Sun side, a strained opposition can feel like carrying the whole relationship on your back. You may feel used or drained, or misled about money or plans. Or you may start feeling superior and lonely, the only grown up in the room. None of these roles fits for long, and all of them wear you down.',
+      'Start by admitting your own needs and soft spots. Let them help you for a change, even with something small like a hard phone call. Show them your fear. When you stop being the lighthouse every hour of every day, they get the chance to be strong for you.',
     ],
     forB: [
-      'For the Neptune person, strain can feel like turning invisible next to their bright light. You may give up your own goals to support theirs. You may feel looked down on as the dreamy one, the one who needs help. Slowly, your own voice gets harder to hear, even inside your own head.',
-      'Your way back is to claim your space, one clear sentence at a time. Speak your truth even when your voice shakes. Take a goal of your own seriously, and let them see you chase it. The sea has its own power, and you can remind both of you how deep it runs.',
+      'On the Neptune side, it can feel like turning invisible next to their bright light. You may give up your own goals to support theirs. You may feel looked down on as the dreamy one, the one who needs help. Slowly, your own voice gets harder to hear, even inside your own head.',
+      'Claim your space, one clear sentence at a time. Speak your truth even when your voice shakes. Take a goal of your own seriously, and let them see you chase it. The sea has its own power, and you can remind both of you how deep it runs.',
     ],
   },
   growth: [
-    'The growth path for Sun opposite Neptune is taking back what you see in each other. The Sun person can ask, "What part of their softness lives in me too?" The Neptune person can ask, "What part of their light belongs to me?" Each honest answer brings both ends a step closer to the middle.',
+    'Growth with Sun opposite Neptune means taking back what you see in each other. The Sun person can ask, "What part of their softness lives in me too?" The Neptune person can ask, "What part of their light belongs to me?" Each honest answer brings both ends a step closer to the middle.',
     'Practice switching ends on purpose. Plan days when the Neptune person leads and the Sun person follows, from choosing the route on a road trip to deciding what to cook. It feels awkward at first. Soon both people get to stretch muscles they rarely use, and the bond grows more flexible and fair.',
     'Meet in the middle around a shared ideal. A cause you both care about gives the light and the sea one shore to serve. Pairs with this opposition do well running a fundraiser, building a garden for a school or making music for others. Working side by side, the old pull turns into partnership.',
   ],
@@ -102,10 +102,10 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
     'Across Gemini and Sagittarius, your Sun and their Neptune pull between facts and big truths. Gemini wants details and lively questions. Sagittarius longs for meaning and far horizons. A Gemini Sun with a partner born under Neptune in Sagittarius, from 1970 to 1984, might love the daily news while the other dreams of a year teaching abroad. When they mix curiosity with faith, they make wonderful travel companions and terrific late night talkers.',
     'Across Cancer and Capricorn, your Sun and their Neptune pull between home and achievement. Cancer wants family, feeling and a safe nest. Capricorn longs for a solid, respected life. A Cancer Sun with a partner born under Neptune in Capricorn, from 1984 to 1998, may want to stay home with a new baby while the other dreams of a big career win for them both. Balancing nest and ladder is the shared task.',
     'Across Leo and Aquarius, your Sun and their Neptune pull between the personal spotlight and the group. Leo wants to shine as one bright heart. Aquarius longs for a fair world where everyone counts. A Leo Sun with a friend born under Neptune in Aquarius, from 1998 to 2012, might clash when one wants a solo show and the other dreams of an art collective. Each can learn the worth of the other end.',
-    'Across Virgo and Pisces, your Sun and their Neptune pull between order and dreams. Virgo wants tidy plans and useful work. Pisces longs for wonder and mercy with no edges. Neptune is at home in Pisces, so this axis runs strong. A Virgo dad with a daughter born under Neptune in Pisces, from 2011 to 2026, may keep a neat schedule while she lives inside a fantasy kingdom. Making room for both serves the whole family.',
+    'Across Virgo and Pisces, your Sun and their Neptune pull between order and dreams. Virgo wants tidy plans and useful work. Pisces longs for wonder and mercy with no edges. Neptune is at home in Pisces, so this axis runs strong. A Virgo dad keeps a neat schedule, while his daughter, born in the Neptune in Pisces years of 2011 to 2026, lives inside a fantasy kingdom. Making room for both serves the whole family.',
   ],
   outOfSign:
-    'This opposition can also form across the usual sign line, such as one person\'s Sun at 1° Gemini and the other person\'s Neptune at 28° Scorpio. That is 177 degrees, inside our 7 degree orb, even though Gemini and Scorpio sit on no shared axis. The pull is real and a little less smooth. It mixes Gemini\'s light curiosity with a Scorpio longing for depth. A pair like this might spend years trading jokes and secrets in equal measure, each trying to read the other.',
+    'Sometimes this opposition crosses a sign line, as when one person\'s Sun sits at 1° Gemini and the other person\'s Neptune at 28° Scorpio. That gap of 177 degrees fits our 7 degree orb, though Gemini and Scorpio share no axis. The pull still counts, with a rougher edge, because it mixes Gemini\'s light curiosity with a Scorpio longing for depth. A pair like this might spend years trading jokes and secrets in equal measure, each trying to read the other.',
   faq: [
     {
       q: 'Is Sun opposite Neptune in synastry a bad sign?',
@@ -121,15 +121,15 @@ export const SYNASTRY_SUN_OPPOSITE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Who holds more power in this pairing?',
-      a: 'Neither, at its best. Under strain, the Sun person may seem stronger, while the Neptune person holds a softer power through sympathy and mystery. Gender plays no part in who holds which end. Healthy pairs share both kinds of power and take turns leading.',
+      a: 'Neither, at its best. Under strain, the Sun person may seem stronger, while the Neptune person holds a softer power through sympathy and mystery. Gender has nothing to do with it. Healthy pairs share both kinds of power and take turns leading.',
     },
     {
       q: 'Is this like having Sun opposite Neptune in my own chart?',
-      a: 'It can be close. Neptune moves only about two degrees a year, so people near your age have Neptune in about the same place. If your Sun opposes their Neptune, it may oppose your own too. Then this person mirrors a tension you already know from inside.',
+      a: 'Often, if you are close in age. Neptune covers only a couple of degrees a year, so friends and partners from the same years share nearly the same Neptune. A Sun opposite theirs may sit opposite your own. In that case this person mirrors a tension you already know from inside.',
     },
     {
-      q: 'Do we need birth times to check this aspect?',
-      a: 'Usually no. Neptune barely moves in a day, and the Sun moves about a degree a day, so birth dates place both well. Our charts count the opposition within 7 degrees. A birth time helps only when the gap sits right at that edge.',
+      q: 'Will birth dates alone show this opposition?',
+      a: 'Seldom. The Sun takes a full day to cross about one degree, and Neptune barely budges in that time, so dates alone place this contact. Our charts allow 7 degrees. Only a pair sitting at that limit needs a birth time to settle it.',
     },
   ],
 };
