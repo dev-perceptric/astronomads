@@ -39,7 +39,7 @@ export const SYNASTRY_MOON_QUINTILE_PLUTO: AspectCopy = {
       "They also share a private language. A single word or a look can call up a whole shared history. Inside jokes about dark moments become a kind of shorthand for comfort. Other friends may feel a little left out of the code, so the two may need to open the circle now and then.",
     ],
     conflict: [
-      "When these two disagree, they have a knack for finding a fresh solution. The Pluto person sees the hidden cause, and the Moon person senses what would feel right. Together they invent a fix nobody else would think of. A long fight about visiting in-laws might end with a new tradition, like hosting a holiday of their own on a different weekend.",
+      "When these two disagree, they have a knack for finding a fresh solution. The Pluto person sees the hidden cause, and the Moon person senses what would feel right. Together they invent a fix nobody else would think of. A long fight about visiting each other's parents might end with a new tradition, like hosting a holiday of their own on a different weekend.",
       "Making up can have a creative touch too. One might leave a funny drawing on the fridge, or write a short note that names the hurt in a fresh way. The repair feels personal, and it often becomes a story they tell later with a smile.",
     ],
     longRun: [
@@ -48,7 +48,7 @@ export const SYNASTRY_MOON_QUINTILE_PLUTO: AspectCopy = {
     ],
     forA: [
       "For the Moon person, this contact feels like finding someone who helps you shape your feelings so they stop flooding you. You bring a tangle of emotions, and together you find the pattern in it. That feels creative and freeing. Your moods turn into material for something good.",
-      "You also discover new skills in yourself. You may start writing again, or cooking with more feeling. You grow better at saying what you feel in fresh ways. The Pluto person gave you courage. The craft you build belongs to you.",
+      "You also discover new skills in yourself. You may start writing again, or cooking with more feeling. You grow better at saying what you feel in fresh ways. The Pluto person gave you courage. The craft you build belongs to you, and it stays with you in every room you walk into.",
     ],
     forB: [
       "For the Pluto person, the Moon person feels like a creative spark for your deep side. Your intensity, which often has nowhere useful to go, finds a purpose with them. You help shape their feelings into something strong, and that gives your power a gentle, inventive outlet.",
@@ -83,10 +83,10 @@ export const SYNASTRY_MOON_QUINTILE_PLUTO: AspectCopy = {
     ],
     forA: [
       "For the Moon person, strain feels like being outplayed. You sense the Pluto person knows how to move you, and you feel like a piece on their board. You may become guarded and clever in return, and lose touch with your plain feelings.",
-      "Your way back is to stay simple and true. Say what you feel in the plainest words you have. Decline the game, kindly and clearly. Your honesty disarms the strategy and invites the Pluto person to drop theirs too.",
+      "Your way back is to stay simple and true. Say what you feel in the plainest words you have. Decline the game, kindly and clearly. Your honesty disarms the strategy and invites the Pluto person to drop theirs too. One plain sentence at breakfast can undo a month of careful moves.",
     ],
     forB: [
-      "For the Pluto person, strain feels like holding a powerful tool and being tempted to misuse it. You can read the Moon person so well that steering them feels easy. It may even feel like help. Deep down, you know it costs trust.",
+      "For the Pluto person, strain feels like holding a powerful tool and being tempted to misuse it. You can read the Moon person so well that steering them feels easy. It may even feel like help. Deep down, you know it costs trust, and that each small push leaves the Moon person a little more guarded around you.",
       "Your way back is to use your insight for making, never for managing. Ask what the Moon person wants before you act on what you sense. Put your energy into a shared project. Your gift shines brightest when it builds something you both own.",
     ],
   },

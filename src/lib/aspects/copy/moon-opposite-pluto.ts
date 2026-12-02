@@ -87,7 +87,7 @@ export const MOON_OPPOSITE_PLUTO: AspectCopy = {
   growth: [
     'The main lesson for Moon opposite Pluto is to take back what you see in others. When a partner seems controlling, ask where you hold tight too. When a friend seems dramatic, ask what feeling you avoid. This is hard work. It also ends the cycle of meeting the same story with a new face.',
     'Practice saying what you need clearly and early. Instead of waiting until resentment builds, try one honest sentence a day: "I need some quiet tonight," or "I want us to decide this together." Clear needs leave less room for power games. They also teach people how to love you well.',
-    'Look for balance in your closest bonds. Choose partners and friends who can share power, apologize and change. Let them see your intensity, and welcome theirs. Over time, the rope across the room becomes a bridge, and both of you can walk across it.',
+    'Look for balance in your closest bonds. Choose partners and friends who can share power, apologize and change. Let them see your intensity, and welcome theirs. Over time, the rope across the room becomes a bridge, and both of you can walk across it. Notice the first time a fight ends with the two of you laughing. That is a sign the balance is working.',
   ],
   bySign: [
     'Across Aries and Libra, the opposition pulls between standing alone and keeping the peace. Aries wants to act on its own feelings right now. Libra wants harmony with a partner. Many people born from 1971 to 1984 have a Moon in Aries opposite Pluto in Libra. A person with this pattern might storm out of a fight, then spend all night drafting the perfect apology. The work is learning that you can be fully yourself and still be a fair partner.',

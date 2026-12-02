@@ -20,7 +20,7 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
   quote: 'Your Venus hums a line, their Mars answers it, and over the years the two of you write a whole song.',
   best: {
     overview: [
-      'At its best, Venus quintile Mars feels like finding a creative partner. Two strangers get pulled on stage at an improv night for a single scene. Out of nothing they build a silly story about a lost llama, and the room roars. Afterward they keep talking by the coat rack. The spark is creative first and romantic soon after.',
+      'The best version of this contact feels like finding a creative partner. Two strangers get pulled on stage at an improv night for a single scene. Out of nothing they build a silly story about a lost llama, and the room roars. Afterward they keep talking by the coat rack. The spark is creative first and romantic soon after.',
       'This contact gives the pair a style all their own. Friends can spot the birthday cards they make, and their parties have a theme nobody else would dream up. Their home looks like nobody else\'s. Over time the relationship gains a kind of signature, a way of doing things that clearly belongs to these two.',
       'The quintile grows with use. Early on it may feel faint, more like a hint than a roar. Each shared project makes it stronger, the way a duet improves with rehearsal. The more these two make together, the more they enjoy each other. Practice is the secret fuel of this aspect.',
     ],
@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the talent sits idle. The pair sense they could make something special together and never begin. Or the creativity sours into competition over who is wittier and who gets the credit. The spark is still there, yet it feeds pride more than closeness, and both people start keeping a private tally.',
+      'The hard side starts when the talent sits idle. The pair sense they could make something special together and never begin. Or the creativity sours into competition over who is wittier and who gets the credit. The spark is still there, yet it feeds pride more than closeness, and both people start keeping a private tally.',
       'Style can also crowd out substance. The relationship turns into a performance, charming at parties and thin at home. These two can trade clever lines for hours and still struggle to say "I missed you" in plain words. The way back is sincerity, practiced like any other skill until it feels natural.',
     ],
     lines: {
@@ -83,11 +83,11 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being an audience instead of a partner. The Mars person\'s grand ideas fill the room, and your taste gets overruled or graded. Or you may feel pressure to be perfect, a muse who never has an off day. That gets heavy fast.',
-      'Your best move is to bring your own ideas to the table and ask for room to try them. Ask for sincerity too. Tell the Mars person you would trade ten clever gestures for one honest sentence. Most Mars people relax when they learn that plain affection is welcome, and the pressure lifts for both of you.',
+      'Bring your own ideas to the table and ask for room to try them. Ask for sincerity too. Tell the Mars person you would trade ten clever gestures for one honest sentence. Most Mars people relax when they learn that plain affection is welcome, and the pressure lifts for both of you.',
     ],
     forB: [
       'For the Mars person, strain can feel like your efforts are being judged. You plan something inventive, and the Venus person points out what could be better. Or a grand gesture falls flat, and you feel foolish. You may start competing with them, or stop trying altogether and sulk in the garage.',
-      'Your best move is to aim for sincere over spectacular. A simple note that says what you love about them can land better than a scavenger hunt. Collaborate instead of performing, and let go of the need to dazzle. Ask what they would like to make together, and build it with them, one step at a time.',
+      'Aim for sincere over spectacular. A simple note that says what you love about them can land better than a scavenger hunt. Collaborate instead of performing, and let go of the need to dazzle. Ask what they would like to make together, and build it with them, one step at a time.',
     ],
   },
   growth: [
@@ -105,19 +105,19 @@ export const SYNASTRY_VENUS_QUINTILE_MARS: AspectCopy = {
       a: 'It is subtle compared with a conjunction or square. Most people feel it as a flavor more than a force: a playful, inventive tone to the attraction. Its strength grows with use. A couple who create together often feel it more each year, while a couple who ignore it may barely notice it.',
     },
     {
-      q: 'Does it matter whose Venus and whose Mars?',
-      a: 'Yes. The Mars person tends to pursue with invention and fresh ideas. The Venus person tends to respond with style and taste. Gender plays no part. If the quintile runs both ways, with each person\'s Venus quintile the other\'s Mars, both get to lead the creative play.',
+      q: 'What does each person bring to the quintile?',
+      a: 'The Mars person tends to pursue with invention and fresh ideas. The Venus person tends to respond with style and taste. Anyone can hold either part. If the quintile runs both ways, with each person\'s Venus quintile the other\'s Mars, both get to lead the creative play.',
     },
     {
       q: 'Why do we feel closest when we make things together?',
       a: 'That is the heart of this aspect. The quintile turns attraction into craft, so building something as a pair feeds the bond directly. Cooking, writing, fixing up a room or planning a trip all count. When the making stops, the bond can feel thinner, which is a sign to start a new project.',
     },
     {
-      q: 'Can Venus quintile Mars show up between friends or family?',
+      q: 'Do friends and relatives feel the quintile too?',
       a: 'Yes, and it often does. Between friends it shows up as creative teamwork, the pair who always end up making the costumes or writing the toast. In families it can mean a parent and child who share a craft, like woodworking, and get better at it together over the years.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
+      q: 'Why is the orb so small, and do birth times matter?',
       a: 'On our charts, a quintile counts within 2 degrees, so from 70 to 74 degrees apart. About 1 pair in 45 has it one way round. Because the orb is tight and Venus can move over a degree in a day, birth times help more here than with the major aspects, especially near the edge of the orb.',
     },
   ],

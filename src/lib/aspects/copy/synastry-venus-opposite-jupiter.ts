@@ -106,7 +106,7 @@ export const SYNASTRY_VENUS_OPPOSITE_JUPITER: AspectCopy = {
     'Across Virgo and Pisces, the opposition pulls between detail and dream. Virgo wants order and useful work. Pisces wants compassion and room to drift. Picture your Venus in Virgo, where it sits in its fall, and their Jupiter in Pisces, where it feels at home. The Venus person shows love through small careful acts. The Jupiter person loves in vast, forgiving waves. One writes the to do list, and the other dreams of a beach house. The balance comes when the list serves the dream.',
   ],
   outOfSign:
-    'This opposition can also form between signs that sit off the usual axis, such as your Venus at 28° Leo and their Jupiter at 3° Pisces. That is 185 degrees, within our 7 degree orb, yet Leo and Pisces are fire and water, outside the usual pair of opposite signs. The pull is real, though it feels less clear cut. The Venus person loves in a Leo way, with warmth and flair. The Jupiter person grows in a Pisces way, through compassion and dreams. Each may find the other hard to read at first. Once they learn each other\'s language, the polarity feels fresh.',
+    'This opposition can also form between signs that sit off the usual axis, such as your Venus at 28° Leo and their Jupiter at 3° Pisces. That is 185 degrees, within our 7 degree orb, yet Leo and Pisces are fire and water, an unusual pair. The pull is real, though it feels less clear cut. The Venus person loves in a Leo way, with warmth and flair. The Jupiter person grows in a Pisces way, through compassion and dreams. Each may find the other hard to read at first. Once they learn each other\'s language, the polarity feels fresh.',
   faq: [
     {
       q: 'Is Venus opposite Jupiter good or bad in synastry?',

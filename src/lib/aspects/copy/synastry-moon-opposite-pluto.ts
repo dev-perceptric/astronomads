@@ -83,11 +83,11 @@ export const SYNASTRY_MOON_OPPOSITE_PLUTO: AspectCopy = {
       "Change comes from both ends. The Moon person takes on some of the big decisions. The Pluto person shares some of the hard feelings. A counselor can help name the pattern. Once each person owns both halves, the opposition becomes a source of balance, and the old magnetism often returns.",
     ],
     forA: [
-      "For the Moon person, strain feels like being too much and never enough at the same time. You may feel your needs are a burden while the Pluto person holds all the power. You might cling harder, or shut down to protect yourself.",
+      "For the Moon person, strain feels like being too much and never enough at the same time. You may feel your needs are a burden while the Pluto person holds all the power. You might cling harder, or shut down to protect yourself. Either way, the real you slips out of the room.",
       "Your way back is to find your own strength. Make choices for yourself, even small ones like where to eat. Speak your needs calmly in place of acting them out through moods. When you stand on your own feet, the seesaw levels, and the Pluto person can meet you as an equal.",
     ],
     forB: [
-      "For the Pluto person, strain feels like being pulled under by someone else's emotions. You may feel you must control the Moon person's moods to stay safe. You may judge their needs as weak, while secretly envying how freely they feel.",
+      "For the Pluto person, strain feels like being pulled under by someone else's emotions. You may feel you must control the Moon person's moods to stay safe. You may judge their needs as weak, while secretly envying how freely they feel. That envy is a clue to what you are missing.",
       "Your way back is to own your feelings. Name what scares you. Let the Moon person comfort you sometimes. When you show your own soft side, the Moon person has less need to cling, and the tug of war ends on its own.",
     ],
   },

@@ -20,7 +20,7 @@ export const SYNASTRY_VENUS_TRINE_MARS: AspectCopy = {
   quote: 'Their Mars asks the way your Venus hoped to be asked, and the answer comes easily.',
   best: {
     overview: [
-      'At its best, Venus trine Mars feels like falling into step. Two people walk home from a neighbor\'s barbecue and notice their strides match without trying. Talk drifts from one thing to the next. Desire feels relaxed, more like a warm current than a storm, and both people feel at ease from the start.',
+      'Venus trine Mars, at its best, feels like falling into step. Two people walk home from a neighbor\'s barbecue and notice their strides match without trying. Talk drifts from one thing to the next. Desire feels relaxed, more like a warm current than a storm, and both people feel at ease from the start.',
       'Each person brings out the best in the other without much effort. The Mars person feels confident and the Venus person feels admired. Neither has to perform. Friends often say that after one month the pair look like they have been together for years, with private jokes and a shorthand all their own.',
       'The rare gift here is comfort and desire living under one roof. Many couples find one or the other. This trine tends to offer both. Picture a tandem bike on a flat country road. Two people pedal in rhythm, nobody fights for the handlebars, and both get to enjoy the view.',
     ],
@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_TRINE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, ease turns into coasting. With no pressure, there is little push to grow. The Mars person stops courting and the Venus person stops dressing up for date night. The bond works so well it gets ignored, like a houseplant that survives on neglect until the day its leaves droop.',
+      'When this trine goes wrong, ease turns into coasting. With no pressure, there is little push to grow. The Mars person stops courting and the Venus person stops dressing up for date night. The bond works so well it gets ignored, like a houseplant that survives on neglect until the day its leaves droop.',
       'Avoidance is the other trap. A trine dislikes conflict, so hard topics get dodged. Money, children and where to live can all sit unspoken for years. The good news is that this bond handles hard talks well once they happen. The way back starts with a little effort and one honest conversation.',
     ],
     lines: {
@@ -83,11 +83,11 @@ export const SYNASTRY_VENUS_TRINE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being taken for granted. The courting stopped somewhere along the way, and you feel more like furniture than a partner. You may grow resentful without saying so, or pour your affection into friends and pets instead of the person who shares your bed.',
-      'Your best move is to ask for romance plainly. Tell the Mars person you miss being pursued. Better yet, plan a date yourself and invite them. Most Mars people respond fast to a clear request. They often had no idea the courting had slipped, and they are glad to pick it back up.',
+      'Ask for romance plainly. Tell the Mars person you miss being pursued. Better yet, plan a date yourself and invite them. Most Mars people respond fast to a clear request. They often had no idea the courting had slipped, and they are glad to pick it back up.',
     ],
     forB: [
       'For the Mars person, strain can feel like restless boredom. Things are good, yet your drive has nothing to push against. Your energy may drift into long hours at work or a crush that goes nowhere. Then you may feel guilty for wanting more excitement from a bond that is this kind.',
-      'Your best move is to point your drive back home. Plan an adventure with the Venus person instead of without them. Court them again, the way you did at the start. Your energy is the spark this trine needs, and it works best when you aim it at the person you chose.',
+      'Point your drive back home. Plan an adventure with the Venus person instead of without them. Court them again, the way you did at the start. Your energy is the spark this trine needs, and it works best when you aim it at the person you chose.',
     ],
   },
   growth: [
@@ -113,19 +113,19 @@ export const SYNASTRY_VENUS_TRINE_MARS: AspectCopy = {
       a: 'Trines bring flow without pressure, and some people miss the pressure. If the bond feels flat, it usually means it needs fresh input, like new experiences or a little playful challenge. The ease is still a gift. It simply works best when both of you keep showing up for it.',
     },
     {
-      q: 'Does it matter whose Venus and whose Mars?',
-      a: 'It does. The Venus person usually feels courted in just the right way, and the Mars person usually feels welcome and confident. Gender plays no role. When the trine runs both ways, with each person\'s Venus trine the other\'s Mars, both get to pursue and both get to be pursued.',
+      q: 'Is it different for the Venus person and the Mars person?',
+      a: 'It is. The Venus person usually feels courted in just the right way, and the Mars person usually feels welcome and confident. Who is a man or a woman makes no difference here. When the trine runs both ways, with each person\'s Venus trine the other\'s Mars, both get to pursue and both get to be pursued.',
     },
     {
       q: 'How does it compare with Venus conjunct or square Mars?',
       a: 'The conjunction fuses desire and charm into one hot force. The square brings strong heat with friction over style. The trine is the gentlest of the three, with less urgency and more ease. It tends to feel the most comfortable over years, though it may feel less dramatic at first.',
     },
     {
-      q: 'Can Venus trine Mars show up between friends or family?',
+      q: 'What does the trine look like between friends?',
       a: 'Yes. Between friends it often looks like effortless teamwork, the pair who can cook a big meal or move a couch without a single argument. In families, it can show up as a parent and grown child who share hobbies with ease. The romantic side only appears when both people want it.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
+      q: 'How close do the two planets need to be?',
       a: 'On our charts, Venus trine Mars counts within 6 degrees, so from 114 to 126 degrees apart. Both planets move about a degree a day or less, so birth dates alone usually settle it. A birth time helps when one planet sits near a sign line or right at the edge of the orb.',
     },
   ],

@@ -20,7 +20,7 @@ export const SYNASTRY_VENUS_OPPOSITE_MARS: AspectCopy = {
   quote: 'Your Venus stands on one shore and their Mars on the other, and both want to build the bridge.',
   best: {
     overview: [
-      'At its best, Venus opposite Mars feels like meeting your missing piece. Picture a night owl and an early riser in line at a bakery at dawn, one on the way to bed and one on the way to work. They trade a few words and feel an odd, strong tug. Each one seems to hold what the other has been missing.',
+      'Done well, Venus opposite Mars feels like meeting your missing piece. Picture a night owl and an early riser in line at a bakery at dawn, one on the way to bed and one on the way to work. They trade a few words and feel an odd, strong tug. Each one seems to hold what the other has been missing.',
       'The attraction runs face to face. Oppositions are about looking straight at someone. These two notice each other across a room and keep finding reasons to cross it. Flirting feels like a long tennis rally, each shot answered from the far side of the net, both players grinning as the rally keeps going.',
       'The gift is balance. The Venus person helps the Mars person slow down and enjoy life. The Mars person helps the Venus person act and ask. Over time each borrows a little of the other\'s strength. Together they cover more ground than either could alone, like two halves of a torn map that make sense once you hold them together.',
     ],
@@ -83,11 +83,11 @@ export const SYNASTRY_VENUS_OPPOSITE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being pushed from across the room. The Mars person\'s wants seem loud and demanding, and you may retreat into charm or silence to keep the peace. Inside, you may feel unseen, valued for how you look or what you give and little else.',
-      'Your best move is to step toward the middle with your own wants. Tell the Mars person what you need in a direct way, the way they would say it. You may be surprised how well they respond to plain speech. Owning a bit of Mars yourself helps restore the balance between you.',
+      'Step toward the middle with your own wants. Tell the Mars person what you need in a direct way, the way they would say it. You may be surprised how well they respond to plain speech. Owning a bit of Mars yourself helps restore the balance between you.',
     ],
     forB: [
       'For the Mars person, strain can feel like reaching for someone who keeps drifting out of reach. The Venus person seems to give warmth and then hold it back. You may push harder, and the harder you push, the further away they seem. Frustration builds, and it can come out as blame.',
-      'Your best move is to stop reaching for a moment and let the Venus person come to you. Show that you value their way of doing things, even when it differs from yours. Try their pace for a week. Borrowing a bit of Venus restores balance, and it often brings them right back toward you.',
+      'Try pausing for a moment and letting the Venus person come to you. Show that you value their way of doing things, even when it differs from yours. Try their pace for a week. Borrowing a bit of Venus restores balance, and it often brings them right back toward you.',
     ],
   },
   growth: [
@@ -115,15 +115,15 @@ export const SYNASTRY_VENUS_OPPOSITE_MARS: AspectCopy = {
       a: 'In many ways, yes. The two planets face each other from across the zodiac, and each person often has a style the other lacks. That difference creates magnetism. Over time, the attraction lasts best when each person learns a bit of the other\'s strength, so the gap becomes a bridge.',
     },
     {
-      q: 'Does it matter whose Venus and whose Mars?',
-      a: 'Yes. The Mars person usually feels the urge to cross the gap, and the Venus person usually feels drawn in and admired. Gender plays no part. When the opposition runs both ways, with each person\'s Venus opposite the other\'s Mars, the pull flows both ways and the seesaw gets livelier.',
+      q: 'Who feels the pull more, the Venus person or the Mars person?',
+      a: 'Each feels a different side of it. The Mars person usually feels the urge to cross the gap, and the Venus person usually feels drawn in and admired. Any gender can sit at either end. When the opposition runs both ways, with each person\'s Venus opposite the other\'s Mars, the pull flows both ways and the seesaw gets livelier.',
     },
     {
       q: 'Why do we swing between feeling close and feeling far apart?',
       a: 'That swing is typical of oppositions. When one person moves closer, the other may back off to keep their own ground. Naming the pattern helps a lot. So does agreeing on ways to stay connected when one of you needs space, like a short check in each evening even on busy days.',
     },
     {
-      q: 'Can Venus opposite Mars show up between friends or family?',
+      q: 'Does the opposition matter outside romance?',
       a: 'Yes. Between friends it often shows up as two very different people who make each other braver or calmer. In families, a parent and child with this contact may clash in the teen years and grow close later, once each learns to value what the other brings.',
     },
     {

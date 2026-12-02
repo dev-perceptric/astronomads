@@ -69,11 +69,11 @@ export const MOON_QUINTILE_PLUTO: AspectCopy = {
     ],
     career: [
       'At work, the strain can be perfectionism. You may rework a story or a painting for years, never feeling it is ready to share. The bar you set is high because you feel so deeply. Yet a gift that never leaves your desk helps no one. Set deadlines and let some work go out imperfect.',
-      'You might also undervalue your skill. Because it feels natural to you, you may assume anyone could do it. You write eulogies for free or counsel friends for hours without pause. Generosity is lovely. Your craft also deserves fair pay and fair rest.',
+      'You might also undervalue your skill. Because it feels natural to you, you may assume anyone could do it. You write eulogies for free or counsel friends for hours without pause. Generosity is lovely. Your craft also deserves fair pay and fair rest. Name a price for your next piece and say it out loud.',
     ],
     money: [
       'With money, the strain often shows as charging too little. You may feel shy about asking for money for work that comes from your heart. Clients sense the hesitation and offer less. Set clear rates, write them down and stick to them. People value what you value.',
-      'You may also spend heavily on your craft, buying fine paper, new lenses or costly courses, while earning little back. Tools matter. So does a plan. Before a big purchase, ask whether it will help you finish work or simply delay it.',
+      'You may also spend heavily on your craft, buying fine paper, new lenses or costly courses, while earning little back. Tools matter. So does a plan. Before a big purchase, ask whether it will help you finish work or simply delay it. A used camera in skilled hands beats a new one on a shelf.',
     ],
     feelings: [
       'Inside, the strain can feel like being trapped with your own depths. You feel things intensely and have a gift for shaping them, yet you keep them locked away. The pressure builds. Some people with this quintile feel moody or restless until they make something, and miserable when they stop.',
@@ -86,8 +86,8 @@ export const MOON_QUINTILE_PLUTO: AspectCopy = {
   },
   growth: [
     'The main lesson for Moon quintile Pluto is to practice. Treat your gift like a muscle. Write, paint, cook or counsel on a schedule, even when you feel uninspired. Quintiles grow with use, and the skill you build in your twenties can carry you for the rest of your life.',
-    'Share what you make. Start small: read a poem at an open mic, or cook for a grieving neighbor. Each time your craft reaches someone, it gains meaning. You also learn what moves people, which sharpens your skill for the next piece.',
-    'Use your gift with care. Your ability to shape feelings is strong, so point it toward healing. When you feel tempted to steer someone with words, pause and say plainly what you want. That choice keeps your craft clean and your relationships strong.',
+    'Share what you make. Start small: read a poem at an open mic, or cook for a grieving neighbor. Each time your craft reaches someone, it gains meaning. You also learn what moves people, which sharpens your skill for the next piece. Try showing one new thing to one trusted person each month.',
+    'Use your gift with care. Your ability to shape feelings is strong, so point it toward healing. When you feel tempted to steer someone with words, pause and say plainly what you want. That choice keeps your craft clean and your relationships strong. Before a hard talk, ask yourself if you want to be understood or simply to win.',
   ],
   faq: [
     {

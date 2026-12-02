@@ -83,11 +83,11 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being pushed or judged. The Mars person\'s wants may seem to clash with your values, and their style can feel rough. You may shut down to protect yourself, or give in and resent it later. Neither choice leaves you feeling loved, and both make the next evening harder.',
-      'Your best move is to name the kind of attention you do want, in clear and kind words. Then notice when you get it and say so. A simple "I loved that" teaches faster than any complaint. You deserve love that fits you, and the Mars person can learn it.',
+      'What helps most is naming the kind of attention you do want, in clear and kind words. Then notice when you get it and say so. A simple "I loved that" teaches faster than any complaint. You deserve love that fits you, and the Mars person can learn it.',
     ],
     forB: [
       'For the Mars person, strain often feels like being turned away. You reach and the Venus person stiffens. You try harder and it gets worse. Frustration builds, and you may go cold or say something sharp to end the tension. Afterward you feel worse, and the Venus person feels further away.',
-      'Your best move is to slow down and ask. "What would feel good to you right now?" is a strong question, and the answer is gold. Adjust your approach and try again, even if it feels slow at first. Patience here is a kind of strength, and the Venus person notices every time you use it.',
+      'Slowing down helps you most, along with a simple question. "What would feel good to you right now?" is a strong question, and the answer is gold. Adjust your approach and try again, even if it feels slow at first. Patience here is a kind of strength, and the Venus person notices every time you use it.',
     ],
   },
   growth: [
@@ -112,8 +112,8 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
       a: 'That is the signature of this contact. The same angle that creates friction also creates heat. Your styles of wanting differ, so you keep bumping into each other, and each bump wakes the attraction up. Learning what lands for the other person turns the fights down without turning the spark off.',
     },
     {
-      q: 'Does it matter whose Venus and whose Mars?',
-      a: 'Yes. The Mars person tends to feel the push to pursue and the frustration when it goes wrong. The Venus person tends to feel both thrilled and pressured. Gender plays no part. If the square runs both ways, with each Venus square the other Mars, both people play both roles and the dance gets even livelier.',
+      q: 'Which of us feels the square more, the Venus person or the Mars person?',
+      a: 'Both feel it, in different ways. The Mars person tends to feel the push to pursue and the frustration when it goes wrong. The Venus person tends to feel both thrilled and pressured. Either role can belong to anyone. If the square runs both ways, with each Venus square the other Mars, both people play both roles and the dance gets even livelier.',
     },
     {
       q: 'Can a couple with Venus square Mars last?',
@@ -124,7 +124,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
       a: 'Between friends it often shows up as lively debate and friendly rivalry, like two friends who always compete at the bowling alley. In families it can mean a parent and child who clash over style yet push each other to grow. Clear limits on teasing keep the bond warm.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
+      q: 'What orb counts, and can we check it without birth times?',
       a: 'On our charts, Venus square Mars counts within 6 degrees, so from 84 to 96 degrees apart. Roughly 1 pair in 15 has it one way round. Both planets move about a degree a day or less, so birth dates usually settle it. A birth time helps only when a planet sits near a sign line or the edge of the orb.',
     },
   ],

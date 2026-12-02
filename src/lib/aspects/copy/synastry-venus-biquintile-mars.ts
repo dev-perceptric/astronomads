@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the gift goes unseen. Early awkwardness leads two people to write each other off. A first date feels slightly off, so neither suggests a second, and years later each wonders what might have been. The bi-quintile is easy to miss because it rarely shouts in the beginning.',
+      'Under strain, the gift goes unseen. Early awkwardness leads two people to write each other off. A first date feels slightly off, so neither suggests a second, and years later each wonders what might have been. The bi-quintile is easy to miss because it rarely shouts in the beginning, and first impressions get the final say.',
       'Or the pair stay together and feel their bond is too odd. They compare themselves with flashier couples who seem to have instant fire. That comparison breeds doubt. The way back is patience and curiosity: treating the strangeness as a sign of something rare instead of a sign of something wrong.',
     ],
     lines: {
@@ -83,11 +83,11 @@ export const SYNASTRY_VENUS_BIQUINTILE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Venus person, strain can feel like being loved in a way that seems slightly off. The Mars person\'s affection may come at odd moments or in strange forms. You may wonder if they truly see you. You might also feel embarrassed by how unusual your bond looks to others.',
-      'Your best move is to say what kind of affection you would like, gently and clearly. Then give the Mars person time to learn it. Be curious about their odd gestures before judging them. Many of those gestures carry more care than they first appear to, once you learn how to read them.',
+      'It helps to say what kind of affection you would like, gently and clearly. Then give the Mars person time to learn it. Be curious about their odd gestures before judging them. Many of those gestures carry more care than they first appear to, once you learn how to read them.',
     ],
     forB: [
-      'For the Mars person, strain can feel like effort that never quite lands. You try, and the Venus person seems puzzled instead of pleased. You may grow impatient and push harder, or give up and turn your drive elsewhere. Both leave you feeling unsure of where you stand.',
-      'Your best move is to ask questions and listen closely to the answers. Watch what makes the Venus person light up and do more of it. Accept that this bond moves at its own speed. Your patience is part of the gift, and the payoff for staying the course can be rare and deep.',
+      'For the Mars person, strain can feel like effort that never quite lands. You try, and the Venus person seems puzzled instead of pleased. You may grow impatient and push harder, or give up and turn your drive elsewhere. Both leave you feeling unsure of where you stand, and a little lonely inside the bond.',
+      'Ask questions and listen closely to the answers. Watch what makes the Venus person light up and do more of it. Accept that this bond moves at its own speed. Your patience is part of the gift, and the payoff for staying the course can be rare and deep.',
     ],
   },
   growth: [
@@ -105,19 +105,19 @@ export const SYNASTRY_VENUS_BIQUINTILE_MARS: AspectCopy = {
       a: 'That is typical of the bi-quintile. Its gift is slow to show, and it grows as two people learn each other. Early awkwardness or odd timing is common. Many couples with this contact say the attraction and the teamwork both got better with each year, which is the aspect doing its work.',
     },
     {
-      q: 'Does it matter whose Venus and whose Mars?',
-      a: 'Yes. The Mars person usually brings the drive and the odd, personal gestures, while the Venus person brings taste and a sense of what is lovely. Gender plays no part. If the aspect runs both ways, with each person\'s Venus bi-quintile the other\'s Mars, the creative pull flows in both directions.',
+      q: 'Do the Venus person and the Mars person feel it the same way?',
+      a: 'Each feels a different side. The Mars person usually brings the drive and the odd, personal gestures, while the Venus person brings taste and a sense of what is lovely. The roles fit any gender. If the aspect runs both ways, with each person\'s Venus bi-quintile the other\'s Mars, the creative pull flows in both directions.',
     },
     {
       q: 'How is the bi-quintile different from the quintile?',
       a: 'Both belong to the fifth harmonic and point to talent. The quintile, at 72 degrees, tends to show its creative spark early and openly. The bi-quintile, at 144 degrees, is subtler and stranger, and it often takes years to reveal itself. Think of the quintile as a quick sketch and the bi-quintile as an oil painting built up in layers.',
     },
     {
-      q: 'Can it show up between friends or family?',
+      q: 'What about friends, siblings or grandparents?',
       a: 'Yes. Between friends it often looks like an unlikely pair who grow closer with every decade. In families it can mean a grandparent and grandchild who share an odd hobby, like birdwatching, and slowly build real skill together. The romance appears only when both people want it.',
     },
     {
-      q: 'How exact does it need to be, and do we need birth times?',
+      q: 'How tight is the orb, and how rare is it?',
       a: 'On our charts, a bi-quintile counts within 2 degrees, so from 142 to 146 degrees apart. About 1 pair in 45 has it one way round. The orb is tight, and Venus can move more than a degree in a day, so birth times can make the difference when the angle sits near the edge.',
     },
   ],
