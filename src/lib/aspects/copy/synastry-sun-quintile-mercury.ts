@@ -7,13 +7,13 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
   b: 'mercury',
   essence: 'Together you have a knack: their way with words meets your spark, and practice turns it into a shared craft.',
   intro:
-    'When your Sun and another person\'s Mercury sit about 72 degrees apart, one fifth of the circle, the two of you share Sun quintile Mercury in synastry. A quintile is the aspect of talent. It is subtle and rare, and it rarely shouts on first meeting. Over time, though, these two find they make things well together: a joke, a show, a plan, a story, a game. The Sun person brings the spark and the reason to create. The Mercury person brings the words, the timing and the clever detail. The more they practice, the better it gets.',
+    'When your Sun and another person\'s Mercury sit about 72 degrees apart, one fifth of the circle, the two of you share Sun quintile Mercury in synastry. A quintile is the aspect of talent. It is subtle and rare, and it rarely shouts on first meeting. Over time, though, these two find they make things well together: a joke, a show, a plan, a story, a game. The Sun person brings the spark and the reason to create. The Mercury person brings the words and the clever detail. The more they practice, the better it gets.',
   keywords: {
     best: ['a shared creative knack', 'wit with style', 'ideas that become things', 'playful teamwork', 'a signature voice', 'skill built by practice', 'inventive problem solving', 'joy in making'],
     strained: ['talent kept as a party trick', 'fights over credit', 'showing off', 'cleverness used to tease', 'perfection that stalls', 'style over substance', 'in jokes that shut others out', 'a gift left unused'],
   },
   description: [
-    'The Sun anchors a birth chart. It shows the self a person wants to express, the part of life where they want to shine, and the energy that keeps them going. In a relationship, your Sun is what you bring to the table: your warmth, your will, and the kind of light other people feel around you. It is also what you most want to create.',
+    'The Sun anchors a birth chart. It shows the self a person wants to express, the part of life where they want to shine, and the energy that keeps them going. In a relationship, your Sun is what you bring to the table: your will and the kind of light other people feel around you. It is also what you most want to create.',
     'Mind and craft fall to Mercury. It rules words, thought, timing and skill with the hands. It shows how someone learns, how they explain, and how they shape raw ideas into something others can follow. In a relationship, your Mercury is the tool kit you bring: the jokes, the stories, the clever fixes and the way you put things into words.',
     'Divide the circle by five and you get the quintile, 72 degrees, which our charts count within a tight 2 degrees, so it turns up rarely. It is part of the fifth harmonic, a group of aspects tied to talent, style and creative skill. Its nature is talent built through practice: a gift that grows the more it gets used. Inside one birth chart, Sun quintile Mercury can never form, because Mercury always stays within about 28 degrees of the Sun.',
     'Shared across two charts, the quintile means the Sun person\'s spark and the Mercury person\'s skill fit together in an inventive way. They might discover it by accident: planning a party, writing a speech, fixing a broken shed. Something they make together turns out better than either could make alone, and it has a style people notice. That is the quintile at work, and it asks to be developed.',
@@ -53,13 +53,13 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
     ],
     forA: [
       'Your ideas finally take shape. You have a spark, a vision, a feeling you want to express, and the Mercury person knows how to give it form. They find the words, build the plan, add the detail. Seeing your vision come to life through their skill feels thrilling.',
-      'Your own creativity grows as well. Working with the Mercury person, you try things you would never try alone. You write, perform, design or build. Their skill gives you confidence, and their enthusiasm gives you courage. Many Sun people with this quintile discover a creative side they never knew they had.',
+      'Your own creativity grows as well. Working with the Mercury person, you try things you would never try alone. You write songs or build stage sets. Their skill gives you confidence, and their enthusiasm gives you courage. Many Sun people with this quintile discover a creative side they never knew they had.',
       'Your style sharpens along the way. The Mercury person\'s eye for detail rubs off on you. You start to notice the small choices that make a thing work: the timing of a joke, the color of a sign, the order of a speech. Your light becomes skilled as well as warm, because someone showed you how to shape it.',
     ],
     forB: [
       'In the Sun person, your Mercury finds a muse. The Sun person gives your craft a purpose. Your words and skills, which might drift on their own, suddenly have something worth making. One evening they hum a tune they made up in the shower, and by midnight you have written a whole verse for it. You feel your talent grow as you use it for someone who inspires you.',
       'Appreciation flows your way. The Sun person delights in what you make and tells everyone about it. They frame the card you designed and read your story aloud at dinner. Being celebrated for your craft by someone you admire gives you confidence to take on bigger projects. You stop hiding drafts in a drawer and start asking, "What should we make next?"',
-      'Boldness may follow. The Sun person\'s confidence encourages you to share your work with the world. Many Mercury people with this quintile start showing their writing, art or ideas publicly after years of keeping them private. The Sun person\'s faith in your skill can open a whole new chapter.',
+      'Boldness may follow. The Sun person\'s confidence encourages you to share your work with the world. Many Mercury people with this quintile start showing their writing or art publicly after years of keeping them private. The Sun person\'s faith in your skill can open a whole new chapter.',
     ],
   },
   strained: {
@@ -134,7 +134,7 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
     },
     {
       q: 'How does it show in love?',
-      a: 'Usually as playful wit and creative effort. Romance tends to include clever gestures, shared projects and a unique style of humor. The spark often renews when the couple start a new creative project. Paired with Venus or Mars contacts, it adds a bright, inventive layer to love.',
+      a: 'Usually as playful wit and creative effort. Romance tends to include clever gestures and a unique style of humor. The spark often renews when the couple start a new creative project. Paired with Venus or Mars contacts, it adds a bright, inventive layer to love.',
     },
     {
       q: 'Is it good for work or money?',

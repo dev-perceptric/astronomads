@@ -5,7 +5,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
   a: 'sun',
   aspect: 'square',
   b: 'mercury',
-  essence: 'Their mind pushes against your sense of self, and the friction keeps both of you sharp, honest and growing.',
+  essence: 'Their mind pushes against your sense of self, and the friction keeps both of you sharp and honest.',
   intro:
     'When your Sun and another person\'s Mercury sit about 90 degrees apart, the two of you have Sun square Mercury in synastry. A square is the aspect of friction. It sets two planets at a sharp corner, like two streets meeting at a busy crossing. Here the Mercury person\'s thoughts and words press on the Sun person\'s pride and purpose. Talks get lively and sometimes heated. Feedback lands hard. Yet many of the most useful bonds in a life carry this square, because it asks both people to think clearly and speak with care.',
   keywords: {
@@ -27,7 +27,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
       'The friction keeps the bond awake. These two rarely bore each other. A dinner can turn into a two hour debate about whether people change, and both leave buzzing. A tight square, within a degree or two, makes the challenge feel constant. A wider one, near six degrees, shows up mainly when big choices are on the table.',
     ],
     lines: {
-      attraction: 'Chemistry fed by banter, challenge and the thrill of being argued with.',
+      attraction: 'Chemistry fed by banter and the thrill of being argued with.',
       friendship: 'A friend who tells you the truth when everyone else is being polite.',
       conflict: 'Heated debates that end with both people thinking more clearly.',
     },
@@ -58,7 +58,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
     ],
     forB: [
       'Your words finally matter to someone enough to be fought over. The Sun person takes your ideas seriously enough to argue with them. That pushes you to think things through instead of tossing off clever remarks. You start to check your facts before a debate the way some people stretch before a run. You become a better speaker and a fairer critic.',
-      'The weight of words is the next lesson. With this person, a careless line can do real damage, so you learn to choose words with care. You might start leading with what works before you name what needs fixing. That habit makes you a kinder friend, coworker and parent far beyond this one bond.',
+      'The weight of words is the next lesson. With this person, a careless line can do real damage, so you learn to choose words with care. You might start leading with what works before you name what needs fixing. That habit makes you a kinder friend and coworker far beyond this one bond.',
       'There is pride in winning the Sun person\'s respect. They are hard to convince, and when they finally say, "You were right about that," it means everything. You may find yourself working harder on your arguments and checking your facts twice, just to earn that rare nod from someone whose opinion you value.',
     ],
   },
@@ -121,7 +121,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
   faq: [
     {
       q: 'What does Sun square Mercury mean in synastry?',
-      a: 'It means one person\'s Mercury sits about 90 degrees from the other person\'s Sun, within 6 degrees. The Mercury person\'s words land right on the Sun person\'s sense of self. That brings lively debate, honest feedback and some friction. Handled with care, it sharpens both people. Handled carelessly, it can leave both feeling criticized.',
+      a: 'It means one person\'s Mercury sits about 90 degrees from the other person\'s Sun, within 6 degrees. The Mercury person\'s words land right on the Sun person\'s sense of self. That brings lively debate and honest feedback, with some friction. Handled with care, it sharpens both people. Handled carelessly, it can leave both feeling criticized.',
     },
     {
       q: 'Is Sun square Mercury bad for a relationship?',

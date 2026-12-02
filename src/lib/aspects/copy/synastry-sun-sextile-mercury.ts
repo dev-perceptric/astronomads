@@ -64,7 +64,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
   },
   strained: {
     overview: [
-      'In its undeveloped form, the sextile is a door that stays shut. The Mercury person has the ideas, the Sun person has the drive, and somehow nothing happens. A couple talks for two years about starting a vegetable patch. They save pictures, discuss soil, and argue about tomatoes. The yard stays grass. The sextile offers chances, and it never forces anyone to take them.',
+      'In its undeveloped form, the sextile is a door that stays shut. The Mercury person has the ideas, the Sun person has the drive, and somehow nothing happens. A couple talks for two years about starting a vegetable patch. They save pictures and argue about tomatoes. The yard stays grass. The sextile offers chances, and it never forces anyone to take them.',
       'The talk itself can stay pleasant and shallow. Two people get along well at work, swap a few jokes at the printer, and never become real friends, even though they could. The ease of the sextile makes it simple to stay at the surface. There is no friction to push them deeper, so they float.',
       'Sometimes help gets offered and ignored. The Mercury person forwards a job listing, and the Sun person never opens it. After the third time, the Mercury person stops sending. Both feel a little let down, and neither says so. The way back is simple to name: pick one idea and act on it within a week.',
     ],
@@ -81,7 +81,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
     friendship: [
       'Plenty of friendships with this sextile stall at nice. Two coworkers at a print shop chat every morning about the weather and the traffic for six years. They know each other\'s coffee order and almost nothing else. When one changes jobs, they promise to keep in touch and never do. A real friendship was right there, waiting to be picked up.',
       'Advice can also get lost. The Mercury friend gives sound tips, and the Sun friend nods and does the opposite. Over time, the Mercury friend feels like a radio playing in an empty room. The Sun friend, for their part, may feel lectured, even when the advice was offered gently. Each stops sharing as much.',
-      'One shared plan with a date on it moves the friendship forward. Sign up for a race, a class or a day trip together, and pay in advance so neither can back out. Ask a real question instead of a polite one: "What are you hoping for this year?" The sextile rewards a little courage with a lot of warmth.',
+      'One shared plan with a date on it moves the friendship forward. Sign up for a day trip together, and pay in advance so neither can back out. Ask a real question instead of a polite one: "What are you hoping for this year?" The sextile rewards a little courage with a lot of warmth.',
     ],
     conflict: [
       'Complaints get raised once, softly, and then dropped. Neither person likes to make a fuss, and the sextile makes it easy to let things slide. The Sun person says the late night phone calls bother them. The Mercury person says sorry. Nothing changes. A month later the same topic comes up again, just as softly, and goes nowhere again.',
@@ -112,7 +112,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
     'Make a shared list of things to try and give it a home, on the fridge or in a shared note. Add to it freely and cross off a few things each year. Couples, friends and families all benefit. The list turns the sextile\'s easy openings into real memories, and it gives both people something to look forward to.',
   ],
   bySign: [
-    'With fire and air, your Sun and their Mercury link signs that fan each other like wind on a flame. A fire Sun brings courage and a wish to act, and an air Mercury brings ideas, facts and the right words. Picture a Sagittarius Sun who wants to see the world and an Aquarius Mercury who finds a cheap flight to Lisbon in ten minutes. If the Sun is in air and Mercury in fire, the Mercury person cheers and urges while the Sun person thinks it through. The risk is all spark and no plan.',
+    'With fire and air, your Sun and their Mercury link signs that fan each other like wind on a flame. A fire Sun brings courage and a wish to act, and an air Mercury brings ideas and the right words. Picture a Sagittarius Sun who wants to see the world and an Aquarius Mercury who finds a cheap flight to Lisbon in ten minutes. If the Sun is in air and Mercury in fire, the Mercury person cheers and urges while the Sun person thinks it through. The risk is all spark and no plan.',
     'With earth and water, your Sun and their Mercury link signs that feed each other like rain on soil. An earth Sun wants solid results, and a water Mercury speaks with care and reads moods well. Picture a Taurus Sun weighing a job offer and a Cancer Mercury asking how the commute would feel on a winter morning. If the Sun is in water and Mercury in earth, the Mercury person turns feelings into practical steps, like a budget for a long hoped for trip. The help is slow and steady. The risk is caution that waits too long.',
   ],
   outOfSign:
@@ -140,7 +140,7 @@ export const SYNASTRY_SUN_SEXTILE_MERCURY: AspectCopy = {
     },
     {
       q: 'Is it good for work and money?',
-      a: 'It is one of the better contacts for a working pair. The Mercury person tends to supply research, wording and the smart shortcut. The Sun person supplies direction and confidence. For money, the Mercury person often spots the better deal, and the Sun person decides what to spend it on. Set clear follow up dates so good ideas turn into action.',
+      a: 'It is one of the better contacts for a working pair. The Mercury person tends to supply research and the smart shortcut. The Sun person supplies direction and confidence. For money, the Mercury person often spots the better deal, and the Sun person decides what to spend it on. Set clear follow up dates so good ideas turn into action.',
     },
     {
       q: 'We act on everything some months and nothing in others. Is that normal?',

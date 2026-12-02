@@ -13,7 +13,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     strained: ['coasting on comfort', 'avoiding hard topics', 'assumed understanding', 'praise without substance', 'slow drift apart', 'too easy to grow', 'missed warnings', 'lazy agreement'],
   },
   description: [
-    'At the heart of any birth chart sits the Sun. It shows what a person is becoming, the part of life where they want to shine, and the energy they bring into a room. In a relationship, your Sun is how you want to be known and supported. It is the self that wants a fan, a partner and a witness.',
+    'At the heart of any birth chart sits the Sun. It shows what a person is becoming, the part of life where they want to shine, and the energy they bring into a room. In a relationship, your Sun is how you want to be known and supported. It is the self that wants a fan and a witness.',
     'Mercury runs the mind. It covers learning, talking, writing and the countless small exchanges of daily life: the text about dinner, the story about a strange customer, the directions to a new place. In a relationship, your Mercury is how you share your thoughts and how you take in the other person\'s.',
     'One third of the circle, 120 degrees, makes a trine, and our charts count it within 6 degrees. Trines join signs of the same element, fire, earth, air or water, so the planets share a basic outlook. The nature of a trine is flow: natural talent and ease, sometimes taken for granted. Inside one birth chart, Sun trine Mercury can never form, because Mercury always stays within about 28 degrees of the Sun. Only two people together can make it.',
     'For a couple or a pair of friends, this trine means the Mercury person\'s words fit the Sun person\'s nature like a well worn glove. Advice lands softly. Praise feels honest. Jokes work. The Sun person, for their part, gives the Mercury person warm attention and a sense that their thoughts are welcome. Neither has to work hard to be understood, which makes the bond restful and steady.',
@@ -66,7 +66,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     overview: [
       'Coasting is the undeveloped trine\'s habit. Talk is so easy that neither person digs deeper. Two people date for three years and never discuss whether they want children. Every talk stays pleasant and light. When the question finally comes up, they find they want very different things, and both wonder how they never knew.',
       'Easy agreement can also hide real problems. The Mercury person sees that the Sun person\'s business is losing money and says nothing, because the talks are always so nice. The Sun person takes the silence as approval. By the time the problem is too big to ignore, it is much harder to fix.',
-      'The trine can also make both people a little lazy. Neither pushes the other to grow. The comfort feels good, and comfort is worth having, yet without some challenge both can stall. The way back is to bring in a bit of effort: ask harder questions, try new things, and say the difficult thing while it is still small.',
+      'The trine can also make both people a little lazy. Neither pushes the other to grow. The comfort feels good, and comfort is worth having, yet without some challenge both can stall. The way back is to bring in a bit of effort: ask harder questions, and say the difficult thing while it is still small.',
     ],
     lines: {
       attraction: 'Comfort so easy that the spark slowly fades into habit.',
@@ -79,7 +79,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
       'Effort brings it back. Plan a real date with a new place and a new topic. Ask each other questions you have never asked: what was your best day as a child, what scares you now. A little novelty wakes this trine up fast. The ease is still there, waiting to carry something fresh.',
     ],
     friendship: [
-      'Friendship under an undeveloped trine can float on the surface. Two neighbors chat over the fence every evening for years. They talk about the weather, the garden and the local news. When one goes through a divorce, the other has no idea until the moving truck arrives. The ease was real, and so was the distance.',
+      'Friendship under an undeveloped trine can float on the surface. Two neighbors chat over the fence every evening for years. They talk about the weather and the garden. When one goes through a divorce, the other has no idea until the moving truck arrives. The ease was real, and so was the distance.',
       'Praise without substance is another risk. The Mercury friend tells the Sun friend every idea is great, because it feels kind and easy. The Sun friend launches a plan that a more honest friend would have questioned. When it falls apart, the Sun friend wonders why nobody warned them, and the Mercury friend feels a pang of guilt.',
       'Deepening the friendship takes a little courage. Share something real: a worry, a hope, a mistake. Ask for an honest opinion and mean it. Give one when asked, even if it is less comfortable. The trine makes these talks easier than they would be with most people. They just need someone to start them.',
     ],
