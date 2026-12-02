@@ -80,20 +80,20 @@ export const SYNASTRY_SATURN_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Years in, an unbalanced opposition can leave one person feeling lost. The Ascendant person may feel they disappeared into the partnership, or the Saturn person may feel they carry it alone. The bond holds, because Saturn makes things last, yet it can feel more like a duty than a joy.",
-      "Rebalance on purpose. Give each person time and space that belongs only to them. Celebrate the partnership too, with rituals like an anniversary dinner at the same place every year. A healthy opposition needs room for me and care for us. Put both on the calendar, and guard them.",
+      "Rebalance on purpose. Give each person time and space that belongs only to them. Celebrate the partnership too, with rituals like an anniversary dinner at the same place every year. A healthy opposition needs room for me and care for us. Put both on the calendar, and guard them like any other promise.",
     ],
     forA: [
-      "For the Saturn person, strain feels like carrying the relationship alone. You see what the bond needs, and you feel the Ascendant person ignore it. You may grow stern and controlling, or cold and distant, to protect yourself. Underneath sits a fear that they will leave one day.",
+      "For the Saturn person, strain feels like carrying the relationship alone. You see what the bond needs, and you feel the Ascendant person ignore it. You may grow stern and controlling, or cold and distant, to protect yourself. Underneath sits a fear that they will leave one day, and that fear makes the load feel twice as heavy.",
       "Your best move is to share the weight openly. Tell the Ascendant person what you need help with. Let them carry their end their own way. Trust that their freedom can live alongside commitment. When you relax your grip, many Ascendant people step closer by choice, and their choice to stay means more than any promise you could demand.",
     ],
     forB: [
-      "For the Ascendant person, strain feels like being judged by your partner. The Saturn person seems to see your flaws first and your strengths last. You may feel you can never measure up, or you may pull away to protect your sense of self. Either way, the distance grows.",
+      "For the Ascendant person, strain feels like being judged by your partner. The Saturn person seems to see your flaws first and your strengths last. You may feel you can never measure up, or you may pull away to protect your sense of self. Either way, the distance grows, and the table between you starts to feel very wide.",
       "Your best move is to stand firm and stay close. Speak up for your needs without leaving the room. Show the Saturn person that you take the bond seriously, in your own way. Often the judgment softens once they feel you holding your end, and the two of you can carry it together.",
     ],
   },
   growth: [
-    "The growth path for Saturn opposite Ascendant is balance. The Ascendant person learns to honor the partnership, and the Saturn person learns to honor the other's selfhood. Neither side wins outright. The bond grows strongest when both can say: I am still me, and we are still us.",
-    "Make clear agreements. Oppositions thrive on fair deals, and Saturn loves structure. Talk about money, chores, time apart and time together, and write down what you decide. Review it once a year, perhaps on an anniversary. A shared plan takes the guesswork out of commitment.",
+    "The growth path for Saturn opposite Ascendant is balance. The Ascendant person learns to honor the partnership, and the Saturn person learns to honor the other's selfhood. Neither side wins outright. The bond grows strongest when both can say: I am still me, and we are still us. That one sentence can settle a lot of old fights.",
+    "Make clear agreements. Oppositions thrive on fair deals, and Saturn loves structure. Talk about money, chores, time apart and time together, and write down what you decide. Review it once a year, perhaps on an anniversary. A shared plan takes the guesswork out of commitment, and it gives both people something firm to point to when memory blurs.",
     "Look for what the other person mirrors back. The traits that annoy you most in your partner may point to something you need to grow in yourself. The Ascendant person may need more patience. The Saturn person may need more room for surprise. Seeing this turns the opposition from a battle into a teacher.",
   ],
   bySign: [

@@ -48,7 +48,7 @@ export const SYNASTRY_SATURN_QUINTILE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Saturn person, this contact feels like finding the perfect subject for your skill. The Ascendant person has a quality you want to bring out. Working with them gives your craft a reason. You feel your hard earned skill come alive in their hands, and that feeling is hard to find anywhere else.",
-      "You also learn to see beauty in new ways. The Ascendant person's natural style shows you that rules can bend. Their flair loosens your grip on how things should be done. You find yourself trying new methods and enjoying the surprise of a result you never planned.",
+      "You also learn to see beauty in new ways. The Ascendant person's natural style shows you that rules can bend. Their flair loosens your grip on how things should be done. You find yourself trying new methods and enjoying the surprise of a result you never planned. Some of your best work comes from those moments.",
     ],
     forB: [
       "For the Ascendant person, the Saturn person feels like a master who sees your potential. They notice what you do well and show you how to do it better. Under their guidance, your style gains depth and polish. You start to see yourself as someone with real skill, more than charm alone.",
@@ -59,7 +59,7 @@ export const SYNASTRY_SATURN_QUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       "Under strain, craft can turn into perfectionism. The Saturn person holds the Ascendant person to a standard no one could meet. Every outfit and every project gets a critique. The Ascendant person may start to feel like a work in progress that never gets finished. The joy goes out of making things together.",
       "Another risk is admiration without warmth. These two may respect each other's skill and still feel distant. The relationship becomes a professional partnership with little tenderness. They may look perfect together in photos and feel lonely at home. Talent alone makes a cool bond, and both may wish for more heat.",
-      "The way back is to make something just for fun. Pick a project with no standard to meet, like finger painting or a silly costume for a party. Let it be messy. Laughing at a flawed result together reminds both people that the point of craft is joy.",
+      "The way back is to make something just for fun. Pick a project with no standard to meet, like finger painting or a silly costume for a party. Let it be messy. Laughing at a flawed result together reminds both people that the point of craft is joy. Keep the ugly result on the fridge for a while.",
     ],
     lines: {
       attraction: 'Admiration that stays cool and careful.',
@@ -67,34 +67,34 @@ export const SYNASTRY_SATURN_QUINTILE_ASCENDANT: AspectCopy = {
       conflict: 'Arguments over standards that drown out feelings.',
     },
     attraction: [
-      "In romance, strain can make desire feel like a performance. The Ascendant person may feel they must look perfect to earn the Saturn person's attention. The Saturn person may hold back affection until things meet their standard. Both end up anxious, and closeness turns into a kind of test.",
+      "In romance, strain can make desire feel like a performance. The Ascendant person may feel they must look perfect to earn the Saturn person's attention. The Saturn person may hold back affection until things meet their standard. Both end up anxious, and closeness turns into a kind of test that neither one asked to sit.",
       "Admiring skill can also replace warmth. The pair may praise each other's work and forget to praise each other. A simple compliment about something unrelated to talent, like a kind laugh or a warm hand, brings the focus back to the person behind the skill. Say it plainly, and say it often.",
     ],
     friendship: [
-      "Between friends or collaborators, strain looks like endless notes. The Saturn friend critiques every draft, and the Ascendant friend starts to dread sharing. Creative partnerships can break up over this. Setting a rule, such as one round of notes per project, protects the friendship and the work.",
+      "Between friends or collaborators, strain looks like endless notes. The Saturn friend critiques every draft, and the Ascendant friend starts to dread sharing. Creative partnerships can break up over this. Setting a rule, such as one round of notes per project, protects the friendship and the work. After that, the piece is done, and both move on.",
       "Another risk is letting the talent sit idle. These two may feel the creative pull and never act on it. Years pass, and the band never forms and the shop never opens. A small first step, like booking one gig at a local cafe or selling one product online, gets the quintile moving.",
     ],
     conflict: [
-      "Fights under strain become about standards. The Saturn person insists on their way, and the Ascendant person insists that style matters more. Each feels the other misses the point. These fights can drag on because both believe they are defending something important: the quality of the work.",
-      "Settle these fights by dividing the work. Let the Saturn person own the structure and the Ascendant person own the look. Each gets the final say in their own area. This split honors both gifts and lowers the heat. Over time, each person learns to trust the other's judgment.",
+      "Fights under strain become about standards. The Saturn person insists on their way, and the Ascendant person insists that style matters more. Each feels the other misses the point. These fights can drag on because both believe they are defending something important: the quality of the work. Meanwhile, the feelings under the fight go unheard.",
+      "Settle these fights by dividing the work. Let the Saturn person own the structure and the Ascendant person own the look. Each gets the final say in their own area. This split honors both gifts and lowers the heat. Over time, each person learns to trust the other's judgment, even on the days they would have chosen differently.",
     ],
     longRun: [
-      "Years in, a strained quintile can leave the pair feeling like coworkers who happen to live together. They make beautiful things, yet the warmth has faded. Or the creative spark may die out, and they drift into ordinary routines with no shared project. Either way, something important goes missing.",
-      "Bring the craft back with warmth. Choose a new project that means something to both, like building a treehouse for a niece or painting a room for a new baby. Do it for love more than for perfection. The talent returns quickly when it has a heart behind it.",
+      "Years in, a strained quintile can leave the pair feeling like coworkers who happen to live together. They make beautiful things, yet the warmth has faded. Or the creative spark may die out, and they drift into ordinary routines with no shared project. Either way, something important goes missing, and both feel the gap at the dinner table.",
+      "Bring the craft back with warmth. Choose a new project that means something to both, like building a treehouse for a niece or painting a room for a new baby. Do it for love more than for perfection. The talent returns quickly when it has a heart behind it, and the warmth tends to return with it.",
     ],
     forA: [
-      "For the Saturn person, strain feels like frustration at wasted potential. You see what the Ascendant person could become, and their lack of discipline drives you up the wall. You may push harder, which only makes them pull back. Your love of craft can blind you to their feelings.",
+      "For the Saturn person, strain feels like frustration at wasted potential. You see what the Ascendant person could become, and their lack of discipline drives you up the wall. You may push harder, which only makes them pull back. Your love of craft can blind you to their feelings, and to how hard they are trying.",
       "Your best move is to praise the effort as well as the result. Notice small wins and enjoy them. Let the Ascendant person make mistakes without comment. Your role is to guide, and the best guides know when to step back. Their growth will come faster when they feel safe.",
     ],
     forB: [
-      "For the Ascendant person, strain feels like being reviewed all the time. You may feel the Saturn person sees you as a project to perfect. Their standards can make you doubt your own taste. You may stop trying new looks or ideas because you fear their judgment.",
+      "For the Ascendant person, strain feels like being reviewed all the time. You may feel the Saturn person sees you as a project to perfect. Their standards can make you doubt your own taste. You may stop trying new looks or ideas because you fear their judgment. Your own taste starts to feel like a secret.",
       "Your best move is to trust your own eye. Your style is a real gift, and it needs no approval to count. Share your ideas with confidence, and ask the Saturn person for help only where you want it. When you stand behind your choices, many Saturn people start to admire them.",
     ],
   },
   growth: [
     "The growth path for Saturn quintile Ascendant is practice with joy. The talent between these two grows when they make things together often. Pick a craft both enjoy, like woodworking or dance, and give it regular time. Every project teaches something new about how their skills fit, and each one builds on the last.",
     "Balance skill with warmth. The Saturn person can soften their standards when the stakes are low. The Ascendant person can lean into discipline when the stakes are high. Knowing which is which keeps the craft alive and the bond kind. A birthday cake for a friend is low stakes. A paid commission is high stakes.",
-    "Celebrate what you make. Hang the photos. Keep the handmade gifts. Tell the story of the first project, the one that went wrong in funny ways. A shared body of work becomes a record of the bond, and it shows both people how far their talent has come.",
+    "Celebrate what you make. Hang the photos. Keep the handmade gifts. Tell the story of the first project, the one that went wrong in funny ways. A shared body of work becomes a record of the bond, and it shows both people how far their talent has come since that first lopsided attempt.",
   ],
   faq: [
     {
