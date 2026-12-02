@@ -39,7 +39,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     friendship: [
       "These two make easy company and good influences on each other. Picture two neighbors who start chatting over the fence and end up building a small free library on the corner together. The Uranus friend designs it with a solar light inside, and the Venus friend paints it with flowers. Soon the whole street is swapping books, and the two friends are the reason.",
       "The friendship is honest and free of games. The Uranus friend tells the Venus friend the truth about a bad date, and the Venus friend helps the Uranus friend pick a gift for their mother that they will actually like. Each person helps the other in small ways that add up over years. They rarely compete. They simply enjoy watching each other thrive.",
-      "In families, a developed trine might link a father's Venus to his daughter's Uranus. He loves her wild ideas and helps her build an electric guitar from a kit when she is fourteen. Years later, when she moves across the country to start a band, he is the first to drive her and her amplifier to the new flat. Their bond feels like a friendship as much as a family tie.",
+      "A father's Venus trine his daughter's Uranus can make for a rare kind of family friendship. He loves her wild ideas and helps her build an electric guitar from a kit when she is fourteen. Years later, when she moves across the country to start a band, he is the first to drive her and her amplifier to the new flat. Their bond feels like a friendship as much as a family tie.",
     ],
     conflict: [
       "Fights are rare and usually mild. The Venus person might feel hurt when the Uranus person forgets a dinner date while lost in a new project. Instead of a blowup, the Venus person sends a funny message, and the Uranus person replies with an apology and a plan for the next night. The tension melts before it can harden.",
@@ -66,7 +66,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     overview: [
       "Undeveloped, the ease turns into drift. The two people like each other and enjoy the freedom, yet they rarely go deeper. They might date for a year without ever meeting each other's families or talking about the future. The bond feels pleasant but thin, like a beautiful painting that stays on the surface.",
       "The undeveloped trine can also lead to too much space. Each person respects the other's freedom so much that they forget to show up. Weeks pass with only a few texts. When they do meet, it feels lovely, yet neither reaches out when they need support. One day they realize they have been living parallel lives.",
-      "Stress can make the drift worse. A busy job or a family crisis pulls one person away, and the other gives them space because that is what the bond always did. Yet sometimes space is the wrong answer. The pair may need to learn that leaning in during hard times is part of love too. The good news is that the flow is still there, ready to be used.",
+      "Stress can make the drift worse. A busy job or a family crisis pulls one person away, and the other gives them space because that is what the bond always did. Yet sometimes space is the wrong answer. The pair may need to learn that leaning in during hard times is part of love too. The flow never dries up, though. It waits for the pair to use it.",
     ],
     lines: {
       attraction: 'A spark that waits for someone to fan it.',
@@ -81,7 +81,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     friendship: [
       "Friends with an undeveloped trine may drift apart without a single fight. They used to see each other every weekend, but life gets busy and neither reaches out. Each assumes the other is fine. Years later, they bump into each other at a farmers market and realize how much they missed the friendship. The warmth returns instantly, which proves it was always there.",
       "The friendship can also stay on the surface. They talk about ideas, books and plans, yet rarely about feelings. When the Venus friend goes through a hard breakup, the Uranus friend sends a funny meme instead of calling. It is kind, but it misses the moment. The Venus friend feels a little alone, even with a good friend nearby.",
-      "In families, an undeveloped trine might look like a parent and adult child who get along well but rarely talk about anything real. Holiday visits are pleasant, full of jokes and news, yet neither shares their worries. A single honest conversation, like a long walk where one asks how the other is really doing, can open a deeper door.",
+      "A parent and adult child with an undeveloped trine get along well and rarely talk about anything real. Holiday visits are pleasant, full of jokes and news, yet neither shares their worries. A single honest conversation, like a long walk where one asks how the other is really doing, can open a deeper door.",
     ],
     conflict: [
       "Undeveloped conflict in this trine hides inside good manners. The Venus person feels hurt when the Uranus person spends every weekend at the model railway club, and says nothing because the bond is usually so easy. The Uranus person senses a coolness and decides it will pass on its own. The hurt sits there like a stone in a shoe, small enough to ignore and sharp enough to change how both of them walk.",
@@ -101,7 +101,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     forB: [
       "The undeveloped Uranus person finds the bond so easy that they forget to tend it. They assume the Venus person is happy because there are no complaints. They pour their energy into a startup idea or a weekend league and come home to a partner who has grown distant. One evening they find the Venus person has rearranged the whole living room alone, and they realize they were never asked.",
       "The freedom of the trine can become a place to hide from deep feeling. When the Venus person wants to talk about the future or share a worry about a parent's health, the Uranus person jokes or reaches for a new topic. They value the lightness of the bond and fear that heavy talk will ruin it. The Venus person learns to keep those talks for other friends, and the bond grows thinner.",
-      "Underneath, the undeveloped Uranus person may wonder if they are capable of deep love. The ease of this bond feels good, yet they hold part of themselves back. Learning to lean in, to share a fear or ask for comfort, often brings the bond to a new level and surprises them with how free it still feels.",
+      "Deep down, this Uranus person may wonder if they are capable of deep love at all. The ease of this bond feels good, yet they hold part of themselves back. Learning to lean in, to share a fear or ask for comfort, often brings the bond to a new level and surprises them with how free it still feels.",
     ],
   },
   growth: [
@@ -133,7 +133,7 @@ export const SYNASTRY_VENUS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what in Venus trine Uranus?',
-      a: "Most Venus people describe their world opening up in a gentle, exciting way. Most Uranus people describe feeling accepted and free to be themselves. This holds for any gender. If the contact runs both ways, both people feel the ease and the spark.",
+      a: "Most Venus people describe their world opening up in a gentle, exciting way. Most Uranus people describe feeling accepted and free to be themselves. This holds for any gender. A double trine, each Venus on the other's Uranus, gives both people the ease and the spark.",
     },
     {
       q: 'Why does our relationship feel so easy and yet sometimes distant?',

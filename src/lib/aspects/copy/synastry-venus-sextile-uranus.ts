@@ -39,7 +39,7 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
     friendship: [
       "Friends with this sextile are the pair who actually show up to the odd events. Picture two people in the same apartment block who meet while hunting for a lost cat. They find the cat and then start a monthly habit of trying every food truck in the city. The Uranus friend finds the next truck on a map, and the Venus friend makes sure there is always a nice spot to sit.",
       "The friendship has an open, honest feel. The Uranus person says what they think, and the Venus person softens it with kindness, so hard truths land gently. When the Venus friend has a breakup, the Uranus friend might show up with a kite and insist they go fly it. The idea sounds silly, yet two hours on a windy hill does more good than any pep talk could.",
-      "In families, this contact often shows as an aunt, uncle or older cousin who opens a door for a younger relative. A cousin with Uranus sextile her younger cousin's Venus might be the one who takes him to his first art gallery at fifteen. He finds out he loves sculpture. Years later he still calls her before any big choice, because she was the first to show him a wider world.",
+      "Inside a family, the sextile often belongs to an aunt, uncle or older cousin who opens a door for a younger relative. A cousin with Uranus sextile her younger cousin's Venus might be the one who takes him to his first art gallery at fifteen. He finds out he loves sculpture. Years later he still calls her before any big choice, because she was the first to show him a wider world.",
     ],
     conflict: [
       "Fights tend to be short and practical. The Venus person might feel hurt when the Uranus person books a solo trip to a music festival without asking first. Instead of a blowup, they talk it out on a walk, and the Uranus person admits they assumed the Venus person would hate the camping. The Venus person laughs and says they would have liked an invitation, mud and all.",
@@ -81,7 +81,7 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
     friendship: [
       "Undeveloped friends keep saying they should hang out more. Their group chat is full of messages like 'we need to try that new climbing gym' and 'let's do a road trip in the spring.' Spring comes and goes. They still like each other a lot, yet the friendship lives mostly in plans that never become dates on a calendar.",
       "There can also be a quiet imbalance. The Uranus friend may only call when they need an audience for a new idea, and the Venus friend may only reach out when they need comfort. Each one meets a need, but they rarely meet in the middle. Over time, each friend starts to feel used a little, even though neither means any harm by it.",
-      "In families, an undeveloped version might show as a parent who sees a teenager's odd talent and means to support it, yet never quite gets around to buying the paint set or driving to the robotics club. The teen feels liked yet unseen. A single real act, like a weekend workshop, can turn this around faster than any amount of good intention.",
+      "A parent with this contact to a teenager might see the teen's odd talent and mean to support it, then keep putting off buying the paint set or driving to the robotics club. The teen feels liked yet unseen. A single real act, like a weekend workshop, can turn this around faster than any amount of good intention.",
     ],
     conflict: [
       "Undeveloped conflict often looks like no conflict at all, which can hide real hurt. The Venus person feels let down when the Uranus person forgets an anniversary dinner, yet says nothing because the bond is usually so easy. The Uranus person senses something is off but assumes it will pass. Small letdowns pile up like unopened mail on a hall table.",
@@ -131,7 +131,7 @@ export const SYNASTRY_VENUS_SEXTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what, the Venus person or the Uranus person?',
-      a: "Expect the Venus person to feel their world getting bigger, with new tastes and small adventures. The Uranus person tends to feel liked for their ideas and free to be themselves. Any gender can hold either planet. If the contact runs both ways, each person offers the other invitations and warmth in turn.",
+      a: "Expect the Venus person to feel their world getting bigger, with new tastes and small adventures. The Uranus person tends to feel liked for their ideas and free to be themselves. Any gender can hold either planet. When each person's Venus sextiles the other's Uranus, invitations and warmth flow in both directions.",
     },
     {
       q: 'Some weeks we try everything, some weeks nothing. Does that fit this aspect?',

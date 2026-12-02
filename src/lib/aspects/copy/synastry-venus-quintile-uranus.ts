@@ -39,7 +39,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     friendship: [
       "Friends with this contact always have a project going. Picture two coworkers who get permission to redo the dull office break room. The Uranus friend suggests turning one wall into a giant chalkboard for doodles and jokes. The Venus friend adds soft lighting, plants and a shelf of board games. The room becomes the best spot in the building, and the two become close friends.",
       "The friendship runs on shared wit. They swap odd links, invent nicknames for strangers on the train and plan elaborate surprises for other friends. When one of them goes through a tough patch, the other might show up with a homemade comic about their troubles, drawn so badly it makes them laugh until they cry.",
-      "In families, a developed quintile might link an aunt's Venus to her niece's Uranus. Every summer, the two build something odd together: a treehouse with a periscope one year, a small boat made of milk jugs the next. The niece grows up feeling her strangeness is a gift, and the aunt finds her own playful side again.",
+      "An aunt's Venus quintile her niece's Uranus can turn the school holidays into a workshop. Each July, the two build something odd together: a treehouse with a periscope one year, a small boat made of milk jugs the next. The niece grows up feeling her strangeness is a gift, and the aunt finds her own playful side again.",
     ],
     conflict: [
       "Fights tend to end with a creative fix. The Venus person wants a calm, pretty bedroom, and the Uranus person wants to hang a giant moon lamp from the ceiling. After an hour of debate, they compromise on a soft glowing moon that dims with a remote. Both are thrilled, and the room becomes their favorite in the house.",
@@ -66,7 +66,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     overview: [
       "In its undeveloped form, the creative gift sits unused. The two people sense they could make something amazing together, yet they never start. They talk about opening a small café with a strange menu or writing a graphic novel. The ideas stay in a notebook, and the spark fades into a vague sense of what might have been.",
       "The undeveloped quintile can also turn cleverness into a game of one upmanship. Each tries to be the wittiest or the most original, and the bond becomes a contest instead of a collaboration. A dinner party turns into a battle of clever stories. Friends enjoy the show, but the couple goes home feeling oddly lonely.",
-      "Stress can make the gift go sour. When life gets busy or hard, the pair stops playing together. The Uranus person retreats into private projects, and the Venus person turns their energy to keeping up appearances. The creative bond goes quiet, and both miss it without knowing what they lost. The good news is that the talent is still there, waiting for practice.",
+      "Stress can make the gift go sour. When life gets busy or hard, the pair stops playing together. The Uranus person retreats into private projects, and the Venus person turns their energy to keeping up appearances. The creative bond goes quiet, and both miss it without knowing what they lost. Talent of this kind keeps, like seeds in a dry drawer, waiting for practice.",
     ],
     lines: {
       attraction: 'A clever spark that stays in the head and rarely reaches the heart.',
@@ -81,7 +81,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     friendship: [
       "Undeveloped friends may share big ideas and rarely act on them. They meet for coffee every month and plan wild projects: a board game about pigeons, a stall at the night market, a short film shot on old phones. Each time, they leave buzzing. Each time, nothing follows. Over years, the friendship starts to feel like a long list of things they never did.",
       "The friendship can also turn competitive. The Uranus friend shows off a lamp they wired from an old trumpet, and the Venus friend answers with a story about the compliments their latest dinner party earned. Praise starts to feel like a challenge. The friendship stays lively, and yet a faint tension hangs over it, as if each is keeping a score that neither will admit to.",
-      "In families, an undeveloped quintile might look like a parent who admires a child's creative talent and picks at every detail. The parent loves that the child builds strange machines out of cardboard and string, yet always points out the messy glue or the wobbly wheel. The child feels encouraged and judged in the same breath. Slowly, the projects stop appearing on the kitchen table.",
+      "A parent with an undeveloped quintile to a child might admire the child's creative talent and still pick at every detail. The parent loves that the child builds strange machines out of cardboard and string, yet always points out the messy glue or the wobbly wheel. The child feels encouraged and judged in the same breath. Slowly, the projects stop appearing on the kitchen table.",
     ],
     conflict: [
       "Undeveloped conflict often hides behind clever words. The Venus person makes a witty remark about the Uranus person's workbench, which has swallowed half the spare room. The Uranus person fires back with a sharp joke about the Venus person's collection of scented candles. Both laugh, and both feel stung. The real issue, a wish for respect and a fair share of the home, never gets named.",
@@ -101,7 +101,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     forB: [
       "To the undeveloped Uranus person, the Venus person's taste can feel like a judgment waiting to happen. Every new idea seems to need polishing before it gets approval. So they start hiding their odd projects, tinkering late at night and posting photos to strangers online instead of showing their partner across the room. The secret workshop grows, and so does the distance.",
       "Cleverness can become the Uranus person's way to stay distant. They tease, joke and invent, yet avoid simple warmth. When the Venus person comes home upset after a hard day and wants a hug, the Uranus person offers a funny story about a squirrel instead. The Venus person feels entertained and lonely at once, and starts to wonder whether the partner ever lets anyone close.",
-      "Underneath, the undeveloped Uranus person may fear that their strangeness will one day push the Venus person away. So they keep their deepest ideas private, like the novel they have been writing for ten years. Sharing one chapter, rough edges and all, can turn the bond toward its developed side. Many Uranus people find their partner had been hoping for exactly that kind of trust all along.",
+      "A hidden worry drives much of this: that their strangeness will one day push the Venus person away. So they keep their deepest ideas private, like the novel they have been writing for ten years. Sharing one chapter, rough edges and all, can turn the bond toward its developed side. Many Uranus people find their partner had been hoping for exactly that kind of trust all along.",
     ],
   },
   growth: [
@@ -129,7 +129,7 @@ export const SYNASTRY_VENUS_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Who feels what in this contact?',
-      a: "The Venus side of the pair often reports a sense of beauty stretched in surprising ways. The Uranus side often reports odd ideas welcomed and turned into lovely things. The roles have nothing to do with gender. If the contact runs both ways, both people feel like creative partners.",
+      a: "The Venus side of the pair often reports a sense of beauty stretched in surprising ways. The Uranus side often reports odd ideas welcomed and turned into lovely things. The roles have nothing to do with gender. With a quintile running in both directions, each feels like the other's creative partner.",
     },
     {
       q: 'We make great things together, and we also compete. Is that part of the quintile?',
