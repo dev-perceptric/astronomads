@@ -85,7 +85,7 @@ export const SUN_CONJUNCT_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'Learn to rebel on purpose. Before you push back, ask one question: is this rule hurting someone, or does it simply bore me? Fight hard on the first kind. Let the second kind go. You will keep your fire for the battles that truly need an original mind.',
+    'Learn to rebel on purpose. Before you push back, ask one question: is this rule hurting someone, or does it simply bore me? Fight hard on the first kind. Let the second kind go. You will keep your fire for the battles that truly need an original mind, and let the rest roll past.',
     'Build a steady base under your freedom. A regular bedtime, a small weekly routine and one friend you call every Sunday can look dull on paper. In practice they give your wild ideas a launch pad. The best inventors keep tidy workshops for a reason: when the flash comes, the tools are right where they belong.',
     'In love, tell people what freedom means to you in plain words. Make a deal with a partner: two nights a month for solo plans, and a promise to come home and share what you found. When space is agreed on, it stops feeling like escape and starts feeling like trust, for both of you.',
     'Finally, finish one strange thing. Pick the idea that has stayed with you the longest and carry it all the way to the end, even through the dull middle. Finishing builds a kind of confidence that flashes of genius alone can never give. Your originality deserves to be seen in finished form, out in the world.',

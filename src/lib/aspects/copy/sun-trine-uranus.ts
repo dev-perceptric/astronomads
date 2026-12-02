@@ -72,11 +72,11 @@ export const SUN_TRINE_URANUS: AspectCopy = {
       'You may also get bored once a job stops being new. Since you adapt easily, quitting feels low risk, so you leave often. Each change is fine on its own. The trouble is that skill and reputation grow slowly, and they need you to stay in one place long enough to collect them.',
     ],
     money: [
-      'Counting on luck can catch you out. Things have worked out before, so you skip the budget and the savings plan. You may assume the next break will arrive on time. Sometimes it does. Sometimes the rent is due first, and you scramble for a loan from a friend.',
+      'Counting on luck can catch you out. Things have worked out before, so you skip the budget and the savings plan. You may assume the next break will arrive on time. Sometimes it does. Sometimes the rent is due first, and you scramble for a loan from a friend. That scramble wears on friendships.',
       'A little structure goes a long way. Set up automatic savings so your future self is cared for without effort. Keep one boring money habit, like checking your account every Sunday morning with coffee. Your luck is real. A plan simply gives it a place to land when it shows up a week late.',
     ],
     feelings: [
-      'A vague restlessness with no clear cause can settle in. Life is fine, yet something feels unused. You may sense that you could be doing more and still lack the push to start. That low hum of wasted talent can slowly sour into boredom or a shrug at everything.',
+      'A vague restlessness with no clear cause can settle in. Life is fine, yet something feels unused. You may sense that you could be doing more and still lack the push to start. That low hum of wasted talent can slowly sour into boredom or a shrug at everything. Naming it is the first step.',
       'You may also hide from your own feelings by staying busy with ideas. When something hurts, you think about it instead of feeling it. A breakup turns into an interesting puzzle about human nature. Letting yourself simply feel sad for a day can be harder for you than for most, and more healing.',
     ],
     actions: [

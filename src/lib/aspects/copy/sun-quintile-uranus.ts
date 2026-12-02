@@ -63,7 +63,7 @@ export const SUN_QUINTILE_URANUS: AspectCopy = {
       money: 'Big plans for one brilliant idea, with little follow through to cash it.',
     },
     love: [
-      'Cleverness can become a shield in love. You make a partner laugh or plan a quirky date, and you skip the plain, honest talk the moment needs. Creative gestures are lovely. They work best alongside simple words like "I am sorry" or "I need you tonight."',
+      'Cleverness can become a shield in love. You make a partner laugh or plan a quirky date, and you skip the plain, honest talk the moment needs. Creative gestures are lovely. They work best alongside simple words like "I am sorry" or "I need you tonight." Plain words build the trust that clever gestures then decorate.',
       'You may also get restless when a relationship settles into ordinary life. Dishes, bills and the same Tuesday routine can feel like a slow fade for your spark. You might start looking for novelty somewhere else. Bringing your inventive gift into the ordinary, like turning dinner into a cooking contest, keeps both of you engaged.',
       'Some partners may feel they compete with your projects for attention. You lose hours in the workshop or at the screen and forget to check in. A simple habit, like a short walk together every evening before you start tinkering, helps them feel chosen and keeps your creativity from becoming a hiding place.',
     ],
@@ -85,7 +85,7 @@ export const SUN_QUINTILE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'Practice your spark. Pick the creative field where your twist shows most and give it regular time, even when ideas feel thin. Weekly practice turns flashes into skill. In five years, the style that once came by accident will be something you can call up at will.',
+    'Practice your spark. Pick the creative field where your twist shows most and give it regular time, even when ideas feel thin. Weekly practice turns flashes into skill. In five years, the style that once came by accident will be something you can call up at will. That is how talent becomes craft.',
     'Learn the rules of your craft well. Study the classics in music, the basics in design or the core methods in your field. Knowing what others have done makes your originality sharper and easier to see. Breaking a rule on purpose lands far better than breaking one by accident, and people can tell the difference.',
     'Share your work early and often. Play the rough demo for a friend, or show the prototype to someone who will actually use it. Feedback helps you sort the brilliant twists from the merely odd ones. Each round of sharing makes your signature style clearer, and makes it easier for the right people to find you.',
   ],

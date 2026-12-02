@@ -85,7 +85,7 @@ export const SUN_SQUARE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'Change on purpose, before pressure forces it. Check in with yourself every few months. What feels too tight? Make one small change there now, like a new schedule or a free day each month. Small releases keep the pressure from building into an explosion.',
+    'Change on purpose, before pressure forces it. Check in with yourself every few months. What feels too tight? Make one small change there now, like a new schedule or a free day each month. Small releases keep the pressure from building into an explosion. Think of it as opening the valve a little each season.',
     'Work on your story with authority. If an early figure in your life was unpredictable or controlling, a counselor or a long talk with a trusted friend can help you separate that old figure from your current boss. Once you see the difference, you can disagree with people in charge calmly and win far more of your battles.',
     'In love, talk about freedom before it turns into a fight. Agree on what each of you needs, from time alone to room for separate friends. When freedom is built into the relationship, you can relax into closeness. The cage you feared turns out to have a door that opens from the inside.',
     'Finally, finish what matters. Choose one project that truly reflects you and see it through, even after the thrill fades. Each finished thing builds trust in your own will. Over the years, that trust turns your restless spark into a steady fire that keeps you warm instead of burning the house.',

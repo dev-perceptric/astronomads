@@ -43,7 +43,7 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
       'You are also good with shared money when you set clear terms. A business partnership or joint account works when each person\'s freedom is protected in writing. You understand that money can stir up control fights, and you head them off by talking early. That clarity makes you a trusted partner in any deal.',
     ],
     feelings: [
-      'You carry an alert awareness of everyone around you. You pick up on the mood of a room and notice who is about to break a rule or head for the door. That sensitivity keeps you sharp. With practice, it becomes a calm radar instead of a jumpy one.',
+      'You carry an alert awareness of everyone around you. You pick up on the mood of a room and notice who is about to break a rule or head for the door. That sensitivity keeps you sharp. With practice, it becomes a calm radar instead of a jumpy one. You sense trouble early and stay steady.',
       'You also grow a strong sense of self through contrast. Each person who surprises you shows you where you stand. Over time, you know who you are because you have met so many different people. That self knowledge feels solid, earned through years of real contact with people who were nothing like you.',
     ],
     actions: [
@@ -76,16 +76,16 @@ export const SUN_OPPOSITE_URANUS: AspectCopy = {
       'Protect your independence with simple steps. Keep your own savings account, even in a happy marriage. Put loans to friends in writing, or give only what you can afford to lose. These habits feel unromantic. They actually free you to be generous without fear, which is the kind of giving you enjoy most.',
     ],
     feelings: [
-      'Strain can feel like waiting for the next shoe to drop. Because people have surprised you before, you may brace for it. That bracing tightens your shoulders and keeps your nerves on edge. You might jump when the phone rings late at night, sure it is bad news.',
+      'Strain can feel like waiting for the next shoe to drop. Because people have surprised you before, you may brace for it. That bracing tightens your shoulders and keeps your nerves on edge. You might jump when the phone rings late at night, sure it is bad news. Most of the time it is a friend asking about the weekend.',
       'You may also feel torn between two parts of yourself. One wants to be the reliable center. The other wants to vanish into a new life. Seeing the wild part only in others keeps you from feeling it, and also from using it. Letting that side out in safe ways, like a solo trip, brings real relief.',
     ],
     actions: [
-      'Reacting instead of choosing is the trap in action. Someone else makes a move, and you answer with a bigger one. A partner suggests a short break, and you end the whole thing. Pausing before you react gives you back the steering wheel, and with it your own direction.',
+      'Reacting instead of choosing is the trap in action. Someone else makes a move, and you answer with a bigger one. A partner suggests a short break, and you end the whole thing. Pausing before you react gives you back the steering wheel, and with it your own direction. Even ten minutes helps.',
       'Defiance can also creep in. When someone tells you what to do, you may do the opposite just to prove you can. It feels like freedom. It is really another way of letting them steer. Real freedom is choosing what you want, whether it matches their request or runs the other way.',
     ],
   },
   growth: [
-    'Own your wild side. Notice the traits that keep surprising you in others, like their restlessness or their sudden moves. Ask where that same energy lives in you. Then give it a healthy outlet, such as a creative side project or a yearly trip on your own.',
+    'Own your wild side. Notice the traits that keep surprising you in others, like their restlessness or their sudden moves. Ask where that same energy lives in you. Then give it a healthy outlet, such as a creative side project or a yearly trip on your own. The wild side gets its turn, and your relationships get some rest.',
     'In love, choose partners as equals and say what freedom means to both of you. Write it down if it helps. Decide together how much time apart feels good and how you will handle big changes. Surprises lose their sting when both people know the other will talk before they leap.',
     'Build a steady center that holds when others change course. Daily habits, a few friends who stay and work you love give you ground to stand on. When a partner or boss surprises you, you can respond from calm instead of shock. Your stability becomes your own, free of anyone else\'s mood.',
   ],

@@ -43,7 +43,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
       'You also make clever long term choices. You notice trends early and wait for the right moment to act. You might buy a quirky old house in a neighborhood others overlook, then watch the area bloom around it. Your instinct for what will matter later is one of your best money tools.',
     ],
     feelings: [
-      'Privately, you often see more than you say. You notice links between things that seem unrelated, like a pattern in your dreams and a problem at work. You may keep these insights to yourself for years. In time, you learn which ones are worth sharing and how.',
+      'Privately, you often see more than you say. You notice links between things that seem unrelated, like a pattern in your dreams and a problem at work. You may keep these insights to yourself for years. In time, you learn which ones are worth sharing and how. That judgment is part of the gift.',
       'There is also a growing peace with being different. What felt lonely at fifteen feels like a gift at forty five. You stop wishing you were ordinary. That acceptance gives you a calm confidence, and others feel safe bringing their own odd ideas to you, sure that you will take them seriously.',
     ],
     actions: [
@@ -63,7 +63,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
       money: 'Underselling a unique skill and waiting too long to act on good hunches.',
     },
     love: [
-      'Feeling unseen is the ache in love. You may sense that partners love a version of you that leaves out your stranger parts. Rather than risk rejection, you keep those parts hidden. The relationship feels pleasant and a little thin, like a song played without its bass line.',
+      'Feeling unseen is the ache in love. You may sense that partners love a version of you that leaves out your stranger parts. Rather than risk rejection, you keep those parts hidden. The relationship feels pleasant and a little thin, like a song played without its bass line. Something is missing, and both of you can feel it.',
       'You may also hold back from committing because you sense you are still becoming who you are. Why settle when you might be very different in five years? That doubt can keep good partners at arm\'s length. A partner who wants to grow alongside you can be exactly the steady company your slow change needs.',
       'Let someone in on your odd side early. Share the strange hobby or the unusual dream on the third date instead of the third year. People who stay after that are people who will love you as you grow. You lose only the ones who would have left later anyway.',
     ],
@@ -85,7 +85,7 @@ export const SUN_BIQUINTILE_URANUS: AspectCopy = {
     ],
   },
   growth: [
-    'Trust your timing. Your gift grows on its own clock, and comparing it to other people\'s clocks only slows it down. Keep a notebook of your odd ideas and reread it every year. You will see the pattern of your talent forming, page by page.',
+    'Trust your timing. Your gift grows on its own clock, and comparing it to other people\'s clocks only slows it down. Keep a notebook of your odd ideas and reread it every year. You will see the pattern of your talent forming, page by page. Some years the change is tiny. Over a decade, it is huge.',
     'Find a mentor or a circle who welcomes your strange side. One teacher who says "Keep going, that is interesting" can make up for years of blank stares. Later, become that mentor for someone else. Many people with this aspect find their deepest joy in helping younger misfits find their footing.',
     'Share small pieces of your vision now, even before it feels finished. Each time you translate one odd idea into something useful, you train the skill this aspect promises. By midlife, you may find that the thing that once made you feel out of place is the very thing people thank you for.',
   ],
