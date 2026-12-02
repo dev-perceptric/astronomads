@@ -1,0 +1,25 @@
+/* Career and Calling: extras on top of doc.module.css. */
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 1px; margin: 0; padding: 0; list-style: none; background: var(--rule); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; }
+.glance li { display: flex; flex-direction: column; gap: 6px; padding: 18px 18px 16px; background: var(--background); break-inside: avoid; }
+.glanceLabel { font-family: var(--mono); font-size: 12px; letter-spacing: -0.02em; text-transform: uppercase; color: var(--muted-foreground); }
+.glanceValue { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 21px; line-height: 1.2; }
+.glanceNote { font-size: 13px; letter-spacing: -0.02em; color: var(--muted-foreground); }
+
+.note { font-family: var(--serif); font-size: 18px; line-height: 1.5; margin: 0 0 18px; padding: 16px 18px; border-radius: 16px; background: var(--secondary); }
+.meta { font-size: 13px; letter-spacing: -0.02em; color: var(--muted-foreground); margin: -4px 0 12px; }
+
+.timeline { list-style: none; margin: 8px 0 16px; padding: 0; border-top: 1px solid var(--rule); }
+.timeline li { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 6px 20px; padding: 16px 0; border-bottom: 1px solid var(--rule); break-inside: avoid; }
+@media (max-width: 620px) { .timeline li { grid-template-columns: minmax(0, 1fr); } }
+.when { font-family: var(--mono); font-size: 13px; letter-spacing: -0.02em; line-height: 1.5; color: var(--muted-foreground); }
+.what { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-family: var(--serif); font-size: 21px; line-height: 1.25; margin: 0 0 6px; }
+.why { font-family: var(--serif); font-size: 18px; line-height: 1.5; margin: 0; color: var(--muted-foreground); }
+
+.steps { margin: 6px 0 16px; padding: 0; list-style: none; counter-reset: step; }
+.steps li { position: relative; padding: 0 0 18px 52px; font-family: var(--serif); font-size: 20px; line-height: 1.5; counter-increment: step; break-inside: avoid; }
+.steps li::before { content: counter(step, decimal-leading-zero); position: absolute; left: 0; top: 2px; font-family: var(--mono); font-size: 13px; letter-spacing: -0.02em; width: 36px; height: 36px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--rule); display: inline-flex; align-items: center; justify-content: center; color: var(--muted-foreground); }
+
+@media print {
+  .steps li, .timeline li { font-size: 12pt; }
+  .why, .note { font-size: 11pt; }
+}

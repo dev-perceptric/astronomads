@@ -216,7 +216,7 @@ export default function ChartWheel({ chart, name, selected = null, onSelect, gro
               y2={f(y2)}
               stroke={a.def.color}
               strokeWidth={a.orb < 2 ? 1.9 : 1.2}
-              strokeOpacity={lit ? Math.max(0.55, 1 - a.orb * 0.06) : 0.07}
+              strokeOpacity={lit ? f(Math.max(0.55, 1 - a.orb * 0.06)) : 0.07}
               strokeDasharray={a.def.kind === 'sextile' ? '6 5' : undefined}
               className={s.aspect}
             />
@@ -234,7 +234,7 @@ export default function ChartWheel({ chart, name, selected = null, onSelect, gro
           {(cross ?? []).map((c, i) => {
             const [x1, y1] = pt(R.core, lonOf(c.a));
             const [x2, y2] = pt(INNER.anchor, partner.find((p) => p.body === c.b)!.lon);
-            return <line key={i} x1={f(x1)} y1={f(y1)} x2={f(x2)} y2={f(y2)} stroke={c.def.color} strokeWidth={c.orb < 2 ? 1.8 : 1.1} strokeOpacity={Math.max(0.5, 1 - c.orb * 0.07)} strokeDasharray={c.def.kind === 'sextile' ? '6 5' : undefined} className={s.aspect} />;
+            return <line key={i} x1={f(x1)} y1={f(y1)} x2={f(x2)} y2={f(y2)} stroke={c.def.color} strokeWidth={c.orb < 2 ? 1.8 : 1.1} strokeOpacity={f(Math.max(0.5, 1 - c.orb * 0.07))} strokeDasharray={c.def.kind === 'sextile' ? '6 5' : undefined} className={s.aspect} />;
           })}
           {partner.map((p) => {
             const shown = inner.get(p.body) ?? p.lon;
