@@ -129,7 +129,7 @@ export const MARS_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if my Mars is close to the 9th house cusp?',
-      a: `Mars late in the 8th house, within a few degrees of the 9th cusp, also colors the 9th: travel, higher study, faith and law. Your intensity may flow into big beliefs or long journeys as well as shared money and intimacy. Read the 9th house page too, and see which description feels closer to your life.`,
+      a: `Mars late in the 8th house, within a few degrees of the 9th cusp, also colors the 9th: travel, higher study, faith and law. Your intensity may flow into big beliefs or long trips abroad as well as shared money and intimacy. Read the 9th house page too, and see which description feels closer to your life.`,
     },
     {
       q: 'How do I find my 8th house?',
