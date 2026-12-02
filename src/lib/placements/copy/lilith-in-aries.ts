@@ -110,7 +110,7 @@ export const LILITH_IN_ARIES: PlacementCopy = {
     },
     {
       q: 'Is Lilith in Aries bad?',
-      a: 'No placement is bad. Lilith in Aries can feel hard when anger was punished in childhood, because the fire stays without a safe outlet. Once you learn to name anger and act on it with care, it becomes one of the bravest placements in the zodiac, good for leading teams and for protecting people who need someone on their side.',
+      a: 'Only if courage is bad. Lilith in Aries can feel hard when anger was punished in childhood, because the fire stays without a safe outlet. Once you learn to name anger and act on it with care, it becomes one of the bravest placements in the zodiac, good for leading teams and for protecting people who need someone on their side.',
     },
     {
       q: 'Can I have both developed and undeveloped Lilith in Aries traits?',
@@ -134,7 +134,7 @@ export const LILITH_IN_ARIES: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Aries in the 1st house mean?',
-      a: 'Aries is the natural sign of the 1st house, so this pairing doubles the theme. Your wild self shows on your face, in your walk and in how fast you react. People see your fire before you say a word. Developed, it reads as bold presence and honesty. Undeveloped, it can read as a short fuse that others step around.',
+      a: 'The 1st house is Aries country, so Lilith here gets a double dose of fire. Your wild self shows on your face, in your walk and in how fast you react. People see your fire before you say a word. Developed, it reads as bold presence and honesty. Undeveloped, it can read as a short fuse that others step around.',
     },
   ],
 };

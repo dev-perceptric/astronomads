@@ -36,7 +36,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     ],
     career: [
       "A high school science teacher with this placement shows up on the first day of the volcano unit dressed as a volcano, complete with a cardboard cone and red streamers. The students laugh, then lean in. They remember the lesson for years. At work, developed Lilith in Leo brings heart, flair and courage to whatever it does. It thrives in roles where it can create, perform, lead or inspire others to do their best.",
-      'Good fits include acting, music, art, design, teaching, coaching, marketing, events, politics and any role that puts your talent in front of people. Lilith in the 10th house can bring a public career and a strong personal brand. In the 5th house it shows in creative work, play and work with children. A Saturn aspect adds discipline, helping the person stick with a craft long enough to master it. With Jupiter, the success can be big and generous.',
+      'Acting, music, art, design, teaching, coaching, marketing, events and politics all give this placement a stage, as does any role that puts your talent in front of people. Lilith in the 10th house can bring a public career and a strong personal brand. In the 5th house it shows in creative work, play and work with children. A Saturn aspect adds discipline, helping the person stick with a craft long enough to master it. With Jupiter, the success can be big and generous.',
       "Leadership with this placement works best when it shines the light on others too. The boss who praises the team in public and gives credit by name earns fierce loyalty. One idea to try in the next few days: in your next meeting, name one coworker's good work out loud, with a specific detail. Watch how it lights them up, and notice how it lights you up too.",
     ],
     money: [
@@ -58,8 +58,8 @@ export const LILITH_IN_LEO: PlacementCopy = {
   strained: {
     overview: [
       "At a friend's book launch, a man with this placement smiles, hugs her and buys three copies. At home that night, he scrolls through photos of the event, feeling sick with envy. His own novel has sat in a drawer for six years. When undeveloped, Lilith in Leo hides its own light while aching for the attention others get. Envy and bitterness grow in the dark, where the talent waits unused.",
-      'Under the envy there is often an old wound about being seen. Many people with this placement grew up feeling invisible, or loved only when they performed. That wound can lead to two opposite habits: hiding completely, or performing all the time to earn love. A hard Saturn aspect often deepens the hiding, while a Jupiter aspect can tip the balance toward showing off and big, loud drama.',
-      'Wounded pride is the other face of the undeveloped side. A small slight, such as a forgotten thank you or a friend who checks their phone during your story, can feel like a deep insult. The hurt may come out as sulking, cold pride or a sharp comment. One question can help: what would I make or share if I truly believed I was already enough? The answer often points straight to the talent waiting in the drawer.',
+      'The envy grows from an old wound about being seen. Many people with this placement grew up feeling invisible, or loved only when they performed. That wound can lead to two opposite habits: hiding completely, or performing all the time to earn love. A hard Saturn aspect often deepens the hiding, while a Jupiter aspect can tip the balance toward showing off and big, loud drama.',
+      'Wounded pride sits right beside it. A small slight, such as a forgotten thank you or a friend who checks their phone during your story, can feel like a deep insult. The hurt may come out as sulking, cold pride or a sharp comment. One question can help: what would I make or share if I truly believed I was already enough? The answer often points straight to the talent waiting in the drawer.',
     ],
     lines: {
       love: 'Craving constant praise, jealousy and sulking when unseen.',
@@ -68,7 +68,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     },
     love: [
       "She comes home with a new haircut, bold and short. Her husband says hello, asks about dinner and says nothing about the hair. She goes into the bathroom, cries for ten minutes, then comes out and snaps at him about the dishes. When undeveloped, Lilith in Leo needs constant proof that it is seen and adored. When the proof is missing, the hurt comes out sideways, often over something small and unrelated.",
-      'Some people with this placement post couple photos for likes or need a partner to show them off in public. Others feel jealous when a partner gives attention to anyone else, even a friend. Lilith in the 7th house brings this pattern into partnership. In the 5th house it may show in dating, with a love of the chase and boredom once the thrill fades. A Sun aspect can make the need for praise feel like a matter of survival.',
+      'Some people with this placement post couple photos for likes or need a partner to show them off in public. Others feel jealous when a partner gives attention to anyone else, even a friend. When Lilith sits in the 7th house, a spouse becomes the main audience. In the 5th house it may show in dating, with a love of the chase and boredom once the thrill fades. A Sun aspect can make the need for praise feel like a matter of survival.',
       "Asking for attention directly is far kinder than waiting to be noticed. A simple line such as, 'I got my hair cut today, what do you think?' gives a partner a chance to show up. Most partners want to adore you; they just miss the signals. When you feel unseen, try asking for one specific kind of attention in plain words, and notice how much faster the hurt fades.",
     ],
     career: [
@@ -83,7 +83,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     ],
     feelings: [
       "After a dinner party, a woman with this placement lies in bed replaying every moment. Did they like her story? Was she too loud? Why did that one friend leave early? She falls asleep feeling hollow, even though the night went well. When undeveloped, Lilith in Leo ties its worth to other people's reactions. It needs the applause to feel okay, and when the applause fades, the emptiness comes back fast.",
-      'Under the hunger for praise there is often a young, hurt child who wanted to be seen and loved just for being there. A Moon aspect can make these feelings swing harder. Lilith in the 12th house may hide the hunger deep inside, with a modest face and a burning need underneath. In the 4th house it may tie the hurt to a parent who was too busy or too self focused to notice you.',
+      'Deep down, the hunger for praise belongs to a young, hurt child who wanted to be seen and loved just for being there. A Moon aspect can make these feelings swing harder. Lilith in the 12th house may hide the hunger deep inside, with a modest face and a burning need underneath. In the 4th house it may tie the hurt to a parent who was too busy or too self focused to notice you.',
       "Giving yourself the praise you crave changes the whole pattern. Each night, write down one thing you did well that day, however small, and read it back to yourself. It can feel silly at first. Over a few weeks, many people with this placement notice that they need outside applause a little less, because the inner voice has started clapping too.",
     ],
     actions: [
@@ -94,7 +94,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
   },
   growth: [
     'Start by making one thing just for joy. A drawing, a song, a cake, a dance in the kitchen. Make it for yourself, with no audience in mind. This reminds your wild Leo self that creating is a pleasure in its own right, and that it needs no applause to be worth doing. Many people with this placement find this simple step breaks years of creative block.',
-    'Practice receiving praise. When someone compliments you, take a breath and say, "Thank you." Skip the shrug, the joke or the list of flaws. Let the warm feeling land in your chest for a few seconds. Each time you do this, you teach yourself that being seen is safe. If Lilith touches Saturn in your chart, this may feel very awkward at first, so be patient.',
+    'Practice receiving praise. When someone compliments you, take a breath and say, "Thank you." Skip the shrug, the joke or the list of flaws. Let the warm feeling land in your chest for a few seconds. Each time you do this, you teach yourself that being seen is safe. A Saturn contact to Lilith can make this feel painfully awkward at first. Keep going anyway.',
     "Give praise freely. Tell a friend what you love about their work. Name a coworker's win in a meeting, with a detail that shows you paid attention. Write a kind note to a teacher from your past. When you shine a light on others, you prove to yourself that there is plenty of light to go around. Envy loosens its grip once generosity becomes a habit, and the habit takes only a few minutes a day.",
     "Share one creative thing with the world each month. Post a photo, read a poem at an open mic, show a friend your sketchbook or enter a local contest. Start small and build up over the year. Each time you share, the old fear of being too much shrinks a little more. The novel in the drawer, if there is one, deserves at least one reader before the year is out.",
     'Finally, give your inner child the attention it missed. Put on music and dance. Wear the bright color. Take yourself on a solo date to a show. When your wild Leo self knows it is seen and loved by you, it stops begging for attention from others, and the people around you get the warm, generous light you have always had inside.',
@@ -126,7 +126,7 @@ export const LILITH_IN_LEO: PlacementCopy = {
     },
     {
       q: 'Is Lilith in Leo good or bad?',
-      a: 'No placement is good or bad. Lilith in Leo can feel hard if you were made to feel invisible or vain. With work, it becomes one of the most creative and warm placements in the zodiac. Many people with it become artists, teachers or the friend who lights up every room.',
+      a: 'Neither. Lilith in Leo can feel hard if you were made to feel invisible or vain as a child. With work, it becomes one of the most creative and warm placements in the zodiac. Many people with it become artists, teachers or the friend who lights up every room.',
     },
     {
       q: 'What does Lilith in Leo in the 5th house mean?',

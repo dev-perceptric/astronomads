@@ -36,7 +36,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     ],
     career: [
       "A pharmacist with this placement is filling a prescription when she notices the dose is ten times higher than normal. She calls the doctor, who checks and thanks her: it was a typo that could have hurt a child. At work, developed Lilith in Virgo brings sharp attention, real skill and the courage to speak up when something is wrong. It catches the error that others miss, and it fixes it calmly.",
-      'Good fits include medicine, nursing, pharmacy, science, editing, accounting, nutrition, craft, research, animal care and any work that needs precision and care. Lilith in the 6th house makes daily work and health central to life. In the 10th house it may bring a public reputation for skill. A Saturn aspect adds discipline and patience, helping the person master a hard craft over many years. Jupiter can bring a larger vision to the detailed work.',
+      'Medicine, nursing, pharmacy, science, editing, accounting, nutrition, craft, research and animal care all reward this careful eye, along with any work that needs precision. Lilith in the 6th house makes daily work and health central to life. In the 10th house it may bring a public reputation for skill. A Saturn aspect adds discipline and patience, helping the person master a hard craft over many years. Jupiter can bring a larger vision to the detailed work.',
       "Careers with this placement often grow in stages. A first job may bring overwork, long nights and a terror of small mistakes. In mid career, many people learn to delegate, rest and trust their own judgment, often after watching a calmer coworker get just as much done. Later, near retirement, they tend to become wise mentors, teaching younger workers both the craft and the hard lesson that perfect is the enemy of done.",
     ],
     money: [
@@ -59,7 +59,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     overview: [
       'At one in the morning, a man with this placement is rewriting a two line email to his landlord for the sixth time. He changes one word, then changes it back. He finally sends it and lies awake worrying about the tone. When undeveloped, Lilith in Virgo turns its sharp eye inward and finds fault everywhere. Nothing is ever good enough, and rest feels like something you have to earn.',
       'Shame about mess, bodies and pleasure often runs underneath. Many people with this placement learned that their worth depended on being good, clean and useful. That shame can lead to strict control over food, exercise or the home, or to swings between control and collapse. A hard Saturn aspect often makes the critic louder and stricter. A Mercury square can add worry that spins in endless loops.',
-      'The helper trap is the other face of the undeveloped side. This placement may give and give, fixing everyone else\'s problems while its own needs go unmet. Resentment builds in silence. A useful question to ask: who would I be if I stopped being useful for one whole day? The answer often reveals how much of the self got buried under the helping.',
+      'The helper trap runs alongside the critic. This placement may give and give, fixing everyone else\'s problems while its own needs go unmet. Resentment builds in silence. A useful question to ask: who would I be if I stopped being useful for one whole day? The answer often reveals how much of the self got buried under the helping.',
     ],
     lines: {
       love: 'Nitpicking, body shame and helping instead of being close.',
@@ -68,7 +68,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     },
     love: [
       "On a weekend away, a woman with this placement walks into the hotel room and sees crumbs on the desk and a stain on the curtain. Instead of relaxing with her partner, she spends the first hour cleaning, while he waits on the bed, holding two glasses of wine. When undeveloped, Lilith in Virgo can let small flaws ruin big moments. Control and cleaning become a way to manage anxiety, and closeness gets lost.",
-      'Some people with this placement nitpick their partners, correcting how they talk, dress or fold towels. Others feel deep shame about their own bodies, keeping the lights off or holding back in bed. Lilith in the 7th house brings this pattern into partnership. In the 8th house it may show in shame around sex and intimacy. A Saturn aspect can make the inner critic louder in love.',
+      'Some people with this placement nitpick their partners, correcting how they talk, dress or fold towels. Others feel deep shame about their own bodies, keeping the lights off or holding back in bed. A 7th house Lilith puts this right at the center of marriage. In the 8th house it may show in shame around sex and intimacy. A Saturn aspect can make the inner critic louder in love.',
       'Letting a partner see the mess, both literal and emotional, is the way back. Try this on purpose: leave one small thing undone when your partner visits, and notice that the love stays. When the urge to criticize arrives, swap the correction for one honest appreciation. Over time, both of you relax, and the closeness grows in the space the critic used to fill.',
     ],
     career: [
@@ -83,7 +83,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     ],
     feelings: [
       'Lying in bed at night, a man with this placement runs through a list of the day\'s mistakes: the awkward comment at lunch, the email with a typo, the forgotten call to his mother. The list goes on until he falls into a restless sleep. When undeveloped, Lilith in Virgo feels like a critic that never sleeps. Worry, guilt and self judgment fill the quiet moments.',
-      'Under the critic there is often a young child who learned that love depended on being good. A Moon aspect can make these feelings tender and raw. Lilith in the 12th house may keep the critic hidden, with a calm face and a storm inside. In the 6th house the worry may show up in the body, such as stomach trouble, tension headaches or trouble sleeping.',
+      'The critic usually started as protection for a child who learned that love depended on being good. A Moon aspect can make these feelings tender and raw. Lilith in the 12th house may keep the critic hidden, so friends see a calm, capable person and never hear the running commentary inside. In the 6th house the worry may show up in the body, such as stomach trouble, tension headaches or trouble sleeping.',
       'Feelings like these often shift with the work years. In a first job, the critic may be at its loudest. Through mid career, many people with this placement start to question it, often after a burnout or a health scare. Later in life, those who work on it often find a gentler inner voice, one that notices mistakes without turning them into proof of failure.',
     ],
     actions: [
@@ -130,7 +130,7 @@ export const LILITH_IN_VIRGO: PlacementCopy = {
     },
     {
       q: 'What does Lilith in Virgo in the 6th house mean?',
-      a: 'Virgo is the natural sign of the 6th house, so this pairing doubles the theme of work, health and daily habits. Your wild self is deeply tied to how you work and care for your body. Developed, it brings real skill and healthy routines. Undeveloped, it can bring overwork and harsh self criticism.',
+      a: 'This pairing stacks Virgo on its own house, the 6th, which covers work, health and daily habits. Your wild self is deeply tied to how you work and care for your body. Developed, it brings real skill and healthy routines. Undeveloped, it can bring overwork and harsh self criticism.',
     },
     {
       q: 'Is Lilith in Virgo hard to have?',

@@ -36,7 +36,7 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     ],
     career: [
       "A rude customer at a small family restaurant snaps his fingers at a young cook and calls her slow. The owner, who has Lilith in Cancer, walks over, sets his bill on the table and says, 'We're done serving you tonight.' Then she goes back to the kitchen and feeds her staff their family meal. At work, developed Lilith in Cancer protects its people and builds places where others feel safe enough to do their best.",
-      "Good fits include nursing, teaching young children, social work, running a restaurant, real estate, family law, therapy, home design and anything that builds safety for others. Lilith in the 10th house can make you known as a protector, the boss everyone wants. In the 6th house it shows in daily care for coworkers, such as remembering the new hire's name on the first morning. Jupiter in good aspect can grow this caring into a large, warm business.",
+      "Nursing, teaching young children, social work, running a restaurant, real estate, family law, therapy and home design all reward this protective streak, along with anything that builds safety for others. Lilith in the 10th house can make you known as a protector, the boss everyone wants. In the 6th house it shows in daily care for coworkers, such as remembering the new hire's name on the first morning. Jupiter in good aspect can grow this caring into a large, warm business.",
       "Work life with this placement often follows family seasons. Early on, many take caring jobs and give too much. When children or aging parents arrive, the need for limits becomes urgent, and the person learns to protect their own hours. Later, many become leaders who design kinder workplaces, with flexible hours and real sick leave, because they remember what it cost them to go without.",
     ],
     money: [
@@ -58,8 +58,8 @@ export const LILITH_IN_CANCER: PlacementCopy = {
   strained: {
     overview: [
       "At his daughter's graduation party, a father with this placement hears her thank her friends and teachers in a short speech. She forgets to mention him. Later, in the car, he says, 'After everything I've done for you,' and the night goes cold. When undeveloped, Lilith in Cancer gives care with strings attached. It keeps a hidden ledger of every sacrifice, and when the thanks fall short, the hurt comes out as guilt.",
-      "Shame about needing is often at the root. Many people with this placement learned early that their needs were a burden, so they buried them and focused on others. The needs never left. They come out sideways, as sulking, clinging or martyrdom. A hard Saturn aspect often makes this shame heavier, so asking for help feels almost impossible. A Moon square can add sudden mood swings that confuse everyone, including the person feeling them.",
-      "The crab's shell is the other face of the undeveloped side. When hurt, this placement may retreat completely: no calls, no texts, a closed door. It waits for someone to come and find it, and feels abandoned when nobody does. A gentle question can help open the shell: what do I need right now, and who could I ask for it in plain words? Saying the answer to one safe person is often the first crack of light.",
+      "Shame about needing is often at the root. Many people with this placement learned early that their needs were a burden, so they buried them and focused on others. The needs never left. They leak out as sulking, clinging or martyrdom. A hard Saturn aspect often makes this shame heavier, so asking for help feels almost impossible. A Moon square can add sudden mood swings that confuse everyone, including the person feeling them.",
+      "Then comes the shell, the crab's oldest trick. When hurt, this placement may retreat completely: no calls, no texts, a closed door. It waits for someone to come and find it, and feels abandoned when nobody does. A gentle question can help open the shell: what do I need right now, and who could I ask for it in plain words? Saying the answer to one safe person is often the first crack of light.",
     ],
     lines: {
       love: 'Clinging, sulking and guilt when needs go unspoken.',
@@ -68,7 +68,7 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     },
     love: [
       "Her husband is away on a work trip and forgets to call on their usual night. When he gets home, she greets him with a flat 'Hi' and barely speaks for three days. He has no idea what he did. Undeveloped Lilith in Cancer often expects a partner to read its mind, and when they fail, it pulls into its shell or punishes with silence. The hurt is real. The way it gets shown keeps the partner guessing.",
-      "Some people with this placement cling hard, reading every late reply as a sign of leaving. Others mother their partners so much that the bond turns into parent and child, and the romance fades. Lilith in the 7th house brings this pattern right into partnership. In the 5th house it may show in dating, with a rush toward commitment too soon. A Moon aspect can make the swings between clinging and withdrawing even sharper.",
+      "Some people with this placement cling hard, reading every late reply as a sign of leaving. Others mother their partners so much that the bond turns into parent and child, and the romance fades. With Lilith in the 7th house, the whole drama plays out with a spouse or long term partner. In the 5th house it may show in dating, with a rush toward commitment too soon. A Moon aspect can make the swings between clinging and withdrawing even sharper.",
       "Saying the need out loud changes everything. Instead of three days of silence, try one plain sentence: 'I missed you when the call never came, and I felt forgotten.' Most partners can respond to that. Few can respond to a cold shoulder. When the urge to sulk arrives, set a timer for ten minutes, feel the hurt fully, then speak one honest sentence about it instead of waiting to be rescued.",
     ],
     career: [
@@ -97,7 +97,7 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     "Practice asking for one small thing each day. Ask your partner to make the coffee, a friend to call you back or a coworker to handle a task that is theirs. Notice the urge to apologize or explain. Ask anyway. Each small request builds trust that you can need things and still be loved. If Lilith touches Saturn in your chart, start very small and be gentle with yourself when it feels awkward.",
     "Look at your family story with fresh eyes. Write down what you got as a child and what you missed. Then write what you wish someone had said to you. Read it aloud and say those words to yourself. Some people with this placement find a therapist helpful here, since the mother story can run deep and old patterns often need a steady guide.",
     "Widen the circle of people you lean on. Friends, neighbors, mentors and even pets can give the care and belonging your wild Cancer heart needs, and a wider circle takes pressure off your birth family. Once a month, gather a few of these people for a simple meal at home, nothing fancy. Soup and bread around a crowded table can feed this placement for weeks afterward.",
-    "Finally, mother yourself the way you mother others. Cook yourself a good meal on an ordinary Tuesday. Tuck yourself in early when the week has been long. Say the kind words you would say to a friend in pain. When your wild Cancer self knows it will be cared for, it stops clinging and stops hiding, and the people around you get the warm, fierce love you have always had to give.",
+    "Finally, mother yourself the way you mother others. Cook yourself a good meal on an ordinary Tuesday. Tuck yourself in early when the week has been long. Say the kind words you would say to a friend in pain. When your wild Cancer self knows it will be cared for, it stops clinging and stops hiding. What remains is the warm, fierce love you always had, now behind a door that opens both ways.",
   ],
   faq: [
     {
@@ -114,7 +114,7 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'Is it normal to show both sides of Lilith in Cancer?',
-      a: 'Completely normal. Both sides live in the same placement. You might comfort a friend with real wisdom one evening and give your partner the silent treatment the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Completely normal. Both sides live in the same placement. You might comfort a friend with real wisdom one evening and give your partner the silent treatment the next. What you show more of shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How does Lilith in Cancer work with my Moon sign?',
@@ -126,7 +126,7 @@ export const LILITH_IN_CANCER: PlacementCopy = {
     },
     {
       q: 'Is Lilith in Cancer good or bad?',
-      a: 'No placement is good or bad. Lilith in Cancer can feel hard if you were made to feel ashamed of your needs. With work, it becomes one of the most loving and protective placements in the zodiac. Many people with it build warm homes and strong chosen families.',
+      a: 'Neither label fits well; it is a tender spot with great power. Lilith in Cancer can feel hard if you were made to feel ashamed of your needs. With work, it becomes one of the most loving and protective placements in the zodiac. Many people with it build warm homes and strong chosen families.',
     },
     {
       q: 'What does Lilith in Cancer in the 4th house mean?',

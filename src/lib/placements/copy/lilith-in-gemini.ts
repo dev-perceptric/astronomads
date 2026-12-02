@@ -83,7 +83,7 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
     ],
     feelings: [
       "At three in the morning, a woman with this placement lies awake rehearsing a conversation with her boss that will probably never happen. She plays out ten different versions, each with a sharper comeback. When undeveloped, Lilith in Gemini feels like a mind that refuses to stop. Thoughts race, worries multiply and the person may confuse thinking about a feeling with actually feeling it.",
-      "Under the racing thoughts there is often a fear of being misunderstood or silenced. A Moon aspect can make these feelings swing faster. Lilith in the 12th house may keep the thoughts hidden, with a calm face and a storm inside. In the 3rd house, the worry may center on siblings, neighbors or daily talk. Scrolling on a phone late at night can become a way to escape the noise, but it often makes it louder.",
+      "The engine behind the racing is usually fear: of being misunderstood, of being cut off mid sentence, of losing the argument forever. A Moon aspect can make these thoughts swing faster. Lilith in the 12th house may keep them hidden behind an easy smile. In the 3rd house, the worry may center on siblings, neighbors or daily talk. Late night scrolling promises relief from the noise and usually turns the volume up.",
       "Racing thoughts often grow louder in the busy years. In the teens they may simply feel normal. By the late thirties, with work and family pulling at once, many people with this placement start to feel the cost in sleep and mood. Those who learn to calm the mind often find, past fifty, a new kind of peace: thoughts still come, but they pass like traffic outside a closed window.",
     ],
     actions: [
@@ -130,11 +130,11 @@ export const LILITH_IN_GEMINI: PlacementCopy = {
     },
     {
       q: 'Is Lilith in Gemini bad?',
-      a: 'No placement is bad. Lilith in Gemini can feel hard if you were silenced or punished for speaking. With work, it becomes one of the most honest and witty placements in the zodiac. Many people with it become writers, teachers or the friend who always tells the truth.',
+      a: 'It has a reputation for trouble that it rarely deserves. Lilith in Gemini can feel hard if you were silenced or punished for speaking. With work, it becomes one of the most honest and witty placements in the zodiac. Many people with it become writers, teachers or the friend who always tells the truth.',
     },
     {
       q: 'What does Lilith in Gemini in the 3rd house mean?',
-      a: 'Gemini is the natural sign of the 3rd house, so this pairing doubles the theme of voice, learning and siblings. Your wild self is deeply tied to how you talk, think and connect with people nearby. Developed, it brings a strong, honest voice. Undeveloped, it can bring gossip, lies or a fear of speaking.',
+      a: 'The 3rd house is Gemini's own ground, covering talk, learning, siblings and neighbors, so this placement turns up the volume on all of it. Your wild self is deeply tied to how you talk, think and connect with people nearby. Developed, it brings a strong, honest voice. Undeveloped, it can bring gossip, lies or a fear of speaking.',
     },
   ],
 };
