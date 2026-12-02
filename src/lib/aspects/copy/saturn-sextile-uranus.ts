@@ -7,7 +7,7 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: 'Order and invention hold the door open for each other, and the reward comes when you choose to walk through.',
   intro:
-    'Saturn sextile Uranus sets the keeper of habits and the bringer of surprises at a friendly 60 degree angle. Saturn brings patience, habits and a sense of what will hold. Uranus brings fresh ideas, odd angles and the urge to update things. Here they help each other, though the help waits for you to pick it up. The aspect forms a few times in each 45 year cycle and stays in range for months, so many classmates share it. About 4 or 5 in 100 people have it.',
+    'Saturn sextile Uranus sets the keeper of habits and the bringer of surprises at a friendly 60 degree angle. Saturn brings patience, habits and a sense of what will hold. Uranus brings fresh ideas, odd angles and the urge to update things. Here they help each other, though the help waits for you to pick it up. The aspect forms a few times in each 45 year cycle and stays in range for months, so many classmates have it too. Roughly 4 or 5 people in every 100 carry it.',
   keywords: {
     best: ['practical inventor', 'upgrades that stick', 'calm with new tools', 'open to the next step', 'useful timing', 'structure with spark', 'easy adapter', 'fixing the system gently'],
     strained: ['missed openings', 'clever and unused', 'coasting on ease', 'half finished upgrades', 'waiting for permission', 'comfort over growth', 'restless and idle', 'good ideas filed away'],
@@ -24,7 +24,7 @@ export const SATURN_SEXTILE_URANUS: AspectCopy = {
     overview: [
       'Use this sextile well and you spot openings for useful change, then act before they close. You can take a new idea and give it a frame that lets it last. A shop assistant with it might hear that the store is testing a new stock app, ask to be on the trial, and end up training the rest of the staff. You tend to stand where the old way and the new way meet, translating between them.',
       'People trust your updates because they arrive in a usable form. You rarely tear a system down. You add a part, swap a part, and leave the rest running. Friends ask you to set up their new phone or sort out the family photo files because you make the change feel safe. The talent grows each time you use it, and it starts to look like luck to people who never saw the practice.',
-      'As a generation, people with this sextile tend to adapt without fuss. Many born from 1947 to 1949 grew up as homes filled with new machines, from fridges to televisions, and learned to fold them into family life. The babies of 2025 and 2026 arrive in a world handing them tools faster than any before. A tight orb, within a degree or so, makes the knack plain to see. A wide orb makes it something you have to reach for.',
+      'As a generation, people with this sextile tend to adapt without fuss. Children of 1947 to 1949 watched homes fill with new machines, from fridges to televisions, and learned to fold them into family life. The babies of 2025 and 2026 arrive in a world handing them tools faster than any before. A tight orb, within a degree or so, makes the knack plain to see. A wide orb makes it something you have to reach for.',
     ],
     lines: {
       love: 'A partnership that keeps updating itself, with small changes that stick.',

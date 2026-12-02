@@ -17,7 +17,7 @@ export const SATURN_SQUARE_URANUS: AspectCopy = {
     'A square is a 90 degree angle, a quarter of the circle. We draw it when the gap is within 6 degrees of a right angle. Its nature is friction: pressure that drives growth and action. Picture two gears whose teeth have yet to mesh. They grind and spark and heat up. Then, with a little shaping, they catch and drive a machine that neither could run alone. Saturn square Uranus is that grinding stage, and the shaping is up to you.',
     'Saturn catches Uranus every 45 years or so, and in each round there are two squares, one as Saturn pulls away and one as it closes back in. Squares came from 1908 to 1911 and 1929 to 1932, then again from 1950 to 1953, 1975 to 1977, 1999 to 2001 and 2020 to 2022. For the 1999 to 2001 group, phones and social media remade school and friendship almost overnight. The 2020 to 2022 babies arrived while daily life changed within weeks and old rules were rewritten in public.',
     'In one person, the square often shows as a long tug of war between staying and going. A school bus driver with it might be handed a new route app that sends the bus down a dead end street. She argues with the office for a week, then sits down with the dispatcher and rebuilds the route by hand, keeping the app for traffic alerts. That is the square at work: anger at a bad change, then a better one built from the fight.',
-    'Everything on this page, the developed traits and the undeveloped ones, comes from one aspect. Most people show some of each, sometimes in a single afternoon: calm planning before lunch, a slammed door after. Growing older tips the balance, and so do hard seasons, the people you live and work with and the effort you make. The undeveloped side shows where you begin. It is never a verdict. With a square, the pressure itself is the engine of change, so the hard days often hold the most promise.',
+    'Everything on this page, the developed traits and the undeveloped ones, comes from one aspect. Most carry a share of both, sometimes in a single afternoon: calm planning before lunch, a slammed door after. Growing older tips the balance, and so do hard seasons, the people you live and work with and the effort you make. The undeveloped side shows where you begin. It is never a verdict. With a square, the pressure itself is the engine of change, so the hard days often hold the most promise.',
   ],
   quote: 'Saturn square Uranus grinds like gears that have yet to mesh. Keep shaping the teeth, and the machine starts to run.',
   best: {
@@ -142,7 +142,7 @@ export const SATURN_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Saturn square Uranus generational?',
-      a: 'Yes. The square lasts a year or more, so a whole school year can share it. What makes it yours is the houses Saturn and Uranus fall in, and whether either one touches a personal planet such as the Moon. Those details need your birth time.',
+      a: 'Yes. The square lasts a year or more, so everyone in one or two school years shares it. What makes it yours is the houses Saturn and Uranus fall in, and whether either one touches a personal planet such as the Moon. Those details need your birth time.',
     },
   ],
 };

@@ -139,7 +139,7 @@ export const SATURN_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Does Saturn trine Uranus get stronger over the years?',
-      a: 'Usually, because it grows with use. Young people with it may take their ease for granted. With experience, they learn to aim the talent at bigger goals. Later in life, many become trusted guides who help others adapt to the new.',
+      a: 'Usually, because it grows with use. In the young it often hides behind easy grades and easy friendships. With experience, they learn to aim the talent at bigger goals. Later in life, many become trusted guides who help others adapt to the new.',
     },
     {
       q: 'Can I tell where the trine works in my life without a birth time?',

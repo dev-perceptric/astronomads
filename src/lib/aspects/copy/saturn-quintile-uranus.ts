@@ -111,7 +111,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Saturn quintile Uranus a good aspect?',
-      a: 'It is a gift, though a quiet one. It rarely brings big events. Instead it gives a talent for design that shows up in your work and hobbies. Like any talent, it needs practice. Used well, it can become a signature skill.',
+      a: 'A gift, though a quiet one. It rarely brings big events. Instead it gives a talent for design that shows up in your work and hobbies. Like any talent, it needs practice. Used well, it can become a signature skill.',
     },
     {
       q: 'How does Saturn quintile Uranus show in love?',

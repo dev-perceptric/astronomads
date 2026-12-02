@@ -122,7 +122,7 @@ export const SYNASTRY_MERCURY_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'What does a sextile mean in synastry?',
-      a: 'A sextile is a 60 degree angle between one person\'s planet and the other\'s. On our charts it counts within 4 degrees. It shows an easy opening between two parts of two people. A trine tends to flow on its own, while a sextile asks both people to use it. The reward grows with every shared task.',
+      a: 'A sextile is a 60 degree angle between one person\'s planet and the other\'s, and our charts count it within 4 degrees. It marks an easy opening between two parts of two people. A trine tends to run on its own, like water downhill. A sextile works more like a bicycle: it gets you there fast, as long as someone pedals. The reward grows with every shared task.',
     },
     {
       q: 'How common is this contact?',
@@ -130,7 +130,7 @@ export const SYNASTRY_MERCURY_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'Who benefits more, the Mercury person or the Saturn person?',
-      a: 'Both, in different ways. The Mercury person gains focus and follow through. The Saturn person gains fresh ideas and lighter conversation. If the Saturn person always plays teacher, the balance can tip. Taking turns as the helper keeps the gains even, and over time each picks up a little of the other\'s skill.',
+      a: 'Both gain, in different coin. The Mercury person picks up focus and the habit of finishing. The Saturn person picks up fresh ideas and a lighter way of talking. If the Saturn person always plays the expert, the balance tips and the Mercury person starts to feel like a student. Swapping roles now and then, so the Mercury person teaches something too, keeps the trade fair for years.',
     },
     {
       q: 'Is this contact good for coworkers or study partners?',
@@ -150,7 +150,7 @@ export const SYNASTRY_MERCURY_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'Do we need exact birth times?',
-      a: 'In most cases the dates will do. Saturn crawls along, and Mercury covers about a degree or two a day, so the date places both planets closely. With a tight 4 degree orb, a time can help if the aspect sits near the edge. It also matters if Mercury was close to changing signs that day.',
+      a: 'Usually the dates are enough. Saturn barely moves from one day to the next, and Mercury covers a degree or two at most, so the birth date places both closely. Our sextile orb is only 4 degrees, though, so a contact near that edge can come and go with the hour of birth. A time also helps if Mercury was crossing from one sign to the next on the day the Mercury person was born.',
     },
   ],
 };

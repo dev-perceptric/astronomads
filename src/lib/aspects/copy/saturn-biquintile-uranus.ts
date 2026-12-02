@@ -17,7 +17,7 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Our charts show it within 2 degrees of exact, so it is narrow and fairly rare. It belongs to the fifth harmonic, the family of talent aspects. Astrologers often describe the bi-quintile as a quieter cousin of the quintile, a gift that hides at first and shows itself with age and practice. Saturn and Uranus pass through it twice in each 45 year round.',
     'The engine places recent windows in parts of 1914 to 1916, 1922 to 1924, 1959 to 1961, 1969 to 1971, 2004 to 2006 and 2012 to 2015, with the next from 2050 to 2053. Within those years the aspect comes and goes in short spells. People born around 1960 are now in the years when this aspect tends to ripen, and many describe their best ideas arriving after fifty. Children of the 2004 to 2006 and 2012 to 2015 windows may feel out of step at school before their gift starts to make sense.',
     'In one life, this aspect often shows as a turn late in a career. A retired electrician with it might spend his sixties designing a clever rainwater system for the community allotments, using parts from a scrapyard and forty years of know how. Nobody expected it, least of all him. The skill had been building all along, under the surface, waiting for the right problem and the free time to meet it.',
-    'Read the developed and undeveloped lists below as two moods of one bi-quintile. Nearly everyone who has it slips between them, sometimes within the same month. You may trust your slow gift on a good day and doubt it completely on a bad one. The balance shifts as you get older, under pressure, with the company you keep and with the patience you give the craft. The undeveloped side is never a verdict. For this aspect it often just means early.',
+    'Read the developed and undeveloped lists below as two moods of one bi-quintile. Nearly everyone who has it slips between them, sometimes within the same month. You may trust your slow gift on a good day and doubt it completely on a bad one. The balance shifts as you get older, under pressure, with your circle of friends and with the patience you give the craft. The undeveloped side is never a verdict. For this aspect it often just means early.',
   ],
   quote: 'Saturn bi-quintile Uranus is a graft on an old tree. The fruit takes years, and it tastes like nothing else.',
   best: {
@@ -79,7 +79,7 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
       'Your own methods can also become a rut. You build a way of working that suits you and resist every update. When the field moves on, you are left behind. A sign painter who refuses all digital tools may lose clients who would have loved his hand lettering on a modern van. Staying curious keeps the Uranus side of this aspect awake.',
     ],
     money: [
-      'Waiting forever for the right moment can cost you real money. You have a skill that could earn real money, and you keep postponing. First you need better tools, then a quieter year, then a perfect website. Years slide by. A gifted upholsterer might reupholster chairs for friends for free for two decades and never once hang out a sign.',
+      'Waiting forever for the right moment can cost you real money. A skill of yours could bring in real money, and you keep postponing. First you need better tools, then a quieter year, then a perfect website. Years slide by. A gifted upholsterer might reupholster chairs for friends for free for two decades and never once hang out a sign.',
       'You might also undervalue your work. Because your talent came slowly and now feels ordinary to you, you charge too little or give it away. A skilled restorer might price a repaired clock below the cost of its parts. Asking two people in the trade what they would charge can be eye opening, and a little embarrassing, and very good for the bank balance.',
       'Put a date on it. Pick a date within the next three months to earn from your skill in a small way. Sell one piece, teach one evening class, take one paid job. Write down what happened and what you would change. The bi-quintile grows through action, even slow action, and that first sale often breaks a spell that lasted years.',
     ],
@@ -107,11 +107,11 @@ export const SATURN_BIQUINTILE_URANUS: AspectCopy = {
     },
     {
       q: 'How common is Saturn bi-quintile Uranus?',
-      a: 'A little under 3 people in 100 have it. Across all days from 1900 to 2025, the engine found the bi-quintile within 2 degrees on 2.8 percent of them. Recent windows fell in parts of 1959 to 1961, 1969 to 1971, 2004 to 2006 and 2012 to 2015.',
+      a: 'A little under 3 people in 100 have it, which matches the engine count of 2.8 percent of days from 1900 to 2025. Recent windows fell in parts of 1959 to 1961, 1969 to 1971, 2004 to 2006 and 2012 to 2015.',
     },
     {
       q: 'Is Saturn bi-quintile Uranus a good aspect?',
-      a: 'It is a gift on a long fuse. It seldom brings big events. Instead it gives a talent that ripens with time and practice. Used well, it leads to late mastery and original work that tends to last.',
+      a: 'Yes, on a long fuse. It seldom brings big events. Instead it gives a talent that ripens with time and practice. Used well, it leads to late mastery and original work that tends to last.',
     },
     {
       q: 'How does Saturn bi-quintile Uranus show in love?',

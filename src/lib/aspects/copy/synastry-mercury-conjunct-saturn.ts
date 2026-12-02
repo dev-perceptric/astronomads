@@ -144,11 +144,11 @@ export const SYNASTRY_MERCURY_CONJUNCT_SATURN: AspectCopy = {
     },
     {
       q: 'Is it good for coworkers or business partners?',
-      a: 'Often, yes. One person brings ideas and the other turns them into a schedule and a budget. The pair are strong at contracts and clear roles. Trouble starts if the Saturn partner shuts down every new plan before hearing it out. A simple rule helps: hear the whole idea first, then name the risks, then decide together on one next step.',
+      a: 'Often, yes. Picture a small design studio where one partner sketches ten ideas before lunch and the other turns the best one into a quote and a delivery date. The pair handle contracts and clear roles well. Trouble starts if the Saturn partner shuts down plans before hearing them out. A simple rule helps: hear the whole idea first, name the risks second, and agree on one next step before the meeting ends.',
     },
     {
       q: 'Why do I feel nervous talking to them?',
-      a: 'Their Saturn on your Mercury can make you feel watched as you speak, even when they mean no harm. You respect them, so you want to sound clever. Tell them how it feels in plain words. Many Saturn people have no idea how serious they look, and a little warmth from them, like a smile before a reply, eases the nerves fast.',
+      a: 'Their Saturn sits right on your Mercury, so your mind lands where they are most careful and most exacting. You may feel watched as you speak, even when they mean no harm. You respect them, so you want to sound clever, and that wish makes you trip over words. Tell them how it feels in plain words. Many Saturn people have no idea how serious they look, and a smile before they reply eases the nerves fast.',
     },
     {
       q: 'We show both sides of this. Is that normal?',
@@ -160,7 +160,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_SATURN: AspectCopy = {
     },
     {
       q: 'Do we need birth times to see this aspect?',
-      a: 'Usually birth dates are enough. Saturn moves very slowly, and Mercury moves about one or two degrees a day, so the date alone places both within a degree or two. A birth time helps when the contact sits near the edge of the 8 degree orb, or when Mercury sits at the very end of a sign on the day of birth.',
+      a: 'Most of the time, dates will do. Saturn creeps along so slowly that a day makes almost no difference, and Mercury covers one or two degrees a day at most. A birth time only becomes useful when the two points sit near the edge of our 8 degree orb, or when the Mercury person was born on a day Mercury crossed into a new sign. In that case the sign reading below can change.',
     },
   ],
 };
