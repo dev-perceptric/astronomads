@@ -85,7 +85,7 @@ export const VENUS_CONJUNCT_JUPITER: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson for Venus conjunct Jupiter is to give with a plan. Decide ahead how much time and money you can share each month, then share it with joy. A budget turns generosity into a habit you can keep for life, instead of a burst that leaves you broke and tired by spring.',
+    'Generosity with a plan is the first skill this conjunction asks for. Decide ahead how much time and money you can share each month, then share it with joy. A budget turns generosity into a habit you can keep for life, instead of a burst that leaves you broke and tired by spring.',
     'Choose depth over size. One beautiful dinner beats four rushed ones. One close friend who knows your history beats a crowd at a party. When you feel the pull to add more, ask what would make the thing you already have better. Often the answer is simply more time spent with it.',
     'In love, keep the dream and add the facts. Let yourself adore a partner, and also watch how they act over months. Ask for what you need, out loud, even when giving feels easier. A partner who can give back is the one who truly matches your big heart.',
     'Finally, share the luck on purpose. When something good happens, pass part of it forward. Mentor someone younger, tip well, or introduce two friends who should meet. Good fortune tends to grow when it moves. That is the old wisdom of Jupiter, and Venus makes it lovely to watch.',

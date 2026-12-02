@@ -20,7 +20,7 @@ export const VENUS_OPPOSITE_JUPITER: AspectCopy = {
   quote: 'Venus opposite Jupiter learns that love and growth can share one table, facing each other.',
   best: {
     overview: [
-      'At its best, Venus opposite Jupiter makes you a gifted partner. You learn and grow through other people, and you help them grow in return. A friend who lives abroad might show you a whole new way of spending a Sunday. You bring that wider view home and make it your own.',
+      'In balance, Venus opposite Jupiter makes you a gifted partner. You learn and grow through other people, and you help them grow in return. A friend who lives abroad might show you a whole new way of spending a Sunday. You bring that wider view home and make it your own.',
       'This aspect also gives a strong sense of fairness. Because you feel the pull between giving and receiving, you spot a lopsided deal fast. You split the bill fairly. You make sure the shy person at the table gets a turn to talk. People trust you to keep things even.',
       'Real generosity moves between you and others. Help tends to flow both ways. A mentor might take you under their wing, and years later you do the same for someone younger. The seesaw goes up and down, and when it works, both ends get a ride.',
     ],
@@ -30,12 +30,12 @@ export const VENUS_OPPOSITE_JUPITER: AspectCopy = {
       money: 'Money that grows through others, with a gift for fair deals.',
     },
     love: [
-      'In love, this opposition often draws you to partners who seem larger than life. They may be generous, worldly, funny or from somewhere far away. They show you a bigger picture of what joy can be. A person with this aspect might marry someone who grew up on another continent and learn to cook from both families.',
+      'This opposition often draws you to partners who seem larger than life. They may be generous, worldly, funny or from somewhere far away. They show you a bigger picture of what joy can be. A person with this aspect might marry someone who grew up on another continent and learn to cook from both families.',
       'You also bring something big to your partners. Your warmth and taste can soften someone who has always lived too narrowly. A workaholic might take a real vacation for the first time because of you. The best relationships with this aspect feel like a trade between two gifts, each one making the other more complete.',
       'Romance grows when both people move toward the middle. You learn to accept generosity as easily as you give it. Your partner learns to enjoy the simple pleasures you love. Over time the seesaw steadies. The love that results is broad enough to hold two very different people under one roof.',
     ],
     career: [
-      'At work, Venus opposite Jupiter shines in partnerships. Diplomacy, law, sales, agency work and anything that brings two sides together suit it. You can see what each side wants and find a deal both like. A person with this aspect might broker contracts between painters and big brands, keeping both happy for years.',
+      'Partnerships are where this opposition shines at work. Diplomacy, law, sales, agency work and anything that brings two sides together suit it. You can see what each side wants and find a deal both like. A person with this aspect might broker contracts between painters and big brands, keeping both happy for years.',
       'You also do well with clients and mentors. People with power often take a liking to you and offer help. Your job is to honor that help and pass it on. Many people with this opposition find their career turns on one key relationship, such as a boss who opens a door at the right moment.',
     ],
     money: [
@@ -43,17 +43,17 @@ export const VENUS_OPPOSITE_JUPITER: AspectCopy = {
       'You also learn balance in spending. You can enjoy a lavish night out and then a simple week of home cooking without feeling deprived. The swing between treat and thrift, done on purpose, keeps money moving and stress low. Many people with this aspect become the wise budget keepers of their families.',
     ],
     feelings: [
-      'Inside, this opposition can feel like two voices. One says, stay home and enjoy what you have. The other says, go out and find more. At its best, you let both speak. You honor the need for comfort and the need for growth, and you take turns between them without guilt.',
+      'Two voices often speak inside you. One says, stay home and enjoy what you have. The other says, go out and find more. At its best, you let both speak. You honor the need for comfort and the need for growth, and you take turns between them without guilt.',
       'Relationships help you understand yourself. You often see your own generosity, or your own excess, more clearly in others. A friend\'s shopping spree might remind you of your own habits. That mirror is a gift. It lets you grow wiser without learning every lesson the hard way.',
     ],
     actions: [
-      'In action, Venus opposite Jupiter works best with a partner. You get more done when someone else is in the room, keeping you company or keeping you honest. A shared goal, like training for a race together, lifts your effort. You thrive on the give and take of a team.',
+      'A partner brings out your best effort. You get more done when someone else is in the room, keeping you company or keeping you honest. A shared goal, like training for a race together, lifts your effort. You thrive on the give and take of a team.',
       'You also act as a bridge. You introduce people who should know each other, and you translate between different points of view. At a tense family dinner, you might be the one who finds common ground between a cousin and an aunt. People value that bridging more than they say.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Venus opposite Jupiter is swinging between extremes. You might live very simply for a month, then splurge on a weekend that wipes out the savings. Or you eat strictly all week and feast every Saturday. The seesaw slams up and down when you skip the middle.',
+      'Under strain, Venus opposite Jupiter swings between extremes. You might live very simply for a month, then splurge on a weekend that wipes out the savings. Or you eat strictly all week and feast every Saturday. The seesaw slams up and down when you skip the middle.',
       'Another strain is handing the Jupiter side to others. You may expect a partner or a boss to provide the luck and the meaning. Or you overgive, playing the generous one while your own needs go unmet. Either way, one end of the seesaw sits too heavy and the other dangles in the air.',
       'Values can also pull apart. What you enjoy may clash with what you believe. You might love fine things and feel guilty about them, or hold big ideals that leave little room for simple fun. The tension is real, and it softens once you see that both ends belong to you.',
     ],
@@ -63,24 +63,24 @@ export const VENUS_OPPOSITE_JUPITER: AspectCopy = {
       money: 'Feast and famine spending, and money tangled up with other people.',
     },
     love: [
-      'In love, the strain often starts with overgiving. You pay for things and plan everything, hoping love will even out. A partner may enjoy the spoiling and give little back. Resentment builds behind a smile. The way back is to ask for what you need and watch whether the other person rises to meet you.',
+      'Most love trouble here starts with overgiving. You pay for things and plan everything, hoping love will even out. A partner may enjoy the spoiling and give little back. Resentment builds behind a smile. The way back is to ask for what you need and watch whether the other person rises to meet you.',
       'Some people with this opposition fall for big promises. A partner talks about the house by the sea and the trips ahead, and the talk feels like love. Months later, none of it has started. Watch what a partner does, as well as what they dream about out loud.',
       'Clashing beliefs can also strain love. You may pair with someone whose faith or lifestyle sits far from yours, and the gap can widen over time. Respect for each other\'s views helps. So does a shared ritual, like a Sunday walk to the farmers market, that belongs to both of you.',
     ],
     career: [
-      'At work, the strain is depending too much on one person. A single big client or a favorite boss may hold up your whole career. When that person leaves, your plans can wobble. Spread your bets. Build several good working relationships, and keep your own skills sharp.',
+      'Leaning on one person can leave a career shaky. A single big client or a favorite boss may hold up your whole career. When that person leaves, your plans can wobble. Spread your bets. Build several good working relationships, and keep your own skills sharp.',
       'You may also promise too much to keep people happy. Each side of a deal wants more, and you try to give it. Soon you have agreed to terms you can never meet. Learn to say, let me think about it. A day of thought protects both sides from a bad deal.',
     ],
     money: [
-      'With money, the opposition can bring feast and famine: big spending with friends one month, tight belts the next. Money may also get tangled with other people, through shared loans or gifts that come with strings. Clear agreements, written down, keep love and money from souring each other.',
-      'The way back is a steady middle. Pick a fixed amount for fun each month, and keep to it in good months and bad. Hold some money that is fully yours, even in a close partnership. Balance in money mirrors balance in love, and both feel better once the swings calm down.',
+      'Feast and famine is the money pattern: big spending with friends one month, tight belts the next. Money may also get tangled with other people, through shared loans or gifts that come with strings. Clear agreements, written down, keep love and money from souring each other.',
+      'A steady middle fixes most of this. Pick a fixed amount for fun each month, and keep to it in good months and bad. Hold some money that is fully yours, even in a close partnership. Balance in money mirrors balance in love, and both feel better once the swings calm down.',
     ],
     feelings: [
-      'Inside, the strain can feel like restlessness in both directions. At home, you crave adventure. On the road, you miss your own bed. You may feel that happiness always sits on the far end of the seesaw. More often, it sits in the middle, where you stop running between the two.',
+      'Restlessness can pull you both ways. At home, you crave adventure. On the road, you miss your own bed. You may feel that happiness always sits on the far end of the seesaw. More often, it sits in the middle, where you stop running between the two.',
       'Some people with this aspect feel envy toward people who seem to have more. A friend\'s new house or a partner\'s success can sting. That sting points to your own Jupiter, wanting more room to grow. Use it as a signal to grow your own life, and leave the other person\'s joy whole.',
     ],
     actions: [
-      'In action, strain looks like letting others steer. You may follow a partner\'s plan or a friend\'s lifestyle because it seems bigger and brighter than your own. Years later, you realize you lived someone else\'s dream. Make one decision a week that is purely yours, and the balance begins to shift.',
+      'Sometimes you let others steer. You may follow a partner\'s plan or a friend\'s lifestyle because it seems bigger and brighter than your own. Years later, you realize you lived someone else\'s dream. Make one decision a week that is purely yours, and the balance begins to shift.',
       'You may also overdo it in company. With friends, one drink becomes four and one dessert becomes three. Social settings pull your appetite toward excess. A simple plan before you go out, like a set budget or a set time to leave, keeps the evening fun without the morning regret.',
     ],
   },

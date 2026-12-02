@@ -20,7 +20,7 @@ export const VENUS_SEXTILE_JUPITER: AspectCopy = {
   quote: 'Venus sextile Jupiter keeps leaving the door ajar. Walking through it is your part.',
   best: {
     overview: [
-      'At its best, this sextile gives you a friendly kind of luck. You are easy to like and easy to help. People mention your name when a good chance comes up. A neighbor hears about an apartment before it goes online and calls you first. You rarely need to push, since goodwill tends to circle back your way.',
+      'Working well, this sextile brings a friendly kind of luck. You are easy to like and easy to help. People mention your name when a good chance comes up. A neighbor hears about an apartment before it goes online and calls you first. You rarely need to push, since goodwill tends to circle back your way.',
       'This aspect also gives good timing in social life. You sense when to reach out and when to let a friendship rest. You send the congratulations card on the right day. You invite the new coworker to lunch in their first week, when it matters most. Small moves like these keep paying off for years.',
       'There is a light grace to people with this sextile. They share credit and make room at the lunch table. Nothing about it feels showy. Their kindness has a practical edge, and it often returns to them as help in the very moment they need it, like a ride on the morning the car battery dies.',
     ],
@@ -30,30 +30,30 @@ export const VENUS_SEXTILE_JUPITER: AspectCopy = {
       money: 'Steady small gains and good deals that grow when you act on them.',
     },
     love: [
-      'In love, Venus sextile Jupiter often works through friends. Many people with this aspect meet partners at a birthday dinner, a work picnic or a language class. Attraction grows over shared jokes before it turns romantic. The best matches start as a pleasant surprise: you liked them for weeks before you felt the spark.',
+      'Love with Venus sextile Jupiter often arrives through friends. Many people with this aspect meet partners at a birthday dinner, a work picnic or a language class. Attraction grows over shared jokes before it turns romantic. The best matches start as a pleasant surprise: you liked them for weeks before you felt the spark.',
       'Once together, you bring encouragement. You cheer your partner on and nudge them toward their goals. Someone stuck in a dull job may finally apply to nursing school because you left the brochure on the counter. You make love feel like a place where two people can grow side by side.',
       'Romance stays light and kind, with room for fun. You might plan a surprise day trip to the town you both kept meaning to visit. Small gestures count for a lot. When trouble comes, you look for the fair middle and offer it gently. Partners feel lucky to have someone so easy to be around.',
     ],
     career: [
-      'At work, this sextile rewards a wide network. Jobs and clients come through people you know, and through the people they know. Teaching, sales, counseling, design and travel all suit you, along with anything done with a partner. A friendly chat at a trade show can turn into a contract. You do best when you keep in touch.',
+      'Careers grow here through a wide network. Jobs and clients come through people you know, and through the people they know. Teaching, sales, counseling, design and travel all suit you, along with anything done with a partner. A friendly chat at a trade show can turn into a contract. You do best when you keep in touch.',
       'You also make a good mentor and a good student. You learn fast from people you admire, and you pass on what you know with warmth. A boss might pair you with new hires because they leave your desk smiling. That reputation brings promotions over time, as long as you raise your hand for them.',
     ],
     money: [
-      'With money, the sextile tends to bring steady, modest gains more than windfalls. Think of a side job found through a friend, or a fair price on a used car. A raise can follow a well timed request. Each chance looks small on its own. Taken together over years, they add up to real comfort.',
+      'Money tends to arrive as steady, modest gains more than windfalls. Think of a side job found through a friend, or a fair price on a used car. A raise can follow a well timed request. Each chance looks small on its own. Taken together over years, they add up to real comfort.',
       'You also have a good eye for value. You know which shop runs the better sale and which friend sells handmade soap at a fair price. Generosity and thrift sit well together in you. You can treat people to dinner without guilt, because you planned for it and still have savings left over.',
     ],
     feelings: [
-      'Inside, this aspect feels like mild, steady hope. You expect people to be decent, and most of the time they are. That outlook keeps you open. A setback stings, and then you start looking for the next good chance, often within a day or two. Some part of you trusts that another door will open soon.',
+      'Emotionally, this aspect feels like mild, steady hope. You expect people to be decent, and most of the time they are. That outlook keeps you open. A setback stings, and then you start looking for the next good chance, often within a day or two. Some part of you trusts that another door will open soon.',
       'Gratitude also comes easily. You catch the small good things, like the barista who remembered your order or the friend who called back the same day. That habit of noticing keeps your mood even. It also makes you pleasant company on a gray, rainy afternoon when everyone else is grumbling.',
     ],
     actions: [
-      'In action, Venus sextile Jupiter moves through teamwork. You get further by asking than by pushing. A good plan for you often starts with a call to someone who can help. You might organize a clothing swap among friends and walk away with a new coat and a lead on a job.',
+      'Teamwork is how this sextile gets things done. You get further by asking than by pushing. A good plan for you often starts with a call to someone who can help. You might organize a clothing swap among friends and walk away with a new coat and a lead on a job.',
       'You act best when you say yes and then follow up. The aspect hands you the opening. Your part is the next step, such as the thank you email or the application sent two days before the deadline. People with this sextile who build that habit often look lucky. They simply answered more knocks.',
     ],
   },
   strained: {
     overview: [
-      'The hard side of Venus sextile Jupiter is waiting. Because chances come often, it is easy to assume they will keep coming forever. You may let the invitation sit unanswered or the free class slip by. The sextile is mild, and it rarely forces anything. Unused, it fades into a vague feeling that good things happen to other people.',
+      'Waiting is where this sextile goes wrong. Because chances come often, it is easy to assume they will keep coming forever. You may let the invitation sit unanswered or the free class slip by. The sextile is mild, and it rarely forces anything. Unused, it fades into a vague feeling that good things happen to other people.',
       'Another strain is drifting toward whatever feels pleasant. You may pick the easy friend, the easy job and the easy weekend plan every time. Comfort is good. Too much of it, though, leaves your bigger hopes sitting in a drawer, still in their wrapping paper, year after year.',
       'Sometimes the strain shows up as leaning on others. Because people like helping you, you may let them carry more than their share. A friend keeps making all the calls for the group trip. A partner handles every bill. The gift works best when you hand back the same help you receive.',
     ],
@@ -63,29 +63,29 @@ export const VENUS_SEXTILE_JUPITER: AspectCopy = {
       money: 'Small treats that add up, and good offers left to expire.',
     },
     love: [
-      'In love, the strain often looks like waiting to be chosen. You may hope a friend will make the first move, and they may hope the same about you. Months go by. A crush fades for lack of air. The fix is gentle courage: one honest text or one clear invite, sent while the feeling is fresh.',
+      'Romance can stall before it starts. You may hope a friend will make the first move, and they may hope the same about you. Months go by. A crush fades for lack of air. The fix is gentle courage: one honest text or one clear invite, sent while the feeling is fresh.',
       'Some people with this sextile settle for a partner who is pleasant and easy, and keep their deeper hopes to themselves. Over time, that silence can turn into a dull ache. Speak your bigger wishes, even the ones that feel silly. A good partner will want to hear them and help them along.',
       'Another trap is keeping the peace at any cost. You may smile through a hurt to keep the evening nice. The other person never learns what matters to you. Kindness includes telling the truth, softly and clearly, before it grows into a resentment you carry home and sleep beside.',
     ],
     career: [
-      'At work, the strain is talent left in the drawer. You may have a gift for design or teaching and keep it to yourself. A coworker with less skill and more nerve applies for the role you wanted. The sextile gives you the chance. It leaves the form for you to fill out.',
+      'Careers stall when talent stays in the drawer. You may have a gift for design or teaching and keep it to yourself. A coworker with less skill and more nerve applies for the role you wanted. The sextile gives you the chance. It leaves the form for you to fill out.',
       'Follow through can also slip. You meet a great contact at a conference and lose their card in a coat pocket. You promise a proposal and let the week run out. A simple habit fixes a lot here. Write down every lead the day you get it, and take one small step on it within a week.',
     ],
     money: [
-      'With money, the strain is small leaks. A coffee here and a cute plant there feel like nothing much, and over a month they add up to a car payment. Because money tends to come back to you, you may skip planning altogether and hope the math works out.',
+      'Money slips away through small leaks. A coffee here and a cute plant there feel like nothing much, and over a month they add up to a car payment. Because money tends to come back to you, you may skip planning altogether and hope the math works out.',
       'Good deals can also expire unused. You may hear about a matching savings plan at work and keep meaning to sign up. The fix is to treat money chances like invitations with a reply date. Set a reminder, make the call, and let the small gains start working for you.',
     ],
     feelings: [
-      'Inside, the strain can feel like a faint restlessness. Life is fine, yet you sense you could be doing more. You may scroll through other people\'s travel photos and wonder why your own life feels smaller. The answer is often simple. You have chances too. They just need a reply.',
+      'A faint restlessness can settle in. Life is fine, yet you sense you could be doing more. You may scroll through other people\'s travel photos and wonder why your own life feels smaller. The answer is often simple. You have chances too. They just need a reply.',
       'Some people with this aspect also doubt their own pull. They watch others get the breaks and forget how often help has come to them. A short list can reset this. Write down five times someone opened a door for you. The pattern will remind you how much luck you already carry.',
     ],
     actions: [
-      'In action, strain looks like a yes that never turns into a plan. You agree to start a book club, then let the group chat go silent. You sign up for an evening class and skip the first night. The energy is willing. It needs one firm step to get rolling.',
+      'Plenty of yeses never turn into plans. You agree to start a book club, then let the group chat go silent. You sign up for an evening class and skip the first night. The energy is willing. It needs one firm step to get rolling.',
       'You may also choose the path of least effort. When two chances appear, you take the one that asks less of you. Sometimes that is wise. Often it means the bigger reward goes to someone else. Try picking the harder door once a month and see what grows behind it.',
     ],
   },
   growth: [
-    'The main lesson for Venus sextile Jupiter is to answer the knock. Treat each invitation, introduction and friendly offer as a real chance. Say yes more often, and then follow up within a day. The aspect gives you a steady stream of openings. Your effort turns them into results you can hold.',
+    'Answer the knock: that is the main lesson of Venus sextile Jupiter. Treat each invitation, introduction and friendly offer as a real chance. Say yes more often, and then follow up within a day. The aspect gives you a steady stream of openings. Your effort turns them into results you can hold.',
     'Keep a short list of open doors. Write down the people you mean to call and the offers you heard about. Look at it every Sunday evening. One step a week on that list can change the shape of a whole year.',
     'In love, be the one who reaches out. Send the text and plan the date. The person on the other end is often relieved that someone went first. Love with this aspect grows best in the open, with both people choosing it on purpose.',
     'Give back the help you get. Pass along a job lead, or cover lunch for someone new in town. The sextile works through networks of goodwill. Every time you add to that network, more chances flow through it, and some of them flow back to you.',

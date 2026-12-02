@@ -85,7 +85,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'Put your depth to work on purpose. Pick one place to put it to work, like volunteering at a hospice one evening a week or taking up an art form that deals with real feeling. The gift grows each time you practice it.',
+    'Put your depth to work on purpose. Choose one place for it, like volunteering at a hospice one evening a week or taking up an art form that deals with real feeling. The gift grows each time you practice it. A trine left alone stays pleasant, while a trine put to use can change lives, starting with yours.',
     'In love, keep choosing your partner. Say the warm thing out loud, often. Plan the date even when life is busy. Ask new questions after ten years together. Deep roots still need water, and a trine works best when you tend it on purpose. Couples who keep learning about each other rarely end up feeling like roommates.',
     'Stretch past comfort now and then. Once a year, do one thing that makes you a little nervous, like signing up for a class where you know no one. Trines can let life settle into a pleasant loop. A small risk keeps your deep warmth fresh and keeps you curious about yourself.',
     'Keep an eye on your influence. Ask people what they want before you guess. Say, "What would you like?" and then wait for the answer. Let a partner lead sometimes, even when you think you know best. Your power is real, and sharing it makes your relationships stronger and your own life lighter.',
