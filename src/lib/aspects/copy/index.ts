@@ -171,6 +171,7 @@ import { MOON_SEXTILE_MIDHEAVEN } from './moon-sextile-midheaven';
 import { MOON_SQUARE_MIDHEAVEN } from './moon-square-midheaven';
 import { MOON_TRINE_MIDHEAVEN } from './moon-trine-midheaven';
 import { MOON_OPPOSITE_MIDHEAVEN } from './moon-opposite-midheaven';
+import { MOON_QUINTILE_MIDHEAVEN } from './moon-quintile-midheaven';
 import { MERCURY_CONJUNCT_VENUS } from './mercury-conjunct-venus';
 import { MERCURY_SEXTILE_VENUS } from './mercury-sextile-venus';
 import { MERCURY_SQUARE_VENUS } from './mercury-square-venus';
@@ -971,6 +972,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-square-midheaven': MOON_SQUARE_MIDHEAVEN,
   'moon-trine-midheaven': MOON_TRINE_MIDHEAVEN,
   'moon-opposite-midheaven': MOON_OPPOSITE_MIDHEAVEN,
+  'moon-quintile-midheaven': MOON_QUINTILE_MIDHEAVEN,
   'mercury-conjunct-venus': MERCURY_CONJUNCT_VENUS,
   'mercury-sextile-venus': MERCURY_SEXTILE_VENUS,
   'mercury-square-venus': MERCURY_SQUARE_VENUS,

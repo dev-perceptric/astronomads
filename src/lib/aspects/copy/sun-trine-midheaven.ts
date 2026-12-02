@@ -7,14 +7,14 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
   b: "mc",
   essence: "Your nature and your public path run in the same direction, so the right work tends to feel like a coat cut for you.",
   intro:
-    "Sun trine Midheaven links your core self and the top of your chart through a smooth angle of 120 degrees. The Sun is who you are. The Midheaven is your career and your name in the wider world. In a trine they flow together, so the work that suits you tends to find you, and people tend to see you as you are. Life at work can feel less like a climb and more like a walk along a river. The only catch comes from the ease itself. A gift this natural is easy to forget you have.",
+    "Sun trine Midheaven links your core self and the top of your chart through a smooth angle of 120 degrees. The Sun is who you are. The Midheaven is your career and your name in the wider world. In a trine they flow together, so the work that suits you tends to find you, and people tend to see you as you are. Life at work can feel less like a climb and more like a walk along a river. The only catch comes from the ease itself. A gift this natural can slip from view, like a good chair you stop noticing.",
   keywords: {
     best: ["work that suits you", "a natural reputation", "a steady rise", "help from mentors", "calm confidence", "talent that shows", "easy respect", "one face at home and work"],
     strained: ["coasting", "comfort over growth", "talent taken for granted", "staying backstage", "low hunger", "assuming it will work out", "skipped stretch goals", "too content to change"],
   },
   description: [
     "The Sun shows the self you were born to grow into. It is your vitality and pride, the light you give off when you feel like yourself. The Midheaven, or MC, sits at the top of the chart. It marks your career, your standing in public and the role you aim for over a lifetime.",
-    "A trine is an angle of 120 degrees, a third of the circle. Our charts count it within 6 degrees of exact. Trines usually join signs of one element, so the two points share a basic style. The result is flow, a kind of natural ease that works without much effort. Like any talent, it shines brightest when you use it on purpose.",
+    "A trine is an angle of 120 degrees, a third of the circle. Our charts count it within 6 degrees of exact. Trines usually join signs of one element, so the two points share a basic style. The result is flow, a kind of natural ease that works without much effort. Like any talent, it does more once you put it to work.",
     "With Sun trine Midheaven, the Sun usually sits below the horizon, so many people with it were born in the dark hours before dawn or after dusk. The self works from a private place, and the career at the top of the chart still draws on it easily. A person with this trine might love tinkering with radios at night as a kid and later work as a broadcast engineer.",
   ],
   quote: "With Sun trine Midheaven, the river of who you are already runs toward the work you are meant to do.",
