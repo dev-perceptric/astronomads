@@ -115,7 +115,7 @@ export const SYNASTRY_MERCURY_SEXTILE_JUPITER: AspectCopy = {
     "In earth and water, one planet sits in an earth sign and the other in a water sign, and the help feels caring and useful. Water brings feeling and earth brings a plan. Picture your Mercury in Capricorn and their Jupiter in Pisces helping a friend after a flood, one listing every damaged item for the insurance form, the other making soup and keeping hope alive. The opportunity is steady progress built on trust. The risk is staying too careful, so a small leap of faith now and then keeps the bond growing.",
   ],
   outOfSign:
-    "A sextile can also form out of sign, by degree across the usual line. Say your Mercury sits at 28° Aries and their Jupiter at 1° Cancer. They are 63 degrees apart, inside our 4 degree orb, yet Aries and Cancer are three signs apart, the usual distance of a square. The help is real and a little less smooth, mixing the two signs it touches. Your Mercury talks with Aries speed and wants to act now. Their Jupiter hopes with Cancer care and wants everyone safe first. Planning a camping trip, one rushes to book while the other checks the weather twice.",
+    "A sextile can also form out of sign. Say your Mercury sits at 28° Aries and their Jupiter at 1° Cancer. They are 63 degrees apart, inside our 4 degree orb, yet Aries and Cancer are three signs apart, the usual distance of a square. The help is real and a little less smooth, mixing the two signs it touches. Your Mercury talks with Aries speed and wants to act now. Their Jupiter hopes with Cancer care and wants everyone safe first. Planning a camping trip, one rushes to book while the other checks the weather twice.",
   faq: [
     {
       q: 'Is Mercury sextile Jupiter in synastry a good aspect?',
