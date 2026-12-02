@@ -48,11 +48,11 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
     ],
     forA: [
       'If you are the Sun person, the Uranus person works like a nudge from a good friend. You try things you might have skipped, and you like who you become. The Uranus person seems to see a braver version of you and invites it out to play. You grow more flexible without feeling pushed, which makes the change stick.',
-      'You also feel free to be a little odd. Around the Uranus person, your quirks look like charm. You might dye a streak of blue in your hair, or finally tell people about the novel you are writing. Their easy acceptance helps you trust your own instincts and shine in ways that feel new.',
+      'Being a little odd starts to feel safe. Around the Uranus person, your quirks look like charm. You might dye a streak of blue in your hair, or finally tell people about the novel you are writing. Their easy acceptance helps you trust your own instincts and shine in ways that feel new.',
     ],
     forB: [
       'If you hold the Uranus, the Sun person is a warm audience for your ideas. You toss out a strange plan, and they say, sure, let\'s go. That rare response makes you feel valued. Your restless mind finds a partner who can build on your sparks without trying to tame them or slow them down.',
-      'You also find it easy to stay. The Sun person rarely makes you feel caged. They give you room, and they cheer when you come back with news. Over time you may notice yourself making plans further ahead than usual, because life with them feels like a place that welcomes change.',
+      'Staying comes easily too. The Sun person rarely makes you feel caged. They give you room, and they cheer when you come back with news. Over time you may notice yourself making plans further ahead than usual, because life with them feels like a place that welcomes change.',
     ],
   },
   strained: {
@@ -66,7 +66,7 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
       conflict: 'Avoiding the hard talk because the easy mood feels safer.',
     },
     attraction: [
-      'Attraction under strain can stay stuck in the flirting stage. Both enjoy the lightness, so neither one makes a clear move. Months pass with long texts and no first kiss. The Sun person may wait to be chosen. The Uranus person may wait for a sign. Someone has to say plainly, I like you, and the other has to answer.',
+      'Romance can stay stuck in the flirting stage. Both enjoy the lightness, so neither one makes a clear move. Months pass with long texts and no first kiss. The Sun person may wait to be chosen. The Uranus person may wait for a sign. Someone has to say plainly, I like you, and the other has to answer.',
       'In a couple, romance can slide into routine. The Uranus person still has ideas, yet they stop sharing them. The Sun person gets busy with work and assumes the spark will take care of itself. It needs a little feeding. One new thing a month, from a dance class to a weekend in a tent, brings the buzz back.',
       'Freedom can also turn into distance. The Uranus person may spend more nights out with friends. The Sun person may build a life that runs fine without their partner. Both call it healthy space. Yet affection fades when it goes unspoken. Small rituals of touch and thanks keep the warmth alive between busy weeks.',
     ],
@@ -75,8 +75,8 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
       'Partners can end up as polite roommates who chat about the news. Talk stays on ideas and away from feelings. The Uranus person feels the bond going flat. The Sun person feels unseen. Asking a real question at dinner, like what scared you this week, brings depth back into the easy chatter.',
     ],
     conflict: [
-      'Fights here are rare, which can be a trap. Instead of arguing, the pair avoid the subject and hope it fades. The Uranus person changes the topic to something exciting. The Sun person swallows their hurt to keep the mood light. Problems grow in the dark, and later they spill out all at once.',
-      'Repair means naming small issues while they are still small. Pick a calm moment once a week to ask, is anything bugging you? Keep it brief and kind. The Uranus person can offer a fresh solution. The Sun person can say what they need. That habit keeps the easy flow honest and keeps surprises small.',
+      'A lack of fights can be its own trap. Instead of arguing, the pair avoid the subject and hope it fades. The Uranus person changes the topic to something exciting. The Sun person swallows their hurt to keep the mood light. Problems grow in the dark, and later they spill out all at once.',
+      'The fix is naming small issues while they are still small. Pick a calm moment once a week to ask, is anything bugging you? Keep it brief and kind. The Uranus person can offer a fresh solution. The Sun person can say what they need. That habit keeps the easy flow honest and keeps surprises small.',
     ],
     longRun: [
       'A long partnership with this sextile can turn into a waiting room. Nothing is wrong, yet nothing moves. The Uranus person feels restless. The Sun person feels a dull ache of missed chances. One day one of them takes a big leap alone, and the other wonders when they stopped being part of the plan.',
@@ -88,7 +88,7 @@ export const SYNASTRY_SUN_SEXTILE_URANUS: AspectCopy = {
     ],
     forB: [
       'If you are the Uranus person, your letdown is talking to someone who smiles and does nothing. You share your plans, the Sun person nods, and then the moment passes. You start to wonder if they find you tiring. So you take your ideas elsewhere, to friends or online groups, and the bond thins out.',
-      'Try inviting with care. Give the Sun person a simple first step instead of a whole vision. Ask what they would love to try. Make room for their pace. When they feel invited and safe, they will show up, and the two of you can build something real.',
+      'Try inviting with care. Give the Sun person a simple first step instead of a whole vision, like one class before a whole course. Ask what they would love to try. Make room for their pace. When they feel invited and safe, they will show up, and the two of you can build something real.',
     ],
   },
   growth: [

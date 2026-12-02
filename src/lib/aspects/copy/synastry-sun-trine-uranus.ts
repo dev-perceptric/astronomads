@@ -20,7 +20,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
   quote: 'With their Uranus trine your Sun, change arrives like a tailwind, and you barely notice how far you have pedaled.',
   best: {
     overview: [
-      'At its best, this trine feels like riding a bike with the wind at your back. The Sun person tries new things and finds them easy. The Uranus person shares odd ideas and finds them welcome. Neither one has to explain much. A shared look across a crowded room says, you get it, and that is enough.',
+      'On a good day, this trine feels like riding a bike with the wind at your back. The Sun person tries new things and finds them easy. The Uranus person shares odd ideas and finds them welcome. Neither one has to explain much. A shared look across a crowded room says, you get it, and that is enough.',
       'Freedom here comes with warmth. The Sun person gives the Uranus person plenty of room, and the Uranus person comes back with fresh energy. There is little jealousy, because both trust the bond. A pair like this can spend a month apart for work and pick up right where they left off, as if only a day had passed.',
       'The trine also brings a shared sense of the future. These two like to dream about what could be, from a cabin with solar panels to a career nobody has invented yet. They encourage each other without effort. Over time, small inspired choices add up to a life that looks a little unusual and feels exactly right to them.',
     ],
@@ -30,7 +30,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
       conflict: 'Rare, quick disagreements settled with a laugh and a new idea.',
     },
     attraction: [
-      'Attraction under this trine feels easy and bright. It might start with a long talk on a rooftop about whether there is life on other planets. The Sun person feels admired for their spirit. The Uranus person feels seen for their mind. Nobody plays games. Interest grows naturally, and the first kiss feels like the next obvious step.',
+      'The pull between them feels easy and bright. It might start with a long talk on a rooftop about whether there is life on other planets. The Sun person feels admired for their spirit. The Uranus person feels seen for their mind. Nobody plays games. Interest grows naturally, and the first kiss feels like the next obvious step.',
       'Romance keeps a playful edge. The Uranus person suggests something unusual, like a night swim or a sunrise hike, and the Sun person joins in with gusto. Whoever the two are, they trade roles freely. Neither one needs to control the plan. Spontaneity feels safe, because the trust is already there.',
       'Physical closeness has a light, clean spark. These two can be affectionate without being clingy. A quick squeeze of the hand while waiting for a train carries real warmth. Desire stays fresh when they make room for surprise, and the trine makes surprise feel natural rather than forced. They rarely run out of new things to try together.',
     ],
@@ -39,8 +39,8 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
       'Partners with this trine stay friends first. They like each other\'s company and give each other space. Each can pursue separate passions and come back excited to share them. A parent and child with this trine often enjoy an easy, respectful bond, where the parent cheers on the child\'s odd interests and the child admires the parent\'s spark.',
     ],
     conflict: [
-      'Fights under this trine are rare and mild. When a problem comes up, the pair often solve it with a creative idea instead of a long argument. If both want the spare room, one might suggest turning it into a shared studio with two desks. The Sun person feels heard. The Uranus person feels free.',
-      'Making up is easy. Neither one holds grudges for long. The Uranus person shares the honest view, and the Sun person can hear it without feeling attacked. A quick hug or a silly joke often ends the tension. The trust between them makes it easy to forgive and move on, sometimes within minutes.',
+      'Real fights are rare here, and mild when they happen. When a problem comes up, the pair often solve it with a creative idea instead of a long argument. If both want the spare room, one might suggest turning it into a shared studio with two desks. The Sun person feels heard. The Uranus person feels free.',
+      'Grudges rarely last with this pair. The Uranus person shares the honest view, and the Sun person can hear it without feeling attacked. A quick hug or a silly joke often ends the tension. The trust between them makes it easy to forgive and move on, sometimes within minutes.',
     ],
     longRun: [
       'Time is kind to this trine, which keeps the relationship fresh with little effort. The pair tend to grow in the same direction, even when they take separate paths. They might change careers in the same year, or move abroad on a whim and settle in with ease. Life together feels like an ongoing experiment that both enjoy.',
@@ -48,16 +48,16 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     ],
     forA: [
       'Being the Sun person here is like getting permission. You can be yourself in full, including the parts that others find odd. The Uranus person seems to love those parts best. You grow more confident and more original. Ideas you once kept private, like a plan to open a bookshop that serves tea, start to feel possible.',
-      'You also feel free in a way that is rare in close bonds. The Uranus person never tries to make you smaller. They cheer when you change, and they enjoy the new you. That freedom lets your light grow brighter. You find yourself sharing it back without being asked, simply because it feels good to give.',
+      'The freedom here is rare in close bonds. The Uranus person never tries to make you smaller. They cheer when you change, and they enjoy the new you. That freedom lets your light grow brighter. You find yourself sharing it back without being asked, simply because it feels good to give.',
     ],
     forB: [
       'To the Uranus person, the Sun person is a friendly harbor. You can come and go, and they welcome you back every time. Your odd ideas get a warm hearing. You feel less like a stranger in the world and more like someone who belongs, which is a feeling restless people rarely get.',
-      'You also find it easy to commit. The Sun person never asks you to give up your freedom, so you offer loyalty on your own. Over time you may surprise yourself by planning years ahead with them. The steady warmth of the Sun person makes change feel like an adventure you share, rather than an escape.',
+      'To your own surprise, commitment feels easy. The Sun person never asks you to give up your freedom, so you offer loyalty on your own. Over time you may surprise yourself by planning years ahead with them. The steady warmth of the Sun person makes change feel like an adventure you share, rather than an escape.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, this trine is so easy that the pair stop paying attention. They assume the bond will take care of itself. Weeks slip by with little real contact. The Uranus person drifts into new projects. The Sun person gets busy with their own life. Nothing goes wrong, exactly, yet the closeness thins out like air on a high mountain.',
+      'The trouble with this trine is that it runs so easily the pair stop paying attention. They assume the bond will take care of itself. Weeks slip by with little real contact. The Uranus person drifts into new projects. The Sun person gets busy with their own life. Nothing goes wrong, exactly, yet the closeness thins out like air on a high mountain.',
       'The ease can also hide avoidance. Since conflict is rare, hard talks about the future may never happen. Who wants kids? Where will we live in ten years? The pair float along until a big choice forces the question. The way back is simple: make time for real talks, even when nothing seems wrong.',
     ],
     lines: {
@@ -66,7 +66,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
       conflict: 'Problems ignored because the mood feels too nice to spoil.',
     },
     attraction: [
-      'Attraction under strain can fade into comfortable friendship. The spark is still there, yet neither one feeds it. Date nights slip off the calendar. The Uranus person finds excitement elsewhere, in a new hobby or a new crowd. The Sun person feels a little forgotten. A simple surprise, like tickets to an odd show, can relight the spark.',
+      'Over time, the spark can fade into comfortable friendship. The spark is still there, yet neither one feeds it. Date nights slip off the calendar. The Uranus person finds excitement elsewhere, in a new hobby or a new crowd. The Sun person feels a little forgotten. A simple surprise, like tickets to an odd show, can relight the spark.',
       'Too much space can also cool desire. Both value freedom so much that they rarely ask for closeness. Each waits for the other to reach out. Months later, they realize they have become kind roommates. The fix is to ask for affection plainly. The trine makes it easy to say yes once someone asks.',
       'Some pairs also mistake ease for depth. They have fun together, yet they rarely share fears or old wounds. When a crisis hits, they find little to hold on to. Building emotional depth on purpose, through honest talks about what hurts, gives the light bond real roots. The ease helps here too, once they start.',
     ],
@@ -76,11 +76,11 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     ],
     conflict: [
       'Conflict under strain is less about fighting and more about avoiding. The pair let small problems slide, like an unfair split of chores or a habit of running late. They tell themselves it is fine. Then one day the Sun person blows up, or the Uranus person suddenly leaves, and the other is shocked.',
-      'Repair means bringing up small issues early. The trine makes these talks easier than you fear. Pick a calm evening and say plainly what bothers you. The Uranus person can offer a fresh fix. The Sun person can share how they feel. Most problems shrink fast once someone names them out loud.',
+      'Bring up small issues early. The trine makes these talks easier than you fear. Pick a calm evening and say plainly what bothers you. The Uranus person can offer a fresh fix. The Sun person can share how they feel. Most problems shrink fast once someone names them out loud.',
     ],
     longRun: [
-      'Decades on, the pair may slide into parallel lives. Each person has their own friends and their own weekends. The shared part shrinks. Neither one feels unhappy, yet neither feels close. One day a big change, like a job offer abroad, shows how far apart they have grown.',
-      'To keep the bond alive, build shared goals. Plan a garden or a new skill to learn side by side. Put regular time for each other on the calendar, and guard it. The trine gives this pair a gift for easy joy. A little effort keeps that gift in use for a lifetime.',
+      'Decades on, the pair may slide into parallel lives. Each person has their own friends and their own weekends. The shared part shrinks, and their calendars rarely overlap. Neither one feels unhappy, yet neither feels close. One day a big change, like a job offer abroad, shows how far apart they have grown.',
+      'Shared goals keep the bond alive. Plan a garden or a new skill to learn side by side. Put regular time for each other on the calendar, and guard it. The trine gives this pair a gift for easy joy. A little effort keeps that gift in use for a lifetime.',
     ],
     forA: [
       'If you are the Sun person, hard days here bring a strange feeling: being liked and slightly overlooked. The Uranus person is warm when you are together, yet they seem fine when you are apart. You wonder if you matter as much to them as they do to you. That doubt can make you hold back your own light.',
@@ -88,7 +88,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     ],
     forB: [
       'On the Uranus side, trouble looks like comfort turning into boredom. Everything is fine, and fine starts to feel flat. You crave new sparks and may look for them elsewhere. You may barely notice you are pulling away until the Sun person says something, and by then they have felt it for a while.',
-      'Bring the sparks home. Share your new ideas with the Sun person first. Invite them into your latest passion. Plan a surprise that fits their heart. You will find the Sun person eager to join, and the relationship will feel fresh again without losing its ease.',
+      'Bring the sparks home, where they started. Share your new ideas with the Sun person first. Invite them into your latest passion. Plan a surprise that fits their heart. You will find the Sun person eager to join, and the relationship will feel fresh again without losing its ease.',
     ],
   },
   growth: [

@@ -73,6 +73,7 @@ import { SUN_SEXTILE_NORTH_NODE } from './sun-sextile-north-node';
 import { SUN_SQUARE_NORTH_NODE } from './sun-square-north-node';
 import { SUN_TRINE_NORTH_NODE } from './sun-trine-north-node';
 import { SUN_OPPOSITE_NORTH_NODE } from './sun-opposite-north-node';
+import { SUN_QUINTILE_NORTH_NODE } from './sun-quintile-north-node';
 import { SUN_CONJUNCT_ASCENDANT } from './sun-conjunct-ascendant';
 import { SUN_SEXTILE_ASCENDANT } from './sun-sextile-ascendant';
 import { SUN_SQUARE_ASCENDANT } from './sun-square-ascendant';
@@ -311,6 +312,7 @@ import { MARS_QUINTILE_PLUTO } from './mars-quintile-pluto';
 import { MARS_BIQUINTILE_PLUTO } from './mars-biquintile-pluto';
 import { MARS_CONJUNCT_CHIRON } from './mars-conjunct-chiron';
 import { MARS_SEXTILE_CHIRON } from './mars-sextile-chiron';
+import { MARS_SQUARE_CHIRON } from './mars-square-chiron';
 import { MARS_CONJUNCT_ASCENDANT } from './mars-conjunct-ascendant';
 import { MARS_SEXTILE_ASCENDANT } from './mars-sextile-ascendant';
 import { MARS_SQUARE_ASCENDANT } from './mars-square-ascendant';
@@ -771,6 +773,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-square-north-node': SUN_SQUARE_NORTH_NODE,
   'sun-trine-north-node': SUN_TRINE_NORTH_NODE,
   'sun-opposite-north-node': SUN_OPPOSITE_NORTH_NODE,
+  'sun-quintile-north-node': SUN_QUINTILE_NORTH_NODE,
   'sun-conjunct-ascendant': SUN_CONJUNCT_ASCENDANT,
   'sun-sextile-ascendant': SUN_SEXTILE_ASCENDANT,
   'sun-square-ascendant': SUN_SQUARE_ASCENDANT,
@@ -1009,6 +1012,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mars-biquintile-pluto': MARS_BIQUINTILE_PLUTO,
   'mars-conjunct-chiron': MARS_CONJUNCT_CHIRON,
   'mars-sextile-chiron': MARS_SEXTILE_CHIRON,
+  'mars-square-chiron': MARS_SQUARE_CHIRON,
   'mars-conjunct-ascendant': MARS_CONJUNCT_ASCENDANT,
   'mars-sextile-ascendant': MARS_SEXTILE_ASCENDANT,
   'mars-square-ascendant': MARS_SQUARE_ASCENDANT,

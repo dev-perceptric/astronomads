@@ -40,7 +40,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     ],
     conflict: [
       'Fights are part of this contact, and they can be useful. The Uranus person says what everyone else avoids, like pointing out that the Sun person\'s grand plan is really about pleasing their parents. The Sun person flares up, then thinks it over. Many of their biggest life changes start with an argument like that.',
-      'Making up works best with space and a clear reset. The Uranus person needs time alone to cool. The Sun person needs to hear that their feelings count. A coffee left by the bed, or a plain line like, you were right about that, goes a long way. Both respect directness, so a clear apology lands well with either one.',
+      'Repair after a clash works best with space and a clear reset. The Uranus person needs time alone to cool. The Sun person needs to hear that their feelings count. A coffee left by the bed, or a plain line like, you were right about that, goes a long way. Both respect directness, so a clear apology lands well with either one.',
     ],
     longRun: [
       'Decade by decade, this square keeps both people changing. Couples with it may move homes more than most, or rebuild their careers more than once. The friction stays, yet it becomes familiar. They learn each other\'s warning signs, like the restless pacing that means the Uranus person needs a change, or the tight jaw that means the Sun person feels ignored.',
@@ -48,7 +48,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     ],
     forA: [
       'As the Sun person, you may feel pushed out of a warm bath into cold air. It is uncomfortable, and it wakes you up. The Uranus person sees where you play it safe and refuses to clap for it. Over time, you make choices you are prouder of, because you had to fight for them.',
-      'You also learn to hold your ground without holding on too tight. The Uranus person will change plans. You can bend without breaking. That skill makes you stronger at work and with family too. Your confidence starts to rest on who you are, and less on how smoothly the week goes.',
+      'Another lesson is holding your ground without holding on too tight. The Uranus person will change plans. You can bend without breaking. That skill makes you stronger at work and with family too. Your confidence starts to rest on who you are, and less on how smoothly the week goes.',
     ],
     forB: [
       'From the Uranus side, the Sun person is a worthy opponent and a strong ally at once. They will push back on your ideas, which forces you to test them. That stings at first. Then you notice your plans getting better. You also notice that the Sun person respects your freedom more than you expected.',
@@ -67,7 +67,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
       conflict: 'Control battles and sudden walkouts that solve nothing.',
     },
     attraction: [
-      'Attraction under strain swings between hot and cold. One week the pair can barely stay apart. The next, the Uranus person goes silent or the Sun person storms off in hurt pride. The thrill turns into anxiety. Both start to wonder whether the pull is love or just habit, and neither wants to ask first.',
+      'Desire under strain swings between hot and cold. One week the pair can barely stay apart. The next, the Uranus person goes silent or the Sun person storms off in hurt pride. The thrill turns into anxiety. Both start to wonder whether the pull is love or just habit, and neither wants to ask first.',
       'Some couples use drama to feel close. A fight followed by a passionate reunion can start to feel like the only way to connect. Over time it wears both people down. A better pattern is to find calmer ways to feel the spark, like a trip with an open plan or a shared risk such as learning to rock climb.',
       'Freedom becomes a sore point. The Uranus person may keep one foot out the door to protect their independence. The Sun person may test their loyalty with demands. Both end up feeling unloved. Honest talk about what commitment means to each of you can calm this. It may look different from what either of your parents had.',
     ],
@@ -95,7 +95,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
   growth: [
     'Growth here means using friction on purpose. The Sun person grows by letting their identity bend without breaking. The Uranus person grows by turning rebellion into steady change. Both win when they stop fighting each other and start pushing together against something outside, like a stale job or a dull town.',
     'Set clear rules for fights. Pause when voices rise, and come back within a day. Keep threats of leaving out of every argument. Rules like these feel unromantic, yet they let the spark stay hot without burning the house down. Many couples with this square say a few simple rules saved them.',
-    'Celebrate the changes this contact brings. Look back each year at what the friction pushed you to try. Maybe a new city, maybe a braver job. Most pairs find a long list. Seen this way, the square stops looking like a problem and starts looking like a coach who never lets either of you coast.',
+    'Once a year, look back at what the friction pushed you to try. Maybe a new city, maybe a braver job. Most pairs find a long list. Seen this way, the square stops looking like a problem and starts looking like a coach who never lets either of you coast.',
   ],
   bySign: [
     'In cardinal signs, the square becomes a fight over who leads. Your Sun in Aries might square their Uranus in Cancer, or your Sun in Libra might square their Uranus in Capricorn. Both want to start things, and they want to start different things. One pair might clash over whether to open a café or move overseas, then do both in turn. Taking turns at the wheel keeps the energy moving forward.',
