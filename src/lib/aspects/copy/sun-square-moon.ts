@@ -80,7 +80,7 @@ export const SUN_SQUARE_MOON: AspectCopy = {
       'You may also be hard on yourself. When you fall short, the inner critic gets loud. Treat yourself the way you would treat a good friend in the same spot. Say, "This is hard, and I am doing my best." Kindness gives the two halves of you a place to meet.',
     ],
     actions: [
-      'Under stress, you may push too hard or stop too fast. You may throw yourself into a new project and then quit when your feelings change. The half painted fence in the backyard becomes a symbol of the gap between your plans and your moods.',
+      'Under stress, you may push too hard or stop too fast. You may throw yourself into a new project and then quit when your feelings change. The half painted fence in the backyard becomes a symbol of the gap between your plans and your moods. Finishing one small thing breaks the spell.',
       'You may also carry stress in your body. Tight shoulders and restless sleep are common signals. Give the tension a regular outlet. A long swim or a weekly pickup game lets the pressure out before it turns into a snap at someone you love. Even ten minutes of stretching before bed can help.',
     ],
   },
@@ -88,7 +88,7 @@ export const SUN_SQUARE_MOON: AspectCopy = {
     'Stop picking a winner. Your will and your needs are both right. Look for choices that feed both, even in part. If you want a big career and a cozy home life, maybe that means taking the job with a short commute and passing on the bigger title far away.',
     'Use the friction on purpose. Squares are fuel. Pick a hard goal that matters to you, like learning to build furniture or running for the school board, and give your restless energy a home. Tension with a job to do turns into skill. Tension with no job turns into snapping.',
     'Heal the old family story. Notice when a fight with a partner sounds like a fight from your childhood. Write down the old message you heard, then write the new one you choose. A counselor or a wise friend can help you sort out which voice is truly yours.',
-    'Notice the half moons. A week after each new moon and a week after each full moon, the sky repeats your birth angle. Restlessness often peaks then. Use those days for action, like clearing out a closet or making a hard phone call.',
+    'Notice the half moons. A week after each new moon and a week after each full moon, the sky repeats your birth angle. Restlessness often peaks then. Use those days for action, like clearing out a closet or making a hard phone call. A half moon is a good reminder that a mix of light and dark is normal.',
   ],
   bySign: [
     'In cardinal signs, the square sits among Aries, Cancer, Libra and Capricorn, the signs that open the seasons. Both lights want to lead, each in its own direction. Picture the Sun in Capricorn and the Moon in Aries: a will set on long term success, paired with a heart that needs action right now. A person with this mix might launch a business in a week and then spend five years fixing the plan. The tension is about who starts what. Taking turns at the wheel helps.',

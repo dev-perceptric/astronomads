@@ -44,7 +44,7 @@ export const SUN_BIQUINTILE_MOON: AspectCopy = {
     ],
     feelings: [
       'The inner feeling is one of slow ripening. You may sense, even as a teen, that something in you is waiting. That feeling can be hard when you are young and everyone else seems sure. In time, it becomes a kind of trust that your inner life is building toward something real.',
-      'You also tend to process feelings over long stretches. A hard year might only make sense to you five years later, when you finally see what it taught. That delay can be frustrating. It also gives your understanding a depth that quick reactions rarely reach.',
+      'You also tend to process feelings over long stretches. A hard year might only make sense to you five years later, when you finally see what it taught. That delay can be frustrating. It also gives your understanding a depth that quick reactions rarely reach. Patience with your own pace helps.',
     ],
     actions: [
       'Refining is how you work. You may come back to the same project again and again over years, improving it each time. A song you wrote at twenty might get its final verse at forty. The work grows with you, and you are rarely in a rush.',
@@ -55,7 +55,7 @@ export const SUN_BIQUINTILE_MOON: AspectCopy = {
     overview: [
       'Doubt is the shadow of Sun bi-quintile Moon. Because the gift is subtle and slow, you may wonder if it exists at all. Friends with flashier talents seem to race ahead while you are still searching. It can feel like everyone else got instructions and you got a blank page.',
       'This aspect can also make you feel out of step. Your taste may be unusual, and the things you notice may seem odd to others. You may love an old style of music or a craft few people practice anymore. Being the only one who cares about something can feel lonely.',
-      'Some people with this aspect also refine too long. The urge to get it just right keeps the work in the drawer. The gift is there all the same. It keeps its own clock, and part of the work is learning to trust it.',
+      'Some people with this aspect also refine too long. The urge to get it just right keeps the work in the drawer. The gift is there all the same. It keeps its own clock, and part of the work is learning to trust it. A draft shared is worth ten kept hidden.',
     ],
     lines: {
       love: 'Holding back feelings until they feel perfectly shaped, and waiting too long to speak.',
@@ -64,8 +64,8 @@ export const SUN_BIQUINTILE_MOON: AspectCopy = {
     },
     love: [
       'In love, the strain can be waiting too long. You may take months to say how you feel, because you want the words to be exactly right. Meanwhile, the person you like may decide you are uninterested and move on. The perfect sentence arrives the week after they start dating someone else.',
-      'You may also feel misunderstood. Your way of showing love is subtle, and a partner who wants big gestures may miss it. You left their favorite tea on the counter. They were hoping for flowers. Both of you end the evening feeling a little unseen.',
-      'Speak before you feel ready. Say the simple version: "I really like spending time with you." You can polish it later. Also ask your partner how they best feel loved, and add that to your own gentle language of care.',
+      'You may also feel misunderstood. Your way of showing love is subtle, and a partner who wants big gestures may miss it. You left their favorite tea on the counter. They were hoping for flowers. Both of you end the evening feeling a little unseen. Talking about how each of you shows love can clear this up fast.',
+      'Speak before you feel ready. Say the simple version: "I really like spending time with you." You can polish it later. Also ask your partner how they best feel loved, and add that to your own gentle language of care. Clear and kind beats perfect every time, and most people love hearing a plain, warm sentence.',
     ],
     career: [
       'At work, the strain is feeling behind. You may watch classmates get promoted or famous while you are still finding your path. That comparison can sting and tempt you to quit. Remember that this aspect runs on a longer clock. Many of its best years come later.',
@@ -85,7 +85,7 @@ export const SUN_BIQUINTILE_MOON: AspectCopy = {
     ],
   },
   growth: [
-    'Be patient with your own clock. Your gift grows over decades, so give it decades. Keep a long view. Each year of life adds something to what you can make, even the years that feel wasted at the time.',
+    'Be patient with your own clock. Your gift grows over decades, so give it decades. Keep a long view. Each year of life adds something to what you can make, even the years that feel wasted at the time. Late fruit is often the sweetest on the tree. Measure your progress against who you were five years ago.',
     'Keep a record of your inner life. A journal or a box of notes lets you see the patterns over years. Many people with this aspect find their craft by looking back and noticing what they kept returning to. The thread was there all along, waiting to be pulled.',
     'Share what you know. Your gift for seeing patterns and refining work makes you a natural mentor. Teach a class or coach a younger coworker. Teaching also shows you how much you have learned, which can ease the old fear of being behind. A student\'s first good piece of work, shaped by your notes, can feel as sweet as your own.',
     'Look up in the days around each full moon. About three days before it and three days after it, the Sun and Moon repeat your birth angle. Those days can be good for finishing touches, the small changes that turn good work into lovely work. Save the big rewrites for the dark nights near the new moon.',

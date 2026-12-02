@@ -65,7 +65,7 @@ export const SUN_QUINTILE_MOON: AspectCopy = {
     love: [
       'In love, the strain can be hiding behind made things. You may bake a fancy cake to say sorry, when your partner only needed to hear the words. The gesture is real, and it can also be a way to skip the plain, scary talk. The cake gets eaten, and the hurt stays on the table.',
       'You may also expect a partner to notice every detail you put into a gift or a dinner. When they eat the meal in ten minutes and say "thanks, that was good," you may feel deflated. Most people show thanks in simpler ways. Tell them what matters to you, kindly, before you feel hurt.',
-      'Let love be a little messy. Some of the best moments in a relationship are unplanned and unpolished, like dancing badly in the kitchen while the pasta boils over. Let your partner see you without the craft, and let them love that version too.',
+      'Let love be a little messy. Some of the best moments in a relationship are unplanned and unpolished, like dancing badly in the kitchen while the pasta boils over. Let your partner see you without the craft, and let them love that version too. A lot of real closeness lives in the mess.',
     ],
     career: [
       'At work, perfectionism can slow you down. You may miss a deadline polishing details nobody else will see. A coworker who hands in good enough work on time may get ahead. Learn to tell which projects deserve your full craft and which ones simply need to be done.',
@@ -85,7 +85,7 @@ export const SUN_QUINTILE_MOON: AspectCopy = {
     ],
   },
   growth: [
-    'Practice on purpose. Pick one craft and give it regular time, even twenty minutes a day. Track your progress in a notebook or a folder of photos. Looking back after a year, you will see how far the gift has come.',
+    'Practice on purpose. Pick one craft and give it regular time, even twenty minutes a day. Track your progress in a notebook or a folder of photos. Looking back after a year, you will see how far the gift has come. Practice that feels like play is the kind that lasts.',
     'Let the work be good enough, and finish things. A finished song with a weak verse teaches you more than a perfect chorus you never complete. Each finished piece builds the skill and the confidence to make the next one. Done is a skill too, and you can practice it.',
     'Use the craft to work through feelings. When a mood is heavy, give it a form, like a page in a journal or a lump of clay on the wheel. The making helps you feel and understand at once. Over time, this habit can become one of your best tools for a healthy inner life.',
     'Share your gift with people who can learn from it. Teaching a skill sharpens it. A weekend class at a community center, or one nephew who wants to learn to cook, can bring you as much joy as your own work. Watching someone else find the star in the apple is its own reward.',
