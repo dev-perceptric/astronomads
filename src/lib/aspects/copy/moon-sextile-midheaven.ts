@@ -44,7 +44,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'In your own heart, this sextile shows up as a calm sense that your life is roughly on track. You may have doubts, as everyone does, yet you rarely feel that your work and your heart are at war. That peace gives you energy for the rest of your life. You can rest at night.',
-      'Family support often stands behind your work life. A parent might have said, "Do something you like, and we will help where we can." Even if the help was small, that blessing stays with you. It makes trying new things feel safe and sensible instead of reckless.',
+      'Family support often stands behind your work life. A parent might have said, "Do something you like, and we will help where we can." Even if the help was small, that blessing stays with you. It makes trying new things feel safe and sensible instead of reckless. You carry that blessing into every new job.',
     ],
     actions: [
       'Follow through is where this sextile pays off. The sextile hands you a lead, and your job is to make the call or show up at the meeting. It helps to keep a short list by the door of chances to chase that week. Checking items off feels good, and it works.',

@@ -64,7 +64,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       'You may carry old hurts in love without sharing what they taught you. You may have learned a lot from a hard first marriage or a lonely childhood, yet you keep it locked away. A partner senses the depth and feels kept outside it. Share a story or two. Your lessons can become a gift between you.',
-      'A partner may also miss your hidden gifts. They know you as the person who does the taxes, and overlook the one who could counsel a whole room. That can feel lonely. Tell them about the work you dream of. A partner who knows can become your best cheerleader.',
+      'A partner may also miss your hidden gifts. They know you as the person who does the taxes, and overlook the one who could counsel a whole room. That can feel lonely. Tell them about the work you dream of. A partner who knows can become your best cheerleader. Give them the chance.',
       'You might delay love the way you delay your calling, waiting until life feels settled. That wait can stretch for years. Love can grow alongside your search for meaningful work, and it often helps the search. Let someone join you before everything feels finished. A good partner enjoys being part of the build.',
     ],
     career: [

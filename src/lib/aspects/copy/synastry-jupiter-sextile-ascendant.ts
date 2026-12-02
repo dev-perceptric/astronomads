@@ -20,7 +20,7 @@ export const SYNASTRY_JUPITER_SEXTILE_ASCENDANT: AspectCopy = {
   quote: 'Their Jupiter leaves the gate open. Your Ascendant decides how far down the path to walk.',
   best: {
     overview: [
-      'At its best, Jupiter sextile Ascendant feels like a friendship with good timing. The Jupiter person happens to mention a pottery class the same week the Ascendant person was hoping for a new hobby. They pass along a job post that fits like a glove. None of it feels pushy. It simply keeps arriving, small kindnesses with big returns, as long as the Ascendant person says yes.',
+      'When it works, Jupiter sextile Ascendant feels like a friendship with good timing. The Jupiter person happens to mention a pottery class the same week the Ascendant person was hoping for a new hobby. They pass along a job post that fits like a glove. None of it feels pushy. It simply keeps arriving, small kindnesses with big returns, as long as the Ascendant person says yes.',
       'The Ascendant person, in turn, makes the Jupiter person\'s gifts easy to give. Their manner invites help. They listen, try the thing and report back. That loop matters with a sextile. Each chance taken makes the next one larger, until the pair look back after a year and see how much has changed since that first coffee.',
       'Ease is the hallmark here. These two seldom need long talks to feel in step. A shared joke about the slow elevator at work can turn into a running bit and then a standing lunch date. The bond builds out of many light moments, like a wall of small bricks laid one at a time, each one easy to lift.',
     ],
@@ -57,8 +57,8 @@ export const SYNASTRY_JUPITER_SEXTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the sextile\'s softness becomes its weak spot. Chances come and go without anyone taking them. The Jupiter person offers an introduction, and the Ascendant person forgets to follow up. The Ascendant person hints at a dream, and the Jupiter person nods and moves on. The friendship stays pleasant, yet nothing grows, like a garden planted and then left to the weeds.',
-      'Another strain is overpromising. Jupiter loves to say "I know someone" or "we should do that sometime." When those plans never land, the Ascendant person starts to hear the offers as noise. The way back is simple and takes discipline: fewer offers, each one followed through. One booked weekend means more than ten talked about.',
+      'When this contact goes wrong, the sextile\'s softness becomes its weak spot. Chances come and go without anyone taking them. The Jupiter person offers an introduction, and the Ascendant person forgets to follow up. The Ascendant person hints at a dream, and the Jupiter person nods and moves on. The friendship stays pleasant, yet nothing grows, like a garden planted and then left to the weeds.',
+      'Another strain is overpromising. Jupiter loves to say "I know someone" or "we should do that sometime." When those plans never land, the Ascendant person starts to hear the offers as noise. The repair is simple and takes discipline: fewer offers, each one followed through. One booked weekend means more than ten talked about.',
     ],
     lines: {
       attraction: 'A pleasant pull that drifts along without anyone taking the lead.',
@@ -78,7 +78,7 @@ export const SYNASTRY_JUPITER_SEXTILE_ASCENDANT: AspectCopy = {
       'Those small hurts add up. One day a minor mistake sparks a surprising argument, full of old grievances. The cure is to speak sooner and lighter. A quick "that stung a little" at the time costs far less than a big talk later, and the sextile handles light honesty very well.',
     ],
     longRun: [
-      'Years in, the danger is drift. With no friction to force contact, the pair can slowly slide into separate lives. Friends with this contact may realize a whole year has passed since they last really talked. Couples may share a home and a calendar yet feel more like roommates than partners.',
+      'A decade on, the risk is drift. With no friction to force contact, the pair can slowly slide into separate lives. Friends with this contact may realize a whole year has passed since they last really talked. Couples may share a home and a calendar yet feel more like roommates than partners.',
       'What helps is making the effort the sextile asks for. Put shared goals on paper. Book the next trip before the last one is over. Keep introducing each other to new people and new ideas. The contact rewards attention, and even a small renewal, like a monthly night to try a new recipe, brings the luck back.',
     ],
     forA: [
@@ -91,7 +91,7 @@ export const SYNASTRY_JUPITER_SEXTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Jupiter sextile Ascendant is saying yes on purpose. The contact keeps placing chances in front of you both. Make a habit of acting on one of them each month. Sign up for the class. Make the call. A sextile is a door that rewards anyone who walks through it, and it tends to open wider the more often it is used.',
+    'What Jupiter sextile Ascendant asks of a pair is saying yes on purpose. The contact keeps placing chances in front of you both. Make a habit of acting on one of them each month. Sign up for the class. Make the call. A sextile is a door that rewards anyone who walks through it, and it tends to open wider the more often it is used.',
     'Keep the exchange running both ways. The Jupiter person can learn to receive, and the Ascendant person can learn to offer. When the Ascendant person introduces the Jupiter person to a new friend or a new skill, the bond deepens into a true partnership, with luck flowing in both directions.',
     'Celebrate the small wins as well. A sextile builds slowly, through many light moments. Notice them. Mark the day the tip turned into a job or the class turned into a hobby. Naming these moments helps both people see how much the bond has given, and it makes them want to keep it growing.',
   ],
@@ -108,7 +108,7 @@ export const SYNASTRY_JUPITER_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do we need exact birth times for this contact?',
-      a: 'Yes, both of you need exact birth times. The Ascendant shifts about one degree every four minutes, so even a half hour off can move it past the 4 degree orb of a sextile. Jupiter moves slowly, yet either person could hold either role, so our compatibility tool needs both times to check the contact in both directions.',
+      a: 'Yes, both of you need exact birth times. The rising degree crosses a whole sign in roughly two hours, so even a half hour off can move it past the 4 degree orb of a sextile. Jupiter moves slowly, yet either person could hold either role, so our compatibility tool needs both times to check the contact in both directions.',
     },
     {
       q: 'Is a sextile weaker than a trine or a conjunction?',

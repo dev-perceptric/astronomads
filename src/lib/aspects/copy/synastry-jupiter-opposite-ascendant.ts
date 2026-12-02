@@ -20,7 +20,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
   quote: 'Their Jupiter waits at your Descendant like a seat saved across the table, and the view from there makes your own life look larger.',
   best: {
     overview: [
-      'At its best, Jupiter opposite Ascendant feels like meeting a partner who completes the picture. The Ascendant person has their own style and drive. The Jupiter person brings the faith and wide view that carry that drive further. Together they feel like a matched pair, two ends of one seesaw that finally balance after years of tipping.',
+      'In the best years, Jupiter opposite Ascendant feels like meeting a partner who completes the picture. The Ascendant person has their own style and drive. The Jupiter person brings the faith and wide view that carry that drive further. Together they feel like a matched pair, two ends of one seesaw that finally balance after years of tipping.',
       'This contact is well known as a partnership signature. Many couples and business partners have it, and so do lifelong friends. The Jupiter person feels like a blessing that arrived through another person, such as a spouse who believes in the dream or a cofounder who brings the funding. The Ascendant person often says that life got luckier the year they met.',
       'The pair learn from each other across the gap. The Ascendant person teaches the Jupiter person how to act on a belief with their own two hands. The Jupiter person teaches the Ascendant person how to trust that things can work out. Each picks up a little of what the other has, and both grow more whole.',
     ],
@@ -58,7 +58,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
   strained: {
     overview: [
       'Under strain, Jupiter opposite Ascendant can tip into projection. The Ascendant person hands all their hope and faith to the Jupiter person, as if luck lives only on the other side of the table. They stop trusting themselves. The Jupiter person, in turn, may enjoy being the wise one a little too much and start to take over.',
-      'Imbalance is the core issue. One person grows large and the other grows small. The Jupiter person may make promises and speak for the pair. The Ascendant person may feel like a supporting actor in their own life. The way back starts with each person reclaiming their own end of the line, one decision at a time.',
+      'Imbalance is the core issue. One person grows large and the other grows small. The Jupiter person may make promises and speak for the pair. The Ascendant person may feel like a supporting actor in their own life. Balance returns when each person reclaims their own end of the line, one decision at a time.',
     ],
     lines: {
       attraction: 'An ideal partner on paper, with one side holding all the luck.',
@@ -71,14 +71,14 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       'Between friends, the strain is often a mentor role that never ends. The Jupiter friend always gives the advice, and the Ascendant friend always takes it. At first that feels supportive. Later the Ascendant friend may feel talked down to, or may start to resent needing the other\'s approval for every big step.',
-      'Beliefs can also become a point of tension. The Jupiter friend may hold strong views and expect the Ascendant friend to share them. The Ascendant friend, facing them head on, may push back hard. The way back is to admit that two people can see the world differently and still be on the same side.',
+      'Beliefs can also become a point of tension. The Jupiter friend may hold strong views and expect the Ascendant friend to share them. The Ascendant friend, facing them head on, may push back hard. It helps to admit that two people can see the world differently and still be on the same side.',
     ],
     conflict: [
       'When the pair fight, it often becomes a tug of war. Who decides where to live? Whose family gets the holidays? Each fight feels like a test of who matters more. The Jupiter person may argue from principle, and the Ascendant person may argue from need. Neither feels heard, and both leave the room feeling smaller.',
       'Repair starts when both stop keeping score. A useful habit is to state what each person needs before discussing solutions. "I need to feel part of this choice" and "I need my view to count" can both be true. Once each need is named, the pair usually find a fair middle, because oppositions are built for balance.',
     ],
     longRun: [
-      'Years in, the danger is that one partner\'s growth crowds out the other\'s. The Jupiter person\'s career or social life may take center stage, and the Ascendant person may lose track of their own goals. Or the Ascendant person may rebel against the Jupiter person\'s influence and start pushing them away to feel like themselves again.',
+      'Over a long marriage, the risk is that one partner\'s growth crowds out the other\'s. The Jupiter person\'s career or social life may take center stage, and the Ascendant person may lose track of their own goals. Or the Ascendant person may rebel against the Jupiter person\'s influence and start pushing them away to feel like themselves again.',
       'What helps is regular rebalancing. Every year or so, check in. Are we both growing? Is one of us carrying the hope for both? A partnership with this opposition thrives when each person keeps a project or a dream that belongs to them alone, then brings what it yields back home to share.',
     ],
     forA: [
@@ -91,7 +91,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Jupiter opposite Ascendant is learning to share the good fortune. The opposition hands one partner the role of the giver and the other the role of the receiver. Both roles are useful, and both work better when they swap now and then. Let the Ascendant person bless the Jupiter person sometimes, and let the Jupiter person receive with grace.',
+    'The real work of Jupiter opposite Ascendant is learning to share the good fortune. The opposition hands one partner the role of the giver and the other the role of the receiver. Both roles are useful, and both work better when they swap now and then. Let the Ascendant person bless the Jupiter person sometimes, and let the Jupiter person receive with grace.',
     'Take back your projections. Whatever the Ascendant person admires in the Jupiter person, faith or generosity or a big view of life, also lives somewhere in themselves. Time with this partner is a chance to grow those traits. The Jupiter person can help by pointing them out: you did that, and that was your courage.',
     'Make deals and keep them. Oppositions thrive on fair agreements. Write down how you share money and big choices, and review it as life changes. A clear, fair structure lets the warmth of Jupiter flow without anyone feeling taken for granted, and turns this natural marriage contact into a partnership of equals.',
   ],
@@ -112,7 +112,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do we need birth times for this contact?',
-      a: 'Yes, both of you need exact birth times. The Ascendant and Descendant move about one degree every four minutes, so the Ascendant person needs an exact time. Jupiter moves slowly, yet either of you could hold either role, so our compatibility tool asks for both times to check the contact in both directions.',
+      a: 'Yes, both of you need exact birth times. The Ascendant and Descendant shift by a degree every few minutes, so the Ascendant person needs an exact time. Jupiter moves slowly, yet either of you could hold either role, so our compatibility tool asks for both times to check the contact in both directions.',
     },
     {
       q: 'What does it mean when someone\'s Jupiter sits on my Descendant?',
@@ -124,7 +124,7 @@ export const SYNASTRY_JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter whose Jupiter and whose Ascendant?',
-      a: 'Yes. The Jupiter person usually plays the generous partner, and the Ascendant person usually feels drawn toward that generosity. Gender plays no part. When the opposition runs both ways, each person sees the other as their lucky partner, which can make for a very strong bond.',
+      a: 'Yes. The Jupiter person usually plays the generous partner, and the Ascendant person usually feels drawn toward that generosity. Either partner can be any gender. When the opposition runs both ways, each person sees the other as their lucky partner, which can make for a very strong bond.',
     },
     {
       q: 'Can this contact work for friends or business partners?',

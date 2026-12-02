@@ -81,7 +81,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     ],
     actions: [
       'In action, you may start with a burst and then wait for others to keep the energy going. When the group loses interest, you drop out too. This makes your progress depend on the people around you. Setting your own small goals, like three runs a week, helps you keep moving when the crowd thins out.',
-      'Putting effort off for later is a habit that feels harmless at first. Later, the weather will be better. Later, you will be more ready, more rested, more sure. The sextile responds best to action now, while the window is open. One honest try today beats a perfect plan for next spring.',
+      'Putting effort off for later is a habit that feels harmless at first. Later, the weather will be better. Later, you will be more ready and more rested. The sextile responds best to action now, while the window is open. One honest try today beats a perfect plan for next spring.',
     ],
   },
   growth: [

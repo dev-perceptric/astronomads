@@ -39,7 +39,7 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
       'You also lead in a gentle way. You may never bark orders, yet people follow you because they feel safe with you. A shift supervisor with this aspect might calm an angry customer and still close out the register on time, with a smile left over for the trainee. Steady care is your management style.',
     ],
     money: [
-      'With money, Moon trine Midheaven tends to bring steady, comfortable income. Large windfalls are less common than slow, reliable gains. Your work pays the bills, and you rarely panic over money. Wealth often comes through owning a home, saving a little each month until the house is theirs.',
+      'With money, Moon trine Midheaven tends to bring steady, comfortable income. Large windfalls are less common than slow, reliable gains. Your work pays the bills, and you rarely panic over money. Wealth often comes through owning a home, saving a little each month until the house is yours. Slow and sure suits you.',
       'Your instincts about spending are also good. You buy what supports a calm life, like good food and a reliable car, and you skip flashy purchases that would add stress. A person with this aspect might drive the same sturdy car for fifteen years and spend the savings on a garden that feeds the family.',
     ],
     feelings: [
@@ -65,7 +65,7 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     love: [
       'A relationship can slip onto autopilot. Home is calm, work is fine, and the days look the same. You love each other, yet the spark dims. Two people might realize they have eaten the same Tuesday dinner for six years. A new recipe or a weekend away can wake things up.',
       'You may also avoid hard talks to keep the peace. Because home usually feels good, you hate to disturb it. A worry about money or a resentment about chores gets pushed under the rug. The rug grows lumpy. Speaking up early keeps home the safe place you want it to be.',
-      'You may let a partner set the direction for both lives, since going along feels easier. That works until you realize you never chose some of the big things, like the city you live in. Your voice matters in the plan. Use it, even when silence would feel smoother.',
+      'You may let a partner set the direction for both lives, since going along feels easier. That works until you realize you never chose some of the big things, like the city you live in. Your voice matters in the plan. Use it, even when silence would feel smoother. Your plans count too.',
     ],
     career: [
       'Staying put too long is the career risk here. You are liked, you are good at the job, and the routine is comfortable. Meanwhile, chances to grow pass by. A coworker who is less skilled but more restless gets the promotion. Ask yourself every year or so whether the job still stretches you.',

@@ -20,7 +20,7 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
   quote: 'Their Jupiter keeps raising the bar, and your Ascendant keeps finding out it can jump higher than it believed.',
   best: {
     overview: [
-      'At its best, Jupiter square Ascendant feels like a coach who believes in you more than you do. The Jupiter person sees the Ascendant person\'s potential and refuses to let it sit idle. They say, "You should apply for that," or "Why are you hiding that talent?" The Ascendant person may roll their eyes at first. Then they apply, and they get the job.',
+      'On a good day, Jupiter square Ascendant feels like a coach who believes in you more than you do. The Jupiter person sees the Ascendant person\'s potential and refuses to let it sit idle. They say, "You should apply for that," or "Why are you hiding that talent?" The Ascendant person may roll their eyes at first. Then they apply, and they get the job.',
       'Friction keeps this bond awake. The two have different instincts about size and pace. The Jupiter person wants the big party, and the Ascendant person wants a dinner for four. Working out these differences forces both to grow. The Jupiter person learns that more is sometimes less. The Ascendant person learns they can handle a bigger life than they guessed.',
       'The square also brings energy. Where an easy aspect might let two people drift, this one keeps them talking and arguing and trying again. Many strong creative pairs and business partners have contacts like this. The push and pull produces work neither would make alone, like a sculptor who needs hard stone to shape something lasting.',
     ],
@@ -58,7 +58,7 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
   strained: {
     overview: [
       'Under strain, Jupiter square Ascendant can feel like being told, over and over, that you are too much or too little. The Jupiter person may come across as pushy or preachy. They mean well. They simply fail to see why the Ascendant person resists growth that looks so obvious from the outside, and the Ascendant person starts to brace whenever they open their mouth.',
-      'The body can carry this strain too. Jupiter rules excess, and squares bring stress, so some pairs fall into habits of overeating or overspending together, then blame each other for the result. The way back is to name the pattern without shame and pick one small change you both commit to, like cooking at home three nights a week.',
+      'The body can carry this strain too. Jupiter rules excess, and squares bring stress, so some pairs fall into habits of overeating or overspending together, then blame each other for the result. Repair begins by naming the pattern without shame and picking one small change you both commit to, like cooking at home three nights a week.',
     ],
     lines: {
       attraction: 'Attraction mixed with comments that sting and pushes that feel like pressure.',
@@ -71,15 +71,15 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       'Between friends, the square can turn into one person always giving advice and the other always resisting it. The Jupiter friend has opinions about the Ascendant friend\'s job and their haircut. The Ascendant friend starts avoiding certain topics to keep the peace. Bit by bit, the friendship shrinks to safe ground.',
-      'Strong beliefs can also clash. Jupiter rules faith and philosophy, and a square can put two people on opposite sides of big questions. Debates that once felt fun turn bitter. The way back is to agree that the friendship matters more than winning, and to find a few topics where you share real ground.',
+      'Strong beliefs can also clash. Jupiter rules faith and philosophy, and a square can put two people on opposite sides of big questions. Debates that once felt fun turn bitter. What saves the friendship is agreeing that it matters more than winning, and finding a few topics where you share real ground.',
     ],
     conflict: [
       'When tempers rise, the Jupiter person may inflate the issue. A late arrival becomes a lecture about respect. A small purchase becomes a talk about values. The Ascendant person feels attacked in the gut, since the Ascendant is where we feel most exposed. They may snap back or freeze, and the original problem sits untouched between them.',
       'The Ascendant person may also defend themselves by shrinking, pulling in and refusing to engage. That leaves the Jupiter person talking to a wall and pushing harder. Repair starts with a pause. Agree on a signal, like a raised hand, that means "too much, let\'s take ten." Return when both can talk at normal size.',
     ],
     longRun: [
-      'Years in, the danger is resentment. The Ascendant person may feel they spent the relationship being pushed to be someone else. The Jupiter person may feel they spent it dragging an anchor. Both stories hold some truth, and both hurt. Couples in this place often stop sharing dreams, because every dream became a fight.',
-      'The way back is to rebuild respect for each other\'s natural size. The Jupiter person can admire the Ascendant person\'s steadiness out loud. The Ascendant person can thank the Jupiter person for the growth they did push them toward. Then the pair can choose one new dream together, at a scale both can enjoy.',
+      'After many years, the threat is resentment. The Ascendant person may feel they spent the relationship being pushed to be someone else. The Jupiter person may feel they spent it dragging an anchor. Both stories hold some truth, and both hurt. Couples in this place often stop sharing dreams, because every dream became a fight.',
+      'Healing comes from rebuilding respect for each other\'s natural size. The Jupiter person can admire the Ascendant person\'s steadiness out loud. The Ascendant person can thank the Jupiter person for the growth they did push them toward. Then the pair can choose one new dream together, at a scale both can enjoy.',
     ],
     forA: [
       'For the Jupiter person, strain feels like being told your gifts are unwelcome. You only wanted to help, and now you are cast as the bully. That stings, and you may react by pushing harder to prove your point, or by pulling your warmth away entirely. Neither move gets you the closeness you were after.',
@@ -109,7 +109,7 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do we need birth times to find this contact?',
-      a: 'Yes, you need both birth times. The Ascendant moves about one degree every four minutes, so the Ascendant person needs an exact time. Jupiter moves slowly, yet either of you could hold either role, so our compatibility tool asks for both times to check the contact in both directions.',
+      a: 'Yes, you need both birth times. The rising degree turns about 15 degrees in an hour, so the Ascendant person needs an exact time. Jupiter moves slowly, yet either of you could hold either role, so our compatibility tool asks for both times to check the contact in both directions.',
     },
     {
       q: 'Why does their advice feel so heavy?',
@@ -117,7 +117,7 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter whose Jupiter and whose Ascendant?',
-      a: 'Yes. The Jupiter person usually does the pushing, and the Ascendant person usually feels the stretch. Gender plays no part. When the square runs both ways, each person challenges the other, which can make for a lively and sometimes tiring bond with plenty of growth on both sides.',
+      a: 'Yes. The Jupiter person usually does the pushing, and the Ascendant person usually feels the stretch. Any gender can hold either role. When the square runs both ways, each person challenges the other, which can make for a lively and sometimes tiring bond with plenty of growth on both sides.',
     },
     {
       q: 'Which houses are involved?',

@@ -20,7 +20,7 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
   quote: 'Their Jupiter hands your Ascendant a brush, and every year you paint the picture a little more boldly.',
   best: {
     overview: [
-      'At its best, Jupiter quintile Ascendant feels like having a creative partner who sees your style before you do. The Jupiter person might say, "You should give the toast," or "That color is so you," and they turn out to be right. The Ascendant person tries it and finds a version of themselves that feels both new and familiar, like a coat that fits perfectly the first time.',
+      'Working well, Jupiter quintile Ascendant feels like having a creative partner who sees your style before you do. The Jupiter person might say, "You should give the toast," or "That color is so you," and they turn out to be right. The Ascendant person tries it and finds a version of themselves that feels both new and familiar, like a coat that fits perfectly the first time.',
       'This contact is about craft. The pair often share a skill they build together, such as cooking for big groups or swing dancing on Friday nights. The more they practice, the better they get, and the better they get, the more fun they have. Their joint talent becomes part of how others know them, the thing people mention when they describe the two of them.',
       'The gift grows with time. Early on, the quintile may feel like a light spark of fun. Years later, the pair may run a small catering business, or simply be known as the couple who throw the best parties in town. The talent was always there. Practice made it shine.',
     ],
@@ -57,8 +57,8 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, this quintile can go unused. The gift is subtle, and busy lives push it aside. The pair sense they could make something wonderful together, yet they never start. Years pass, and the talent sits on a shelf like a guitar nobody plays, gathering dust while both of them wonder what might have been.',
-      'The other strain is style over substance. Jupiter loves a flourish, and the Ascendant shows the surface. The pair may put on a dazzling show for others while their private bond feels thin. Picture the couple whose photos look perfect online while they barely talk at home. The way back is to bring the same creative care to private moments that they bring to public ones.',
+      'In its shadow, this quintile simply goes unused. The gift is subtle, and busy lives push it aside. The pair sense they could make something wonderful together, yet they never start. Years pass, and the talent sits on a shelf like a guitar nobody plays, gathering dust while both of them wonder what might have been.',
+      'The other strain is style over substance. Jupiter loves a flourish, and the Ascendant shows the surface. The pair may put on a dazzling show for others while their private bond feels thin. Picture the couple whose photos look perfect online while they barely talk at home. The answer is to bring the same creative care to private moments that they bring to public ones.',
     ],
     lines: {
       attraction: 'A dazzling surface with too little underneath.',
@@ -67,7 +67,7 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
     },
     attraction: [
       'In romance, strain can make the attraction feel performed. The Jupiter person loves the Ascendant person\'s style and wants them to keep shining. The Ascendant person starts to feel they must always look good and be charming. Desire becomes tied to presentation, and the real person underneath, in old sweatpants on a Sunday, feels overlooked.',
-      'There can also be competition. Both may want to be the one with the most flair in the room. In place of making art together, they try to outdo each other. The way back is to return to shared projects where the goal is the work itself, and where both names go on the finished piece.',
+      'There can also be competition. Both may want to be the one with the most flair in the room. In place of making art together, they try to outdo each other. Peace returns with shared projects where the goal is the work itself, and where both names go on the finished piece.',
     ],
     friendship: [
       'Between friends, the strain is often unfinished projects. The Jupiter friend dreams up grand creative plans, and the Ascendant friend loves the idea. Then neither follows through. The sketchbooks fill up and the studio stays empty. Over time the friendship can feel full of promise and short on results, and each new idea lands with a little less excitement.',
@@ -78,8 +78,8 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
       'Repair starts with dropping the cleverness. Say the hurt plainly, without a joke to soften it. "That comment about my outfit hurt me" goes further than any witty reply. This pair have the creative skill to fix almost anything, once they agree to use it for the bond and leave the jokes for later.',
     ],
     longRun: [
-      'Years in, the danger is a talent left behind. The couple who once painted together now only watch television. The friends who once wrote songs now only text about work. The quintile still sits in the charts, yet the pair have forgotten it. Both may feel a vague sense that something precious slipped away.',
-      'The way back is to pick up the craft again, even badly. Sign up for a class together. Clear a corner of the house for a shared project. The quintile responds to practice, and a few weeks of clumsy effort can bring the old creative spark back to life. The first try only has to happen.',
+      'Down the road, the loss is a talent left behind. The couple who once painted together now only watch television. The friends who once wrote songs now only text about work. The quintile still sits in the charts, yet the pair have forgotten it. Both may feel a vague sense that something precious slipped away.',
+      'Pick up the craft again, even badly. Sign up for a class together. Clear a corner of the house for a shared project. The quintile responds to practice, and a few weeks of clumsy effort can bring the old creative spark back to life. The first try only has to happen.',
     ],
     forA: [
       'For the Jupiter person, strain can feel like a muse who no longer listens. You keep offering ideas, and the Ascendant person brushes them off or feels pressured. You may feel your creative gifts are unwelcome. Or you may push harder, trying to shape them into the vision you hold in your head.',
@@ -91,7 +91,7 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Jupiter quintile Ascendant is practice. This contact holds a creative gift that only shines with use. Pick a craft you both enjoy, whether that is cooking or building furniture, and set aside regular time for it. Treat it like a standing date. The skill will grow, and so will the bond.',
+    'Jupiter quintile Ascendant asks one thing above all: practice. This contact holds a creative gift that only shines with use. Pick a craft you both enjoy, whether that is cooking or building furniture, and set aside regular time for it. Treat it like a standing date. The skill will grow, and so will the bond.',
     'Keep the creative flow running both ways. The Jupiter person can learn from the Ascendant person\'s natural style, and the Ascendant person can offer ideas back. A quintile shared this way becomes a true duet, two voices making one sound, like jazz players trading solos on a small stage, each one making the other sound better.',
     'Bring the craft into private life. The pair\'s style can dazzle in public, and it can also warm the home. Cook a beautiful meal for just the two of you. Dance in the living room with no one watching. The quintile\'s gift belongs to the relationship first, and to the audience second.',
     'Be patient. Fifth harmonic gifts often take years to ripen. A couple might feel little from this contact in their twenties and find it blooming in their forties, when they finally have time to make things together. Trust that the talent is there, and keep showing up for it, even in the seasons when it seems to sleep.',
@@ -115,7 +115,7 @@ export const SYNASTRY_JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter whose Jupiter and whose Ascendant?',
-      a: 'Yes. The Jupiter person usually plays the inspiring teacher, and the Ascendant person usually grows a new style or skill. Gender plays no part. When the quintile runs both ways, both people inspire each other, which can make for a rich creative partnership.',
+      a: 'Yes. The Jupiter person usually plays the inspiring teacher, and the Ascendant person usually grows a new style or skill. The roles have nothing to do with gender. When the quintile runs both ways, both people inspire each other, which can make for a rich creative partnership.',
     },
     {
       q: 'Why do we barely feel this contact?',

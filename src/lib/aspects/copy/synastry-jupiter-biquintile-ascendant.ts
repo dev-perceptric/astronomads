@@ -20,8 +20,8 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
   quote: 'Their Jupiter planted something in your Ascendant that needed years of weather before it could bloom.',
   best: {
     overview: [
-      'At its best, Jupiter bi-quintile Ascendant feels like a slow, deep kind of recognition. The two may meet without fireworks. Yet over months and years, the Jupiter person keeps nudging the Ascendant person toward a fuller way of being. A book lent here, a question there that lingers for weeks. The effect builds like a photograph appearing in a darkroom tray, faint at first and then sharp.',
-      'The Ascendant person, in turn, becomes living proof of the Jupiter person\'s faith. They grow more at ease in their body and warmer with people. Others notice the change, and the Jupiter person feels a deep satisfaction, like a gardener who planted an orchard and finally tastes the fruit.',
+      'When it ripens, Jupiter bi-quintile Ascendant feels like a slow, deep kind of recognition. The two may meet without fireworks. Yet over months and years, the Jupiter person keeps nudging the Ascendant person toward a fuller way of being. A book lent here, a question there that lingers for weeks. The effect builds like a photograph appearing in a darkroom tray, faint at first and then sharp.',
+      'The Ascendant person, in turn, becomes living proof of the Jupiter person\'s faith. They grow more at ease in their body and warmer with people. Others notice the change, and the Jupiter person feels a deep satisfaction, like a gardener who planted an orchard long ago and finally tastes the fruit on a warm afternoon.',
       'This contact suits bonds that span long stretches of time. Mentors and students have it, and so do old friends who meet again at forty. The bi-quintile rewards patience. Its gift is a kind of mature style, the ease that comes from knowing who you are, and the Jupiter person helps the Ascendant person find it.',
     ],
     lines: {
@@ -44,11 +44,11 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       'Over the years, this bi-quintile becomes a source of shared wisdom. Long couples with it often age well together, each one growing more graceful in the other\'s company. Their home may fill with books and well tended plants, signs of a life of slow, steady growth. Friends visiting for the first time often feel calmer the moment they sit down.',
-      'Commitment feels natural once the pair understand the contact\'s slow rhythm. They stop expecting quick results and start trusting the long view. The reward is a bond that looks better at fifty than at twenty, and still has new things to show at eighty.',
+      'Commitment feels natural once the pair understand the contact\'s slow rhythm. They stop expecting quick results and start trusting the long view. The reward is a bond that looks better at fifty than at twenty, and still has new things to show at eighty. Each decade adds a layer, the way old wood darkens and grows richer with handling.',
     ],
     forA: [
       'For the Jupiter person, this contact feels like seeing something in the Ascendant person that nobody else sees. You notice a quality, a calm or a gift for people, that seems obvious to you and hidden to them. You feel a pull to nurture it, even if you struggle to say why. It feels like a task you were handed.',
-      'Your reward comes slowly. You may wait years to see your faith pay off. When it does, the satisfaction runs deep. You get to watch someone you care about grow into the person you always saw in them, and you know you played a part in it.',
+      'Your reward comes slowly. You may wait years to see your faith pay off. When it does, the satisfaction runs deep. You get to watch someone you care about grow into the person you always saw in them, and you know you played a part in it. Few feelings in life are sweeter.',
     ],
     forB: [
       'For the Ascendant person, the Jupiter person can feel like a puzzle at first. Their interest in you seems oddly specific, and their advice can seem off target. Yet something about them stays with you. You keep coming back to their words long after the conversation ends, turning them over like a smooth stone in a pocket.',
@@ -57,8 +57,8 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, the bi-quintile\'s slowness turns into frustration. The pair sense something special between them, yet it never seems to land. The Jupiter person offers advice that feels abstract or preachy. The Ascendant person feels misunderstood and tunes out. The gift stays wrapped, and both wonder why the bond feels so hard to place.',
-      'Timing can also feel off. One person is ready to grow when the other is busy elsewhere. The Jupiter person\'s encouragement arrives in the wrong season, and the Ascendant person resents it. The way back is patience and humility, accepting that this contact works on a longer clock than most and forgiving each other for bad timing.',
+      'When it stalls, the bi-quintile\'s slowness turns into frustration. The pair sense something special between them, yet it never seems to land. The Jupiter person offers advice that feels abstract or preachy. The Ascendant person feels misunderstood and tunes out. The gift stays wrapped, and both wonder why the bond feels so hard to place.',
+      'Timing can also feel off. One person is ready to grow when the other is busy elsewhere. The Jupiter person\'s encouragement arrives in the wrong season, and the Ascendant person resents it. Patience and humility help most, accepting that this contact works on a longer clock than most and forgiving each other for bad timing.',
     ],
     lines: {
       attraction: 'A pull that feels real yet hard to name or act on.',
@@ -70,20 +70,20 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
       'Inside a couple, the risk is impatience. The Jupiter person wants the Ascendant person to grow into the vision now. The Ascendant person feels pushed toward a self they have yet to reach. Desire cools under that pressure. The fix is to love the person as they are today, and let the future arrive on its own time.',
     ],
     friendship: [
-      'Between friends, the strain is often a mentor who preaches. The Jupiter friend has strong ideas about the Ascendant friend\'s path and shares them often. The advice may even be right, yet it lands as a lecture. The Ascendant friend starts avoiding the conversations, and the friendship grows distant.',
-      'There can also be a sense of mismatch. The two seem to see the world from different slants, and their talks feel like crossed wires. The way back is curiosity. Ask more questions and give fewer answers, and assume the other\'s odd view holds something worth learning.',
+      'Between friends, the strain is often a mentor who preaches. The Jupiter friend has strong ideas about the Ascendant friend\'s path and shares them often. The advice may even be right, yet it lands as a lecture. The Ascendant friend starts avoiding the conversations, and the friendship grows distant without either one choosing it.',
+      'There can also be a sense of mismatch. The two seem to see the world from different slants, and their talks feel like crossed wires. Curiosity mends it. Ask more questions and give fewer answers, and assume the other\'s odd view holds something worth learning, even if it takes a while to find.',
     ],
     conflict: [
-      'Fights under strain can drag on. The pair misread each other, and each feels the other simply misses the point. The Jupiter person may grow frustrated and preach more. The Ascendant person may shut down. The same argument returns again and again, with neither side moving an inch.',
-      'Repair starts with slowing down. Agree to take a break, then return with one goal: understand the other\'s view before defending your own. Restate it in your own words. This contact rewards patience, and a fight that seems hopeless today may look easy to solve a month from now.',
+      'Fights under strain can drag on. The pair misread each other, and each feels the other simply misses the point. The Jupiter person may grow frustrated and preach more. The Ascendant person may shut down. The same argument returns again and again, with neither side moving an inch, like two cars stuck nose to nose in a narrow lane.',
+      'Repair starts with slowing down. Agree to take a break, then return with one goal: understand the other\'s view before defending your own. Restate it in your own words. This contact rewards patience, and a fight that seems hopeless today may look easy to solve a month from now, once both have had time to think.',
     ],
     longRun: [
-      'Years in, the danger is giving up too soon. The bi-quintile\'s gift ripens late, and some pairs part before it blooms. Others stay together yet never tap the contact, living side by side with a talent they never explored. Later, one may feel a pang of regret for what might have been.',
-      'The way back is to give the bond time and attention. Revisit old dreams together. Ask the Jupiter person what they once saw in the Ascendant person, and ask the Ascendant person what they have grown into since. Often the gift is closer than either thought, waiting to be named.',
+      'Over time, the biggest risk is giving up too soon. The bi-quintile\'s gift ripens late, and some pairs part before it blooms. Others stay together yet never tap the contact, living side by side with a talent they never explored. Later, one may feel a pang of regret for what might have been.',
+      'Give the bond time and attention. Revisit old dreams together. Ask the Jupiter person what they once saw in the Ascendant person, and ask the Ascendant person what they have grown into since. Often the gift is closer than either thought, waiting to be named.',
     ],
     forA: [
       'For the Jupiter person, strain can feel like shouting into the wind. You see so clearly what the Ascendant person could become, and they seem uninterested. You may push harder, or you may give up and pull away. Each response leaves you feeling misunderstood and a little lonely in your faith.',
-      'Your way back is to let go of the timeline. Offer your view once, kindly, and then step back. Trust that seeds take time. The Ascendant person may return to your words years from now, and when they do, your patience will mean as much as your wisdom.',
+      'Your way back is to let go of the timeline. Offer your view once, kindly, and then step back. Trust that seeds take time. The Ascendant person may return to your words years from now, and when they do, your patience will mean as much as your wisdom, and maybe more.',
     ],
     forB: [
       'For the Ascendant person, strain can feel like being judged against a future self. The Jupiter person seems to love who you might become more than who you are. That can make you defensive or anxious, and it can make you avoid their company, even when part of you misses it.',
@@ -91,10 +91,10 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Jupiter bi-quintile Ascendant is patience. This contact works on a long clock. The gifts it brings, grace and a mature sense of style, ripen over years. Trust the process. Look for small signs of growth in each other and name them out loud, even when they seem too small to mention.',
+    'The lesson of Jupiter bi-quintile Ascendant is patience. This contact works on a long clock. The gifts it brings, grace and a mature sense of style, ripen over years. Trust the process. Look for small signs of growth in each other and name them out loud, even when they seem too small to mention.',
     'Stay curious about the slant. The Jupiter person sees the Ascendant person from an angle few others share. Treat that view as a gift, even when it seems odd, and ask questions about it. The Ascendant person can return the favor by noticing hidden gifts in the Jupiter person and saying so.',
     'Mark the milestones. A bi-quintile shows its gifts most clearly in hindsight. Every few years, look back together. Notice how the Ascendant person carries themselves differently, and how the Jupiter person\'s faith shaped the path. Seeing the change helps both people value the bond and keeps them invested in its future.',
-    'Let the gift spill outward. This contact often ends up serving others, through teaching or mentoring. A pair who have grown together this way may find themselves passing the same patient faith to younger people, and that is one of the richest fruits of the aspect.',
+    'Let the gift spill outward. This contact often ends up serving others, through teaching or mentoring. A pair who have grown together this way may find themselves passing the same patient faith to younger people, a niece or a new hire, and that is one of the richest fruits of the aspect.',
   ],
   faq: [
     {
@@ -115,7 +115,7 @@ export const SYNASTRY_JUPITER_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does it matter whose Jupiter and whose Ascendant?',
-      a: 'Yes. The Jupiter person usually plays the patient mentor who sees a hidden gift, and the Ascendant person usually grows into it over the years. Gender plays no part. When the contact runs both ways, each person sees something in the other that few others notice.',
+      a: 'Yes. The Jupiter person usually plays the patient mentor who sees a hidden gift, and the Ascendant person usually grows into it over the years. Gender has nothing to do with it. When the contact runs both ways, each person sees something in the other that few others notice.',
     },
     {
       q: 'Can this contact explain a mentor or teacher bond?',
