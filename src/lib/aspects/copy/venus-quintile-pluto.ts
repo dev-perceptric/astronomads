@@ -42,7 +42,7 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
       "Practice is the key. Set aside regular time for your craft, even an hour twice a week. Keep a folder of your best work and show it. Many people with this aspect hold back because the work feels too personal or too dark. Sharing it is often what turns a private gift into a career. The right audience will find you once you let them see.",
     ],
     money: [
-      "You have a knack for spotting value in odd places. You might find a box of old letters at an estate sale, research them and sell them to a museum. Or buy a run down building with good bones and turn it into an art studio that rents out by the month. You see worth where others see trouble.",
+      "You have a knack for spotting value in odd places. You might find a box of wartime letters at a house clearance auction, research them and sell them to a local history museum. Or buy a run down building with good bones and turn it into an art studio that rents out by the month. You see worth where others see trouble.",
       "You can also create value through your craft. A jeweler with this aspect might take a client's grandmother's broken ring, reset the stones into a new design and charge a fair price for work that means the world to the family. People pay well for things that carry meaning, and you know how to make them.",
       "Learning to price your work well is part of the path. Many artists with this quintile undercharge because their work feels personal. Look at what others in your field charge. Then raise your price a little, and notice that the right clients stay. Money that matches the depth of your work lets you keep making it.",
     ],

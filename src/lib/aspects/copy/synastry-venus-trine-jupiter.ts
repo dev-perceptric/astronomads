@@ -32,7 +32,7 @@ export const SYNASTRY_VENUS_TRINE_JUPITER: AspectCopy = {
       conflict: 'Rare fights that end in a hug and a shared joke.',
     },
     attraction: [
-      "Attraction under this trine often starts as comfort. Two people meet at a friend's cookout, end up washing dishes side by side and realize an hour has passed. There is no big drama, only a strong sense of liking. Over the next few weeks, the Jupiter person keeps finding reasons to call, and the Venus person keeps saying yes. Desire grows from ease and trust, which makes it feel safe.",
+      "Comfort comes first here. Two people meet at a friend's cookout, end up washing dishes side by side and realize an hour has passed. There is no big drama, only a strong sense of liking. Over the next few weeks, the Jupiter person keeps finding reasons to call, and the Venus person keeps saying yes. Desire grows from ease and trust, which makes it feel safe.",
       "Romance tends to be relaxed and generous. A date might be a slow walk through a botanical garden, or a picnic of good bread and cheese on a hill. The Jupiter person brings the sense of occasion. The Venus person brings the beauty, like a single flower tucked into the basket. Neither feels the need to impress. They simply enjoy, and that enjoyment is attractive in itself.",
       "Physical affection comes naturally. These two curl up together for movie nights and dance in the kitchen while the pasta water boils. Touch feels like an easy yes. A tight orb adds a glow that friends notice, a way of leaning toward each other in every photo. A wider orb makes it gentler, more like a cozy sweater than a fire, and it can keep its warmth for decades.",
     ],
@@ -96,7 +96,7 @@ export const SYNASTRY_VENUS_TRINE_JUPITER: AspectCopy = {
     forA: [
       "Sometimes the trine feels so comfortable that you, the Venus person, forget to ask for what you want. You enjoy the ease, yet some part of you longs for more romance, more depth, more surprise. You may hint and wait, hoping the Jupiter person will notice. When the hint goes unnoticed, you feel a little unseen, though you rarely say so.",
       "You may also lean on the Jupiter person's generosity without giving much back. They pay, plan and cheer you on. It feels lovely. Over time, though, you might notice your own spark dimming. You stop reaching for your own dreams because theirs carry you along. A friend might say you seem a bit too settled, and the comment stings.",
-      "Speaking up and giving back are the fix. Tell the Jupiter person what would make you feel cherished: a date night, a love letter, a weekend away. Then offer something of your own, like planning a surprise for them. When you bring your full self to the bond, the trine wakes up, and you feel like an equal partner again.",
+      "Speaking up and giving back are the fix. Tell the Jupiter person what would make you feel cherished: a date night, a love letter, a weekend away. Then plan a surprise for them yourself, even a small one, like tickets to the comedy club they keep mentioning. When you bring your full self to the bond, the trine wakes up, and you feel like an equal partner again.",
     ],
     forB: [
       "As the Jupiter person, you may come to treat the bond as a soft place you take for granted. The Venus person is always kind, always there, always glad to see you. Because of that, you may put your energy elsewhere: work, travel, friends, causes. Months later you realize it has been ages since you truly asked how they are.",

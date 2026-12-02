@@ -28,7 +28,7 @@ export const SYNASTRY_VENUS_OPPOSITE_JUPITER: AspectCopy = {
     ],
     lines: {
       attraction: 'A magnetic pull toward the very thing you lack.',
-      friendship: 'A friend who widens your world while you warm theirs.',
+      friendship: 'One widens the world, and the other warms it.',
       conflict: 'Tugs of war that end with both ends meeting in the middle.',
     },
     attraction: [

@@ -23,7 +23,7 @@ export const MOON_SQUARE_VENUS: AspectCopy = {
   best: {
     overview: [
       "Once this square matures, you can tell what you need from what you want, and you honor both. That knowledge was earned. Maybe you spent your twenties chasing thrilling people and coming home empty, or clinging to safe ones and feeling bored. Somewhere along the way you started asking two questions before saying yes: will this feed me, and will this delight me? Most people only ask one.",
-      "Your taste gets deeper for it. The friction between comfort and beauty makes you look harder at both. You choose a home that is cozy and striking, clothes that feel good and look good, friends who are fun and reliable. A florist with this aspect might build bouquets that mix soft garden roses with a sharp branch of thorny quince, and customers keep coming back for that tension.",
+      "Your taste gets deeper for it. The friction between comfort and beauty makes you look harder at both. You choose a home that is cozy and striking, clothes that feel good and look good, friends who are fun and reliable. A jewelry maker with this square might set a rough, uncut stone in smooth polished gold, and customers keep coming back for that tension.",
       "There is a tough tenderness in you. You have felt the push and pull of love, so you understand it in others. When a friend is torn between staying in a safe marriage and leaving for a passionate affair, you neither judge nor cheer. You listen, ask good questions and help her find what she really needs. People trust your advice about love because it comes from lived experience instead of a greeting card.",
     ],
     lines: {
@@ -44,7 +44,7 @@ export const MOON_SQUARE_VENUS: AspectCopy = {
     money: [
       "A developed square learns to pay both comfort and pleasure on purpose. You build an emergency fund that lets you sleep, and you also set aside money for beauty, like a yearly concert trip or a good bottle of wine on birthdays. Neither side wins. Both are fed, so neither has to rebel.",
       "Emotional spending holds few surprises for you anymore. You know the urge to buy something lovely after a hard day, and you have a plan for it: wait one night, then decide. If the wish still stands in the morning, you buy it with a clear heart. If it fades, you saved money and learned what the mood really wanted.",
-      "Money can come through your eye for beauty with depth. A furniture restorer with this aspect might buy worn chairs at estate sales, keep their scratches as character, and sell them to buyers who want a home with history. Your work feels real because it holds both comfort and edge, and people pay for that feeling.",
+      "Money can come through your eye for beauty with depth. A perfumer with this aspect might blend warm vanilla with bitter smoke, and buyers say the scent smells like a memory they cannot place. Your work feels real because it holds both comfort and edge, and people pay for that feeling.",
     ],
     feelings: [
       "Your inner life starts to feel like a conversation you have learned to host. The part of you that wants safety and the part that wants delight both get a chair. When they argue, you listen to each. You might feel torn about a move across the country and let both voices speak in a journal until a clear choice appears.",

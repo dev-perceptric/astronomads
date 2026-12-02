@@ -125,10 +125,6 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
       a: "Because it is subtle, which is different from weak. It rarely makes a big first impression, and many pairs know each other for years before it shows. It tends to surface during crises, turning points and long shared projects. Pairs who build things together usually feel it more clearly with every passing year.",
     },
     {
-      q: "Why does it show up later in life?",
-      a: "Fifth harmonic aspects are tied to skills built through practice, and the bi-quintile is the slower of the two. Its angle asks each person to bring something they have learned the hard way. Many pairs only notice it once they have that life experience and the time to work on something together, which often comes in middle age or after retirement.",
-    },
-    {
       q: "What is it like in a romance?",
       a: "Usually a slow burn. Attraction can be deep and lasting, though it often takes time to build, and many pairs find this contact in a second love met later in life. Intimacy tends to carry tenderness and depth instead of fireworks. It often grows richer with age, which is unusual for a Mars contact.",
     },
@@ -142,7 +138,7 @@ export const SYNASTRY_MARS_BIQUINTILE_PLUTO: AspectCopy = {
     },
     {
       q: "Is it true this aspect blooms late?",
-      a: "For most pairs, yes. The bi-quintile is known for late blooming, so many pairs feel it most in their later decades. Younger pairs may sense only a faint, odd ease in a crisis. Starting a shared project after the busy years, such as a small press or a community garden, can wake the gift up fully.",
+      a: "For most pairs, yes. Fifth harmonic aspects grow through practice, and the bi-quintile asks each person to bring skills learned the hard way, so many pairs feel it most in their later decades. Younger pairs may sense only a faint, odd ease in a crisis. Starting a shared project after the busy years, such as a small press or a community garden, can wake the gift up fully.",
     },
     {
       q: "Do we need birth times?",

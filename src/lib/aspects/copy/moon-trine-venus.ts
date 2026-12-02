@@ -33,28 +33,28 @@ export const MOON_TRINE_VENUS: AspectCopy = {
     },
     love: [
       "Partners describe you as calm and loving, usually in the same breath. Affection flows without fuss. You hold hands in the grocery store and leave a note in the lunchbox. You also receive love well, letting your partner spoil you without feeling awkward. A couple where one person has this aspect often has an easy, playful warmth that friends notice and envy.",
-      "You tend to attract kind people, in part because you feel no need to chase drama. When a date treats you poorly, you lose interest instead of trying harder. When someone is warm, you open up. A woman with this aspect might meet her partner at a friend's barbecue, talk easily for three hours and feel at home within weeks.",
+      "You tend to attract kind people, in part because you feel no need to chase drama. When a date treats you poorly, you lose interest instead of trying harder. When someone is warm, you open up. Plenty of people with this trine meet a partner at a friend's barbecue, talk easily for three hours and feel at home within weeks.",
       "Small rituals, more than big gestures, keep your love fresh across the decades. The same song on your anniversary, coffee in bed on Sundays, a hug at the door every evening. These habits feel natural to you, and they build a deep sense of safety. Partners often say that home with you feels like a soft landing after a long day.",
     ],
     career: [
-      "Doors open at work because people simply enjoy dealing with you. Clients trust you, coworkers like you and bosses find you easy to manage. You do well in hospitality, care work, design, retail, teaching and the arts. A hotel concierge with this aspect might remember a guest's anniversary from last year and leave a card in the room.",
+      "Doors open at work because people simply enjoy dealing with you. Clients trust you, coworkers like you and bosses find you easy to manage. You do well in hospitality, care work, design, retail, teaching and the arts. A hotel concierge with this trine remembers a guest's anniversary from last year and leaves a card on the pillow.",
       "Stressful places get calmer when you walk in. When a deadline looms and tempers flare, your steady mood helps the team stay level. You might bring in pastries on the hardest day of the month or tell a joke that breaks the tension. Managers notice, and over time you often become the person they trust to keep a team together.",
-      "Creative work can flow easily for you. Your feelings and your taste agree, so you often know what looks or sounds right without being taught. A wedding photographer with this aspect might catch the bride's grandmother wiping a tear, and the photo becomes the family's favorite. Using this gift on purpose turns ease into a career.",
+      "Creative work can flow easily for you. Your feelings and your taste agree, so you often know what looks or sounds right without being taught. At a wedding, the photographer with this aspect is the one who catches the bride's grandmother wiping a tear, and the photo becomes the family's favorite. Using this gift on purpose turns ease into a career.",
     ],
     money: [
       "Spending feels calm and sensible for the developed trine. You enjoy nice things without going overboard. You buy a good mattress and keep it for fifteen years. You choose a modest home and fill it with care. Your money choices reflect what truly comforts you, so they rarely bring regret.",
-      "Earning can come through your warmth and taste. People like buying from you because you seem honest and kind. A café owner with this aspect might build a loyal crowd because regulars feel welcome, and that loyalty keeps the shop going through slow years. Your gift for making people comfortable has a real cash value.",
+      "Earning can come through your warmth and taste. People like buying from you because you seem honest and kind. A neighborhood barber with this trine builds a loyal crowd because regulars feel welcome in his chair, and that loyalty keeps the shop going through slow years. Your gift for making people comfortable has a real cash value.",
       "Sharing comes easily. You treat friends to dinner when you can, and you accept their treats with grace. Money flows in and out of your life without much fear. The developed form pairs that ease with a simple plan, like a monthly savings transfer, so the comfort lasts into later life.",
     ],
     feelings: [
       "A steady inner calm sits underneath your days. Your moods rise and fall like everyone's, and they rarely knock you over. When something hurts, a walk, a song or a hug from a friend helps you recover faster than most. You trust that good feelings will come back, and that trust makes hard days easier to live through.",
-      "Tenderness feels comfortable to you. Crying at a movie, saying I love you first or holding a friend's hand at a funeral all feel natural. A young man with this aspect might be the first among his friends to say he misses someone, and the others follow his lead. You give your feelings room without shame, and people can tell your warmth is real",
+      "Tenderness feels comfortable to you. Crying at a movie, saying I love you first or holding a friend's hand at a funeral all feel natural. Among his friends, a young man with this trine is often the first to say he misses someone, and the others follow his lead. You give your feelings room without shame, and people can tell your warmth is real",
       "Beauty feeds you. A vase of tulips on the table or a soft blanket on the couch can lift your mood more than a lot of money could. You know what nourishes you and you reach for it easily. That self knowledge keeps your inner life full and lets you share from abundance.",
     ],
     actions: [
       "Things go smoother for everyone when you help. You offer to plan the family reunion, and somehow even the cousin who skips everything shows up with a pie. You seat the new boyfriend next to the funniest uncle so he relaxes by the second course. The work feels light to you, which is exactly why you are good at it, and the warmth of the day lingers in the group chat for weeks afterward",
       "Kindness comes by instinct, before the thinking part of you catches up. You carry the groceries up three flights for the elderly woman across the hall. You water a friend's ferns while she travels and send her a photo of them thriving. These small acts take almost nothing from you, and over the years they build a name for you as the one people can count on",
-      "When you use the trine on purpose, it becomes a steady engine for good. A retired nurse with this aspect might start a Tuesday knitting circle at the library, and within a year it becomes the place lonely widowers go to talk. The ease that comes naturally turns into a gift you hand the world, and like a muscle, it grows stronger every time you use it",
+      "When you use the trine on purpose, it becomes a steady engine for good. A retired crossing guard with this aspect started a Tuesday knitting circle at the library, and within a year it became the place lonely widowers go to talk. The ease that comes naturally turns into a gift you hand the world, and like a muscle, it grows stronger every time you use it",
     ],
   },
   strained: {
@@ -80,7 +80,7 @@ export const MOON_TRINE_VENUS: AspectCopy = {
     ],
     money: [
       "Comfort spending can slide by unnoticed. Takeout three nights a week, a new candle, an extra streaming service. Each choice feels small and pleasant. At the end of the year, the total can be a shock, and you may wonder how it happened when nothing felt reckless.",
-      "Planning gets skipped. Budgets feel dull and retirement feels far away. Things have always worked out, so you assume they will keep working out. A graphic designer with this aspect might sail through her twenties on a cheerful shrug, then face a dental bill at 33 with nothing set aside. That trust in life is lovely, and it works better beside a small cushion",
+      "Planning gets skipped. Budgets feel dull and retirement feels far away. Things have always worked out, so you assume they will keep working out. One graphic artist sailed through her twenties on a cheerful shrug, then faced a dental bill at 33 with nothing set aside. That trust in life is lovely, and it works better beside a small cushion",
       "Lending and giving can come too easily. A friend asks for money and you say yes because saying no feels unkind. You rarely ask for it back. Over time, a few people may lean on your generosity more than is fair, and you may feel a soft resentment you find hard to name.",
     ],
     feelings: [
