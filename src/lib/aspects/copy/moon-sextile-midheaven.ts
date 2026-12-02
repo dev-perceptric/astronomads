@@ -31,7 +31,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
       money: `Earns through warm contacts and steady chances, and grows wealth step by step.`,
     },
     love: [
-      `In love you are drawn to partners who make your world a little bigger. A partner might introduce you to the friend who later hires you, or encourage you to take a pottery class that turns into a weekend market stall. You do the same for them. A developed couple with this aspect works like two people holding doors for each other in a busy hallway.`,
+      `In love you are drawn to partners who make your world a little bigger. A partner might introduce you to the friend who later hires you, or encourage you to take a woodworking class that turns into a weekend market stall. You do the same for them. A developed couple with this aspect works like two people holding doors for each other in a busy hallway.`,
       `You tend to bring your partner into your working life in easy, friendly ways. They know your coworkers by name and laugh about the office birthday cake drama. When you get good news at work, they are the first text. A man with this sextile might drag his wife to the company picnic and watch her charm his manager over the egg toss. Love and work help each other here.`,
       `Your home life also supports your career without much fuss. A calm evening routine, a shared dinner, a partner who listens to the day's story, all of it feeds your energy for the next morning. Many people with this aspect say they do their best work in the years when home feels settled. That is the sextile at work: one good thing making room for another.`,
     ],
@@ -53,7 +53,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
     actions: [
       `You act best when a chance appears and your gut says yes. Someone mentions a job in passing, and you send your résumé that night. A friend says she wants to start a supper club, and you offer your backyard. Action follows feeling for you, and when the feeling is good, you move fast. That speed is a big part of why the sextile pays off.`,
       `You are also good at following up, which is where many people drop the ball. After a nice talk at a party, you send a message the next day. After an interview, you write a short thank you. A college student with this aspect might email the guest speaker after a lecture, ask one smart question, and end up with a summer internship. Follow up turns a friendly moment into a real chance.`,
-      `When you help others act, you often help yourself without meaning to. You might organize a fundraiser for a sick neighbor and find that the local paper writes about you. Or you train a new hire with patience and later find she has recommended you for a better role. Kind action has a habit of circling back to you with interest.`,
+      `When you help others act, you often help yourself without meaning to. You might set up a tool library on your street and find that the local paper writes about you. Or you train a new hire with patience and later find she has recommended you for a better role. Kind action has a habit of circling back to you with interest.`,
     ],
   },
   strained: {

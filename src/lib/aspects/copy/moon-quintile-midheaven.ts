@@ -68,7 +68,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
       money: `Undercharging for personal touches, or overspending on the perfect tools.`,
     },
     love: [
-      `With a partner, creativity can become a way to dodge hard talks. After a fight about money, you plan a beautiful candlelit dinner, yet the money problem itself never gets discussed. The gesture is lovely, and the problem is still sitting at the table. Use your gift to open the talk, maybe with a note that says "I want to understand," then have the conversation.`,
+      `With a partner, creativity can become a way to dodge hard talks. After a fight about money, you set the table with the good plates and cook his favorite stew, yet the money problem itself never gets discussed. The gesture is lovely, and the problem is still sitting at the table. Use your gift to open the talk, maybe with a note that says "I want to understand," then have the conversation.`,
       `You may also expect a partner to notice every detail of your effort. When they miss the handmade card or the special playlist, it stings, and you feel unseen. They may simply show love in other ways. Tell them what the gesture means to you, and ask how they like to receive care. Two different love styles can still fit well.`,
       `There can be a habit of putting on a charming show in love while hiding real feelings. You are clever and thoughtful, yet your own needs stay tucked away. A man might plan every date perfectly and never say that he feels lonely in the relationship. Let a partner see the rough draft of your heart, the messy feelings before the polish.`,
     ],

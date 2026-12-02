@@ -52,7 +52,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       `You act from a steady base. Big moves come after you have secured your home front: savings set aside, family on board, a plan for the kids. A man might wait two years to start his own plumbing business, saving every month and talking it through with his wife each Sunday. When he finally leaps, the leap holds.`,
-      `You often act on behalf of family and neighbors. When a parent needs care, you rearrange your schedule. When a neighbor faces eviction, you organize a fundraiser. A developed person with this opposition turns loyalty into action, and the people around them never forget it.`,
+      `You often act on behalf of family and neighbors. When a parent needs care, you rearrange your schedule. When a neighbor faces eviction, you spend a Saturday calling every landlord you know. A developed person with this opposition turns loyalty into action, and the people around them never forget it.`,
       `You are also good at building things that last. Gardens, family businesses, home renovations, family recipes written down for the next generation. These slow, rooted actions matter to you more than quick wins. Over a lifetime, they add up to a legacy that people remember with warmth.`,
     ],
   },
