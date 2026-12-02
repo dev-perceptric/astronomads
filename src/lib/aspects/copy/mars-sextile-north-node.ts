@@ -7,14 +7,14 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'Chances to grow keep landing within arm\'s reach, and your drive gets you there once you decide to reach.',
   intro:
-    'Mars sextile North Node links your drive to your direction of growth by a friendly 60 degree angle. Openings show up often, like a job posted the very week you were ready to leave. Each one pays off when you act on it. The aspect works like a bus that stops at your corner every morning. It still asks you to step on board. About 4 or 5 in 100 people carry this sextile in their birth chart.',
+    'Mars sextile North Node joins your drive and your direction of growth at a friendly 60 degree angle. Openings show up often, like a job posted the very week you were ready to leave. Each one pays off when you act on it. The aspect works like a bus that stops at your corner every morning. It still asks you to step on board. About 4 or 5 in 100 people carry this sextile in their birth chart.',
   keywords: {
     best: ['ready to say yes', 'doors held open', 'useful old skills', 'teamwork in motion', 'well timed effort', 'quick to join in', 'steady small wins', 'help that pays back'],
     strained: ['chances left waiting', 'sitting on the bench', 'old habits as a crutch', 'half hearted tries', 'waiting for a sign', 'too many small yeses', 'envy of the bold', 'effort saved for later'],
   },
   description: [
     'Mars is the planet of action. It shows how you go after a goal, how you handle a rival and where your energy runs hottest. It governs your temper and your physical drive. Some people with a strong Mars wake up at five to run. Others save the fire for a cause or a deadline. Either way, Mars is where you push.',
-    'The North Node marks the direction your life is trying to grow. It is the point where the Moon\'s path crosses the Sun\'s path heading north, and it moves backward through the zodiac in about 18.6 years. Growth there feels fresh, a bit strange, and meaningful. The South Node, straight across, holds the skills and habits you came in with.',
+    'The North Node marks the direction your life is trying to grow. It sits where the Moon, climbing on its tilted orbit, cuts north across the Sun\'s yearly path, and it drifts backward through the zodiac in about 18.6 years. Growth there feels fresh, a bit strange, and meaningful. The South Node, straight across, holds the skills and habits you came in with.',
     'A sextile is a 60 degree angle, one sixth of the circle, and on our charts it counts within 4 degrees. It brings opportunity that needs a little effort to cash in. With Mars sextile the North Node, Mars also makes a trine to the South Node. So your old skills feed your drive, and your drive can carry you toward growth, as long as you use it.',
   ],
   quote: 'Mars sextile North Node hands you the chance; the reward comes when you take the first step through.',
@@ -30,7 +30,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
       money: 'Side work and small bets that pay because you follow through.',
     },
     love: [
-      'In love, this aspect often brings partners you meet while active. A pickup volleyball game or a dance class on Tuesday nights is where you tend to click, while your hands or feet are busy. Attraction builds through shared effort, and the first date may be a hike instead of dinner.',
+      'Romance tends to find you in motion. A pickup volleyball game or a dance class on Tuesday nights is where you tend to click, while your hands or feet are busy. Attraction builds through shared effort, and the first date may be a hike instead of dinner.',
       'Partners often open doors for you, and you walk through them. Someone you love might invite you to their family\'s fishing trip or nudge you to try the job abroad. Saying yes stretches you in the direction your North Node points. The relationship grows as both of you keep trying new things side by side.',
       'Desire stays lively when there is a project in the mix. Couples with this sextile do well building something, like a raised bed garden or a small online shop. You show love by showing up and doing your share. A partner can feel your care in the way you carry the heavy bags without being asked.',
     ],
@@ -43,7 +43,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
       'You tend to spot a good deal when it shows up, and you move fast enough to get it. A used truck at a fair price or a short sale on tools you need for work can make a real difference. The key is acting within the window. Waiting a month usually means someone else bought it.',
     ],
     feelings: [
-      'Inside, this aspect often feels like mild readiness. You may sense when a chance is coming, as if your body leans forward a little before your mind catches up. That feeling is worth trusting. It rarely shouts, so you learn to notice it, the way you notice a faint smell of rain.',
+      'Mild readiness is the feeling this sextile brings. You may sense when a chance is coming, as if your body leans forward a little before your mind catches up. That feeling is worth trusting. It rarely shouts, so you learn to notice it, the way you notice a faint smell of rain.',
       'There is comfort in knowing your past can help your future. You can look back at old wins, like finishing a hard season of track, and feel steadier about a new challenge. That bridge between old strength and new growth gives you a calm kind of courage when the moment calls for it.',
     ],
     actions: [
@@ -55,7 +55,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'The hard side of this sextile is that opportunity knocks softly. If you wait for a loud, perfect sign, you may let a dozen good chances drift past. The aspect gives openings and leaves the push to you. When nobody pushes, it is easy to stay on the couch and tell yourself you will catch the next one.',
       'Old skills can also turn into a crutch. Since Mars trines the South Node, the familiar way of acting feels so smooth that new paths look clumsy next to it. You keep using the same tools for problems that need new ones. A star salesperson might keep selling long after the heart has moved on to teaching.',
-      'Some people with this aspect go the other way and say yes to too many small things, because each one feels like a chance. Their energy spreads thin across favors and side projects, and the one opening that mattered gets their leftover time. The way back is choosing on purpose: fewer yeses, each given your full effort.',
+      'A different trap is saying yes to too many small things, because each one feels like a chance. Their energy spreads thin across favors and side projects, and the one opening that mattered gets their leftover time. The way back is choosing on purpose: fewer yeses, each given your full effort.',
     ],
     lines: {
       love: 'Waiting for the other person to move first, and missing the moment.',
@@ -65,7 +65,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, strain often looks like waiting. You notice someone at the climbing gym for months, and they move away before you say hello. You might tell yourself the timing was wrong. Often the timing was fine, and courage was the missing piece. A short, friendly sentence would have done it.',
       'In long relationships, you may slip into comfortable patterns that once worked. The same weekend plans repeat, and the chores get split the same way they were five years ago. Your partner may long for more adventure. Growth asks you to say yes when they suggest the trip, even if part of you wants the usual Saturday.',
-      'There can also be a habit of letting partners lead every new step. They plan, they push, and you come along. It feels easy, though over time you may feel like a passenger in your own love life. Taking turns choosing the next adventure keeps things balanced and keeps your own drive awake.',
+      'Letting partners lead every new step is another easy groove. They plan, they push, and you come along. It feels easy, though over time you may feel like a passenger in your own love life. Taking turns choosing the next adventure keeps things balanced and keeps your own drive awake.',
     ],
     career: [
       'At work, the strain is often talent on the bench. You know you could lead the new project, yet you let someone louder raise a hand first. Later you feel a sting of envy. The fix is simple and a little scary: speak up at the next meeting, before the moment passes.',
@@ -76,12 +76,12 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
       'Good deals can also slip by because you hesitate. You find the right used car, then sleep on it for a week, and it sells. Decide your limits ahead of time. Know your price and what you need, so when the chance shows up you can act inside the window.',
     ],
     feelings: [
-      'Inside, strain can feel like mild regret that builds over time. You look back and see doors you could have walked through. That feeling can turn into a belief that luck favors other people. In truth, the openings keep coming. The work is noticing the next one and taking it.',
+      'Mild regret can build over time when this sextile goes unused. You look back and see doors you could have walked through. That feeling can turn into a belief that luck favors other people. In truth, the openings keep coming. The work is noticing the next one and taking it.',
       'You may also feel restless without knowing why. Energy builds with nowhere to go, and you snap at small things, like a slow line at the store. That restlessness is often unused drive. Give it a clear target this week, even something small like finally signing up for the class.',
     ],
     actions: [
       'In action, you may start with a burst and then wait for others to keep the energy going. When the group loses interest, you drop out too. This makes your progress depend on the people around you. Setting your own small goals, like three runs a week, helps you keep moving when the crowd thins out.',
-      'There can be a habit of putting effort off for later, a habit that feels harmless at first. Later, the weather will be better. Later, you will be more ready. The sextile responds best to action now, while the window is open. One honest try today beats a perfect plan for next spring.',
+      'Putting effort off for later is a habit that feels harmless at first. Later, the weather will be better. Later, you will be more ready. The sextile responds best to action now, while the window is open. One honest try today beats a perfect plan for next spring.',
     ],
   },
   growth: [
@@ -94,19 +94,19 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     'With earth and water, the sextile works slowly and through care. Mars in an earth sign with the North Node in water, or the reverse, links steady effort to feeling and trust. Picture Mars in Capricorn with the North Node in Pisces, and the South Node in Virgo trine Mars. An exact, careful worker might grow by doing free tax returns at a shelter each spring. Chances here come through quiet usefulness and grow over time, like roots under a garden bed.',
   ],
   outOfSign:
-    'A sextile can also form by degree across a sign line. Take Mars at 28 degrees of Aries and the North Node at 1 degree of Cancer. They sit 63 degrees apart, within the 4 degree orb, though Aries and Cancer usually form a square. This out of sign sextile is real. It brings openings with a bit more friction, mixing Aries push with Cancer growth. A bold person might find their chance to grow through family, like stepping up to care for a younger sibling.',
+    'Signs and degrees can disagree. Take Mars at 28 degrees of Aries and the North Node at 1 degree of Cancer. They sit 63 degrees apart, within the 4 degree orb, though Aries and Cancer usually form a square. This out of sign sextile is real. It brings openings with a bit more friction, mixing Aries push with Cancer growth. A bold person might find their chance to grow through family, like stepping up to care for a younger sibling.',
   faq: [
     {
       q: 'What does Mars sextile North Node mean?',
-      a: 'It means Mars and your North Node were about 60 degrees apart at birth, within 4 degrees. Your drive has an easy link to your direction of growth. Chances to move forward come often, and they pay off when you act. The sextile gives you openings and asks you to supply the effort.',
+      a: 'At your birth, Mars stood about 60 degrees from your North Node, inside a 4 degree orb. Your drive has an easy link to your direction of growth. Chances to move forward come often, and they pay off when you act. The sextile gives you openings and asks you to supply the effort.',
     },
     {
       q: 'Does Mars sextile North Node also touch the South Node?',
-      a: 'Yes. If Mars is 60 degrees from the North Node, it is 120 degrees from the South Node, a trine. That means your old skills and habits support your drive. The South Node strengths feel easy and natural, and they can help you move toward your North Node if you aim them that way.',
+      a: 'Yes. The South Node always sits 180 degrees from the North, so a planet 60 degrees from one lands 120 degrees from the other, a trine. That means your old skills and habits support your drive. The South Node strengths feel easy and natural, and they can help you move toward your North Node if you aim them that way.',
     },
     {
       q: 'How common is Mars sextile North Node?',
-      a: 'About 4 or 5 in 100 people have it. In births from 1900 to 2025, Mars and the North Node made a sextile within 4 degrees about 4.5 percent of the time. Mars moves fast compared with the node, so the aspect comes and goes every year or two, lasting a few weeks each time.',
+      a: 'About 4 or 5 in 100 people have it. Our engine counted births from 1900 to 2025 and found this sextile, within 4 degrees, about 4.5 percent of the time. Mars moves fast compared with the node, so the aspect comes and goes every year or two, lasting a few weeks each time.',
     },
     {
       q: 'Is Mars sextile North Node a strong aspect?',

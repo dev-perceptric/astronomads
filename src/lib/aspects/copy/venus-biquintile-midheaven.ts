@@ -76,7 +76,7 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       'You may also feel anxious that money from your talent comes too slowly. Early years may pay little. Keep a steady job while the gift ripens if you need to. There is no shame in a slow build. Many fine careers grow this way, one client and one year at a time.',
     ],
     feelings: [
-      'A fear that you missed your chance can sit under everything. You see the years pass and wonder if your talent will ever matter. That fear is common with this aspect. Remind yourself that bi-quintile gifts often bloom late by their nature. The ripening is part of the gift.',
+      'A fear that you missed your chance can sit under everything. You see the years pass and wonder if your talent will ever matter. That fear is common with this aspect. Remind yourself that bi-quintile gifts often bloom late by their nature. The ripening is part of the gift. Many orchards give their best crop years after planting.',
       'You may also feel out of step with your peers. While friends seem settled in careers, you may still be searching. That can feel lonely. Find a few people who also started late, in books or online groups. Their stories can steady you while your own unfolds at the pace it needs.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const VENUS_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    'Trust the slow clock. Your taste and grace will grow richer with time, if you keep using them. Practice a little each week, even when it seems to lead nowhere. Decades of small steps can lead to a career that feels deeply yours, built from the inside out.',
+    'Trust the slow clock. Your taste and grace will grow richer with time, if you keep using them. Practice a little each week, even when it seems to lead nowhere. Decades of small steps can lead to a career that feels deeply yours, built from the inside out. Keep a record so you can see the growth on days it feels invisible.',
     'Value your unusual eye. The things you find beautiful that others overlook are often the seeds of your future work. Keep a notebook or a photo album of what catches your eye. Over years, patterns appear, and those patterns point toward the work you were made for. Many late careers begin with a box of clippings like that.',
     'Welcome a second act. If your first career feels wrong, let it teach you what it can, then turn toward beauty and harmony when the time feels right. Many people with this aspect do their best work after fifty. A late bloom is still a bloom, and often the loveliest one in the garden.',
   ],

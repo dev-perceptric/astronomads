@@ -13,14 +13,14 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     strained: ['fighting by reflex', 'old battles replayed', 'going it alone', 'anger seen in others', 'winning at a cost', 'stuck in a groove', 'pushing past the lesson', 'tired of struggle'],
   },
   description: [
-    'Mars stands for force in a chart. It shows how you assert yourself and how you deal with conflict. It holds your temper, and it holds your will to get up after you fall. A strong Mars gets the hard thing done. An unhappy Mars snaps at people or turns its anger inward. Either way, it is the part of you that moves.',
-    'The nodes are two points across from each other, where the Moon\'s path crosses the Sun\'s. The North Node points toward the growth your life keeps reaching for. The South Node marks the skills and habits you came in with, the familiar ground. Some astrologers read it as memory from past lives. The line between them slides backward through the zodiac every 18.6 years.',
-    'An opposition is a 180 degree angle, counted within 7 degrees on our charts. It works as a pull between two ends, often acted out with other people. With Mars opposite the North Node, Mars is conjunct the South Node. Fighting spirit is old and easy. The growth lies across the chart, in the North Node sign and house. The task is carrying that old strength across to serve the new direction.',
+    'Mars stands for force in a chart. It shows how you assert yourself and how you deal with conflict. It holds your temper, and it holds your will to get up after you fall. A strong Mars gets the hard thing done. An unhappy Mars snaps at people or turns its anger inward. Either way, Mars is the engine that moves you.',
+    'The nodes are two points across from each other, where the Moon\'s path crosses the Sun\'s. The North Node points ahead, toward the person you are growing into. The South Node marks familiar ground, the talents that felt natural from the start. Some astrologers read it as memory from past lives. The line between them slides backward through the zodiac every 18.6 years.',
+    'An opposition puts two points 180 degrees apart, and we count it within 7 degrees. It works as a pull between two ends, often acted out with other people. With Mars opposite the North Node, Mars is conjunct the South Node. Fighting spirit is old and easy. The growth lies across the chart, in the North Node sign and house. The task is carrying that old strength across to serve the new direction.',
   ],
   quote: 'With Mars on the South Node, you already know how to fight; the growth is in choosing what you fight for.',
   best: {
     overview: [
-      'At its best, this opposition gives you courage in reserve. When a crisis hits, an old instinct takes over. You know what to do with your hands and your voice. A fire alarm goes off at a crowded event, and you are the one calmly pointing people to the exits. That steadiness under pressure feels like something you were born with.',
+      'On a good day, this opposition gives you courage in reserve. When a crisis hits, an old instinct takes over. You know what to do with your hands and your voice. A fire alarm goes off at a crowded event, and you are the one calmly pointing people to the exits. That steadiness under pressure feels like something you were born with.',
       'Because the fight comes easily, you can afford to choose your battles. Mature people with this aspect often seem calm and slow to anger. They have nothing to prove. Like a retired boxer who coaches kids at the local gym, they use their skill to protect and teach rather than to win more belts.',
       'The real gift shows up when you carry Mars toward the North Node. You use your drive for the growth your chart points to, such as building a fair partnership or serving a cause bigger than you. Old strength plus new purpose is a powerful mix. People notice someone who could fight and chooses to build.',
     ],
@@ -43,8 +43,8 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
       'The growth lies in using money toward your North Node. That might mean pooling resources with a partner or funding a cause you care about. Someone who once worked three jobs to survive might later put money into a scholarship fund. The fight for money turns into a tool for growth.',
     ],
     feelings: [
-      'Inside, there is often a sense of strength you can lean on. You know you have survived hard things, and the scars feel like proof. That knowledge can bring calm when others panic, like a deep keel that keeps a boat upright in rough water. When life gets hard, you remember that you have handled worse, and you keep going.',
-      'At its best, you learn to feel the old fire without being run by it. Anger rises, and you notice it, like a pot beginning to steam. Then you decide what to do. That pause between the feeling and the action is one of the biggest gifts this opposition offers once you build it.',
+      'You carry a sense of strength you can lean on. You know you have survived hard things, and the scars feel like proof. That knowledge can bring calm when others panic, like a deep keel that keeps a boat upright in rough water. When life gets hard, you remember that you have handled worse, and you keep going.',
+      'Over time, you learn to feel the old fire without being run by it. Anger rises, and you notice it, like a pot beginning to steam. Then you decide what to do. That pause between the feeling and the action is one of the biggest gifts this opposition offers once you build it.',
     ],
     actions: [
       'In action, you are capable and fast when it counts. Your body often knows what to do before your mind decides, whether that means catching a falling glass or grabbing a child who steps toward the curb. People with this aspect may have strong physical skills, from sports to manual trades, learned early and kept for life.',
@@ -53,7 +53,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mars on the South Node means fighting by reflex. You jump into battles out of habit, even when nothing important is at stake. A small slight at work turns into a weeklong standoff. You may win many arguments and still feel stuck, because winning keeps you on familiar ground.',
+      'The shadow of Mars on the South Node is fighting by reflex. You jump into battles out of habit, even when nothing important is at stake. A small slight at work turns into a weeklong standoff. You may win many arguments and still feel stuck, because winning keeps you on familiar ground.',
       'The opposition also tends to show up in other people. You might attract partners or bosses who are angry or controlling, as if the old Mars energy has stepped outside you and keeps knocking on your door. Or you may give your fire away, letting others fight for you while you feel oddly drained.',
       'The way back starts by noticing the groove. When you feel the old push rise, ask whether it serves your North Node or just repeats the past. Then choose one small step toward the far side of the chart, even if it feels awkward. Awkward is a good sign here.',
     ],
@@ -69,14 +69,14 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     ],
     career: [
       'At work, you might win the fights and lose the bigger game. You push hard on every point, and people start avoiding you. A boss may admire your toughness and still pass you over for a role that needs teamwork. The old skill becomes a ceiling. You can break through it once you add a new skill, like asking questions before you argue.',
-      'There can also be a pull to stay in roles that use the old strength over and over. You may thrive in crisis work and burn out by forty because you never tried anything else. Ask what kind of work your North Node points toward, and test it with a class or a side project.',
+      'Roles that use the old strength over and over can hold you too long. You may thrive in crisis work and burn out by forty because you never tried anything else. Ask what kind of work your North Node points toward, and test it with a class or a side project.',
     ],
     money: [
       'With money, strain can mean living in survival mode long after the danger has passed. You keep hustling and working weekends, even when you have enough in the bank. The habit was useful once, maybe when you were young and money was scarce. Now it may keep you from enjoying what you have earned, or from resting long enough to plan.',
       'You might also fight over money by reflex. Splitting a bill or sharing costs with a partner can turn tense fast. A calm talk about shared goals, held on a good day instead of in the heat of a bill, can change the feel. When money serves the growth your North Node points to, it becomes less of a battlefield.',
     ],
     feelings: [
-      'Inside, strain may feel like constant readiness. You stay on guard, waiting for the next threat. That can be tiring. You may find it hard to relax, even on vacation, as if part of you is still standing watch at the gate. Your shoulders may stay up near your ears until the last day of the trip.',
+      'Constant readiness is the inner price of this opposition. You stay on guard, waiting for the next threat. That can be tiring. You may find it hard to relax, even on vacation, as if part of you is still standing watch at the gate. Your shoulders may stay up near your ears until the last day of the trip.',
       'Some people with this opposition feel tired of struggle without knowing why. Every year seems to bring a new fight. The tiredness is a message worth reading. It suggests the old way has run its course, the way a pair of boots wears through at the sole. Rest and new goals often help more than another round in the ring.',
     ],
     actions: [
@@ -106,11 +106,11 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     'Across the 6th and 12th houses, the pull runs between busy work and inner rest. With Mars in the 6th, its house of joy, on the South Node, hard daily work feels old and easy, and the 12th house North Node asks for retreat and faith. A tireless worker might grow by taking a week of silence at a retreat. With Mars in the 12th, hidden anger feels old, and the 6th house North Node asks for clear routines.',
   ],
   outOfSign:
-    'An opposition can also form by degree across the usual sign line. Picture Mars at 27 degrees of Cancer facing a North Node at 2 degrees of Aquarius. That is 185 degrees, within the 7 degree orb, though Cancer normally faces Capricorn. The South Node sits at 2 degrees of Leo, close to Mars in the next sign. This out of sign opposition is real. It blends Cancer protectiveness with Leo pride, while growth lies in Aquarius. Someone who fought hard for their own family might grow by fighting for the whole block.',
+    'An opposition can stretch past the usual sign pair too. Say Mars sits at 27 degrees of Cancer, facing a North Node at 2 degrees of Aquarius. That is 185 degrees, within the 7 degree orb, though Cancer normally faces Capricorn. The South Node sits at 2 degrees of Leo, close to Mars in the next sign. This out of sign opposition is real. It blends Cancer protectiveness with Leo pride, while growth lies in Aquarius. Someone who fought hard for their own family might grow by fighting for the whole block.',
   faq: [
     {
       q: 'What does Mars opposite North Node mean?',
-      a: 'It means Mars sat across from your North Node at birth, within 7 degrees, which puts it on your South Node. Drive and fighting spirit feel old and natural. Growth asks you to lean on that strength less by habit and aim it toward your North Node sign and house.',
+      a: 'Mars stood across the chart from your North Node at birth, within 7 degrees, right on top of your South Node. Drive and fighting spirit feel old and natural. Growth asks you to lean on that strength less by habit and aim it toward your North Node sign and house.',
     },
     {
       q: 'Is this the same as Mars conjunct South Node?',
@@ -118,7 +118,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How common is Mars opposite North Node?',
-      a: 'About 4 in 100 people have it. In births from 1900 to 2025, Mars and the North Node were opposite within 7 degrees about 4.2 percent of the time. Mars passes over the South Node about once every 20 months, so the aspect shows up in short windows of a few weeks.',
+      a: 'About 4 in 100 people have it. Across births from 1900 to 2025, the share with this opposition inside 7 degrees comes to about 4.2 percent. Mars passes over the South Node about once every 20 months, so the aspect shows up in short windows of a few weeks.',
     },
     {
       q: 'Why do I keep attracting angry or pushy people?',

@@ -7,7 +7,7 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Venus lends your career a friendly hand: chances arrive through people you like, and they pay off when you reach for them.',
   intro:
-    'Venus sextile Midheaven links the planet of love and taste with the top of your chart through a light, helpful angle of 60 degrees. The Midheaven shows the work you are known for. Venus brings charm and an eye for what people enjoy. In a sextile, these two help each other whenever you give them a nudge. Introductions come easily. A hobby you love can open a side door into paid work. The help is real, and it waits for you to knock.',
+    'Venus sextile Midheaven links the planet of love and taste with the top of your chart through a light, helpful angle of 60 degrees. The Midheaven shows the work that carries your name. Venus brings charm and an eye for what people enjoy. In a sextile, these two help each other whenever you give them a nudge. Introductions come easily. A hobby you love can open a side door into paid work. The help is real, and it waits for you to knock.',
   keywords: {
     best: ['open doors', 'friendly contacts', 'a hobby that pays', 'goodwill at work', 'well timed introductions', 'a pleasant workplace', 'taste that gets noticed', 'help from mentors'],
     strained: ['chances left unused', 'waiting to be asked', 'too comfortable', 'social life over work', 'leaning on favors', 'half finished projects', 'shy about selling', 'scattered goals'],
@@ -102,7 +102,7 @@ export const VENUS_SEXTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Venus sextile Midheaven?',
-      a: 'Yes. The Midheaven moves roughly one degree every four minutes, and this aspect only counts within 4 degrees. A birth time off by twenty minutes can make it appear or vanish. Look for a time on a birth certificate or hospital record. If your time is a guess, treat the aspect as a theme to test against your life.',
+      a: 'Yes. The Midheaven moves roughly one degree every four minutes, and this aspect only counts within 4 degrees. A birth time off by twenty minutes can make it appear or vanish. Look for a time on a birth certificate or hospital record. If your time is a guess, treat the aspect as a theme to check against your own story.',
     },
     {
       q: 'Is Venus sextile Midheaven a lucky aspect?',

@@ -15,7 +15,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
   description: [
     'Mars drives you. It is the part of you that wants and defends. When you slam a door or sprint for a bus, that is Mars. When you finally finish a project you swore you would finish, that is Mars too. It shows where you push and how you handle anyone who pushes back.',
     'The nodes form a line across the chart. The North Node points to the growth your life is reaching for, and the South Node holds what you already know by heart. The line moves backward through the zodiac, a full lap every 18.6 years. A planet that squares this line sits halfway between them, at the bend in the road.',
-    'A square is a 90 degree angle, counted within 6 degrees on our charts. It brings friction that pushes action. Mars square the nodes means your drive pulls sideways from your main road. Energy that might carry you forward keeps getting caught in side battles until you go back and learn the missing step. Once you do, the same drive becomes a real engine for growth.',
+    'Squares are 90 degree angles, and our charts count one within 6 degrees. It brings friction that pushes action. Mars square the nodes means your drive pulls sideways from your main road. Energy that might carry you forward keeps getting caught in side battles until you go back and learn the missing step. Once you do, the same drive becomes a real engine for growth.',
   ],
   quote: 'Mars square North Node keeps sending you back for the step you skipped, and the climb gets easier each time you take it.',
   best: {
@@ -43,7 +43,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
       'You can also earn well by solving problems. People pay for someone who will deal with the hard part and see it through. A contractor known for taking the messy jobs others turn down can charge more for the trouble. Your willingness to face friction becomes something people will gladly pay for.',
     ],
     feelings: [
-      'Inside, you may feel a tug from two directions. Part of you wants to fall back on what you know, and part of you wants to rush ahead. When you find balance, that tug turns into steady energy. You feel grounded and alert at once, like a cyclist leaning into a turn at just the right angle.',
+      'Two directions tug at you from within. Part of you wants to fall back on what you know, and part of you wants to rush ahead. When you find balance, that tug turns into steady energy. You feel grounded and alert at once, like a cyclist leaning into a turn at just the right angle.',
       'Frustration works like a road sign for you. When you feel blocked, it often means you are near the skipped step, the one you keep walking around. Instead of pushing harder, you can pause and ask what lesson keeps coming back. That one question can turn a stuck week into a breakthrough.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mars square North Node feels like being stuck at a crossroads with the engine running. You burn energy without moving. You might fight hard about things that have little to do with your real goals, like a long feud with a neighbor over a property line. The fight feels important while the bigger life waits.',
+      'When this square goes sour, it feels like idling at a crossroads with the engine running. You burn energy without moving. You might fight hard about things that have little to do with your real goals, like a long feud with a neighbor over a property line. The fight feels important while the bigger life waits.',
       'Old anger can also replay. A pattern from childhood, like a parent who yelled or a sibling who always won, keeps showing up in new faces. A boss yells, and you feel eight years old. Until the skipped step gets learned, the same scene tends to repeat with a new cast.',
       'Some people with this square push too hard, and others give up too soon. Both are ways of avoiding the middle step. The way back starts with slowing down enough to see the pattern. Then you take one small action you usually skip, like stating a need calmly before it boils over.',
     ],
@@ -65,7 +65,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, the strain often shows as the same fight on repeat. The topic changes, from dishes to holidays, yet the feeling stays the same. You may feel unheard or controlled. Often the partner is standing in for an older hurt. Naming that out loud, gently, can take the heat out of the next round.',
       'Some people with this square avoid fights entirely until they explode. Others start fights to feel alive. Neither works for long. You might leave a good relationship over a small fight because the tension felt unbearable. Staying long enough to repair is part of the step this aspect asks you to learn.',
-      'You might also be drawn to partners who block your growth, as if fighting them is easier than facing the next step alone. A partner who mocks your plan to go back to school can become the target of all your anger. Sometimes the real work is to go to school anyway and let the argument go.',
+      'Partners who block your growth can hold a strange pull, as if fighting them is easier than facing the next step alone. A partner who mocks your plan to go back to school can become the target of all your anger. Sometimes the real work is to go to school anyway and let the argument go.',
     ],
     career: [
       'At work, side battles can eat your energy. You might spend months fighting a coworker over credit while the project you care about stalls. Or you might clash with every boss you have, until you notice the common thread. Each fight feels justified. Together they keep you from moving up.',
@@ -76,7 +76,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
       'You might also take risky moves out of frustration. A friend pitches a quick scheme, and you jump in because you are tired of waiting. A steadier path, like a small weekly transfer to savings, may feel boring. Boring is often exactly what this square needs while the missing skill grows.',
     ],
     feelings: [
-      'Inside, strain can feel like being pulled sideways all the time. You know where you want to go, yet something keeps dragging you off course. That can turn into resentment, aimed at the world or at yourself. It helps to see the drag as a signal. It points at the lesson that keeps coming back.',
+      'Being pulled sideways, day after day, is the inner cost of this square. You know where you want to go, yet something keeps dragging you off course. That can turn into resentment, aimed at the world or at yourself. It helps to see the drag as a signal. It points at the lesson that keeps coming back.',
       'Anger may also feel tangled. You might feel furious and guilty in the same breath, or numb when you expect to feel mad. Writing it down helps. So does moving your body before you talk. A brisk walk can sort the knot enough for you to see what the anger actually wants.',
     ],
     actions: [
@@ -95,11 +95,11 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
     'In mutable signs, Mars and the nodes sit in Gemini, Virgo, Sagittarius or Pisces, and the friction comes from scattering. Say the nodes fall on the Gemini and Sagittarius axis, with Mars in Virgo. You may fuss over details while the big questions wait. A student might change majors four times, always fixing the plan instead of following it. The skipped step is learning to pick a direction and stay with it long enough to see results.',
   ],
   outOfSign:
-    'A square can also form by degree across a sign line. Picture Mars at 28 degrees of Taurus and the North Node at 2 degrees of Virgo, with the South Node at 2 degrees of Pisces. Mars sits 94 degrees from the North Node and 86 from the South, both inside the orb. Taurus and Virgo usually form a trine, so this square feels earthier and softer. It still asks for the missing step. A patient builder might learn to speak up about details they once let slide.',
+    'Now and then this square straddles a sign line. Say Mars sits at 28 degrees of Taurus, the North Node at 2 degrees of Virgo and the South Node at 2 degrees of Pisces. Mars sits 94 degrees from the North Node and 86 from the South, both inside the orb. Taurus and Virgo usually form a trine, so this square feels earthier and softer. It still asks for the missing step. A patient builder might learn to speak up about details they once let slide.',
   faq: [
     {
       q: 'What does Mars square North Node mean?',
-      a: 'It means Mars sat about 90 degrees from your North Node at birth, within 6 degrees. Since the nodes are opposite each other, Mars squares the South Node too. Your drive sits at a bend between your past and your future, and friction there pushes you to learn a skill you skipped.',
+      a: 'Your Mars sat at right angles to the node line at birth, about 90 degrees from the North Node, within 6 degrees. Since the nodes are opposite each other, Mars squares the South Node too. Your drive sits at a bend between your past and your future, and friction there pushes you to learn a skill you skipped.',
     },
     {
       q: 'What is a skipped step in astrology?',
@@ -119,7 +119,7 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Does Mars square North Node show up in transits?',
-      a: 'Yes. Transiting Mars squares your natal nodes about twice every two years, and each time can bring a short burst of friction. Your nodal returns, near ages 18 or 19, 37 and 56, can also stir the old lesson. Those years often bring a chance to finally learn the skipped step.',
+      a: 'Yes. Transiting Mars squares your natal nodes about twice every two years, and each time can bring a short burst of friction. The old lesson can also stir around ages 18 or 19, 37 and 56, when the nodes return to their birth places. Those years often bring a chance to finally learn the skipped step.',
     },
   ],
 };

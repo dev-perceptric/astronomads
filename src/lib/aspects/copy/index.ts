@@ -508,6 +508,7 @@ import { NEPTUNE_CONJUNCT_MIDHEAVEN } from './neptune-conjunct-midheaven';
 import { NEPTUNE_SEXTILE_MIDHEAVEN } from './neptune-sextile-midheaven';
 import { NEPTUNE_SQUARE_MIDHEAVEN } from './neptune-square-midheaven';
 import { NEPTUNE_TRINE_MIDHEAVEN } from './neptune-trine-midheaven';
+import { NEPTUNE_OPPOSITE_MIDHEAVEN } from './neptune-opposite-midheaven';
 import { PLUTO_CONJUNCT_CHIRON } from './pluto-conjunct-chiron';
 import { PLUTO_SEXTILE_CHIRON } from './pluto-sextile-chiron';
 import { PLUTO_CONJUNCT_NORTH_NODE } from './pluto-conjunct-north-node';
@@ -516,6 +517,7 @@ import { PLUTO_SQUARE_NORTH_NODE } from './pluto-square-north-node';
 import { PLUTO_TRINE_NORTH_NODE } from './pluto-trine-north-node';
 import { PLUTO_OPPOSITE_NORTH_NODE } from './pluto-opposite-north-node';
 import { PLUTO_QUINTILE_NORTH_NODE } from './pluto-quintile-north-node';
+import { PLUTO_BIQUINTILE_NORTH_NODE } from './pluto-biquintile-north-node';
 import { PLUTO_CONJUNCT_ASCENDANT } from './pluto-conjunct-ascendant';
 import { PLUTO_SEXTILE_ASCENDANT } from './pluto-sextile-ascendant';
 import { PLUTO_SQUARE_ASCENDANT } from './pluto-square-ascendant';
@@ -1341,6 +1343,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-sextile-midheaven': NEPTUNE_SEXTILE_MIDHEAVEN,
   'neptune-square-midheaven': NEPTUNE_SQUARE_MIDHEAVEN,
   'neptune-trine-midheaven': NEPTUNE_TRINE_MIDHEAVEN,
+  'neptune-opposite-midheaven': NEPTUNE_OPPOSITE_MIDHEAVEN,
   'pluto-conjunct-chiron': PLUTO_CONJUNCT_CHIRON,
   'pluto-sextile-chiron': PLUTO_SEXTILE_CHIRON,
   'pluto-conjunct-north-node': PLUTO_CONJUNCT_NORTH_NODE,
@@ -1349,6 +1352,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-trine-north-node': PLUTO_TRINE_NORTH_NODE,
   'pluto-opposite-north-node': PLUTO_OPPOSITE_NORTH_NODE,
   'pluto-quintile-north-node': PLUTO_QUINTILE_NORTH_NODE,
+  'pluto-biquintile-north-node': PLUTO_BIQUINTILE_NORTH_NODE,
   'pluto-conjunct-ascendant': PLUTO_CONJUNCT_ASCENDANT,
   'pluto-sextile-ascendant': PLUTO_SEXTILE_ASCENDANT,
   'pluto-square-ascendant': PLUTO_SQUARE_ASCENDANT,

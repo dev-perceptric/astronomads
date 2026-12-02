@@ -7,30 +7,30 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'An unusual kind of courage ripens slowly in you, and it tends to carry you toward your growth in the second half of life.',
   intro:
-    'Mars bi-quintile North Node links your drive to your direction of growth by an angle of 144 degrees, two fifths of the circle. Like the quintile, it points to talent. This one is subtler and often slower to show. Your way of acting on your future may look odd to others for years, then suddenly make sense, like an apple tree that gives little fruit until its eighth summer and then bends with it. About 2 in 100 people carry this aspect.',
+    'Mars bi-quintile North Node sets your drive 144 degrees from your direction of growth, two fifths of the circle. Like the quintile, it points to talent. This one is subtler and often slower to show. Your way of acting on your future may look odd to others for years, then suddenly make sense, like an apple tree that gives little fruit until its eighth summer and then bends with it. About 2 in 100 people carry this aspect.',
   keywords: {
     best: ['courage that ripens', 'a late bloomer\'s drive', 'odd angles that work', 'patient boldness', 'refined effort', 'a second wind', 'skill that deepens with age', 'growth by an unusual road'],
     strained: ['doubting the slow gift', 'comparing with fast starters', 'quitting before the harvest', 'feeling out of step', 'drive kept hidden', 'odd for its own sake', 'waiting too long', 'restless and unsure why'],
   },
   description: [
     'Mars is your forward push. It shows how you chase what you want and how you stand up when something blocks the way. It rules physical energy and the heat of anger. Early in life Mars often acts on impulse. With age, it can learn finesse, saving its strength for the moves that count most and making them cleanly.',
-    'The North Node is the point where the Moon\'s orbit crosses the Sun\'s path going north. Astrologers read it as the direction of growth, the qualities and places that feel unfamiliar yet right. The South Node sits across from it and holds the habits you already know well. Both slide backward through the zodiac, one full circle every 18.6 years.',
-    'A bi-quintile is a 144 degree angle, counted within 2 degrees on our charts. It belongs to the fifth harmonic, like the quintile, and points to a creative gift. Bi-quintiles tend to work in the background and mature late. With Mars bi-quintile the North Node, the gift is an original way of acting toward growth that keeps improving as the years go by.',
+    'The North Node is a crossing point rather than a planet: the spot where the Moon climbs north over the Sun\'s path each month. Astrologers read it as the direction of growth, the qualities and places that feel unfamiliar yet right. The South Node sits across from it and holds the habits you already know well. Both slide backward through the zodiac, one full circle every 18.6 years.',
+    'At 144 degrees, two fifths of the circle, the bi-quintile is one of the subtler angles, and our charts give it a 2 degree orb. Like the quintile, it comes from the fifth harmonic and points to a creative gift. Bi-quintiles tend to work in the background and mature late. With Mars bi-quintile the North Node, the gift is an original way of acting toward growth that keeps improving as the years go by.',
   ],
   quote: 'With Mars bi-quintile North Node, your boldest moves often come late, and they come well made.',
   best: {
     overview: [
-      'At its best, this aspect gives you a kind of courage that deepens with time. In your twenties you may feel slow next to friends who charge ahead. By your forties you may notice that your moves land better than theirs. Like sourdough starter that needs weeks to get strong, your drive gains flavor and power the longer you tend it.',
+      'Courage deepens with time for you. In your twenties you may feel slow next to friends who charge ahead. By your forties you may notice that your moves land better than theirs. Like sourdough starter that needs weeks to get strong, your drive gains flavor and power the longer you tend it.',
       'You often find unusual angles. Where others see one road, you spot a side path that works better for you. Someone with this aspect might reach their dream job by way of a volunteer role and a chance talk at a bus stop. The route looks strange on paper. In hindsight, each odd turn built the skill that mattered.',
       'Your effort tends to become more refined with age. Early on you may push hard and waste energy. Over the years, you learn exactly how much force a task needs. An old carpenter who drives a nail in two strikes shows this well. That economy of effort lets you do more with less and keep going far longer than most.',
     ],
     lines: {
-      love: 'Love that grows richer with the years, sometimes found later than expected.',
+      love: 'Romance that deepens with the years, sometimes found later than expected.',
       career: 'A second career or late mastery that suits your odd, patient drive.',
       money: 'Slow building that pays off well in the later chapters.',
     },
     love: [
-      'In love, this aspect often brings partnerships that improve with time. The early years may hold some fumbling, as you learn how to ask for what you want. Later, you become a skilled partner who knows how to fight fair and how to keep desire alive. Many couples with this pattern say their fifteenth year was better than their first.',
+      'Partnerships tend to improve with time under this aspect. The early years may hold some fumbling, as you learn how to ask for what you want. Later, you become a skilled partner who knows how to fight fair and how to keep desire alive. Many couples with this pattern say their fifteenth year was better than their first.',
       'Some people with this bi-quintile find their great love later than friends do. A person might meet the right partner at fifty, at a pottery class, after decades of near misses. That late love often feels worth the wait. You bring a lifetime of learning to it, and you know what you value.',
       'You may also show love in unusual ways. Instead of the classic gestures, you do something only your partner would understand, like learning to make their grandmother\'s soup from a stained recipe card. These odd, careful acts of love land deeply. Your partner feels known in a way that few people ever manage.',
     ],
@@ -43,7 +43,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You also tend to make smarter money moves with age. The impulsive buys of youth give way to patient choices. You learn to wait for the right time to buy a house or start a venture. That patience, joined with a late burst of nerve, can lead to a comfortable later life.',
     ],
     feelings: [
-      'Inside, this aspect often brings a sense of ripening. Even in hard years, part of you trusts that something good is growing. You may feel more confident at sixty than you did at twenty. That steady inner growth can be a comfort when life feels slow, a reminder that your best seasons may still be ahead.',
+      'Emotionally, the keynote is ripening. Even in hard years, part of you trusts that something good is growing. You may feel more confident at sixty than you did at twenty. That steady inner growth can be a comfort when life feels slow, a reminder that your best seasons may still be ahead.',
       'There is also a private satisfaction in your skill. You may care less about praise and more about doing something well. Finishing a hard task with grace gives you deep joy. That inner reward keeps you going even when nobody notices, like a gardener who tends roses for the pleasure of the work itself.',
     ],
     actions: [
@@ -53,8 +53,8 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, this aspect can feel like a gift you never get to open. Because it develops slowly, you may doubt it exists. Friends move fast and win early. You feel behind. The temptation is to give up on your odd way of doing things and copy someone else. That can cost you the very talent that would carry you forward.',
-      'You may also feel out of step for a long time. Your timing seems off, your methods strange. People question your choices, and you begin to question them too. The way back starts with patience. Many people with this aspect look back and see that the years of feeling out of step were years of quiet building.',
+      'The trouble with a slow gift is that it can feel like a present you never get to open. Because it develops slowly, you may doubt it exists. Friends move fast and win early. You feel behind. The temptation is to give up on your odd way of doing things and copy someone else. That can cost you the very talent that would carry you forward.',
+      'You may also feel out of step for a long time. Your timing seems off, your methods strange. People question your choices, and you begin to question them too. The way back starts with patience. Looking back, many with this aspect find that the years of feeling out of step were years of quiet building.',
       'There is also a risk of waiting too long. Slow ripening can turn into endless delay. You keep saying you will act when you are ready, and readiness keeps moving. At some point the fruit is ripe and needs picking. Watch for the moment and trust it when it comes.',
     ],
     lines: {
@@ -63,7 +63,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       money: 'Slow early earning that tempts you to quit right before it grows.',
     },
     love: [
-      'In love, the strain often shows as hesitation. You sense what you want and hold back, unsure if the timing is right. Years can pass while you wait. Friends marry and settle, and you wonder what is wrong with you. Usually the answer is gentle: your love life simply runs on a slower clock.',
+      'Hesitation is the usual strain in love. You sense what you want and hold back, unsure if the timing is right. Years can pass while you wait. Friends marry and settle, and you wonder what is wrong with you. Usually the answer is gentle: your love life simply runs on a slower clock.',
       'You might also compare your relationship to others. Other couples seem more passionate or more settled. That comparison can make you doubt a good partner. Every couple grows at its own pace. Give your relationship the same patience you would give a young tree, and watch how it changes over time.',
       'Some people with this aspect hide their desire. They feel their wants are strange or too much, so they keep them private. A partner may sense the hidden fire and feel shut out. Sharing even one small wish, like wanting a weekend away with just the two of you, can open the door to more.',
     ],
@@ -76,12 +76,12 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also hold back on money moves out of doubt. You wait for the perfect moment to invest or buy, and the years pass. Set a clear plan with dates, written down where you will see it. When the date arrives, act, even if a small doubt remains. Patience is a gift. Endless waiting is its shadow.',
     ],
     feelings: [
-      'Inside, strain may feel like restlessness without a clear cause. You know you have something to offer, yet it slips out of reach each time you try to name it or use it. That gap can turn into frustration or low mood. It helps to remember that some gifts take decades to show their full shape, and yours may be one of them.',
+      'Restlessness without a clear cause can follow you around. You know you have something to offer, yet it slips out of reach each time you try to name it or use it. That gap can turn into frustration or low mood. It helps to remember that some gifts take decades to show their full shape, and yours may be one of them.',
       'You may also feel lonely in your way of doing things. Few people seem to understand your approach. That can make you hide your talent or give it up, and both choices leave you lonelier. Look for even one person who gets it, such as a teacher or an old friend. Being seen helps the gift grow, the way a plant leans toward a window.',
     ],
     actions: [
       'In action, strain can look like rare moves that come too late. You think and plan for so long that the chance passes. Or you act only in private, never letting the world see what you can do. Try small public steps, like sharing a project with a few friends.',
-      'There can also be a habit of being odd for its own sake. You choose the strange path because it feels like yours, even when the simple path would serve growth better. Ask whether the unusual move truly helps your future or simply sets you apart. Sometimes the plain road is the brave one, and the odd angle can wait for a better use.',
+      'Being odd for its own sake is another trap. You choose the strange path because it feels like yours, even when the simple path would serve growth better. Ask whether the unusual move truly helps your future or simply sets you apart. Sometimes the plain road is the brave one, and the odd angle can wait for a better use.',
     ],
   },
   growth: [
@@ -92,7 +92,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Mars bi-quintile North Node mean?',
-      a: 'It means Mars and your North Node were about 144 degrees apart at birth, within 2 degrees. Your drive has a subtle, creative link to your direction of growth. You tend to act toward your future in an original way, and that gift often grows stronger in the second half of life.',
+      a: 'The angle between Mars and your North Node at birth was close to 144 degrees, two fifths of the circle, within 2 degrees. Your drive has a subtle, creative link to your direction of growth. You tend to act toward your future in an original way, and that gift often grows stronger in the second half of life.',
     },
     {
       q: 'What is a bi-quintile?',
@@ -100,7 +100,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How common is Mars bi-quintile North Node?',
-      a: 'About 2 in 100 people have it. In births from 1900 to 2025, Mars and the North Node formed a bi-quintile within 2 degrees about 2 percent of the time. The tight orb makes it one of the rarer aspects between these two points.',
+      a: 'About 2 in 100 people have it. Our count of births from 1900 to 2025 puts it at about 2.0 percent, within a 2 degree orb. Of the seven Mars and North Node aspects on our charts, it is the rarest.',
     },
     {
       q: 'Why does this aspect show up later in life?',
@@ -112,7 +112,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'What does this mean for the South Node?',
-      a: 'If Mars is 144 degrees from the North Node, it sits 36 degrees from the South Node. Some astrologers call that angle a decile, also linked to skill. The two together suggest that old habits feed the gift a little, while the main growth still points toward the North Node.',
+      a: 'Take 144 from 180 and you get 36, the distance from Mars to the South Node. Some astrologers call that angle a decile, also linked to skill. The two together suggest that old habits feed the gift a little, while the main growth still points toward the North Node.',
     },
   ],
 };

@@ -54,7 +54,7 @@ export const VENUS_QUINTILE_MIDHEAVEN: AspectCopy = {
   strained: {
     overview: [
       'Under strain, Venus quintile Midheaven can leave a real talent unused. Because quintiles are subtle, you may never notice the gift, or you may treat it as a hobby with no link to your career. Years pass in jobs that ignore your eye. The talent stays raw, like a sketchbook full of first drafts.',
-      'Perfectionism is another strain. When you care this much about how things look, it is hard to call anything finished. A project can sit at ninety percent for months while you adjust the font. Meanwhile others with rougher work ship it and get the client and the next job.',
+      'Perfectionism is another strain. When you care this much about how things look, it is hard to call anything finished. A project can sit at ninety percent for months while you adjust the font. Meanwhile others with rougher work ship it and get the client and the next job. Pick a finish date and keep it.',
       'There is also a risk of style without substance. A gift for presentation can make weak ideas look strong for a while. Clients or bosses may later feel let down. The way back is to pair your polish with real content, so the beautiful wrapping holds something worth opening. Ask what the idea does before you ask how it looks.',
     ],
     lines: {

@@ -122,7 +122,7 @@ export const MARS_CONJUNCT_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Mars conjunct North Node mean in a birth chart?',
-      a: 'It means Mars sat within 8 degrees of your North Node when you were born. Your drive and your direction of growth act as one. You tend to grow by taking action and speaking up for yourself. The sign and house of the conjunction show where that courage is most needed.',
+      a: 'Mars sat within 8 degrees of your North Node when you were born. Your drive and your direction of growth act as one. You tend to grow by taking action and speaking up for yourself. The sign and house of the conjunction show where that courage is most needed.',
     },
     {
       q: 'Is Mars conjunct North Node a good aspect?',

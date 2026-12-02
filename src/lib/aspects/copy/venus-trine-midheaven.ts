@@ -7,14 +7,14 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
   b: 'mc',
   essence: 'Your taste and your career move in the same direction: work you enjoy tends to find you, and people like what you put out.',
   intro:
-    'Venus trine Midheaven is an easy line of 120 degrees between the planet of beauty and the highest point of your chart. The Midheaven shows your career and public image. Venus brings charm and a feel for what people enjoy. In a trine, the two work in harmony with very little effort from you. Bosses tend to like you. Your reputation stays warm through good years and lean ones. The only real danger is treating such an easy gift as nothing special.',
+    'Venus trine Midheaven is an easy line of 120 degrees between the planet of beauty and the highest point of your chart. The Midheaven shows your career and public image. Venus brings charm and a sense of what pleases people. In a trine, the two work in harmony with very little effort from you. Bosses tend to like you. Your reputation stays warm through good years and lean ones. The only real danger is treating such an easy gift as nothing special.',
   keywords: {
     best: ['natural goodwill', 'work that feels right', 'a graceful reputation', 'taste that pays', 'kind bosses', 'easy teamwork', 'artistic flow', 'love and work in balance'],
     strained: ['coasting on charm', 'staying too long', 'underpricing your gift', 'fear of rocking the boat', 'talent left unpushed', 'comfort over growth', 'taken for granted', 'dodging competition'],
   },
   description: [
-    'Venus is the planet of what you love. It shows your sense of beauty and how you handle money and pleasure. Its home signs are Taurus and Libra, and it reaches its peak in Pisces. Where Venus sits, people tend to soften and enjoy themselves. It is what draws others in, simply because you are pleasant company.',
-    'The Midheaven is the highest point of your chart, the place where the zodiac crossed the meridian, the line over the top of your local sky, as you were born. It marks your standing and the work you are known for. A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. Trines usually link two signs of the same element, so the points share a style. With this trine, Venus often sits around your 2nd or 6th house, the zones of earning and daily work.',
+    'Venus governs the things you find lovely. It shows your sense of beauty and how you handle money and pleasure. Its home signs are Taurus and Libra, and it reaches its peak in Pisces. Where Venus sits, people tend to soften and enjoy themselves. It is what draws others in, simply because you are pleasant company.',
+    'The Midheaven is the highest point of your chart, the place where the zodiac crossed the meridian, the line that splits your sky into an eastern half and a western half, as you were born. It marks your standing and the work you are known for. A trine is an angle of 120 degrees, one third of the circle, counted within 6 degrees on our charts. Trines usually link two signs of the same element, so the points share a style. With this trine, Venus often sits around your 2nd or 6th house, the zones of earning and daily work.',
     'Put Venus in a trine to the Midheaven and your love of beauty slides straight into your public life. Picture a small shop on a sunny corner with the door propped open in spring. People wander in without a sign telling them to. With this trine, chances drift toward you in the same way, because what you enjoy and what the world wants from you line up. You still have to run the shop. The foot traffic, though, comes easily.',
   ],
   quote: 'With Venus trine Midheaven, the work you love and the name you earn grow from the same soil.',
@@ -104,7 +104,7 @@ export const VENUS_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Venus trine Midheaven?',
-      a: 'Yes. A birth time off by half an hour can push the Midheaven seven or eight degrees, since it moves about a degree every four minutes. That is enough to make this trine appear or vanish. Use a time from a birth certificate or hospital record. A rounded guess makes the aspect a theory to test.',
+      a: 'Yes. A birth time off by thirty minutes can push the Midheaven seven or eight degrees, since it moves about a degree every four minutes. That is enough to make this trine appear or vanish. Use a time from a birth certificate or hospital record. A rounded guess makes the aspect a theory to test.',
     },
     {
       q: 'Is Venus trine Midheaven good for career?',

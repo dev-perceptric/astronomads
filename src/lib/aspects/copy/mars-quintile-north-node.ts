@@ -7,20 +7,20 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'You have a knack for bold, clever moves that carry you toward your growth, and practice turns that knack into a craft.',
   intro:
-    'Mars quintile North Node links your drive to your direction of growth by an angle of 72 degrees, one fifth of the circle. Quintiles point to talent with a personal style. Here the talent is in how you act: you find inventive, well timed moves that push your life forward. It works a bit like a jazz drummer\'s fills, which sound free and grew out of years of practice. The gift sharpens with use. About 1 in 40 people are born with this aspect.',
+    'In Mars quintile North Node, your drive and your direction of growth sit 72 degrees apart, one fifth of the circle. Quintiles point to talent with a personal style. Here the talent is in how you act: you find inventive, well timed moves that push your life forward. It works a bit like a jazz drummer\'s fills, which sound free and grew out of years of practice. The gift sharpens with use. About 1 in 40 people are born with this aspect.',
   keywords: {
     best: ['clever courage', 'a signature move', 'strategy with flair', 'skill under pressure', 'inventive effort', 'growth through craft', 'style in action', 'practice that pays'],
     strained: ['cleverness for its own sake', 'technique over purpose', 'showing off', 'perfect plans, no moves', 'tricks in a fight', 'impatient practice', 'raw talent left raw', 'skill aimed backward'],
   },
   description: [
     'Mars is the planet of action and desire. It shows how you go after what you want and how you meet a challenge. Some people with a strong Mars charge straight ahead. Others plan a careful attack. Mars also shapes how you handle anger and competition, from a friendly board game to a tense job interview.',
-    'The North Node marks the direction your life is learning to grow toward. It is the point where the Moon\'s orbit crosses the Sun\'s path going north, and it slides backward through the zodiac every 18.6 years. Growth there feels new and meaningful. The South Node, straight across, holds habits you already know by heart.',
-    'A quintile is a 72 degree angle, counted within 2 degrees on our charts. It belongs to the fifth harmonic, which astrologers link to creative skill and personal style. Quintiles rarely show up on their own. They grow through practice, like a craft. With Mars quintile the North Node, the craft is bold, inventive action in service of your growth.',
+    'The North Node marks the direction your life is learning to grow toward. Picture two tilted hoops, the Moon\'s orbit and the Sun\'s yearly path. The North Node is where the Moon\'s hoop rises across the Sun\'s, and that crossing slides backward through the zodiac every 18.6 years. Growth there feels new and meaningful. The South Node, straight across, holds habits you already know by heart.',
+    'Quintiles measure 72 degrees, a fifth of the circle, and our charts count them only within 2 degrees. They belong to the fifth harmonic, which astrologers link to creative skill and personal style. Quintiles rarely show up on their own. They grow through practice, like a craft. With Mars quintile the North Node, the craft is bold, inventive action in service of your growth.',
   ],
   quote: 'Mars quintile North Node turns courage into a craft, and every practiced move brings your future a little closer.',
   best: {
     overview: [
-      'At its best, this quintile gives you a talent for the smart bold move. When a door to growth appears, you find a creative way through it. You might land a job by building a small sample project instead of sending a plain resume. People remember your moves because they carry your style.',
+      'The gift here is a talent for the smart bold move. When a door to growth appears, you find a creative way through it. You might land a job by building a small sample project instead of sending a plain resume. People remember your moves because they carry your style.',
       'You often think like a strategist. Where others push harder, you look for the angle. A chess player who knows exactly when to sacrifice a piece has this kind of mind. You see a few moves ahead, and you enjoy the puzzle of getting from here to there in the fewest steps.',
       'The talent grows with practice. Many people with this aspect look back and see years of small experiments that built their skill. A teen who taught themselves to skateboard by trying the same trick two hundred times might later bring that same patience to building a business. The early craft becomes a model for growth.',
     ],
@@ -43,7 +43,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
       'You also take smart risks. You study a move before you make it, then act with confidence. A person with this quintile might spend months learning about a market before buying their first small rental. The patience and the boldness work together, and that blend tends to pay off in ways that surprise people who only saw the waiting.',
     ],
     feelings: [
-      'Inside, this aspect often brings joy in mastery. You feel most alive when you are getting better at something hard. The click of a new skill falling into place gives you a rush that lasts for days, longer than any prize. That feeling keeps you practicing long after others have given up.',
+      'Joy in mastery is what lights you up. You feel most alive when you are getting better at something hard. The click of a new skill falling into place gives you a rush that lasts for days, longer than any prize. That feeling keeps you practicing long after others have given up.',
       'There is also a sense of play in how you grow. Challenges feel like puzzles more than threats. When life throws a curveball, part of you gets curious and starts turning it over to see how it works. That curiosity keeps fear smaller and helps you find creative answers when the usual paths are blocked.',
     ],
     actions: [
@@ -53,9 +53,9 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, this quintile can turn cleverness into a game for its own sake. You come up with smart moves and forget what they were for. The strategy gets more attention than the goal. You might spend a year perfecting a business plan, with color coded charts, and never open the shop.',
+      'Gone sour, this quintile turns cleverness into a game for its own sake. You come up with smart moves and forget what they were for. The strategy gets more attention than the goal. You might spend a year perfecting a business plan, with color coded charts, and never open the shop.',
       'Talent can also stay raw. Quintiles need practice, and some people with this aspect never put in the hours. They sense they have a gift for bold, creative action, yet they never build it into a real skill. The result can feel like a song you keep humming but never learn to play.',
-      'There can also be a habit of using skill in fights. You set clever traps in debates or win by a trick. It works in the moment and costs trust, sometimes with people you care about most. The way back is aiming your craft at growth and building instead of at winning.',
+      'Skill can also slip into your fights. You set clever traps in debates or win by a trick. It works in the moment and costs trust, sometimes with people you care about most. The way back is aiming your craft at growth and building instead of at winning.',
     ],
     lines: {
       love: 'Clever games in place of plain honesty, or romance staged more than felt.',
@@ -76,7 +76,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
       'You may also outsmart yourself. A complex plan to save on taxes or beat the market can backfire when a simple steady approach would have worked. Clever is good. Clever plus patient is better. Keep part of your money in boring, safe places while you experiment with the rest, so a failed test stays a lesson instead of a crisis.',
     ],
     feelings: [
-      'Inside, strain can feel like frustration with your own skill level. You see what you could do and feel angry that you have yet to reach it. That gap can make you harsh with yourself, like a coach who only ever yells. Mastery takes time for everyone. Treat yourself like a student you believe in.',
+      'Frustration with your own skill level is a common ache. You see what you could do and feel angry that you have yet to reach it. That gap can make you harsh with yourself, like a coach who only ever yells. Mastery takes time for everyone. Treat yourself like a student you believe in.',
       'You may also feel restless without a creative outlet for your drive. When Mars has no craft to pour into, it can turn into irritation or boredom. A hobby that asks for skill and nerve, like fencing or improv, can give that energy a healthy home. Two evenings a week can change your whole mood.',
     ],
     actions: [
@@ -92,7 +92,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Mars quintile North Node mean?',
-      a: 'It means Mars and your North Node were about 72 degrees apart at birth, within 2 degrees. Your drive has a creative link to your direction of growth. You tend to find bold, inventive ways to move forward, and that talent grows stronger with practice.',
+      a: 'When you were born, Mars and your North Node were one fifth of the circle apart, 72 degrees, within a tight 2 degree orb. Your drive has a creative link to your direction of growth. You tend to find bold, inventive ways to move forward, and that talent grows stronger with practice.',
     },
     {
       q: 'What is a quintile in astrology?',
@@ -100,11 +100,11 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'How common is Mars quintile North Node?',
-      a: 'About 1 in 40 people have it. In births from 1900 to 2025, Mars and the North Node formed a quintile within 2 degrees about 2.5 percent of the time. The tight orb makes it rarer than the major aspects.',
+      a: 'About 1 in 40 people have it. That works out to about 2.5 percent of births from 1900 to 2025, counting only quintiles within 2 degrees. The tight orb makes it rarer than the major aspects.',
     },
     {
       q: 'What about the South Node?',
-      a: 'If Mars is 72 degrees from the North Node, it sits 108 degrees from the South Node. Few astrologers use that angle, so the quintile to the North Node is the main story. It suggests your creative drive points forward, toward growth, more than back toward old habits.',
+      a: 'Mars lands 108 degrees from the South Node when it is 72 from the North. Few astrologers use that angle, so the quintile to the North Node is the main story. It suggests your creative drive points forward, toward growth, more than back toward old habits.',
     },
     {
       q: 'Do I need to work to feel this aspect?',

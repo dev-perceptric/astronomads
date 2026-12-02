@@ -54,7 +54,7 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
   strained: {
     overview: [
       'The hard side of Mars trine Midheaven comes from ease. When work flows this well, it is tempting to stay put. You may hold one role for ten years because it is comfortable, and never ask what else you could do. The trine rarely forces growth. It waits, like a sailboat with a fair wind, for someone to set a course.',
-      'Another strain is overwork that feels harmless. Because effort comes easily, you may say yes to every extra shift and every new project. It feels fine, until your back or your sleep tells you otherwise. The body keeps a record, even while the mind feels fresh.',
+      'Another strain is overwork that feels harmless. Because effort comes easily, you may say yes to every extra shift and every new project. It feels fine, until your back or your sleep tells you otherwise. The body keeps a record, even while the mind feels fresh. A nurse who takes every double shift may feel great in March and limp through May.',
       'Some people with this aspect also skip the push for status. They do great work and never ask for the title or the raise, trusting good work to speak for itself. Sometimes it does. Often, a louder coworker gets the credit. The fix is simple once you see it: put your hand up.',
     ],
     lines: {
@@ -73,22 +73,22 @@ export const MARS_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       'With money, the strain is a ceiling you never test. Your pay is fair and you feel fine about it, so you stop asking. Meanwhile, others in your field with less stamina earn more because they negotiate. Over twenty years, that gap can grow into the price of a house deposit.',
-      'Make one money move each year. Research what your role pays elsewhere. Then ask for a raise or apply for the next level up. With a trine, the ask often goes smoothly, and the answer is often yes. The hard part is remembering to make the ask at all.',
+      'Make one money move each year. Research what your role pays elsewhere. Then ask for a raise or apply for the next level up. With a trine, the ask often goes smoothly, and the answer is often yes. The hard part is remembering to make the ask at all, so set a reminder for the same week every year.',
     ],
     feelings: [
-      'Inside, the strain can feel like being stuck in a good place. Work is fine and your energy is fine. Yet some part of you wonders what you could have done with a bigger challenge. That wondering can grow into regret if you leave it alone too long.',
+      'Inside, the strain can feel like being stuck in a good place. Work is fine and your energy is fine. Yet some part of you wonders what you could have done with a bigger challenge. That wondering can grow into regret if you leave it alone too long. Pay attention when it shows up, often on a birthday.',
       'There can also be a habit of treating work as the main source of calm. When life at home gets hard, you may throw yourself into your job because it always feels good. That works for a while. Feelings you skip at home tend to come back stronger, so give them a little time too.',
     ],
     actions: [
-      'In action, the strain looks like the same routine on autopilot. You do the job well, the same way, every day. New tools may pass you by because the old way works. Comfort can slowly turn into a rut, and ruts get deeper with each passing year.',
-      'Shake up your routine on purpose. Take a course that scares you a little. Volunteer for the project nobody understands yet, or train for a race longer than any you have run. Your trine will help you meet the new challenge. It only needs you to pick one.',
+      'In action, the strain looks like the same routine on autopilot. You do the job well, the same way, every day. New tools may pass you by because the old way works. Comfort can slowly turn into a rut, and ruts get deeper with each passing year. One day the job you mastered starts to change without you.',
+      'Shake up your routine on purpose. Take a course that scares you a little. Volunteer for the project nobody understands yet, or train for a race longer than any you have run. Your trine will help you meet the new challenge. It only needs you to pick one and sign up before the doubt sets in.',
     ],
   },
   growth: [
     'The main lesson of Mars trine Midheaven is to aim your easy energy at a hard goal. Write down where you want to be in five years, then pick one big step toward it. Put the step on the calendar with a date. The trine will carry you a long way once it knows the direction.',
     'Ask for what your work is worth. Each year, look at your role, your pay and your title, and ask for one change. Your track record will speak for you, and your calm way of asking will help. People with this aspect often gain more from one confident request than from years of silent effort.',
     'Look after the engine. Rest, stretch and see a doctor when your body starts to complain. A trine can make you feel strong long after you should have slowed down. Treat your health as part of your career, because for you it truly is, and a sore back can end a working life early.',
-    'Pass the gift on. Mentor someone who struggles to get moving. Coach a youth team or train a new hire. Teaching what comes easily to you turns a private talent into a public good, and it often opens the next door in your own career.',
+    'Pass the gift on. Mentor someone who struggles to get moving. Coach a youth team or train a new hire. Teaching what comes easily to you turns a private talent into a public good, and it often opens the next door in your own career. Many people with this trine find their best years begin when they start to teach.',
   ],
   bySign: [
     'In fire signs, Mars trine Midheaven burns bright and bold. Mars rules Aries and feels at ease in this element, so your drive runs confident and quick. With Mars in Leo and the Midheaven in Sagittarius, for one, a love of the spotlight feeds a career built on teaching or travel. You might become the fitness instructor whose classes fill up within minutes of opening. The flow here is fast and warm. The watch point is rushing past the details that make a career last.',
