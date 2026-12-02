@@ -53,7 +53,7 @@ export const SYNASTRY_VENUS_CONJUNCT_JUPITER: AspectCopy = {
     ],
     forA: [
       "For the Venus person, this contact feels like being adored without having to earn it. The Jupiter person thinks your taste is great and your small habits are charming, even the way you line up the spice jars by color. You relax. Old worries about being too much, or too little, fade, because this person so clearly wants more of you. You may notice that you laugh louder around them than anywhere else.",
-      "You also feel your world grow. The Jupiter person pulls you into places you would never try alone, like a pottery weekend in the mountains or a huge family dinner where everyone talks at once. You find that your sense of beauty travels well. With their faith behind you, you might finally enter the painting in the county show or ask for the raise. Their belief in you becomes a floor you can stand on.",
+      "You also feel your world grow. The Jupiter person pulls you into places you would never try alone, like a glassblowing weekend in the mountains or a huge family dinner where everyone talks at once. You find that your sense of beauty travels well. With their faith behind you, you might finally enter the painting in the county show or ask for the raise. Their belief in you becomes a floor you can stand on.",
       "Your gift to them is attention to detail. You remember that they love the burnt edges of the lasagna, and you save those pieces. You notice when their big plans leave them worn out. A developed Venus person in this bond gives the Jupiter person a soft place to land after all that reaching. The role can feel small from the inside, yet it often matters most to them, and they say so years later.",
     ],
     forB: [

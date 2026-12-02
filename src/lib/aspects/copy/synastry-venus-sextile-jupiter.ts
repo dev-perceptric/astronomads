@@ -23,7 +23,7 @@ export const SYNASTRY_VENUS_SEXTILE_JUPITER: AspectCopy = {
   best: {
     overview: [
       "Developed, this sextile works like a lucky friend in your corner. Good news seems to travel between the two of you. One mentions a wish in passing, and within a week the other has found a lead, a discount code or a spare seat. Neither keeps score, because the help moves back and forth with ease. Friends start to joke that the pair have a fairy godparent on retainer.",
-      "The tone of the bond is warm and roomy. These two enjoy each other without crowding. They can spend a Sunday apart, one at a pottery wheel and one at a soccer match, then meet for dinner with stories to swap. The Jupiter person's hope keeps the mood bright. The Venus person's tact keeps it kind. Nobody feels managed, and nobody feels left behind.",
+      "The tone of the bond is warm and roomy. These two enjoy each other without crowding. They can spend a Sunday apart, one at a woodworking class and one at a soccer match, then meet for dinner with stories to swap. The Jupiter person's hope keeps the mood bright. The Venus person's tact keeps it kind. Nobody feels managed, and nobody feels left behind.",
       "What sets the sextile apart is that it rewards effort. The more these two act on the chances they spot for each other, the more the bond gives back. A couple who signs up for the swing dance class the Jupiter person found may end up teaching it five years later. Two friends who say yes to a weekend of volunteering at a music festival may come home with a business plan written on a paper plate.",
     ],
     lines: {

@@ -74,7 +74,7 @@ export const SATURN_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, the risk is a dream filed away. You take the safe job and keep the screenplay in a folder for twenty years. Each year the gap between the life you live and the life you picture grows a little wider. That gap can start to feel like grief, even on a good payday, even after a promotion your parents brag about at dinner.',
-      'Or your work blurs. Roles stay vague, the boss changes the plan every week, and your effort leaks into tasks nobody sees. Picture someone at a small charity who does the books, runs the website, answers the phones and covers the front desk, all for one salary. Caring jobs can lead to burnout when you give past your limits and never write those limits down.',
+      'Or your work blurs. Roles stay vague, the boss changes the plan every week, and your effort leaks into tasks nobody sees. At one small charity, a single employee does the books, runs the website, answers the phones and covers the front desk, all for one salary. Caring jobs can lead to burnout when you give past your limits and never write those limits down.',
       'A written job description helps more than you expect. So does one evening a week that belongs fully to you, with the phone in a drawer. The undeveloped conjunction often believes rest must be earned by exhaustion first. Rest can come first. People in their forties with this aspect often say the turning point came when they finally asked a manager, in writing, what their job actually was.',
     ],
     money: [
@@ -84,7 +84,7 @@ export const SATURN_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     feelings: [
       'Inside, this can feel like dread with no clear source. A heavy feeling at three in the morning, a sense that something is off without a name for it. Some people with this aspect go through low seasons that look a lot like depression. If the fog lasts more than a couple of weeks, talk to a doctor or a counselor. Asking for help is a Saturn skill, and a strong one.',
-      'Guilt can tag along too. You may feel you owe the world more than you give, or that rest is a kind of failure. Picture someone on a beach holiday who spends the first two days checking work email and apologizing to a sister for being away. Some people swing between strict rules and full escape: a perfect diet all week, then a lost weekend on the couch.',
+      'Guilt can tag along too. You may feel you owe the world more than you give, or that rest is a kind of failure. On a beach holiday, you might spend the first two days checking work email and apologizing to your sister for being away. Some people swing between strict rules and full escape: a perfect diet all week, then a lost weekend on the couch.',
       'Sunday evenings can be the hardest time. The weekend dissolves, Monday looms, and every unfinished dream lines up to be counted. One kind move is to plan something small for Sunday at six: a walk, a call with a friend, an hour of the hobby you keep postponing. Gentle routines work far better here than harsh ones, because harsh ones simply feed the gray mood.',
     ],
     actions: [

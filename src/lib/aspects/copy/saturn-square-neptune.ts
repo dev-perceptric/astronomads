@@ -90,11 +90,11 @@ export const SATURN_SQUARE_NEPTUNE: AspectCopy = {
     actions: [
       'In action, you might start strong and then stop. The dream feels huge, the first steps feel tiny, and the gap between them feels unbearable. A sewing machine gets bought, one cushion cover gets made, and the machine sits in its box in the hall closet for three years. The square wants big results fast, and real progress is slow, so the project dies in the middle.',
       'You may also escape when the pressure builds. Long nights of streaming, too much sugar, too many drinks, sleep at odd hours. These dull the friction for a while and then leave you more tired. Or you might swing the other way into strict control: rigid diets, rigid schedules, rigid rules for everyone around you. Both are ways to avoid feeling the tension.',
-      'The way back is to make your steps small and your rest real. Break the dream into tasks you can do in twenty minutes. Plan rest on purpose, so you need no escape. When you feel the urge to flee, take a short walk or call a friend instead. Each small choice teaches the two planets to work together, and the friction slowly turns into fuel.',
+      'Make your steps small and your rest real. Break the dream into tasks you can do in twenty minutes. Plan rest on purpose, so you need no escape. When you feel the urge to flee, take a short walk or call a friend instead. Each small choice teaches the two planets to work together, and the friction slowly turns into fuel.',
     ],
   },
   growth: [
-    'The main lesson of this square is to let your dreams be tested without letting them be killed. When a hope arrives, write it down. Then ask three plain questions: what would it cost, how long would it take, and who could help. If the dream survives the questions, it deserves a plan. If it fails, let it go without shame and make room for a better one.',
+    'Let your dreams be tested, and refuse to let them be killed. When a hope arrives, write it down. Then ask three plain questions: what would it cost, how long would it take, and who could help. If the dream survives the questions, it deserves a plan. If it fails, let it go without shame and make room for a better one.',
     'Practice holding both voices at once. When you feel cynical, ask what you still hope for. When you feel swept away, ask what you know for sure. Some people keep a two column journal for this. One side for the dream, one side for the facts. Over months, you will notice the two columns starting to agree more often, and that agreement is the developed square.',
     'Build steady routines that give Neptune a safe place to play. A weekly evening for painting, writing or music. A daily walk near water. A monthly day with no screens. These habits keep Neptune from flooding in through escape. They also keep Saturn from turning into a cold judge, because it has something good to protect. A Thursday sketchbook night can do more for this aspect than a month of willpower.',
     'Watch for Saturn and Neptune transits that touch this square, such as your Saturn return near age 29, or the years when transiting Saturn crosses your natal Neptune. These are times when the old argument flares, and also times when you can settle it at a new level. Many people make their best life changes during these seasons, once they stop fighting the friction.',
@@ -141,7 +141,7 @@ export const SATURN_SQUARE_NEPTUNE: AspectCopy = {
       a: 'For most people, yes. Saturn rewards years of effort, and each disappointment you learn from adds to your wisdom. Many people with this square find their late thirties and forties steadier than their twenties. Saturn transits to this square, such as the Saturn return, are key times for change.',
     },
     {
-      q: 'I see both the cynic and the dreamer in myself. Is that normal?',
+      q: 'Why do I feel like a cynic on Monday and a dreamer by Friday?',
       a: 'Yes. The same square carries both the developed traits, like tested ideals and honest hope, and the undeveloped ones, like disillusion and anxious drift. Most people show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
   ],

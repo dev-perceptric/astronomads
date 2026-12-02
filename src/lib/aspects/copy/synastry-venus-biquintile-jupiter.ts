@@ -91,17 +91,17 @@ export const SYNASTRY_VENUS_BIQUINTILE_JUPITER: AspectCopy = {
     longRun: [
       "Over the long haul, an undeveloped bi-quintile can leave a sense of a bond that never quite found itself. The couple might stay together out of habit, kind enough to each other, yet without the spark of shared purpose. Or they might part ways, each feeling that something was missing. Late in life, one might look back and wonder what could have grown with a bit more patience.",
       "Regret is the risk here. The bi-quintile's gift often appears only after years of shared life. Pairs who give up early or who never try new things together may miss it entirely. A couple who always meant to take up painting or start a garden might reach old age with the brushes still in their box and the seeds still in their packets.",
-      "The bi-quintile can wake at any age. A couple in their seventies might try a pottery class on a whim and find, to their joy, that they make beautiful bowls together. Many pairs only find this aspect's gift in their later years. The key is to keep trying odd and lovely things together, and to stay open to surprise.",
+      "The bi-quintile can wake at any age. A couple in their seventies might try a stained glass class on a whim and find, to their joy, that they make beautiful windows together. Many pairs only find this aspect's gift in their later years. The key is to keep trying odd and lovely things together, and to stay open to surprise.",
     ],
     forA: [
       "If your Venus is the undeveloped one in this pair, you might feel a vague fondness that never quite satisfies. You like the Jupiter person, yet you are unsure where the bond is going. Their tastes puzzle you, and you may wonder if you are truly compatible. You might hold back, waiting for a clearer sign.",
       "You may also feel misunderstood. When you share your sense of beauty, the Jupiter person may miss the point or find it odd. Over time you may stop sharing, and the bond loses some of its warmth. You might start to believe your taste is too unusual for anyone to truly get.",
-      "Stay curious, and stay a while. Share your odd tastes with pride and ask about theirs. Try one strange new thing together, like a weekend learning to bind books by hand or a trip to a lighthouse museum. What looks odd at first is often exactly where this pairing keeps its treasure. Give it time to show.",
+      "Stay curious, and stay a while. Share your odd tastes with pride and ask about theirs. Try one strange new thing together, like a weekend learning to weave seats for old chairs or a trip to a lighthouse museum. What looks odd at first is often exactly where this pairing keeps its treasure. Give it time to show.",
     ],
     forB: [
       "On the undeveloped Jupiter side, you may feel the bond lacks the excitement you crave. The Venus person is kind and lovely, yet things move slowly, and you find yourself restless. You might look for bigger adventures elsewhere, missing the gentle gift that is growing right beside you.",
       "You may also feel your big ideas fall flat. When you share a grand plan, the Venus person reacts with puzzlement or worry. You start to feel your vision is unwelcome. Over time you may stop sharing, and the bond grows distant. You might even decide the relationship is simply mismatched.",
-      "Your way forward is patience and play. Slow down and try the small, odd things the Venus person loves. Invite them into one of your adventures, scaled to their taste. Keep the door open. The bi-quintile's gift often appears when you least expect it, and pairs who stay curious are the ones who find it.",
+      "Patience and play help most. Slow down and try the small, odd things the Venus person loves, like their Sunday ritual of reading the paper at the same corner cafe. Invite them into one of your adventures, scaled to their taste. Keep the door open. Surprises are this aspect's habit, and pairs who stay curious are the ones who find them.",
     ],
   },
   growth: [
@@ -109,7 +109,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_JUPITER: AspectCopy = {
     "Try odd things together. The bi-quintile's talent often hides in unusual places: an obscure craft, a strange hobby, an offbeat trip. Once a season, pick something neither of you has tried, like bookbinding, birdwatching or learning an old folk dance. Watch for the moment when your ideas suddenly click. That spark often points to the hidden gift.",
     "Learn each other's strange angles. The Venus person and the Jupiter person may see beauty and meaning in different, even puzzling ways. Instead of brushing those differences aside, ask about them. 'Why do you love that old map?' 'What draws you to faded colors?' The answers often reveal the very ingredients of your shared talent.",
     "Welcome life's big changes as openings. Moves, retirements, empty nests and new decades often wake this aspect up. When a big change arrives, ask: what could we try together now that we never had time for before? Many pairs find their bi-quintile gift right after a turning point.",
-    "Share what you discover. Once your joint gift shows itself, offer it to others: teach a class, host a gathering, make something for your community. The bi-quintile's quiet beauty becomes fuller when others can enjoy it too, and the developed side becomes a source of joy well beyond the two of you.",
+    "Write down what you find. When a shared project clicks, keep notes: what you tried, who did which part, what surprised you. A simple notebook on the kitchen shelf is enough. Years later it becomes a map of how your gift grew, and a younger relative may pick it up and start their own version. The developed side then reaches past the two of you.",
   ],
   faq: [
     {
@@ -121,8 +121,8 @@ export const SYNASTRY_VENUS_BIQUINTILE_JUPITER: AspectCopy = {
       a: "It suggests a hidden gift for making life generous and lovely together. The gift often appears late, after years of shared life or a big change. Early on the bond may feel gentle and hard to define. Later it can reveal a surprising joint talent, often in an unusual form.",
     },
     {
-      q: 'We feel both a special bond and a lot of confusion. Is that normal?',
-      a: "Yes. The developed and undeveloped traits belong to the same bi-quintile, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With patience the confusion often turns into insight.",
+      q: 'Why does our bond feel special one day and baffling the next?',
+      a: "Because the same bi-quintile carries developed and undeveloped traits, and most pairs meet both, often inside one week. Which shows more depends on your ages, your stress, the people in your lives and how much effort you give it. Undeveloped is a starting point, never a verdict. With patience the confusion often turns into insight.",
     },
     {
       q: 'Is the bi-quintile a strong aspect?',
