@@ -5,7 +5,7 @@ export const SYNASTRY_SATURN_SEXTILE_NEPTUNE: AspectCopy = {
   a: 'saturn',
   aspect: 'sextile',
   b: 'neptune',
-  essence: "One person's steady hand finds an easy opening into the other's dreams. The help is real, and it pays off when both reach for it.",
+  essence: "One person's steady hand finds an easy way into the other's dreams, and the help pays off when both reach for it.",
   intro:
     "Saturn sextile Neptune in synastry links one person's Saturn and the other person's Neptune at a friendly 60 degree angle. Saturn brings patience and a sense of what will hold. Neptune brings imagination and compassion. Here they meet like neighbors with a gate between their yards, easy to open and easy to forget. Both planets move slowly, so peers can share this as a generational tone. It counts most when it ties to a personal planet or an angle, or when the two were born years apart.",
   keywords: {

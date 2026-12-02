@@ -503,6 +503,7 @@ import { URANUS_SEXTILE_NORTH_NODE } from './uranus-sextile-north-node';
 import { URANUS_SQUARE_NORTH_NODE } from './uranus-square-north-node';
 import { URANUS_TRINE_NORTH_NODE } from './uranus-trine-north-node';
 import { URANUS_OPPOSITE_NORTH_NODE } from './uranus-opposite-north-node';
+import { URANUS_QUINTILE_NORTH_NODE } from './uranus-quintile-north-node';
 import { URANUS_CONJUNCT_ASCENDANT } from './uranus-conjunct-ascendant';
 import { URANUS_SEXTILE_ASCENDANT } from './uranus-sextile-ascendant';
 import { URANUS_SQUARE_ASCENDANT } from './uranus-square-ascendant';
@@ -597,6 +598,7 @@ import { NORTH_NODE_SEXTILE_ASCENDANT } from './north-node-sextile-ascendant';
 import { NORTH_NODE_SQUARE_ASCENDANT } from './north-node-square-ascendant';
 import { NORTH_NODE_TRINE_ASCENDANT } from './north-node-trine-ascendant';
 import { NORTH_NODE_OPPOSITE_ASCENDANT } from './north-node-opposite-ascendant';
+import { NORTH_NODE_QUINTILE_ASCENDANT } from './north-node-quintile-ascendant';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -1443,6 +1445,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'uranus-square-north-node': URANUS_SQUARE_NORTH_NODE,
   'uranus-trine-north-node': URANUS_TRINE_NORTH_NODE,
   'uranus-opposite-north-node': URANUS_OPPOSITE_NORTH_NODE,
+  'uranus-quintile-north-node': URANUS_QUINTILE_NORTH_NODE,
   'uranus-conjunct-ascendant': URANUS_CONJUNCT_ASCENDANT,
   'uranus-sextile-ascendant': URANUS_SEXTILE_ASCENDANT,
   'uranus-square-ascendant': URANUS_SQUARE_ASCENDANT,
@@ -1537,6 +1540,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'north-node-square-ascendant': NORTH_NODE_SQUARE_ASCENDANT,
   'north-node-trine-ascendant': NORTH_NODE_TRINE_ASCENDANT,
   'north-node-opposite-ascendant': NORTH_NODE_OPPOSITE_ASCENDANT,
+  'north-node-quintile-ascendant': NORTH_NODE_QUINTILE_ASCENDANT,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
