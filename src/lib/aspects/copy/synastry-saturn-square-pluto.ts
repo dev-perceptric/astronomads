@@ -31,7 +31,7 @@ export const SYNASTRY_SATURN_SQUARE_PLUTO: AspectCopy = {
     },
     attraction: [
       'Attraction under this square often carries tension from the first meeting. There may be a debate at a dinner party that runs long after the dishes are cleared. Neither backs down, and both go home thinking about it. The Pluto person is drawn to the Saturn person\'s strength. The Saturn person is drawn, a little against their will, to the Pluto person\'s intensity.',
-      'Romance has a push and pull rhythm. The Pluto person wants to go deeper and faster. The Saturn person sets the pace and holds back some trust until it is earned. This can feel frustrating, yet it also builds heat. Couples of any gender with this square often describe the bond as the most alive they have ever known.',
+      'Romance has a push and pull rhythm. The Pluto person wants to go deeper and faster. The Saturn person sets the pace and holds back some trust until it is earned. This can feel frustrating, yet it also builds heat. Partners with this square, whoever they are, often call it the most alive bond they have ever known.',
       'Desire can run strong and serious. Power plays a part in the bedroom, and some couples enjoy that openly, trading control by agreement. The healthy version rests on consent and play. The Saturn person can let go of the reins, and the Pluto person can enjoy a limit. Clear words beforehand keep the charge exciting and safe.',
     ],
     friendship: [
@@ -68,7 +68,7 @@ export const SYNASTRY_SATURN_SQUARE_PLUTO: AspectCopy = {
     attraction: [
       'In love, strain can make the attraction feel like a battle. The Pluto person may push for full access to the Saturn person\'s life. The Saturn person may answer with rules and distance. Each move to get closer feels like a demand, and each step back feels like rejection. Desire turns into a contest of wills.',
       'Jealousy can grow sharp. The Pluto person may watch for signs of betrayal. The Saturn person may withhold warmth as punishment for being watched. Sex can turn into a bargaining chip. These patterns hurt both people deeply, though neither wanted them at the start. Naming the pattern out loud is the first step out of it.',
-      'The way back is slow and steady. Rebuild small trust first: be home when you said you would, and keep promises about little things. The Saturn person can offer affection freely. The Pluto person can offer openness without checking up. Within a season, the attraction can return as something warmer than the old tug of war.',
+      'Rebuilding is slow and steady work. Rebuild small trust first: be home when you said you would, and keep promises about little things. The Saturn person can offer affection freely. The Pluto person can offer openness without checking up. Within a season, the attraction can return as something warmer than the old tug of war.',
     ],
     friendship: [
       'Friendship under strain turns critical. The Saturn friend lectures. The Pluto friend digs at weak spots. Comments that started as tough love land as insults. Mutual friends may start to dread inviting both to the same party. The pair may drift apart for years, each one telling the story with themselves as the wronged party.',
@@ -84,11 +84,11 @@ export const SYNASTRY_SATURN_SQUARE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Saturn person, strain feels like a constant attack on your limits. You may start to see the Pluto person as an enemy of order. You may tighten up and refuse to bend on things that matter little. Inside, you may feel tired and alone, holding up a roof nobody thanks you for.',
-      'Your path back is choosing which walls truly matter. Keep a few firm limits and let the rest go. Tell the Pluto person what you fear, in plain words. When they see the person behind the rules, much of their pushing stops. Flexibility here costs you little and buys back a great deal of peace.',
+      'Healing starts with choosing which walls truly matter. Keep a few firm limits and let the rest go. Tell the Pluto person what you fear, in plain words. When they see the person behind the rules, much of their pushing stops. Flexibility here costs you little and buys back a great deal of peace.',
     ],
     forB: [
       'For the Pluto person, strain feels like being caged. The Saturn person seems to block every change you want, and judge you for wanting it. You may fight with every tool you have, from long silences to secret plans. Underneath, you may feel powerless, and that feeling makes you push even harder.',
-      'Your path back is choosing your battles. Bring one change at a time, with a clear reason and a plan. Give the Saturn person time to think it over. When you push less often and more calmly, they hear you better. Your power gets more done through patience than through force in this bond.',
+      'The fix is to choose your battles. Bring one change at a time, with a clear reason and a plan. Give the Saturn person time to think it over. When you push less often and more calmly, they hear you better. Your power gets more done through patience than through force in this bond.',
     ],
   },
   growth: [

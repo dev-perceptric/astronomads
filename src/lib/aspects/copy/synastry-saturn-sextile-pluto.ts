@@ -31,7 +31,7 @@ export const SYNASTRY_SATURN_SEXTILE_PLUTO: AspectCopy = {
     },
     attraction: [
       'Attraction under this sextile tends to start in a useful moment. Maybe one helps the other through a tough night class, or they meet on a crew rebuilding a porch for a neighbor. The pull is steady and grows as each sees the other handle pressure well. Competence turns out to be very attractive to both of them.',
-      'Romance here stays grounded. The Saturn person shows love through reliability, like a full gas tank and a dinner booked weeks ahead. The Pluto person shows love through depth, like a long talk that finally gets to the heart of something. Couples of any gender with this contact feel safest when those two kinds of love meet.',
+      'Romance here stays grounded. The Saturn person shows love through reliability, like a full gas tank and a dinner booked weeks ahead. The Pluto person shows love through depth, like a long talk that finally gets to the heart of something. Whatever the genders involved, the pair feel safest when those two kinds of love meet.',
       'Desire tends to run deep once trust is set. The Pluto person brings intensity, and the Saturn person brings staying power, so the physical side improves with time. A sextile needs a nudge, though. Planned weekends away and honest talk about wants keep the bond from settling into a calm that forgets its own heat.',
     ],
     friendship: [
@@ -84,11 +84,11 @@ export const SYNASTRY_SATURN_SEXTILE_PLUTO: AspectCopy = {
     ],
     forA: [
       'If you hold the Saturn, strain can feel like being used as the responsible one. You keep the calendar and make the hard calls, while the Pluto person seems to get all the passion and none of the chores. You may hold back help to make a point, which only widens the gap between you.',
-      'Your path back is to ask for depth in return. Tell the Pluto person what you need emotionally, beyond thanks for your work. Let them see the worry behind your plans. When you share your inner life, the Pluto person often rises to meet you, and the help starts flowing both ways again.',
+      'What helps most is asking for depth in return. Tell the Pluto person what you need emotionally, beyond thanks for your work. Let them see the worry behind your plans. When you share your inner life, the Pluto person often rises to meet you, and the help starts flowing both ways again.',
     ],
     forB: [
       'If you hold the Pluto, strain can feel like being kept at arm\'s length. The Saturn person is reliable, yet you sense a locked room inside them. You may try to pry it open, or you may hide your own depths to match. Either way you end up lonely in a bond that looks fine from the outside.',
-      'Your path back is to make an offer. Share something real, then ask for nothing in return for a while. Help the Saturn person with a change they want, such as leaving a job that drains them. When they feel your power working on their side, their walls tend to lower without a fight.',
+      'Start by making an offer. Share something real, then ask for nothing in return for a while. Help the Saturn person with a change they want, such as leaving a job that drains them. When they feel your power working on their side, their walls tend to lower without a fight.',
     ],
   },
   growth: [

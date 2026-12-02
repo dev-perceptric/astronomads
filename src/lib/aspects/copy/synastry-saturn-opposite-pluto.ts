@@ -31,7 +31,7 @@ export const SYNASTRY_SATURN_OPPOSITE_PLUTO: AspectCopy = {
     },
     attraction: [
       'Attraction here often starts with fascination. The Saturn person meets someone who lives with a depth and intensity they have always held back. The Pluto person meets someone with a calm and discipline they secretly admire. Each one seems to carry a missing piece of the other. The pull can be strong and puzzling at once.',
-      'Romance tends to involve a dance between closeness and space. The Pluto person moves in, and the Saturn person sets a limit. Then the Saturn person reaches out, and the Pluto person tests them. When both see the pattern, the dance becomes a source of heat. Couples of any gender with this opposition often say they never grow bored.',
+      'Romance tends to involve a dance between closeness and space. The Pluto person moves in, and the Saturn person sets a limit. Then the Saturn person reaches out, and the Pluto person tests them. When both see the pattern, the dance becomes a source of heat. Many couples with this opposition, of every gender mix, say they never grow bored.',
       'Desire can feel strong and serious. The Saturn person may find that the Pluto person draws out a hunger they kept locked away for years. The Pluto person may find the Saturn person\'s restraint deeply attractive. Clear talk about pace and comfort turns the polarity into a rich give and take that keeps both people curious.',
     ],
     friendship: [
@@ -68,7 +68,7 @@ export const SYNASTRY_SATURN_OPPOSITE_PLUTO: AspectCopy = {
     attraction: [
       'In love, strain often flips fascination into frustration. What drew the Saturn person in, the Pluto person\'s depth, now feels like too much. What drew the Pluto person in, the Saturn person\'s calm, now feels like coldness. Each wishes the other would change, and both feel unloved for who they are.',
       'Power can become the hidden theme of closeness. The Pluto person may use desire to win arguments. The Saturn person may use distance to keep the upper hand. Neither does it on purpose at first. Over time, both feel more like opponents than partners, and the bedroom turns into one more place to keep score.',
-      'The way back starts with curiosity. Ask each other what first drew you in, and talk about it out loud over a slow dinner. The Saturn person can offer warmth without strings. The Pluto person can offer patience without pressure. Remembering the old fascination often brings back much of its warmth.',
+      'Curiosity is the first step home. Ask each other what first drew you in, and talk about it out loud over a slow dinner. The Saturn person can offer warmth without strings. The Pluto person can offer patience without pressure. Remembering the old fascination often brings back much of its warmth.',
     ],
     friendship: [
       'In a friendship, strain shows up as blame. Each friend tells mutual friends that the other is the difficult one. The Saturn friend says the Pluto friend is dramatic. The Pluto friend says the Saturn friend is judgmental. Both stories hold some truth, and both leave out the teller\'s own part.',
@@ -84,11 +84,11 @@ export const SYNASTRY_SATURN_OPPOSITE_PLUTO: AspectCopy = {
     ],
     forA: [
       'At the Saturn end, strain feels like being cast as the villain. You want stability, yet the Pluto person treats you like a prison guard. You may grow defensive and stiff. Inside, you may feel unloved for the very things you meant as care, and tired of explaining yourself again and again.',
-      'Your path back is to show the fear behind your rules. Tell the Pluto person what you are protecting and why it matters to you. Loosen one limit as a sign of trust. When they see your softer side, the war often ends, and the old pull between you returns with its warmth.',
+      'Try showing the fear behind your rules. Tell the Pluto person what you are protecting and why it matters to you. Loosen one limit as a sign of trust. When they see your softer side, the war often ends, and the old pull between you returns with its warmth.',
     ],
     forB: [
       'At the Pluto end, strain feels like being judged for who you are. Your feelings seem too much for the Saturn person. Your plans for change seem like threats to them. You may push harder or hide more. Inside, you may feel lonely in a bond that once felt like a perfect fit.',
-      'Your path back is to own your share of control. Notice when you push to win instead of to connect. Offer the Saturn person a steady promise and keep it. When they feel safe, they often open up in ways that surprise you, and your depth finds room to breathe again.',
+      'Owning your share of control is the turning point. Notice when you push to win instead of to connect. Offer the Saturn person a steady promise and keep it. When they feel safe, they often open up in ways that surprise you, and your depth finds room to breathe again.',
     ],
   },
   growth: [
@@ -124,7 +124,7 @@ export const SYNASTRY_SATURN_OPPOSITE_PLUTO: AspectCopy = {
       a: 'It does. Saturn and Pluto move slowly, so people born close together share nearly the same angle. Between classmates, the opposition often reflects a shared generation. Across an age gap, or when it touches a Sun, Moon or Ascendant, it becomes a personal story.',
     },
     {
-      q: 'Do we need birth times to see it?',
+      q: 'Can we check this without birth times?',
       a: 'A birth date is enough to find this opposition. Birth times show which houses the planets fall in and whether the axis lines up with either person\'s Ascendant, which can make the pull far stronger.',
     },
   ],

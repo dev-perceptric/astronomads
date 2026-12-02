@@ -31,7 +31,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_PLUTO: AspectCopy = {
     },
     attraction: [
       'Attraction here may start mild, a pleasant ease and a sense of being understood. It is rarely a lightning bolt. Over time it becomes something deeper. Couples with this contact often say they find each other more attractive at fifty than at twenty five, as each one grows into their strength and stops apologizing for it.',
-      'Romance is patient. The Saturn person shows love through steady care over years, like keeping a garden alive through three dry summers. The Pluto person shows love through depth, the kind of honest talk that goes past the surface. Couples of any gender with this aspect often find their best years come later, once the children are grown or the careers have settled.',
+      'Romance is patient. The Saturn person shows love through steady care over years, like keeping a garden alive through three dry summers. The Pluto person shows love through depth, the kind of honest talk that goes past the surface. Plenty of pairs with this aspect, whatever their genders, find their best years come later, once the children are grown or the careers have settled.',
       'Desire tends to deepen with age. Early fumbling gives way to a closeness built on decades of trust. The Pluto person brings an intensity that never fully fades, and the Saturn person brings the patience to let intimacy grow. Like a photograph developing slowly in a darkroom tray, the picture sharpens with time.',
     ],
     friendship: [
@@ -68,7 +68,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_PLUTO: AspectCopy = {
     attraction: [
       'In love, strain can look like waiting too long. The Saturn person delays commitment or affection until conditions feel perfect. The Pluto person holds back their depth, unsure it will be welcome. Years slip by in this careful dance. The attraction stays real, yet it never fully blooms, and both wonder what might have been.',
       'Power can also play out in slow, hidden ways. The Saturn person may withhold approval. The Pluto person may withhold trust. Neither says so outright. Over decades, these small withholdings build into a distance that both feel and neither names, like fog that rolls in a little thicker each year.',
-      'The way back is to stop waiting. Say the loving thing today, even if it feels too early or too late. The Saturn person can offer warmth without conditions. The Pluto person can share their depth without a test. This contact responds well to honest effort at any age, and a late start still counts.',
+      'The cure is simple: stop waiting. Say the loving thing today, even if it feels too early or too late. The Saturn person can offer warmth without conditions. The Pluto person can share their depth without a test. This contact responds well to honest effort at any age, and a late start still counts.',
     ],
     friendship: [
       'In a friendship, strain may show up as a slow drift. Two friends who once shared deep talks see each other less. When they meet, they tell the same old stories. A hurt from years ago still sits between them, unspoken. Each wonders what happened to the old closeness, yet neither asks.',
@@ -83,12 +83,12 @@ export const SYNASTRY_SATURN_BIQUINTILE_PLUTO: AspectCopy = {
       'Renewal is always possible with this contact. Start small, with a new hobby or a trip to a place you have never been. The Saturn person can loosen one habit. The Pluto person can open one old wound to healing. Many couples with this aspect find a late season of growth that surprises everyone, themselves included.',
     ],
     forA: [
-      'For the Saturn person, strain may feel like carrying a heavy duty for decades with little reward. The Pluto person\'s moods and changes seem endless. You may grow tired and closed, sticking to routines for safety. Inside, you may feel your patience has gone unseen for far too long.',
-      'Your path back is to ask for recognition and to share your own needs. Tell the Pluto person what your steadiness has cost you over the years. Let them care for you for a change. When you open up, the slow gift between you often begins to flow, sometimes faster than you would expect after so long.',
+      'For the Saturn person, strain may feel like carrying a heavy duty for decades with little reward. The Pluto person\'s moods and changes seem endless. You may grow tired and closed, sticking to routines for safety. Inside, you may feel your patience has gone unseen for far too long, like a light left on in an empty room.',
+      'It is fair to ask for recognition and to share your own needs. Tell the Pluto person what your steadiness has cost you over the years. Let them care for you for a change. When you open up, the slow gift between you often begins to flow, sometimes faster than you would expect after so long.',
     ],
     forB: [
       'For the Pluto person, strain may feel like your depth has been held at arm\'s length for years. The Saturn person seems to keep the rules and the distance. You may grow bitter or turn your power elsewhere. Inside, you may feel your real self has never been fully welcomed in this bond.',
-      'Your path back is to offer your depth again, gently. Share one true thing, then give the Saturn person time to respond. Patience is your ally here, odd as that may feel. When they feel safe, they often open up in ways you had given up hoping for, and the old warmth returns.',
+      'Offer your depth again, gently. Share one true thing, then give the Saturn person time to respond. Patience is your ally here, odd as that may feel. When they feel safe, they often open up in ways you had given up hoping for, and the old warmth returns.',
     ],
   },
   growth: [
@@ -114,7 +114,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_PLUTO: AspectCopy = {
       a: 'It counts, though it may say more about your generation than about your bond. Saturn and Pluto move slowly, so people born close together share similar positions. The contact becomes more personal when the two of you were born years apart, or when it links to a Sun, Moon or Ascendant.',
     },
     {
-      q: 'Do we need birth times to see it?',
+      q: 'Can we find it with birth dates alone?',
       a: 'A birth date is enough to find it, since both planets move slowly. The orb is tight, so check the exact degrees. Birth times show the houses involved and any links to an Ascendant, which tell you where in life the slow gift tends to show up.',
     },
   ],

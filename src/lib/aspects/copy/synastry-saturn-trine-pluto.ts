@@ -31,7 +31,7 @@ export const SYNASTRY_SATURN_TRINE_PLUTO: AspectCopy = {
     },
     attraction: [
       'Attraction here tends to feel like recognition more than fireworks. The two may meet through work or mutual friends and feel an odd sense of having known each other for years. The pull is steady. It builds as each one sees the other handle a hard week with grace, and it rarely fades.',
-      'Romance feels mature, whatever the ages involved. The Saturn person offers commitment early, and the Pluto person offers deep emotional honesty. Couples of any gender with this trine often skip the games. They say what they want, mean it and follow through. That directness can feel more romantic than any grand gesture.',
+      'Romance feels mature, whatever the ages involved. The Saturn person offers commitment early, and the Pluto person offers deep emotional honesty. Pairs with this trine, straight or queer, often skip the games. They say what they want, mean it and follow through. That directness can feel more romantic than any grand gesture.',
       'Desire runs deep and grows over time. The Pluto person brings intensity, and the Saturn person brings patience, so the physical bond has room to deepen. Many couples with this trine say intimacy at year ten feels richer than at the start. Like a cast iron pan, the bond gets better with use.',
     ],
     friendship: [
@@ -58,7 +58,7 @@ export const SYNASTRY_SATURN_TRINE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       'Under strain, a trine rarely explodes. It stalls. The ease between these two can turn into a shared heaviness, where both feel serious and tired and neither lifts the mood. They may close ranks against the world, building a fortress for two that keeps out fun and fresh air along with trouble.',
-      'Ease can also breed neglect. Because the bond feels so solid, each person may stop tending it. The Saturn person assumes the Pluto person is fine. The Pluto person assumes the Saturn person will always be there. The way back starts with noticing, and with small acts of attention that say the other still matters.',
+      'Ease can also breed neglect. Because the bond feels so solid, each person may stop tending it. The Saturn person assumes the Pluto person is fine. The Pluto person assumes the Saturn person will always be there. Repair begins with noticing, and with small acts of attention that say the other still matters.',
     ],
     lines: {
       attraction: 'A bond so steady it forgets to feed its own fire.',
@@ -84,11 +84,11 @@ export const SYNASTRY_SATURN_TRINE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Saturn person, strain can feel like being taken for granted. You carry the routines and the long view, and the Pluto person seems to assume you always will. You may grow tired and heavy, and slowly withdraw into duty instead of love. Nobody asks how you are, because you always seem fine.',
-      'Your path back is asking for what you need. Tell the Pluto person when you feel tired or unseen. Let them carry some of the weight. Allow yourself to rest and to play. When you show your needs, the Pluto person usually responds with deep care, and the flow between you returns.',
+      'Ask for what you need. Tell the Pluto person when you feel tired or unseen. Let them carry some of the weight. Allow yourself to rest and to play. When you show your needs, the Pluto person usually responds with deep care, and the flow between you returns.',
     ],
     forB: [
       'For the Pluto person, strain can feel like slowly going still. The bond is safe, yet you miss the intensity you once had. You may feel that the Saturn person\'s routines have swallowed your fire. You may turn your power toward work or a secret interest just to feel alive again.',
-      'Your path back is to bring your depth home. Share what you are hungry for. Propose a change, small or large, and invite the Saturn person into it. Your intensity is a gift to this bond. When you offer it openly, the Saturn person often finds new energy too, and the two of you move again.',
+      'Bring your depth home. Share what you are hungry for. Propose a change, small or large, and invite the Saturn person into it. Your intensity is a gift to this bond. When you offer it openly, the Saturn person often finds new energy too, and the two of you move again.',
     ],
   },
   growth: [

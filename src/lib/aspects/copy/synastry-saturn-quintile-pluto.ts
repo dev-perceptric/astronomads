@@ -31,7 +31,7 @@ export const SYNASTRY_SATURN_QUINTILE_PLUTO: AspectCopy = {
     },
     attraction: [
       'Attraction under the quintile often begins with admiration for skill. One person watches the other solve a tough problem, maybe bringing a dead engine back to life or calming a furious customer, and feels a spark. It is less about looks and more about the mind and the hands. The pull deepens as each sees the other\'s craft up close.',
-      'Romance tends to grow around shared projects. These two may fall in love while building a website for a friend\'s shop or redoing a tiny apartment one wall at a time. The Saturn person shows care through precision. The Pluto person shows care through focus and intensity. Couples of any gender with this contact often feel most in love while making something together.',
+      'Romance tends to grow around shared projects. These two may fall in love while building a website for a friend\'s shop or redoing a tiny apartment one wall at a time. The Saturn person shows care through precision. The Pluto person shows care through focus and intensity. For many such couples, gay or straight, love feels strongest with a project on the table between them.',
       'Desire can have a curious, exploring quality. The Pluto person brings an interest in depth, and the Saturn person brings patience and attention to detail. Over time, the two learn each other the way a musician learns an instrument, through many hours and small adjustments. The closeness grows more skilled and more personal with practice.',
     ],
     friendship: [
@@ -58,7 +58,7 @@ export const SYNASTRY_SATURN_QUINTILE_PLUTO: AspectCopy = {
   strained: {
     overview: [
       'Under strain, the quintile can turn into perfectionism. The Saturn person criticizes every detail. The Pluto person obsesses over getting to the bottom of everything. Projects drag on for years, and the joy drains out of them. The talent stays, yet it becomes a source of tension instead of pride, and both start to dread the workshop.',
-      'Competition can also creep in. Each person may secretly measure their skill against the other\'s. Credit becomes a sore spot, and praise from outsiders lands unevenly. The way back starts with remembering that the gift belongs to the pair, and that the best work either one has done came from both of them together.',
+      'Competition can also creep in. Each person may secretly measure their skill against the other\'s. Credit becomes a sore spot, and praise from outsiders lands unevenly. Recovery starts with remembering that the gift belongs to the pair, and that the best work either one has done came from both of them together.',
     ],
     lines: {
       attraction: 'Admiration that turns into critique and cool distance.',
@@ -84,11 +84,11 @@ export const SYNASTRY_SATURN_QUINTILE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Saturn person, strain feels like being stuck as the critic. You see every flaw, and pointing them out has become a habit. The Pluto person pulls away, and you feel unthanked for your care. Inside, you may fear that without your control, everything you built together would fall apart.',
-      'Your path back is to trust the other\'s process. Let a project be imperfect for a while. Praise what the Pluto person brings, even when it looks messy at first. When you relax, they lean back in, and the work between you starts to flow again with its old ease.',
+      'The remedy is trusting the other\'s process. Let a project be imperfect for a while. Praise what the Pluto person brings, even when it looks messy at first. When you relax, they lean back in, and the work between you starts to flow again with its old ease.',
     ],
     forB: [
       'For the Pluto person, strain feels like your depth is never good enough. Every insight gets sent back for revision. You may grow secretive about your work or push to take over the whole thing. Inside, you may feel controlled and unseen, as if your best ideas only count once someone else approves them.',
-      'Your path back is to share openly and accept some structure. Show the Saturn person your process early, before you feel defensive. Ask for help with the parts you find hard. When they feel included, they soften, and your shared talent comes back to life, often stronger for the break.',
+      'Things ease when you share openly and accept some structure. Show the Saturn person your process early, before you feel defensive. Ask for help with the parts you find hard. When they feel included, they soften, and your shared talent comes back to life, often stronger for the break.',
     ],
   },
   growth: [
