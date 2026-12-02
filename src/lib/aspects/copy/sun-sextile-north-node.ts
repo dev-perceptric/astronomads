@@ -44,7 +44,7 @@ export const SUN_SEXTILE_NORTH_NODE: AspectCopy = {
     ],
     feelings: [
       "Inside, this aspect often feels like hopeful curiosity. You sense that life has more to offer, and you feel able to reach for it. Change feels exciting more often than scary. When a new chance appears, your first thought tends to be 'what if' and your second is 'why wait.' That mix keeps you moving.",
-      'There is also a calm sense that your past was useful. You rarely feel you have to escape where you came from. You see it as a toolbox. That kindness toward your own history makes growth feel safe, like adding a sunroom to a house you already love.',
+      'There is also a calm sense that your past was useful. You rarely feel you have to escape where you came from. You see it as a toolbox. That kindness toward your own history makes growth feel safe, like adding a sunroom to a house you already love. The old rooms stay, and the light reaches them too.',
     ],
     actions: [
       'In action, you take sensible steps toward growth. You sign up and then you follow up. When a friend says the local theater needs volunteers, you are at the next meeting with a hammer. You rarely make huge leaps. You make steady ones, and each one sets up the next.',
@@ -55,7 +55,7 @@ export const SUN_SEXTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'The hard side of Sun sextile North Node is that its help is polite. It knocks once and waits. If you are tired or unsure, the chance slips past and life carries on as before. Many people with this aspect look back and see openings they let go by, like the job abroad they turned down because packing felt like too much.',
       'The trine to the South Node adds another pull. Old habits feel so natural that they can win every tie. Given a choice between the familiar and the new, you may pick the familiar and call it common sense. Comfort is fine. Too much of it, and your growth starts to feel like a hobby you mean to get to someday.',
-      'This strain is mild, and that is part of the trouble. Nothing forces you to change, so you may drift for years in a life that is good enough. The way back is to treat every small offer as a test you can pass, and then pass it.',
+      'This strain is mild, and that is part of the trouble. Nothing forces you to change, so you may drift for years in a life that is good enough. The way back is to treat every small offer as a test you can pass, and then pass it. The second test always comes sooner than you expect.',
     ],
     lines: {
       love: 'Staying in a safe pattern and missing the partner who could grow you.',
@@ -72,8 +72,8 @@ export const SUN_SEXTILE_NORTH_NODE: AspectCopy = {
       'You may also use old skills as a hiding place. If you are great at one task, it is tempting to do only that task forever. Ask for one stretch assignment a year. Learn one tool your field is starting to use. A little reach keeps the sextile awake and working for you.',
     ],
     money: [
-      'With money, the strain is unused chances. You might have a craft people would pay for and never set a price. Or you hear about a smart savings plan and mean to look into it for three years. The money you missed is invisible, so it rarely feels urgent.',
-      'Try setting small deadlines. Put one item up for sale online this month. Open the savings account this week. Ask one friend who freelances how they got started. The sextile pays off in small amounts that grow with time, so the sooner you start, the more it gives.',
+      'With money, the strain is unused chances. You might have a craft people would pay for and never set a price. Or you hear about a smart savings plan and mean to look into it for three years. The money you missed is invisible, so it rarely feels urgent. It only shows up years later, as a vague sense that you could have done more.',
+      'Try setting small deadlines. Put one item up for sale online this month. Open the savings account this week. Ask one friend who freelances how they got started. The sextile pays off in small amounts that grow with time, so the sooner you start, the more it gives. Even ten minutes a day on the plan counts.',
     ],
     feelings: [
       'Inside, the strain can feel like a soft restlessness. Life is fine, and still you wonder about the roads you skipped. You may daydream about other lives while scrolling at night, then wake up and repeat the same day. The feeling is a signal. It points at a chance you have been putting off.',
