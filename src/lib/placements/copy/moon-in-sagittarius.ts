@@ -15,7 +15,7 @@ export const MOON_IN_SAGITTARIUS: PlacementCopy = {
     "Sagittarius is the ninth sign, a mutable fire sign ruled by Jupiter. It shares fire with Aries and Leo and sits across the zodiac from Gemini. Sagittarius is the sign of long trips, higher learning, faith, law, publishing and the big question of what life means. Gemini collects facts. Sagittarius wants the story that ties the facts together. As a mutable sign it bends and adapts, and as a fire sign it runs warm and fast.",
     "Put the Moon here and safety comes from movement and meaning. This Moon feels secure when life is going somewhere: a ticket on the calendar, a class starting next month, a big idea to chew on over dinner. Feelings flare bright, burn hot and then move on. By the old table of dignities the Moon is peregrine in Sagittarius, with no special strength or weakness. In plain terms, the Moon simply wears Jupiter's colors, and the state of Jupiter in your chart tells you how well it wears them.",
     "Several things turn this Moon up or down. In the 9th house it craves travel and study even more. In the 4th it may move house often or fill the home with maps and books. A Saturn aspect adds sobriety, so the hope gets a plan. A Jupiter aspect doubles the optimism and the appetite. The Moon passes through each sign in about two and a half days, so roughly one person in twelve has this Moon.",
-    "The same placement carries both sets of traits on this page. Most people with a Sagittarius Moon show some developed traits and some undeveloped ones, often in the same week: cheering a laid off friend with real faith on Tuesday, dodging a serious talk with a partner by Friday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Every reversed trait points back toward its upright twin.",
+    "Expect to see both halves of this page in one life. A person with a Sagittarius Moon might cheer a laid off friend with real faith on Tuesday and slip out of a serious talk with a partner by Friday. Nearly everyone with this Moon holds some developed traits and some undeveloped ones at once. Age moves the balance, and so do stress, the people nearby and the effort a person puts in. Undeveloped marks a starting line, never a verdict, and every reversed trait points back toward its upright twin.",
   ],
   quote: 'A Sagittarius Moon packs its home into one bag and finds the sky wherever it lands.',
   best: {
@@ -93,7 +93,7 @@ export const MOON_IN_SAGITTARIUS: PlacementCopy = {
     ],
   },
   growth: [
-    "The growth path for the Moon in Sagittarius is learning to stay. Staying through a hard feeling, a long project or a deepening love turns out to be its own adventure, one that goes down instead of out. Start small. Pick one hard thing this month and stay with it a little longer than feels comfortable. Notice that you survive, and that something good often shows up just past the urge to leave.",
+    "For a Sagittarius Moon, the bravest trip is learning to stay. Staying through a hard feeling, a long project or a deepening love turns out to be its own adventure, one that goes down instead of out. Start small. Pick one hard thing this month and stay with it a little longer than feels comfortable. Notice that you survive, and that something good often shows up just past the urge to leave.",
     "Build freedom into commitment instead of fighting it. A Sagittarius Moon thrives with a solo trip each year, a hobby that is fully its own, or a night each week to explore. When those needs are named and planned, it can commit with a whole heart. Tell partners and bosses what you need up front. Most people respect a clear request more than a sudden disappearance.",
     "Learn to finish. Every finished project teaches something unfinished ones never can, and this Moon loves to learn. Keep a list of what you complete, from books read to the last page to work projects closed out. Over a year, that list becomes proof that your hope can build something real. It also helps the people around you trust your big ideas.",
     "Pair honesty with care. Your gift for truth helps people when it comes with timing and warmth. Before giving a hard opinion, think about the person hearing it. Ask if they want your view. A blunt word at the wrong moment can undo months of trust, while the same word, offered gently and at the right time, can change someone's life for the better.",
@@ -106,11 +106,11 @@ export const MOON_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'Is the Moon strong or weak in Sagittarius?',
-      a: 'By the traditional table the Moon is peregrine in Sagittarius, meaning it has no special dignity there. It rules Cancer, is exalted in Taurus, and sits in detriment in Capricorn and in fall in Scorpio. In Sagittarius it takes on Jupiter\'s generous, hopeful style. How smoothly that works depends on where Jupiter sits in your chart and the aspects it makes.',
+      a: 'Neither. Tradition calls the Moon peregrine in Sagittarius: it gains no rulership or exaltation there and suffers no detriment or fall. Those belong to Cancer, Taurus, Capricorn and Scorpio. In Sagittarius the Moon borrows the generous, hopeful style of Jupiter, so the state of Jupiter in your chart shows how smoothly that style works for you.',
     },
     {
       q: 'Can a Sagittarius Moon be both developed and undeveloped?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might lift a friend\'s spirits with real faith on Monday and dodge a serious talk by Thursday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Yes. One placement holds both lists, and most people live a little of each, sometimes within a few days: lifting a friend\'s spirits with real faith on Monday, ducking a heavy talk by Thursday. Your age, your stress, the people around you and the effort you make all tilt the balance. Undeveloped is where growth begins, never a verdict on you.',
     },
     {
       q: 'How does a Sagittarius Moon work with my Sun or rising sign?',
@@ -118,7 +118,7 @@ export const MOON_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'Who is a Sagittarius Moon compatible with?',
-      a: 'Fire Moons in Aries and Leo match its energy and warmth. Air Moons in Libra and Aquarius share its love of ideas and freedom. A Gemini Moon, the opposite sign, often brings strong attraction and endless talk, though both can be restless. Earth and water Moons can work beautifully when both people respect the need for space and roots.',
+      a: 'Fire Moons in Aries and Leo match its energy and warmth. Air Moons in Libra and Aquarius share its love of ideas and freedom. A Gemini Moon, its opposite, pulls hard and talks for hours, though both can get restless. Earth and water Moons can work beautifully when both people respect the need for space and roots.',
     },
     {
       q: 'Is a Sagittarius Moon afraid of commitment?',

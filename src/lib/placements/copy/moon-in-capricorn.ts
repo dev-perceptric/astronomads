@@ -15,7 +15,7 @@ export const MOON_IN_CAPRICORN: PlacementCopy = {
     "Capricorn is the tenth sign, a cardinal earth sign ruled by Saturn. It shares earth with Taurus and Virgo and sits opposite Cancer. Capricorn is the sign of the mountain goat: careers, structure, time, rules, reputation and the slow climb toward something that lasts. Cardinal signs start things, and earth signs make them real, so Capricorn is the sign that turns a goal into a schedule and a schedule into a finished building.",
     "Tradition says the Moon is in detriment in Capricorn. The Moon rules Cancer, the sign of home and nurture, and Capricorn sits straight across from it. The Moon wants softness and comfort. Capricorn asks for self control and results. In practice the detriment means this Moon often learned early to set feelings aside and get the job done. Comfort comes through competence. Over time, many people with this Moon learn to let tenderness back in, and they grow warmer with age.",
     "The house and aspects shift the tone. In the 10th house, career can become the main source of emotional safety. In the 4th, the person may build a home as solid as a fortress. A Saturn aspect deepens the seriousness and the stamina. A Jupiter aspect lifts the mood and adds faith and humor. The Moon moves through each sign in about two and a half days, so roughly one person in twelve has a Capricorn Moon.",
-    "The same placement carries both sets of traits on this page. Most people with a Capricorn Moon show some developed traits and some undeveloped ones, often in the same week: steady, generous care for an ailing parent on Monday, a cold refusal to admit being tired on Wednesday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. This Moon, of all Moons, knows that growth is a climb.",
+    "A Capricorn Moon rarely lives on one side of this page. Steady, generous care for an ailing parent on Monday can sit beside a cold refusal to admit being tired on Wednesday. Most people with this placement carry developed and undeveloped traits together, and the proportion changes with age, with stress, with the people around them and with the effort they invest. Undeveloped is a starting point, never a verdict. This Moon, of all Moons, knows that growth is a climb taken one ledge at a time.",
   ],
   quote: 'A Capricorn Moon says I love you with a fixed roof and a full tank of gas.',
   best: {
@@ -93,7 +93,7 @@ export const MOON_IN_CAPRICORN: PlacementCopy = {
     ],
   },
   growth: [
-    "The growth path for the Moon in Capricorn is learning that your worth was never only about what you produce. You are loved on the days when nothing gets done. Start by noticing how you talk to yourself. Would you speak that way to a friend? If the answer is no, rewrite the sentence the way you would say it to them, and say that version instead.",
+    "Every Capricorn Moon has to learn one new rule: your worth was never only about what you produce. You are loved on the days when nothing gets done. Start by noticing how you talk to yourself. Would you speak that way to a friend? If the answer is no, rewrite the sentence the way you would say it to them, and say that version instead.",
     "Let people care for you. Receiving is a skill, and like every skill it improves with practice. Say yes to the friend who offers to cook, the partner who wants to drive, the coworker who offers to cover your shift. Each yes builds trust in both directions. This Moon often finds that the people around it were waiting for a chance to give back.",
     "Schedule play as seriously as work. A weekly game night, a hobby with no goal, a trip with no work laptop: these belong in a healthy life, and a Capricorn Moon does better at work after them. Put them on the calendar in ink. The goat climbs better after an hour lying in the sun.",
     "Speak feelings in small, plain words. You need no speech. 'I am tired.' 'That hurt.' 'I am proud of you.' Short sentences said often do more than one big talk a year. They feel strange at first. Over time they become as natural as your lists, and the people close to you will relax as they learn what goes on inside.",
@@ -110,7 +110,7 @@ export const MOON_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'Can a Capricorn Moon be both developed and undeveloped?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week: patient, generous care one day, a cold wall of overwork the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and this Moon tends to grow warmer with age.',
+      a: 'Yes. Patient, generous care and a cold wall of overwork can both show up in the same week, because the placement carries both sets of traits. Most people have some of each. Where the balance lands depends on age, stress, the people close to you and the effort you make, and this Moon tends to warm with the years. Undeveloped names a beginning, never a verdict.',
     },
     {
       q: 'How does a Capricorn Moon work with my Sun or rising sign?',
@@ -118,7 +118,7 @@ export const MOON_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'Who is a Capricorn Moon compatible with?',
-      a: 'Earth Moons in Taurus and Virgo share its practical, steady style. Water Moons in Scorpio and Pisces bring warmth and depth that it secretly craves. A Cancer Moon, the opposite sign, often brings strong attraction and teaches tenderness, though the two may clash over feelings versus duty. The full charts matter more than one Moon pairing.',
+      a: 'Earth Moons in Taurus and Virgo share its practical, steady style. Water Moons in Scorpio and Pisces bring warmth and depth that it secretly craves. A Cancer Moon, its mirror across the zodiac, can draw it in and teach it tenderness, though the two may argue over feelings versus duty. The full charts matter more than one Moon pairing.',
     },
     {
       q: 'Why do Capricorn Moons seem cold?',

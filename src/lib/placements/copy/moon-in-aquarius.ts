@@ -15,7 +15,7 @@ export const MOON_IN_AQUARIUS: PlacementCopy = {
     "Aquarius is the eleventh sign, a fixed air sign. Its traditional ruler is Saturn, and modern astrologers add Uranus. It shares air with Gemini and Libra and faces Leo across the zodiac. Aquarius is the sign of friends, groups, networks, inventions, hopes for the future and the rights of everyone at once. Leo wants to be seen as one bright person. Aquarius wants a world where every person gets seen, and it often stands a little apart to take in the whole picture.",
     "Put the Moon here and safety comes through understanding and belonging. This Moon wants to make sense of a feeling before handing it to anyone. By the old table of dignities the Moon is peregrine in Aquarius, holding no special strength or weakness. Even so, the pairing asks something of it. The Moon is warm and personal, Aquarius is cool and wide, and this Moon spends a lifetime learning to keep both the clear head and the open heart.",
     "The volume shifts with house and aspects. In the 11th house, friends and causes become the center of emotional life. In the 4th, the home may be unusual: shared, chosen or full of odd collections. A Saturn aspect makes it more serious and loyal to duty. A Jupiter aspect adds warmth and a big, generous vision. Since the Moon passes through each sign in about two and a half days, roughly one person in twelve has an Aquarius Moon.",
-    "The same placement carries both sets of traits on this page. Most people with an Aquarius Moon show some developed traits and some undeveloped ones, often in the same week: organizing help for a sick neighbor on Saturday, going silent on a partner who wants to talk about feelings by Tuesday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict, and this Moon is built for change.",
+    "Think of this page as two halves of one person. Someone with an Aquarius Moon may organize help for a sick neighbor on Saturday and go silent on a partner who wants to talk about feelings by Tuesday. Most people with this Moon hold a mix of developed and undeveloped traits, and that mix keeps moving with age, stress, the people they spend time with and the effort they put in. Undeveloped is a starting point, never a verdict, and this Moon is built for change.",
   ],
   quote: 'An Aquarius Moon keeps a seat open at the table for whoever the world forgot.',
   best: {
@@ -93,7 +93,7 @@ export const MOON_IN_AQUARIUS: PlacementCopy = {
     ],
   },
   growth: [
-    "The growth path for the Moon in Aquarius is bringing the heart into the room with the mind. Your clear head is a gift. So is your warmth, when you let it show. Start by noticing when you switch from feeling to explaining. The moment you start to analyze is often the moment someone needs you to simply be there. Pause and stay.",
+    "An Aquarius Moon grows by inviting the heart into the room where the mind already sits. Your clear head is a gift. So is your warmth, when you let it show. Start by noticing when you switch from feeling to explaining. The moment you start to analyze is often the moment someone needs you to simply be there. Pause and stay.",
     "Practice closeness in small steps. A hug held a few seconds longer. A phone call instead of a text. Saying 'I missed you' instead of 'it has been a while.' Each step builds comfort with intimacy without crowding out the need for space. Over time, closeness starts to feel like a kind of freedom too.",
     "Keep your causes and your people both. Saving the world is a fine goal. So is showing up for your sister's birthday. Make sure your love reaches the person right in front of you as well as the crowd far away. The people closest to you are part of the world you want to change.",
     "Let your strangeness be a bridge. The things that make you different often help others feel free to be themselves. Share your odd hobbies and your unusual ideas. The right people will lean in. Belonging, for this Moon, comes from being fully itself among people who like it that way, instead of shaving off its edges to fit.",
@@ -102,15 +102,15 @@ export const MOON_IN_AQUARIUS: PlacementCopy = {
   faq: [
     {
       q: 'What does it mean to have your Moon in Aquarius?',
-      a: 'Having the Moon in Aquarius means the Moon was crossing Aquarius when you were born. Your emotional nature looks for freedom, friendship and fairness. You tend to think about feelings before showing them, and you feel safest among people who accept you as you are. Your Moon sign shows how you feel and what comforts you, while your Sun sign shows how you shine.',
+      a: 'Having the Moon in Aquarius means the Moon was crossing Aquarius when you were born. Your emotional nature looks for freedom, friendship and fairness. You tend to think about feelings before showing them, and you feel safest among people who accept you as you are. Think of the Moon as your inner weather and the Sun as your outer purpose.',
     },
     {
       q: 'Is the Moon strong or weak in Aquarius?',
-      a: 'By the traditional table the Moon is peregrine in Aquarius, which means it holds no special dignity there. The Moon rules Cancer, is exalted in Taurus, sits in detriment in Capricorn and in fall in Scorpio. In Aquarius it works through the cool, fair style of the sign, and its task is to keep warmth alongside the clear head.',
+      a: 'Neither, in the classic sense. Aquarius gives the Moon no rulership, exaltation, detriment or fall, so tradition calls it peregrine there, a wanderer working through the cool, fair style of the sign. Its real task is to keep warmth alongside the clear head. Aspects from Venus or Jupiter make that easier, and hard aspects from Saturn or Uranus make it more of a stretch.',
     },
     {
       q: 'Can an Aquarius Moon be both developed and undeveloped?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week: a generous act for the community one day, a cold retreat from a loved one the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Almost always. A generous act for the whole block and a cold retreat from someone you love can land in the same week, since one placement holds both sets of traits. Most people show some of each. The balance shifts as you age, as stress rises or falls, with the people around you and with the effort you put in. Undeveloped is a place to start, never a verdict.',
     },
     {
       q: 'How does an Aquarius Moon work with my Sun or rising sign?',
@@ -118,7 +118,7 @@ export const MOON_IN_AQUARIUS: PlacementCopy = {
     },
     {
       q: 'Who is an Aquarius Moon compatible with?',
-      a: 'Air Moons in Gemini and Libra share its love of ideas and talk. Fire Moons in Aries and Sagittarius bring warmth and adventure it enjoys. A Leo Moon, the opposite sign, often brings strong attraction and teaches warmth, though both can be stubborn. Earth and water Moons can work well when both respect the need for space and closeness alike.',
+      a: 'Air Moons in Gemini and Libra share its love of ideas and talk. Fire Moons in Aries and Sagittarius bring warmth and adventure it enjoys. A Leo Moon sits opposite and can spark fast chemistry while teaching warmth, though both are fixed signs and can be stubborn. Earth and water Moons can work well when both respect the need for space and closeness alike.',
     },
     {
       q: 'Why do Aquarius Moons seem detached?',

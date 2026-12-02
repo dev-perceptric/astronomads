@@ -15,7 +15,7 @@ export const MOON_IN_SCORPIO: PlacementCopy = {
     "Scorpio is the eighth sign, a fixed water sign. Its traditional ruler is Mars, and modern astrologers add Pluto. It shares the water element with Cancer and Pisces and sits opposite Taurus. Scorpio is the sign of what lies under the surface: intimacy, shared money, secrets, grief, sex, recovery and deep change. Fixed signs hold on. Water signs feel. Put those together and you get a sign that feels a lot and lets go of very little.",
     "Traditional astrologers call the Moon in Scorpio its fall. The Moon is exalted in Taurus, the sign of calm comfort, and Scorpio sits directly across from it. The Moon wants ease, and Scorpio asks it to look at hard truths. In practice the fall means comfort rarely comes cheap for this Moon. It has to build its own safety from honest bonds and hard won trust. Many people with this placement grow great emotional strength because of that.",
     "Several things change how loud this Moon is. In the 8th or 12th house, it turns even more private. In the 4th, the intensity goes into home and family. A Saturn aspect can make the guard higher and the trust slower. A Jupiter aspect opens the heart more easily and adds hope. The Moon spends about two and a half days in each sign, so roughly one person in twelve has a Scorpio Moon.",
-    "The same placement carries both sets of traits described here. Most people with a Scorpio Moon show some developed traits and some undeveloped ones, often in the same week: a brave, honest talk with a grieving friend on Monday, an hour spent rereading an ex's old messages on Thursday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict, and this Moon is known for its comebacks.",
+    "Both sides live in the same person. Ask anyone with a Scorpio Moon and they will admit to a brave, honest talk with a grieving friend on Monday and an hour of rereading an ex's old messages on Thursday. Most carry a share of developed traits and a share of undeveloped ones, and the balance moves with age, with stress, with the company they keep and with how much work they do on themselves. Undeveloped describes where someone starts, never a verdict on where they stay, and this Moon is known for its comebacks.",
   ],
   quote: 'A Scorpio Moon stays in the dark with you until the light comes back.',
   best: {
@@ -93,7 +93,7 @@ export const MOON_IN_SCORPIO: PlacementCopy = {
     ],
   },
   growth: [
-    "The growth path for the Moon in Scorpio is learning that trust can be built in steps instead of handed over all at once or held back forever. Picture a ladder. A new friend gets the first rung: one small truth. If they handle it with care, they get the next. This keeps you safe without locking anyone out, and it turns your sharp instinct into a guide instead of a guard.",
+    "Trust is the big project for a Scorpio Moon, and it can be built in steps instead of handed over all at once or held back forever. Picture a ladder. A new friend gets the first rung: one small truth. If they handle it with care, they get the next. This keeps you safe without locking anyone out, and it turns your sharp instinct into a guide instead of a guard.",
     "Name feelings early and out loud. The fall placement makes this Moon prone to let feelings sink. A short daily check in helps: each evening, say one feeling and one need. 'I felt left out today. I need a call from you tomorrow.' Small, plain words drain the pressure before it builds into a storm or a grudge that lasts for years.",
     "Let go with ritual. Scorpio is the sign of endings and new life, so this Moon heals well through symbols. Burn an old letter in a safe spot, bury a ring in the garden, delete a folder of photos while saying goodbye out loud. These may sound dramatic. For this Moon they work, because they give the body a clear end point. Grief that is allowed to finish leaves room for joy.",
     "Find a worthy place for the intensity. Deep work, a craft that takes years, a sport that pushes hard, therapy, a support group or volunteering in crisis care each give the force of this Moon a target. A Scorpio Moon with a purpose becomes a healer. One with nowhere to put its power tends to turn that power on itself or on the people closest to it.",
@@ -110,7 +110,7 @@ export const MOON_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'Can a Scorpio Moon be both developed and undeveloped?',
-      a: 'Yes, and almost everyone with this Moon is. The same placement carries both sets of traits, and most people show some of each, often in the same week: deep loyalty one day, a flash of jealousy the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Yes, and almost everyone with this Moon is. Deep loyalty can sit beside a flash of jealousy in a single week, because one placement holds both sets of traits. Which side leads depends on your age, your stress level, the people close to you and the effort you put into growing. Think of undeveloped as the place you begin, never a verdict on who you are.',
     },
     {
       q: 'How does a Scorpio Moon work with my Sun or rising sign?',
@@ -118,7 +118,7 @@ export const MOON_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'Who is a Scorpio Moon compatible with?',
-      a: 'Water Moons in Cancer and Pisces understand its depth without needing it explained. Earth Moons in Virgo and Capricorn offer the steadiness it trusts. A Taurus Moon, the opposite sign, often brings strong attraction and a calm that soothes, though both can be stubborn. The full charts and the effort both people bring matter more than one pairing.',
+      a: 'Water Moons in Cancer and Pisces understand its depth without needing it explained. Earth Moons in Virgo and Capricorn offer the steadiness it trusts. A Taurus Moon sits across the zodiac and can feel like a magnet: its calm soothes this Moon, though both can dig in their heels. The full charts and the effort both people bring matter more than one pairing.',
     },
     {
       q: 'Why are Scorpio Moons so jealous?',
