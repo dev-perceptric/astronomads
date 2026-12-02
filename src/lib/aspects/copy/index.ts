@@ -497,6 +497,7 @@ import { URANUS_OPPOSITE_ASCENDANT } from './uranus-opposite-ascendant';
 import { URANUS_QUINTILE_ASCENDANT } from './uranus-quintile-ascendant';
 import { URANUS_BIQUINTILE_ASCENDANT } from './uranus-biquintile-ascendant';
 import { URANUS_CONJUNCT_MIDHEAVEN } from './uranus-conjunct-midheaven';
+import { URANUS_SEXTILE_MIDHEAVEN } from './uranus-sextile-midheaven';
 import { NEPTUNE_CONJUNCT_PLUTO } from './neptune-conjunct-pluto';
 import { NEPTUNE_SEXTILE_PLUTO } from './neptune-sextile-pluto';
 import { NEPTUNE_SQUARE_PLUTO } from './neptune-square-pluto';
@@ -718,6 +719,7 @@ import { SYNASTRY_MERCURY_TRINE_PLUTO } from './synastry-mercury-trine-pluto';
 import { SYNASTRY_MERCURY_OPPOSITE_PLUTO } from './synastry-mercury-opposite-pluto';
 import { SYNASTRY_MERCURY_QUINTILE_PLUTO } from './synastry-mercury-quintile-pluto';
 import { SYNASTRY_MERCURY_BIQUINTILE_PLUTO } from './synastry-mercury-biquintile-pluto';
+import { SYNASTRY_MERCURY_CONJUNCT_ASCENDANT } from './synastry-mercury-conjunct-ascendant';
 import { SYNASTRY_VENUS_CONJUNCT_MARS } from './synastry-venus-conjunct-mars';
 import { SYNASTRY_VENUS_SEXTILE_MARS } from './synastry-venus-sextile-mars';
 import { SYNASTRY_VENUS_SQUARE_MARS } from './synastry-venus-square-mars';
@@ -1358,6 +1360,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'uranus-quintile-ascendant': URANUS_QUINTILE_ASCENDANT,
   'uranus-biquintile-ascendant': URANUS_BIQUINTILE_ASCENDANT,
   'uranus-conjunct-midheaven': URANUS_CONJUNCT_MIDHEAVEN,
+  'uranus-sextile-midheaven': URANUS_SEXTILE_MIDHEAVEN,
   'neptune-conjunct-pluto': NEPTUNE_CONJUNCT_PLUTO,
   'neptune-sextile-pluto': NEPTUNE_SEXTILE_PLUTO,
   'neptune-square-pluto': NEPTUNE_SQUARE_PLUTO,
@@ -1579,6 +1582,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-opposite-pluto': SYNASTRY_MERCURY_OPPOSITE_PLUTO,
   'synastry-mercury-quintile-pluto': SYNASTRY_MERCURY_QUINTILE_PLUTO,
   'synastry-mercury-biquintile-pluto': SYNASTRY_MERCURY_BIQUINTILE_PLUTO,
+  'synastry-mercury-conjunct-ascendant': SYNASTRY_MERCURY_CONJUNCT_ASCENDANT,
   'synastry-venus-conjunct-mars': SYNASTRY_VENUS_CONJUNCT_MARS,
   'synastry-venus-sextile-mars': SYNASTRY_VENUS_SEXTILE_MARS,
   'synastry-venus-square-mars': SYNASTRY_VENUS_SQUARE_MARS,
