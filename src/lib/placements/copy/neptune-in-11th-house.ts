@@ -20,7 +20,7 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
   quote: 'Neptune in the 11th house saves a seat at the table for strangers it has yet to meet.',
   best: {
     overview: [
-      "Developed, Neptune in the 11th house builds communities where people feel seen. You notice who stands at the edge of the room and pull them in. In a group chat of twelve old school friends, you are the one who sends a private message to the person who has gone silent for two weeks, just to ask how they are really doing. Often that one text arrives on the day they needed it most.",
+      "Neptune in the 11th house, once developed, builds communities where people feel seen. You notice who stands at the edge of the room and pull them in. In a group chat of twelve old school friends, you are the one who sends a private message to the person who has gone silent for two weeks, just to ask how they are really doing. Often that one text arrives on the day they needed it most.",
       "Your friendships cross every line. You may have friends who are thirty years older, friends from other countries and friends who would never meet each other except at your birthday party. You see the good in each of them. That gift makes you a natural connector, the person who introduces the painter to the gallery owner and the lonely new neighbor to the book club.",
       "You hold big hopes for the future and help others hold them too. When a group feels tired or hopeless, you remind them why they started. In the developed form your hope is grounded: you know change takes time, you celebrate small wins and you keep showing up. People trust your optimism because it comes with a calendar and a plan.",
     ],
@@ -46,7 +46,7 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
       "Shared money in groups goes well when it is clear. If you split a vacation house with friends, you set up a shared spreadsheet before anyone books. If your band earns money, you agree on the split in writing on day one. That small effort keeps money from ever coming between you and the people you love, which matters a great deal to you.",
     ],
     feelings: [
-      "Inside, Neptune in the 11th feels like a longing to belong to something bigger than yourself. You feel it most strongly in a crowd that sings together at a concert, or at a vigil where strangers hold candles in silence. In those moments, the lines between people seem to melt, and you feel at home in a way you rarely feel alone in your room.",
+      "Deep down, the longing is to belong to something bigger than yourself. You feel it most strongly in a crowd that sings together at a concert, or at a vigil where strangers hold candles in silence. In those moments, the lines between people seem to melt, and you feel at home in a way you rarely feel alone in your room.",
       "You also feel your friends' joys and sorrows deeply. A friend gets engaged, and you cry happy tears for days. Another friend loses a job, and you lie awake making lists of people they could call. Developed, you care deeply and still keep your own life steady. You know you can help a friend without carrying their whole life on your back.",
       "Hope sits near the center of your inner life. Even after hard news, you tend to find a reason to believe the future can be better. A teacher with this placement, after a rough year in a tough school, writes in her journal that she still believes every kid in her class can find their people. The developed form keeps that hope alive by feeding it with real stories of change.",
     ],
@@ -58,9 +58,9 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, Neptune in the 11th house can blur who your real friends are. You give time, money and loyalty to people who rarely give it back. You stay in a group long after it stopped feeling good, because leaving feels like betraying the dream. You may feel lonely even in a crowded room, surrounded by people who know your name and very little else.",
+      "Left undeveloped, Neptune in the 11th house can blur who your real friends are. You give time, money and loyalty to people who rarely give it back. You stay in a group long after it stopped feeling good, because leaving feels like betraying the dream. You may feel lonely even in a crowded room, surrounded by people who know your name and very little else.",
       "Goals can fade into a haze too. You have wonderful hopes for the future, and very few plans to reach them. You talk about starting a nonprofit or moving to a shared farm with friends, and years pass without a first step. Big dreams for the world can also distract you from small dreams for yourself, like finishing a course or saving for a car.",
-      "This side often grows loud when you feel lonely or unsure of your place, such as after a move, a breakup or a falling out with an old group. That is when any group that welcomes you can feel like rescue, even one that asks too much. Seeing that pattern helps. In those seasons, take new groups slowly and keep in touch with old friends who know you well.",
+      "Loneliness feeds this side. After a move, a breakup or a falling out with an old group, you feel unsure of your place, and any group that welcomes you can feel like rescue, even one that asks too much. Give yourself a rule for those stretches: take new groups slowly and keep in touch with old friends who know you well and will tell you the truth.",
     ],
     lines: {
       love: 'Falling for a friend who is unavailable, or blurring love and friendship.',
@@ -71,7 +71,7 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
       "Romance on this side may blur with friendship in confusing ways. You fall for a close friend who is already with someone else, and you stay near them for years, hoping. Or you drift into a friends with benefits arrangement where nobody says what it means, and you lie awake wondering what you are to each other. The fog protects you from rejection, and it also keeps you from real love.",
       "Some people with this placement idealize a partner they met through a cause or a community. The person seems like a hero at the protest or a saint at the shelter. At home, they turn out to be moody, messy and very human. The fall from that pedestal can feel like a betrayal, when really the pedestal was the problem.",
       "A partner may also feel crowded out by your many friends and causes. You leave date night early to help someone move, or you invite six friends to what was meant to be a quiet anniversary dinner. A girlfriend with this placement keeps saying she will make more time for her partner after the next fundraiser, and there is always a next fundraiser.",
-      "Growth here begins with honest naming. Tell a friend you have feelings for them, or step back if they are taken. Ask the person you are seeing what this is, in plain words. Protect some time each week that belongs only to your partner. Love can live inside a full social life when you give it a clear place of its own.",
+      "Honest naming clears most of this fog. Tell a friend you have feelings for them, or step back if they are taken. Ask the person you are seeing what this is, in plain words. Protect some time each week that belongs only to your partner. Love can live inside a full social life when you give it a clear place of its own.",
     ],
     career: [
       "Work on this side can get lost in group fog. You join a friend's startup with no contract, no title and a promise of shares someday. Two years later the shares are worth nothing, and you have no reference to show for the work. A singer spends five years in a band that rehearses twice a year and plays mostly in someone's basement, waiting for the big break that never comes.",
@@ -84,18 +84,18 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
       "A few clear habits help. Set a monthly amount for gifts and causes, and stay within it. Lend only what you can afford to lose, and say so out loud when you lend it. Use a simple app to split group costs. Asking friends to share fairly is a form of respect, and real friends usually feel relief when the money is clear.",
     ],
     feelings: [
-      "When it hurts, this placement can feel like being lonely in a crowd. You have hundreds of contacts and few people you could call at three in the morning. You post in the group chat and nobody answers for hours, and the silence feels like proof that you matter to no one. That ache can be sharp for someone who longs so deeply to belong.",
+      "Loneliness in a crowd is the signature ache here. You have hundreds of contacts and few people you could call at three in the morning. You post in the group chat and nobody answers for hours, and the silence feels like proof that you matter to no one. That ache can be sharp for someone who longs so deeply to belong.",
       "Disappointment in groups can cut deep. A cause you gave years to splits into angry camps. A circle of friends drifts apart after a wedding or a move. A man with this placement plans a big birthday party, and only four people show up. He smiles all evening and then sits in his car afterward for a long time before driving home.",
       "Healing often comes through fewer, deeper bonds. Choose two or three friends and invest in them on purpose: a regular call, a shared meal, honest talk. Let go of groups that leave you drained. Remember that belonging starts with how you treat yourself. A life with a small, true circle feels richer than one with a large, foggy crowd.",
     ],
     actions: [
       "Behavior on this side can mean saying yes to every cause. You sign up to bake for the school sale, run the neighborhood newsletter and help with a friend's campaign, all in the same month. By the end of it you are exhausted and resentful, and you still feel guilty for saying no to the next request.",
       "Drifting is another habit. Friendships fade because you never quite follow up, or you leave a group without explaining why. Sometimes you vanish online, deleting an account in a fog of overwhelm. A forum moderator with this placement burns out after years of unpaid work and disappears overnight, leaving the community confused and hurt.",
-      "Practice clear, kind actions. Before you say yes to a cause, check your calendar and wait a day. Tell people when you need to step back, in a short message. Follow up with one friend this week whom you have been meaning to call. Steady, small gestures build the community you dream of far better than grand promises.",
+      "Kind, clear limits make you a better member of any group. Before you say yes to a cause, check your calendar and wait a day. Tell people when you need to step back, in a short message. Call one friend you have been meaning to call. Steady, small gestures build the community you dream of far better than grand promises.",
     ],
   },
   growth: [
-    "Growth for Neptune in the 11th house starts with choosing your circle on purpose. Look at the people you spend the most time with. Notice who leaves you feeling lighter and who leaves you drained. Spend more time with the first group. This is a kind act, toward yourself and toward them, since tired friendship helps nobody.",
+    "Choose your circle on purpose. Look at the people you spend the most time with. Notice who leaves you feeling lighter and who leaves you drained. Spend more time with the first group. This is a kind act, toward yourself and toward them, since tired friendship helps nobody.",
     "Give your big hopes a few small steps. If you dream of a better world, pick one local cause and give it one evening a month. If you want to start a group, host the first meeting in your living room with three people. Hope grows strong when it meets real action, and small wins keep you going when the big goals feel far away.",
     "Keep money and roles clear in every group. Write down who does what and who pays what. Use simple tools to track shared costs. This turns friendship and teamwork from a source of fog into a source of trust, and it lets your generosity flow without slowly emptying your own life.",
     "Make room for yourself inside the crowd. Keep a few personal goals that have nothing to do with any group, and work on them each week. Learn to enjoy your own company. People with developed Neptune in the 11th house belong deeply to their community and to themselves at the same time, and that balance is where their real magic lives.",
@@ -115,7 +115,7 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can I have both developed and undeveloped traits of Neptune in the 11th house?',
-      a: "Yes. The same placement carries both, and most people show some of each, often in the same week, such as caring deeply for a friend and then overcommitting to every cause. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, and that is the usual picture. In a single week you might care deeply for a friend in trouble and then sign up for four causes you have no time for. Both sets of traits come with the placement, and most people show some of each. Age, stress, your circle and your own effort move the balance. Undeveloped is only a starting point, never a verdict.",
     },
     {
       q: 'What careers suit Neptune in the 11th house?',
@@ -131,7 +131,7 @@ export const NEPTUNE_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if Neptune is near my 12th house cusp?',
-      a: "Neptune late in the 11th, close to the 12th house, blends friendship with solitude, spiritual life and hidden work. You may have friends you meet in retreats, hospitals or quiet online spaces, or you may help groups from behind the scenes. Read the 12th house page too, since its themes will color this placement.",
+      a: "Neptune late in the 11th, close to the 12th house, blends friendship with solitude, spiritual life and hidden work. You may have friends you meet in retreats, hospitals or quiet online spaces, or you may help groups from behind the scenes. It helps to read the 12th house page alongside this one.",
     },
     {
       q: 'How can I tell if Neptune is in my 11th house?',

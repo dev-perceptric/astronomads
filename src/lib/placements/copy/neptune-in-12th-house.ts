@@ -20,7 +20,7 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
   quote: 'Neptune in the 12th house hears the music that plays after everyone else has gone to sleep.',
   best: {
     overview: [
-      "Developed, Neptune in the 12th house gives you a deep well of peace. You know how to be alone without being lonely. A night shift nurse with this placement walks the dim ward at four in the morning, checking on sleeping patients, and feels a calm she never finds in daylight. She hums under her breath and straightens a blanket, and a frightened old woman drifts back to sleep.",
+      "A deep well of peace is what this placement offers when it is developed. You know how to be alone without being lonely. A night shift nurse with this placement walks the dim ward at four in the morning, checking on sleeping patients, and feels a calm she never finds in daylight. She hums under her breath and straightens a blanket, and a frightened old woman drifts back to sleep.",
       "Your inner world is rich and full of images. You may remember dreams in color and detail, sense moods in a room before anyone speaks and feel close to something sacred when you sit in silence. In the developed form you treat that inner life as a resource. You draw from it for art, prayer, healing work or simply the patience to listen to someone who has been unheard.",
       "You help people without needing credit. You are the one who leaves groceries on a struggling neighbor's porch without a note, or who stays late to clean up after an event when everyone else has gone home. That kind of hidden kindness may never make the news. It makes a real difference in many lives, and you know it, which is enough.",
     ],
@@ -46,7 +46,7 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
       "Simple systems protect your money from the fog. Automatic transfers to savings, a monthly check of your accounts on the first Sunday and a trusted bookkeeper for taxes all help. You may find money talk dull or stressful, so make it easy. One helpful step this month: set up one automatic savings transfer, however small, and then let it run on its own.",
     ],
     feelings: [
-      "Inside, Neptune in the 12th feels like having a door to the sea in the back of your mind. Behind it lie dreams, memories, music and a sense of something holy. When you open that door with care, through prayer, art or long walks, you come back refreshed. Many people with this placement say they feel most like themselves in the hour before sleep or the first quiet minutes after waking.",
+      "Picture a door to the sea at the back of your mind. Behind it lie dreams, memories, music and a sense of something holy. When you open that door with care, through prayer, art or long walks, you come back refreshed. Many people with this placement say they feel most like themselves in the hour before sleep or the first quiet minutes after waking.",
       "Dreams can carry real messages for you. A young man with this placement dreams three nights in a row about his childhood home flooding, and wakes each time with a strange calm. A week later he decides to leave a job that has been draining him for years. He never fully explains the link, yet he trusts it. The developed form takes dreams seriously without being ruled by them.",
       "Peace grows with age for many people with this placement. In youth, the inner sea may feel scary or overwhelming. Over the years, with practice, it becomes a place you know how to swim in. Older people with developed Neptune in the 12th often have a gentle, unhurried presence that makes others feel calmer just by sitting beside them.",
     ],
@@ -58,9 +58,9 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, Neptune in the 12th house pulls you toward escape. Sleep, screens, alcohol, fantasy or other people's dramas can become places to hide from your own pain. A weekend disappears into a fog of naps and streaming shows, and on Monday you feel worse than before. Escape is a natural response to a heavy heart; it simply works poorly as a long term home.",
+      "Escape is the main pull of an undeveloped 12th house Neptune. Sleep, screens, alcohol, fantasy or other people's dramas can become places to hide from your own pain. A weekend disappears into a fog of naps and streaming shows, and on Monday you feel worse than before. Escape is a natural response to a heavy heart; it simply works poorly as a long term home.",
       "Hidden sorrow may sit under your days. You may carry a grief or fear you can barely name, sometimes one that started in childhood or even seems to come from your family line. It shows up as a vague heaviness, a habit of expecting bad news or a sense of being far away from your own life. Naming that sorrow, gently and with help, is the first step out.",
-      "This side often grows louder during hard seasons: illness, loss, loneliness or long periods of stress. That is when the pull toward hiding grows strongest. Knowing this helps. In those times, keep small daily anchors, like a morning walk or a call with a friend, and reach out for support before the fog gets too thick to see through.",
+      "Illness, loss, loneliness and long stretches of stress all thicken the fog. On those days the pull toward hiding grows strongest. A plan made in calm weather helps. Before a hard season, choose small daily anchors, like a morning walk or a call with a friend, and reach out for support before the fog gets too thick to see through.",
     ],
     lines: {
       love: 'Secret love, hidden bonds or giving yourself away to save someone.',
@@ -71,7 +71,7 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
       "Romance on this side may live in secret. You love someone for years and never tell them. Or you get tangled in a hidden affair, meeting in parking lots and deleting messages. A woman with this placement writes long letters to a man she knew in college, then hides them in a box under her bed. The fantasy feels safer than the risk of real love, and it keeps her alone.",
       "Some people with this placement fall for partners who need saving: someone in prison, someone in deep addiction, someone who is always in crisis. You give and give, hoping your love will heal them. When the rescue fails, you blame yourself. Compassion is your gift, and it needs limits. You can care about someone and still decide to build your life around something other than saving them.",
       "Others pull away from love entirely. They spend so much time alone that closeness starts to feel frightening. A partner reaches out, and you hide behind a closed door or a closed laptop. Over time, the walls you built for rest become walls that keep everyone out. The loneliness can sneak up on you slowly.",
-      "Growth here starts with letting someone in a little at a time. Tell one person a secret you have kept. Say yes to one invitation a month. Explain your need for alone time instead of disappearing into it. Choose partners who can stand on their own feet. Love that meets you in the light can feel just as deep as any dream.",
+      "Let someone in, a little at a time. Tell one person a secret you have kept. Say yes to one invitation a month. Explain your need for alone time instead of disappearing into it. Choose partners who can stand on their own feet. Love that meets you in the light can feel just as deep as any dream.",
     ],
     career: [
       "Work on this side can make you feel invisible. You do the hard, hidden work, and someone else takes the credit in the meeting. You stay silent because speaking up feels like too much. A researcher with this placement writes most of a major report, and her boss presents it at a conference with her name in small print at the end. She tells herself it hardly matters, and it hurts for months.",
@@ -84,18 +84,18 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
       "A gentle plan helps. Turn off saved card details on shopping apps, so late night spending takes more steps. Review your accounts once a week in daylight, with a cup of tea. Set a monthly giving amount, and when it runs out, offer time or kind words instead. These small walls protect your soft heart from being drained.",
     ],
     feelings: [
-      "When it hurts, this placement can feel like being underwater. Moods rise from nowhere, heavy and hard to explain. You walk into a crowded mall and leave twenty minutes later, shaky and tired, as if you picked up every stranger's worries on the way through. You may wonder why ordinary days feel so much harder for you than for others.",
+      "Heavy days feel like being underwater. Moods rise from nowhere, heavy and hard to explain. You walk into a crowded mall and leave twenty minutes later, shaky and tired, as if you picked up every stranger's worries on the way through. You may wonder why ordinary days feel so much harder for you than for others.",
       "Vague fears may visit at night. You lie awake at three in the morning with a sense of dread that has no clear cause. Old memories surface, or you replay a small mistake from years ago. That fog can make the next day feel thin and grey. These nights are common with Neptune here, and they tend to ease with routine, support and care for the body.",
       "Healing comes from gentle structure. Keep a regular bedtime. Write down your dreams and worries in a notebook by the bed, so they leave your head. Spend time near water or in nature. Talk to a counselor if old sadness keeps returning. You can learn to be sensitive without being swept away, and that lesson changes everything here.",
     ],
     actions: [
       "Behavior on this side may involve hiding. You cancel plans at the last minute and spend the evening alone, then feel lonely and sad. You keep habits secret: a drink alone every night, a hidden stash of snacks, hours in an online world your family knows nothing about. Each secret adds weight, and the fog grows thicker.",
       "Some people with this placement give themselves away in hidden service until nothing is left. They care for a sick parent alone for years, without asking siblings to help. They cover shifts for coworkers every weekend. A daughter with this placement spends every evening at her mother's bedside and never once tells her friends how hard it is.",
-      "Practice small acts of honesty and light. Tell one trusted person about a habit you hide. Ask for help with one task this week. Open the curtains in the morning and step outside for ten minutes. When you notice an urge to disappear, send a short message to a friend instead. Each small step toward the light makes the next one easier.",
+      "Open a window, in every sense. Tell one trusted person about a habit you hide. Ask for help with one task this week. Pull back the curtains in the morning and step outside for ten minutes. When the urge to disappear rises, send a short message to a friend instead. Each small step toward the light makes the next one easier.",
     ],
   },
   growth: [
-    "Growth for Neptune in the 12th house begins with honoring your need for solitude. Build regular quiet time into your week, such as a morning hour before anyone wakes or an evening with the phone in another room. Treat it like an appointment you keep. When you rest on purpose, you are far less likely to escape by accident.",
+    "Honor your need for solitude before it turns into hiding. Build regular quiet time into your week, such as a morning hour before anyone wakes or an evening with the phone in another room. Treat it like an appointment you keep. When you rest on purpose, you are far less likely to escape by accident.",
     "Give your inner world a creative or spiritual channel. Paint, write, play music, pray, meditate or keep a dream journal. People with this placement who have a regular practice say it works like a pressure valve: the dreams and feelings flow out into something beautiful instead of flooding their days.",
     "Bring hidden things into the light gently. If you carry a secret habit, an old grief or a hidden fear, find one safe person or a counselor to tell. Support groups can help, since they are full of people who understand the pull of the hidden. Speaking a secret aloud often takes away half its power at once.",
     "Set kind limits on your compassion. You can care about everyone and still choose how much time, money and energy you give. Decide your limits ahead of time and say them gently. This protects your health and lets you keep helping for years instead of burning out in months.",
@@ -116,7 +116,7 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can someone have both developed and undeveloped Neptune in the 12th house traits?',
-      a: "Yes. The same placement carries both, and most people show some of each, often in the same week: a peaceful hour of prayer, then a night lost to scrolling. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict on who you are.",
+      a: "Nearly everyone with it shows a blend: a peaceful hour of prayer on Sunday, a night lost to scrolling on Tuesday. Both sets of traits belong to this one placement, and the blend shifts with age, stress, the people around you and the effort you put in. Call undeveloped a starting point, never a verdict on who you are.",
     },
     {
       q: 'Does Neptune in the 12th house cause addiction?',
@@ -128,7 +128,7 @@ export const NEPTUNE_IN_12TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What does Neptune conjunct the Ascendant from the 12th house mean?',
-      a: "Neptune in the last degrees of the 12th house, close to the Ascendant, spills into your looks and first impressions. People may see you as dreamy, gentle, hard to read or a little mysterious. You may absorb the moods of any room you walk into. Read the 1st house page too, since its themes will color this placement.",
+      a: "Neptune in the last degrees of the 12th house, close to the Ascendant, spills into your looks and first impressions. People may see you as dreamy, gentle, hard to read or a little mysterious. You may absorb the moods of any room you walk into. The 1st house page will add to the picture.",
     },
     {
       q: 'Is Neptune in the 12th house karmic?',

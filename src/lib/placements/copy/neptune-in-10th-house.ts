@@ -20,7 +20,7 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
   quote: 'Neptune in the 10th house climbs a mountain wrapped in clouds and trusts that the summit is up there somewhere.',
   best: {
     overview: [
-      "Developed Neptune in the 10th house gives you a public life that carries meaning. People see something in you that lifts them: kindness, vision, beauty or a sense of the sacred. A pediatric nurse with this placement ends up on a hospital poster because the photographer saw how children looked at her. Strangers stop her in the supermarket to thank her, and she feels a little shy and very honored.",
+      "Once developed, Neptune in the 10th house turns your public life into something that carries meaning. People see something in you that lifts them: kindness, vision, beauty or a sense of the sacred. A pediatric nurse with this placement ends up on a hospital poster because the photographer saw how children looked at her. Strangers stop her in the supermarket to thank her, and she feels a little shy and very honored.",
       "You lead by inspiration more than by rules. On a team, you are the one who reminds everyone why the work matters. A manager with this placement opens a stressful quarterly meeting by reading a thank you letter from a customer, and the mood in the room shifts. People work harder for you because you help them feel part of something larger than a sales target.",
       "You can also handle a public image with care. You understand how stories, photos and symbols shape what people believe, and you use that power gently. In the developed form you stay honest behind the image. The person people meet in private matches the one they see on stage, and that match earns deep, lasting trust over a career.",
     ],
@@ -33,7 +33,7 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
       "Your love life and your calling are closely tied. You need a partner who understands that your work is more than a paycheck. A violinist with this placement marries a man who keeps their shared calendar, drives her to late rehearsals and sits in the third row at every concert. He never plays a note, and yet she says he is half of every performance she gives.",
       "You also need someone who sees past your public self. People may fall for the version of you they saw at a gallery opening or on a screen. The developed form chooses the partner who prefers you in old sweatpants on a Sunday, cranky before coffee. That person becomes your safe harbor, the place where you can drop the image and simply rest.",
       "Partnership can lift your career too. A partner may introduce you to the right people, edit your grant application or tell you the truth about a weak draft. You return the gift by cheering for their goals with the same faith you give your own. Couples with this placement often build a shared sense of purpose, even when their jobs look very different.",
-      "Over time, the balance between love and work tends to shift. Early on, you may pour everything into your rise and leave a partner waiting at dinner. Later, the developed form learns that a calling is a long walk and a partner is the one walking beside you. Many people with Neptune here say love became richer once they stopped treating it as a break from the real work.",
+      "The balance between love and work rarely stays fixed. Early on, you may pour everything into your rise and leave a partner waiting at dinner. Later, the developed form learns that a calling is a long walk and a partner is the one walking beside you. Many people with Neptune here say love became richer once they stopped treating it as a break from the real work.",
     ],
     career: [
       "Careers that suit this placement include film, photography, fashion, music, dance, ministry, nursing, social causes and any work tied to the sea, like marine science or sailing. You also do well in fields that shape images, such as branding, design or public relations. What matters most is that the work serves a vision you believe in, so you can give it your whole heart.",
@@ -46,21 +46,21 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
       "You also know your worth. People with this placement sometimes give their talents away out of love for the cause. Developed, you still give, by choice and within limits, and you charge fairly for the rest. Look back at the last three jobs you did for free or for very little, and ask which of them truly served your mission and which ones you took out of guilt.",
     ],
     feelings: [
-      "Inside, this placement feels like a pull toward something you can sense yet barely name. You may have known as a child that you were meant to do something that mattered, without knowing what. That longing can guide you for years. Developed, it becomes a steady inner compass, more like a hum in the background than an anxious ache.",
+      "Privately, you may feel pulled toward something you can sense yet barely name. You may have known as a child that you were meant to do something that mattered, without knowing what. That longing can guide you for years. Developed, it becomes a steady inner compass, more like a hum in the background than an anxious ache.",
       "A singer stands backstage in the dark, just before the lights come up, and feels her heart race and then go still. In that moment she feels connected to every person in the audience. That is the inner gift of Neptune in the 10th: a sense that your public work links you to something larger, almost holy, and that you are only one part of it.",
       "Your feelings about a parent may also sit here. Perhaps your father was a sailor who was gone for months, or your mother was a gifted artist who never got her chance. You may carry their unfinished dream. In the developed form you honor that dream while choosing your own path, and that freedom brings a deep sense of peace.",
     ],
     actions: [
       "You turn your ideals into public acts. You give a talk at your old high school about the career nobody told you existed. You organize a benefit concert for a friend facing medical bills. A hairdresser with this placement spends one Monday a month cutting hair for free at a shelter, and posts nothing about it online. People hear about it anyway.",
       "You also guard your image wisely. Before a big post or interview, you think about how it might be read by people who know you only from a distance. You choose your words with care, without losing your honesty. The developed form knows that a reputation is like a garden: it grows slowly through steady care and can be harmed fast by one careless move.",
-      "When you make a mistake in public, you own it. You say what happened, apologize plainly and fix what you can. That honesty often strengthens your reputation, since people trust someone who tells the truth when it costs them. Over a career, that habit becomes one of your strongest assets and keeps the fog from settling around your name.",
+      "When you make a mistake in public, you own it. You say what happened, apologize plainly and fix what you can. That honesty often strengthens your reputation, since people trust someone who tells the truth when it costs them. Over a career, that habit becomes one of your strongest assets and keeps rumors from settling around your name.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, Neptune in the 10th house blurs the career path. You may change jobs every year, each one promising to be the real calling. At a school reunion, someone asks what you do, and you give a long, foggy answer that even you find hard to follow. The work you long for feels close and somehow out of reach.",
+      "While Neptune in the 10th house is still undeveloped, the career path blurs. You may change jobs every year, each one promising to be the real calling. At a school reunion, someone asks what you do, and you give a long, foggy answer that even you find hard to follow. The work you long for feels close and somehow out of reach.",
       "Reputation can also blur. People may project ideas onto you that have little to do with who you are, good or bad. A rumor at work grows in the dark, or an old post resurfaces at the worst time. You may feel unseen, or seen wrongly. The fix starts with being clear and consistent about who you are and what you stand for, in public and in private.",
-      "This side often grows louder during big career moments: a promotion, a layoff, a public launch. That is when impostor feelings rush in and the urge to vanish gets strong. Knowing this helps. When a big moment arrives, prepare more than usual, lean on mentors and remind yourself of the real work you have already done.",
+      "Big career moments stir up the fog: a promotion, a layoff, a public launch. Impostor feelings rush in, and the urge to vanish gets strong. Expect it and plan for it. When a big moment arrives, prepare more than usual, lean on mentors and remind yourself of the real work you have already done, written on paper where you can see it.",
     ],
     lines: {
       love: 'A partner as audience, or love that gets lost behind the career dream.',
@@ -71,7 +71,7 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
       "Romance on this side may blur with career. You fall for a boss, a mentor or a famous person in your field, partly because they seem to hold the key to the life you want. A junior editor dates the editor in chief and later finds that every success she has is privately doubted by her colleagues. Love and power tangled together make both of them harder to trust.",
       "Some people with this placement treat a partner as an audience. You need constant praise for your work and feel hurt when your partner is tired or busy. Or you pour all your energy into your dream and leave the relationship running on scraps. A partner waits through a third cancelled anniversary dinner and starts to wonder where they fit in your story.",
       "Others choose partners who seem to embody a dream: an artist, a star, someone with a glamorous job. The reality is a person with ordinary fears who also forgets to call their mother. The disappointment can be sharp. It helps to ask early, 'Would I love this person if their job were boring?' and to answer honestly.",
-      "The path toward the developed side starts with balance. Set aside time for love that has nothing to do with work, such as a weekly walk where career talk is banned. Ask your partner how their day went and listen to the whole answer. Let them see you when you are unsure and unpolished. Love grows best in the parts of life no one else is watching.",
+      "Balance moves you toward the developed side. Set aside time for love that has nothing to do with work, such as a weekly walk where career talk is banned. Ask your partner how their day went and listen to the whole answer. Let them see you when you are unsure and unpolished. Love grows best in the parts of life no one else is watching.",
     ],
     career: [
       "Work on this side can lack direction. You have talent and big dreams, and you wait for the right door to open on its own. A man with this placement says for ten years that he wants to make films, yet never shoots a short one, because nothing he imagines feels good enough to start. Meanwhile, the job he does have feels empty.",
@@ -84,18 +84,18 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
       "Bring the money into focus. Write down what you need each month and what your work is worth on the market. Ask for every fee in writing before you start. If you keep doing unpaid work, set a limit, such as two free projects a year, and say no to the rest. Valuing your work fairly is part of honoring your calling.",
     ],
     feelings: [
-      "When it hurts, this placement can feel like being lost in a cloud. You know you are meant for something, and you have no idea what it is. Friends seem to be climbing ladders while you wander a hallway. That fog can bring shame, especially at family gatherings where a relative asks, again, when you will settle into a real job.",
+      "Some years feel like walking through a cloud. You know you are meant for something, and you have no idea what it is. Friends seem to be climbing ladders while you wander a hallway. That haze can bring shame, especially at family gatherings where a relative asks, again, when you will settle into a real job.",
       "Impostor feelings run strong here. You get the promotion, and the night before your first day you lie awake sure that everyone will find out you are a fake. Praise slides off you, while one critical comment stays for weeks. These feelings are common with Neptune at the top of the chart, and they tend to fade as you collect proof of your own skill.",
       "A parent's shadow may also weigh on you. Maybe a parent was famous, absent or unhappy in their own career, and you feel confused about how to be in the world. Talking about this with a counselor or a trusted friend can help sort what is yours from what you inherited. You get to write your own story at the top of the chart.",
     ],
     actions: [
       "Behavior on this side may involve hiding or drifting. You let applications sit half finished in a folder on your desktop. You miss the deadline for the grant you wanted most. When a chance to shine appears, you find a reason to be busy elsewhere. Avoiding the spotlight feels safer than risking a public failure.",
-      "Some people with this placement swing the other way and lean too hard on image. They polish their online profile until it barely matches reality, or claim a title they have yet to earn. A small lie on a résumé can grow into a larger one. When the truth comes out, the fall feels huge. Honesty from the start prevents this fog.",
-      "Practice clear, visible actions. Finish one application this week and send it. Update your profile with what is true today, including the jobs that felt like detours. Ask a mentor for one piece of honest feedback. Each small, real step builds a reputation that rests on facts, and that kind of reputation can carry you through any storm.",
+      "Some people with this placement swing the other way and lean too hard on image. They polish their online profile until it barely matches reality, or claim a title they have yet to earn. A small lie on a résumé can grow into a larger one. When the truth comes out, the fall feels huge. Honesty from the start prevents that fall.",
+      "Visible, finished work is the antidote. Send one application this week instead of polishing it again. Update your profile with what is true today, including the jobs that felt like detours. Ask a mentor for one piece of honest feedback. Each small, real step builds a reputation that rests on facts, and that kind of reputation can carry you through any storm.",
     ],
   },
   growth: [
-    "Growth for Neptune in the 10th house starts with naming your calling in plain words. Write one sentence about the work you want to do and who it helps. Keep it on your phone. When a new opportunity appears, check it against that sentence. It will change over the years, and that is fine. Having it written down keeps the fog from swallowing your direction.",
+    "Name your calling in plain words. Write one sentence about the work you want to do and who it helps. Keep it on your phone. When a new opportunity appears, check it against that sentence. It will change over the years, and that is fine. Having it written down keeps the detours from swallowing your direction.",
     "Build the ladder one rung at a time. Big dreams need small, boring steps: a portfolio, a certificate, a list of contacts, a few cold emails each month. People with this placement often succeed later than their friends, and their success tends to last because it rests on real skill. Patience is part of the path, especially when Saturn touches your Neptune.",
     "Keep your image and your self in line. Say in public what you would say in private. Choose causes you truly support. Correct mistakes fast and openly. Over time, this consistency turns your reputation into something solid, and people trust you because they have watched you be the same person for years.",
     "Make peace with the parent of the 10th house. Their dreams, absence or confusion may have shaped your ambitions more than you know. Write a letter you never send, talk to a counselor or simply notice which of their hopes you carry. Then decide which ones to keep. You climb your own mountain, at your own pace.",
@@ -120,7 +120,7 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'Can I show both developed and undeveloped traits of Neptune in the 10th house?',
-      a: "Yes. One placement holds both sets of traits, and most people show some of each, sometimes in the same week: an inspiring speech one day, a hidden application the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Most people with this placement live with both, sometimes in the same week: an inspiring speech one day, a hidden application the next. The traits belong to one placement, and their mix changes with age, stress, the people around you and the effort you make. Undeveloped describes where you start, never a verdict on where you end up.",
     },
     {
       q: 'What does Neptune in the 10th house say about my parents?',
@@ -132,7 +132,7 @@ export const NEPTUNE_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'What if Neptune sits near my 11th house cusp?',
-      a: "Neptune late in the 10th, close to the 11th house, mixes career with friends, groups and causes. Your work may grow through networks or serve a community dream. Colleagues may become close friends. Read the 11th house page too, since its themes will color how this placement plays out.",
+      a: "Neptune late in the 10th, close to the 11th house, mixes career with friends, groups and causes. Your work may grow through networks or serve a community dream. Colleagues may become close friends. The 11th house page is worth a read as well.",
     },
     {
       q: 'How do I know if Neptune is in my 10th house?',
