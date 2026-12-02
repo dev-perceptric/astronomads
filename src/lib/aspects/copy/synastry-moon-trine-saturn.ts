@@ -22,7 +22,7 @@ export const SYNASTRY_MOON_TRINE_SATURN: AspectCopy = {
   quote: 'Nobody had to explain the rules. We just kept showing up, and it turned into a home.',
   best: {
     overview: [
-      "Developed, Moon trine Saturn is a picture of emotional safety. The Moon person feels free to be soft, moody or tired, knowing the Saturn person will stay steady. The Saturn person feels valued for their care instead of judged for being serious. Many couples with this trine say they felt at ease together from the first long conversation, as if they had known each other for years already.",
+      "In its developed form, Moon trine Saturn is a picture of emotional safety. The Moon person feels free to be soft, moody or tired, knowing the Saturn person will stay steady. The Saturn person feels valued for their care instead of judged for being serious. Many couples with this trine say they felt at ease together from the first long conversation, as if they had known each other for years already.",
       "This contact often shows up in bonds that last decades. Think of the older couple at the park who share one newspaper on a bench, swapping sections without a word. They are calm, kind and plainly devoted. The Saturn person still checks that the Moon person's scarf is warm enough. The Moon person still saves the crossword for them. It is love without drama, steady as a heartbeat.",
       "The trine's strength shows most in hard seasons. When money runs short, a parent falls ill or a job ends, this pair tend to pull together. The Saturn person makes a plan, and the Moon person keeps spirits up. Neither has to ask. Friends often turn to them for advice, because their partnership seems to run on trust that never needs proving.",
     ],
@@ -64,7 +64,7 @@ export const SYNASTRY_MOON_TRINE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      "Undeveloped, Moon trine Saturn slips into autopilot. The bond is so easy that both people stop putting in effort. Routines that once felt warm start to feel stale. The Saturn person may assume the Moon person is fine, and the Moon person may assume the Saturn person is busy. Months pass with polite chats about errands, and both feel oddly lonely in a calm house.",
+      "An undeveloped Moon trine Saturn slips into autopilot. The bond is so easy that both people stop putting in effort. Routines that once felt warm start to feel stale. The Saturn person may assume the Moon person is fine, and the Moon person may assume the Saturn person is busy. Months pass with polite chats about errands, and both feel oddly lonely in a calm house.",
       "Playing it safe is the other trap. Because comfort comes so easily, the pair may avoid anything that risks rocking the boat. They skip the trip abroad, the career change or the hard talk about intimacy. The Saturn person likes the safety, and the Moon person likes the peace. Over the years, though, that caution can shrink their world down to a narrow, predictable track.",
       "A trine wakes up fast, which is the hopeful part. Small doses of fresh effort, like a new restaurant, an honest conversation or a surprise note, can bring the warmth back in days. The bond's foundations are strong. It simply needs attention, the way a garden that grows well on its own still needs some weeding and watering to stay beautiful.",
     ],

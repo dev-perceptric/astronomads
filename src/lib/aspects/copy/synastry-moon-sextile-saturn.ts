@@ -21,7 +21,7 @@ export const SYNASTRY_MOON_SEXTILE_SATURN: AspectCopy = {
   quote: 'You never fixed my feelings. You just handed me a lamp and stood beside me while I looked around.',
   best: {
     overview: [
-      "Developed, this is one of the most useful bonds two people can share. The Moon person brings a clear sense of what feels right, and the Saturn person turns that feeling into a plan. A couple house hunting is a good picture: the Moon person walks into a kitchen and says it feels like home, and the Saturn person checks the boiler, the damp and the commute, then agrees.",
+      "Put to work, this is one of the most useful bonds two people can share. The Moon person brings a clear sense of what feels right, and the Saturn person turns that feeling into a plan. A couple house hunting is a good picture: the Moon person walks into a kitchen and says it feels like home, and the Saturn person checks the boiler, the damp and the commute, then agrees.",
       "The sextile rewards action. Every time these two ask each other for help and get it, the trust grows a little thicker. Small tests come first, like asking for a lift to the dentist or a second read of a hard email. Bigger ones follow, such as a loan for a deposit or a hand through a family illness. By then the habit of leaning on each other is already in place.",
       "There is a lightness here that the heavier Saturn contacts lack. The Saturn person feels free to be serious without becoming the boss of the Moon person's feelings. The Moon person feels free to be emotional without being treated as fragile. Friends often say this pair seems easy together. They have a way of getting through a stressful day, like a missed flight, with a joke and a backup plan.",
     ],

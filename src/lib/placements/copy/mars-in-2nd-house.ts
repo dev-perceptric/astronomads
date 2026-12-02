@@ -5,7 +5,7 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
   house: 2,
   essence: 'Drive aimed at money, things and self worth: a hard worker who wants to earn every dollar and keep what it builds.',
   intro:
-    "Mars in the 2nd house points your drive at money, things and self worth. People with this placement want to earn their own way, and many start young, with a paper route at twelve and a real job at fifteen. Desire here is solid and sensual. It wants what it can hold. Anger rises fast when someone touches their things or questions their value. Aimed at a clear target, this Mars builds real wealth, one hard won paycheck at a time, and it enjoys every step of the climb.",
+    "Mars in the 2nd house points your drive at money, things and self worth. People with this placement want to earn their own way, and many start young, with a paper route before they can drive and a real job soon after. Desire here is solid and sensual. It wants what it can hold. Anger rises fast when someone touches their things or questions their value. Aimed at a clear target, this Mars builds real wealth, one hard won paycheck at a time, and it enjoys every step of the climb.",
   keywords: {
     best: ['earning power', 'steady effort', 'knows its worth', 'resourceful hands', 'bold asks', 'building from scratch', 'sensual drive', 'protects what matters'],
     strained: ['possessiveness', 'money fights', 'angry spending', 'stubborn holding', 'worth tied to wealth', 'overwork', 'scarcity panic', 'keeping score'],
@@ -20,9 +20,9 @@ export const MARS_IN_2ND_HOUSE: PlacementCopy = {
   quote: 'Mars in the 2nd house would rather earn a dollar than be handed ten.',
   best: {
     overview: [
-      "When this Mars is developed, it turns effort into things that last. Picture a flea market at seven on a Sunday morning. Under a tarp sits an old oak dresser covered in three coats of ugly green paint. Most shoppers walk past. The person with Mars in the 2nd house knocks on the wood, hears the solid sound, and talks the price down from sixty dollars to forty. Two weekends of sanding later, the dresser sells for three hundred. That is this placement in one story.",
+      "When this Mars is developed, it turns effort into things that last. It is seven on a Sunday morning at a flea market. Under a tarp sits an old oak dresser covered in three coats of ugly green paint. Most shoppers walk past. The person with Mars in the 2nd house knocks on the wood, hears the solid sound, and talks the price down from sixty dollars to forty. Two weekends of sanding later, the dresser sells for three hundred. That is this placement in one story.",
       "People with a developed 2nd house Mars know what they are worth and say so. They quote a fair price without blushing, they walk away from a lowball offer, and they rarely need anyone else to rescue them. There is a deep pleasure here in the feel of good things: a heavy knife, a soft wool coat, a well made tool. Desire is earthy and patient. When it wants something, it makes a plan, saves, waits and enjoys the wait almost as much as the prize.",
-      "In the early twenties, the gift shows as hustle: two jobs, a side gig and an emergency fund that friends find a little funny. In the mid thirties, the developed version has turned a talent into steady income and owns at least one thing outright. By 50, many people with this placement are the friend others call for money advice, because they learned the hard way and kept learning. Over the next seven days, pick one thing you own that needs repair, fix it yourself, and notice the pride it brings.",
+      "In their early twenties, the gift shows as hustle: two jobs, a side gig and an emergency fund that friends find a little funny. The hustle matures into a talent turned into steady income and at least one thing owned outright. Friends start calling for money advice, because this person learned the hard way and kept learning. Fixing a broken thing by hand, instead of replacing it, brings a pride that money alone never matches.",
     ],
     lines: {
       love: 'Love shown through effort, gifts that last and fierce loyalty to a partner\'s worth.',

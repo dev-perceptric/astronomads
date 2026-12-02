@@ -22,7 +22,7 @@ export const SYNASTRY_MOON_SQUARE_SATURN: AspectCopy = {
   quote: 'You kept saying later. I learned to ask better, and you learned to answer sooner.',
   best: {
     overview: [
-      "Developed, Moon square Saturn becomes a bond of earned trust. The pair have bumped against each other enough to know exactly where the edges are. The Saturn person has learned to give comfort before advice. The Moon person has learned to ask for what they need in a way the Saturn person can hear. That hard won fluency makes the relationship feel solid, like a bridge that has carried heavy loads for years.",
+      "Once both people grow into it, Moon square Saturn becomes a bond of earned trust. The pair have bumped against each other enough to know exactly where the edges are. The Saturn person has learned to give comfort before advice. The Moon person has learned to ask for what they need in a way the Saturn person can hear. That hard won fluency makes the relationship feel solid, like a bridge that has carried heavy loads for years.",
       "Picture a couple who once fought every time one came home late from work. Over time they made a simple rule: a text before seven, a plate kept warm, and ten minutes on the sofa before anyone mentions the day. The fights faded. What stayed was a habit of care, built from the very friction that used to hurt. Many couples with this square tell a story like that.",
       "The gift of this aspect is growth that both people can see. Each pushes the other to mature. The Moon person becomes steadier and better at holding their own feelings. The Saturn person becomes warmer and more willing to bend. Friends who knew them at the start often say they hardly recognize the bickering pair they used to be. Their love now has a seasoned, settled feel.",
     ],
@@ -64,7 +64,7 @@ export const SYNASTRY_MOON_SQUARE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      "Undeveloped, Moon square Saturn feels like two people living by clashing clocks. The Moon person needs comfort now. The Saturn person wants order first. One reaches out, and the other pulls back. Over and over, the same scene plays: a tearful phone call met with a practical answer, an evening that turns cold over a small mistake. Both end up feeling unloved.",
+      "The undeveloped square feels like two people living by clashing clocks. The Moon person needs comfort now. The Saturn person wants order first. One reaches out, and the other pulls back. Over and over, the same scene plays: a tearful phone call met with a practical answer, an evening that turns cold over a small mistake. Both end up feeling unloved.",
       "Criticism is the most common pattern. The Saturn person may spot every flaw in the Moon person's choices, from how they load the dishwasher to how they handle their family. Even well meant advice can feel like a grade. The Moon person starts to feel like a child in their own home, and either shrinks or rebels. Neither choice brings them closer to the Saturn person.",
       "Old family wounds often sit underneath. A Moon person raised by a critical parent may hear that parent's voice in every Saturn remark. A Saturn person raised to be strong may see the Moon person's needs as weakness. These echoes from childhood are learned, which means they can be changed. Seeing them clearly is the first step toward a warmer bond.",
     ],
