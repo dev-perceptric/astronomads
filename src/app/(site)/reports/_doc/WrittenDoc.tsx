@@ -4,6 +4,8 @@ import s from './written.module.css';
 /** A report written for one person (or one couple): the opening letter, the chapters and the practices. */
 export default function WrittenDoc({ report, label, meta }: { report: WrittenReport; label: string; meta?: string }) {
   const [first, ...rest] = report.chapters;
+  // The large first letter goes on the first full paragraph (a letter's "Dear Maya," is too short for it).
+  const leadAt = first ? first.blocks.findIndex((b) => b.kind === 'p' && b.text.split(' ').length > 20) : -1;
   return (
     <article className={s.doc}>
       <header className={s.cover}>
@@ -39,7 +41,7 @@ export default function WrittenDoc({ report, label, meta }: { report: WrittenRep
                 ))}
               </ul>
             ) : (
-              <p key={j} className={i === 0 && j === 0 ? `${s.p} ${s.lead}` : s.p}>
+              <p key={j} className={i === 0 && j === leadAt ? `${s.p} ${s.lead}` : s.p}>
                 {b.text}
               </p>
             ),
