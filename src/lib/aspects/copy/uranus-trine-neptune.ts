@@ -81,7 +81,7 @@ export const URANUS_TRINE_NEPTUNE: AspectCopy = {
     ],
     actions: [
       'In action, strain shows as waiting for the right moment. You plan to start the project when things calm down, or when the weather turns. The right moment keeps moving further off. With this trine, almost any moment works once you begin. Start on a rainy Tuesday and see how fast the wind picks up.',
-      'Following the crowd is another easy slip. A new trend comes along and you glide into it without asking whether it fits you. Pause now and then to check your own compass. The trine gives you grace, and you get to choose the direction.',
+      'Following the crowd is another easy slip. A new trend comes along and you glide into it without asking whether it fits you. Pause now and then to check your own compass. The trine gives you grace, and you get to choose the direction. Your own taste, once you trust it, often turns out to be ahead of the trend.',
     ],
   },
   growth: [

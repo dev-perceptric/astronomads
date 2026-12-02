@@ -525,6 +525,7 @@ import { PLUTO_CONJUNCT_CHIRON } from './pluto-conjunct-chiron';
 import { PLUTO_SEXTILE_CHIRON } from './pluto-sextile-chiron';
 import { PLUTO_SQUARE_CHIRON } from './pluto-square-chiron';
 import { PLUTO_TRINE_CHIRON } from './pluto-trine-chiron';
+import { PLUTO_OPPOSITE_CHIRON } from './pluto-opposite-chiron';
 import { PLUTO_CONJUNCT_NORTH_NODE } from './pluto-conjunct-north-node';
 import { PLUTO_SEXTILE_NORTH_NODE } from './pluto-sextile-north-node';
 import { PLUTO_SQUARE_NORTH_NODE } from './pluto-square-north-node';
@@ -813,6 +814,7 @@ import { SYNASTRY_JUPITER_SEXTILE_SATURN } from './synastry-jupiter-sextile-satu
 import { SYNASTRY_JUPITER_SQUARE_SATURN } from './synastry-jupiter-square-saturn';
 import { SYNASTRY_JUPITER_TRINE_SATURN } from './synastry-jupiter-trine-saturn';
 import { SYNASTRY_JUPITER_OPPOSITE_SATURN } from './synastry-jupiter-opposite-saturn';
+import { SYNASTRY_JUPITER_CONJUNCT_NEPTUNE } from './synastry-jupiter-conjunct-neptune';
 import { SYNASTRY_JUPITER_CONJUNCT_PLUTO } from './synastry-jupiter-conjunct-pluto';
 import { SYNASTRY_JUPITER_SEXTILE_PLUTO } from './synastry-jupiter-sextile-pluto';
 import { SYNASTRY_JUPITER_SQUARE_PLUTO } from './synastry-jupiter-square-pluto';
@@ -1384,6 +1386,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-sextile-chiron': PLUTO_SEXTILE_CHIRON,
   'pluto-square-chiron': PLUTO_SQUARE_CHIRON,
   'pluto-trine-chiron': PLUTO_TRINE_CHIRON,
+  'pluto-opposite-chiron': PLUTO_OPPOSITE_CHIRON,
   'pluto-conjunct-north-node': PLUTO_CONJUNCT_NORTH_NODE,
   'pluto-sextile-north-node': PLUTO_SEXTILE_NORTH_NODE,
   'pluto-square-north-node': PLUTO_SQUARE_NORTH_NODE,
@@ -1672,6 +1675,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-jupiter-square-saturn': SYNASTRY_JUPITER_SQUARE_SATURN,
   'synastry-jupiter-trine-saturn': SYNASTRY_JUPITER_TRINE_SATURN,
   'synastry-jupiter-opposite-saturn': SYNASTRY_JUPITER_OPPOSITE_SATURN,
+  'synastry-jupiter-conjunct-neptune': SYNASTRY_JUPITER_CONJUNCT_NEPTUNE,
   'synastry-jupiter-conjunct-pluto': SYNASTRY_JUPITER_CONJUNCT_PLUTO,
   'synastry-jupiter-sextile-pluto': SYNASTRY_JUPITER_SEXTILE_PLUTO,
   'synastry-jupiter-square-pluto': SYNASTRY_JUPITER_SQUARE_PLUTO,

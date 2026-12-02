@@ -69,7 +69,7 @@ export const URANUS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, the strain can look like bouncing between extremes. You take a safe job for stability, feel trapped, then leap into something risky. When the risk wobbles, you run back to safety. Each swing costs time. A steady middle path, like a reliable job with room for side projects, helps a lot.',
-      'Bosses can become symbols too. A strict manager can feel like a jailer, a vague one like a ghost. Often the boss is simply a mirror. Notice what bothers you most, and ask where that same trait lives in you.',
+      'Bosses can become symbols too. A strict manager can feel like a jailer, a vague one like a ghost. Often the boss is simply a mirror. Notice what bothers you most, and ask where that same trait lives in you. You may find the jailer in your own harsh self talk, or the ghost in your own habit of vanishing.',
     ],
     money: [
       'With money, this opposition can swing between risk and fear. One year you put savings into a dream venture. The next, after a loss, you hide every dollar under the mattress. Neither extreme serves you long. A plan agreed in calm times keeps your choices steady in wild ones.',

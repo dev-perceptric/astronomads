@@ -44,7 +44,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'In your inner world, there is a deep well to draw from. When public life gets loud, you can go home and refill behind a closed door. Solitude and family time restore you. You know your own private needs well, and meeting them keeps you strong for the world outside your door.',
-      'The past feels close and rich to you. Old photos and stories about ancestors often matter to you. Knowing where you come from helps you know where you are going. Tracing your family tree might bring real meaning, a long line of people standing behind you. Their stories steady you.',
+      'The past feels close and rich to you. Old photos and stories about ancestors often hold your attention. Knowing where you come from helps you know where you are going. Tracing your family tree might bring real meaning, a long line of people standing behind you. Their stories steady you.',
     ],
     actions: [
       'Your actions start from a secure base. You do your best when home is in order. Before a big push at work, you might clean the house and stock the fridge, so the private side runs smoothly while you are busy. Then you can give public life your full energy without worrying about what waits at home.',

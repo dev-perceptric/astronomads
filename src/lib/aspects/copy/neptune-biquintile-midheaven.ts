@@ -64,7 +64,7 @@ export const NEPTUNE_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       "In love, the strain can show up as relying on a partner to believe in you. Their support is precious. Yet if you only practice when they push, the gift never becomes your own. A partner can only carry your dream so far. Find your own reason to keep going, so their faith adds to yours.",
-      "You may also feel jealous when a partner blooms early. Watching them succeed while your talent waits can sting. Those feelings make sense. Share them honestly before they sour the relationship. Your timing is different, and different is fine. Celebrate their win, then return to your own practice.",
+      "You may also feel jealous when a partner blooms early. Watching them succeed while your talent waits can sting. Those feelings make sense. Share them honestly before they sour the relationship. Your timing is different, and different is fine. Celebrate their win, then return to your own practice. Their success may even open a door you walk through later.",
       "Some people with this aspect hide their creative side from partners out of embarrassment. They write poems in secret or sing only in the car. Hiding protects the gift and also starves it. Let a trusted partner see one thing you made. Their warmth may be exactly what the gift needs to grow.",
     ],
     career: [
@@ -85,7 +85,7 @@ export const NEPTUNE_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Neptune bi-quintile Midheaven is to trust slow growth. Your gift follows a long season. Keep practicing even when no one is watching and little seems to change. The roots grow first, out of sight. One day the branches surprise everyone, including you.",
+    "The main lesson for Neptune bi-quintile Midheaven is to trust slow growth. Your gift follows a long season. Keep practicing even when no one is watching and little seems to change. The roots grow first, out of sight. One day the branches surprise everyone, including you. Mark small signs of progress in a notebook, so you can see the roots even when the branches look bare.",
     "Collect your life as material. The jobs and the long ordinary years all feed your gift. Keep notes or sketches of what moves you. When your public moment comes, you will have a deep well of experience to draw from, and your work will carry a richness that only time provides.",
     "Make room for a second act. Whatever your first career, plan for a later chapter where your subtle gift can lead. Save a little money for it. Take a class now and then. Talk to people who changed paths at fifty or sixty. Their stories will show you that the door stays open.",
     "Finally, be gentle with your own timing. Some gifts bloom in spring and some in late autumn, and both kinds of flower are real. Measure yourself against your own past work, never against a stranger's highlight reel. Each year you keep going, the gift takes another ring, like a tree that grows stronger with every season it survives.",
