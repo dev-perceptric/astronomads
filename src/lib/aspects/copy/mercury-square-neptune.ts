@@ -15,14 +15,14 @@ export const MERCURY_SQUARE_NEPTUNE: AspectCopy = {
   description: [
     'Mercury is the part of you that thinks and talks. It sorts the mail, follows directions, studies for tests and texts back. Neptune is the part of you that longs and imagines. It rules dreams, music, faith and the soft blur that settles over anything we wish were true. Mercury draws lines. Neptune erases them. Each one has a point, and each one needs the other.',
     'A square is an angle of 90 degrees, a quarter of the circle. On our charts it counts within 6 degrees of exact. Squares usually link signs of the same mode, which want the same kind of thing in clashing ways. The nature of a square is friction. It creates pressure, and the pressure pushes you to grow. Little about it is comfortable, and much about it is useful.',
-    'With Mercury square Neptune, the clash happens inside your thinking. One part of you wants the plain facts. Another part feels that the facts miss the point. You might read a text from a friend four times and hear a different tone each time. That tug can make contracts and directions feel slippery. It can also give you a rare talent for fiction, symbols and seeing what sits under the surface of things.',
+    'With Mercury square Neptune, the clash happens inside your thinking. One part of you wants the plain facts. Another part feels that the facts miss the point. You might read a text from a friend four times and hear a different tone each time. That tug can make contracts and directions feel slippery. It can also give you a rare talent for fiction and for seeing what sits under the surface of things.',
   ],
   quote: 'Mercury square Neptune is a phone call on a crackly line: you learn to ask again, and in time you hear what others miss.',
   best: {
     overview: [
       'At its best, Mercury square Neptune gives you a mind that looks past the surface. You sense when a story has a missing piece. A friend says the breakup was mutual, and you hear the hurt behind it. That skill comes from years of listening through static. You had to learn to feel your way, and now you notice things others walk right past.',
       'This square can also make you a gifted storyteller. You know how facts bend and how memory shapes a tale. Many novelists and filmmakers carry some version of this tension. A person with this aspect might turn a confusing childhood into a novel that helps readers make sense of their own. The static becomes raw material, and the material becomes art.',
-      'The pressure of the square also builds real discipline. Because your mind can drift, you may learn tools others never bother with. You check sources, keep notes and ask follow up questions. Over the years, that effort turns into a careful mind that still keeps its sense of wonder. People bring you the subtle cases, the ones with no easy answer.',
+      'The pressure of the square also builds real discipline. Because your mind can drift, you may learn tools others never bother with. You check sources and ask follow up questions. Over the years, that effort turns into a careful mind that still keeps its sense of wonder. People bring you the subtle cases, the ones with no easy answer.',
     ],
     lines: {
       love: 'Deep empathy for a partner, once you learn to ask instead of guess.',
@@ -40,7 +40,7 @@ export const MERCURY_SQUARE_NEPTUNE: AspectCopy = {
     ],
     money: [
       'With money, the square can teach you a great deal. At first, finances may feel blurry, with loose budgets and hopes that outrun the bank account. Then you learn. Many people with this aspect become careful savers once they find a system that suits their mind, like color coded envelopes or an app with a picture for each goal.',
-      'You can also earn through imagination. Writing, photography and music can pay well when paired with good business habits. A person with this square might sell prints of dreamy seaside photos online and keep detailed records of every sale. The dream draws customers, and the records keep the dream afloat.',
+      'You can also earn through imagination. Writing and photography can pay well when paired with good business habits. A person with this square might sell prints of dreamy seaside photos online and keep detailed records of every sale. The dream draws customers, and the records keep the dream afloat. Both halves of you get paid that way.',
     ],
     feelings: [
       'Inside, this square can feel like two radios playing at once. One plays the news, the other plays a sad song. Learning to tune between them takes time. When you do, you gain a rich inner life. You can hold facts and feelings side by side and see how each one shapes the other.',
@@ -55,12 +55,12 @@ export const MERCURY_SQUARE_NEPTUNE: AspectCopy = {
     overview: [
       'Under strain, Mercury square Neptune can make clear thinking hard. Messages get crossed. You show up at the café on the wrong corner. You remember a talk one way and your friend remembers it another, and neither of you can prove a thing. These mix ups can chip away at your confidence until you start doubting your own mind.',
       'Truth can also get slippery. A story you tell may grow a little with each retelling, until the fish you caught is twice its real size. Sometimes you shade the truth to dodge conflict or to make a moment nicer. Rarely is it meant to harm. It still costs trust, and the square asks you to notice when it happens.',
-      'This aspect can also leave you open to being fooled. A charming stranger with a good story can talk you into a bad deal. You may believe what you wish were true. The way back is simple, though it takes practice: pause, ask one more question, and look for one fact that backs up the feeling.',
+      'This aspect can also leave you open to being fooled. A charming stranger with a good story can talk you into a bad deal. You may believe what you wish were true. The way back is simple, though it takes practice: pause and look for one fact that backs up the feeling.',
     ],
     lines: {
-      love: 'Mixed signals, idealized partners and hurt that hides behind vague words.',
-      career: 'Missed details, muddled instructions and doubt about your own ideas.',
-      money: 'Fuzzy budgets, hopeful schemes and bills that slip past the due date.',
+      love: 'Mixed signals, and hurt that hides behind vague words.',
+      career: 'Muddled instructions and doubt about your own ideas.',
+      money: 'Fuzzy budgets and bills that slip past the due date.',
     },
     love: [
       'In love, the strain often shows as mixed signals. You may say one thing and mean another, then feel hurt when your partner takes you at your word. Or you may read a partner\'s silence as anger when they were only tired. Clear check ins help a lot: "When you went silent, I worried you were upset. Were you?"',
@@ -85,8 +85,8 @@ export const MERCURY_SQUARE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Mercury square Neptune is to build a bridge between fact and feeling. Write things down. Repeat back what you heard. Ask, "Did you mean this or that?" These small habits clear the line and leave the magic in place. Slowly, you become someone who sees clearly and still dreams well.',
-    'Give your imagination a home. Write fiction, make music or keep a dream journal. A square creates pressure, and creative work is a healthy outlet for it. The more you shape your imagination into something real, the less it spills into confusion in daily life. A finished poem uses up static that would otherwise crackle through your Tuesday.',
+    'The main lesson of Mercury square Neptune is to build a bridge between fact and feeling. Write things down. Ask, "Did you mean this or that?" These small habits clear the line and leave the magic in place. Slowly, you become someone who sees clearly and still dreams well. The static fades, and the music stays.',
+    'Give your imagination a home. Write fiction or keep a dream journal. A square creates pressure, and creative work is a healthy outlet for it. The more you shape your imagination into something real, the less it spills into confusion in daily life. A finished poem uses up static that would otherwise crackle through your Tuesday.',
     'Practice honest talk, especially when it feels awkward. Say "I am unsure" or "I got that wrong." Clarity takes courage for you, and each clear moment builds trust with others and with yourself. Your empathy makes your honesty gentle, which is a rare and lovely mix. People learn that when you speak plainly, you mean it.',
     'Trust your growth. People with this square often become wiser and clearer with age, because they had to work for it. The confusion of youth turns into the insight of later years. Many end up as the friend everyone calls when life gets murky, the one who can hear the signal through the noise.',
   ],
@@ -100,7 +100,7 @@ export const MERCURY_SQUARE_NEPTUNE: AspectCopy = {
   faq: [
     {
       q: 'What does Mercury square Neptune mean in a birth chart?',
-      a: 'It means Mercury and Neptune were about 90 degrees apart when you were born, within 6 degrees of exact. Your thinking and your imagination pull against each other. Facts can feel slippery and messages can get crossed. The same tension gives you strong intuition and a gift for fiction, music or any work that reads beneath the surface.',
+      a: 'It means Mercury and Neptune were about 90 degrees apart when you were born, within 6 degrees of exact. Your thinking and your imagination pull against each other. Facts can feel slippery and messages can get crossed. The same tension gives you strong intuition and a gift for fiction or any work that reads beneath the surface.',
     },
     {
       q: 'Does Mercury square Neptune make someone a liar?',

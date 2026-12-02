@@ -7,14 +7,14 @@ export const MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'Like a glassblower with molten glass, you can shape the formless stuff of dreams into clear and lovely words.',
   intro:
-    'Mercury quintile Neptune links the planet of words with the planet of dreams at 72 degrees, one fifth of the circle. It is a minor aspect with a specific gift. Picture a glassblower at the furnace. The glass glows and has no shape, and with breath and patience it becomes a clear vase. You do something like that with feelings and images, turning them into lyrics, stories or one perfect phrase. About 2 in 100 people have this aspect. The talent waits for practice before it shows its full shape.',
+    'Mercury quintile Neptune links the planet of words with the planet of dreams at 72 degrees, one fifth of the circle. It is a minor aspect with a specific gift. Picture a glassblower at the furnace. The glass glows and has no shape, and with breath and patience it becomes a clear vase. You do something like that with feelings and images, turning them into lyrics or one perfect phrase. About 2 in 100 people have this aspect. The talent waits for practice before it shows its full shape.',
   keywords: {
     best: ['lyrical phrasing', 'a craft for imagery', 'dreamlike storytelling', 'translating moods', 'a distinctive voice', 'skill with metaphor', 'musical timing', 'imagination with polish'],
     strained: ['polish over substance', 'talent kept secret', 'perfecting forever', 'hiding in the craft', 'beauty over truth', 'vague brilliance', 'waiting for inspiration', 'gift left untrained'],
   },
   description: [
-    'Mercury is the craftsman of the mind. It picks the words, builds the sentence and finds the fastest route from one idea to the next. Neptune is the dreamer. It speaks in images, music and longing, and it rarely explains itself. Left alone, Mercury can feel dry and Neptune can feel lost. Brought together at the right angle, they make art.',
-    'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Aspects built on the number five are tied to creative skill, play and personal style. They work less like events in your life and more like a talent you discover by using it. Many people only notice their quintiles after years of practice.',
+    'Mercury is the craftsman of the mind. It picks the words and finds the fastest route from one idea to the next. Neptune is the dreamer. It speaks in images and longing, and it rarely explains itself. Left alone, Mercury can feel dry and Neptune can feel lost. Brought together at the right angle, they make art.',
+    'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, so it is tight and fairly rare. Aspects built on the number five are tied to creative skill and personal style. They work less like events in your life and more like a talent you discover by using it. Many people only notice their quintiles after years of practice.',
     'With Mercury quintile Neptune, the talent is giving form to the formless. You may write a song lyric that says exactly what a breakup feels like, in words nobody had found before. You might be the friend who names the mood of a party in one line that everyone repeats for years. The skill tends to cluster in one or two crafts that you return to again and again.',
   ],
   quote: 'With Mercury quintile Neptune, every dream is molten glass, and your words are the breath that gives it shape.',
@@ -25,7 +25,7 @@ export const MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
       'Your style tends to stand out. A paragraph from you carries a certain light, a little dreamy and very precise. Friends might say your emails read like letters from another century. Over time, many people with this aspect build a body of work, such as a shelf of notebooks or an album of their own songs, that shows a mind with its own weather.',
     ],
     lines: {
-      love: 'Love expressed in crafted words, songs and small works of art.',
+      love: 'Love expressed in crafted words and small works of art.',
       career: 'Lyrics, poetry, voice work, scripts, translation and any craft that shapes mood into form.',
       money: 'Earns through a polished creative skill that took years to refine.',
     },
@@ -59,7 +59,7 @@ export const MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     lines: {
       love: 'Speaking in pretty images when a partner needs plain words.',
-      career: 'Endless revision, hidden talent and work that stays in the drawer.',
+      career: 'Endless revision, and work that stays in the drawer.',
       money: 'Undervaluing your craft, or waiting for the perfect project to start earning.',
     },
     love: [
@@ -86,13 +86,13 @@ export const MERCURY_QUINTILE_NEPTUNE: AspectCopy = {
   },
   growth: [
     'The main lesson of Mercury quintile Neptune is practice. Choose one craft that turns feeling into form, such as lyrics or voice work, and give it regular time. The talent is real, and it waits to be shaped. Each year of steady work brings out more of what was there from the start, the way a glassblower gets bolder with every vase.',
-    'Share what you make. A quintile grows when others see it. Read at an open mic, post a song online or give a poem to the friend it was written for. Feedback sharpens the craft, and the courage to share is part of the skill. Start small, with one trusted listener, and widen the circle from there.',
+    'Share what you make. A quintile grows when others see it. Read at an open mic or give a poem to the friend it was written for. Feedback sharpens the craft, and the courage to share is part of the skill. Start small, with one trusted listener, and widen the circle from there.',
     'Pair beauty with honesty. Let your gift for images serve the truth. Write the hard letter beautifully, and make sure it says the hard thing. When style and honesty meet, your words carry real power, the kind that helps others understand their own hearts a little better. That is the glass turned into a window.',
   ],
   faq: [
     {
       q: 'What does Mercury quintile Neptune mean in a birth chart?',
-      a: 'It means Mercury and Neptune were about 72 degrees apart when you were born, within 2 degrees of exact. Quintiles point to creative talent and personal style. This one gives a gift for shaping dreams, moods and images into words or music. It tends to grow stronger with practice and often shows up in one or two favorite crafts.',
+      a: 'It means Mercury and Neptune were about 72 degrees apart when you were born, within 2 degrees of exact. Quintiles point to creative talent and personal style. This one gives a gift for shaping dreams and moods into words or music. It tends to grow stronger with practice and often shows up in one or two favorite crafts.',
     },
     {
       q: 'How common is Mercury quintile Neptune?',

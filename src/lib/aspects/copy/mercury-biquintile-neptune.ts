@@ -40,7 +40,7 @@ export const MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     money: [
       'With money, this aspect tends to pay later and in surprising ways. A hobby you kept for years, like collecting family recipes along with the stories behind them, might turn into a small book or a class in midlife. The gift needs time to ripen before it earns, and the wait often makes it worth more.',
-      'It helps to keep your creative work organized from the start. Save drafts, date them and back them up. You may have no idea yet which notebook will matter in twenty years. Keep a small fund for classes and tools, so the gift has room to grow while your main income pays the bills.',
+      'It helps to keep your creative work organized from the start. Date every draft and back it up. You may have no idea yet which notebook will matter in twenty years. Keep a small fund for classes and tools, so the gift has room to grow while your main income pays the bills.',
     ],
     feelings: [
       'Inside, this bi-quintile can feel like a soft, steady hum of meaning. You notice symbols in daily life, like a song on the radio that seems to answer a question you were asking. You may keep these moments to yourself. Over the years, they add up to a rich private language that only you fully speak.',
@@ -85,14 +85,14 @@ export const MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Mercury bi-quintile Neptune is patience paired with action. The gift ripens slowly, and it still needs you to show up. Write a little each week. Keep a dream journal by the bed. Record family stories when you visit relatives. These small habits let the image rise in the tray.',
+    'The main lesson of Mercury bi-quintile Neptune is patience paired with action. The gift ripens slowly, and it still needs you to show up. Write a little each week. Record family stories when you visit relatives. These small habits let the image rise in the tray. None of them takes long, and together they add up to a life of work.',
     'Trust your unusual mix. Your talent may sit between fields, like poetry and nursing or music and engineering. Lean into that blend. Some of the most moving work comes from people who bring two worlds together, and your odd combination may be exactly what someone needs to read or hear.',
     'Remember that later is a fine time to bloom. Many people with this aspect find their voice after big life changes. If you feel the pull at sixty, follow it. The years you lived are the material, and your words can give them a shape that outlasts you and comforts people you will never meet.',
   ],
   faq: [
     {
       q: 'What does Mercury bi-quintile Neptune mean in a birth chart?',
-      a: 'It means Mercury and Neptune were about 144 degrees apart when you were born, within 2 degrees of exact. It is a fifth harmonic aspect, tied to creative talent. This one gives a subtle gift for finding words for dreams, memories and feelings that others struggle to name. It often grows stronger with age.',
+      a: 'It means Mercury and Neptune were about 144 degrees apart when you were born, within 2 degrees of exact. It is a fifth harmonic aspect, tied to creative talent. This one gives a subtle gift for finding words for dreams and memories that others struggle to name. It often grows stronger with age.',
     },
     {
       q: 'How common is Mercury bi-quintile Neptune?',
@@ -100,7 +100,7 @@ export const MERCURY_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Why does Mercury bi-quintile Neptune show up later in life?',
-      a: 'Bi-quintiles tend to work in subtle ways that need experience to come forward. This one deals with memory, meaning and the unspoken, which grow richer as you live more. Many people only recognize the gift after a big life change. It can also show earlier, in quieter forms that become clear in hindsight.',
+      a: 'Bi-quintiles tend to work in subtle ways that need experience to come forward. This one deals with memory and the unspoken, which grow richer as you live more. Many people only recognize the gift after a big life change. It can also show earlier, in quieter forms that become clear in hindsight.',
     },
     {
       q: 'What kind of talent does Mercury bi-quintile Neptune give?',

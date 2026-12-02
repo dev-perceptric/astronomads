@@ -7,13 +7,13 @@ export const MERCURY_TRINE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'Words and dreams flow into each other with ease: you speak the language of imagination as if you were born knowing it.',
   intro:
-    'Mercury trine Neptune joins the planet of thought and the planet of dreams in a smooth, open angle. Imagination feeds your words without any fuss. Stories, songs and kind phrases come to you like a kite rising on a steady breeze. You barely feel the effort, which is both the gift and the catch. About 7 in 100 people have this trine. Like most easy aspects, it does its best work once you notice it and give it something worth carrying.',
+    'Mercury trine Neptune joins the planet of thought and the planet of dreams in a smooth, open angle. Imagination feeds your words without any fuss. Stories and kind phrases come to you like a kite rising on a steady breeze. You barely feel the effort, which is both the gift and the catch. About 7 in 100 people have this trine. Like most easy aspects, it does its best work once you notice it and give it something worth carrying.',
   keywords: {
     best: ['natural storyteller', 'ease with language', 'a soothing presence', 'a musical ear', 'gentle insight', 'graceful tact', 'rich inner pictures', 'creative flow'],
     strained: ['coasting on charm', 'skipping details', 'smooth excuses', 'living in daydreams', 'gift taken for granted', 'too agreeable', 'avoiding hard study', 'soft on the truth'],
   },
   description: [
-    'Mercury is how you think, speak and learn. It is the voice in your head that narrates the day and the hand that writes the grocery list. Neptune is the part of you that dreams, forgives and longs for beauty. It rules music, film, prayer and the wish to rise above the ordinary. Mercury lives in the details. Neptune lives in the big, blurry picture.',
+    'Mercury is how you think and speak. It is the voice in your head that narrates the day and the hand that writes the grocery list. Neptune is the part of you that dreams and longs for beauty. It rules music, film, prayer and the wish to rise above the ordinary. Mercury lives in the details. Neptune lives in the big, blurry picture.',
     'A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees of exact. Trines usually link signs of the same element, so the two planets share a basic temperament. The nature of a trine is flow. It works like a talent you use without thinking, so smoothly that you may forget it is there at all.',
     'When Mercury trines Neptune, the dreaming mind and the talking mind cooperate. You can turn a feeling into a sentence, or a vague hope into a clear picture others can see. You might be the friend who finds the right words for a sympathy card when everyone else freezes. The flow is real, and it rarely asks for credit. That is why so many people with this aspect take it for granted.',
   ],
@@ -25,7 +25,7 @@ export const MERCURY_TRINE_NEPTUNE: AspectCopy = {
       'Creative work flows for you. Song lyrics may arrive in the shower, fully formed. You might sketch or play by ear long before any lessons. Many people with this trine find that imagination feels like home, a place they can visit any time and always leave with something new in their pockets.',
     ],
     lines: {
-      love: 'Romance full of tender words, gentle humor and shared dreams.',
+      love: 'Romance full of tender words and shared dreams.',
       career: 'Writing, music, teaching, therapy, film, voice work and anything that speaks to the heart.',
       money: 'Income from creative or caring gifts that feel more like play than work.',
     },
@@ -87,7 +87,7 @@ export const MERCURY_TRINE_NEPTUNE: AspectCopy = {
   growth: [
     'The main lesson of Mercury trine Neptune is to use your gift on purpose. Pick one creative or caring skill and train it, like a gardener who gives the best plant extra care. Take the writing class. Practice even on days the muse is silent. The flow turns into real power once you show up for it on a schedule.',
     'Speak your own mind. Your ease with words can carry your real views as well as comfort for others. Share an honest opinion at least once a week, even a small one about a film or a menu. Each time, you get clearer about who you are, and people learn that your warmth comes with a spine.',
-    'Keep one foot on the ground. A simple routine, a budget and a habit of checking facts let your imagination soar without crashing. The kite flies best on a string. Hold yours, and the breeze will lift it higher than you expected, with you still standing on solid ground below.',
+    'Keep one foot on the ground. A simple routine and a habit of checking facts let your imagination soar without crashing. The kite flies best on a string. Hold yours, and the breeze will lift it higher than you expected, with you still standing on solid ground below. Ease and order make good partners.',
   ],
   bySign: [
     'In fire signs, the trine turns imagination into inspiration. Aries, Leo and Sagittarius bring spark and faith, so ideas come with enthusiasm. Mercury in Aries trine Neptune in Sagittarius, a mix found in some people born from 1970 to 1984, shows it well. A person with this placement might give a wedding toast off the cuff that leaves the whole room teary. The gift is visionary courage. The risk is promising the moon before checking the calendar.',
@@ -112,7 +112,7 @@ export const MERCURY_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'Does Mercury trine Neptune make you intuitive?',
-      a: 'It often gives a strong feel for moods, hints and what goes unsaid. Many people with this trine sense how a friend feels from one line of text. That intuition works smoothly and rarely confuses you, which sets it apart from the harder Mercury and Neptune aspects. It grows sharper when you test it now and then against the facts.',
+      a: 'It often gives a strong feel for moods and what goes unsaid. Many people with this trine sense how a friend feels from one line of text. That intuition works smoothly and rarely confuses you, which sets it apart from the harder Mercury and Neptune aspects. It grows sharper when you test it now and then against the facts.',
     },
     {
       q: 'What is the difference between Mercury trine Neptune and Mercury conjunct Neptune?',

@@ -5,15 +5,15 @@ export const MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
   a: 'mercury',
   aspect: 'sextile',
   b: 'neptune',
-  essence: 'Your mind holds a standing invitation from your imagination: say yes to it, and plain thoughts pick up color, music and kindness.',
+  essence: 'Your mind holds a standing invitation from your imagination: say yes to it, and plain thoughts pick up color and kindness.',
   intro:
-    'Mercury sextile Neptune links the planet of thought with the planet of dreams at a friendly 60 degrees. Think of a rowboat tied at the dock. It can carry you to lovely places, and it waits until you pick up the oars. Your imagination stands ready to help your thinking, your writing and the way you talk with people. About 4 in 100 people are born with it. The more you use it, through a hobby, a craft or a caring job, the more it gives back.',
+    'Mercury sextile Neptune links the planet of thought with the planet of dreams at a friendly 60 degrees. Think of a rowboat tied at the dock. It can carry you to lovely places, and it waits until you pick up the oars. Your imagination stands ready to help your thinking and the way you talk with people. About 4 in 100 people are born with it. The more you use it, through a craft or a caring job, the more it gives back.',
   keywords: {
     best: ['ready imagination', 'kind words', 'an ear for melody', 'easy empathy', 'clever metaphors', 'helpful hunches', 'creative problem solving', 'a soothing voice'],
     strained: ['talent left unused', 'idle daydreams', 'fuzzy follow through', 'polite fibs', 'skipping the facts', 'waiting for the muse', 'soft focus', 'too trusting'],
   },
   description: [
-    'Mercury is your everyday mind. It makes lists, sends messages, learns new words and argues its case at dinner. Neptune is the dreaming side of you. It loves music and stories, feels for strangers and longs for something bigger than daily life. On their own, the two can seem like strangers at a party. Mercury talks fast and wants facts. Neptune drifts and wants meaning.',
+    'Mercury is your everyday mind. It makes lists, sends messages, learns new words and argues its case at dinner. Neptune is the dreaming side of you. It loves music and stories and longs for something bigger than daily life. On their own, the two can seem like strangers at a party. Mercury talks fast and wants facts. Neptune drifts and wants meaning.',
     'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees of exact. Sextiles usually link signs of friendly elements, fire with air or earth with water, so the two planets speak related languages. The nature of a sextile is opportunity. It offers easy help, and the help pays off when you act on it.',
     'Put Mercury and Neptune in a sextile and imagination becomes a tool you can pick up on purpose. When you get stuck on a problem, a picture or a feeling often shows the way. You might fix a confusing work email by imagining you are explaining it to your kid sister. The link is light, so it rarely takes over your thinking. It waits for an invitation, and it rewards every one you send.',
   ],
@@ -25,7 +25,7 @@ export const MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
       'Your imagination works well in short bursts. You might sketch a logo idea on a sticky note during a phone call, or hum a tune that turns into a song by the weekend. The ideas come easily, and they come in a usable size. With a little practice, many people with this aspect turn those bursts into a real craft.',
     ],
     lines: {
-      love: 'Sweet messages, shared daydreams and a gift for saying the gentle thing.',
+      love: 'Sweet messages and a gift for saying the gentle thing.',
       career: 'Work that blends clear thinking with imagination: teaching, design, music, writing, healing.',
       money: 'Small creative skills that grow into income once you put them to work.',
     },
@@ -39,7 +39,7 @@ export const MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
       'The catch with a sextile is that it rewards effort. The talent may sit unused if your job never asks for it. Look for projects where your imagination counts, like naming a new product or writing the team newsletter. Volunteer for the creative task at the meeting. Each yes builds a reputation for fresh ideas, and the reputation brings better work your way.',
     ],
     money: [
-      'With money, Mercury sextile Neptune often helps through side skills. A knack for photos, hand lettering or music can turn into a steady trickle of extra income. You might start by making wedding invitations for friends and end up with a small online shop. The opportunity is there. It grows when you treat the hobby with some business sense.',
+      'With money, Mercury sextile Neptune often helps through side skills. A knack for photos or hand lettering can turn into a steady trickle of extra income. You might start by making wedding invitations for friends and end up with a small online shop. The opportunity is there. It grows when you treat the hobby with some business sense.',
       'You also tend to spend with feeling, and you can make that work for you. Buy things that carry meaning, like a good pen for writing or lessons that feed a skill. A small budget for creative tools often pays for itself. When a sales pitch tugs at your heart, let your clear Mercury side ask one practical question before you pay.',
     ],
     feelings: [
@@ -72,7 +72,7 @@ export const MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
       'Details can also slip when the work bores you. You might write a lovely report and forget to attach the file. A checklist helps, and so does a routine of reading every email once before you send it. Your imagination stays fresh when the basics are handled, because worry about mistakes stops eating your attention.',
     ],
     money: [
-      'With money, the risk is a soft heart without a plan. A friend with a sad story asks for a loan, and you say yes before you check your account. You might also buy courses, art supplies or a keyboard in a rush of inspiration, then leave them in the box. The impulse is kind. It simply needs a pause.',
+      'With money, the risk is a soft heart without a plan. A friend with a sad story asks for a loan, and you say yes before you check your account. You might also buy art supplies or a keyboard in a rush of inspiration, then leave them in the box. The impulse is kind. It simply needs a pause.',
       'Try a simple rule. Wait two days before any purchase made on a wave of feeling. Keep a list of creative tools you already own, and use one before buying the next. When someone asks for money, it is fine to say "let me look at my budget first." That small gap lets your clear mind catch up.',
     ],
     feelings: [
@@ -98,11 +98,11 @@ export const MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
   faq: [
     {
       q: 'What does Mercury sextile Neptune mean in a birth chart?',
-      a: 'It means Mercury and Neptune were about 60 degrees apart when you were born, within 4 degrees of exact. Your thinking and your imagination get along and help each other. You can use pictures, music or feeling to solve problems and talk with people. Like every sextile, it grows stronger when you use it on purpose.',
+      a: 'It means Mercury and Neptune were about 60 degrees apart when you were born, within 4 degrees of exact. Your thinking and your imagination get along and help each other. You can use pictures or feeling to solve problems and talk with people. Like every sextile, it grows stronger when you use it on purpose.',
     },
     {
       q: 'Is Mercury sextile Neptune a creative aspect?',
-      a: 'Yes, in a gentle way. It gives an easy feel for images, melody and the mood of words. It rarely forces itself on you, so the creativity tends to show up when you make space for it. People who take a class or keep a daily practice often find the talent was there all along, waiting to be used.',
+      a: 'Yes, in a gentle way. It gives an easy feel for images and the mood of words. It rarely forces itself on you, so the creativity tends to show up when you make space for it. People who take a class or keep a daily practice often find the talent was there all along, waiting to be used.',
     },
     {
       q: 'How common is Mercury sextile Neptune?',

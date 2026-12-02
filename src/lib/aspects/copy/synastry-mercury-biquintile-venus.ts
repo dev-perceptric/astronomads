@@ -83,7 +83,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, strain can feel like your best ideas fall flat with the Venus person. You share something clever, and they look puzzled. You may stop trying, sure they will never get it. Or you may feel lonely in a part of yourself that matters a great deal to you.',
-      'Your best move is to keep offering, gently and over time. Share one idea a week, without needing instant praise. Show them why it delights you. The bi-quintile responds to patience. One day the Venus person may surprise you by building on an idea you shared a year ago.',
+      'Your best move is to keep offering, gently and over time. Share one idea a week, without needing instant praise. Show them why it delights you. The bi-quintile responds to patience. One day the Venus person may surprise you by building on an idea you shared a whole year ago.',
     ],
     forB: [
       'For the Venus person, strain can feel like your taste is lost in translation. You show the Mercury person something beautiful, and they respond with analysis or a joke. You may feel unseen in what you love most. Over time you might stop sharing your sense of beauty with them at all.',

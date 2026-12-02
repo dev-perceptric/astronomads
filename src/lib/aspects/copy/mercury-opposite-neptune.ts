@@ -7,13 +7,13 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
   b: 'neptune',
   essence: 'Your clear mind and your dreaming mind stand on opposite shores, and other people often show you the side you forget.',
   intro:
-    'Mercury opposite Neptune places the planet of facts and the planet of dreams on opposite sides of the sky. Picture a lighthouse facing a bank of fog. One end wants a clear signal, and the other wants to soften every edge. You may play the lighthouse for foggy friends, or feel lost in the mist while someone else seems sure. About 4 in 100 people are born with this opposition. Its lessons often arrive through partners, clients and close friends, who reflect your own two sides back at you.',
+    'Mercury opposite Neptune places the planet of facts and the planet of dreams on opposite sides of the sky. Picture a lighthouse facing a bank of fog. One end wants a clear signal, and the other wants to soften every edge. You may play the lighthouse for foggy friends, or feel lost in the mist while someone else seems sure. About 4 in 100 people are born with this opposition. Its lessons often arrive through partners and close friends, who reflect your own two sides back at you.',
   keywords: {
     best: ['seeing both sides', 'a bridge between worlds', 'patient listening', 'creative partnerships', 'insight through others', 'gentle diplomacy', 'translating feelings', 'a finely tuned radar'],
     strained: ['projecting onto others', 'drawn to elusive people', 'muddled contracts', 'rescuing and resenting', 'doubting your own view', 'crossed intentions', 'hidden agendas', 'blurred agreements'],
   },
   description: [
-    'Mercury is your mind at work. It names, sorts, questions and explains. It handles the phone call, the email and the argument over who said what. Neptune is the sea inside you. It longs, imagines and forgives, and it wants to merge with something bigger. Mercury rules Virgo and Neptune rules Pisces, two signs that sit straight across the zodiac from each other. These two are natural opposites.',
+    'Mercury is your mind at work. It names, sorts, questions and explains. It handles the email and the argument over who said what. Neptune is the sea inside you. It longs and forgives, and it wants to merge with something bigger. Mercury rules Virgo and Neptune rules Pisces, two signs that sit straight across the zodiac from each other. These two are natural opposites.',
     'An opposition is an angle of 180 degrees, half the circle. On our charts it counts within 7 degrees of exact. The two planets face each other like children on either end of a seesaw. The nature of an opposition is polarity. It creates a pull between two ends, and the pull often shows up through other people before you feel it inside yourself.',
     'With Mercury opposite Neptune, your clear thinking and your imagination take turns, and other people often carry one side for you. You might be the practical friend who keeps dating poets, or the dreamer who keeps hiring stern accountants. Mercury always stays near the Sun, so people with this aspect often have the Sun facing Neptune as well. The work is to stand in the middle and own both ends.',
   ],
@@ -36,14 +36,14 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     career: [
       'At work, this aspect shines in roles that connect two sides. Literary agents, film producers, interpreters, mediators and art dealers all stand between a dream and the practical world. You can take a client\'s vague vision and turn it into a clear brief the team can actually use. Both sides trust you to translate.',
-      'You also do well in one on one work. Counseling, coaching and tutoring use your gift for meeting people where they are. A tutor with this opposition might sense that a student fails math tests from fear, and spend the first ten minutes of each lesson on calm before numbers. The grades follow.',
+      'You also do well in one on one work. Counseling and tutoring use your gift for meeting people where they are. A tutor with this opposition might sense that a student fails math tests from fear, and spend the first ten minutes of each lesson on calm before numbers. The grades follow.',
     ],
     money: [
       'With money, this opposition often works through partners and clients. You may earn by representing creative people, or by joining forces with someone whose skills fill your gaps. A dreamer with this aspect might team up with a practical cousin to open a café, each one covering the blind spot of the other.',
-      'The key is clear agreements. Write down who pays what, who owns what and when things are due. Your talent for seeing both sides helps you draft fair deals that keep friendships whole. When the terms are clear, shared money can grow faster than anything you could manage alone. Good paperwork is a form of kindness here.',
+      'The key is clear agreements. Write down who pays what and when things are due. Your talent for seeing both sides helps you draft fair deals that keep friendships whole. When the terms are clear, shared money can grow faster than anything you could manage alone. Good paperwork is a form of kindness here.',
     ],
     feelings: [
-      'Inside, this opposition can feel like a tide going in and out. Some days you feel clear and sharp. Other days the fog rolls in and little makes sense. Over time you learn the rhythm. You plan hard tasks for clear days and let the foggy days be for rest, music and long baths.',
+      'Inside, this opposition can feel like a tide going in and out. Some days you feel clear and sharp. Other days the fog rolls in and little makes sense. Over time you learn the rhythm. You plan hard tasks for clear days and let the foggy days be for rest and long baths.',
       'You often learn about yourself by talking with others. A long talk with a friend can clear a muddle you carried for weeks. Hearing your thoughts reflected back helps you see them. Journaling can work the same way, as if you were writing to a wise friend who answers on the next page.',
     ],
     actions: [
@@ -53,18 +53,18 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Mercury opposite Neptune can make you see others through fog. You may idealize a partner, a boss or a teacher, hearing wisdom in every word. Or you may suspect hidden motives where there are none. Either way, the picture you hold of the other person drifts from who they really are, and that gap can hurt.',
+      'Under strain, Mercury opposite Neptune can make you see others through fog. You may idealize a partner or a teacher, hearing wisdom in every word. Or you may suspect hidden motives where there are none. Either way, the picture you hold of the other person drifts from who they really are, and that gap can hurt.',
       'This aspect can also draw slippery people into your life: a friend who makes promises and forgets them, or a partner who tells you half the story. Sometimes they mirror a vague side of you that feels hard to own. The opposition asks you to notice the pattern and bring the lesson home.',
       'Agreements can blur. You think the deal was one thing, and the other person thinks it was another. Neither of you lied. The terms were simply never pinned down. The way back is to write it all down, read it twice and ask questions until the fog lifts and both of you see the same page.',
     ],
     lines: {
       love: 'Idealizing partners, then feeling deceived when they turn out human.',
-      career: 'Vague contracts, unreliable partners and messages lost in translation.',
+      career: 'Vague contracts and messages lost in translation.',
       money: 'Loans to the wrong people, and shared money with fuzzy rules.',
     },
     love: [
       'In love, the strain often starts with projection. You see a partner as the soul mate who will understand you without words. When they miss a cue, it feels like betrayal. Or you take on the role of rescuer, helping a partner who keeps sinking. Love turns into caretaking, and resentment grows under the surface.',
-      'Communication can also get tangled. You hint, they guess, and both of you feel misunderstood. A partner says "I am fine" and you believe them, or you doubt them when they mean it. Clear check ins help a great deal: "I want to make sure I understand. Are you upset about Friday?"',
+      'Communication can also get tangled. You drop hints, and your partner guesses wrong. A partner says "I am fine" and you believe them, or you doubt them when they mean it. Clear check ins help a great deal: "I want to make sure I understand. Are you upset about Friday?"',
       'The way back is to see each other plainly. Write down what you need from the relationship, and ask your partner to do the same. Compare lists over dinner. This can feel unromantic at first. It clears the fog and lets real closeness grow where fantasy used to stand. Many couples are surprised by how much they agree once it is on paper.',
     ],
     career: [
@@ -86,7 +86,7 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
   },
   growth: [
     'The main lesson of Mercury opposite Neptune is to own both ends. You are the lighthouse and the fog. When someone else seems too vague or too rigid, ask what part of you they reflect. That question turns every relationship into a teacher, and it takes the sting out of many old frustrations.',
-    'Make clarity a gift you give others. Write clear agreements, ask clear questions and say what you mean in kind words. People with this aspect often find that the more clearly they speak, the more room they have for dreams, because nobody is confused about the basics anymore. Clear words build the stage, and the dreams get to dance on it.',
+    'Make clarity a gift you give others. Write clear agreements and say what you mean in kind words. People with this aspect often find that the more clearly they speak, the more room they have for dreams, because nobody is confused about the basics anymore. Clear words build the stage, and the dreams get to dance on it.',
     'Let your imagination shine in partnership. Write a song with a friend or join a theater group. Opposition aspects love teamwork. Working with others on a shared dream can turn the pull between your two sides into steady creative power, and the people beside you become part of the art.',
   ],
   bySign: [
@@ -99,8 +99,8 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
   ],
   byHouse: [
     'Across the 1st and 7th houses, the pull runs between how you present yourself and how you relate to partners. With Mercury in the 1st, you speak clearly for yourself and may draw dreamy or elusive partners. With Neptune in the 1st, others may see you as a mystery while you seek a clear, sharp partner. Many end up as the plain speaker in a marriage to a painter, or the reverse. Honest talk across the kitchen table keeps both ends in view.',
-    'Across the 2nd and 8th houses, the pull runs between your own money and money you share. One end wants to count every coin. The other end blurs into joint accounts, debts and trust. You could keep perfect personal records and still sign a business deal on a handshake. Fairness with shared resources is your strength, and it holds best when every shared agreement goes in writing, however close the bond.',
-    'Across the 3rd and 9th houses, the pull runs between daily talk and big ideas. The 3rd house wants facts, local news and quick chats. The 9th house wants faith, travel and higher learning. It shows in someone who is precise with the neighbors and swept away by a charismatic teacher abroad, or the reverse. You can teach in a way that bridges small and large, provided every grand idea still has to answer your questions.',
+    'Across the 2nd and 8th houses, the pull runs between your own money and money you share. One end wants to count every coin. The other end blurs into joint accounts and debts. You could keep perfect personal records and still sign a business deal on a handshake. Fairness with shared resources is your strength, and it holds best when every shared agreement goes in writing, however close the bond.',
+    'Across the 3rd and 9th houses, the pull runs between daily talk and big ideas. The 3rd house wants facts and quick chats. The 9th house wants faith and far travel. It shows in someone who is precise with the neighbors and swept away by a charismatic teacher abroad, or the reverse. You can teach in a way that bridges small and large, provided every grand idea still has to answer your questions.',
     'Across the 4th and 10th houses, the pull runs between home and public life. One end dreams while the other speaks clearly. A person with this axis might grow up with a hazy family story and then build a career as a careful records clerk. Others carry a clear family role while their public image shifts like mist. The work is building one honest story that links who you are in private with who you are in public.',
     'Across the 5th and 11th houses, the pull runs between personal creativity and group dreams. The 5th wants to make something of your own. The 11th wants to join a cause or a crowd. A songwriter with this axis might work alone at night and then hand the songs to a band that changes every word. Creative teamwork is the prize. Keep your own voice in the mix while you share it.',
     'Across the 6th and 12th houses, the pull runs between daily order and hidden retreat. The 6th house wants routines and useful work. The 12th house wants solitude and surrender. Think of a nurse who runs a tidy clinic schedule by day and paints strange dreamscapes in secret by night. Healing service flows from this axis when the routine and the dream each get their own hours.',
