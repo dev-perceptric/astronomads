@@ -104,7 +104,7 @@ export const MERCURY_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Mercury trine Chiron a good aspect?',
-      a: 'Yes. Among the contacts Chiron can make, this is a kind one, with an easy talent for healing through words. The only catch is that easy gifts can go untrained or unseen. Used on purpose, this trine can grow into real skill in counseling, teaching or writing.',
+      a: 'Yes. Among the contacts Chiron can make, this is a kind one, with an easy talent for healing through words. The only catch is that easy gifts can go untrained or unseen. Used on purpose, this trine can grow into real skill in counseling or teaching.',
     },
     {
       q: 'How common is Mercury trine Chiron?',

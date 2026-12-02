@@ -86,8 +86,8 @@ export const CHIRON_QUINTILE_ASCENDANT: AspectCopy = {
   },
   growth: [
     'The main lesson for Chiron quintile Ascendant is to practice the gift on purpose. Choose one creative form that feels tied to your story, such as writing or photography. Give it a regular slot in your week. Track your progress over months, and let yourself be a beginner for as long as it takes.',
-    'Share rough drafts with people you trust. Quintiles grow through feedback and play. A writing group, an open studio night or a friend who loves your work can help you see what is strong and what needs another pass. Showing unfinished work also loosens the grip of perfectionism.',
-    'Let your style tell the truth. Ask what your look and your humor say about where you have been. Keep what feels honest and drop what feels like hiding. Style that grows out of real experience moves people far more than style built only to impress them.',
+    'Share rough drafts with people you trust. Quintiles grow through feedback and play. A writing group, an open studio night or a friend who loves your work can help you see what is strong and what needs another pass. Showing unfinished work also loosens the grip of perfectionism, one small risk at a time.',
+    'Let your style tell the truth. Ask what your look and your humor say about where you have been. Keep what feels honest and drop what feels like hiding. Style that grows out of real experience moves people far more than style built only to impress them. Your scars can stay part of the design.',
     'Notice who your work helps. Each time someone says your art or your presence made them feel better, write it down. On days when the old voice says you are fooling everyone, read the list. The evidence is right there that your craft, born of hurt, has real healing power.',
   ],
   faq: [

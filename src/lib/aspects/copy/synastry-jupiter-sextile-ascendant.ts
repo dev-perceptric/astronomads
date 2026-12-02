@@ -82,8 +82,8 @@ export const SYNASTRY_JUPITER_SEXTILE_ASCENDANT: AspectCopy = {
       'What helps is making the effort the sextile asks for. Put shared goals on paper. Book the next trip before the last one is over. Keep introducing each other to new people and new ideas. The contact rewards attention, and even a small renewal, like a monthly night to try a new recipe, brings the luck back.',
     ],
     forA: [
-      'For the Jupiter person, strain can feel like your gifts go nowhere. You offer, and nothing happens. You may start to think the Ascendant person lacks drive, or you may simply stop offering. Your hope fades into polite distance, and you miss the friend you thought you had.',
-      'Try asking what kind of help they actually want. Your idea of an opportunity may differ from theirs. A big introduction may mean less to them than a slow afternoon spent helping them practice for an interview. When your gift matches their need, they take it gladly.',
+      'For the Jupiter person, strain can feel like your gifts go nowhere. You offer, and nothing happens. You may start to think the Ascendant person lacks drive, or you may simply stop offering. Your hope fades into polite distance, and you miss the friend you thought you had. The silence hurts more because the start felt so promising.',
+      'Try asking what kind of help they actually want. Your idea of an opportunity may differ from theirs. A big introduction may mean less to them than a slow afternoon spent helping them practice for an interview. When your gift matches their need, they take it gladly, and you get to watch it bloom.',
     ],
     forB: [
       'For the Ascendant person, strain can feel like a stream of offers you never asked for and have no time to follow. Or it can feel like the Jupiter person promised a great deal and delivered little. You may start to tune them out, even when they bring something good.',

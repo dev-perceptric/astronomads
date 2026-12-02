@@ -82,7 +82,7 @@ export const SYNASTRY_NEPTUNE_CONJUNCT_ASCENDANT: AspectCopy = {
       "Clear structure keeps this bond healthy. Try a shared calendar and a yearly talk about where life is headed. These sound dull, yet they give the dream a spine. Couples who add them often find the magic comes back, because both feel safe enough to stop pretending and simply show up as they are.",
     ],
     forA: [
-      "For the Neptune person, strain can feel like heartbreak with no clear cause. The face you adored starts to look ordinary. You may feel tricked, or blame yourself for seeing too much. You might pull away into music, sleep or a screen, and leave the real change unspoken.",
+      "For the Neptune person, strain can feel like heartbreak with no clear cause. The face you adored starts to look ordinary. You may feel tricked, or blame yourself for seeing too much. You might pull away into music, sleep or a phone screen, and leave the real change unspoken for weeks.",
       "Your best move is to love the person in front of you on purpose. Notice one real thing each day, such as a habit, an opinion or a flaw you can laugh about. Tell the Ascendant person what you see. The more you love the facts, the less the dream can trap either of you.",
     ],
     forB: [

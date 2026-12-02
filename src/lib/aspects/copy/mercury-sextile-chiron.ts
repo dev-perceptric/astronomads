@@ -13,7 +13,7 @@ export const MERCURY_SEXTILE_CHIRON: AspectCopy = {
     strained: ['chances left unused', 'talking around it', 'advice for others only', 'small doubts piling up', 'waiting to be asked', 'skimming the surface', 'polite silence', 'unread self help books'],
   },
   description: [
-    'Mercury governs the working mind. It is the way you take in a fact, turn it over, and send it back out as a word, a note or a joke. It loves questions, maps and short trips. Chiron is a slow wanderer between Saturn and Uranus that needs about 50 years to circle the Sun. Astrologers read it as the wound that teaches: a place where you once felt broken or left out, and where you later gain skill in helping others who feel the same.',
+    'Mercury governs the working mind. It is the way you take in a fact, turn it over, and send it back out as a word or a joke. It loves questions and short trips. Chiron is a slow wanderer between Saturn and Uranus that needs about 50 years to circle the Sun. Astrologers read it as the wound that teaches: a place where you once felt broken or left out, and where you later gain skill in helping others who feel the same.',
     'A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees of exact. It usually links signs that get along, fire with air or earth with water. The sextile works like an open invitation. It brings chances and easy help, though it asks you to act. Very little happens if you leave the invitation sitting on the table.',
     'With Mercury sextile Chiron, your mind and your old hurt are on speaking terms. The wound may still sting, perhaps a time you felt dumb in school or a parent who rarely listened, yet you can think about it clearly. You spot patterns. You can turn a bad memory into a useful lesson over a single walk around the block. When you use that skill on purpose, it grows into a real talent for helping others find their words.',
   ],
@@ -26,7 +26,7 @@ export const MERCURY_SEXTILE_CHIRON: AspectCopy = {
     ],
     lines: {
       love: 'Easy honesty about old hurts, and a partner who feels safe to share theirs.',
-      career: 'Mentoring, coaching and helping roles that grow with each chance you take.',
+      career: 'Mentoring and coaching roles that grow with each chance you take.',
       money: 'Learns money step by step, and earns by passing those lessons on.',
     },
     love: [
@@ -103,7 +103,7 @@ export const MERCURY_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Mercury sextile Chiron a good aspect?',
-      a: 'Yes, it is one of the gentler Chiron contacts. The wound is still there, but you have a friendly line to it. The main risk is letting the chances pass. With a little effort, this aspect often grows into a real gift for teaching, writing or counseling.',
+      a: 'Yes, it is one of the gentler Chiron contacts. The wound is still there, but you have a friendly line to it. The main risk is letting the chances pass. With a little effort, this aspect often grows into a real gift for teaching or counseling.',
     },
     {
       q: 'How common is Mercury sextile Chiron?',

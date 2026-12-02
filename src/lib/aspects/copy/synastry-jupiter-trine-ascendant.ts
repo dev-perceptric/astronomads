@@ -48,7 +48,7 @@ export const SYNASTRY_JUPITER_TRINE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       'For the Jupiter person, this contact feels like being able to give without holding back. Your warmth lands easily, and the Ascendant person receives it with a smile. You feel appreciated and useful. Your optimism feels justified, because things around this person keep turning out well, and you get to watch it happen up close.',
-      'You also feel at ease being yourself. Your big laugh and bold ideas fit right in. The Ascendant person enjoys your style and never asks you to shrink. That freedom makes you more generous still, in a happy loop that lifts you both.',
+      'You also feel at ease being yourself. Your big laugh and bold ideas fit right in. The Ascendant person enjoys your style and never asks you to shrink. That freedom makes you more generous still, in a happy loop that lifts you both. You leave their company feeling like your best self, the one who hosts and laughs and shares.',
     ],
     forB: [
       'For the Ascendant person, the Jupiter person feels like a warm room after a cold walk. You relax around them. You feel good about how you look and how you come across. Their presence makes you more confident in new places, and you may find yourself trying things you used to avoid, like speaking up at a meeting.',
@@ -74,7 +74,7 @@ export const SYNASTRY_JUPITER_TRINE_ASCENDANT: AspectCopy = {
       'Fun can also become the only goal. Weekends blur into one long party, and the friendship starts to cost money and health. The way back is to add depth, such as a long walk where each shares a fear, or a project that means something to both. The friendship then grows roots.',
     ],
     conflict: [
-      'Under strain, the pair avoid conflict altogether. A joke deflects every hard topic. The Ascendant person feels hurt and says nothing, because the mood is too nice to spoil. The Jupiter person senses something off and makes another joke. The unspoken issues pile up like mail in a hallway.',
+      'Under strain, the pair avoid conflict altogether. A joke deflects every hard topic. The Ascendant person feels hurt and says nothing, because the mood is too nice to spoil. The Jupiter person senses something off and makes another joke. The unspoken issues pile up like unopened mail in a hallway, each one small and all of them heavy together.',
       'One day the pile topples. A small spat over dishes turns into a flood of old complaints, and both are shocked at the size of it. The cure is simple and hard: speak up early and kindly. The trine\'s warmth makes honesty safe, as long as the pair actually use it.',
     ],
     longRun: [
@@ -82,8 +82,8 @@ export const SYNASTRY_JUPITER_TRINE_ASCENDANT: AspectCopy = {
       'The way back is to bring adventure back on purpose. Plan a trip to a place neither knows. Take a class together. Ask each other what you still want to learn. The trine responds fast to effort, and a little new challenge often brings the old joy back within weeks.',
     ],
     forA: [
-      'For the Jupiter person, strain can feel like generosity on autopilot. You keep giving the same compliments and the same treats, and they no longer land. You may feel unappreciated, or you may feel bored with your own role. The ease you once loved now feels flat.',
-      'Try giving something new, like your full attention or a hard truth told with love. Ask the Ascendant person what they need from you now. Your Jupiter is meant to grow, and this bond grows again when you bring fresh gifts to it.',
+      'For the Jupiter person, strain can feel like generosity on autopilot. You keep giving the same compliments and the same treats, and they no longer land. You may feel unappreciated, or you may feel bored with your own role. The ease you once loved now feels flat, like a song played so often you stop hearing it.',
+      'Try giving something new, like your full attention or a hard truth told with love. Ask the Ascendant person what they need from you now. Your Jupiter is meant to grow, and this bond grows again when you bring fresh gifts to it. Even one new kind of attention can change the whole mood between you.',
     ],
     forB: [
       'For the Ascendant person, strain can feel like being loved for your surface. The Jupiter person seems to enjoy your company yet seldom asks about your deeper life. You may feel comfortable and unseen at the same time. Or you may coast on their goodwill and lose your own drive.',
@@ -92,7 +92,7 @@ export const SYNASTRY_JUPITER_TRINE_ASCENDANT: AspectCopy = {
   },
   growth: [
     'The growth path for Jupiter trine Ascendant is using the gift on purpose. This contact gives two people an easy bond, full of warmth and humor. That is precious. It becomes richer still when the pair use the ease as a base for growth, learning and traveling together, and facing hard talks from a place of safety.',
-    'Keep adding new chapters. A trine can go stale if nothing changes. Every few years, pick something new to share, from a language to a home renovation. Jupiter needs a horizon, and the Ascendant person needs fresh experiences in the body. Both stay happy when the bond keeps moving.',
+    'Keep adding new chapters. A trine can go stale if nothing changes. Every few years, pick something new to share, from a language to a home renovation. Jupiter needs a horizon, and the Ascendant person needs fresh experiences in the body. Both stay happy when the bond keeps moving, even if the steps are small ones.',
     'Count the blessings out loud. Easy bonds are easy to overlook. Tell each other what the relationship has given you, and say thank you for the good luck and the laughter. Gratitude keeps the trine from fading into the background and reminds both people how rare their ease really is.',
   ],
   bySign: [

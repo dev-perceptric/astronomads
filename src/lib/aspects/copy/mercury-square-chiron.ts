@@ -43,7 +43,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
       'You can also negotiate with real nerve. Because you have pushed through fear to speak before, asking for a raise feels possible. You prepare your case like a lawyer, with numbers and examples. A person with this aspect might walk into a yearly review with a single page of facts and walk out with ten percent more.',
     ],
     feelings: [
-      'Inside, this square can feel like a constant inner debate. One voice says you are smart and capable. Another brings up the time you got laughed at for a wrong answer in fourth grade. At its best, you learn to referee these voices. You hear the old insult, name it and set it aside, then get on with your day.',
+      'Inside, this square can feel like a constant inner debate. One voice says you are smart and capable. Another brings up the time you got laughed at for a wrong answer in fourth grade. At its best, you learn to referee these voices. You hear the old insult and set it aside, then get on with your day.',
       'You also feel deeply for anyone who is struggling to learn or speak. A kid who reads slowly or an adult learning to write in a new language can stir your own memories, and that stir turns into patience. You might sit with a neighbor for an hour helping them fill out a form, and feel strangely healed afterward.',
     ],
     actions: [
@@ -103,7 +103,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Mercury square Chiron a hard aspect?',
-      a: 'It can feel hard, especially in youth, when fear of being judged runs high. Squares are tense by nature. Yet this tension is also a motor. Plenty of people with this square become skilled speakers, writers or advocates precisely because they had to work for their voice.',
+      a: 'It can feel hard, especially in youth, when fear of being judged runs high. Squares are tense by nature. Yet this tension is also a motor. Plenty of people with this square become skilled speakers or advocates precisely because they had to work for their voice.',
     },
     {
       q: 'How common is Mercury square Chiron?',

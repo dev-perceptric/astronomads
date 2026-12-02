@@ -32,7 +32,7 @@ export const JUPITER_TRINE_MIDHEAVEN: AspectCopy = {
     love: [
       "In love, this trine helps your work and your heart get along. You rarely have to choose between a career you like and a partner you love. You might come home from a long day still in a good mood, ready to cook and hear about their day. That balance makes you easy to live with.",
       "Partners often admire your sense of purpose without feeling pushed aside by it. You share your plans, ask for their view and make room for their goals too. A couple with this aspect in one chart might trade off who takes the bigger job every few years, with very little fuss.",
-      "You also bring a kind of optimism to love that steadies a household. When money gets tight or a plan falls through, you trust that something good will come next. Often it does. A partner having a hard week leans on that faith, and it helps them breathe again.",
+      "You also bring a kind of optimism to love that steadies a household. When money gets tight or a plan falls through, you trust that something good will come next. Often it does. A partner having a hard week leans on that faith, and it helps them breathe again. Your calm becomes a shelter the whole household can stand under.",
     ],
     career: [
       "At work, the trine suits fields where wisdom and fairness matter, such as teaching, law, medicine, counseling, publishing, travel or any job that helps people grow. It also suits mentors and managers. If Jupiter sits in the 6th house, your daily routine itself becomes a strength, and colleagues admire the steady way you work.",
@@ -40,11 +40,11 @@ export const JUPITER_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       "With money, the trine often links income closely to your career. If Jupiter sits in the 2nd house, earning feels natural and your pay tends to rise along with your skill. A tutor with this aspect might start with two students and, a few years later, run a small learning center with a waiting list.",
-      "You also tend to feel relaxed about money, which helps you make clear choices. You can save without stress and spend without guilt. Many people with this aspect give generously, to friends and to causes, and find that the giving rarely leaves them short.",
+      "You also tend to feel relaxed about money, which helps you make clear choices. You can save without stress and spend without guilt. Many people with this aspect give generously, to friends and to causes, and find that the giving rarely leaves them short. A friend who needs a loan for a deposit may find you say yes before they finish asking.",
     ],
     feelings: [
-      "Inside, this trine often feels like trust in your own path. You may still have doubts, yet under them sits a calm belief that you are where you need to be. That belief lets you enjoy your work. You can celebrate a good day without fretting about tomorrow.",
-      "You also tend to feel at peace with your ambitions. You want to grow, and the wanting feels gentle. You can watch a friend win an award and feel truly happy for them. That freedom from envy keeps your heart light and your friendships strong across many years.",
+      "Inside, this trine often feels like trust in your own path. You may still have doubts, yet under them sits a calm belief that you are where you need to be. That belief lets you enjoy your work. You can celebrate a good day without fretting about tomorrow. Sunday evenings rarely bring that heavy dread so many workers know.",
+      "You also tend to feel at peace with your ambitions. You want to grow, and the wanting feels gentle. You can watch a friend win an award and feel truly happy for them. That freedom from envy keeps your heart light and your friendships strong across many years. Old classmates tend to stay in touch with you for exactly that reason.",
     ],
     actions: [
       "In action, you move with an easy rhythm. You show up, do good work and let the results build. You may take on big tasks without much fuss, like organizing a charity drive while holding down a full time job. Others wonder how you manage. For you, it feels like walking downhill.",
@@ -73,7 +73,7 @@ export const JUPITER_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       "With money, the strain often means charging too little. Your skill feels so natural that putting a high price on it feels odd. A designer with this aspect might quote the same rate for five years while her work keeps improving. Raise your rates on a schedule, and let clients decide what you are worth.",
-      "You may also rely on luck where a plan would serve you better. Money has always turned up, so you skip the retirement account or the emergency fund. Then a lean year arrives. A small automatic transfer each payday turns your easy flow into real security that lasts.",
+      "You may also rely on luck where a plan would serve you better. Money has always turned up, so you skip the retirement account or the emergency fund. Then a lean year arrives. A small automatic transfer each payday turns your easy flow into real security that lasts. You will barely notice it leaving, and you will be glad of it later.",
     ],
     feelings: [
       "Inside, the strain can feel like a vague sense that you have settled. Life looks good on paper, and still something hums underneath. You may brush the feeling off, since you have so much to be grateful for. Gratitude and growth can live together, though. Listen to the hum, and ask what it wants.",
@@ -87,8 +87,8 @@ export const JUPITER_TRINE_MIDHEAVEN: AspectCopy = {
   growth: [
     "The main lesson for Jupiter trine Midheaven is to use the gift on purpose. Ask what your easy talent could do if you pushed it. Write down one goal that makes you a little nervous, and start on it this month. Flow carries you further when you pick the direction yourself.",
     "Treat comfort as a resting place and keep moving after you rest. Every few years, take on something new, such as a bigger role or a move to a new city. The trine makes these changes easier than you fear, and each one widens your path. You may be surprised how fast you settle into the new chair.",
-    "Share what comes easily to you. Teach, mentor or write down what you know. The things you do without thinking can be hard lessons for someone else. Passing them on turns your natural talent into a gift for many people, and it reminds you how much you actually know.",
-    "Finally, put a fair price on your work. Ease is skill that time has polished, and the market pays for it. Ask for the raise. Set the higher rate. Your career rests on solid ground, and you can afford to stand tall on it.",
+    "Share what comes easily to you. Teach, mentor or write down what you know. The things you do without thinking can be hard lessons for someone else. Passing them on turns your natural talent into a gift for many people, and it reminds you how much you actually know. A single afternoon showing a new hire the ropes can do both.",
+    "Finally, put a fair price on your work. Ease is skill that time has polished, and the market pays for it. Ask for the raise. Set the higher rate. Your career rests on solid ground, and you can afford to stand tall on it. The people who hire you will respect the number more than you expect.",
   ],
   bySign: [
     "In fire signs, the trine gives your career warmth and confidence. Picture a Midheaven in Leo with Jupiter in Sagittarius, where Jupiter is at home, or a Midheaven in Aries with Jupiter in Leo. You lead with energy, and people follow gladly. A person with this blend might start a weekend soccer club for kids that grows into a league for the whole region. The gift is natural courage. The strain is expecting the spark to carry you forever, so keep training your skills.",

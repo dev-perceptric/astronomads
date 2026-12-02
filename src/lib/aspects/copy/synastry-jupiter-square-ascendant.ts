@@ -74,7 +74,7 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
       'Strong beliefs can also clash. Jupiter rules faith and philosophy, and a square can put two people on opposite sides of big questions. Debates that once felt fun turn bitter. The way back is to agree that the friendship matters more than winning, and to find a few topics where you share real ground.',
     ],
     conflict: [
-      'When tempers rise, the Jupiter person may inflate the issue. A late arrival becomes a lecture about respect. A small purchase becomes a talk about values. The Ascendant person feels attacked in the gut, since the Ascendant is where we feel most exposed. They may snap back or freeze.',
+      'When tempers rise, the Jupiter person may inflate the issue. A late arrival becomes a lecture about respect. A small purchase becomes a talk about values. The Ascendant person feels attacked in the gut, since the Ascendant is where we feel most exposed. They may snap back or freeze, and the original problem sits untouched between them.',
       'The Ascendant person may also defend themselves by shrinking, pulling in and refusing to engage. That leaves the Jupiter person talking to a wall and pushing harder. Repair starts with a pause. Agree on a signal, like a raised hand, that means "too much, let\'s take ten." Return when both can talk at normal size.',
     ],
     longRun: [
@@ -82,11 +82,11 @@ export const SYNASTRY_JUPITER_SQUARE_ASCENDANT: AspectCopy = {
       'The way back is to rebuild respect for each other\'s natural size. The Jupiter person can admire the Ascendant person\'s steadiness out loud. The Ascendant person can thank the Jupiter person for the growth they did push them toward. Then the pair can choose one new dream together, at a scale both can enjoy.',
     ],
     forA: [
-      'For the Jupiter person, strain feels like being told your gifts are unwelcome. You only wanted to help, and now you are cast as the bully. That stings, and you may react by pushing harder to prove your point, or by pulling your warmth away entirely.',
+      'For the Jupiter person, strain feels like being told your gifts are unwelcome. You only wanted to help, and now you are cast as the bully. That stings, and you may react by pushing harder to prove your point, or by pulling your warmth away entirely. Neither move gets you the closeness you were after.',
       'Try trusting the Ascendant person\'s own pace. Ask, "Do you want my take on this, or do you want me to listen?" Let the answer guide you. When you hold back the advice and offer simple support, you may find the Ascendant person comes to you for your vision on their own.',
     ],
     forB: [
-      'For the Ascendant person, strain feels like living with a critic who smiles. The Jupiter person\'s hopes for you start to sound like disappointment. You may feel self conscious about your body or your choices, and you may start to shrink in their presence.',
+      'For the Ascendant person, strain feels like living with a critic who smiles. The Jupiter person\'s hopes for you start to sound like disappointment. You may feel self conscious about your body or your choices, and you may start to shrink in their presence. Some days you dress or speak to dodge a comment before it comes.',
       'Your way back is to stand on your own ground. Name what you like about yourself as you are. Tell the Jupiter person which kinds of push help you and which feel like judgment. Then choose one of their ideas that actually excites you, and try it on your terms. Growth you pick feels very different from growth that is assigned.',
     ],
   },
