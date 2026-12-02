@@ -37,7 +37,7 @@ export const MERCURY_OPPOSITE_URANUS: AspectCopy = {
     ],
     career: [
       `At work, this opposition does well in partnerships. An editor with this aspect might work for years beside a wildly creative writer, turning messy, brilliant drafts into clear books without losing their spark. The writer brings the lightning and the editor brings the shape. Consulting, mediation, research, journalism and design all suit a mind that is at its strongest when it works with someone very different.`,
-      `You are also good at honest feedback. In a strategy meeting, a manager might formally ask you to argue against the plan everyone loves, to find its weak spots before customers do. You do it fairly, without spite, and the plan improves. People come to value you as the colleague who can see the other side and say it in a way that helps rather than hurts.`,
+      `You are also good at honest feedback. In a strategy meeting, a manager might formally ask you to argue against the plan everyone loves, to find its weak spots before customers do. You do it fairly, without spite, and the plan improves. People come to value you as the colleague who can see the other side and say it in a way that helps.`,
       `Early in a career, this aspect can make you feel pulled between safe jobs and risky ones, or between bosses with clashing ideas. Later, it often settles into a role where you link the two, such as a translator between a creative team and a finance team. A simple habit helps at any stage: when someone challenges your idea, write down their best point before answering. You will be surprised how often it makes your own plan stronger.`,
     ],
     money: [

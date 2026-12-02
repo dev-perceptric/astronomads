@@ -32,7 +32,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
       money: 'Resources that multiply when you act on good tips.',
     },
     love: [
-      "Love with this sextile often starts as an alliance. Two people help each other with something real, a move or a thesis or a sick parent, and somewhere in the boxes and late nights the friendship catches fire. You like a partner who brings out your depth and whose plans you can help along. A couple might meet in an evening pottery class, start sharing a kiln and a car, and find themselves sharing a lease within the year.",
+      "Many of your romances begin as alliances. Two people help each other with something real, a move or a thesis or a sick parent, and somewhere in the boxes and late nights the friendship catches fire. You like a partner who brings out your depth and whose plans you can help along. A couple might meet in an evening pottery class, start sharing a kiln and a car, and find themselves sharing a lease within the year.",
       "You understand that closeness grows through small honest moments. When a partner seems off, you ask, and then you wait for the real answer. You can talk about money, sex and old family hurts without turning the talk into a fight. That calm depth makes a partner feel safe enough to open up. Over the years the bond tends to get richer, the way a stew tastes better on the second day.",
       "A partner grows around you without being pushed. You might mention a training course you saw, then leave the choice with them. If they take it, you cheer. If they skip it, you let it go. The sextile works best in love when both people use the chances it brings. A pair who sets one shared goal each year, a trip or a savings target or a new roof, keeps this energy moving.",
     ],
@@ -44,7 +44,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
     money: [
       "Smart, steady gains are how this sextile handles money. You hear about a good fund from a friend, read up on it for a month and put in a sensible amount. You spot a house for sale before the sign goes up. You see that the shop on the corner needs a new owner. These openings come often, and you act on enough of them to build real security over the years.",
       "Shared money is another strong point. Joint accounts, business partnerships and family funds tend to go smoothly when you are involved, because you are open about the numbers and fair about the split. A sister with this aspect might manage the money from selling her parents' house, keep every receipt and send her brothers a clear report each month. That trust brings more chances to her door.",
-      "The developed sextile also knows when to say yes to a modest offer instead of holding out for a giant one. A small raise, a side job or a low interest loan for a training course can add up. Many people with this aspect look back and see that their wealth came from a dozen sensible choices, each one a door they could easily have walked past.",
+      "Saying yes to a modest offer, instead of holding out for a giant one, is part of the gift. A small raise, a side job or a low interest loan for a training course can add up. Many people with this aspect look back and see that their wealth came from a dozen sensible choices, each one a door they could easily have walked past.",
     ],
     feelings: [
       "A calm kind of hope runs underneath this aspect. You believe hard things can be faced, and you trust yourself to find help when you need it. That trust lets you look at painful feelings without being swept away. When grief comes, you might take a long walk with an old friend and talk it through instead of locking it away. For you, feelings can change and heal.",
@@ -69,7 +69,7 @@ export const JUPITER_SEXTILE_PLUTO: AspectCopy = {
       money: 'Good tips ignored, or favors traded until someone feels owned.',
     },
     love: [
-      "In love, the undeveloped sextile can settle for comfort. You and a partner get along, so you skip the deeper talks about money, children or old hurts. A couple might share a home for six years and never once discuss what each wants from the next decade. Then a big choice arrives, a job in another city or a baby, and they find they barely know each other's plans.",
+      "Comfort can stand in for closeness when the sextile is undeveloped. You and a partner get along, so you skip the deeper talks about money, children or old hurts. A couple might share a home for six years and never once discuss what each wants from the next decade. Then a big choice arrives, a job in another city or a baby, and they find they barely know each other's plans.",
       "You may also wait for love to come to you. A coworker you like keeps lingering at your desk, and you keep the talk on the weather. Chances pass. Later you hear they moved away, and you wonder what might have happened. The sextile brings possible partners close, and the undeveloped form waits for a sign that never comes.",
       "Small power games can creep in, played gently. You keep a little distance so you never feel exposed, or you use favors to keep a partner close. These moves feel safe and slowly drain the warmth. The way back is to name one need out loud each week, something small like wanting more time together on Sunday mornings, and see how it lands.",
     ],

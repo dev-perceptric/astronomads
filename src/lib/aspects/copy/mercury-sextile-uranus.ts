@@ -47,7 +47,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
     ],
     feelings: [
       `Inside, this sextile makes change feel more like curiosity than threat. When a landlord sells the building and you have to move across the city, you feel a pang, then you open a map and start a list of bakeries, parks and libraries near the new place. By moving day you are half excited. That light inner flexibility is one of the quiet comforts of this aspect, and it softens many of life's surprises.`,
-      `You also enjoy your own mind. A free afternoon spent watching a documentary about deep sea creatures, then reading three articles about them, then telling a friend over dinner, feels like a treat. Learning gives you a calm sort of joy. The sextile keeps a gentle hum of interest running underneath daily life, and on most days that hum feels like good company rather than pressure.`,
+      `You also enjoy your own mind. A free afternoon spent watching a documentary about deep sea creatures, then reading three articles about them, then telling a friend over dinner, feels like a treat. Learning gives you a calm sort of joy. The sextile keeps a gentle hum of interest running underneath daily life, and on most days that hum feels like good company.`,
       `The feelings around this aspect often grow warmer over time. Younger, you may simply enjoy novelty. Later, you start to see that your openness has helped other people feel less afraid of change. A grandmother who learned video calls in a single evening so she could watch her grandson's first steps knows this feeling well. The sextile becomes a way of caring for others, as well as a way of thinking.`,
     ],
     actions: [
@@ -107,7 +107,7 @@ export const MERCURY_SEXTILE_URANUS: AspectCopy = {
   faq: [
     {
       q: `What does Mercury sextile Uranus mean in a birth chart?`,
-      a: `It means Mercury and Uranus sat about 60 degrees apart, within 4 degrees of exact, when you were born. Your mind welcomes new ideas and tools, and change tends to feel interesting rather than frightening. Chances to learn and grow arrive often, usually through talk, classes and groups. The aspect pays off when you act on those chances.`,
+      a: `It means Mercury and Uranus sat about 60 degrees apart, within 4 degrees of exact, when you were born. Your mind welcomes new ideas and tools, and change tends to feel like an interesting puzzle. Chances to learn and grow arrive often, usually through talk, classes and groups. The aspect pays off when you act on those chances.`,
     },
     {
       q: `Is Mercury sextile Uranus a good aspect?`,

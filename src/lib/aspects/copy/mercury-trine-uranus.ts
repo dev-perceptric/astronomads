@@ -32,7 +32,7 @@ export const MERCURY_TRINE_URANUS: AspectCopy = {
     },
     love: [
       `In love, this trine makes conversation feel effortless. On a long drive to the coast, you and a partner might spend three hours inventing life stories for the people in the cars around you: the van full of balloons is heading to a clown convention, the man in the red sedan is secretly a famous chef. Neither of you checks your phone once. That easy, playful talk is the heart of how you connect.`,
-      `You bring gentle surprises that keep love fresh without drama. You might learn a few words of your partner's grandmother's language to greet her at a family dinner, or rearrange the spare room into a reading nook while they are away for the weekend. These small acts show that you think about your partner in new ways, and partners feel seen and enjoyed rather than taken for granted.`,
+      `You bring gentle surprises that keep love fresh without drama. You might learn a few words of your partner's grandmother's language to greet her at a family dinner, or rearrange the spare room into a reading nook while they are away for the weekend. These small acts show that you think about your partner in new ways, and partners feel seen and enjoyed.`,
       `Change in a relationship rarely scares you. When a partner gets a job offer in another city, you sit down together and calmly map out the options: moving, trying distance for a year or turning the offer down, with the pros and cons of each. Your calm helps your partner think clearly. Over many years, this trine often makes you the steady, curious companion who keeps a long bond open to new chapters.`,
     ],
     career: [

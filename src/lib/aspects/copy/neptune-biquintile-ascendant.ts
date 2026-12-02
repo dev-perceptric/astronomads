@@ -62,6 +62,7 @@ export const NEPTUNE_BIQUINTILE_ASCENDANT: AspectCopy = {
       "When this bi-quintile is undeveloped, the gift is easy to overlook, especially in youth. You may seem shy, dreamy or hard to place. Teachers might write that you stare out the window too much. Friends might find you sweet and a little hard to know. The talent is there, deep beneath the surface, and neither you nor others see it yet. That can feel lonely.",
       "The undeveloped form may also drift through its early years. You might try many paths without finding one that fits, while friends seem to know exactly what they want. A young person with this aspect might switch jobs every year through their twenties, feeling that something is missing and unable to say what. The drift is part of the slow ripening, and it can feel endless while you are in it.",
       "Taking in others' pain without release is another sign. You sense what people feel, and you may carry it home without knowing. After a day at a busy office, you might feel heavy and sad for reasons that stay just out of reach. The undeveloped form has yet to learn how to let feelings pass through, so they pile up and weigh you down.",
+      "A tight orb, within half a degree, can make all of this stronger, and so can Neptune near the 8th house, where grief and other people's secrets gather. A young hospital porter with that setup might wheel patients to surgery all night, hear their fears in the elevator and lie awake at dawn replaying every face. The sensitivity is the same raw stuff that later becomes wisdom. Without rest and a way to put it down, it simply piles up.",
     ],
     lines: {
       love: "Shy, hidden feelings and a habit of absorbing a partner's moods.",
@@ -137,6 +138,10 @@ export const NEPTUNE_BIQUINTILE_ASCENDANT: AspectCopy = {
     {
       q: "How is it different from Neptune quintile Ascendant?",
       a: "Both are fifth harmonic talents. The quintile, at 72 degrees, tends to show earlier and more openly, often as a craft of image or mood. The bi-quintile, at 144 degrees, is subtler and more inward, a gift of presence and inner vision that often blooms later in life.",
+    },
+    {
+      q: "Does Neptune bi-quintile Ascendant fade with age?",
+      a: "Usually the reverse. This is one of the few aspects that tends to grow stronger as you get older. Shy or drifting early years often give way to a calm, trusted presence in midlife. People who keep listening, resting and practicing their craft often find that their sixties and seventies hold their most meaningful work.",
     },
   ],
 };
