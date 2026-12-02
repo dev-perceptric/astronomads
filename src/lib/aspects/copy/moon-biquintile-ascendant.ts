@@ -14,7 +14,7 @@ export const MOON_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   description: [
     'The Moon is the part of you that feels and remembers. It carries your earliest lessons about comfort, many of them learned before you could talk. The Moon changes shape every night in the sky, and in your chart it shows how your own moods wax and wane. It also shows the kind of care you have to give, and the way you like to receive it.',
-    'The Ascendant is your rising sign, fixed by the minute of your birth. It rules your body, your manner and how you come across at a first meeting. A bi-quintile is an angle of 144 degrees, made of two quintiles laid end to end. On our charts it counts within 2 degrees, so it needs a close match. Like the quintile, it belongs to the fifth harmonic, which astrologers link to skill and personal style.',
+    'The Ascendant is your rising sign, fixed by the minute of your birth. It rules your manner and how you come across at a first meeting. A bi-quintile is an angle of 144 degrees, made of two quintiles laid end to end. On our charts it counts within 2 degrees, so it needs a close match. Like the quintile, it belongs to the fifth harmonic, which astrologers link to skill and personal style.',
     'With the Moon bi-quintile the Ascendant, your inner life and your outer manner share a hidden creative bond. The Moon often sits in the 5th house, the zone of play and children, or in the 8th, the zone of shared depths, loss and renewal. In the 5th, the gift may come out through creative work or raising kids. In the 8th, it may show in hard times, when your presence helps others hold their grief.',
   ],
   quote: 'With the Moon bi-quintile the Ascendant, your heart learns its art slowly, the way dough rises overnight in a cool kitchen.',
@@ -72,7 +72,7 @@ export const MOON_BIQUINTILE_ASCENDANT: AspectCopy = {
       'You may also doubt your talent. Because it is subtle, others may overlook it, and you may overlook it too. Seek out a mentor who sees what you have. One person saying, "You have a gift for this," can change your direction at any age.',
     ],
     money: [
-      'Money strain often looks like holding back. You may hesitate to spend on classes, tools or therapy that would help your gift grow, telling yourself it is too late or too indulgent. These are investments. A modest sum spent on growth often returns far more over the years.',
+      'Money strain often looks like holding back. You may hesitate to spend on classes or therapy that would help your gift grow, telling yourself it is too late or too indulgent. These are investments. A modest sum spent on growth often returns far more over the years.',
       'You may also undervalue your work. Comforting others or making things with care may seem too natural to charge for. Set a fair price for your time. Your depth has worth, and the right people will pay for it gladly.',
     ],
     feelings: [
@@ -108,7 +108,7 @@ export const MOON_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where is the Moon with this aspect?',
-      a: 'Often in the 5th house, below the horizon, or in the 8th house, above it. In the 5th, the gift tends to show through creativity, children and play. In the 8th, it tends to show through deep bonds, grief and renewal. House sizes vary, so the Moon can also land in a neighboring house.',
+      a: 'Often in the 5th house, below the horizon, or in the 8th house, above it. In the 5th, the gift tends to show through creativity and children. In the 8th, it tends to show through deep bonds and grief. House sizes vary, so the Moon can also land in a neighboring house.',
     },
     {
       q: 'Can I build this gift on purpose?',

@@ -96,7 +96,7 @@ export const URANUS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why does Uranus quintile Ascendant need an exact birth time?',
-      a: 'The Ascendant moves about a degree every four minutes, and this aspect has a tight 2 degree orb. A birth time off by just eight or ten minutes can make it vanish. Only a carefully recorded time, like one on a birth certificate, gives real confidence in a quintile to the Ascendant.',
+      a: 'The Ascendant moves about a degree every four minutes, and this aspect has a tight 2 degree orb. An error of just eight or ten minutes on the clock can make it vanish. Only a carefully recorded time, like one on a birth certificate, gives real confidence in a quintile to the Ascendant.',
     },
     {
       q: 'Is a quintile a major aspect?',
@@ -108,7 +108,7 @@ export const URANUS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where does Uranus sit when it is quintile the Ascendant?',
-      a: 'Uranus is often near your 3rd house or your 10th house, though house systems shift this a little. Near the 3rd, the talent may show in writing, speaking or teaching. Near the 10th, it often shows in your career and the public image you build.',
+      a: 'Uranus is often near your 3rd house or your 10th house, depending on the house system your chart uses. Near the 3rd, the talent may show in writing, speaking or teaching. Near the 10th, it often shows in your career and the public image you build.',
     },
     {
       q: 'How can I develop this talent?',

@@ -65,7 +65,7 @@ export const MERCURY_SQUARE_ASCENDANT: AspectCopy = {
     love: [
       'In love, the danger is turning every disagreement into a trial. You present evidence, quote what your partner said three weeks ago and close with a strong argument. You may win. Your partner, though, feels cross examined in their own kitchen. Being right can cost you closeness when it becomes the goal.',
       'Tone causes trouble too. A plain question like "Why did you buy that?" can sound like an attack from you, even when you were only curious. Your partner hears the edge and defends. Then you defend against their defense. Soon you are fighting about the fight, and nobody remembers the purchase.',
-      'Lead with your intent. Try saying "I am just curious about this" before you ask. Ask your partner to tell you when your tone lands hard, and thank them when they do. Most of the hurt here comes from mixed signals, and signals can be fixed.',
+      'Lead with your intent. Try saying "I am just curious about this" before you ask. Ask your partner to tell you when your tone lands hard, and thank them when they do. Most of the hurt here comes from mixed signals, and signals can be fixed. Over a few months, the misfires get rarer.',
     ],
     career: [
       'At work, you may become known as the person who argues. Your points are often right, and still people brace when you raise your hand. If Mercury sits near your Midheaven, public slips can follow you, like a heated email that gets forwarded around the office. A pause before you hit send saves a lot of repair.',

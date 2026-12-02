@@ -108,7 +108,7 @@ export const URANUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where does Uranus sit when it is bi-quintile the Ascendant?',
-      a: 'Uranus usually sits near your 5th house or your 8th house, though house systems shift this a little. Near the 5th, the gift may show in creative hobbies, play and romance. Near the 8th, it may show in research, healing or a talent for handling a crisis.',
+      a: 'Uranus usually sits near your 5th house or your 8th house. The exact house can differ from one house system to another. Near the 5th, the gift may show in creative hobbies, play and romance. Near the 8th, it may show in research, healing or a talent for handling a crisis.',
     },
     {
       q: 'How do I find my bi-quintile talent?',

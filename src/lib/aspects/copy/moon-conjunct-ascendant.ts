@@ -13,8 +13,8 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     strained: ['moods on display', 'thin skin', 'taking things personally', 'eating for comfort', 'soaking up other moods', 'hiding in a shell', 'needing safety before action', 'looks that swing with stress'],
   },
   description: [
-    'The Moon is the part of you that feels and needs. It holds your moods, your habits and the memories that live in your body, like the smell of one certain soup that sends you straight back to age seven. It shows what makes you feel safe and how you look after others. The Moon moves fast, changing signs every two or three days, and in a chart it speaks for your gut more than your head.',
-    'The Ascendant is the degree of the zodiac that was rising in the east when you were born. It marks your front door: your body, your face and your first moves in any new place. A conjunction means two points sit at nearly the same degree, here within 8 degrees on our charts. It is a fusion. The two stop acting as separate parts of you and start working as one piece, for better and for worse.',
+    'The Moon is the part of you that feels and needs. It holds your moods and the memories that live in your body, like the smell of one certain soup that sends you straight back to age seven. It shows what makes you feel safe and how you look after others. The Moon moves fast, changing signs every two or three days, and in a chart it speaks for your gut more than your head.',
+    'The Ascendant is the degree of the zodiac that was rising in the east when you were born. It marks your front door: your body and your first moves in any new place. A conjunction means two points sit at nearly the same degree, here within 8 degrees on our charts. It is a fusion. The two stop acting as separate parts of you and start working as one piece, for better and for worse.',
     'When the Moon sits on the Ascendant, your feelings become your manner. You meet the world heart first. A new job or a new city gets filtered through one question: do I feel safe here? The answer shows on your face right away. If the Moon sits just below the horizon, in the 1st house, feelings spill out fast and plain. If it sits just above, in the 12th house, it had already risen, and the feelings run deeper and a bit more private.',
   ],
   quote: 'With the Moon on the Ascendant, your heart answers the door before you do.',
@@ -31,7 +31,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, you lead with feeling. A first date with you rarely feels like an interview. You notice your date shivering and offer your jacket. You see them light up when they mention their grandmother, so you ask more about her. People fall for the sense that you see them. That kind of attention is uncommon, and it shows plainly on your face.',
-      'You want closeness that feels like home. Shared meals, inside jokes and a regular spot on the couch matter to you. A partner may find that your place starts to smell like their favorite dinner without them ever asking. You remember how they take their tea and which song makes them cry. Love, for you, is built out of these daily details.',
+      'You want closeness that feels like home. Shared meals and a regular spot on the couch matter to you. A partner may find that your place starts to smell like their favorite dinner without them ever asking. You remember how they take their tea and which song makes them cry. Love, for you, is built out of these daily details.',
       'Your feelings show, so partners rarely have to guess how you are doing. That honesty can make love simpler. When you are hurt, your face says so, and a caring partner can respond before the hurt grows. When you are happy, your joy spreads through the whole house. Many people with this aspect describe their best relationships as a place to rest.',
     ],
     career: [
@@ -40,11 +40,11 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     money: [
       'Money tends to follow care for you. Many people with this aspect do well selling or making things that help others feel safe and fed, from baked goods to warm blankets to home repair. A small business run from your kitchen can grow because customers feel your care in every order. They come back for the feeling as much as for the product.',
-      'You tend to spend on what makes you feel secure. A full pantry, a warm coat and a good mattress feel like smart money to you, and often they are. Saving comes easier when you tie it to a feeling, such as the calm of knowing rent is covered three months ahead. Name the feeling, and the habit follows.',
+      'You tend to spend on what makes you feel secure. A full pantry and a good mattress feel like smart money to you, and often they are. Saving comes easier when you tie it to a feeling, such as the calm of knowing rent is covered three months ahead. Name the feeling, and the habit follows.',
     ],
     feelings: [
       'Inside, this aspect often feels like living close to the surface. Your emotions arrive fast and full, and you rarely have to dig to find out what you feel. That gives you a clear inner compass. When something is wrong, you know. When something is right, like a new friendship or a new apartment, you know that too, often from the first step inside.',
-      'You also carry your past close. Childhood homes, family habits and old songs stay with you, and they shape how you care for yourself. The bond with your mother or main caregiver may be strong, and people may even say you move or laugh like her. Used well, that link gives you roots. You know where you come from, and it steadies you.',
+      'You also carry your past close. Childhood homes and old family habits stay with you, and they shape how you care for yourself. The bond with your mother or main caregiver may be strong, and people may even say you move or laugh like her. Used well, that link gives you roots. You know where you come from, and it steadies you.',
     ],
     actions: [
       'In action, you move by instinct. You can decide fast when your gut is clear, and you rarely need a spreadsheet to choose a place to live. You might walk into an apartment, see the morning light on the kitchen floor and make an offer that day. Others take a month to choose. You took four minutes, and five years later you still love it.',
@@ -64,7 +64,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, the strain often looks like a need for steady proof. If a partner seems distant, you feel it in your stomach and assume the worst. A late reply to a text can ruin a whole afternoon. Your face shows the worry, the partner asks what is up, and you say "nothing" while every line of your body says the opposite.',
-      'You may also take care of a partner so fully that your own needs vanish. You cook, you listen, you soothe, and then you feel hurt when nobody asks how you are. Caring is your gift, and it works best as a two way street. A partner who loves you will want the chance to look after you too, once they see that you need it.',
+      'You may also take care of a partner so fully that your own needs vanish. You cook and you listen, and then you feel hurt when nobody asks how you are. Caring is your gift, and it works best as a two way street. A partner who loves you will want the chance to look after you too, once they see that you need it.',
       'Some people with this aspect hide in a shell to protect a soft heart. After one hurt, they close up and go cold, and the partner suddenly faces a stranger. Coming back out is a small, steady act. Say one honest sentence, such as "I got scared when you went silent last night." Most good partners can work with that.',
     ],
     career: [
@@ -77,7 +77,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     feelings: [
       'Being this open has an inner cost. Crowds wear you out, and loud places scratch at your nerves. You may come home from a busy mall and need an hour in a dark room to feel like yourself again. This is a real need. People with this aspect do better when they plan calm time the way others plan workouts.',
-      'Old family patterns can also run the show. Without meaning to, you may react to a boss the way you reacted to a stern parent, or care for a friend the way your mother cared for you, worry and all. Noticing the pattern is half the cure. Therapy, a journal or a long talk with an old friend can help you choose which habits to keep.',
+      'Old family patterns can also run the show. Without meaning to, you may react to a boss the way you reacted to a stern parent, or care for a friend the way your mother cared for you, worry and all. Noticing the pattern is half the cure. Therapy or a long talk with an old friend can help you choose which habits to keep.',
     ],
     actions: [
       'In action, you may wait to feel safe before you move. If a plan feels shaky, you stall, and chances slip by while you look for more comfort. You might turn down a dream job in a new city because the apartment search scares you. Feelings are good guides, and they still need a nudge from the head sometimes.',
@@ -91,7 +91,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
   ],
   bySign: [
     'In Aries, the Moon rises with a flash. Feelings show up fast and leave fast, and your face turns red or bright before you speak. You might snap at a slow driver and laugh about it two blocks later. There is courage here: you defend others on the spot and say what everyone else is thinking. The work is patience, since a hot first reaction can leave marks you never meant to make.',
-    'In Taurus, the Moon is exalted, and on the Ascendant it gives a calm, solid presence. People feel steadier just standing near you. Your comfort comes through the senses: a soft sweater, warm bread, a slow walk in the garden. You might keep a jar of homemade jam on your desk and share it with anyone who looks stressed. Your mood changes slowly. Once you are upset, though, it can take days to move you.',
+    'In Taurus, the Moon is exalted, and on the Ascendant it gives a calm, solid presence. People feel steadier just standing near you. Your comfort comes through the senses, like warm bread or a slow walk in the garden. You might keep a jar of homemade jam on your desk and share it with anyone who looks stressed. Your mood changes slowly. Once you are upset, though, it can take days to move you.',
     'In Gemini, feelings come out as words. Your face is lively and changes as fast as the topic. You might process a breakup by texting four friends at once and feel better by dinner. People find you easy to talk to and quick to cheer them up. The strain is skimming the surface. Talking about a feeling can seem like handling it, even when the feeling still sits there under the chatter.',
     'In Cancer, the Moon is in its own sign and rising too, a double dose of care. You look gentle and protective, and people sense a home in you. Friends may call you the parent of the group, the one with snacks and a spare phone charger. Memory runs deep, and you may keep every birthday card you ever got. The tender spot is a shell that snaps shut after a small hurt and stays shut for a week.',
     'In Leo, the rising Moon wants to be seen and loved. Your feelings show with flair, and your warmth fills a room like stage lights. You might throw your best friend a surprise party and cry harder than they do when they walk in. Generosity is the gift. The strain is wounded pride, since being ignored can feel like losing the sun for a day. Learn to give yourself the applause you crave.',
@@ -101,7 +101,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     'In Sagittarius, the rising Moon feels at home on the move. Your face is open and cheerful, and you cope with feelings by seeking space or a good laugh. You might get over a hard week by booking a cheap flight to a city you have never seen. Hope is the gift. The strain is running from feelings that want to be sat with, since a new horizon can hide an old ache for a long time.',
     'In Capricorn, the Moon is in detriment, so its softness wears a serious coat. You may look calm and capable even while you feel deeply. Others may lean on you as the grown up in the room from a young age. You might plan your sister\'s whole wedding budget and then cry in the car afterward, where no one can see. The work is letting people see the feeling behind the competence.',
     'In Aquarius, feelings take a cool and friendly form. Your manner is open, a little unusual, and kind to everyone. You may care deeply about strangers and causes, and handle close feelings from a bit of a distance. You might organize a neighborhood food drive and still feel awkward when a friend cries on your shoulder. The strain is living in your head when your heart wants a hug.',
-    'In Pisces, the rising Moon makes you soft, dreamy and very open to others. Your eyes often look kind and a bit far away. You might tear up at a stranger\'s story on the train and remember it for years. Compassion is the gift, and it can make you a gifted helper or artist. The strain is weak edges, since other people\'s moods slip into yours like dye into water.',
+    'In Pisces, the rising Moon makes you soft and very open to others. Your eyes often look kind and a bit far away. You might tear up at a stranger\'s story on the train and remember it for years. Compassion is the gift, and it can make you a gifted helper or artist. The strain is weak edges, since other people\'s moods slip into yours like dye into water.',
   ],
   outOfSign:
     'Sometimes the Moon and the Ascendant are conjunct by degree from two different signs. Picture the Ascendant at 27 degrees of Gemini and the Moon at 2 degrees of Cancer, just 5 degrees apart. The fusion is real, and it mixes two flavors. You might greet people with Gemini chatter and quick jokes, while the feeling underneath is Cancer soft and protective. A friend may think you are breezy, then find you crying at their goodbye party. Read both signs, and give the sign of the Moon the last word on what you need.',
@@ -128,7 +128,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Moon conjunct Ascendant a good aspect?',
-      a: 'It is a warm and powerful one. It gives empathy, a caring presence and a strong gut sense. The challenge is sensitivity, since you take in a lot and show a lot. People with this aspect do best with good rest, steady routines and friends who let them be soft.',
+      a: 'It is a warm and powerful one. It gives empathy and a strong gut sense. The challenge is sensitivity, since you take in a lot and show a lot. People with this aspect do best with good rest and friends who let them be soft.',
     },
   ],
 };

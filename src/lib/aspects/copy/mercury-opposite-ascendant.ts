@@ -31,7 +31,7 @@ export const MERCURY_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, conversation is the heart of the bond. You want a partner you can talk with at breakfast and still have things to say at midnight. Running debates and long phone calls when apart are your love language. A partner who reads the same book and argues with you about the ending is a treasure.',
-      'You also attract people with lively minds. You may fall for a teacher, a writer or simply someone who keeps asking questions. That partner reflects your own quick mind back at you. In their company, you feel sharper and more like yourself.',
+      'You also attract people with lively minds. You may fall for a teacher, a writer or simply someone who keeps asking questions. That partner reflects your own quick mind back at you. In their company, you feel sharper and more like yourself. Their questions draw out ideas you had no idea you held.',
       'When trouble comes, you want to talk it out, and you can. You listen to your partner\'s side before giving yours, which calms most storms. A couple with this aspect in the mix might keep a weekly "how are we doing" walk, where small issues get named before they grow.',
     ],
     career: [
@@ -65,7 +65,7 @@ export const MERCURY_OPPOSITE_ASCENDANT: AspectCopy = {
     love: [
       'In love, the danger is that talk becomes a contest. You and your partner might argue about the fastest route home and turn it into a battle of wills. Each wants to be heard first. The love is real, though the noise drowns it out. Hearing each other means taking turns, with a kitchen timer if it helps.',
       'Some people with this opposition pick partners who think for them. It feels restful at first. Later it can feel like living in someone else\'s head. You may stop saying what you think because they always have a quicker answer. Your mind still matters, and love can make room for it.',
-      'Speak your view before you ask for theirs. Start small: "I would like Thai food tonight," said first and owned. Your partner will likely be glad to hear it. A strong bond has two clear voices, and yours is one of them.',
+      'Speak your view before you ask for theirs. Start small: "I would like Thai food tonight," said first and owned. Your partner will likely be glad to hear it. A strong bond has two clear voices, and yours is one of them. Practice on small things, and the big talks get easier.',
     ],
     career: [
       'At work, you may lean too hard on a boss or partner for direction. You wait for approval before trying a new idea, and the chance passes. Some people with this aspect let a louder coworker take credit for ideas they shared over coffee. Write your ideas down and send them in your own name.',

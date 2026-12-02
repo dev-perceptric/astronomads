@@ -65,7 +65,7 @@ export const MERCURY_TRINE_ASCENDANT: AspectCopy = {
     love: [
       'In love, you may use humor to dodge serious talks. A partner raises a real worry, and you make them laugh. It works for a while. Over months, they may feel you never take their worries to heart. Laughter is a gift, and it works best after the hard words, as a way to make up.',
       'You can also fall for the talk more than the person. A clever partner who sends great texts may seem perfect, while the steady one who fixes your bike gets overlooked. Look past the words sometimes. Notice who shows up on a bad day and who only sounds good.',
-      'Let a conversation get heavy sometimes. Sit with your partner\'s worry for five full minutes before you try to fix it or lighten it. Ask one more question. That small stretch shows them you are fully there, and your gift for words gains real weight.',
+      'Let a conversation get heavy sometimes. Sit with your partner\'s worry for five full minutes before you try to fix it or lighten it. Ask one more question. That small stretch shows them you are fully there, and your gift for words gains real weight. Heavy talks often end lighter than they began.',
     ],
     career: [
       'At work, coasting is the main danger. You can talk well in meetings without doing the deep reading, and that works until someone asks a sharp question. A coworker who studies harder may pass you by. Your natural talent gives you a head start. Practice is what keeps you ahead.',

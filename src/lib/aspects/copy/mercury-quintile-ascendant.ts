@@ -32,7 +32,7 @@ export const MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     love: [
       'In love, your charm lies in the details. You remember the exact phrase your date used on the first night and quote it back a year later. Your love notes are tiny works of art, maybe a poem folded into a paper boat or a map of your first walk drawn from memory. Partners feel courted by someone who pays attention.',
       'You also flirt with timing. A raised eyebrow at the right moment, a joke held back until the perfect beat: these are your tools. People find you hard to forget. Your style draws partners who enjoy wit and play, and who like to answer clever with clever.',
-      'Over the long run, you keep romance fresh through invention. You might make up a private language of nicknames or create a new ritual for each anniversary. Love, for you, is something two people craft together, and the craft deepens with each year you practice it.',
+      'Over the long run, you keep romance fresh through invention. You might make up a private language of nicknames or create a new ritual for each anniversary. Love, for you, is something two people craft together, and the craft deepens with each year you practice it. Friends may ask how you keep it so fresh.',
     ],
     career: [
       'At work, this quintile suits jobs where form matters as much as content. Copywriters, illustrators, voice actors, game designers and programmers who love clean code all use it. You notice when a sentence is one word too long. Clients may struggle to say why your work feels better, though they feel it every time.',
@@ -65,30 +65,30 @@ export const MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     love: [
       'In love, wit can keep people at arm\'s length. When a partner asks how you really feel, you answer with a clever line. It is charming the first few times. Later, they may feel they only ever meet the performance. Real closeness asks for plain words, the kind that feel clumsy coming out.',
       'You may also judge partners by their style. Someone who writes sloppy texts or tells stories badly might lose points with you, even when they are kind and loyal. That is a narrow filter. Some of the best partners speak simply and love deeply, and they are worth a second look.',
-      'Set the craft aside now and then. Say "I missed you" with no joke attached. Let a love note be messy. Your partner will treasure the plain words because they know how rarely you allow yourself to use them.',
+      'Set the craft aside now and then. Say "I missed you" with no joke attached. Let a love note be messy. Your partner will treasure the plain words because they know how rarely you allow yourself to use them. Plain speech is a craft too, and the hardest one to fake.',
     ],
     career: [
-      'At work, polishing can replace progress. You may spend hours perfecting the look of a slide deck while the numbers inside go unchecked. Bosses value style, and they value results more. Set a deadline for each draft and a limit on how many times you revise.',
+      'At work, polishing can replace progress. You may spend hours perfecting the look of a slide deck while the numbers inside go unchecked. Bosses value style, and they value results more. Set a deadline for each draft and a limit on how many times you revise. Done and good beats perfect and late.',
       'You may also feel undervalued when others see your skill as a small thing. Good phrasing or a clean design can look easy from outside. Name what you do and what it saves the team, in hours or in sales. When people understand the craft, they are far more willing to pay for it.',
     ],
     money: [
       'With money, you may undercharge for your craft because it feels like play. Friends ask for a logo or a wedding speech, and you do it for free. Some of that is generosity. Too much of it leaves your talent unpaid. Set a fair price, and keep a short list of people you help for free.',
-      'Perfectionism can also cost money. You may keep buying better pens or fancier software in hopes the tool will fix the work. Usually the work just needs more hours. Use what you have until it truly limits you, then upgrade one thing at a time.',
+      'Perfectionism can also cost money. You may keep buying better pens or fancier software in hopes the tool will fix the work. Usually the work just needs more hours. Use what you have until it truly limits you, then upgrade one thing at a time. A cheap pencil in skilled hands still draws well.',
     ],
     feelings: [
       'Inside, strain can feel like a constant inner critic. Every sentence you say gets replayed and edited in your head. You notice the word you should have used. That habit can make social life tiring, since you are performing and reviewing at the same time, and the review rarely ends kindly.',
       'There may also be a fear that without your cleverness, you have nothing to offer. Many people with this quintile lean on wit because it earned them love as children. You are more than your style. The people who matter like you on your dull days too.',
     ],
     actions: [
-      'In action, strain looks like endless tinkering. You start a project, redesign it, then start again from scratch. The garage fills with half built birdhouses and the laptop with unfinished stories. Finish one thing a month, even a small thing, and let it be good enough.',
+      'In action, strain looks like endless tinkering. You start a project, redesign it, then start again from scratch. The garage fills with half built birdhouses and the laptop with unfinished stories. Finish one thing a month, even a small thing, and let it be good enough. Finished work teaches more than any plan.',
       'You may also show off without meaning to. A clever comment in a serious meeting can come across as flippant. Read the room before you reach for wit. Your style is strongest when it serves the moment, and weakest when it steals the moment from someone else.',
     ],
   },
   growth: [
     'The lesson of Mercury quintile Ascendant is that talent becomes skill through practice. Pick one craft that joins mind and hand, maybe writing or drawing or code, and work on it most days. Keep old work so you can see your progress. Quintiles often bloom in the years when you stick with something long enough to master it.',
-    'Study the best people in your craft. Read great writers or watch great speakers, and notice how they shape a sentence or a pause. Then try their tricks in your own voice. The fifth harmonic loves form, and learning form from others sharpens your own.',
+    'Study the best people in your craft. Read great writers or watch great speakers, and notice how they shape a sentence or a pause. Then try their tricks in your own voice. The fifth harmonic loves form, and learning form from others sharpens your own. Painters have long learned by copying old works stroke by stroke in museums, and the habit still works.',
     'Let your style serve your heart. Use your gift for words to say true things beautifully, like the apology you owe or the eulogy for a grandparent. Those moments need someone who can find the right words. You can be that person, and the people in the room will remember it.',
-    'Share the work. A notebook full of clever pieces helps no one. Post the story or read your poem at an open mic. Feedback and an audience push a quintile talent further than private practice alone, and the nerves fade faster than you expect.',
+    'Share the work. A notebook full of clever pieces helps no one. Post the story or read your poem at an open mic. Feedback and an audience push a quintile talent further than private practice alone, and the nerves fade faster than you expect. Start with one friend whose taste you trust.',
   ],
   faq: [
     {

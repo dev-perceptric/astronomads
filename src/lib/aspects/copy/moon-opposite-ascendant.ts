@@ -13,7 +13,7 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     strained: ['mood tied to a partner', 'losing yourself in others', 'drawn to needy people', 'fear of being alone', 'blaming others for feelings', 'clingy patterns', 'moody partners', 'self left behind'],
   },
   description: [
-    'The Moon in your chart is the part of you that needs. It wants comfort, safety and a place to belong. It shapes your moods and habits, and it remembers how you were cared for as a child. When you reach for a familiar blanket after a hard day, or call someone just to hear a kind voice, that is your Moon at work.',
+    'The Moon in your chart is the part of you that needs. It wants comfort and a place to belong. It shapes your moods and habits, and it remembers how you were cared for as a child. When you reach for a familiar blanket after a hard day, or call someone just to hear a kind voice, that is your Moon at work.',
     'The Ascendant is the rising degree, your own front door. Exactly across from it sits the Descendant, the point that was setting in the west at your birth. The Descendant rules partners, close friends and anyone you meet face to face. An opposition is an angle of 180 degrees, counted within 7 degrees on our charts. It puts two points at either end of a line, so they pull against each other and also balance each other.',
     'With the Moon opposite the Ascendant, the Moon sits on or near the Descendant, usually in the 7th house of partners or the 6th house of daily work and health. Your feelings live across the room, in the people you are with. You may find out how you feel by watching how others respond to you. In the 7th, partners carry this. In the 6th, coworkers, pets and daily routines shape your mood a great deal.',
   ],
@@ -27,7 +27,7 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     lines: {
       love: 'Devoted love with a strong wish to build a shared home.',
       career: 'Partnership and service work: counseling, sales, care, client roles.',
-      money: 'Money grows through partners, clients and shared ventures.',
+      money: 'Money grows through partners and shared ventures.',
     },
     love: [
       'Partnership sits at the center of life with this opposition. You may feel most alive in a committed bond, and you put real care into it. You remember anniversaries and learn the inner world of your partner by heart. Partners feel cherished. Many people with this aspect describe a good relationship as coming home.',
@@ -118,7 +118,7 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Moon opposite Ascendant mean I need a partner to be happy?',
-      a: 'It means partnership matters a great deal to your feelings, which is different from needing one. Many people with this aspect learn to feel whole on their own and then choose partners from a place of strength. Close friends, family and community can also fill the role this Moon hands to others.',
+      a: 'It means partnership matters a great deal to your feelings, which is different from needing one. Many people with this aspect learn to feel whole on their own and then choose partners from a place of strength. Close friends and family can also fill the role this Moon hands to others.',
     },
     {
       q: 'Why do I attract moody partners?',

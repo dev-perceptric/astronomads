@@ -32,7 +32,7 @@ export const MOON_TRINE_ASCENDANT: AspectCopy = {
     love: [
       'Partners find you easy to be with. First dates often feel like old friends catching up. You might take someone to a diner you love, notice them hesitating over the menu and order the pancakes for both of you, and get it right. Small comforts like that build trust fast.',
       'You show feelings openly and without fuss. A partner can tell when you are low and when you are glad, and they rarely have to guess. That clarity keeps conflicts short. A tense moment can end with a joke and a hand on the shoulder, because both of you know where you stand.',
-      'If the Moon sits in your 5th house, romance often carries a playful streak, with games, teasing and plenty of affection. If it sits in your 9th, love may grow through shared trips or long talks about the meaning of life. Either way, you bring a sense of home into the bond, and partners often say they feel more like themselves with you.',
+      'If the Moon sits in your 5th house, romance often carries a playful streak, with teasing and plenty of affection. If it sits in your 9th, love may grow through shared trips or long talks about the meaning of life. Either way, you bring a sense of home into the bond, and partners often say they feel more like themselves with you.',
     ],
     career: [
       'At work, the trine helps in any role where people need to feel comfortable. Hotel staff, preschool teachers, tour guides and therapists all benefit. Clients trust you quickly. A tourist lost in a strange city may pick you out of a crowd to ask for directions, and you may end up walking them all the way to their hotel.',
@@ -55,7 +55,7 @@ export const MOON_TRINE_ASCENDANT: AspectCopy = {
     overview: [
       'Ease has a cost. With this trine, comfort can turn into a cage with soft walls. Life feels pleasant, so you may steer around anything that feels hard. You might stay in a nice job for ten years after it stopped teaching you anything, because leaving would mean feeling uneasy for a while.',
       'You may also take the gift for granted. Being likable comes naturally, so you may skip the skills that matter when likability runs out, like handling conflict or making unpopular calls. When a real fight arrives, you may feel lost and look for the nearest exit.',
-      'Another strain is becoming the comfort for everyone. Your calm draws people with problems, and you may end up as the soft place for family, friends and coworkers. That role feels good until you realize no one asks about you. Change starts when you let someone else carry the tray for once.',
+      'Another strain is becoming the comfort for everyone. Your calm draws people with problems, and you may end up as the soft place for everyone at work and at home. That role feels good until you realize no one asks about you. Change starts when you let someone else carry the tray for once.',
     ],
     lines: {
       love: 'Choosing comfort over passion, and skipping the talks that keep love growing.',
@@ -108,7 +108,7 @@ export const MOON_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where is the Moon with this aspect?',
-      a: 'Usually in the 5th house or the 9th house. The 5th is the house of fun, love affairs and children, so joy tends to show on your face. The 9th is the house of travel and belief, so feelings grow with each new horizon. Unequal houses mean the Moon can sometimes land in a neighboring house instead.',
+      a: 'Usually in the 5th house or the 9th house. The 5th is the house of fun and love affairs, so joy tends to show on your face. The 9th is the house of travel and belief, so feelings grow with each new horizon. Unequal houses mean the Moon can sometimes land in a neighboring house instead.',
     },
     {
       q: 'Is Moon trine Ascendant a lucky aspect?',

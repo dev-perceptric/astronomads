@@ -14,7 +14,7 @@ export const MOON_QUINTILE_ASCENDANT: AspectCopy = {
   },
   description: [
     'The Moon is the feeling side of you. It holds your moods and comforts, and the habits that help you feel safe. In creative terms, the Moon is your sense of atmosphere. It knows how a room should feel, which song fits a rainy afternoon and how much light a sad moment needs. Every artist borrows from the Moon when they want a work to move someone.',
-    'The Ascendant is the degree rising in the east at your birth. It shapes your body, your style and your first impression. A quintile is an angle of 72 degrees, one fifth of the circle, and on our charts it counts only within 2 degrees, so it needs a close match. Astrologers link the number five to skill, play and personal style. Quintiles rarely shout. They reward the people who practice them.',
+    'The Ascendant is the degree rising in the east at your birth. It shapes your style and the first impression you make. A quintile is an angle of 72 degrees, one fifth of the circle, and on our charts it counts only within 2 degrees, so it needs a close match. Astrologers link the number five to skill and personal style. Quintiles rarely shout. They reward the people who practice them.',
     'With the Moon quintile the Ascendant, your feelings and your outer manner share a creative link. You can turn an inner mood into something others can see and feel. The Moon often sits in the 3rd house, where it shines through talk and writing, or near the 11th, where it shines through groups and shared events. Either way, this aspect works like a muscle. It grows when you use it on purpose.',
   ],
   quote: 'With the Moon quintile the Ascendant, your feelings are the raw clay, and your presence is the wheel where they take shape.',
@@ -25,7 +25,7 @@ export const MOON_QUINTILE_ASCENDANT: AspectCopy = {
       'Your style often carries emotion. Clothes, hair and the way you dress a room may change with your inner seasons, and people notice. Some weeks you live in soft gray sweaters. Other weeks you show up in red boots. Over the years, this play becomes a signature, a way of being seen that feels fully yours.',
     ],
     lines: {
-      love: 'Romance with a sense of craft: thoughtful dates, letters and small rituals.',
+      love: 'Romance with a sense of craft: thoughtful dates and small rituals.',
       career: 'Work that turns feeling into form: acting, design, food, writing, events.',
       money: 'Earns by making things feel special, and grows with each skill learned.',
     },
@@ -100,7 +100,7 @@ export const MOON_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'What is a quintile in astrology?',
-      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers tie to skill, style and creative play. Quintiles are minor aspects, so they work more softly than squares or trines. Their effects often show through hobbies, crafts and personal flair.',
+      a: 'A quintile is an angle of 72 degrees, one fifth of the circle. It belongs to the fifth harmonic, which astrologers tie to skill and creative play. Quintiles are minor aspects, so they work more softly than squares or trines. Their effects often show through hobbies and personal flair.',
     },
     {
       q: 'How can I use this aspect?',
@@ -108,7 +108,7 @@ export const MOON_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where is the Moon with this aspect?',
-      a: 'Often in the 3rd house, below the horizon, or near the 11th house, above it. In the 3rd, the talent tends to flow through words, letters and local life. In the 11th, it flows through groups, events and friendships. House sizes vary, so the Moon can also land in a nearby house.',
+      a: 'Often in the 3rd house, below the horizon, or near the 11th house, above it. In the 3rd, the talent tends to flow through words and local life. In the 11th, it flows through groups and shared events. House sizes vary, so the Moon can also land in a nearby house.',
     },
     {
       q: 'How is the quintile different from the bi-quintile?',

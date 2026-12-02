@@ -66,6 +66,7 @@ import { SUN_SEXTILE_CHIRON } from './sun-sextile-chiron';
 import { SUN_SQUARE_CHIRON } from './sun-square-chiron';
 import { SUN_TRINE_CHIRON } from './sun-trine-chiron';
 import { SUN_OPPOSITE_CHIRON } from './sun-opposite-chiron';
+import { SUN_QUINTILE_CHIRON } from './sun-quintile-chiron';
 import { SUN_CONJUNCT_NORTH_NODE } from './sun-conjunct-north-node';
 import { SUN_SEXTILE_NORTH_NODE } from './sun-sextile-north-node';
 import { SUN_SQUARE_NORTH_NODE } from './sun-square-north-node';
@@ -402,6 +403,7 @@ import { NEPTUNE_CONJUNCT_PLUTO } from './neptune-conjunct-pluto';
 import { NEPTUNE_SEXTILE_PLUTO } from './neptune-sextile-pluto';
 import { NEPTUNE_SQUARE_PLUTO } from './neptune-square-pluto';
 import { NEPTUNE_TRINE_PLUTO } from './neptune-trine-pluto';
+import { NEPTUNE_OPPOSITE_PLUTO } from './neptune-opposite-pluto';
 import { NEPTUNE_CONJUNCT_ASCENDANT } from './neptune-conjunct-ascendant';
 import { NEPTUNE_SEXTILE_ASCENDANT } from './neptune-sextile-ascendant';
 import { NEPTUNE_SQUARE_ASCENDANT } from './neptune-square-ascendant';
@@ -421,6 +423,7 @@ import { PLUTO_SEXTILE_MIDHEAVEN } from './pluto-sextile-midheaven';
 import { PLUTO_SQUARE_MIDHEAVEN } from './pluto-square-midheaven';
 import { PLUTO_TRINE_MIDHEAVEN } from './pluto-trine-midheaven';
 import { PLUTO_OPPOSITE_MIDHEAVEN } from './pluto-opposite-midheaven';
+import { PLUTO_QUINTILE_MIDHEAVEN } from './pluto-quintile-midheaven';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -745,6 +748,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-square-chiron': SUN_SQUARE_CHIRON,
   'sun-trine-chiron': SUN_TRINE_CHIRON,
   'sun-opposite-chiron': SUN_OPPOSITE_CHIRON,
+  'sun-quintile-chiron': SUN_QUINTILE_CHIRON,
   'sun-conjunct-north-node': SUN_CONJUNCT_NORTH_NODE,
   'sun-sextile-north-node': SUN_SEXTILE_NORTH_NODE,
   'sun-square-north-node': SUN_SQUARE_NORTH_NODE,
@@ -1081,6 +1085,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-sextile-pluto': NEPTUNE_SEXTILE_PLUTO,
   'neptune-square-pluto': NEPTUNE_SQUARE_PLUTO,
   'neptune-trine-pluto': NEPTUNE_TRINE_PLUTO,
+  'neptune-opposite-pluto': NEPTUNE_OPPOSITE_PLUTO,
   'neptune-conjunct-ascendant': NEPTUNE_CONJUNCT_ASCENDANT,
   'neptune-sextile-ascendant': NEPTUNE_SEXTILE_ASCENDANT,
   'neptune-square-ascendant': NEPTUNE_SQUARE_ASCENDANT,
@@ -1100,6 +1105,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-square-midheaven': PLUTO_SQUARE_MIDHEAVEN,
   'pluto-trine-midheaven': PLUTO_TRINE_MIDHEAVEN,
   'pluto-opposite-midheaven': PLUTO_OPPOSITE_MIDHEAVEN,
+  'pluto-quintile-midheaven': PLUTO_QUINTILE_MIDHEAVEN,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,

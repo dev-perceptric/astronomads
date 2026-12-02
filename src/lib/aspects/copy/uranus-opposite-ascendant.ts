@@ -98,7 +98,7 @@ export const URANUS_OPPOSITE_ASCENDANT: AspectCopy = {
     'On the Virgo and Pisces axis, the pull is between order and surrender. With Virgo rising and Uranus in Pisces, you come across as tidy and helpful, and partners bring dreams, sudden insights or a touch of chaos to your carefully planned days. With Pisces rising and Uranus in Virgo, you seem soft and intuitive, while partners bring odd routines, strict health kicks or inventive ways to fix things. One person might marry a scientist who grows mushrooms in the spare closet. Virgo sorts. Pisces dissolves.',
   ],
   outOfSign:
-    'The opposition can also form across sign lines. Take an Ascendant at 29 degrees of Leo with Uranus at 2 degrees of Pisces. That is 183 degrees, close enough for the 7 degree orb, though Leo and Pisces are fire and water, far from the usual Leo and Aquarius pairing. This out of sign opposition is real, though less clean. Read it through both signs it touches. Here, a warm Leo presence might keep meeting dreamy, elusive partners, like an actor who falls for a poet who refuses to own a phone.',
+    'The opposition can also form across sign lines. Take an Ascendant at 29 degrees of Leo with Uranus at 2 degrees of Pisces. That is 183 degrees, close enough for the 7 degree orb, though Leo and Pisces are fire and water, far from the usual Leo and Aquarius pairing. This out of sign opposition is real, though less clean. Let both signs speak. In this case, a warm Leo presence might keep meeting dreamy, elusive partners, like an actor who falls for a poet who refuses to own a phone.',
   faq: [
     {
       q: 'What does Uranus opposite Ascendant mean in a birth chart?',
@@ -106,7 +106,7 @@ export const URANUS_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Do I need an exact birth time for Uranus opposite Ascendant?',
-      a: 'Yes. The Ascendant and Descendant move about one degree every four minutes. With a 7 degree orb, a birth time off by half an hour can change whether this aspect exists at all. A recorded time from a birth certificate is best. A guessed time turns this reading into a maybe.',
+      a: 'Yes. The Ascendant and Descendant move about one degree every four minutes. With a 7 degree orb, a clock error of half an hour can decide whether this aspect exists at all. A recorded time from a birth certificate is best. A guessed time turns this reading into a maybe.',
     },
     {
       q: 'Does Uranus opposite Ascendant mean divorce?',

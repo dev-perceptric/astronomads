@@ -87,7 +87,7 @@ export const MERCURY_BIQUINTILE_ASCENDANT: AspectCopy = {
   growth: [
     'The lesson of Mercury bi-quintile Ascendant is patience with your own growth. This gift works on a long clock. Keep practicing the craft that draws you, whether writing or teaching, even in the years when progress feels invisible. The roots grow before the branches, and roots are what carry a tree through a hard winter.',
     'Look for teachers who see your angle. One mentor who understands your odd way of thinking can speed up your growth by years. Try adult classes or writing groups where people of all ages learn side by side. A seventy year old classmate may become your best critic.',
-    'Translate your sideways ideas for others. Keep the fresh angle, then add a plain summary in one sentence. That small habit will help people follow you and value what you see. Many people with this aspect find that the habit itself becomes part of their style.',
+    'Translate your sideways ideas for others. Keep the fresh angle, then add a plain summary in one sentence. That small habit will help people follow you and value what you see. Many people with this aspect find that the habit itself becomes part of their style. Think of it as adding a door to a room people already admire.',
     'Notice the gifts as they arrive. Pay attention when people begin asking for your edits or your stories. That is the bi-quintile waking up. Say yes, and give it room to grow, since the richest part of this aspect often comes in the second half of life.',
   ],
   faq: [

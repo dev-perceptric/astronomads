@@ -77,7 +77,7 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
     ],
     feelings: [
       'Boredom with an easy life is the private ache of this trine. Nothing pushes back, so nothing feels earned. You may wonder why you feel restless when everything looks fine on paper. Often the answer is that you crave a real challenge. Choosing one hard goal, and letting it be hard, can bring a deep satisfaction that ease never gives.',
-      'A gap can also open between how free you look and how free you feel. Others assume you have it all figured out. Inside, you may wonder if you have ever truly tested yourself. That question is a gift in disguise. It points you toward the next brave step.',
+      'A gap can also open between how free you look and how free you feel. Friends and coworkers assume you have it all figured out. Inside, you may wonder if you have ever truly tested yourself. That question is a gift in disguise. It points you toward the next brave step.',
     ],
     actions: [
       'Out in the world, this trine under strain likes to watch from the side. You see change happen around you, comment on it smartly, and rarely jump in. You know exactly how the town could fix its parking mess and never go to the council meeting. Showing up, even once, turns easy insight into real influence. Your neighbors will likely be grateful you came.',
@@ -96,7 +96,7 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
     'In water signs, the trine flows through intuition. Cancer, Scorpio or Pisces rises, with Uranus in another water sign, so sudden insight arrives as a feeling more than a thought. You might sense that a friend is about to change careers before they say a word. Creative work often comes from dreams or strong moods. Change happens from the inside out. The risk is hiding your originality behind a soft surface, where nobody gets to see it.',
   ],
   outOfSign:
-    'Sometimes the trine forms across sign lines. Imagine Aries rising at 28 degrees and Uranus at 2 degrees of Virgo. The gap is 124 degrees, well within the 6 degree orb, even though Aries is fire and Virgo is earth. This out of sign trine is real and still flows, though with a little more texture. Read it through both signs it touches. Here, a bold Aries manner might team up with a Virgo gift for useful invention, like a firefighter who designs a better grip for rescue ladders.',
+    'Sometimes the trine forms across sign lines. Imagine Aries rising at 28 degrees and Uranus at 2 degrees of Virgo. The gap is 124 degrees, well within the 6 degree orb, even though Aries is fire and Virgo is earth. This out of sign trine is real and still flows, though with a little more texture. Both signs color it. A bold Aries manner might team up with a Virgo gift for useful invention, like a firefighter who designs a better grip for rescue ladders.',
   faq: [
     {
       q: 'What does Uranus trine Ascendant mean in a birth chart?',
@@ -104,7 +104,7 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why do I need an exact birth time for Uranus trine Ascendant?',
-      a: 'The Ascendant moves about a degree every four minutes, so this trine can come or go with a birth time error of 25 minutes. Uranus moves so slowly that its place is clear from the date alone. The Ascendant needs the clock. Check a birth record before leaning hard on this reading.',
+      a: 'Since the rising degree turns about a degree every four minutes, this trine can come or go with a birth time error of 25 minutes. Uranus moves so slowly that its place is clear from the date alone. The Ascendant needs the clock. Check a birth record before leaning hard on this reading.',
     },
     {
       q: 'Is Uranus trine Ascendant lucky?',

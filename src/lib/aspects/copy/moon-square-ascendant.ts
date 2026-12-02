@@ -14,7 +14,7 @@ export const MOON_SQUARE_ASCENDANT: AspectCopy = {
   },
   description: [
     'The Moon stands for your inner world: moods, needs and the habits you fall back on when life gets hard. It shows the kind of care you crave and the kind you give. It is the child in you who wanted a nightlight, and the adult who still keeps one soft shirt for bad days. The Moon also links to home, family and your earliest years.',
-    'The Ascendant is the sign that was rising at your birth, the doorway between you and the world. It covers your body, your manner and your first reaction to anything new. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares usually link signs of the same mode, which share a pace yet clash in element. They create pressure, and pressure creates motion.',
+    'The Ascendant is the sign that was rising at your birth, the doorway between you and the world. It covers your manner and your first reaction to anything new. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. Squares usually link signs of the same mode, which share a pace yet clash in element. They create pressure, and pressure creates motion.',
     'When the Moon squares the Ascendant, what you need and how you act fall out of step. The Moon often sits near the bottom of the chart, close to the 4th house of home and roots, or near the top, close to the 10th house of career and reputation. Near the bottom, feelings hide deep and family matters weigh on your choices. Near the top, your moods play out in public, and your work may carry your heart where everyone can see it.',
   ],
   quote: 'With the Moon square the Ascendant, your heart and your face are learning to speak one language, one awkward word at a time.',
@@ -107,7 +107,7 @@ export const MOON_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Where does the Moon sit with this aspect?',
-      a: 'Often near the bottom of the chart, around the 4th house, or near the top, around the 10th. Near the bottom, the square ties into home, family and private feelings. Near the top, it ties into career and public image. Since houses vary in size, the Moon can also fall in a neighboring house.',
+      a: 'Often near the bottom of the chart, around the 4th house, or near the top, around the 10th. Near the bottom, the square ties into home and private feelings. Near the top, it ties into career and public image. Since houses vary in size, the Moon can also fall in a neighboring house.',
     },
     {
       q: 'Why do people misread my mood?',
@@ -115,7 +115,7 @@ export const MOON_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Moon square Ascendant a bad aspect?',
-      a: 'It is a challenging one, and challenge has real value. Many people with this square grow into wise, steady and emotionally skilled adults, because they had to work at it. The early years may feel awkward. The later years often bring a calm that easier aspects never had to earn.',
+      a: 'It is a challenging one, and challenge has real value. Many people with this square grow into steady, emotionally skilled adults, because they had to work at it. The early years may feel awkward. The later years often bring a calm that easier aspects never had to earn.',
     },
     {
       q: 'Does this aspect affect family life?',
