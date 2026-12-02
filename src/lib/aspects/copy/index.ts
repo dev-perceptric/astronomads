@@ -304,6 +304,7 @@ import { VENUS_SQUARE_MIDHEAVEN } from './venus-square-midheaven';
 import { VENUS_TRINE_MIDHEAVEN } from './venus-trine-midheaven';
 import { VENUS_OPPOSITE_MIDHEAVEN } from './venus-opposite-midheaven';
 import { VENUS_QUINTILE_MIDHEAVEN } from './venus-quintile-midheaven';
+import { VENUS_BIQUINTILE_MIDHEAVEN } from './venus-biquintile-midheaven';
 import { MARS_CONJUNCT_JUPITER } from './mars-conjunct-jupiter';
 import { MARS_SEXTILE_JUPITER } from './mars-sextile-jupiter';
 import { MARS_SQUARE_JUPITER } from './mars-square-jupiter';
@@ -500,6 +501,7 @@ import { NEPTUNE_BIQUINTILE_ASCENDANT } from './neptune-biquintile-ascendant';
 import { NEPTUNE_CONJUNCT_MIDHEAVEN } from './neptune-conjunct-midheaven';
 import { NEPTUNE_SEXTILE_MIDHEAVEN } from './neptune-sextile-midheaven';
 import { NEPTUNE_SQUARE_MIDHEAVEN } from './neptune-square-midheaven';
+import { NEPTUNE_TRINE_MIDHEAVEN } from './neptune-trine-midheaven';
 import { PLUTO_CONJUNCT_CHIRON } from './pluto-conjunct-chiron';
 import { PLUTO_CONJUNCT_NORTH_NODE } from './pluto-conjunct-north-node';
 import { PLUTO_SEXTILE_NORTH_NODE } from './pluto-sextile-north-node';
@@ -1123,6 +1125,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-trine-midheaven': VENUS_TRINE_MIDHEAVEN,
   'venus-opposite-midheaven': VENUS_OPPOSITE_MIDHEAVEN,
   'venus-quintile-midheaven': VENUS_QUINTILE_MIDHEAVEN,
+  'venus-biquintile-midheaven': VENUS_BIQUINTILE_MIDHEAVEN,
   'mars-conjunct-jupiter': MARS_CONJUNCT_JUPITER,
   'mars-sextile-jupiter': MARS_SEXTILE_JUPITER,
   'mars-square-jupiter': MARS_SQUARE_JUPITER,
@@ -1319,6 +1322,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-conjunct-midheaven': NEPTUNE_CONJUNCT_MIDHEAVEN,
   'neptune-sextile-midheaven': NEPTUNE_SEXTILE_MIDHEAVEN,
   'neptune-square-midheaven': NEPTUNE_SQUARE_MIDHEAVEN,
+  'neptune-trine-midheaven': NEPTUNE_TRINE_MIDHEAVEN,
   'pluto-conjunct-chiron': PLUTO_CONJUNCT_CHIRON,
   'pluto-conjunct-north-node': PLUTO_CONJUNCT_NORTH_NODE,
   'pluto-sextile-north-node': PLUTO_SEXTILE_NORTH_NODE,

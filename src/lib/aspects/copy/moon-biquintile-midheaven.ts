@@ -48,7 +48,7 @@ export const MOON_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'In action, you tend to move when the time is right, which may be later than others expect. You might wait years to start a project, gathering experience without knowing it. When you finally act, you often act with surprising skill, as if you had been practicing all along. In a sense, you had.',
-      'You also act from lived understanding. When a friend faces a crisis you have been through, you know exactly what helps, like bringing groceries instead of advice. Your actions carry the weight of experience. People remember the help you gave long after they forget what everyone else said.',
+      'You also act from lived understanding. When a friend faces a crisis you have been through, you know exactly what helps, like bringing groceries instead of advice. Your actions carry the weight of experience. People remember the help you gave long after they forget what everyone else said. That is how your reputation grows.',
     ],
   },
   strained: {
