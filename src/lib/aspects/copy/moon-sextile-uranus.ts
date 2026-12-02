@@ -22,7 +22,7 @@ export const MOON_SEXTILE_URANUS: AspectCopy = {
   quote: 'With the Moon sextile Uranus, every small yes to something new leaves your heart a little roomier.',
   best: {
     overview: [
-      `Developed, this sextile makes you a person who says yes to the right small things. A coworker mentions a Thursday night choir, and you show up with a borrowed songbook. A neighbor suggests swapping houses for a week, and you go. None of it looks dramatic from the outside. Over a few years, though, those yeses build a life that feels wide and lived in.`,
+      `The developed sextile turns you into someone who says yes to the right small things. A coworker mentions a Thursday night choir, and you show up with a borrowed songbook. A neighbor suggests swapping houses for a week, and you go. None of it looks dramatic from the outside. Over a few years, though, those yeses build a life that feels wide and lived in.`,
       `You also recover from upsets with surprising speed. A rough morning can turn around by lunch, because some part of you looks for the fresh angle. When a date cancels, you might take yourself to the late film you have wanted to see for weeks and enjoy it more than you expected. Your mood has a reset button, and you know where it is.`,
       `People sense that you are safe to bring new ideas to. Friends test their wild plans on you first, because you listen with interest instead of fear. You might be the one who tells a friend that yes, opening a tiny bakery in the old shoe shop could work, and then help her paint the sign. Your openness gives other people courage too.`,
     ],
@@ -59,7 +59,7 @@ export const MOON_SEXTILE_URANUS: AspectCopy = {
   },
   strained: {
     overview: [
-      `Undeveloped, this sextile can leave chances sitting on the table. Invitations arrive and you mean to answer, then the week fills up. A friend offers a spare ticket to a concert, and you say maybe until the night has passed. The aspect keeps sending small openings, and when none of them get taken, life can start to feel narrow even though the door was never locked.`,
+      `Chances can sit on the table untouched while this sextile stays undeveloped. Invitations arrive and you mean to answer, then the week fills up. A friend offers a spare ticket to a concert, and you say maybe until the night has passed. The aspect keeps sending small openings, and when none of them get taken, life can start to feel narrow even though the door was never locked.`,
       `There can be a strange mix of restless and stuck. You feel the itch for something new, yet you keep doing the same evening routine: dinner, the same show, the same scroll in bed. Part of you wants change, and part of you wants to wait until change feels safe. Waiting can stretch for years. It is a common pattern, and it can shift fast once you notice it.`,
       `Often the hesitation has old roots. Maybe a parent went pale at the idea of a school trip, or every move in childhood came with tears at the kitchen table. The sextile still sends its chances, yet an old voice says to stay put. A man with this aspect might hear about a weekend course in stone carving, feel a flicker of joy, then hear his mother's worried tone in his head. That voice once kept him safe. Now it keeps him small, and it helps to thank it and sign up anyway.`,
     ],

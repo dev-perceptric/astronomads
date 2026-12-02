@@ -130,7 +130,7 @@ export const JUPITER_CONJUNCT_PLUTO: AspectCopy = {
     "In the 12th house, the conjunction works out of sight. Much of your strength grows in private, through prayer, therapy, art or service. A volunteer might spend years at a hospice and become the one every family asks for at the end. Hidden fears can run deep here. The developed gift is power used for healing. The undeveloped side is self sabotage, where buried anger or old guilt leaks out sideways.",
   ],
   outOfSign:
-    "An out of sign conjunction forms when Jupiter and Pluto sit within 8 degrees but on two sides of a sign line. In the summer of 1995, Jupiter at the start of Sagittarius sat beside Pluto in the last degrees of Scorpio. The fusion is real, with two styles blended: a hunger to explore meets a need to go deep. A person with this pattern might set out to backpack through a dozen countries and end up running a research station on one remote coast. The seam shows, and the power holds.",
+    "An out of sign conjunction forms when Jupiter and Pluto sit within 8 degrees but on two sides of a sign line. In the last days of 2007, Jupiter in the first degrees of Capricorn sat just past Pluto in the last degrees of Sagittarius. The fusion is real, with two styles blended: a hunger to roam and question meets a need for rules and results. A person with this pattern might set out to backpack through a dozen countries and end up running a field research station with a ten year budget. The seam shows, and the power holds.",
   faq: [
     {
       q: 'What does Jupiter conjunct Pluto mean in a birth chart?',
