@@ -43,11 +43,11 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     conflict: [
       "Fights with this opposition happen between equals. Two business partners might disagree hotly about whether to take on a big investor. The Pluto partner wants control kept in house. The Ascendant partner wants growth. They argue for weeks, then meet in the middle with a smaller deal that keeps control and still grows the company. Both feel heard, and the business thrives.",
-      "Repair comes from seeing the other side. The developed pair learns that each person's view holds something true. The Pluto person often guards depth and control. The Ascendant person often guards freedom and self. When both admit they need some of each, the fight turns into a negotiation instead of a war.",
-      "Fights run hotter when the opposition is very tight or when the axis involves fixed signs like Taurus and Scorpio. They cool when the pair agrees to switch sides for a minute and argue the other person's case. One couple does this whenever they get stuck. It feels silly, and it almost always breaks the deadlock.",
+      "Repair comes from seeing the other side. The developed pair learns that each person's view holds something true. The Pluto person usually guards depth and control. The Ascendant person usually guards freedom and self. After a row about whether to sell the car, one pair might sit on the curb beside it and each list what the other got right. Once both admit they need some of each, the fight turns into a negotiation instead of a war.",
+      "Fights run hotter when the opposition is very tight or when the axis joins fixed signs like Taurus and Scorpio, since neither end likes to bend. They cool when the pair agrees to switch sides for two minutes and argue the other person's case out loud. One couple does this in the car whenever a plan stalls, each doing a slightly silly impression of the other. It feels ridiculous, and it almost always breaks the deadlock.",
     ],
     longRun: [
-      "Years in, this opposition tends to produce a strong, balanced partnership. Each person has learned to own the qualities they once saw only in the other. A couple might look back and see how much they have traded: one became braver, the other became gentler. They still differ, and those differences now feel like strengths instead of threats.",
+      "Years in, this opposition tends to produce a strong, balanced partnership. Each person has learned to own the qualities they once saw only in the other. At their twentieth anniversary party, a friend might joke that they have swapped personalities: the once timid one now gives the toast, and the once fierce one tears up during it. They still differ, and those differences now feel like strengths instead of threats.",
       "Commitment here feels serious from the start, because Pluto on the seventh house cusp brings a sense of destiny. The pair may marry, open a business or build a life together with a feeling that it was meant to happen. Living together works best when both have equal say in big decisions. The opposition demands balance, and pairs who honor it build something that lasts.",
       "The opposition shifts with life stages. Early on, it can feel like a thrilling collision. In the middle years, it often settles into a working partnership with clear roles. Late in life, it can become a deep companionship between two people who have shaped each other completely. A couple in their eighties might finish each other's sentences and still disagree about how to load the dishwasher.",
     ],
@@ -100,7 +100,7 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     forB: [
       "For the undeveloped Ascendant person, the Pluto person can feel overwhelming. You may hand over your power without noticing, saying sure, whatever you think, to one choice after another. One evening you look at your calendar for the coming month and see that almost every plan was made by them. It can feel like waking up in a story someone else wrote.",
-      "Your growth here is claiming your own strength. Notice what you admire in the Pluto person, maybe their directness or their focus, and practice it yourself in small ways. Speak up first at the next family meeting. Make the restaurant booking. Each act reminds you that the power you saw across the table lives in you too.",
+      "Your growth here is claiming your own strength. Notice what you admire in the Pluto person, maybe their directness or their focus, and practice it yourself in small ways. Speak up first at the next family meeting about who hosts the holidays. Make the restaurant booking before they reach for the phone. Each small act reminds you that the power you saw across the table has lived in you all along, waiting for use.",
       "Make one choice each week that is fully yours and tell the Pluto person about it afterward, calmly, without asking permission. It might be a class, a haircut or a weekend with a friend. Over months those choices add up. The bond shifts from a contest into a partnership, and you start to feel like a full person standing at your own end of the rope.",
     ],
   },
@@ -139,7 +139,7 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is Pluto opposite Ascendant a marriage aspect?',
-      a: "It often shows up in marriages and long partnerships, because Pluto lands on the cusp of the seventh house, the house of committed partners. It brings depth and a sense of fate. It does the same in business partnerships. Like any single contact, it works best alongside supportive Moon and Venus links and a shared habit of fair decisions.",
+      a: "It turns up often in marriages, because Pluto sits right on the cusp of the seventh house, where astrologers read committed partners. Couples with it tend to describe the bond as fated and life changing. Business partners report the same feeling. On its own it promises intensity, never ease, so it does best beside warm Moon and Venus links and a shared habit of making big decisions as equals.",
     },
     {
       q: 'How does it show up at work or with money?',
@@ -147,7 +147,7 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why do I give my power away to this person?',
-      a: "If your Ascendant is the one being opposed, the Pluto person lands on the point where you look for partners. It is easy to see in them the strength you have yet to claim in yourself. That projection can feel like awe. The way out is to notice what you admire in them and practice it in your own life, one small act at a time.",
+      a: "When their Pluto sits on your Descendant, they stand exactly where you look for a partner, so they can seem to carry all the force you have yet to use yourself. That can feel like awe, or like shrinking. Try writing down three things you admire in them, then pick the easiest and do it this month in your own way. Each time you practice it, a little of that power comes home.",
     },
     {
       q: 'Does Pluto opposite Ascendant fade with age?',
@@ -159,7 +159,7 @@ export const SYNASTRY_PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Can this contact show up as a rival?',
-      a: "Yes. The seventh house covers open rivals as well as partners. Two people with this contact may be fierce competitors at work, in sports or in a shared field. The rivalry often pushes both to grow. Many rivals with this contact later become close allies once they see how much they respect each other.",
+      a: "Yes. Astrologers read open rivals in the seventh house as well as partners. Two people with this contact might be the top two sellers in a sales team, chasing each other's numbers every quarter. The rivalry tends to push both to grow. Many rivals with this contact later become close allies, or even partners, once the respect under the competition becomes clear to both.",
     },
   ],
 };

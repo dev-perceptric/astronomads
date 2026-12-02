@@ -31,7 +31,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
       money: 'Calm judgment and fair dealing that build wealth over time.',
     },
     love: [
-      `In love, this trine brings the gift of easy talk. Long car rides feel short. Picture a couple driving through a desert at night, trading childhood stories for three hours, then stopping at a diner to argue cheerfully about whether pie counts as breakfast. Conversation is the glue of the relationship. Even after years together, you still find new things to talk about.`,
+      `In love, this trine brings the gift of easy talk. Long car rides feel short. Two people driving through a desert at night can trade childhood stories for three hours, then stop at a diner to argue cheerfully about whether pie counts as breakfast. Conversation is the glue of the relationship. Even after years together, you still find new things to talk about.`,
       `Meeting a partner's world is another gift. When you meet their parents for the first time, you ask about the old photos on the wall, listen to the story of how they met and leave with an invitation to come back for the holidays. Your warmth and curiosity open doors in families. Partners often feel proud to bring you home.`,
       `Distance and difficulty can be handled through words. During a year when work keeps you in different cities, you write each other real letters every week, full of small details and jokes. The letters become a treasure in themselves. The developed trine knows that love lives in attention, and it gives that attention freely in whatever form the moment allows.`,
     ],
@@ -73,7 +73,7 @@ export const MERCURY_TRINE_JUPITER: AspectCopy = {
       `Avoiding hard talks is another habit. Because you like things smooth, you may skip difficult subjects, like money or where to spend the holidays. The subjects wait in the corner, growing. When they finally come up, they feel bigger than they needed to be. Raising them early, with your natural kindness, keeps the relationship easy for real.`,
     ],
     career: [
-      `A comfortable role can hold you too long. Picture someone who has handled the same accounts for twelve years, liked by everyone, never applying for the promotion they could easily do. Each year feels fine. Then a younger colleague gets the job, and they wonder why they never tried. Comfort can turn into a ceiling without anyone noticing.`,
+      `A comfortable role can hold you too long. Someone with this trine might handle the same accounts for twelve years, liked by everyone, never applying for the promotion they could easily do. Each year feels fine. Then a younger colleague gets the job, and they wonder why they never tried. Comfort can turn into a ceiling without anyone noticing.`,
       `Skipping preparation is another risk. Because you speak well, you might walk into a big presentation with only a few notes, trusting your gift to carry you. It usually does, more or less. But the audience senses the difference between a talk that is good and one that is great, and great is what gets remembered. Preparing as though you had no talent would make your real talent shine.`,
       `Tough feedback is easy for you to dodge. When a project goes poorly, you might explain it away gracefully instead of looking hard at what went wrong. People accept your smooth account, and you miss the lesson. Asking a trusted colleague for honest critique, and listening without explaining, can turn an easy career into an outstanding one.`,
     ],

@@ -127,14 +127,14 @@ export const SYNASTRY_MARS_OPPOSITE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Mars opposite Jupiter between two people?',
-      a: 'In single birth charts, about 5 in 100 people are born with Mars opposite Jupiter. Between two charts the odds are similar, so roughly 1 pair in 20 has it. That makes it common enough to show up among your friends or family, and noticeable when it does, especially with a tight orb.',
+      a: 'About 5 in 100 people carry Mars opposite Jupiter in their own chart, according to our engine. Between two people the chance sits close to that, roughly 1 pair in 20. Look around a large family dinner and there is a fair chance two people at the table share it, often the two who debate the loudest.',
     },
     {
       q: 'Why do opposites attract with this aspect?',
       a: 'Each person has what the other reaches for. The Mars person brings nerve and action, and the Jupiter person brings faith and perspective. That contrast is exciting at first and stays interesting when both value the other\'s half. When they stop valuing it, the same contrast becomes friction.',
     },
     {
-      q: 'Does it matter who has Mars and who has Jupiter?',
+      q: 'Which end of the opposition am I on, and does it change anything?',
       a: 'A little. Across an opposition the roles can blur, since each sees themselves in the other. Still, the Mars end usually gains a reason and a wider view, and the Jupiter end watches its beliefs turn into deeds. Any gender can sit at either end. When both people carry the opposition toward each other, the seesaw tends to level sooner.',
     },
     {
@@ -154,12 +154,12 @@ export const SYNASTRY_MARS_OPPOSITE_JUPITER: AspectCopy = {
       a: 'It tends to mellow as each person takes on some of the other\'s strengths. Young pairs often swing between extremes. Older pairs usually find a steady middle, and the contrast becomes a source of wisdom. The pull never fully goes away, and most couples would miss it.',
     },
     {
-      q: 'We see both the developed and undeveloped sides in our bond. Is that normal?',
-      a: 'Yes. The same opposition carries both sets of traits, and most pairs show some of each, often in the same week: a balanced choice on Sunday, a petty tug of war on Wednesday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do we balance each other so well some days and pull apart on others?',
+      a: 'Because one opposition holds both sets of traits, the developed and the undeveloped. Most pairs live a bit of each, often inside one week: a balanced choice on Sunday, a petty tug of war by Wednesday. Age tips the scale, and so do stress, the people around you and the work you both put in. The undeveloped end is where you begin, never a ruling on the bond.',
     },
     {
       q: 'How close does the opposition need to be, and do we need birth times?',
-      a: 'On our charts it counts within 7 degrees, and the tighter it is, the stronger the pull. Birth dates alone are usually enough, since both planets move slowly. A birth time matters only when the angle sits near the edge of the orb or one planet is about to change sign.',
+      a: 'Anywhere from 173 to 187 degrees apart counts on our charts, a 7 degree orb, and the closer to 180 the stronger the pull. Since Jupiter barely moves in a day and Mars moves less than a degree, birth dates almost always settle it. Keep birth times for the edge cases, near 173 or 187.',
     },
   ],
 };

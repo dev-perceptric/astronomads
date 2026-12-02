@@ -101,15 +101,15 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
     forB: [
       "The undeveloped Jupiter person mostly feels rushed. Your sense that good things take time keeps getting trampled by the Mars person's push. You may start to doubt your own wisdom, or you may dig in and refuse to act at all, waiting for a perfect moment that never comes.",
       "You may also doubt the bond itself. Since the gift is subtle, you might wonder whether this person is right for you. Your faith, usually so strong, wavers. You may look for signs that the relationship is meant to be, and feel let down when they are slow to appear.",
-      "Act on your faith in small ways. Take one of your hopes and let the Mars person help you build it, even if the timing feels early. Notice where their push helps. Over time, you will see that your wisdom and their drive fit better than you thought. The bi-quintile rewards those who keep believing through the slow years.",
+      "Act on your faith in small ways. Take one of your hopes and let the Mars person help you build it, even if the timing feels early. Notice where their push helps. Season by season you will see that your wisdom and their drive fit better than you thought. The bi-quintile rewards those who keep believing through the slow years.",
     ],
   },
   growth: [
-    "The growth path for Mars bi-quintile Jupiter is patience. This contact holds a rare gift, and it shows slowly. The pair can help it along by staying with shared projects long enough for the talent to emerge. A garden, a business, a volunteer role: any long effort gives the bi-quintile time to ripen. The first years may feel awkward. That is part of the process.",
+    "Mars bi-quintile Jupiter rewards the patient. This contact holds a rare gift, and it shows slowly. The pair can help it along by staying with shared projects long enough for the talent to emerge. A garden, a business, a volunteer role: any long effort gives the bi-quintile time to ripen. The first years may feel awkward. That is part of the process.",
     "Keep a record of good calls. Bi-quintile gifts are easy to miss, since they show as small, wise choices rather than big wins. A shared notebook where the pair jot down decisions that worked out helps them see the talent growing. Reading it back after a few years can be a moving surprise.",
     "Go through hard things together. Many pairs with this contact find it blooms after a shared trial: a job loss, an illness, a move across the country. Hard seasons force the pair to combine their strengths. When they come through, they often find a new trust and a new sense of how well they work together.",
     "Mentor others. Developed pairs with this bi-quintile often become advisors to friends and family. Sharing what they have learned deepens their own skill and gives the gift a wider purpose. A couple who coach younger couples through their first years, or friends who guide a niece through a career choice, find the talent grows by being given away.",
-    "Over time, the undeveloped side fades as experience builds. The early awkwardness turns into a shared rhythm, and the pair learn to trust their combined judgment. Many look back and see that the odd fit they felt at the start was the seed of their greatest strength. The bi-quintile is slow, and it is worth the wait.",
+    "Experience wears the undeveloped side away. The early awkwardness turns into a shared rhythm, and the pair learn to trust their combined judgment. Many look back and see that the odd fit they felt at the start was the seed of their greatest strength. The bi-quintile is slow, and it is worth the wait.",
   ],
   faq: [
     {
@@ -126,7 +126,7 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
     },
     {
       q: 'How common is Mars bi-quintile Jupiter between two people?',
-      a: 'In single birth charts, fewer than 2 in 100 people are born with Mars bi-quintile Jupiter, which makes it one of the rarer Mars and Jupiter angles. Between two charts the odds sit in a similarly small range, around 1 or 2 pairs in 100. When it appears, it rewards patience more than almost any other contact.',
+      a: 'Rare. Our engine finds it in fewer than 2 in 100 single birth charts, one of the scarcest Mars and Jupiter angles. Two people\'s charts land in a similarly small range, so perhaps 1 or 2 pairs in a hundred carry it. If you have it with someone, it is worth the patience it asks for.',
     },
     {
       q: 'Why does this aspect show up later in a relationship?',
@@ -137,16 +137,16 @@ export const SYNASTRY_MARS_BIQUINTILE_JUPITER: AspectCopy = {
       a: 'It can. Since the gift grows over time, pairs who stay together tend to feel it more each year. It works best alongside contacts that bring comfort and loyalty, like Moon and Saturn ties. On its own, it adds wisdom and a sense of a shared calling.',
     },
     {
-      q: 'Does it matter who has Mars and who has Jupiter?',
+      q: 'Do the Mars person and the Jupiter person learn different things?',
       a: 'Somewhat. Over the years the Mars side tends to pick up patience and a feel for timing, while the Jupiter side learns to check its hopes against what really happens. Sex and gender change none of that. Where both people hold the contact toward each other, the lessons flow both ways and the shared judgment ripens faster.',
     },
     {
-      q: 'We see both the developed and undeveloped sides of this bi-quintile. Is that normal?',
-      a: 'Yes. The same bi-quintile carries both sets of traits, and most pairs show some of each, sometimes in the same week: a wise joint call one day, an impatient push the next. The mix shifts with age, stress, the people around you and the effort you make. Undeveloped is a starting point, never a verdict on the bond.',
+      q: 'One week we are wise together and the next we are out of step. Which is the real us?',
+      a: 'Both. A single bi-quintile holds the developed and the undeveloped traits at once, and most pairs swing between them, sometimes within days: a wise joint call on Tuesday, an impatient shove on Saturday. Age moves the balance, and so do stress, the company you keep and the effort you make. The undeveloped part is an early stage, never a final word.',
     },
     {
       q: 'Do we need exact birth times for this aspect?',
-      a: 'Usually no. Mars and Jupiter move slowly, so birth dates place them closely. With a tight 2 degree orb, a birth time can matter at the edge. If you know your birth times, use them for the most exact reading.',
+      a: 'They help more here than with most Mars and Jupiter contacts. The orb is only 2 degrees, and Mars can shift close to a degree in a day, so a birth date alone can leave the angle just inside or just outside. Dates usually settle it. When the angle sits near 142 or 146 degrees, a birth time makes the call.',
     },
   ],
 };

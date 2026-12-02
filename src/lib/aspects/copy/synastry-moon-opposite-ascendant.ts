@@ -22,7 +22,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
   quote: 'As one rises, the other sets, and the sky needs both to make a full day.',
   best: {
     overview: [
-      "A developed opposition feels like meeting your other half. Two people run a food truck. One works the window, chatting with every customer and remembering names. The other works the grill, reading the mood of the line and knowing when to rush and when to rest. Neither could run it alone. Together the truck has the longest queue on the street, and both go home feeling whole.",
+      "This opposition, once developed, feels like meeting your other half. Two people run a food truck. One works the window, chatting with every customer and remembering names. The other works the grill, reading the mood of the line and knowing when to rush and when to rest. Neither could run it alone. Together the truck has the longest queue on the street, and both go home feeling whole.",
       "The Ascendant person, who leads with a clear outer style, finds in the Moon person the tenderness they keep in the background. The Moon person finds in the Ascendant person a way of stepping into the world that they admire. Each holds what the other lacks. Over time each also borrows some of it: the Ascendant person learns to show feelings, and the Moon person learns to take up space in a room.",
       "This contact also brings a strong sense of us. The Moon on the Descendant gives the Ascendant person the feeling that this is a real partner, someone to face life beside. Friends see it too. The two get invited as a pair, and people say their names together in one breath. Developed, that sense of us supports two full people instead of swallowing one of them.",
     ],
@@ -64,7 +64,7 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      "Undeveloped, the opposition becomes a tug of war. One pulls toward self, the other toward us. The Ascendant person wants to go to a colleague's leaving drinks, and the Moon person wants a night in together. Each sees the other as the problem. Neither sees that both needs are real, and that both people carry both needs somewhere inside.",
+      "In the undeveloped version, the pull becomes a tug of war. One pulls toward self, the other toward us. The Ascendant person wants to go to a colleague's leaving drinks, and the Moon person wants a night in together. Each sees the other as the problem. Neither sees that both needs are real, and that both people carry both needs somewhere inside.",
       "Roles can lock in place. The Ascendant person becomes the strong one who never cries, and the Moon person becomes the soft one who never leads. At first the split feels efficient. Over the years each starts to resent the role, and to miss the one they gave away. The Ascendant person feels lonely in their strength, and the Moon person feels small.",
       "Projection is the other trap. Each person sees in the other the trait they refuse in themselves. The Moon person blames the Ascendant person for being cold. The Ascendant person blames the Moon person for being clingy. The fights feel like they are about the other person, and really they are about each one's own hidden side. Naming that shifts a great deal.",
     ],
@@ -139,8 +139,8 @@ export const SYNASTRY_MOON_OPPOSITE_ASCENDANT: AspectCopy = {
       a: 'Oppositions sort people into two ends, so one person often becomes the doer and the other the feeler. That can work well. It turns into a problem when the roles get stuck. Switching now and then, on purpose, keeps both people whole and keeps the bond from tipping too far one way.',
     },
     {
-      q: 'Some weeks we feel like a perfect team and some weeks like rivals. Which is the real us?',
-      a: 'Both. The same opposition carries a developed and an undeveloped set of traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict, and every swap of roles moves you toward the middle.',
+      q: 'Some weeks we feel like a perfect team and some weeks like rivals. Does that mean this contact is bad for us?',
+      a: 'Neither week tells the whole story. The same opposition carries a developed and an undeveloped set of traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict, and every swap of roles moves you toward the middle.',
     },
     {
       q: 'Can this contact show up between friends or family?',
