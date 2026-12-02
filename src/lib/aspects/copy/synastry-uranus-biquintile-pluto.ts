@@ -43,7 +43,7 @@ export const SYNASTRY_URANUS_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     conflict: [
       "Fights with a developed bi-quintile often have an odd, sideways quality, and they tend to end in a clever fix. A couple argues for a week about where to plant an apple tree. One wants it by the gate for the blossoms. The other wants it by the shed for the shade. In the end they plant two, and twenty years later both trees shade a table where they eat breakfast in summer.",
-      "Making up happens slowly and thoughtfully. These two rarely patch things with a quick sorry. Instead one leaves a small, unexpected gesture, like a repaired lamp or a handwritten note tucked into a book. The other notices and answers in kind. Over time, these quiet repairs become part of their private language, and the bond grows sturdier with each one.",
+      "Making up happens slowly and thoughtfully. A fast apology feels thin to both of them. Instead one leaves a small, unexpected gesture, like a repaired lamp or a handwritten note tucked into a book. The other notices and answers in kind. Over time, these quiet repairs become part of their private language, and the bond grows sturdier with each one.",
       "One habit helps a lot: sleeping on it. When a disagreement feels tangled, both agree to stop and return to it the next evening. The bi-quintile works best with time and distance. Often by the next day, one of them has seen an unusual solution that neither could find in the heat of the moment, and the fight dissolves into a plan.",
     ],
     longRun: [
