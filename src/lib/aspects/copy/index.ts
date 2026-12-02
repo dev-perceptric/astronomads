@@ -695,6 +695,7 @@ import { SYNASTRY_JUPITER_SQUARE_PLUTO } from './synastry-jupiter-square-pluto';
 import { SYNASTRY_JUPITER_TRINE_PLUTO } from './synastry-jupiter-trine-pluto';
 import { SYNASTRY_JUPITER_OPPOSITE_PLUTO } from './synastry-jupiter-opposite-pluto';
 import { SYNASTRY_JUPITER_QUINTILE_PLUTO } from './synastry-jupiter-quintile-pluto';
+import { SYNASTRY_JUPITER_BIQUINTILE_PLUTO } from './synastry-jupiter-biquintile-pluto';
 import { SYNASTRY_SATURN_CONJUNCT_PLUTO } from './synastry-saturn-conjunct-pluto';
 import { SYNASTRY_SATURN_SEXTILE_PLUTO } from './synastry-saturn-sextile-pluto';
 import { SYNASTRY_SATURN_SQUARE_PLUTO } from './synastry-saturn-square-pluto';
@@ -1410,6 +1411,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-jupiter-trine-pluto': SYNASTRY_JUPITER_TRINE_PLUTO,
   'synastry-jupiter-opposite-pluto': SYNASTRY_JUPITER_OPPOSITE_PLUTO,
   'synastry-jupiter-quintile-pluto': SYNASTRY_JUPITER_QUINTILE_PLUTO,
+  'synastry-jupiter-biquintile-pluto': SYNASTRY_JUPITER_BIQUINTILE_PLUTO,
   'synastry-saturn-conjunct-pluto': SYNASTRY_SATURN_CONJUNCT_PLUTO,
   'synastry-saturn-sextile-pluto': SYNASTRY_SATURN_SEXTILE_PLUTO,
   'synastry-saturn-square-pluto': SYNASTRY_SATURN_SQUARE_PLUTO,
