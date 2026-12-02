@@ -54,7 +54,7 @@ export const MARS_OPPOSITE_URANUS: AspectCopy = {
   strained: {
     overview: [
       'When this opposition is under strain, life seems to keep pulling the rug out. Partners change their minds without warning, and plans fall apart at the worst possible time. It can feel deeply unfair. Often, though, part of you is drawn to the very chaos you complain about, and that part may be choosing it again and again.',
-      'This opposition can also show up as power struggles. You push, and someone pushes back harder. You may attract people who resist control, then try to control them anyway, or the reverse. These standoffs drain your energy and your relationships, and they rarely end with a clear winner.',
+      'This opposition can also show up as power struggles. You push, and someone pushes back harder. You may attract people who resist control, then try to control them anyway, or the reverse. These standoffs drain your energy and your relationships, and they rarely end with a clear winner. Often both people walk away tired and a little bruised.',
       'Another strain is swinging between extremes. You might follow every rule for a year, then throw it all over in one wild week. The swing comes from denying one side for too long. Balance means letting both your need for structure and your need for freedom have a regular, scheduled say in your life.',
     ],
     lines: {
@@ -72,7 +72,7 @@ export const MARS_OPPOSITE_URANUS: AspectCopy = {
       'You may also swing between loyal worker and sudden rebel. One day you defend the company at a family dinner, the next you are drafting a resignation letter. Before big moves, talk with someone outside the situation. They can help you see which side of you is speaking and whether the choice is wise.',
     ],
     money: [
-      'With money, shocks can come through other people. A business partner pulls out, or a tenant leaves without notice in the middle of winter. These hits hurt. Clear written agreements and your own separate emergency fund can soften them, so one person\'s choice never sinks your whole year.',
+      'With money, shocks can come through other people. A business partner pulls out, or a tenant leaves without notice in the middle of winter. These hits hurt. Clear written agreements and your own separate emergency fund can soften them, so one person\'s choice never sinks your whole year or your credit score.',
       'Fights over shared money are common with this opposition. One person wants to save, and the other wants to spend on something new and shiny. Set regular money talks, maybe once a month over coffee. Talking when things are calm heads off the explosions that happen when a surprise bill lands in the mailbox.',
     ],
     feelings: [
@@ -87,8 +87,8 @@ export const MARS_OPPOSITE_URANUS: AspectCopy = {
   growth: [
     'The first step with Mars opposite Uranus is to own both ends of the rope. Your drive and your urge for freedom both belong to you. When a partner or boss seems to bring chaos, ask what part of that chaos you might secretly want. Owning it turns blame into choice, and choice is where your power lives.',
     'Build structures that leave room for change. A rainy day fund and clear agreements in love give you a base sturdy enough to handle surprises. You can be both stable and free when your life has some give in it, like a tall building designed to sway a little in the wind.',
-    'Practice fair conflict. When tension rises, say what you want plainly and ask what the other person wants. Look for the answer that gives both of you some freedom. Over time, this skill makes your relationships stronger and your days calmer, and it turns old rivals into allies.',
-    'Finally, give your restless side planned outlets. Take a trip somewhere new each year. Learn a new skill every season. When you feed your need for change on purpose, it stops showing up as sudden breaks and slammed doors, and the people you love can relax around you.',
+    'Practice fair conflict. When tension rises, say what you want plainly and ask what the other person wants. Look for the answer that gives both of you some freedom. Over time, this skill makes your relationships stronger and your days calmer, and it slowly turns old rivals into allies who trust your word.',
+    'Finally, give your restless side planned outlets. Take a trip somewhere new each year. Learn a new skill every season, even something small like a card trick. When you feed your need for change on purpose, it stops showing up as sudden breaks and slammed doors, and the people you love can finally relax around you.',
   ],
   bySign: [
     'On the Aries and Libra axis, the pull runs between self and partner. Aries wants to act alone and fast. Libra wants fairness and company. With Mars in Aries and Uranus in Libra, you might charge ahead on plans while partners keep changing the terms. One person might book a solo trip, only for a partner to decide at the last minute to come along. Balance comes from acting boldly while staying fair.',

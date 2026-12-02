@@ -48,13 +48,13 @@ export const MARS_QUINTILE_URANUS: AspectCopy = {
     ],
     actions: [
       'In action, you like to experiment. You change one thing at a time, test it and watch what happens. That might mean shifting your bike seat a few millimeters a week or adjusting a bread recipe one gram of salt at a time. The process itself is satisfying, and each small test adds to a store of know how nobody can take from you.',
-      'Your body may learn complex moves with surprising flair. Juggling, freestyle sports, breakdancing or climbing hard routes can all suit this aspect. You enjoy moves that join power with invention, and you practice them until they flow. Watching you, people often forget how many hours sit behind the ease.',
+      'Your body may learn complex moves with surprising flair. Juggling, freestyle sports, breakdancing or climbing hard routes can all suit this aspect. You enjoy moves that join power with invention, and you practice them until they flow. Watching you, people often forget how many hours sit behind the ease, and how many bruises came first.',
     ],
   },
   strained: {
     overview: [
       'The weak spot of Mars quintile Uranus is talent left raw. Quintiles need practice to shine, and without it the gift may stay a party trick. You might show a clever move once, get a laugh, and never develop it further. The spark is real, yet a spark with no fuel goes out in a few seconds.',
-      'Another strain is showing off. Because your ideas are unusual, you may enjoy the attention they bring. That can slide into gimmicks, flashy moves with little purpose underneath. The best work you will ever do serves something beyond the applause, like a problem solved or a person helped.',
+      'Another strain is showing off. Because your ideas are unusual, you may enjoy the attention they bring. That can slide into gimmicks, flashy moves with little purpose underneath. The best work you will ever do serves something beyond the applause, like a problem solved or a person helped, and people can feel the difference.',
       'You may also get bored with practice. Uranus loves the new, and repetition can feel dull. Yet mastery asks you to do the same thing many times. Learning to find small new challenges inside your practice, like a harder angle or a faster time, can keep the fire going through the long middle stretch.',
     ],
     lines: {
@@ -77,7 +77,7 @@ export const MARS_QUINTILE_URANUS: AspectCopy = {
     ],
     feelings: [
       'Inside, strain can feel like frustration. You know you have a gift, yet it stays half formed. That gap can sting, especially when you see others with less spark get further through plain effort. Remember that quintile skills grow slowly, and every hour of practice counts, including the dull ones you would rather skip.',
-      'Some people with this aspect hide their talent, afraid it looks too strange. They tinker in private and show nobody. Sharing it, even with one friend, can bring support and new ideas. The odd thing you make in secret might be exactly what someone else has been looking for.',
+      'Some people with this aspect hide their talent, afraid it looks too strange. They tinker in private and show nobody. Sharing it, even with one friend, can bring support and new ideas. The odd thing you make in secret might be exactly what someone else has been looking for all along.',
     ],
     actions: [
       'In action, strain looks like jumping from project to project. You learn the basics of welding, then switch to drone racing a month later. Each gives a rush, and none gets deep. Pick one and stay with it for a full season. Depth in one craft often feeds the others more than a dozen shallow starts.',
