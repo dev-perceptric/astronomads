@@ -20,7 +20,7 @@ export const SYNASTRY_SUN_SEXTILE_ASCENDANT: AspectCopy = {
   quote: "It begins with one easy conversation, and it grows each time one of you says, let's do that.",
   best: {
     overview: [
-      "At its best, this sextile feels like the first week of a great friendship. Two parents meet at the swings, and by the third visit they are swapping babysitting nights and soup recipes. The talk flows. Neither one has to perform. The Sun person enjoys the Ascendant person's easy manner, and the Ascendant person feels a little brighter after every chat.",
+      "When this sextile is working, it feels like the first week of a great friendship. Two parents meet at the swings, and by the third visit they are swapping babysitting nights and soup recipes. The talk flows. Neither one has to perform. The Sun person enjoys the Ascendant person's easy manner, and the Ascendant person feels a little brighter after every chat.",
       "The gift here is help that shows up right when you need it. The Sun person tends to cheer the Ascendant person on in small daily ways, like a text before a big meeting. The Ascendant person opens doors for the Sun person, introducing them around and smoothing the way into new groups. Both lives get a little easier.",
       "This contact rewards action. The ease is there from the start, yet it grows only when someone suggests the hike or signs up for the pottery class. Pairs who say yes to those small invitations find that a pleasant link turns into a deep one. Those who wait for a sign may stay acquaintances for years and wonder why.",
     ],
@@ -43,22 +43,22 @@ export const SYNASTRY_SUN_SEXTILE_ASCENDANT: AspectCopy = {
       "The best repairs happen while doing something ordinary. A talk while folding laundry or walking to the store takes the pressure off. The sextile likes a light touch. Pairs who keep humor in their disagreements rarely carry a grudge, and the friendship deepens with each problem they solve together.",
     ],
     longRun: [
-      "Over years, this sextile builds a partnership with a lot of goodwill in the bank. The pair share friends and a long string of small favors. Neighbors know them as a team. When life gets hard, they have a deep supply of everyday trust to draw from, and that counts for more than any grand gesture.",
+      "Given a decade, this sextile builds a partnership with a lot of goodwill in the bank. The pair share friends and a long string of small favors. Neighbors know them as a team. When life gets hard, they have a deep supply of everyday trust to draw from, and that counts for more than any grand gesture.",
       "To keep the bond fresh, keep inviting each other. Sign up for a class together, or plan a trip to a city neither of you knows. The sextile responds to new chances, and each one gives the couple fresh things to talk about. Pairs who keep saying yes find that friendship and romance grow side by side.",
     ],
     forA: [
-      "For the Sun person, the Ascendant person feels like a friendly face in every room. You relax around them. You do your best thinking out loud in their company, and their easy answers help you see your own plans more clearly. Being liked by them feels simple, and that simplicity is a gift after harder bonds.",
-      "You also find that your light reaches farther with them nearby. They introduce you to people and speak well of you behind your back. Your confidence grows in their circle. Over time you notice that many good things in your life began with something they said or someone they knew.",
+      "If you are the Sun person, the Ascendant person feels like a friendly face in every room. You relax around them. You do your best thinking out loud in their company, and their easy answers help you see your own plans more clearly. Being liked by them feels simple, and that simplicity is a gift after harder bonds.",
+      "Your light seems to reach farther with them nearby. They introduce you to people and speak well of you behind your back. Your confidence grows in their circle. Over time you notice that many good things in your life began with something they said or someone they knew.",
     ],
     forB: [
-      "For the Ascendant person, the Sun person feels like a warm breeze on a cool day. Their encouragement lifts the way you meet the world. You speak up more in group chats and say yes to more invitations. You feel liked for who you are, and that makes it easier to show the same face to others.",
-      "You also gain direction. The Sun person's goals spark ideas of your own, and a passing comment from them might lead you to a new hobby or a new job. You feel like their teammate, and teamwork with them feels easy. The more you act on their suggestions, the more this contact gives back.",
+      "If you are the Ascendant person, the Sun person feels like a warm breeze on a cool day. Their encouragement lifts the way you meet the world. You speak up more in group chats and say yes to more invitations. You feel liked for who you are, and that makes it easier to show the same face to others.",
+      "Direction comes too. The Sun person's goals spark ideas of your own, and a passing comment from them might lead you to a new hobby or a new job. You feel like their teammate, and teamwork with them feels easy. The more you act on their suggestions, the more this contact gives back.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the sextile's ease turns into drift. The two like each other, yet nobody makes the next move. Months go by with friendly waves and promises to get coffee soon. The chance sits there, and both people feel a little sad that it stays small. Easy can slide into idle.",
-      "Another strain is staying on the surface. Talk flows so smoothly that hard topics get skipped. The pair chat about movies and weekend plans and steer around money and hurt feelings. When a real problem arrives, they have no practice with it. The way back is one brave, honest talk, then another.",
+      "Left alone, the sextile's ease turns into drift. The two like each other, yet nobody makes the next move. Months go by with friendly waves and promises to get coffee soon. The chance sits there, and both people feel a little sad that it stays small. Easy can slide into idle.",
+      "Another strain is staying on the surface. Talk flows so smoothly that hard topics get skipped. The pair chat about movies and weekend plans and steer around money and hurt feelings. When a real problem arrives, they have no practice with it. One brave, honest talk, then another, starts to change that.",
     ],
     lines: {
       attraction: 'A spark left waiting, and feelings that stay polite.',
@@ -78,20 +78,20 @@ export const SYNASTRY_SUN_SEXTILE_ASCENDANT: AspectCopy = {
       "The fix is simple and takes some nerve. Say the small thing while it is small. You could try, it bothered me when you left early, and leave it there. The sextile handles honest talk very well once it starts. These two are better at repair than they think.",
     ],
     longRun: [
-      "Years in, the risk is a pleasant life that stops growing. The couple or the friends settle into easy habits and stop reaching for anything new. The sextile was a door, and they have been standing in the doorway for a decade. Restlessness can creep in, and one person may look for spark elsewhere.",
-      "What helps is a shared goal with real stakes. Take turns choosing a new city to visit each year, or save together for something big. The sextile thrives when it has something to do. Each new project wakes up the warmth that drew these two together and gives them fresh reasons to talk.",
+      "A decade on, the danger is a pleasant life that stops growing. The couple or the friends settle into easy habits and stop reaching for anything new. The sextile was a door, and they have been standing in the doorway for a decade. Restlessness can creep in, and one person may look for spark elsewhere.",
+      "A shared goal with real stakes changes that. Take turns choosing a new city to visit each year, or save together for something big. The sextile thrives when it has something to do. Each new project wakes up the warmth that drew these two together and gives them fresh reasons to talk.",
     ],
     forA: [
-      "For the Sun person, strain can feel like warmth with nowhere to go. You like the Ascendant person and want more from the bond, yet each attempt seems to slide off their friendly smile. You may wonder if they see you as one more face in their crowd. That doubt can make you hold back even more.",
-      "Your best move is to be clear. Ask for the thing you want, whether it is a date or a deeper talk. The Ascendant person often responds well to a direct invitation, because the sextile turns real when someone acts. Your light is meant to be shared here, so share it on purpose.",
+      "On the Sun side, a stalled sextile feels like warmth with nowhere to go. You like the Ascendant person and want more from the bond, yet each attempt seems to slide off their friendly smile. You may wonder if they see you as one more face in their crowd. That doubt can make you hold back even more.",
+      "Be clear. Ask for the thing you want, whether it is a date or a deeper talk. The Ascendant person often responds well to a direct invitation, because the sextile turns real when someone acts. Your light is meant to be shared here, so share it on purpose.",
     ],
     forB: [
-      "For the Ascendant person, strain can feel like being cheered on from the sidelines and never joined on the field. The Sun person says nice things and gives good advice, yet stays at arm's length. You may feel like a pleasant part of their week and little more. Or you may feel pressure to stay cheerful so the ease keeps going.",
-      "Your best move is to show more than your friendly face. Share a worry or a hope you usually keep to yourself. Let the Sun person see you on a bad day. The sextile has more depth than its easy surface suggests, and honesty gives it room to grow into something you can both lean on.",
+      "On the Ascendant side, it can feel like being cheered on from the sidelines and never joined on the field. The Sun person says nice things and gives good advice, yet stays at arm's length. You may feel like a pleasant part of their week and little more. Or you may feel pressure to stay cheerful so the ease keeps going.",
+      "Show more than your friendly face. Share a worry or a hope you usually keep to yourself. Let the Sun person see you on a bad day. The sextile has more depth than its easy surface suggests, and honesty gives it room to grow into something you can both lean on.",
     ],
   },
   growth: [
-    "The growth path for Sun sextile Ascendant is action. The goodwill between you is a gift, and gifts like this grow when used. Make the call, or send the invite. Each time one of you reaches, the bond pays you back with more trust and more fun.",
+    "Sun sextile Ascendant grows through action. The goodwill between you is a gift, and gifts like this grow when used. Make the call, or send the invite for the Saturday hike. Each time one of you reaches, the bond pays you back with more trust and more fun.",
     "Go deeper on purpose. Easy talk is a good start. Set aside an evening now and then for the bigger questions, like what scares you and what you hope for. The sextile handles depth well once you invite it, and those talks turn a friendly link into a loyal one.",
     "Build something side by side. Sextiles love teamwork, and a shared project, from a vegetable patch to a neighborhood book swap, gives both people a way to use their strengths together. The Sun person brings drive. The Ascendant person brings the welcome. Together they make the kind of pair other people want to join.",
   ],

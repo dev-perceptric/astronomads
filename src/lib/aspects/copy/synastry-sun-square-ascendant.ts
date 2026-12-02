@@ -20,7 +20,7 @@ export const SYNASTRY_SUN_SQUARE_ASCENDANT: AspectCopy = {
   quote: 'They rub you the wrong way on Monday and make you better by Friday.',
   best: {
     overview: [
-      "At its best, this square works like a whetstone. Each person sharpens the other. Two coworkers clash in their first meeting over how to run a project, then end up as the strongest team in the office because each forces the other to raise their game. Respect grows out of friction, and it holds.",
+      "Used well, this square works like a whetstone. Each person sharpens the other. Two coworkers clash in their first meeting over how to run a project, then end up as the strongest team in the office because each forces the other to raise their game. Respect grows out of friction, and it holds.",
       "The Sun person pushes the Ascendant person to show up more boldly. If the Sun falls in the 10th house, that push aims at career: apply for the promotion and take the stage. If it falls in the 4th, it aims at home, at family matters and putting down roots. Either way, the Ascendant person moves.",
       "The Ascendant person, in turn, holds up a mirror the Sun person may dislike at first. Their way of meeting the world shows the Sun person a different approach, and that approach often fills a gap. A loud Sun person learns tact. A cautious one learns nerve. Over time, both carry more tools than they had before they met.",
     ],
@@ -43,22 +43,22 @@ export const SYNASTRY_SUN_SQUARE_ASCENDANT: AspectCopy = {
       "Good repair here means respecting the friction. Both people need to feel that a fight can end without anyone losing face. A simple rule helps: argue about the problem, never about the other person's looks or personality. Then each fight becomes a step forward and stops being a battle over who is right.",
     ],
     longRun: [
-      "Over years, this square can build one of the strongest partnerships in a chart comparison. The pair have worked through so many clashes that little shocks them. They know where each other's edges are. Couples like this often achieve big things together, like starting a business, because they are used to pushing through.",
+      "Over the long haul, this square can build one of the strongest partnerships in a chart comparison. The pair have worked through so many clashes that little shocks them. They know where each other's edges are. Couples like this often achieve big things together, like starting a business, because they are used to pushing through.",
       "Commitment holds when both treat growth as the point. The Sun person keeps challenging, the Ascendant person keeps changing, and then the Ascendant person challenges back. Years in, each can look at the other and see a person they helped shape. That shared history of hard talks and good outcomes becomes a deep source of loyalty.",
     ],
     forA: [
-      "For the Sun person, the Ascendant person feels like a puzzle you keep coming back to. Their manner catches your eye and tugs at your will. You see what they could be, and you want to help them get there, sometimes before they ask. Being around them makes you more aware of your own purpose.",
-      "You also learn from their pushback. When they resist your ideas, you have to explain yourself better. When they show up in a way you would never choose, you see a new option. Over time, your will grows wiser. You still shine, and now you shine with more care.",
+      "As the Sun person, you find the Ascendant person a puzzle you keep coming back to. Their manner catches your eye and tugs at your will. You see what they could be, and you want to help them get there, sometimes before they ask. Being around them makes you more aware of your own purpose.",
+      "Their pushback teaches you. When they resist your ideas, you have to explain yourself better. When they show up in a way you would never choose, you see a new option. Over time, your will grows wiser. You still shine, and now you shine with more care.",
     ],
     forB: [
-      "For the Ascendant person, the Sun person feels like a strong wind at your back, or sometimes in your face. They notice how you come across, and they have opinions about it. That can sting, and it can also wake you up. You may find yourself standing taller and taking bigger steps in public.",
-      "You also find out what you are made of. Each time you hold your ground with the Sun person, you learn where your edges are. Each time you take their advice, you learn what you can do. The friction shapes a stronger, clearer version of how you meet the world.",
+      "As the Ascendant person, you may feel the Sun person as a strong wind at your back, or sometimes in your face. They notice how you come across, and they have opinions about it. That can sting, and it can also wake you up. You may find yourself standing taller and taking bigger steps in public.",
+      "And you find out what you are made of. Each time you hold your ground with the Sun person, you learn where your edges are. Each time you take their advice, you learn what you can do. The friction shapes a stronger, clearer version of how you meet the world.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the friction stops building and starts wearing down. The Sun person's comments feel like constant criticism. The Ascendant person's manner feels like a wall. Each meeting starts with a small irritation, like a tone of voice or a habit at the dinner table, and builds from there. Both feel misunderstood.",
-      "Power struggles are the big risk. The Sun person wants to lead, and the Ascendant person resists being steered. Every choice, from paint colors to holiday plans, becomes a contest. Yet the pull between them often stays strong, which makes it hard to walk away or to make peace. The way back starts with choosing one fight at a time.",
+      "On a bad stretch, the friction stops building and starts wearing down. The Sun person's comments feel like constant criticism. The Ascendant person's manner feels like a wall. Each meeting starts with a small irritation, like a tone of voice or a habit at the dinner table, and builds from there. Both feel misunderstood.",
+      "Power struggles are the big risk. The Sun person wants to lead, and the Ascendant person resists being steered. Every choice, from paint colors to holiday plans, becomes a contest. Yet the pull between them often stays strong, which makes it hard to walk away or to make peace. Peace starts with choosing one fight at a time.",
     ],
     lines: {
       attraction: 'Desire that flips to irritation and back in an hour.',
@@ -70,7 +70,7 @@ export const SYNASTRY_SUN_SQUARE_ASCENDANT: AspectCopy = {
       "Criticism of looks or style can creep in. The Sun person suggests a different jacket or a calmer laugh. Each comment lands on the body, and the Ascendant person feels judged. Attraction drops when someone feels picked apart. Praise for what you already like in the other person brings it back faster than any advice.",
     ],
     friendship: [
-      "As friends, strain can make every hangout feel like a test. One friend teases, and the other bristles. Plans go sideways because each has a different idea of fun. Friends may start seeing each other only in groups, where the edges blur. A frank talk about what bugs each of you can reset the whole friendship.",
+      "Between friends, strain can make every hangout feel like a test. One friend teases, and the other bristles. Plans go sideways because each has a different idea of fun. Friends may start seeing each other only in groups, where the edges blur. A frank talk about what bugs each of you can reset the whole friendship.",
       "Rivalry can also turn sour. If one friend lands a big win, like a promotion or a new house, the other may feel a sting of envy and pull away. The square sharpens comparison. Celebrating each other out loud, even when it takes effort, keeps the friction aimed at growth and away from resentment.",
     ],
     conflict: [
@@ -79,20 +79,20 @@ export const SYNASTRY_SUN_SQUARE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Years in, the danger is fatigue. Constant friction tires people out, and one partner may stop trying. The Ascendant person may hide parts of themselves to avoid comments. The Sun person may lose interest in a bond that feels like a fight. Left alone, the pair can become polite strangers under one roof.",
-      "What helps is giving the friction a job. Shared goals with clear roles, like renovating a kitchen or coaching a kids' team, let both push hard in the same direction. A weekly check in, maybe on a Sunday walk, keeps small issues from growing. The square stays sharp, and both learn to aim it at the work instead of each other.",
+      "Give the friction a job. Shared goals with clear roles, like renovating a kitchen or coaching a kids' team, let both push hard in the same direction. A weekly check in, maybe on a Sunday walk, keeps small issues from growing. The square stays sharp, and both learn to aim it at the work instead of each other.",
     ],
     forA: [
-      "For the Sun person, strain can feel like hitting a wall every time you try to help. The Ascendant person seems to reject your ideas just because they came from you. You may start to feel unwanted, or turn bossy to get your way. Either way, your warmth goes cold.",
-      "Your best move is to lead with respect. Ask before you advise, and praise before you point out a problem. Accept that the Ascendant person's style is a choice, even when it differs from yours. When they feel free to be themselves around you, they become far more open to your light.",
+      "As the Sun person, you may feel you hit a wall every time you try to help. The Ascendant person seems to reject your ideas just because they came from you. You may start to feel unwanted, or turn bossy to get your way. Either way, your warmth goes cold.",
+      "Lead with respect. Ask before you advise, and praise before you point out a problem. Accept that the Ascendant person's style is a choice, even when it differs from yours. When they feel free to be themselves around you, they become far more open to your light.",
     ],
     forB: [
-      "For the Ascendant person, strain can feel like never being good enough. The Sun person always seems to have a better way for you to look or act. You may start to feel on edge every time they glance your way, or you may push back so hard that every chat becomes a fight.",
-      "Your best move is to stand firm with warmth. Thank the Sun person for their view, and then choose for yourself. Tell them which comments help and which hurt. When you hold your ground without hostility, the Sun person learns to trust your way, and the friction turns back into fuel.",
+      "As the Ascendant person, you may feel you are never good enough. The Sun person always seems to have a better way for you to look or act. You may start to feel on edge every time they glance your way, or you may push back so hard that every chat becomes a fight.",
+      "Stand firm, and stay warm. Thank the Sun person for their view, and then choose for yourself. Tell them which comments help and which hurt. When you hold your ground without hostility, the Sun person learns to trust your way, and the friction turns back into fuel.",
     ],
   },
   growth: [
-    "The growth path for Sun square Ascendant is turning friction into fuel. You will rub each other the wrong way at times. That is the point of this contact. The work is choosing what to do with the heat: let it scorch the bond, or let it power you both forward.",
-    "Set fair rules for feedback. Agree that comments about the body and looks are off limits unless asked for. Give advice in private and praise in public. These small agreements make the square safer, and safety lets the challenge do its good work.",
+    "Sun square Ascendant asks you to turn friction into fuel. You will rub each other the wrong way at times. That is the point of this contact. The work is choosing what to do with the heat: let it scorch the bond, or let it power you both forward.",
+    "Set fair rules for feedback. Agree that comments about the body and looks are off limits unless asked for. Give advice in private and praise in public. Ask, would you like my honest take, before you give it. These small agreements make the square safer, and safety lets the challenge do its good work.",
     "Aim the energy outward. Squares love a project. Fix up an old house together, or build a small business. The Sun person's drive and the Ascendant person's presence make a powerful pair when they push in the same direction. Each finished goal reminds both why the friction was worth it.",
   ],
   bySign: [
