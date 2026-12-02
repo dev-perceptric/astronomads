@@ -63,7 +63,7 @@ export const SUN_TRINE_NORTH_NODE: AspectCopy = {
       money: 'Trusting luck to cover what a budget should.',
     },
     love: [
-      'In love, the strain often shows as choosing ease over depth. You may pick partners who make life comfortable and ask nothing hard of you. That feels lovely for a while. Over time, a relationship with no stretch can grow stale, and both of you may feel a vague longing you struggle to name.',
+      'Romance under strain tends to choose ease over depth. You may pick partners who make life comfortable and ask nothing hard of you. That feels lovely for a while. Over time, a relationship with no stretch can grow stale, and both of you may feel a vague longing you struggle to name.',
       'You may also drift away when love gets difficult. Because so much else flows, a real conflict can feel wrong, like a sign the relationship is broken. So you pull back and hope it passes. Love grows deeper when you stay through the hard talk, the one about money or the one about having kids.',
       'The way back is to treat effort as part of love. Plan the date that takes real work, like a weekend trip on a tight budget with a long drive. Have the conversation you have been putting off. Choose growth on purpose, even when the easy option is right there waiting.',
     ],
@@ -72,7 +72,7 @@ export const SUN_TRINE_NORTH_NODE: AspectCopy = {
       'You may also leave when work stops feeling easy. A project hits a snag and you lose interest. A role asks for something new and you start browsing job ads. Some of those moves are wise. Others cut short a stretch of growth that would have been worth the sweat.',
     ],
     money: [
-      'With money, the strain is often trusting luck too much. Things have worked out before, so you assume they will again. You may skip the budget, put off the retirement account or count on a raise before it arrives. The trine is kind, and it still works better with a plan on paper.',
+      'Money goes wrong here mostly through trusting luck too much. Things have worked out before, so you assume they will again. You may skip the budget, put off the retirement account or count on a raise before it arrives. The trine is kind, and it still works better with a plan on paper.',
       'Pick one money habit and keep it for a year. Set up an automatic transfer to savings on payday, small enough that you barely notice. Check it every few months and watch it grow. A trine likes steady flow, and so does a savings account. Ease plus a little structure goes a long way.',
     ],
     feelings: [

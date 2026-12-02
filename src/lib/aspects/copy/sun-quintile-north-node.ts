@@ -43,7 +43,7 @@ export const SUN_QUINTILE_NORTH_NODE: AspectCopy = {
       'You may also find clever ways to earn. Your mind spots patterns and fresh angles. You might notice a gap no one else saw, like turning old maps into lampshades and selling them at craft fairs. Small inventions can become steady income when you give them time and a fair price.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a creative hum. Your mind keeps playing with ideas, rearranging and improving. You feel most alive when you are making something or finding a new way to do an old task. That inner hum is a good sign. It means your growth is alive and looking for an outlet.',
+      'Inside, there is a creative hum that rarely switches off. Your mind keeps playing with ideas, rearranging and improving. You feel most alive when you are making something or finding a new way to do an old task. That inner hum is a good sign. It means your growth is alive and looking for an outlet.',
       'There is also a deep satisfaction when something you made feels right. You may stand back and look at a finished shelf or a finished song with calm pride. That feeling tells you that you are growing in the right direction. It is worth chasing, and it is worth noticing when it comes.',
     ],
     actions: [

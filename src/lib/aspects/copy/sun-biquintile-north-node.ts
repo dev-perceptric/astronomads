@@ -15,7 +15,7 @@ export const SUN_BIQUINTILE_NORTH_NODE: AspectCopy = {
   description: [
     "The Sun is the bright center of your chart. It holds your identity, your pride and the energy you bring to life. The North Node is a point in the sky where the Moon's orbit crosses the Sun's path heading north. Astrologers read it as your direction of growth. The South Node, directly across, holds the habits and gifts you were born with. The pair moves backward through the zodiac and returns to the same place every 18.6 years.",
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Like the quintile, it belongs to the fifth harmonic, the family of aspects linked to talent and creative skill. On our charts it counts within 2 degrees. Where the quintile tends to show early, the bi-quintile is subtler and often slower. Many astrologers say it blooms later in life, once experience gives the talent something real to work with.',
-    'When your Sun makes a bi-quintile to the North Node, your sense of self has a slow creative link to your growth. It also sits 36 degrees from the South Node, an angle called a decile that belongs to the same family of fives. So both ends of the nodal axis join in, and old skills feed a talent that points forward. Picture a retired carpenter who starts carving birds at sixty and soon has a waiting list. The gift was always there. It needed the years.',
+    'With your Sun at this angle to the North Node, identity and growth share a slow creative thread. It also sits 36 degrees from the South Node, an angle called a decile that belongs to the same family of fives. So both ends of the nodal axis join in, and old skills feed a talent that points forward. Picture a retired carpenter who starts carving birds at sixty and soon has a waiting list. The gift was always there. It needed the years.',
   ],
   quote: 'Sun bi-quintile North Node saves its best work for the second half of the story.',
   best: {
@@ -43,7 +43,7 @@ export const SUN_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also earn in unusual ways that combine old and new. Your talent for linking ideas can turn into products or services no one else offers. A former teacher might design learning games and sell them online. Patience with money pays off, as long as you keep building your skill along the way.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a slow burning sense of purpose. You may sense that something in you is still growing, even if you struggle to name it. That feeling can be comforting on hard days. It tells you that your best years may still be ahead, and that the waiting has a point.',
+      'Underneath the daily rush runs a slow burning sense of purpose. You may sense that something in you is still growing, even if you struggle to name it. That feeling can be comforting on hard days. It tells you that your best years may still be ahead, and that the waiting has a point.',
       'There is also deep satisfaction when the pieces finally fit. After years of wondering why you collected such odd skills, you see the picture. It is like finishing a jigsaw puzzle and realizing all those blue pieces were the sky. That moment of clarity can feel like coming home after a long trip.',
     ],
     actions: [
@@ -72,11 +72,11 @@ export const SUN_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also feel stuck in early jobs that seem unrelated to your gifts. That can breed frustration or a sense of drifting. Try seeing each job as a puzzle piece. Ask what skill it teaches. Later, that skill may be the very one that makes your talent work. Nothing you learn goes to waste here.',
     ],
     money: [
-      'With money, the strain is often undervaluing your experience. Because your skill took decades to build, you may forget how rare it is. You might charge too little or give advice away for free. Experience is worth paying for, and yours is one of a kind. Price it like the rare thing it is.',
+      'Money trouble here usually starts with undervaluing your experience. Because your skill took decades to build, you may forget how rare it is. You might charge too little or give advice away for free. Experience is worth paying for, and yours is one of a kind. Price it like the rare thing it is.',
       'Patience can also slide into putting things off. You may plan to start the side business someday, and someday keeps moving. Set a small first step with a real date. The bi-quintile rewards time, and the clock only helps once you start. Even a tiny start sets the slow gift in motion.',
     ],
     feelings: [
-      'Inside, the strain can feel like a hidden ache of unused potential. You sense there is more in you, and the years keep passing. That ache can grow sharp around big birthdays. It is a call, gentle and steady, to start shaping the talent now instead of waiting for a perfect moment.',
+      'Under the surface sits a hidden ache of unused potential. You sense there is more in you, and the years keep passing. That ache can grow sharp around big birthdays. It is a call, gentle and steady, to start shaping the talent now instead of waiting for a perfect moment.',
       'You may also compare yourself harshly to people who bloomed early. Social media makes this worse. Remember that late bloomers turn up in every field. Plenty of cooks and inventors did their best work after fifty. Your timeline is your own, and it was never meant to match anyone else.',
     ],
     actions: [
@@ -113,7 +113,7 @@ export const SUN_BIQUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Do I need a birth time for Sun bi-quintile North Node?',
-      a: 'Your birth date usually settles it, since the Sun and the nodes move slowly. With a tight 2 degree orb, a birth time can matter if the aspect sits right at the edge. A birth time also reveals the houses, showing which part of life the talent touches most.',
+      a: 'Usually your birth date is enough, because both the Sun and the nodes move slowly. With a tight 2 degree orb, a birth time can matter if the aspect sits right at the edge. A birth time also reveals the houses, showing which part of life the talent touches most.',
     },
   ],
 };

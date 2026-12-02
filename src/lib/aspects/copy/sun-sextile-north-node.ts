@@ -76,7 +76,7 @@ export const SUN_SEXTILE_NORTH_NODE: AspectCopy = {
       'Try setting small deadlines. Put one item up for sale online this month. Open the savings account this week. Ask one friend who freelances how they got started. The sextile pays off in small amounts that grow with time, so the sooner you start, the more it gives. Even ten minutes a day on the plan counts.',
     ],
     feelings: [
-      'Inside, the strain can feel like a soft restlessness. Life is fine, and still you wonder about the roads you skipped. You may daydream about other lives while scrolling at night, then wake up and repeat the same day. The feeling is a signal. It points at a chance you have been putting off.',
+      'On the inside, this shows up as a soft restlessness. Life is fine, and still you wonder about the roads you skipped. You may daydream about other lives while scrolling at night, then wake up and repeat the same day. The feeling is a signal. It points at a chance you have been putting off.',
       'Some people with this aspect also feel a gentle guilt about being comfortable. They know they could do more and feel lazy for resting. Be kind to yourself here. Rest is fine. The fix is one small action, taken today, that moves you toward the thing you keep thinking about.',
     ],
     actions: [

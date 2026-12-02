@@ -72,7 +72,7 @@ export const JUPITER_CONJUNCT_CHIRON: AspectCopy = {
       'You may also take on every hurting coworker. The office knows you will listen, so your door stays open and your own work stacks up. Burnout sneaks in. Set office hours for the extra help, and send people to experts when the need runs deeper than a talk over lunch.',
     ],
     money: [
-      'With money, generosity can outrun the budget. You cover the whole table at dinner and forget the electric bill due Friday. Giving feels like healing, so saying no feels cruel. A small giving fund, set aside each month, lets you stay kind without draining the account.',
+      'With money, generosity can outrun the budget. You cover the whole table at dinner and forget the electric bill due Friday. Giving feels like healing, so saying no feels cruel. A small giving fund, set aside each month, lets you stay kind without draining the account. When the fund runs dry, the giving waits until next month.',
       'Some people with this aspect chase the big win to repair an old loss. A family that lost its savings can leave you hungry for one lucky break, so a lottery ticket or a hot stock tip looks like justice. Steady saving feels dull next to it. Dull is what heals this spot.',
     ],
     feelings: [
@@ -87,8 +87,8 @@ export const JUPITER_CONJUNCT_CHIRON: AspectCopy = {
   growth: [
     'The main lesson of Jupiter conjunct Chiron is to let hope and hurt sit side by side without rushing either one. When pain shows up, name it before you look for the lesson. Write the hard part down first. The meaning you find a week later will be truer for it.',
     'Teach what you have lived, and keep learning. A class you lead or a team you coach gives the old hurt a useful job. Keep a beginner\'s seat too. Sign up for something you know nothing about, like pottery or Portuguese. Being the student again keeps your advice humble and fresh.',
-    'Guard your giving. Set a monthly giving budget and a weekly limit for rescue calls, and keep to them. Generosity with edges lasts for decades. Generosity without them burns out in a year and leaves you bitter, which is the old wound again in a new coat.',
-    'Let others help you. Say yes when a friend offers to bring dinner after your surgery. Tell someone the story of the old letdown and let them simply listen. Healers mend faster when they spend some time on the receiving end.',
+    'Guard your giving. Set a monthly giving budget and a weekly limit for rescue calls, and keep to them. Generosity with edges lasts for decades. Generosity without them burns out in a year and leaves you bitter, which is the old wound again in a new coat. A friend who knows your limits can help you hold the line.',
+    'Let others help you. Say yes when a friend offers to bring dinner after your surgery. Tell someone the story of the old letdown and let them simply listen. Healers mend faster when they spend some time on the receiving end. The people who love you have been waiting for the chance to give something back.',
   ],
   bySign: [
     'In Aries, the pair turns hurt into courage. The old wound often touches being first or being brave: maybe you froze at the starting line, or got mocked for trying. Jupiter here says try again, louder. You may become the coach who gets nervous beginners onto the ice for their first skate and cheers every fall. Chiron spends years in Aries, so Jupiter meets it here more often than in most signs. Watch for rushing in to fix things before you know what is broken.',

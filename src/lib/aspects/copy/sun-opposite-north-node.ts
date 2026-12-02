@@ -43,7 +43,7 @@ export const SUN_OPPOSITE_NORTH_NODE: AspectCopy = {
       'Growth in money often comes through sharing. Joint ventures, partnerships and learning from people with a different approach can widen your income. If you are a saver, a partner who invests may show you how money grows. If you are a spender, a careful friend may teach you to build a cushion that lets you sleep at night.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a firm sense of self with a curious tug toward the other side. You know who you are, and still you feel drawn to people and ways of life that seem the opposite of yours. That pull can feel like longing. It is your North Node calling, asking you to grow toward it.',
+      'Your inner life holds a firm sense of self and a curious tug toward the other side. You know who you are, and still you feel drawn to people and ways of life that seem the opposite of yours. That pull can feel like longing. It is your North Node calling, asking you to grow toward it.',
       'There is also deep comfort in your old strengths. When life gets hard, you can fall back on what you know and find your feet again. That is healthy. The South Node acts like home base in a game of tag. You can rest there and catch your breath, then head back out toward the far end of the field.',
     ],
     actions: [

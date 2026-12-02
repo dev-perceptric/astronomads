@@ -447,6 +447,7 @@ import { PLUTO_TRINE_MIDHEAVEN } from './pluto-trine-midheaven';
 import { PLUTO_OPPOSITE_MIDHEAVEN } from './pluto-opposite-midheaven';
 import { PLUTO_QUINTILE_MIDHEAVEN } from './pluto-quintile-midheaven';
 import { PLUTO_BIQUINTILE_MIDHEAVEN } from './pluto-biquintile-midheaven';
+import { CHIRON_CONJUNCT_ASCENDANT } from './chiron-conjunct-ascendant';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -596,6 +597,7 @@ import { SYNASTRY_MERCURY_CONJUNCT_PLUTO } from './synastry-mercury-conjunct-plu
 import { SYNASTRY_MERCURY_SEXTILE_PLUTO } from './synastry-mercury-sextile-pluto';
 import { SYNASTRY_MERCURY_SQUARE_PLUTO } from './synastry-mercury-square-pluto';
 import { SYNASTRY_MERCURY_TRINE_PLUTO } from './synastry-mercury-trine-pluto';
+import { SYNASTRY_MERCURY_OPPOSITE_PLUTO } from './synastry-mercury-opposite-pluto';
 import { SYNASTRY_VENUS_CONJUNCT_MARS } from './synastry-venus-conjunct-mars';
 import { SYNASTRY_VENUS_SEXTILE_MARS } from './synastry-venus-sextile-mars';
 import { SYNASTRY_VENUS_SQUARE_MARS } from './synastry-venus-square-mars';
@@ -1160,6 +1162,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-opposite-midheaven': PLUTO_OPPOSITE_MIDHEAVEN,
   'pluto-quintile-midheaven': PLUTO_QUINTILE_MIDHEAVEN,
   'pluto-biquintile-midheaven': PLUTO_BIQUINTILE_MIDHEAVEN,
+  'chiron-conjunct-ascendant': CHIRON_CONJUNCT_ASCENDANT,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
@@ -1309,6 +1312,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-mercury-sextile-pluto': SYNASTRY_MERCURY_SEXTILE_PLUTO,
   'synastry-mercury-square-pluto': SYNASTRY_MERCURY_SQUARE_PLUTO,
   'synastry-mercury-trine-pluto': SYNASTRY_MERCURY_TRINE_PLUTO,
+  'synastry-mercury-opposite-pluto': SYNASTRY_MERCURY_OPPOSITE_PLUTO,
   'synastry-venus-conjunct-mars': SYNASTRY_VENUS_CONJUNCT_MARS,
   'synastry-venus-sextile-mars': SYNASTRY_VENUS_SEXTILE_MARS,
   'synastry-venus-square-mars': SYNASTRY_VENUS_SQUARE_MARS,
