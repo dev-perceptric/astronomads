@@ -96,12 +96,12 @@ export const SYNASTRY_MERCURY_CONJUNCT_NEPTUNE: AspectCopy = {
     forA: [
       "Losing your footing is how the undeveloped form often feels on the Mercury side. You were sure you said Thursday, and the Neptune person heard Friday. You start doubting your own memory, or you get pulled into a cloud of feelings when you only wanted a simple yes or no. For a mind that likes tidy facts, months of this can be exhausting.",
       "Some Mercury people react by going cold and exact, turning every chat into a cross examination. That pushes the Neptune person further into the mist. Others give up and let the haze take over, until they struggle to recall the last decision they made on their own. Both moves come from the same tired place, and both are common in the first year or two of a bond.",
-      "Be gently exact. Repeat plans back in a warm voice. Put dates and amounts in writing and keep the feelings in person. Ask direct questions without heat, like \"what do you need from me tonight?\" Wanting clarity is fair. Your clear mind is a gift in this bond, as long as you hand it over with patience.",
+      "Be gently exact. Repeat plans back in a warm voice. Put dates and amounts in writing and keep the feelings in person. Ask direct questions without heat, like \"what do you need from me tonight?\" Wanting clarity is fair. Your clear mind is a gift in this bond, as long as you hand it over with patience. A shared note titled \"what we decided\" can save you a hundred tense conversations.",
     ],
     forB: [
       "For the undeveloped Neptune person, this contact can feel like being pinned to a board. The Mercury person asks for exact answers when you only have a feeling. Or they sum up your mood in one neat sentence that misses the deep part entirely. You feel misread, and the easiest move is to drift away or say whatever keeps the peace.",
       "You may also catch yourself shading the truth. Saying the trip sounds great when it worries you. Saying you sent the form when you meant to. Each small bend feels harmless, even kind. Over time they teach the Mercury person to doubt you, and that doubt hurts more than any honest no would have. Many Neptune people only see this pattern after someone they love points it out.",
-      "Say what you feel even when it sounds unfinished. Try \"here is my best guess\" or \"part of me wants this and part of me is scared.\" That honesty lets the Mercury person help without guessing. When you show up clearly, your dreams get a real partner. The bond you hoped for becomes the one you live in.",
+      "Say what you feel even when it sounds unfinished. Try \"here is my best guess\" or \"part of me wants this and part of me is scared.\" That honesty lets the Mercury person help without guessing. When you show up clearly, your dreams get a real partner. The bond you hoped for becomes the one you live in, with fewer guesses and far more trust.",
     ],
   },
   growth: [

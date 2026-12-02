@@ -100,7 +100,7 @@ export const SYNASTRY_SATURN_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
     forB: [
       'For the undeveloped Neptune person, this contact feels like being judged for the very things that make you who you are. Your feelings get called drama, and your hopes get called naive. You may shrink, hide your sketchbook, or start to repeat the Saturn person’s doubts in your own head. Or you may slip into a private world where no one can criticize you, and that world can grow lonely fast.',
-      'You may also lean on the Saturn person more than you realize. Letting them handle the forms, the calls and the hard talks feels restful at first. Over time it leaves you feeling small, and it leaves them feeling like staff. The tiredness on both sides grows from that lopsided load more than from any lack of love.',
+      'You may also lean on the Saturn person more than you realize. Letting them handle the forms, the calls and the hard talks feels restful at first. Over time it leaves you feeling small, and it leaves them feeling like staff. The tiredness on both sides grows from that lopsided load more than from any lack of love. Taking back one job, even just the weekly call to the insurance company, starts to even the scales.',
       'Your best move is to show up with one clear, kept promise at a time. Each one builds trust faster than any speech about how much you care. Also say plainly when the criticism hurts. Many Saturn people have no idea how heavy their words land, and they soften quickly once they hear it in a calm voice, without tears or a slammed door.',
     ],
   },
