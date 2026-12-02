@@ -53,7 +53,7 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       "In action, the developed sextile acts on small chances quickly. You send the follow up email the same day, show up to the open house and raise your hand when someone asks for a volunteer. A teacher who hears that the district wants someone to pilot a new reading program says yes before the meeting ends. Small yeses like that add up across a career.",
-      "You also build bridges between people. You know who needs to meet whom, and you make the introduction without being asked. A florist with this aspect connects a nervous bride with a photographer friend and a caterer she trusts. That habit makes you valuable in any community, and favors flow back to you in ways you could never plan, sometimes years later and from people you barely remember helping.",
+      "You also build bridges between people. You know who needs to meet whom, and you make the introduction without being asked. A hotel concierge with this aspect connects a nervous bride with a photographer friend and a caterer she trusts. That habit makes you valuable in any community, and favors flow back to you in ways you could never plan, sometimes years later and from people you barely remember helping.",
       "The developed form also keeps a light hand on the plan. You set a direction and stay open to a better path appearing on the way. A woman who aims at running her own bakery takes a detour managing a cafe for two years and learns the money side she was missing. She treats the detour as part of the route, and she arrives better prepared for it.",
     ],
   },

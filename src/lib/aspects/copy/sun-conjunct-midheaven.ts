@@ -43,7 +43,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       "With money, this aspect often ties income to reputation. As more people come to know and trust your work, your rates climb. A wedding photographer might start with her cousin's backyard ceremony and, five years later, book couples who found her name in a regional magazine. Your name works like a savings account. Every year you protect it and keep your promises, it gains a little more value.",
-      "You also tend to spend with pride on the tools of your trade. A lawyer with this conjunction buys one excellent suit for court and wears it for a decade. A baker invests in a proper deck oven before she buys a new car. Spending that supports your work rarely feels wasteful to you, and most of the time it pays back in better clients and a stronger name.",
+      "You also tend to spend with pride on the tools of your trade. A lawyer with this conjunction buys one excellent suit for court and wears it for a decade. A carpenter invests in a proper table saw before he buys a new truck. Spending that supports your work rarely feels wasteful to you, and most of the time it pays back in better clients and a stronger name.",
       "The developed form also knows when to price itself higher. A tutor with this aspect notices her waiting list has grown to fifteen families and finally raises her hourly rate, calmly, with a short note explaining what has improved. Nobody leaves. Your sense of your own value, once it settles, tends to match what the market is ready to pay, and you stop apologizing for charging what your skill is worth.",
     ],
     feelings: [
