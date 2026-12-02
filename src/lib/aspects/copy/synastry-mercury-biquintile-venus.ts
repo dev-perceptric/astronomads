@@ -7,14 +7,14 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
   b: 'venus',
   essence: 'A slow gift between one person\'s words and the other person\'s taste, often found years in, like a vine that flowers late.',
   intro:
-    'Mercury bi-quintile Venus in synastry puts one person\'s Mercury 144 degrees from the other person\'s Venus, two fifths of the circle. Mercury is how we think and speak. Venus is what we find lovely. Like the quintile, the bi-quintile is a fifth harmonic aspect tied to talent and style, yet its gift is subtler and slower. At first these two may seem to speak slightly different languages. Over time, often years, they find a rare creative fit between words and beauty, one that surprises them both and keeps ripening with age.',
+    'Mercury bi-quintile Venus in synastry puts one person\'s Mercury 144 degrees from the other person\'s Venus, two fifths of the circle. Mercury carries our thoughts and words. Venus carries our sense of beauty. Like the quintile, the bi-quintile belongs to the fifth harmonic family linked with talent, yet its gift is subtler and slower. At first these two may seem to speak slightly different languages. Over time, often years, they find a rare creative fit between words and beauty, one that surprises them both and keeps ripening with age.',
   keywords: {
     best: ['late blooming talent', 'subtle creative fit', 'unexpected harmony', 'refined taste', 'patient craft', 'quirky charm', 'wisdom in words', 'a style that ripens'],
     strained: ['slow to click', 'out of sync', 'gift overlooked', 'odd timing', 'misread signals', 'impatience', 'talent kept hidden', 'restless tinkering'],
   },
   description: [
     'Mercury rules the mind\'s work: reading, writing, listening, joking and solving puzzles. Venus rules the heart\'s preferences: beauty, comfort, money and the people we hold close. Mercury looks for patterns. Venus looks for pleasure. When they meet across two charts, the result depends on the angle, and some angles take time to show what they hold.',
-    'A bi-quintile is an angle of 144 degrees, counted within 2 degrees on our charts. It is twice the quintile, so it belongs to the same fifth harmonic family of talent aspects. Astrologers often describe it as a gift that needs time and a little strangeness to unfold. It sits close to the awkward 150 degree angle, which gives it an offbeat flavor.',
+    'The bi-quintile measures 144 degrees and counts within 2 degrees on our charts. It is twice the quintile, so it belongs to the same fifth harmonic family of talent aspects. Astrologers often describe it as a gift that needs time and a little strangeness to unfold. It sits close to the awkward 150 degree angle, which gives it an offbeat flavor.',
     'Across two charts, Mercury bi-quintile Venus suggests a creative bond that grows slowly. The Mercury person\'s way of thinking and the Venus person\'s sense of beauty fit at an odd angle, like puzzle pieces that only click when turned just right. Early on, the two may miss the fit. Later, after shared seasons, they discover they make something special together, often in a field neither one expected.',
   ],
   quote: 'Some gifts arrive wrapped in years. Yours shows up when your words and their taste finally learn each other\'s rhythm.',
@@ -58,7 +58,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
   strained: {
     overview: [
       'Under strain, the bi-quintile simply never gets found. The two may stay pleasant acquaintances, or even partners, without ever discovering their creative fit. Something feels slightly off between them, like a song played in a key that almost works. Without patience, they may give up before the gift has time to show itself.',
-      'Another strain comes from mismatched timing. One person sees the talent and wants to act on it, while the other feels unready. The Mercury person may push an idea too early, or the Venus person may wait too long to share their vision. The way back is patience and small experiments: try one tiny project together and see what grows.',
+      'Another strain comes from mismatched timing. One person spots the talent and itches to use it, while the other feels unready. The Mercury person may push an idea too early, or the Venus person may wait too long to share their vision. The way back is patience and small experiments: try one tiny project together and see what grows.',
     ],
     lines: {
       attraction: 'An attraction that feels almost right and hard to name.',
@@ -70,7 +70,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
       'Impatience can also hurt. The bi-quintile works on a long clock. A couple who expect instant harmony may decide too soon that they are wrong for each other. Giving the bond a few seasons, and noticing small signs of fit, lets the deeper match appear. Many pairs who wait are glad they did.',
     ],
     friendship: [
-      'As friends, the strain may show up as a sense of almost. Two people circle each other for years, enjoying the occasional chat yet never fully clicking. The creative bond is there, buried under polite distance. One bold invitation to make something together, even something small like a shared scrapbook, can bring it to the surface.',
+      'Between friends, the gift can stall as a sense of almost. Two people circle each other for years, enjoying the occasional chat yet never fully clicking. The creative bond is there, buried under polite distance. One bold invitation to make something together, even something small like a shared scrapbook, can bring it to the surface.',
       'These two may also keep their talent private. They make lovely things for each other, yet never share them with anyone else. That can be sweet. It can also feel like a gift left in a drawer. Showing the work to a wider circle often brings fresh energy to the bond.',
     ],
     conflict: [
@@ -78,16 +78,16 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
       'The fix is to slow down and check meaning. Ask, "Did you mean that as a joke?" or "What did that sigh mean?" These two read each other at an odd angle, so small questions save a lot of hurt. Over time the questions grow fewer as each learns the other\'s language.',
     ],
     longRun: [
-      'Years in, the risk is never using the gift at all. The couple may live comfortably side by side, each with their own hobbies, never discovering what they could make together. Life is fine, yet one may sense a door they never opened. Regret can creep in later if the talent stays hidden.',
+      'Long into the relationship, the risk is never using the gift at all. The couple may live comfortably side by side, each with their own hobbies, never discovering what they could make together. Life is fine, yet one may sense a door they never opened. Regret can creep in later if the talent stays hidden.',
       'It is rarely too late here. The bi-quintile often shows best in the second half of life. Retirement or an empty nest can be the perfect time to start something shared. Take a class together. Write down the family stories before they fade. The gift has been waiting, and it ripens well.',
     ],
     forA: [
-      'For the Mercury person, strain can feel like your best ideas fall flat with the Venus person. You share something clever, and they look puzzled. You may stop trying, sure they will never get it. Or you may feel lonely in a part of yourself that matters a great deal to you.',
-      'Your best move is to keep offering, gently and over time. Share one idea a week, without needing instant praise. Show them why it delights you. The bi-quintile responds to patience. One day the Venus person may surprise you by building on an idea you shared a whole year ago.',
+      'For the Mercury person, the hard part is watching your best ideas fall flat with the Venus person. You share something clever, and they look puzzled. You may stop trying, sure they will never get it. Or you may feel lonely in a part of yourself that matters a great deal to you.',
+      'Keep offering, gently and over time. Share one idea a week, without needing instant praise. Show them why it delights you. The bi-quintile responds to patience. One day the Venus person may surprise you by building on an idea you shared a whole year ago.',
     ],
     forB: [
-      'For the Venus person, strain can feel like your taste is lost in translation. You show the Mercury person something beautiful, and they respond with analysis or a joke. You may feel unseen in what you love most. Over time you might stop sharing your sense of beauty with them at all.',
-      'Your part is to explain what moves you, in simple words. "This painting makes me feel calm, like early morning" gives the Mercury person a way in. They often want to understand. Give them time and clues, and they may become the person who appreciates your taste more than anyone.',
+      'For the Venus person, the gap shows up as taste lost in translation. You show the Mercury person something beautiful, and they respond with analysis or a joke. You may feel unseen in what you love most. Over time you might stop sharing your sense of beauty with them at all.',
+      'Try explaining what moves you, in simple words. "This painting makes me feel calm, like early morning" gives the Mercury person a way in. They often want to understand. Give them time and clues, and they may become the person who appreciates your taste more than anyone.',
     ],
   },
   growth: [

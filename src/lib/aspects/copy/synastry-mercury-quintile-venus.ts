@@ -75,7 +75,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     ],
     conflict: [
       'Fights under strain can become battles of wit. The Mercury person may use a clever line to wound. The Venus person may use cool charm to freeze the other out. Both are skilled, so the hits land hard. The real issue gets buried under style, and nobody remembers what started it. Both walk away feeling clever and lonely.',
-      'The way through is to drop the performance. Say the plain thing in plain words: "I felt hurt when you changed my design without asking." Skip the clever comeback. Listen fully, then answer. These two are skilled with words and beauty, and that skill works best when it serves honesty.',
+      'Peace returns when both drop the performance. Say the plain thing in plain words: "I felt hurt when you changed my design without asking." Skip the clever comeback. Listen fully, then answer. These two are skilled with words and beauty, and that skill works best when it serves honesty.',
     ],
     longRun: [
       'Down the road, the danger is letting work crowd out love. A couple who run a creative business together may talk only about clients and deadlines. The shared talent becomes a job. Each may feel valued for their skill and forgotten as a person. Joy shrinks to the size of a to do list on the fridge.',
@@ -83,15 +83,15 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, trouble shows up as a sense that your ideas are always being edited. The Venus person tweaks your words and changes your plans to make them prettier. You may start to feel your mind matters less than their taste. Or you may push back hard and insist on every detail, which leaves both of you tired.',
-      'Your best move is to name your role and theirs. Agree that you own the ideas and the words, and they own the look and the feel, or swap on alternate projects. Clear lines let you both relax. Your talent and theirs can then sit side by side without fighting for the same space.',
+      'Name your role and theirs. Agree that you own the ideas and the words, and they own the look and the feel, or swap on alternate projects. Clear lines let you both relax. Your talent and theirs can then sit side by side without fighting for the same space.',
     ],
     forB: [
-      'For the Venus person, strain can feel like your taste is treated as decoration. The Mercury person runs the show and asks you to make it look nice at the end. You may feel your vision gets ignored. Or you may feel pressure to keep everything lovely, even when you are tired and want to stop.',
-      'Your part is to claim your place early. Ask to shape the project from the start, when the big choices get made. Say what you see and why it matters. Most Mercury people value good input once they hear it. You bring half of the talent here, and the work needs your full voice.',
+      'For the Venus person, the rub is a feeling that your taste is treated as decoration. The Mercury person runs the show and asks you to make it look nice at the end. You may feel your vision gets ignored. Or you may feel pressure to keep everything lovely, even when you are tired and want to stop.',
+      'Claim your place early. Ask to shape the project from the start, when the big choices get made. Say what you see and why it matters. Most Mercury people value good input once they hear it. You bring half of the talent here, and the work needs your full voice.',
     ],
   },
   growth: [
-    'The growth path for Mercury quintile Venus is practice. This contact holds a creative gift, yet it only grows through use. Pick a craft you both enjoy, whether writing, design, music or cooking, and do it together on a regular day each week. Each session builds skill and trust. Over years, the pair may surprise themselves with what they can make.',
+    'Practice is how this quintile grows. This contact holds a creative gift, yet it only grows through use. Pick a craft you both enjoy, whether writing, design, music or cooking, and do it together on a regular day each week. Each session builds skill and trust. Over years, the pair may surprise themselves with what they can make.',
     'Share credit generously. The talent here belongs to the pair, so celebrate it as theirs. Sign the holiday card with both names in two handwritings. Tell friends who came up with which part. When each person feels seen for what they bring, the creative bond stays warm instead of competitive.',
     'Let the gift serve love. The best use of this quintile is making each other\'s lives more beautiful and more clear. Write each other notes that make the other laugh. Design small comforts into the home. When the talent turns toward kindness, it becomes the signature of the relationship, something friends remember long after a visit.',
   ],
