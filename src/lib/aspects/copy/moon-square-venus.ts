@@ -44,7 +44,7 @@ export const MOON_SQUARE_VENUS: AspectCopy = {
     money: [
       "A developed square learns to pay both comfort and pleasure on purpose. You build an emergency fund that lets you sleep, and you also set aside money for beauty, like a yearly concert trip or a good bottle of wine on birthdays. Neither side wins. Both are fed, so neither has to rebel.",
       "Emotional spending holds few surprises for you anymore. You know the urge to buy something lovely after a hard day, and you have a plan for it: wait one night, then decide. If the wish still stands in the morning, you buy it with a clear heart. If it fades, you saved money and learned what the mood really wanted.",
-      "Money can come through your eye for beauty with depth. A perfumer with this aspect might blend warm vanilla with bitter smoke, and buyers say the scent smells like a memory they cannot place. Your work feels real because it holds both comfort and edge, and people pay for that feeling.",
+      "Money can come through your eye for beauty with depth. A perfumer with this aspect might blend warm vanilla with bitter smoke, and buyers say the scent smells like a memory they almost remember. Your work feels real because it holds both comfort and edge, and people pay for that feeling.",
     ],
     feelings: [
       "Your inner life starts to feel like a conversation you have learned to host. The part of you that wants safety and the part that wants delight both get a chair. When they argue, you listen to each. You might feel torn about a move across the country and let both voices speak in a journal until a clear choice appears.",
@@ -53,7 +53,7 @@ export const MOON_SQUARE_VENUS: AspectCopy = {
     ],
     actions: [
       "Bravery about love is this square's gift in motion. You ask the person out, you call the friend you hurt, you plan the hard conversation with your father. The friction gives you energy. Instead of stewing over the cold silence with your sister, you drive over with her favorite pastries, and the moving often fixes what the stewing never could.",
-      "Tension goes into your hands. After an argument, you might bake bread, rearrange a room or paint. The work calms the clash between the two planets and leaves something lovely behind. Many people with this square keep a creative habit, like a pottery wheel in the garage, that acts as both art and medicine.",
+      "Tension goes into your hands. After an argument, you might bake bread, rearrange a room or paint. The work calms the clash between the two planets and leaves something lovely behind. Many people with this square keep a creative habit, like a secondhand drum kit in the garage, that acts as both art and medicine.",
       "When a friend is in a love crisis, you show up with practical help: a spare room, a bottle of wine, an honest word. You know the push and pull from the inside, so you skip the easy advice and help her find her own answer. People remember your loyalty in their hardest seasons.",
     ],
   },
@@ -61,7 +61,7 @@ export const MOON_SQUARE_VENUS: AspectCopy = {
     overview: [
       "Undeveloped, Moon square Venus can feel like being pulled by two hands at once. You want comfort and you want excitement, and you keep choosing one and then missing the other. You may stay in a calm relationship and daydream about passion, then leave for passion and long for calm. The pattern repeats until you look at it directly.",
       "Comfort and pleasure can get mixed up in ways that backfire. A sad evening turns into an online shopping spree. Loneliness turns into texting an ex who was lovely and unkind. Each move promises to soothe, and each one leaves you feeling a little worse, with a new problem added to the old one.",
-      "A childhood where affection came with conditions often lies behind this side, and partners who play hot and cold keep it going. So can rushing, since the square works best when you pause. The friction here is uncomfortable, and it is also useful: it keeps asking you to grow until you do. Many people with this square look back on their undeveloped years as the school that made them wise.",
+      "A childhood where affection came with conditions often lies behind this side, and partners who play hot and cold keep it going. Rushing feeds it too, since the square works best when you pause. The friction here is uncomfortable, and it is also useful: it keeps asking you to grow until you do. Many people with this square look back on their undeveloped years as the school that made them wise.",
     ],
     lines: {
       love: "Drawn to people who thrill you and then leave you hungry for safety.",

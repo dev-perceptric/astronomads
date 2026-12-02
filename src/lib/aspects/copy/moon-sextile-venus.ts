@@ -34,7 +34,7 @@ export const MOON_SEXTILE_VENUS: AspectCopy = {
     love: [
       "Romance with this aspect often begins as a friendship that slowly tips over. You enjoy the person first, their jokes, their taste in songs, the way they talk to waiters. Then one evening you realize you look forward to their texts more than anyone else's. A woman with this aspect might ask her climbing partner to dinner after months of easy talk, and the yes comes so fast it surprises them both.",
       "Once together, you keep love fresh with small, well chosen gestures. You leave a sticky note on the bathroom mirror before an early flight. You learn your partner's comfort food and have it ready when they come home from a funeral. None of this is grand, and all of it is noticed. Partners feel liked as well as loved, which keeps a long relationship warm.",
-      "Tense evenings rarely turn ugly with you around. When things get tense, you know how to lower the temperature with a joke or a touch on the arm, and then talk. You choose good moments for hard conversations, like a slow walk instead of the minute before guests arrive. That timing saves couples a great many needless fights over the years.",
+      "Tense evenings rarely turn ugly with you around. When voices start to rise, you know how to lower the temperature with a joke or a touch on the arm, and then talk. You choose good moments for hard conversations, like a slow walk instead of the minute before guests arrive. That timing saves couples a great many needless fights over the years.",
     ],
     career: [
       "Colleagues put your name first when they get to pick a project partner. You notice when a teammate is worn out and offer to take one task off her plate. You bring the good snacks to the long meeting. These small kindnesses build trust, and trust turns into allies who speak up for you when promotions come around.",
@@ -43,7 +43,7 @@ export const MOON_SEXTILE_VENUS: AspectCopy = {
     ],
     money: [
       "Pleasure and planning sit side by side in your finances. You budget, and you include small pleasures in the budget on purpose. A monthly dinner out or fresh flowers on Friday keeps you happy enough to stick to the plan. You rarely binge because you rarely starve yourself of joy.",
-      "Your taste can also earn. People ask where you found that lamp or how you plated that dinner, and some people with this aspect turn the answer into a side business. A retired bus driver might start refinishing old chairs in his garage and sell them at weekend markets, enjoying the chats with buyers as much as the money.",
+      "Your taste can also earn. People ask where you found that lamp or how you plated that dinner, and some people with this aspect turn the answer into a side business. A retired electrician might start building tiny glass terrariums in his garage and sell them at weekend markets, enjoying the chats with buyers as much as the money.",
       "You are good at asking for help with money too. You call the bank to waive a fee, and your friendly tone gets a yes. You ask a friend who works in finance to look over your retirement plan. The sextile makes these small asks feel natural, and over the years the asks add up to real savings.",
     ],
     feelings: [
@@ -61,7 +61,7 @@ export const MOON_SEXTILE_VENUS: AspectCopy = {
     overview: [
       "Left undeveloped, the Moon sextile Venus stays a nice trait that never quite becomes a strength. The warmth is there, and it waits. You think of calling a friend who just had a baby, then decide she must be busy. A month later you hear she felt forgotten. The aspect gave you the impulse. Without action, the impulse fades.",
       "Charm can stand in for depth. You are pleasant company and good at small talk, and people like you within minutes. Yet many of them never learn what you really feel, because you keep things light. Friends drift after a few years, and you are left wondering why so many bonds stay at the friendly acquaintance stage.",
-      "Shyness feeds this side, and so does a family that frowned on asking for things. An easy life can do it too, since a sextile is so mild that nothing forces you to grow it. The good news is that the fix is small and practical. A little effort on purpose turns this sleepy gift into one of the warmest parts of your chart.",
+      "Shyness feeds this side, and so does a family that frowned on asking for things. An easy life can do it too, since a sextile is so mild that nothing forces you to grow it. Happily, the fix is small and practical. A little effort on purpose turns this sleepy gift into one of the warmest parts of your chart.",
     ],
     lines: {
       love: "Hoping love will find you while the right person waits for a sign.",
@@ -74,7 +74,7 @@ export const MOON_SEXTILE_VENUS: AspectCopy = {
       "Another trap is expecting love to feel easy all the time. When a partner has a hard month, or the spark dims after a move, you may wonder if something is wrong. The sextile works well when you invest in it, and an undeveloped one can mistake the normal work of love for a sign that the bond is failing.",
     ],
     career: [
-      "Liked by many and backed by few: that is the undeveloped sextile at the office. You get along with everyone in the office and never build the deeper alliances that help a career grow. When a promotion opens, the job goes to someone who asked for it, while you assumed your good relations would speak for you.",
+      "Liked by many and backed by few: that is the undeveloped sextile at the office. You get along with everyone and never build the deeper alliances that help a career grow. When a promotion opens, the job goes to someone who asked for it, while you assumed your good relations would speak for you.",
       "Growth needs a little friction, and you tend to sidestep it. You let a colleague take credit for your idea because raising it felt awkward. You smooth over a problem in a project instead of naming it. Your bosses see you as easy to work with and miss how much you know, because you rarely show it.",
       "Talent can sit unused. You have a gift for making clients comfortable, and you stay in a back office role because applying for the front desk job felt like too much bother. The sextile gives you open doors. In its undeveloped form, you admire them from across the room and go back to your inbox.",
     ],
@@ -89,7 +89,7 @@ export const MOON_SEXTILE_VENUS: AspectCopy = {
       "There can be shyness about wanting things. You find it easy to give a friend what she needs and hard to say what you need. You worry that asking would make you seem greedy or needy, so you hint and hope. When the hint is missed, you feel a small sting of loneliness and keep it to yourself.",
     ],
     actions: [
-      "Postponing is the habit to watch. You mean to send the card, return the call, sign up for the pottery class. The wish is sincere, and the day fills with other things. Months pass, and the pottery class starts and ends without you. The undeveloped form has kind intentions in abundance and a short supply of first steps.",
+      "Postponing is the habit to watch. You mean to send the card, return the call, sign up for the Saturday birdwatching walk. The wish is sincere, and the day fills with other things. Months pass, and the birdwatching season starts and ends without you. The undeveloped form has kind intentions in abundance and a short supply of first steps.",
       "Reaching out can hinge on being in the perfect mood. If you feel cheerful, you text friends. If you feel low, you hide until it passes. That means the people who love you rarely see you on hard days, which keeps bonds shallow and robs you of the comfort the sextile could bring.",
       "When something needs doing in a group, you may hang back and let others lead, even when you have the best feel for what the group needs. The party ends up stiff, the meeting runs long, and you think of three things you could have done. Next time, you tell yourself. The trick is making next time today.",
     ],

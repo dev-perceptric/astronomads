@@ -49,7 +49,7 @@ export const MOON_QUINTILE_VENUS: AspectCopy = {
     feelings: [
       "Privately, the developed quintile feels like a steady sense of what is fitting. A neighbor tells you over the fence that her son is moving abroad, and before she finishes you know: a small framed map of his new city for her kitchen wall, with a pin in it. That knowing arrives calm and quick. It gives you a settled confidence in your own taste and heart, the kind that needs no one else's approval to feel sure.",
       "Making is how you process your own feelings. When you are sad, you might arrange flowers, bake bread or rework an old song. The making gives the feeling a shape, and once it has a shape, it hurts less. Many people with this quintile keep a creative habit as a form of self care, and they reach for it the way others reach for a talk.",
-      "Beauty moves you deeply, especially when it carries feeling. A worn quilt in a museum case, a letter tucked inside a secondhand book, a street musician playing a lullaby outside the train station at rush hour. You notice the care someone put into a thing, and it stays with you for days. That noticing feeds your own work and keeps your heart open, even through hard seasons when everything else feels gray",
+      "Beauty moves you deeply, especially when it carries feeling. A hand stitched christening gown in a museum case, a letter tucked inside a secondhand book, a street musician playing a lullaby outside the train station at rush hour. You notice the care someone put into a thing, and it stays with you for days. That noticing feeds your own work and keeps your heart open, even through hard seasons when everything else feels gray",
     ],
     actions: [
       "Paying attention, then making something: that is the quintile in motion. A friend mentions she misses her grandmother's garden, and two weeks later you hand her a small pot of the same kind of roses. A neighbor's child is scared of the dark, and you paint stars on a lampshade for her. You turn noticing into doing, and the doing carries your signature.",
@@ -61,7 +61,7 @@ export const MOON_QUINTILE_VENUS: AspectCopy = {
     overview: [
       "Undeveloped, Moon quintile Venus is a talent left on the shelf. You have a feel for beauty and mood, you sense it, and you rarely use it. A dental receptionist with this aspect might scroll photos of lovely table settings every night in bed, thinking she could do that too, and then serve dinner on paper plates for another year. The knack fades a little each season it sits idle, like a language you spoke as a child.",
       "Style can also become a mask. You make things look lovely so no one sees the mess underneath. A perfect table hides a tense marriage. A beautiful card stands in for the hard conversation. The beauty is real, and it can become a way to avoid feeling, instead of a way to share it.",
-      "A family that mocked your taste can keep this side in charge, and so can the habit of comparing yourself to everyone online. So can perfectionism, since a talent aspect makes you sensitive to small flaws. The good news is that practice changes everything. A few hours a month spent on your craft, with kindness toward the early attempts, can wake this gift up at any age.",
+      "A family that mocked your taste can keep this side in charge, and so can the habit of comparing yourself to everyone online. Perfectionism piles on, since a talent aspect makes you sensitive to small flaws. Practice changes everything. A few hours a month spent on your craft, with kindness toward the early attempts, can wake this gift up at any age.",
     ],
     lines: {
       love: "Fussing over the perfect gesture until the moment passes.",
@@ -80,7 +80,7 @@ export const MOON_QUINTILE_VENUS: AspectCopy = {
     ],
     money: [
       "Underpricing the gift is the most common money mistake here. You make wedding cakes for friends at cost, or style a whole house for a thank you dinner. Because the talent comes easily, you assume it has little value. Meanwhile, others with less skill and more nerve charge real money for the same work.",
-      "Keeping up appearances can drain the accounts. Your home, your clothes and your gifts need to look a certain way, and maintaining that look can drain your accounts. You might buy fresh flowers every week for a guest room no one uses, because an empty vase feels like failure.",
+      "Keeping up appearances can drain the accounts. Your home, your clothes and your gifts need to look a certain way, and maintaining that look eats a large share of every paycheck. You might buy fresh flowers every week for a guest room no one uses, because an empty vase feels like failure.",
       "Buying beauty can replace making it. You fill your home with lovely store bought things and feel a strange emptiness, because your own creative hands sit idle. A small shift, like spending on materials for a craft instead of finished goods, can turn spending into a source of real satisfaction.",
     ],
     feelings: [
@@ -90,7 +90,7 @@ export const MOON_QUINTILE_VENUS: AspectCopy = {
     ],
     actions: [
       "Perfect conditions become the excuse. You will start painting once you have a real studio. You will host the dinner once the new table arrives. One man kept a box of calligraphy pens unopened for six years, waiting for a desk with better light. The perfect moment keeps sliding away, and the talent stays asleep. The developed form starts with what is at hand: a kitchen table and a cheap pen",
-      "Projects get abandoned halfway. A quilt sits in a bag in the closet. A song lives as a voice memo. A garden plan stays on paper. Each one stalled at the hard middle part, where the work looks worse before it looks better. Talent grows by pushing through that middle.",
+      "Projects get abandoned halfway. A half embroidered pillowcase sits in a bag in the closet. A song lives as a voice memo. A garden plan stays on paper. Each one stalled at the hard middle part, where the work looks worse before it looks better. Talent grows by pushing through that middle.",
       "Critiquing can eat the energy meant for making. You notice what is wrong with the restaurant's lighting, a friend's wedding colors, a coworker's slides, and you say so, or think it loudly. The eye is sharp and often right. Turned toward your own work, with patience instead of judgment, that same eye could make something lovely of your own, and the critic would finally have a job worth doing",
     ],
   },

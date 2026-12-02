@@ -61,7 +61,7 @@ export const MOON_OPPOSITE_VENUS: AspectCopy = {
     overview: [
       "Undeveloped, Moon opposite Venus can feel like a seesaw that never settles. One week you want only comfort and home. The next week you crave romance and admiration. Each side feels real, and each one makes you forget the other. Friends may say you are hard to read, and you may feel hard to read even to yourself.",
       "The missing half often gets looked for in other people. You might give all your tenderness to a partner and wait for them to return it, instead of giving some to yourself. Or you might feel drawn to people who carry the Venus side you have trouble owning, like a glamorous friend you admire and envy at the same time. That reliance on others can make relationships heavy.",
-      "A family where needs and pleasures were set against each other often plants this pattern, and partners who play into the seesaw water it. The good news is that oppositions often grow fast once you notice the pattern. Seeing that the other end belongs to you too is often the turning point, and it can happen at any age.",
+      "A family where needs and pleasures were set against each other often plants this pattern, and partners who play into the seesaw water it. Oppositions often grow fast once you notice the pattern. Seeing that the other end belongs to you too is often the turning point, and it can happen at any age.",
     ],
     lines: {
       love: "Looking for your missing half in a partner, then resenting them for carrying it.",

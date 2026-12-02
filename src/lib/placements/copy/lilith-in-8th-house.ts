@@ -133,7 +133,7 @@ export const LILITH_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: `What careers suit Lilith in the 8th house?`,
-      a: `Picture any desk where someone has to open the locked drawer. Forensic accounting, estate law, insurance, tax work, emergency medicine, hospice care, psychology, research, investigations and debt counseling all fit. The sign on the 8th cusp and aspects from Saturn or Jupiter shape which one fits best, from steady finance roles to healing work.`,
+      a: `Look for any desk where someone has to open the locked drawer. Forensic accounting, estate law, insurance, tax work, emergency medicine, hospice care, psychology, research, investigations and debt counseling all fit. The sign on the 8th cusp and aspects from Saturn or Jupiter shape which one fits best, from steady finance roles to healing work.`,
     },
   ],
 };
