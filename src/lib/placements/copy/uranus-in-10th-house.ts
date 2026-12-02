@@ -5,7 +5,7 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
   house: 10,
   essence: 'A career that zigzags on purpose: sudden turns, a name for fresh ideas and a path you build with your own hands.',
   intro:
-    "Uranus in the 10th house puts the planet of sudden change at the top of your chart, where the whole world can see it. Your career may look like a staircase drawn by a child: up, sideways, a leap, then a floor nobody else knew existed. You might be known as the one who changed how things get done. Your Uranus sign ties you to your generation, while the house, set by your birth hour, is where your own story starts. In the 10th it shapes your public path.",
+    "Uranus in the 10th house sits at the very peak of your chart, in full view of the world. Your career may look like a staircase drawn by a child: up, sideways, a leap, then a floor nobody else knew existed. You might be known as the one who changed how things get done. Your Uranus sign ties you to your generation, while the house, set by your birth hour, is where your own story starts. In the 10th it shapes your public path.",
   keywords: {
     best: ['pioneer at work', 'a name for fresh ideas', 'self made path', 'leading by freedom', 'brave career leaps', 'jobs that never existed', 'public reinvention', 'ahead of the curve'],
     strained: ['clashes with bosses', 'short job stints', 'quitting on impulse', 'a shaky reputation', 'public blunders', 'income swings', 'restless at the top', 'rebel without a plan'],
@@ -15,12 +15,12 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
     "The 10th house begins at the Midheaven, the highest point of the chart, the part of the sky that was overhead when you were born. It covers career, status, reputation, public life and what you want to be known for. It also speaks of a parent, often the one who shaped your sense of ambition. It is an angular house, one of the four strongest in the chart, and its natural sign is Capricorn, the sign of the mountain climber who picks a peak and keeps going.",
     "Uranus in the 10th house brings sudden turns to your public life. Careers may change direction more than once, and you may be known for doing things differently. People born from February 1988 to January 1996 share Uranus in Capricorn, the sign that matches this house, and many of them entered the job market after the 2008 crash, when steady ladders were hard to find. An earlier group had it from December 1904 to November 1912, and the next will arrive from January 2072 to December 2079.",
     "Several things shape how loud it is. Uranus within a few degrees of the Midheaven is hard to miss: your career and your reputation carry its stamp from the start. The sign on the Midheaven sets the tone, so Taurus there wants change that still pays the bills, while Sagittarius there wants change that means something. A link to the Sun puts your own name on the change. A link to Saturn gives your reinventions a backbone. Picture a student at a job fair asking a recruiter, 'Could I write my own job title?'",
-    "This placement carries a developed and an undeveloped side, and most people show some of each, often in the same week. You might pitch a bold idea that wins over your boss on Monday and snap at that same boss on Thursday. The mix shifts with age and stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Plenty of people with a rocky early career find their stride once they stop fighting the zigzag and start steering it.",
+    "This placement carries a developed and an undeveloped side, and most people show some of each, often in the same week. You might pitch a bold idea that wins over your boss on Monday and snap at that same boss on Thursday. Age moves the balance, and so do stress, the bosses and friends in your life and the effort you put into growing. Undeveloped is a starting point, never a verdict. Plenty of people with a rocky early career find their stride once they stop fighting the zigzag and start steering it.",
   ],
   quote: 'Uranus in the 10th house skips the ladder and builds a staircase of its own.',
   best: {
     overview: [
-      "When Uranus in the 10th house is developed, you become a pioneer in your field. You see where things are heading before others do, and you move there first. Picture a pay review where, instead of asking for a raise, you slide over a one page plan for a role nobody has filled yet. Your manager reads it twice and says yes. You may hold a job title that nobody had heard of ten years ago.",
+      "In the developed version of this placement, you become a pioneer in your field. You see where things are heading before others do, and you move there first. Picture a pay review where, instead of asking for a raise, you slide over a one page plan for a role nobody has filled yet. Your manager reads it twice and says yes. You may hold a job title that nobody had heard of ten years ago.",
       "Your career may take sudden leaps. A post you wrote on a Sunday night lands you a new role by Friday. A company folds and you start your own the next month. You handle these turns better than most, because you never expected a straight line in the first place. Each leap adds a chapter to a story that people find interesting to hear, and some of them start to follow your lead.",
       "You also lead in a fresh way. You may manage people by giving them freedom instead of rules, or run a team with open books and few layers of approval. People who work with you often say you changed how they think about work. Some of them follow you from job to job, because they know that wherever you land, there will be room for them to try something new.",
     ],
@@ -30,7 +30,7 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
       money: 'Income that jumps when you take a brave career step.',
     },
     love: [
-      "You need a partner who cheers for your career leaps instead of fearing them. Picture someone telling their spouse over dinner that they want to leave a stable office job and open a bike repair shop. The right partner asks, 'What do you need from me to make it work?' and then helps paint the sign. That kind of support makes you love someone for life.",
+      "You need a partner who cheers for your career leaps instead of fearing them. Say you tell your spouse over Thursday dinner that you want to leave a stable office job and open a bike repair shop. The right partner puts down the fork, asks, 'What do you need from me to make it work?' and then helps paint the sign. That kind of support makes you love someone for life.",
       "You may be drawn to partners who also have unusual careers: the scientist who works in the Arctic half the year, the musician with a day job in data, the chef who opened a restaurant at 25. Shared ambition keeps the bond lively. You enjoy talking shop, swapping ideas and cheering each other on through risky choices.",
       "Your love life and your public life may also overlap in fresh ways. You might meet a partner through work, or the two of you might build a business or a public project together. Some couples with this placement become known as a team. Whatever the shape, you need a partner who respects your work as part of who you are, never a rival for your attention.",
     ],
@@ -41,12 +41,12 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
     ],
     money: [
       "Your income tends to rise in leaps, each one tied to a brave career move. A new venture, a switch to a growing field or a public project that catches on can lift your income suddenly. Your money follows your courage at work. The safe, steady path often pays you less than the bold one, because the bold one is where your real talent lives.",
-      "You may also earn from a public profile. A side project shared online, a talk at a conference or an article in a trade magazine can bring offers you never expected. Picture someone who writes one honest post about leaving a corporate job and gets three consulting offers within a week. Visibility pays for you when you use it well.",
+      "You may also earn from a public profile. A side project shared online, a talk at a conference or an article in a trade magazine can bring offers you never expected. One honest post about leaving a corporate job can bring three consulting offers within a week. Visibility pays for you when you use it well.",
       "You negotiate for freedom as much as money. A four day week, the right to work from anywhere or a share in a new product can matter more to you than a bigger salary. You know that freedom often turns into money later, because it gives you room to create the next big thing.",
     ],
     feelings: [
       "Few feelings match the thrill of a launch day. The new product goes live, the shop doors open or your first client signs. Your heart races, and you feel fully alive. These moments of public change are what you work for, and they carry you through the long months of preparation behind them.",
-      "You also feel deep pride when someone copies your idea. Picture finding out that a rival company has adopted the scheduling system you invented. Some people would feel robbed. You feel a little smug and very satisfied, because it proves you were right first. Being ahead of the curve is one of your favorite feelings.",
+      "You also feel deep pride when someone copies your idea. The day you learn that a rival company has adopted the scheduling system you invented is a good day. Some people would feel robbed. You feel a little smug and very satisfied, because it proves you were right first. Being ahead of the curve is one of your favorite feelings.",
       "Your feelings about authority often trace back to a parent. The 10th house speaks of the parent who shaped your ambition, and with Uranus here, that parent may have been unusual, often absent or prone to sudden career changes of their own. You may have learned early that nobody would hand you a path, so you built your own. That lesson feels freeing once you make peace with it.",
     ],
     actions: [
@@ -57,7 +57,7 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, Uranus in the 10th house clashes with authority. Bosses and company rules can feel like a cage, and you may push back hard. Your career may stall because you keep quitting, or getting pushed out, before your work has time to pay off. Your resume may read like a list of short adventures, each one ending abruptly and each one explained with a slightly different story.",
+      "Clashes with authority mark the undeveloped side of Uranus in the 10th house. Bosses and company rules can feel like a cage, and you may push back hard. Your career may stall because you keep quitting, or getting pushed out, before your work has time to pay off. Your resume may read like a list of short adventures, each one ending abruptly and each one explained with a slightly different story.",
       "Your public image can also suffer from sudden moves. A blunt comment in a meeting, a reply all email you regret or a rant posted online at midnight can follow you for years. You may feel misunderstood by the people in charge, and they may see you as gifted and exhausting at once. That reputation makes it harder to win the very freedom you crave.",
       "Stress and controlling bosses make this side louder. A rigid workplace, a manager who checks your screen or a stretch of money pressure can push you toward impulsive exits. A hard link from Mars adds heat and haste. A hard link from Saturn can keep you in a job you hate for too long, until you finally explode out of it. Either way, the pattern responds well to a plan.",
     ],
@@ -73,7 +73,7 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
     ],
     career: [
       "Short job stints are the classic warning sign. You may leave a job the moment it feels dull, or say something blunt to a manager that costs you a promotion. A resume full of eight month roles can make hiring managers nervous, even when each move made sense at the time. In an interview, the question 'Why did you leave?' starts to feel like a trap you set for yourself.",
-      "You might also clash openly with authority. Picture an employee who sends a long, angry email to the whole company about a new dress code. It feels brave at 4 p.m. The next morning, the meeting with human resources feels much less brave. Your ideas may be good, and the way you deliver them can sink them before anyone weighs what you actually said.",
+      "You might also clash openly with authority. An employee with this placement might send a long, angry email to the whole company about a new dress code. It feels brave at 4 p.m. The next morning, the meeting with human resources feels much less brave. Your ideas may be good, and the way you deliver them can sink them before anyone weighs what you actually said.",
       "Self employment can be a refuge and a trap. You may go out on your own just to escape bosses, without a plan or a single client lined up. The first year brings freedom and fear in roughly equal doses. Without structure, the business may fold, and you may land back in a job you resent even more, now with a bruise to your confidence as well.",
     ],
     money: [
@@ -83,11 +83,11 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
     ],
     feelings: [
       "You may feel like a misfit at work. Everyone else seems to know the unwritten rules, laugh at the right jokes and climb the ladder without visible effort. You feel like an outsider wearing a borrowed badge. That gap can make Sunday evenings heavy as Monday creeps closer, and you may scroll job listings in bed long after you should be asleep.",
-      "Old feelings about a parent can also stir under the surface. If one parent was absent, unstable or very controlling, you may carry anger toward authority that flares at every new boss. Picture someone snapping at a fair request from a manager and realizing on the drive home that they were really answering their father, twenty years too late and to the wrong person.",
+      "Old feelings about a parent can also stir under the surface. If one parent was absent, unstable or very controlling, you may carry anger toward authority that flares at every new boss. A person might snap at a fair request from a manager and realize on the drive home that they were really answering their father, twenty years too late and to the wrong person.",
       "You might also feel restless right after a win. You reach a goal you chased for years, the promotion or the funding round, and within weeks it feels flat. The urge to blow it up and start again rises. That restlessness can push you to grow. It can also push you to wreck what you built before you have had a single month to enjoy it.",
     ],
     actions: [
-      "You may rant about your employer in public. A long post about your boss, a harsh review of your own company or a screenshot of an internal memo can feel like justice in the moment. It also follows your name into every future job search. Picture a hiring manager typing your name into a search bar three years later and finding that post on the first page.",
+      "You may rant about your employer in public. A long post about your boss, a harsh review of your own company or a screenshot of an internal memo can feel like justice in the moment. It also follows your name into every future job search. Three years later, a hiring manager types your name into a search bar, and that post sits at the top of the page.",
       "You might burn bridges on the way out. An exit interview turns into a list of grievances, or you walk out without notice in the middle of the busiest season of the year. People remember the way you leave far longer than the work you did. A dramatic exit can close doors you will want open later, in a field that is often smaller than it looks.",
       "Catch yourself before the dramatic move. When the urge to quit rises, write down exactly what is wrong and what would fix it. Show the list to one person outside the company whose judgment you trust. Then give it a fortnight. Most of the time, a calmer exit, or a fix inside the job you already have, serves you far better than the door slam you rehearsed in the shower.",
     ],
@@ -117,8 +117,8 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
       a: 'Often. The 10th house speaks of the parent who shaped your ambition, and with Uranus here, that parent may have been unusual, often absent or prone to sudden changes in work or life. You may have learned early to build your own path. Making peace with that parent often helps you work better with authority later.',
     },
     {
-      q: 'Can Uranus in the 10th house show both developed and undeveloped traits?',
-      a: 'Yes. The same placement carries both sets of traits, and most people show some of each, often in the same week. You might win praise for a bold idea and clash with your boss days later. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Is it normal to be a star at work one week and a rebel the next with Uranus in the 10th house?',
+      a: 'Very normal. A single placement holds both developed and undeveloped traits, and most people show some of each, often in the same week. The pitch that wins applause on Monday can sit beside a sharp reply to your manager on Thursday. The balance moves with age and pressure, with the people you work and live with and with your own effort. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is the Uranus in Capricorn generation?',
@@ -130,7 +130,7 @@ export const URANUS_IN_10TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find my 10th house?',
-      a: 'You need your exact birth time and place, since the houses turn with the Earth through the day. Enter your details in our free birth chart and look for the Uranus symbol in the house band. The 10th house begins at the Midheaven, at the top of the wheel.',
+      a: 'The Midheaven moves about one degree every four minutes, so the 10th house depends heavily on an accurate birth time. Check a birth certificate or hospital record if you can. Then enter the time and place in our free birth chart. The 10th house opens at the MC line near the top of the wheel, and the Uranus symbol shows whether it falls inside.',
     },
     {
       q: 'What if Uranus is right on my Midheaven or near the 11th house cusp?',

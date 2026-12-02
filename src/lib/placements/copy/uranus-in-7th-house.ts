@@ -78,7 +78,7 @@ export const URANUS_IN_7TH_HOUSE: PlacementCopy = {
     ],
     money: [
       "Shared assets can get caught in a sudden split. A breakup leaves a joint car loan with two names and one driver. A divorce freezes a house sale for a year. A business partner disappears and the shared account sits untouched while the lawyers trade letters. With this placement, money tied to another person can swing as fast as the bond itself.",
-      "You may also lend money to a new partner too early, swept up in the thrill of a fresh start. Picture someone three months into a romance covering their partner's rent 'just this once,' then again the next month, then again. When the romance ends, the money is gone with it. The rush of the new can blur your sense of trust that has yet to be earned.",
+      "You may also lend money to a new partner too early, swept up in the thrill of a fresh start. A person three months into a romance might cover their partner's rent 'just this once,' then again the next month, then again. When the romance ends, the money is gone with it. The rush of the new can blur your sense of trust that has yet to be earned.",
       "Keep some savings in your own name, even in a happy marriage. Put money agreements on paper and update them when life changes. That kind of planning is love with a clearly marked exit sign, like the one in a theater. People rarely use the exit, and everyone sits more comfortably knowing it is there. Your partner benefits from the same safety you do.",
     ],
     feelings: [

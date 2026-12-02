@@ -20,7 +20,7 @@ export const URANUS_IN_8TH_HOUSE: PlacementCopy = {
   quote: 'Turn on the basement light with Uranus in the 8th house and you find a door where you feared a monster.',
   best: {
     overview: [
-      "When Uranus in the 8th house is developed, you have nerve in a crisis. The phone rings at six in the morning with bad news, and while others freeze, you are already making a list: who to call, which papers to find, what can wait. You see options others miss because panic is slow to grab you. Many people with this placement say a sudden loss in their past ended up setting them free.",
+      "The developed gift of Uranus in the 8th house is nerve in a crisis. The phone rings at six in the morning with bad news, and while others freeze, you are already making a list: who to call, which papers to find, what can wait. You see options others miss because panic is slow to grab you. Many people with this placement say a sudden loss in their past ended up setting them free.",
       "You also look at taboo topics with clear, curious eyes. Death, money, sex and power make other people squirm. At a dinner party you ask, 'Does anyone here actually have life insurance?' and the table relaxes, because now everyone can admit they have been meaning to sort it out. Friends come to you for the talks nobody else will start, and they leave lighter.",
       "This placement also brings a flair for hidden systems. You like knowing how things really work, from the tax code to the reason a crowd turns. A slow Sunday spent reading about how mortgages are priced sounds fun to you. Digging under the surface feels like a treasure hunt, and you usually come back up holding something useful for yourself or someone you love.",
     ],
@@ -57,7 +57,7 @@ export const URANUS_IN_8TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, Uranus in the 8th house can bring shocks that seem to arrive in clusters. A job ends, a partner's secret comes out and a bill you forgot lands in the same month. Underneath, there is often a fear of losing control, and that fear can turn into tight grip or into numb distance. Neither one stops the shocks. Both make them harder to recover from.",
+      "Undeveloped, Uranus in the 8th house can bring shocks that seem to arrive in clusters. A job ends, a partner's secret comes out and a bill you forgot lands in the same month. Underneath, there is often a fear of losing control, and that fear can turn into tight grip or into numb distance. Neither one stops the shocks. Both make them harder to recover from.",
       "Money tied to other people can swing hard. Debts may appear that you never saw coming, or a shared investment may crash overnight. You might also take wild risks with joint money just for the rush, and then hide the result. The thrill of the gamble and the dread of discovery can sit side by side for months.",
       "Stress and certain people make this side louder. A partner who keeps secrets, a family that never talks about money or a stretch of grief without support can push you toward the undeveloped pattern. A hard link from Saturn may make you clamp down out of fear. A hard link from Mars can make you blow things up first so the shock is yours to control.",
     ],
@@ -117,8 +117,8 @@ export const URANUS_IN_8TH_HOUSE: PlacementCopy = {
       a: 'It points to a need for honesty and freshness in sex and deep trust. You may want to talk openly about desire and drop old shame. You may also swing between intense closeness and sudden distance. In the developed form, intimacy becomes a place of freedom and truth. In the undeveloped form, it can turn into hot and cold patterns.',
     },
     {
-      q: 'Can someone with Uranus in the 8th house show both sides?',
-      a: 'Yes. The same placement carries both developed and undeveloped traits, and most people show some of each, often in the same week. You might handle a crisis beautifully and then hide a money worry from your partner. The mix shifts with age, stress, the people around you and your own effort. Undeveloped is a starting point, never a verdict.',
+      q: 'Can I be calm in a crisis and still hide things with Uranus in the 8th house?',
+      a: 'Yes, and that mix is common. This placement holds a developed and an undeveloped set of traits, and most people show some of each, often in the same week. You might steady a whole family through a hospital night and then tuck a worrying bank letter under a pile of mail. The balance shifts with age, with stress, with the people closest to you and with your own effort. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is the Uranus in Scorpio generation?',
@@ -134,7 +134,7 @@ export const URANUS_IN_8TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find my 8th house?',
-      a: 'You need your exact birth time and place, because the houses turn with the Earth each day. Our free birth chart shows the house band with the Uranus symbol in place. The 8th house begins at the second cusp after your Descendant, moving counterclockwise around the wheel.',
+      a: 'Ask for the time on your birth certificate, or check a baby book or hospital band, since the houses turn with the Earth and a wrong hour can shift every cusp. Put the time and town into our free birth chart. The 8th house is the slice just above the Descendant, on the right side of the wheel, and the Uranus symbol shows whether it sits there.',
     },
     {
       q: 'What if Uranus is near the 9th house cusp?',

@@ -15,12 +15,12 @@ export const URANUS_IN_11TH_HOUSE: PlacementCopy = {
     "The 11th house covers friends, groups, clubs, networks, causes and your hopes for the future. It also covers income from work, the rewards that come back to you from your career, like a bonus or a share of the profits. It is a succedent house, and its natural sign is Aquarius. In old astrology Jupiter has its joy here, and the house was called the house of Good Spirit, a place of allies, helpers and blessings that arrive through other people.",
     "Uranus in the 11th house is in its natural home, since the house matches the sign Uranus rules. That makes the placement strong and easy to feel. People born from April 1995 to December 2003 share Uranus in Aquarius, the matching sign, and they grew up as the internet turned friendship into group chats and online worlds. An earlier group had it from January 1912 to January 1920, and the next will be born from March 2079 to February 2087.",
     "The sign on the 11th house cusp changes the tone. Leo there wants a group with warmth and a stage, while Virgo there wants a group with a clear task and a shared spreadsheet. A link to the Moon turns friends into family. A link to Saturn gives fewer friendships that last for decades. A sixteen year old with this placement might start a group chat for the six kids at school who love old trains, and five years later it has four hundred members across three countries.",
-    "Like every placement, this one carries both a developed and an undeveloped side, and most people show some of each, often in the same week. You might bring a whole neighborhood together on Saturday and feel lonely in your own living room on Sunday night. The mix shifts with age and stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict, and the group skills of this placement tend to grow richer with every decade.",
+    "Like every placement, this one carries both a developed and an undeveloped side, and most people show some of each, often in the same week. You might bring a whole neighborhood together on Saturday and feel lonely in your own living room on Sunday night. The balance tips with the years, with pressure, with the company you keep and with how hard you work at it. Think of undeveloped as a starting point, never a verdict, and the group skills of this placement tend to grow richer with every decade.",
   ],
   quote: 'To Uranus in the 11th house, every stranger is a friend who has yet to hear the plan.',
   best: {
     overview: [
-      "When Uranus in the 11th house is developed, you are a magnet for interesting people. You collect friends across ages, cultures and scenes. One spring you put a sign on your garage door that says 'Borrow a drill, lend a ladder,' and by summer forty neighbors share a tool library with a sign up sheet and a ladder schedule. You link people who would never have met otherwise, and some of those links last for life.",
+      "Developed, this placement turns you into a magnet for interesting people. You collect friends across ages, cultures and scenes. One spring you put a sign on your garage door that says 'Borrow a drill, lend a ladder,' and by summer forty neighbors share a tool library with a sign up sheet and a ladder schedule. You link people who would never have met otherwise, and some of those links last for life.",
       "You also have a gift for groups. You start the running club that meets at six on Saturday mornings, and you set it up so the slowest runner sets the pace for the first mile. Everyone has a voice. You think in terms of what we could build together, and you invite others to dream with you instead of handing them a finished plan.",
       "Your hopes reach far. You think about the world your neighbors' kids will grow up in, and you want it fairer and freer. Many people with this placement get involved in causes and bring fresh, practical ideas to them, like a phone tree for elderly neighbors during a heat wave. Hope, for you, is something you roll up your sleeves and do, usually with friends at your side.",
     ],
@@ -31,7 +31,7 @@ export const URANUS_IN_11TH_HOUSE: PlacementCopy = {
     },
     love: [
       "Love often begins as friendship for you. You might join a beach cleanup crew and spend three Saturdays hauling trash bags beside someone before you realize you look forward to the sight of their faded green hat more than anything else that week. The friendship comes first, and the romance grows on top of it. That foundation makes your bonds steady.",
-      "You need a partner who has friends of their own and enjoys yours. Couples with this placement often host the big dinners, the game nights and the holiday meal for everyone with nowhere else to go. A partner who wants you all to themselves will feel lonely in your crowded life. A partner who loves a full table will feel right at home.",
+      "The right partner for you has friends of their own and enjoys yours. Couples with this placement often host the big dinners, the game nights and the holiday meal for everyone with nowhere else to go. A partner who wants you all to themselves will feel lonely in your crowded life. A partner who loves a full table will feel right at home.",
       "Your love also leaves room for freedom. You may keep separate friend groups, separate hobbies and a few nights a month apart. A partner might spend Thursdays at a climbing gym while you run a book club, and both of you come home with stories. Over the years, you build a partnership that feels like the best kind of friendship, honest and equal and free.",
     ],
     career: [
@@ -57,7 +57,7 @@ export const URANUS_IN_11TH_HOUSE: PlacementCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, Uranus in the 11th house can leave you lonely in a crowd. You know hundreds of people and feel close to almost none of them. Friend groups form around you and splinter suddenly, sometimes because of something you said or did. You may drift from scene to scene, always the interesting newcomer, rarely the one people call when their car breaks down at midnight.",
+      "The undeveloped version of this placement can leave you lonely in a crowd. You know hundreds of people and feel close to almost none of them. Friend groups form around you and splinter suddenly, sometimes because of something you said or did. You may drift from scene to scene, always the interesting newcomer, rarely the one people call when their car breaks down at midnight.",
       "You may also play the rebel in every group. You challenge the club's rules, argue with the organizer and stir things up until you leave or get eased out. Being different can turn into a reflex. The groups you join start to feel like stages for your protest instead of places to belong, and the people in them learn to brace when you raise your hand.",
       "Stress and certain crowds make this side louder. A friend group that runs on gossip, a cause that demands every spare hour or a long stretch of working alone can push you toward cool detachment or sudden exits. A hard link from Saturn may leave you feeling shut out of groups you want to join. A hard link from Mars can turn an ordinary disagreement into a feud that splits the room.",
     ],
@@ -117,8 +117,8 @@ export const URANUS_IN_11TH_HOUSE: PlacementCopy = {
       a: 'Tech, nonprofits, community organizing, social media, research teams and any work built on networks and groups. Many people with this placement thrive as connectors, team leaders or founders of community projects. The 11th house also covers income from work, which may come through referrals, bonuses or profit sharing.',
     },
     {
-      q: 'Can I show both developed and undeveloped traits of Uranus in the 11th house?',
-      a: 'Yes, and most people do. The same placement carries both sets of traits. You might bring a whole neighborhood together and still feel lonely at home the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Why do I feel so social and so lonely at once with Uranus in the 11th house?',
+      a: 'Because this placement carries a developed and an undeveloped side together, and most people show some of each, often in the same week. You might rally a whole street for a cleanup on Saturday and eat dinner alone feeling unseen on Sunday. Which side shows more depends on your age, your stress, your circle and the work you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What is the Uranus in Aquarius generation?',
@@ -130,7 +130,7 @@ export const URANUS_IN_11TH_HOUSE: PlacementCopy = {
     },
     {
       q: 'How do I find my 11th house?',
-      a: 'You need your exact birth time and place, since the houses turn with the Earth through the day. Enter them in our free birth chart and look for the Uranus symbol in the house band. The 11th house sits just after the Midheaven, in the upper left part of the wheel.',
+      a: 'Houses come from the exact moment and place of birth, so a guessed time can put Uranus in the wrong one. Find the time on a birth record if possible, then enter it with your birth town in our free birth chart. The 11th house is the slice just past the Midheaven, in the upper left of the wheel. Look for the Uranus symbol there.',
     },
     {
       q: 'What if Uranus is near the 12th house cusp?',
