@@ -23,7 +23,7 @@ export const SUN_SQUARE_MOON: AspectCopy = {
   best: {
     overview: [
       'Developed, Sun square Moon turns inner friction into drive. Picture a woman training for her first half marathon who argues with herself every morning when the alarm goes off at five. Her bed wants her back. Her goal wants her on the road. She runs anyway, and by race day she knows something about herself that no easy morning could have taught her. That is this aspect when it works: tension used as fuel.',
-      'The inner debate also makes you a natural problem solver. You are used to two sides of a question, so you rarely accept the first answer. A mechanic with this aspect cannot rest until he finds the source of a rattle that three other shops missed, and he hums the whole time he hunts. Friction trained you to look closer, try another angle and keep going after most people would shrug.',
+      'The inner debate also makes you a natural problem solver. You are used to two sides of a question, so you rarely accept the first answer. A mechanic with this aspect stays restless until he finds the source of a rattle that three other shops missed, and he hums the whole time he hunts. Friction trained you to look closer, try another angle and keep going after most people would shrug.',
       'People with a developed square also understand conflict from the inside. They know what it is to want two things at once, so they rarely judge someone else for being torn. They can sit with a friend who is weighing a big move and say, "Both choices make sense, so let us look at what each one costs." That honest, practical kindness makes them good advisers and better friends.',
     ],
     lines: {

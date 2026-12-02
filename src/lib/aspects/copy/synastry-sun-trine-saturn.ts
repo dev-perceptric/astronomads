@@ -47,7 +47,7 @@ export const SYNASTRY_SUN_TRINE_SATURN: AspectCopy = {
     ],
     longRun: [
       "This is one of the strongest long term contacts in synastry. The bond tends to deepen with every year, the way a river slowly carves a canyon. Pairs with this trine often build steady, satisfying lives together: a home, a family, careers that support each other. They handle big changes, like a new baby or a loss, with a calm teamwork that others notice and admire.",
-      "Commitment feels natural and unforced. These two may never have a dramatic proposal, just a calm talk on a porch that ends with, so we are doing this. Then they do it, year after year. Their Sunday routine, the farmers market, the crossword, the long walk with the dog, becomes a quiet anchor, and in this bond quiet means steady. Small rituals like these carry them through hard seasons.",
+      "Commitment feels natural and unforced. These two may never have a dramatic proposal, just a calm talk on a porch that ends with, so we are doing this. Then they do it, year after year. Their Sunday routine, the farmers market, the crossword, the long walk with the dog, becomes an anchor nobody else would notice. Small rituals like these carry them through hard seasons.",
       "The trine changes shape across a life. Early on, it can feel almost too easy, and younger pairs sometimes wonder if ease means boredom. In middle age, when life gets crowded, the steadiness becomes precious. Later, many pairs say they feel like one person in two bodies. They still surprise each other now and then, and they never stop being grateful for the calm.",
     ],
     forA: [

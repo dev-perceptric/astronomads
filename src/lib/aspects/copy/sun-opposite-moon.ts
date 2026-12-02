@@ -80,7 +80,7 @@ export const SUN_OPPOSITE_MOON: AspectCopy = {
     ],
     money: [
       'With money, the undeveloped opposition swings between ends. You save fiercely for months, then spend it all in a weekend to feel alive. Or one partner becomes the saver and the other the spender, and each blames the other for the fights. The seesaw shows up in the bank account, and the statement reads like a mood chart: a long flat line, then a cliff, then another slow climb back up.',
-      'You may also spend for approval. Buying the round of drinks, the impressive gift or the outfit that will turn heads can feel like a way to earn your place. A young man with this aspect might pick up a dinner tab he cannot really afford so a new group of friends will like him. The good feeling fades by morning, and the card bill stays.',
+      'You may also spend for approval. Buying the round of drinks, the impressive gift or the outfit that will turn heads can feel like a way to earn your place. A young man with this aspect might pick up a dinner tab far beyond his budget so a new group of friends will like him. The good feeling fades by morning, and the card bill stays.',
       'Balance is the cure here, too. Set a fixed amount for saving and a fixed amount for fun, so both sides of you are paid every month. If you share money with a partner, try trading roles for a month: the spender plans the budget, and the saver picks a treat. Seeing the other side from inside often softens the fights and steadies the seesaw.',
     ],
     feelings: [
