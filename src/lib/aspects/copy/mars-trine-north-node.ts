@@ -74,7 +74,7 @@ export const MARS_TRINE_NORTH_NODE: AspectCopy = {
     ],
     career: [
       `Charm can carry a career further than it should. A salesperson with this aspect might close deals on personality alone for years, never really learning the product. When a tougher market arrives, the charm stops working and the gaps show. Spending a few hours a month on real study keeps the talent growing instead of stalling. Charm opens the door. Knowledge keeps you in the room once the easy deals dry up.`,
-      `Boredom can set in. A skilled electrician scrolls on their phone during every break, wondering why work feels so flat. The job is easy for them, and that is the problem. The trine needs a challenge to stay awake. Taking on an apprentice or learning a new specialty, such as solar panel installs, can bring the spark back. The same hands, pointed at something new, often remember why they liked the work in the first place.`,
+      `Boredom can set in. A skilled plumber scrolls on their phone during every break, wondering why work feels so flat. The job is easy for them, and that is the problem. The trine needs a challenge to stay awake. Taking on an apprentice or learning a new specialty, such as solar panel installs, can bring the spark back. The same hands, pointed at something new, often remember why they liked the work in the first place.`,
       `You might turn down the very challenge that would help most. Offered the foreman job, you say no because you like things as they are. The offer goes to someone else, and a year later you feel restless watching them grow. The trine makes comfort easy to choose. Saying yes to one stretch a year keeps the current moving. The stretch rarely turns out as hard as it looked from the outside.`,
     ],
     money: [
@@ -109,27 +109,27 @@ export const MARS_TRINE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: `What does Mars trine North Node mean?`,
-      a: `At your birth, Mars sat about 120 degrees from your North Node, within 6 degrees. Your drive and your direction of growth flow together. Acting on what comes naturally tends to move your life forward, and your old skills help along the way.`,
+      a: `At your birth, Mars sat about 120 degrees from your North Node, within 6 degrees. Your drive and your direction of growth flow in the same current. Doing what comes naturally, such as taking charge on a group trip, tends to move your life forward. Your old skills help along the way, and the main task is using the gift on purpose.`,
     },
     {
       q: `Does Mars trine North Node mean Mars sextile South Node?`,
-      a: `Yes. The South Node always sits exactly opposite the North Node, so a planet 120 degrees from one is 60 degrees from the other. That sextile means your old strengths and habits support your drive, and you can use them on purpose to move toward the North Node.`,
+      a: `Yes. The South Node always sits exactly opposite the North Node, so a planet 120 degrees from one sits 60 degrees from the other. That sextile means your old strengths support your drive. A person raised on a farm, for example, might bring that early grit to a new career that points toward the North Node.`,
     },
     {
       q: `How common is Mars trine North Node?`,
-      a: `About 7 in 100 people have it, around 6.6 percent of births from 1900 to 2025 in our engine's count. Mars forms trines to the North Node on both sides, which is part of why this aspect is more common than the conjunction.`,
+      a: `About 7 in 100 people have it, around 6.6 percent of births from 1900 to 2025 in our engine's count. Mars can trine the North Node from either side, which gives it two chances in each cycle. That is part of why it shows up more often than the conjunction.`,
     },
     {
       q: `Is Mars trine North Node lucky?`,
-      a: `It is a helpful aspect. It brings natural courage and good timing, and doors often open when you act. The luck works best with effort behind it. People who coast on this trine may feel it fade, while people who challenge themselves often see it grow stronger.`,
+      a: `It is a helpful aspect. It brings natural courage and good timing, and doors often open when you act. The luck works best with effort behind it. People who coast on this trine may feel it fade into the background, while people who pick real challenges often see it grow stronger each decade.`,
     },
     {
       q: `Why does my Mars trine North Node feel weak?`,
-      a: `Trines can be easy to miss, because they bring ease instead of drama. A wide orb or a chart full of louder aspects can hide it further. Try noticing moments when you act well without thinking. Those moments show the trine at work.`,
+      a: `Trines bring ease instead of drama, so they are easy to miss. A wide orb or a chart full of louder aspects can hide this one further. Watch for moments when you act well without thinking, such as handling a flat tire or a nervous crowd with calm. Those moments show the trine at work.`,
     },
     {
       q: `How is this different from Mars conjunct North Node?`,
-      a: `The conjunction fuses Mars and the North Node, so growth asks directly for courage, often in uncomfortable ways. The trine is gentler: your drive helps your growth from a friendly angle. It feels easier, and it also asks you to choose challenge on purpose.`,
+      a: `The conjunction fuses Mars with the North Node, so growth asks for courage head on, often in uncomfortable ways. The trine helps from a friendly angle: your drive and your growth cooperate without much pushing. It feels easier, which is why it also asks you to choose a challenge on purpose.`,
     },
     {
       q: `How does Mars trine North Node show up in love and work?`,

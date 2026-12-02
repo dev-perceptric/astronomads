@@ -5,7 +5,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   a: 'mars',
   aspect: 'quintile',
   b: 'nnode',
-  essence: `You have a knack for bold, clever moves that carry you toward your growth, and practice turns that knack into a craft.`,
+  essence: `Your boldest moves come with a clever twist, and years of practice turn that twist into a style that carries you forward.`,
   intro: `Mars quintile North Node links your drive and your direction of growth at 72 degrees, one fifth of the circle. Astrologers tie this angle to talent and personal style. Here, the talent is in how you act: inventive, quick and a little unexpected. When the plan falls apart, you find a third way that nobody else saw. The gift grows through practice, the way a musician's signature sound grows through years of scales. About 2 or 3 in 100 people carry this aspect.`,
   keywords: {
     best: ['inventive courage', 'a signature move', 'clever under pressure', 'skill built by practice', 'playful boldness', 'action with style', 'improvising well', 'craft that carries you forward'],
@@ -18,7 +18,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
     `This quintile carries both a developed side and an undeveloped side, and most people show some of each, often in the same week. You might solve a crisis at work with a brilliant idea on Monday, then spend Thursday showing off for a crowd that never asked. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With a talent aspect, it usually means the gift has yet to be trained.`,
     `The orb on our charts is a tight 2 degrees, so this aspect is precise. Minor aspects like quintiles tend to stay in the background until you start using them. Some people feel it from childhood as a love of tricks and stunts. Others notice it only later, once they have practiced a skill long enough for their own style to show. Mars in a strong sign, such as Aries or Capricorn, often makes the talent bolder and easier to spot.`,
   ],
-  quote: `Mars quintile North Node turns courage into a craft, and every practiced move brings your future a little closer.`,
+  quote: `Practice the brave move until it becomes your own, and it starts to carry you.`,
   best: {
     overview: [
       `Pressure brings out your cleverness. A stage manager is ten minutes from curtain when the motor that lifts the curtain fails. Instead of canceling, she has the actors enter from the back of the house, walking down the aisles in costume. The audience loves it. Reviews mention the "bold opening." Nobody guesses it was a fix, and the director keeps it for the rest of the run.`,
@@ -103,23 +103,23 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: `What does Mars quintile North Node mean?`,
-      a: `At your birth, Mars sat about 72 degrees from your North Node, within 2 degrees. Your drive and your direction of growth meet at a talent angle. You tend to act in clever, inventive ways that carry you forward, and practice turns that knack into a recognizable craft.`,
+      a: `At your birth, Mars sat about 72 degrees from your North Node, within 2 degrees. Your drive and your direction of growth meet at a talent angle. You tend to act in clever, inventive ways that carry you forward, like finding a fix nobody else saw. Practice turns that knack into a craft people recognize as yours.`,
     },
     {
       q: `What is a quintile in astrology?`,
-      a: `A quintile spans 72 degrees, one fifth of a circle. It belongs to the fifth harmonic family, which astrologers link to creativity, skill and personal style. Quintiles are minor aspects, quieter than squares or trines, and they tend to grow stronger as you practice the talent they describe.`,
+      a: `A quintile spans 72 degrees, one fifth of a circle. It belongs to the fifth harmonic family, which astrologers link to creativity and personal style. Quintiles are minor aspects, softer in volume than squares or trines. They tend to grow louder as you practice the talent they describe.`,
     },
     {
       q: `How common is Mars quintile North Node?`,
-      a: `About 2 or 3 in 100 people have it. Our engine counted births from 1900 to 2025 and found it about 2.5 percent of the time, within a 2 degree orb. The tight orb makes it rarer than the major aspects.`,
+      a: `About 2 or 3 in 100 people have it. Our engine counted births from 1900 to 2025 and found it about 2.5 percent of the time, within a 2 degree orb. The tight orb is the main reason it is rarer than the major aspects.`,
     },
     {
       q: `What about the South Node?`,
-      a: `With Mars 72 degrees from the North Node, it sits 108 degrees from the South Node. Some astrologers call that angle a tredecile, another fifth harmonic aspect tied to skill. Your old habits may feed the talent a little, while the main growth points toward the North Node.`,
+      a: `With Mars 72 degrees from the North Node, it sits 108 degrees from the South Node. Some astrologers call that angle a tredecile, another fifth harmonic aspect tied to skill. Old habits may feed the talent a little, while the main growth still points toward the North Node.`,
     },
     {
       q: `Do I need to work to feel this aspect?`,
-      a: `Mostly, yes. Quintiles show talents that grow through practice. Without effort, you may barely notice it. With steady work on a skill that uses your Mars, the gift often becomes one of the most recognizable things about you.`,
+      a: `Mostly, yes. Quintiles show talents that grow through practice. Without effort, you may barely notice this one. With steady work on a skill that uses your Mars, such as a sport, a trade or an art, the gift often becomes one of the most recognizable things about you.`,
     },
     {
       q: `Is Mars quintile North Node good or bad?`,

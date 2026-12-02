@@ -108,19 +108,19 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: `What does Mars square North Node mean?`,
-      a: `Your Mars sat at right angles to the node line at birth, about 90 degrees from the North Node, within 6 degrees. Since the nodes are opposite each other, Mars squares the South Node too. Your drive sits at a bend between your past and your future, and friction there pushes you to learn a skill you skipped.`,
+      a: `At birth, Mars stood about 90 degrees from your North Node, within 6 degrees. Because the nodes face each other, Mars squares the South Node as well, so your drive sits at the bend between old habits and new direction. The friction there keeps asking for one skill, usually around anger or courage. A person who keeps clashing with roommates over the same chore list is often meeting this square.`,
     },
     {
       q: `What is a skipped step in astrology?`,
-      a: `Some astrologers use this phrase for planets that square the nodes. It suggests a lesson passed over earlier in life. With Mars, it often concerns anger or courage. Life keeps bringing situations that ask for that lesson until you learn it. Once you do, the square turns into strength.`,
+      a: `It is a phrase some astrologers use for planets that square the nodes. It points to a lesson passed over earlier, one that life keeps offering until you learn it. With Mars, the lesson often concerns how to stand up for yourself without blowing up. Once learned, the same friction becomes a strength that others lean on.`,
     },
     {
       q: `Is Mars square North Node a bad aspect?`,
-      a: `It brings real pressure, and that pressure can feel tiring when you are young. It also builds grit and problem solving. Many people with this square become skilled at handling conflict and fixing broken things. The friction works like a whetstone: it sharpens what it touches.`,
+      a: `It brings real pressure, and that pressure can feel tiring in the teens and twenties. It also builds grit and a cool head in a crisis. Many people with this square become the person friends call when something breaks. The friction works like a whetstone: it sharpens what it touches.`,
     },
     {
       q: `How common is Mars square North Node?`,
-      a: `About 7 in 100 people have it, so it ranks among the more common Mars and node aspects. The square has two chances to form in each cycle, one on each side of the node line, which is part of why it shows up more often than the conjunction or opposition.`,
+      a: `About 7 in 100 people have it, around 6.8 percent of births from 1900 to 2025 in our engine's count. The square can form on either side of the node line, which gives it two chances in each cycle. That is part of why it shows up more often than the conjunction or the opposition.`,
     },
     {
       q: `How does Mars square North Node affect love?`,
@@ -136,11 +136,11 @@ export const MARS_SQUARE_NORTH_NODE: AspectCopy = {
     },
     {
       q: `How can I work with Mars square North Node?`,
-      a: `Notice which conflicts repeat, and ask what skill would end them. Practice that skill in small ways every week. Look for balance between your old habits and your new direction. Physical activity helps too, since Mars energy often needs a clear outlet before it can settle into wise action.`,
+      a: `Write down the conflicts that repeat and ask what one skill would end them. Practice that skill in small, safe places, such as sending back a wrong order or asking a neighbor to turn the music down. Give Mars a physical outlet most days. Small reps add up, and many people notice their fights getting shorter within a year.`,
     },
     {
       q: `Does Mars square North Node show up in transits?`,
-      a: `Yes. Transiting Mars squares your natal nodes about twice every two years, and each time can bring a short burst of friction. The old lesson can also stir around ages 18 or 19, 37 and 56, when the nodes return to their birth places. Those years often bring a chance to finally learn the skipped step.`,
+      a: `Yes. Transiting Mars squares your natal nodes about twice every two years, and each pass can stir a short burst of friction, often a few weeks long. The old lesson also tends to return near ages 18 or 19, 37 and 56, when the nodes come back to their birth places. Those years are good times to finally learn the skipped step.`,
     },
     {
       q: `Do I need an exact birth time for this aspect?`,

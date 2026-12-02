@@ -5,7 +5,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
   a: 'mars',
   aspect: 'opposition',
   b: 'nnode',
-  essence: `Mars rests on your South Node, so fighting spirit is an old skill, and growth asks you to aim it somewhere new.`,
+  essence: `Your fighting spirit is an old, practiced tool, and growth asks you to point it at something worth protecting.`,
   intro: `Mars opposite North Node means Mars sits on your South Node. Drive, nerve and a ready temper feel like old friends to you. You may have been the one who stood up to the bully in second grade, or the kid who argued a referee out of a bad call. Growth points the other way, across the chart, toward the qualities your Mars has used less. The fight is already in you. The lesson is in choosing what it serves. About 4 in 100 people are born with this opposition.`,
   keywords: {
     best: ['seasoned courage', 'choosing your battles', 'strength in service', 'calm under fire', 'old skill, new aim', 'protecting others', 'letting someone else lead', 'peace earned by choice'],
@@ -18,7 +18,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     `This opposition carries both a developed side and an undeveloped side, and most people show some of each, often in the same week. You might choose your battles wisely at work on Tuesday and pick a pointless fight with a neighbor on Friday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. It simply shows where the old skill is still running the show.`,
     `The orb on our charts is 7 degrees. A tight opposition, within 2 degrees, makes the old fighting habit strong and the pull toward growth hard to ignore. A wider one feels more like a familiar groove you can step out of when you choose. Mars in Aries, Scorpio or Capricorn on the South Node makes the old skill especially polished. In Libra or Cancer, the old pattern may be fighting through others or through moods, which is subtler to spot.`,
   ],
-  quote: `With Mars on the South Node, you already know how to fight; the growth is in choosing what you fight for.`,
+  quote: `You learned to fight long ago. Now the question is what deserves your fire.`,
   best: {
     overview: [
       `Your old fighting skill finds a new purpose as this opposition matures. A retired boxer opens a small gym for kids in his neighborhood. He still knows how to throw a punch, and he spends most of his time listening: to the kid who got suspended, to the one whose parents just split. The old strength now protects others, and he feels more proud of that gym than of any belt he won.`,
@@ -104,7 +104,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     `Aries and Libra: the Aries end pulls toward acting alone and fast, the Libra end toward fairness and company. With Mars in Aries, its own sign, on the South Node, solo courage is second nature, and the Libra North Node asks you to win with someone beside you. A contractor who has always worked alone might grow by taking a partner and splitting the big calls. With Mars in Libra on the South Node, the old habit is fighting through charm or through others, and the Aries North Node asks you to speak in your own voice.`,
     `Taurus and Scorpio: the Taurus end pulls toward safety and what you own, the Scorpio end toward shared power and deep trust. With Mars in Taurus on the South Node, your old strength is stubborn effort, the kind that pays off a mortgage early. The Scorpio North Node asks you to let another person into what you built. Someone who guards every dollar might grow by starting a business with a sibling. With Mars in Scorpio on the South Node, intensity is the old groove, and the Taurus North Node asks for a calm, steady life.`,
     `Gemini and Sagittarius: the Gemini end pulls toward facts and quick talk, the Sagittarius end toward meaning and big beliefs. A Gemini Mars on the South Node has won a hundred arguments with fast replies. The Sagittarius North Node asks what all that winning is for. A sharp online debater might grow by volunteering with a refugee aid group and putting the words to work. With Mars in Sagittarius on the South Node, crusading is the old habit, and the Gemini North Node asks you to ask questions and really hear the answers.`,
-    `Cancer and Capricorn: the Cancer end pulls toward home and your own people, the Capricorn end toward public goals and duty. Mars is in fall in Cancer, so on the South Node it brings old defensive moods and fierce family loyalty. The Capricorn North Node asks you to carry that loyalty into the wider world. A protective parent might grow by running for the school board. With Mars exalted in Capricorn on the South Node, ambition is the familiar armor, and the Cancer North Node asks you to come home, sit down and feel.`,
+    `Cancer and Capricorn: the Cancer end pulls toward home and your own people, the Capricorn end toward public goals and duty. Mars is in fall in Cancer, so on the South Node it brings old defensive moods and fierce family loyalty. The Capricorn North Node asks you to carry that loyalty into the wider world. A protective parent might grow by joining the town planning committee. With Mars exalted in Capricorn on the South Node, ambition is the familiar armor, and the Cancer North Node asks you to come home, sit down and feel.`,
     `Leo and Aquarius: the Leo end pulls toward pride and personal glory, the Aquarius end toward the group and the future. With Mars in Leo on the South Node, the old drive is to win the spotlight and defend your name. The Aquarius North Node asks you to fight for other people. A former star athlete might grow by raising money for a sports league in a part of town with no fields. With Mars in Aquarius on the South Node, rebellion is the habit, and the Leo North Node asks you to act from your own heart.`,
     `Virgo and Pisces: the Virgo end pulls toward fixing and order, the Pisces end toward faith and letting go. In Virgo, Mars on the South Node is the old fixer, tireless and exact, always tightening one more screw. The Pisces North Node asks you to rest and trust, and to leave some things unfixed. A tireless office manager might grow by taking two weeks off with no laptop in the bag. With Mars in Pisces on the South Node, drifting or giving too much is the old pattern, and the Virgo North Node asks for clear daily routines.`,
   ],
@@ -114,29 +114,29 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     `3rd and 9th: the 3rd house end pulls toward local talk and siblings, the 9th toward travel and belief. With Mars in the 3rd on the South Node, sharp words and family squabbles are home turf. The 9th house North Node pulls you toward a wider world. A sharp tongued neighborhood debater might grow by spending a year teaching abroad. With Mars in the 9th on the South Node, fighting for beliefs is the old habit, and the 3rd house North Node asks you to listen to the people next door before you preach.`,
     `4th and 10th: the 4th house end pulls toward home and roots, the 10th toward career and public life. A 4th house Mars on the South Node has spent years guarding the home front. The 10th house North Node wants you out in public, in a visible role. A fiercely private parent might grow by taking a supervisor job that puts them in front of a crowd each morning. With Mars in the 10th on the South Node, public battles are the old ground, and the 4th house North Node asks you to build a peaceful home.`,
     `5th and 11th: the 5th house end pulls toward fun, romance and personal stage, the 11th toward friends and shared causes. Mars in the 5th on the South Node knows competitive play and romantic drama by heart. Growth sits in the 11th. A thrill seeker might grow by organizing a charity bike ride for a local clinic. With Mars in the 11th on the South Node, fighting inside groups comes naturally, and the 5th house North Node asks you to play and create purely for the joy of it.`,
-    `6th and 12th: the 6th house end pulls toward work and routine, the 12th toward rest and the unseen. The 6th is the house where Mars has its joy, so a South Node Mars there makes hard daily work feel easy and endless. The 12th house North Node asks for retreat and faith. A tireless shift worker might grow by booking a week of silence at a retreat center. With Mars in the 12th on the South Node, hidden anger is the old habit, and the 6th house North Node asks for honest effort out in the open.`,
+    `6th and 12th: the 6th house end pulls toward work and routine, the 12th toward rest and the unseen. The 6th is the house where Mars has its joy, so a South Node Mars there makes hard daily work feel easy and endless. The 12th house North Node asks for retreat and faith. A tireless shift worker might grow by spending Sunday mornings in a meditation group, phone off. With Mars in the 12th on the South Node, hidden anger is the old habit, and the 6th house North Node asks for honest effort out in the open.`,
   ],
   outOfSign: `An opposition can stretch past the usual sign pair. Say Mars sits at 27 degrees of Cancer and the North Node at 2 degrees of Aquarius. That is 185 degrees, inside the 7 degree orb, though Cancer normally faces Capricorn. The South Node lands at 2 degrees of Leo, five degrees past Mars, so the old groove blends Cancer protectiveness with Leo pride. Growth still points to Aquarius. Someone who once fought fiercely for their own family might grow by organizing the whole block when the city plans a road through it.`,
   faq: [
     {
       q: `What does Mars opposite North Node mean?`,
-      a: `At your birth, Mars sat about 180 degrees from your North Node, within 7 degrees, which places it on your South Node. Drive, courage and a ready temper feel like old, familiar skills. Growth asks you to aim them in a new direction, toward the qualities of your North Node sign and house.`,
+      a: `At your birth, Mars sat about 180 degrees from your North Node, within 7 degrees, which places it right on your South Node. Drive and a ready temper feel like old, familiar tools. Growth asks you to aim them toward the qualities of your North Node sign and house, the way a former fighter might turn into a coach.`,
     },
     {
       q: `Is this the same as Mars conjunct South Node?`,
-      a: `Yes. The South Node always sits exactly opposite the North Node, so Mars opposite one is Mars conjunct the other. Astrologers use both names. Either way, Mars sits on the old, comfortable end of the node line.`,
+      a: `Yes. The South Node always sits exactly opposite the North Node, so Mars opposite one is Mars conjunct the other. Astrologers use both names for the same picture: Mars resting on the old, comfortable end of the node line, with growth pointing across the chart.`,
     },
     {
       q: `How common is Mars opposite North Node?`,
-      a: `About 4 in 100 people have it, around 4.2 percent of births from 1900 to 2025 in our engine's count. That makes it one of the less common Mars and node aspects, a bit rarer than the conjunction.`,
+      a: `About 4 in 100 people have it, around 4.2 percent of births from 1900 to 2025 in our engine's count. That makes it one of the less common Mars and node aspects, a little rarer than the conjunction and well behind the square and trine.`,
     },
     {
       q: `Why do I keep attracting angry or pushy people?`,
-      a: `Oppositions often show up through others. With Mars on your South Node, you may meet people who carry the fire you have yet to claim or steer for yourself. As you own your own anger and courage, calmly and on purpose, these people often seem to fade from your life.`,
+      a: `Oppositions often show up through other people. With Mars on your South Node, you may meet partners, bosses or roommates who carry the fire you have yet to claim or steer. As you own your anger and courage, calmly and on purpose, these people tend to fade from your life or soften around you.`,
     },
     {
       q: `Is Mars opposite North Node bad?`,
-      a: `It is a strong placement with a clear lesson. You have real courage and drive. The challenge is leaning on them too much, or fighting old battles out of habit. Aimed at a new goal, your Mars becomes a powerful tool for growth and for helping others.`,
+      a: `It is a strong placement with a clear lesson. You have real courage and a good deal of drive. The challenge is leaning on them out of habit or fighting old battles. Aimed at a new goal, such as protecting others or teaching what you know, your Mars becomes a fine tool for growth.`,
     },
     {
       q: `How does Mars opposite North Node show up in love?`,
@@ -152,7 +152,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
     },
     {
       q: `Do I need a birth time to read this aspect?`,
-      a: `The aspect itself usually shows from the birth date alone. An exact time gives the houses, which show where the old fighting skill and the new direction play out: home and career, self and partner, and so on.`,
+      a: `The aspect itself usually shows from the birth date alone. An exact time gives the houses, which show where the old fighting skill and the new direction play out. A 2nd and 8th house axis, for one, points to money and trust, while a 4th and 10th points to home and career.`,
     },
   ],
 };

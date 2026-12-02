@@ -5,7 +5,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   a: 'mars',
   aspect: 'biquintile',
   b: 'nnode',
-  essence: `An unusual kind of courage ripens slowly in you, and it tends to carry you toward your growth in the second half of life.`,
+  essence: `Your courage ripens slowly and strangely, and it often does its best work toward your growth after forty.`,
   intro: `Mars bi-quintile North Node links your drive and your direction of growth at 144 degrees, two fifths of the circle. This is a subtle talent angle. Your way of acting is a little unusual, sometimes awkward when young, and it grows into real skill with time. Many people with this aspect find their boldest, most original moves come after forty, once experience has given the drive a steady hand. It is the rarest of the Mars and North Node aspects, found in about 2 in 100 births.`,
   keywords: {
     best: ['courage that ripens', 'original solutions', 'late blooming skill', 'patient boldness', 'a craft built over decades', 'wise action', 'unusual timing that works', 'drive with depth'],
@@ -18,7 +18,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     `This bi-quintile carries both a developed side and an undeveloped side, and most people show some of each, often in the same week. You might find an inventive fix for a family problem on Sunday and feel clumsy and out of step at work on Monday. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. With this aspect, it often just means the gift has yet to ripen.`,
     `The orb on our charts is a tight 2 degrees, so the aspect is precise when it shows up. Minor aspects like this one tend to work in the background. Many people only notice it in hindsight, looking back at a string of unusual choices that turned out well. Life experience is the main amplifier: the more years you spend practicing a skill, the more the bi-quintile has to work with.`,
   ],
-  quote: `With Mars bi-quintile North Node, your boldest moves often come late, and they come well made.`,
+  quote: `The bold move that arrives late often arrives finished.`,
   best: {
     overview: [
       `Courage ripens into something rare as this bi-quintile develops. A fifty two year old accountant signs up for a beginner comedy class on a whim. Her dry, careful timing, the same timing that made her good at spotting errors, turns out to be perfect for stand up. By the end of the year she is headlining a small club on Thursdays. Her friends are amazed. She feels like she finally found where her nerve was meant to go.`,
@@ -103,27 +103,27 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: `What does Mars bi-quintile North Node mean?`,
-      a: `The angle between Mars and your North Node at birth was close to 144 degrees, two fifths of the circle, within 2 degrees. Your drive and your growth meet at an odd, gifted angle. You tend to act toward your future in an original way, and that gift often grows stronger in the second half of life.`,
+      a: `The angle between Mars and your North Node at birth was close to 144 degrees, two fifths of the circle, within 2 degrees. Your drive and your growth meet at an odd, gifted angle. You tend to act toward your future in an original way, and the gift often grows stronger after forty, once experience steadies your hand.`,
     },
     {
       q: `What is a bi-quintile?`,
-      a: `A bi-quintile spans 144 degrees, two fifths of a circle. It is a sibling of the quintile, built on dividing the circle by five, which astrologers tie to talent and style. Bi-quintiles are minor aspects. They often point to gifts that work in the background and mature with age.`,
+      a: `A bi-quintile spans 144 degrees, two fifths of a circle. It is a sibling of the quintile, built on dividing the circle by five, which astrologers tie to talent and style. Bi-quintiles are minor aspects. They often point to gifts that work in the background for years and come forward with age.`,
     },
     {
       q: `How common is Mars bi-quintile North Node?`,
-      a: `About 2 in 100 people have it. Our count of births from 1900 to 2025 puts it at about 2.0 percent, within a 2 degree orb. Of the seven Mars and North Node aspects on our charts, it is the rarest.`,
+      a: `About 2 in 100 people have it. Our count of births from 1900 to 2025 puts it at about 2.0 percent, within a 2 degree orb. Of the seven Mars and North Node aspects on our charts, it is the rarest, a little behind the quintile.`,
     },
     {
       q: `Why does this aspect show up later in life?`,
-      a: `Bi-quintiles often describe talents that need time and experience to come out. With Mars, the gift is a refined, original kind of action. Young Mars tends to be impulsive. With age, the drive gains skill and patience, and the bi-quintile finally has room to show what it can do.`,
+      a: `Bi-quintiles often describe talents that need time and experience to come out. With Mars, the gift is a refined, original kind of action. Young Mars tends to rush. With age, the drive gains skill and patience, and the bi-quintile finally has room to show what it can do, often in a second career or a late craft.`,
     },
     {
       q: `How is a bi-quintile different from a quintile?`,
-      a: `Both come from dividing the circle by five, and both mark talent. Quintiles usually surface earlier and more openly, often as a clever, recognizable style. The bi-quintile is subtler and slower. It may look odd at first and turn into real mastery later.`,
+      a: `Both come from dividing the circle by five, and both mark talent. Quintiles usually surface earlier and more openly, as a clever style friends can name. The bi-quintile is subtler and slower. Its moves may look odd at first, like a strange method at work, and turn into real mastery later.`,
     },
     {
       q: `What does this mean for the South Node?`,
-      a: `Take 144 from 180 and you get 36, the distance from Mars to the South Node. Some astrologers call that angle a decile, also linked to skill. The two together suggest that old habits feed the gift a little, while the main growth still points toward the North Node.`,
+      a: `Take 144 from 180 and you get 36, the distance from Mars to the South Node. Some astrologers call that angle a decile, also linked to skill. Together they suggest that old habits feed the gift a little, while the main growth still points toward the North Node.`,
     },
     {
       q: `Is Mars bi-quintile North Node good or bad?`,

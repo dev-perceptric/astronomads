@@ -5,7 +5,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
   a: 'mars',
   aspect: 'sextile',
   b: 'nnode',
-  essence: `Chances to grow keep landing within arm's reach, and your drive carries you there once you decide to reach.`,
+  essence: `Openings keep landing close by, and your growth speeds up each time you act on one instead of waiting.`,
   intro: `Mars sextile North Node joins your drive and your direction of growth at a friendly 60 degree angle. Openings turn up often, like a job posted the very week you felt ready to leave, or a friend who mentions a spare room just as your lease ends. Each one pays off when you act on it. The aspect works like a bus that stops at your corner every morning: reliable, close, and still asking you to climb on. About 4 or 5 in 100 people carry this sextile in their birth chart.`,
   keywords: {
     best: ['acting on a good chance', 'help from old skills', 'steady, useful courage', 'easy follow through', 'well timed effort', 'friendly push', 'saying yes and showing up', 'small moves that add up'],
@@ -107,19 +107,19 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: `What does Mars sextile North Node mean?`,
-      a: `At your birth, Mars stood about 60 degrees from your North Node, inside a 4 degree orb. Your drive has an easy link to your direction of growth. Chances to move forward come often, and they pay off when you act. The sextile gives you the openings and asks you to supply the effort.`,
+      a: `At your birth, Mars stood about 60 degrees from your North Node, inside a 4 degree orb. Your drive has an easy, friendly link to your direction of growth. Chances to move forward show up often, like a neighbor mentioning a job or a friend offering a spare desk. The sextile supplies the openings, and you supply the effort that turns them into something.`,
     },
     {
       q: `Does Mars sextile North Node also touch the South Node?`,
-      a: `Yes. The South Node always sits 180 degrees from the North, so a planet 60 degrees from one lands 120 degrees from the other, a trine. That means your old skills and habits support your drive. Those strengths feel easy and natural, and they help you move toward the North Node when you aim them that way.`,
+      a: `Yes. The South Node always sits 180 degrees from the North, so a planet 60 degrees from one is 120 degrees from the other, a trine. Your old skills and habits flow straight into your drive. That makes them easy to use, and also easy to lean on too much. Aimed at the North Node, they become a real help.`,
     },
     {
       q: `How common is Mars sextile North Node?`,
-      a: `About 4 or 5 in 100 people have it. Our engine counted births from 1900 to 2025 and found this sextile, within 4 degrees, about 4.5 percent of the time. Mars moves fast compared with the node, so the aspect comes and goes every year or two, lasting a few weeks each time.`,
+      a: `About 4 or 5 in 100 people have it. Our engine counted births from 1900 to 2025 and found this sextile, within 4 degrees, about 4.5 percent of the time. Mars moves fast compared with the backward moving node, so the aspect comes and goes every year or so, lasting a few weeks each time.`,
     },
     {
       q: `Is Mars sextile North Node good or bad?`,
-      a: `It is a helpful aspect, gentle and useful. Sextiles show talents that need practice to grow strong. People who take the chances this aspect brings often look back and see a string of good choices. People who wait may barely feel it. Its strength depends mostly on how you use it.`,
+      a: `It is a helpful aspect, gentle and useful. Sextiles show talents that grow stronger with practice. People who take the chances this one brings often look back on a string of good choices. People who wait may barely notice it. Most of its strength comes from how often you say yes.`,
     },
     {
       q: `How does Mars sextile North Node show up in love?`,
@@ -135,7 +135,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: `Do the houses matter for this sextile?`,
-      a: `Yes. The houses show where the openings appear. With Mars in the 6th and the North Node in the 8th, chances might come through daily work and lead toward deeper trust and shared money. You need an exact birth time to know the houses, while the aspect itself is usually clear from the date.`,
+      a: `Yes. The houses show where the openings appear. With Mars in the 6th and the North Node in the 8th, chances might come through daily work and lead toward deeper trust or shared money, such as going into business with a coworker. You need an exact birth time for the houses, while the aspect itself is usually clear from the date.`,
     },
     {
       q: `Does Mars sextile North Node fade with age?`,
