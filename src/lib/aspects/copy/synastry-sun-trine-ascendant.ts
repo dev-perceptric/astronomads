@@ -83,7 +83,7 @@ export const SYNASTRY_SUN_TRINE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "On a slack day, being the Sun person can feel like shining into a room where no one looks up. The ease with the Ascendant person feels so settled that your efforts go unnoticed. You may get lazy too, assuming they know how you feel. Over time, your light dims from lack of use.",
-      "Show up as if it still matters, because it does. Dress up for an ordinary dinner at home. Plan something special, or ask them a question you have never asked. The trine responds fast to effort, and a little energy from you turns the glow back on for both of you.",
+      "Show up as if it still matters, because it does. Dress up for an ordinary dinner at home, or ask them a question you have never asked. The trine responds fast to effort, and a little energy from you turns the glow back on for both of you.",
     ],
     forB: [
       "Being the Ascendant person in a slack trine can feel like being loved in a blur. The Sun person says you are great, yet you sense they stopped looking closely a while ago. You may feel taken for granted, or you may coast yourself, showing up the same way year after year.",
