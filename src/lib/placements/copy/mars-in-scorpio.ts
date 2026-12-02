@@ -20,7 +20,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
   quote: 'Mars in Scorpio rarely raises its voice. It simply refuses to let go until the job is done.',
   best: {
     overview: [
-      'A ward nurse is ending a twelve hour shift when an alarm goes off in room six. Everyone else freezes for half a second. The nurse with a developed Scorpio Mars is already moving, voice low, hands steady, giving orders in the right order. Later, at the bus stop, the shaking starts. That is the pattern of this placement in its strongest form: total calm inside the crisis, feelings allowed out once the danger has passed.',
+      'A ward nurse is ending a twelve hour shift when an alarm goes off in room six. Everyone else freezes for half a second. The nurse with a developed Scorpio Mars is already moving, voice low, hands steady, giving orders in the right order. Later, at the bus stop, the shaking starts. Total calm inside the crisis, feelings allowed out once the danger has passed: that is the Scorpio Mars once it has grown into itself.',
       'Focus is the gift. When this Mars locks onto a goal, the rest of the world fades. It can study for an exam, train for a fight or rebuild a business from the floor up with a stamina that surprises people. Mars in the 6th or 10th house points that focus at work. A trine from Saturn adds discipline and long range planning. A link to Jupiter adds luck, faith and the confidence to take a big risk.',
       'Through a life it changes shape. A twenty year old with this Mars may pour the intensity into all or nothing passions and a sharp temper. In the mid thirties most learn to aim it. Past fifty, many become the steady person others call at 3 a.m. when everything falls apart. Before Sunday, choose one goal that matters and give it a single hour of undivided focus, phone in another room, door closed. Notice how much gets done.',
     ],
@@ -57,9 +57,9 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
   },
   strained: {
     overview: [
-      'A partner leaves a phone face down on the counter. The undeveloped Scorpio Mars notices, says nothing, and later scrolls through it while the partner is in the shower. Nothing suspicious turns up, and somehow that makes things worse. In its undeveloped form this placement turns its great focus on threats, real or imagined. It checks, tests and stores evidence, and it trusts very slowly even when trust has been earned.',
+      'A partner leaves a phone face down on the counter. The undeveloped Scorpio Mars notices, says nothing, and later scrolls through it while the partner is in the shower. Nothing suspicious turns up, and somehow that makes things worse. Left undeveloped, this Mars turns its great focus on threats, real or imagined. It checks, tests and stores evidence, and it trusts very slowly even when trust has been earned.',
       'Its anger can go cold. Instead of a shout, it delivers silence that lasts for days, or a single cutting remark aimed at the softest spot. It may plan revenge, sometimes for years. A hard aspect from Saturn can make it rigid and controlling. A square from Pluto or the Moon can add waves of jealousy. Mars in the 12th house may keep all of this hidden until it erupts.',
-      'In the early twenties this may look like dramatic breakups and burned bridges. In the mid thirties it can look like a grudge against a sibling that shapes every holiday. Left alone past fifty, it may harden into bitterness. The way back is steady honesty. Over the coming days, notice one moment when you feel the urge to test someone. Instead, ask them a direct question about what you are worried about, and accept the answer.',
+      'In the early twenties this may look like dramatic breakups and burned bridges. In the mid thirties it can look like a grudge against a sibling that shapes every holiday. Left alone past fifty, it may harden into bitterness. Healing begins with steady honesty. Over the coming days, notice one moment when you feel the urge to test someone. Instead, ask them a direct question about what you are worried about, and accept the answer.',
     ],
     lines: {
       love: 'Jealous testing and a fear of betrayal that pushes love away.',
@@ -77,7 +77,7 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'Young, it may quit in a blaze. In the middle years it may stay too long out of revenge. Later it may realize the fight cost more than the prize. Before Friday, pick one coworker you distrust and have one honest, low stakes talk with them about a shared goal. Watch for real information instead of the story in your head.',
     ],
     money: [
-      'After a divorce, the undeveloped Scorpio Mars spends months fighting over a set of dishes it never liked, simply because giving them up feels like losing. Money becomes a weapon or a shield. In its undeveloped form this placement may control shared money, keep secret accounts or hoard out of a deep fear of loss. It can also take big secret gambles to prove it is powerful.',
+      'After a divorce, the undeveloped Scorpio Mars spends months fighting over a set of dishes it never liked, simply because giving them up feels like losing. Money becomes a weapon or a shield. When the undeveloped side runs the money, it may control shared accounts, keep secret accounts or hoard out of a deep fear of loss. It can also take big secret gambles to prove it is powerful.',
       'Mars in the 8th house can make battles over debt, taxes or inheritance louder. Saturn in aspect can turn caution into stinginess. Jupiter in hard aspect can push it toward risky bets made out of pride. In youth it may hide spending from a partner. In midlife it may fight a family member over an estate. Over the decades many people with this Mars learn that clear and open books bring more peace than any win.',
       'The repair starts with daylight. Sometime in the next seven days, list every account, debt and money promise you hold, including any a partner has never heard about. Choose one to talk about openly with the person it affects. One talk will rarely fix it. The first honest sentence is the win.',
     ],
@@ -87,9 +87,9 @@ export const MARS_IN_SCORPIO: PlacementCopy = {
       'Movement and words help. Grief and anger need a route out of the body. For the next seven days, try a hard workout or a long walk after any moment of rage, then write three sentences about what hurt. Keep doing it until the jar feels less full. If the feelings run very dark, talk to a counselor; this Mars benefits a great deal from someone who can hold its depth.',
     ],
     actions: [
-      'A rival at the climbing gym beats its time on a route. The undeveloped Scorpio Mars comes back every night for a month, skips rest days and injures a shoulder. It refuses to let a loss stand. In its undeveloped form this placement treats every setback as a war, and it may burn itself out or hurt others to win.',
+      'A rival at the climbing gym beats its time on a route. The undeveloped Scorpio Mars comes back every night for a month, skips rest days and injures a shoulder. It refuses to let a loss stand. Undeveloped, the Scorpio Mars treats every setback as a war, and it may burn itself out or hurt others to win.',
       'It may also act in secret: plans made behind closed doors, alliances built to outflank someone, moves made without warning. Mars in the 12th house can make this hidden even from itself. Saturn in square can make it rigid. Jupiter in hard aspect can push it into overreach. The young version fights everyone. The midlife version fights the wrong battles. The older version may wonder what all the fighting bought.',
-      'The way back is to choose one fight and drop another. Tonight, write down every conflict you are carrying, at home, at work and online. Pick one you can let go and let it go for real: unfollow, delete the file, send the peace offering. Then spend that freed energy on something you want to build.',
+      'Choose one fight and drop another. Tonight, write down every conflict you are carrying, at home, at work and online. Pick one you can let go and let it go for real: unfollow, delete the file, send the peace offering. Then spend that freed energy on something you want to build.',
     ],
   },
   growth: [

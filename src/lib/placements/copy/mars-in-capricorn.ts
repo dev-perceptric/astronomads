@@ -20,7 +20,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
   quote: 'Mars in Capricorn climbs slowly, rests on purpose and arrives at the top with energy to spare.',
   best: {
     overview: [
-      'On a building site at 6 a.m., the crew waits in the cold for the concrete truck. The foreman with a developed Capricorn Mars has already checked the forms, the weather and the delivery time twice. When the truck is late, nobody panics; the plan has a backup. That is this placement in its strongest form. It prepares long before the moment, then moves with calm authority while others are still finding their gloves.',
+      'On a building site at 6 a.m., the crew waits in the cold for the concrete truck. The foreman with a developed Capricorn Mars has already checked the forms, the weather and the delivery time twice. When the truck is late, nobody panics; the plan has a backup. Here is the goat fully trained. It prepares long before the moment, then moves with calm authority while others are still finding their gloves.',
       'Its power is stamina. It can work toward a goal for ten years without losing interest, because each step is clear and each result is real. Mars in the 6th or 10th house makes that stamina obvious at work. A trine from Saturn adds even more patience, and Jupiter in aspect brings the confidence to aim at a very high peak. A fire sign Sun or rising adds a spark of boldness to the slow climb.',
       'The first decade of adult life may feel like a long apprenticeship for people with this Mars. By the middle rung of a career, the patience starts to pay. From fifty on, many find they have more energy than peers who sprinted early. Monday morning, write down one long goal and break it into twelve monthly steps. Do the first step before Friday, and put the rest on a calendar you can see.',
     ],
@@ -57,7 +57,7 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
   },
   strained: {
     overview: [
-      'On Christmas Eve, the family is gathered in the living room and the undeveloped Capricorn Mars is in the spare room answering work emails. "Just one more," it says, for the fourth time. In its undeveloped form this placement turns ambition into a cage. It works through holidays and weekends, measuring its worth only by output, and it may forget why it started climbing in the first place.',
+      'On Christmas Eve, the family is gathered in the living room and the undeveloped Capricorn Mars is in the spare room answering work emails. "Just one more," it says, for the fourth time. Here, undeveloped, ambition becomes a cage. It works through holidays and weekends, measuring its worth only by output, and it may forget why it started climbing in the first place.',
       'Its control can also turn cold. It sets rigid rules for itself and others, and it judges people by their title, their bank account or their work ethic. A hard square from Saturn can deepen the fear of failure and make it harsh with itself. Mars in the 10th house can make the hunger for status public. A weak Moon or a lack of water in the chart can make its warmth hard to find.',
       'At twenty it may sacrifice friends and fun for an early start. In the thirties it can miss key years with family. By fifty it may wonder whether the view from the top was worth it. A good first step: tomorrow, leave work on time and spend the evening on something with no goal at all, such as a walk, a meal or a film.',
     ],
@@ -67,19 +67,19 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       money: 'Hoarding out of fear, or spending on symbols of success.',
     },
     love: [
-      'On a partner\'s birthday, the undeveloped Capricorn Mars hands over a very good, very practical gift: a high end blender. The partner smiles politely and wishes for a card with three warm sentences in it. In its undeveloped form this placement shows love through duty and provision, and it may forget that the other person also needs tenderness, words and play.',
+      'On a partner\'s birthday, the undeveloped Capricorn Mars hands over a very good, very practical gift: a high end blender. The partner smiles politely and wishes for a card with three warm sentences in it. Undeveloped, the goat shows love only through duty and provision, and it may forget that the other person also needs tenderness, words and play.',
       'It can also hold back affection as a form of control. It may withdraw when hurt instead of saying so, or treat a relationship like a project with milestones and reviews. Venus in Capricorn with Mars can double the reserve. Saturn in square can add a fear of being needy. Mars in the 7th house may attract partners who are colder still. A partner who asks gently for warmth helps it soften.',
       'Young, it may delay love for career. In midlife it may find the marriage running like a business. Later many people with this Mars learn to slow down and enjoy their partner. Tonight, put your phone away for one meal and ask your partner a question with no practical purpose: "What made you laugh today?" Then listen to the whole answer.',
     ],
     career: [
-      'After a promotion, the undeveloped Capricorn Mars works longer hours than ever, checks every detail of the team\'s work and rarely says thank you. The team gets things done and feels unseen. In its undeveloped form this placement equates control with safety. It may micromanage, refuse to delegate and treat any mistake as a disaster.',
+      'After a promotion, the undeveloped Capricorn Mars works longer hours than ever, checks every detail of the team\'s work and rarely says thank you. The team gets things done and feels unseen. For this side of the goat, control equals safety. It may micromanage, refuse to delegate and treat any mistake as a disaster.',
       'Fear of failure drives much of this. Mars in the 10th house can make status the main goal. Mars in the 6th can turn daily work into a grind that hurts health. Saturn in hard aspect deepens the fear. Jupiter in square may push it to take on more than anyone could handle. It may also use people as stepping stones, then feel lonely at the top.',
       'In early jobs it may burn out trying to impress. In the middle years it may lead through fear. Later it may realize the best leaders it knew were kind. Before Friday, thank one person on your team for a specific thing they did, in writing. Watch how it changes the room.',
     ],
     money: [
-      'In a closet sits a box of designer watches, bought one per promotion, each a little more expensive than the last. The undeveloped Capricorn Mars rarely wears them; they are proof. In its undeveloped form this placement either hoards money out of fear, keeping everyone on a tight budget, or spends on status symbols that show the world it has made it.',
+      'In a closet sits a box of designer watches, bought one per promotion, each a little more expensive than the last. The undeveloped Capricorn Mars rarely wears them; they are proof. Money goes one of two ways when this Mars is undeveloped: it gets hoarded out of fear, keeping everyone on a tight budget, or it gets spent on status symbols that show the world it has made it.',
       'Mars in the 2nd house can make fear around money stronger. Mars in the 8th can bring tense fights over shared assets. Saturn in aspect can turn thrift into stinginess, and Jupiter in hard aspect can push the status spending. Young, it may skip every treat to save. In midlife it may buy the big car to prove a point. Later it may realize it never learned to enjoy what it earned.',
-      'The repair is a fun budget. Starting this payday, set aside a small amount of money for pure enjoyment, with one rule: it has to be spent on something with no practical purpose. A concert ticket, a long lunch, a book you want instead of one you need. Notice that the world keeps turning, and your savings still grow.',
+      'The repair is a fun budget. Starting this payday, set aside a small amount of money for pure enjoyment, with one rule: it has to be spent on something with no practical purpose. A concert ticket, a long lunch, a book you want instead of one you need. The world keeps turning, and your savings still grow.',
     ],
     feelings: [
       'At 4 a.m. the undeveloped Capricorn Mars lies awake making mental lists of everything that could go wrong at work. Inside, this placement can feel a heavy weight of duty and a constant fear of falling behind. It may feel alone even in a crowd, because it rarely lets anyone see its worries.',
@@ -87,9 +87,9 @@ export const MARS_IN_CAPRICORN: PlacementCopy = {
       'Talking helps more than this Mars expects. Pick one trusted person and, within the next few days, tell them one worry, out loud and without solving it. Let them listen. A counselor or coach can also be a strong ally for people with this placement, since it respects expertise and needs a safe place to unload.',
     ],
     actions: [
-      'In training for a marathon, the undeveloped Capricorn Mars ignores a sore knee for six weeks because skipping a run feels like failure. It finishes the race and then limps for a month. In its undeveloped form this placement pushes through pain, refuses rest and treats its body like a machine.',
+      'In training for a marathon, the undeveloped Capricorn Mars ignores a sore knee for six weeks because skipping a run feels like failure. It finishes the race and then limps for a month. Its body gets treated like a machine: pain is ignored and rest is refused.',
       'It may also act rigidly, sticking to a plan long after the plan stopped working. Mars in the 1st house can make this visible as a stiff posture or tight jaw. Saturn in hard aspect deepens the rigidity. Jupiter in square may push it to overcommit. Early on it may get injured from overtraining. In midlife it may get stuck in a career that no longer fits. Later it may finally learn to bend.',
-      'The way back is to treat rest as part of the plan. For the next seven days, schedule two full rest days and one fun activity with no goal at all. Write them in your calendar like meetings. Then keep them, and notice how much better the work feels when you return to it.',
+      'Treat rest as part of the plan. For the next seven days, schedule two full rest days and one fun activity with no goal at all. Write them in your calendar like meetings. Then keep them, and notice how much better the work feels when you return to it.',
     ],
   },
   growth: [

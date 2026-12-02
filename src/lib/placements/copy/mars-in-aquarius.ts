@@ -20,7 +20,7 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
   quote: 'Mars in Aquarius breaks the rule only after it has drawn up a better one.',
   best: {
     overview: [
-      'At a packed neighborhood meeting about a new bike lane, people shout over each other until the developed Aquarius Mars stands up with a printed map. It shows three routes, the traffic data for each and a plan for a trial run in spring. The room goes quiet, then starts to nod. That is this placement in its strongest form: it turns anger into a plan, and a plan into a shared project.',
+      'At a packed neighborhood meeting about a new bike lane, people shout over each other until the developed Aquarius Mars stands up with a printed map. It shows three routes, the traffic data for each and a plan for a trial run in spring. The room goes quiet, then starts to nod. This is the Aquarius Mars fully grown: it turns anger into a plan, and a plan into a shared project.',
       'Its courage is social. It will speak for a coworker who is treated unfairly or stand alone against a group if the group is wrong. Mars in the 10th house puts that courage on a public stage. Jupiter in aspect gives it the warmth to bring people along. A trine from Saturn adds structure, so its new ideas get built instead of only talked about.',
       'On a campus, a student with this Mars may start a club in the first month. A mid career version often runs the team that tests new tools. Near retirement, many become the elder who mentors young rebels. This Saturday, write down one rule in your life or workplace that makes no sense to you, then sketch a better one on the same page.',
     ],
@@ -46,7 +46,7 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
     ],
     feelings: [
       'On a quiet night after a long group project, the developed Aquarius Mars feels a rush of pride in what the team built together. Inside, this placement feels most alive when it belongs to something bigger than itself. It processes emotions through the mind first, so it may need time to name what it feels, and it tends to feel things for the group as strongly as for itself.',
-      'Anger shows up as a sense of injustice. The developed version names it clearly: "That decision was unfair, and here is why." With the Moon in water, it may feel hurt more deeply than it lets on. With the Moon in fire, the anger comes out faster and hotter. Saturn on Mars can freeze it into silence, so talking things through with a trusted friend helps a great deal.',
+      'Anger shows up as a sense of injustice. The developed version names it clearly: "That decision was unfair, and here is why." With the Moon in water, it may feel hurt more deeply than it lets on. With the Moon in fire, the anger comes out faster and hotter. Saturn on Mars can freeze it into silence, so talking things through with a trusted friend is the best thaw.',
       'A student with this Mars may feel like an outsider. A thirty something often finds its tribe. An older person with this placement may feel at peace with being different. On one evening this week, write down one feeling you had today and where you felt it in your body. This small habit helps this airy Mars connect thought and feeling.',
     ],
     actions: [
@@ -57,9 +57,9 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      'In a heated family argument over dinner, the undeveloped Aquarius Mars leans back, crosses its arms and says, "Well, logically, you are all wrong." Then it explains why, at length. The room goes cold. In its undeveloped form this placement uses logic as a wall. It argues to win, detaches when feelings run high and may treat people as problems to solve instead of hearts to understand.',
+      'In a heated family argument over dinner, the undeveloped Aquarius Mars leans back, crosses its arms and says, "Well, logically, you are all wrong." Then it explains why, at length. The room goes cold. Undeveloped, this Mars uses logic as a wall. It argues to win, detaches when feelings run high and may treat people as problems to solve instead of hearts to understand.',
       'It can also rebel for its own sake, breaking rules just to prove it can, or holding a fixed opinion long after the facts have changed. A hard square from Saturn can make it rigid and cold. Uranus in hard aspect can add sudden, unpredictable exits. Mars in the 7th house can bring repeated clashes with partners over freedom. A lack of water in the chart can make feelings hard to find.',
-      'Early adulthood may bring a lot of debates won and friends lost. In the thirties it may notice that people find it hard to reach. Later it may feel alone in its rightness. A first step: next time you feel the urge to argue, ask one question about how the other person feels instead, and listen to the answer without fixing it.',
+      'Early adulthood may bring a lot of debates won and friends lost. In the thirties it may notice that people find it hard to reach. Later it may feel alone in its rightness. Try this the next time you feel the urge to argue: ask one question about how the other person feels instead, and listen to the answer without fixing it.',
     ],
     lines: {
       love: 'Emotional distance and a fear of being trapped by closeness.',
@@ -67,12 +67,12 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       money: 'Erratic spending on gadgets or causes, and dislike of budgets.',
     },
     love: [
-      'A partner says, "I need you to just hold me tonight." The undeveloped Aquarius Mars responds with a list of practical solutions to the problem that upset them. The partner feels unseen. In its undeveloped form this placement keeps love in the head. It may struggle to show tenderness and may pull away when a relationship starts to feel too close.',
+      'A partner says, "I need you to just hold me tonight." The undeveloped Aquarius Mars responds with a list of practical solutions to the problem that upset them. The partner feels unseen. Love stays in the head. It may struggle to show tenderness and may pull away when a relationship starts to feel too close.',
       'It may also leave suddenly, ending things by text after months of hinting through silence. Venus in Aquarius with Mars can double the distance. Saturn in square can add coldness when hurt. Uranus in hard aspect may bring on and off relationships. A partner who gives space and asks gently for warmth helps it stay.',
       'In youth it may date many people and commit to none. In midlife it may wonder why partners call it distant. Later it often learns that closeness and freedom can live together. In the next few days, when your partner shares a feeling, try saying "That sounds hard" before offering any idea. Let the feeling land first.',
     ],
     career: [
-      'In a team meeting, the boss announces a new policy. The undeveloped Aquarius Mars objects on the spot, sends a long email to the whole department and refuses to follow the rule until it is changed. It may be right, yet the way it fights burns bridges. In its undeveloped form this placement clashes with authority and treats every rule as an enemy.',
+      'In a team meeting, the boss announces a new policy. The undeveloped Aquarius Mars objects on the spot, sends a long email to the whole department and refuses to follow the rule until it is changed. It may be right, yet the way it fights burns bridges. Every rule starts to look like an enemy, and every boss like a sparring partner.',
       'It may also hold rigid views about how things should be done. Mars in the 10th house can make these battles public. Mars in the 6th can make daily routines a constant fight. Saturn in hard aspect adds stubbornness, and Uranus in square may bring sudden job changes. Jupiter in square can add a lecturing tone.',
       'Fresh out of school it may quit in protest. In midlife it may stay stuck in a role because it refuses to compromise. Later it may realize it could have won more by working with allies. Before your next meeting, find one person who shares your concern and plan together how to raise it: who speaks first, which facts to bring, what small change to ask for. Teamwork wins more battles than lone protest, and it keeps your name off the list of people the boss sighs about.',
     ],
@@ -87,9 +87,9 @@ export const MARS_IN_AQUARIUS: PlacementCopy = {
       'The body knows what the mind skips. On three evenings this coming week, take a slow walk without music or podcasts and notice what you feel. Name it in one word when you get home and jot it on a sticky note on the fridge. By the end of the week you have a small map of your inner weather. Over time this simple practice helps this Mars bridge head and heart.',
     ],
     actions: [
-      'At a protest, the undeveloped Aquarius Mars argues with its own side about the slogan and leaves before the march begins. In its undeveloped form this placement may fight everyone, even allies. It can also start many projects with bursts of energy and abandon them when a newer idea arrives.',
+      'At a protest, the undeveloped Aquarius Mars argues with its own side about the slogan and leaves before the march begins. The undeveloped rebel may fight everyone, even allies. It can also start many projects with bursts of energy and abandon them when a newer idea arrives.',
       'It may ignore the body too: skipping sleep, forgetting meals, treating exercise as optional. Mars in the 1st house can make the restlessness visible. Uranus in hard aspect adds sudden changes. Saturn in square can add rigid, joyless routines. Early on it may burn out on causes. In midlife it may drift between projects. Later it may wish it had stayed with one long enough to see it bloom.',
-      'The way back is to choose one cause and one routine. Pick both today, and tell a friend which ones you chose so someone will ask how it is going. Show up for the cause once a week and keep the routine, such as a daily walk or a set bedtime, for a month. Steady effort lets this Mars change the world in ways its bursts never could.',
+      'Pick one cause and one routine. Pick both today, and tell a friend which ones you chose so someone will ask how it is going. Show up for the cause once a week and keep the routine, such as a daily walk or a set bedtime, for a month. Steady effort lets this Mars change the world in ways its bursts never could.',
     ],
   },
   growth: [
