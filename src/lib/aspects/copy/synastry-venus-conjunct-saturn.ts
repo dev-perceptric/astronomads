@@ -58,7 +58,7 @@ export const SYNASTRY_VENUS_CONJUNCT_SATURN: AspectCopy = {
     forB: [
       'For you as the Saturn person, the Venus person feels like a window opening in a stone wall. You may carry a lot of duty and a belief that every good thing must be earned. Your Venus partner offers warmth freely, and slowly you believe it. You catch yourself laughing at their terrible karaoke, loud and unguarded, in a way your coworkers would never recognize.',
       'You also feel useful in the best way. The Venus person values what you are good at: keeping your word, reading a contract, seeing five years ahead. Your care finally has somewhere to go. For someone who grew up with a parent who gave little praise, hearing a simple thank you for fixing the shower can feel like sun on the back of the neck.',
-      'Over time you learn that love can be easy as well as earned. You start buying small gifts with no occasion attached. You say the warm thing out loud before you have checked whether it sounds silly. Friends notice you seem lighter. That softening, which happens slowly and stays, may be the deepest gift this contact gives you.',
+      'Over time you learn that love can be easy as well as earned. You start buying small gifts with no occasion attached. You say the warm thing out loud before you have checked whether it sounds silly. Friends notice you seem lighter. Your sister asks what changed, and you struggle to put it into words. That softening, which happens slowly and stays, may be the deepest gift this contact gives you.',
     ],
   },
   strained: {
@@ -84,7 +84,7 @@ export const SYNASTRY_VENUS_CONJUNCT_SATURN: AspectCopy = {
     ],
     conflict: [
       'Fights here run cold more often than hot. The Saturn person withdraws behind duty: working late, washing every dish in silence, answering every question with fine. The Venus person may soften too much, smoothing things over and swallowing the hurt. Months later an old grievance spills out over something small, like a forgotten card or a cupboard door closed a little too hard.',
-      'Guilt becomes the hidden weapon. Each side can feel the other owes them, for sacrifices made or patience given. The Saturn person keeps a mental ledger of bills paid. The Venus person keeps one of affection offered and returned short. Neither ledger ever balances. Trading them for a short wish list, one need each per month, works far better.',
+      'Guilt becomes the hidden weapon. Each side can feel the other owes them, for sacrifices made or patience given. The Saturn person keeps a mental ledger of bills paid. The Venus person keeps one of affection offered and returned short. Neither ledger ever balances, and each fight reopens the books. Trading them for a short wish list, one need each per month, works far better.',
       'Shame sits under many of these fights. The Saturn person may feel judged as cold and respond by getting colder. The Venus person may feel judged as shallow and respond by getting louder or more pleasing. Naming the shame out loud, even clumsily, takes much of the heat away. A sentence like "I feel like a disappointment to you" opens more doors than any argument.',
     ],
     longRun: [
@@ -94,13 +94,13 @@ export const SYNASTRY_VENUS_CONJUNCT_SATURN: AspectCopy = {
     ],
     forA: [
       'For the undeveloped Venus person, it can feel like loving someone behind thick glass. You can see their care, yet it rarely reaches your skin. You may doubt your own appeal. You might return a pair of red shoes before your partner sees them, just to skip the comment. Bit by bit, you trade away the very lightness that drew them to you.',
-      'People pleasing is your shadow here. You smooth, you agree, you plan treats, and you wait for applause that never comes. Then one day you snap over nothing and feel ashamed. The way out starts with noticing how often you say yes to avoid a frown. Count it for one week. The number will tell you what to change.',
+      'People pleasing is your shadow here. You smooth, you agree, you plan treats, and you wait for applause that never comes. Then one day you snap over nothing and feel ashamed, though that snap was years in the making. The way out starts with noticing how often you say yes to avoid a frown. Count it for one week. The number will tell you what to change.',
       'Your best move is to ask clearly and kindly. Tell the Saturn person that a daily hug or a word of praise matters to you as much as an on time bill matters to them. Keep some joys that belong only to you, like a weekly life drawing class. Your warmth stays healthy when you guard it as carefully as Saturn guards the savings.',
     ],
     forB: [
       'For the undeveloped Saturn person, it can feel like being cast as the villain for trying to keep everyone safe. You show love by fixing and saving, and it stings when the Venus person still asks for more. You check the bank balance at two in the morning. Deep down you may fear that if you relax for one weekend, everything will slide.',
       'Criticism is your shadow here. You see a flaw and name it, thinking you are helping. To the Venus person, each comment is a small cut. You may also hold back praise because it feels too exposed, as if saying something sweet hands over power. That habit often came from a childhood where warmth was scarce or came with conditions.',
-      'What helps most is practice with softness. Say one warm thing out loud every day, even when it feels clumsy. Let one purchase pass without a word. When the Venus person lights up at a small kindness, notice how little it cost you. Saturn learns by repetition, and tenderness is a muscle like any other.',
+      'What helps most is practice with softness. Say one warm thing out loud every day, even when it feels clumsy. Start with something easy, like how good dinner smelled. Let one purchase pass without a word. When the Venus person lights up at a small kindness, notice how little it cost you. Saturn learns by repetition, and tenderness is a muscle like any other.',
     ],
   },
   growth: [
