@@ -22,7 +22,7 @@ export const SYNASTRY_SUN_QUINTILE_MARS: AspectCopy = {
     overview: [
       'At its best, Sun quintile Mars feels like finding your creative partner. Two people start fixing up an old sailboat for fun, and by the second summer they have a boat that turns heads at the marina. Neither could have done it alone. The Mars person had the grit for sanding. The Sun person knew what the boat should look like.',
       'This contact turns effort into something with a personal stamp. The pair rarely does things the ordinary way. A birthday party becomes a themed backyard show. A shared run becomes a route they designed across every bridge in the city. Their joint projects carry a signature that friends can spot from a mile off.',
-      'There is joy in the doing. The quintile rewards practice, and these two often enjoy practice together. They like getting better. Each small improvement feels like a victory they share. Over time, that habit of building skill side by side becomes part of who they are as a pair.',
+      'There is joy in the doing. The quintile rewards practice, and these two often enjoy practice together. They like getting better. Each small improvement feels like a victory they share. Over time, that habit of building skill side by side becomes part of who they are as a pair. Friends start to say their names as one word.',
     ],
     lines: {
       attraction: 'Desire sparked by watching each other do what you love.',
@@ -32,7 +32,7 @@ export const SYNASTRY_SUN_QUINTILE_MARS: AspectCopy = {
     attraction: [
       'Attraction under this quintile often starts with admiration for skill. The Mars person watches the Sun person cook for a crowd of twenty and feels drawn in. The Sun person watches the Mars person scale a climbing wall and feels a spark. Talent is attractive to both. Seeing each other at full power sets the attraction alight.',
       'Romance has a creative streak. These two plan dates that feel like small works of art, like a rooftop picnic with a playlist made for the night, or a scavenger hunt across town that ends at a favorite bakery. Couples of any gender with this contact enjoy surprising each other. The effort behind a gesture matters as much as the gesture.',
-      'Physical chemistry grows through shared activity. Dancing is a classic outlet, because it mixes Mars energy with the Sun\'s love of expression. So is any hobby that uses the body with skill, from rock climbing to tango. The more these two move together, the more in tune they feel.',
+      'Physical chemistry grows through shared activity. Dancing is a classic outlet, because it mixes Mars energy with the Sun\'s love of expression. So is any hobby that uses the body with skill, from rock climbing to tango. The more these two move together, the more in tune they feel. Afterward, sweaty and laughing, they feel closer than ever.',
     ],
     friendship: [
       'Friendship with this contact is often built around a shared craft. Two friends might start a band in a garage and keep playing for twenty years. Or they might design board games together, testing each new rule over pizza. The friendship has a project at its heart, and the project keeps the friendship fresh.',
@@ -40,19 +40,19 @@ export const SYNASTRY_SUN_QUINTILE_MARS: AspectCopy = {
     ],
     conflict: [
       'Fights here usually center on how to do something. The Mars person wants to try it fast. The Sun person wants it done with style. They may argue over a paint color for an hour. The arguments can get heated, yet they tend to stay focused on the work, which keeps them from turning personal.',
-      'The best repair is testing. Try it the Mars way, then try it the Sun way, and see which works. Often the answer is a blend neither expected. This pair learns that their disagreements produce better results, and that knowledge takes the sting out of conflict.',
+      'The best repair is testing. Try it the Mars way, then try it the Sun way, and see which works. Often the answer is a blend neither expected. This pair learns that their disagreements produce better results, and that knowledge takes the sting out of conflict. They even start to look forward to a good disagreement.',
     ],
     longRun: [
       'Over years, Sun quintile Mars can give a couple a shared life\'s work. Some build a business. Others raise a family with a strong creative culture, full of homemade costumes and backyard projects. The talent grows as they grow, and many find their best work together comes in their middle years.',
       'Commitment deepens through shared mastery. Each project finished together adds to a store of pride and trust. Couples who keep making things, even small ones like a holiday card they design each year, find that the habit keeps them close. The quintile rewards the long practice of a life built side by side.',
     ],
     forA: [
-      'For the Sun person, this contact feels like having a partner who brings your ideas to life. You dream it, and the Mars person grabs the tools. Your vision feels more real because someone is helping you build it. That boosts your confidence in your own creative voice.',
-      'You also feel admired for your style. The Mars person respects the way you see things and wants to help you express it. Their energy gives you the courage to show your work to the world. Over time you become bolder in how you present yourself.',
+      'For the Sun person, this contact feels like having a partner who brings your ideas to life. You dream it, and the Mars person grabs the tools. Your vision feels more real because someone is helping you build it. That boosts your confidence in your own creative voice. Ideas you once kept to yourself now get sketched on napkins.',
+      'You also feel admired for your style. The Mars person respects the way you see things and wants to help you express it. Their energy gives you the courage to show your work to the world. Over time you become bolder in how you present yourself. Your style starts to show more in your clothes and your home.',
     ],
     forB: [
-      'For the Mars person, the Sun person feels like a muse who gives your effort a purpose. Your drive, which can be scattered, finds a shape when you work with them. You enjoy pouring energy into something they will love. The work becomes more satisfying when you share it.',
-      'You also feel your skills are valued. The Sun person sees the craft in what you do, even in simple things like how you fix a leaky faucet. That recognition encourages you to keep improving. Over time you take more pride in doing things well.',
+      'For the Mars person, the Sun person feels like a muse who gives your effort a purpose. Your drive, which can be scattered, finds a shape when you work with them. You enjoy pouring energy into something they will love. The work becomes more satisfying when you share it. Even sanding a table feels like play.',
+      'You also feel your skills are valued. The Sun person sees the craft in what you do, even in simple things like how you fix a leaky faucet. That recognition encourages you to keep improving. Over time you take more pride in doing things well. Craft becomes one of the ways you show love.',
     ],
   },
   strained: {
@@ -71,29 +71,29 @@ export const SYNASTRY_SUN_QUINTILE_MARS: AspectCopy = {
     ],
     friendship: [
       'Friends under strain may fight over ownership. Whose idea was the band name? Who wrote the best song? The creative bond can turn into rivalry, and the joy of making things fades. Some friendships with this aspect break up over a project, like two business partners who part ways over the brand.',
-      'Clear agreements help. Decide early who does what and how credit is shared. Celebrate each other\'s part out loud. When both feel respected, the creative flow returns, and the work becomes fun again.',
+      'Clear agreements help. Decide early who does what and how credit is shared. Celebrate each other\'s part out loud. When both feel respected, the creative flow returns, and the work becomes fun again. Some pairs sign both names on everything they make, in alphabetical order, so nobody has to ask. Small rules like that keep a long creative friendship healthy.',
     ],
     conflict: [
       'When it goes badly, critique becomes a weapon. The Sun person tells the Mars person their work is sloppy. The Mars person tells the Sun person they care more about looks than function. These words land hard, because each takes pride in their craft. Feelings get hurt in the details.',
-      'A better rule is to praise first and suggest second. Start with what works, then offer one change. Keep the tone light. Remember that the other person is your partner in the project, and a great result needs both of you in a good mood.',
+      'A better rule is to praise first and suggest second. Start with what works, then offer one change. Keep the tone light. Remember that the other person is your partner in the project, and a great result needs both of you in a good mood. Coffee breaks help more than you would think.',
     ],
     longRun: [
-      'Years in, the risk is that the talent sits unused. Life gets busy, and the creative projects stop. The couple may feel something is missing without knowing what. The quintile, left idle, can leave a vague restlessness behind, like a guitar gathering dust in the corner.',
-      'Revive it with a small project. It can be tiny, like a new recipe each week or a mural on the garage door. The point is to make something together again. Many couples find that the spark between them comes back the moment they pick up the tools.',
+      'Years in, the risk is that the talent sits unused. Life gets busy, and the creative projects stop. The couple may feel something is missing without knowing what. The quintile, left idle, can leave a vague restlessness behind, like a guitar gathering dust in the corner. Both feel it every time they walk past.',
+      'Revive it with a small project. It can be tiny, like a new recipe each week or a mural on the garage door. The point is to make something together again. Many couples find that the spark between them comes back the moment they pick up the tools. Old skills come back faster than either expects.',
     ],
     forA: [
-      'For the Sun person, strain feels like your vision is being ignored or rushed. The Mars person charges ahead and you feel steamrolled. Or they dismiss your ideas as impractical. You may stop sharing your dreams, and your light dims a little.',
+      'For the Sun person, strain feels like your vision is being ignored or rushed. The Mars person charges ahead and you feel steamrolled. Or they dismiss your ideas as impractical. You may stop sharing your dreams, and your light dims a little. The project starts to feel like theirs, and you feel like a visitor in your own idea.',
       'Your best move is to explain your vision clearly and invite their input on how to build it. Give them a real role. Thank them for their effort, even when you would have done it differently. Most Mars people respond well to a clear plan and a sincere thank you.',
     ],
     forB: [
-      'For the Mars person, strain feels like your work goes unseen. You do the heavy lifting, and the Sun person takes the credit or picks apart the result. You may feel used, or you may stop trying. Your energy turns to frustration.',
-      'Your best move is to speak up about what you need. Ask for credit where it is due. Share your ideas as well as your labor. When the Sun person sees you as a creative partner, the balance shifts, and working together becomes a pleasure again.',
+      'For the Mars person, strain feels like your work goes unseen. You do the heavy lifting, and the Sun person takes the credit or picks apart the result. You may feel used, or you may stop trying. Your energy turns to frustration. You might snap over something small, like a misplaced screwdriver, when the real hurt is feeling unseen.',
+      'Your best move is to speak up about what you need. Ask for credit where it is due. Share your ideas as well as your labor. When the Sun person sees you as a creative partner, the balance shifts, and working together becomes a pleasure again. Your hands and their eyes make a strong team.',
     ],
   },
   growth: [
-    'The growth path for Sun quintile Mars is practice. The talent is there, and it needs regular use. Set aside time each week to work on something together, even something small. Over months, you will see your shared skill grow.',
-    'Respect each other\'s role. The Mars person brings energy and grit. The Sun person brings vision and style. Both are needed. Name the other\'s part often, and trade roles sometimes so each learns the other side of the craft.',
-    'Keep the joy in it. The quintile is about play as much as skill. When a project starts to feel like a grind, step back and do something silly together, like painting a terrible picture on purpose. Laughter resets the creative flow.',
+    'The growth path for Sun quintile Mars is practice. The talent is there, and it needs regular use. Set aside time each week to work on something together, even something small. Over months, you will see your shared skill grow. Keep a photo log of each project so you can look back and see the progress.',
+    'Respect each other\'s role. The Mars person brings energy and grit. The Sun person brings vision and style. Both are needed. Name the other\'s part often, and trade roles sometimes so each learns the other side of the craft. A Mars person who tries designing, and a Sun person who tries hammering, gain a new respect for each other.',
+    'Keep the joy in it. The quintile is about play as much as skill. When a project starts to feel like a grind, step back and do something silly together, like painting a terrible picture on purpose. Laughter resets the creative flow. Then return to the real work with lighter hands.',
   ],
   faq: [
     {

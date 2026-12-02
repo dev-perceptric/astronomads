@@ -78,7 +78,7 @@ export const SYNASTRY_SUN_CONJUNCT_MARS: AspectCopy = {
       'A better pattern is to name the trigger early. The Mars person can say, I am angry about this one thing, and keep it to that thing. The Sun person can say, that hurt my pride, without hiding behind a cool face. A walk around the block before round two often turns a battle back into a talk.',
     ],
     longRun: [
-      'Years in, the risk is wear. Constant pushing tires the Sun person, and constant resistance frustrates the Mars person. One may start to feel cast as the nag forever. Couples can drift into separate lives just to get some peace from the heat, sharing a roof and little else.',
+      'Years in, the risk is wear. Constant pushing tires the Sun person, and constant resistance frustrates the Mars person. One may start to feel cast as the nag forever. Couples can drift into separate lives just to get some peace from the heat, sharing a roof and little else. The calm feels like relief at first, then like loss.',
       'What helps is giving the energy a job outside the relationship. Train for a race together, or take on a house project with a clear end date. When Mars has a shared enemy, like weeds or a ticking clock, it stops sparring with the Sun. Rest days count too. Even engines need to cool.',
     ],
     forA: [

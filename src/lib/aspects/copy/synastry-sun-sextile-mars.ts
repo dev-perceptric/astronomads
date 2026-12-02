@@ -48,11 +48,11 @@ export const SYNASTRY_SUN_SEXTILE_MARS: AspectCopy = {
     ],
     forA: [
       'For the Sun person, this contact feels like being believed in. The Mars person takes your plans seriously and offers to help with the first step. You feel more capable around them. A dream that once seemed too big now looks like a list of tasks, and the first task is already done.',
-      'You also feel free. The Mars person rarely forces anything. They hold the door open and wait, and that patience makes you braver. Over time you notice you act on your ideas more often, even when they are away, because you have learned that starting is the hardest part.',
+      'You also feel free. The Mars person rarely forces anything. They hold the door open and wait, and that patience makes you braver. Over time you notice you act on your ideas more often, even when they are away, because you have learned that starting is the hardest part. You carry that lesson into every new plan.',
     ],
     forB: [
       'For the Mars person, the Sun person feels like a good reason to use your energy well. You like helping them, and the way they light up when something works makes your effort feel worth it. Your drive gets aimed instead of wasted. Projects that might have bored you become fun because you share them.',
-      'You also feel appreciated. The Sun person notices what you do and says thank you in ways that stick. That praise feeds you. Over time you learn that your push is a gift, and you get better at offering it at the right moment instead of all at once.',
+      'You also feel appreciated. The Sun person notices what you do and says thank you in ways that stick. That praise feeds you. Over time you learn that your push is a gift, and you get better at offering it at the right moment instead of all at once. Timing becomes your gift.',
     ],
   },
   strained: {
@@ -70,15 +70,15 @@ export const SYNASTRY_SUN_SEXTILE_MARS: AspectCopy = {
       'In a settled couple, the strain can look like comfort gone flat. Sex and romance happen less often, mostly because nobody plans them. The fix is simple and a little unromantic at first: put a date on the calendar, then let the Mars person surprise the Sun person with one detail. Small effort wakes the sextile right up.',
     ],
     friendship: [
-      'Friends under strain trade plans that never happen. They agree to start a podcast or train for a 10k. The group chat fills with ideas and empty promises, and each blames a busy life. One firm date, with a small first step, usually breaks the spell.',
+      'Friends under strain trade plans that never happen. They agree to start a podcast or train for a 10k. The group chat fills with ideas and empty promises, and each blames a busy life. One firm date, with a small first step, usually breaks the spell. Put it on the calendar before anyone can back out.',
       'Sometimes the playful competition goes a little sour. One friend always has to win at pool, and the other starts to dread game night. Because the sextile is mild, these hurts tend to stay small and unspoken. Saying, hey, that stung, and laughing it off together often restores the old ease in one evening.',
     ],
     conflict: [
-      'Conflict under strain hides under politeness. Neither wants to spoil a pleasant bond, so small irritations get swallowed. The Mars person\'s impatience leaks out as sarcasm. The Sun person\'s pride shows up as a cool shrug. Over time these little moments build a wall one brick at a time.',
+      'Conflict under strain hides under politeness. Neither wants to spoil a pleasant bond, so small irritations get swallowed. The Mars person\'s impatience leaks out as sarcasm. The Sun person\'s pride shows up as a cool shrug. Over time these little moments build a wall one brick at a time. Neither notices until the wall is tall.',
       'A better habit is the short, early talk. Say what bothered you within a day, in two or three sentences, and then ask for one change. The sextile responds fast to honest effort. Most of the time, a five minute conversation clears what a month of silence would only make worse.',
     ],
     longRun: [
-      'Years in, the danger is drift. The pair gets along fine, yet the shared projects stopped long ago. Each person builds a separate life of hobbies and friends. The bond stays friendly and grows thin, like a path through the woods that fewer people walk.',
+      'Years in, the danger is drift. The pair gets along fine, yet the shared projects stopped long ago. Each person builds a separate life of hobbies and friends. The bond stays friendly and grows thin, like a path through the woods that fewer people walk. Weeds creep in where feet used to tread.',
       'Picking up a shared goal again revives it. It can be small, like repainting the porch, or as big as learning a language for a trip next spring. The point is to give the Mars energy a target and the Sun energy a stage. Couples who do this often say it feels like meeting each other again.',
     ],
     forA: [
@@ -87,12 +87,12 @@ export const SYNASTRY_SUN_SEXTILE_MARS: AspectCopy = {
     ],
     forB: [
       'For the Mars person, strain feels like having energy with nowhere to put it. You want to help, yet the Sun person seems content or distant, and you fear pushing too hard. So you hold back, or you let the extra energy out in jokes that land a little sharp. Either way you feel unused.',
-      'Make an offer with a clear shape. Swap a vague we should do something for a plain, I found a pottery class on Thursdays, want to come? The Sun person warms to specific plans. Keep the teasing kind, and save your competitive streak for the game itself.',
+      'Make an offer with a clear shape. Swap a vague we should do something for a plain, I found a pottery class on Thursdays, want to come? The Sun person warms to specific plans. Keep the teasing kind, and save your competitive streak for the game itself. On the court or at the card table, it can be pure fun.',
     ],
   },
   growth: [
-    'The growth path for Sun sextile Mars is saying yes on purpose. This aspect hands the pair chances all the time, so the work is to notice them and act. Keep a short list on the fridge of things you want to try together, and pick one each month.',
-    'Let the Mars person lead the start and the Sun person lead the finish. Mars is great at first steps, and the Sun cares about the final shape. Splitting the work this way lets each one shine, and it keeps projects from stalling halfway.',
+    'The growth path for Sun sextile Mars is saying yes on purpose. This aspect hands the pair chances all the time, so the work is to notice them and act. Keep a short list on the fridge of things you want to try together, and pick one each month. Cross each one off with a flourish.',
+    'Let the Mars person lead the start and the Sun person lead the finish. Mars is great at first steps, and the Sun cares about the final shape. Splitting the work this way lets each one shine, and it keeps projects from stalling halfway. A half painted fence rarely survives this pair for long.',
     'Protect the play. Competition is healthy here when it stays light, so pick games where the loser buys the ice cream. Celebrate small wins out loud. A sextile grows stronger with every success, and the pair who toasts a finished jigsaw puzzle is building the habit that carries them through bigger tasks.',
   ],
   bySign: [

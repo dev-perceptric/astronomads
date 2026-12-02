@@ -86,7 +86,7 @@ export const MOON_SEXTILE_SATURN: AspectCopy = {
   },
   growth: [
     'The key to Moon sextile Saturn is to use it on purpose. Write down the habits that steady you, like a morning walk or a set bedtime, and treat them as tools. When a hard week starts, reach for the tools first. This sextile works best when you pick it up and use it.',
-    'Let feelings shape the plan, as well as the other way round. Before a big choice, ask how each option would feel a year from now, in an ordinary week. That question often points to the wise path faster than any spreadsheet can.',
+    'Let feelings shape the plan, as well as the other way round. Before a big choice, ask how each option would feel a year from now, in an ordinary week. That question often points to the wise path faster than any spreadsheet can. Your heart has been keeping notes all along, and they are usually worth reading.',
     'Make room for play. Your sensible side will always be there, so you can afford to set it down for an afternoon. Sign up for a dance class or bake something silly with a child. Joy gives Saturn a reason to build, and it gives the Moon a reason to trust.',
   ],
   bySign: [

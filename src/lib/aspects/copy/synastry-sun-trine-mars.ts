@@ -36,28 +36,28 @@ export const SYNASTRY_SUN_TRINE_MARS: AspectCopy = {
     ],
     friendship: [
       'Friendship may be where this trine shines brightest. Two friends with it can plan a camping trip with one text each and pitch the tent in five minutes flat. They like the same pace. Neither finds the other too slow or too fast. Time together leaves both feeling more like themselves.',
-      'Family bonds with this contact are often easy and loyal. A grandparent and grandchild might spend summers fishing without needing many words. Siblings may run a small business together for years with few fights. The trine gives them a shared rhythm, and they trust it.',
+      'Family bonds with this contact are often easy and loyal. A grandparent and grandchild might spend summers fishing without needing many words. Siblings may run a small business together for years with few fights. The trine gives them a shared rhythm, and they trust it. Words are rarely needed when hands already know the job.',
     ],
     conflict: [
-      'Fights are rare and usually brief. When they happen, both people want to fix things fast. The Mars person states the problem, the Sun person listens, and a solution often appears within minutes. The ease that helps them work together also helps them make peace.',
+      'Fights are rare and usually brief. When they happen, both people want to fix things fast. The Mars person states the problem, the Sun person listens, and a solution often appears within minutes. The ease that helps them work together also helps them make peace. Grudges rarely survive a single night.',
       'Making up is gentle. A cup of coffee left on the desk can count as an apology. Neither enjoys staying angry. The one thing to watch is that easy peace can skip over real feelings, so it helps to ask, is anything still bothering you, once the mood has cooled.',
     ],
     longRun: [
-      'Over years, Sun trine Mars builds a steady, practical partnership. Couples with it often divide chores without arguing and take on big tasks, like raising kids or caring for an aging parent, as a calm team. Their home runs with surprising smoothness, and visitors notice.',
-      'Commitment holds well when the pair keeps setting goals. A trine thrives when it has a direction. Couples who plan a new adventure every few years, maybe a move to the coast or a garden that takes over the whole yard, keep the energy bright and stay close.',
+      'Over years, Sun trine Mars builds a steady, practical partnership. Couples with it often divide chores without arguing and take on big tasks, like raising kids or caring for an aging parent, as a calm team. Their home runs with surprising smoothness, and visitors notice. Dinner appears on time, and the gutters get cleaned before the first storm.',
+      'Commitment holds well when the pair keeps setting goals. A trine thrives when it has a direction. Couples who plan a new adventure every few years, maybe a move to the coast or a garden that takes over the whole yard, keep the energy bright and stay close. A goal keeps the current moving.',
     ],
     forA: [
       'For the Sun person, this contact feels like having a wind at your back. When you want to try something, the Mars person is already lacing up their shoes. They make your goals feel reachable. You feel more like yourself around them, and that confidence spills into the rest of your life.',
-      'You also feel safe. Their energy rarely turns against you. When they get angry, it is usually at a problem you share, and almost never at who you are. That safety lets you shine without fear of being cut down, and you often find yourself taking bigger risks.',
+      'You also feel safe. Their energy rarely turns against you. When they get angry, it is usually at a problem you share, and almost never at who you are. That safety lets you shine without fear of being cut down, and you often find yourself taking bigger risks. They will be right there if you fall.',
     ],
     forB: [
-      'For the Mars person, the Sun person feels like the right place to put your energy. Helping them never feels like a chore. You feel proud when they succeed, almost as if you had won something yourself. Your drive turns generous instead of restless.',
-      'You also feel admired for what you do. The Sun person enjoys your boldness and tells you so. You feel strong and capable in their eyes, which makes you want to live up to it. Over time you learn that your fire can warm the people you love.',
+      'For the Mars person, the Sun person feels like the right place to put your energy. Helping them never feels like a chore. You feel proud when they succeed, almost as if you had won something yourself. Your drive turns generous instead of restless. You find you have more energy, as if helping them refills your tank.',
+      'You also feel admired for what you do. The Sun person enjoys your boldness and tells you so. You feel strong and capable in their eyes, which makes you want to live up to it. Over time you learn that your fire can warm the people you love. That lesson stays with you for life.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trine turns lazy. Things are so easy that the pair stops trying. Date nights fade and shared goals slip. Each assumes the bond will run itself, and for a while it does, until one day both notice they have become comfortable roommates.',
+      'Under strain, the trine turns lazy. Things are so easy that the pair stops trying. Date nights fade and shared goals slip. Each assumes the bond will run itself, and for a while it does, until one day both notice they have become comfortable roommates. The ease is still there. Only the effort has gone missing.',
       'Another strain is avoiding hard talks. Because peace comes easily, the pair may sweep real problems under the rug to keep the good mood. A hurt left unspoken grows. The way back is simple: set a time each week to ask each other how things really are, and listen to the answer.',
     ],
     lines: {
@@ -66,34 +66,34 @@ export const SYNASTRY_SUN_TRINE_MARS: AspectCopy = {
       conflict: 'Peace kept by skipping the hard parts.',
     },
     attraction: [
-      'In romance, strain shows up as drift. The attraction was easy, so neither person learned to work at it. Years in, the Mars person may stop pursuing and the Sun person may stop sparkling for them. Nothing is broken, exactly. The fire simply got no new wood.',
+      'In romance, strain shows up as drift. The attraction was easy, so neither person learned to work at it. Years in, the Mars person may stop pursuing and the Sun person may stop sparkling for them. Nothing is broken, exactly. The fire simply got no new wood. A fire like that can still be revived.',
       'Bring back some effort. The Mars person can plan a surprise, even a small one. The Sun person can dress up for an ordinary Tuesday. Try something unfamiliar together, like a salsa lesson or a night in a cabin with no phone signal. The trine responds quickly to a little challenge.',
     ],
     friendship: [
-      'Friends under strain stop growing together. They have the same few conversations and do the same things every weekend. It is pleasant, and also flat. One may start to feel the friendship holds them back, even though nobody did anything wrong.',
+      'Friends under strain stop growing together. They have the same few conversations and do the same things every weekend. It is pleasant, and also flat. One may start to feel the friendship holds them back, even though nobody did anything wrong. The comfort that once felt like a blanket now feels a little like a rut.',
       'A fresh project wakes it up. Sign up for a class neither has tried, or plan a trip somewhere new. Challenge each other a bit more. The trine can handle some friction, and a little healthy competition often reminds both people why they liked each other in the first place.',
     ],
     conflict: [
-      'The trouble with easy peace is that real issues can hide. The Mars person might swallow anger to avoid spoiling the mood. The Sun person might skip a hard truth to keep things pleasant. Over time, small resentments pile up under the calm surface.',
-      'The fix is to make room for honest friction. Say the hard thing kindly. Ask the question you have been avoiding. The trine gives you a strong base, so a tough talk rarely breaks anything. Most couples with this aspect find they come out of it closer.',
+      'The trouble with easy peace is that real issues can hide. The Mars person might swallow anger to avoid spoiling the mood. The Sun person might skip a hard truth to keep things pleasant. Over time, small resentments pile up under the calm surface. One day a small spark, like a forgotten errand, sets off a much bigger fight than it deserves.',
+      'The fix is to make room for honest friction. Say the hard thing kindly. Ask the question you have been avoiding. The trine gives you a strong base, so a tough talk rarely breaks anything. Most couples with this aspect find they come out of it closer. Honesty is a gift the trine can afford.',
     ],
     longRun: [
       'Years in, the risk is that one person does most of the work while the other coasts. Because the flow feels natural, it can be hard to notice when the balance tips. The Mars person may end up handling every repair, or the Sun person may carry all the planning, and resentment builds.',
-      'Check in on the balance now and then. Write down who does what and adjust it fairly. Thank each other for the unseen work. A trine that gets tended stays smooth for decades, and the pair who notices each other\'s effort keeps the warmth alive.',
+      'Check in on the balance now and then. Write down who does what and adjust it fairly. Thank each other for the unseen work. A trine that gets tended stays smooth for decades, and the pair who notices each other\'s effort keeps the warmth alive. A simple thank you for taking out the trash goes further than it seems.',
     ],
     forA: [
       'For the Sun person, strain can feel like being taken for granted. The Mars person helps, yes, but the thrill of being pursued has faded. You might feel more like a project partner than someone they desire. Or you might notice you have stopped growing, because nothing challenges you anymore.',
-      'Ask for what you miss. Tell the Mars person you want to feel chased again, or that you want a new goal to chase together. Push yourself, too. Take on something hard on your own and bring the energy home. The Mars person often answers with fresh interest.',
+      'Ask for what you miss. Tell the Mars person you want to feel chased again, or that you want a new goal to chase together. Push yourself, too. Take on something hard on your own and bring the energy home. The Mars person often answers with fresh interest. Your growth gives them something new to admire.',
     ],
     forB: [
-      'For the Mars person, strain feels like restlessness. Everything is fine, yet your energy has nowhere exciting to go. You may look for a challenge at work or on the field and feel guilty about it. Or you may simply feel bored and wonder why.',
+      'For the Mars person, strain feels like restlessness. Everything is fine, yet your energy has nowhere exciting to go. You may look for a challenge at work or on the field and feel guilty about it. Or you may simply feel bored and wonder why. The calm you once loved starts to feel too still.',
       'Bring that energy home on purpose. Suggest a shared goal with some stakes, like a long hike or a home project with a deadline. Pursue the Sun person again as if you just met. The trine gives you an easy runway, and a little effort lifts both of you off the ground.',
     ],
   },
   growth: [
-    'The growth path for Sun trine Mars is using the gift on purpose. Ease is a starting point. The pair grows most when they aim their shared energy at something that matters, like raising a family or building a dream they both hold.',
-    'Add a little challenge. Trines can go soft without it. Take turns picking a new skill or adventure each season. The Mars person can push a bit harder, and the Sun person can aim a bit higher, knowing the trust between them can hold the extra weight.',
-    'Say thank you often. When things flow, it is easy to forget that someone is paddling. Notice the other person\'s effort and name it out loud. Gratitude keeps the current strong, and it reminds both people that ease between two people is worth guarding.',
+    'The growth path for Sun trine Mars is using the gift on purpose. Ease is a starting point. The pair grows most when they aim their shared energy at something that matters, like raising a family or building a dream they both hold. Left without a target, the flow just drifts in circles.',
+    'Add a little challenge. Trines can go soft without it. Take turns picking a new skill or adventure each season. The Mars person can push a bit harder, and the Sun person can aim a bit higher, knowing the trust between them can hold the extra weight. Easy partners can afford bold goals.',
+    'Say thank you often. When things flow, it is easy to forget that someone is paddling. Notice the other person\'s effort and name it out loud. Gratitude keeps the current strong, and it reminds both people that ease between two people is worth guarding. A note in a lunch bag can do the job.',
   ],
   bySign: [
     'In fire signs, your Sun and their Mars share Aries, Leo or Sagittarius energy, and the flow is bold and bright. If your Sun is in Leo and their Mars is in Sagittarius, the pair loves big plans and quick action. One pair might coach a kids\' soccer team together, cheering so loudly the parents laugh. Courage comes easily. The risk is rushing, so slowing down before major decisions keeps the fire from scorching the details.',

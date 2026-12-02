@@ -5,6 +5,7 @@ import { MOON_SQUARE_VENUS } from './moon-square-venus';
 import { MOON_TRINE_VENUS } from './moon-trine-venus';
 import { MOON_OPPOSITE_VENUS } from './moon-opposite-venus';
 import { MOON_QUINTILE_VENUS } from './moon-quintile-venus';
+import { MOON_BIQUINTILE_VENUS } from './moon-biquintile-venus';
 import { MOON_CONJUNCT_SATURN } from './moon-conjunct-saturn';
 import { MOON_SEXTILE_SATURN } from './moon-sextile-saturn';
 import { MOON_SQUARE_SATURN } from './moon-square-saturn';
@@ -147,6 +148,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-trine-venus': MOON_TRINE_VENUS,
   'moon-opposite-venus': MOON_OPPOSITE_VENUS,
   'moon-quintile-venus': MOON_QUINTILE_VENUS,
+  'moon-biquintile-venus': MOON_BIQUINTILE_VENUS,
   'moon-conjunct-saturn': MOON_CONJUNCT_SATURN,
   'moon-sextile-saturn': MOON_SEXTILE_SATURN,
   'moon-square-saturn': MOON_SQUARE_SATURN,

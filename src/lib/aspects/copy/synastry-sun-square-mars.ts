@@ -35,7 +35,7 @@ export const SYNASTRY_SUN_SQUARE_MARS: AspectCopy = {
       'Physical chemistry can run high, especially after a disagreement. The heat that builds in an argument has to go somewhere. Healthy pairs learn to channel it into play, like a pillow fight or a hard hike up a steep hill. Desire and challenge sit close together here, and the pair enjoys both as long as respect stays in the room.',
     ],
     friendship: [
-      'As friends, these two are natural rivals in the best sense. Picture two tennis partners who have played every Thursday for six years, still keeping score and still showing up. The competition is the friendship. Each one plays better because the other is across the net.',
+      'As friends, these two are natural rivals in the best sense. Picture two tennis partners who have played every Thursday for six years, still keeping score and still showing up. The competition is the friendship. Each one plays better because the other is across the net. Both know it, and both are grateful.',
       'Talk between them can be spicy. They disagree a lot, and they like it. A Sun square Mars friendship often becomes the place where each person tests a new idea, knowing the other will poke holes in it. That honesty is rare. Siblings with this square may fight hard as kids and become fierce allies as adults.',
     ],
     conflict: [
@@ -57,7 +57,7 @@ export const SYNASTRY_SUN_SQUARE_MARS: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Sun square Mars becomes a daily clash. Everything turns into a contest, down to the thermostat setting. The Sun person feels attacked at their core. The Mars person feels blocked at every turn. Both get tired, and both blame the other for being tired.',
+      'Under strain, Sun square Mars becomes a daily clash. Everything turns into a contest, down to the thermostat setting. The Sun person feels attacked at their core. The Mars person feels blocked at every turn. Both get tired, and both blame the other for being tired. Home starts to feel like a boxing ring.',
       'The danger is that anger becomes the main language. When every talk carries heat, warmth gets crowded out. The way back starts with one honest admission from each side: the Sun person names the hurt pride, and the Mars person names the frustration. Then both agree on one small rule for the next fight.',
     ],
     lines: {
@@ -78,7 +78,7 @@ export const SYNASTRY_SUN_SQUARE_MARS: AspectCopy = {
       'Repair starts with slowing down. Take twenty minutes apart, then sit side by side, which feels less like a battle than facing each other across a table. Each person says what they need in one sentence. Leave words like always and never out of it. The square softens fast when both feel heard.',
     ],
     longRun: [
-      'Years in, constant friction can wear a couple thin. One may give up and stop sharing anything that might start a fight. The other may feel shut out and push even harder. Distance grows. Some pairs stay together in a cold truce that suits neither person.',
+      'Years in, constant friction can wear a couple thin. One may give up and stop sharing anything that might start a fight. The other may feel shut out and push even harder. Distance grows. Some pairs stay together in a cold truce that suits neither person. The silence can feel louder than any fight.',
       'The way back is to rebuild shared wins. Pick a project where both have a clear role and finish it together, then celebrate it. Add regular time with no agenda, like a walk after dinner, so closeness stops being tied to problem solving. Many couples find a counselor helpful here, because a neutral voice can referee the old patterns.',
     ],
     forA: [
@@ -86,12 +86,12 @@ export const SYNASTRY_SUN_SQUARE_MARS: AspectCopy = {
       'Your best move is to separate actions from identity. When the Mars person criticizes something you did, ask what change they want, and let the rest go. Tell them clearly when a remark hits your sense of worth. Then protect time for things that make you feel like yourself, apart from them.',
     ],
     forB: [
-      'For the Mars person, strain feels like hitting a brick wall again and again. Every suggestion meets resistance. Your energy, with nowhere to go, turns into irritation. You may get harsher than you mean to be, then feel guilty, then defensive. The cycle wears you down.',
+      'For the Mars person, strain feels like hitting a brick wall again and again. Every suggestion meets resistance. Your energy, with nowhere to go, turns into irritation. You may get harsher than you mean to be, then feel guilty, then defensive. The cycle wears you down. You start to dread walking in the door.',
       'Your best move is to choose your battles. Ask whether this fight will matter a week from now. If it will, say it once, clearly and calmly. If it will fade by then, let it go. Put your fire into something physical, like a run or a heavy bag at the gym, before you talk. The Sun person hears you far better once your heat is spent.',
     ],
   },
   growth: [
-    'The growth path for Sun square Mars is turning friction into fuel. The pressure will always be there. The question is where it goes. Pairs who set shared goals and aim their energy outward find that the square becomes their greatest strength.',
+    'The growth path for Sun square Mars is turning friction into fuel. The pressure will always be there. The question is where it goes. Pairs who set shared goals and aim their energy outward find that the square becomes their greatest strength. Two people who once clashed over a budget can become the best planning team on the block.',
     'Learn each other\'s triggers like a map. The Sun person often reacts to anything that feels like a put down. The Mars person often reacts to anything that feels like a block. Once both know these spots, they can steer around them, or at least warn each other before stepping close.',
     'Make room for tenderness on purpose. A square can make a couple forget that they are also friends. Set aside time for easy fun, like a silly movie or breakfast in bed, where nobody has to win anything. Those moments remind both people that the fight was always between two people on the same side.',
   ],

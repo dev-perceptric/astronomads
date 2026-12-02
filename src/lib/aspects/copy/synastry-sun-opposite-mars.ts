@@ -32,10 +32,10 @@ export const SYNASTRY_SUN_OPPOSITE_MARS: AspectCopy = {
     attraction: [
       'The attraction here is magnetic and often immediate. The pull between these two can be felt across a crowded room. The Mars person feels drawn to approach. The Sun person feels noticed in a way that makes them stand a little taller. Many couples describe the start as a slow dance with a challenge tucked inside it.',
       'Desire grows from contrast. The Mars person wants what the Sun person has, a certain poise and the way they seem sure of themselves. The Sun person wants the heat and daring the Mars person brings. Couples of any gender feel this tug. Each partner can feel like the most interesting stranger the other has ever met, even years in.',
-      'Romance often has a playful edge of competition. A game of pool becomes flirting. A debate about a movie turns into a long walk home. The tension between them keeps things charged. As long as both stay curious about the other side, the pull stays strong.',
+      'Romance often has a playful edge of competition. A game of pool becomes flirting. A debate about a movie turns into a long walk home. The tension between them keeps things charged. As long as both stay curious about the other side, the pull stays strong. Boredom rarely gets a chance.',
     ],
     friendship: [
-      'As friends, these two are great sparring partners. Picture two people on opposite sides at debate club who go out for fries after every match and argue the whole way. They challenge each other\'s views and come out sharper. Their talks rarely bore anyone, least of all them.',
+      'As friends, these two are great sparring partners. Picture two people on opposite sides at debate club who go out for fries after every match and argue the whole way. They challenge each other\'s views and come out sharper. Their talks rarely bore anyone, least of all them. Their friends love to watch.',
       'In families, this opposition often shows up between a parent and child who see life very differently. The parent with Mars across the child\'s Sun may push against the child\'s choices, yet those talks can teach both a lot. Siblings with it might take opposite paths in life and still lean on each other for an honest outside view.',
     ],
     conflict: [
@@ -44,20 +44,20 @@ export const SYNASTRY_SUN_OPPOSITE_MARS: AspectCopy = {
     ],
     longRun: [
       'Over years, Sun opposite Mars can create a partnership with great range. Each brings skills the other lacks. One handles the bold calls, the other holds the vision, and they swap when needed. Couples often say they grew into fuller people because their partner pulled them toward the opposite side.',
-      'Commitment holds when both learn to share the stage. The Sun person needs room to shine, and the Mars person needs room to act. If each makes space for the other, the seesaw keeps moving in a rhythm both enjoy. Shared projects with clear roles help a lot.',
+      'Commitment holds when both learn to share the stage. The Sun person needs room to shine, and the Mars person needs room to act. If each makes space for the other, the seesaw keeps moving in a rhythm both enjoy. Shared projects with clear roles help a lot. So does a sense of humor about the swings.',
     ],
     forA: [
-      'For the Sun person, this contact feels like meeting someone who wakes up a hidden part of you. Their boldness makes you braver. Their challenge makes you clearer about who you are. You may find yourself saying no more easily, or going after what you want with new energy.',
-      'You also feel truly seen, even when you disagree. The Mars person pays close attention, because you fascinate them. That focus feels exciting. Over time you learn that being challenged by someone who cares can be a gift, and you grow more confident on your own ground.',
+      'For the Sun person, this contact feels like meeting someone who wakes up a hidden part of you. Their boldness makes you braver. Their challenge makes you clearer about who you are. You may find yourself saying no more easily, or going after what you want with new energy. People around you notice the change.',
+      'You also feel truly seen, even when you disagree. The Mars person pays close attention, because you fascinate them. That focus feels exciting. Over time you learn that being challenged by someone who cares can be a gift, and you grow more confident on your own ground. Their pushback becomes a kind of compliment.',
     ],
     forB: [
-      'For the Mars person, the Sun person feels like a fascinating opposite. Their confidence and style draw you in. You want to win their attention and maybe their respect. Near them, your energy feels focused and alive, aimed at a person who matters.',
+      'For the Mars person, the Sun person feels like a fascinating opposite. Their confidence and style draw you in. You want to win their attention and maybe their respect. Near them, your energy feels focused and alive, aimed at a person who matters. You stop wasting fire on fights that mean nothing and save it for this bond.',
       'You also learn from the reflection. The Sun person shows you parts of yourself you rarely see, like how your force lands on others. That can sting at first. Over time it makes you wiser about when to push and when to wait, and your fire moves with more grace.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the seesaw gets stuck. One person sits down hard and the other is left dangling in the air. The Mars person pushes, the Sun person resists, and neither moves. Each feels the other is the problem. Arguments circle the same ground for months.',
+      'Under strain, the seesaw gets stuck. One person sits down hard and the other is left dangling in the air. The Mars person pushes, the Sun person resists, and neither moves. Each feels the other is the problem. Arguments circle the same ground for months. Friends grow tired of hearing the same story.',
       'Projection is the hidden trap. The Sun person may see the Mars person as aggressive while ignoring their own anger. The Mars person may see the Sun person as selfish while hiding their own need to be seen. The way back starts with each one asking, what part of this do I also carry?',
     ],
     lines: {
@@ -70,30 +70,30 @@ export const SYNASTRY_SUN_OPPOSITE_MARS: AspectCopy = {
       'Desire can also turn into a power swing. One partner holds the upper hand for a while, then the other takes it back. The relationship starts to feel like a contest. A better rhythm comes from talking openly about what each wants, then taking turns leading. The magnet works better when both ends stop trying to win.',
     ],
     friendship: [
-      'Friends under strain dig into opposite camps. Every topic becomes a side to defend. Talks that used to spark ideas now feel like work. The Mars friend may poke, the Sun friend may lecture, and soon both avoid certain subjects altogether.',
-      'The repair is curiosity. Ask the other person why they see it that way, and listen for the need behind the argument. Agree to drop a few hot topics for a while. The friendship has real value because it shows each person a different view, so protect that.',
+      'Friends under strain dig into opposite camps. Every topic becomes a side to defend. Talks that used to spark ideas now feel like work. The Mars friend may poke, the Sun friend may lecture, and soon both avoid certain subjects altogether. The list of safe topics grows shorter each month, and the talks grow thin.',
+      'The repair is curiosity. Ask the other person why they see it that way, and listen for the need behind the argument. Agree to drop a few hot topics for a while. The friendship has real value because it shows each person a different view, so protect that. Losing it would cost both of you a mirror.',
     ],
     conflict: [
-      'When it goes badly, fights become a blame game. The Mars person says the Sun person is selfish. The Sun person says the Mars person is pushy. Each throws the problem across the net. Nobody looks at their own side, and the rally goes on and on.',
+      'When it goes badly, fights become a blame game. The Mars person says the Sun person is selfish. The Sun person says the Mars person is pushy. Each throws the problem across the net. Nobody looks at their own side, and the rally goes on and on. Both end up exhausted.',
       'A better pattern is to step onto the same side. Sit together and look at the problem as a third thing between you. Name what each of you needs, then build a deal where both get something. Oppositions soften when the talk shifts from me against you to us against the problem.',
     ],
     longRun: [
-      'Years in, constant opposing can harden into a cold standoff. The couple may split the house into territories and stop sharing plans. Each feels they gave more than they got. The pull that once drew them close now seems to hold them apart.',
+      'Years in, constant opposing can harden into a cold standoff. The couple may split the house into territories and stop sharing plans. Each feels they gave more than they got. The pull that once drew them close now seems to hold them apart. Holidays and family visits turn tense, because the contest follows them everywhere.',
       'What helps is rebuilding the middle ground. Find activities where neither has the edge, like learning a new sport or tackling a project neither has tried. Practice giving the other the win sometimes. Many couples find a counselor helps them see the pattern, since an outside eye can spot what neither side sees.',
     ],
     forA: [
-      'For the Sun person, strain feels like being opposed at every step. You share a plan, and the Mars person argues. You make a choice, and they push back. You may start to feel your very self is under attack, and either shrink or harden.',
-      'Your best move is to own your ground calmly. State what you want without heat, and listen to their view without giving up yours. Ask yourself whether some of their fire is something you need too. Taking a little of their boldness for yourself often cools the conflict.',
+      'For the Sun person, strain feels like being opposed at every step. You share a plan, and the Mars person argues. You make a choice, and they push back. You may start to feel your very self is under attack, and either shrink or harden. Even small decisions start to feel like a test.',
+      'Your best move is to own your ground calmly. State what you want without heat, and listen to their view without giving up yours. Ask yourself whether some of their fire is something you need too. Taking a little of their boldness for yourself often cools the conflict. What you own, you no longer need to fight.',
     ],
     forB: [
-      'For the Mars person, strain feels like fighting a wall that keeps moving. The Sun person seems to resist everything you suggest. You may push harder just to get a reaction, then feel ashamed of your temper. Or you may stop trying and feel shut out.',
-      'Your best move is to slow your approach. Ask what the Sun person wants before you push for your own plan. Notice when you are arguing with them because of something inside you. Share the spotlight on purpose, and praise what they do well. Your force softens into partnership.',
+      'For the Mars person, strain feels like fighting a wall that keeps moving. The Sun person seems to resist everything you suggest. You may push harder just to get a reaction, then feel ashamed of your temper. Or you may stop trying and feel shut out. Neither choice feels like you.',
+      'Your best move is to slow your approach. Ask what the Sun person wants before you push for your own plan. Notice when you are arguing with them because of something inside you. Share the spotlight on purpose, and praise what they do well. Your force softens into partnership. The Sun person feels the shift quickly.',
     ],
   },
   growth: [
     'The growth path for Sun opposite Mars is turning opposites into partners. The pull is a gift, because each person holds what the other is learning. The work is to admire the difference instead of fighting it. Start by naming one strength in the other that you would like to borrow.',
-    'Take turns at the center. Let the Sun person lead one season and the Mars person the next. Or split the work so each leads in their natural area. The seesaw only works when both ends rise and fall, and the rhythm is part of the fun.',
-    'Own your half of the pattern. When the other person bugs you, ask what that trait says about you. Often the thing you resist is the thing you need. Couples who learn this find that the opposition stops being a war and becomes a mirror they can both use.',
+    'Take turns at the center. Let the Sun person lead one season and the Mars person the next. Or split the work so each leads in their natural area. The seesaw only works when both ends rise and fall, and the rhythm is part of the fun. Mark each switch with a small ritual.',
+    'Own your half of the pattern. When the other person bugs you, ask what that trait says about you. Often the thing you resist is the thing you need. Couples who learn this find that the opposition stops being a war and becomes a mirror they can both use. That shift can take years and is worth every one.',
   ],
   bySign: [
     'On the Aries and Libra axis, your Sun and their Mars pull between me and we. Aries wants to act alone and act now. Libra wants fairness and a decision both can live with. If your Sun is in Libra and their Mars is in Aries, the Mars person may buy the concert tickets before you have checked your calendar. The lesson is give and take: Aries brings the nerve to start, and Libra brings the grace to include the other person.',

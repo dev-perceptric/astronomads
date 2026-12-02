@@ -32,7 +32,7 @@ export const MOON_SQUARE_SATURN: AspectCopy = {
     love: [
       'In love, your devotion is tested and true. You may take a long time to trust, and you may test a partner without meaning to. Once you choose someone, you stay through job losses, illness and long dull winters. Your love has a rolled up sleeves kind of strength.',
       'You also understand that love takes effort. Romance novels may seem silly to you, while a partner who shows up on time and keeps their word wins your heart. You do the same in return. A couple with this square might mark their anniversary by fixing up the porch together, and call it romantic, and mean it.',
-      'Over time, you learn to let a partner see you weak. That is the big turning point for this aspect. The first time you cry in front of someone and they stay, something deep loosens. After that, your love becomes strong and soft at once.',
+      'Over time, you learn to let a partner see you weak. That is the big turning point for this aspect. The first time you cry in front of someone and they stay, something deep loosens. After that, your love becomes strong and soft at once. It may take years to get there, and it is worth the wait.',
     ],
     career: [
       'At work, pressure brings out your best. You do well in fields with high stakes and strict standards, like emergency medicine, construction, law or accounting at tax time. You can feel stress and still follow the steps. Many people with this square earn respect slowly and keep it for life.',
@@ -85,8 +85,8 @@ export const MOON_SQUARE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    'The work of Moon square Saturn is learning to parent yourself kindly. Picture what a good, firm, warm parent would say to you on a hard day. Then say it. Something like, "You are tired. Eat something, then go to bed. The dishes can wait."',
-    'Release feelings in small, regular doses. A weekly long walk, a journal page each night or a standing call with a friend can keep the pressure from building. You are less likely to explode when the steam has somewhere to go.',
+    'The work of Moon square Saturn is learning to parent yourself kindly. Picture what a good, firm, warm parent would say to you on a hard day. Then say it. Something like, "You are tired. Eat something, then go to bed. The dishes can wait." Over time, that kinder voice starts to sound like your own.',
+    'Release feelings in small, regular doses. A weekly long walk, a journal page each night or a standing call with a friend can keep the pressure from building. You are less likely to explode when the steam has somewhere to go. Think of letting a little air out of an overfilled tire, so it never bursts on the highway.',
     'Give the critic a name, and answer it when it speaks. When it says "you are too much," you might reply, "Thanks, I have it from here." Over time the critic gets smaller and the inner friend gets louder.',
     'Trust that time is on your side. Moon and Saturn squares often feel hardest in youth and around the Saturn return near age 29. Each decade after that tends to bring more ease. Many people with this aspect say their fifties felt lighter than any years before them.',
   ],
