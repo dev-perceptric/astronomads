@@ -30,24 +30,24 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
       money: 'Steady gains from small, well timed moves, often suggested by a friend.',
     },
     love: [
-      'In love, this aspect brings a partner who becomes part of your support team. You talk about work over dinner, and your partner says something that helps you see the next step. You do the same for them. Two partners might trade advice about a hard boss while walking the dog around the block after supper.',
+      'Your partner often becomes part of your support team. You talk about work over dinner, and your partner says something that helps you see the next step. You do the same for them. Two partners might trade advice about a hard boss while walking the dog around the block after supper.',
       'You also tend to keep romance and career in good proportion, so neither one swallows the other. You can take a weekend off for your anniversary without guilt, then come back to work fresh on Monday. Partners feel that you make time for them, and that steadiness builds trust year after year.',
-      'Some people with this aspect meet partners through work friends or group events, like a coworker\'s barbecue or a shift at the community garden. Love grows out of shared circles. That gives the bond a wide base of friends who know you both, which helps a lot when life gets bumpy and you need people on your side.',
+      'Partners often turn up through work friends or group events, like a coworker\'s barbecue or a shift at the community garden. Love grows out of shared circles. That gives the bond a wide base of friends who know you both, which helps a lot when life gets bumpy and you need people on your side.',
     ],
     career: [
-      'At work, Moon sextile Midheaven helps you spot openings in places others skip. You might notice that customers keep asking for something your shop lacks, then suggest adding it. The idea pays off, and your boss remembers who thought of it. Your instincts work like a radar for unmet needs, and acting on them builds your name.',
+      'On the job, you spot openings in places others skip. You might notice that customers keep asking for something your shop lacks, then suggest adding it. The idea pays off, and your boss remembers who thought of it. Your instincts work like a radar for unmet needs, and acting on them builds your name.',
       'You also grow through people. A teacher who believed in you or a neighbor who knew someone may have played a big part in your story. You build these ties by being kind and reliable, with no need to push. When you keep in touch and ask for a hand now and then, those ties open more doors than any resume.',
     ],
     money: [
-      'With money, this aspect favors steady, sensible moves. You often get a good feeling about a choice, like renting a smaller place near work to cut the commute, and it turns out well. Gains come in small steps more than big leaps. Over the years, those small steps can cover a lot of ground.',
+      'Money grows best here through steady, sensible moves. You often get a good feeling about a choice, like renting a smaller place near work to cut the commute, and it turns out well. Gains come in small steps more than big leaps. Over the years, those small steps can cover a lot of ground.',
       'Money tips often come through people close to you. A cousin mentions a better savings account, or a friend shows you how she sells handmade candles online. You listen, and you try it. The sextile rewards that habit of acting on good advice, so keep a running note of ideas worth testing.',
     ],
     feelings: [
       'In your own heart, this sextile shows up as a calm sense that your life is roughly on track. You may have doubts, as everyone does, yet you rarely feel that your work and your heart are at war. That peace gives you energy for the rest of your life. You can rest at night.',
-      'You may also feel supported by your family when it comes to work. A parent might have said, "Do something you like, and we will help where we can." Even if the help was small, that blessing stays with you. It makes trying new things feel safe and sensible instead of reckless.',
+      'Family support often stands behind your work life. A parent might have said, "Do something you like, and we will help where we can." Even if the help was small, that blessing stays with you. It makes trying new things feel safe and sensible instead of reckless.',
     ],
     actions: [
-      'In action, you do best when you follow up. The sextile hands you a lead, and your job is to make the call or show up at the meeting. Many people with this aspect keep a short list by the door of chances to chase that week. Checking items off feels good, and it works.',
+      'Follow through is where this sextile pays off. The sextile hands you a lead, and your job is to make the call or show up at the meeting. It helps to keep a short list by the door of chances to chase that week. Checking items off feels good, and it works.',
       'You also move with good timing. You sense when a boss has room to say yes, or when a market is ready for your idea. Instead of forcing things, you wait a beat, then act. That patience, followed by one clear step, is the heart of how this aspect works for you.',
     ],
   },
@@ -65,10 +65,10 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
     love: [
       'Romance can tilt when you lean too much on a partner for direction. They find the job listings, they push you to ask for the raise, and you go along. It works for a while. Then they feel tired of carrying two careers, and you feel nudged more than seen.',
       'You may also keep love on the easy road. When something bothers you, you let it slide to keep the evening nice. Small hurts gather like dust under a couch. One day a tiny thing, like a forgotten phone call, sets off a much bigger talk. Bring up a sore spot while it is the size of a pebble.',
-      'Some people with this aspect choose a partner who makes life cozy but asks little of them. That can feel lovely. Yet growth likes a bit of challenge, and a partner who believes you can do more may help you more than one who simply agrees. Look for warmth that comes with a gentle push.',
+      'You may choose a partner who makes life cozy but asks little of them. That can feel lovely. Yet growth likes a bit of challenge, and a partner who believes you can do more may help you more than one who simply agrees. Look for warmth that comes with a gentle push.',
     ],
     career: [
-      'At work, the main risk is waiting. You wait to feel ready, wait for a sign, wait for someone to notice. Meanwhile a coworker with half your instinct but more nerve applies for the job and gets it. The sextile gives you a head start, and a head start only helps when you run.',
+      'Waiting is the main career trap. You wait to feel ready, wait for a sign, wait for someone to notice. Meanwhile a coworker with half your instinct but more nerve applies for the job and gets it. The sextile gives you a head start, and a head start only helps when you run.',
       'You may also hide behind helpers. Because people like you and offer support, you might let them make the calls you should make yourself. A mentor sets up the meeting, and you arrive unprepared. Use the help, then add your own effort on top. Doors open for you, and walking through is your part.',
     ],
     money: [
@@ -86,7 +86,7 @@ export const MOON_SEXTILE_MIDHEAVEN: AspectCopy = {
   },
   growth: [
     'Opportunity needs a response, and that is the core lesson of Moon sextile Midheaven. Make a habit of saying yes to small chances, like coffee with a former coworker or a free class at the library. Each one is a seed. You never know which will sprout, so plant often and water whatever comes up.',
-    'Trust your gut, then test it with action. When a job or project feels right, take one concrete step within two days. Send the email. Make the call. Your instincts are good, and they sharpen with use, like a muscle that grows stronger each time you lift something heavy.',
+    'Trust your gut, then test it with real action. When a job or project feels right, take one concrete step within two days. Send the email. Make the call. Your instincts are good, and they sharpen with use, like a muscle that grows stronger each time you lift something heavy.',
     'Pass along the help you get, too. Share job leads, introduce friends who should meet, and cheer on the new person at work. The sextile works through people, and generous people build wide circles. The more doors you hold open for others, the more seem to open for you in return.',
   ],
   bySign: [

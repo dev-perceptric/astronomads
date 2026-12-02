@@ -13,8 +13,8 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     strained: ['doubting the slow gift', 'comparing with fast starters', 'quitting before the harvest', 'feeling out of step', 'drive kept hidden', 'odd for its own sake', 'waiting too long', 'restless and unsure why'],
   },
   description: [
-    'Mars is your forward push. It shows how you chase what you want and how you stand up when something blocks the way. It rules physical energy and the heat of anger. Early in life Mars often acts on impulse. With age, it can learn finesse, saving its strength for the moves that count most and making them cleanly.',
-    'The North Node is a crossing point rather than a planet: the spot where the Moon climbs north over the Sun\'s path each month. Astrologers read it as the direction of growth, the qualities and places that feel unfamiliar yet right. The South Node sits across from it and holds the habits you already know well. Both slide backward through the zodiac, one full circle every 18.6 years.',
+    'Mars is your forward push. It measures your appetite for a goal and your nerve when the road gets blocked. It rules physical energy and the heat of anger. Early in life Mars often acts on impulse. With age, it can learn finesse, saving its strength for the moves that count most and making them cleanly.',
+    'The North Node is a crossing point rather than a planet: the spot where the Moon climbs north over the Sun\'s path each month. In a chart it stands for the direction of growth, the qualities and places that feel unfamiliar yet right. The South Node sits across from it and holds the habits you already know well. Both slide backward through the zodiac, one full circle every 18.6 years.',
     'At 144 degrees, two fifths of the circle, the bi-quintile is one of the subtler angles, and our charts give it a 2 degree orb. Like the quintile, it comes from the fifth harmonic and points to a creative gift. Bi-quintiles tend to work in the background and mature late. With Mars bi-quintile the North Node, the gift is an original way of acting toward growth that keeps improving as the years go by.',
   ],
   quote: 'With Mars bi-quintile North Node, your boldest moves often come late, and they come well made.',
@@ -35,7 +35,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You may also show love in unusual ways. Instead of the classic gestures, you do something only your partner would understand, like learning to make their grandmother\'s soup from a stained recipe card. These odd, careful acts of love land deeply. Your partner feels known in a way that few people ever manage.',
     ],
     career: [
-      'At work, this aspect often favors second careers and late mastery. You might spend years in one field before finding the work that truly fits. The earlier years still count, since they feed skills into the new role. A former accountant who becomes a wildlife guide at forty five might bring a gift for careful planning that rivals never expect.',
+      'Second careers and late mastery suit this aspect. You might spend years in one field before finding the work that truly fits. The earlier years still count, since they feed skills into the new role. A former accountant who becomes a wildlife guide at forty five might bring a gift for careful planning that rivals never expect.',
       'Your approach at work may look unusual. You solve problems from strange angles, and at first people may doubt you. Over time, your results speak. Bosses come to trust the person who sees what others miss. The respect you earn later in a career often runs deeper than early praise ever did.',
     ],
     money: [
@@ -65,7 +65,7 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     love: [
       'Hesitation is the usual strain in love. You sense what you want and hold back, unsure if the timing is right. Years can pass while you wait. Friends marry and settle, and you wonder what is wrong with you. Usually the answer is gentle: your love life simply runs on a slower clock.',
       'You might also compare your relationship to others. Other couples seem more passionate or more settled. That comparison can make you doubt a good partner. Every couple grows at its own pace. Give your relationship the same patience you would give a young tree, and watch how it changes over time.',
-      'Some people with this aspect hide their desire. They feel their wants are strange or too much, so they keep them private. A partner may sense the hidden fire and feel shut out. Sharing even one small wish, like wanting a weekend away with just the two of you, can open the door to more.',
+      'Hidden desire is another pattern. You may feel your wants are strange or too much, so you keep them private. A partner may sense the hidden fire and feel shut out. Sharing even one small wish, like wanting a weekend away with just the two of you, can open the door to more.',
     ],
     career: [
       'At work, strain can look like years of doubt. You may feel you never found your thing while others build steady careers. That can lead to job hopping or settling for work that feels empty. The answer is often to keep going, collecting skills, and trust that your path will make sense later.',
@@ -92,11 +92,11 @@ export const MARS_BIQUINTILE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Mars bi-quintile North Node mean?',
-      a: 'The angle between Mars and your North Node at birth was close to 144 degrees, two fifths of the circle, within 2 degrees. Your drive has a subtle, creative link to your direction of growth. You tend to act toward your future in an original way, and that gift often grows stronger in the second half of life.',
+      a: 'The angle between Mars and your North Node at birth was close to 144 degrees, two fifths of the circle, within 2 degrees. Your drive and your growth meet at an odd, gifted angle. You tend to act toward your future in an original way, and that gift often grows stronger in the second half of life.',
     },
     {
       q: 'What is a bi-quintile?',
-      a: 'A bi-quintile is an angle of 144 degrees, two fifths of a circle. Like the quintile, it belongs to the fifth harmonic, which astrologers link to talent and style. Bi-quintiles are minor aspects. They often point to gifts that work in the background and mature with age.',
+      a: 'A bi-quintile spans 144 degrees, two fifths of a circle. It is a sibling of the quintile, built on dividing the circle by five, which astrologers tie to talent and style. Bi-quintiles are minor aspects. They often point to gifts that work in the background and mature with age.',
     },
     {
       q: 'How common is Mars bi-quintile North Node?',

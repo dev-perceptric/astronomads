@@ -30,7 +30,7 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
       money: 'Builds security on purpose, driven by a strong need to feel safe.',
     },
     love: [
-      'In love, this aspect often brings a partner who helps you balance the scales. You may choose someone steady who keeps the home warm while you push at work, or someone who reminds you to rest. You and a partner might sit down each Sunday with a calendar and split the week like two pilots planning a flight.',
+      'Partners often help you balance the scales. You may choose someone steady who keeps the home warm while you push at work, or someone who reminds you to rest. You and a partner might sit down each Sunday with a calendar and split the week like two pilots planning a flight.',
       'You also bring real honesty to love, because you know your needs well. You have felt them pinch. When you say, "I need us to eat dinner together three nights a week," you mean it, and you show up for it. Partners respect that clarity. It saves both of you a lot of guessing.',
       'Your love often grows stronger through hard seasons. A move for a new job or a newborn arriving in the middle of a promotion can test the bond, and you tend to come out closer. You know that love gets built in the scramble as much as in the calm, and that knowledge makes you a solid partner.',
     ],
@@ -44,10 +44,10 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'Emotionally, you feel the pull of two directions, and over time you learn to stand steady in the middle. You know the ache of missing a family moment for work. You also know the itch of staying home when you want to be out building something. That knowledge makes you wise about trade offs.',
-      'Many people with this aspect grow very aware of their own moods. They learn the signs of a coming low, like a short temper or a craving for sugar, and they plan around it. That self knowledge is hard won. It turns feelings from a storm that hits you into weather you can forecast.',
+      'Over the years, you grow very aware of your own moods. You learn the signs of a coming low, like a short temper or a craving for sugar, and you plan around it. That self knowledge is hard won. It turns feelings from a storm that hits you into weather you can forecast.',
     ],
     actions: [
-      'In action, you tend to move under pressure. A deadline or a doubter can light a fire under you. You might decide to finish a degree the very week a relative says you never will. Pressure focuses you, and you often do your best work when the stakes feel personal and the clock is ticking.',
+      'Pressure gets you moving. A deadline or a doubter can light a fire under you. You might decide to finish a degree the very week a relative says you never will. Pressure focuses you, and you often do your best work when the stakes feel personal and the clock is ticking.',
       'You also act to protect your own. When work threatens your family, you push back. You might turn down a transfer that would uproot your kids, or ask for a schedule that lets you care for an aging parent. These choices take courage. They also show everyone around you what you value most.',
     ],
   },
@@ -65,11 +65,11 @@ export const MOON_SQUARE_MIDHEAVEN: AspectCopy = {
     love: [
       'At home, the fight is usually over time. Your partner wants you home. Your work wants you at the office. You feel stretched thin, and small requests start to feel like big demands. A partner asking, "Will you be home by six?" can sound like an accusation when you are tired.',
       'Work stress can also land on the people you love most. You hold it together all day, then snap at home over a sock on the floor. Partners learn to tiptoe on certain evenings. Try a short ritual between work and home, like ten minutes in the car with music, to let the day drain off.',
-      'Some people with this aspect repeat a family pattern in love, like a parent who was always at work or always worried about money. You might swear you will never do it, then catch yourself doing it. Noticing the pattern is the first step. Talking about it with your partner is the second, and the most freeing.',
+      'An old family pattern can repeat in love, like a parent who was always at work or always worried about money. You might swear you will never do it, then catch yourself doing it. Noticing the pattern is the first step. Talking about it with your partner is the second, and the most freeing.',
     ],
     career: [
       'At work, emotional reactions can cost you. A boss criticizes your report, and it feels like being scolded as a child. You might argue too hard, or quit on the spot. Later, you see that the comment was small and the reaction was big. That gap is where old feelings live.',
-      'You may also feel your career lacks heart, even when it pays well. Or you choose a job full of heart that pays little and stresses your home. The square rarely hands you an easy middle at first. Building that middle takes trial and error, plus honest talks about what you truly need.',
+      'Your career can also seem to lack heart, even when it pays well. Or you choose a job full of heart that pays little and stresses your home. The square rarely hands you an easy middle at first. Building that middle takes trial and error, plus honest talks about what you truly need.',
     ],
     money: [
       'With money, stress can drive the choices. In anxious months, you might hoard every dollar and refuse small joys. In overwhelmed months, you might spend on takeout and treats to soothe the strain. Both come from the same worry. A simple budget with a set comfort fund helps calm the swing.',

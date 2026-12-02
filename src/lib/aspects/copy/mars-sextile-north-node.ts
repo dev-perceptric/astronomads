@@ -30,7 +30,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
       money: 'Side work and small bets that pay because you follow through.',
     },
     love: [
-      'Romance tends to find you in motion. A pickup volleyball game or a dance class on Tuesday nights is where you tend to click, while your hands or feet are busy. Attraction builds through shared effort, and the first date may be a hike instead of dinner.',
+      'Romance tends to find you in motion. A pickup volleyball game or a dance class on Tuesday nights is where you tend to click, while your hands or feet are busy. Attraction builds through shared effort, and the first date may be a hike instead of dinner, with the real talk happening on the way down.',
       'Partners often open doors for you, and you walk through them. Someone you love might invite you to their family\'s fishing trip or nudge you to try the job abroad. Saying yes stretches you in the direction your North Node points. The relationship grows as both of you keep trying new things side by side.',
       'Desire stays lively when there is a project in the mix. Couples with this sextile do well building something, like a raised bed garden or a small online shop. You show love by showing up and doing your share. A partner can feel your care in the way you carry the heavy bags without being asked.',
     ],
@@ -81,7 +81,7 @@ export const MARS_SEXTILE_NORTH_NODE: AspectCopy = {
     ],
     actions: [
       'In action, you may start with a burst and then wait for others to keep the energy going. When the group loses interest, you drop out too. This makes your progress depend on the people around you. Setting your own small goals, like three runs a week, helps you keep moving when the crowd thins out.',
-      'Putting effort off for later is a habit that feels harmless at first. Later, the weather will be better. Later, you will be more ready. The sextile responds best to action now, while the window is open. One honest try today beats a perfect plan for next spring.',
+      'Putting effort off for later is a habit that feels harmless at first. Later, the weather will be better. Later, you will be more ready, more rested, more sure. The sextile responds best to action now, while the window is open. One honest try today beats a perfect plan for next spring.',
     ],
   },
   growth: [

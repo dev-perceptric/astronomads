@@ -43,7 +43,7 @@ export const PLUTO_SEXTILE_NORTH_NODE: AspectCopy = {
       'You also handle shared money well. Joint accounts, loans and family funds tend to go smoothly when you are in charge, because you read the fine print and ask the awkward questions early. Someone with this placement might sort out years of a parent\'s tangled paperwork and save them thousands along the way.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a calm core. You know you can survive hard things, because you already have. That knowledge lets you take healthy risks without panic. When fear shows up, it feels like a signal to pay attention. You can stay with it long enough to learn what it wants.',
+      'At the center of you sits a calm core. You know you can survive hard things, because you already have. That knowledge lets you take healthy risks without panic. When fear shows up, it feels like a signal to pay attention. You can stay with it long enough to learn what it wants.',
       'You also have a gift for emotional honesty. You can name a feeling while it is still small, before it grows teeth. Friends often come to you after a loss, because you can sit with pain without trying to rush it away. That skill grows every time you use it, for others and for yourself.',
     ],
     actions: [

@@ -96,7 +96,7 @@ export const MARS_TRINE_NORTH_NODE: AspectCopy = {
     'In water signs, Mars and the North Node share Cancer, Scorpio or Pisces, with the South Node in earth, sextile Mars. Drive runs on feeling, and growth comes through care and deep bonds. A protective older sibling might grow into a foster parent with a full house. Old practical skills from the earth South Node keep the care steady. The risk is letting moods steer the effort, so growth stalls on hard emotional days.',
   ],
   outOfSign:
-    'Here is a trine that breaks the element rule: Mars at 29 degrees of Sagittarius and the North Node at 2 degrees of Virgo. That is 117 degrees, within the 6 degree orb, though Sagittarius and Virgo usually square each other. It counts, and it flows, with a bit more grit than a trine inside one element. Both signs color it. Here, Sagittarius boldness fuels growth in Virgo skill, like a restless traveler who grows by mastering one exact craft.',
+    'Here is a trine that breaks the element rule: Mars at 28 degrees of Gemini and the North Node at 1 degree of Scorpio. That is 123 degrees, within the 6 degree orb, though Gemini and Scorpio sit five signs apart and share little. It counts, and it flows, with a bit more grit than a trine inside one element. Both signs color it. Here, Gemini wit feeds growth toward Scorpio depth, like a quick talker who grows by learning to sit with one hard truth.',
   faq: [
     {
       q: 'What does Mars trine North Node mean?',

@@ -22,7 +22,7 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     overview: [
       'The bright side of Moon trine Midheaven is a sense of belonging in your work. You walk into a job and feel at home within weeks. People relax around you, and that ease spreads through a team. A new hire at a busy restaurant might have this aspect and, within a month, be the one everyone asks to train the next new hire.',
       'You also handle public life with calm. Others may sweat before a presentation or an interview. You feel some nerves, yet your voice stays warm and your face stays open. Listeners sense that you mean what you say. This makes you a natural at work where trust matters, such as health care, teaching or customer care.',
-      'Your home and career also support each other in a gentle loop. A peaceful home gives you energy for work, and satisfying work makes you better company at home. Many people with this aspect never feel the classic tug of war between the two. Their lives seem to have one rhythm, like a song with a steady beat.',
+      'Your home and career also support each other in a gentle loop. A peaceful home gives you energy for work, and satisfying work makes you better company at home. The classic tug of war between the two may never touch you. Your days seem to have one rhythm, like a song with a steady beat.',
     ],
     lines: {
       love: 'A partner who fits easily into your daily life and respects your work.',
@@ -30,24 +30,24 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
       money: 'Steady income from work you enjoy, and a home that grows in value.',
     },
     love: [
-      'In love, Moon trine Midheaven brings a calm, practical warmth. You show care through steady presence, like packing a lunch for a partner with an early shift or keeping the porch light on when they work late. Partners feel safe with you. They know where they stand, and that knowledge lets them relax into the relationship.',
+      'Romance under this trine has a calm, practical warmth. You show care through steady presence, like packing a lunch for a partner with an early shift or keeping the porch light on when they work late. Partners feel safe with you. They know where they stand, and that knowledge lets them relax into the relationship.',
       'Your relationships tend to fit well with your work life. You often choose a partner whose schedule and values mesh with yours. Two nurses who swap shifts so someone is always home with the kids might be a picture of this aspect at work. Neither career has to shrink for the love to grow.',
       'Your partner may also feel proud of your public life. They see how people respond to you and feel lucky to have the private version. You make home a soft place for both of you. Evenings often end with easy talk about the day over a shared meal, and a sense that things are good.',
     ],
     career: [
-      'At work, this trine helps you find roles that fit like a well broken in pair of boots. You may drift into caring work, food, real estate, small business or any job where people need to feel looked after. Your instincts about clients and coworkers are usually right. Over the years, this gives you a solid, trusted name.',
+      'This trine steers you toward roles that fit like a well broken in pair of boots. You may drift into caring work, food, real estate, small business or any job where people need to feel looked after. Your instincts about clients and coworkers are usually right. Over the years, this gives you a solid, trusted name.',
       'You also lead in a gentle way. You may never bark orders, yet people follow you because they feel safe with you. A shift supervisor with this aspect might calm an angry customer and still close out the register on time, with a smile left over for the trainee. Steady care is your management style.',
     ],
     money: [
-      'With money, Moon trine Midheaven tends to bring steady, comfortable income. Large windfalls are less common than slow, reliable gains. Your work pays the bills, and you rarely panic over money. Many people with this aspect build wealth through owning a home, saving a little each month until the house is theirs.',
+      'With money, Moon trine Midheaven tends to bring steady, comfortable income. Large windfalls are less common than slow, reliable gains. Your work pays the bills, and you rarely panic over money. Wealth often comes through owning a home, saving a little each month until the house is theirs.',
       'Your instincts about spending are also good. You buy what supports a calm life, like good food and a reliable car, and you skip flashy purchases that would add stress. A person with this aspect might drive the same sturdy car for fifteen years and spend the savings on a garden that feeds the family.',
     ],
     feelings: [
       'Privately, this trine feels like peace with your place in the world. You may have bad days, as everyone does, yet you rarely doubt that your work suits you. That steady sense of fit is a deep comfort. It lets you spend your worry on other things, or on nothing at all.',
-      'You may also feel close to the family that raised you, or at least at ease with the lessons they taught about work. A parent might have shown you that good work and a good home can live side by side. That example sank in early, and it still guides your choices today.',
+      'You often feel close to the family that raised you, or at least at ease with the lessons they taught about work. A parent might have shown you that good work and a good home can live side by side. That example sank in early, and it still guides your choices today.',
     ],
     actions: [
-      'In action, you move with a natural sense of timing. You know when to ask for a raise and when to wait. You rarely force things. Instead, you sense the tide and ride it, which saves you energy and spares you many needless fights. Others sometimes wonder how you make it look so easy.',
+      'You move through tasks with a natural sense of timing. You know when to ask for a raise and when to wait. You rarely force things. Instead, you sense the tide and ride it, which saves you energy and spares you many needless fights. Others sometimes wonder how you make it look so easy.',
       'You also act from care. When a coworker is going through a divorce, you cover a shift without being asked. When a neighbor gets sick, you set up a meal schedule for the street. These acts build a web of goodwill around you. Years later, that web often catches you when you need help yourself.',
     ],
   },
@@ -65,10 +65,10 @@ export const MOON_TRINE_MIDHEAVEN: AspectCopy = {
     love: [
       'A relationship can slip onto autopilot. Home is calm, work is fine, and the days look the same. You love each other, yet the spark dims. Two people might realize they have eaten the same Tuesday dinner for six years. A new recipe or a weekend away can wake things up.',
       'You may also avoid hard talks to keep the peace. Because home usually feels good, you hate to disturb it. A worry about money or a resentment about chores gets pushed under the rug. The rug grows lumpy. Speaking up early keeps home the safe place you want it to be.',
-      'Some people with this aspect let a partner set the direction for both lives, since going along feels easier. That works until you realize you never chose some of the big things, like the city you live in. Your voice matters in the plan. Use it, even when silence would feel smoother.',
+      'You may let a partner set the direction for both lives, since going along feels easier. That works until you realize you never chose some of the big things, like the city you live in. Your voice matters in the plan. Use it, even when silence would feel smoother.',
     ],
     career: [
-      'At work, the main risk is staying put too long. You are liked, you are good at the job, and the routine is comfortable. Meanwhile, chances to grow pass by. A coworker who is less skilled but more restless gets the promotion. Ask yourself every year or so whether the job still stretches you.',
+      'Staying put too long is the career risk here. You are liked, you are good at the job, and the routine is comfortable. Meanwhile, chances to grow pass by. A coworker who is less skilled but more restless gets the promotion. Ask yourself every year or so whether the job still stretches you.',
       'You may also undersell your skills. Reading people and calming a room feel so natural that you forget they have value. When review time comes, you talk about tasks and skip the trust you build. Write down the times you saved a client or eased a team conflict, and bring that list to the meeting.',
     ],
     money: [

@@ -116,7 +116,7 @@ export const PLUTO_TRINE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Does everyone born near my birthday have this trine?',
-      a: 'Pluto moves only a few degrees each year, and the nodes take about 18.6 years to circle the zodiac. Their trine can last for half a year or more, so everyone born in that span shares it. That gives the group a common ease with change. Your houses and your personal planets show how it lands in your own life.',
+      a: 'Pluto moves only a few degrees each year, and the nodes take about 18.6 years to circle the zodiac. Their trine can last for half a year or more, so everyone born in that span shares it. That gives the group a common ease with change. Your houses and your personal planets reveal where it touches your own life.',
     },
     {
       q: 'How is the trine different from the sextile between Pluto and the North Node?',

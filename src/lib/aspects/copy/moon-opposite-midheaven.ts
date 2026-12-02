@@ -21,7 +21,7 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
   best: {
     overview: [
       'When this opposition works well, you stand on a strong inner base. You know where you come from and what you need to feel steady. That security travels with you into public life. A person with this aspect might walk into a tense job interview calm, because they spent the morning making breakfast for the family and feel anchored.',
-      'You also make home a source of power. Your best ideas often come at the kitchen table or on a walk around your block. Many people with this aspect build careers that grow from home, like a design business run from the attic or a family restaurant with the kids doing homework in the back booth.',
+      'You also make home a source of power. Your best ideas often come at the kitchen table or on a walk around your block. Careers that grow from home suit you, like a design business run from the attic or a family restaurant with the kids doing homework in the back booth.',
       'Your loyalty runs deep. You stand by family, old friends and the place you grew up, and that loyalty shapes your public role too. People trust you because you clearly care about something beyond the next promotion. Coworkers often sense that your private life gives you ballast, the weight low in a boat that keeps it upright.',
     ],
     lines: {
@@ -30,24 +30,24 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'Builds wealth through home and property, and saves for the family first.',
     },
     love: [
-      'In love, this aspect looks for a partner who feels like home. Sparks matter less to you than the sense of being safe and known. You may fall for someone the moment they make you laugh in your own kitchen. Once you choose a partner, you put down roots together, often literally, by buying a house or planting a garden.',
+      'You look for a partner who feels like home. Sparks matter less to you than the sense of being safe and known. You may fall for someone the moment they make you laugh in your own kitchen. Once you choose a partner, you put down roots together, often literally, by buying a house or planting a garden.',
       'You also share the balance between home and career with your partner. One of you may lean toward public work while the other leans toward home, then switch over the years. A couple with this aspect might take turns, with one finishing a degree while the other works, then trading places. The seesaw keeps moving, and the love stays steady.',
       'Your partner often meets your family early and becomes part of it. Holidays, traditions and family stories matter to you. A partner who loves your grandmother\'s recipes or joins the yearly lake trip wins a deep place in your heart. You give the same warmth back, learning the ways of their family with real care.',
     ],
     career: [
-      'At work, this aspect often favors fields tied to home and roots. Real estate, interior design, architecture, family therapy, elder care and genealogy all fit, and so does any family business. You understand why people care about home, and clients feel that. A real estate agent with this aspect might sell houses by helping buyers picture their own holidays in the dining room.',
-      'Your career may also build slowly from a strong base. You might spend early years focused on home or family, then rise in public life later, standing on that foundation. Some people with this aspect start a career after raising children and climb faster than they expected. Roots take time, and then the tree grows fast.',
+      'Fields tied to home and roots often suit this aspect. Real estate, interior design, architecture, family therapy, elder care and genealogy all fit, and so does any family business. You understand why people care about home, and clients feel that. A real estate agent with this aspect might sell houses by helping buyers picture their own holidays in the dining room.',
+      'Your career may also build slowly from a strong base. You might spend early years focused on home or family, then rise in public life later, standing on that foundation. Some start a career after raising children and climb faster than they ever expected. Roots take time, and then the tree grows fast.',
     ],
     money: [
-      'With money, this aspect often builds wealth through home and land. Buying a house, fixing it up and staying for decades can be your best investment. Many people with this aspect inherit property or family items that carry both money and memory. Someone might keep a grandfather\'s workshop tools and use them to restore old furniture for sale.',
+      'Wealth often builds through home and land. Buying a house, fixing it up and staying for decades can be your best investment. Property or old family items may come down to you, carrying both money and memory. Someone might keep a grandfather\'s workshop tools and use them to restore old furniture for sale.',
       'You also save with family in mind. Money feels most meaningful when it protects the people at home. You might put aside a fund for a parent\'s care or a child\'s schooling before you buy anything for yourself. That habit brings deep peace. You sleep well knowing the base is secure.',
     ],
     feelings: [
       'In your inner world, there is a deep well to draw from. When public life gets loud, you can go home, close the door and refill. Solitude and family time restore you. You know your own private needs well, and meeting them keeps you strong for the world outside your door.',
-      'You may also feel connected to the past in a rich way. Family history, old photos and stories about ancestors often matter to you. Knowing where you come from helps you know where you are going. Some people with this aspect trace their family tree and find real meaning in the long line behind them.',
+      'The past feels close and rich to you. Family history, old photos and stories about ancestors often matter to you. Knowing where you come from helps you know where you are going. Tracing your family tree might bring real meaning, a long line of people standing behind you.',
     ],
     actions: [
-      'In action, you move from a secure base. You do your best when home is in order. Before a big push at work, you might clean the house and stock the fridge, so the private side runs smoothly while you are busy. Then you can give public life your full energy without worrying about what waits at home.',
+      'Your actions start from a secure base. You do your best when home is in order. Before a big push at work, you might clean the house and stock the fridge, so the private side runs smoothly while you are busy. Then you can give public life your full energy without worrying about what waits at home.',
       'You also act to protect your roots. When something threatens your family or your neighborhood, you step forward in public, even if you usually avoid the spotlight. You might speak at a city council meeting to save a local park. Home gives you a reason to be brave in front of a crowd.',
     ],
   },
@@ -65,14 +65,14 @@ export const MOON_OPPOSITE_MIDHEAVEN: AspectCopy = {
     love: [
       'Between partners, roles can get stuck. One partner carries all the career drive, and the other carries all the home life. At first it feels balanced. Over time, the one at home may feel invisible, and the one at work may feel lonely. Swapping some tasks, even small ones, keeps both people whole.',
       'Family ties can also crowd a relationship. Your parents may expect a lot of your time, or you may compare every partner to the ways of your family. A partner might feel they married your whole clan. Set some boundaries, like one weekend each month that belongs only to the two of you.',
-      'Some people with this aspect pick partners who need looking after, then feel drained. You make a home for them and fix whatever breaks. They lean in. The care is real, yet you also need someone who makes a home for you. Let your partner take the stove some nights, and let yourself be fed.',
+      'You may pick partners who need looking after, then feel drained. You make a home for them and fix whatever breaks. They lean in. The care is real, yet you also need someone who makes a home for you. Let your partner take the stove some nights, and let yourself be fed.',
     ],
     career: [
-      'At work, the strain often shows as a career that keeps going on hold. A family need comes up, and you step back. Then another. Each choice makes sense, yet over a decade your public life shrinks. A person with this aspect might look up at fifty and feel they never gave their own work a real chance.',
-      'You may also feel uneasy in public roles. Speaking up in meetings or putting your name on your work can feel exposing. The IC is a private point, and the Moon there likes shelter. Start with small steps into view, like leading one meeting a month, and build from there as your confidence grows.',
+      'Your career may keep going on hold. A family need comes up, and you step back. Then another. Each choice makes sense, yet over a decade your public life shrinks. A person with this aspect might look up at fifty and feel they never gave their own work a real chance.',
+      'Public roles can also feel uneasy. Speaking up in meetings or putting your name on your work can feel exposing. The IC is a private point, and the Moon there likes shelter. Start with small steps into view, like leading one meeting a month, and build from there as your confidence grows.',
     ],
     money: [
-      'With money, the strain can be pouring everything into home and family. The house eats the savings. A relative needs help, and you give again. Your own goals, like a class or a business idea, wait at the back of the line. Kindness to family is lovely. Setting aside a little for your own growth is wise too.',
+      'Pouring everything into home and family is the money trap here. The house eats the savings. A relative needs help, and you give again. Your own goals, like a class or a business idea, wait at the back of the line. Kindness to family is lovely. Setting aside a little for your own growth is wise too.',
       'There may also be old money patterns from childhood. If money was tight, you may cling to it and refuse to invest in your career. If money was loose, you may spend on home comforts and leave little for the future. Notice which pattern you learned, and choose your own on purpose.',
     ],
     feelings: [

@@ -7,7 +7,7 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'A rare knack for turning raw, dark material into something fine: Pluto lends your path of growth a gem cutter\'s eye.',
   intro:
-    'Pluto quintile North Node links the planet of depth and rebirth to your path of growth by a 72 degree angle, one fifth of the circle. Quintiles are talent aspects. They show a skill with a personal style, the kind that sharpens with practice. Here the skill is a gem cutter\'s eye: you can look at something rough, painful or broken and see the shape hidden inside it. Only about 2 in 100 people have this aspect, and it grows strongest in those who work at it.',
+    'Pluto quintile North Node puts Pluto, the planet of what lies buried, 72 degrees from your North Node, one fifth of the circle. Quintiles are talent aspects. They show a skill with a personal style, the kind that sharpens with practice. Here the skill is a gem cutter\'s eye: you can look at something rough, painful or broken and see the shape hidden inside it. Only about 2 in 100 people have this aspect, and it grows strongest in those who work at it.',
   keywords: {
     best: ['an eye for hidden value', 'creative renewal', 'skill with hard subjects', 'a signature style', 'turning pain into craft', 'precise cuts', 'patient practice', 'depth with polish'],
     strained: ['perfectionism', 'talent kept secret', 'endless tinkering', 'dark themes without a point', 'fear of showing work', 'control over the process', 'cutting too deep', 'skill left raw'],
@@ -20,7 +20,7 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
   quote: 'Pluto quintile North Node sees the gem inside the rough stone, and growth comes from learning to cut it.',
   best: {
     overview: [
-      'When it works well, this quintile gives you a craftsman\'s relationship with change. You treat hard times as material. A breakup becomes a song. A failed business becomes a sharper plan. You have a way of finding the useful core in a mess, and over the years that knack grows into a real, recognized skill.',
+      'When it works well, this quintile gives you a craftsman\'s relationship with change. You treat hard times as material. A breakup becomes a song. A failed business becomes a sharper plan. You find the useful core in a mess, and over the years that knack grows into a real, recognized skill.',
       'Your style tends to stand apart. Others may tackle the same dark subject, and yours still shows a mix of depth and polish that is hard to copy. A teacher with this aspect might find a way to explain grief to a class of ten year olds that leaves the parents in tears. The touch is personal, and it gets better with each try.',
       'Because the orb is tight, this aspect marks small slices of a generation, often just a few weeks or months. Babies born from late June to early October 1997 carry it, as do those born from late March to early July 2024. Within each group, only some will feel it strongly. Those with Pluto or the nodes tied to personal planets tend to show the talent most clearly.',
     ],
@@ -31,7 +31,7 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'Love, for you, can become a creative project in the best sense. You notice what a relationship needs to grow and find fresh ways to give it. When things go stale, you rework them with care instead of throwing them out. After a new baby arrives, you might redesign the whole weekly routine with your partner and come out closer than before.',
-      'You also have a talent for helping partners turn their pain into strength. You can hear an old hurt and reflect it back in a way that helps them see it new. That skill feels almost artistic. Partners may say that talking with you feels like having a wise editor for their own life story.',
+      'You can help partners turn their pain into strength. You can hear an old hurt and reflect it back in a way that helps them see it new. That skill feels almost artistic. Partners may say that talking with you feels like having a wise editor for their own life story.',
       'Desire carries depth and imagination. You like romance with layers, like a love letter that took hours or a date built around a private joke. Small details matter to you. Over time, those touches add up to a bond that feels handmade, shaped by two people who keep working on it together.',
     ],
     career: [
@@ -43,8 +43,8 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
       'You can also earn through skill with heavy subjects. Writing about crime, or guiding families through debt, can pay well for someone who handles it with grace. Your comfort with depth becomes a real market advantage when you pair it with a polished, professional touch. Clients sense that you will treat their hardest moments with respect.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a creative hunger to make sense of things. When something hurts, you want to shape it, to give it form. You might journal, paint, cook or build until the feeling has a home outside you. That process brings relief and often surprising beauty, and you learn to trust it.',
-      'You may also feel deep satisfaction in mastery. The slow climb from beginner to expert suits you. Each small improvement feels like a private win. Over the years, you come to trust your own judgment in your craft, and that trust spills over into the rest of your life.',
+      'Emotionally, this quintile shows up as a creative hunger to make sense of things. When something hurts, you want to shape it, to give it form. You might journal, paint, cook or build until the feeling has a home outside you. That process brings relief and often surprising beauty, and you learn to trust it.',
+      'Mastery feeds you. The slow climb from beginner to expert suits your nature. Each small improvement feels like a private win, and few things make you happier than a hard technique that finally clicks. Over the years, you come to trust your own judgment in your craft, and that trust spills over into the rest of your life.',
     ],
     actions: [
       'In action, you work with precision. You prefer one clean, well placed cut to a dozen rough ones. Whether you are trimming a budget or editing a speech, you find the exact spot that needs change. That precision makes your efforts count, and people learn to trust your judgment on hard calls.',
@@ -64,7 +64,7 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'Love can turn into a renovation project gone too far. You see who a partner could become and keep pushing them toward it. They feel judged instead of loved. Your eye for potential is a gift, though in love it works best when you point it at the relationship and leave the person whole.',
-      'You may also hold back your own depth. You help a partner explore their wounds while keeping yours locked up. That imbalance can leave them feeling shut out. Share one hard memory, in your own words and at your own pace, and see how it changes the closeness between you. Most partners feel honored.',
+      'Your own depth can stay hidden. You help a partner explore their wounds while keeping yours locked up. That imbalance can leave them feeling shut out. Share one hard memory, in your own words and at your own pace, and see how it changes the closeness between you. Most partners feel honored.',
       'Under stress, you might fixate on one problem in the relationship and miss the many good things. You replay a fight like an editor replaying a scene, looking for the perfect fix. Sometimes the best edit is to let a small flaw stay. Love has room for rough edges, and often grows warmer around them.',
     ],
     career: [
@@ -72,11 +72,11 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
       'You may also keep your best skill to yourself, taking safe jobs that never use it. Years in a bland role can dull the gift. Try a side project or a small freelance job that lets the talent breathe. Even a few hours a week can keep the North Node path open and the skill alive.',
     ],
     money: [
-      'With money, the strain can look like brilliant finds that never turn into income. You buy the broken lamp, plan to fix it, and it gathers dust in the garage. Or you fix it so many times that the hours eat any profit. Give each project a budget of time and money, and stick to it.',
+      'Brilliant finds can sit idle and never turn into income. You buy the broken lamp, plan to fix it, and it gathers dust in the garage. Or you fix it so many times that the hours eat any profit. Give each project a budget of time and money, and stick to it.',
       'You might also undercharge for your skill because it feels natural to you. If a client thanks you for turning their mess into something great, that is a sign your work has real value. Raise your prices a little each year. Skill built through long practice deserves to be paid like it.',
     ],
     feelings: [
-      'Inside, the strain can feel like a gnawing sense of unused talent. You know you could make something powerful, and the days slip by without it. That gap can sour into envy of people who share their work freely. The cure is small, steady making, a little every day, even when it feels clumsy.',
+      'Unused talent can gnaw at you, like a song stuck halfway out. You know you could make something powerful, and the days slip by without it. That gap can sour into envy of people who share their work freely. The cure is small, steady making, a little every day, even when it feels clumsy.',
       'You may also get pulled into dark themes for their own sake. Working with heavy material can turn into wallowing if it never leads anywhere. Ask what each piece of work is for. When the depth serves growth, it lifts you. When it only circles, take a break and do something light for a week.',
     ],
     actions: [
@@ -85,8 +85,8 @@ export const PLUTO_QUINTILE_NORTH_NODE: AspectCopy = {
     ],
   },
   growth: [
-    'The heart of Pluto quintile North Node is practice. Pick one craft that lets you work with depth, like writing, restoration, cooking or counseling, and give it steady time each week. Track your progress in a notebook. In a year, you will see the talent taking shape. In ten, it may carry your whole life forward.',
-    'Let your style show. Your take on hard subjects is personal, and that is its power. Share small pieces of your work with people you trust, then with wider circles. Feedback helps the talent grow, and being seen helps you trust it. Many people with this aspect find their voice only after their first public showing.',
+    'The heart of Pluto quintile North Node is practice. Pick one craft with real depth to it, like writing, restoration, cooking or counseling, and give it steady time each week. Track your progress in a notebook. In a year, you will see the talent taking shape. In ten, it may carry your whole life forward.',
+    'Let your style show. Your take on hard subjects is personal, and that is its power. Share small pieces of your work with people you trust, then with wider circles. Feedback helps the talent grow, and being seen helps you trust it. Plenty of people with this quintile find their voice only after their first public showing.',
     'Use the gift for others. Help a friend rework a resume after a layoff. Restore a neighbor\'s faded wedding photos. Teach a younger person how to turn a hard experience into a song or a story. Each act of skilled renewal moves you along your North Node path and shows others what is possible.',
   ],
   faq: [

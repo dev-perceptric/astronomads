@@ -32,22 +32,22 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     love: [
       'In love, you show care with imagination. You might plan a date around a partner\'s favorite childhood memory, like a picnic with the same sandwiches their father used to make. Small creative gestures matter to you, and you remember the details that make them land. Partners feel known in a way that goes beyond words.',
       'You also read a partner\'s moods with skill and respond in fresh ways. When they are tired, you may know to put on a certain old movie and make popcorn. When they are anxious, you might take them on a long drive with the windows down. Your care has range. It rarely feels like the same old routine.',
-      'Some people with this aspect build creative work with a partner, such as two partners who run a small pottery studio or write songs together. Shared craft deepens the bond. Even without a shared project, you tend to bring play into love, such as inventing silly family traditions the kids will still talk about at forty.',
+      'You may even build creative work with a partner, like running a small pottery studio or writing songs together. Shared craft deepens the bond. Even without a shared project, you tend to bring play into love, such as inventing silly family traditions the kids will still talk about at forty.',
     ],
     career: [
       'At work, Moon quintile Midheaven favors any job where feeling meets craft. Writing, design, cooking, music, styling and event planning all reward someone who knows how to move people. You might be the planner who makes a retirement party feel like a love letter to the person leaving. Your work has a mood, and people feel it.',
       'You may also have a talent for making public roles more human. A manager with this aspect might start meetings by asking about weekend plans, then use what she hears to shape assignments. A store owner might design a shop window that makes people smile on a gray morning. You turn ordinary work into something with warmth.',
     ],
     money: [
-      'With money, this quintile often earns through a personal style. Clients pay extra for work that feels made for them. A photographer with this aspect might charge more than average because families love how the photos capture their real moods, laughter and tears included. Your signature becomes your value in the market.',
+      'Your income often grows from a personal style. Clients pay extra for work that feels made for them. A photographer with this aspect might charge more than average because families love how the photos capture their real moods, laughter and tears included. Your signature becomes your value in the market.',
       'You may also find money in a skill others see as a hobby. Baking, sewing or flower arranging can turn into income once you practice it seriously. Start small, like a booth at a weekend market. If people keep coming back, you have found something worth building on, and the market will tell you how far it can go.',
     ],
     feelings: [
       'Your feelings tend to pile up like clay waiting for hands. You want to do something with them, like write a page or rearrange a room. Making things helps you process emotions. A hard week might end with you baking bread at midnight, and you feel calmer by the time the loaf cools on the counter.',
-      'You may also feel a deep satisfaction when your work touches someone. A thank you note from a client or a child laughing at your puppet show can carry you for weeks. That feedback loop matters. It tells you that the private feelings you poured into the work reached someone outside your own walls.',
+      'A deep satisfaction comes when your work touches someone. A thank you note from a client or a child laughing at your puppet show can carry you for weeks. That feedback loop matters. It tells you that the private feelings you poured into the work reached someone outside your own walls.',
     ],
     actions: [
-      'In action, you tend to experiment. You try a new approach, watch how people respond and adjust. A teacher with this aspect might test several ways of explaining fractions until one makes the whole class light up. That willingness to tinker is how the quintile grows. Each experiment adds a little more to your skill.',
+      'You tend to work by experiment. You try a new approach, watch how people respond and adjust. A teacher with this aspect might test several ways of explaining fractions until one makes the whole class light up. That willingness to tinker is how the quintile grows. Each experiment adds a little more to your skill.',
       'You also act with timing and flair. You know when a joke will ease a tense meeting, or when a small gift will mend a rift between friends. These moves look effortless to others, yet they come from years of watching people closely. Your actions carry a personal stamp that makes them memorable.',
     ],
   },
@@ -65,14 +65,14 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
     love: [
       'With a partner, creativity can become a way to dodge hard talks. You plan a beautiful dinner to smooth over a fight, yet the fight itself never gets discussed. The gesture is lovely, and the problem stays. A partner may come to feel that your creative care is a way of keeping them at a distance.',
       'You may also expect a partner to notice every detail of your effort. When they miss the handmade card or the special meal, it stings, and you feel unseen. Tell them what the gesture means to you. Most partners want to notice, and a little guidance helps them see what you see.',
-      'Some people with this aspect put on a good show in love while hiding real feelings. You are charming and thoughtful, yet your own needs stay tucked away. Let a partner see the rough draft of you, with the messy moods and uncertain days. Real closeness grows in that unedited space.',
+      'There can also be a habit of putting on a good show in love while hiding real feelings. You are charming and thoughtful, yet your own needs stay tucked away. Let a partner see the rough draft of you, with the messy moods and uncertain days. Real closeness grows in that unedited space.',
     ],
     career: [
-      'At work, the main risk is treating your gift as a side note. You may take a steady job that ignores your talent and keep the creative part for weekends. That can work for a while. Yet the quintile grows through public use, and keeping it private can leave you restless at your desk.',
+      'Treating your gift as a side note is the big career mistake. You may take a steady job that ignores your talent and keep the creative part for weekends. That can work for a while. Yet the quintile grows through public use, and keeping it private can leave you restless at your desk.',
       'You may also chase a polished image over honest work. In fields like media or marketing, it is easy to learn what moves people and use it without meaning it. Over time, that can feel hollow. Return to what you truly feel, and let your public work carry that truth, even if it feels a little rough.',
     ],
     money: [
-      'With money, the strain often means undercharging. Personal touches take time, and you may give them away for free because charging feels awkward. The handwritten notes and custom details add up to hours each month. Count that time and price it in. Clients who value your style will pay for it.',
+      'Undercharging is a common money problem with this aspect. Personal touches take time, and you may give them away for free because charging feels awkward. The handwritten notes and custom details add up to hours each month. Count that time and price it in. Clients who value your style will pay for it.',
       'You may also overspend on materials in search of the perfect result, like the finest flour or the priciest camera lens. Some quality matters. Yet skill matters more than gear. Many of your best pieces will come from simple tools used with care and practice, so spend on lessons before equipment.',
     ],
     feelings: [
@@ -80,7 +80,7 @@ export const MOON_QUINTILE_MIDHEAVEN: AspectCopy = {
       'Some people with this aspect depend on praise to keep creating. A kind comment fuels a week of work. A silence or a harsh review stops them cold. Learning to create for the joy of it, with praise as a bonus, makes the gift far more stable. Keep a private sketchbook just for you.',
     ],
     actions: [
-      'Projects may get dropped the moment the first try disappoints. You buy the paints, try once, dislike the result and quit. Quintiles need patience. The first ten tries are practice, and the gift starts to appear in the next ten. Stay with it longer than feels comfortable.',
+      'Projects may get dropped the moment the first try disappoints. You buy the paints, try once, dislike the result and quit. The paint dries in the jar. Quintiles need patience. The first ten tries are practice, and the gift starts to appear in the next ten. Stay with it longer than feels comfortable.',
       'You may also change your style too often, chasing whatever feels new. One month it is candles, the next it is podcasts. Variety can feed creativity. Yet a signature style needs time to form. Pick one craft for a full year and see how deep it can go before you switch to the next.',
     ],
   },

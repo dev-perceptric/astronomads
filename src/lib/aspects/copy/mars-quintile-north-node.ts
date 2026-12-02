@@ -13,7 +13,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
     strained: ['cleverness for its own sake', 'technique over purpose', 'showing off', 'perfect plans, no moves', 'tricks in a fight', 'impatient practice', 'raw talent left raw', 'skill aimed backward'],
   },
   description: [
-    'Mars is the planet of action and desire. It shows how you go after what you want and how you meet a challenge. Some people with a strong Mars charge straight ahead. Others plan a careful attack. Mars also shapes how you handle anger and competition, from a friendly board game to a tense job interview.',
+    'Mars is the planet of action and desire, the part of you that reaches for a prize and squares up to a rival. Some people with a strong Mars charge straight ahead. Others plan a careful attack. Mars also shapes how you handle anger and competition, from a friendly board game to a tense job interview.',
     'The North Node marks the direction your life is learning to grow toward. Picture two tilted hoops, the Moon\'s orbit and the Sun\'s yearly path. The North Node is where the Moon\'s hoop rises across the Sun\'s, and that crossing slides backward through the zodiac every 18.6 years. Growth there feels new and meaningful. The South Node, straight across, holds habits you already know by heart.',
     'Quintiles measure 72 degrees, a fifth of the circle, and our charts count them only within 2 degrees. They belong to the fifth harmonic, which astrologers link to creative skill and personal style. Quintiles rarely show up on their own. They grow through practice, like a craft. With Mars quintile the North Node, the craft is bold, inventive action in service of your growth.',
   ],
@@ -35,7 +35,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
       'Desire may have an artful side too. You like romance that involves a bit of skill or surprise. Dancing in the kitchen or planning a weekend down to the hour can both feel like ways of flirting. The craft of love matters to you as much as the feeling, and you keep refining it over the years.',
     ],
     career: [
-      'At work, this aspect fits roles that blend action with craft. Sports coaching, stage combat, product design, surgery, trial law and competitive cooking all reward skilled, inventive moves under pressure. You do your best work when you can develop a personal method and keep improving it over time, one small change at a time.',
+      'Roles that blend action with craft fit you well. Sports coaching, stage combat, product design, surgery, trial law and competitive cooking all reward skilled, inventive moves under pressure. You do your best work when you can develop a personal method and keep improving it over time, one small change at a time.',
       'Your growth at work often comes through mastery. You get better and better at one thing, and each new level opens a new door. A line cook who perfects a signature dish might be offered a head chef role. The skill itself becomes the bridge toward the career your North Node points to.',
     ],
     money: [
@@ -55,7 +55,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'Gone sour, this quintile turns cleverness into a game for its own sake. You come up with smart moves and forget what they were for. The strategy gets more attention than the goal. You might spend a year perfecting a business plan, with color coded charts, and never open the shop.',
       'Talent can also stay raw. Quintiles need practice, and some people with this aspect never put in the hours. They sense they have a gift for bold, creative action, yet they never build it into a real skill. The result can feel like a song you keep humming but never learn to play.',
-      'Skill can also slip into your fights. You set clever traps in debates or win by a trick. It works in the moment and costs trust, sometimes with people you care about most. The way back is aiming your craft at growth and building instead of at winning.',
+      'Skill can also slip into your fights. You set clever traps in debates or win by a trick. It works in the moment and costs trust, sometimes with people you care about most. The way back is aiming your craft at growth and building instead of at winning. Save the clever lines for the stage or the court, where they belong.',
     ],
     lines: {
       love: 'Clever games in place of plain honesty, or romance staged more than felt.',
@@ -63,7 +63,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
       money: 'Clever schemes that never get tested in the real world.',
     },
     love: [
-      'In love, strain can look like playing games. You plan the perfect text and the perfect timing, and lose the simple honesty that makes love work. A partner might feel managed, as if every moment were planned for effect. Saying what you feel in plain words, without strategy, can be the bravest move of all.',
+      'Game playing is the love trap here. You plan the perfect text and the perfect timing, and lose the simple honesty that makes love work. A partner might feel managed, as if every moment were planned for effect. Saying what you feel in plain words, without strategy, can be the bravest move of all.',
       'You may also stage romance instead of living it. The anniversary dinner is perfect, yet the daily warmth is missing. The craft of love takes over the heart of it. Small, simple acts, like a hug when your partner walks in tired or a cup of tea left by the bed, often matter more than any grand gesture.',
       'Some people with this quintile use their wit in fights. They win arguments with clever lines and leave the partner feeling small. It may feel good for a minute. Over time, it wears down trust. Aim the cleverness at solving the problem together. A shared win feels far better than scoring a point.',
     ],
@@ -80,7 +80,7 @@ export const MARS_QUINTILE_NORTH_NODE: AspectCopy = {
       'You may also feel restless without a creative outlet for your drive. When Mars has no craft to pour into, it can turn into irritation or boredom. A hobby that asks for skill and nerve, like fencing or improv, can give that energy a healthy home. Two evenings a week can change your whole mood.',
     ],
     actions: [
-      'In action, the strained version waits for the perfect move and never makes one. Plans pile up. You know exactly how you would do it, if only the moment were right. The moment rarely is. Practice in small, imperfect ways, such as one rough draft a week, and the better moves will come later.',
+      'The stalled version of this quintile waits for the perfect move and never makes one. Plans pile up. You know exactly how you would do it, if only the moment were right. The moment rarely is. Practice in small, imperfect ways, such as one rough draft a week, and the better moves will come later.',
       'Skill can also get aimed backward, toward old habits instead of growth. You use your talent to stay comfortable, polishing an old craft long after it stops helping you grow. Ask whether your skill is serving your North Node or just keeping you busy in familiar territory. An honest answer can point you toward the next craft worth learning.',
     ],
   },

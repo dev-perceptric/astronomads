@@ -32,11 +32,11 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     love: [
       'In love, you want a partner who sees the whole of you, the public face and the tired one at home. Because so much of your feeling goes into your work, a partner who respects that work makes you feel deeply loved. A simple "I saw how hard you worked today" can mean more to you than a dozen roses.',
       'You often care for a partner the way you care for the people you serve, with steady attention and a good memory for details. You remember the name of their childhood dog and the way they like their eggs. Partners feel held. Many describe life with you as the feeling of coming home after a long trip.',
-      'Your relationships can also become part of your public story. Some people with this aspect meet a partner at work or build a business together, like a couple who run a bed and breakfast and greet every guest as a pair. Shared purpose deepens the bond. When home and work feel connected, you feel whole.',
+      'Your relationships can also become part of your public story. Some of you meet a partner at work or build a business together, like a couple who run a bed and breakfast and greet every guest as a pair. Shared purpose deepens the bond. When home and work feel connected, you feel whole.',
     ],
     career: [
       'At work, this aspect shines in any job that meets a basic human need. Cooking, nursing, real estate, childcare, counseling and hotel work all reward a person who makes others feel safe. You do well where people arrive tired, hungry or worried and leave feeling better. Your warmth is your strongest skill, and clients remember it long after they forget the details.',
-      'You may also be good with the public as a whole. Many people with this aspect end up as the face of something, like a local news host, a beloved coach or the voice on a community radio show. Strangers feel they know you. That gift brings loyalty, and loyal people stay with you through slow years.',
+      'You may also be good with the public as a whole. You might end up as the face of something, like a local news host, a beloved coach or the voice on a community radio show. Strangers feel they know you. That gift brings loyalty, and loyal people stay with you through slow years.',
     ],
     money: [
       'With money, this aspect often earns through trust. Customers return because they feel cared for, and word of mouth does most of your advertising. A hairdresser with this aspect might keep the same clients for twenty years, through weddings, new babies and a few divorces. Steady relationships turn into steady income over time.',
@@ -44,7 +44,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       'Inside, Moon conjunct Midheaven often feels like having no wall between your heart and your work. When you believe in what you do, you feel lit up and alive. A good day at work can carry you through a hard week at home. Feeling useful to others sits close to the center of who you are.',
-      'You may also feel your parents in your career, especially the one who raised you most. Some people follow a mother into her trade. Others build the career she wished she had. Knowing whose dream you carry helps you hold on to the parts that feel like yours and set down the parts that never fit.',
+      'Your parents may show up in your career too, especially the one who raised you most. Some people follow a mother into her trade. Others build the career she wished she had. Knowing whose dream you carry helps you hold on to the parts that feel like yours and set down the parts that never fit.',
     ],
     actions: [
       'In action, you move by instinct. You often know what to do before you can explain why, like calling a friend at the exact moment they needed it. At work this looks like good timing. You launch the bake sale the week everyone feels generous, and you pitch the idea when the boss is in a good mood.',
@@ -65,7 +65,7 @@ export const MOON_CONJUNCT_MIDHEAVEN: AspectCopy = {
     love: [
       'In love, the trouble can start when your work gets the best of your caring. You spend the day listening to patients or customers, then come home with nothing left. Your partner gets the tired version, the one who wants silence and toast for dinner. Over time they may feel like a lower priority than strangers.',
       'Work moods can also follow you through the front door. A cold word from your boss turns into a sharp word to your partner over the dishes. Partners learn to read your face as you walk in. Say what happened at work out loud, even briefly, so the feeling has somewhere to go besides the person you love.',
-      'Some people with this aspect pick partners who look good on paper, the kind of match a parent or a small town would approve. The public picture matters a lot to you. Yet a relationship chosen for its image can feel lonely inside. Ask yourself who makes you laugh when you are in your pajamas, and give that more weight.',
+      'There can be a pull toward partners who look good on paper, the kind of match a parent or a small town would approve. The public picture matters a lot to you. Yet a relationship chosen for its image can feel lonely inside. Ask yourself who makes you laugh when you are in your pajamas, and give that more weight.',
     ],
     career: [
       'At work, the risk is taking everything personally. A changed policy or a missed promotion can feel like a rejection of your whole self. You might stew for weeks or leave in a flash of hurt. It helps to keep one trusted friend outside the job who can say, "This is about the budget, and you are still good at this."',

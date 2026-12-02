@@ -63,7 +63,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
       money: 'Survival mode that never switches off, even when the danger has passed.',
     },
     love: [
-      'In love, strain can look like treating a partner as a rival. You argue to win, even when you agree on the big things. A fight about which road to take on a trip becomes a contest of wills. Your partner may feel worn down, and you may feel unseen, both at once.',
+      'Treating a partner as a rival is a common slip in love. You argue to win, even when you agree on the big things. A fight about which road to take on a trip becomes a contest of wills. Your partner may feel worn down, and you may feel unseen, both at once.',
       'Some people with this opposition attract partners who carry their anger for them. The partner has the temper, and you play the calm one. Over time, you may feel like the anger lives across the table. Part of the work is owning your own fire, so love feels like a meeting of equals.',
       'You may also fall back on going it alone. When closeness gets hard, you pull away and handle things yourself. That old independence feels safe. Yet the North Node often asks for the very thing you are dodging, such as letting someone in or making a big decision together. Staying in the room is the brave move now.',
     ],
@@ -80,7 +80,7 @@ export const MARS_OPPOSITE_NORTH_NODE: AspectCopy = {
       'Some people with this opposition feel tired of struggle without knowing why. Every year seems to bring a new fight. The tiredness is a message worth reading. It suggests the old way has run its course, the way a pair of boots wears through at the sole. Rest and new goals often help more than another round in the ring.',
     ],
     actions: [
-      'In action, the strained version pushes past the lesson. You force results through sheer will when a softer approach would work better. You may hurt relationships or tire your body out. The force works in the short term and costs a lot over time, like flooring a car in first gear for every trip.',
+      'Force is the trouble in action: you push past the lesson. You force results through sheer will when a softer approach would work better. You may hurt relationships or tire your body out. The force works in the short term and costs a lot over time, like flooring a car in first gear for every trip.',
       'Reflex can also lead to old mistakes. You react the same way you did at sixteen, slamming the same doors, then wonder why the result feels familiar. Slow down. Ask, "What would my North Node do here?" Then try that, even if it feels clumsy. Each try loosens the groove a little.',
     ],
   },

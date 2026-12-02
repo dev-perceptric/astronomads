@@ -7,25 +7,25 @@ export const PLUTO_BIQUINTILE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'A slow, subtle gift for piecing broken things into something whole, one that tends to ripen in your later years.',
   intro:
-    'Pluto bi-quintile North Node joins the planet of depth and rebirth to your path of growth at 144 degrees, two fifths of the circle. The bi-quintile is the quintile\'s subtler sibling, a talent that tends to bloom later in life. Think of a mosaic maker who collects broken tiles for years before the picture shows. Hard experiences become the pieces. With time and practice, you learn to set them into something whole that helps you, and others, move forward. About 3 in 100 people have it.',
+    'Pluto bi-quintile North Node sets Pluto, keeper of buried things, 144 degrees from the point of your growth, two fifths of the circle. The bi-quintile is the quintile\'s subtler sibling, a talent that tends to bloom later in life. Think of a mosaic maker who collects broken tiles for years before the picture shows. Hard experiences become the pieces. With time and practice, you learn to set them into something whole that helps you, and others, move forward. About 3 in 100 people have it.',
   keywords: {
     best: ['late blooming wisdom', 'making whole from broken', 'patient insight', 'subtle power', 'a gift for meaning', 'reading between the lines', 'mature craft', 'healing by design'],
     strained: ['gifts that wait too long', 'doubt about your knack', 'stuck in old pieces', 'brooding', 'hidden talents', 'impatience with slow growth', 'a heavy outlook', 'hoarding the past'],
   },
   description: [
-    'Pluto governs the depths: endings, power, buried feelings and the force that rebuilds after a loss. Its sign belongs to a generation. The North Node marks the direction your life wants to grow, while the South Node across from it holds familiar ground. In this aspect, Pluto sits 144 degrees from the North Node and only 36 degrees from the South Node, so it draws on old depth and turns it toward the future.',
+    'Pluto governs the depths: endings, power, buried feelings and the force that rebuilds after a loss. A whole age group shares its sign. The North Node marks where your life is headed, while the South Node across from it holds familiar ground. In this aspect, Pluto sits 144 degrees from the North Node and only 36 degrees from the South Node, so it draws on old depth and turns it toward the future.',
     'A bi-quintile is an angle of 144 degrees, two fifths of the circle. Like the quintile, it belongs to the fifth harmonic, the family of aspects tied to talent and creative style. Our charts count it within 2 degrees. Astrologers often find bi-quintile gifts subtler than quintile ones. They tend to grow with age and experience, the way a cook gets better at soup after decades at the stove.',
     'Together, Pluto and the North Node at this angle suggest a talent for reworking what life has broken. Old losses and hard lessons become raw material. Over years, you learn to fit them together into insight or useful help. A person who lost a home to fire might, twenty years later, design houses that families can leave safely in an emergency, turning grief into guidance.',
   ],
   quote: 'Pluto bi-quintile North Node gathers the broken pieces of a life and, in time, sets them into a picture worth seeing.',
   best: {
     overview: [
-      'At its finest, this bi-quintile gives you a slow, deep wisdom that people seek out. You have a way of seeing patterns in hard times, links others miss. A friend might bring you a messy crisis, and you help them see how it fits a larger story. That gift often feels modest at first and grows rich with the years.',
-      'Many people with this aspect find their stride later than their peers. In their twenties they may feel unsure of their talents. By their forties or fifties, a clear skill has formed, built from everything they have lived through. Late bloomers with this placement often say the waiting was worth it, since the gift arrived fully grown.',
+      'At its finest, this bi-quintile gives you a slow, deep wisdom that people seek out. You see patterns in hard times, links others miss. A friend might bring you a messy crisis, and you help them see how it fits a larger story. That gift often feels modest at first and grows rich with the years.',
+      'People with this aspect often hit their stride later than their peers. In their twenties they may feel unsure of their talents. By their forties or fifties, a clear skill has formed, built from everything they have lived through. Late bloomers with this placement often say the waiting was worth it, since the gift arrived fully grown.',
       'Since the orb is tight, the bi-quintile touches small slices of each generation, often one to five months long. Those born from June to early November 2017 carry it, with Pluto in Capricorn and the North Node in Leo. So do those born from August to early November 1987, with Pluto in Scorpio and the node in Aries. Only some in each group will feel it strongly, often those whose personal planets touch Pluto or the nodes.',
     ],
     lines: {
-      love: 'Love that deepens over decades, with a gift for healing old hurts.',
+      love: 'Love that deepens over decades, and a knack for mending what the past broke.',
       career: 'Work that grows richer with age: counseling, writing, history, design.',
       money: 'Slow, steady wealth built from long experience and careful reworking.',
     },
@@ -43,11 +43,11 @@ export const PLUTO_BIQUINTILE_NORTH_NODE: AspectCopy = {
       'You also find value in old things and old knowledge. Antiques, vintage clothing, family recipes and nearly lost skills can turn into income when you rework them for today. A grandmother\'s quilt pattern might become the base of a small online shop. Your eye for meaning makes old things feel new again, and buyers can sense the care.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a slow ripening. You may feel unformed for a while, as if your real shape is still on its way. Then, bit by bit, a clear sense of self emerges, built from all you have survived. That self feels earned and solid, and it rarely shakes when storms come.',
-      'You also have a talent for finding meaning in sorrow. Grief does its work on you and leaves wisdom behind. Years after a loss, you may find you understand life more fully because of it. That understanding helps you stay steady and kind when others are going through the same dark season.',
+      'From the inside, life with this aspect can feel like a slow ripening. You may feel unformed for a while, as if your real shape is still on its way. Then, bit by bit, a clear sense of self emerges, built from all you have survived. That self feels earned and solid, and it rarely shakes when storms come.',
+      'Sorrow tends to teach you. Grief does its slow work and leaves a kind of wisdom behind, like silt after a flood. Years after a loss, you may find you understand life more fully because of it. That understanding helps you stay steady and kind when others are going through the same dark season.',
     ],
     actions: [
-      'In action, you are patient and thoughtful. You prefer to gather pieces before you build. You might collect notes and old photos for years before writing a family history that your relatives treasure. When you finally act, the result has a depth that quick work rarely reaches. People keep what you make.',
+      'You work like a collector first and a builder second. Patience comes naturally. You might collect notes and old photos for years before writing a family history that your relatives treasure. When you finally act, the result has a depth that quick work rarely reaches. People keep what you make.',
       'You also act as a bridge between past and future. You keep old wisdom alive and adapt it for new times. A craftsperson with this aspect might teach a fading trade, like blacksmithing or bookbinding, to young students who carry it forward. That act of renewal sits at the heart of this aspect.',
     ],
   },
@@ -81,14 +81,14 @@ export const PLUTO_BIQUINTILE_NORTH_NODE: AspectCopy = {
     ],
     actions: [
       'Gathering can turn into hiding. You collect notes and materials for a project that never starts, and the pile grows. Each new box feels like progress while the real work waits. Pick a start date and begin with whatever you have. The rest can join as you go, and the picture will guide you.',
-      'You may also hold back from sharing what you know, assuming no one wants an older or deeper view. Yet many people are hungry for exactly that. Offer to mentor someone. Write a short piece about a lesson you learned the hard way. Your bi-quintile gift grows once it reaches other hands.',
+      'Sharing what you know can feel pointless, as if no one wants an older or deeper view. Yet many people are hungry for exactly that. Offer to mentor someone. Write a short piece about a lesson you learned the hard way. Your bi-quintile gift grows once it reaches other hands.',
     ],
   },
   growth: [
     'The key to Pluto bi-quintile North Node is patience paired with practice. Choose a craft that rewards long effort, like writing, healing work or design, and keep at it through the slow years. Keep a record of your progress. Looking back after five years, you will see the picture forming.',
     'Make peace with your past by putting it to use. Each hard experience is a piece of the mosaic. Ask what one old loss taught you, and find a way to share that lesson, whether in a story, a class, or a single conversation with someone who needs it right now.',
-    'Trust your timing. This aspect often brings its best gifts after forty. Instead of measuring yourself against early risers, notice how your skill deepens year by year. Celebrate small proofs of growth. A late bloom is still a bloom, and it often lasts longer than the early ones.',
-    'Finally, keep one foot in the future. Pluto sits near your South Node in this aspect, so the past pulls hard. Balance it by learning something new each year, a tool or a skill your younger self never knew. New pieces keep the mosaic fresh and the picture growing.',
+    'Trust your timing. This aspect often brings its best gifts after forty. Instead of measuring yourself against early risers, notice how your skill deepens year by year. Celebrate small proofs of growth. A late bloom is still a bloom, and it often lasts longer than the early ones. Your pace is part of the design.',
+    'Finally, keep one foot in the future. Pluto sits near your South Node in this aspect, so the past pulls hard. Balance it by learning something new each year, a tool or a skill your younger self never knew. New pieces keep the mosaic fresh and the picture growing. Stay curious, and the old pieces will find new places to fit.',
   ],
   faq: [
     {
@@ -108,12 +108,12 @@ export const PLUTO_BIQUINTILE_NORTH_NODE: AspectCopy = {
       a: 'Bi-quintile talents seem to need raw material, and Pluto\'s raw material is experience: loss, change and hard choices. Those pile up over the years. By midlife, there is enough to work with, and the skill of shaping it has had time to grow. Many people only recognize this gift in their forties or later.',
     },
     {
-      q: 'What role does the South Node play?',
+      q: 'How does the South Node fit in?',
       a: 'At 144 degrees from the North Node, Pluto sits 36 degrees from the South Node. That closeness ties the talent to the past. Your gift draws on old depth, from family history or early hard times, and turns it toward future growth. The work is using the past as material without getting stuck in it.',
     },
     {
       q: 'Can I build this talent on purpose?',
-      a: 'Yes. Fifth harmonic aspects respond well to practice. Choose a craft that lets you work with depth and meaning, and give it regular time. Reflect on your experience and make things from it. The bi-quintile rewards steady effort over many years, so the earlier you start practicing, the richer the later bloom.',
+      a: 'Yes. Fifth harmonic aspects respond well to practice. Pick work or a hobby with real depth and meaning, and give it regular time. Reflect on your experience and make things from it. The bi-quintile rewards steady effort over many years, so the earlier you start practicing, the richer the later bloom.',
     },
   ],
 };
