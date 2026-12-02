@@ -31,7 +31,7 @@ export const SYNASTRY_URANUS_SEXTILE_NEPTUNE: AspectCopy = {
     },
     attraction: [
       "The attraction here is gentle and curious. The Uranus person notices the Neptune person's dreamy depth and wants to know more. The Neptune person finds the Uranus person refreshing, like cold water on a hot day. There is often a sense of freedom in the early weeks. Neither feels trapped, and both feel interested.",
-      "Romance grows best around shared projects and small surprises. A date might be a class in glassblowing, or a drive to a lake to test a homemade kite at sunset. The Uranus person likes to invent the plan. The Neptune person likes to add something tender, like a poem tucked into the picnic basket. Couples of any gender can swap those parts easily.",
+      "Romance grows best around shared projects and small surprises. A date might be a class in glassblowing, or a drive to a lake to test a homemade kite at sunset. The Uranus person likes to invent the plan. The Neptune person likes to add something tender, like a poem tucked into the picnic basket. Any couple, of any gender, can swap those parts easily.",
       "Physical closeness has a playful, open feel. These two can talk about what they like without shame, and they enjoy trying new things now and then. The sextile keeps the mood light. Desire grows when life includes adventure, and it rests when the pair sits together in calm, sharing music.",
     ],
     friendship: [
@@ -83,11 +83,11 @@ export const SYNASTRY_URANUS_SEXTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Uranus person, strain can feel like boredom. The Neptune person is lovely, yet the spark seems to fade. You may grow restless and blame the relationship. Often the real problem is that you stopped bringing fresh ideas to it.",
-      "Your best move is to invite the Neptune person into your next experiment. Ask for their view, then act on it together. Your energy is the engine of this contact. When you share it, the bond wakes up again.",
+      "Try inviting the Neptune person into your next experiment. Ask for their view, then act on it together. Your energy is the engine of this contact. When you share it, the bond wakes up again.",
     ],
     forB: [
-      "For the Neptune person, strain can feel like waiting for a sign that never comes. You hope the Uranus person will make the move. You may drift into fantasy or quiet sadness. You may also give your dreams away and let them fade.",
-      "Your best move is to name one dream out loud and ask for help with it. The Uranus person responds well to a clear invitation. When you take the first step, you often find they were ready all along. Your vision gives the pair a direction.",
+      "For the Neptune person, strain can feel like waiting for a sign that never comes. You hope the Uranus person will make the move. You may drift into fantasy or a low, gray sadness. You may also give your dreams away and let them fade.",
+      "Start by naming one dream out loud and ask for help with it. The Uranus person responds well to a clear invitation. When you take the first step, you often find they were ready all along. Your vision gives the pair a direction.",
     ],
   },
   growth: [

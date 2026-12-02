@@ -31,7 +31,7 @@ export const SYNASTRY_URANUS_QUINTILE_NEPTUNE: AspectCopy = {
     },
     attraction: [
       "The attraction here starts in the act of making. Two people meet in a pottery studio, a coding club or a community theater. Something about the way the other works catches their eye. The Uranus person admires the Neptune person's feel for beauty. The Neptune person admires the Uranus person's daring. Interest grows as they spend more evenings side by side.",
-      "Romance with this tie often looks like a long creative collaboration. A couple might write a graphic novel together over several years, one drawing and one writing. Dates are often projects: building a light show for a friend's wedding, or a weekend spent designing a garden with a hidden reading nook. Couples of any gender trade roles as the work demands.",
+      "Romance with this tie often looks like a long creative collaboration. A couple might write a graphic novel together over several years, one drawing and one writing. Dates are often projects: building a light show for a friend's wedding, or a weekend spent designing a garden with a hidden reading nook. Partners of any gender trade roles as the work demands.",
       "Closeness carries a playful, inventive quality. These two like to surprise each other and to create little worlds of their own. A bedroom might hold a homemade star projector or a playlist that changes with the time of night. Desire stays alive through imagination, and the pair keeps finding new ways to delight each other.",
     ],
     friendship: [
@@ -83,11 +83,11 @@ export const SYNASTRY_URANUS_QUINTILE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Uranus person, strain can feel like your ideas getting lost in someone else's dream. The Neptune person may soften your edges too much, and your work loses its bite. You may feel frustrated and want to work alone.",
-      "Your best move is to speak up about what matters in your vision, while staying open to their touch. Keep a project of your own alongside the shared one. Your inventiveness is a gift, and it shines brightest when both people feel heard.",
+      "Speak up about what matters in your vision, while staying open to their touch. Keep a project of your own alongside the shared one. Your inventiveness is a gift, and it shines brightest when both people feel heard.",
     ],
     forB: [
       "For the Neptune person, strain can feel like being rushed. The Uranus person keeps changing direction, and you lose the thread of the feeling you were building. You may drift off or give up.",
-      "Your best move is to ask for time and space to finish what you start. Tell the Uranus person what each piece means to you. When they understand the heart of it, they often slow down. Your vision gives the shared work its soul.",
+      "Ask for time and space to finish what you start. Tell the Uranus person what each piece means to you. When they understand the heart of it, they often slow down. Your vision gives the shared work its soul.",
     ],
   },
   growth: [

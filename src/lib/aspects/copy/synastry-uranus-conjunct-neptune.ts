@@ -21,7 +21,7 @@ export const SYNASTRY_URANUS_CONJUNCT_NEPTUNE: AspectCopy = {
   best: {
     overview: [
       "At its best, this contact feels like two radios tuned to the same far station. The Uranus person says something odd and brilliant, and the Neptune person replies with a picture of exactly what they meant. Conversations leap from a strange dream to a plan for a solar powered cabin in under ten minutes. Each one feels less weird in the other's company.",
-      "The fusion wakes up both planets. The Uranus person learns that a new idea can carry a soul, and that progress means more when it helps people feel less alone. The Neptune person learns that a dream can have wiring and a power switch. One might sketch a quiet app for people who wake at 3 a.m. with anxious thoughts, while the other writes the gentle voice inside it.",
+      "The fusion wakes up both planets. The Uranus person learns that a new idea can carry a soul, and that progress means more when it helps people feel less alone. The Neptune person learns that a dream can have wiring and a power switch. One might sketch a calm app for people who wake at 3 a.m. with anxious thoughts, while the other writes the gentle voice inside it.",
       "When this tie links people born years apart, it often feels like a meeting of eras. The older person's ideals get a jolt of new life. The younger person finds that their sudden urges have deep roots. A teacher and a student, or an aunt and a niece, may discover that they long for the same better world, each from their own end of history.",
     ],
     lines: {

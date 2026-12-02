@@ -31,7 +31,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     },
     attraction: [
       "The attraction here feels natural and a little magical. The Uranus person senses something gentle and deep in the Neptune person. The Neptune person senses a bright, free spirit in the Uranus person. Neither feels the need to perform. Being together feels like coming home to a house with the porch light on and a song playing somewhere.",
-      "Romance flows around shared wonder. A date could be a planetarium show followed by a long talk on the grass, or a weekend building a treehouse with fairy lights. The Uranus person brings the novelty. The Neptune person brings the enchantment. Couples of any gender find the roles shift easily from day to day.",
+      "Romance flows around shared wonder. A date could be a planetarium show followed by a long talk on the grass, or a weekend building a treehouse with fairy lights. The Uranus person brings the novelty. The Neptune person brings the enchantment. Whatever the genders involved, the roles shift easily from day to day.",
       "Physical closeness feels easy and open hearted. These two are willing to try new things and also happy to drift in long, slow moments. Touch carries a sense of trust. Desire may ebb and flow, and neither person worries much about it. The ease itself becomes a kind of intimacy.",
     ],
     friendship: [
@@ -83,11 +83,11 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Uranus person, strain can feel like restlessness in a cozy room. Everything is fine, and you feel stuck. You may pull away or look for excitement somewhere else, then feel bad about it.",
-      "Your best move is to bring your restless energy into the relationship. Suggest a new project or adventure together. The Neptune person usually says yes. Your spark is what keeps this flow moving.",
+      "Bring your restless energy into the relationship. Suggest a new project or adventure together. The Neptune person usually says yes. Your spark is what keeps this flow moving.",
     ],
     forB: [
       "For the Neptune person, strain can feel like a lovely fog. You drift along, happy enough, yet a part of you longs for more. You may dream of a fuller life without asking for it.",
-      "Your best move is to say your dream out loud and ask the Uranus person to help. They love a clear invitation. When you speak up, the flow between you finds a direction, and your imagination gets to shine in daylight.",
+      "Say your dream out loud and ask the Uranus person to help. They love a clear invitation. When you speak up, the flow between you finds a direction, and your imagination gets to shine in daylight.",
     ],
   },
   growth: [

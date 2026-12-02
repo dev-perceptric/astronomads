@@ -83,11 +83,11 @@ export const SYNASTRY_URANUS_SQUARE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Uranus person, strain can feel like walking through cobwebs. The Neptune person's moods and hopes seem to cling to you. You may feel blamed for things you never promised. Your instinct is to flee, which leaves the problem behind and the hurt growing.",
-      "Your best move is to stay and speak plainly, then give a clear timeline for space when you need it. Tell the Neptune person what is true for you, kindly and early. Your honesty can heal this bond if it comes with steadiness.",
+      "What helps most is to stay and speak plainly, then give a clear timeline for space when you need it. Tell the Neptune person what is true for you, kindly and early. Your honesty can heal this bond if it comes with steadiness.",
     ],
     forB: [
       "For the Neptune person, strain can feel like living on shifting sand. The Uranus person changes plans, moods and minds faster than you can follow. You may feel foolish for hoping. You may also make excuses for them that hurt you.",
-      "Your best move is to trust what you see over what you wish. Ask direct questions and hold them to direct answers. Keep your own life rich with friends and work you love. When you stand on your own ground, the square becomes a source of growth for you.",
+      "It helps to trust what you see over what you wish. Ask direct questions and hold them to direct answers. Keep your own life rich with friends and work you love. When you stand on your own ground, the square becomes a source of growth for you.",
     ],
   },
   growth: [

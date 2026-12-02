@@ -79,11 +79,11 @@ export const SYNASTRY_JUPITER_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     longRun: [
       'Years in, the risk is never noticing the gift at all. The couple may compare their bond to flashier relationships and feel it lacks spark. They overlook the subtle ways they shape each other. One partner may even leave in search of something more obvious, only to realize later what was lost.',
-      'What helps is looking back on purpose. Every few years, sit together and list what you have made and given since you met. The bi-quintile shows itself in hindsight. Seeing it clearly often renews both people\'s gratitude, along with their wish to keep building something together.',
+      'What helps is looking back on purpose. Every few years, sit together and list what you have made and given since you met. An old photo album or a stack of calendars can jog the memory. The bi-quintile shows itself in hindsight. Seeing it clearly often renews both people\'s gratitude, along with their wish to keep building something together.',
     ],
     forA: [
       'For the Jupiter person, strain can feel like impatience. You want results, and this bond moves slowly. You may push the Neptune person to commit to a plan or a label before they are ready. Or you may lose interest and chase faster, brighter connections elsewhere, then miss the depth you left behind.',
-      'Your best move is to trust the slow pace. Treat the bond like a garden of bulbs planted in fall: you see nothing for months, then spring arrives. Keep showing up with warmth and faith. Your patience will be rewarded in ways you could hardly picture at the start.',
+      'Your best move is to trust the slow pace. Treat the bond like a garden of bulbs planted in fall: you see nothing for months, then spring arrives. Keep showing up with warmth and faith, even through the dull weeks. Your patience will be rewarded in ways you could hardly picture at the start.',
     ],
     forB: [
       'For the Neptune person, strain can feel like being rushed or misunderstood. The Jupiter person\'s need for clear answers can make your slow, intuitive way seem like a flaw. You may retreat into daydreams or doubt the bond itself. Later you may regret pulling away just as things were ripening.',

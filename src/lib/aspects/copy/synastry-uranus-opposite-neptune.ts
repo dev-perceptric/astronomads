@@ -83,11 +83,11 @@ export const SYNASTRY_URANUS_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     forA: [
       "For the Uranus person, strain can feel like being dragged into fog. The Neptune person's moods and hopes seem to slow you down. You may feel guilty for wanting to move on, or frustrated that they miss what you see.",
-      "Your best move is to slow down and ask questions. Listen to the dream behind their hesitation. Your clarity is a gift, and it lands best when it comes with patience. Often you find their fog holds wisdom your light missed.",
+      "The way forward is to slow down and ask questions. Listen to the dream behind their hesitation. Your clarity is a gift, and it lands best when it comes with patience. Often you find their fog holds wisdom your light missed.",
     ],
     forB: [
       "For the Neptune person, strain can feel like being blinded by a harsh light. The Uranus person's bluntness and speed may feel cruel. You may withdraw or try to soften them by giving up your own needs.",
-      "Your best move is to speak plainly about what you feel and what you need. Hold on to your own view without apology. When you stand firm and stay kind, the Uranus person often respects you more, and the two of you find balance.",
+      "Your strength here is to speak plainly about what you feel and what you need. Hold on to your own view without apology. When you stand firm and stay kind, the Uranus person often respects you more, and the two of you find balance.",
     ],
   },
   growth: [

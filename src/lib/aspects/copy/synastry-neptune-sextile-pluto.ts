@@ -80,7 +80,7 @@ export const SYNASTRY_NEPTUNE_SEXTILE_PLUTO: AspectCopy = {
       "The fix is to treat the sextile as a standing invitation. Name the issue early and offer a way forward. Pluto respects courage and Neptune responds to gentleness, so a direct and soft approach works best. Most fights here end well once someone speaks first.",
     ],
     longRun: [
-      "Over the years, the danger is that the bond fades into background noise. The pair share a house or a long friendship, yet live side by side lives. Shared dreams shrink into a vague hope for someday. Pluto may feel bored and look for intensity elsewhere, while Neptune slips into fantasy.",
+      "Over the years, the danger is that the bond fades into background noise. The pair share a house or a long friendship, yet live parallel lives. Shared dreams shrink into a vague hope for someday. Pluto may feel bored and look for intensity elsewhere, while Neptune slips into fantasy.",
       "What helps is a fresh shared project, chosen on purpose. Plan a trip, start a garden, or volunteer together once a month. Small acts of reaching out, like asking about a dream from years ago, can open the gate again.",
     ],
     forA: [

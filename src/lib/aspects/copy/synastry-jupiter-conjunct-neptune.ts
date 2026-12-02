@@ -15,7 +15,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_NEPTUNE: AspectCopy = {
   description: [
     'Jupiter is the largest planet and, in astrology, the great widener. In a birth chart it shows where you feel lucky and what you believe in. It takes about twelve years to go around the zodiac, so it spends about a year in each sign. Neptune is far slower, about fourteen years per sign. It rules dreams, music, compassion and the wish to dissolve into something bigger than yourself. Jupiter says there is more out there. Neptune says there is something beyond.',
     'A conjunction is two points at the same spot in the zodiac, within 8 degrees on our charts. In synastry it fuses something in one person with something in the other. With two slow planets, that fusion has a catch. Neptune barely moves in a year, and Jupiter sits in one sign for months, so two friends born the same spring may share this tie simply because their birth year had it. About 5 in 100 people are born with Jupiter conjunct Neptune in their own chart. Between people born years apart, the contact becomes a true meeting of two lives.',
-    'Jupiter on Neptune is sunlight through stained glass. Jupiter brings the light: belief, warmth and the sense that life has a point. Neptune brings the colors: longing, imagination and a feel for what lies under the surface. The Jupiter person sees the Neptune person\'s dreams and calls them worth chasing. The Neptune person gives the Jupiter person\'s faith a softer, more mystical shape. These pairs often find each other in a choir loft or a volunteer kitchen, anywhere that feeds the soul.',
+    'Jupiter on Neptune is sunlight through stained glass. Jupiter brings the light: belief and the sense that life has a point. Neptune brings the colors: longing and a feel for what lies under the surface. The Jupiter person sees the Neptune person\'s dreams and calls them worth chasing. The Neptune person gives the Jupiter person\'s faith a softer, more mystical shape. These pairs often find each other in a choir loft or a volunteer kitchen, anywhere that feeds the soul.',
   ],
   quote: 'Your Jupiter tells their dream it is allowed to be big. Their Neptune shows your faith what it looks like in color.',
   best: {
@@ -91,7 +91,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_NEPTUNE: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Jupiter conjunct Neptune is keeping the dream and adding the facts. These two will always share a sense of wonder. The work is checking that wonder against bank statements, calendars and honest feelings. A dream that survives a spreadsheet is a dream worth chasing together, and these two have the faith to chase it far.',
+    'The growth path for Jupiter conjunct Neptune is keeping the dream and adding the facts. These two will always share a sense of wonder. The work is checking that wonder against bank statements and honest feelings. A dream that survives a spreadsheet is a dream worth chasing together, and these two have the faith to chase it far.',
     'Give the shared idealism a real outlet. Volunteer at the same shelter on Saturdays, or plan one trip a year to a place that stirs the soul. Generosity pointed outward keeps it from turning into rescue between the two of you. The world gets a little kinder, and so does the home, when the giving has somewhere to go.',
     'Remember that this contact belongs partly to your birth years. If you were born close in time, you share it with many people, so look for where it touches your personal planets or angles to see why it feels so personal. If you were born years apart, it is a rarer meeting, and worth tending with extra care.',
   ],
@@ -114,7 +114,7 @@ export const SYNASTRY_JUPITER_CONJUNCT_NEPTUNE: AspectCopy = {
   faq: [
     {
       q: 'Is Jupiter conjunct Neptune in synastry a good sign?',
-      a: 'It is a warm and hopeful sign, especially for shared faith, art and kindness. It shows two people who dream in the same direction. On its own it says little about daily comfort or staying power, so check Moon and Saturn contacts too. Think of it as a shared song that still needs two people to keep the beat.',
+      a: 'It is a warm and hopeful sign, especially for shared faith and kindness. It shows two people who dream in the same direction. On its own it says little about daily comfort or staying power, so check Moon and Saturn contacts too. Think of it as a shared song that still needs two people to keep the beat.',
     },
     {
       q: 'We were born the same year. Does this contact still mean something?',
