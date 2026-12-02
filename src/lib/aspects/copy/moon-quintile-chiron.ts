@@ -20,7 +20,7 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
   quote: 'With Moon quintile Chiron, the hurt becomes clay, and your hands slowly learn what it wants to be.',
   best: {
     overview: [
-      'At its best, Moon quintile Chiron gives you a gift for making comfort in your own style. Some people bring soup. You bring a playlist titled "For the Bad Days" with a handwritten note about each song. The care is personal and clever, and people keep it for years. Your kindness has a signature.',
+      'Moon quintile Chiron lets you make comfort in your own style. Some people bring soup. You bring a playlist titled "For the Bad Days" with a handwritten note about each song. The care is personal and clever, and people keep it for years. Your kindness has a signature.',
       'This aspect also turns your own healing into a creative act. When something hurts, you work with it. You might paint the house you grew up in from memory, adding the cracks you remember in the porch steps. By the time the paint dries, the memory feels lighter. Making things is how you digest feelings.',
       'The talent grows with practice. Your first attempts may feel clumsy, like the lopsided mug from a first pottery class. Keep going. Over the years, your work gains depth and skill, and people begin to seek it out. Many people with this quintile find their best work in their thirties and forties, after real practice.',
     ],
@@ -43,17 +43,17 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
       'You also spend in creative ways. You might turn an old shirt into a pillow, or mend a cracked bowl with gold glue instead of throwing it away. That thrift has style. It saves money, and it fills your home with objects that carry stories, which feels richer than anything bought new.',
     ],
     feelings: [
-      'Inside, this quintile can feel like a workshop in your chest. Feelings come in as rough wood, and with time you shape them into something smooth. You may feel restless until you have made something from a hard week, whether a sketch or a long journal entry. Once you have, you feel calm again.',
+      'This quintile can feel like a workshop in your chest. Feelings come in as rough wood, and with time you shape them into something smooth. You may feel restless until you have made something from a hard week, whether a sketch or a long journal entry. Once you have, you feel calm again.',
       'There is also a playful wisdom in you. You know that pain and humor often sit side by side. You can laugh about the strange family holidays of your childhood and still honor how hard they were. That mix helps you stay soft without getting stuck in sadness. It also makes you wonderful company at two in the morning.',
     ],
     actions: [
-      'In action, you make things. A friend loses a pet, and you sketch the dog from an old photo and frame it. A neighbor moves away, and you bake a loaf of their favorite bread for the road. Your care takes form in objects and acts, each one shaped for the person receiving it.',
+      'You make things. A friend loses a pet, and you sketch the dog from an old photo and frame it. A neighbor moves away, and you bake a loaf of their favorite bread for the road. Your care takes form in objects and acts, each one shaped for the person receiving it.',
       'You also practice. People with this quintile who thrive tend to keep a regular creative habit, like writing every morning or playing piano after dinner. The habit is the secret. The talent is real, and it needs steady use to grow from a spark into a light others can see by.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Moon quintile Chiron can leave a real talent sitting unused. Because quintiles need practice, the gift may feel weak at first. You try writing about your childhood, the first page looks clumsy and you put the notebook away for ten years. The talent waits, a little dusty, for you to come back.',
+      'The hard side of Moon quintile Chiron is a real talent left sitting unused. Because quintiles need practice, the gift may feel weak at first. You try writing about your childhood, the first page looks clumsy and you put the notebook away for ten years. The talent waits, a little dusty, for you to come back.',
       'Perfectionism is another strain. Since the work touches your old hurt, every flaw can feel like proof that you are flawed too. You might rewrite the same song thirty times and never share it. The fear of being seen as clumsy or too much keeps the gift locked in a drawer.',
       'This aspect also tempts you to use art as a hiding place. You can make beautiful things about pain without ever feeling the pain itself. The work looks deep, yet inside you stay numb. Real healing asks you to feel first, then make. With that order, the work grows richer and you grow lighter.',
     ],
@@ -65,7 +65,7 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain can look like romance as performance. You plan the perfect surprise, yet you avoid saying "I feel scared." Your partner gets a lovely gift and still feels far from you. Creative gestures are a real gift, and they work best alongside plain, honest words spoken face to face.',
       'You may also feel hurt when a partner misses the meaning of what you made. You spent a month on a scrapbook, and they flipped through it in five minutes. The old wound whispers that your care is unwanted. Often the truth is simpler: they need you to tell them what it means to you.',
-      'The way back is to pair making with talking. Give the gift, then share the story behind it. "I made this because you told me about your grandmother\'s kitchen." That one sentence lets your partner see your heart as well as your craft. Closeness grows when both arrive together.',
+      'Pair making with talking. Give the gift, then share the story behind it. "I made this because you told me about your grandmother\'s kitchen." That one sentence lets your partner see your heart as well as your craft. Closeness grows when both arrive together.',
     ],
     career: [
       'At work, the risk is never training the talent. You may stay in a job that pays the bills while your creative gift fades. Or you may rush to share deeply personal work online before you are ready, then feel crushed by a few cold comments. Both paths come from the same old fear of being seen.',
@@ -85,7 +85,7 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Moon quintile Chiron is to practice the gift on purpose. Choose one creative form that feels close to your heart, whether cooking, drawing, music or writing, and give it twenty minutes a day. Treat it like brushing your teeth. Within a year, you will see a real change in your skill and your mood.',
+    'Practice the gift on purpose. Choose one creative form that feels close to your heart, whether cooking, drawing, music or writing, and give it twenty minutes a day. Treat it like brushing your teeth. Within a year, you will see a real change in your skill and your mood.',
     'Use your craft to process your own story first. Write the letter to your younger self, or cook your grandmother\'s soup and notice what memories rise. Private work like this heals the old hurt. It also gives your public work more depth and honesty when you are ready to share it with the world.',
     'Then share the gift with people who need it. Teach a free art class at a shelter, or make memory books for families who lost someone. Your talent was built from pain, and it can turn other people\'s pain into something they can hold in their hands. That is the heart of this gift.',
     'Be patient with the timeline. Quintile talents often bloom later than other gifts, because they need both skill and life experience. The person who starts writing songs at forty may write their best ones at sixty. Every year of living adds material, and every year of practice adds the hands to shape it.',

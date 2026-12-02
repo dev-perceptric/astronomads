@@ -7,7 +7,7 @@ export const MOON_OPPOSITE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Moon opposite Chiron faces your feelings toward an old hurt, and you often meet both the wound and its cure in other people.',
   intro:
-    'Moon opposite Chiron places the Moon, your feelings and your need to belong, directly across the chart from Chiron, the sign of an old wound and the skill of healing. An opposition is a pull between two ends, like a rope held tight by two people. With this aspect, the hurt often seems to live outside you. You may keep meeting people who need rescue, or people who poke your sore spot. In time you learn that the mirror shows your own face, and the healing begins at home.',
+    'Moon opposite Chiron places the Moon, your feelings and your need to belong, directly across the chart from Chiron, the mark of an old wound and the skill of healing. An opposition is a pull between two ends, like a rope held tight by two people. With this aspect, the hurt often seems to live outside you. You may keep meeting people who need rescue, or people who poke your sore spot. In time you learn that the mirror shows your own face, and the healing begins at home.',
   keywords: {
     best: ['healing through others', 'balanced care', 'mirror wisdom', 'deep listening', 'give and receive', 'empathy for opposites', 'repair in relationships', 'seeing both sides'],
     strained: ['rescuer and rescued', 'hurt seen in others', 'seesaw moods', 'drawn to wounded partners', 'blaming the mirror', 'needs on hold', 'tug of war at home', 'feeling torn'],
@@ -20,7 +20,7 @@ export const MOON_OPPOSITE_CHIRON: AspectCopy = {
   quote: 'With Moon opposite Chiron, the face across the table often holds the hurt you came here to heal.',
   best: {
     overview: [
-      'At its best, Moon opposite Chiron makes you an expert in the space between people. You sense what each person in a room needs, even when their needs clash. At a tense family reunion, you might move between an angry uncle and a hurt cousin, carrying a plate of food and a kind word to each until the mood eases.',
+      'Handled well, Moon opposite Chiron makes you an expert in the space between people. You sense what each person in a room needs, even when their needs clash. At a tense family reunion, you might move between an angry uncle and a hurt cousin, carrying a plate of food and a kind word to each until the mood eases.',
       'This aspect also teaches you balance. You learn, often the hard way, that caring for others works best when you care for yourself too. Once that lesson lands, you become a model of healthy giving. Friends hear you say, "I can help on Tuesday, but I need Sunday for me," and they learn from it.',
       'Your relationships become places of real repair. You and the people you love help each other heal, taking turns as the one who holds and the one who is held. Over the years, this give and take builds bonds that feel honest and strong, like two trees that grew up leaning on each other.',
     ],
@@ -53,7 +53,7 @@ export const MOON_OPPOSITE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Moon opposite Chiron can make you see your hurt everywhere except in yourself. A partner seems cold, or a friend seems endlessly needy. Each one carries a piece of the wound. It can take years to notice that the same pattern follows you from home to home and from love to love.',
+      'When it goes wrong, Moon opposite Chiron can make you see your hurt everywhere except in yourself. A partner seems cold, or a friend seems endlessly needy. Each one carries a piece of the wound. It can take years to notice that the same pattern follows you from home to home and from love to love.',
       'The seesaw is another strain. You may swing between rescuing others and needing rescue yourself. One year you pour all your care into a partner in crisis. The next year you crash, and you wonder why nobody shows up for you the way you showed up for them. Both ends of the seesaw leave you tired.',
       'The opposition simply asks for balance. Once you see the pattern, you can step to the middle of the seesaw, where both ends feel lighter. Many people with this aspect find that midlife brings exactly this shift, and their relationships improve a great deal. The pull never vanishes, yet it stops running the show.',
     ],
@@ -65,7 +65,7 @@ export const MOON_OPPOSITE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain often shows up as a pattern of partners. You might keep choosing people with sad stories, hoping your love will heal them. Or you might keep choosing people who echo a parent who hurt you. Either way, the relationship replays an old scene, and the ending feels painfully familiar.',
       'You may also blame the mirror. When a partner triggers your sore spot, it feels like their fault. Sometimes it is. Often, though, they are touching a wound that was there long before they arrived. Fights can circle for hours because neither of you can see the old story underneath.',
-      'The way back is to ask, during a hard moment, "What part of this is mine?" That single question can turn a fight into a real talk. It also helps to choose partners who do their own healing work. Two people tending their own wounds make a far steadier couple than one person tending both.',
+      'During a hard moment, ask, "What part of this is mine?" That single question can turn a fight into a real talk. It also helps to choose partners who do their own healing work. Two people tending their own wounds make a far steadier couple than one person tending both.',
     ],
     career: [
       'At work, you may give too much to clients or coworkers. You stay late for the colleague going through a divorce, and you take client calls on weekends. It feels like care, yet it leaves you empty. When nobody thanks you, the old hurt flares, and you feel invisible in a room full of people.',
@@ -85,7 +85,7 @@ export const MOON_OPPOSITE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Moon opposite Chiron is to bring the healing home. When someone else\'s pain moves you deeply, ask what it reminds you of. Often the answer points to your own early story. Tending that story directly, through therapy or long talks with a trusted elder, frees you from replaying it with every new person.',
+    'Bring the healing home. When someone else\'s pain moves you deeply, ask what it reminds you of. Often the answer points to your own early story. Tending that story directly, through therapy or long talks with a trusted elder, frees you from replaying it with every new person.',
     'Practice receiving as much as giving. Keep a mental tally for one month: how often do you help, and how often do you let others help you? If the scale tips heavily, ask for one small favor each week. Let a friend bring you lunch. Let a partner plan the weekend.',
     'Choose relationships that run both ways. Notice the people who ask how you are and wait for the answer. Spend more time with them. Over the years, these balanced bonds will do more to heal the old hurt than any rescue ever could, and they let your gift for care shine without draining you.',
   ],

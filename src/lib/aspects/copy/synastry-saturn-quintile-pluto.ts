@@ -84,11 +84,11 @@ export const SYNASTRY_SATURN_QUINTILE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Saturn person, strain feels like being stuck as the critic. You see every flaw, and pointing them out has become a habit. The Pluto person pulls away, and you feel unthanked for your care. Inside, you may fear that without your control, everything you built together would fall apart.',
-      'The remedy is trusting the other\'s process. Let a project be imperfect for a while. Praise what the Pluto person brings, even when it looks messy at first. When you relax, they lean back in, and the work between you starts to flow again with its old ease.',
+      'The remedy is trusting the other\'s process, even when it looks strange to you. Let a project be imperfect for a while. Praise what the Pluto person brings, even when it looks messy at first. When you relax, they lean back in, and the work between you starts to flow again with its old ease.',
     ],
     forB: [
       'For the Pluto person, strain feels like your depth is never good enough. Every insight gets sent back for revision. You may grow secretive about your work or push to take over the whole thing. Inside, you may feel controlled and unseen, as if your best ideas only count once someone else approves them.',
-      'Things ease when you share openly and accept some structure. Show the Saturn person your process early, before you feel defensive. Ask for help with the parts you find hard. When they feel included, they soften, and your shared talent comes back to life, often stronger for the break.',
+      'Things ease when you share openly and accept some structure, even a little. Show the Saturn person your process early, before you feel defensive. Ask for help with the parts you find hard. When they feel included, they soften, and your shared talent comes back to life, often stronger for the break.',
     ],
   },
   growth: [

@@ -92,7 +92,7 @@ export const SYNASTRY_MERCURY_QUINTILE_MARS: AspectCopy = {
   },
   growth: [
     'The growth path for Mercury quintile Mars is practice. This contact gives a talent, and talents grow through use. Pick a shared craft, like a sport or a creative project, and work at it together on a regular schedule. The more you practice, the more the gift shows itself.',
-    'Keep the play kind. The quintile loves wit, and wit can cut. Agree that your cleverness is for the team and never aimed at each other. Celebrate each other\'s part out loud, and share credit freely, especially in front of other people.',
+    'Keep the play kind. The quintile loves wit, and wit can cut. Agree that your cleverness is for the team and never aimed at each other. If a joke lands wrong, say so in the moment and let the other person try again. Celebrate each other\'s part out loud, and share credit freely, especially in front of other people.',
     'Let the talent mature. Quintile skills often deepen over years. A pair who start out trading jokes at a party might, a decade later, run a beloved community theater or a busy bike repair shop. Patience and steady effort turn a knack into something that outlasts the two of you.',
     'Notice where the knack shows up first. For some pairs it is games, and for others it is cooking or fixing old machines. Follow that thread. The fifth harmonic likes a medium, a specific place to work, and once you find yours, the practice starts to feel like play.',
   ],

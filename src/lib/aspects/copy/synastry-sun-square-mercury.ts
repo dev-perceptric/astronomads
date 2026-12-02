@@ -52,7 +52,7 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
     ],
     forB: [
       'To the Mercury person, the Sun person is a worthy opponent. Your mind feels awake in their company. You notice things and say them, and the Sun person takes your words seriously enough to argue. That sharpens your thinking. You may find you become a better writer or speaker through these talks.',
-      'You also learn to speak with care. The Sun person\'s pride teaches you that how you say something matters as much as what you say. Over time your words gain both edge and warmth. That skill serves you everywhere, from the office to a crowded holiday table.',
+      'You also learn to speak with care. The Sun person\'s pride teaches you that how you say something matters as much as what you say. Over time your words gain both edge and warmth. That skill serves you everywhere, from the office to a crowded holiday table. You become the person others trust to say the hard thing kindly.',
     ],
   },
   strained: {
@@ -67,12 +67,12 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
       conflict: 'Arguments about tone that never reach the real issue.',
     },
     attraction: [
-      'In love, the strain can turn flirting into bickering. Teasing that once felt playful begins to sting. The Mercury person corrects the Sun person in front of friends. The Sun person rolls their eyes at the Mercury person\'s stories. Small jabs pile up until neither one feels admired anymore.',
+      'In love, the strain can turn flirting into bickering. Teasing that once felt playful begins to sting. The Mercury person corrects the Sun person in front of friends. The Sun person rolls their eyes at the Mercury person\'s stories. Small jabs pile up until neither one feels admired anymore. The spark is still there, buried under a pile of small corrections.',
       'Desire suffers when one person feels judged. The Sun person may stop sharing plans to avoid critique. The Mercury person may hold back affection after being brushed off once too often. Distance grows. Each thinks the other started it, and each is partly right, which makes it hard for either to make the first move.',
       'Repair starts with praise. The Mercury person can make a habit of telling the Sun person one thing they admire every day. The Sun person can ask about the Mercury person\'s ideas and listen to the end. Kind words, said often, change the tone of the whole bond faster than either expects.',
     ],
     friendship: [
-      'Between friends, debates can harden into a contest. Every talk becomes a chance to prove a point. The Mercury friend nitpicks facts. The Sun friend takes disagreement personally. Others in the group start to dread the moment these two get going at a dinner party.',
+      'Between friends, debates can harden into a contest. Every talk becomes a chance to prove a point. The Mercury friend nitpicks facts. The Sun friend takes disagreement personally. Others in the group start to dread the moment these two get going at a dinner party. The host starts seating them at opposite ends of the table.',
       'Agree on some ground rules. Pick a few topics to set aside for a while, and let either friend call a time out. Make room for things with no debate in them, like a hike or a movie in a dark theater. Shared fun without words reminds both why they liked each other in the first place.',
     ],
     conflict: [
@@ -80,22 +80,22 @@ export const SYNASTRY_SUN_SQUARE_MERCURY: AspectCopy = {
       'Separate the content from the tone. The Sun person can say, "I hear your point, and the tone hurt." The Mercury person can say it again without the edge. Then both can deal with the issue itself. Jotting notes during a heated talk also helps this pair stay on track.',
     ],
     longRun: [
-      'Years in, constant friction can wear people down. The Sun person may feel they can never do anything right. The Mercury person may feel they can never speak freely. Each starts to look for understanding elsewhere, with friends or coworkers who seem easier to talk to.',
+      'Years in, constant friction can wear people down. The Sun person may feel they can never do anything right. The Mercury person may feel they can never speak freely. Each starts to look for understanding elsewhere, with friends or coworkers who seem easier to talk to. The home grows polite and distant, which can feel worse than the fights.',
       'Couples who last with this square usually learn to fight fair and praise often. Some set a weekly time to raise concerns, so issues have a set place. Others take a communication class together. The square stays, and that is fine. Tamed, it keeps the bond honest and the talk alive.',
     ],
     forA: [
-      'Strain can leave the Sun person feeling picked apart. Every plan gets questions, and you start to feel that nothing you do is good enough. You may get defensive or stop sharing what matters to you. That loneliness can hurt more than any single comment.',
+      'Strain can leave the Sun person feeling picked apart. Every plan gets questions, and you start to feel that nothing you do is good enough. You may get defensive or stop sharing what matters to you. That loneliness can hurt more than any single comment, because the one person whose opinion you prize seems to be against you.',
       'Separate your self from your ideas. A critique of a plan is about the plan. Ask the Mercury person what they like about it, too. And tell them plainly when you need support more than feedback. Most Mercury people adjust fast once they know, because they never meant to wound you.',
     ],
     forB: [
       'The Mercury person under strain may feel they walk on eggshells. Every honest comment seems to set off the Sun person\'s pride. Or your ideas get brushed aside by someone whose mind was made up before you spoke. You may feel unheard and start to bite your tongue, or sharpen it.',
-      'Pick your moments. Ask before giving feedback, and lead with what works. Stand up for your ideas calmly when they are dismissed. The Sun person often respects firmness, as long as it comes without contempt. Calm and clear wins more ground here than clever and cutting.',
+      'Pick your moments. Ask before giving feedback, and lead with what works. Stand up for your ideas calmly when they are dismissed. The Sun person often respects firmness, as long as it comes without contempt. Calm and clear wins more ground here than clever and cutting. Save the sharp wit for the jokes you share.',
     ],
   },
   growth: [
     'Friction becomes fuel when respect sits at the center of every debate. These two have a rare chance to make each other sharper and braver. The work is keeping the pressure kind, so it builds strength over time. Good friction polishes a stone. Careless friction wears a hole in it.',
     'Practice the art of good feedback. The Mercury person can try a simple order: one thing that works, then one thing to change. The Sun person can practice hearing feedback as a gift, and saying thank you even when it stings. After a few months, the old sting often fades into something closer to trust.',
-    'Find shared challenges outside the relationship. A debate is more fun when you are on the same side. Team up at a trivia night, or take on a home project with a tight deadline. The square\'s energy then points outward, and the pair feel like partners again.',
+    'Find shared challenges outside the relationship. A debate is more fun when you are on the same side. Team up at a trivia night, or take on a home project with a tight deadline. The square\'s energy then points outward, and the pair feel like partners again. Winning together feels far better than winning against each other, and both remember it.',
   ],
   bySign: [
     'In cardinal signs, your Sun and their Mercury both want to lead. Aries, Cancer, Libra and Capricorn are signs of starting things, so the clash is about who sets the direction. A Sun in Aries may charge ahead while a Mercury in Cancer worries out loud about the feelings left behind. Picture a couple planning a move, one booking the truck while the other still asks whether the kids are ready. Taking turns at the wheel, and naming who decides what, cools it down.',

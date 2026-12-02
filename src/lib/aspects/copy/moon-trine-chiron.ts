@@ -20,7 +20,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
   quote: 'With Moon trine Chiron, healing hums under your feelings like a song you learned before you could talk.',
   best: {
     overview: [
-      'At its best, Moon trine Chiron makes you a natural source of calm. You walk into a tense kitchen, and somehow the voices drop. You have a soft way of asking questions that helps people relax. Kids and animals often come to you first at parties, which tells you something about the safety you give off.',
+      'Moon trine Chiron makes you a natural source of calm. You walk into a tense kitchen, and somehow the voices drop. You have a soft way of asking questions that helps people relax. Kids and animals often come to you first at parties, which tells you something about the safety you give off.',
       'This aspect also gives you a gift for recovery. When life knocks you down, you feel it fully, then rise without much drama. A breakup hurts for a season, and then it becomes a lesson you can share. Your feelings move like a river: they flood sometimes, and they always find their channel again.',
       'Many people with this trine have a strong sense that pain can be useful. They see how their own hard moments made them kinder. That view rubs off on others. A friend in crisis may hear you say, "This will teach you something," and somehow believe it, because you are living proof.',
     ],
@@ -39,11 +39,11 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
       'You also make teams feel safe enough to try new things. Under your lead, people admit mistakes early because they trust you will help fix them. That makes projects run smoothly. Some people with this aspect become the mentor every new hire hopes for, the one who says, "Everyone struggles at first. You are doing fine."',
     ],
     money: [
-      'With money, Moon trine Chiron often brings a calm relationship with earning and spending. You rarely panic over bills, because you trust that you will work things out. That trust tends to pay off, since a calm mind makes better choices. Many people with this trine build savings slowly and steadily without much stress.',
+      'Moon trine Chiron often brings a calm relationship with earning and spending. You rarely panic over bills, because you trust that you will work things out. That trust tends to pay off, since a calm mind makes better choices. Many people with this trine build savings slowly and steadily without much stress.',
       'You may also earn through soothing skills. Some run a small yoga studio or a pet sitting service. Others sell homemade soaps that customers swear help them sleep. Your money flows best through work that leaves people feeling a little better than before, and that kind of work rarely runs out of customers.',
     ],
     feelings: [
-      'Inside, this trine often feels like a deep underground spring. Even in sad times, part of you trusts that things will heal. You feel grief fully, yet you rarely drown in it. A bad week passes, and you notice the light changing through the window again. That inner trust works like a strong anchor in rough water.',
+      'This trine often feels like a deep underground spring. Even in sad times, part of you trusts that things will heal. You feel grief fully, yet you rarely drown in it. A bad week passes, and you notice the light changing through the window again. That inner trust works like a strong anchor in rough water.',
       'You also tend to feel at peace with your past. You can look at old family photos and feel love along with a little ache. The hurt is part of the picture, and it belongs there. That ease lets you talk about your history openly, which helps others feel safe to talk about theirs.',
     ],
     actions: [
@@ -65,7 +65,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain can be too much smoothness. You forgive so easily that a partner never learns what hurts you. Small slights pile up, unspoken, because talking about them feels like a fuss. One day you feel distant from someone you love and struggle to explain why, even to yourself.',
       'Some people with this trine become the healer in every relationship. They attract partners who need soothing, and they give it freely. It feels natural, so they rarely notice the imbalance. Over time, they may feel more like a counselor than a lover. The romance thins while the caretaking grows.',
-      'The way back is to let your own needs into the flow. Tell your partner one thing a week that bothered you, even if it seems small. Ask to be comforted for a change. The trine makes these talks go well, and your partner may be glad to finally give back.',
+      'Let your own needs into the flow. Tell your partner one thing a week that bothered you, even if it seems small. Ask to be comforted for a change. The trine makes these talks go well, and your partner may be glad to finally give back.',
     ],
     career: [
       'At work, the risk is wasting a real gift. You may be the person everyone vents to on lunch breaks, yet your official job has nothing to do with care. People gain from your talent all day while you get no credit or pay for it. Over the years, that can feel strangely empty.',
@@ -85,7 +85,7 @@ export const MOON_TRINE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Moon trine Chiron is to treat your healing gift as a real skill. Notice when people feel better around you, and ask what you did. Write it down. Over time you will see your own method, and you can grow it through training or simply more hours spent helping.',
+    'Treat your healing gift as a real skill, because it is one. Notice when people feel better around you, and ask what you did. Write it down. Over time you will see your own method, and you can grow it through training or simply more hours spent helping.',
     'Give your own heart regular care, even when it feels fine. Set aside one evening a month to look back at old feelings, maybe with a journal or a trusted friend. The trine makes this gentle, almost pleasant. You may find a few small hurts waiting that are easy to heal once you see them.',
     'Let your gift flow toward people who need it most. Volunteer with grieving kids, or teach a free class on calming skills at the community center. The more you share the gift, the more it grows, and the more it heals the tender spot that started it all. Giving and healing turn into one motion.',
   ],

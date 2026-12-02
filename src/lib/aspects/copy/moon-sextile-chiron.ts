@@ -20,7 +20,7 @@ export const MOON_SEXTILE_CHIRON: AspectCopy = {
   quote: 'Moon sextile Chiron is a first aid kit in the glove box: it heals best when you remember it is there.',
   best: {
     overview: [
-      'At its best, Moon sextile Chiron gives you an easy way into your own heart. You can name a feeling while it is still small. When something stings, you can say so the same day, often with a little humor. That habit keeps old hurts from piling up, and it makes you good company when other people are hurting too.',
+      'Used well, Moon sextile Chiron gives you an easy way into your own heart. You can name a feeling while it is still small. When something stings, you can say so the same day, often with a little humor. That habit keeps old hurts from piling up, and it makes you good company when other people are hurting too.',
       'This aspect brings timely kindness. You tend to say the right thing at the right moment, without making a big scene of it. A coworker drops a tray in the cafeteria, red in the face, and you crouch down to help and joke about your own clumsy week. The moment passes, and they feel less alone.',
       'Healing for you often arrives through ordinary doors. It might be a garden plot, or a friend who also lost a parent young. You see these chances and step through them. Over time the steps add up, and you become someone who understands pain without being ruled by it. Friends start to ask how you got so steady.',
     ],
@@ -30,12 +30,12 @@ export const MOON_SEXTILE_CHIRON: AspectCopy = {
       money: 'Steady habits around comfort, and a knack for earning through care.',
     },
     love: [
-      'In love, Moon sextile Chiron makes you a partner who can talk about feelings without drama. You might say over breakfast, "That comment last night made me feel small," and then pass the jam. Your partner learns that hard truths can be spoken gently. Problems get handled while they still fit in a teacup.',
+      'Moon sextile Chiron makes you a partner who can talk about feelings without drama. You might say over breakfast, "That comment last night made me feel small," and then pass the jam. Your partner learns that hard truths can be spoken gently. Problems get handled while they still fit in a teacup.',
       'You are also good at helping a partner heal. You notice the topics that make them go silent, like a harsh father or a failed first marriage, and you leave the door open for them to talk when ready. You never push. When they finally speak, you listen with your whole face.',
       'Love works best when you use this gift on purpose. Plan small rituals that check in on feelings, such as a Sunday walk where each of you shares one high and one low from the week. These habits turn your natural ease into a strong bond that lasts through moves and job changes.',
     ],
     career: [
-      'At work, this aspect suits roles that build trust slowly. Physical therapists, hairdressers, driving instructors and peer mentors all spend hours beside people who open up over time. You have a way of making the chair or the car feel safe. Clients come back for your skill, and they stay for the way you listen.',
+      'This aspect suits jobs that build trust slowly. Physical therapists, hairdressers, driving instructors and peer mentors all spend hours beside people who open up over time. You have a way of making the chair or the car feel safe. Clients come back for your skill, and they stay for the way you listen.',
       'You also help teams recover after setbacks. When a big project fails, you are the one who says, "Let\'s talk about what went wrong without blaming anyone." That simple move can turn a sour mood into a useful lesson. Bosses notice that people work better after a talk with you.',
     ],
     money: [
@@ -43,11 +43,11 @@ export const MOON_SEXTILE_CHIRON: AspectCopy = {
       'Some people with this aspect earn through small caring businesses. Think of a home daycare, or a dog walking route that grows by word of mouth. These ventures start modest and grow steady, because clients trust you with what they love most. Your calm manner does much of the selling for you.',
     ],
     feelings: [
-      'Inside, Moon sextile Chiron often feels like having a wise friend in your own head. When you feel low, a calm inner voice asks what you need. Sometimes the answer is a nap. Sometimes it is calling your cousin. You trust that voice more each year, and it rarely steers you wrong.',
+      'From the inside, this sextile often feels like having a wise friend in your own head. When you feel low, a calm inner voice asks what you need. Sometimes the answer is a nap. Sometimes it is calling your cousin. You trust that voice more each year, and it rarely steers you wrong.',
       'Old hurts still visit, but they knock first. A song from your childhood might bring a wave of sadness, and you let it pass through like weather. Then you make a cup of cocoa and get on with the evening. That gentle ease with your own past is a big part of this gift.',
     ],
     actions: [
-      'In action, you turn feelings into small, useful steps. Instead of stewing over a fight with your sister, you text her a photo of an old family joke. Instead of worrying about a sick friend, you drop off a bag of groceries. Little moves like these do much of your healing work.',
+      'You turn feelings into small, useful steps. Instead of stewing over a fight with your sister, you text her a photo of an old family joke. Instead of worrying about a sick friend, you drop off a bag of groceries. Little moves like these do much of your healing work.',
       'You also share what you learn. Many people with this sextile end up running a book club about grief, or writing a blog about getting through a hard childhood. They pass on what helped them in plain words. Readers write back to say they finally feel understood, and their notes heal you a little more.',
     ],
   },
@@ -65,7 +65,7 @@ export const MOON_SEXTILE_CHIRON: AspectCopy = {
     love: [
       'In love, strain often looks like skipping the deeper talks. Things feel pleasant, so why rock the boat? Yet a partner may sense a locked room in you. They ask about your mother and you change the subject to dinner plans. Over time, the closeness stays at the surface, polite and a little lonely.',
       'Some people with this aspect wait for a partner to heal them. They hope the right love will fix the old ache with no effort on their part. A partner can help a great deal, yet the real work stays yours. Leaning too hard on one person tends to tire them out.',
-      'The way back is to use the ease you already have. Pick one soft topic a month and bring it up over a calm meal. Start with, "There is something from when I was a kid I want you to know." Most partners feel honored to hear it, and the bond grows warmer.',
+      'Use the ease you already have. Pick one soft topic a month and bring it up over a calm meal. Start with, "There is something from when I was a kid I want you to know." Most partners feel honored to hear it, and the bond grows warmer.',
     ],
     career: [
       'At work, you may help others grow while your own growth stalls. You coach the new staff and smooth over team fights, yet you pass on the training course that would move you up. The chance sits in your inbox until the deadline goes by. Part of you fears being seen as needy.',
@@ -85,7 +85,7 @@ export const MOON_SEXTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Moon sextile Chiron is to pick up the tools you already hold. Make a short plan for feeling better that fits on an index card, such as a walk and a friend to call. Tape it inside a kitchen cabinet. When a hard day comes, the card does the thinking for you.',
+    'Start by picking up the tools you already hold. Make a short plan for feeling better that fits on an index card, such as a walk and a friend to call. Tape it inside a kitchen cabinet. When a hard day comes, the card does the thinking for you.',
     'Turn your gift outward on a schedule. Volunteer once a month at an animal shelter, or check in on an older neighbor every Sunday. Regular giving keeps the healing muscle strong. It also reminds you how much you have learned from your own rough patches, which helps the old hurt feel useful.',
     'Finally, let someone help you on purpose. Book the counselor, or tell your best friend the story you always skip. The sextile promises that this step will go smoother than you fear. Most people with this aspect find that one honest talk opens more doors than years of waiting ever did.',
   ],

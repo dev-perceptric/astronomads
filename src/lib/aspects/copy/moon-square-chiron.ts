@@ -20,7 +20,7 @@ export const MOON_SQUARE_CHIRON: AspectCopy = {
   quote: 'Moon square Chiron is sandpaper on the heart: rough at first, and the reason the grain finally shows.',
   best: {
     overview: [
-      'At its best, Moon square Chiron gives you courage about feelings. You have met your sore spots head on, often more than once, and you know you will survive the meeting. That makes you brave in hard talks. When a family needs to discuss a parent\'s drinking, you might be the one who calls the meeting and says the first true sentence.',
+      'The finest thing Moon square Chiron gives you is courage about feelings. You have met your sore spots head on, often more than once, and you know you will survive the meeting. That makes you brave in hard talks. When a family needs to discuss a parent\'s drinking, you might be the one who calls the meeting and says the first true sentence.',
       'This aspect also makes you a protector. You feel other people\'s hurt with real force, and you move to do something about it. You might report a neighbor\'s neglected dog, or spend a weekend helping a friend move out of a bad home. Your care comes with a spine. It shows up and holds the line.',
       'The growth here is earned. Each time an old wound flares and you handle it with more skill, you get stronger. By midlife many people with this square have done more inner work than anyone they know. They can spot a trigger and calm it, and they can teach others to do the same with patience and humor.',
     ],
@@ -30,7 +30,7 @@ export const MOON_SQUARE_CHIRON: AspectCopy = {
       money: 'Earns through grit and service, and learns to separate spending from soothing.',
     },
     love: [
-      'In love, Moon square Chiron makes you a partner who stays in the room during hard talks. You may get upset, and you may raise your voice, yet you come back to the table. Partners learn that conflict with you leads somewhere. After a big fight, you are often the one who asks, "Okay, what was that really about?"',
+      'As a partner, you stay in the room during hard talks. You may get upset, and you may raise your voice, yet you come back to the table. Partners learn that conflict with you leads somewhere. After a big fight, you are often the one who asks, "Okay, what was that really about?"',
       'Your love also protects. If someone treats your partner badly, you step in fast. You might call out a rude relative at a holiday dinner, or sit in the waiting room through a partner\'s scary medical test. You know what it feels like to be left alone with pain, and you refuse to let a loved one feel it.',
       'Over time, the friction in this aspect can make a relationship deeper than most. Each repair teaches both of you that love can survive anger. Couples where one partner holds this square often say their bond feels tested and true, like a bridge that has carried heavy trucks for years and still stands firm.',
     ],
@@ -53,7 +53,7 @@ export const MOON_SQUARE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Moon square Chiron can feel like a smoke alarm that screams when you make toast. Small things set off big feelings. A partner\'s sigh or a boss\'s short email can land like an attack. Your body reacts before your mind can check whether the danger is real, and by then the evening has already tilted.',
+      'On a bad day, Moon square Chiron can feel like a smoke alarm that screams when you make toast. Small things set off big feelings. A partner\'s sigh or a boss\'s short email can land like an attack. Your body reacts before your mind can check whether the danger is real, and by then the evening has already tilted.',
       'The square also creates tension between needing comfort and pushing it away. You want to be held, then feel trapped when someone holds you. You ask for help, then get angry when it comes the wrong way. People around you may feel confused about how to care for you. Love starts to feel like a puzzle with a piece missing.',
       'This pattern makes sense once you see where it started. Somewhere early, comfort and pain arrived together, so your system learned to stay on guard. That alarm kept you safe once. With patience, you can adjust it, so it rings for real fires and stays calm for burnt toast. That work takes time, and it pays off.',
     ],
@@ -65,7 +65,7 @@ export const MOON_SQUARE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain can show up as old fights at new tables. A partner forgets your birthday, and suddenly you are eight again, waiting by a window for a parent who never came. The anger feels huge. Your partner sees only a forgotten date and wonders why the house is on fire.',
       'You may also swing between clinging and pushing away. One week you need constant texts. The next week you want space and snap when they call. Partners can feel like they are walking on a frozen pond, never sure where the ice is thin. Neither end of the swing feels good to you either.',
-      'The way back is to slow the moment down. When you feel a big reaction, say, "I am having an old feeling, give me ten minutes." Then walk around the block. Coming back calmer lets you talk about the real hurt. Partners usually respond with relief and real tenderness, and the fight shrinks to its true size.',
+      'Slowing the moment down helps most. When you feel a big reaction, say, "I am having an old feeling, give me ten minutes." Then walk around the block. Coming back calmer lets you talk about the real hurt. Partners usually respond with relief and real tenderness, and the fight shrinks to its true size.',
     ],
     career: [
       'At work, you may take conflict to heart. A coworker\'s note on your report can feel like a judgment on your whole self. You might stew for days, or fire back an email you regret. In helping jobs, you can also absorb too much pain from clients and carry it home in your shoulders.',
@@ -85,7 +85,7 @@ export const MOON_SQUARE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Moon square Chiron is to work with the friction instead of against it. Each time a sore spot flares, treat it as a sign pointing to what needs care. Keep a short log of what happened and how old the feeling seemed. Patterns tend to show up within a month.',
+    'Work with the friction instead of against it. Each time a sore spot flares, treat it as a sign pointing to what needs care. Keep a short log of what happened and how old the feeling seemed. Patterns tend to show up within a month.',
     'Build a calm down plan for your body. Big feelings live in your chest and gut, so slow breathing or a hard walk can help a lot. Practice these on easy days, so they come naturally on hard ones. The goal is a wider gap between the trigger and your choice of what to do next.',
     'Then put your fire to good use. Pick one cause that touches your own story, such as foster care or animal rescue, and give it steady time. Turning pain into action heals the giver as much as the receiver. Over the years, the square that once scraped you becomes your strongest tool.',
   ],

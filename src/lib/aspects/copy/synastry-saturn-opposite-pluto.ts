@@ -84,7 +84,7 @@ export const SYNASTRY_SATURN_OPPOSITE_PLUTO: AspectCopy = {
     ],
     forA: [
       'At the Saturn end, strain feels like being cast as the villain. You want stability, yet the Pluto person treats you like a prison guard. You may grow defensive and stiff. Inside, you may feel unloved for the very things you meant as care, and tired of explaining yourself again and again.',
-      'Try showing the fear behind your rules. Tell the Pluto person what you are protecting and why it matters to you. Loosen one limit as a sign of trust. When they see your softer side, the war often ends, and the old pull between you returns with its warmth.',
+      'Try showing the fear behind your rules, even if your voice shakes. Tell the Pluto person what you are protecting and why it matters to you. Loosen one limit as a sign of trust. When they see your softer side, the war often ends, and the old pull between you returns with its warmth.',
     ],
     forB: [
       'At the Pluto end, strain feels like being judged for who you are. Your feelings seem too much for the Saturn person. Your plans for change seem like threats to them. You may push harder or hide more. Inside, you may feel lonely in a bond that once felt like a perfect fit.',

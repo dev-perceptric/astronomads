@@ -35,7 +35,7 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
       'Desire builds on that ease. Couples of any gender with this trine often say that feeling understood is what makes them feel close. Pillow talk is a highlight. They can share hopes and silly thoughts alike, and both feel safe doing it. The bond feels like a warm room with a good lamp and a door that stays open.',
     ],
     friendship: [
-      'As friends, these two are natural companions. They like the same jokes and can pick up a conversation weeks later right where they left it. A long phone call on a lazy Sunday can drift from old memories to plans for next summer without either one noticing the clock.',
+      'As friends, these two are natural companions. They like the same jokes and can pick up a conversation weeks later right where they left it. A long phone call on a lazy Sunday can drift from old memories to plans for next summer without either one noticing the clock. Neither has to try to be interesting. They simply are, to each other.',
       'This trine also works well in families and teams. A grandparent and grandchild with it may share a love of puzzles or old movies. Coworkers with it can finish a project with little friction. The Mercury person explains, the Sun person leads, and both seem to know their part without being told.',
     ],
     conflict: [
@@ -44,15 +44,15 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     ],
     longRun: [
       'Over the years, this trine makes daily life smooth. Shared decisions about money and home tend to go well, because the two understand each other\'s reasons. Their household runs on good communication. Friends often notice how easily they work as a team, whether they are hosting a dinner or packing for a trip.',
-      'Commitment deepens through shared learning. Couples with this trine stay close when they keep exploring ideas together, through books or travel. The flow keeps the talk alive. Even after decades, many of them say their favorite part of the day is the conversation at the end of it.',
+      'Commitment deepens through shared learning. Couples with this trine stay close when they keep exploring ideas together, through books or travel. The flow keeps the talk alive. Even after decades, many of them say their favorite part of the day is the conversation at the end of it, with the dishes done and the house still.',
     ],
     forA: [
       'Being the Sun person here means being understood without effort. The Mercury person gets what you care about and why it matters. You rarely have to explain yourself. That ease lets you relax and be more fully yourself, which in turn makes you warmer and more generous with everyone else.',
-      'You also enjoy the Mercury person\'s praise, because it rings true. When they compliment your work, they name the exact thing you are proud of. That kind of accurate praise builds real confidence. You may notice you speak more clearly yourself after time together.',
+      'You also enjoy the Mercury person\'s praise, because it rings true. When they compliment your work, they name the exact thing you are proud of. That kind of accurate praise builds real confidence. You may notice you speak more clearly yourself after time together, as if some of their way with words rubs off on you.',
     ],
     forB: [
       'Being the Mercury person here means having a friendly audience. Your ideas fit the Sun person\'s world, and your words seem to light them up. That makes you feel useful and bright. You may find yourself sharing more of your inner thoughts with them than with anyone else you know.',
-      'You also find a natural partner for your mind. The Sun person gives your thinking warmth and a purpose. Helping them reach their goals feels good, and they thank you generously. Over time, you gain confidence in your own voice from all that easy appreciation.',
+      'You also find a natural partner for your mind. The Sun person gives your thinking warmth and a purpose. Helping them reach their goals feels good, and they thank you generously. Over time, you gain confidence in your own voice from all that easy appreciation. You start to believe that your way of seeing the world has real worth.',
     ],
   },
   strained: {
@@ -76,25 +76,25 @@ export const SYNASTRY_SUN_TRINE_MERCURY: AspectCopy = {
     ],
     conflict: [
       'Conflict under strain is usually avoided. Both value the easy flow, so they smooth things over. The Mercury person laughs off a hurt. The Sun person changes the subject. A small issue, like who handles the bills, can swell into a large resentment because no one ever named it out loud.',
-      'Name small issues while they are small. The trine makes these talks go smoothly once begun. The Mercury person can say, "Can I bring something up?" and the Sun person can answer, "Of course." Most problems shrink fast in one honest chat over coffee.',
+      'Name small issues while they are small. The trine makes these talks go smoothly once begun. The Mercury person can say, "Can I bring something up?" and the Sun person can answer, "Of course." Most problems shrink fast in one honest chat over coffee. The hard part is only the first sentence, and this pair is good with sentences.',
     ],
     longRun: [
       'Years in, the risk is drifting apart while living side by side. Talk shrinks to logistics. Each assumes they know what the other thinks, and they stop checking. One day the Sun person announces a big change, and the Mercury person is shocked to hear it for the first time.',
-      'Keeping the flow fresh takes small rituals. A weekly coffee date with no screens works well. So does asking about dreams as well as plans. Trying something new together, like learning a language, gives the trine fresh material to work with and keeps both curious about the other.',
+      'Keeping the flow fresh takes small rituals. A weekly coffee date with no screens works well. So does asking about dreams as well as plans. Trying something new together, like learning a language, gives the trine fresh material to work with and keeps both curious about the other. Curiosity is what keeps this easy bond from going stale.',
     ],
     forA: [
       'For the Sun person, strain can feel like being understood so well that no one asks anymore. The Mercury person assumes they know what you want. You may feel a bit invisible, or bored with talk that stays on the surface. Or you may grow used to easy praise and stop pushing yourself.',
-      'Share something new about yourself. Tell the Mercury person about a dream you have never mentioned. Ask for honest feedback beyond the usual compliments. The trine will carry the talk forward once you open the door, and you may be surprised how much they still want to know.',
+      'Share something new about yourself. Tell the Mercury person about a dream you have never mentioned. Ask for honest feedback beyond the usual compliments. The trine will carry the talk forward once you open the door, and you may be surprised how much they still want to know. Let them see the parts of you that have changed.',
     ],
     forB: [
-      'For the Mercury person, strain can feel like your words have lost their weight. The Sun person nods along, and you wonder if they are really listening. You may coast too, offering easy answers in place of real thought. The link feels comfortable and a little flat.',
-      'Bring fresh ideas. Read something new and share it. Ask the Sun person a question you have never asked. When you praise them, be specific. Your effort will be met with warmth, because the trine always rewards attention, and the Sun person has missed your sharper side.',
+      'For the Mercury person, strain can feel like your words have lost their weight. The Sun person nods along, and you wonder if they are really listening. You may coast too, offering easy answers in place of real thought. The link feels comfortable and a little flat, like a song played so often that you no longer hear it.',
+      'Bring fresh ideas. Read something new and share it. Ask the Sun person a question you have never asked. When you praise them, be specific. Your effort will be met with warmth, because the trine always rewards attention, and the Sun person has missed your sharper side. Let them hear it again.',
     ],
   },
   growth: [
     'A gift used on purpose grows. These two understand each other with rare ease, and the work is keeping that alive by staying curious, year after year. A river stays fresh because it keeps moving, and so does a good conversation. The trine supplies the current. The pair supply the new water.',
     'Use the flow for something real. Start a family blog, or plan a big trip from the first idea to the last receipt. Shared projects give the trine a target and turn easy talk into lasting results. This pair often surprises itself with what it can make when it stops coasting and starts building.',
-    'Welcome the hard talks. The trine makes them easier than they look. Set aside time once a month to ask what each person wishes were different. Because the understanding runs deep, even tough topics usually end in a closer bond and a clear plan.',
+    'Welcome the hard talks. The trine makes them easier than they look. Set aside time once a month to ask what each person wishes were different. Because the understanding runs deep, even tough topics usually end in a closer bond and a clear plan. The flow that made the easy talks pleasant makes the hard ones safe.',
   ],
   bySign: [
     'In fire signs, your Sun and their Mercury share a bold, upbeat style. Aries, Leo and Sagittarius speak with energy, so talk is fast and full of plans. The Mercury person cheers the Sun person on with honest excitement. The Sun person feels inspired and acts. Picture two friends signing up for a half marathon after one excited conversation, then training together every Saturday. The risk is skipping the details, so one of them should read the fine print now and then.',

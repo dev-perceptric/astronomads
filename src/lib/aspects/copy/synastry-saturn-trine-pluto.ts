@@ -84,7 +84,7 @@ export const SYNASTRY_SATURN_TRINE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Saturn person, strain can feel like being taken for granted. You carry the routines and the long view, and the Pluto person seems to assume you always will. You may grow tired and heavy, and slowly withdraw into duty instead of love. Nobody asks how you are, because you always seem fine.',
-      'Ask for what you need. Tell the Pluto person when you feel tired or unseen. Let them carry some of the weight. Allow yourself to rest and to play. When you show your needs, the Pluto person usually responds with deep care, and the flow between you returns.',
+      'Ask for what you need, plainly and without guilt. Tell the Pluto person when you feel tired or unseen. Let them carry some of the weight. Allow yourself to rest and to play. When you show your needs, the Pluto person usually responds with deep care, and the flow between you returns.',
     ],
     forB: [
       'For the Pluto person, strain can feel like slowly going still. The bond is safe, yet you miss the intensity you once had. You may feel that the Saturn person\'s routines have swallowed your fire. You may turn your power toward work or a secret interest just to feel alive again.',

@@ -20,7 +20,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
   quote: 'With Moon bi-quintile Chiron, the healing gift ripens slowly, like fruit on a tree you planted as a child.',
   best: {
     overview: [
-      'At its best, Moon bi-quintile Chiron gives you an unusual eye for emotional patterns. You can listen to someone describe a string of bad relationships and spot the thread that ties them together. You say it gently, maybe as a question, and they sit back in surprise. Your insight feels like a lamp switched on in a dim attic.',
+      'In full bloom, Moon bi-quintile Chiron gives you an unusual eye for emotional patterns. You can listen to someone describe a string of bad relationships and spot the thread that ties them together. You say it gently, maybe as a question, and they sit back in surprise. Your insight feels like a lamp switched on in a dim attic.',
       'This aspect often grows stronger with age. In your twenties, you may have felt your sensitivity was a burden. By your forties or fifties, the same sensitivity has turned into wisdom. Younger people seek you out. You become the neighbor who always seems to know what to say when a family on the street hits hard times.',
       'Your healing style is your own. It might be a walk instead of a talk, or a question nobody else thought to ask. People remember the odd, kind thing you did long after they forget the advice others gave. That personal touch is the mark of a fifth harmonic gift, and it gets sharper every decade.',
     ],
@@ -39,11 +39,11 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
       'You also bring unusual methods to any job. A manager with this aspect might hold team meetings on a walk, or notice that a struggling worker needs a change of desk more than a warning. Your solutions seem odd at first, yet they work. Over time, people trust your instincts about what others need.',
     ],
     money: [
-      'With money, Moon bi-quintile Chiron often brings late rewards. Income may grow slowly in early adulthood, then rise once your unusual skills find their market. Many people with this aspect earn best in their fifties and beyond, when their wisdom is ripe and others will gladly pay for it. Patience is part of the plan.',
+      'Money often comes late with Moon bi-quintile Chiron. Income may grow slowly in early adulthood, then rise once your unusual skills find their market. Many people with this aspect earn best in their fifties and beyond, when their wisdom is ripe and others will gladly pay for it. Patience is part of the plan.',
       'You also tend to spend with care for the long run. You might buy a small house with a garden you know you will enjoy for decades, or save for years to fund a course in a new field. These slow choices mirror the slow, steady growth of the gift itself.',
     ],
     feelings: [
-      'Inside, this aspect can feel like a deep, slow river of understanding. You rarely react fast to emotional events. Instead, you mull them over for days, and then a clear insight arrives, often while you do something ordinary like washing dishes. That delay can feel frustrating, yet the insights are worth the wait.',
+      'Your inner life can feel like a field in winter, with bulbs resting under the snow. You rarely react fast to emotional events. Instead, you mull them over for days, and then a clear insight arrives, often while you do something ordinary like washing dishes. That delay can feel frustrating, yet the insights are worth the wait.',
       'You also grow kinder to yourself with age. The old hurt that once felt sharp becomes something you can study with curiosity. You might reread an old diary and feel tender toward the younger you who wrote it. That self compassion becomes the root of your gift for others.',
     ],
     actions: [
@@ -53,7 +53,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, Moon bi-quintile Chiron can leave you feeling out of step for years. Your way of feeling and healing seems strange next to everyone else\'s. You might cry at odd moments and stay calm when others fall apart. Without knowing why, you may decide something is wrong with you.',
+      'For a long stretch, Moon bi-quintile Chiron can leave you feeling out of step. Your way of feeling and healing seems strange next to everyone else\'s. You might cry at odd moments and stay calm when others fall apart. Without knowing why, you may decide something is wrong with you.',
       'Because the gift ripens slowly, you may also doubt it exists. In your twenties, friends with flashier talents seem to race ahead. You feel unsure what you have to offer. The truth is that your strength is still forming, like a photograph in a developing tray that needs a few more minutes.',
       'This is a patient aspect, and it asks for patience in return. Trust that your odd insights matter, even before others notice them. Keep a record of moments when your strange way of seeing helped someone. Over time, that record becomes proof that the gift is real and growing.',
     ],
@@ -65,7 +65,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, the strain may show up as feeling misunderstood. Your emotional needs seem complicated, and early partners may give up trying to read them. You might want comfort in the form of silence and company, while a partner keeps offering advice. Neither person means harm, yet both feel lonely.',
       'You may also hold back your insights in a relationship. You see a pattern in your partner\'s behavior, yet you fear sounding odd if you name it. So you stay silent, and the pattern repeats. Your gift could help, if you trust it enough to share it gently. Timing is part of the skill.',
-      'The way back is to explain your needs plainly. Tell a partner, "When I am sad, I need you to sit with me, without fixing anything." Simple words bridge the gap between your inner world and theirs. Over time, a loving partner learns your language and you learn theirs.',
+      'Explain your needs in plain words. Tell a partner, "When I am sad, I need you to sit with me, without fixing anything." Simple words bridge the gap between your inner world and theirs. Over time, a loving partner learns your language and you learn theirs.',
     ],
     career: [
       'At work, your unusual gifts may go unseen. A boss wants standard methods, and your odd but effective approach gets dismissed. You might feel stuck in a role that ignores what you do best. The longer this lasts, the more the old hurt whispers that your way of caring has no place.',
@@ -85,7 +85,7 @@ export const MOON_BIQUINTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Moon bi-quintile Chiron is trust in slow growth. Treat your emotional gift like a fruit tree. It needs years of care before it bears much, and then it feeds people for decades. Keep tending it with reflection and honest talks, even when results seem small.',
+    'Trust slow growth. Treat your emotional gift like a fruit tree. It needs years of care before it bears much, and then it feeds people for decades. Keep tending it with reflection and honest talks, even when results seem small.',
     'Honor your strange way of seeing. When you notice something about a person\'s feelings that others miss, write it down. Over months, you will see how often you were right. That record helps you speak up with confidence, and it reminds the old hurt that your sensitivity is a strength.',
     'Plan for a later chapter. Many people with this aspect find their richest work after forty. Take a class, or start the memoir you keep putting off. Let your hard years become the soil your gift grows in. The harvest is often bigger than anything you imagined in your youth.',
     'Care for yourself as patiently as you care for others. Your own healing will unfold in layers. Each time a new one surfaces, greet it with curiosity and ask what it has to teach. That gentle approach keeps the gift fresh and keeps you from burning out on the way to your best years.',

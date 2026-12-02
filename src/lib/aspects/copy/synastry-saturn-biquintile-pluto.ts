@@ -88,7 +88,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     forB: [
       'For the Pluto person, strain may feel like your depth has been held at arm\'s length for years. The Saturn person seems to keep the rules and the distance. You may grow bitter or turn your power elsewhere. Inside, you may feel your real self has never been fully welcomed in this bond.',
-      'Offer your depth again, gently. Share one true thing, then give the Saturn person time to respond. Patience is your ally here, odd as that may feel. When they feel safe, they often open up in ways you had given up hoping for, and the old warmth returns.',
+      'Offer your depth again, gently, and without keeping score. Share one true thing, then give the Saturn person time to respond. Patience is your ally here, odd as that may feel. When they feel safe, they often open up in ways you had given up hoping for, and the old warmth returns.',
     ],
   },
   growth: [
