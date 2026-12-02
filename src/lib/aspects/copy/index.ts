@@ -505,6 +505,7 @@ import { URANUS_SQUARE_NORTH_NODE } from './uranus-square-north-node';
 import { URANUS_TRINE_NORTH_NODE } from './uranus-trine-north-node';
 import { URANUS_OPPOSITE_NORTH_NODE } from './uranus-opposite-north-node';
 import { URANUS_QUINTILE_NORTH_NODE } from './uranus-quintile-north-node';
+import { URANUS_BIQUINTILE_NORTH_NODE } from './uranus-biquintile-north-node';
 import { URANUS_CONJUNCT_ASCENDANT } from './uranus-conjunct-ascendant';
 import { URANUS_SEXTILE_ASCENDANT } from './uranus-sextile-ascendant';
 import { URANUS_SQUARE_ASCENDANT } from './uranus-square-ascendant';
@@ -584,6 +585,7 @@ import { PLUTO_QUINTILE_MIDHEAVEN } from './pluto-quintile-midheaven';
 import { PLUTO_BIQUINTILE_MIDHEAVEN } from './pluto-biquintile-midheaven';
 import { CHIRON_CONJUNCT_NORTH_NODE } from './chiron-conjunct-north-node';
 import { CHIRON_SEXTILE_NORTH_NODE } from './chiron-sextile-north-node';
+import { CHIRON_SQUARE_NORTH_NODE } from './chiron-square-north-node';
 import { CHIRON_CONJUNCT_ASCENDANT } from './chiron-conjunct-ascendant';
 import { CHIRON_SEXTILE_ASCENDANT } from './chiron-sextile-ascendant';
 import { CHIRON_SQUARE_ASCENDANT } from './chiron-square-ascendant';
@@ -1457,6 +1459,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'uranus-trine-north-node': URANUS_TRINE_NORTH_NODE,
   'uranus-opposite-north-node': URANUS_OPPOSITE_NORTH_NODE,
   'uranus-quintile-north-node': URANUS_QUINTILE_NORTH_NODE,
+  'uranus-biquintile-north-node': URANUS_BIQUINTILE_NORTH_NODE,
   'uranus-conjunct-ascendant': URANUS_CONJUNCT_ASCENDANT,
   'uranus-sextile-ascendant': URANUS_SEXTILE_ASCENDANT,
   'uranus-square-ascendant': URANUS_SQUARE_ASCENDANT,
@@ -1536,6 +1539,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-biquintile-midheaven': PLUTO_BIQUINTILE_MIDHEAVEN,
   'chiron-conjunct-north-node': CHIRON_CONJUNCT_NORTH_NODE,
   'chiron-sextile-north-node': CHIRON_SEXTILE_NORTH_NODE,
+  'chiron-square-north-node': CHIRON_SQUARE_NORTH_NODE,
   'chiron-conjunct-ascendant': CHIRON_CONJUNCT_ASCENDANT,
   'chiron-sextile-ascendant': CHIRON_SEXTILE_ASCENDANT,
   'chiron-square-ascendant': CHIRON_SQUARE_ASCENDANT,

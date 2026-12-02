@@ -121,8 +121,8 @@ export const SYNASTRY_MERCURY_TRINE_NEPTUNE: AspectCopy = {
       a: "The trine links your minds in a shared element, so your styles match without effort. The Neptune person softens the Mercury person's thinking, and the Mercury person gives words to the Neptune person's dreams. That ease makes talk feel like rest instead of work.",
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: "Birth dates are usually enough. Neptune moves very slowly, and Mercury moves about one or two degrees a day. A birth time helps if Mercury sits near the edge of the 6 degree orb or near a sign line.",
+      q: 'Can we check this trine with birth dates alone?',
+      a: "In most cases, yes. A person's Neptune shifts only a degree or two in a whole year, while Mercury travels about one or two degrees in a day. A birth time helps if Mercury sits near the edge of the 6 degree orb or near a sign line.",
     },
   ],
 };

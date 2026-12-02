@@ -119,8 +119,8 @@ export const SYNASTRY_MERCURY_SEXTILE_NEPTUNE: AspectCopy = {
       a: "Less often than harder Neptune aspects, yet it can. The risk is gentle vagueness and white lies that keep the peace. Speaking plainly about plans and feelings, and checking that you heard each other right, keeps this aspect working well.",
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: "Birth dates are usually enough. Neptune moves very slowly, and Mercury moves about one or two degrees a day, so dates alone give a good picture. A birth time helps when the Mercury person was born near the edge of the 4 degree orb or near a sign line.",
+      q: 'Does the time of birth change this sextile?',
+      a: "Rarely by much. Neptune creeps along so slowly that a birth date pins it down, and Mercury covers only a degree or two between one midnight and the next. A birth time helps when the Mercury person was born near the edge of the 4 degree orb or near a sign line.",
     },
   ],
 };

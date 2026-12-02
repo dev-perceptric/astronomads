@@ -123,8 +123,8 @@ export const SYNASTRY_MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
       a: "Yes. It often shows up as two people with opposite views who learn a lot from each other. Parents and children, teachers and students and close friends can all thrive with it, as long as they respect both halves of the truth.",
     },
     {
-      q: 'Do we need birth times to see it?',
-      a: "Birth dates are usually enough. Neptune moves very slowly, and Mercury moves about one or two degrees a day. Mercury can turn retrograde and hover near one degree for days, so many people born a week apart share almost the same position. A birth time helps if Mercury sits near the edge of the 7 degree orb or near a sign line.",
+      q: 'How do we know if we have it without birth times?',
+      a: "Start with the dates. Neptune hardly moves over months, and Mercury moves about one or two degrees a day, so a chart set for noon on each birthday gives a close answer. Mercury can turn retrograde and hover near one degree for days, so many people born a week apart share almost the same position. A birth time helps if Mercury sits near the edge of the 7 degree orb or near a sign line.",
     },
   ],
 };

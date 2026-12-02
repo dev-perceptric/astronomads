@@ -47,53 +47,53 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
       "Commitment works best when the pair use their gift on purpose. A shared project, such as building a small cabin or writing a book together, gives the bond depth. Without one, the ease can drift into habit. With one, this trine becomes the steady hum that powers a long and curious life together.",
     ],
     forA: [
-      "For the Mercury person, this contact feels like a breath of fresh air for your mind. The Uranus person helps you think in new ways without making you feel off balance. You find yourself more creative, more open and more willing to try ideas you once dismissed.",
+      "For the Mercury person, this contact feels like a breath of fresh air for your mind. The Uranus person helps you think in new ways without making you feel off balance. You find yourself more willing to try ideas you once waved away, like taking a pottery class or rethinking how you vote.",
       "You also feel understood. The Uranus person follows your thoughts easily and adds a twist that makes them better. Over time, you trust your own originality more. You may pick up a new skill or change a long held view simply because talking with them makes change feel natural and safe.",
     ],
     forB: [
       "For the Uranus person, the Mercury person feels like an easy listener and a natural partner in ideas. Your flashes of insight land well with them. They catch your meaning fast and help shape it into something others can understand. That makes you feel at home in your own odd mind.",
-      "You also feel free. The Mercury person never tries to box you in or slow you down. They enjoy your surprises and keep up with your turns. That freedom makes you more generous with your ideas, and you may find yourself building real things instead of letting sparks fade.",
+      "You also feel free. The Mercury person never tries to box you in or slow you down. They enjoy your surprises and keep up with your turns. That freedom makes you more generous with your ideas. You stop guarding your strangest thoughts and start handing them over, and you may find yourself building real things instead of letting sparks fade.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the trine's ease can turn into laziness. The pair talk endlessly about ideas but never act on them. Plans drift. Dreams stay dreams. The Mercury person and the Uranus person both enjoy the conversation so much that they forget to build anything from it, and years pass with little to show.",
-      "Another strain is a lack of depth. The pair keep things light, clever and fun, and they avoid heavy feelings. Hurts go unspoken because the flow feels too nice to disturb. Over time, one person may feel lonely despite all the talk. The way back starts with slowing down and saying something real, even if it feels awkward.",
+      "Under strain, this trine is a river so smooth that both people fall asleep in the boat. Talk keeps flowing, so the pair assume all is well. Meanwhile the bills and the hard feelings pile up on the bank. Years can pass in pleasant chatter while the real life of the relationship waits for attention.",
+      "Strain can also look like a closed club of two. The pair understand each other so well that they stop explaining themselves to anyone else. Family members feel left out of the jokes. Coworkers feel the pair decide things in a private code. The fix is simple to say and harder to do: open the circle, and invite other minds into the talk.",
     ],
     lines: {
-      attraction: 'An easy spark that fades because nobody tends it.',
-      friendship: 'Clever talk that floats over the deeper stuff.',
-      conflict: 'Smoothing over problems instead of facing them.',
+      attraction: 'A spark so easy that it slowly turns into background noise.',
+      friendship: 'Inside jokes that become a wall around the two of you.',
+      conflict: 'Problems talked about in theory and never handled in practice.',
     },
     attraction: [
-      "The main trouble is complacency. The pair enjoy each other's minds so much that they forget to tend the heart. Touch, romance and deep feeling may fade behind a wall of witty talk. The Mercury person may start to wonder if the Uranus person cares about anything beyond ideas. The Uranus person may feel restless and drift.",
-      "Desire wakes up when the pair add intention. Plan a date that asks for real effort, like a weekend trip with no phones. Say plainly what you love about each other, beyond the clever banter. When both people reach past the easy flow, the spark grows into something warmer and more lasting.",
+      "The main trouble is that the mind gets all the attention and the body gets little. Evenings fill with clever talk about films and theories, and then both people go to sleep. The Mercury person may start to wonder whether the Uranus person feels any warmth at all. The Uranus person may wonder why the romance feels so tame. Both still like each other a great deal.",
+      "Heat comes back through the senses. Cook a meal with your hands in the dough. Dance badly in the living room. Hold hands on the walk home and let the talk stop for a block or two. This pair already shares a mind. Sharing silence and touch gives the bond the weight it needs to feel like romance again.",
     ],
     friendship: [
-      "As friends, the strain shows up as talk without action. The pair dream up endless projects and finish none. Each waits for the other to start. The fun of brainstorming can turn into a comfortable habit that never grows into anything real, and one friend may lose interest.",
-      "Inside a couple, the friendship side can become a hiding place. Light talk covers heavy feelings. A joke stands in for a hard question. The pair keep the mood pleasant so nobody gets hurt, yet nobody gets close either. Dropping the cleverness for a moment can open the door again.",
+      "As friends, the strain often shows up as a hundred plans and zero finished ones. The pair sketch an app on Monday, a band on Wednesday and a food truck by Friday. Every idea is good, and none gets a second week. After a while, the joy of planning fades because nothing ever lands, and each friend privately feels a little foolish.",
+      "Inside a couple, the friendship can turn exclusive in a way that hurts others. The two finish each other's sentences at dinner parties while the guests sit outside the joke. A parent with this trine to a child may favor that child's company without meaning to. Making a point to include others keeps the special rapport from turning into a fence.",
     ],
     conflict: [
-      "Fights under this trine often get skipped. One person changes the subject, cracks a joke or suggests a fix before the feeling is heard. It works for a while. Later, the same issue returns, and resentment has grown in the quiet space where honest talk should have been.",
-      "A better pattern is to let feelings come first. Name the hurt, listen to it fully, and only then look for a solution. This pair is gifted at problem solving, so once they let themselves sit with a problem, the answer usually comes fast and sticks.",
+      "Conflict tends to stay abstract. When money runs short, the pair talk about the economy. When one feels hurt, both discuss how people in general get hurt. The talk sounds wise, yet nobody says the plain sentence that matters, like \"I felt alone last night.\" Without that sentence, the same problem keeps visiting.",
+      "A better pattern is to make each fight concrete. Name one specific moment and one specific need. Then agree on one small action, like a call at lunch on busy days. This pair loves big ideas, so the discipline of small, plain steps feels odd at first. It is also the thing that turns their easy talk into real repair.",
     ],
     longRun: [
-      "Years in, the risk is drift. The early spark of shared discovery fades into comfortable routine. The pair still like each other, yet the bond feels more like a pleasant habit. One person may begin to look for fresh ideas and fresh company elsewhere, without even meaning to.",
-      "What helps is choosing growth together. Sign up for a class neither has tried, plan a big trip, or start a project that feels a little scary. The trine thrives on new input. Couples who keep feeding it find that the bond stays alive and interesting far longer than they expected.",
+      "Years in, the danger is a life that looks interesting from the outside and feels hollow inside. The pair may have moved four times, tried six hobbies and talked about everything under the sun. Yet one of them might still feel unknown on the level of fears and childhood hurts. The trine kept everything moving, and moving can be a way of hiding.",
+      "What helps is staying put long enough to go deep. Pick one home, one routine or one shared practice and let it grow roots. A weekly hour where each person talks about how they feel, with no ideas allowed, can do wonders. The flow of this contact then fills a deeper channel, and the bond gains the weight that long love needs.",
     ],
     forA: [
-      "For the Mercury person, strain can feel like having a gift you never open. You sense the Uranus person could help you grow, yet the talks stay pleasant and shallow. You may feel a little bored or unsure why the bond never deepens. Frustration builds slowly.",
-      "Your best move is to bring something real to the table. Share a struggle or a big question. Invite the Uranus person to dig into it with you. Most Uranus people love a meaningful puzzle, and your openness gives them a reason to show up more fully.",
+      "For the Mercury person, strain can feel like being entertained when you wanted to be held. The Uranus person always has a fascinating thought to share. You enjoy it, yet part of you waits for them to ask how you truly are. You may hide that need, because the talk is so pleasant that complaining feels ungrateful.",
+      "Your best move is to say the need in one plain line. Something like, \"Tonight I want comfort more than conversation.\" The Uranus person may be surprised, since the easy talk felt like closeness to them. Once they know, they can give you the steadiness you crave, often in their own unexpected and touching way.",
     ],
     forB: [
-      "For the Uranus person, strain can feel like being enjoyed but never truly challenged. The Mercury person agrees with you easily, and that can make you restless. You might start looking elsewhere for the spark of a new mind, even while you love the comfort at home.",
-      "Your best move is to ask for more. Tell the Mercury person what kind of talk lights you up. Suggest a project or a debate that stretches you both. When they see what you need, they often rise to meet you, and the bond grows stronger.",
+      "For the Uranus person, strain can feel like slowly losing your edge. The Mercury person agrees with you so easily that you stop testing your own ideas. Life feels comfortable, almost too comfortable. Part of you begins to itch for a sharper mind or a wilder friend who might push back.",
+      "Your best move is to bring the challenge home. Ask the Mercury person to argue the other side of your latest theory, just for fun. Take on a hard project together that might fail. That small risk wakes the bond up, and you find the edge you missed was right beside you all along.",
     ],
   },
   growth: [
-    "The growth path for Mercury trine Uranus is turning ease into effort. The flow is a gift. The task is using it on purpose. Pick one shared idea each season and see it through, whether that is a garden, a short film or a weekend workshop you run for friends.",
-    "Use the safety of this contact to talk about deeper things. Because the two already feel understood, they can practice sharing fears, hopes and hurts. Start small, like a worry about a family member, and let the habit grow. The trine makes honest talk easier than it is for most pairs.",
-    "Keep surprise alive by taking turns. The Uranus person can plan an unusual outing, and the Mercury person can plan a long talk about a big dream. Small rituals like these keep the bond from drifting. When both put in a little effort, this easy trine becomes one of the brightest parts of the whole relationship.",
+    "The growth path for Mercury trine Uranus is giving a natural gift a job. Talent that never works grows soft. Choose one thing this pair can make together each year, such as a family cookbook full of odd recipes or a repaired old motorbike. The finished thing matters less than the habit of finishing.",
+    "Let the head lead the heart somewhere new. This pair talks about everything except, at times, themselves. Try a simple game on long drives: each person names one thing that scared them this month and one thing that made them proud. The easy rapport makes this kind of sharing feel light, and it slowly builds a deeper floor under the bond.",
+    "Invite friction from outside. Since these two rarely push each other, they can seek fresh challenge together. Join a debate night, take a class that is hard for both, or travel somewhere the language is a mystery. A little shared struggle reminds them how good their teamwork is, and it keeps their bright minds from settling into a comfortable groove.",
   ],
   bySign: [
     "In fire signs, your Mercury and their Uranus share a bold, eager style. Talk is fast, warm and full of courage. Picture Mercury in Leo and Uranus in Sagittarius: the Mercury person tells big stories with flair, and the Uranus person suggests a wild trip to a festival in another country. Both say yes before the plan is done. This pair inspires each other to take risks. The danger is rushing, so a quick check of details keeps their adventures fun instead of messy.",
@@ -113,12 +113,12 @@ export const SYNASTRY_MERCURY_TRINE_URANUS: AspectCopy = {
       a: 'Yes. The Mercury person usually feels their mind opened and refreshed. The Uranus person usually feels understood and free. Gender plays no role. If the trine runs both ways, both people share the feeling more evenly.',
     },
     {
-      q: 'Why does this easy contact sometimes feel boring?',
+      q: 'Can a contact this easy ever feel flat?',
       a: 'Trines bring comfort, and comfort can turn into routine. Without a challenge, the pair may coast. Adding new projects, trips or deeper talks brings back the spark. The ease is a strength when you build on it.',
     },
     {
-      q: 'Can this trine help friends or coworkers?',
-      a: 'Yes. Friends and coworkers with this trine often make great creative teams. They understand each other quickly and come up with fresh ideas together. It suits projects that need both clear thinking and new vision.',
+      q: 'What does this trine look like between a parent and child?',
+      a: 'Often it looks like a shared love of tinkering, odd questions and learning by doing. The child feels free to be unusual, and the parent enjoys a fresh view of the world. The same care applies as in a couple: pair the easy talk with real attention to feelings.',
     },
     {
       q: 'How close does it need to be, and do we need birth times?',
