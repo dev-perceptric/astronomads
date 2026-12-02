@@ -18,6 +18,7 @@ import { SUN_SQUARE_VENUS } from './sun-square-venus';
 import { SUN_TRINE_VENUS } from './sun-trine-venus';
 import { SUN_OPPOSITE_VENUS } from './sun-opposite-venus';
 import { SUN_QUINTILE_VENUS } from './sun-quintile-venus';
+import { SUN_BIQUINTILE_VENUS } from './sun-biquintile-venus';
 import { SUN_CONJUNCT_MARS } from './sun-conjunct-mars';
 import { SUN_SEXTILE_MARS } from './sun-sextile-mars';
 import { SUN_SQUARE_MARS } from './sun-square-mars';
@@ -290,6 +291,7 @@ import { SATURN_CONJUNCT_PLUTO } from './saturn-conjunct-pluto';
 import { SATURN_SEXTILE_PLUTO } from './saturn-sextile-pluto';
 import { SATURN_SQUARE_PLUTO } from './saturn-square-pluto';
 import { SATURN_TRINE_PLUTO } from './saturn-trine-pluto';
+import { SATURN_OPPOSITE_PLUTO } from './saturn-opposite-pluto';
 import { SATURN_CONJUNCT_CHIRON } from './saturn-conjunct-chiron';
 import { SATURN_SEXTILE_CHIRON } from './saturn-sextile-chiron';
 import { SATURN_SQUARE_CHIRON } from './saturn-square-chiron';
@@ -528,6 +530,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-trine-venus': SUN_TRINE_VENUS,
   'sun-opposite-venus': SUN_OPPOSITE_VENUS,
   'sun-quintile-venus': SUN_QUINTILE_VENUS,
+  'sun-biquintile-venus': SUN_BIQUINTILE_VENUS,
   'sun-conjunct-mars': SUN_CONJUNCT_MARS,
   'sun-sextile-mars': SUN_SEXTILE_MARS,
   'sun-square-mars': SUN_SQUARE_MARS,
@@ -800,6 +803,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-sextile-pluto': SATURN_SEXTILE_PLUTO,
   'saturn-square-pluto': SATURN_SQUARE_PLUTO,
   'saturn-trine-pluto': SATURN_TRINE_PLUTO,
+  'saturn-opposite-pluto': SATURN_OPPOSITE_PLUTO,
   'saturn-conjunct-chiron': SATURN_CONJUNCT_CHIRON,
   'saturn-sextile-chiron': SATURN_SEXTILE_CHIRON,
   'saturn-square-chiron': SATURN_SQUARE_CHIRON,

@@ -7,7 +7,7 @@ export const MARS_SEXTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Mars stands at a friendly angle to your rising degree, handing you nerve and energy that pay off the moment you reach for them.',
   intro:
-    'Mars sextile Ascendant puts the planet of drive about 60 degrees from the degree that was rising when you were born. The Ascendant is how you meet the world. Mars is how you push. A sextile links them like a side door left unlocked: the energy is close at hand, and it helps most when you step through. People with this aspect tend to be game for a plan and quick to lend a hand. The gift grows with use, and it shrinks when it sits idle. An exact birth time is needed to confirm it.',
+    'Mars sextile Ascendant puts the planet of drive about 60 degrees from the degree that was rising when you were born. The Ascendant is how you meet the world. Mars is how you push. A sextile links them like a side door propped open: the energy is close at hand, and it helps most when you step through. People with this aspect tend to be game for a plan and quick to lend a hand. The gift grows with use, and it shrinks when it sits idle. An exact birth time is needed to confirm it.',
   keywords: {
     best: ['ready to pitch in', 'friendly courage', 'useful energy', 'quick to say yes', 'team spirit', 'busy hands', 'nerve when asked', 'a knack for momentum'],
     strained: ['chances left on the table', 'scattered effort', 'snapping in group chats', 'busy without results', 'waiting to be asked', 'small daily fights', 'restless commutes', 'drifting after the start'],

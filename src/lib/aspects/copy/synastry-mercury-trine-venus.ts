@@ -32,7 +32,7 @@ export const SYNASTRY_MERCURY_TRINE_VENUS: AspectCopy = {
     attraction: [
       'Attraction with this trine often feels like coming home. Two people meet at a book swap and talk for an hour as if they had known each other for years. The Venus person finds the Mercury person\'s voice easy to listen to. The Mercury person finds the Venus person easy to talk to. The spark is warm more than wild, and it lasts.',
       'Romance flows through small courtesies. The Mercury person remembers the title of the song the Venus person hummed last week and sends a link. The Venus person plans a picnic with the Mercury person\'s favorite snacks. Neither has to ask. Love gets shown in the details, because each one pays easy attention to the other.',
-      'Desire grows from comfort and talk. Pillow talk matters a lot to this pair, those late chats in the dark about nothing and everything. The Venus person feels adored through words. The Mercury person feels wanted for their mind. Physical closeness follows naturally when the conversation already feels intimate.',
+      'Desire grows from comfort and talk. Pillow talk matters a lot to this pair, those late chats in the dark about nothing and everything. The Venus person feels adored through words. The Mercury person feels wanted for their mind. Physical closeness follows naturally when the conversation already feels this intimate and this safe.',
     ],
     friendship: [
       'As friends, these two can talk for hours and part feeling lighter. They swap book picks that always land and send each other photos of things the other would love, like a strange cloud or a perfect old door. Coworkers with this trine often become the pair who make meetings pleasant and get things done without friction.',
