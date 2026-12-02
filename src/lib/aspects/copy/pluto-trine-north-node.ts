@@ -100,7 +100,7 @@ export const PLUTO_TRINE_NORTH_NODE: AspectCopy = {
   faq: [
     {
       q: 'What does Pluto trine North Node mean?',
-      a: 'It means Pluto and the North Node were about 120 degrees apart when you were born, within 6 degrees. Pluto\'s depth flows easily into your direction of growth. Deep changes tend to move you forward, and you handle crisis with unusual calm. Like most trines, it works best when you use it on purpose instead of waiting for life to call on it.',
+      a: 'It means Pluto and the North Node were about 120 degrees apart when you were born, within 6 degrees. Pluto\'s depth flows easily into your direction of growth. Deep changes tend to move you forward, and you handle crisis with unusual calm. Like most trines, it pays off when you use it on purpose instead of waiting for life to call on it.',
     },
     {
       q: 'How common is Pluto trine North Node?',

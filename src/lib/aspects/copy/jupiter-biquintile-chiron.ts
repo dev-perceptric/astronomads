@@ -55,7 +55,7 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
     overview: [
       'Under strain, the main risk with Jupiter bi-quintile Chiron is impatience with a slow gift. In youth, you may sense you have something wise to offer and feel frustrated that nobody listens. You may doubt yourself, or push your views too early. The gift needs life experience to ripen, and rushing it rarely works.',
       'There can also be a habit of detachment. Seeing the big picture is useful, and it can turn into distance. A friend in pain may want comfort, and you give them a lesson about growth. They feel unheard. The bi-quintile works best when perspective comes after empathy.',
-      'The way back is to trust the timing and stay close to feeling. Let your wisdom grow with your years. In the meantime, practice listening more than advising. Each time you sit with someone fully, your perspective gets deeper and kinder.',
+      'The way back is to trust the timing and stay close to feeling. Let your wisdom grow with your years. In the meantime, practice listening more than advising. Each time you sit with someone fully, your perspective gets deeper and kinder. Ten years of good listening will teach you more than any book on wisdom.',
     ],
     lines: {
       love: 'Offering lessons when a partner needs a hug.',
@@ -65,11 +65,11 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, strain can look like being wise about everyone\'s pain but your own. You can explain a partner\'s wounds with great insight, then go blank about yours. Partners may feel studied more than held. Try sharing a feeling before an observation, even a small one like "I felt sad today."',
       'Young love may also feel confusing. You may pick partners who echo your old hurts, and only see the pattern years later. That is part of how this aspect learns. Be gentle with your younger self. The insight you have now came from those hard lessons.',
-      'Some people with this bi-quintile give cryptic advice. They hint at a lesson and expect a partner to catch it. Plain words help more. Say what you see, kindly and clearly, and then ask what your partner thinks. A real conversation teaches you both.',
+      'Some people with this bi-quintile give cryptic advice. They hint at a lesson and expect a partner to catch it. Plain words help more. Say what you see, kindly and clearly, and then ask what your partner thinks. A real conversation teaches you both, and it keeps your insight honest and grounded.',
     ],
     career: [
       'At work, early years may feel like being overlooked. You see the deeper issue in a project and nobody asks for your view. That can breed bitterness. Keep notes on what you notice. In time, those notes may become the basis of a book, a training or a promotion.',
-      'You may also sound too detached for some settings. In a crisis, people need clear steps before big lessons. Learn to offer the practical help first. Save the perspective for the debrief, when people have slept and are ready to hear it.',
+      'You may also sound too detached for some settings. In a crisis, people need clear steps before big lessons. Learn to offer the practical help first. Save the perspective for the debrief, when people have slept and are ready to hear it. Timing turns the same words from cold into kind.',
     ],
     money: [
       'With money, strain often shows as slow starts. You may change paths several times before finding the right one, and savings may lag. Comparing yourself to faster peers can sting. Stick with steady habits. This aspect often pays off later, and the late payoff can be real.',
@@ -86,9 +86,9 @@ export const JUPITER_BIQUINTILE_CHIRON: AspectCopy = {
   },
   growth: [
     'The main lesson of Jupiter bi-quintile Chiron is patience with yourself. Your gift is real, and it ripens slowly. Keep a journal of what life teaches you. Read it every few years. You will see the slow growth of a wisdom that nobody handed you, built from your own days.',
-    'Lead with empathy, then offer perspective. When someone shares pain, sit with it first. Ask questions. Only when they seem ready, gently offer the wider view. That order turns insight into comfort, and people will come back to you because of it.',
-    'Look for chances to mentor. Volunteer with young people, or simply make time for a younger coworker over lunch. Each conversation helps your gift grow, and it gives your old hurts a purpose beyond yourself.',
-    'Finally, let yourself enjoy the later years. This aspect often saves its best for last. Plan for growth after fifty, with new classes and new ways to help. The bi-quintile loves a late chapter, and yours may turn out to be the richest one.',
+    'Lead with empathy, then offer perspective. When someone shares pain, sit with it first. Ask questions. Only when they seem ready, gently offer the wider view. That order turns insight into comfort, and people will come back to you because of it. The view you offer means more once they know you felt their pain first.',
+    'Look for chances to mentor. Volunteer with young people, or simply make time for a younger coworker over lunch. Each conversation helps your gift grow, and it gives your old hurts a purpose beyond yourself. You may find that the questions young people ask sharpen your own view, and that the hour feels like a gift to you as much as to them.',
+    'Finally, let yourself enjoy the later years. This aspect often saves its best for last. Plan for growth after fifty, with new classes and new ways to help. The bi-quintile loves a late chapter, and yours may turn out to be the richest one. Picture yourself at seventy, still curious and still useful.',
   ],
   faq: [
     {

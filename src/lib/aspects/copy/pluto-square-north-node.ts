@@ -13,7 +13,7 @@ export const PLUTO_SQUARE_NORTH_NODE: AspectCopy = {
     strained: ['the same fight on repeat', 'power tugs of war', 'control as armor', 'stuck between past and future', 'crisis as a habit', 'distrust of authority', 'pushing too hard', 'dodging the lesson'],
   },
   description: [
-    'Pluto is the planet of depth and renewal. It rules power, control, shared resources, and what happens after something falls apart. Its sign marks a generation, and its house shows where life asks you to dig. The nodes are two points on the Moon\'s path. The North Node shows where you are growing toward. The South Node shows the familiar ground behind you, the skills you lean on by habit.',
+    'Pluto is the planet of depth and renewal. It rules power, control, shared resources, and what happens after something falls apart. Its sign marks a generation, and its house shows where life asks you to dig. The nodes are two points on the Moon\'s path. The North Node shows where you are growing toward. The South Node shows the familiar ground behind you, the skills that come by habit.',
     'A square is a 90 degree angle, a quarter of the circle, and our charts allow 6 degrees either side of exact. Squares bring friction. Two forces push across each other, like traffic at a busy crossroads, and something has to give. That pressure is uncomfortable. It is also the engine of most real growth, since it keeps you from settling on easy ground.',
     'When Pluto squares the nodes, it sits halfway between your past and your future, pulling at both. Old habits and new goals both get tangled up with Pluto themes like control or fear of loss. You may feel you must settle some matter of power before you can move ahead. Picture a hiker who keeps meeting the same fallen tree across the trail, until one day they finally pick up the saw.',
   ],
@@ -36,7 +36,7 @@ export const PLUTO_SQUARE_NORTH_NODE: AspectCopy = {
     ],
     career: [
       'At work, you shine where things are broken. You can walk into a messy team or a failing project and find the real problem fast. Auditing, union organizing, crisis management and child protection work are good homes for this square. A manager with this aspect might calm a department in open revolt within a few weeks, simply by naming what everyone feared to say.',
-      'Your path to authority tends to run uphill. You may clash with bosses early, or start in a place where you have little say. Those battles teach you how power truly works. When you finally hold some, you use it with care, because you remember how it felt to stand on the other side of the desk.',
+      'Your path to authority tends to run uphill. Early bosses may seem to block you, or you start in a place where you have little say. Those battles teach you how power truly works. When you finally hold some, you use it with care, because you remember how it felt to stand on the other side of the desk.',
     ],
     money: [
       'With money, this square often brings an early lesson the hard way. Maybe you grew up around debt, or lost money to a bad deal in your twenties. That lesson sticks. Later, you handle money with sharp attention, and you rarely let anyone else hold the purse strings without knowing the numbers yourself.',

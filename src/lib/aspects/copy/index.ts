@@ -462,6 +462,7 @@ import { SATURN_BIQUINTILE_MIDHEAVEN } from './saturn-biquintile-midheaven';
 import { URANUS_CONJUNCT_NEPTUNE } from './uranus-conjunct-neptune';
 import { URANUS_SEXTILE_NEPTUNE } from './uranus-sextile-neptune';
 import { URANUS_SQUARE_NEPTUNE } from './uranus-square-neptune';
+import { URANUS_TRINE_NEPTUNE } from './uranus-trine-neptune';
 import { URANUS_CONJUNCT_PLUTO } from './uranus-conjunct-pluto';
 import { URANUS_SEXTILE_PLUTO } from './uranus-sextile-pluto';
 import { URANUS_SQUARE_PLUTO } from './uranus-square-pluto';
@@ -519,6 +520,7 @@ import { CHIRON_SQUARE_ASCENDANT } from './chiron-square-ascendant';
 import { CHIRON_TRINE_ASCENDANT } from './chiron-trine-ascendant';
 import { CHIRON_OPPOSITE_ASCENDANT } from './chiron-opposite-ascendant';
 import { CHIRON_QUINTILE_ASCENDANT } from './chiron-quintile-ascendant';
+import { CHIRON_BIQUINTILE_ASCENDANT } from './chiron-biquintile-ascendant';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -1270,6 +1272,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'uranus-conjunct-neptune': URANUS_CONJUNCT_NEPTUNE,
   'uranus-sextile-neptune': URANUS_SEXTILE_NEPTUNE,
   'uranus-square-neptune': URANUS_SQUARE_NEPTUNE,
+  'uranus-trine-neptune': URANUS_TRINE_NEPTUNE,
   'uranus-conjunct-pluto': URANUS_CONJUNCT_PLUTO,
   'uranus-sextile-pluto': URANUS_SEXTILE_PLUTO,
   'uranus-square-pluto': URANUS_SQUARE_PLUTO,
@@ -1327,6 +1330,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'chiron-trine-ascendant': CHIRON_TRINE_ASCENDANT,
   'chiron-opposite-ascendant': CHIRON_OPPOSITE_ASCENDANT,
   'chiron-quintile-ascendant': CHIRON_QUINTILE_ASCENDANT,
+  'chiron-biquintile-ascendant': CHIRON_BIQUINTILE_ASCENDANT,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,
