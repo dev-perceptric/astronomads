@@ -14,7 +14,7 @@ export const PLUTO_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     "Pluto is the planet of the depths. It deals in power, endings, hidden motives and the slow change that strips a thing down to its core. Old myth gave Pluto the underworld and the gold buried in it. In a chart, Pluto shows where you dig, where you let go and where you come back stronger. Its sign speaks for a generation, while its angles to the Midheaven belong to a single birth hour.",
-    "The Midheaven is the top of the chart: your career, your reputation and the mark you leave in public. A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts within 2 degrees, which makes it rare and precise. Astrologers link the number five with creative skill and personal style. A quintile rarely shows up as raw luck. It shows up as a knack that turns into mastery once you work at it.",
+    "The Midheaven is the top of the chart: your career, your reputation and the mark you leave in public. A quintile is an angle of 72 degrees, found by dividing the circle by five. Our charts give it only 2 degrees of orb, which makes it rare and precise. Astrologers link the number five with creative skill and personal style. A quintile rarely shows up as raw luck. It shows up as a knack that turns into mastery once you work at it.",
     "With Pluto quintile the Midheaven, your talent lies in shaping public work through depth. You can take something tired and find the living core inside it. A designer might strip a cluttered brand back to one strong image. A manager might spot the single change that turns a team around. Like a sculptor who frees a figure from a block of stone, you work by taking away until the true shape shows.",
   ],
   quote: 'With Pluto quintile the Midheaven, your craft is cutting away until only the strong part remains.',
@@ -53,9 +53,9 @@ export const PLUTO_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Pluto quintile Midheaven is a talent that stays hidden. Because quintiles need practice, you may never give this one enough time to grow. You might sense the gift and still leave it in a drawer, busy with safer work that pays the bills. The skill fades a little each year it sits unused.",
+      "A talent that stays hidden is the first risk of Pluto quintile Midheaven. Because quintiles need practice, you may never give this one enough time to grow. You might sense the gift and still leave it in a drawer, busy with safer work that pays the bills. The skill fades a little each year it sits unused.",
       "Perfectionism is another trap. Pluto wants depth, and the quintile wants style. Together they can make you polish a project forever. You fear showing anything less than perfect, so you show nothing at all. Deadlines slip. Others with less skill publish first and win the attention you hoped to earn.",
-      "Your gift can also turn toward control. You understand how influence works, and you may use that knowledge to steer people without their knowing. That cleverness can win in the short run. Over time, it wears away trust. The way back is to use your craft openly, for work that serves more than your own position.",
+      "Your gift can also turn toward control. You understand how influence works, and you may use that knowledge to steer people without their knowing. That cleverness can win in the short run. Over time, it wears away trust. The better path is to use your craft openly, for work that serves more than your own position.",
     ],
     lines: {
       love: 'Showing love through clever gestures while keeping your real self hidden.',
@@ -72,20 +72,20 @@ export const PLUTO_QUINTILE_MIDHEAVEN: AspectCopy = {
       "You may also lean on clever technique and lose touch with the heart of the work. A strategy can be brilliant and still feel cold. Clients sense it. The cure is to remember why you started: the hidden truth you wanted to bring to light. Craft serves that truth best when you keep it in plain view.",
     ],
     money: [
-      "With money, the strain often means underpricing. You may doubt that your skill is worth much because it feels natural to you, or because it took so long to grow. So you charge too little and resent it later. Others with less talent and more nerve earn far more for far less.",
+      "Underpricing is the classic money mistake here. You may doubt that your skill is worth much because it feels natural to you, or because it took so long to grow. So you charge too little and resent it later. Others with less talent and more nerve earn far more for far less.",
       "Set your price by the results you bring, and let the effort stay your own business. Ask peers what they charge. Raise your rate a little each year. Your rare skill deserves a fair return, and charging for it honestly also helps you take it seriously as the craft it is.",
     ],
     feelings: [
-      "Inside, the strain can feel like frustration with yourself. You know you could do brilliant work, and the gap between that and what you have shown the world aches. You may feel like a secret talent nobody knows about. That feeling can turn bitter if it lasts too long, and it can leak out as sharp comments about other people's work.",
+      "Frustration with yourself is a common inner sign. You know you could do brilliant work, and the gap between that and what you have shown the world aches. You may feel like a secret talent nobody knows about. That feeling can turn bitter if it lasts too long, and it can leak out as sharp comments about other people's work.",
       "You may also fear exposure. Showing your work means showing a part of your depth, and that feels risky. What if people see too much? What if they judge it? That fear is natural. Each time you share and survive, it shrinks a little, and the next share comes easier.",
     ],
     actions: [
-      "In action, strain can look like endless preparation. You read one more book, take one more class and tweak one more draft. Practice is good, yet practice with no audience can turn into hiding. The quintile grows fastest when your work meets real people who can react to it, praise it and poke holes in it.",
+      "Preparation can turn into a hiding place. You read one more book, take one more class and tweak one more draft. Practice is good, yet practice with no audience can turn into hiding. The quintile grows fastest when your work meets real people who can react to it, praise it and poke holes in it.",
       "Try sharing small pieces often. Post a sketch. Send the rough draft to one trusted reader and ask for the honest version of their opinion. These small exposures build confidence and give your craft the feedback it needs to reach its full depth. Over a year, dozens of small shares teach you more than one grand reveal ever could.",
     ],
   },
   growth: [
-    "The main lesson of Pluto quintile Midheaven is to practice in public. Pick the craft where your depth shows best, whether that is writing, design, strategy or healing, and give it steady hours each week. Let people see the work as it grows. The quintile matures through use, and use means an audience.",
+    "Practice in public. That one habit decides how far Pluto quintile Midheaven can take you. Pick the craft where your depth shows best, whether that is writing, design, strategy or healing, and give it steady hours each week. Let people see the work as it grows. The quintile matures through use, and use means an audience.",
     "Study the masters of your field. Quintiles love skill and style, so learn how others solved the problems you face. Copy their methods for a while, then bend them into your own. Over time, you will find a voice that carries Pluto's depth in a way nobody else can match.",
     "Use your feel for power with care. You see how people can be moved. Choose to move them toward truth and healing. Share credit, explain your thinking and invite others into the process. Craft used openly earns a kind of respect that clever control can never buy, and it lets you sleep well after a big win.",
     "Be patient with timing. Some quintiles bloom early and some bloom late. If your gift feels faint today, keep working. Many people with this aspect look back and see that their best work came after years of steady effort and a few hard endings that cleared the way. The slow start was part of the training.",

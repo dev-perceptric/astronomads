@@ -32,7 +32,7 @@ export const URANUS_TRINE_PLUTO: AspectCopy = {
     love: [
       'In love, this trine brings an easy depth. You can be close to someone without fear of losing yourself, and give them room to change without fear of losing them. Love feels like a river: it bends and widens, and it keeps flowing. A couple with this energy might move four times in twenty years and feel more at home with each other after every move.',
       'You also tend to heal well after heartbreak. A breakup hurts, yet you find meaning in it and move on wiser. Old partners often stay friends. A new love may start from a place of trust, because you know that even if things change, you will be fine. That calm makes you good company in hard times.',
-      'Since this trine belongs to a whole generation, love makes it personal through your own chart. If one of the planets touches your Venus or Moon, or sits in your 5th or 7th house, relationships become the place where its flow shines. Then love can feel like a series of gentle rebirths, each one bringing you closer to who you are.',
+      'This trine belongs to a whole generation, so your own chart decides where love feels it. If one of the planets touches your Venus or Moon, or sits in your 5th or 7th house, relationships become the place where its flow shines. Then love can feel like a series of gentle rebirths, each one bringing you closer to who you are.',
     ],
     career: [
       'At work, Uranus trine Pluto suits roles that guide people through change. Counselors, nurses, mediators, teachers and project leaders all use this skill. You can explain a big shift in calm words and help a nervous team find its footing. A hospital chaplain with this trine might sit with a family through the worst night of their lives and leave them steadier by morning.',
@@ -55,7 +55,7 @@ export const URANUS_TRINE_PLUTO: AspectCopy = {
     overview: [
       'The hard side of this trine comes from its ease. When change flows smoothly, it is tempting to drift. You may let life carry you along without choosing where you want to go. Years can pass in a pleasant blur. Later you may wonder why you never steered toward the shore you truly wanted.',
       'Another strain is taking the gift for granted. Since adapting comes so naturally, you may never build the skills that harder aspects force on people. When a truly tough change arrives, one that asks you to fight, you may feel caught off guard. Ease is a gift, and it still needs practice to grow strong.',
-      'There can also be a habit of leaving the hard work to others. You trust things will work out, so you may stay on the sidelines while others push for needed change. Your calm is a real strength. It simply needs to show up in action too. The way back is choosing one cause and lending your steady hand.',
+      'There can also be a habit of leaving the hard work to others. You trust things will work out, so you may stay on the sidelines while others push for needed change. Your calm is a real strength. It simply needs to show up in action too. Choose one cause and lend your steady hand.',
     ],
     lines: {
       love: 'Drifting through love, letting a bond slide instead of tending it.',
@@ -68,7 +68,7 @@ export const URANUS_TRINE_PLUTO: AspectCopy = {
       'The way back is to tend love on purpose. Set a date night each month and use it to ask real questions: "Are we still heading where we both want to go?" Speak up early about what you need. Your flow works best when you also hold the paddle. A partner usually welcomes the effort more than you expect.',
     ],
     career: [
-      'At work, the strain often looks like coasting. Natural talent carries you far, so you may skip the hard practice that turns a gift into mastery. A coworker with less ease but more drive can pass you by. You may also turn down leadership because it seems like too much fuss.',
+      'Career strain here looks like coasting. Natural talent carries you far, so you may skip the hard practice that turns a gift into mastery. A coworker with less ease but more drive can pass you by. You may also turn down leadership because it seems like too much fuss. Years later, you may report to someone with half your insight.',
       'You might stay too long in a job that no longer grows you, simply because it is comfortable. The trine makes most situations feel fine. Fine can become a trap. Ask yourself once a year what you are learning. If the answer is nothing, it may be time to steer toward something new.',
     ],
     money: [
@@ -80,7 +80,7 @@ export const URANUS_TRINE_PLUTO: AspectCopy = {
       'You may also shrug at warning signs. A health problem, a friend pulling away or a job growing shaky may all feel like things that will sort themselves out. Sometimes they do. Sometimes they need you to act. Learning to tell the difference is one of the main tasks of this aspect.',
     ],
     actions: [
-      'In action, the strain shows as slowness to take a stand. When a friend is treated unfairly or a change needs a push, you may wait to see how it plays out. By then, the moment has passed. Others may read your calm as indifference, even when you care a great deal.',
+      'When it is time to act, strain shows as slowness to take a stand. When a friend is treated unfairly or a change needs a push, you may wait to see how it plays out. By then, the moment has passed. Others may read your calm as indifference, even when you care a great deal.',
       'Give your flow a direction. Choose one thing each season that you will actively push for, like a change at work or a project in your town. Put it on the calendar. You will likely find that your natural ease makes the push feel lighter than you feared, and the results stick.',
     ],
   },

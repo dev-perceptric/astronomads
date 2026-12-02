@@ -14,7 +14,7 @@ export const PLUTO_TRINE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     "Pluto works far below the surface. In a chart it rules power, crisis, buried wealth and the steady force that breaks old forms down so new ones can rise. It moves so slowly that its sign marks a whole generation. The houses and the angles show how that deep force reaches one person's life, and the Midheaven is the place where it meets the public eye.",
-    "The Midheaven is the top point of the chart. It shows your career, your reputation and the role you grow into over a lifetime. A trine is an angle of 120 degrees, one third of the circle. On our charts it counts within 6 degrees. Trines usually join signs of one element, so the two points share a basic style. The result is flow: a talent that works so well you may hardly notice it.",
+    "The Midheaven is the top point of the chart. It shows your career, your reputation and the role you grow into over a lifetime. A trine is an angle of 120 degrees, one third of the circle. Our charts allow 6 degrees either side. Trines usually join signs of one element, so the two points share a basic style. The result is flow: a talent that works so well you may hardly notice it.",
     "With Pluto trine the Midheaven, depth and ambition pull the same way. Pluto often sits near the 2nd house, the house of money and self worth, or near the 6th, the house of daily work and health. From there it feeds your career like an underground spring that keeps a well full. You can work hard for years without running dry, and change tends to leave you stronger.",
   ],
   quote: 'With Pluto trine the Midheaven, your power runs deep enough that you rarely need to raise it.',
@@ -53,9 +53,9 @@ export const PLUTO_TRINE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Pluto trine Midheaven comes from ease. When power flows this smoothly, you may never learn to use it on purpose. You get by on talent and steady habits. Years pass in a comfortable job well below what you could do. The gift sits unused, like a fine boat tied to the dock all summer long.",
+      "Ease is the trouble here. When power flows this smoothly, you may never learn to use it on purpose. You get by on talent and steady habits. Years pass in a comfortable job well below what you could do. The gift sits unused, like a fine boat tied to the dock all summer long.",
       "You may also miss how much weight you carry. Because influence comes so easily, you can forget how strongly others feel your words. A passing comment from you can crush a junior coworker's idea. You meant nothing by it. Still, the effect was real, and it may cost you the trust of someone who looked up to you.",
-      "Another strain is skipping the deep work. Pluto asks for honesty about power and loss. With a trine, life rarely forces that honesty, so you may step around it for decades. The way back is to choose depth on purpose: look at what you avoid, and put your strength behind something that truly matters to you.",
+      "Another strain is skipping the deep work. Pluto asks for honesty about power and loss. With a trine, life rarely forces that honesty, so you may step around it for decades. The answer is to choose depth on purpose: look at what you avoid, and put your strength behind something that truly matters to you.",
     ],
     lines: {
       love: 'Steady to the point of stuck, with hard talks put off for years.',
@@ -63,7 +63,7 @@ export const PLUTO_TRINE_MIDHEAVEN: AspectCopy = {
       money: 'Comfort that turns into complacency, and slow leaks you forget to check.',
     },
     love: [
-      "In love, the strain often shows as comfort turning into routine. You and your partner settle into a pattern that works, and nobody rocks the boat. Hard topics, like money worries or a fading spark, get put off year after year. The bond looks calm from outside. Inside, small hurts pile up like unopened mail on the hall table.",
+      "Love under this strain slides from comfort into routine. You and your partner settle into a pattern that works, and nobody rocks the boat. Hard topics, like money worries or a fading spark, get put off year after year. The bond looks calm from outside. Inside, small hurts pile up like unopened mail on the hall table.",
       "You may also hold more power in the relationship than you realize. Your steady confidence can make decisions for both of you without anyone noticing. Your partner may go along and feel unheard. The fix is to ask often what they want, and to listen without steering the answer toward the one you already had in mind.",
       "When a crisis does come, it can feel like a shock, because life has been so smooth. A health scare or a sudden move may shake the calm. Use those moments. Talk about the things you skipped. The trine gives you the strength to rebuild, and the relationship can come out deeper than it was before.",
     ],
@@ -72,20 +72,20 @@ export const PLUTO_TRINE_MIDHEAVEN: AspectCopy = {
       "You may also cling to a role after it stops serving you. The trine makes routines feel safe. Change still comes, though, and if you resist it too long, it may arrive as a layoff instead of a choice. Ask yourself each year whether you are growing in the job or simply staying in it.",
     ],
     money: [
-      "With money, the strain is complacency. Things have gone fine, so you stop checking. An old insurance plan or an account earning almost nothing can leak value for years. You may also hold onto an investment out of habit long after it stops making sense, simply because selling would mean admitting the plan changed.",
+      "Complacency is the money trap. Things have gone fine, so you stop checking. An old insurance plan or an account earning almost nothing can leak value for years. You may also hold onto an investment out of habit long after it stops making sense, simply because selling would mean admitting the plan changed.",
       "A simple yearly money review helps. Sit down each January and look at every account and every bill. Ask whether each one still fits your goals. That one afternoon can turn a slow leak into a steady gain, and it keeps your gift for spotting value pointed at your own life as well as your work.",
     ],
     feelings: [
-      "Inside, strain can feel like a vague restlessness. Life is good, yet something seems missing. You sense depths in yourself that you have left unexplored, and the feeling nags at you on long drives or late at night. Success that came easily can start to feel hollow, like a trophy you won without a real contest.",
+      "On the inside, this strain shows up as a vague restlessness. Life is good, yet something seems missing. You sense depths in yourself that you have left unexplored, and the feeling nags at you on long drives or late at night. Success that came easily can start to feel hollow, like a trophy you won without a real contest.",
       "You may also step around hard feelings. Grief, anger and fear are Pluto's home ground, and the trine lets you walk past them. Over time, buried feelings can show up as tiredness or a short temper. Facing them, even a little at a time, brings the energy back and makes the calm feel earned.",
     ],
     actions: [
-      "In action, strain can look like always doing the easy version. You choose the safe project, the familiar route and the task you already know. Each choice makes sense alone. Together, they keep you in a smaller life than your power deserves, and you may only notice when a younger person passes you on the stairs.",
+      "Day to day, the strain looks like always doing the easy version. You choose the safe project, the familiar route and the task you already know. Each choice makes sense alone. Together, they keep you in a smaller life than your power deserves, and you may only notice when a younger person passes you on the stairs.",
       "Try one stretch at a time. Take on the project that scares you a little. Learn a new skill each year. Ask for feedback from someone who will be honest with you. These small pushes wake up the deep power of the trine and remind you how much you can really do.",
     ],
   },
   growth: [
-    "The main lesson of Pluto trine Midheaven is to use your power on purpose. Pick a goal worth your depth, like building a business that lasts or leading a team through a hard change. Commit to it in writing. The trine will carry you far once you point it somewhere that matters, and it rarely runs out of fuel.",
+    "Use your power on purpose. A trine this smooth asks for one thing above all: a goal worth your depth. Pick one, like building a business that lasts or leading a team through a hard change. Commit to it in writing. The trine will carry you far once you point it somewhere that matters, and it rarely runs out of fuel.",
     "Notice your weight. Ask trusted coworkers how your words land. Soften your tone when you speak to people with less power. Use your influence to lift others, such as backing a younger coworker's idea in a meeting where they are too nervous to push it. Power used kindly grows over the years.",
     "Go deep on purpose. Spend time with the hard questions Pluto raises, about loss, control and what you truly want. Therapy, a journal or long talks with a wise friend can help. The more you know your own depths, the more your career can reflect them, and the less hollow your success will feel.",
   ],
@@ -96,15 +96,15 @@ export const PLUTO_TRINE_MIDHEAVEN: AspectCopy = {
     "In water signs, the trine runs deep and caring. Pluto in Scorpio might trine a Midheaven in Cancer or Pisces, so sharp insight meets a wish to heal or protect. Careers often involve therapy, medicine, care work or art. A counselor with this mix might build a practice for families after a loss and become known for reaching people others found too hard to help. Water adds empathy. The risk is soaking up too much pain without letting it go.",
   ],
   outOfSign:
-    "Sometimes the trine forms by degree between signs of different elements. Picture Pluto at 2 degrees of Sagittarius and the Midheaven at 28 degrees of Cancer. They sit 124 degrees apart, inside the 6 degree orb, yet Sagittarius is fire and Cancer is water. The flow is real, though it feels a little less smooth. Read it through both signs: a travel nurse, perhaps, who mixes Sagittarius wanderlust with Cancer care and builds a career helping families in many towns.",
+    "Sometimes the trine forms by degree between signs of different elements. Picture Pluto at 2 degrees of Sagittarius and the Midheaven at 28 degrees of Cancer. The gap is 124 degrees, within orb, though Sagittarius is fire and Cancer is water. The flow is real, though it feels a little less smooth. It borrows from both signs, as with a travel nurse who mixes Sagittarius wanderlust with Cancer care and builds a career helping families in many towns.",
   faq: [
     {
       q: 'What does Pluto trine Midheaven mean in a birth chart?',
-      a: 'It means Pluto and the Midheaven sat about 120 degrees apart when you were born, within 6 degrees of exact. Depth and ambition work together. You tend to have natural authority, staying power and a gift for handling change at work. The flow is easy, so the main task is to use it on purpose.',
+      a: 'Pluto and the Midheaven were about 120 degrees apart at your birth, give or take 6 degrees. Depth and ambition work together. You tend to have natural authority, staying power and a gift for handling change at work. The flow is easy, so the main task is to use it on purpose.',
     },
     {
       q: 'Do I need an exact birth time for Pluto trine Midheaven?',
-      a: 'Yes. The Midheaven moves about one degree every four minutes, so even a small error in your birth time shifts it. Thirty minutes off can move it seven or eight degrees, more than the orb of this trine. Use a time from a birth certificate or hospital record. A rounded time like noon may give the wrong Midheaven.',
+      a: 'Yes. Every few minutes of birth time moves the Midheaven by about a degree. Thirty minutes off can move it seven or eight degrees, more than the orb of this trine. A rounded time like noon or midnight is a warning sign. Look for the time on official records before you trust this aspect.',
     },
     {
       q: 'Is Pluto trine Midheaven lucky for a career?',

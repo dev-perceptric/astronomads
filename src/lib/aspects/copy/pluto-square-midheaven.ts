@@ -53,9 +53,9 @@ export const PLUTO_SQUARE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Pluto square Midheaven is pressure that never feels finished. Your career can start to feel like a long string of battles. Each new job brings a new boss to test and a new rival to watch. You may win often and still feel tired, because fighting has become a habit instead of a choice you make with open eyes.",
+      "Under strain, Pluto square Midheaven turns into pressure that never feels finished. Your career can start to feel like a long string of battles. Each new job brings a new boss to test and a new rival to watch. You may win often and still feel tired, because fighting has become a habit instead of a choice you make with open eyes.",
       "This square can also set your private life against your public goals. Home asks for time, and work asks for more. A partner or your own health may pay the price of your ambition. Or the reverse happens: a family crisis pulls you away just as your career is about to take off, and you feel torn in two.",
-      "Power can turn into a trap here. You may grab for control because you fear being controlled. You may see enemies where there are only coworkers with other plans. The way back starts when you notice which battles deserve your strength and which ones only feed an old fear. Save your force for the fights that truly matter.",
+      "Power can turn into a trap here. You may grab for control because you fear being controlled. You may see enemies where there are only coworkers with other plans. Relief comes when you notice which battles deserve your strength and which ones only feed an old fear. Save your force for the fights that truly matter.",
     ],
     lines: {
       love: 'Work and love pulling against each other, with a partner who feels second.',
@@ -63,29 +63,29 @@ export const PLUTO_SQUARE_MIDHEAVEN: AspectCopy = {
       money: 'Money upheaval tied to career risks and power games.',
     },
     love: [
-      "In love, the strain often shows as competition. You may compete with your partner over whose career matters more, or whose turn it is to give something up. If one of you gets a big promotion, the other may feel threatened instead of proud. Love turns into a scoreboard on the fridge, and both of you start keeping count.",
+      "Between partners, the strain turns into competition. You may compete with your partner over whose career matters more, or whose turn it is to give something up. If one of you gets a big promotion, the other may feel threatened instead of proud. Love turns into a scoreboard on the fridge, and both of you start keeping count.",
       "Control can creep in too. You may try to manage your partner's choices the way you manage a project at work. Or you may choose partners who try to control you, and repeat the same power struggle at home. Either way, the bond feels like one more arena, when what you both need is a place to rest.",
-      "The way back begins with naming the pattern. Sit down and talk about what each of you needs from work and from home. Make a plan that gives both careers room. Trade turns if you must, with one person leading this year and the other next year. When love stops being a contest, it can become the safe base your ambition needs.",
+      "Name the pattern out loud, then sit down and talk about what each of you needs from work and from home. Make a plan that gives both careers room. Trade turns if you must, with one person leading this year and the other next year. When love stops being a contest, it can become the safe base your ambition needs.",
     ],
     career: [
-      "At work, you may clash with authority until the clash costs you. You may challenge a boss in public or fight a policy so hard that you get pushed out. Some people with this aspect lose jobs more than once this way. The fights often have a point. The cost comes from the way they get fought, often too loud and too alone.",
+      "Bosses can turn into opponents, and the clash can cost you. You may challenge a boss in public or fight a policy so hard that you get pushed out. Some people with this aspect lose jobs more than once this way. The fights often have a point. The cost comes from the way they get fought, often too loud and too alone.",
       "Sudden changes can also hit from outside, like a merger or a field that shrinks overnight. These events feel unfair, and sometimes they are. Still, each one asks the same question. What do you really want to build? Answering it honestly, instead of rushing back to the old path, turns a shock into a turning point.",
     ],
     money: [
-      "With money, the strain can come from big swings. You may pour savings into a risky career move, then face lean years while it grows. Or you may lose income when a power struggle ends in a firing. Stress about money feeds stress at work, and the loop tightens until you can feel it in your jaw at night.",
+      "Big swings mark the money side of this square. You may pour savings into a risky career move, then face lean years while it grows. Or you may lose income when a power struggle ends in a firing. Stress about money feeds stress at work, and the loop tightens until you can feel it in your jaw at night.",
       "Build buffers. Keep six months of costs set aside before any bold move. Read every contract twice, and get advice when the power is uneven, like when a large company offers you a deal. Those habits let you take career risks without betting the roof over your head, and they let you sleep at night while a bold plan grows.",
     ],
     feelings: [
-      "Inside, the strain can feel like a fear of failure that hums all day. You may believe you must keep fighting or be crushed. That belief often comes from early life, perhaps a parent who demanded success or a home where power felt unsafe. The fear drives you, yet it also wears you down over the years.",
+      "A fear of failure can hum inside you all day. You may believe you must keep fighting or be crushed. That belief often comes from early life, perhaps a parent who demanded success or a home where power felt unsafe. The fear drives you, yet it also wears you down over the years.",
       "Anger may build up too. You resent bosses and anyone else who seems to block your way. That anger holds some truth. Left unspoken, though, it turns sour and spills out at the wrong moment, like snapping at a coworker who only asked where the stapler went. Name it early, to the right person, and it loses its bite.",
     ],
     actions: [
-      "In action, strain often looks like pushing too hard. You may work through illness, ignore warning signs and force a plan forward after it stops making sense. Or you may burn a bridge in one angry email, then regret it for years. Force without timing tends to backfire, and it usually lands on you.",
+      "When you act from strain, you push too hard. You may work through illness, ignore warning signs and force a plan forward after it stops making sense. Or you may burn a bridge in one angry email, then regret it for years. Force without timing tends to backfire, and it usually lands on you.",
       "Try pausing before big moves. Ask yourself whether you are acting from purpose or from fear. Talk to someone who stands outside the situation. Take a long walk before you send the message. These small pauses let your strength work for you, and they keep it from turning against you.",
     ],
   },
   growth: [
-    "The main lesson of Pluto square Midheaven is to choose your battles. You have the strength to fight almost anything, so the real skill lies in picking the fights that matter. Ask what you want to build, then aim your force at that. Let small slights go. Save your fire for the changes that will outlast you.",
+    "Choose your battles. Of everything Pluto square Midheaven teaches, this matters most. You have the strength to fight almost anything, so the real skill lies in picking the fights that matter. Ask what you want to build, then aim your force at that. Let small slights go. Save your fire for the changes that will outlast you.",
     "Learn to share power. Hand off a task and let someone else do it their way. Ask for help before you hit the wall. Trust grows when you stop gripping every outcome, and so does your career, since leaders who share power tend to climb further than those who hoard it.",
     "Heal the old fear. Look at where your need for control began. Maybe you learned early that you had to fight to stay safe. Today you have more choices than you did as a child. Therapy, a journal or a long talk with a wise friend can help you see that you can be strong and still rest.",
     "Finally, honor the changes. Each crisis in your career has shaped who you are. Write down the big turns and what each one taught you. You will see a pattern of growth that is easy to miss in the heat of the moment, and that view can bring you some peace when the next storm rolls in.",
@@ -96,15 +96,15 @@ export const PLUTO_SQUARE_MIDHEAVEN: AspectCopy = {
     "In mutable signs, the square brings restless change. Mutable signs adapt, so the friction shows as frequent shifts in direction. Pluto in Virgo might square a Midheaven in Gemini or Sagittarius, setting careful service against a love of ideas or a need for freedom. Someone with this mix might go from nurse to medical writer to teacher of nurses, with each change sparked by a crisis. The task is finding the thread that ties all those chapters together.",
   ],
   outOfSign:
-    "Sometimes the square forms by degree between signs of two different modes. Picture Pluto at 29 degrees of Leo and the Midheaven at 2 degrees of Sagittarius. They sit 93 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable, and the two signs usually get along. The friction is real, though it may feel softer and harder to name. Read it through both signs: a performer, perhaps, whose pride wrestles with a restless urge to move on after one tour too many.",
+    "Sometimes the square forms by degree between signs of two different modes. Picture Pluto at 29 degrees of Leo and the Midheaven at 2 degrees of Sagittarius. They sit 93 degrees apart, inside the 6 degree orb, yet Leo is fixed and Sagittarius is mutable, and the two signs usually get along. The friction is real, though it may feel softer and harder to name. Let both signs speak: a performer, perhaps, whose pride wrestles with a restless urge to move on after one tour too many.",
   faq: [
     {
       q: 'What does Pluto square Midheaven mean in a birth chart?',
-      a: 'It means Pluto and the Midheaven sat about 90 degrees apart when you were born, within 6 degrees of exact. Your career grows through pressure. Power struggles, crises and big changes push you to rebuild your path more than once. The friction is hard, and it also builds a toughness and depth that many people never get the chance to develop.',
+      a: 'Your birth chart shows Pluto about 90 degrees from the Midheaven, within 6 degrees of exact. Your career grows through pressure. Power struggles, crises and big changes push you to rebuild your path more than once. The friction is hard, and it also builds a toughness and depth that many people never get the chance to develop.',
     },
     {
       q: 'Why do I need an exact birth time for Pluto square Midheaven?',
-      a: 'The Midheaven moves about one degree every four minutes as the Earth turns. A birth time off by half an hour can move it seven or eight degrees, which is more than the whole orb for this square. A time from a birth certificate or hospital record is best. Without it, look at Pluto by sign and its aspects to your planets.',
+      a: 'As the Earth spins, the Midheaven slides forward roughly 15 degrees an hour. A birth time off by half an hour can move it more than the whole orb of this square. Look for the time on your birth certificate or ask the hospital for its records. Without it, read Pluto by sign and by its aspects to your planets.',
     },
     {
       q: 'Is Pluto square Midheaven bad for a career?',

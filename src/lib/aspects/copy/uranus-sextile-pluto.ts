@@ -32,7 +32,7 @@ export const URANUS_SEXTILE_PLUTO: AspectCopy = {
     love: [
       'In love, this sextile likes a partner who is also a friend in growth. You enjoy a relationship where both people keep learning. Maybe you sign up for a night class together, or take turns teaching each other a skill, like bread baking or basic car repair. Love feels alive when it keeps offering something new.',
       'You also tend to handle change in a relationship with grace. A move, a new baby or a job loss can rattle a couple. You look for the opening inside the trouble. If one partner gets a job offer in another city, you might be the first to say "Let\'s look at it together" and start reading about neighborhoods there.',
-      'Since a whole age group shares this aspect, love makes it personal through your own chart. If the sextile links to your Venus or Moon, or one planet sits in your 5th or 7th house, relationships become a main place where you grow. You may meet key partners at moments of change, like a first day at a new job.',
+      'A whole age group shares this sextile, so your own chart decides how it touches love. If the sextile links to your Venus or Moon, or one planet sits in your 5th or 7th house, relationships become a main place where you grow. You may meet key partners at moments of change, like a first day at a new job.',
     ],
     career: [
       'At work, Uranus sextile Pluto favors side doors. You might start in one field and slide into another through a project nobody else wanted. A person who volunteers at a food bank could end up running its delivery system, then get hired by a shipping firm. You read openings well and step through before they close.',
@@ -55,7 +55,7 @@ export const URANUS_SEXTILE_PLUTO: AspectCopy = {
     overview: [
       'The hard side of a sextile is easy to miss, because it rarely hurts. The trouble is talent left on the shelf. Opportunities knock, and you mean to answer, and then the week fills up. Years later you may notice that the door you kept meaning to open has been bricked over.',
       'A second strain is change for show. With so many new tools and ideas around, it is easy to switch apps, rename the project or redecorate, and call it progress. The deep work underneath stays undone, like fresh paint over a damp wall. Pluto wants real transformation. Uranus can settle for novelty if you let it.',
-      'For both generations, there can also be a habit of drifting with the crowd. You sense what is shifting and ride along, yet you may hold back from leading. None of this is a flaw in you. It is simply the cost of an aspect that offers and never pushes. The way back is to pick one offer and say yes on purpose.',
+      'For both generations, there can also be a habit of drifting with the crowd. You sense what is shifting and ride along, yet you may hold back from leading. None of this is a flaw in you. It is simply the cost of an aspect that offers and never pushes. So pick one offer and say yes on purpose.',
     ],
     lines: {
       love: 'Waiting for a partner to change while the relationship drifts.',
@@ -65,10 +65,10 @@ export const URANUS_SEXTILE_PLUTO: AspectCopy = {
     love: [
       'In love, the strain can show as waiting. You hope a partner will grow, or that the spark will come back on its own. You know a hard talk would help, and you keep putting it off. Months slide by. The relationship sits in a comfortable rut that slowly turns stale.',
       'You might also keep one foot out the door. With so many options visible on a phone screen, it can feel like someone better is always one swipe away. That thought keeps you from going all in. The person in front of you feels the distance even if you never say a word.',
-      'The way back is simple and takes nerve. Pick one change you want in the relationship and name it this week. Plan the trip you keep mentioning. Ask the question you keep swallowing. Small honest moves wake up a bond far faster than waiting for fate to step in. Your partner may have been waiting for the same thing.',
+      'The fix is simple and takes nerve. Pick one change you want in the relationship and name it this week. Plan the trip you keep mentioning. Ask the question you keep swallowing. Small honest moves wake up a bond far faster than waiting for fate to step in. Your partner may have been waiting for the same thing.',
     ],
     career: [
-      'At work, the strain often looks like too many open tabs. You have a dozen good ideas and a folder of half written plans. Each one is clever. Few reach the finish line. Meanwhile a coworker with one plain idea and a lot of grit gets the promotion. Finishing one thing would teach you more than starting five.',
+      'On the job, this sextile under strain means too many open tabs. You have a dozen good ideas and a folder of half written plans. Each one is clever. Few reach the finish line. Meanwhile a coworker with one plain idea and a lot of grit gets the promotion. Finishing one thing would teach you more than starting five.',
       'You may also see a trend coming and stand still. You knew years ago that your field would change. You meant to learn the new skill. Now the job listings ask for it, and you are scrambling. Setting aside one evening a week to learn ahead of the curve turns your early sight into an edge.',
     ],
     money: [
@@ -76,7 +76,7 @@ export const URANUS_SEXTILE_PLUTO: AspectCopy = {
       'Some people with this aspect swing the other way and chase every tip. A friend mentions a hot investment and you jump in without checking. Then another, and another. Each one feels like an opening. Picking one steady path and sticking to it for a year protects you from your own excitement.',
     ],
     feelings: [
-      'Inside, the strain can feel like a low hum of someday. Someday you will start the business, move to the coast, write the book. The dream gives comfort, but it can also stand in for the doing. Over time, the gap between the life you picture and the one you live can feel heavy.',
+      'Deep down, the strain hums one word: someday. Someday you will start the business, move to the coast, write the book. The dream gives comfort, but it can also stand in for the doing. Over time, the gap between the life you picture and the one you live can feel heavy.',
       'You might also feel a pinch of envy toward bolder people. A friend quits her job to open a bakery, and part of you cheers while another part aches. That ache is useful. It points straight at the door you want to walk through. Treat it as a map instead of a judgment.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const URANUS_SEXTILE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Uranus sextile Pluto is that opportunity needs a reply. Make a short list of the doors that are open to you right now: a course, a contact, an idea you keep circling. Choose one. Take a single real step this week, even if it is only an email.',
+    'Opportunity needs a reply. That is the heart of Uranus sextile Pluto. Make a short list of the doors that are open to you right now: a course, a contact, an idea you keep circling. Choose one. Take a single real step this week, even if it is only an email.',
     'Look for the deep change under the surface change. A new app or a new haircut can be fun, yet ask what you truly want to transform. Maybe it is how you handle money, or how you speak up at work. Aim the sextile at that, and give it a year.',
     'Use your network on purpose. This aspect works through people. Tell friends what you are looking for, and listen for what they need too. A single coffee with an old classmate can lead to the job, the apartment or the partner you hoped for. Answer the knock, then hold the door for someone else.',
   ],

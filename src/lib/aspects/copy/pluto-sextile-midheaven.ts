@@ -14,7 +14,7 @@ export const PLUTO_SEXTILE_MIDHEAVEN: AspectCopy = {
   },
   description: [
     "Pluto marks the place where life digs deep. It rules power, crisis, buried feeling and the kind of change that turns one form into another, the way heat and pressure turn coal into diamond. Because Pluto moves so slowly, huge numbers of people share its sign. The angles of the chart make it personal, and the Midheaven, the top point of the chart, is the most public of them.",
-    "The Midheaven shows your public direction: the work you do, the reputation that follows you and the kind of authority you grow into. A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. Sextiles usually link signs of friendly elements, fire with air or earth with water. Their gift is opportunity. A sextile forces nothing, so the help it brings grows only when you put it to use.",
+    "The Midheaven shows your public direction: the work you do, the reputation that follows you and the kind of authority you grow into. A sextile is an angle of 60 degrees, one sixth of the circle. We count it within 4 degrees of exact. Sextiles usually link signs of friendly elements, fire with air or earth with water. Their gift is opportunity. A sextile forces nothing, so the help it brings grows only when you put it to use.",
     "With Pluto sextile the Midheaven, depth feeds ambition in a light, workable way. You can handle hard material at work without letting it take over your life. If Pluto sits behind the Midheaven, often near the 8th house, chances arrive through shared money, research or other people's emergencies. If it sits ahead, often in the 11th or 12th, they come through groups, hospitals or work done out of sight. Either way, the door stands ajar.",
   ],
   quote: 'With Pluto sextile the Midheaven, power waits by a side door, and it opens for the one who knocks.',
@@ -55,7 +55,7 @@ export const PLUTO_SEXTILE_MIDHEAVEN: AspectCopy = {
     overview: [
       "The weak spot of a sextile is that it waits. Pluto sextile Midheaven offers chances and then leaves the choice to you. If fear or habit holds you back, those chances pass to someone else. You may look back on a decade and count the doors you saw open, and remember how you watched each one from across the room.",
       "Another strain comes from staying hidden. Because you work so well behind the scenes, you may stay there too long. Others take credit for your ideas. Bosses forget to promote someone who never asks. Your influence is real, yet it stays invisible, and over time that can sour into a resentment you rarely say out loud.",
-      "Power used out of sight can also go wrong. You may learn to steer things through private talks and favors instead of open moves. That works for a while. Then trust thins when people sense a hidden hand. The way back is to step forward, name what you want and let your strength be seen by the people it affects.",
+      "Power used out of sight can also go wrong. You may learn to steer things through private talks and favors instead of open moves. That works for a while. Then trust thins when people sense a hidden hand. Turn it around: step forward, name what you want and let your strength be seen by the people it affects.",
     ],
     lines: {
       love: 'Keeping your real goals private, so your partner only knows half of you.',
@@ -63,29 +63,29 @@ export const PLUTO_SEXTILE_MIDHEAVEN: AspectCopy = {
       money: 'Hesitation that costs gains, or private deals that backfire.',
     },
     love: [
-      "In love, strain often looks like holding back. You may keep your big dreams to yourself, afraid a partner will judge them or try to steer them. So they live with someone they only half know. When you finally share the plan to change careers, they feel hurt that you waited so long to let them in.",
+      "Holding back is the usual trouble in love. You may keep your big dreams to yourself, afraid a partner will judge them or try to steer them. So they live with someone they only half know. When you finally share the plan to change careers, they feel hurt that you waited so long to let them in.",
       "Sometimes the trouble runs the other way. You may choose a partner for the doors they can open, then feel uneasy about it. Or you may help a partner rise and feel overlooked when they forget your part in it. Unspoken deals in love tend to go sour. Spoken ones, agreed on by both people, can work fine.",
       "The fix starts with small honesty. Tell your partner one goal this month, even if it feels silly to say. Ask what theirs are. Plan one step together, like a night class or a savings target. Shared plans turn hidden hopes into a team effort, and the easy help of the sextile starts to flow through the relationship again.",
     ],
     career: [
-      "At work, you may wait for permission that never comes. You see the problem, you know the fix and you say nothing because it feels above your role. Then a louder coworker pitches a weaker version and gets the credit. That sting can repeat for years, until you learn that speaking up is part of the job.",
+      "Permission is the thing you wait for at work, and it rarely comes. You see the problem, you know the fix and you say nothing because it feels above your role. Then a louder coworker pitches a weaker version and gets the credit. That sting can repeat for years, until you learn that speaking up is part of the job.",
       "You may also settle for a safe role far below your skill. A steady job behind the scenes feels comfortable, and years slip past. The sextile still offers openings, yet you have trained yourself to look away from them. Try saying yes to one stretch task each season, like running a meeting or writing a proposal for a new project.",
     ],
     money: [
-      "With money, strain can mean freezing. You research an investment for so long that the chance passes. You keep savings in a drawer because every option looks risky. Caution protects you, yet too much of it leaves money sitting still while prices climb. A simple plan with a set amount each month can break the freeze.",
+      "Money trouble here starts with freezing. You research an investment for so long that the chance passes. You keep savings in a drawer because every option looks risky. Caution protects you, yet too much of it leaves money sitting still while prices climb. A simple plan with a set amount each month can break the freeze.",
       "Some people with this aspect go the other way and make private deals they hide from family. A loan to a friend or a side bet nobody knows about can grow into a secret that weighs on you at night. Bring money into the light. Tell one person you trust about every big move before you make it.",
     ],
     feelings: [
-      "Inside, the strain may feel like doubt about your own power. You sense that you could do more, yet a small voice says you are fooling yourself. So you hang back. The gap between what you could do and what you actually do starts to ache, most of all when you watch others with less skill move ahead.",
+      "Deep down, you may doubt your own power. You sense that you could do more, yet a small voice says you are fooling yourself. So you hang back. The gap between what you could do and what you actually do starts to ache, most of all when you watch others with less skill move ahead.",
       "You might also carry old fears about being seen. Perhaps you grew up in a home where standing out brought trouble. Hiding kept you safe back then. Today the same habit keeps you small. Naming that old lesson out loud, to a friend or a counselor, can loosen its hold faster than you expect.",
     ],
     actions: [
-      "In action, strain can look like endless planning. You map out the new business, price the equipment and pick the name, then the notebook goes in a drawer for two years. The plan is good. The missing piece is the first real step, which feels risky because it makes the dream public and open to failure.",
+      "Endless planning is a classic sign of this strain. You map out the new business, price the equipment and pick the name, then the notebook goes in a drawer for two years. The plan is good. The missing piece is the first real step, which feels risky because it makes the dream public and open to failure.",
       "Set a date and tell someone. Book the meeting with the bank. Post the first item for sale. Small, visible steps turn the offer of the sextile into motion. Once you start, help tends to arrive fast, often from people who were simply waiting for you to ask. The first step is the hardest one.",
     ],
   },
   growth: [
-    "The main lesson of Pluto sextile Midheaven is to say yes. When a chance appears that scares you a little, treat the fear as a sign that it matters. Volunteer for the messy project. Apply for the role one step above your reach. The sextile works like a seed in your coat pocket: it grows only once you plant it.",
+    "Say yes. That is the heart of Pluto sextile Midheaven. When a chance appears that scares you a little, treat the fear as a sign that it matters. Volunteer for the messy project. Apply for the role one step above your reach. The sextile works like a seed in your coat pocket: it grows only once you plant it.",
     "Let yourself be seen. Keep a simple record of what you fix and improve at work, and share it when review time comes. Present your own ideas instead of handing them to someone else to pitch. Your strength grows when people can link the good results to your name and your face.",
     "Use your depth to help others rise as well. Mentor a younger coworker, or share what you learned from a hard year. Power grows when it flows outward. The people you lift often become the ones who open your next door, years later and in ways you could never plan on your own.",
   ],
@@ -94,7 +94,7 @@ export const PLUTO_SEXTILE_MIDHEAVEN: AspectCopy = {
     "In earth and water signs, the sextile builds slowly and steadily. Pluto might sit in Scorpio while the Midheaven is in Virgo or Capricorn, so emotional depth meets practical skill. Chances come through care, money and work done by hand. A nurse with this mix might spot a flaw in patient records and get asked to design the new system for the whole ward. The risk is waiting too long, since earth and water both want certainty before they move.",
   ],
   outOfSign:
-    "A sextile can also form by degree between signs that usually rub each other the wrong way. Picture Pluto at 1 degree of Capricorn and the Midheaven at 28 degrees of Libra. They sit 63 degrees apart, inside the 4 degree orb, yet Capricorn is earth and Libra is air. The chance is real, though it takes more effort to spot. Read it through both signs: a mediator, perhaps, who earns a promotion by bringing Capricorn structure to a Libra field built on talk and balance.",
+    "A sextile can also form by degree between signs that usually rub each other the wrong way. Picture Pluto at 1 degree of Capricorn and the Midheaven at 28 degrees of Libra. That is 63 degrees, close enough to count, even though Capricorn is earth and Libra is air. The chance is real, though it takes more effort to spot. Both signs color it: picture a mediator who earns a promotion by bringing Capricorn structure to a Libra field built on talk and balance.",
   faq: [
     {
       q: 'What does Pluto sextile Midheaven mean in a birth chart?',
@@ -102,7 +102,7 @@ export const PLUTO_SEXTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Why does Pluto sextile Midheaven need an exact birth time?',
-      a: 'The Midheaven turns through the whole zodiac in about a day, moving roughly one degree every four minutes. With an orb of only 4 degrees, a birth time that is wrong by twenty minutes could add or remove this aspect. Use a time from a birth certificate or hospital record. A guessed time gives you a guessed Midheaven.',
+      a: 'The Midheaven turns through all twelve signs in about a day. With an orb of only 4 degrees, a birth time that is wrong by twenty minutes could add or remove this aspect. A time written down at the hospital is far better than a family memory of sometime after breakfast. A guessed time gives you a guessed Midheaven.',
     },
     {
       q: 'Is Pluto sextile Midheaven a strong aspect?',

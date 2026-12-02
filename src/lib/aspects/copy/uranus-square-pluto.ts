@@ -32,7 +32,7 @@ export const URANUS_SQUARE_PLUTO: AspectCopy = {
     love: [
       'In love, this square brings sparks. You are drawn to people who challenge you and help you grow. A calm, easy match may feel dull. You want a partner who will argue about ideas over dinner and still hold your hand on the walk home. The friction keeps both of you awake and alive.',
       'You also bring honesty about power to love. You notice when one person always gets their way, and you speak up. That can feel uncomfortable at first. Over time, it builds a more equal bond. A couple with this energy might sit down every few months and rewrite who handles what, from bills to the dog walks.',
-      'Since a whole generation shares this aspect, love makes it personal through your own chart. If the square touches your Venus, Moon or Mars, or lands in your 5th or 7th house, relationships become a main place where its pressure shows. Then love becomes a forge, hot and hard, and it can shape you into someone stronger.',
+      'Your birth year gave you this square, and your own chart decides how loudly it speaks in love. If the square touches your Venus, Moon or Mars, or lands in your 5th or 7th house, relationships become a main place where its pressure shows. Then love becomes a forge, hot and hard, and it can shape you into someone stronger.',
     ],
     career: [
       'At work, Uranus square Pluto loves a broken system. You see what is wrong and you want it fixed, and you will push until it is. Many people with this aspect end up starting their own ventures, fighting for workers, or reforming the place they work. An engineer with this square might spend years fighting to get safety rails on a bridge everyone else had stopped noticing.',
@@ -65,10 +65,10 @@ export const URANUS_SQUARE_PLUTO: AspectCopy = {
     love: [
       'In love, strain can show as power struggles. You may fight over who decides, who gives in, who has the last word. Small things, like the thermostat or the dishes, can turn into battles. Underneath, both people are often scared of losing control. The fight about the dishes is rarely about the dishes. It is about who gets heard.',
       'You might also push a partner away when things get close. Closeness can feel like a trap to Uranus and a risk to Pluto. So you start a fight right before a big step, like moving in together. Or you pull back without saying why. The partner is left confused, and you feel alone.',
-      'The way back is naming the pressure before it explodes. Say "I am feeling tense and I need a walk" instead of slamming a door. Agree on a signal that means "time out, back in an hour". Couples with this square who learn to fight fair often end up closer than couples who never fight at all.',
+      'Name the pressure before it explodes. Say "I am feeling tense and I need a walk" instead of slamming a door. Agree on a signal that means "time out, back in an hour". Couples with this square who learn to fight fair often end up closer than couples who never fight at all.',
     ],
     career: [
-      'At work, the strain often looks like clashing with every boss. Any order can feel like an attack on your freedom. You might quit three jobs in two years, each time over a fight about how things should be done. Your ideas may be good, yet the way you push them shuts doors.',
+      'On the job, strain looks like clashing with every boss. Any order can feel like an attack on your freedom. You might quit three jobs in two years, each time over a fight about how things should be done. Your ideas may be good, yet the way you push them shuts doors.',
       'Burnout is another risk. You throw yourself into a cause or a project and run on adrenaline for months. Then you crash hard. Learning to pace yourself, and to pick one battle at a time, keeps your fire alive for the long haul instead of burning it out by thirty.',
     ],
     money: [
@@ -76,16 +76,16 @@ export const URANUS_SQUARE_PLUTO: AspectCopy = {
       'A few habits help steady the ride. Set aside money that is off limits for any bold idea, no matter how good it sounds. Give big decisions a cooling off period of a week. Track where the money goes for one month. Seeing the numbers on paper often calms the urge to blow it all up.',
     ],
     feelings: [
-      'Inside, the strain can feel like a pressure cooker with no release valve. Anger builds, often at things far outside your control: the news, the government, the way the world works. That anger may come out at the wrong people, like a sibling or a friend who said something small.',
+      'Inside you, strain builds like a pressure cooker with no release valve. Anger builds, often at things far outside your control: the news, the government, the way the world works. That anger may come out at the wrong people, like a sibling or a friend who said something small. Afterward, you feel ashamed, and the shame adds more steam.',
       'Some people with this square also carry a deep distrust of systems. Having seen rules change overnight, they believe no promise will hold. That belief protects them from disappointment. It can also leave them lonely, unable to lean on anyone or anything for long. Trust grows back through small promises kept.',
     ],
     actions: [
       'In action, the strain shows as all or nothing. You either change everything at once or freeze and do nothing. There is no middle step. You might ignore a problem for months, then tackle it in one wild weekend that leaves you exhausted and the job half done. The cycle repeats because the middle path never got practice.',
-      'The way back is the small step. Pick one thing to change this week and do it well. Then pick the next. Hard exercise also helps: running, lifting, a long bike ride. Giving the tension a physical outlet keeps it from blowing up your plans and your relationships. Many people with this square sleep better after sweat than after any pill.',
+      'Small steps break the cycle. Pick one thing to change this week and do it well. Then pick the next. Hard exercise also helps: running, lifting, a long bike ride. Giving the tension a physical outlet keeps it from blowing up your plans and your relationships. Many people with this square sleep better after sweat than after any pill.',
     ],
   },
   growth: [
-    'The main lesson of Uranus square Pluto is to aim the pressure. The friction in you is real, and it will go somewhere. Choose where. Pick one cause, one project or one problem in your life and pour the energy into it. A focused square can change a whole neighborhood. A scattered one wears you out.',
+    'Aim the pressure. That is the first task of Uranus square Pluto. The friction in you is real, and it will go somewhere. Choose where. Pick one cause, one project or one problem in your life and pour the energy into it. A focused square can change a whole neighborhood. A scattered one wears you out.',
     'Learn to release pressure early. Notice the first signs of tension in your body, like a tight jaw or a short temper. Take a walk, call a friend, write it down. Small, steady releases keep you from the big explosions that cost so much to clean up. Think of a kettle with a working whistle instead of a sealed pot.',
     'Find people who can handle your fire. You need friends and partners who will push back, tell you the truth and stay. Join a team or a group working for change you believe in. Your generation was born to rebuild. You do it best alongside others who share the work and the weight.',
     'If you are raising a child born from 2009 to 2018, give them real problems to solve. Let them fix the bike, plan the garden, argue for a later bedtime with evidence. Their square wants a job. Given one, it grows into courage instead of rebellion. Praise the effort and the fix, even when the result is messy.',

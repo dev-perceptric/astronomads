@@ -53,9 +53,9 @@ export const PLUTO_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Pluto bi-quintile Midheaven is the wait. Because this gift blooms late, you may feel behind for years. Friends rise faster. You wonder if you missed your chance. That doubt can make you give up on a talent just before it comes into its own, like pulling a cake from the oven too soon.",
+      "Waiting is the hardest part of Pluto bi-quintile Midheaven. Because this gift blooms late, you may feel behind for years. Friends rise faster. You wonder if you missed your chance. That doubt can make you give up on a talent just before it comes into its own, like pulling a cake from the oven too soon.",
       "Another strain is a gift with no outlet. You may build deep skill in private, through a hobby or a hard life lesson, and never find a way to share it. It stays in the basement. Over time, that can feel like a dull ache, the sense that your real work is waiting somewhere just out of reach.",
-      "Bitterness can creep in too. You may resent the losses that shaped you, or the years you feel were wasted. That resentment can block the very gift those years built. The way back is to see the hard chapters as part of the training, and to start sharing now, wherever you are, with whatever you have.",
+      "Bitterness can creep in too. You may resent the losses that shaped you, or the years you feel were wasted. That resentment can block the very gift those years built. Healing starts when you see the hard chapters as part of the training and begin sharing now, wherever you are, with whatever you have.",
     ],
     lines: {
       love: 'Holding back love while you wait to feel ready.',
@@ -63,29 +63,29 @@ export const PLUTO_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       money: 'Lean years that breed fear, and a late skill priced too low.',
     },
     love: [
-      "In love, the strain can show as waiting. You may feel you need to fix yourself before you deserve a full partnership. So you hold back, keeping love at a distance until some future day when you feel ready. Meanwhile, a good partner may tire of waiting for you to arrive in the relationship you already share.",
+      "Love can stall while you wait to become someone better. You may feel you need to fix yourself before you deserve a full partnership. So you hold back, keeping love at a distance until some future day when you feel ready. Meanwhile, a good partner may tire of waiting for you to arrive in the relationship you already share.",
       "Old wounds can also shape how you love. A painful loss may make you guard your heart. You may expect the worst, or brace for endings that never come. Your partner may feel that you are always half braced and half present, with one hand on the door even during the good years.",
-      "The way back is to love now, as you are. Share the hard stories with your partner instead of hiding them. Let them see the wisdom and the scars. Love that knows your whole history can become the safe place where your late gift finally takes root and grows.",
+      "Love now, as you are, scars and unfinished plans included. Share the hard stories with your partner instead of hiding them. Let them see the wisdom and the scars. Love that knows your whole history can become the safe place where your late gift finally takes root and grows. Nobody needs you finished first.",
     ],
     career: [
-      "At work, you may compare yourself with people who bloomed early. A former classmate runs a company at thirty, and you are still finding your way at forty. That comparison stings. It can push you toward a career that looks impressive and fits you poorly, just to catch up with a race you never needed to run.",
+      "Comparison can sour your work life. A former classmate runs a company at thirty, and you are still finding your way at forty. That comparison stings. It can push you toward a career that looks impressive and fits you poorly, just to catch up with a race you never needed to run.",
       "You may also cling to an old role long after it ends. Pluto asks you to let go so something new can grow. If fear keeps you in a job that feels dead, your second act stays on hold. Trust the pull toward the new form of your work, even when it seems strange to the people around you.",
     ],
     money: [
-      "With money, the strain can come from lean years that leave a mark. Early struggles may make you fearful, so you hoard and refuse to invest in yourself. You may skip the course or the tools that would help your late gift grow, because any spending feels unsafe after what you went through.",
+      "Lean years can leave a mark on your money habits. Early struggles may make you fearful, so you hoard and refuse to invest in yourself. You may skip the course or the tools that would help your late gift grow, because any spending feels unsafe after what you went through.",
       "Small, steady investments help. Set aside a little each month for your craft, such as a class or a better tool. Treat it as seed money for your second act. When your skill ripens, those small seeds tend to pay back many times over, and the habit itself teaches you that your gift is worth backing.",
     ],
     feelings: [
-      "Inside, the strain can feel like a hidden grief. You may carry losses that never fully healed, and they color your mood. Some days the past feels heavier than the present. That weight is real, and it deserves care far more than it deserves pushing. A counselor or a grief group can help you set some of it down.",
+      "Under the surface, there may be a hidden grief. You may carry losses that never fully healed, and they color your mood. Some days the past feels heavier than the present. That weight is real, and it deserves care far more than it deserves pushing. A counselor or a grief group can help you set some of it down.",
       "You may also doubt that your gift is real. Bi-quintiles are subtle, so you may wonder if you are fooling yourself. Others may doubt too. Keep a record of the moments when your skill helped someone, even in a small way. Over time, the record speaks louder than the doubt, and you can read it on the hard days.",
     ],
     actions: [
-      "In action, strain can look like stopping too soon. You start a project, see slow results and quit. Then you start again, years later, and wonder where you would be if you had kept going. The bi-quintile rewards long, patient effort far more than any burst of energy, however bright.",
+      "A common slip is stopping too soon. You start a project, see slow results and quit. Then you start again, years later, and wonder where you would be if you had kept going. The bi-quintile rewards long, patient effort far more than any burst of energy, however bright. Slow and steady is the whole game here.",
       "Try setting a long horizon. Commit to your craft for five years before you judge it. Track small gains each month in a notebook. Find a circle of people who also bloomed late, so their stories can steady you. These steps help you stay the course until the gift ripens.",
     ],
   },
   growth: [
-    "The main lesson of Pluto bi-quintile Midheaven is patience with your own timing. Your gift grows on a slow clock. Stop measuring yourself against people with quick starts. Keep working at the craft that holds your depth, and trust that the years are adding something no shortcut could give you.",
+    "Be patient with your own timing. Pluto bi-quintile Midheaven runs on a slow clock. Stop measuring yourself against people with quick starts. Keep working at the craft that holds your depth, and trust that the years are adding something no shortcut could give you. A late bloom is still a full bloom.",
     "Turn your hard chapters into help. Write down what you learned from your worst years. Look for ways to share it, like a talk at the local library or a support group you lead. The pain you faced becomes your public gift when you offer it to people who are standing where you once stood.",
     "Stay curious about side roads. Your talent may come from an odd mix of skills. Follow the hobby that fascinates you, and learn the skill that seems unrelated to your job. One day, these pieces may click into a second career that only you could build, using parts nobody else had.",
     "Finally, become a mentor. Share what you know with younger people at work or in your town. Teaching sharpens your craft and spreads your influence. Many people with this aspect find that their true legacy lives in the people they helped along the way, more than in any title they held.",
@@ -93,7 +93,7 @@ export const PLUTO_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   faq: [
     {
       q: 'What does Pluto bi-quintile Midheaven mean in a birth chart?',
-      a: 'It means Pluto and the Midheaven sat about 144 degrees apart when you were born, within 2 degrees of exact. You have a subtle talent for turning deep, hard experience into public work. The gift often blooms later in life, through a second career or a role as a mentor, and it grows richer with age.',
+      a: 'At your birth, Pluto and the Midheaven were about 144 degrees apart, within 2 degrees of exact. You have a subtle talent for turning deep, hard experience into public work. The gift often blooms later in life, through a second career or a role as a mentor, and it grows richer with age.',
     },
     {
       q: 'What is a bi-quintile in astrology?',
@@ -101,7 +101,7 @@ export const PLUTO_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Does Pluto bi-quintile Midheaven need an exact birth time?',
-      a: 'Yes. The Midheaven moves about one degree every four minutes, and this aspect only counts within 2 degrees. A birth time off by ten minutes could make it appear or vanish. Use a time from a birth certificate or hospital record. If your time is rounded, treat this aspect as a possibility to watch for.',
+      a: 'Yes, more than most. This aspect only counts within 2 degrees, and the Midheaven covers that distance in about eight minutes. So even a small error in your birth time matters. Ask for the recorded time from the hospital or check your birth certificate. If your time is rounded, treat this aspect as a possibility to watch for.',
     },
     {
       q: 'Why does this aspect bloom later in life?',

@@ -65,15 +65,15 @@ export const SUN_QUINTILE_NORTH_NODE: AspectCopy = {
     love: [
       "In love, the strain can show as using creativity to dodge closeness. A clever card is lovely. It can also be easier than saying, 'I am scared you will leave.' Partners may enjoy your gestures and still feel they never quite reach you. The art becomes a wall, a beautiful one with no door in it.",
       "You may also expect love to look a certain way. Because you have a strong sense of style, a partner's ordinary habits can grate on you: the socks on the floor, the plain birthday gifts, the same jokes every week. Love asks you to find beauty in the ordinary too, and that is a creative act of its own.",
-      'The way back is to let your creativity serve honesty. Write the letter, and put the hard truth in it. Plan the special night, and use it to talk about what matters. Your talent is a fine way to open your heart when you aim it there on purpose.',
+      'The way back is to let your creativity serve honesty. Write the letter, and put the hard truth in it. Plan the special night, and use it to talk about what matters. Your talent is a fine way to open your heart when you aim it there on purpose. Let the gesture carry the words.',
     ],
     career: [
-      'At work, strain looks like endless polishing. You may hold back work until it is perfect, missing deadlines and chances. A designer might rework a logo for weeks while the client loses patience and hires someone else. Finished and good serves you better than perfect and late.',
-      'You might also feel unseen if your style goes unnoticed. That can lead to frustration with bosses who prefer the usual way. The fix is to keep building skill and find places that value originality. Sometimes that means going solo, or joining a smaller team where your touch shows.',
+      'At work, strain looks like endless polishing. You may hold back work until it is perfect, missing deadlines and chances. A designer might rework a logo for weeks while the client loses patience and hires someone else. Finished and good serves you better than perfect and late. Set a ship date and keep it.',
+      'You might also feel unseen if your style goes unnoticed. That can lead to frustration with bosses who prefer the usual way. The fix is to keep building skill and find places that value originality. Sometimes that means going solo, or joining a smaller team where your touch shows and gets thanked.',
     ],
     money: [
       'With money, the strain is often a gift that never gets priced. You may make beautiful things and give them all away, or feel shy about charging for your skill. Some of that is generosity. Some of it is fear that people will judge your work more harshly once money is involved.',
-      'Try putting a price on one thing. List a single item online or quote a fair rate for one small job. Treat it as practice. Earning from your style is part of growing it, because paying customers push you to get better and tell you what they love.',
+      'Try putting a price on one thing. List a single item online or quote a fair rate for one small job. Treat it as practice. Earning from your style is part of growing it, because paying customers push you to get better and tell you what they love. Their notes become your next lesson.',
     ],
     feelings: [
       'Inside, strain can feel like a gnawing sense of wasted potential. You know you have a gift, and you feel you are failing it. That feeling can grow loud in midlife, when friends seem settled and your best ideas still live in a drawer. It hurts. It also points to a simple fix: start practicing again.',
@@ -88,7 +88,7 @@ export const SUN_QUINTILE_NORTH_NODE: AspectCopy = {
     'The main lesson of Sun quintile North Node is to practice your style on purpose. Pick the craft that feels most like you and give it regular time on the calendar. The quintile turns effort into a personal signature, and that signature becomes your way forward. Steady hours matter more than bursts of brilliance.',
     'Finish things. A finished flawed piece teaches you more than a perfect plan. Share your work with a few trusted people and listen to what they say. Each finished project is a step toward your North Node, and each one makes the next easier to start and easier to end.',
     'Let your style serve your growth. Ask what your North Node sign and house call for, then bring your creative touch to that area. If your North Node is in the 7th house, you might become known for creative ways to bring people together, like hosting a monthly potluck where every dish has to tell a story.',
-    'Teach what you know. As your skill grows, pass your methods on to someone just starting out. Teaching keeps your talent fresh and connects your personal style to something bigger than yourself. Your signature lasts longer when other people learn to read it.',
+    'Teach what you know. As your skill grows, pass your methods on to someone just starting out. Teaching keeps your talent fresh and connects your personal style to something bigger than yourself. Your signature lasts longer when other people learn to read it. An apprentice who copies your method today may improve it next year, and that is the best compliment of all.',
   ],
   faq: [
     {

@@ -55,7 +55,7 @@ export const URANUS_QUINTILE_PLUTO: AspectCopy = {
     overview: [
       'Under strain, this quintile can turn into cleverness for its own sake. You may chase novelty, changing things just to be different. The result can look impressive and still miss the point. Pluto asks for depth. Without it, the reinvention stays on the surface, like a new coat of paint on a car with a broken engine.',
       'Another strain is talent left in a drawer. Quintiles need practice, and practice can feel like a chore. You may have dozens of brilliant ideas and finish none. Years later, you might see someone else make the thing you dreamed up first. That stings, and it can teach you the value of follow through.',
-      'Some people with this aspect also get stuck on dark themes. Pluto loves the heavy and hidden, and it can pull your work toward the same grim subjects over and over. Range matters. The way back is to let lighter projects in too, so the craft can breathe and grow.',
+      'Some people with this aspect also get stuck on dark themes. Pluto loves the heavy and hidden, and it can pull your work toward the same grim subjects over and over. Range matters. Let lighter projects in too, so the craft can breathe and grow. A silly birthday card made for a niece can teach as much as a grim masterpiece.',
     ],
     lines: {
       love: 'Restless tinkering with a relationship that only needed patience.',
@@ -68,15 +68,15 @@ export const URANUS_QUINTILE_PLUTO: AspectCopy = {
       'The way back is to let some things stay as they are. Enjoy a quiet Sunday without improving it. Ask your partner what they love about the relationship before suggesting changes. Your gift for reinvention works best when it serves the bond, instead of the other way around. Some comforts are precious because they stay the same.',
     ],
     career: [
-      'At work, the strain often looks like genius with no follow through. You pitch a bold new idea, get everyone excited, then lose interest once the dull work begins. Coworkers learn to doubt your plans. Your talent is real, yet results build trust more than ideas do. One finished prototype on the table beats ten bright slides.',
+      'Strain at work often wears the face of genius with no follow through. You pitch a bold new idea, get everyone excited, then lose interest once the dull work begins. Coworkers learn to doubt your plans. Your talent is real, yet results build trust more than ideas do. One finished prototype on the table beats ten bright slides.',
       'You may also feel bored with the basics. Every craft has dull parts: scales for a musician, sanding for a woodworker, proofreading for a writer. Skipping them weakens the final work. Learning to love the basics, or at least to put up with them, is what turns a clever amateur into a respected pro.',
     ],
     money: [
       'With money, the strain can mean projects started and left unfinished. You buy materials to flip furniture, start an online shop or build an app, then move on to the next idea before the first one pays. The garage fills with half done work, and the bank account stays flat.',
-      'A simple rule helps: finish one money project before you start another. Set a deadline and a small goal, like selling five restored chairs by the end of the month. Each finished project builds skill and confidence. Over time, the scattered sparks turn into a real business. Many small sellers start exactly this way.',
+      'Make one rule: finish one money project before you start another. Set a deadline and a small goal, like selling five restored chairs by the end of the month. Each finished project builds skill and confidence. Over time, the scattered sparks turn into a real business. Many small sellers start exactly this way.',
     ],
     feelings: [
-      'Inside, the strain can feel like restless frustration. You sense that you have a gift, yet it never quite comes out the way you picture. The gap between the vision and the result can feel painful. Some people with this aspect give up too early because of it. Every skilled maker went through the same gap, and the only bridge across is more practice.',
+      'Strain from the inside feels like restless frustration. You sense that you have a gift, yet it never quite comes out the way you picture. The gap between the vision and the result can feel painful. Some people with this aspect give up too early because of it. Every skilled maker went through the same gap, and the only bridge across is more practice.',
       'You may also feel secretive about your craft. Sharing unfinished work feels risky, so you keep it hidden. That protects you from criticism, and it also keeps you from the feedback that would help you grow. Showing one trusted friend a rough draft can break the spell. Their first reaction often points to the strongest part of the work.',
     ],
     actions: [

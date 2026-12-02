@@ -53,9 +53,9 @@ export const PLUTO_OPPOSITE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Pluto opposite Midheaven is a tug of war between home and career. Family needs can pull you away from your goals just when they start to grow. Or your ambition can pull you away from a family that needs you. Either way, you may feel that you can never give yourself fully to either side.",
+      "Under strain, this opposition becomes a tug of war between home and career. Family needs can pull you away from your goals just when they start to grow. Or your ambition can pull you away from a family that needs you. Either way, you may feel that you can never give yourself fully to either side.",
       "Old family patterns can also hold you back. A parent who controlled you or a loss nobody grieved can sit in the cellar of your life. You may feel its weight without knowing what it is. It can show up as a fear of success, or as a drive for success that never feels like enough, no matter how high you climb.",
-      "Because oppositions often play out through other people, you may see the problem in your family instead of in yourself. Relatives seem to block you, or a parent seems to own your choices. The way back starts when you see that part of the pull lives inside you, and that you get to choose how to answer it.",
+      "Because oppositions often play out through other people, you may see the problem in your family instead of in yourself. Relatives seem to block you, or a parent seems to own your choices. Things shift when you see that part of the pull lives inside you, and that you get to choose how to answer it.",
     ],
     lines: {
       love: 'Home becomes a battleground, with old family scripts repeating.',
@@ -63,29 +63,29 @@ export const PLUTO_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: 'Family money tangled with control, guilt or old debts.',
     },
     love: [
-      "In love, the strain often shows as old patterns repeating. You may choose a partner who acts like a controlling parent, or you may become that parent yourself. Fights about where to live or whose family to visit at the holidays can carry far more heat than the topic deserves, because each one stirs up something much older.",
+      "Old family patterns tend to repeat in love. You may choose a partner who acts like a controlling parent, or you may become that parent yourself. Fights about where to live or whose family to visit at the holidays can carry far more heat than the topic deserves, because each one stirs up something much older.",
       "Home may also feel unsafe at times. You might keep secrets from your partner, or sense that they keep secrets from you. Trust wears thin. A small lie about money or a hidden phone call can feel like the floor giving way, because home is where you need the most safety of all.",
-      "The way back is to name the patterns. Talk with your partner about the family you came from and what you want to do differently. A counselor can help untangle old scripts. When both of you can see the cellar clearly, you can decide together what to keep and what to haul out to the curb.",
+      "Repair starts with the patterns themselves. Talk with your partner about the family you came from and what you want to do differently. A counselor can help untangle old scripts. When both of you can see the cellar clearly, you can decide together what to keep and what to haul out to the curb.",
     ],
     career: [
       "At work, private trouble can spill into public life. A divorce or a sick parent may hit just as your career peaks. You may need to turn down a promotion or move home to help. These choices hurt, and they can leave you feeling that home always wins the tug of war.",
       "You may also hold back from success out of loyalty or fear. Part of you may worry that rising too high will leave your family behind, or prove a parent wrong in a way that wounds them. That hidden pull can trip you up in interviews and stall promotions until you face it and name it.",
     ],
     money: [
-      "With money, the strain often comes through family. You may feel bound to support relatives, or fight with siblings over an inheritance. A family loan can turn into years of bitterness at every holiday dinner. Money can become a tool of control, given or held back to keep people in line, and you may sit on either end of it.",
+      "Family is usually where money gets tangled. You may feel bound to support relatives, or fight with siblings over an inheritance. A family loan can turn into years of bitterness at every holiday dinner. Money can become a tool of control, given or held back to keep people in line, and you may sit on either end of it.",
       "Clear lines help. Put family loans in writing, even with people you love. Talk openly about wills and estates while everyone is healthy. Keep your own savings separate. These steps protect both your money and your relationships, and they take the secrets out of family finances. Nobody has to guess, and nobody has to hold a grudge in silence for twenty years.",
     ],
     feelings: [
-      "Inside, the strain can feel like a heavy weight with no clear source. You may feel tired or low for reasons you can hardly name. Old grief or fear from childhood often sits under that feeling. It may rise up at odd times, like when you drive past your old school or smell a certain soup.",
+      "Emotionally, you may carry a heavy weight with no clear source. You may feel tired or low for reasons you can hardly name. Old grief or fear from childhood often sits under that feeling. It may rise up at odd times, like when you drive past your old school or smell a certain soup.",
       "You may also feel torn about where you belong. Part of you longs for home, and part of you wants to escape it. You may move many times, looking for a place that finally feels safe. The search tends to end when you build that safety inside yourself, wherever you happen to live.",
     ],
     actions: [
-      "In action, strain can look like avoiding home. You may work long hours to stay away from a tense house, or keep moving so you never have to settle. Or you may go the other way and hide at home, turning down chances out in the world because going out feels risky.",
+      "Some people with this strain avoid home altogether. You may work long hours to stay away from a tense house, or keep moving so you never have to settle. Or you may go the other way and hide at home, turning down chances out in the world because going out feels risky.",
       "Try small steps toward balance. Set a firm end to the workday and keep it. Spend one evening a week fully at home, present and unplugged. Visit family on your own terms, for a set time. These limits help both ends of the polarity get what they need, and they keep either one from running your life.",
     ],
   },
   growth: [
-    "The main lesson of Pluto opposite Midheaven is to go down before you go up. Look honestly at your roots. Learn your family's story, including the hard parts. What you face below becomes strength above. Many people with this aspect find their career takes off after they do deep work on their past.",
+    "Go down before you go up. That is the core teaching of Pluto opposite Midheaven. Look honestly at your roots. Learn your family's story, including the hard parts. What you face below becomes strength above. Many people with this aspect find their career takes off after they do deep work on their past.",
     "Build a home that heals. Make your own household a place of honesty and safety, whatever came before. Fix the leaky faucet and the old hurt alike. A home like this becomes a base from which you can climb as high as you want, knowing there is a safe place to land.",
     "Balance the two poles. Your private world and your public role both deserve care, and neither one should swallow the other. Plan your week so that both get real time. When the two ends of the axis support each other, you feel whole, and your work carries the weight of someone who knows where they stand.",
   ],
@@ -98,7 +98,7 @@ export const PLUTO_OPPOSITE_MIDHEAVEN: AspectCopy = {
     "The Virgo and Pisces axis pulls between order and surrender. Pluto in Virgo at the root can bring a home run on strict rules, health worries or endless chores, while a Pisces Midheaven calls you toward art, healing or service to people in need. A painter with this mix might keep a spotless studio at home and paint dreamlike murals on public walls. With Pluto in Pisces below, family life may hold hidden sorrow or deep faith. The balance is giving structure and mercy each a seat at the table.",
   ],
   outOfSign:
-    "Sometimes Pluto and the Midheaven face each other by degree across signs outside the usual pair. Picture Pluto at 29 degrees of Scorpio near the IC and the Midheaven at 3 degrees of Gemini. They sit 176 degrees apart, inside the 7 degree orb, yet Scorpio and Gemini are water and air with little in common. The opposition is real, though it feels a little blurred. Read it through both signs: a family that kept deep secrets, perhaps, behind a career built on talk, like a radio host who never mentions home.",
+    "Sometimes Pluto and the Midheaven face each other by degree across signs outside the usual pair. Picture Pluto at 29 degrees of Scorpio near the IC and the Midheaven at 3 degrees of Gemini. They sit 176 degrees apart, inside the 7 degree orb, yet Scorpio and Gemini are water and air with little in common. The opposition is real, though it feels a little blurred. The two signs it touches tell the story: a family that kept deep secrets, perhaps, behind a career built on talk, like a radio host who never mentions home.",
   faq: [
     {
       q: 'What does Pluto opposite Midheaven mean in a birth chart?',
@@ -110,7 +110,7 @@ export const PLUTO_OPPOSITE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: 'Does Pluto opposite Midheaven need an exact birth time?',
-      a: 'Yes. The Midheaven, and the IC across from it, move about one degree every four minutes. A birth time off by half an hour can shift them seven or eight degrees, enough to make this aspect appear or vanish. Use a time from a birth certificate or hospital record. If your time is rounded, treat the reading as a guess.',
+      a: 'Yes. The Midheaven and the IC across from it shift with every minute of the day, making a full circle in about twenty four hours. A birth time off by half an hour can move them seven or eight degrees, enough to make this aspect appear or vanish. A recorded time beats a remembered one. If your time is rounded, treat the reading as a guess.',
     },
     {
       q: 'Does this aspect mean I had a hard childhood?',

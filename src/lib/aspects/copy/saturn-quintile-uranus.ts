@@ -44,7 +44,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     ],
     feelings: [
       'Inside, this quintile feels like the deep satisfaction of a puzzle solved. When you crack a problem, you feel a click, like a key turning in a lock. That feeling is a big part of what keeps you going. Work that offers puzzles keeps you happy, while work with nothing to figure out can leave you flat by Wednesday.',
-      'You also tend to feel comfortable being a bit different. Your mind works in its own patterns, and over time you learn to trust them. You may enjoy long hours alone with a project, like rebuilding an old mantel clock, and come away refreshed instead of drained.',
+      'You also tend to feel comfortable being a bit different. Your mind works in its own patterns, and over time you learn to trust them. You may enjoy long hours alone with a project, like rebuilding an old mantel clock, and come away refreshed instead of drained. Time alone with a craft fills you up the way a long sleep does.',
     ],
     actions: [
       'In action, you experiment with method. You try a new approach, measure the result and adjust, often just for the fun of it. A cook with this aspect might keep a notebook of every loaf of bread they bake, changing one thing each time, until their loaf is the best on the street.',
@@ -64,19 +64,19 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
     },
     love: [
       'In love, the strain can show as too much system. You may set up rules for the relationship that once felt fun and now feel like chores. A weekly date night turns into a quota. A shared budget turns into a source of fights. When love starts to feel like a project, something warm slips out the back door.',
-      'You may also hide feelings behind cleverness. When things get tender, you might make a joke or steer toward a problem you can solve. A partner who wants to hear "I am scared too" gets a ten step plan instead. The plan may be good. It misses the moment.',
-      'The way back is to let some things be messy. Leave part of each week unplanned. When a partner shares a feeling, try simply listening for a full minute before you suggest anything. The quintile\'s gift for design works best in love when it serves warmth first.',
+      'You may also hide feelings behind cleverness. When things get tender, you might make a joke or steer toward a problem you can solve. A partner who wants to hear "I am scared too" gets a ten step plan instead. The plan may be good. It misses the moment. Say the feeling first, then offer the plan if they want it.',
+      'The way back is to let some things be messy. Leave part of each week unplanned. When a partner shares a feeling, try simply listening for a full minute before you suggest anything. The quintile\'s gift for design works best in love when it serves warmth first. A little mess makes room for closeness.',
     ],
     career: [
-      'At work, the strain often looks like endless tinkering. You keep improving a product or a report, and it never leaves your desk. Bosses lose patience. Coworkers wonder what you do all day. Meanwhile, a simpler version made by someone else gets used everywhere.',
+      'At work, the strain often looks like endless tinkering. You keep improving a product or a report, and it never leaves your desk. Bosses lose patience. Coworkers wonder what you do all day. Meanwhile, a simpler version made by someone else gets used everywhere. A good version shared today often beats a perfect one finished next year.',
       'You may also design systems only you understand. Your filing method or your code might be brilliant, and nobody else can use it. When you leave a job, the system falls apart. Write things down. Explain your methods. A gift that others can use is worth far more than one locked in your head.',
     ],
     money: [
       'With money, strain can show as plans that are too clever for real life. You may build a detailed budget with forty categories, then give up when one surprise bill breaks it. Or you chase a complex investment idea that looked perfect on paper and stumble when the market moves the other way.',
-      'Simpler often wins. Keep a few clear rules and let them run. Save a set share of every paycheck, and keep a fund for surprises. Then let your inventive side play with a small amount, where mistakes teach you without hurting you.',
+      'Simpler often wins. Keep a few clear rules and let them run. Save a set share of every paycheck, and keep a fund for surprises. Then let your inventive side play with a small amount, where mistakes teach you without hurting you. Real life is messy, and a simple plan bends where a fancy one snaps.',
     ],
     feelings: [
-      'Inside, the strain can feel like restless dissatisfaction. Your mind sees how everything could be better, and that can make it hard to enjoy what is good enough. You may walk into a friend\'s home and rearrange the furniture in your head before you even sit down.',
+      'Inside, the strain can feel like restless dissatisfaction. Your mind sees how everything could be better, and that can make it hard to enjoy what is good enough. You may walk into a friend\'s home and rearrange the furniture in your head before you even sit down. Try naming one thing that already works well before you fix anything at all.',
       'Some people with this quintile also feel isolated by their way of thinking. They see patterns others miss and struggle to explain them. It can feel lonely. Finding even a few people who think the same way, like a club for puzzle lovers or a group of weekend tinkerers, can bring real comfort.',
     ],
     actions: [
@@ -86,7 +86,7 @@ export const SATURN_QUINTILE_URANUS: AspectCopy = {
   },
   growth: [
     'The main lesson of Saturn quintile Uranus is to practice your gift on purpose. Choose one craft where structure and invention meet, like woodwork, music theory, coding or knitting complex patterns, and give it regular hours. Quintile talents grow like muscles. The more you use them, the more they surprise you.',
-    'Share what you make. Talent kept private stays small. Post the board game rules you wrote, or teach your bread method to a friend. Other people\'s feedback sharpens your style and shows you which of your ideas truly work, and which ones only looked good in your notebook.',
+    'Share what you make. Talent kept private stays small. Post the board game rules you wrote, or teach your bread method to a friend. Other people\'s feedback sharpens your style and shows you which of your ideas truly work, and which ones only looked good in your notebook. Even one honest reader helps a great deal.',
     'Let some things stay simple. Some problems need only a plain fix, and some moments need no fix at all. Save your inventive energy for the places where it counts most, and let the rest of life be easy. The gift shines brighter when you aim it at one target at a time.',
   ],
   faq: [

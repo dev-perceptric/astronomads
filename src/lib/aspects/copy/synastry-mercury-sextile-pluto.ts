@@ -48,7 +48,7 @@ export const SYNASTRY_MERCURY_SEXTILE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, this contact feels like having a guide who never lectures. You bring a tangled thought, and the Pluto person helps you find the loose end. You feel smarter and braver around them. Topics you usually skip, like money worries or an old grief, feel safe to bring up over a simple cup of tea.',
-      'You also find that your words carry weight. The Pluto person takes what you say seriously and remembers it. That respect makes you choose words with more care, and your thinking grows clearer. Many Mercury people say this person helped them speak up at work or in their family for the first time.',
+      'You also find that your words carry weight. The Pluto person takes what you say seriously and remembers it. That respect makes you choose words with more care, and your thinking grows clearer. Some Mercury people find this person helped them speak up at work or in their family for the first time.',
     ],
     forB: [
       'For the Pluto person, the Mercury person offers a way out of your own head. You tend to think deeply and alone. Their light questions draw your thoughts into the open air, where they feel less heavy. You can say something intense and hear it come back to you in calmer, simpler words.',

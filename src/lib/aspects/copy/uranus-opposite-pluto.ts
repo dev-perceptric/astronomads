@@ -32,7 +32,7 @@ export const URANUS_OPPOSITE_PLUTO: AspectCopy = {
     love: [
       'In love, this opposition draws you to people who show you your other side. If you live for freedom, you may fall for someone deep, intense and rooted. If you crave closeness, you may fall for a wanderer. At its best, each partner teaches the other. You learn depth from them, and they learn to fly from you.',
       'A healthy bond with this aspect feels like a good dance. One person leads, then the other. Neither wins every step. A couple with this energy might take turns choosing where to live: ten years in the city for one, then ten in the country for the other. Both grow from the trade.',
-      'Since this opposition marks a whole generation, love makes it personal through your own chart. If one end sits in your 7th house, or the pair touches your Venus or Moon, relationships become the main stage for the pull. Then partners play a strong part in your growth, and each important love teaches you something about power and freedom.',
+      'This opposition marks a whole generation. Your own chart decides how much of the pull lands in love. If one end sits in your 7th house, or the pair touches your Venus or Moon, relationships become the main stage for the pull. Then partners play a strong part in your growth, and each important love teaches you something about power and freedom.',
     ],
     career: [
       'At work, this opposition shines in roles that bring two sides together. Mediators, lawyers, diplomats, agents and partnership managers all use this skill. A lawyer with this aspect might spend her career making deals between old family firms and young tech companies, finding terms that let both survive. You understand what each side fears and what each side needs.',
@@ -65,27 +65,27 @@ export const URANUS_OPPOSITE_PLUTO: AspectCopy = {
     love: [
       'In love, strain often shows as power battles. One partner wants space, the other wants control, and both dig in. You might fight about phones, friends or time apart. Each fight leaves both people more sure they are right. The bond turns into a contest, with a score kept in silence and nobody feeling like the winner.',
       'You may also attract the same type again and again. A free spirit keeps finding jealous partners. A deep, private person keeps falling for people who leave. It can feel like bad luck. More often, it is your own hidden half asking to be seen. The partner shows you what you have pushed away.',
-      'The way back starts with owning both ends. If you keep meeting control, look for the control in yourself. If you keep meeting flight, ask where you run. Talk about it openly with a partner. Say "I think we are both scared of the same thing from different sides." That honesty often ends the war.',
+      'Healing starts with owning both ends. If you keep meeting control, look for the control in yourself. If you keep meeting flight, ask where you run. Talk about it openly with a partner. Say "I think we are both scared of the same thing from different sides." That honesty often ends the war.',
     ],
     career: [
-      'At work, the strain can look like rivals everywhere. A coworker always seems to block your ideas, or a partner always seems to want more control. You may switch jobs to escape, only to find a new rival waiting. The fight follows you because part of it lives in you.',
+      'Strain at work can look like rivals everywhere. A coworker always seems to block your ideas, or a partner always seems to want more control. You may switch jobs to escape, only to find a new rival waiting. The fight follows you because part of it lives in you. A new desk rarely fixes an old pattern.',
       'Business partnerships can also turn sour. What started as a good balance becomes a power struggle. One wants to grow fast, the other wants to protect what you built. The key is clear agreements from the start. Write down who decides what, and how you will settle a split. That paper can save the friendship.',
     ],
     money: [
       'With money, strain can show as fights over shared resources. Couples with this aspect may argue about who earns, who spends and who controls the account. Inheritances and divorces can turn bitter. The money becomes a symbol of who has power. A fight over a few hundred dollars may really be a fight over respect, and naming that can cool it down fast.',
-      'You may also swing between risk and fear. One year you put everything into a bold bet. The next year you hoard every cent. Neither feels good for long. A simple rule helps: decide your split ahead of time, such as eighty percent safe and twenty percent bold, and stick to it through every mood.',
+      'You may also swing between risk and fear. One year you put everything into a bold bet. The next year you hoard every cent. Neither feels good for long. Try this: decide your split ahead of time, such as eighty percent safe and twenty percent bold, and stick to it through every mood.',
     ],
     feelings: [
       'Inside, the strain can feel like being pulled apart. You want freedom and feel guilty. You want closeness and feel trapped. The two needs seem to fight inside your chest. Some people with this opposition describe a constant low hum of unrest, as if they are always standing at a crossroads.',
       'You may also feel like a victim of other people. Bosses, partners and family members seem to control your life. That feeling has some truth, since the opposition does show up through others. Still, the power to choose your response stays with you. Finding it is the first step toward peace.',
     ],
     actions: [
-      'In action, the strain shows as waiting for others to move first. You hold back until a partner decides, then rebel against the choice. Or you push hard against anyone who tries to lead. Either way, your actions get tied to someone else, and you lose track of what you want.',
-      'The way back is to act from your own center. Before reacting, ask "What do I want here, apart from what they want?" Then take one step toward it. Practice making small choices on your own, like where to eat or how to spend a Sunday. Each choice strengthens your middle ground.',
+      'Strained action means waiting for others to move first. You hold back until a partner decides, then rebel against the choice. Or you push hard against anyone who tries to lead. Either way, your actions get tied to someone else, and you lose track of what you want. Your life starts to feel like a reply to other people.',
+      'Act from your own center instead. Before reacting, ask "What do I want here, apart from what they want?" Then take one step toward it. Practice making small choices on your own, like where to eat or how to spend a Sunday. Each choice strengthens your middle ground, and the bigger choices get easier.',
     ],
   },
   growth: [
-    'The main lesson of Uranus opposite Pluto is to hold both ends of the rope. Freedom and depth both belong to you. Make room for each in your life. Take a solo trip each year, and also keep one relationship you go deep in. Neither has to win. The rope stops burning your hands once you stop yanking it.',
+    'Hold both ends of the rope. That is the core lesson of Uranus opposite Pluto. Freedom and depth both belong to you. Make room for each in your life. Take a solo trip each year, and also keep one relationship you go deep in. Neither has to win. The rope stops burning your hands once you stop yanking it.',
     'Look at the people who bother you most. They often carry the side of you that you have pushed away. The controlling boss may mirror your own wish for power. The flaky friend may mirror your own wish to escape. Owning those parts takes the sting out of the people who show them.',
     'Learn the art of the middle. Before a big choice, list what each side of you wants. Then look for a plan that gives both a seat at the table. You might move to a new city and keep your old job remotely. You might marry and keep your own studio. The middle is where this opposition finds peace.',
   ],

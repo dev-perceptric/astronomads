@@ -65,10 +65,10 @@ export const URANUS_BIQUINTILE_PLUTO: AspectCopy = {
     love: [
       'In love, the strain can show as holding back. You take so long to open up that a partner gives up waiting. Or you sense where a relationship will go and stay silent, hoping it will sort itself out. Your insight helps no one when it stays locked inside. A partner can only meet you halfway if they know where you stand.',
       'You may also feel out of step with partners who live in the moment. They want excitement now, and you are thinking about where you will both be in twenty years. That gap can cause friction. Neither view is wrong. Each partner needs to learn something from the other, and the trade can be a lovely one.',
-      'The way back is to share your long view in small doses. Tell a partner what you sense, kindly and clearly. Also practice enjoying the present: a picnic, a silly movie, a slow dance in the kitchen. Love lives in both the long arc and the single evening. The small moments are what the long arc is made of.',
+      'Share your long view in small doses. Tell a partner what you sense, kindly and clearly. Also practice enjoying the present: a picnic, a silly movie, a slow dance in the kitchen. Love lives in both the long arc and the single evening. The small moments are what the long arc is made of.',
     ],
     career: [
-      'At work, the strain often looks like a slow start. In your twenties and thirties, you may feel stuck while others climb fast. Your gift needs experience to show, and that can make early years frustrating. You might switch jobs often, searching for the thing that fits. Each job still leaves you with a skill or a story the later work will use.',
+      'Careers with this aspect under strain often start slow. In your twenties and thirties, you may feel stuck while others climb fast. Your gift needs experience to show, and that can make early years frustrating. You might switch jobs often, searching for the thing that fits. Each job still leaves you with a skill or a story the later work will use.',
       'You may also see problems coming and fail to speak up. You sense a project will fail, or a market will shift, yet you doubt yourself or fear being laughed at. Later you watch it happen. Learning to voice your insight, even when it sounds strange, turns this gift into real influence.',
     ],
     money: [
@@ -76,16 +76,16 @@ export const URANUS_BIQUINTILE_PLUTO: AspectCopy = {
       'Some people with this aspect also grow too cautious. They save every cent and never enjoy any of it, always planning for a far future. A balance helps. Keep your long term plan, and also set aside a small amount each month for joy now. Life happens in the present too.',
     ],
     feelings: [
-      'Inside, the strain can feel like lonely vision. You see things others miss, and that can leave you feeling apart from the crowd. Some people with this aspect feel like they were born in the wrong era. They long for a past or a future instead of the present. Finding even one friend who shares the long view can ease that ache.',
+      'The inner strain is a lonely kind of vision. You see things others miss, and that can leave you feeling apart from the crowd. Some people with this aspect feel like they were born in the wrong era. They long for a past or a future instead of the present. Finding even one friend who shares the long view can ease that ache.',
       'You may also doubt your gift because it shows so slowly. Without clear proof, it is easy to believe you have nothing special. That doubt can make you hold back even more. Keeping a record of your hunches, and checking them years later, can show you how often you were right.',
     ],
     actions: [
-      'In action, the strain shows as endless waiting. You gather information, watch, think and plan, and never move. The moment passes. Others act on the idea you had first. Regret builds slowly, the way this aspect builds everything. A notebook full of plans can turn into a quiet ache by midlife if none of them ever leave the page.',
+      'Strained action looks like endless waiting. You gather information, watch, think and plan, and never move. The moment passes. Others act on the idea you had first. Regret builds slowly, the way this aspect builds everything. A notebook full of plans can turn into a quiet ache by midlife if none of them ever leave the page.',
       'Give yourself a ripeness test. When you have thought about something for a year and still believe in it, act. Take the first small step. The bi-quintile works best when insight meets action. Your patience has done its job. Now let the gift come into the light. A late start is still a start.',
     ],
   },
   growth: [
-    'The main lesson of Uranus bi-quintile Pluto is to trust the slow gift. If you are young and feel unsure of your talent, keep paying attention. Notice your hunches and write them down. The gift is growing even while it stays out of sight, like roots under winter soil. A dated list of hunches becomes proof you can hold in your hand.',
+    'Trust the slow gift. That is the first lesson of Uranus bi-quintile Pluto. If you are young and feel unsure of your talent, keep paying attention. Notice your hunches and write them down. The gift is growing even while it stays out of sight, like roots under winter soil. A dated list of hunches becomes proof you can hold in your hand.',
     'Share what you see. Your long view is valuable, and it only helps when spoken. Tell friends, family and coworkers what you sense about where things are heading. Some will listen. Over time, your track record will earn trust. Start with the people closest to you, then widen the circle as your voice grows steady. A short letter to the town paper or a talk at the library can reach people you would never meet otherwise.',
     'Let age be your friend. Many people with this aspect find their best years come later. Plan for a second act. Take up the craft, the study or the cause that calls you, even at fifty or seventy. The bi-quintile was built for a long life, and it saves its best fruit for those who wait and then act.',
   ],
