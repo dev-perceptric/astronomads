@@ -58,7 +58,7 @@ export const JUPITER_IN_9TH_HOUSE: PlacementCopy = {
   strained: {
     overview: [
       'At the holiday table, your uncle mentions a news story, and you launch into a fifteen minute lecture on why he has it wrong. By the time you finish, half the family has drifted to the kitchen. In its undeveloped form, Jupiter in the 9th house preaches. It is so sure of its beliefs that it forgets to listen. It can also turn restless, always leaving, always planning the next trip or the next course, and never settling long enough to grow.',
-      'Jupiter in Sagittarius or Leo, or in a square to Mars, turns up the heat on every opinion. Uranus in aspect feeds the restless side. A trine from Saturn softens both, giving patience and humility. Left alone, the pattern runs from a strong opinion on every topic, to a string of half finished degrees or abandoned moves abroad, to beliefs so fixed that younger people stop bringing you new ideas.',
+      'Jupiter in Sagittarius or Leo, or in a square to Mars, turns up the heat on every opinion. Uranus in aspect feeds the restless side. A trine from Saturn softens both, giving patience and humility. Unchecked, this side moves in stages, from a strong view on every topic, to a string of half finished degrees or abandoned moves abroad, to beliefs so fixed that younger people stop bringing you new ideas.',
       'Next time a topic you care about comes up, ask two questions before you share your view, and listen to the answers all the way through. You may find you learn more than you teach. The developed side of this placement is a student first and a teacher second, and asking good questions is how the student in you stays awake.',
     ],
     lines: {

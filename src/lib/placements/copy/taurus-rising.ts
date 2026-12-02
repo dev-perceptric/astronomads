@@ -21,7 +21,7 @@ export const TAURUS_RISING: PlacementCopy = {
     overview: [
       "Moving day has gone wrong. The van came late, the boxes are mislabeled and three friends are snapping at each other in an empty living room. The friend with Taurus rising digs out the kettle, sets it on a box, finds five mugs and makes tea. Ten minutes later everyone is sitting on the floor laughing. When this rising is developed, that is the gift: a body that knows how to calm a room by slowing it down and giving it something warm to hold.",
       "Taurus rules the neck and throat, and many with this rising have a strong neck, a good jaw, clear skin and a low, warm voice people remember. The frame tends to be sturdy and the movements careful. Venus in the first house or in a sign of its own adds beauty that people mention often. Saturn touching the Ascendant gives a leaner, more serious look, and Jupiter there makes the body fuller and the smile wider.",
-      "In youth this rising can seem older than its years, the friend who already owns a good frying pan and a proper reading lamp. The slow way pays off in skills, savings and friendships that last decades. Later in life, many people with Taurus rising look younger than their peers, partly because they rarely wore themselves out chasing every trend. Calm like that is a real skill, and it deserves more credit than it usually gets.",
+      "In youth this rising can seem older than its years, the friend who already owns a good frying pan and a proper reading lamp. The slow way pays off in skills, savings and friendships that last decades. Decades on, many people with Taurus rising look younger than their peers, partly because they rarely wore themselves out chasing every trend. Calm like that is a real skill, and it deserves more credit than it usually gets.",
     ],
     lines: {
       love: 'Slow burning attraction, loyal devotion and love shown through touch and care.',
@@ -89,7 +89,7 @@ export const TAURUS_RISING: PlacementCopy = {
     actions: [
       "'One more episode, then a walk,' says the person with undeveloped Taurus rising at eight in the evening. Three episodes later it is eleven, the walk is gone and the snack bowl is empty. Inertia is the main way this side shows in action. The body that can work for hours once it starts often has trouble starting at all, and comfort becomes a reason to stay put.",
       "The throat and neck often carry the cost: stiff shoulders, sore throats, a voice that goes hoarse when you hold back words. Venus in the 6th house can make health habits swing between careful and careless. Saturn near the Ascendant may slow the metabolism or the mood. Mars in Taurus or the first house can turn stillness into sudden bursts of stubborn effort, followed by long rest.",
-      "Left alone, inertia spreads: sleeping in, then putting off the doctor for months, then stiffness from sitting too long. Tie one movement to a habit you already have. Walk around the block every time you finish dinner, or stretch every time the kettle boils. Small and steady is the Taurus way, and it works because the habit does the remembering for you.",
+      "Inertia spreads if nobody interrupts it: sleeping in, then putting off the doctor for months, then stiffness from sitting too long. Tie one movement to a habit you already have. Walk around the block every time you finish dinner, or stretch every time the kettle boils. Small and steady is the Taurus way, and it works because the habit does the remembering for you.",
     ],
   },
   growth: [

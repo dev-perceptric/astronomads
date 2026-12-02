@@ -87,8 +87,8 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
     ],
     actions: [
       `Every move here dodges rejection. It leaves a group chat without a word. It skips the reunion at the last minute. It joins a cause with total fire, then quits in anger at the first conflict. It may also mold itself to fit a crowd, laughing at jokes it hates and hiding the interests that make it unique.`,
-      `Mars contacts make the exits sudden and loud, such as a public post blasting a former group. Saturn contacts make them slow and silent, like fading out of every friendship over a year. Aquarius on the 11th cusp may refuse to join anything at all. Libra there may agree with everyone and stand for nothing. Lilith with a Jupiter square can lead to joining a group that turns out to be harmful.`,
-      `In youth, the habit may be switching friend groups every year. In the middle years, it can be avoiding every invitation. Later, it may be retreating into one small circle that only agrees, where no one ever pushes back or brings a new face to the table. This week, say yes to one invitation you would usually decline, and stay long enough to have one real conversation.`,
+      `A Mars contact turns the exit into a public post blasting a former group. With Saturn, the exit is a slow, silent fade from every friendship over a year. Aquarius on the 11th cusp may refuse to join anything at all. Libra there may agree with everyone and stand for nothing. A Jupiter square raises the risk of joining a group that turns out to be harmful.`,
+      `Switching friend groups every year can turn into avoiding every invitation, or into retreating into one small circle that only agrees, where no one pushes back or brings a new face to the table. The circle feels safe and slowly shrinks. What reverses it is staying past the awkward first hour of something new, long enough for one real conversation, the kind that ends with someone asking for your number.`,
     ],
   },
   growth: [
@@ -96,7 +96,7 @@ export const LILITH_IN_11TH_HOUSE: PlacementCopy = {
     `Next, look for your real people instead of the popular ones. Find groups built around what you truly love, whether that is old maps, punk music or rescue dogs. These niche spaces often welcome the exact traits that other groups rejected. One evening a month in a room full of people who share your odd passion can heal years of feeling left out.`,
     `Practice staying through the first conflict. When a group hits a bump, resist the urge to leave. Speak up, listen, and see if things can be worked out. Many people with this placement have never stayed long enough to see a group survive a fight. Watching that happen even once can rewrite the old belief that groups always end badly.`,
     `Set clear limits around money and time with friends. Decide in advance how much you can lend, give or spend on group activities. Share those limits kindly. Clear rules protect friendships from resentment and keep this placement from buying belonging. Friends worth keeping respect limits, and the ones who leave over them were rarely friends at all.`,
-    `Last, become the friend you needed. Host a small gathering for people who feel left out, start a group for a niche interest, or mentor a young person who sits alone at lunch. The developed 11th house Lilith turns old outsider pain into a wide, warm welcome. Pick one small way to open a circle this month, and see who walks in.`,
+    `Last, become the friend you needed. Host a small gathering for people who feel left out, start a group for a niche interest, or mentor a young person who sits alone at lunch. The developed 11th house Lilith turns old outsider pain into a wide, warm welcome. Pick one small way to open a circle, set a date, and see who walks in.`,
   ],
   faq: [
     {

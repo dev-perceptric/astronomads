@@ -73,7 +73,7 @@ export const JUPITER_IN_12TH_HOUSE: PlacementCopy = {
     ],
     career: [
       'Your report is the strongest in the department, but you let your manager present it as their own and say nothing, because being in the spotlight feels unbearable. Undeveloped, this Jupiter hides its talent. It can also burn out in caring jobs, giving so much to patients, clients or causes that nothing is left at home, or work against its own success through missed deadlines and unsent applications.',
-      'Pisces and Virgo prefer to stay small, so Jupiter there hides more. Leo or Sagittarius want to be seen, and the hiding softens. A Saturn square adds a fear of failure that keeps you invisible. Left alone, the pattern moves from work shown to nobody, to burnout after years of caring for others, to a feeling that your talent went unused. Every point along that path offers a chance to step forward.',
+      'Pisces and Virgo prefer to stay small, so Jupiter there hides more. Leo or Sagittarius want to be seen, and the hiding softens. A Saturn square adds a fear of failure that keeps you invisible. If nothing changes, the pattern moves from work shown to nobody, to burnout after years of caring for others, to a feeling that your talent went unused. Every point along that path offers a chance to step forward.',
       'Talent kept in a drawer helps nobody. The application that never gets sent, the draft no mentor ever reads, the report with someone else\'s name on it: each is a small loss for the people your work could have reached. Fear shows up every time you step forward. People with this placement who go ahead anyway often find that the world was waiting for exactly what they had.',
     ],
     money: [

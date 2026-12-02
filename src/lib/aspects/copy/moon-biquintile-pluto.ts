@@ -85,7 +85,7 @@ export const MOON_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     feelings: [
       'Inside, the undeveloped bi-quintile may carry grief that never fully moved. Old losses sit heavy, and you return to them often. A song, a smell or a date on the calendar can pull you back into sorrow for days. You may feel that your best years are behind you, even when much of life still lies ahead.',
-      'You may also feel that your depth is invisible. People see a calm, ordinary surface and miss the rich inner life underneath. That can feel lonely. You might long to share what you know about loss and renewal, and never find the right moment or the right listener.',
+      'You may also feel that your depth is invisible. People see a calm, ordinary surface and miss the rich inner life underneath. At a wake, cousins chat about traffic while you stand by the window holding forty years of family stories nobody thought to ask about. That can feel lonely. You might long to share what you know about loss and renewal, and never find the right moment or the right listener.',
       'Gentle sharing loosens it. Tell one person one story about a loss and what it taught you, maybe a grandchild who asks about the old photo on the fridge. Write it down. Join a group where others talk about similar things. Feelings that get shared tend to soften, and the bi-quintile\'s wisdom starts to flow once it finds an outlet.',
     ],
     actions: [
