@@ -63,8 +63,8 @@ export const SATURN_BIQUINTILE_NEPTUNE: AspectCopy = {
       money: 'Waiting too long to start, or fear that time has run out.',
     },
     love: [
-      'In love, you may wait too long. You keep telling yourself the timing is wrong: after the degree, after the move, after the promotion. Meanwhile a good person drifts away. Saturn\'s caution and Neptune\'s dream of perfect timing can hold your heart in a kind of deep freeze.',
-      'Regret can linger too. You may carry the memory of a past love for decades and measure every new person against a ghost. An old romance can become a fog that hides the partner sitting right across the table. Gently set the old story down, and look up.',
+      'In love, you may wait too long. You keep telling yourself the timing is wrong: after the degree, after the move, after the promotion. Meanwhile a good person drifts away. Saturn\'s caution and Neptune\'s dream of perfect timing can hold your heart in a kind of deep freeze. Perfect timing almost never comes, and good people rarely wait forever.',
+      'Regret can linger too. You may carry the memory of a past love for decades and measure every new person against a ghost. An old romance can become a fog that hides the partner sitting right across the table. Gently set the old story down, and look up. The person in front of you deserves to be seen for who they are.',
       'The way back is to trust that love can ripen at any age. Say yes to a date even when the timing feels imperfect. Let a present partner grow in your eyes, year by year. Slow love still needs a first step, and you are allowed to take it now.',
     ],
     career: [
@@ -73,7 +73,7 @@ export const SATURN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     money: [
       'With money, you might wait too long. You put off saving because there seems to be plenty of time, then panic when you notice there is less. Or you swing the other way and decide it is too late to begin at all. Both are traps, and both come from the same fear about time.',
-      'The answer is a steady, modest plan started today. Even a small amount saved each month from age fifty adds up in a real way. Saturn rewards any honest start, however late. Neptune can then do what it does best and dream about what that money will make possible.',
+      'The answer is a steady, modest plan started today. Even a small amount saved each month from age fifty adds up in a real way. Saturn rewards any honest start, however late. Neptune can then do what it does best and dream about what that money will make possible, like a small cabin or a gift to a cause you love.',
     ],
     feelings: [
       'Inside, the strain can feel like a heavy sense of lost time. Late at night you may count the years and feel a pang. Some people with this aspect grieve for the paths they left behind. That grief is real. Let it move through you, and keep it out of the driver\'s seat.',
@@ -81,14 +81,14 @@ export const SATURN_BIQUINTILE_NEPTUNE: AspectCopy = {
     ],
     actions: [
       'In action, you may begin long projects and lose heart in the middle. The middle of anything long is the hardest stretch. You might leave a half restored boat under a tarp for years. Go back to it. Many fine works were finished on the second try, by someone older and wiser than the person who began.',
-      'You might also wait for a sign that it is finally time. Neptune loves signs, and Saturn loves certainty. Neither one arrives on schedule. Begin now, in small steps, and let the timing reveal itself while your hands are busy with the work.',
+      'You might also wait for a sign that it is finally time. Neptune loves signs, and Saturn loves certainty. Neither one arrives on schedule. Begin now, in small steps, and let the timing reveal itself while your hands are busy with the work. Most of the signs you hope for show up once you are already moving, like birds that land only after the garden is planted.',
     ],
   },
   growth: [
-    'The lesson of this bi-quintile is to trust your own clock. Your gift may arrive later than other people\'s, and that is part of its design. Keep practicing and keep learning. Judge your progress in decades more than in months, and the picture looks much brighter.',
+    'The lesson of this bi-quintile is to trust your own clock. Your gift may arrive later than other people\'s, and that is part of its design. Keep practicing and keep learning. Judge your progress in decades more than in months, and the picture looks much brighter. A gift that grows slowly tends to last a long time.',
     'Choose at least one long project: a tree, a book, a garden, a craft, a family history. Pick something that will take years and outlast your moods. Long work suits you, and it gives Saturn and Neptune a shared purpose that steadies both of them through the dull middle stretch.',
     'Turn your hard seasons into service. Once you have walked through a long trouble, look for the person just starting down that same road. Your patience and hope can light their way. Many people with this aspect find their deepest calling exactly here, in the help they give long after their own storm has passed.',
-    'Write things down. Keep a journal across many years. Bi-quintile gifts often show themselves in patterns you can only see from far away. Reading back over ten years of pages can reveal a talent you never named, hiding in plain sight the whole time.',
+    'Write things down. Keep a journal across many years. Bi-quintile gifts often show themselves in patterns you can only see from far away. Reading back over ten years of pages can reveal a talent you never named, hiding in plain sight the whole time. Dated pages also prove how far you have come on the days doubt gets loud.',
   ],
   faq: [
     {
@@ -101,7 +101,7 @@ export const SATURN_BIQUINTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: 'How common is Saturn bi-quintile Neptune?',
-      a: 'A little fewer than 2 in 100 people have it. In births from 1900 to 2025, Saturn and Neptune made a bi-quintile within our 2 degree orb about 1.9 percent of the time. That makes it the rarest of the seven aspects between these two planets on our charts.',
+      a: 'A little fewer than 2 in 100 people have it. In births from 1900 to 2025, Saturn and Neptune made a bi-quintile within our 2 degree orb about 1.9 percent of the time. That makes it the rarest of the seven aspects between these two planets on our charts, with the quintile a close second.',
     },
     {
       q: 'Who was born with Saturn bi-quintile Neptune?',
