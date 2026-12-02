@@ -15,7 +15,7 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     "Scorpio is a fixed water sign, ruled by Mars in the old tradition and by Pluto in modern astrology. It holds the territory of intimacy, sex, shared money, debt, inheritance, death and deep change. Scorpio wants what sits under the surface. Think of a diver who goes past the bright reef into the dark blue, because the real wreck lies down there. It bonds hard, remembers long and can stay in a room others flee.",
     "Saturn has no rulership or exaltation in Scorpio. It works here as a guest, without a home advantage, so its lessons arrive through life instead of through an easy instinct. Still, fixed water gives Saturn depth and endurance. In practice this placement brings a serious, guarded approach to trust, money and closeness. People with it fear being controlled or betrayed, and they work hard to stay in charge of their inner world. With time, that effort becomes self mastery of a rare kind.",
     "Saturn moved through Scorpio from 1923 to 1926, from 1953 to 1956, from 1982 to 1985 and from 2012 to 2015, and it returns from 2041 to 2044. Each of these groups carries a shared question about power and trust: who holds the keys, and what happens when they are misused? In one person's chart, the house tells you where that question lands. Saturn in the 8th aims it at sex and shared money. In the 4th it lands in the family home and its secrets.",
-    "The same placement carries both the developed and the undeveloped traits on this page. Most people with Saturn in Scorpio show some of each, often in the same week: steady and brave for a friend in crisis on Tuesday, reading a partner's texts in secret on Saturday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Every chosen act of trust moves the needle.",
+    "Everything on this page, developed and undeveloped, can live in one person. Most people with Saturn in Scorpio carry a share of both, often in the same week: steady and brave for a friend in crisis on Tuesday, reading a partner's texts in secret on Saturday. Age, stress, the company they keep and the effort they put in all shift the mix. Undeveloped is a starting point, never a verdict. Every chosen act of trust moves the needle.",
   ],
   quote: 'Saturn in Scorpio opens the door slowly, and once it does, it stands guard for life.',
   best: {
@@ -51,13 +51,13 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     ],
     actions: [
       "A man quits smoking on a Tuesday with no announcement and no patches. Twenty years later he has never touched one again, and he never talks about it. That is developed Saturn in Scorpio in action: deep resolve, chosen once and kept. This Saturn acts with purpose and patience. It studies a situation before it moves, and when it commits, it follows through with a focus that can look almost frightening to people who give up easily.",
-      "Mars in a fixed sign makes this willpower even stronger. Saturn in the 1st house shows it in a steady gaze and a calm, private manner that people read as power. A Jupiter aspect adds optimism, so the person aims their resolve at growth instead of only at defense. A Neptune link can soften the edges, which helps when the task needs forgiveness more than grit.",
+      "Mars in a fixed sign makes this willpower even stronger. With Saturn in the 1st house, it shows in a steady gaze and a calm, private manner that people read as power. A Jupiter aspect adds optimism, so the person aims their resolve at growth instead of only at defense. A Neptune link can soften the edges, which helps when the task needs forgiveness more than grit.",
       "People feel this resolve more than they hear it. There is no speech and no countdown on social media. One day the person simply stops, or starts, and stays that way. Friends who try to talk them out of a choice soon learn it is easier to move a mountain. Aimed at good things, this is one of the strongest gifts in the zodiac.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, Saturn in Scorpio guards the door so well that nobody gets in. Over coffee, a woman's best friend of twelve years asks why she never talks about her teens. She laughs, changes the subject and asks about the friend's kids. Nobody in her life knows what happened in that house, including her husband. The walls kept her safe once. Now they keep her lonely, and she struggles to say why the closeness she wants never arrives.",
+      "Undeveloped, Saturn in Scorpio guards the door so well that nobody gets in. Over coffee, a woman's best friend of twelve years asks why she never talks about her teens. She laughs, changes the subject and asks about the friend's kids. Nobody in her life knows what happened in that house, including her husband. The walls kept her safe once. Now they keep her lonely, and she struggles to say why the closeness she wants never arrives.",
       "Stress makes the walls thicker. So does a past with real betrayal, like a parent who broke promises or a friend who shared a secret. A square from Pluto or Mars can turn the fear into control or sudden anger. A Moon in hard aspect may make every feeling seem dangerous to show. Saturn in the 8th or 12th house tends to hide these patterns deep, where they work out of sight.",
       "The walls change shape over the years. Young, they look like testing people or keeping everyone at a distance. In the middle years they can harden into a cold marriage or a career built on control. Later still, a circle of friends can shrink to two or three names, with old grudges filling the space. Each stage has the same door out, and it opens from the inside.",
     ],
@@ -78,7 +78,7 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     ],
     money: [
       "A married woman keeps a separate account her husband has never seen. She tells herself it is only for emergencies, and maybe it is. Still, the secret sits between them at every money talk. With money, undeveloped Saturn in Scorpio can mean hiding, hoarding or using cash as control. Some people with this placement fear debt so much that they refuse a fair mortgage. Others hold money over a partner: 'I pay, so I decide.'",
-      "Saturn in the 8th house aims this at joint finances, debt and inheritance, where family fights can last for decades. A Venus square adds jealousy over who spends what. A Jupiter square can swing it toward big secret risks. Earth planets in the chart help a great deal, because they bring clear numbers and steady habits that make secrets feel less needed.",
+      "Saturn in the 8th house aims this at joint finances, debt and inheritance, where family fights can last for decades. A Venus square adds jealousy over who spends what. A Jupiter square can swing it toward big secret risks. Planets in Taurus, Virgo or Capricorn ease this a great deal, because they bring clear numbers and steady habits that make secrets feel less needed.",
       "In early adulthood the fear may show as dodging every money talk. By midlife there may be a money system only one person in the house understands. Later, an estate or a will can become a family battlefield. Sharing one money fact with someone you trust, a balance, a debt or a goal, shrinks the fear at any age.",
     ],
     feelings: [
@@ -93,9 +93,9 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     ],
   },
   growth: [
-    "The heart of the lesson is learning to trust on purpose. You get to choose who comes close and how fast. Start with small acts of openness that you control: share a minor worry, lend a book, tell a friend one true story from your past. Each small act shows your nervous system that letting someone in can be safe, and that you still hold the key.",
+    "Trust, chosen on purpose, is the main work here. You get to choose who comes close and how fast. Start with small acts of openness that you control: share a minor worry, lend a book, tell a friend one true story from your past. Each small act shows your nervous system that letting someone in can be safe, and that you still hold the key.",
     "Let feelings move instead of storing them. Grief, anger and fear need a way out, whether through writing, hard exercise, therapy or a simple ritual of release. Saturn in Scorpio can carry heavy weight for a very long time, and it was never meant to carry it alone. A weekly outlet, kept like an appointment, keeps the inner basement from flooding.",
-    "The Saturn return near ages 29 and 30 often brings a test of trust, money or power. Some people face a loss, a debt or a betrayal. Others finally begin therapy, pay off a loan or leave a controlling bond. It can feel like a death and a rebirth at once. The second return, near 58 and 59, often brings deep wisdom and the calm of someone who has seen the worst and stayed whole.",
+    "Somewhere around 29 and 30, at the Saturn return, trust, money or power usually gets tested. Some people face a loss, a debt or a betrayal. Others finally begin therapy, pay off a loan or leave a controlling bond. It can feel like a death and a rebirth at once. Decades later, at the second return near 58 and 59, many find deep wisdom and the calm of someone who has seen the worst and stayed whole.",
     "Use your power with care. Saturn in Scorpio sees what others hide, which can make it a gifted healer or a frightening rival. Choose the healer path. Keep secrets for people instead of against them. Share what you know so others grow. At work, mentor one person a year, and treat every sensitive file as a trust instead of a weapon.",
     "Practice forgiveness as a skill. It means releasing the hold a hurt has on you, without pretending it never happened. Pick one old grudge each season and work on it: write about it, talk it through, then set it down. Over years, this turns the undeveloped habit of carrying old wounds into the developed strength of someone who has healed and can help others do the same.",
   ],
@@ -118,11 +118,11 @@ export const SATURN_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'How does Saturn in Scorpio work with my Sun or rising sign?',
-      a: 'Water Suns share the depth, so this Saturn feels familiar, though it can deepen moods. Earth Suns give it practical outlets like saving and building. Fire Suns, especially Leo, may feel a pull between open warmth and private guard. Air Suns help it talk about feelings it would rather bury. Your rising sign decides which house Saturn occupies, and that shows where the lesson plays out.',
+      a: 'Water Suns share the depth, so this Saturn feels familiar, though it can deepen moods. Earth Suns give it practical outlets like saving and building. Fire Suns, especially Leo, may feel a pull between open warmth and private guard. Air Suns help it talk about feelings it would rather bury. Your rising sign sets up the houses, so it shows which corner of life holds this lesson.',
     },
     {
       q: 'Can someone show both developed and undeveloped Saturn in Scorpio?',
-      a: 'Yes, almost everyone does. The same placement carries both sets of traits. You might be the rock for a grieving friend one week and check a partner\'s phone the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and each chosen act of trust tips you toward the developed side.',
+      a: 'Yes. Almost everyone with this placement lives with both sets of traits at once. You might be the rock for a grieving friend one week and check a partner\'s phone the next. Age, stress, the people around you and the effort you put in all move the mix. Undeveloped is a starting point, never a verdict, and each chosen act of trust tips you toward the developed side.',
     },
     {
       q: 'What happens at the Saturn return with Saturn in Scorpio?',

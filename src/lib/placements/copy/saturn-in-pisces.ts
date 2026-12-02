@@ -15,7 +15,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     "Pisces is a mutable water sign, ruled by Jupiter in traditional astrology and by Neptune in modern astrology. It is the sign of dreams, compassion, art, music, faith, solitude and all that lies beyond the five senses. Pisces feels what others feel. A Pisces friend hears a song in a grocery store and has to stop in the aisle because it reminds them of someone lost. It forgives easily, imagines freely and drifts toward the sea of feeling that connects everyone.",
     "Saturn has no rulership or exaltation in Pisces, so it works here as a visitor in unfamiliar water. Saturn likes edges, plans and clear rules, and Pisces dissolves them. In practice people with this placement may fear chaos, struggle with limits or feel flooded by the suffering of others. The work is to give form to what has none: a schedule for the art, a boundary around the kindness, a budget for the dream. Done well, this makes a rare blend of softness and strength.",
     "Saturn moved through Pisces from 1905 to 1908, from 1935 to 1938, from 1964 to 1967, from 1993 to 1996 and most recently from 2023 to 2026, and it returns from 2052 to 2055. Each group carries shared questions about faith, care and escape. In one chart, the house shows where. Saturn in the 12th house, its traditional joy, can make solitude and spiritual practice a source of real strength. In the 6th it enters daily work and health. In the 7th it shapes how the person cares for a partner.",
-    "The same placement carries both the developed and the undeveloped traits on this page. Most people with Saturn in Pisces show some of each, often in the same week: a calm, wise friend to someone in grief on Monday, hiding from a stack of unopened bills on Thursday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Every small structure moves the needle toward the developed side.",
+    "You will likely see yourself in both halves of this page, because the same placement carries the developed and the undeveloped traits. Most people with Saturn in Pisces show some of each, often in the same week: a calm, wise friend to someone in grief on Monday, hiding from a stack of unopened bills on Thursday. That mix shifts over time with age, stress, the people close by and the effort they put in. Undeveloped is a starting point, never a verdict. Every small structure moves the needle toward the developed side.",
   ],
   quote: 'Saturn in Pisces builds a lighthouse on the shore of the sea it loves.',
   best: {
@@ -41,7 +41,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     ],
     money: [
       "An illustrator gets paid in waves: a big check in March, nothing in April, two small jobs in May. Developed Saturn in Pisces handles it with three bank accounts labeled taxes, bills and dreams. Every check gets split the day it arrives, taxes first. Money can feel slippery for this Saturn at first, like water through fingers. The skill it builds over time is simple structure that holds the water.",
-      "Saturn in the 2nd house makes this lesson personal and practical. In the 8th it touches shared money, debt or care for a family member's finances. A friendly Venus lets the person enjoy beauty without guilt. A Jupiter trine can bring income through art, healing or faith based work. Earth planets in the chart help a great deal by keeping the numbers real.",
+      "Saturn in the 2nd house makes this lesson personal and practical. In the 8th it touches shared money, debt or care for a family member's finances. A friendly Venus lets the person enjoy beauty without guilt. A Jupiter trine can bring income through art, healing or faith based work. Any planets in earth signs lend a hand by keeping the numbers real.",
       "A gentle first step helps here. Sit down on a calm morning with a cup of tea and look at one month of spending, without judgment. Then set up one automatic transfer to savings, even a small one. People with Saturn in Pisces often find that a single simple system lifts a fog of worry they had carried for years.",
     ],
     feelings: [
@@ -51,13 +51,13 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     ],
     actions: [
       "Every Thursday at five, rain or shine, a man shows up at the animal shelter to walk dogs. He has done it for nine years. Most of the dogs are scared at first. He moves slowly, speaks softly and comes back the next week. In action, developed Saturn in Pisces turns compassion into steady practice. It shows up, again and again, for the people and creatures who need it most.",
-      "Mars in an earth sign adds stamina to these steady acts. Saturn in the 1st house shows the gift in a gentle, grounded manner that calms people on sight. A Neptune link adds vision and makes the person a natural at art or healing. A Virgo planet across the chart brings a practical edge that keeps good intentions on schedule.",
+      "Mars in an earth sign adds stamina to these steady acts. From the 1st house, Saturn shows the gift through a gentle, grounded manner that calms people on sight. A Neptune link adds vision and makes the person a natural at art or healing. A Virgo planet across the chart brings a practical edge that keeps good intentions on schedule.",
       "Routine is the secret tool. People with this placement often do their finest work when the time is fixed and the place is the same. A quick move to try: choose one meaningful act, like a sketch, a prayer or a visit to an older neighbor, and give it a set day and hour. Protect that slot the way you would protect a doctor's appointment.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, Saturn in Pisces loses the shore. A man's phone buzzes at midnight: a friend in crisis, again. He talks her through it until two, sleeps four hours and misses his own deadline at work. He does this for three friends, a sibling and a neighbor. He feels guilty saying no and resentful saying yes. The sea of other people's needs has swallowed his own life, and he struggles to find the edge.",
+      "Before it is developed, Saturn in Pisces loses the shore. A man's phone buzzes at midnight: a friend in crisis, again. He talks her through it until two, sleeps four hours and misses his own deadline at work. He does this for three friends, a sibling and a neighbor. He feels guilty saying no and resentful saying yes. The sea of other people's needs has swallowed his own life, and he struggles to find the edge.",
       "Stress makes this worse. So does a childhood with a parent who was ill, addicted or emotionally fragile, where the child learned to absorb the family's pain. A Neptune square can blur boundaries further. A Moon square Saturn may make the person fear their own feelings. Saturn in the 12th house can bring hidden anxieties, while Saturn in the 7th may draw partners who need rescuing.",
       "The undeveloped side has two common faces. One is the martyr who gives until empty. The other is the escape artist who slips away through sleep, screens, wine or fantasy whenever life feels too sharp. Both come from the same place: a soft heart with no fence around it. Building the fence, gently, is the whole path forward.",
     ],
@@ -82,7 +82,7 @@ export const SATURN_IN_PISCES: PlacementCopy = {
       "Facing the pile is easier in small doses. Set a timer for fifteen minutes, open three envelopes and write down what each one needs. Then stop. Do it again the next day. Within a week, the fog usually thins, and the knot in the stomach loosens. Clarity, even about hard numbers, brings far more peace than avoidance ever does.",
     ],
     feelings: [
-      "After watching the late news, a man lies awake feeling guilty about every war, flood and hungry child on the screen. He has no way to fix any of it, and somehow he feels he should. He pours a glass of wine and scrolls until 2 a.m. Inside, undeveloped Saturn in Pisces can feel flooded by the world's pain, carry vague guilt and reach for escape to hush the noise.",
+      "After watching the late news, a man lies awake feeling guilty about every war, flood and hungry child on the screen. He has no way to fix any of it, and somehow he feels he should. He pours a glass of wine and scrolls until 2 a.m. In its undeveloped form, this Saturn can feel flooded by the world's pain, carry vague guilt and reach for escape to hush the noise.",
       "Long stress deepens the flood. So does a past with an unpredictable home. A Moon in Pisces or a Moon square Saturn can make feelings feel limitless. Saturn in the 12th house may bring anxiety without a clear cause. A supportive Jupiter, time in nature or a spiritual practice can help the person find solid ground again.",
       "Limits on input help this Saturn feel safer. Choose a set time for news, like once in the morning, and keep screens out of the bedroom. Replace the late scroll with something soothing and finite: a short book chapter, a guided meditation or a cup of herbal tea. Within weeks, sleep often improves and the flood starts to recede.",
     ],
@@ -93,16 +93,16 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     ],
   },
   growth: [
-    "The heart of the lesson is building a shore for your sea. Compassion with no limits drains you, and a drained person can help nobody. Start with one boundary that feels doable: no calls after ten, one evening a week just for you, or a firm yes or no within a day. Each boundary makes your kindness last longer.",
+    "Your inner sea needs a shore. Compassion with no limits drains you, and a drained person can help nobody. Start with one boundary that feels doable: no calls after ten, one evening a week just for you, or a firm yes or no within a day. Each boundary makes your kindness last longer.",
     "Give your dreams a structure. Whether your path is art, music, writing or a spiritual practice, set aside regular time and treat it seriously. Daily practice turns a vague longing into real skill. Many people with this placement do their finest work after years of steady effort, and the work they make carries a depth few others can match.",
-    "Faith and limits often meet a test at the Saturn return, around ages 29 and 30. You may face a loss, leave a draining relationship, commit to a spiritual practice or finally take your creative work seriously. It can feel like a fog lifting. The second return, near 58 and 59, often brings deep peace and a wisdom that others seek out in their own hard times.",
+    "Faith and limits often meet a test at the Saturn return, around ages 29 and 30. You may face a loss, leave a draining relationship, commit to a spiritual practice or finally take your creative work seriously. It can feel like a fog lifting. The next return, near 58 and 59, can bring deep peace and a wisdom that others seek out in their own hard times.",
     "Find a practice that steadies you. Swimming laps, journaling or walking by the water can all become anchors. Choose one and return to it most days. Over the years, that simple habit becomes the solid ground under your feet, the place you go back to when the waves get high.",
     "Choose healthy escapes. Rest, art, music and time alone are good for this Saturn. Numbing habits like late night scrolling or too much wine take more than they give. Notice which ones leave you better the next morning, and keep those. Over time this turns the undeveloped habit of drifting away into the developed gift of renewal on purpose.",
   ],
   faq: [
     {
       q: 'What does Saturn in Pisces mean?',
-      a: 'Saturn was in Pisces at your birth, so your life lessons run through boundaries, compassion, faith, art and the line between care and self sacrifice. Early on you may feel flooded by others or struggle with structure. With time you give your kindness and imagination a strong shape, and you become a calm, wise presence for people in hard times.',
+      a: 'This placement puts your life lessons in boundaries, compassion, faith, art and the line between care and self sacrifice. Early on you may feel flooded by others or struggle with structure. With time you give your kindness and imagination a strong shape, and you become a calm, wise presence for people in hard times.',
     },
     {
       q: 'Is Saturn in Pisces a hard placement?',
@@ -118,15 +118,15 @@ export const SATURN_IN_PISCES: PlacementCopy = {
     },
     {
       q: 'How does Saturn in Pisces work with my Sun or rising sign?',
-      a: 'Water Suns share the deep feeling, so this Saturn feels natural, though boundaries need extra care. Earth Suns, especially Virgo, bring the practical structure Pisces lacks. Fire Suns add energy and courage. Air Suns help put feelings into words. Your rising sign decides which house Saturn sits in, and that shows where the lesson plays out.',
+      a: 'Water Suns share the deep feeling, so this Saturn feels natural, though boundaries need extra care. Earth Suns, especially Virgo, bring the practical structure Pisces lacks. Fire Suns add energy and courage. Air Suns help put feelings into words. With a rising sign, look at the house it gives Saturn: that is where the lesson shows up most.',
     },
     {
       q: 'Can someone have both developed and undeveloped Saturn in Pisces traits?',
-      a: 'Yes, and most people do. The same placement carries both sets of traits. You might be a calm guide for a grieving friend and still avoid your own bills that week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and each small boundary tips you toward the developed side.',
+      a: 'Very likely. The same placement carries both sets of traits, and few people sit fully on one side. You might be a calm guide for a grieving friend and still avoid your own bills that week. The balance shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and each small boundary tips you toward the developed side.',
     },
     {
       q: 'What happens at the Saturn return with Saturn in Pisces?',
-      a: 'Near age 29, Saturn returns to Pisces and tests faith, limits and dreams. Many people leave a draining bond, commit to an art or spiritual practice or face a loss that changes them. It often feels like a fog lifting. The second return, near 58, tends to bring deep peace and wisdom.',
+      a: 'Your late twenties bring Saturn back to Pisces, testing faith, limits and dreams. Many people leave a draining bond, commit to an art or spiritual practice or face a loss that changes them. It often feels like a fog lifting. Later, close to 58, many feel deep peace and wisdom arrive with the second return.',
     },
     {
       q: 'What careers suit Saturn in Pisces?',

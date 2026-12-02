@@ -15,7 +15,7 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
     "Capricorn is a cardinal earth sign ruled by Saturn itself. It is the sign of careers, institutions, reputation, tradition and the long climb toward a goal. Its symbol is the sea goat, a creature with a fish tail that came up out of deep water and learned to climb cliffs. Capricorn respects effort, watches the clock and plans in years instead of weeks. It would rather build one thing well than start ten.",
     "Saturn is in rulership in Capricorn, at home in its own sign, where it acts with full strength. Its gifts come through clearly: patience, discipline and a talent for building things that last. So do its harder sides, like worry and a heavy load picked up too young. In practice this placement often brings early responsibility and a late bloom. Rewards arrive slowly, then stack up. People with it tend to look older than their years in youth and younger than their years later on.",
     "Saturn moved through Capricorn from 1900 to 1903, from 1929 to 1932, from 1959 to 1962, from 1988 to 1991 and from 2017 to 2020, and it returns from 2047 to 2050. Each group meets a shared lesson about authority and institutions: how they should work, who should lead and what lasting success really means. In one chart, the house shows where you build. In the 10th the climb is public. In the 4th it is a family to hold up, and in the 6th it is the daily craft.",
-    "The same placement carries both the developed and the undeveloped traits on this page. Most people with Saturn in Capricorn show some of each, often in the same week: a calm, wise leader at the office on Wednesday, answering work email from a beach chair on Saturday. The mix shifts with age, stress, the people around them and the effort they put in. The undeveloped side is a starting point, never a verdict, and this Saturn is famous for improving with time.",
+    "Both lists of traits belong to the same placement, the developed and the undeveloped alike. Most people with Saturn in Capricorn move between them, often in the same week: a calm, wise leader at the office on Wednesday, answering work email from a beach chair on Saturday. The mix shifts with age, stress, the people around them and the effort they put in. The undeveloped side is a starting point, never a verdict, and this Saturn is famous for improving with time.",
   ],
   quote: 'Saturn in Capricorn climbs at a pace it can keep for forty years, and that is why it reaches the top.',
   best: {
@@ -51,13 +51,13 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
     ],
     actions: [
       "Her alarm goes off at 5:30 a.m., and she is out the door for a run before the sky turns pink. She has done it most days for eleven years. At 50 she finishes her first marathon, slow and steady, smiling at the line. That is developed Saturn in Capricorn in action: small steps repeated until they become a mountain climbed. It keeps its word to itself, and that habit spills into everything else.",
-      "Mars in an earth sign strengthens this staying power. Saturn in the 1st house shows it in posture and a calm, competent manner that people read as authority. A Mercury link makes the person a natural planner, often with a paper calendar and color coded lists. A Neptune square can scramble the plans for a while, and the habits built afterward tend to stick for life.",
+      "Mars in an earth sign strengthens this staying power. A 1st house Saturn wears it in posture and a calm, competent manner that people read as authority. A Mercury link makes the person a natural planner, often with a paper calendar and color coded lists. A Neptune square can scramble the plans for a while, and the habits built afterward tend to stick for life.",
       "From outside, this looks like iron will. From inside, it feels simpler: a plan, a step, a check mark. People with this placement rarely rely on motivation. They rely on systems, like gear laid out the night before or a set time for hard tasks. Their friends often ask for advice on habits, and the answer is usually the same: make it small and make it daily.",
     ],
   },
   strained: {
     overview: [
-      "In its undeveloped form, Saturn in Capricorn carries the weight and forgets to set it down. At twelve, a boy cooks dinner for his two younger sisters while his mother works nights. He checks their homework and puts them to bed. Thirty years later he is on vacation, lying by a hotel pool and checking work email every twenty minutes. Rest feels like danger to him. Somewhere along the way, being needed turned into being worth something.",
+      "When Saturn in Capricorn is still undeveloped, it carries the weight and forgets to set it down. At twelve, a boy cooks dinner for his two younger sisters while his mother works nights. He checks their homework and puts them to bed. Thirty years later he is on vacation, lying by a hotel pool and checking work email every twenty minutes. Rest feels like danger to him. Somewhere along the way, being needed turned into being worth something.",
       "Stress makes this louder, and so does a family or culture that praised only results. A Moon square Saturn can make feelings seem like a weakness to hide. Saturn in the 10th house may tie self worth to job title, while Saturn in the 4th ties it to holding the family up. A Sun close to Saturn can bring harsh self judgment from a very young age.",
       "There is a cost others rarely see. The person may look calm and capable, the one who never needs help. Inside, a voice keeps score of every mistake and never hands out a gold star. Friends drift away because the person is always busy. The way back starts with a strange idea for this Saturn: you are allowed to be loved for who you are, even on a day you get nothing done.",
     ],
@@ -82,7 +82,7 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
       "Many people with this placement grew up hearing that money is always short. The fear can last long after the facts change. In early adult life it looks like skipped meals to save. Later it looks like a full bank account and an empty calendar. With work, it softens: the person learns that money exists to buy safety and also a good life, both at once.",
     ],
     feelings: [
-      "On a Sunday afternoon, with nothing urgent to do, a woman feels a tightness in her chest. She cleans the kitchen twice. She checks her task list. By evening she is snapping at her kids for leaving shoes in the hall. Inside, undeveloped Saturn in Capricorn can feel that its worth equals its output. Free time brings guilt, and low moods hide behind a busy schedule.",
+      "On a Sunday afternoon, with nothing urgent to do, a woman feels a tightness in her chest. She cleans the kitchen twice. She checks her task list. By evening she is snapping at her kids for leaving shoes in the hall. Underneath, the undeveloped form of this Saturn believes that its worth equals its output. Free time brings guilt, and low moods hide behind a busy schedule.",
       "Long stress makes this heavier, and so does a home where love came only with good grades or hard work. A Moon in Capricorn or a Moon square Saturn may make sadness hard to name. Saturn in the 12th house can bring hidden fears that work like weights. Therapy, exercise and one friend who sees the person outside their roles are steady helps.",
       "Naming the feeling is half the cure. When the tightness arrives, sit down for two minutes and write one word for what you feel: tired, scared, lonely, sad. Then write one kind sentence to yourself, the kind you would say to a good friend. It may feel silly. Over weeks, this tiny habit teaches the inner boss to speak more gently.",
     ],
@@ -93,16 +93,16 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
     ],
   },
   growth: [
-    "The heart of the lesson is learning that your worth goes deeper than what you produce. Start with rest you schedule and protect. A walk with no goal, an afternoon with a novel, a phone left in another room: these are part of a long, healthy career. Rest also improves the work, which may be the argument that finally convinces this Saturn.",
+    "Start from one plain truth: your worth goes deeper than what you produce. Start with rest you schedule and protect. A walk with no goal, an afternoon with a novel, a phone left in another room: these are part of a long, healthy career. Rest also improves the work, which may be the argument that finally convinces this Saturn.",
     "Let people help. Saturn in Capricorn often learned early that it had to do everything alone. Practice asking for small favors, like a ride, a second opinion or help moving a couch. Each yes teaches you that support makes you stronger. Leaders with this placement who share the load tend to go further and last longer.",
-    "The Saturn return near ages 29 and 30 is often a big career moment. Many people with this placement start a business, earn a key promotion, take on a mortgage or change fields entirely. Duty can feel heavy then, and it usually pays off. The second return, near 58 and 59, often brings the reward of real authority and the freedom to choose work you love.",
+    "For this placement the first Saturn return, close to 29 and 30, is often a career turning point. Many people with this placement start a business, earn a key promotion, take on a mortgage or change fields entirely. Duty can feel heavy then, and it usually pays off. Later, the second return at 58 and 59 frequently brings the reward of real authority and the freedom to choose work you love.",
     "Find the joy in the climb. Celebrate milestones out loud: a finished project, a paid off loan, a year at a new job. Share your dry humor freely. Mentor someone younger, because teaching what you know turns hard won lessons into a gift instead of a private weight. A Friday coffee with a new hire costs an hour and can shape a whole career.",
     "Soften the inner boss. Notice the harsh voice that measures every hour, and talk back to it the way you would defend a friend. Over years this practice turns the undeveloped habit of relentless self judgment into the developed gift of calm, kind authority. That is the version of Saturn in Capricorn others love to work for and live with.",
   ],
   faq: [
     {
       q: 'What does Saturn in Capricorn mean?',
-      a: 'Saturn was in Capricorn at your birth, so your life lessons run through ambition, duty, career, authority and time. You may carry heavy duties early or feel older than your age. With patience you build real skill, a strong name and lasting success. The deeper lesson is learning that your worth goes beyond what you achieve, and that rest belongs in the plan too.',
+      a: 'If you were born with Saturn in Capricorn, your life lessons run through ambition, duty, career, authority and time. You may carry heavy duties early or feel older than your age. With patience you build real skill, a strong name and lasting success. The deeper lesson is learning that your worth goes beyond what you achieve, and that rest belongs in the plan too.',
     },
     {
       q: 'Is Saturn strong in Capricorn?',
@@ -118,15 +118,15 @@ export const SATURN_IN_CAPRICORN: PlacementCopy = {
     },
     {
       q: 'How does Saturn in Capricorn work with my Sun or rising sign?',
-      a: 'Earth Suns share the practical, patient style, so this Saturn feels natural and strong. Water Suns bring the warmth that keeps ambition human. Fire Suns, especially Aries, may feel tension between speed and patience. Air Suns help with the people side of leadership. Your rising sign decides which house Saturn sits in, and that shows where you do your building.',
+      a: 'Earth Suns share the practical, patient style, so this Saturn feels natural and strong. Water Suns bring the warmth that keeps ambition human. Fire Suns, especially Aries, may feel tension between speed and patience. Air Suns help with the people side of leadership. Check your rising sign too: it puts Saturn in a house, and that house is your building site.',
     },
     {
       q: 'Can a person show both developed and undeveloped Saturn in Capricorn traits?',
-      a: 'Yes, nearly everyone does. The same placement carries both sets of traits. You might lead a team with calm wisdom and then lie awake worrying about one small mistake. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and this Saturn tends to improve with every decade.',
+      a: 'Yes. Developed and undeveloped traits come bundled in the same placement, and most people show both. You might lead a team with calm wisdom and then lie awake worrying about one small mistake. Which side leads depends on age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict, and this Saturn tends to improve with every decade.',
     },
     {
       q: 'What happens at the Saturn return with Saturn in Capricorn?',
-      a: 'Near age 29, Saturn returns to its own sign, and the pressure to build something real gets strong. Many people start a business, take a big job, buy a home or change careers. It can feel like a test of strength. The second return, near 58, often brings real authority and the freedom to choose work that matters most.',
+      a: 'Near age 29, Saturn returns to its own sign, and the pressure to build something real gets strong. Many people start a business, take a big job, buy a home or change careers. It can feel like a test of strength. Close to 58, the second return often hands over real authority and the freedom to choose work that matters most.',
     },
     {
       q: 'What careers suit Saturn in Capricorn?',

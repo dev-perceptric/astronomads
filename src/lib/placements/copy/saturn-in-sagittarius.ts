@@ -15,7 +15,7 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     "Sagittarius is a mutable fire sign ruled by Jupiter. It is the sign of long trips, higher learning, faith, philosophy, law and publishing. A student with a backpack stands at a train station, a map in one hand and a paperback in the other, ready to take the next train just to see where it goes. That is the Sagittarius spirit. It wants the view from the next hill. It speaks its mind, laughs loudly and packs light.",
     "Saturn has no rulership or exaltation in Sagittarius. It sits in a sign ruled by Jupiter, its natural opposite: Jupiter expands, Saturn sets limits. In practice this creates a push and pull between faith and doubt, freedom and duty, the big dream and the small daily step. People with Saturn in Sagittarius rarely accept a belief on trust. They test it against real life, and the ideas that survive become the backbone of a grounded, honest outlook.",
     "Saturn crossed Sagittarius from 1897 to 1900, from 1926 to 1929, from 1956 to 1959, from 1985 to 1988 and from 2014 to 2017, and it returns from 2044 to 2047. Each group wrestles with questions of truth, school and belief in the language of its own decade. In one chart, the house shows where. Saturn in the 9th puts the test in study and faith. In the 3rd it moves into everyday talk and writing, and in the 7th into the beliefs a partner brings.",
-    "The same placement carries both the developed and the undeveloped traits on this page. Most people with Saturn in Sagittarius show some of each, often in the same week: a patient, open teacher on Monday, a stubborn know it all at a dinner party on Friday. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict. Seeing both sides is how you choose which one to feed.",
+    "One chart holds both versions described here, the developed and the undeveloped. People with Saturn in Sagittarius usually show a little of each, sometimes within the same week: a patient, open teacher on Monday, a stubborn know it all at a dinner party on Friday. The balance moves with age and stress, with the people around them and with the effort they put in. Undeveloped is a starting point, never a verdict. Seeing both sides is how you choose which one to feed.",
   ],
   quote: 'Saturn in Sagittarius believes slowly, and what it finally believes, it can defend for a lifetime.',
   best: {
@@ -57,7 +57,7 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, Saturn in Sagittarius grips its beliefs so tightly that no new idea can get in. At a monthly book club, one member spends forty minutes explaining what the author really meant, the one true reading, and waves off every other view. By the end the others have stopped talking. Underneath the lecture sits a fear of being wrong. Certainty feels safer to him than doubt.",
+      "The undeveloped version of Saturn in Sagittarius grips its beliefs so tightly that no new idea can get in. At a monthly book club, one member spends forty minutes explaining what the author really meant, the one true reading, and waves off every other view. By the end the others have stopped talking. Underneath the lecture sits a fear of being wrong. Certainty feels safer to him than doubt.",
       "The opposite form is cynicism: a person who decides nothing can be trusted, so they stop looking. Stress makes either version louder. So does a childhood with rigid faith, or none at all. A square from Jupiter can push the person between preaching and despair. Saturn in the 9th house tends to feel this around school and religion, while Saturn in the 3rd may show it in online arguments.",
       "The undeveloped side changes costume with age. A student may drop a course from fear of failing it. A person in midlife may hold rigid opinions or refuse to believe in anything at all. An older person risks bitterness, the sense that the world went wrong and nobody listened. Each costume hides the same fear of being wrong.",
     ],
@@ -78,11 +78,11 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     ],
     money: [
       "A man has three online courses he paid for, a language app he opened twice and a guitar in its box. Each one felt like a fresh start. Each one sits unused. With money, undeveloped Saturn in Sagittarius may spend to escape, buying the dream instead of doing the work. Others swing the other way and feel guilty about spending any money on joy, growth or travel.",
-      "Saturn in the 2nd house can make money feel like a moral test. A square from Jupiter may bring big spending on trips or schooling, followed by long debt. Venus in a fire sign can add impulse buys. Earth planets in the chart help because they slow the buying down and ask the plain question: will I use this?",
+      "Saturn in the 2nd house can make money feel like a moral test. A square from Jupiter may bring big spending on trips or schooling, followed by long debt. Venus in a fire sign can add impulse buys. A Taurus or Virgo planet helps, because it slows the buying down and ask the plain question: will I use this?",
       "An honest audit helps. List every subscription and course you pay for, then cancel one you have stopped using and move that amount toward a single goal you will finish. The goal can be small, like one language level or one certificate. Finishing one thing does more for this Saturn than starting five, and it rebuilds trust in its own word.",
     ],
     feelings: [
-      "On a Sunday evening a man sits on his couch with a dull sense of dread. He used to feel sure about life. Now he wonders if any of it means anything. He scrolls for an hour and goes to bed heavy. Inside, undeveloped Saturn in Sagittarius can feel lost when old beliefs crack. It may fall into doubt, swing toward cynicism or cling to a rigid faith to stop the fear.",
+      "On a Sunday evening a man sits on his couch with a dull sense of dread. He used to feel sure about life. Now he wonders if any of it means anything. He scrolls for an hour and goes to bed heavy. This is the undeveloped form from within: lost when old beliefs crack. It may fall into doubt, swing toward cynicism or cling to a rigid faith to stop the fear.",
       "Long stress deepens this. So does a childhood where questions were punished. A Moon square Saturn may make doubt feel shameful. Saturn in the 12th house can bring vague dread with no clear source. A Jupiter trine helps by restoring hope, and so does time in nature, travel to a new place or a conversation with someone who has walked a similar road.",
       "Movement helps the mind find meaning again. Take a long walk somewhere new without headphones and let your thoughts wander through the big questions. On the way home, write down one thing you noticed: a bird, a stranger's kindness, the light on a wall. Small wonder is often the road back to faith of any kind.",
     ],
@@ -93,16 +93,16 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     ],
   },
   growth: [
-    "The heart of the lesson is earning your beliefs. Test them, keep the ones that hold and let the others go without shame. Start a simple habit: once a month, read something that challenges you, by a writer you would usually skip. Doubt is part of the work, and it makes the faith that survives stronger and kinder.",
+    "Beliefs are meant to be earned. Test them, keep the ones that hold and let the others go without shame. Start a simple habit: once a month, read something that challenges you, by a writer you would usually skip. Doubt is part of the work, and it makes the faith that survives stronger and kinder.",
     "Finish one thing. Saturn in Sagittarius loves the start of a quest and can stall in the middle. Pick a single learning goal, like a course, a language level or a book draft, and set a calendar with small weekly steps. Mentors help a great deal here. Find someone who walked the same path and ask how they kept going when it got dull.",
-    "The Saturn return near ages 29 and 30 often brings a test of belief. Some people leave a faith, return to school, move abroad or start teaching. It can feel like a door closing and another opening. The second return, near 58 and 59, often brings the calm authority of someone who has lived what they teach, and younger people come looking for that voice.",
+    "Belief gets its big exam at the first Saturn return, close to ages 29 and 30. Some people leave a faith, return to school, move abroad or start teaching. It can feel like a door closing and another opening. Around 58 and 59, the second return tends to bring the calm authority of someone who has lived what they teach, and younger people come looking for that voice.",
     "Teach what you know. Even a little teaching turns knowledge into wisdom. Tutor a neighbor's kid, lead a reading group or write a short guide for coworkers. Saturn in Sagittarius matures fastest when it has to explain something clearly, because explaining reveals the gaps, and filling gaps is where this placement grows.",
     "Travel with intent. Instead of escaping to a new place, go somewhere to learn one thing: a craft, a history, a language. Keep notes. Over years, these trips build the developed side of this placement, a wide view rooted in real experience, and they leave the undeveloped side, the restless escape or the rigid lecture, further and further behind.",
   ],
   faq: [
     {
       q: 'What does Saturn in Sagittarius mean?',
-      a: 'Saturn was in Sagittarius at your birth, so your hardest lessons run through truth, belief, higher learning and travel. Early on you may swing between rigid certainty and deep doubt, or feel blocked in your studies. With time you build a worldview from experience instead of slogans. Many people with this placement become trusted teachers, judges or writers in their later years.',
+      a: 'Having Saturn in Sagittarius means your hardest lessons run through truth, belief, higher learning and travel. Early on you may swing between rigid certainty and deep doubt, or feel blocked in your studies. With time you build a worldview from experience instead of slogans. Many people with this placement become trusted teachers, judges or writers in their later years.',
     },
     {
       q: 'Is Saturn in Sagittarius good?',
@@ -118,15 +118,15 @@ export const SATURN_IN_SAGITTARIUS: PlacementCopy = {
     },
     {
       q: 'How does Saturn in Sagittarius work with my Sun or rising sign?',
-      a: "Fire Suns share the love of freedom and big ideas, so this Saturn feels natural, though it may add doubt. Earth Suns give it the patience to finish long studies. Air Suns help it debate fairly and listen. Water Suns add feeling to its beliefs. Your rising sign decides which house Saturn sits in, and that shows where the test of belief plays out.",
+      a: "Fire Suns share the love of freedom and big ideas, so this Saturn feels natural, though it may add doubt. Earth Suns give it the patience to finish long studies. Air Suns help it debate fairly and listen. Water Suns add feeling to its beliefs. The rising sign places Saturn in a house, and that house is where the test of belief happens.",
     },
     {
       q: 'Can I show both developed and undeveloped Saturn in Sagittarius traits?',
-      a: 'Yes, and nearly everyone does. The same placement carries both sets of traits. You might teach with patience at work and lecture a relative at dinner the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Each time you listen before you answer, you lean toward the developed side.',
+      a: 'Nearly everyone does, because one placement holds both sets of traits. You might teach with patience at work and lecture a relative at dinner the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Each time you listen before you answer, you lean toward the developed side.',
     },
     {
       q: 'What happens at the Saturn return with Saturn in Sagittarius?',
-      a: 'Near age 29, Saturn comes back to Sagittarius and asks what you truly believe. Many people go back to school, move abroad, leave a faith or start teaching. Others drop a plan they made for someone else. The second return, near 58, often brings the steady voice of an elder whose views people seek out.',
+      a: 'Near age 29, Saturn comes back to Sagittarius and asks what you truly believe. Many people go back to school, move abroad, leave a faith or start teaching. Others drop a plan they made for someone else. At 58 or so, the second return gives many the steady voice of an elder whose views people seek out.',
     },
     {
       q: 'What careers suit Saturn in Sagittarius?',
