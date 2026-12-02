@@ -32,7 +32,7 @@ export const VENUS_SQUARE_NORTH_NODE: AspectCopy = {
       money: 'Money skills learned the hard way and kept for life, with room for real treats.',
     },
     love: [
-      'In love, the developed square makes you a fair partner who can stay in a hard talk. You learned, often after a few rough endings, how to say what you need without blame. Picture a couple arguing over whose family gets the holiday. Instead of sulking, the Venus square person proposes alternating years and a small new tradition of their own on Boxing Day. Friction gets turned into a plan.',
+      'In love, the developed square makes you a fair partner who can stay in a hard talk. You learned, often after a few rough endings, how to say what you need without blame. Two partners argue over whose family gets the holiday. Instead of sulking, the Venus square person proposes alternating years and a small new tradition of their own on Boxing Day. Friction gets turned into a plan.',
       'This aspect often brings a late bloom in romance. Someone who skipped teenage dating to care for a sick parent might start learning flirting and courtship at 30, slowly and with real joy. The skipped step gets filled in later, and it holds better for being chosen. Developed, you treat these lessons with humor rather than shame. Being a beginner in love at any age is part of the gift.',
       'You also learn when to bend and when to stand firm. Venus wants peace, yet the square asks you to keep your own taste alive inside the bond. A developed partner with this aspect might happily move to the partner\'s city and still insist on a room for their sewing table. Small, firm wants keep the relationship honest. Partners come to trust that your yes means yes.',
     ],
@@ -59,7 +59,7 @@ export const VENUS_SQUARE_NORTH_NODE: AspectCopy = {
   },
   strained: {
     overview: [
-      'In its undeveloped form, Venus square North Node keeps serving the same lesson until it gets learned. You may meet a new partner with a new face and the same old dynamic: someone who needs rescuing, or someone who keeps you at arm\'s length. Picture a person on a third date with a charming stranger who mentions an ex they still call daily, and feeling a familiar sinking twist in the chest.',
+      'In its undeveloped form, Venus square North Node keeps serving the same lesson until it gets learned. You may meet a new partner with a new face and the same old dynamic: someone who needs rescuing, or someone who keeps you at arm\'s length. On a third date, a charming stranger mentions an ex they still call daily, and you feel a familiar sinking twist in the chest.',
       'You can also feel torn between two pulls and stuck in the middle. One part of you wants the safe, familiar comfort of the South Node; another part reaches for the new life of the North Node. The undeveloped form swings back and forth without choosing. A year spent in a cozy relationship ends in a sudden leap to the other extreme, and the leap ends in longing for the old life.',
       'Sometimes love itself seems to fight your plans. A promising relationship arrives just as you plan a move, or a career chance comes just as you settle into a new home. The undeveloped form blames bad timing. The square, though, is pointing at a skill you have yet to build: how to weigh love and growth together. The friction keeps showing up until that skill grows, and then it eases.',
     ],
