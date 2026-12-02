@@ -40,11 +40,11 @@ export const JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, this aspect favors income from a refined skill. You might run workshops or build a following online through a warm, distinct voice. The more you practice your craft, the more people will pay for it. In time, your style becomes your brand, and clients ask for you by name.',
-      'You also give with creativity. Instead of a big check, you might offer a free class or design a fundraiser that brings in twice what anyone expected. You know that generosity with style travels further. That knack can draw both supporters and paying clients to whatever you build next.',
+      'You also give with creativity. Instead of a big check, you might offer a free class or design a fundraiser that brings in twice what anyone expected. You know that generosity with style travels further. That knack can draw both supporters and paying clients to whatever you build next, year after year.',
     ],
     feelings: [
       'Inside, this quintile often feels like a hum of ideas about how to make things better. You picture the party or the speech long before it happens, adjusting details in your head on the bus. That inner rehearsal is part of the gift. It gives you calm and confidence when the real moment arrives.',
-      'You also find joy in getting good at things. Mastery feels hopeful to you. Each new skill widens your sense of what you can do and who you might become. That steady growth keeps your spirits up, even in seasons when the outside world feels stuck.',
+      'You also find joy in getting good at things. Mastery feels hopeful to you. Each new skill widens your sense of what you can do and who you might become. That steady growth keeps your spirits up, even in seasons when the outside world feels stuck and slow. Learning something new is your favorite cure for a gray mood.',
     ],
     actions: [
       'In action, you bring style to effort. You turn a beach cleanup into a contest with silly prizes. You lead a hike and add stories about the old mill and the family who built it. Your actions make ordinary tasks feel larger and more meaningful, so people sign up again next time.',
@@ -65,29 +65,29 @@ export const JUPITER_QUINTILE_ASCENDANT: AspectCopy = {
     love: [
       'In love, strain can look like courting with flair and then running out of ideas. The early dates are amazing. Later, routine sets in and you feel your spark has gone. The fix is to keep the craft going with small creative acts done often, like a note in a lunch bag on an ordinary Wednesday.',
       'You may also hide behind charm. Instead of saying "I feel hurt," you crack a joke or plan a fun outing. The gesture is sweet, yet the hurt stays put. Let your partner see you without the show now and then. Plain words, said gently, often bring you closer than any clever plan.',
-      'Another trap is trying to improve a partner through clever nudges. You set up the art corner and then feel annoyed when they leave the brushes dry. Growth has to be their choice. Offer the gift, then let it go, and love them for who they are this year.',
+      'Another trap is trying to improve a partner through clever nudges. You set up the art corner and then feel annoyed when they leave the brushes dry. Growth has to be their choice. Offer the gift, then let it go, and love them for who they are this year. They may pick up the brush on their own later.',
     ],
     career: [
-      'At work, the risk is leaning on raw talent. Your first presentations get praise, so you stop preparing. Then a tough audience finds the gaps. Talent is a starting point. Rehearse anyway, and ask for feedback from people who will be honest with you, even when it stings.',
+      'At work, the risk is leaning on raw talent. Your first presentations get praise, so you stop preparing. Then a tough audience finds the gaps. Talent is a starting point. Rehearse anyway, and ask for feedback from people who will be honest with you, even when it stings. A bad night in front of a crowd teaches more than ten easy ones.',
       'You may also chase the spotlight at the cost of substance. A flashy pitch with thin numbers can backfire in front of the wrong client. Pair your style with real content. The best presenters are almost always the best prepared, and your flair lands harder when facts stand behind it.',
     ],
     money: [
-      'With money, strain can look like spending on the show. The perfect party costs twice the budget. The launch event outshines the product. Style matters, and so does staying solvent. Plan the creative piece inside a budget, and let the limit push you to be more inventive.',
-      'You might also undervalue your skill. Because the gift feels easy, you give it away for free or charge too little. Others pay well for what you do. Set fair prices, raise them as your craft improves, and stop apologizing when you send an invoice.',
+      'With money, strain can look like spending on the show. The perfect party costs twice the budget. The launch event outshines the product. Style matters, and so does staying solvent. Plan the creative piece inside a budget, and let the limit push you to be more inventive. Some of your best ideas will come from having less to spend.',
+      'You might also undervalue your skill. Because the gift feels easy, you give it away for free or charge too little. Others pay well for what you do. Set fair prices and raise them as your craft improves. Stop apologizing when you send an invoice, since people value what they pay a fair price for.',
     ],
     feelings: [
       'Inside, the strain can feel like pressure to always be inspiring. If you are the one who lifts everyone, who lifts you? You may hide your low days to protect the image. Find one friend who sees you without the polish, and let them carry you for a while when you need it.',
       'You may also feel frustrated when the talent seems to stall. Quintile gifts tend to grow in jumps, with long flat stretches between. Keep practicing through the flat parts. The next leap often comes right after you nearly give up, so treat the plateau as a sign that one is near.',
     ],
     actions: [
-      'In action, strain shows up as all style and little follow through. You plan a beautiful kickoff for a project, then lose interest in the slow middle. Build checkpoints into the plan, with a friend to check in, so the craft lasts well beyond the opening night.',
+      'In action, strain shows up as all style and little follow through. You plan a beautiful kickoff for a project, then lose interest in the slow middle. Build checkpoints into the plan, with a friend to check in, so the craft lasts well beyond the opening night. A finished small project teaches more than a grand one left half done.',
       'You may also take on too many creative projects at once. Each one deserves your flair, and none gets enough of it. Choose the one that matters most this season and give it your best work. The others will still be there, and they will benefit from what you learn.',
     ],
   },
   growth: [
-    'Treat hope as a craft. Find the form your talent takes, such as teaching or hosting, and practice it on purpose. Join a speaking club or lead a free workshop at the library. Every round makes the gift stronger, and every stumble teaches you something no book could.',
-    'Seek feedback from people who care about you and know the craft. A good mentor can spot what you miss in a second. Record yourself, study the result and try again. Growth in quintile gifts comes from honest loops of trying and learning, repeated over months and years.',
-    'Finally, aim the talent at something that matters to you. Inspire people toward something real, like a cause you love or a skill that changes their lives. When your gift serves a purpose, it stops feeling like a show and starts feeling like you on your very best day.',
+    'Treat hope as a craft. Find the form your talent takes, such as teaching or hosting, and practice it on purpose. Join a speaking club or lead a free workshop at the library. Every round makes the gift stronger, and every stumble teaches you something no book could. Keep a notebook of what worked each time.',
+    'Seek feedback from people who care about you and know the craft. A good mentor can spot what you miss in a second. Record yourself, study the result and try again. Growth in quintile gifts comes from honest loops of trying and learning, repeated over months and years. Patience with your own progress is part of the craft.',
+    'Finally, aim the talent at something that matters to you. Inspire people toward something real, like a cause you love or a skill that changes their lives. When your gift serves a purpose, it stops feeling like a show and starts feeling like you on your very best day. That is when people trust it most.',
   ],
   faq: [
     {

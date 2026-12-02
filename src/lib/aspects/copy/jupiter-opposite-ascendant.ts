@@ -5,7 +5,7 @@ export const JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
   a: 'jupiter',
   aspect: 'opposition',
   b: 'asc',
-  essence: 'Jupiter was setting as you were born, so growth tends to reach you through other people: partners, mentors and whoever sits across the table.',
+  essence: 'Jupiter was setting as you were born, so growth reaches you through other people, from a spouse to whoever sits across the table.',
   intro:
     'Jupiter opposite Ascendant places the planet of growth across the chart from your rising degree, right on the Descendant, the point of partnership. You meet Jupiter in other people. Partners tend to be generous, worldly or a little larger than life. Mentors show up just when you need them, and deals go best with a teammate. The pull runs both ways, though. You may see all the wisdom and luck in others and overlook your own. This page looks at the gifts of this polarity and how to keep the seesaw level.',
   keywords: {
@@ -13,7 +13,7 @@ export const JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     strained: ['handing your luck away', 'partners who overpromise', 'putting people on pedestals', 'shared money leaks', 'small alone, big together', 'envy of others', 'waiting for permission', 'grass is greener'],
   },
   description: [
-    'Jupiter is the planet of growth, good faith and wider horizons. It brings more of whatever it touches and points to where you look for meaning. The Ascendant is your rising sign, the way you enter rooms and greet strangers. Across from it sits the Descendant, the point that shows what you seek in partners. Jupiter moves about a sign a year, and the Ascendant moves a whole circle each day, so your birth hour decides where they land.',
+    'Jupiter is the planet of growth and wider horizons. It brings more of whatever it touches and points to where you look for meaning. The Ascendant is your rising sign, the way you enter rooms and greet strangers. Across from it sits the Descendant, the point that shows what you seek in partners. Jupiter moves about a sign a year, and the Ascendant moves a whole circle each day, so your birth hour decides where they land.',
     'An opposition is an angle of 180 degrees, half the circle. On our charts it counts within 7 degrees. Oppositions usually link signs across the zodiac that share a theme and face opposite ways. The nature is polarity, two ends pulling on one rope. Very often the far end shows up in another person, so oppositions tend to be lived out in relationships.',
     'With Jupiter opposite your Ascendant, Jupiter sits on or near your Descendant, usually in your 7th house. In the sky, Jupiter was sinking in the west as you were born. That is the place of the spouse, the client, the business partner and the open rival. So Jupiter\'s growth reaches you through one to one bonds. You might marry someone from another culture, or meet the teacher who changes your life across a library desk.',
   ],
@@ -40,7 +40,7 @@ export const JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, shared ventures often pay off. A joint business, a partner\'s income or a well made contract can grow your wealth. You may build comfort together with a spouse, step by step. Gifts and help from others also flow your way at key moments. Money tends to arrive through someone else\'s hand.',
-      'You also handle shared money with fairness. You split the bill honestly and make sure partners get their due. That reputation brings more deals. People want to do business with someone who plays fair and thinks big at the same time, and word of that spreads fast.',
+      'You also handle shared money with fairness. You split the bill honestly and make sure partners get their due. That reputation brings more deals. People want to do business with someone who plays fair and thinks big at the same time, and word of that spreads fast through any town or trade.',
     ],
     feelings: [
       'Inside, this opposition often feels like trust in other people. You believe most people mean well, and that belief shapes your relationships. You feel at your best in good company. With the right person beside you, you feel you could take on almost anything, from a new city to a new career.',
@@ -81,13 +81,13 @@ export const JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     actions: [
       'In action, you might wait for others to start things. You hold back until a partner agrees or a friend joins in. Teamwork is great, and so is going first. Try one solo project a year, something that belongs only to you, like a garden bed or a short story you never show anyone.',
-      'You may also overpromise to partners and clients. You want to please, so you agree to big plans. Then you scramble to deliver and lose sleep over it. Be honest about what you can do. People trust a careful yes far more than a grand one that arrives late.',
+      'You may also overpromise to partners and clients. You want to please, so you agree to big plans. Then you scramble to deliver and lose sleep over it for weeks. Be honest about what you can do. People trust a careful yes far more than a grand one that arrives late.',
     ],
   },
   growth: [
     'Balance is the whole lesson here. When you admire a partner\'s confidence, ask where yours lives. When a mentor\'s wisdom moves you, write it down and practice it on your own. Growth through others is real, and it should end up living inside you, where no breakup or job change can take it away.',
     'Choose partners with care. Look for generosity that matches action. A person who does what they say is worth more than one who promises the world over dessert. Ask a trusted friend for an honest view of a new partner or business deal before you commit your heart or your savings.',
-    'Finally, let the giving flow both ways. Let others support you, and support them in turn. Keep your own goals alive inside every partnership, and talk about them often. The seesaw works best when both ends carry weight, and the ride is more fun for everyone when it does.',
+    'Finally, let the giving flow both ways. Let others support you, and support them in turn. Keep your own goals alive inside every partnership, and talk about them often. The seesaw works best when both ends carry weight, and the ride is more fun for everyone when it does, up and down in turn.',
   ],
   bySign: [
     'Across Aries and Libra, the pull is between going it alone and joining up. Aries wants to act first. Libra wants to be fair and share. With Aries rising and Jupiter in Libra, you charge into life and keep meeting partners who teach you grace. A person with this setup might open a gym and only find success after teaming up with a charming, diplomatic partner. With Libra rising and Jupiter in Aries, you look gentle and attract bold partners who push you to take risks.',
@@ -102,7 +102,7 @@ export const JUPITER_OPPOSITE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Jupiter opposite Ascendant mean in a birth chart?',
-      a: 'It means Jupiter sat about 180 degrees from your rising degree at birth, within 7 degrees. That puts Jupiter on or near your Descendant, the point of partnership. Growth and good fortune tend to reach you through partners, mentors and close allies.',
+      a: 'It means Jupiter sat about 180 degrees from your rising degree at birth, within 7 degrees. That puts Jupiter on or near your Descendant, the point of partnership. Growth and good fortune tend to reach you through partners and close allies, often at the moment you need them.',
     },
     {
       q: 'Is this the same as Jupiter conjunct the Descendant?',
