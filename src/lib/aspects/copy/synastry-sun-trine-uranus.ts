@@ -7,7 +7,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "Your Sun and their Uranus move in step: freedom and warmth ride the same current, and being yourself together takes no effort.",
   intro:
-    "Sun trine Uranus in synastry means one person's Sun sits about 120 degrees from the other person's Uranus, within 6 degrees on our charts, usually in signs of the same element. The Sun is the self a person grows into. Uranus is the urge for freedom and the knack for sudden insight. A trine is flow: natural ease, sometimes taken for granted. Here, the Uranus person's oddness and the Sun person's pride simply fit. The Sun person feels free to change without fear. The Uranus person feels liked exactly as they are. The bond feels like a tailwind on a long bike ride.",
+    "Sun trine Uranus in synastry means one person's Sun sits about 120 degrees from the other person's Uranus, within 6 degrees on our charts, usually in signs of the same element. A Sun carries the warmth of who someone is becoming, and a Uranus carries their urge for freedom and their knack for sudden insight. A trine is flow: natural ease, sometimes taken for granted. Here, the Uranus person's oddness and the Sun person's pride simply fit. The Sun person feels free to change without fear. The Uranus person feels liked exactly as they are. The bond feels like a tailwind on a long bike ride.",
   keywords: {
     best: ["effortless freedom", "warm independence", "change without fear", "easy laughter", "mutual admiration", "a lifelong friendship feel", "fresh ideas that land", "trust with space"],
     strained: ["coasting", "taking each other for granted", "drifting apart easily", "problems left unspoken", "too much distance", "growth on pause", "a bond that skims the surface", "freedom as an exit"],
@@ -124,7 +124,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     },
     {
       q: "How common is Sun trine Uranus?",
-      a: "Inside one birth chart, the Sun trines Uranus in about 6 or 7 in 100 people on our engine (6.5% of births from 1900 to 2025). Between two people, your Sun trining their Uranus turns up at about the same rate. Since it can also run the other way, a pair has a slightly better chance of finding it in one direction or the other.",
+      a: "Inside one birth chart, the Sun trines Uranus in about 6 or 7 in 100 people on our engine (6.5% of births from 1900 to 2025). Picking two people at random gives a similar figure for your Sun trine their Uranus, and because their Sun can trine your Uranus as well, the odds of some Sun and Uranus trine between you run a bit higher.",
     },
     {
       q: "Is Sun trine Uranus good or bad?",
@@ -136,7 +136,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     },
     {
       q: "How does this trine show up at work or with money?",
-      a: "As coworkers, these two make an inventive, low drama team: the Uranus person spots the new angle and the Sun person has the confidence to pitch it to the boss. With money, they tend to agree on smart, unusual choices, like buying a fixer upper in a town nobody has discovered yet. Regular reviews of shared goals keep them from getting lazy.",
+      a: "As coworkers, these two make an inventive, low drama team: the Uranus person sketches the odd fix on a whiteboard and the Sun person has the confidence to pitch it to the boss. With money, they tend to agree on smart, unusual choices, like buying a fixer upper in a town nobody has discovered yet. Regular reviews of shared goals keep them from getting lazy.",
     },
     {
       q: "Can this trine help a long distance relationship?",

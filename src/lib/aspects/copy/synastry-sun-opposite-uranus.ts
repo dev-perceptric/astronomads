@@ -7,7 +7,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "Your Sun faces their Uranus across the zodiac: a magnetic pull between opposites, swinging between closeness and the call of open sky.",
   intro:
-    "Sun opposite Uranus in synastry means one person's Sun sits about 180 degrees from the other person's Uranus, within 7 degrees on our charts. The Sun is the self a person grows into and wants seen. Uranus is the restless part that needs room and refuses to be held. An opposition is polarity: a pull between two ends, often met in another person. Here, each sees in the other the very trait they keep at arm's length. The Sun person meets wild freedom. The Uranus person meets a bright, steady center. The pull is strong, and so is the urge to step back.",
+    "Sun opposite Uranus in synastry means one person's Sun sits about 180 degrees from the other person's Uranus, within 7 degrees on our charts. Your Sun is the self you want seen; their Uranus is the restless streak that needs room and refuses to be held. An opposition is polarity: a pull between two ends, often met in another person. Here, each sees in the other the very trait they keep at arm's length. The Sun person meets wild freedom. The Uranus person meets a bright, steady center. The pull is strong, and so is the urge to step back.",
   keywords: {
     best: ["magnetic opposites", "balance through contrast", "freedom with a tether", "honest mirrors", "exciting difference", "growth by stretching", "respect across the gap", "a bond that breathes"],
     strained: ["push and pull", "chasing and fleeing", "a tug of war over direction", "pride against rebellion", "sudden distance", "blame across the divide", "living two separate lives", "a seesaw that never settles"],
@@ -16,7 +16,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     "The Sun is the core of a birth chart. It holds a person's identity, their pride and the life they want to lead. In synastry, the Sun person is the one whose sense of self gets stirred by the other's planet. With an opposition, that stirring comes from directly across the room. The Uranus person seems to stand for everything the Sun person has never let themselves be, and that is both thrilling and unsettling.",
     "Uranus spends about seven years in each sign on its 84 year trip around the Sun, so whole age groups share it. Each person still carries it at a personal degree: the place where they rebel, invent and need space. These two planets already face each other in the old scheme of rulers. The Sun rules Leo, Uranus rules Aquarius, and those two signs sit exactly opposite. Each planet is in its detriment in the other's sign. An opposition between them in synastry plays out that old face off between two real people, one who wants to be the center and one who wants to leave the circle.",
     "Picture a couple on a ferry. The Sun person has found two good seats inside, near the café, and wants to settle in with a book. The Uranus person is already out on the open deck, hair whipping in the wind, waving for them to come see the dolphins. Each thinks the other is missing the best part of the trip. That is the opposition: two people who pull in opposite directions and, when they listen, show each other a half of life they kept skipping. Within 2 degrees, the pull is constant and strong. Near the edge of the 7 degree orb, it shows up mainly at turning points.",
-    "This opposition carries a developed side and an undeveloped side, and nearly every pair shows both. Most people swing between them, often in the same week. On Saturday the difference feels exciting and balancing. By Wednesday it feels like a tug of war nobody can win. The mix shifts with age, stress, the people around the pair and the effort both put in. Undeveloped is a starting point, never a verdict.",
+    "Two sides live inside this opposition, a developed one and an undeveloped one, and real couples and friends move back and forth between them, often in the same week. On Saturday the difference feels exciting and balancing. By Wednesday it feels like a tug of war nobody can win. The mix shifts with age, stress, the people around the pair and the effort both put in. Undeveloped is a starting point, never a verdict.",
   ],
   quote: "They stood for everything you swore you were too sensible to want, and you could hardly look away.",
   best: {
@@ -56,7 +56,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
       "Over the years, you may become a kind of anchor for many people, with the Uranus person only the first of them. Your warmth and steadiness, sharpened by contact with their wildness, make you someone others trust. A cousin calls you before a big move. A coworker asks you to read a scary email before she sends it. You hold the center without gripping it. That balance is the gift the opposition gives you, and it shows up in every part of your life.",
     ],
     forB: [
-      "For the Uranus person, the Sun person feels like a lighthouse on a dark coast. You can sail as far as you like, but you always know where home is. The Sun person's steady glow gives your restless energy a reference point. Picture yourself coming back from a solo trip to find them waiting at the station with a warm coat and a big smile.",
+      "To the Uranus person, the Sun person shines like a lighthouse on a dark coast. You can sail as far as you like, but you always know where home is. The Sun person's steady glow gives your restless energy a reference point. Picture yourself coming back from a solo trip to find them waiting at the station with a warm coat and a big smile.",
       "You also learn that being seen can feel good. Uranus people often keep their real selves hidden behind jokes and distance. The Sun person looks straight at you and likes what they see. That warmth makes it easier to drop the act and let someone in. You may find yourself sharing dreams you have never told anyone.",
       "The developed opposition also helps you use your freedom well. The Sun person's sense of purpose rubs off. Your wild ideas start to have a direction. You rebel toward something you believe in rather than just away from whatever feels confining. Many Uranus people with this opposition say the Sun person helped them turn their restlessness into a real contribution.",
     ],
@@ -73,14 +73,14 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
       conflict: "The same tug of war, round after round, with a new rope each time.",
     },
     attraction: [
-      "Attraction in its undeveloped form behaves like a stretched elastic band. The two are drawn together, then snap apart. Picture two people who meet at a summer music festival, spend three days inseparable, then go silent for a month. One reaches out, they meet in a city halfway between them, the spark is huge, and then the Uranus person stops answering. The Sun person replays every word of the last night, looking for the mistake.",
+      "Attraction in its undeveloped form behaves like a stretched elastic band. The two are drawn together, then snap apart. Picture a pair who find each other at a summer music festival, spend three days inseparable, then go silent for a month. One reaches out, they meet in a city halfway between them, the spark is huge, and then the Uranus person stops answering. The Sun person replays every word of the last night, looking for the mistake.",
       "The Sun person may push for commitment early, hoping a label will calm the fear of loss. The Uranus person feels the push and backs away, sometimes with a new excuse each week. Or the Uranus person enjoys being chased and keeps the door half open, close enough to tempt and far enough to escape. Desire turns into a game of distance. Both end up lonely, and both blame the other for it.",
       "A slower pace helps more than any grand gesture. Let the bond grow for a season without a label or a deadline. The Sun person can practice a self worth that holds steady on the days the Uranus person goes quiet. The Uranus person can practice staying in the room for one more hour when the urge to leave rises. When both slow down, the elastic eases into a steady pull.",
     ],
     friendship: [
       "As friends, the undeveloped opposition feels like two people who keep missing each other at the door. The Sun friend suggests brunch, and the Uranus friend is off on a last minute camping trip. The Uranus friend calls at midnight with big news, and the Sun friend is asleep and answers two days later. The friendship stays alive, yet each walks away from most attempts slightly let down and keeping a small tally.",
       "Sometimes the friends start judging each other's whole way of life. The Sun friend calls the Uranus friend flaky behind their back. The Uranus friend calls the Sun friend vain and stuck. The judgments leak out at a group dinner, as a joke about who will be late this time, or a comment about who always needs the spotlight. Over a year or two, those small digs can sour a friendship that started out delightful.",
-      "In families, this opposition can look like a long struggle over independence between a parent and a grown child. The parent, as the Sun person, keeps asking when the daughter will settle down near home. The daughter, as the Uranus person, keeps moving further away and calling less. Each feels the other is the obstacle. A turning point often comes when the parent visits her new city with curiosity instead of advice, and she lets them in.",
+      "In families, this opposition can look like a long struggle over independence between a parent and a grown child. The parent, as the Sun person, keeps asking when the daughter will settle down near home. The daughter, the Uranus end of the pair, moves further away with every job and calls less. Each feels the other is the obstacle. A turning point often comes when the parent visits her new city with curiosity instead of advice, and she lets them in.",
     ],
     conflict: [
       "Fights in this form quickly become about identity. The Sun person feels their whole self is under attack when plans get dropped. The Uranus person feels their freedom is on trial whenever they are asked to explain. Neither can back down without feeling erased. Voices rise, someone grabs their keys, and the issue that started it, maybe a missed birthday dinner, gets lost under a heap of older grievances that each has been carrying.",
@@ -98,9 +98,9 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
       "Your way forward is to build a sense of self that holds up on its own. Find your own taste of freedom: a solo hike, a class they know nothing about, a friendship that belongs only to you. When you feel whole on your own, their distance stings less and your warmth comes back. Many Sun people find that the Uranus person moves closer once the pursuit stops and they sense a full life to join.",
     ],
     forB: [
-      "For the undeveloped Uranus person, the Sun person can feel like a spotlight you cannot step out of. Their need for attention and promises seems to fill every room. You pull away to breathe, then feel guilty, then pull away again because the guilt is uncomfortable. You may decide you were simply never made for closeness, and that story, repeated often enough, starts to feel true even when it is only fear talking.",
+      "When you are the undeveloped Uranus person, the Sun person's attention can seem like a spotlight you cannot step out of. Their need for attention and promises seems to fill every room. You pull away to breathe, then feel guilty, then pull away again because the guilt is uncomfortable. You may decide you were simply never made for closeness, and that story, repeated often enough, starts to feel true even when it is only fear talking.",
       "You might also hand your own fear of closeness to the Sun person. It is easier to call them needy than to face how hard it is for you to be seen. Picture yourself inventing an early meeting so you can leave their family's Sunday lunch before dessert, telling yourself it is about freedom, while a part of you knows it is about avoiding the warmth in that room and what it might ask of you.",
-      "What helps is to admit your own wish to belong. Many Uranus people carry a deep, hidden longing for a place where they fit. When you name that to yourself, you can start to let the Sun person in. Tell them when you need space instead of vanishing. Offer one steady promise and keep it for months. You may find that a little closeness, chosen freely, feels like the widest freedom you have known.",
+      "What helps is to admit your own wish to belong. Many Uranus people carry a deep, hidden longing for a place where they fit. When you name that to yourself, you can start to let the Sun person in. Tell them when you need space instead of vanishing. Choose one thing you will always show up for, such as their Sunday call, and keep showing up. You may find that a little closeness, chosen freely, feels like the widest freedom you have known.",
     ],
   },
   growth: [
@@ -126,7 +126,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: "How common is Sun opposite Uranus?",
-      a: "Inside one birth chart, the Sun opposes Uranus in about 4 in 100 people on our engine (3.7% of births from 1900 to 2025). Between two people, your Sun opposing their Uranus turns up at about the same rate. Since it can also run the other way, a pair has a slightly better chance of finding it in one direction or the other.",
+      a: "Inside one birth chart, the Sun opposes Uranus in about 4 in 100 people on our engine (3.7% of births from 1900 to 2025). Between two people, the chance that your Sun faces their Uranus is close to that figure, and checking both directions, their Sun against your Uranus too, nudges the odds a little higher.",
     },
     {
       q: "Does Sun opposite Uranus mean we will break up?",
@@ -146,7 +146,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: "What if we see both sides of this opposition in us?",
-      a: "That is normal. The same aspect carries developed and undeveloped traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Spotting the chase while it is happening is often the first step out of it.",
+      a: "Almost everyone with this opposition does. It carries both sets of traits at once, and most pairs show some of each, often within a single week. Which side leads depends on age, stress, the company you keep and how much effort each of you puts in. Undeveloped is a starting point, never a verdict. Spotting the chase while it is happening is often the first step out of it.",
     },
     {
       q: "Does this opposition fade with age?",
@@ -154,7 +154,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: "Does this aspect need birth times?",
-      a: "Rarely. Uranus moves very slowly and the Sun moves about one degree a day, so birth dates are enough to spot it. A birth time helps if the aspect sits near the edge of the 7 degree orb, and it shows which houses are involved, which tells you where in daily life the push and pull shows up most.",
+      a: "Rarely. Two birth dates are enough to spot it, because Uranus crawls and the Sun shifts only about a degree a day. Add times when the gap is near 173 or 187 degrees, right at our 7 degree limit, or when you want to see the houses, which show which part of daily life carries the push and pull.",
     },
   ],
 };

@@ -7,7 +7,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: "Their Uranus grinds against your Sun at a hard angle: friction that knocks loose old habits and makes both of you sharper.",
   intro:
-    "Sun square Uranus in synastry means one person's Sun sits about 90 degrees from the other person's Uranus, within 6 degrees on our charts. The Sun is the self a person is building. Uranus is the part of a person that bucks the rules and needs to break free. A square is friction, pressure that drives growth and action. Between two people, this one feels like a rock in a hiking boot. The Uranus person rubs at exactly the spots where the Sun person has grown stiff,. It can wear a bond thin, or it can make both people braver than they ever planned to be.",
+    "Sun square Uranus in synastry means one person's Sun sits about 90 degrees from the other person's Uranus, within 6 degrees on our charts. The Sun person brings identity and pride to the meeting, while the Uranus person brings a streak that bucks the rules and needs to break free. A square is friction, pressure that drives growth and action. Between two people, this one feels like a rock in a hiking boot. The Uranus person rubs at exactly the spots where the Sun person has grown stiff,. It can wear a bond thin, or it can make both people braver than they ever planned to be.",
   keywords: {
     best: ["growth through friction", "honest challenge", "courage to change", "exciting tension", "creative rebellion", "no room for ruts", "respect earned the hard way", "sharp chemistry"],
     strained: ["plans upended", "power struggles", "sudden breaks", "defensive pride", "rebellion for its own sake", "on and off cycles", "a raw nerve", "chronic restlessness"],
@@ -16,7 +16,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     "The Sun is the heart of a chart. It shows a person's core identity, what makes them proud and where they want to lead. In synastry, the Sun person is the one whose sense of self takes the hit when the other's planet presses on it. A square to the Sun feels personal. It reaches straight into how the Sun person sees themselves, and it asks whether that picture still fits.",
     "Uranus brings change, rebellion and sudden insight. It spends about seven years in each sign and takes about 84 years to circle the Sun, so its sign is shared by a whole age group. Each person's Uranus still sits at a personal degree, the place where they refuse to fit in. These two planets were never easy together. The Sun rules Leo, where Uranus is in its detriment, and Uranus rules Aquarius, where the Sun is in its detriment. The Sun wants to be the center, steady and admired. Uranus wants to tip the center over and see what happens.",
     "A square puts them at right angles, usually in signs of the same mode, cardinal, fixed or mutable, that want different things. Picture a couple at an airport gate when their flight is canceled. The Sun person starts calling the airline to rebook the exact same trip a day later. The Uranus person is already looking at a train to a different city. Both are trying to solve the problem. Neither likes the other's way. That is the square: two strong instincts pulling in directions that cross. Within 2 degrees the friction is constant. At 5 or 6 degrees it comes in bursts.",
-    "This square has a developed side and an undeveloped side, and nearly every pair shows both. Most people swing between them, often in the same week: on Monday the friction sparks a brilliant new plan, on Thursday it turns into a cold dinner eaten in silence. The balance shifts with age, stress, the people around the pair and the effort both invest. Undeveloped is a starting point, never a verdict.",
+    "Any pair with this square will meet both its developed and its undeveloped face, sometimes within days: on Monday the friction sparks a brilliant new plan, on Thursday it turns into a cold dinner eaten in silence. The balance shifts with age, stress, the people around the pair and the effort both invest. Undeveloped is a starting point, never a verdict.",
   ],
   quote: "They kept pressing on the exact spot you swore was fine, until you finally admitted it was the spot that needed to change.",
   best: {
@@ -98,9 +98,9 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
       "Your way back is to strengthen your own center. Some Sun people do it with a morning run that happens no matter what the day brings. Others keep one evening a week with an old friend. With something solid of your own, you can meet the Uranus person's changes from a steadier place. You can ask, before you react, which part of this is a real problem and which part just feels unfamiliar.",
     ],
     forB: [
-      "For the undeveloped Uranus person, the Sun person can feel like a jailer. Every plan feels like a cage, every request like a demand. You may rebel by canceling, disappearing or picking a fight just to feel free. Picture yourself on the morning of their sister's wedding, suddenly announcing you have a migraine, then spending the afternoon alone at the cinema. Afterward, you feel guilty, which makes you want to escape even more.",
+      "If you are the Uranus person and this square is undeveloped, your partner can start to look like a jailer. Every plan feels like a cage, every request like a demand. You may rebel by canceling, disappearing or picking a fight just to feel free. Picture yourself on the morning of their sister's wedding, suddenly announcing you have a migraine, then spending the afternoon alone at the cinema. Afterward, you feel guilty, which makes you want to escape even more.",
       "Some of that restlessness comes from inside you. Uranus people often feel trapped by any commitment, even ones they chose. The Sun person can become a convenient target for a feeling that would show up with anyone. Asking yourself, would I feel this way with someone else? can help you see what is truly about the relationship.",
-      "What helps most is to rebel in advance. Tell the Sun person early when you feel the urge to change something. Offer options instead of announcements. When they see that you are including them rather than overriding them, they will relax. Your freedom feels much less threatening when it comes with a heads up, and you may find the Sun person surprising you by saying yes to more of your plans than you expected.",
+      "What helps most is to rebel in advance. Mention the urge to change something while it is still only an urge. Offer options instead of announcements. When they see that you are including them rather than overriding them, they will relax. Your freedom feels much less threatening when it comes with a heads up, and you may find the Sun person surprising you by saying yes to more of your plans than you expected.",
     ],
   },
   growth: [
@@ -127,7 +127,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: "Why do we keep breaking up and getting back together?",
-      a: "The square creates a strong pull and strong friction at the same time. The Uranus person may pull away when they feel trapped, and the Sun person may push or withdraw in pride. The reunion feels thrilling, which keeps the cycle going. Clear agreements about change and space can break the pattern.",
+      a: "The square creates a strong pull and strong friction at the same time. When the Uranus person feels boxed in they bolt, and the Sun person either pushes harder or turns cold with pride. The reunion feels thrilling, which keeps the cycle going. Clear agreements about change and space can break the pattern.",
     },
     {
       q: "How does this square affect work or money?",
@@ -139,7 +139,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: "What if we see both sides of this square in us?",
-      a: "That is normal. The same aspect carries developed and undeveloped traits, and most pairs show some of each, often in the same week. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict. Spotting the pattern is the first step toward changing it.",
+      a: "You are in good company. This one square holds both sets of traits, and couples and friends usually live a bit of each, sometimes on the same day. Age, stress, the people around you and the work you both do all move the mix. Undeveloped is a starting point, never a verdict. Spotting the pattern is the first step toward changing it.",
     },
     {
       q: "Does this square get easier with time?",
@@ -147,7 +147,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     },
     {
       q: "Does this contact depend on exact birth times?",
-      a: "Rarely. Uranus moves very slowly and the Sun moves about one degree a day, so birth dates are enough to see it. A birth time helps if the aspect sits near the edge of the 6 degree orb, and it shows which houses are involved, which tells you where in life the friction shows up.",
+      a: "Rarely. Dates alone will show it, since the Sun covers about a degree a day and Uranus barely moves in a year. Times earn their keep in two cases: when the angle sits close to 84 or 96 degrees, at the rim of our 6 degree orb, and when you want the houses, which show whether the friction lands on home, money or work.",
     },
   ],
 };

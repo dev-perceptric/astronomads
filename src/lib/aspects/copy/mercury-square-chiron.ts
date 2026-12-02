@@ -81,7 +81,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     money: [
       'With money, the undeveloped square can show up as arguments. A partner asks how much the new jacket cost, and you feel judged and snap. Money talks become tense, so you avoid them, and problems build up in the dark. One couple with this pattern went a whole year without discussing their joint account. When they finally did, both had been worrying alone.',
       'Pride can also block help. You hate admitting you are confused by your tax return, so you guess, and the guess costs you. A friend who works in finance offers to look over your mortgage options, and you say you have it handled. Looking foolish feels worse than paying more. Yet the cost of that pride, in fees and stress, is often far bigger than a moment of feeling unsure.',
-      'A good fix is changing how money talks happen. Pick a fixed time each month, sit side by side with the numbers on one screen, and use "we" language. "What do we want to change?" lands softer than "Why did you spend that?" For your own money questions, write them down and ask a neutral person, like a free advice line, where pride has less room to get in the way.',
+      'Change the setting and the talks change with it. Pick a fixed time each month, sit side by side with the numbers on one screen, and use "we" language. "What do we want to change?" lands softer than "Why did you spend that?" For your own money questions, write them down and ask a neutral person, like a free advice line, where pride has less room to get in the way.',
     ],
     feelings: [
       'Inside, the undeveloped square can feel like a constant low buzz of being on guard. You scan conversations for signs that someone thinks you are stupid. A raised eyebrow in a meeting, a slow reply to your message, a friend correcting your grammar in a group chat. Each one lands as proof of the old fear. You feel tired by evening without quite knowing why.',
@@ -91,7 +91,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     actions: [
       'In action, the undeveloped square can make you quit before you are tested. You sign up for an evening course, attend three classes, then drop out the week before the first assignment is due. The fear of being graded feels bigger than the wish to learn. Afterward, you tell yourself the course was badly run, and part of you knows that is only half the story.',
       'Sarcasm can become a reflex. A sharp joke at someone else\'s expense gets a laugh and keeps the spotlight off your own nerves. In a group chat, you mock a friend\'s spelling, and he goes quiet for the rest of the evening. The square makes words into tools, and in its undeveloped form, those tools can cut people you care about.',
-      'One helpful move is to catch the moment before you react. When you feel the heat rise, count to five and ask yourself one question: "Is this about now or about then?" Often it is about then. That small gap gives you a choice. Over months, practicing this gap rewires the old reflex, and the sharp mind that once defended you starts to serve you instead.',
+      'Everything turns on the second before you react. When you feel the heat rise, count to five and ask yourself one question: "Is this about now or about then?" Often it is about then. That small gap gives you a choice. Over months, practicing this gap rewires the old reflex, and the sharp mind that once defended you starts to serve you instead.',
     ],
   },
   growth: [
