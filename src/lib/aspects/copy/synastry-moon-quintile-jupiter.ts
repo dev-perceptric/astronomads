@@ -66,7 +66,7 @@ export const SYNASTRY_MOON_QUINTILE_JUPITER: AspectCopy = {
       conflict: 'Wit used to dodge a hurt that needs plain words.',
     },
     attraction: [
-      'Romance can slide into performance. The pair keep up the clever gestures and themed dates while ordinary tenderness fades. One partner starts to feel like an audience instead of a lover. A plain "I missed you today" can mean more than another elaborate surprise.',
+      'Romance can slide into performance. The pair keep up the clever gestures and themed dates while ordinary tenderness fades. One partner starts to feel like an audience instead of a lover. A plain "I missed you today" can mean more than another elaborate surprise. Cleverness works best as the frosting, with plain affection as the cake.',
       'Creative rivalry can creep in too. Who is the funny one? Who gets the credit when a shared project succeeds? Small jealousies build when one person gets praised for work both made. Naming each person\'s part out loud, and sharing the spotlight on purpose, keeps the partnership sweet.',
     ],
     friendship: [

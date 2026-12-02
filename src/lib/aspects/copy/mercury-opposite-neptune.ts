@@ -40,7 +40,7 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
     ],
     money: [
       'With money, this opposition often works through partners and clients. You may earn by representing creative people, or by joining forces with someone whose skills fill your gaps. A dreamer with this aspect might team up with a practical cousin to open a café, each one covering the blind spot of the other.',
-      'The key is clear agreements. Write down who pays what, who owns what and when things are due. Your talent for seeing both sides helps you draft fair deals that keep friendships whole. When the terms are clear, shared money can grow faster than anything you could manage alone.',
+      'The key is clear agreements. Write down who pays what, who owns what and when things are due. Your talent for seeing both sides helps you draft fair deals that keep friendships whole. When the terms are clear, shared money can grow faster than anything you could manage alone. Good paperwork is a form of kindness here.',
     ],
     feelings: [
       'Inside, this opposition can feel like a tide going in and out. Some days you feel clear and sharp. Other days the fog rolls in and little makes sense. Over time you learn the rhythm. You plan hard tasks for clear days and let the foggy days be for rest, music and long baths.',
@@ -65,15 +65,15 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
     love: [
       'In love, the strain often starts with projection. You see a partner as the soul mate who will understand you without words. When they miss a cue, it feels like betrayal. Or you take on the role of rescuer, helping a partner who keeps sinking. Love turns into caretaking, and resentment grows under the surface.',
       'Communication can also get tangled. You hint, they guess, and both of you feel misunderstood. A partner says "I am fine" and you believe them, or you doubt them when they mean it. Clear check ins help a great deal: "I want to make sure I understand. Are you upset about Friday?"',
-      'The way back is to see each other plainly. Write down what you need from the relationship, and ask your partner to do the same. Compare lists over dinner. This can feel unromantic at first. It clears the fog and lets real closeness grow where fantasy used to stand.',
+      'The way back is to see each other plainly. Write down what you need from the relationship, and ask your partner to do the same. Compare lists over dinner. This can feel unromantic at first. It clears the fog and lets real closeness grow where fantasy used to stand. Many couples are surprised by how much they agree once it is on paper.',
     ],
     career: [
       'At work, the strain can show as muddy deals and unreliable partners. A client changes the plan without telling you, or a colleague takes credit for your idea through a vague email chain. You may also give too much trust to someone with a smooth pitch. Contracts and paper trails are your best friends here.',
       'You might also doubt your own view when others sound sure. In meetings, a confident voice can sway you away from a good instinct. Practice stating your view first, then listening. Your ability to see both sides is a gift, as long as your own side gets a seat at the table too.',
     ],
     money: [
-      'With money, the risk comes through other people. You might lend to a friend with a moving story, cosign a loan or trust a partner to handle the bills without checking. Sometimes it works out. Sometimes the money vanishes into the fog, and the friendship goes with it.',
-      'Protect yourself with clear rules. Keep your own savings account even in a close relationship. Read every statement for shared accounts. Before any business deal, ask a neutral person to review the terms. These steps protect love and friendship as much as they protect money.',
+      'With money, the risk comes through other people. You might lend to a friend with a moving story, cosign a loan or trust a partner to handle the bills without checking. Sometimes it works out. Sometimes the money vanishes into the fog, and the friendship goes with it. Kind hearts deserve better guards than that.',
+      'Protect yourself with clear rules. Keep your own savings account even in a close relationship. Read every statement for shared accounts. Before any business deal, ask a neutral person to review the terms. These steps protect love and friendship as much as they protect money. Clear rules leave more room for trust, since nobody has to guess.',
     ],
     feelings: [
       'Inside, strain can feel like confusion about what is yours and what belongs to others. You soak up a partner\'s mood or a friend\'s worry and carry it as your own. After a long call with an anxious friend, you might feel shaky for hours. Learning to set down feelings that belong to someone else is a key skill for you.',
@@ -86,7 +86,7 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
   },
   growth: [
     'The main lesson of Mercury opposite Neptune is to own both ends. You are the lighthouse and the fog. When someone else seems too vague or too rigid, ask what part of you they reflect. That question turns every relationship into a teacher, and it takes the sting out of many old frustrations.',
-    'Make clarity a gift you give others. Write clear agreements, ask clear questions and say what you mean in kind words. People with this aspect often find that the more clearly they speak, the more room they have for dreams, because nobody is confused about the basics anymore.',
+    'Make clarity a gift you give others. Write clear agreements, ask clear questions and say what you mean in kind words. People with this aspect often find that the more clearly they speak, the more room they have for dreams, because nobody is confused about the basics anymore. Clear words build the stage, and the dreams get to dance on it.',
     'Let your imagination shine in partnership. Write a song with a friend or join a theater group. Opposition aspects love teamwork. Working with others on a shared dream can turn the pull between your two sides into steady creative power, and the people beside you become part of the art.',
   ],
   bySign: [

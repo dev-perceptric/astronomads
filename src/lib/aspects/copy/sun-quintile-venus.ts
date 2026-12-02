@@ -9,7 +9,7 @@ export const SUN_QUINTILE_VENUS: AspectCopy = {
   intro:
     'The quintile is the aspect of talent: a fifth of the circle, or 72 degrees. Venus has an old link to the number five, so Sun quintile Venus sounds like it ought to exist. In a single birth chart it never does. Venus stays within about 47 degrees of the Sun, and the quintile sits well past that. Here is the sky behind it, plus the real places where a Sun and Venus talent can show up for you.',
   why: [
-    'From our point of view, Venus meets the Sun about every 19 months. Mark the spot in the zodiac where each meeting happens, and a pattern appears. Five meetings take almost exactly eight years, and their marks land about 72 degrees apart around the circle. Join them in order and you get a five pointed star. Sky watchers have followed this pattern for thousands of years, and it is one reason Venus is tied to the number five.',
+    'About every 19 months, Venus passes between the Earth and the Sun. Mark the spot in the zodiac where each pass happens, and a pattern appears. Five passes take almost exactly eight years, and their marks land about 72 degrees apart around the circle. Join them in order and you get a five pointed star. Sky watchers have followed this pattern for thousands of years, and it is one reason Venus is tied to the number five.',
     'So the quintile angle lives in the long rhythm of Venus. Inside any one moment, though, Venus keeps close to the Sun. At its widest it reaches about 47 degrees. A quintile needs 72, and our charts give it just 2 degrees of orb, so Venus would need to reach at least 70. It misses by more than 20 degrees every time.',
     'Think of two skaters holding hands as they circle a rink. Every so often they spin together in one spot, and over a long evening those spots form a star on the ice. Their joined hands keep them close the entire time. A birth chart is a single photo of that rink. Our engine took one every six hours from 1900 to 2025 and found no Sun quintile Venus at all.',
   ],
@@ -26,7 +26,7 @@ export const SUN_QUINTILE_VENUS: AspectCopy = {
     },
     {
       q: 'What is the Venus star?',
-      a: 'It is the pattern traced by the places where Venus meets the Sun. Five meetings take about eight years and land about 72 degrees apart, forming a five pointed star around the zodiac. The whole star drifts slowly, about 2 degrees backward every eight years.',
+      a: 'It is the pattern traced by the places where Venus passes between the Earth and the Sun. Five passes take about eight years and land about 72 degrees apart, forming a five pointed star around the zodiac. The whole star drifts slowly, about 2 degrees backward every eight years.',
     },
     {
       q: 'What does Sun quintile Venus mean in synastry?',
