@@ -7,7 +7,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
   b: 'venus',
   essence: 'Together, one person\'s words and the other person\'s taste make a style of their own, a shared craft that grows sharper with practice.',
   intro:
-    'Mercury quintile Venus in synastry links one person\'s Mercury to the other person\'s Venus at 72 degrees, one fifth of the circle. Mercury is wit and the knack for making things clear. Venus is taste and the sense of what is lovely. The quintile is a fifth harmonic aspect, tied to talent and personal style. Between two people it often shows up as a creative spark: something they make better together than apart. The gift is real and specific. It also grows the way any craft does, through hours of practice.',
+    'Mercury quintile Venus in synastry links one person\'s Mercury to the other person\'s Venus at 72 degrees, one fifth of the circle. Mercury is wit and the knack for making things clear. Venus is taste and the sense of what is lovely. The quintile belongs to the fifth harmonic, a family of angles linked with talent and personal style. Between two people it often shows up as a creative spark: something they make better together than apart. The gift is real and specific. It also grows the way any craft does, through hours of practice.',
   keywords: {
     best: ['creative teamwork', 'shared style', 'clever charm', 'playful wordcraft', 'making things together', 'inside jokes as art', 'tasteful ideas', 'skill grown together'],
     strained: ['talent left idle', 'perfectionism', 'competing for credit', 'clever over kind', 'performing for others', 'a closed little world', 'critique that stings', 'work over love'],
@@ -32,7 +32,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     attraction: [
       'Attraction with this quintile often grows out of making something together. Two people volunteer to paint a mural for a school, one sketching the words and the other picking the colors. Somewhere between the first coat and the last, they notice how well they fit. The spark comes from admiration. Each loves watching the other work.',
       'Romance has a creative streak. The Mercury person might write a short poem on a postcard, and the Venus person might frame it with a pressed flower. Dates often include a small challenge, like cooking a dish neither has tried or writing a silly song on the drive home. Love becomes a kind of shared art practice.',
-      'Desire is tied to delight. The Venus person feels drawn to the Mercury person\'s quick, original mind. The Mercury person feels drawn to the Venus person\'s eye for beauty and their charm. Watching each other do what they do best is part of the attraction. Many pairs with this contact say they fell for each other\'s talent first.',
+      'Desire is tied to delight. The Venus person feels drawn to the Mercury person\'s quick, original mind. The Mercury person falls for the Venus person\'s eye for beauty and their easy charm. Watching each other do what they do best is part of the attraction. Plenty of couples with this contact admit they fell for each other\'s talent first.',
     ],
     friendship: [
       'As friends, this pair are natural collaborators. They might make a comic strip together, one writing the jokes and the other drawing the panels, and send it to friends every week. Or they might design a board game for family holidays. Each brings a half the other lacks. Their work together often outshines what either makes alone.',
@@ -75,7 +75,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     ],
     conflict: [
       'Fights under strain can become battles of wit. The Mercury person may use a clever line to wound. The Venus person may use cool charm to freeze the other out. Both are skilled, so the hits land hard. The real issue gets buried under style, and nobody remembers what started it. Both walk away feeling clever and lonely.',
-      'Peace returns when both drop the performance. Say the plain thing in plain words: "I felt hurt when you changed my design without asking." Skip the clever comeback. Listen fully, then answer. These two are skilled with words and beauty, and that skill works best when it serves honesty.',
+      'Peace returns when both drop the performance. Say the plain thing in plain words: "I felt hurt when you changed my design without asking." Skip the clever comeback. Listen fully, then answer. These two are skilled with words and beauty, and that skill works best when it serves honesty instead of pride.',
     ],
     longRun: [
       'Down the road, the danger is letting work crowd out love. A couple who run a creative business together may talk only about clients and deadlines. The shared talent becomes a job. Each may feel valued for their skill and forgotten as a person. Joy shrinks to the size of a to do list on the fridge.',
@@ -83,10 +83,10 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, trouble shows up as a sense that your ideas are always being edited. The Venus person tweaks your words and changes your plans to make them prettier. You may start to feel your mind matters less than their taste. Or you may push back hard and insist on every detail, which leaves both of you tired.',
-      'Name your role and theirs. Agree that you own the ideas and the words, and they own the look and the feel, or swap on alternate projects. Clear lines let you both relax. Your talent and theirs can then sit side by side without fighting for the same space.',
+      'Name your role and theirs. Agree that you own the ideas and the words, and they own the look and the feel, or swap on alternate projects. Clear lines let you both relax. Your talent and theirs can then sit side by side without fighting for the same small space.',
     ],
     forB: [
-      'For the Venus person, the rub is a feeling that your taste is treated as decoration. The Mercury person runs the show and asks you to make it look nice at the end. You may feel your vision gets ignored. Or you may feel pressure to keep everything lovely, even when you are tired and want to stop.',
+      'For the Venus person, the rub is the sense that your taste is treated as decoration. The Mercury person runs the show and asks you to make it look nice at the end. You may feel your vision gets ignored. Or you may feel pressure to keep everything lovely, even when you are tired and want to stop.',
       'Claim your place early. Ask to shape the project from the start, when the big choices get made. Say what you see and why it matters. Most Mercury people value good input once they hear it. You bring half of the talent here, and the work needs your full voice.',
     ],
   },
@@ -106,7 +106,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     },
     {
       q: 'Do the signs of the two planets matter?',
-      a: 'They shape the flavor of the talent. A Mercury in Gemini and a Venus in Leo might make playful, showy work, while a Mercury in Taurus and a Venus in Cancer might make something cozy and handmade. A 72 degree angle can join many different sign pairs, so we read the quintile mainly through the two planets.',
+      a: 'They shape the flavor of the talent. A Mercury in Gemini and a Venus in Leo might make playful, showy work, while a Mercury in Taurus and a Venus in Cancer could make something cozy and handmade. A 72 degree angle can join many different sign pairs, so we read the quintile mainly through the two planets.',
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',

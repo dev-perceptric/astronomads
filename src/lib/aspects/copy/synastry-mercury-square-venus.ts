@@ -83,7 +83,7 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
     ],
     forA: [
       'For the Mercury person, a rough patch makes every word feel under review. You say something simple, and the Venus person hears an insult. You start to weigh each sentence, or you stop talking about things that matter. Some Mercury people in this spot get sharper to defend themselves, which only makes the problem worse.',
-      'Try slowing down by one beat. Before you comment on their choices, ask yourself whether the comment helps. When you need to raise a concern, start with what you like about their idea. You keep your honesty, and the Venus person can finally hear it without flinching.',
+      'Try slowing down by one beat. Before you comment on their choices, ask yourself whether the comment helps. When you need to raise a concern, start with what you like about their idea. You keep your honesty, and the Venus person can finally hear it without flinching or bracing for a blow.',
     ],
     forB: [
       'For the Venus person, the sore spot is a feeling that your taste is always on trial. The Mercury person questions your purchases and even the music you play while cooking. You may start hiding things you love, or you may dig in and defend them harder than you need to. Either way, joy drains out of small pleasures.',
@@ -97,7 +97,7 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
   ],
   bySign: [
     'In cardinal signs, your Mercury and their Venus both want to lead, from Aries, Cancer, Libra or Capricorn. The friction comes from two starters pulling in different directions. A Mercury in Aries might fire off a blunt text about weekend plans, while a Venus in Cancer wanted a warm call and a choice in the matter. Decisions happen fast, then get remade. The fix is to agree on who leads which choice, and to add one kind word to every quick message.',
-    'In fixed signs, the square pits steady opinions against steady tastes in Taurus, Leo, Scorpio or Aquarius. Neither person changes their mind easily. A Mercury in Aquarius might argue that a sleek modern couch makes more sense, while a Venus in Taurus wants the old, soft one with history. The standoff can last for weeks. Yet once these two agree, they stick with it for years. Patience and a fair trade, such as one choice each, break the deadlock.',
+    'In fixed signs, the square pits steady opinions against steady tastes in Taurus, Leo, Scorpio or Aquarius. Neither person changes their mind easily. A Mercury in Aquarius might argue that a sleek modern couch makes more sense, while a Venus in Taurus wants the old, soft one with history. The standoff can last for weeks. Yet once these two agree, they stick with it for years. Patience and a fair trade, such as one choice each, get things moving again.',
     'In mutable signs, Gemini, Virgo, Sagittarius or Pisces, the square is restless and changeable. Talk shifts, and tastes shift with it. A Mercury in Virgo might fuss over every detail of a birthday gift while a Venus in Sagittarius just wants the grand gesture and a good laugh. The two can confuse each other more than they hurt each other. Writing plans down and checking in often keeps this square light and helpful.',
   ],
   outOfSign:
@@ -113,19 +113,19 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
     },
     {
       q: 'Does it matter whose Mercury and whose Venus?',
-      a: 'Yes. The Mercury person is usually the one whose words cause friction, often without meaning to. The Venus person is usually the one whose feelings and taste feel questioned. This has nothing to do with gender. When the square runs both ways, each person plays both roles, which can be lively and confusing in equal measure.',
+      a: 'Yes. The Mercury person is usually the one whose words cause friction, often without meaning to. The Venus person usually feels their taste and feelings put to the test. This has nothing to do with gender. When the square runs both ways, each person plays both roles, which can be lively and confusing in equal measure.',
     },
     {
       q: 'How can we argue less with this square?',
       a: 'Agree on a few simple rules. Critique in private, never in front of friends. Explain the reason behind a taste instead of defending it. Use a code word that means "please say that more kindly." Above all, praise each other often, so the honest words land on solid ground.',
     },
     {
-      q: 'Can Mercury square Venus work for friends and family?',
+      q: 'Does this square work for siblings and close friends?',
       a: 'Yes, and it often does. A parent and child with this square may clash over clothes and music for years, then grow into adults who value each other\'s honest eye. Friends with it often become each other\'s toughest and most trusted critics. The friction keeps the bond real and free of empty praise.',
     },
     {
       q: 'Can birth dates alone show this square?',
-      a: 'Most of the time, yes. Both planets travel slowly enough that a birth date places each within a degree or two. The square counts within 6 degrees on our charts, so only a close call at that edge, or a planet at the very end of a sign, calls for a birth time.',
+      a: 'Most of the time, yes. Both planets travel slowly, so a birth date alone puts each within a degree or two. The square counts within 6 degrees on our charts, so only a close call at that edge, or a planet at the very end of a sign, calls for a birth time.',
     },
   ],
 };
