@@ -47,18 +47,18 @@ export const SYNASTRY_SUN_TRINE_PLUTO: AspectCopy = {
       'Commitment grows deeper with each decade. The pair change together, so the bond stays fresh. A couple might meet as students and still be starting new things together in their sixties, such as a small orchard on the edge of town. Each stage flows from the one before, and neither partner gets left behind.',
     ],
     forA: [
-      'For the Sun person, this contact feels like having deep roots you can trust. The Pluto person helps you stay true to yourself when life pushes hard. Your goals feel more possible with them nearby. You may notice that you take bigger risks, because someone strong has your back.',
+      'For the Sun person, this contact feels like having deep roots you can trust. The Pluto person helps you stay true to yourself when life pushes hard. Your goals feel more possible with them nearby. You may notice that you take bigger risks, because someone strong and steady has your back.',
       'You also feel safe to change. The Pluto person never mocks your attempts to grow. They simply help. Over time, you become more resilient and more yourself, and you may credit this bond as the place where your strength first took real shape. That kind of support is rare, and you know it.',
     ],
     forB: [
-      'For the Pluto person, the Sun person feels like a warm window in a dark house. Their light makes your inner world feel less heavy. You find you can share your power in healthy ways, by guiding and encouraging. That feels good in a way that control never did.',
+      'For the Pluto person, the Sun person feels like a warm window in a dark house. Their light makes your inner world feel less heavy. You find you can share your power in healthy ways, by guiding and encouraging. That feels good in a way that control never did for you.',
       "You also find hope. The Sun person's faith in the future rubs off on you, and old fears loosen. You may start projects you once thought too risky, because their confidence makes the path look bright. Being near them reminds you that renewal can be gentle as well as fierce.",
     ],
   },
   strained: {
     overview: [
       "Under strain, the trouble with a trine is ease itself. The bond works so well that both people stop tending it. The Pluto person's support becomes a habit nobody thanks. The Sun person's warmth fades into the background. The pair coast, and the deep gift of the aspect sits unused.",
-      'There can also be hidden influence. Because the flow is smooth, the Pluto person may shape the Sun person\'s choices without either noticing. Years later the Sun person may wake up and wonder whose life they are living. Gentle, regular check ins keep the influence honest and welcome.',
+      'There can also be hidden influence. Because the flow is smooth, the Pluto person may shape the Sun person\'s choices without either noticing. Years later the Sun person may wake up and wonder whose life they are living. Gentle, regular check ins keep the influence honest and welcome on both sides.',
     ],
     lines: {
       attraction: 'Comfort that slowly crowds out passion.',
@@ -67,7 +67,7 @@ export const SYNASTRY_SUN_TRINE_PLUTO: AspectCopy = {
     },
     attraction: [
       'In love, strain often looks like comfort winning over depth. The pair still care deeply, yet they stop exploring each other. Romance turns into routine, and big feelings go unspoken because things seem fine. Desire can fade into a cozy friendship that both enjoy and both secretly wish held more spark.',
-      'The fix is a little deliberate risk. Share a fear you have never said aloud, or plan something new and a bit scary, like a trip to a country neither of you knows. The trine responds fast when given a reason. Depth returns, and with it the old warmth.',
+      'The fix is a little deliberate risk. Share a fear you have never said aloud, or plan something new and a bit scary, like a trip to a country neither of you knows. The trine responds fast when given a reason. Depth returns, and with it the old warmth you both missed.',
     ],
     friendship: [
       'Between friends, strain can look like a closed circle. These two get along so well that they lean only on each other and drift from other friends. The bond becomes a safe hideout from the world. That feels nice, yet it can keep both people from growing in new directions.',
@@ -75,7 +75,7 @@ export const SYNASTRY_SUN_TRINE_PLUTO: AspectCopy = {
     ],
     conflict: [
       'Conflict under strain tends to go missing, and that is the problem. The pair avoid hard talks because the easy flow feels too precious to risk. A real issue, like unequal chores or a fading sex life, sits under the rug for years. When it finally comes out, both feel shocked by how big it grew.',
-      'The cure is a habit of honest talk. Pick a calm evening each month to name anything that bothers you, however small. The trine makes these talks easier than most couples find them. Using that ease on purpose keeps small problems from turning into deep resentments down the road.',
+      'The cure is a habit of honest talk. Pick a calm evening each month to name anything that bothers you, however small. The trine makes these talks easier than most couples find them. Using that ease on purpose keeps small problems from turning into deep resentments years down the road.',
     ],
     longRun: [
       "Years in, the danger is a slow drift into sameness. The pair live the same week over and over. The Pluto person's urge to transform goes into work or hobbies instead of the bond. The Sun person's light dims a little from lack of challenge. Nothing is wrong, and nothing is growing.",
@@ -86,7 +86,7 @@ export const SYNASTRY_SUN_TRINE_PLUTO: AspectCopy = {
       'Your way back is to reclaim one goal that is fully yours. Pursue it with your own energy. Tell the Pluto person about it and ask for support, without handing them the wheel. Your light grows when you use it, and the bond grows with you. They will likely cheer you on.',
     ],
     forB: [
-      'For the Pluto person, strain can feel like your power has gone to sleep. The bond is so comfortable that your deeper drives find no outlet. You may grow restless and pour that energy elsewhere, sometimes in ways that pull you away from the Sun person without meaning to.',
+      'For the Pluto person, strain can feel like your power has gone to sleep. The bond is so comfortable that your deeper drives find no outlet. You may grow restless and pour that energy elsewhere, sometimes in ways that pull you away from the Sun person without ever meaning to.',
       'Your path back is to bring your depth into the open. Share what you want to change, in your life and in the bond. Invite the Sun person into it. Your intensity, offered with care, wakes the trine up and gives both of you something worth growing toward. Most Sun people welcome it gladly.',
     ],
   },

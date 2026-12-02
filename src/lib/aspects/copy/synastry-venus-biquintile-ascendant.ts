@@ -59,7 +59,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       "Under strain, the bi-quintile can feel like a gift that never arrives. The Venus person sees something special in the Ascendant person, yet the Ascendant person feels unseen or doubts the praise. Or the two feel an odd pull that makes little sense, and neither knows what to do with it. Months pass, and the bond stalls.",
       "Timing is the other challenge. This contact often blooms late, and many pairs give up before it does. They compare themselves to couples with flashier chemistry and feel they come up short. The Venus person's admiration may go unspoken, and the Ascendant person may never hear the words they needed.",
-      "The way back starts with patience and plain words. The Venus person can say what they see, clearly and often. The Ascendant person can give the bond time to show its gifts. With care, the slow bloom arrives, and both feel glad they waited for it.",
+      "The way back starts with patience and plain words. The Venus person can say what they see, clearly and often. The Ascendant person can give the bond time to show its gifts. With care, the slow bloom arrives, and both feel glad they waited for it. Many pairs say the wait made the gift sweeter.",
     ],
     lines: {
       attraction: 'A pull that feels real and hard to explain.',
@@ -69,33 +69,33 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     attraction: [
       "In romance, the strain often shows as confusion. The Venus person feels drawn in, yet the Ascendant person seems like an unlikely match. The Venus person may doubt their own taste. The Ascendant person may sense the interest and wonder if it is real. Both hesitate, and the moment can slip away.",
       "Desire can also feel out of sync. One person may be ready long before the other. The Venus person may see the Ascendant person's beauty while the Ascendant person still feels plain or awkward. That gap can lead to frustration, as if one person is speaking a language the other has yet to learn.",
-      "Tenderness returns with time and honesty. The Venus person can describe exactly what they find lovely, in simple words. The Ascendant person can listen without brushing it off. Each true compliment, said and received, helps close the gap, and desire grows from shared understanding.",
+      "Tenderness returns with time and honesty. The Venus person can describe exactly what they find lovely, in simple words. The Ascendant person can listen without brushing it off. Each true compliment, said and received, helps close the gap, and desire grows from shared understanding. The gap may close in a year, or in five. Each step still counts.",
     ],
     friendship: [
-      "Between friends, the strain is admiration left unsaid. The Venus friend sees the Ascendant friend's gifts, yet never mentions them. The Ascendant friend struggles alone with doubts that one kind word could ease. Saying what you see, even awkwardly, can change a friend's whole year.",
+      "Between friends, the strain is admiration left unsaid. The Venus friend sees the Ascendant friend's gifts, yet never mentions them. The Ascendant friend struggles alone with doubts that one kind word could ease. Saying what you see, even awkwardly, can change a friend's whole year. A short text on a hard day is a fine place to start.",
       "In a couple, the friendship side can feel thin in the early years. The two may struggle to find shared interests. Patience helps, and so does trying something new together. A pair who took a pottery class on a whim might discover, years later, that it became the thing they most love to do as a team.",
     ],
     conflict: [
-      "Fights under strain tend to simmer. Neither person likes big scenes, so hurts get tucked away. The Venus person may feel unappreciated. The Ascendant person may feel misunderstood. Weeks later, a small comment about a jacket or a meal reveals a pile of unspoken feelings.",
-      "Better repair means talking sooner. Set a gentle habit, like a Sunday evening walk where either one can raise a worry. The bi-quintile responds well to slow, careful talk. Each honest conversation adds a layer of trust that helps the bond grow into its gift.",
+      "Fights under strain tend to simmer. Neither person likes big scenes, so hurts get tucked away. The Venus person may feel unappreciated. The Ascendant person may feel misunderstood. Weeks later, a small comment about a jacket or a meal reveals a pile of unspoken feelings. The size of the reaction surprises them both.",
+      "Better repair means talking sooner. Set a gentle habit, like a Sunday evening walk where either one can raise a worry. The bi-quintile responds well to slow, careful talk. Each honest conversation adds a layer of trust that helps the bond grow into its gift. Slow talk suits this pair.",
     ],
     longRun: [
       "Years in, the risk is giving up just before the bloom. A pair may decide the bond is ordinary and drift apart in year five, while the real gift was waiting in year ten. Or they stay together and miss how much they have grown, because the change came so slowly.",
       "The fix is to look back on purpose. Pull out old photos and compare. Talk about how each of you has changed. Many couples with this contact are surprised by how much more graceful and at ease they have become. Naming that growth helps both people value it and keep it going.",
     ],
     forA: [
-      "For the Venus person, strain can feel like loving something no one else can see. Friends may question your choice. The Ascendant person may brush off your praise. You may start to doubt your own eye and wonder if you imagined it all.",
-      "What helps you is trusting your taste and speaking up. Your Venus sees real beauty, and it deserves words. Say it, and keep saying it, with patience. Over time, the Ascendant person often comes to see what you saw all along, and that shared seeing is a deep reward.",
+      "For the Venus person, strain can feel like loving something no one else can see. Friends may question your choice. The Ascendant person may brush off your praise. You may start to doubt your own eye and wonder if you imagined it all. That doubt can feel lonely, even inside a warm bond. You may start keeping your praise to yourself.",
+      "What helps you is trusting your taste and speaking up. Your Venus sees real beauty, and it deserves words. Say it, and keep saying it, with patience. Over time, the Ascendant person often comes to see what you saw all along, and that shared seeing is a deep reward. Your patience is part of your gift.",
     ],
     forB: [
-      "For the Ascendant person, strain can feel like being praised for something you have yet to feel. The Venus person sees beauty in you, yet you feel plain or awkward. Their words may sound kind and empty at the same time. You may pull back, unsure what they want.",
+      "For the Ascendant person, strain can feel like being praised for something you have yet to feel. The Venus person sees beauty in you, yet you feel plain or awkward. Their words may sound kind and empty at the same time. You may pull back, unsure what they want. Part of you hopes they are right.",
       "Your best move is to let the praise in, little by little. Try believing one compliment a week. Notice how you feel around the Venus person compared with others. Most Ascendant people with this contact slowly grow into the beauty the Venus person saw, and the change feels like coming home to yourself.",
     ],
   },
   growth: [
-    "The growth path for Venus bi-quintile Ascendant is patience with a slow gift. The talent between these two is real, and it tends to show up late. The work is giving the bond time and naming what you see along the way, so the bloom has room to arrive.",
-    "Practice saying what you notice. The Venus person can describe the Ascendant person's beauty in specific words. The Ascendant person can thank them and try to believe it. Each small exchange builds the gift, like coats of glaze that slowly deepen a color.",
-    "Take up a craft together, especially in later years. Bi-quintiles often shine in midlife and beyond. A couple who start ballroom dance at fifty or open a small guesthouse at sixty may find a grace together they never knew was there. The best of this contact often waits ahead.",
+    "The growth path for Venus bi-quintile Ascendant is patience with a slow gift. The talent between these two is real, and it tends to show up late. The work is giving the bond time and naming what you see along the way, so the bloom has room to arrive. Rushing it rarely helps.",
+    "Practice saying what you notice. The Venus person can describe the Ascendant person's beauty in specific words. The Ascendant person can thank them and try to believe it. Each small exchange builds the gift, like coats of glaze that slowly deepen a color. A single sentence at breakfast can be one more coat. Over a decade, those small coats add up to something lovely.",
+    "Take up a craft together, especially in later years. Bi-quintiles often shine in midlife and beyond. A couple who start ballroom dance at fifty or open a small guesthouse at sixty may find a grace together they never knew was there. The best of this contact often waits ahead, so keep going.",
   ],
   faq: [
     {

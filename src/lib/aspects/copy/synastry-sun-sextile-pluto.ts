@@ -93,7 +93,7 @@ export const SYNASTRY_SUN_SEXTILE_PLUTO: AspectCopy = {
   growth: [
     'The growth path for Sun sextile Pluto is using the gift on purpose. This aspect offers help that waits to be claimed. Set aside time to ask each other big questions: what do you want to change this year, and how can I help? Write the answers down and look at them again in six months.',
     'Take turns being the guide. Some seasons the Pluto person leads a deep change, like healing a family rift. Other seasons the Sun person leads with hope, like pushing for a move to the coast. Swapping roles keeps either person from feeling like a project, or like a coach who never gets coached.',
-    'Celebrate the changes you make together. Mark them with a dinner out or a note on the fridge. Sextiles grow when people notice they work. Each small win builds the trust that lets this pair take on bigger things later, from a career leap to raising a child.',
+    'Celebrate the changes you make together. Mark them with a dinner out or a note on the fridge. Sextiles grow when people notice they work. Each small win builds the trust that lets this pair take on bigger things later, from a career leap to raising a child side by side.',
   ],
   bySign: [
     'When your Sun and their Pluto link fire and air, the help comes through ideas and bold action. Living examples often pair a Pluto in Libra, born from 1971 to 1984, with a Sun in Leo or Sagittarius. Others pair a Pluto in Leo, born from 1937 to 1958, with a Sun in Gemini or Libra. Picture a Sagittarius manager born in 1990 and a Pluto in Libra mentor who helps her pitch a daring plan to the board. Talk turns into action fast. The risk is big talk with weak follow through.',

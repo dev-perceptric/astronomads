@@ -44,11 +44,11 @@ export const SYNASTRY_SUN_SQUARE_PLUTO: AspectCopy = {
     ],
     longRun: [
       "Over the years, many pairs with this square find the friction softens into strength. Early on they fight about everything. By year five they have learned each other's buttons and choose to leave most of them alone. They also know they can survive hard times, because they have survived each other.",
-      'Commitment grows best with a shared opponent outside the relationship, like a tough business market or a health scare. Then the pair aim their combined force outward. Couples who channel the square this way often become a formidable team. Their home feels honest and loyal, if seldom calm.',
+      'Commitment grows best with a shared opponent outside the relationship, like a tough business market or a health scare. Then the pair aim their combined force outward. Couples who channel the square this way often become a formidable team. Their home feels honest and loyal, if seldom calm for long.',
     ],
     forA: [
       'For the Sun person, this contact feels like being tested by someone who believes you can pass. The Pluto person pushes you to stop playing small. Some days that feels like pressure. Other days it feels like the best kind of faith. You find yourself rising to meet their gaze, and you grow taller for it.',
-      'You also learn the shape of your own power. Standing up to the Pluto person shows you where your lines are. Your sense of self becomes firmer and harder to shake. Later, at work or with family, you speak up with a steadiness you first learned in this bond.',
+      'You also learn the shape of your own power. Standing up to the Pluto person shows you where your lines are. Your sense of self becomes firmer and harder to shake. Later, at work or with family, you speak up with a calm steadiness you first learned in this bond.',
     ],
     forB: [
       'For the Pluto person, the Sun person feels like a bright light you can neither ignore nor control. Their confidence draws you in and also unsettles you. They refuse to bend to your will, and part of you respects that deeply. Near them, you face your own urge to control, and you start to see where it comes from.',
@@ -86,14 +86,14 @@ export const SYNASTRY_SUN_SQUARE_PLUTO: AspectCopy = {
       'Your way back is calm firmness. Say what you need without attacking. Hold your ground on things that matter and let small things go. Spend time with people who see your light easily. That steadiness often surprises the Pluto person and softens their need to push. Over time it resets the balance between you.',
     ],
     forB: [
-      "For the Pluto person, strain can feel like a constant threat. The Sun person's independence may stir old fears of being left or betrayed. You may respond by tightening control, then hate yourself for it. The harder you hold on, the more they push away, and the fear grows.",
+      "For the Pluto person, strain can feel like a constant threat. The Sun person's independence may stir old fears of being left or betrayed. You may respond by tightening control, then hate yourself for it. The harder you hold on, the more they push away, and the fear grows louder.",
       'Your path back is facing the fear directly. Ask where it started, since it is often older than this bond. Share it with the Sun person in plain words. Choose trust as an action, like letting them go out without checking in. Each time the bond holds, the fear loses some of its grip.',
     ],
   },
   growth: [
     'The growth path for Sun square Pluto is learning to share power. Both people are strong. The bond heals when each stops trying to win and starts trying to understand. In each fight, ask yourself what the other person fears, and speak to that fear first. It changes the whole tone of the talk.',
     'Aim the friction at something outside the two of you. Train for a hard race together, or take on a cause you both care about. A shared challenge gives the square somewhere useful to push. The pair stop wrestling each other and start wrestling the problem, and both feel the relief right away.',
-    'Respect the pause. When tension rises, take a break before saying the cutting thing. Use that time to cool off with a walk around the block. Coming back calmer is a sign of strength. Over the years, those small pauses turn a battle into a partnership with real depth.',
+    'Respect the pause. When tension rises, take a break before saying the cutting thing. Use that time to cool off with a walk around the block. Coming back calmer is a sign of strength. Over the years, those small pauses turn a battle into a partnership with real depth and warmth.',
   ],
   bySign: [
     'When your Sun and their Pluto square across cardinal signs, both want to lead and both want to start things their own way. Pluto in Libra, born from 1971 to 1984, squares Suns in Cancer and Capricorn. Pluto in Capricorn, born from 2008 to 2024, squares Suns in Aries and Libra. Picture an Aries mother born in 1982 raising a daughter born in 2012. The girl pushes back on every plan, and the mother learns to lead by listening. Clashes come fast and clear fast.',

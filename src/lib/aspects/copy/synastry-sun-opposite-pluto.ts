@@ -21,7 +21,7 @@ export const SYNASTRY_SUN_OPPOSITE_PLUTO: AspectCopy = {
   best: {
     overview: [
       "At its best, Sun opposite Pluto is a meeting of two powers that respect each other. The Sun person shines openly. The Pluto person works with depth and strategy. Each sees the other's strength clearly and admires it. When they team up, they cover each other's blind spots, like a pilot and a navigator on a night flight.",
-      "This contact brings fascination. The Sun person wonders what goes on behind the Pluto person's calm face. The Pluto person wonders how the Sun person can be so open and unafraid. That curiosity keeps the bond alive for years. Neither ever feels they have the other fully figured out.",
+      "This contact brings fascination. The Sun person wonders what goes on behind the Pluto person's calm face. The Pluto person wonders how the Sun person can be so open and unafraid. That curiosity keeps the bond alive for years. Neither ever feels they have the other fully figured out, even after years.",
       'The deepest gift is balance. The Sun person learns from Pluto how to go deeper and hold back when it counts. The Pluto person learns from the Sun how to step into the light and be seen. Together they become more whole than either was alone, and both can feel the change.',
     ],
     lines: {
@@ -48,10 +48,10 @@ export const SYNASTRY_SUN_OPPOSITE_PLUTO: AspectCopy = {
     ],
     forA: [
       'For the Sun person, this contact feels like meeting someone who sees the side of you that you rarely show. The Pluto person notices your hidden fears and deeper drives. At first that can feel unsettling. Over time it feels freeing. You no longer have to keep up a bright front all the time.',
-      'You also learn to own your power. The Pluto person shows you that strength can be calm and patient. You start to hold back when it helps, and to dig deeper before you act. Your light becomes steadier and wiser, less about being admired and more about being real.',
+      'You also learn to own your power. The Pluto person shows you that strength can be calm and patient. You start to hold back when it helps, and to dig deeper before you act. Your light becomes steadier and wiser, less about being admired and more about being real and true.',
     ],
     forB: [
-      'For the Pluto person, the Sun person feels like the open sky you rarely let yourself enjoy. Their confidence draws you out. You may find yourself speaking up more and laughing louder than usual. Near them, hiding feels less necessary, and that comes as a deep relief.',
+      'For the Pluto person, the Sun person feels like the open sky you rarely let yourself enjoy. Their confidence draws you out. You may find yourself speaking up more and laughing louder than usual. Near them, hiding feels less necessary than it has in years, and that comes as a deep relief.',
       'You also learn to trust openness. The Sun person shows you that being seen can be safe. You start to share more of your inner world. Your power, used in the open, becomes a gift you offer instead of a shield you hold. That change can reshape your closest bonds for years to come.',
     ],
   },
@@ -74,7 +74,7 @@ export const SYNASTRY_SUN_OPPOSITE_PLUTO: AspectCopy = {
       "A reset needs a shared goal. Work on something together where each friend's strength is needed, like planning a reunion or fixing up a sick friend's yard. Side by side, the pull turns into teamwork and the old respect comes back. Talk about the old debates later, once both feel valued again.",
     ],
     conflict: [
-      'Fights under strain become frozen standoffs. Neither person moves, because moving feels like losing. The Sun person may grow loud and the Pluto person may grow cold. Days pass. The issue itself, maybe a job offer in another city, gets lost under the fight about who has more power.',
+      'Fights under strain become frozen standoffs. Neither person moves, because moving feels like losing. The Sun person may grow loud and the Pluto person may grow cold. Days pass. The issue itself, maybe a job offer in another city, gets lost under the bigger fight about who has more power.',
       'A better pattern starts with one step toward the middle. Let the person who feels calmer go first. Name one fear and one need, briefly. Then let the other person do the same. Oppositions soften fast once someone moves, because each person secretly wants to be close again far more than they want to win.',
     ],
     longRun: [

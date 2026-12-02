@@ -5,7 +5,7 @@ export const SYNASTRY_SUN_BIQUINTILE_PLUTO: AspectCopy = {
   a: 'sun',
   aspect: 'biquintile',
   b: 'pluto',
-  essence: 'Your Sun and their Pluto share a late blooming gift: an eye for buried worth that sharpens with the years and shines after hard times.',
+  essence: 'Your Sun and their Pluto share a late blooming gift: an eye for buried worth that sharpens over time and shines after hard seasons.',
   intro:
     "Sun bi-quintile Pluto in synastry means one person's Sun and the other person's Pluto sit about 144 degrees apart, two fifths of the zodiac. The Sun is identity and the will to shine. Pluto is hidden power and the strength to begin again. The bi-quintile is a fine, subtle aspect of talent, and it often shows its worth late. Between these two it gives an eye for value buried under damage, in people and in places others overlook. The gift may seem faint at first. Time and hard seasons bring it out.",
   keywords: {
@@ -32,11 +32,11 @@ export const SYNASTRY_SUN_BIQUINTILE_PLUTO: AspectCopy = {
     attraction: [
       "Attraction under the bi-quintile is often subtle at first. These two might meet as coworkers or neighbors and feel only a mild interest. Then something shifts, maybe after a long talk on a night when one of them was going through a breakup. The Sun person feels understood. The Pluto person feels drawn in by the Sun person's steady courage.",
       'Romance grows like a slow photograph in a darkroom tray. Each shared trial adds a little more of the picture. Couples of any gender with this contact often say they love each other more at year twenty than at year two. Desire deepens with trust, and trust deepens with every storm they come through.',
-      'In private, closeness carries a sense of renewal. The Pluto person helps the Sun person shed old shame. The Sun person helps the Pluto person feel warmth without fear. Over time, intimacy becomes a place where both feel made new, again and again, as they change across the decades.',
+      'In private, closeness carries a sense of renewal. The Pluto person helps the Sun person shed old shame. The Sun person helps the Pluto person feel warmth without fear. Over time, intimacy becomes a place where both feel made new, again and again, as they both change across the long decades.',
     ],
     friendship: [
       "As friends, this pair may drift in and out of each other's lives for years, then reconnect at the perfect moment. One calls the other after a job loss, and the other knows exactly what to say. The Pluto friend helps the Sun friend see the hidden chance in a setback. The Sun friend helps the Pluto friend believe in a brighter next chapter.",
-      'Their fun often involves finding treasure in odd places. They might spend Saturdays at estate sales, hunting for old furniture worth restoring. Or they might wander a run down part of town and dream about what it could become. These friends share an eye for potential others miss.',
+      'Their fun often involves finding treasure in odd places. They might spend Saturdays at estate sales, hunting for old furniture worth restoring. Or they might wander a run down part of town and dream about what it could become. These friends share an eye for potential that most others miss.',
     ],
     conflict: [
       'Fights here are often slow to surface and slow to settle. The Pluto person may sit on a hurt for a long time before naming it. The Sun person may miss the signs until the issue is large. Yet when they finally talk, the conversation tends to go deep and change both people for the better.',
@@ -51,7 +51,7 @@ export const SYNASTRY_SUN_BIQUINTILE_PLUTO: AspectCopy = {
       'You also learn to rise after falls. Each time life knocks you down, the Pluto person helps you find what is still worth keeping. Over the years, you become someone who handles setbacks with grace. People may admire your resilience without knowing how much of it grew in this bond.',
     ],
     forB: [
-      'For the Pluto person, the Sun person feels like a steady light you can trust over many years. Their warmth slowly draws your hidden gifts into view. You may find yourself sharing parts of your past you have never told anyone, and finding that the telling heals something old.',
+      'For the Pluto person, the Sun person feels like a steady light you can trust over many years. Their warmth slowly draws your hidden gifts into view. You may find yourself sharing parts of your past you have never told anyone, and finding that the telling heals something old and sore.',
       'You also discover that your depth has value. The Sun person admires your insight and your strength in hard times. Their praise helps you see your intensity as wisdom instead of a burden. With age, you may grow into a mentor or a guide, using what you learned beside them.',
     ],
   },
@@ -82,7 +82,7 @@ export const SYNASTRY_SUN_BIQUINTILE_PLUTO: AspectCopy = {
       "Repair comes from choosing to begin again. Pick one old wound and heal it on purpose, with a long honest talk or a counselor's help. Then build something new together, like a fresh tradition for the holidays. The bi-quintile wakes up when the pair show it they are ready to grow.",
     ],
     forA: [
-      'For the Sun person, strain can feel like being measured by someone you struggle to read. The Pluto person seems to weigh your choices and keep their own thoughts hidden. You may feel like a project instead of a partner, and that stings over time. Your confidence may slip.',
+      'For the Sun person, strain can feel like being measured by someone you struggle to read. The Pluto person seems to weigh your choices and keep their own thoughts hidden. You may feel like a project instead of a partner, and that stings over time. Your confidence may slip a little each month.',
       "Your way back is to ask plainly what the Pluto person sees. Invite their honesty and share your own. Keep your sense of worth apart from their judgment. As trust grows, their insight starts to feel like a gift instead of a test. That shift can take time, and it is worth the wait.",
     ],
     forB: [
@@ -91,10 +91,10 @@ export const SYNASTRY_SUN_BIQUINTILE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Sun bi-quintile Pluto is patience. This talent unfolds over years, often after the pair face hard times together. Give the bond time to show its gift. Look back each year and notice how you have both grown. That record builds trust in what is coming.',
+    'The growth path for Sun bi-quintile Pluto is patience. This talent unfolds over years, often after the pair face hard times together. Give the bond time to show its gift. Look back each year and notice how you have both grown. That record builds trust in what is still coming.',
     'Use your eye for hidden worth on purpose. Practice seeing the potential in each other and in the people around you. Volunteer together, or restore something neglected, like a weedy garden plot behind the library. Each act trains the skill this aspect holds and draws you closer as a team.',
-    "Keep insight warm. The Pluto person's strategic sight is a strength, as long as it serves love. The Sun person's open heart keeps it honest. When either one notices calculation creeping in, say so gently and return to care. Warm insight is this pair's best work, year after year.",
-    'Expect the gift to grow with age. Many pairs with this aspect find their best years come later, when they can share hard won wisdom with others. They may become mentors for younger people facing the same storms. The fire they walked through becomes a light for others.',
+    "Keep insight warm. The Pluto person's strategic sight is a strength, as long as it serves love. The Sun person's open heart keeps it honest. When either one notices calculation creeping in, say so gently and return to care. Warm insight, shared with care, is this pair's best work, year after year.",
+    'Expect the gift to grow with age. Many pairs with this aspect find their best years come later, when they can share hard won wisdom with others. They may become mentors for younger people facing the same storms. The fire they walked through together becomes a light for many others.',
   ],
   faq: [
     {

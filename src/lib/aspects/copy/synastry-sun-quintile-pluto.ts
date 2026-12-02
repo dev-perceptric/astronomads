@@ -21,7 +21,7 @@ export const SYNASTRY_SUN_QUINTILE_PLUTO: AspectCopy = {
   best: {
     overview: [
       'At its best, Sun quintile Pluto is a creative partnership with real depth. These two make things that matter. They might write a play about a hard family secret, or rebuild a failing bakery into the busiest spot on the block. The Sun person brings vision and heart. The Pluto person brings grit and an eye for what lies underneath.',
-      "This aspect gives the pair a signature style. When they work together, the results carry a mark both can see. Friends say a project feels like theirs. The Sun person's warmth and the Pluto person's intensity blend into something bold and strange that neither would make alone.",
+      "This aspect gives the pair a signature style. When they work together, the results carry a mark both can see. Friends say a project feels like theirs. The Sun person's warmth and the Pluto person's intensity blend into something bold and strange that neither would make alone. Clients and friends notice it right away.",
       "The skill grows with use. The first shared project may feel clumsy. By the third, the pair know each other's rhythm. The Pluto person learns when to push deeper, and the Sun person learns when to step forward and present the work. Practice turns a hidden spark into a gift they can count on.",
     ],
     lines: {
@@ -35,11 +35,11 @@ export const SYNASTRY_SUN_QUINTILE_PLUTO: AspectCopy = {
       "In private, closeness carries the same artful depth. The pair bring imagination to intimacy. They like exploring new sides of each other and trying fresh ways to connect. The Pluto person's intensity meets the Sun person's playfulness, and the result is a bond that rarely feels stale, even after many years.",
     ],
     friendship: [
-      'As friends, this pair are natural collaborators. They might start a podcast about unsolved mysteries or open a small vintage shop full of odd treasures. The Sun friend handles the pitch. The Pluto friend digs up the best material. Their joint work tends to stand out from the crowd.',
-      'Talk between them is lively and unusual. They can spend an evening turning a painful memory into a funny story, or a strange dream into a plan. Each helps the other see raw material where others see only trouble. That habit makes their friendship a place of constant invention.',
+      'As friends, this pair are natural collaborators. They might start a podcast about unsolved mysteries or open a small vintage shop full of odd treasures. The Sun friend handles the pitch. The Pluto friend digs up the best material. Their joint work tends to stand out from the crowd by a mile.',
+      'Talk between them is lively and unusual. They can spend an evening turning a painful memory into a funny story, or a strange dream into a plan. Each helps the other see raw material where others see only trouble. That habit makes their friendship a place of constant, playful invention.',
     ],
     conflict: [
-      'Fights here often center on the work. The Sun person may want to finish and share. The Pluto person may want to tear it apart and start over. The tension can feel sharp. Yet those arguments often make the project better, because each pushes the other past easy answers.',
+      'Fights here often center on the work. The Sun person may want to finish and share. The Pluto person may want to tear it apart and start over. The tension can feel sharp. Yet those arguments often make the project better, because each pushes the other past the easy answers.',
       'Making up comes through the craft. Once tempers cool, the pair often sit down and fix the thing they fought over, and that act heals the rift. A good habit is to keep critique of the work apart from feelings about each other. Say what the piece needs, then say what you value in your partner.',
     ],
     longRun: [
@@ -79,7 +79,7 @@ export const SYNASTRY_SUN_QUINTILE_PLUTO: AspectCopy = {
     ],
     longRun: [
       'Years in, the danger is work crowding out the rest of life. The pair may pour everything into the business or the art and forget to rest or tend the relationship. Burnout can follow. One person may want to step away, and the other may feel betrayed by it. Both lose something precious when that happens.',
-      'Repair comes from setting limits on the work. Choose days off that are truly off. Let some projects end on purpose, and celebrate them. Give the bond a life beyond its output. The talent will still be there when you return, often sharper for the rest you gave it.',
+      'Repair comes from setting limits on the work. Choose days off that are truly off. Let some projects end on purpose, and celebrate them. Give the bond a life beyond its output. The talent will still be there when you return, often sharper for the long rest you gave it.',
     ],
     forA: [
       "For the Sun person, strain can feel like your vision is being swallowed by someone else's intensity. The Pluto person may rewrite your ideas until you barely recognize them. You may start to doubt your own taste, or hold back ideas to avoid another deep critique. That stings more than you admit.",
@@ -87,14 +87,14 @@ export const SYNASTRY_SUN_QUINTILE_PLUTO: AspectCopy = {
     ],
     forB: [
       'For the Pluto person, strain can feel like your depth goes unseen. The Sun person takes the bow while you did the hard, hidden work. Or they may brush off your concerns as too dark or too picky. You may push harder for control, or pull your talent away to protect it.',
-      'Your path back is asking for credit directly. Tell the Sun person what you need to feel valued. Offer critique with care, starting with praise. Let some things be good enough. When you feel seen and respected, your intensity flows back into the shared work instead of the fight.',
+      'Your path back is asking for credit directly. Tell the Sun person what you need to feel valued. Offer critique with care, starting with praise. Let some things be good enough. When you feel seen and respected, your intensity flows back into the shared work instead of into the fight.',
     ],
   },
   growth: [
-    'The growth path for Sun quintile Pluto is practice. This talent grows each time the pair make something together. Pick a project, even a small one, and see it through. Then pick another. Over the years, the skill becomes a shared language that few other pairs can speak.',
-    "Honor both roles. The Sun person's vision and the Pluto person's depth are equally needed. Talk openly about who leads which part. Swap roles sometimes, so the Sun person learns to dig and the Pluto person learns to present. Each swap makes the team more flexible, and more fun.",
+    'The growth path for Sun quintile Pluto is practice. This talent grows each time the pair make something together. Pick a project, even a small one, and see it through. Then pick another. Over the years, the skill becomes a shared language that few other pairs could ever hope to speak.',
+    "Honor both roles. The Sun person's vision and the Pluto person's depth are equally needed. Talk openly about who leads which part. Swap roles sometimes, so the Sun person learns to dig and the Pluto person learns to present. Each swap makes the team more flexible, and a lot more fun.",
     'Use the gift for healing. This aspect has a special knack for turning pain into something useful or beautiful. A pair who lost a friend might organize a yearly concert in that friend\'s name. A couple who survived a hard year might write a short guide for others in the same spot. Making meaning together is the best work this quintile does.',
-    'Leave room for rest. Creative bonds burn bright and can burn out. Plan seasons with no big projects, where the only goal is enjoying each other. The talent waits, and it returns stronger when both people feel loved for who they are, apart from what they make.',
+    'Leave room for rest. Creative bonds burn bright and can burn out. Plan seasons with no big projects, where the only goal is enjoying each other. The talent waits, and it returns stronger when both people feel loved for who they are, apart from what they make together or alone.',
   ],
   faq: [
     {
