@@ -113,11 +113,11 @@ export const SYNASTRY_SATURN_QUINTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn quintile Ascendant mean in synastry?',
-      a: "It shows a creative talent between two people: the Saturn person's skill and patience paired with the Ascendant person's style and presence. Together, they can make polished, well crafted things, from a home to a stage act. The gift grows with practice, so the more they create together, the stronger it gets.",
+      a: "It shows a creative talent between two people: the Saturn person's skill and patience paired with the Ascendant person's style and presence. Together they can make polished, well crafted things, from a restored house to a stage act or a small brand. The gift grows with practice, so the more they make together, the stronger it gets.",
     },
     {
       q: 'Do we both need birth times?',
-      a: 'Yes. The Ascendant moves about a degree every four minutes, and a quintile only counts within 2 degrees on our charts, so the Ascendant person needs an exact birth time. Saturn moves slowly, so a birth date places it. To check the quintile both ways, your Saturn to their rising and theirs to yours, you need both birth times.',
+      a: 'Yes. The Ascendant moves about a degree every four minutes, and a quintile only counts within 2 degrees on our charts, so even eight minutes of error can push it in or out. The Ascendant person needs an exact birth time. Saturn moves slowly, so a birth date places it. To check the quintile both ways, your Saturn to their rising and theirs to yours, you both need accurate times.',
     },
     {
       q: 'Can one pair show both the developed and undeveloped sides?',
@@ -125,19 +125,19 @@ export const SYNASTRY_SATURN_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why is a quintile so subtle?',
-      a: 'Quintiles belong to the fifth harmonic, which links with talent and style more than with big events. They rarely cause drama. They show up when two people do something creative together and find it clicks. Many pairs only notice the quintile after they have made something together.',
+      a: 'Quintiles belong to the fifth harmonic, which links with talent and style more than with big life events. They rarely cause drama or headlines. They show up when two people sit down to make something and find their hands work well together. Many pairs only notice the quintile after the first finished project.',
     },
     {
       q: 'Is this contact good for a business?',
-      a: 'Very often. It suits partners in design, crafts, fashion, food or any work that needs both method and a strong look. The Saturn person builds the systems, and the Ascendant person gives the business its face. Many small studios run on just this kind of match.',
+      a: 'Very often. It suits partners in design, crafts, fashion, food or any work that needs both method and a strong look. The Saturn person builds the systems and checks the quality, and the Ascendant person gives the business its face and voice. Many small studios and family shops run on this kind of match.',
     },
     {
       q: 'How tight does a quintile have to be?',
-      a: 'Our charts count a quintile within 2 degrees of exact, which is tighter than the major aspects. That precision is part of why it feels like a skill: it shows up clearly when it is close, and it fades fast as the orb widens.',
+      a: 'Our charts count a quintile within 2 degrees of exact, which is tighter than the major aspects. That precision is part of why it behaves like a skill. When it is close, it shows clearly in shared work. As the orb widens past a degree or so, it fades quickly into the background.',
     },
     {
       q: 'Is a quintile stronger than a trine?',
-      a: 'It works differently. A trine brings ease and natural support. A quintile brings a specific talent that needs practice to show. A trine feels like a gift. A quintile feels like a craft. Many pairs benefit from having both between their charts.',
+      a: 'It works differently. A trine brings ease and natural support that run by themselves. A quintile brings a specific talent that needs practice before it shows. A trine feels like a gift handed over. A quintile feels like a craft you learn together. Many pairs benefit from having both between their charts.',
     },
     {
       q: 'How does this quintile show in love?',

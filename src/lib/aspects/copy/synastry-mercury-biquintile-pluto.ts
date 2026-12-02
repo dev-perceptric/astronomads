@@ -17,7 +17,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_PLUTO: AspectCopy = {
     "Pluto is the deep, slow planet of hidden power and renewal. It shows what a person carries below the surface: old losses, buried strength, the urge to tear down and rebuild. Pluto spends twelve to thirty years in each sign, so the sign belongs to an age group and the exact degree belongs to the person. A close aspect to it in synastry touches what someone rarely shows, and what time slowly brings into view for both people.",
     "A bi-quintile joins two points about 144 degrees apart, two fifths of the circle, within 2 degrees on our charts. Like the quintile, it belongs to the fifth harmonic of talent and style, and it links signs in no fixed pattern. It is the subtler of the pair. Its gift often goes unseen at first and shows up later in life or later in a bond, once both people have lived enough to use it. Think of a seed that waits through several winters before it sprouts.",
     "With Mercury bi-quintile Pluto, the two share a slow, deep way of understanding. The Mercury person asks and listens, and the Pluto person reveals what lies under the years. Together they make sense of long stories: a family pattern, the twists of a career, a friendship that failed. Two old friends repair a grandfather clock in a garage, a little each Sunday, and over the months piece together why their fathers stopped speaking in 1979. The insight comes slowly and lasts.",
-    "This bi-quintile has a developed side and an undeveloped side, and the same pair carries both sets of traits. Most pairs show some of each, often in the same week: a talk on Friday that finally explains an old family wound, then a few days of hinting and guessing while a new hurt goes unsaid. The mix shifts with age, with stress, with the people around the two and with the effort both put in. The undeveloped side is a starting point, never a verdict on the bond.",
+    "One pair can hold the developed and undeveloped forms of this bi-quintile at once. Most pairs show some of each, often in the same week: a talk on Friday that finally explains an old family wound, then a few days of hinting and guessing while a new hurt goes unsaid. The mix shifts with age, with stress, with the people around the two and with the effort both put in. The undeveloped side is a starting point, never a verdict on the bond.",
   ],
   quote: "Some truths take years to surface. With you, I find I am ready to hear them when they do.",
   best: {
@@ -91,17 +91,17 @@ export const SYNASTRY_MERCURY_BIQUINTILE_PLUTO: AspectCopy = {
     longRun: [
       "Over many years, an unused bi-quintile can leave regret. Two siblings late in life realize they never talked about their parents' hard marriage, and now there is no one left to ask. They sense they could have understood it together. The gift was there the whole time, and life kept filling the hours with other things.",
       "Slow distance can grow without a single fight. Each builds a private story about the other that never gets checked against the truth. They live side by side, kind and polite, as strangers who once almost knew each other. Friends who know them both may sense the gap more clearly than they do.",
-      "The good news is that this gift often wakes late. Many pairs find it in retirement, in grief or after a health scare. One honest talk can start it, even after decades. The long view the bi-quintile gives is often most useful in the second half of life, when there is finally enough story behind both people to read.",
+      "Still, this gift often wakes late. Many pairs find it in retirement, in grief or after a health scare. One honest talk can start it, even after decades. The long view the bi-quintile gives is often most useful in the second half of life, when there is finally enough story behind both people to read.",
     ],
     forA: [
       "For the Mercury person, the undeveloped bi-quintile can feel like knocking on a door you can only half see. You sense depth in the Pluto person and never quite reach it. Years of friendly talk go by, and you always leave feeling there was something more, something they almost said, and you never found the right question to draw it out.",
       "You may also miss the hints. The Pluto person signals in subtle ways, a pause, a change of topic, a look, and you guess wrong or miss them entirely. Later you learn they were hurt by something you never noticed. It stings to find out, and it can make you feel clumsy and shut out at once.",
-      "Your way back is to ask plainly and wait patiently. Say, 'I feel there is more you want to say. I am here when you are ready.' Then really wait, without pushing. Slow gifts need slow trust. When the Pluto person does open up, listen fully and keep what they share safe, and the door will open wider next time.",
+      "Ask plainly, then wait with patience. Say, 'I feel there is more you want to say. I am here when you are ready.' Then really wait, without pushing. Slow gifts need slow trust. When the Pluto person does open up, listen fully and keep what they share safe, and the door will open wider next time.",
     ],
     forB: [
       "For the Pluto person, the undeveloped bi-quintile can feel like being half seen. You hint at your depths, and the Mercury person keeps the talk on the surface. You feel lonely in plain sight. You sit through another pleasant dinner with them, laughing at the right moments, while the thing you most want to say stays locked inside.",
       "You may also brood. You study the Mercury person's words and actions in private, building a story about what they think of you. The story may be wrong, yet it shapes how you treat them. You pull back a little more each year, and the Mercury person has no idea why the friendship feels cooler.",
-      "Your way back is to say what you mean. Hints are easy to miss, even for someone who cares. Plain words, even a few, give the Mercury person a chance to meet you. Test your private theories by asking about them out loud. Most of the time, the truth turns out kinder than the story you built alone.",
+      "Say what you mean, in plain words. Hints are easy to miss, even for someone who cares. Plain words, even a few, give the Mercury person a chance to meet you. Test your private theories by asking about them out loud. Most of the time, the truth turns out kinder than the story you built alone.",
     ],
   },
   growth: [
@@ -133,7 +133,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_PLUTO: AspectCopy = {
       a: "Yes. The Mercury person usually brings questions, words and patience. The Pluto person usually brings depth, hidden history and insight into patterns. Gender plays no part. If the aspect runs both ways between your charts, both of you take turns as listener and as the one revealing.",
     },
     {
-      q: 'We see both the developed and undeveloped sides. Is that normal?',
+      q: 'Can one pair show both the developed and undeveloped traits?',
       a: "Yes. The same aspect carries both sets of traits, and most pairs show some of each, often in the same week. A deep, healing talk and a stretch of hints and guesses can come from one bi-quintile. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {

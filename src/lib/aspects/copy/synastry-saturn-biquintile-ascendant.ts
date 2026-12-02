@@ -39,7 +39,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_ASCENDANT: AspectCopy = {
     friendship: [
       "Friendships with this bi-quintile tend to seem light at first and turn out to be deep. They might meet at a woodworking shop where the Saturn friend has been building chairs for thirty years. The Ascendant friend comes for one class and stays for a decade. The lessons are less about joints and glue than about patience, and the Ascendant friend carries them into everything.",
       "Their friendship can survive long gaps. A pair of old schoolmates lose touch for fifteen years, then meet at a reunion and fall back into easy talk within an hour. Each realizes how often they thought of the other. The Ascendant friend admits they still hear the Saturn friend's voice telling them to slow down and breathe before a hard phone call.",
-      "In families, this contact often links a grandparent and grandchild, or an aunt or uncle with a niece or nephew. A grandmother who rarely says much teaches her grandson, by example, how to sit with sick people without fussing. He becomes a nurse twenty years later and only then understands where that steady bedside manner came from. He calls to thank her, and she laughs.",
+      "In families, this contact often links a grandparent and grandchild, or an aunt or uncle with a niece or nephew. A grandfather who rarely says much teaches his granddaughter, by example, how to sit with sick people without fussing. She becomes a nurse twenty years later and only then understands where that steady bedside manner came from. She calls to thank him, and he laughs.",
     ],
     conflict: [
       "Their fights resolve on a slow clock. The Saturn person needs time to think before they speak, and the Ascendant person learns to wait. Say the two disagree about whether to sell the family house. The talk spreads over months, with long pauses between rounds. Neither one forces a quick answer, and when they decide, both feel sure.",
@@ -47,7 +47,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_ASCENDANT: AspectCopy = {
       "This pair can teach others about patience in conflict. Small fights rarely matter much to them, because they share a long view. When something big comes up, they give it the time it needs. Their fights often end with both people changed a little, and the changes stick, which is the bi-quintile's way of working.",
     ],
     longRun: [
-      "This is a contact made for the long run. Its gifts unfold over decades, so the pairs who stay together see the most of it. At a fiftieth birthday, friends put together a slideshow of photos from the couple's thirty years together. Watching it, everyone can see how the Ascendant person's posture, smile and style changed, how they grew into themselves, and how the Saturn person stood beside them in every frame.",
+      "This is a contact made for the long run. Its gifts unfold over decades, so the pairs who stay together see the most of it. At a fiftieth birthday, the couple's grown children play old home videos from thirty years back. Watching them, everyone can see how the Ascendant person's posture, smile and style changed, how they grew into themselves, and how the Saturn person stood beside them in every frame.",
       "The Saturn person changes too. Through years with the Ascendant person, they soften. They learn to show warmth, to relax in photos, to enjoy a party. The bi-quintile works both ways in the end, even if the Saturn person's gift shows first. In the end the shaping has run in both directions, and neither one can say exactly who taught whom.",
       "Late life can be the high point of this bond. With careers winding down and children grown, the pair have time to enjoy what they built. They travel, they garden, they host the grandchildren. Others see a grace in how they move together, a calm that took a lifetime to grow, and it often looks easy from the outside.",
     ],
@@ -59,7 +59,7 @@ export const SYNASTRY_SATURN_BIQUINTILE_ASCENDANT: AspectCopy = {
     forB: [
       "On the rising side, this bi-quintile often feels like a gentle presence that shapes you without fanfare. You may only realize years later how much the Saturn person influenced the way you carry yourself. A voice coach you worked with in your twenties, for example, might have taught you to breathe from your belly, and twenty years on you still do it before every important call.",
       "You also absorb a long view of life. The Saturn person shows you that good things take time. When you are tempted to rush, you hear their voice: 'Give it a season.' That patience becomes part of how you meet the world. Friends notice you seem older and wiser than your age, in a kind way.",
-      "Tell the Saturn person what they gave you, and do it while you can. A letter, a phone call, a toast at their seventieth birthday dinner. Saturn people rarely hear thanks for the slow work, and it means the world to them. Then pass the gift on. Someone younger is watching how you carry yourself right now.",
+      "Tell the Saturn person what they gave you, and do it while you can. A handwritten letter or a long phone call on their seventieth birthday will do. Saturn people rarely hear thanks for the slow work, and it means the world to them. Then pass the gift on. Someone younger is watching how you carry yourself right now.",
     ],
   },
   strained: {
@@ -113,11 +113,11 @@ export const SYNASTRY_SATURN_BIQUINTILE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Saturn bi-quintile Ascendant mean in synastry?',
-      a: "It shows a subtle, slow growing talent between two people. The Saturn person shapes the Ascendant person's presence through patience and example. The results often show only after years, sometimes in later life. It suits long bonds like marriages, old friendships and mentorships.",
+      a: "It shows a fine, slow growing talent between two people. The Saturn person shapes the Ascendant person's presence through patience and example more than advice. The results often show only after years, sometimes only in middle age. It suits long bonds such as marriages, old friendships and mentors who stay in touch.",
     },
     {
       q: 'Do we need birth times for this contact?',
-      a: 'Yes, both of you. The Ascendant moves about one degree every four minutes, and a bi-quintile counts only within 2 degrees on our charts, so the Ascendant person needs an exact birth time. Saturn moves slowly, so a birth date places it. To check the aspect both ways, your Saturn to their rising and theirs to yours, you need both birth times.',
+      a: 'Yes, both of you. The Ascendant moves about one degree every four minutes, and a bi-quintile counts only within 2 degrees on our charts, so the Ascendant person needs a birth time accurate to a few minutes. Saturn moves slowly, so a birth date places it. To check the aspect both ways, your Saturn to their rising and theirs to yours, you both need exact times.',
     },
     {
       q: 'We see both the developed and undeveloped sides. Is that normal?',
@@ -125,15 +125,15 @@ export const SYNASTRY_SATURN_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why is the bi-quintile said to show later in life?',
-      a: 'Its gifts depend on experience and practice. Saturn adds to this, since it rules time and maturity. Together they suggest a talent that needs years to develop. Many people only notice this contact after decades, when they look back at how much the bond shaped them.',
+      a: 'Its gifts depend on experience and repetition, and Saturn adds to that, since it rules time and maturity. Put together, they describe a talent that needs years to show. Many people only spot this contact in hindsight, at a big birthday or a retirement, when they look back at how much the bond shaped the way they carry themselves.',
     },
     {
       q: 'How is a bi-quintile different from a quintile?',
-      a: 'Both belong to the fifth harmonic and point to talent. The quintile is a fifth of the circle, 72 degrees, and tends to show as a clear shared craft. The bi-quintile is two fifths, 144 degrees, and tends to work more subtly, through slow influence that blooms with time.',
+      a: 'Both belong to the fifth harmonic and point to talent. The quintile is a fifth of the circle, 72 degrees, and tends to show as a clear shared craft, something two people make. The bi-quintile is two fifths, 144 degrees, and works more subtly, through slow influence that blooms with time and is often noticed by others first.',
     },
     {
       q: 'Is this contact strong enough to matter?',
-      a: 'It is gentle, and it can matter a great deal over a long bond. Minor aspects like this rarely drive the story on their own. They add texture and specific gifts. If you have this contact, look at the major aspects for the big picture, and treat this one as a slow, special bonus.',
+      a: 'It is gentle, and over a long bond it can matter a great deal. Minor aspects like this rarely drive the story alone. They add texture and specific gifts. If you have it, look to the major aspects between your charts for the big picture, and treat this one as a slow bonus that pays out late.',
     },
     {
       q: 'How does it show in love and at work?',

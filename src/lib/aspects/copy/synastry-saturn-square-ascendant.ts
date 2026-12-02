@@ -37,34 +37,34 @@ export const SYNASTRY_SATURN_SQUARE_ASCENDANT: AspectCopy = {
       "Romance stays healthy when the push goes both ways. If the Saturn person sets every standard, the Ascendant person starts to feel like a project. When the Ascendant person also challenges the Saturn person, maybe by getting them on the dance floor at a wedding or into a bright shirt for once, the bond feels equal. Each gets better in the other's eyes, and that is what keeps desire fresh.",
     ],
     friendship: [
-      "Friends with this square often end up as training partners of some kind. Picture two people at the climbing gym. The Saturn friend checks every knot twice and makes the Ascendant friend do the full warm up. The Ascendant friend dares the Saturn friend to try the route that scares them. By the end of the year both are climbing harder walls than they would have alone.",
+      "Friends with this square often end up as training partners of some kind. Two people meet at the climbing gym. The Saturn friend checks every knot twice and makes the Ascendant friend do the full warm up. The Ascendant friend dares the Saturn friend to try the route that scares them. By the end of the year both are climbing harder walls than they would have alone.",
       "Their talk can be blunt. The Saturn friend might say, 'That speech was too long,' and the Ascendant friend might say, 'And you were too stiff when you gave yours.' Both laugh, both fix it. Outsiders sometimes worry they are fighting. They are actually sharpening each other, and they trust the friendship enough to say what other people only think.",
       "In families, this square often shows up between a parent and a teenager. The Saturn parent sets the curfew and the dress code. The teen with the rising degree pushes against every one of them. In a developed family, the rules come with reasons and the teen gets a say. Ten years later the grown child says the arguments taught them to stand their ground, and the parent admits they learned to bend.",
     ],
     conflict: [
-      "Fights are where this square lives, so it matters how they go. Picture a kitchen renovation. The Saturn person wants to follow the plan to the inch. The Ascendant person wants to change the tile color halfway through because the new one looks better in the light. A developed pair argue it out, set a firm budget limit, and let the Ascendant person pick the tile inside it. Both win something.",
+      "Fights are where this square lives, so it matters how they go. Take a kitchen renovation. The Saturn person wants to follow the plan to the inch. The Ascendant person wants to change the tile color halfway through because the new one looks better in the light. A developed pair argue it out, set a firm budget limit, and let the Ascendant person pick the tile inside it. Both win something.",
       "The Saturn person can help a lot by saying what the rule is for. 'I need us to stay on budget because I am scared of debt' opens a real talk. The Ascendant person can help by staying in the room instead of storming out or turning on the charm. Squares want action, so fights end best with a clear agreement both can test, even a small one.",
       "Making up in this pair often looks like a joke about the fight itself. The tile becomes a running gag. 'Remember the great tile war?' says the Ascendant person years later, and the Saturn person rolls their eyes and smiles. Being able to laugh at past clashes is one of the surest signs this square has turned into something strong and good.",
     ],
     longRun: [
-      "Over years, a developed Saturn square Ascendant can build a tough, loyal partnership. These two have survived many small battles, and that history makes them sure of each other. Picture them loading a moving truck for their third move. They argue about how to stack the boxes, finish the job in record time and sit on the curb eating pizza out of the box, tired and pleased.",
+      "Over years, a developed Saturn square Ascendant can build a tough, loyal partnership. These two have survived many small battles, and that history makes them sure of each other. On the day of their third move, they load the truck together. They argue about how to stack the boxes, finish the job in record time and sit on the curb eating pizza out of the box, tired and pleased.",
       "Each person changes the other over time. The Ascendant person learns to plan, to show up on time and to hold steady when things get hard. The Saturn person learns to loosen up, to try a new style, maybe even to be a little late now and then without panic. Ask them, and they will tell you they grew up together, even if they met in their forties.",
       "Commitment here is a choice made again and again. The square never fully goes away, and these pairs know it. They build rules that work, like no big talks after ten at night or one veto each per year on major purchases. The structure keeps the friction useful. Many find the bond feels stronger in year twenty than in year two.",
     ],
     forA: [
-      "Saturn's side of this square feels like meeting a challenge you have to answer. The Ascendant person does things their own way, often a way you would never choose, and it stirs something in you. You want to guide them, test them, or sometimes just get them to slow down. Picture yourself at a train station checking the clock while they buy a coffee with two minutes to spare.",
+      "Saturn's side of this square feels like meeting a challenge you have to answer. The Ascendant person does things their own way, often a way you would never choose, and it stirs something in you. You want to guide them, test them, or sometimes just get them to slow down. You stand on the train platform checking the clock while they queue for coffee with two minutes to spare.",
       "You also get a lesson in letting go. The Ascendant person often succeeds by breaking the very rules you hold dear. They catch the train. They ace the talk they barely prepared. Watching that can shake your faith in your own careful methods, and it can also free you. You start to see that your way is one good way among several.",
       "Your growth comes from choosing which battles matter. Before you correct something, ask yourself whether it will still matter in a year. If yes, speak up, clearly and once. If no, let it go and say something kind instead. The Ascendant person will start to trust your critique more, because they know you only use it when it counts.",
     ],
     forB: [
       "From the rising side, it can feel like walking past someone who always seems to have a note. You show up in a new jacket, and the Saturn person's eyes narrow just a bit. You tell a story at dinner, and they correct a date. It can sting. Yet you may also notice you work harder and stand straighter when they are watching, and that some of their notes are right.",
-      "The Saturn person helps you find your backbone. With them, you learn to defend your choices with reasons instead of moods. Picture a meeting where your idea gets pushed back on. Where you once would have folded, you now answer calmly, point by point. Part of that steadiness came from years of holding your ground with the Saturn person at home.",
+      "The Saturn person helps you find your backbone. With them, you learn to defend your choices with reasons instead of moods. In a meeting, someone pushes back hard on your idea. Where you once would have folded, you now answer calmly, point by point. Part of that steadiness came from years of holding your ground with the Saturn person at home.",
       "Your growth comes from taking what helps and leaving the rest. Some of their standards will make your life better. Others belong to them alone. Sort them out loud: 'You are right about the budget. The jacket stays.' Clear limits like that earn Saturn's respect faster than anything, and they keep you true to your own style.",
     ],
   },
   strained: {
     overview: [
-      "Left undeveloped, this square sounds like constant critique. The Ascendant person seems to get everything a little wrong in the Saturn person's eyes. Picture a dinner with the Saturn person's boss, where the Ascendant person laughs a little too loud, and the Saturn person gives them a look across the table. On the drive home, nothing is said, and both people feel the chill for days.",
+      "Left undeveloped, this square sounds like constant critique. The Ascendant person seems to get everything a little wrong in the Saturn person's eyes. At a dinner with the Saturn person's boss, the Ascendant person laughs a little too loud, and the Saturn person gives them a look across the table. On the drive home, nothing is said, and both people feel the chill for days.",
       "The Saturn person may feel blocked or embarrassed by the Ascendant person's style. They see risk in every bold move, so they push back hard. The Ascendant person, feeling judged, either shrinks or rebels. Some dress louder, arrive later and do the very things that annoy the Saturn person, just to prove they can. Each reaction feeds the other, and the friction becomes a habit.",
       "The way back starts with seeing the pattern as shared. Neither person is the villain. The square creates pressure, and both people react in old ways. When one of them says, 'We are doing the thing again,' and the other agrees, the spell breaks a little. From there, the pressure can be pointed at a real goal instead of at each other.",
     ],
@@ -74,12 +74,12 @@ export const SYNASTRY_SATURN_SQUARE_ASCENDANT: AspectCopy = {
       conflict: 'Stubborn standoffs and the feeling of being held back.',
     },
     attraction: [
-      "Undeveloped, the square can turn attraction into a test. The Ascendant person feels they must earn every bit of warmth by looking right, acting right and saying the right thing. The Saturn person holds back approval, maybe out of fear of seeming soft. Picture a date where the Ascendant person spends the whole evening watching the Saturn person's face for a sign of approval, too tense to enjoy the meal.",
+      "Undeveloped, the square can turn attraction into a test. The Ascendant person feels they must earn every bit of warmth by looking right, acting right and saying the right thing. The Saturn person holds back approval, maybe out of fear of seeming soft. On one date the Ascendant person spends the whole evening watching the Saturn person's face for a sign of approval, too tense to taste the food.",
       "Some pairs get stuck in a cycle of chase and freeze. The Ascendant person pushes for more closeness, and the Saturn person pulls back. Or the Saturn person tries to set the pace, and the Ascendant person rebels by cooling off. Desire flickers on and off. Both people feel confused, since the pull between them is clearly real, yet it rarely feels easy.",
       "The fix is to drop the test. The Saturn person can show warmth without waiting for perfect conditions, maybe with a simple 'I love seeing you,' said at the door. The Ascendant person can stop performing and show up as they are, sweatpants and all. Attraction breathes when no one is being graded, and this square can be very sexy once it relaxes.",
     ],
     friendship: [
-      "A running stream of notes is how friends feel this square when nobody has worked on it. The Saturn friend critiques the Ascendant friend's new haircut, the way they talk to waiters and their choice of partner. Picture a karaoke night where the Ascendant friend finally gets up to sing, and afterward the Saturn friend says the key was too high. The fun drains out, and the Ascendant friend sings less often.",
+      "A running stream of notes is how friends feel this square when nobody has worked on it. The Saturn friend critiques the Ascendant friend's new haircut, the way they talk to waiters and their choice of partner. At a karaoke night, the Ascendant friend finally gets up to sing, and afterward the Saturn friend mentions the key was too high. The fun drains out, and the Ascendant friend sings less often.",
       "The Ascendant friend may fight back in sneaky ways. They leave the Saturn friend off the group chat for a party, or tease them in front of others for being uptight. The Saturn friend feels mocked and grows stiffer. Soon both are keeping score, and the friendship turns into a contest neither one wants to lose and neither one enjoys.",
       "To turn it around, set a rule of asking first. 'Do you want notes?' is a powerful question in this pair. Celebrate wins out loud too. The Saturn friend saying 'That was great' after the next song, even if the key was off, can repair months of tension. Squares need effort, and kind words count as effort here.",
     ],
@@ -89,17 +89,17 @@ export const SYNASTRY_SATURN_SQUARE_ASCENDANT: AspectCopy = {
       "Better fights start by naming the fear. 'I am worried my grandmother will feel slighted' is something the Ascendant person can help solve. 'I feel like my friends are being pushed to the back' is something the Saturn person can help solve. Agree to a time limit on the decision, then try a middle path. Squares soften once both people feel heard and the problem gets a deadline.",
     ],
     longRun: [
-      "A decade on, an unworked square can look like two people who have stopped expecting to win. The Saturn person has become the rule maker at home, and the Ascendant person has become the rebel or the one who gave up. Picture a parent and teacher evening where the Saturn person does all the talking while the Ascendant person stares at the wall. Both feel lonely in their roles.",
+      "A decade on, an unworked square can look like two people who have stopped expecting to win. The Saturn person has become the rule maker at home, and the Ascendant person has become the rebel or the one who gave up. At a parent and teacher evening, the Saturn person does all the talking while the Ascendant person stares at the wall. Both feel lonely in their roles.",
       "Some pairs grind each other down without noticing. The Ascendant person loses some sparkle, dressing more plainly and joking less. The Saturn person grows more rigid as they feel their warnings go unheard. Friends may notice before the couple does: 'You used to be so much fun together.' That remark can be a wake up call.",
       "To shift a long undeveloped square, change the roles on purpose. Let the Ascendant person set one family rule this month and the Saturn person follow it. Take on a goal together where both must compromise, like training for a charity hike. Shared effort toward something outside the relationship turns the friction outward, where it can build instead of wear.",
     ],
     forA: [
-      "Undeveloped, the Saturn side of this square feels like being ignored by someone you care about. You warn the Ascendant person about the risk of quitting their job without a plan, and they do it anyway. You suggest a different outfit for the funeral, and they wear the bright one. Each time, you feel more frustrated and more like the bad guy. That role wears on you.",
+      "Undeveloped, the Saturn side of this square feels like being ignored by someone you care about. You warn the Ascendant person about the risk of quitting their job without a plan, and they do it anyway. You suggest a plainer outfit for their cousin's job fair, and they wear the bright one. Each time, you feel more frustrated and more like the bad guy. That role wears on you.",
       "You may also feel a twinge of envy you would rather keep to yourself. The Ascendant person seems to move through the world so freely, without your heavy sense of duty. Part of your critique may come from that envy. Seeing it clearly can be hard. It can also help you loosen your own rules and enjoy some of the freedom you admire in them.",
       "Trade control for trust. Say your worry once, with the reason, and then step back. Let the Ascendant person make their own mistakes and find their own wins. Tell them what you admire about them, often and plainly. Saturn earns respect by keeping its word and keeping its cool, and you can model both.",
     ],
     forB: [
-      "As the Ascendant person in an unworked square, you can feel like you are on a tightrope with someone watching for the slip. You start to second guess your clothes, your jokes and even how you sit. Picture getting ready for a party and changing your outfit twice, then hearing the Saturn person sigh as you come down the stairs. You go to the party feeling small.",
+      "As the Ascendant person in an unworked square, you can feel like you are on a tightrope with someone watching for the slip. You start to second guess your clothes, your jokes and even how you sit. You get ready for a party, change your outfit twice, and still hear the Saturn person sigh as you come down the stairs. You go to the party feeling small.",
       "You might react by rebelling. You dye your hair a bold color or spend money on something you know they will hate, just to feel free. Or you go the other way and stop showing your style at all. Neither choice feels good for long, because both are about the Saturn person and leave you out of the picture.",
       "Set clear limits with calm words. 'I want your input on our money. My clothes are mine.' Say it once, then stick to it. Find other people who enjoy your style and spend time with them too. Over time, your steady confidence will earn the Saturn person's respect more than any perfect outfit could.",
     ],
@@ -120,11 +120,11 @@ export const SYNASTRY_SATURN_SQUARE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Saturn square Ascendant bad in synastry?',
-      a: 'It is challenging, and many strong couples and friendships have it. It shows friction around how one person presents themselves and how the other judges it. The key is respect. With respect, the pressure helps both people grow. Without it, the pressure wears both down.',
+      a: 'It is a challenge, and plenty of strong couples and friendships carry it. It shows friction around how one person presents themselves and how the other judges it. Respect decides how it goes. With respect, the pressure works like a coach and both people grow tougher. Without it, the pressure becomes nagging and both people wear down.',
     },
     {
       q: 'Do we need both birth times?',
-      a: 'Yes, to see it clearly. The Ascendant moves about a degree every four minutes, so the Ascendant person needs an exact birth time. Saturn moves slowly, so a birth date is enough to place it. To check the square both ways, your Saturn to their rising and theirs to yours, you need both birth times.',
+      a: 'Yes, to see it clearly. The Ascendant moves about a degree every four minutes, so the Ascendant person needs an exact birth time, and a guess of noon can throw the rising sign off entirely. Saturn moves slowly, so a birth date is enough to place it. To check the square both ways, your Saturn to their rising and theirs to yours, you both need accurate times.',
     },
     {
       q: 'We have good days and awful days with this square. Is that normal?',
@@ -132,19 +132,19 @@ export const SYNASTRY_SATURN_SQUARE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why does the Saturn person keep commenting on how I look?',
-      a: 'Saturn in this square presses on the part of your chart that shows your body and style. The Saturn person may feel a strong urge to improve it, often out of care or worry. That urge can come out as critique. Telling them how it feels, and what kind of support you would like, usually helps.',
+      a: 'Their Saturn presses on the part of your chart tied to your body and style, so they feel a strong pull to adjust it, usually out of care or worry about how others will see you. It comes out as critique. Tell them which comments land badly and what kind of support you would like instead, with one example of each.',
     },
     {
       q: 'Can this square work in a friendship?',
-      a: 'Yes. It suits friends who push each other, like training partners or creative partners who give tough notes. The friction keeps both honest. It works best when both people ask for feedback and both get to give it.',
+      a: 'Yes. It suits friends who push each other: running partners, bandmates, two coworkers who read each other\'s reports before the boss does. The friction keeps both honest. It works best when both people ask for feedback and both get to give it, so neither one is always the student.',
     },
     {
       q: 'Does this square get easier over time?',
-      a: 'Often, yes. Many pairs find the early years the hardest. As each person grows and learns the other one\'s limits, the pressure softens. Saturn rewards patience, and squares reward action, so pairs who keep working at it usually find it eases with time.',
+      a: 'Often, yes. Many pairs find the first two or three years the hardest, while each person learns where the other one draws lines. Saturn rewards patience and squares reward action, so pairs who keep making small agreements, and keep them, usually find the pressure turns into a kind of teamwork.',
     },
     {
       q: 'Which is harder, the square or the opposition?',
-      a: 'They feel different. The square brings friction between two people who want different things in the same space. The opposition puts Saturn across from the Ascendant, in the place of partners, and often feels like a mirror. Many people find the square more irritating day to day and the opposition more serious.',
+      a: 'They feel different. The square is friction between two people who want different things in the same space, like two cooks in one small kitchen. The opposition puts Saturn across from the Ascendant, on the partner point, and feels more like a mirror. Many people find the square more irritating day to day and the opposition heavier over years.',
     },
     {
       q: 'How does this square show at work or with money?',

@@ -39,7 +39,7 @@ export const SYNASTRY_SATURN_TRINE_ASCENDANT: AspectCopy = {
     friendship: [
       "As friends, these two fall into an easy rhythm. Their Thursday board game night has run for six years. The Saturn friend keeps score in a battered notebook and settles rule fights. The Ascendant friend brings snacks and does the voices of the game pieces. Neither one would miss it, and over time the evening becomes a small anchor in both their weeks.",
       "The Saturn friend is the one the Ascendant friend calls when life gets tangled. After a breakup, a layoff or a move to a city where they know nobody, an hour on the phone helps. The Saturn friend rarely panics. They listen, ask a few practical questions and help sketch a plan on the back of an envelope. The Ascendant friend hangs up steadier, often laughing about something.",
-      "In families, this trine often links a grandparent and grandchild or two siblings far apart in age. A grandmother teaches her grandson to knit on summer afternoons on the porch. She says little, fixes his dropped stitches without fuss and lets him start over as often as he likes. Decades later, he still knits on anxious nights and hears her calm voice in each row.",
+      "Grandparents and grandchildren often share this trine, and so do siblings born far apart. A grandmother teaches her grandson to knit on summer afternoons on the porch. She says little, fixes his dropped stitches without fuss and lets him start over as often as he likes. Decades later, he still knits on anxious nights and hears her calm voice in each row.",
     ],
     conflict: [
       "Rare and short: that describes most of their fights. The Saturn person stays even, and the Ascendant person feels safe enough to say what they want. Say the question is where to spend the holidays. The Saturn person lays out the options and the costs. The Ascendant person says which one feels right. They settle it in twenty minutes and go back to their evening.",
@@ -121,11 +121,11 @@ export const SYNASTRY_SATURN_TRINE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Saturn trine Ascendant good in synastry?',
-      a: "Yes. It is one of the kindest Saturn contacts. It shows steady support that fits the other person's style, and respect that comes easily. It suits long partnerships and lasting friendships. The main thing to watch is taking the ease for granted, so keep naming what the other person does well.",
+      a: "Yes. It is one of the kindest Saturn contacts. It shows steady support that fits the other person's style, and respect that arrives without a fight. It suits long partnerships, working pairs and lifelong friendships. The main thing to watch is taking the ease for granted, so keep naming out loud what the other person does well.",
     },
     {
       q: 'Do we both need birth times for this?',
-      a: 'Yes, for the full picture. The Ascendant shifts about one degree every four minutes, so the Ascendant person needs an exact birth time. Saturn moves slowly, so a birth date places it well. To read the trine both ways, your Saturn to their rising and theirs to yours, you need both birth times.',
+      a: 'Yes, for the full picture. The Ascendant shifts about one degree every four minutes, so the Ascendant person needs a birth time accurate to within a few minutes. Saturn moves slowly, so a birth date places it well. To read the trine both ways, your Saturn to their rising and theirs to yours, you both need reliable times, ideally from a birth record.',
     },
     {
       q: 'Can we show both the developed and undeveloped sides?',
@@ -133,19 +133,19 @@ export const SYNASTRY_SATURN_TRINE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why does this contact feel so calm when Saturn is supposed to be hard?',
-      a: "Saturn feels hard when it clashes with what it touches. In a trine, it supports. The Saturn person's patience and order fit the Ascendant person's style, so the structure feels like help. Developed Saturn is simply something solid to stand on, and that is what this trine gives.",
+      a: "Saturn feels hard when it rubs against what it touches. In a trine, it sits in the same element as the rising sign, so its patience and order fit the Ascendant person's natural style. The structure feels like a handrail instead of a fence. Developed Saturn is simply something solid to stand on, and this trine shows that side.",
     },
     {
       q: 'Can Saturn trine Ascendant work between friends?',
-      a: 'Very well. It often marks the friend you can call at two in the morning, or the mentor whose advice still guides you. The ease makes the friendship last. Keep in touch on purpose, because easy bonds can drift when nobody tends them.',
+      a: 'Very well. It often marks the friend you can phone at two in the morning, or the old teacher whose advice still pops into your head before big decisions. The ease makes the friendship last for decades. Keep in touch on purpose, though, because easy bonds can drift when nobody picks up the phone.',
     },
     {
       q: 'What if we have this trine and some hard aspects too?',
-      a: 'That is common, and helpful. The trine gives a steady base, and the hard aspects bring energy and growth. When fights flare elsewhere in the charts, this trine helps the pair find their way back to calm. It works like a safety net under the rest of the bond.',
+      a: 'That is common, and it helps. The trine gives a steady floor, and the hard aspects bring energy and growth. When a fight flares elsewhere in the charts, this trine is often what lets the pair cool down and talk it through by morning. Think of it as a net strung under the rest of the bond.',
     },
     {
       q: 'How exact does it need to be?',
-      a: 'Our charts count a trine within 6 degrees. Within two degrees, the support feels strong and obvious. Wider trines still help, though they work more in the background and may take a year or two to notice.',
+      a: 'Our charts count a trine within 6 degrees. Within two degrees, the support feels strong and obvious, and friends may comment on how calm the two of you seem together. Wider trines still help, though they work more in the background and may take a year or two to notice.',
     },
     {
       q: 'How does this trine show at work and with money?',

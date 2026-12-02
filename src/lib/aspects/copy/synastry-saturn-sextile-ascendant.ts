@@ -34,7 +34,7 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
     attraction: [
       "Attraction under a sextile tends to build. It may start as admiration for how the Saturn person handles a crisis at work, or how calmly they deal with a flat tire on a dark road. The Ascendant person sees competence and finds it attractive. The Saturn person sees someone open and easy to be around, and their guard comes down a notch. Neither one feels rushed into anything.",
       "A typical early date has a task in it. They paint the Ascendant person's bedroom together, or the Saturn person teaches them how to change a bike chain in the park. Hands get busy, talk gets easy, and the attraction shows up in the gaps. Plenty of pairs with this sextile fell for each other with paint on their hands, and they still flirt best with a shared job in front of them.",
-      "Romance stays alive when each person keeps reaching for the other's gifts. The Ascendant person asks for advice on the speech at their sister's wedding. The Saturn person asks the Ascendant person to choose their shirt for the reunion. Each small ask says, 'I trust you.' The sextile needs these steps to stay warm, and the reward is a bond that feels more like a team every year.",
+      "Romance stays alive when each person keeps reaching for the other's gifts. The Ascendant person asks for advice on the photos for their design portfolio. The Saturn person asks the Ascendant person to choose their shirt for the reunion. Each small ask says, 'I trust you.' The sextile needs these steps to stay warm, and the reward is a bond that feels more like a team every year.",
     ],
     friendship: [
       "Friendship may be where this sextile feels most at home. The Saturn friend is often the one who helps the Ascendant friend train for a first 5k, with a printed plan taped to the fridge. The Ascendant friend is the one who gets the Saturn friend to join the running club afterward, where they meet half their future friends. One brings the method. The other brings the people.",
@@ -64,7 +64,7 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      "Undeveloped, the toolshed stays locked and the sextile sits unused. The Saturn person has help to give and never quite offers it. The Ascendant person could use structure and never asks. The two stay friendly, yet the bond feels thin, like a neighbor you wave to for ten years without ever learning their name. Picture the Saturn person watching the Ascendant person struggle with a messy job search and saying nothing, waiting to be asked.",
+      "Undeveloped, the toolshed stays locked and the sextile sits unused. The Saturn person has help to give and never quite offers it. The Ascendant person could use structure and never asks. The two stay friendly, yet the bond feels thin, like a neighbor you wave to for ten years without ever learning their name. The Saturn person watches the Ascendant person struggle through a messy job search and says nothing, waiting to be asked.",
       "Another undeveloped pattern is help that comes with a sigh. The Saturn person fixes the problem, then makes it clear that it cost them. The Ascendant person feels the weight of the favor and stops asking. Over time a small coldness settles in. Neither person can point to a fight, yet both feel a distance they never chose.",
       "The way back is easy, which is the gift of a sextile. One honest ask, or one clear offer, wakes it up. 'I could use help with this, if you have time' or 'I know a trick for that, want it?' is all it takes. Unlike harder contacts, this one responds quickly to small effort, often within a few days.",
     ],
@@ -74,7 +74,7 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
       conflict: 'Avoided topics and a slow slide into distance.',
     },
     attraction: [
-      "A spark that never catches is the romantic face of an idle sextile. The two like each other, enjoy coffee together, and then go home. The Saturn person waits for a clear sign. The Ascendant person waits for the Saturn person to show interest. Months pass. Picture two people from the same pottery class who keep almost asking each other out, until the class ends and the chance slips away.",
+      "A spark that never catches is the romantic face of an idle sextile. The two like each other, enjoy coffee together, and then go home. The Saturn person waits for a clear sign. The Ascendant person waits for the Saturn person to show interest. Months pass. Two people from the same Sunday cycling club keep almost asking each other out, until the season ends and the chance slips away.",
       "In a couple, the undeveloped side looks like routine with little warmth. The Saturn person handles the bills and the car, and the Ascendant person handles the social calendar, and they rarely cross into each other's lanes. Desire fades into habit. Nothing is wrong, exactly, yet nothing feels alive. They eat dinner in front of their phones and say goodnight at ten.",
       "The fix is to bring the trade back. Ask the Saturn person to teach you something new, even if it is only how to make their bread. Ask the Ascendant person to plan a night out and follow their lead. Learning from each other again brings back the curiosity that made the attraction start. This contact rewards small effort fast.",
     ],
@@ -84,7 +84,7 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
       "The cure is a fair trade and a fixed date. Put a monthly breakfast on the calendar and treat it like a dentist visit. Make sure both people bring something to the table, whether it is a skill, a laugh or simply showing up on time. Friendships under a sextile thrive on small repeated effort. Skip that effort and they fade without any fight at all.",
     ],
     conflict: [
-      "Undeveloped, conflict in this pair is avoided more than fought. The Saturn person feels let down and says nothing. The Ascendant person senses the chill and stays cheerful on the surface. The issue goes underground. Picture a band where the Saturn member keeps the rehearsal schedule, the Ascendant singer keeps arriving late, and nobody says a word until the drummer quits.",
+      "Undeveloped, conflict in this pair is avoided more than fought. The Saturn person feels let down and says nothing. The Ascendant person senses the chill and stays cheerful on the surface. The issue goes underground. In one garage band, the Saturn member keeps the rehearsal schedule, the Ascendant singer keeps arriving late, and nobody says a word until the drummer quits.",
       "When fights do happen, they can feel oddly flat. The Saturn person lists facts. The Ascendant person tries to smooth things over with charm. Neither one says how they feel. The talk ends with a plan that no one follows. A month later the same issue comes back, slightly bigger, because the real hurt was never spoken.",
       "Better fights start with a feeling, said plainly. 'I felt alone when you skipped the dinner' gives the other person something real to answer. Then turn to the practical side, where this pair is strong, and agree on one change. Check in after a week. The sextile loves follow through, and a single kept promise can reset months of distance.",
     ],
@@ -105,25 +105,25 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
     ],
   },
   growth: [
-    "Use it. That is the whole growth path for Saturn sextile Ascendant. Sextiles reward action more than any other aspect. Pick one area where the Saturn person's skill meets the Ascendant person's need, and work on it together for a season. It might be getting fit for a hiking trip, or practicing a toast in front of the bathroom mirror until it lands.",
+    "Use it. That is the whole growth path for Saturn sextile Ascendant. Sextiles reward action more than any other aspect. Pick one area where the Saturn person's skill meets the Ascendant person's need, and work on it together for a season. It might be getting fit for a hiking trip, or rehearsing a pitch for a small business loan until it sounds like a conversation.",
     "Keep the trade fair. The Saturn person gives structure and know how. The Ascendant person gives warmth, a fresh face to the world and a way into rooms the Saturn person would avoid. When one side gives far more, the sextile turns stale. Once a month, each person can name one thing the other taught them lately, even something as small as a better way to fold a fitted sheet.",
     "Let the help change shape as you both grow. What the Ascendant person needed at the start, maybe interview tips or a budget, may be old news a few years later. Ask each other every so often what kind of help feels good now. The Saturn person may find they need the Ascendant person's ease in public more than ever, and that switch keeps the bond lively.",
     "Let the friendship lead. This contact shines brightest when the two truly enjoy each other. Laugh about the afternoon the Saturn person tried to teach the Ascendant person to parallel park and they ended up two feet from the curb. Those stories become the glue of the bond, and they make the next round of help feel welcome instead of heavy.",
   ],
   bySign: [
     "In fire and air, one of you has Saturn in a fire sign and the other has an air rising, or the other way round. Ideas come fast and the energy runs high. The Saturn person gives quick plans a shape, and the Ascendant person brings the social spark that gets people to show up. Your Saturn in Aquarius might help their Aries rising turn a wild idea for a street bike race into a real event, with permits, marshals and a printed route. The risk is talking more than doing, so set dates and keep them.",
-    "In earth and water, Saturn and the Ascendant share a love of safety and care. Your Saturn in Taurus might help their Cancer rising set up a calm home, with a budget that still leaves room for good sheets and fresh flowers on the table. The Ascendant person brings feeling and softness, and the Saturn person brings patience and steady hands. The house becomes a shelter that friends like to visit. The risk is caution that keeps both from trying anything new, so plan one small adventure each season, even a night camping in the yard.",
+    "In earth and water, Saturn and the Ascendant share a love of safety and care. Your Saturn in Taurus might help their Cancer rising set up a calm home, with a budget that still leaves room for good sheets and fresh flowers on the table. The Ascendant person brings feeling and softness, and the Saturn person brings patience and steady hands. The house becomes a shelter that friends like to visit. The risk is caution that keeps both from trying anything new, so plan one small adventure each season, even a night drive out to watch a meteor shower.",
   ],
   outOfSign:
     "A sextile can also form across the usual sign line, such as your Saturn at 29° Gemini and their rising at 1° Virgo. Gemini and Virgo usually square each other by sign, yet these degrees sit about sixty apart, so our charts count a sextile. It still helps, with a little more grit than usual. The Saturn person brings Gemini curiosity to the structure they offer, and the Ascendant person meets it with Virgo care. Both signs share Mercury as ruler, which helps them speak the same language once the first few talks are done.",
   faq: [
     {
       q: 'Is Saturn sextile Ascendant a good sign in synastry?',
-      a: 'Yes, it is one of the gentler Saturn contacts. It brings practical help and steady respect without much weight. Its value depends on use. Pairs who act on it, through shared routines or real advice, see it grow strong over the years. Pairs who ignore it may barely feel it at all.',
+      a: 'Yes. It is one of the gentlest Saturn contacts, offering practical help and plain respect without much weight. Its value grows with use. A pair who trade favors, tips and honest feedback watch it turn into a sturdy bond over a few years. A pair who never ask each other for anything may hardly notice it is there.',
     },
     {
       q: 'Do we both need birth times?',
-      a: 'Yes, to read it fully. The Ascendant moves through a whole sign in about two hours on average, so the Ascendant person needs an exact birth time. Saturn moves slowly enough that a birth date places it well. To see the contact both ways, your Saturn to their rising and theirs to yours, you need both birth times.',
+      a: 'Yes, to read it fully. The Ascendant moves through a whole sign in about two hours on average, so the Ascendant person needs a birth time accurate to a few minutes. Saturn moves so slowly that a birth date places it well. To see the contact both ways, your Saturn to their rising and theirs to yours, you each need a reliable time, ideally from a birth certificate.',
     },
     {
       q: 'Can one pair show both the developed and undeveloped sides?',
@@ -131,23 +131,23 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'How is a sextile different from a trine here?',
-      a: 'A trine brings ease that runs on its own. A sextile brings a chance that needs a step from someone. With Saturn and the Ascendant, the sextile asks one person to offer help and the other to take it. That small act of effort is why many people find sextiles more rewarding over time.',
+      a: 'A trine brings ease that runs by itself, like a current. A sextile brings a chance that needs someone to take a step, like a door left ajar. With Saturn and the Ascendant, the sextile asks one person to offer help and the other to accept it. That small effort, repeated, is why many people find sextiles more rewarding in the long run.',
     },
     {
       q: 'Does this contact work in friendships?',
-      a: 'Very well. It often marks the friend who helps you get organized and the friend who gets you out of the house. Mentors and students, coaches and players, and grown siblings show it often. The friendship tends to last because both people come out better for it.',
+      a: 'Very well. It often marks the friend who helps you get organized and the friend who gets you out of the house, sometimes in the same person on different days. Coaches and players, bosses and new hires and grown siblings show it often. These friendships last because both people can point to real ways they improved.',
     },
     {
       q: 'Why does this contact feel so mild?',
-      a: 'Sextiles are gentle by nature, and Saturn moves slowly. The contact works in the background, through habits and small kindnesses. You may only see its full effect years later, when you look back at how much you both changed. Gentle suits a lifelong bond very well.',
+      a: 'Sextiles are gentle by nature, and Saturn works slowly. The contact runs in the background, through habits and small kindnesses, the way a good pair of shoes changes how you walk without you noticing. You may only see its full effect years later, flipping through old photos and seeing how differently you both stand now.',
     },
     {
       q: 'What orb counts for a sextile?',
-      a: 'Our charts count a sextile within 4 degrees of exact. Within a degree or two, the help feels close and natural. Near the edge of the orb, the contact still counts, and it needs more effort from both people to wake up.',
+      a: 'Our charts count a sextile within 4 degrees of exact. Within a degree or two, the help feels close and natural, and both people may comment on how easy it is to work together. Near the edge of the orb the contact still counts, and it needs a bit more effort from both sides to wake up.',
     },
     {
       q: 'How does Saturn sextile Ascendant show at work and with money?',
-      a: 'It is a fine contact for coworkers and business partners. The Saturn person tends to handle the plans and the numbers, and the Ascendant person handles clients and first impressions. With money, the Saturn person often teaches good habits, such as an emergency fund, and the Ascendant person makes saving feel less grim.',
+      a: 'It is a fine contact for coworkers and business partners. The Saturn person tends to handle plans and numbers, and the Ascendant person handles clients and first impressions. With money, the Saturn person often teaches good habits, such as an emergency fund, and the Ascendant person makes saving feel less grim.',
     },
     {
       q: 'Does this contact get stronger or weaker with age?',

@@ -53,7 +53,7 @@ export const SYNASTRY_SATURN_OPPOSITE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "As the person whose Saturn sits on their partner point, you feel a strong pull to commit. The Ascendant person seems like someone you could build a whole life with. You notice their charm and their warmth and want to protect it. At their parents' Sunday lunch, you find yourself fixing a squeaky gate in the garden before dessert, already acting like family.",
-      "You also feel called to grow. The Ascendant person brings out a lighter side of you. With them, you laugh more, take small risks and enjoy things you would usually skip, like a karaoke birthday or a spontaneous road trip. They help you see that life is more than duty. That lesson can change you deeply over the years.",
+      "You also feel called to grow. The Ascendant person brings out a lighter side of you. With them, you laugh more, take small risks and enjoy things you would usually skip, like a roller rink birthday or a spontaneous road trip. They help you see that life is more than duty. That lesson can change you deeply over the years.",
       "Your gift is reliability. Your challenge is to let the Ascendant person be their own person. Hold the line on what matters, like honesty and shared plans, and let the rest go. When you trust them to run their own life, your commitment feels like a gift rather than a cage, and the Ascendant person gives it back in kind.",
     ],
     forB: [
@@ -123,11 +123,11 @@ export const SYNASTRY_SATURN_OPPOSITE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Saturn opposite Ascendant a marriage aspect?',
-      a: 'It is one of the classic ones. Saturn on the partner point brings a sense of commitment and duty to the bond. Many married couples and long business partners have it. It favors lasting ties, and the quality depends on how both people handle the weight: fair deals make it warm, rigid roles make it cold.',
+      a: 'It is one of the classic ones. Saturn on the partner point brings commitment and a sense of duty to the bond, and many married couples and long business partners have it. It favors ties that last. Whether they feel warm or cold depends on how both people carry the weight: fair deals keep it warm, fixed roles make it chilly.',
     },
     {
       q: 'Do we both need exact birth times?',
-      a: 'Yes. The Ascendant, and the Descendant across from it, move about a degree every four minutes, so the Ascendant person needs an exact birth time. Saturn moves slowly, so a birth date places it well. To read the contact both ways, your Saturn to their rising and theirs to yours, you need both birth times.',
+      a: 'Yes. The Ascendant, and the Descendant straight across from it, move about a degree every four minutes, so the Ascendant person needs a precise birth time. Saturn moves slowly, so a birth date places it well. To read the contact both ways, your Saturn to their rising and theirs to yours, you both need accurate times, since an hour off can move the Descendant by a whole sign.',
     },
     {
       q: 'We feel both the good and the hard sides of this. Is that normal?',
@@ -135,19 +135,19 @@ export const SYNASTRY_SATURN_OPPOSITE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why does my partner feel like a parent sometimes?',
-      a: "If you are the Ascendant person, their Saturn sits on your partner point, and Saturn carries a parent's weight. You may see them as an authority, and they may slip into that role. Talking about it helps. So does trading roles: let the Ascendant person lead a project and the Saturn person follow it.",
+      a: "If you are the Ascendant person, their Saturn sits on your partner point, and Saturn carries a parent's weight. You may see them as the authority in the house, and they may slip into that role without meaning to. Name it out loud. Then trade roles for a while: let the Ascendant person run a project, such as a holiday, while the Saturn person follows.",
     },
     {
       q: 'Is Saturn on the Descendant the same as Saturn opposite the Ascendant?',
-      a: 'Yes. The Descendant always sits exactly across from the Ascendant, so a planet opposite one is conjunct the other. When your Saturn opposes their rising, it sits on their Descendant, the point of partners. That is why this contact speaks so clearly about commitment.',
+      a: 'Yes. The Descendant always sits exactly across from the Ascendant, so a planet opposite one is conjunct the other. When your Saturn opposes their rising, it sits on their Descendant, the point of partners and contracts. That is why this contact speaks so clearly about commitment, and why it so often shows up in couples who marry.',
     },
     {
       q: 'Can this contact work in friendships?',
-      a: 'Yes. Between friends, it often marks a loyal tie where one friend plays the wise counselor. In business, it suits partners who split the work between the face of the firm and the planner behind it. In every case, fair agreements keep it healthy.',
+      a: 'Yes. Between friends, it often marks a loyal tie where one friend plays the wise counselor and the other brings the fun. In business, it suits partners who split the work between the face of the firm and the planner behind it. In each case, spelled out roles and fair agreements keep it healthy.',
     },
     {
       q: 'What if we break up and get back together?',
-      a: 'Some pairs with this contact do. Saturn tests bonds over time, and the opposition brings a push and pull between freedom and commitment. A return often goes better when both people use the time apart to grow, then come back with clear agreements about what each one needs.',
+      a: 'Some pairs with this contact do, sometimes more than once. Saturn tests bonds over time, and the opposition swings between freedom and commitment. A second try tends to go better when both people use the time apart to grow, then come back and write down what each one needs before moving back in.',
     },
     {
       q: 'How does it show with money and work?',
