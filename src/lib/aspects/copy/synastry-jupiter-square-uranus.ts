@@ -22,7 +22,7 @@ export const SYNASTRY_JUPITER_SQUARE_URANUS: AspectCopy = {
   quote: "Your Jupiter draws the map. Their Uranus scribbles a shortcut across it. You argue about it, and then you take the shortcut.",
   best: {
     overview: [
-      "When this square is developed, friction becomes fuel. Two friends plan a small catering business. The Jupiter friend wants a full menu, a van and a website by spring. The Uranus friend wants to skip all that and sell one dish from a market stall. They argue for a week. The result is a stall with one rotating dish and a waiting list, built in a month. Neither plan would have worked alone.",
+      "Worked well, this square turns friction into fuel. Two friends plan a small catering business. The Jupiter friend wants a full menu, a van and a website by spring. The Uranus friend wants to skip all that and sell one dish from a market stall. They argue for a week. The result is a stall with one rotating dish and a waiting list, built in a month. Neither plan would have worked alone.",
       "The developed square makes both people braver and sharper. The Jupiter person learns to test a big vision before betting the savings on it. The Uranus person learns that a wild idea lands better when someone believes in it enough to back it. Each pushes the other past a comfort zone. The pressure never fully goes away, and in the developed version neither of them would want it to.",
       "A tight orb under two degrees makes the friction loud and frequent. A wider orb near 6 degrees feels more like a running debate with good humor. Cardinal signs speed it up. The developed pair learns to give their arguments a setting: big decisions get talked through on a long walk by the river, where both can move while they think. This square likes motion, and it settles best on foot.",
     ],
@@ -44,7 +44,7 @@ export const SYNASTRY_JUPITER_SQUARE_URANUS: AspectCopy = {
     conflict: [
       "Fights here are real and frequent, and the developed pair puts them to use. A row about whether to buy a house or keep renting and travel can run for weeks. The Jupiter person wants roots and an investment. The Uranus person wants freedom. Out of the friction comes a third plan: buy a small flat, rent it out and spend a year on the road.",
       "The developed square fights about ideas, never about worth. The Jupiter person may lecture and the Uranus person may scoff, yet both stay on the topic. A useful rule for this pair is that whoever shoots down a plan must offer a better one before dinner. That keeps the friction creative, and it stops either person from simply blocking the other.",
-      "Making up often means acting on the new plan right away. Once the argument lands on something better, they book the viewing or send the email that same night. Action seals the repair. The developed pair rarely stays angry for long, because the fight produced something useful, and both can point to it later with a grin.",
+      "The truce usually comes with action on the new plan, right away. Once the argument lands on something better, they book the viewing or send the email that same night. Action seals the repair. The developed pair rarely stays angry for long, because the fight produced something useful, and both can point to it later with a grin.",
     ],
     longRun: [
       "Over a decade, the developed square keeps the relationship moving. These two rarely fall into a rut, because one of them is always questioning how things are done. A couple might change their work arrangement three times in a decade, shifting who earns and who studies, each time after a heated talk at the kitchen counter. Each shift leaves them stronger as a team.",
@@ -90,7 +90,7 @@ export const SYNASTRY_JUPITER_SQUARE_URANUS: AspectCopy = {
     ],
     longRun: [
       "After enough rounds, the undeveloped square can leave the pair worn out. Every decision feels like a battle, so they start avoiding big topics to keep the peace. Plans stall. The extension never gets built and the move never happens. Resentment grows under the surface, and a small thing like a late text can set off a fight about the last ten years.",
-      "One partner may give up and let the other decide everything, which rarely lasts. The Jupiter person might take over all the planning while the Uranus person checks out, or the other way round. Either way, the bond loses the very friction that could have helped it grow, and the silent partner starts to feel like a guest in their own life.",
+      "Some pairs end with one partner giving up and letting the other decide everything, which rarely lasts. The Jupiter person might take over all the planning while the Uranus person checks out, or the other way round. Either way, the bond loses the very friction that could have helped it grow, and the silent partner starts to feel like a guest in their own life.",
       "Agreeing on how to disagree is the turning point. Set a rule that each big decision gets talked through twice, a week apart. Write down what each person wants, and look for one piece of each vision to keep. With practice, the square turns back into a source of growth, and the pair remembers why they liked arguing with each other in the first place.",
     ],
     forA: [
