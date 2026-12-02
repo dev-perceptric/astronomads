@@ -34,12 +34,15 @@ export default function AspectDial({ kind, a: pa, b: pb, aspect, variant = 'hero
   const B = aspPoint(pb);
   const synastry = kind === 'synastry';
   const never = kind === 'never';
+  // Where the second point sits on a never page: inside its reach (the middle of a range, like the Ascendant and Midheaven).
+  const restAt = widest && widest[0] > 0 ? (widest[0] + widest[1]) / 2 : Math.min(widest?.[1] ?? 20, 40) * 0.6;
   const thA = 150;
   // A conjunction is drawn a few degrees apart so both symbols show.
   const shown = m.angle === 0 ? (synastry ? 13 : 7) : m.angle;
   const thB = thA + shown;
   const rA = synastry ? 80 : 100;
   const rB = synastry ? 108 : 100;
+  const rest = at(thA + restAt, rB);
   // Bands (the orb, or the reachable zone) run just outside the planets, inside the sign ring.
   const rBand = 127;
   const [ax, ay] = at(thA, rA);
@@ -80,7 +83,14 @@ export default function AspectDial({ kind, a: pa, b: pb, aspect, variant = 'hero
         {never && widest && (
           <>
             {/* The only part of the circle the second point can reach */}
-            <path d={band(rBand, 4.5, thA - widest[1], thA + widest[1])} className={a.zone} />
+            {widest[0] === 0 ? (
+              <path d={band(rBand, 4.5, thA - widest[1], thA + widest[1])} className={a.zone} />
+            ) : (
+              <>
+                <path d={band(rBand, 4.5, thA + widest[0], thA + widest[1])} className={a.zone} />
+                <path d={band(rBand, 4.5, thA - widest[1], thA - widest[0])} className={a.zone} />
+              </>
+            )}
             <text x={C - 46} y={C + 54} textAnchor="middle" className={a.zoneText}>
               <tspan x={C - 46}>{widest[0] === 0 ? `${B.name} stays within` : 'They stay between'}</tspan>
               <tspan x={C - 46} dy="15">
@@ -133,8 +143,8 @@ export default function AspectDial({ kind, a: pa, b: pb, aspect, variant = 'hero
         )}
         {never && (
           <g>
-            <circle cx={at(thA + Math.min(widest?.[1] ?? 20, 40) * 0.6, rB)[0]} cy={at(thA + Math.min(widest?.[1] ?? 20, 40) * 0.6, rB)[1]} r={g / 2 + 5} className={a.disc} />
-            <foreignObject x={at(thA + Math.min(widest?.[1] ?? 20, 40) * 0.6, rB)[0] - g / 2} y={at(thA + Math.min(widest?.[1] ?? 20, 40) * 0.6, rB)[1] - g / 2} width={g} height={g}>
+            <circle cx={rest[0]} cy={rest[1]} r={g / 2 + 5} className={a.disc} />
+            <foreignObject x={rest[0] - g / 2} y={rest[1] - g / 2} width={g} height={g}>
               <Glyph3D name={pb} size={g} color={B.color} ground="dark" />
             </foreignObject>
           </g>

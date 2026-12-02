@@ -25,7 +25,7 @@ DAILY = {'sun': 1.05, 'moon': 0, 'mercury': 2.2, 'venus': 1.3, 'mars': 0.8, 'jup
 FREE = re.compile(r'^(public domain|pd\b|cc0|cc[ -]by(-sa)?[ -]\d)', re.I)
 
 
-def get_json(url, tries=6):
+def get_json(url, tries=10):
     for i in range(tries):
         req = urllib.request.Request(url, headers={'User-Agent': UA})
         try:
@@ -33,7 +33,8 @@ def get_json(url, tries=6):
                 body = r.read()
             return json.loads(body)
         except Exception as e:
-            wait = 10 * (i + 1)
+            # Wikipedia rate limits come in waves; back off up to five minutes before giving up.
+            wait = min(30 * (i + 1), 300)
             print(f'  wait {wait}s ({e.__class__.__name__})', file=sys.stderr)
             time.sleep(wait)
     raise RuntimeError(f'gave up on {url[:120]}')
