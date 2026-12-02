@@ -20,7 +20,7 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
   quote: 'Your Mars holds the string. Their Uranus is the kite. Together you fly, and the wind decides the rest.',
   best: {
     overview: [
-      'At its best, Mars opposite Uranus feels like a kite on a string. The Uranus person flies high and free, and the Mars person holds the line with strength. Neither works without the other. Two people who meet across a crowded hostel kitchen, one cooking and the other planning a trek, may find that their differences fit better than sameness ever did.',
+      'In its best form, Mars opposite Uranus works like a kite on a string. The Uranus person flies high and free, and the Mars person holds the line with strength. Neither works without the other. Two people who meet across a crowded hostel kitchen, one cooking and the other planning a trek, may find that their differences fit better than sameness ever did.',
       'This contact helps each person see a missing side of themselves. The Mars person learns that letting go can be strong. The Uranus person learns that wanting something and going after it can be freeing. They teach by contrast. Many pairs with this opposition say they became more whole people because of each other.',
       'The attraction here is strong and alive. Opposites pull, and this pair feels the pull in every room they share. Space between them is part of the charm. Some time apart, like a week of separate trips, makes the return exciting. When they meet again at the airport, the charge is as strong as on the first day.',
     ],
@@ -47,11 +47,11 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
       'Commitment lasts when both people accept the polarity as a strength. The Uranus person will always need some freedom, and the Mars person will always want some pursuit. Wise pairs build a life around that difference, with room to move apart and good reasons to come back together. The difference stops being a problem to solve.',
     ],
     forA: [
-      'For the Mars person, the Uranus person feels like a thrilling mystery. You can never fully catch them, and that keeps your desire awake. They show you a way of living that is looser and more open than yours. Being near them makes you question rules you never thought to question.',
+      'To the Mars person, the Uranus person is a thrilling mystery. You can never fully catch them, and that keeps your desire awake. They show you a way of living that is looser and more open than yours. Being near them makes you question rules you never thought to question.',
       'You also learn about your own drive. Seeing how the Uranus person reacts to pressure teaches you when to push and when to step back. Your energy becomes wiser. Over time, you discover that loosening your grip often brings people closer than chasing them ever did, a lesson that helps you far beyond this bond.',
     ],
     forB: [
-      'For the Uranus person, the Mars person feels like a strong force pulling you back to earth. Their heat and certainty attract you, even when they make you nervous. Next to them, you notice how often you avoid wanting things out loud. Their directness gives you permission to admit your own desires.',
+      'To the Uranus person, the Mars person is a strong force pulling you back to earth. Their heat and certainty attract you, even when they make you nervous. Next to them, you notice how often you avoid wanting things out loud. Their directness gives you permission to admit your own desires.',
       'You also learn that freedom can include commitment. The Mars person shows you that choosing someone, and acting on that choice, can feel freeing. Over time you find you can stay close without losing yourself. Their steady pursuit becomes a kind of home base for your wandering spirit, a place you choose to return to.',
     ],
   },
@@ -78,20 +78,20 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
       'The way back is to change the shape of the fight. Sit side by side and look at the problem together, maybe written on a piece of paper between you. That small shift turns two opponents into a team. Ask what each end needs: the Mars person needs action, and the Uranus person needs room. Look for an answer that gives a little of both.',
     ],
     longRun: [
-      'Years in, the danger is a tired cycle of closeness and distance. The pair may live parallel lives, coming together only in a crisis. Children or shared friends may feel the strain of never knowing which way the wind will blow. One partner may finally break away for good, chasing the freedom or the passion they felt was missing.',
+      'Ten years on, the risk is a tired cycle of closeness and distance. The pair may live parallel lives, coming together only in a crisis. Children or shared friends may feel the strain of never knowing which way the wind will blow. One partner may finally break away for good, chasing the freedom or the passion they felt was missing.',
       'What helps is building a steady middle. Agree on what stays fixed, like a weekly meal together or a shared account for bills, and what stays free, like solo trips or separate hobbies. Clear lines make the polarity feel safe. Many pairs who do this find the old magnetism returns without the whiplash.',
     ],
     forA: [
-      'For the Mars person, strain feels like loving someone who keeps slipping through your fingers. You reach, and they pull back. You may grow louder, or you may go numb to protect yourself. It is easy to decide the Uranus person is the problem and miss your own fear of being left behind.',
+      'Under strain, the Mars side of this bond means loving someone who keeps slipping through your fingers. You reach, and they pull back. You may grow louder, or you may go numb to protect yourself. It is easy to decide the Uranus person is the problem and miss your own fear of being left behind.',
       'Your best move is to loosen your grip on purpose. Give space before it is asked for. Then notice what happens. Often the Uranus person comes closer once they feel free. Put your strong energy into your own goals too, so your sense of worth stays steady while you wait.',
     ],
     forB: [
-      'For the Uranus person, strain feels like being chased by someone you also want. The Mars person\'s pursuit thrills you and scares you. You may run to protect your freedom, then feel lonely and come back. Over time, the guilt of the cycle can weigh on you. You start to wonder whether you can love anyone without running.',
+      'Under strain, the Uranus side means being chased by someone you also want. The Mars person\'s pursuit thrills you and scares you. You may run to protect your freedom, then feel lonely and come back. Over time, the guilt of the cycle can weigh on you. You start to wonder whether you can love anyone without running.',
       'Your best move is to stay put long enough to be truly seen. Tell the Mars person what freedom means to you, in specific terms. Then show up, again and again, in small reliable ways. You may find that being caught by the right person feels nothing like a cage.',
     ],
   },
   growth: [
-    'The growth path for Mars opposite Uranus is meeting in the middle. Each person holds one end of a rope. Pulling harder only starts a tug of war. The skill is finding the point where both ends stay taut and steady, like two people holding a hammock between them so a third thing can rest there.',
+    'Growth here means meeting in the middle. Each person holds one end of a rope. Pulling harder only starts a tug of war. The skill is finding the point where both ends stay taut and steady, like two people holding a hammock between them so a third thing can rest there.',
     'Own your end, and borrow from theirs. The Mars person can practice letting go, and the Uranus person can practice going after something with heart. Each person already carries both energies. The relationship simply shows which one is hiding. Living a little more of your hidden side makes you less dependent on the other to carry it.',
     'Make the distance part of the love. Plan time apart that both people choose, and reunions that both look forward to. The magnet works best with a little space. A pair who learn to enjoy both the pull and the gap often keep their spark longer than couples who seem easier on paper.',
   ],

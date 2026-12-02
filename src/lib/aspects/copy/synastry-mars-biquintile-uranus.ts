@@ -20,7 +20,7 @@ export const SYNASTRY_MARS_BIQUINTILE_URANUS: AspectCopy = {
   quote: 'Your Mars and their Uranus speak with an odd accent at first. Given years, the accent becomes a language only you two share.',
   best: {
     overview: [
-      'At its best, Mars bi-quintile Uranus feels like a gift you open late. Two people may know each other for years before the talent shows. Then a change comes, like a shared job loss or a move to a new country, and they find they handle it with surprising skill together. Others watch them improvise and wonder how they make it look so easy.',
+      'The best of Mars bi-quintile Uranus is a gift you open late. Two people may know each other for years before the talent shows. Then a change comes, like a shared job loss or a move to a new country, and they find they handle it with surprising skill together. Others watch them improvise and wonder how they make it look so easy.',
       'This contact rewards patience and time. The pair may feel slightly out of sync early on, with jokes that miss and plans that wobble. Through trial and error they build a way of working that is odd and effective. Like a sourdough starter, the bond gets richer the longer it is fed and tended.',
       'There is also a sense of second acts here. Many pairs with this bi-quintile find their best creative work together comes later in life. Two friends might start a small furniture repair business in their fifties, or a couple might take up rock climbing after their kids leave home. The talent waited for the right season.',
     ],
@@ -31,7 +31,7 @@ export const SYNASTRY_MARS_BIQUINTILE_URANUS: AspectCopy = {
     },
     attraction: [
       'Attraction here may start mild or puzzling. The Mars person finds the Uranus person a little strange, in a way that keeps pulling them back. The Uranus person finds the Mars person\'s directness odd yet appealing. The spark starts as a slow glow and grows warmer each time one of them surprises the other.',
-      'Romance blooms through discovery. Couples of any gender can share this. Over years, each keeps finding new layers in the other, like a hidden talent for tango or a secret plan to learn to fly a small plane. Those discoveries keep desire alive. A couple married twenty years might still say they surprise each other every week.',
+      'Romance blooms through discovery. This holds for couples of every gender. Over years, each keeps finding new layers in the other, like a hidden talent for tango or a secret plan to learn to fly a small plane. Those discoveries keep desire alive. A couple married twenty years might still say they surprise each other every week.',
       'In private, this aspect brings an inventive, slowly built intimacy. The pair learn each other\'s signals over time and develop a style that is all their own. What felt awkward in year one feels natural in year five. Patience is what turns this contact from odd to wonderful, and both people come to value that patience.',
     ],
     friendship: [
@@ -51,7 +51,7 @@ export const SYNASTRY_MARS_BIQUINTILE_URANUS: AspectCopy = {
       'You also find a new kind of courage. Their odd vision gives your drive somewhere fresh to go. Many Mars people with this aspect say their best years with the Uranus person came later, when they finally understood how to use the energy between them. Waiting for that understanding was worth it.',
     ],
     forB: [
-      'For the Uranus person, the Mars person feels like someone who slowly learns your strange language. At first they may misread you. Over the years they become one of the few people who truly gets your odd ideas. That feels rare and precious, and it makes you want to share more.',
+      'Seen from the Uranus side, the Mars person is someone who slowly learns your strange language. At first they may misread you. Over the years they become one of the few people who truly gets your odd ideas. That feels rare and precious, and it makes you want to share more.',
       'You also find your ideas gaining strength. The Mars person brings the steady energy to turn your sudden insights into real results. Over time, you learn to trust action as much as thought. Your genius finds a body, and a partner, through this connection, and the world finally gets to see it.',
     ],
   },
@@ -82,16 +82,16 @@ export const SYNASTRY_MARS_BIQUINTILE_URANUS: AspectCopy = {
       'What helps is staying curious through the years. Try new things together at every stage of life, especially after big changes like retirement or an empty nest. This bi-quintile often wakes up during transitions. A couple who treat each new chapter as a fresh experiment may find their best talents together arrive late and stay long.',
     ],
     forA: [
-      'For the Mars person, strain feels like pushing on a door that opens in a direction you never expected. You try to act, and the Uranus person responds in ways that throw you off. You may feel frustrated and stuck. Or you may decide the connection is simply odd and pull away before it has a chance.',
+      'On the Mars side, strain is like pushing on a door that opens in a direction you never expected. You try to act, and the Uranus person responds in ways that throw you off. You may feel frustrated and stuck. Or you may decide the connection is simply odd and pull away before it has a chance.',
       'Your best move is patience and play. Try acting on one of their ideas, even if it seems strange. Ask how they see the problem. Over time, you may find their odd angle opens paths you would never have found alone. This aspect rewards the Mars person who stays curious.',
     ],
     forB: [
-      'For the Uranus person, strain feels like being misunderstood again and again. The Mars person seems to want you to act in ways that make no sense to you. You may withdraw into your own world and stop sharing your ideas. The distance grows, and the gift between you fades.',
+      'On the Uranus side, strain means being misunderstood again and again. The Mars person seems to want you to act in ways that make no sense to you. You may withdraw into your own world and stop sharing your ideas. The distance grows, and the gift between you fades a little more each month.',
       'Your best move is to explain yourself, more than feels natural. Share the thinking behind your odd choices. Give the Mars person time to catch up. Many Uranus people with this aspect find that, once understood, they have a rare ally who will act on their vision with energy and loyalty.',
     ],
   },
   growth: [
-    'The growth path for Mars bi-quintile Uranus is patience. This is a slow gift. Stay curious about each other through the years, and keep trying new things together, especially when life changes. The talent often shows up in moments of upheaval, when the pair must improvise and find they are good at it.',
+    'Patience is the whole growth path for Mars bi-quintile Uranus. This is a slow gift. Stay curious about each other through the years, and keep trying new things together, especially when life changes. The talent often shows up in moments of upheaval, when the pair must improvise and find they are good at it.',
     'Build something unusual together. Pick a project that fits neither person alone, like a business that mixes your odd skills or a home built in a new way. The bi-quintile shines when two people combine talents that seemed unrelated. The stranger the mix, the more original the result, and the more fun the work becomes.',
     'Learn each other\'s language. Spend time explaining how you think, and listen to how the other thinks. Misunderstandings fade with practice. Over years, the pair develop a kind of shorthand, a set of signals and shared jokes, that lets them act together with grace even in a crisis. Few pairs ever reach that ease.',
   ],
@@ -113,8 +113,8 @@ export const SYNASTRY_MARS_BIQUINTILE_URANUS: AspectCopy = {
       a: 'The bi-quintile links two planets at an unusual angle, so their styles may seem mismatched early on. With time and shared experience, the pair learn how to work together. Many people with this aspect say the early awkwardness turned into a deep, odd harmony that feels like theirs alone.',
     },
     {
-      q: 'Is it a sign of attraction?',
-      a: 'It can add a curious, slowly growing attraction. The pull is less obvious than with a conjunction or a Venus and Mars contact. It tends to deepen as the pair surprise each other over the years. For strong early chemistry, look at other contacts between the charts.',
+      q: 'Will we feel drawn to each other right away?',
+      a: 'Maybe, though often the pull grows slowly. It is less obvious than with a conjunction or a Venus and Mars contact, and it tends to deepen as the pair surprise each other over the years. For strong early chemistry, look at other contacts between the charts.',
     },
     {
       q: 'Do we need birth times to see it?',

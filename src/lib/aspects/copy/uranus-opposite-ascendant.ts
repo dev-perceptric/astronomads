@@ -13,7 +13,7 @@ export const URANUS_OPPOSITE_ASCENDANT: AspectCopy = {
     strained: ['on again, off again', 'sudden breakups', 'drawn to chaos', 'fear of being tied', 'unreliable allies', 'blaming the other', 'cool distance in love', 'restless contracts'],
   },
   description: [
-    'Uranus is the planet of awakening. It brings jolts, freedom, invention and the urge to break whatever has gone stiff. It moves slowly, about seven years in each sign, so its sign marks a generation. The Ascendant marks you. It is the degree rising in the east at your birth, changing every few minutes, and it shows your body, your style and how you start things.',
+    'Uranus is the lightning in a chart. It brings jolts, freedom, invention and the urge to break whatever has gone stiff. It moves slowly, about seven years in each sign, so its sign marks a generation. The Ascendant marks you. It is the eastern horizon at your birth, changing every few minutes, and it shows your body, your style and how you start things.',
     'An opposition is a 180 degree angle, half the circle. On our charts it counts within 7 degrees. Oppositions usually join signs across the zodiac from each other, which pull in opposite directions. Their nature is polarity, a tug between two ends that often plays out through other people. Uranus opposite Ascendant means Uranus sits on or near your Descendant, the western horizon, in your 7th house of partners or at the edge of your 6th.',
     'So the planet of surprise lands on the very spot that describes who you pair up with. You may feel calm and even ordinary in your own eyes, yet keep meeting partners who are anything but. One might be an inventor who sleeps in a van, and another might propose after a month. Each time, life asks you to see the restless spark in them as a part of yourself you have handed out to others.',
   ],
@@ -63,25 +63,25 @@ export const URANUS_OPPOSITE_ASCENDANT: AspectCopy = {
       money: 'Shared money shaken by sudden splits or a partner\'s wild plans.',
     },
     love: [
-      'In love, the strain can look like an on and off pattern. You break up, get back together and break up again, each time with fireworks. The drama feels alive in the moment and exhausting over months. Ask yourself whether you love the person or the jolt. The honest answer can save you years.',
-      'You may also attract partners who are unpredictable to the point of harm. They cancel plans at the last minute or disappear for days. You keep adapting, and your own needs go unspoken. A partner can be exciting and still reliable. Look for people who keep small promises, like calling when they say they will.',
+      'Romance under this strain often runs on and off. You break up, get back together and break up again, each time with fireworks. The drama feels alive in the moment and exhausting over months. Ask yourself whether you love the person or the jolt. The honest answer can save you years.',
+      'Partners who are unpredictable to the point of harm can also show up. They cancel plans at the last minute or disappear for days. You keep adapting, and your own needs go unspoken. A partner can be exciting and still reliable. Look for people who keep small promises, like calling when they say they will.',
       'Sometimes you are the unpredictable one. When a partner wants more closeness, you pull away, then return when they give up. They feel confused and hurt. The way back is honest talk about how much space you need, before the panic sets in. Most partners can give a lot of room, if they know you will come back.',
     ],
     career: [
       'At work, partnerships may break without warning. A business partner sells their share to a stranger, or a key client walks to a rival in a week. These shocks hurt. They also teach you to put agreements in writing and to spread your risk across many clients, so no single exit can sink you.',
-      'You may also clash with people who try to control you. A boss who checks your every email may set off a rebellion. Some of this is healthy. Some of it can cost you good jobs. Look for roles that give you clear goals and loose methods, and the friction tends to fade on its own.',
+      'Clashes with controlling people are likely too. A boss who checks your every email may set off a rebellion. Some of this is healthy. Some of it can cost you good jobs. Look for roles that give you clear goals and loose methods, and the friction tends to fade on its own.',
     ],
     money: [
       'With money, shared finances can be shaky. A sudden breakup can split savings in half, or a partner\'s surprise purchase can drain the joint account. These shocks can feel unfair. A few simple rules help, like keeping your own emergency fund and agreeing that any big purchase needs a yes from both of you.',
       'You may also be tempted into a partner\'s wild money plans. A lover\'s dream of opening a bar on the beach can sound thrilling over dinner. Before you invest, sleep on it for a week and ask a calm friend for their view. Supporting someone\'s dream is lovely, as long as you can afford to lose what you put in.',
     ],
     feelings: [
-      'Inside, the strain can feel like waiting for the other shoe to drop. Even in a good relationship, you may expect a sudden ending. That fear can make you hold back, which creates the very distance you dread. Therapy, journaling or long talks with a trusted friend can loosen this old knot.',
+      'Emotionally, this strain means waiting for the other shoe to drop. Even in a good relationship, you may expect a sudden ending. That fear can make you hold back, which creates the very distance you dread. Therapy, journaling or long talks with a trusted friend can loosen this old knot.',
       'Some people with this opposition also feel that life happens to them through others. Partners decide, and they react. Taking back your own power starts with small choices. Pick the restaurant. Plan the trip. Say what you want before asking what they want. Each small act reminds you that you can steer as well.',
     ],
     actions: [
       'In action, the strain is living in reaction. A partner moves, so you move. A friend quits, so you quit. Your own plans get shuffled each time someone else changes course. Building one goal that belongs only to you, like a degree or a long hike, gives you a steady line through the changes.',
-      'You may also leave relationships suddenly to avoid being left. One small sign of distance, and you are already packing. Pausing before acting helps a lot. Ask the other person what is going on before deciding what it means. Often the answer is far less dramatic than the story in your head.',
+      'A sudden exit can also feel safer than waiting to be left. One small sign of distance, and you are already packing. Pausing before acting helps a lot. Ask the other person what is going on before deciding what it means. Often the answer is far less dramatic than the story in your head.',
     ],
   },
   growth: [
@@ -98,7 +98,7 @@ export const URANUS_OPPOSITE_ASCENDANT: AspectCopy = {
     'On the Virgo and Pisces axis, the pull is between order and surrender. With Virgo rising and Uranus in Pisces, you come across as tidy and helpful, and partners bring dreams, sudden insights or a touch of chaos to your carefully planned days. With Pisces rising and Uranus in Virgo, you seem soft and intuitive, while partners bring odd routines, strict health kicks or inventive ways to fix things. One person might marry a scientist who grows mushrooms in the spare closet. Virgo sorts. Pisces dissolves.',
   ],
   outOfSign:
-    'The opposition can also form across sign lines. Picture the Ascendant at 29 degrees of Leo and Uranus at 2 degrees of Pisces. They sit 183 degrees apart, inside the 7 degree orb, yet Leo and Pisces are fire and water, far from the usual Leo and Aquarius pairing. This out of sign opposition is real, though less clean. Read it through both signs it touches. Here, a warm Leo presence might keep meeting dreamy, elusive partners, like an actor who falls for a poet who refuses to own a phone.',
+    'The opposition can also form across sign lines. Take an Ascendant at 29 degrees of Leo with Uranus at 2 degrees of Pisces. That is 183 degrees, close enough for the 7 degree orb, though Leo and Pisces are fire and water, far from the usual Leo and Aquarius pairing. This out of sign opposition is real, though less clean. Read it through both signs it touches. Here, a warm Leo presence might keep meeting dreamy, elusive partners, like an actor who falls for a poet who refuses to own a phone.',
   faq: [
     {
       q: 'What does Uranus opposite Ascendant mean in a birth chart?',

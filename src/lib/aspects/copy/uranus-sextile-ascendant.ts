@@ -7,7 +7,7 @@ export const URANUS_SEXTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Fresh people and ideas keep knocking at your door, and this sextile rewards the times you open it.',
   intro:
-    'Uranus sextile Ascendant links the planet of invention to your rising sign in a light, helpful angle of 60 degrees. The Ascendant is how you greet the world. Uranus adds a willingness to try the new without making a big fuss about it. People with this aspect tend to come across as curious and easy to talk to about odd ideas. Chances to learn and connect arrive often. Like every sextile, though, it works best when you act on it. An invitation left on the counter does nothing for anyone.',
+    'Uranus sextile Ascendant puts the planet of invention 60 degrees from your rising sign, a light and helpful angle. The Ascendant is how you greet the world. Uranus adds a willingness to try the new without making a big fuss about it. People with this aspect tend to come across as curious and easy to talk to about odd ideas. Chances to learn and connect arrive often. Like every sextile, though, it works best when you act on it. An invitation left on the counter does nothing for anyone.',
   keywords: {
     best: ['open to new people', 'easy curiosity', 'friendly originality', 'quick to learn', 'useful contacts', 'light touch with change', 'at home with tech', 'fresh and relaxed'],
     strained: ['chances left unused', 'dabbling', 'clever on the surface', 'flaky plans', 'too many groups', 'gadgets over people', 'keeping it casual', 'restless small talk'],
@@ -55,7 +55,7 @@ export const URANUS_SEXTILE_ASCENDANT: AspectCopy = {
     overview: [
       'The hard side of Uranus sextile Ascendant is mostly about chances left on the table. Sextiles hand you openings, and they rarely push. You may meet the right person at a party and never send the message. You may hear about a class that would suit you perfectly and let the signup date pass. The gift waits, and waiting can turn into regret.',
       'Another strain is dabbling. Because new things come easily, you may try a hundred and master none. Guitar for a month, then coding, then sourdough, then French. Each one is fun, and each one ends the week it gets hard. Over time, you can start to feel like a person with many beginnings and very few middles.',
-      'Some people with this aspect also keep everything casual. They have many friends and few close ones, many interests and few passions. Lightness feels safe, because depth might mean being tied down. Being light is a real gift. It simply works best with a few deep roots underneath, like a kite that flies higher on a strong string.',
+      'Many people with this aspect also keep everything casual. They have many friends and few close ones, many interests and few passions. Lightness feels safe, because depth might mean being tied down. Being light is a real gift. It simply works best with a few deep roots underneath, like a kite that flies higher on a strong string.',
     ],
     lines: {
       love: 'Friendly with everyone, close with few, and slow to commit.',
@@ -63,8 +63,8 @@ export const URANUS_SEXTILE_ASCENDANT: AspectCopy = {
       money: 'Small schemes that start well and fade before they pay.',
     },
     love: [
-      'In love, the strain can show as staying in the friend zone too long. You enjoy the easy talk and the shared hobbies, and you avoid the risk of saying how you feel. Months pass. The other person meets someone else at a wedding. A sextile makes the opening, and only you can step through it before it closes again.',
-      'You may also keep partners at a comfortable distance. You like them, you enjoy them, and you hold back the deeper feelings. Plans stay loose and the future stays vague. A partner who wants more may start to feel like a guest in your life. Saying one honest, tender thing each week can slowly change that pattern.',
+      'The friend zone can turn into a long stay for this sextile. You enjoy the easy talk and the shared hobbies, and you avoid the risk of saying how you feel. Months pass. The other person meets someone else at a wedding. A sextile makes the opening, and only you can step through it before it closes again.',
+      'Partners may also be kept at a comfortable distance. You like them, you enjoy them, and you hold back the deeper feelings. Plans stay loose and the future stays vague. A partner who wants more may start to feel like a guest in your life. Saying one honest, tender thing each week can slowly change that pattern.',
       'There can also be a pull toward the newest person in the room. A fresh face at work may seem more interesting than the partner you have known for years. Usually this is curiosity, and curiosity can be fed in safer ways. Take a class together, or travel somewhere neither of you has been, and let the novelty land inside the bond.',
     ],
     career: [
@@ -73,14 +73,14 @@ export const URANUS_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, strain often looks like a string of side projects that never quite pay. You buy supplies for candle making, then a camera for a photo business that never lands a client. Each start costs a little. Together, they cost a lot. The fix is simple to say and harder to do: finish one before funding the next.',
-      'You may also chase clever money tricks while missing the big basics. A cash back app helps, yet an emergency fund helps more. Set up one dull automatic transfer to savings each payday. Let it run in the background while you play with the fun ideas. The dull habit is exactly what keeps the fun ones safe.',
+      'Clever money tricks can also distract you from the big basics. A cash back app helps, yet an emergency fund helps more. Set up one dull automatic transfer to savings each payday. Let it run in the background while you play with the fun ideas. The dull habit is exactly what keeps the fun ones safe.',
     ],
     feelings: [
-      'Inside, the strain can feel like a low hum of restlessness. Nothing is wrong, yet you keep scrolling for something new. A slow Sunday at home may feel oddly empty. This often means you have plenty of input and too little output. Making something, even a sketch or a short poem, can fill the gap better than another video.',
+      'Restlessness is the inner weather of this sextile under strain. Nothing is wrong, yet you keep scrolling for something new. A slow Sunday at home may feel oddly empty. This often means you have plenty of input and too little output. Making something, even a sketch or a short poem, can fill the gap better than another video.',
       'Some people with this sextile also feel like they float on the surface of their own lives. They are pleasant and interesting, and a little hard to know, even to themselves. Journaling helps. So does a friend who asks the second and third question over a long dinner. Depth grows when someone gives you a reason to go there.',
     ],
     actions: [
-      'In action, the strain is starting fast and drifting off. You join the community garden in April and stop showing up by June. You sign up for the charity run and skip it. Each time, a new interest pulled you away. Try telling someone your plan out loud. A little outside accountability gives this light aspect some weight.',
+      'Starting fast and drifting off is the pattern to watch. You join the community garden in April and stop showing up by June. You sign up for the charity run and skip it. Each time, a new interest pulled you away. Try telling someone your plan out loud. A little outside accountability gives this light aspect some weight.',
       'You may also dodge conflict by changing the subject. When a group argues, you crack a joke or float a new idea to escape the tension. Sometimes that helps. Other times the real issue needs to be faced. Staying in the hard talk for ten more minutes, before reaching for something new, builds trust with everyone in the room.',
     ],
   },
@@ -94,7 +94,7 @@ export const URANUS_SEXTILE_ASCENDANT: AspectCopy = {
     'When the sextile joins earth and water, change arrives through practical help and gut feeling. An earth sign rises with Uranus in water, or a water sign rises with Uranus in earth. Here new ideas tend to serve real needs like health, food, shelter and care. A person with Virgo rising and Uranus in Scorpio might invent a simpler way for patients to track their medicine. Progress comes slower and lasts longer. The risk is caution, holding back a good idea until the moment has passed.',
   ],
   outOfSign:
-    'Sometimes Uranus makes a sextile to the Ascendant by degree from signs that usually clash. Picture the Ascendant at 29 degrees of Cancer and Uranus at 1 degree of Libra. They sit 62 degrees apart, inside the 4 degree orb, yet Cancer and Libra normally form a square. This out of sign sextile is real, though a little less smooth. Read it through the two signs it actually touches. Here, a caring Cancer manner might open doors to fresh ideas about fairness, like a home cook who starts a neighborhood swap for kitchen tools.',
+    'Sometimes Uranus makes a sextile to the Ascendant by degree from signs that usually clash. Say your Ascendant is at 29 degrees of Cancer and Uranus is at 1 degree of Libra. They sit 62 degrees apart, inside the 4 degree orb, yet Cancer and Libra normally form a square. This out of sign sextile is real, though a little less smooth. Read it through the two signs it actually touches. Here, a caring Cancer manner might open doors to fresh ideas about fairness, like a home cook who starts a neighborhood swap for kitchen tools.',
   faq: [
     {
       q: 'What does Uranus sextile Ascendant mean in a birth chart?',

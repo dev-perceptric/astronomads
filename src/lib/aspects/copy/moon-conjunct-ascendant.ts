@@ -76,7 +76,7 @@ export const MOON_CONJUNCT_ASCENDANT: AspectCopy = {
       'Some habits help. Keep a list of free comforts, such as a bath or a call with your sister, and try one before you shop. Put savings on autopilot so your mood never decides. When the urge to buy hits, ask what feeling you are trying to fix. Often a nap fixes it for free.',
     ],
     feelings: [
-      'Inside, the strain can feel like being too open. Crowds wear you out, and loud places scratch at your nerves. You may come home from a busy mall and need an hour in a dark room to feel like yourself again. This is a real need. People with this aspect do better when they plan calm time the way others plan workouts.',
+      'Being this open has an inner cost. Crowds wear you out, and loud places scratch at your nerves. You may come home from a busy mall and need an hour in a dark room to feel like yourself again. This is a real need. People with this aspect do better when they plan calm time the way others plan workouts.',
       'Old family patterns can also run the show. Without meaning to, you may react to a boss the way you reacted to a stern parent, or care for a friend the way your mother cared for you, worry and all. Noticing the pattern is half the cure. Therapy, a journal or a long talk with an old friend can help you choose which habits to keep.',
     ],
     actions: [

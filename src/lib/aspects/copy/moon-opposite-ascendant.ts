@@ -43,11 +43,11 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
       'You also spend generously on the people you love. Gifts, shared meals and a cozy home for two feel like money well spent. If the Moon sits in the 6th house, you may also spend on health and daily comfort, like good walking shoes or a weekly yoga class. These choices support your mood and your work.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a heart that opens in company. Alone, you may feel a bit unsure. With someone you trust, your feelings come into focus. That is a real strength. It means you know how to let others in, and you are seldom truly alone with your troubles.',
+      'Your heart tends to open in company. Alone, you may feel a bit unsure. With someone you trust, your feelings come into focus. That is a real strength. It means you know how to let others in, and you are seldom truly alone with your troubles.',
       'You also learn about yourself through others. A friend says, "You seem sad lately," and you realize it is true. A partner points out how much you light up near the ocean, and you start planning more beach trips. Others act as your mirror, and a clear mirror helps you see.',
     ],
     actions: [
-      'In action, you move best in pairs. You go to the gym because your partner goes, and you both keep going because you cheer each other on. Projects feel lighter when shared. You might renovate an old house with a partner, room by room, and call it the best year of your relationship.',
+      'Pairs are where you get things done. You go to the gym because your partner goes, and you both keep going because you cheer each other on. Projects feel lighter when shared. You might renovate an old house with a partner, room by room, and call it the best year of your relationship.',
       'You also act on behalf of others. When someone you love needs help, you show up fast. You might drive across the state to help a friend move after a breakup, then stay the weekend to help her paint the new place. Your care has legs, and people remember it for years.',
     ],
   },
@@ -76,11 +76,11 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
       'You may also say yes to every request for help. A cousin needs rent, and a friend needs help with a vet bill. Saying yes feels good until your own bills pile up. Set a giving budget each year. When it runs out, you can still offer time and care, which often matter more.',
     ],
     feelings: [
-      'Inside, the strain can feel like emptiness when alone. An empty house may make you anxious, and you may fill it with TV noise or endless calls. Learning to enjoy your own company is a big step. Start small: one evening a week, alone, doing something you love, like trying a new recipe with music on.',
+      'Time alone can feel hollow. An empty house may make you anxious, and you may fill it with TV noise or endless calls. Learning to enjoy your own company is a big step. Start small: one evening a week, alone, doing something you love, like trying a new recipe with music on.',
       'You may also blame others for your moods. "He made me sad" feels true, and sometimes it is. Yet your feelings are yours to tend. Taking ownership is freeing. When you know your mood is in your own hands, other people stop feeling like threats to your peace.',
     ],
     actions: [
-      'In action, you may wait for others before you move. You want a partner to join the class or approve the plan. That can leave you stuck. Practice small solo moves, like taking yourself out to lunch or booking a short trip alone. Each one builds the muscle of acting for yourself.',
+      'You may hold off on a move until someone else signs on. You want a partner to join the class or approve the plan. That can leave you stuck. Practice small solo moves, like taking yourself out to lunch or booking a short trip alone. Each one builds the muscle of acting for yourself.',
       'You may also bend your plans too far to fit others. You turn down a job offer because your partner prefers the city you live in now, then regret it for years. Before you change course for someone, ask what you would choose if it were only up to you. Then talk it through with them as an equal.',
     ],
   },
@@ -98,7 +98,7 @@ export const MOON_OPPOSITE_ASCENDANT: AspectCopy = {
     'On the Virgo and Pisces axis, the pull runs between order and surrender. With Virgo rising and the Moon in Pisces, you look neat and practical while your heart drifts toward dreams and a partner who feels like a soulmate. With Pisces rising and the Moon in Virgo, you look gentle and dreamy yet need a partner who is steady and helpful. You might fall for the person who fixed your bike and then wrote you a poem about it. Growth comes from blending care with clear limits.',
   ],
   outOfSign:
-    'Sometimes the Moon and the Ascendant form an opposition by degree from signs that sit off the usual axis. Picture the Ascendant at 28 degrees of Gemini and the Moon at 2 degrees of Capricorn, 184 degrees apart. The polarity is real, and it joins signs that rarely face each other across a chart. A lively Gemini manner meets a serious Capricorn heart. You may chat with anyone at a party, then choose a partner who is calm and good with a budget. Read both signs to see what each end wants.',
+    'An opposition can also form by degree from signs that sit off the usual axis. Picture the Ascendant at 28 degrees of Gemini and the Moon at 2 degrees of Capricorn, 184 degrees apart. The polarity is real, and it joins signs that rarely face each other across a chart. A lively Gemini manner meets a serious Capricorn heart. You may chat with anyone at a party, then choose a partner who is calm and good with a budget. Read both signs to see what each end wants.',
   faq: [
     {
       q: 'What does Moon opposite Ascendant mean in a birth chart?',

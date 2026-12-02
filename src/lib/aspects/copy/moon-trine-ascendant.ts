@@ -43,11 +43,11 @@ export const MOON_TRINE_ASCENDANT: AspectCopy = {
       'You spend on comfort that lasts, like a good bed, a reliable car and meals at home with friends. These choices keep your life calm and your costs sensible. If the Moon sits in the 9th house, you may save for travel with special care, and those trips pay you back in memories for decades.',
     ],
     feelings: [
-      'Inside, this aspect often feels like being at peace with yourself. You have rough days, yet you trust that they will pass, and they usually do. You know your moods well and you seldom fight them. An afternoon with a book can reset you. So can a long call with an old friend.',
+      'Most of the time, you feel at peace with yourself. You have rough days, yet you trust that they will pass, and they usually do. You know your moods well and you seldom fight them. An afternoon with a book can reset you. So can a long call with an old friend.',
       'Your past tends to support you. Even if childhood had hard spots, you often carry warm memories that steady you as an adult. The smell of one brand of soap, or the sound of rain on a car roof, can bring back a sense of being safe and loved. Those memories are a well you can draw from whenever you need.',
     ],
     actions: [
-      'In action, you move with a natural rhythm. You know when to push and when to rest, and your body tends to agree with your plans. You might fall into a habit of morning swims and keep it for twenty years, because it simply feels good. Healthy habits grow easily in your soil.',
+      'Your days tend to move with a natural rhythm. You know when to push and when to rest, and your body tends to agree with your plans. You might fall into a habit of morning swims and keep it for twenty years, because it simply feels good. Healthy habits grow easily in your soil.',
       'You also act on feelings in healthy ways. When you feel grateful, you say thank you. When you worry about a friend, you check in. These small honest actions keep your life free of emotional clutter. People see you as reliable, because what you feel and what you do match.',
     ],
   },
@@ -76,7 +76,7 @@ export const MOON_TRINE_ASCENDANT: AspectCopy = {
       'You may also avoid money talks. If a partner or relative spends in ways that worry you, you may let it slide to keep things pleasant. That can lead to bigger trouble later. A calm monthly money chat, with snacks on the table, keeps everyone on the same page without drama.',
     ],
     feelings: [
-      'Inside, the strain can feel like a gentle numbness. Life is fine, yet passion runs thin. When feelings get too big, you may soothe them away before they can teach you something. Let some feelings stay a while. Anger and grief carry useful news, even when they feel unfamiliar.',
+      'A gentle numbness can settle in. Life is fine, yet passion runs thin. When feelings get too big, you may soothe them away before they can teach you something. Let some feelings stay a while. Anger and grief carry useful news, even when they feel unfamiliar.',
       'You may also hide sadness behind your easy smile. Because you usually look fine, people assume you are fine. That leaves you to face hard times alone. Tell one person when you are struggling. The people who love your calm will be glad to return the favor.',
     ],
     actions: [

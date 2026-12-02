@@ -14,7 +14,7 @@ export const MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
   },
   description: [
     'Mercury is the planet of skill with signs and symbols. Letters, numbers, gestures and tools all belong to it. It shows how you learn, how you reason and how you put a thought into a form someone else can take in. In myth, Mercury was a trickster and an inventor who made the first lyre from a tortoise shell on the day he was born. That mix of cleverness and craft fits this aspect well.',
-    'The Ascendant is the degree rising in the east at your birth. It shapes your body, your style and the first impression you make. A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts within 2 degrees, so it is tight and specific. Astrologers link the number five with creativity, form and personal style. A quintile shows a talent that you build by working at it, more like a craft than a blessing.',
+    'The Ascendant is the degree rising in the east at your birth. It is the outer layer of a chart, the look and manner a stranger notices first. A quintile is an angle of 72 degrees, found by dividing the circle by five. On our charts it counts within 2 degrees, so it is tight and specific. Astrologers link the number five with creativity, form and personal style. A quintile shows a talent that you build by working at it, more like a craft than a blessing.',
     'With Mercury quintile the Ascendant, your mind lends your outer manner a sense of design. You care how a sentence sounds, how a story is paced and how a gesture lands. People may say you have a way with words, or a style all your own. The gift rarely appears fully formed in childhood. It shows up as a knack, then grows into real skill as you practice, often in a craft that joins mind and hand.',
   ],
   quote: 'With Mercury quintile Ascendant, the way you say it becomes part of what you say.',
@@ -65,7 +65,7 @@ export const MERCURY_QUINTILE_ASCENDANT: AspectCopy = {
     love: [
       'In love, wit can keep people at arm\'s length. When a partner asks how you really feel, you answer with a clever line. It is charming the first few times. Later, they may feel they only ever meet the performance. Real closeness asks for plain words, the kind that feel clumsy coming out.',
       'You may also judge partners by their style. Someone who writes sloppy texts or tells stories badly might lose points with you, even when they are kind and loyal. That is a narrow filter. Some of the best partners speak simply and love deeply, and they are worth a second look.',
-      'The way back is to set your craft aside now and then. Say "I missed you" with no joke attached. Let a love note be messy. Your partner will treasure the plain words because they know how rarely you allow yourself to use them.',
+      'Set the craft aside now and then. Say "I missed you" with no joke attached. Let a love note be messy. Your partner will treasure the plain words because they know how rarely you allow yourself to use them.',
     ],
     career: [
       'At work, polishing can replace progress. You may spend hours perfecting the look of a slide deck while the numbers inside go unchecked. Bosses value style, and they value results more. Set a deadline for each draft and a limit on how many times you revise.',

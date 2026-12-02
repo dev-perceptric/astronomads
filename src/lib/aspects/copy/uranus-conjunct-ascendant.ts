@@ -64,7 +64,7 @@ export const URANUS_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, the strain often shows as a push and pull. You want closeness, then feel trapped by it, then miss it. A partner who texts every hour may set off an urge to vanish for a weekend. Neither of you is wrong. You simply need more breathing room than most, and saying so out loud works far better than going silent.',
-      'You may also fall for the thrill of the new. The first month with someone feels like a storm of sparks, and the third month feels like a waiting room. Some people with this aspect leave just as a bond starts getting deep. The fix is to look for novelty inside the relationship: new places, new projects, new questions to ask each other.',
+      'The thrill of the new can pull hard as well. The first month with someone feels like a storm of sparks, and the third month feels like a waiting room. Some people with this aspect leave just as a bond starts getting deep. The fix is to look for novelty inside the relationship: new places, new projects, new questions to ask each other.',
       'Sometimes the strain runs the other way, and you attract partners who are even less predictable than you are. They cancel plans, change cities, or disappear for a week. Watching them, you may see your own restlessness from the outside. Choosing someone steady who still loves a good surprise can feel strange at first and much better later.',
     ],
     career: [
@@ -76,8 +76,8 @@ export const URANUS_CONJUNCT_ASCENDANT: AspectCopy = {
       'The way back is a little structure that leaves room for surprise. Keep a separate account just for wild ideas, and fill it only after the rent and savings are paid. Then spend that money without guilt. This gives Uranus a playground with a fence around it, and your future self will thank you during the slow months.',
     ],
     feelings: [
-      'Inside, the strain can feel like living with an alarm that rings at random. Small changes, like a friend moving dinner by an hour, may feel bigger than they are. Or the opposite happens, and nothing feels exciting enough, so you hunt for a jolt. Both come from a nervous system that needs care and rest.',
-      'Some people with this conjunction also feel lonely in a crowd. Being different from a young age can leave a mark, a sense that nobody fully gets you. Finding even two people who share your odd interests can change that. A weekly board game night, a coding club or an online forum for model train fans may be where you finally feel at home.',
+      'On the inside, strain sounds like an alarm that rings at random. Small changes, like a friend moving dinner by an hour, may feel bigger than they are. Or the opposite happens, and nothing feels exciting enough, so you hunt for a jolt. Both come from a nervous system that needs care and rest.',
+      'Loneliness in a crowd is another common ache. Being different from a young age can leave a mark, a sense that nobody fully gets you. Finding even two people who share your odd interests can change that. A weekly board game night, a coding club or an online forum for model train fans may be where you finally feel at home.',
     ],
     actions: [
       'In action, haste is the main risk. You may leap off the step before checking how high it is, or start a power tool before reading the manual. Many people with this aspect collect small scars from moments of speed. Slowing down for two breaths before a risky move costs almost nothing, and it can save you a trip to urgent care.',

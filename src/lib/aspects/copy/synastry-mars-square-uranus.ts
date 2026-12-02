@@ -20,7 +20,7 @@ export const SYNASTRY_MARS_SQUARE_URANUS: AspectCopy = {
   quote: 'Your Mars pushes, their Uranus jumps sideways, and somehow you both land somewhere new.',
   best: {
     overview: [
-      'At its best, Mars square Uranus feels like living with the windows open in a storm. The air moves. Neither person can get lazy, because the other keeps changing the weather. Two people who meet while arguing at a town meeting may keep arguing for years, and grow sharper and bolder with every round.',
+      'On a good day, Mars square Uranus feels like living with the windows open in a storm. The air moves. Neither person can get lazy, because the other keeps changing the weather. Two people who meet while arguing at a town meeting may keep arguing for years, and grow sharper and bolder with every round.',
       'This contact forces both people out of their ruts. The Mars person learns that pushing harder is one option among many. The Uranus person learns that freedom means little without follow through. They teach each other through friction, the way a whetstone teaches a knife. It is uncomfortable, and the edge that results is real.',
       'There is also strong attraction in the tension. The square keeps a pair from settling into polite habits. Desire stays sharp because neither can fully predict the other. Many couples with this aspect say the clashes and the chemistry come from the same place, and they would trade neither one for a calmer love.',
     ],
@@ -31,7 +31,7 @@ export const SYNASTRY_MARS_SQUARE_URANUS: AspectCopy = {
     },
     attraction: [
       'The chemistry here crackles with tension. The Mars person feels provoked in a way that turns them on, and the Uranus person enjoys stirring the pot. Flirting may look like bickering to everyone else. A pair might spend a whole dinner party disagreeing about a film, then leave together without a word to anyone.',
-      'Romance comes with unexpected turns. Plans shift at the last minute. A slow night in becomes a midnight drive because the Uranus person had an idea, and the Mars person, half annoyed, says fine, let\'s go. Couples of any gender can share this. The edge keeps the bond from going soft or sleepy.',
+      'Romance comes with unexpected turns. Plans shift at the last minute. A slow night in becomes a midnight drive because the Uranus person had an idea, and the Mars person, half annoyed, says fine, let\'s go. Any couple can feel it, whatever their genders. The edge keeps the bond from going soft or sleepy.',
       'In the bedroom, the square brings heat and variety. Neither person wants the same routine twice. The Mars person brings intensity, and the Uranus person brings surprise. When trust is strong, this mix makes for real adventure. Asking before trying something new keeps the surprise fun and the trust whole for both of them.',
     ],
     friendship: [
@@ -47,11 +47,11 @@ export const SYNASTRY_MARS_SQUARE_URANUS: AspectCopy = {
       'Commitment holds when both people stop trying to win. The Mars person accepts that the Uranus person will always need some surprise. The Uranus person accepts that the Mars person needs some plan. Meeting in the middle, like a weekend with one fixed activity and one open afternoon, turns the old fight into a shared rhythm.',
     ],
     forA: [
-      'For the Mars person, this contact feels like being dared every day. The Uranus person refuses to follow your lead, and that frustrates and excites you in equal parts. You find yourself thinking faster and trying new ways to reach them. Your energy gets less predictable and more creative. Life with them is rarely dull.',
+      'Holding the Mars side of this square, you feel dared every day. The Uranus person refuses to follow your lead, and that frustrates and excites you in equal parts. You find yourself thinking faster and trying new ways to reach them. Your energy gets less predictable and more creative. Life with them is rarely dull.',
       'You also learn the limits of force. Pushing the Uranus person only makes them bolt. So you learn to invite, and that skill serves you everywhere, at work and with family. Many Mars people with this square say the relationship taught them a patience they never expected to have, and they are grateful for it.',
     ],
     forB: [
-      'For the Uranus person, the Mars person feels like a constant test of your freedom. Their energy pushes on you, and your first reflex is to push back or slip away. Yet you also feel seen. Few people match your speed, and this one does, even on days when you wish they would slow down a little.',
+      'On the Uranus side, the Mars person feels like a constant test of your freedom. Their energy pushes on you, and your first reflex is to push back or slip away. Yet you also feel seen. Few people match your speed, and this one does, even on days when you wish they would slow down a little.',
       'You learn that freedom can include someone else. The Mars person shows you how to turn a wild idea into a finished thing. Their push gives your plans a deadline, and deadlines turn out to be useful. Over time, you rebel less for the sake of it and more for things that truly matter to you.',
     ],
   },
@@ -78,20 +78,20 @@ export const SYNASTRY_MARS_SQUARE_URANUS: AspectCopy = {
       'The way back starts with an agreement made in calm times. Fights here feed on surprise, so remove some of it. Pick a regular time each week to raise complaints, like Sunday after breakfast. Small issues then wait for that slot, and the random explosions grow rare. Many pairs find half their fights vanish once the fights have a place to go.',
     ],
     longRun: [
-      'Years in, the danger is exhaustion. Constant friction wears on a household, especially with children watching. One partner may begin to live a secret life of freedom, like a hidden hobby or a separate group of friends, to escape the pressure. The other senses it and tightens control, which feeds the cycle.',
+      'Over a long stretch, the danger is exhaustion. Constant friction wears on a household, especially with children watching. One partner may begin to live a secret life of freedom, like a hidden hobby or a separate group of friends, to escape the pressure. The other senses it and tightens control, which feeds the cycle.',
       'What helps is giving each planet its own territory. The Mars person runs some parts of shared life, and the Uranus person runs others, and each trusts the other there. One handles the travel plans, and the other handles home repairs, with no second guessing. Clear lanes turn the square from a battlefield into a working partnership.',
     ],
     forA: [
-      'For the Mars person, strain feels like hitting a wall that moves. Every time you set a direction, the Uranus person veers away. You may feel disrespected and grow louder or more controlling. Underneath, you may fear that this person will never be a steady partner, and that fear makes you push harder still.',
+      'When the square bites and you hold the Mars, it feels like hitting a wall that moves. Every time you set a direction, the Uranus person veers away. You may feel disrespected and grow louder or more controlling. Underneath, you may fear that this person will never be a steady partner, and that fear makes you push harder still.',
       'Your best move is to pick your battles. Ask yourself which plans truly need your control and let the rest go loose. When you give the Uranus person real freedom on purpose, they often choose to stay close. Put your extra fire into a sport or a goal of your own, where pushing gets you somewhere.',
     ],
     forB: [
-      'For the Uranus person, strain feels like a cage closing in. The Mars person\'s demands, even small ones, can feel like orders. You may rebel just to feel free, showing up late or changing plans without warning. Then you feel guilty, or you double down and call it honesty, and the cycle starts again.',
+      'When the square bites and you hold the Uranus, it feels like a cage closing in. The Mars person\'s demands, even small ones, can feel like orders. You may rebel just to feel free, showing up late or changing plans without warning. Then you feel guilty, or you double down and call it honesty, and the cycle starts again.',
       'Your best move is to say what you need before you rebel. Tell the Mars person which parts of life you need to keep open. Then keep your word on the parts you agree to fix in place. Steady follow through on small promises buys you a great deal of freedom on the big ones.',
     ],
   },
   growth: [
-    'The growth path for Mars square Uranus is turning friction into fuel. The heat between you is useful. Point it at a shared problem, like renovating a wreck of a house or training for a hard race together, and the same energy that sparked fights starts building something you can both be proud of.',
+    'Growth with this square means turning friction into fuel. The heat between you is useful. Point it at a shared problem, like renovating a wreck of a house or training for a hard race together, and the same energy that sparked fights starts building something you can both be proud of.',
     'Learn to share the wheel. Take turns deciding, one week each, or split decisions by area. The Mars person practices letting go of control. The Uranus person practices staying put when it feels tight. Both are hard. Both make the bond much stronger, and they make each person easier to live with anywhere.',
     'Respect the shock. When the Uranus person says something jarring, the Mars person can ask what truth sits under it before reacting. When the Mars person pushes, the Uranus person can ask what need sits under the push. Squares grow kinder when each person looks for the reason behind the jolt.',
   ],

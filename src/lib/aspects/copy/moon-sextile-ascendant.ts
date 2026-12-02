@@ -43,11 +43,11 @@ export const MOON_SEXTILE_ASCENDANT: AspectCopy = {
       'You tend to spend in ways that keep you connected, like dinners with friends and thoughtful gifts. That spending often comes back in kind. To save, make it social. Start a savings challenge with a sibling, or split bulk groceries with a neighbor. You stay on track better when someone else is in it with you.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a steady hum of okay. You have bad days like anyone, and you also have good ways out of them. A walk to the corner store and a chat with the cashier can turn your mood around. You know where your own reset buttons are, and you can reach them.',
+      'Most days feel like a steady hum of okay. You have bad days like anyone, and you also have good ways out of them. A walk to the corner store and a chat with the cashier can turn your mood around. You know where your own reset buttons are, and you can reach them.',
       'Talking helps you understand yourself. You often find out how you feel by saying it out loud. A phone call with a sister can sort out a muddle that would take a week of thinking alone. Writing works too. A short journal entry before bed can turn a tangled day into something clear.',
     ],
     actions: [
-      'In action, you move best with others. You start a new workout plan because a friend asked you to join, and you keep going because she waits for you at the gym door every Tuesday. Shared goals give your feelings a home. You do more, and enjoy it more, with company.',
+      'Company is your best motivator. You start a new workout plan because a friend asked you to join, and you keep going because she waits for you at the gym door every Tuesday. Shared goals give your feelings a home. You do more, and enjoy it more, with company.',
       'You are also good at small, useful moves. You fix the squeaky gate before it drives anyone crazy. You bring extra chairs to the block party because you guessed more people would come. These little acts build goodwill, and goodwill turns into favors and friendships later on.',
     ],
   },
@@ -76,7 +76,7 @@ export const MOON_SEXTILE_ASCENDANT: AspectCopy = {
       'Lending to friends is another leak. You help a buddy out and then feel awkward asking for the money back. Before you lend, decide whether it is a gift or a loan, and say which out loud. If you would miss the money, agree on a date. Clear terms keep both the cash and the friendship safe.',
     ],
     feelings: [
-      'Inside, the strain can feel like loneliness in a crowd. You chat all day and come home feeling oddly empty. The connections are pleasant, yet few of them reach the soft middle of you. That gap is a signal. It points toward one or two people who could hear the bigger story, if you choose to tell it.',
+      'The inner ache here is loneliness in a crowd. You chat all day and come home feeling oddly empty. The connections are pleasant, yet few of them reach the soft middle of you. That gap is a signal. It points toward one or two people who could hear the bigger story, if you choose to tell it.',
       'You may also dodge heavy feelings. When sadness comes, you text someone or head out the door. Distraction works for a while. Sometimes, though, a feeling needs you to stay put with it for ten minutes. Sit on the back step with the sad thing. It often passes faster once you let it speak.',
     ],
     actions: [
@@ -94,7 +94,7 @@ export const MOON_SEXTILE_ASCENDANT: AspectCopy = {
     'In earth and water, the sextile is gentle and practical. Picture the Moon in Taurus with Cancer rising, or the Moon in Scorpio with Virgo rising. Feelings show through care and useful help. You might leave a casserole on a neighbor\'s porch the week her baby arrives, with a note saying the dish never needs returning. Chances come through family, old friends and steady routines. The risk is clinging to familiar people and places when a new door opens.',
   ],
   outOfSign:
-    'Sometimes the Moon and the Ascendant form a sextile by degree across a sign line, so the signs break the usual pattern. Picture the Ascendant at 28 degrees of Gemini and the Moon at 1 degree of Virgo, 63 degrees apart. By sign, these two make a square, so the ease comes with a little grit. The help is real and asks for a bit more effort. A chatty Gemini manner meets a careful Virgo heart. You may talk easily with anyone, then go home and worry over every word you said.',
+    'A sextile can also form by degree across a sign line, so the signs break the usual pattern. Picture the Ascendant at 28 degrees of Gemini and the Moon at 1 degree of Virgo, 63 degrees apart. By sign, these two make a square, so the ease comes with a little grit. The help is real and asks for a bit more effort. A chatty Gemini manner meets a careful Virgo heart. You may talk easily with anyone, then go home and worry over every word you said.',
   faq: [
     {
       q: 'What does Moon sextile Ascendant mean in a birth chart?',

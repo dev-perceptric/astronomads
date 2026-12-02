@@ -20,7 +20,7 @@ export const SYNASTRY_MARS_QUINTILE_URANUS: AspectCopy = {
   quote: 'Your Mars supplies the nerve, their Uranus supplies the twist, and practice turns the two into a signature.',
   best: {
     overview: [
-      'At its best, Mars quintile Uranus feels like a creative partnership that clicks. Two people start messing around with an idea, and something clever comes out of it. A pair of friends might film short comedy sketches on a phone and slowly get good enough to draw a real audience. The talent was there from the start. Practice made it shine.',
+      'When it works, Mars quintile Uranus is a creative partnership that clicks. Two people start messing around with an idea, and something clever comes out of it. A pair of friends might film short comedy sketches on a phone and slowly get good enough to draw a real audience. The talent was there from the start. Practice made it shine.',
       'This contact rewards doing over talking. The pair get better each time they make something together. Their first attempt may be rough, like a wobbly bookshelf built from scrap. By the tenth, they have a style others recognize. Skill and trust grow side by side, because each success shows they can count on the other.',
       'There is also a sense of play in this quintile. These two enjoy testing limits in clever ways, and they love a good puzzle. A broken dishwasher becomes a challenge they solve together with a coat hanger and a video tutorial. Life with them feels inventive, and even chores can turn into small experiments.',
     ],
@@ -31,7 +31,7 @@ export const SYNASTRY_MARS_QUINTILE_URANUS: AspectCopy = {
     },
     attraction: [
       'Attraction here often starts with admiration. The Mars person notices how the Uranus person thinks, maybe a strange solution to a work problem or a wild idea tossed out at a party. The Uranus person notices the Mars person\'s nerve, the way they act on ideas others only joke about. Respect for each other\'s skill becomes a kind of flirting.',
-      'Romance grows through shared making. A couple might build a tiny house on a trailer or design a garden full of odd plants, and fall deeper in love along the way. Couples of any gender can share this. The pleasure comes from building something that carries both of their fingerprints, and then seeing it work.',
+      'Romance grows through shared making. A couple might build a tiny house on a trailer or design a garden full of odd plants, and fall deeper in love along the way. It works for any couple, whatever their genders. The pleasure comes from building something that carries both of their fingerprints, and then seeing it work.',
       'In private, the quintile brings inventiveness and a sense of fun. Neither person likes the same routine forever. The Uranus person suggests something new, and the Mars person brings the energy to try it. Over the years they develop their own private style together, a mix of daring and humor that belongs to them alone.',
     ],
     friendship: [
@@ -47,11 +47,11 @@ export const SYNASTRY_MARS_QUINTILE_URANUS: AspectCopy = {
       'Commitment holds best when the creative partnership is fed. A shared craft gives this pair a reason to keep showing up, even in dull seasons. Moon and Venus contacts elsewhere add warmth and comfort. With those, Mars quintile Uranus becomes a lifelong creative bond that others admire and envy a little.',
     ],
     forA: [
-      'For the Mars person, this contact feels like finding a creative partner who makes your energy smarter. You have the drive. The Uranus person shows you where to aim it in surprising ways. Projects with them feel like play, and you find yourself producing better work than you ever did alone.',
+      'With your Mars on this quintile, you find a creative partner who makes your energy smarter. You have the drive. The Uranus person shows you where to aim it in surprising ways. Projects with them feel like play, and you find yourself producing better work than you ever did alone.',
       'You also grow bolder in a new way. Their odd ideas give you courage to try things that seemed too strange. Over time, your own style becomes more original. Many Mars people with this aspect say the Uranus person taught them that taking a risk can be an art, practiced and refined.',
     ],
     forB: [
-      'For the Uranus person, the Mars person feels like the hands that build your ideas. Your mind races ahead, and they turn your sketches into real things, often by the weekend. You feel valued for your strangeness. With them, your odd insights become useful, which can feel like a gift you had stopped hoping for.',
+      'With your Uranus on this quintile, the Mars person becomes the hands that build your ideas. Your mind races ahead, and they turn your sketches into real things, often by the weekend. You feel valued for your strangeness. With them, your odd insights become useful, which can feel like a gift you had stopped hoping for.',
       'You also learn the value of practice. Uranus loves the flash of insight and can lose interest after. The Mars person keeps you going until the idea works. That steady push helps you build real skill, and you discover that the hard middle part of a project has its own rewards.',
     ],
   },
@@ -78,20 +78,20 @@ export const SYNASTRY_MARS_QUINTILE_URANUS: AspectCopy = {
       'The way back is to drop the cleverness for a moment. Say the simple, plain thing: I felt hurt, or I need help. This pair are so good at being smart that being soft can feel strange. It is also the skill that makes everything else they build together last.',
     ],
     longRun: [
-      'Years in, the danger is letting the talent fade. Busy lives leave no room for shared making, and the pair forget how good they were together. The spark between them dims, and neither one can say why. Often the answer is simple: they stopped building things side by side, and the bond lost its favorite language.',
+      'Later on, the talent can fade from lack of use. Busy lives leave no room for shared making, and the pair forget how good they were together. The spark between them dims, and neither one can say why. Often the answer is simple: they stopped building things side by side, and the bond lost its favorite language.',
       'What helps is protecting creative time. Keep one shared project going, even a small one like a yearly holiday card you design together or a garden bed you plan each spring. The quintile wakes up with practice. Couples who return to making things often find the old spark is right where they left it.',
     ],
     forA: [
-      'For the Mars person, strain feels like your energy being used for someone else\'s ideas. You do the hard work, and the Uranus person moves on to the next shiny thing. You may feel like a tool more than a partner. Or you may push to finish every project and grow frustrated when they lose interest.',
+      'With your Mars on a strained quintile, your energy can feel used up on someone else\'s ideas. You do the hard work, and the Uranus person moves on to the next shiny thing. You may feel like a tool more than a partner. Or you may push to finish every project and grow frustrated when they lose interest.',
       'Your best move is to bring your own ideas to the table. You have a creative streak too. Ask to lead one project, start to finish, with the Uranus person as your helper. Sharing the roles makes the partnership feel equal and lets your own talent show in a fresh light.',
     ],
     forB: [
-      'For the Uranus person, strain feels like your ideas being taken over. The Mars person grabs your vision and runs it their way. You may feel unseen, or you may start hiding your best thoughts. Or you may get bored and drift off, leaving the Mars person stuck with half a project.',
+      'With your Uranus on a strained quintile, your ideas can feel taken over. The Mars person grabs your vision and runs it their way. You may feel unseen, or you may start hiding your best thoughts. Or you may get bored and drift off, leaving the Mars person stuck with half a project.',
       'Your best move is to stay with one idea past the exciting start. Follow it through the boring middle with the Mars person beside you. Say which parts matter most to you, and let go of the rest. Seeing an idea finished together can feel better than any new flash of insight.',
     ],
   },
   growth: [
-    'The growth path for Mars quintile Uranus is practice. This is a talent aspect, and talents grow with use. Pick a craft you both enjoy, from woodworking to writing songs, and work at it together over months and years. The skill you build becomes a shared language and a source of pride.',
+    'Practice is how Mars quintile Uranus grows. This is a talent aspect, and talents grow with use. Pick a craft you both enjoy, from woodworking to writing songs, and work at it together over months and years. The skill you build becomes a shared language and a source of pride.',
     'Balance clever with kind. This pair can be dazzling, and they need warmth too. Make time for plain moments with no project at all, like a slow breakfast or a walk with no destination. The quintile shines brightest when the people behind it feel loved, beyond being admired for their skill.',
     'Finish things. The Uranus side loves to start, and the Mars side loves to push, and together they can leave a trail of half built ideas. Pick projects small enough to complete, then celebrate each one. Every finished piece adds to the pair\'s confidence and to the style that is theirs alone.',
   ],

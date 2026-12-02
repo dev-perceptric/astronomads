@@ -64,30 +64,30 @@ export const URANUS_SQUARE_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, the strain can show up as picking fights for the charge of it. A calm week feels suspicious, so you poke at small things until sparks fly. Your partner may feel they live on a fault line. Often the real need is change, and change can be planned together, like a new city or a shared project.',
-      'You may also bolt when love starts to feel serious. A partner talks about moving in, and suddenly you feel an urge to book a solo trip. The fear is real, and it usually passes once you name it. Saying "I love you and I feel boxed in right now" opens a door that slamming one never will.',
-      'Some people with this square choose partners who are wildly unstable, and then spend years reacting to their chaos. The drama can feel like being alive. In truth it drains you. A steady partner might seem dull at first, yet a steady partner frees your energy for real adventures out in the world.',
+      'Bolting is another risk when love starts to feel serious. A partner talks about moving in, and suddenly you feel an urge to book a solo trip. The fear is real, and it usually passes once you name it. Saying "I love you and I feel boxed in right now" opens a door that slamming one never will.',
+      'Another trap is choosing partners who are wildly unstable, then spending years reacting to their chaos. The drama can feel like being alive. In truth it drains you. A steady partner might seem dull at first, yet a steady partner frees your energy for real adventures out in the world.',
     ],
     career: [
       'At work, you may leave right before the payoff. You put two years into a project, feel the walls closing in, and quit three months before the promotion. Bosses may see you as brilliant and risky. Before any big exit, wait one week and talk to someone who knows your patterns. Often the itch passes.',
-      'You may also turn every disagreement into a stand. A small change in schedule becomes a speech about freedom, and coworkers tune out. Save your fire for the issues that truly matter, like safety or fairness. People rally behind you far more readily when you raise your voice only for the big things.',
+      'Every disagreement can also turn into a stand. A small change in schedule becomes a speech about freedom, and coworkers tune out. Save your fire for the issues that truly matter, like safety or fairness. People rally behind you far more readily when you raise your voice only for the big things.',
     ],
     money: [
       'With money, the strain is big swings. A sudden move costs a deposit, and a sudden career change costs a year of income. Each leap might be worth it. Together they can leave you starting over far too often. A rule of thumb helps a lot here: never make two big changes in the same year.',
       'Rash bets can tempt you too, like putting rent money into a new coin or a friend\'s wild startup. The thrill of risk feels like freedom. Real freedom, though, comes from having enough saved to turn down a bad job. Build that cushion first, and take risks only with money you can afford to lose.',
     ],
     feelings: [
-      'Inside, the strain can feel like tension that never fully lets go. Shoulders stay up near your ears. Sleep comes late. Small surprises, like a canceled train, can set off a flash of anger out of proportion. Your nervous system may be running on high alert, as if waiting for the next shock to arrive.',
+      'Your body often holds this strain as tension that never fully lets go. Shoulders stay up near your ears. Sleep comes late. Small surprises, like a canceled train, can set off a flash of anger out of proportion. Your nervous system may be running on high alert, as if waiting for the next shock to arrive.',
       'Some people with this square also feel misunderstood by family. The way you are seen at home may clash with who you know yourself to be, and holidays can feel tense. Finding a chosen family, people who see you clearly, eases that ache. So does making peace with relatives who may take years to catch up.',
     ],
     actions: [
-      'In action, the strain is acting before thinking. You may dye your hair blue the week before your sister\'s wedding, or drop a class halfway through out of spite. These moves feel like freedom in the moment. Later they can feel like a show put on for an audience who never asked for one.',
+      'Acting before thinking is the classic misstep here. You may dye your hair blue the week before your sister\'s wedding, or drop a class halfway through out of spite. These moves feel like freedom in the moment. Later they can feel like a show put on for an audience who never asked for one.',
       'You may also be prone to small accidents when tense. Stubbed toes, dropped phones and fender benders tend to cluster around stressful weeks. Your body is telling you to slow down. A few deep breaths before driving, or a walk before a hard talk, can keep that nervous charge from spilling out sideways.',
     ],
   },
   growth: [
     'The main work with Uranus square Ascendant is turning friction into fuel. Each time you feel the itch, ask what it wants to change. Then take one small step toward that change today. Small steps let the pressure out bit by bit, so it never builds to the point where you blow up a life you mostly love.',
     'Next, pick your rebellions on purpose. Make a short list of the things you truly want to change in your family, your work or the world. Fight for those with all your heart. Let the rest go. A rebel with a clear focus changes far more than a rebel who fights everything in sight.',
-    'Care for your nervous system every day. Hard exercise, regular sleep, time outdoors and less caffeine all calm the wires. Some people with this square love cold showers or long runs before work. Find your own way to burn off the charge, and the inventive side of this aspect gets room to shine.',
+    'Care for your nervous system every day. Hard exercise, regular sleep, time outdoors and less caffeine all calm the wires. Cold showers or long runs before work suit many people with this square. Find your own way to burn off the charge, and the inventive side of this aspect gets room to shine.',
     'Finally, build one thing that lasts. It might be a long friendship, a savings account or a garden you tend for ten years. Stability gives your changes something to push against and come home to. With a steady base, your bold turns start to read like chapters in one good story.',
   ],
   bySign: [
@@ -100,11 +100,11 @@ export const URANUS_SQUARE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Uranus square Ascendant mean in a birth chart?',
-      a: 'It means Uranus and your Ascendant were about 90 degrees apart at your birth, within 6 degrees of exact. The planet of change presses on your outer self, so you feel driven to break free from roles and routines. Life often brings turning points through home or career. The friction can be tiring, and it builds great courage.',
+      a: 'When you were born, Uranus sat about 90 degrees from your Ascendant, within 6 degrees of exact. The planet of change presses on your outer self, so you feel driven to break free from roles and routines. Life often brings turning points through home or career. The friction can be tiring, and it builds great courage.',
     },
     {
       q: 'Why does Uranus square Ascendant need an exact birth time?',
-      a: 'The Ascendant moves about one degree every four minutes. With a 6 degree orb, a birth time off by 25 minutes or so can change the answer. Use the time from a birth certificate if you can. Family memories like "just after lunch" are a start, though they leave this aspect uncertain.',
+      a: 'Your rising degree advances roughly one degree every four minutes of clock time. With a 6 degree orb, a birth time off by 25 minutes or so can change the answer. Use the time from a birth certificate if you can. Family memories like "just after lunch" are a start, though they leave this aspect uncertain.',
     },
     {
       q: 'Is Uranus square Ascendant a bad aspect?',

@@ -31,7 +31,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
     },
     attraction: [
       'Chemistry here feels fresh and easy. The Mars person is drawn to the Uranus person\'s originality, maybe a strange laugh or a habit of wearing two different socks on purpose. The Uranus person loves how the Mars person acts on desire without games. The attraction feels free of pressure, which makes it stronger.',
-      'Romance has a light, adventurous feel. Dates happen in odd places, like an escape room or a bowling alley at two in the morning. Couples of any gender can share this. Both people feel free to suggest something wild, and both feel free to say no without hurting the other. That freedom keeps desire alive.',
+      'Romance has a light, adventurous feel. Dates happen in odd places, like an escape room or a bowling alley at two in the morning. Gender makes no difference here. Both people feel free to suggest something wild, and both feel free to say no without hurting the other. That freedom keeps desire alive.',
       'In private, the trine brings a playful, inventive kind of passion. The Uranus person suggests new ideas, and the Mars person brings energy and nerve. Neither shames the other. Over the years, this openness lets the pair keep discovering each other, so sex stays fun long after the first months have passed.',
     ],
     friendship: [
@@ -47,17 +47,17 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
       'Commitment comes easily when both people value freedom inside it. This pair often design a relationship that fits them, with separate hobbies and plenty of trust. Moon and Saturn contacts elsewhere add depth and staying power. With those, Mars trine Uranus keeps the shared life bright and fun into old age.',
     ],
     forA: [
-      'For the Mars person, this contact feels like freedom to be your boldest self. The Uranus person never asks you to shrink. Your energy feels welcome, and your plans feel more exciting with them on board. You find yourself trying things you wanted to try for years, like a solo hike or a new trade, with their cheering in your ear.',
+      'If yours is the Mars, this trine gives you freedom to be your boldest self. The Uranus person never asks you to shrink. Your energy feels welcome, and your plans feel more exciting with them on board. You find yourself trying things you wanted to try for years, like a solo hike or a new trade, with their cheering in your ear.',
       'You also feel your drive get smarter. The Uranus person often sees a shortcut or a fresh angle that saves you effort. Walls you once pushed through turn out to have doors. Over time you become more creative in how you go after what you want, and more relaxed about surprises.',
     ],
     forB: [
-      'For the Uranus person, the Mars person feels like someone who truly gets your need for space. They give it without being asked, and they never seem threatened by your odd ideas. With them, you can be fully yourself. That trust makes you want to stay close, which surprises you a little.',
+      'If yours is the Uranus, the Mars person seems to truly get your need for space. They give it without being asked, and they never seem threatened by your odd ideas. With them, you can be fully yourself. That trust makes you want to stay close, which surprises you a little.',
       'You also feel energized. Your ideas get legs when the Mars person is around. A notion you mention at breakfast might be a real plan by dinner. You learn that acting on your vision can be fun, and that sharing it with someone makes it bigger than it would be alone.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trouble with this trine is how easy it feels. Because things flow, the pair may skip the work every relationship needs. Hard talks about money or kids get pushed back for another fun weekend. Years later, the pair wake up to find the adventure was great and the foundation is thin.',
+      'When this trine goes wrong, the ease itself is the trouble. Because things flow, the pair may skip the work every relationship needs. Hard talks about money or kids get pushed back for another fun weekend. Years later, the pair wake up to find the adventure was great and the foundation is thin.',
       'There can also be too much freedom. Each person gives the other so much space that they drift into separate lives. The Mars person chases a goal, the Uranus person chases a new crowd, and they meet for dinner like old friends. The way back is simple: choose closeness on purpose, the same way you choose adventure.',
     ],
     lines: {
@@ -78,20 +78,20 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
       'The way back is to treat a hard talk as another kind of adventure. Pick a calm time, maybe on a walk, and name one thing that bothers you. Keep it short and kind. This pair recover fast once they start, and many find that honest talk brings back the very spark they feared it would kill.',
     ],
     longRun: [
-      'Years in, the danger is drifting apart without a fight. Life fills with work and separate hobbies. Each person stays happy enough on their own track, and the shared adventures grow rare. One day they notice they have little left in common besides fond memories. Nobody did anything wrong. The ease simply stopped being tended.',
+      'Further down the line, the pair can drift apart without a single fight. Life fills with work and separate hobbies. Each person stays happy enough on their own track, and the shared adventures grow rare. One day they notice they have little left in common besides fond memories. Nobody did anything wrong. The ease simply stopped being tended.',
       'What helps is a shared project that stretches over years, like restoring an old cabin or learning a language for a move abroad. Big goals give the trine a direction. Keep one adventure on the calendar each season, and the old ease comes back fast. These two rarely need much to get going again.',
     ],
     forA: [
-      'For the Mars person, strain feels like having a partner who is always a little out of reach. You give the Uranus person freedom, and they take it, maybe too much. You may start to feel like an option more than a priority. Or you may get bored and chase new goals alone, telling yourself it is fine.',
+      'If yours is the Mars, trouble arrives as a partner who is always a little out of reach. You give the Uranus person freedom, and they take it, maybe too much. You may start to feel like an option more than a priority. Or you may get bored and chase new goals alone, telling yourself it is fine.',
       'Your best move is to ask for closeness plainly. Say I want more time with just us. The Uranus person often has no idea you feel this way, because things look fine from their side. When you speak up, they usually respond warmly. Your directness is a gift here, and they need it.',
     ],
     forB: [
-      'For the Uranus person, strain feels like freedom that has turned lonely. The Mars person gives you so much room that you wonder if they care. Or you notice that you have stopped sharing your ideas with them, and you miss the old energy between you. Something drifted, and you can barely say when.',
+      'If yours is the Uranus, trouble arrives as freedom that has turned lonely. The Mars person gives you so much room that you wonder if they care. Or you notice that you have stopped sharing your ideas with them, and you miss the old energy between you. Something drifted, and you can barely say when.',
       'Your best move is to bring them back into your world. Share the new idea before you act on it alone. Invite them into the project. The Mars person loves to help, and asking for that help is a sign of trust they will treasure. Freedom feels richer when someone you love is part of it.',
     ],
   },
   growth: [
-    'The growth path for Mars trine Uranus is using the gift on purpose. The flow is there. The work is steering it. Pick big shared adventures, like a year abroad or a business built around a strange idea, and let the ease carry you further than most pairs would dare to go.',
+    'The work of this trine is using the gift on purpose. The flow is there. The work is steering it. Pick big shared adventures, like a year abroad or a business built around a strange idea, and let the ease carry you further than most pairs would dare to go.',
     'Add depth to the fun. Make room for slow evenings and hard talks, and treat them as part of the adventure. The trine makes it easy to stay light. Choosing to go deep sometimes turns an easy match into a lasting one, and gives the excitement something solid to stand on.',
     'Guard the shared time. Freedom is a strength here, and too much of it can scatter a pair. A standing date or a yearly trip that belongs to the two of you keeps the connection central. Small rituals matter, even for a couple who love surprises, and maybe most of all for them.',
   ],
@@ -102,7 +102,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
     'In water signs, the trine works through feeling and instinct. Water reads moods, so this pair sense when the other needs change or comfort. If your Mars is in Pisces and their Uranus is in Scorpio, you might leave a stressful city for a seaside town on a shared gut feeling, and find it was the right call. The bond runs deep and surprising. The risk is moodiness, so naming feelings out loud keeps the flow clear.',
   ],
   outOfSign:
-    'A trine can also form across a sign line, by degree. One person\'s Mars at 28° Gemini and the other person\'s Uranus at 2° Scorpio sit 124 degrees apart, which counts on our charts, even though Gemini and Scorpio share no element. The flow is real, yet a little less smooth. The Mars person acts with Gemini speed and curiosity, while the Uranus person changes things through Scorpio depth. The ease is there, with a bit more to learn about each other\'s style.',
+    'A trine can also form across a sign line, by degree. One person\'s Mars at 28° Gemini and the other person\'s Uranus at 2° Scorpio sit 124 degrees apart, which counts on our charts, even though Gemini and Scorpio share no element. The flow still works, though it carries a slight bump. The Mars person acts with Gemini speed and curiosity, while the Uranus person changes things through Scorpio depth. The ease is there, with a bit more to learn about each other\'s style.',
   faq: [
     {
       q: 'Is Mars trine Uranus in synastry a good aspect?',
@@ -114,7 +114,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Is Mars trine Uranus a sign of attraction?',
-      a: 'It can be. The pull here is exciting and easy, with a sense of freedom that many people find very attractive. It is lighter than a Venus and Mars contact and less intense than a conjunction. Many couples say this trine kept their love life fun and fresh over the years.',
+      a: 'Often, yes. This trine brings an exciting, easy pull, with a sense of freedom that many people find very attractive. It is lighter than a Venus and Mars contact and less intense than a conjunction. Many couples say this trine kept their love life fun and fresh over the years.',
     },
     {
       q: 'Why does it feel so easy with this person?',

@@ -39,7 +39,7 @@ export const URANUS_BIQUINTILE_ASCENDANT: AspectCopy = {
       'Breakthroughs may arrive later than you hoped. Peers may rise faster in their twenties. In your forties or fifties, a problem appears that only your odd background can solve, and suddenly you are the expert everyone calls. Trust the slow build. The years that felt like detours were often the training ground.',
     ],
     money: [
-      'With money, this aspect often pays off in the second half of life. A side interest you kept for decades, like restoring old radios or growing rare peppers, can turn into steady income once you finally treat it as a business. The skill was ready long before the market was. Patience pays here.',
+      'Money from this aspect tends to arrive in the second half of life. A side interest you kept for decades, like restoring old radios or growing rare peppers, can turn into steady income once you finally treat it as a business. The skill was ready long before the market was. Patience pays here.',
       'You also tend to spot value where others see junk. A box of old tools at a yard sale or a forgotten corner of a market can become a smart investment in your hands. Test these hunches small, then grow the ones that work. Over time, your odd eye can build real wealth.',
     ],
     feelings: [
@@ -55,7 +55,7 @@ export const URANUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       'The hard side of Uranus bi-quintile Ascendant is doubting the gift. Because it shows slowly, you may decide it simply is absent. You compare yourself to friends who found their path at twenty and feel behind. The truth is that your timeline is different. A late bloom is still a bloom, and often a richer one.',
       'Another strain is feeling out of step. Your ideas may arrive too early or too strangely for the people around you. A suggestion at work gets laughed off, and five years later the company adopts it as its own. That pattern can sting. Keeping a record of your ideas, with dates, helps you trust your instincts.',
-      'Some people with this aspect also wait for permission that never comes. They sense their odd talent and hide it, hoping someone will invite it out. Few people will. The gift asks you to bring it forward yourself, even awkwardly, even late. The first step is often the hardest and the most freeing.',
+      'Waiting for permission that never comes is another trap. You sense your odd talent and hide it, hoping someone will invite it out. Few people will. The gift asks you to bring it forward yourself, even awkwardly, even late. The first step is often the hardest and the most freeing.',
     ],
     lines: {
       love: 'Feeling misread in love until you learn to share your strange inner world.',
@@ -64,24 +64,24 @@ export const URANUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, you may feel misunderstood for years. Partners may see a calm surface and miss the inventive world inside. You might hide that world, fearing it seems too strange. Sharing one odd interest at a time, like your fascination with old maps of the Moon, lets a partner discover the real you at a gentle pace.',
-      'You may also hold back your playful side until you feel completely safe, which can take a long time. Partners may sense distance. Letting a little silliness out early, like inventing a ridiculous song while doing the dishes, shows them who you are and invites them to play along. Small risks like this build trust fast.',
-      'Some people with this aspect choose very conventional partners as a way to stay safe, and then feel stifled later. Others wait for someone just as unusual as they are. A good match often lies between: a partner steady enough to lean on and curious enough to follow you into strange new ideas.',
+      'Your playful side may stay hidden until you feel completely safe, which can take a long time. Partners may sense distance. Letting a little silliness out early, like inventing a ridiculous song while doing the dishes, shows them who you are and invites them to play along. Small risks like this build trust fast.',
+      'One pattern is choosing a very conventional partner as a way to stay safe, then feeling stifled later. Another is waiting for someone just as unusual as you are. A good match often lies between: a partner steady enough to lean on and curious enough to follow you into strange new ideas.',
     ],
     career: [
       'At work, recognition may come slowly. You may see peers promoted while your odd ideas wait in a drawer. Frustration can build. Keep developing those ideas on the side, and look for small places to test them. A single successful pilot project can change how your bosses see you within months.',
-      'You may also doubt a late career change. Starting over at forty five can feel foolish when friends are settling in. Yet this aspect often rewards exactly that leap. Take a class, build a small portfolio and talk to people already in the field. Your unusual background will likely become your edge.',
+      'Doubt often shadows a late career change. Starting over at forty five can feel foolish when friends are settling in. Yet this aspect often rewards exactly that leap. Take a class, build a small portfolio and talk to people already in the field. Your unusual background will likely become your edge.',
     ],
     money: [
       'With money, you may undervalue strange skills because they came slowly or feel like hobbies. You fix a neighbor\'s antique clock for free when a collector would pay well. Pricing your work fairly feels awkward at first. With practice, it becomes the step that turns a lifelong interest into real income.',
       'You may also hold back from investing in your own late projects, fearing it is too late to start. Time feels short. Yet many people with this aspect do their best earning after fifty. Set aside a small, steady sum to support your experiments. Treat them as a long bet on your future self.',
     ],
     feelings: [
-      'Inside, the strain can feel like a restless hum with no outlet. You sense a gift without knowing what it is for. Days can feel slightly off, as if you were waiting for a call that never comes. Trying many small creative outlets, without pressure, often reveals where that energy wants to go.',
+      'When this talent is blocked, a restless hum with no outlet fills the background. You sense a gift without knowing what it is for. Days can feel slightly off, as if you were waiting for a call that never comes. Trying many small creative outlets, without pressure, often reveals where that energy wants to go.',
       'Some people with this bi-quintile also feel lonely in their oddness. Old friends may drift when you change course later in life. New circles take time to find. Online groups or local clubs built around your strange interest can become a second home, full of people who speak your language.',
     ],
     actions: [
-      'In action, the strain can be stalling. You plan the project for years and never start, waiting for the perfect time. The perfect time rarely arrives. Starting badly, today, teaches you more than planning well for another decade. One small rough draft can break a long spell of waiting and open the door.',
-      'You may also develop odd habits that push people away, like lecturing about your latest obsession through an entire dinner. These quirks often grow when your real talent has no outlet. Give the gift a proper channel, and the side habits usually soften on their own, sometimes within weeks. One hour a week at a workbench can be enough.',
+      'Stalling is the habit that holds this gift back. You plan the project for years and never start, waiting for the perfect time. The perfect time rarely arrives. Starting badly, today, teaches you more than planning well for another decade. One small rough draft can break a long spell of waiting and open the door.',
+      'Odd habits can also creep in and push people away, like lecturing about your latest obsession through an entire dinner. These quirks often grow when your real talent has no outlet. Give the gift a proper channel, and the side habits usually soften on their own, sometimes within weeks. One hour a week at a workbench can be enough.',
     ],
   },
   growth: [
@@ -96,7 +96,7 @@ export const URANUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Uranus bi-quintile Ascendant need an exact birth time?',
-      a: 'Yes, very much so. The Ascendant moves about one degree every four minutes, and the orb here is only 2 degrees. A birth time off by ten minutes can make the aspect disappear. Only a time recorded at birth, such as on a certificate, makes this reading reliable.',
+      a: 'Yes, very much so. The rising degree shifts by roughly fifteen degrees an hour, and the orb here is only 2 degrees. A birth time off by ten minutes can make the aspect disappear. Only a time recorded at birth, such as on a certificate, makes this reading reliable.',
     },
     {
       q: 'Why is this called a late bloomer aspect?',

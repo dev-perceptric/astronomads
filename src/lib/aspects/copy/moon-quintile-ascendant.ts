@@ -76,7 +76,7 @@ export const MOON_QUINTILE_ASCENDANT: AspectCopy = {
       'You may also undercharge for creative work. Because it comes from the heart, asking for money can feel strange. Your craft has value. Set a fair price and hold to it. Clients who value your touch will pay for it, and the ones who balk were never your clients anyway.',
     ],
     feelings: [
-      'Inside, the strain can feel like a gap between your inner life and your outer show. You may feel one way and present another, simply because the show comes so easily. Over time, that gap gets tiring. Let yourself be seen on an off day, unstyled and plain. Real friends will love that version too.',
+      'A gap can open between your inner life and your outer show. You may feel one way and present another, simply because the show comes so easily. Over time, that gap gets tiring. Let yourself be seen on an off day, unstyled and plain. Real friends will love that version too.',
       'You may also judge your feelings by how they look. A messy cry feels wrong, so you hold it in until you can cry gracefully, which may be never. Feelings keep their own schedule. Let them come out as they are, without editing. The art can come later, once the feeling has had its say.',
     ],
     actions: [

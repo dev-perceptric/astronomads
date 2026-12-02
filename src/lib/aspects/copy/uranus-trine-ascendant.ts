@@ -7,7 +7,7 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your originality fits you like your own skin: change comes easily, and people tend to welcome the surprising parts of you.',
   intro:
-    'Uranus trine Ascendant joins the planet of invention to your rising sign in a smooth angle of 120 degrees. Your outer self and your inner rebel share a common style, so being different feels natural and almost effortless. People often find your quirks charming. You handle change and new ideas with a calm that others envy. This trine needs an exact birth time to confirm, and it works through flow more than force. The main catch is that easy gifts can sit unused. Aim it at something, and it can carry you a long way.',
+    'With Uranus trine Ascendant, the planet of the new meets your rising sign at a smooth 120 degrees. Your outer self and your inner rebel share a common style, so being different feels natural and almost effortless. People often find your quirks charming. You handle change and new ideas with a calm that others envy. This trine needs an exact birth time to confirm, and it works through flow more than force. The main catch is that easy gifts can sit unused. Aim it at something, and it can carry you a long way.',
   keywords: {
     best: ['natural originality', 'easy reinvention', 'relaxed with change', 'inventive play', 'open mind', 'lucky timing', 'free spirit at ease', 'welcomed quirks'],
     strained: ['coasting on cleverness', 'gifts left idle', 'quirky as a pose', 'aloof ease', 'skipping the hard part', 'restless boredom', 'spectator of change', 'loose commitments'],
@@ -39,7 +39,7 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
       'You also adapt to new technology and new methods faster than most. When your field shifts, you shift with it, and you may even lead the change. A graphic designer with this trine might pick up 3D modeling over a summer and double their rates. Learning feels like play, which keeps your skills fresh for decades.',
     ],
     money: [
-      'With money, this aspect often brings good timing with trends. You notice a new kind of product or service before it goes mainstream, and you get in early. You might start selling plant cuttings online a year before everyone wants houseplants. Those small early bets can grow into real income without much strain on you.',
+      'Good timing with trends is a money gift here. You notice a new kind of product or service before it goes mainstream, and you get in early. You might start selling plant cuttings online a year before everyone wants houseplants. Those small early bets can grow into real income without much strain on you.',
       'You also handle money changes calmly. A switch to freelance or a sudden big expense rarely sends you into panic. You make a new plan and keep going. That steady flexibility protects your savings far better than worry ever could, and it lets you take smart risks when they come along.',
     ],
     feelings: [
@@ -55,7 +55,7 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
     overview: [
       'The hard side of Uranus trine Ascendant comes from how easy it all is. When originality flows without effort, you may never push it toward something real. Ideas stay ideas. Talent stays a party trick. Years can pass with a mind full of inventions and a garage full of half built models, waiting for a day that never quite comes.',
       'Another strain is using quirkiness as a pose. If being different has always earned you praise, you may lean on it, adding odd touches just to keep the image alive. People sense the act after a while. Your real originality is deeper and more useful than any costume, and it deserves to be seen plainly.',
-      'Some people with this trine also drift above everyday life. Change feels easy, so commitment can feel optional. They float from city to city or job to job, always enjoying the fresh start, rarely staying long enough to build anything big. Freedom is lovely. It grows richer when you have roots somewhere to come back to.',
+      'A third strain is drifting above everyday life. Change feels easy, so commitment can feel optional. It becomes tempting to float from city to city or job to job, always enjoying the fresh start, rarely staying long enough to build anything big. Freedom is lovely. It grows richer when you have roots somewhere to come back to.',
     ],
     lines: {
       love: 'Breezy and fun, then vague when the relationship asks for more.',
@@ -64,28 +64,28 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, the trine can make you a little too breezy. You enjoy the fun and the freedom, and you may avoid the slow, heavy parts of love, like working through a hard winter together. A partner going through grief or illness needs steadiness. Learning to stay present in those times turns an easy romance into a deep one.',
-      'You may also take a good partner for granted. Because things feel easy, you may forget to say thank you or to plan anything special. The relationship runs on autopilot. Small efforts, like a note tucked into a lunch bag or a planned weekend away, remind both of you that ease still needs tending.',
+      'A good partner can also get taken for granted. Because things feel easy, you may forget to say thank you or to plan anything special. The relationship runs on autopilot. Small efforts, like a note tucked into a lunch bag or a planned weekend away, remind both of you that ease still needs tending.',
       'Some people with this aspect keep options open too long. They enjoy dating and resist naming what a relationship is. The other person waits for a clear answer. Saying what you want, plainly and early, honors your freedom and theirs. It also tends to make love feel more exciting, since clarity has its own kind of thrill.',
     ],
     career: [
       'At work, the strain is stalling at the hard part. You love the brainstorm and the first draft. You may dislike the long edit and the testing that follow. A brilliant idea for a new product can die in a notebook because the dull middle work felt beneath you. Pairing with a steady partner who loves details can change everything.',
-      'You may also skip training because you learn fast. Over time, people who practiced harder can pass you. A natural gift is a head start, and the race is long. Set yourself one skill to master properly each year, with real lessons or a mentor. Your talent will grow far beyond what ease alone could reach.',
+      'Skipping training is tempting when you learn fast. Over time, people who practiced harder can pass you. A natural gift is a head start, and the race is long. Set yourself one skill to master properly each year, with real lessons or a mentor. Your talent will grow far beyond what ease alone could reach.',
     ],
     money: [
-      'With money, you may trust luck a little too much. Things have usually worked out, so you skip the budget and the savings plan. Then a big bill arrives at the wrong moment. Good fortune works best with a backup. A simple rule, like saving a set share of every paycheck, keeps your easy life easy.',
+      'Where money is concerned, luck can get too much trust. Things have usually worked out, so you skip the budget and the savings plan. Then a big bill arrives at the wrong moment. Good fortune works best with a backup. A simple rule, like saving a set share of every paycheck, keeps your easy life easy.',
       'You may also notice great chances and let them slide. You saw the trend early, said it would be big, and never acted. Watching others profit from your idea stings. Next time, take one small step within a week of the spark, even if it is just a test page or a single sale to a friend.',
     ],
     feelings: [
-      'Inside, the strain can feel like boredom with an easy life. Nothing pushes back, so nothing feels earned. You may wonder why you feel restless when everything looks fine on paper. Often the answer is that you crave a real challenge. Choosing one hard goal, and letting it be hard, can bring a deep satisfaction that ease never gives.',
-      'Some people with this trine also feel a gap between how free they look and how free they feel. Others assume you have it all figured out. Inside, you may wonder if you have ever truly tested yourself. That question is a gift in disguise. It points you toward the next brave step.',
+      'Boredom with an easy life is the private ache of this trine. Nothing pushes back, so nothing feels earned. You may wonder why you feel restless when everything looks fine on paper. Often the answer is that you crave a real challenge. Choosing one hard goal, and letting it be hard, can bring a deep satisfaction that ease never gives.',
+      'A gap can also open between how free you look and how free you feel. Others assume you have it all figured out. Inside, you may wonder if you have ever truly tested yourself. That question is a gift in disguise. It points you toward the next brave step.',
     ],
     actions: [
-      'In action, the strain is watching from the side. You see change happen around you, comment on it smartly, and rarely jump in. You know exactly how the town could fix its parking mess and never go to the council meeting. Showing up, even once, turns easy insight into real influence. Your neighbors will likely be grateful you came.',
-      'You may also avoid anything that feels like a routine, even healthy ones. Morning exercise, regular meals and a set bedtime can feel like cages. In truth they free your mind for more invention. Try building routines with a little variety inside them, like a different running route each day, and see how much more you get done.',
+      'Out in the world, this trine under strain likes to watch from the side. You see change happen around you, comment on it smartly, and rarely jump in. You know exactly how the town could fix its parking mess and never go to the council meeting. Showing up, even once, turns easy insight into real influence. Your neighbors will likely be grateful you came.',
+      'Routines can look like enemies too, even healthy ones. Morning exercise, regular meals and a set bedtime can feel like cages. In truth they free your mind for more invention. Try building routines with a little variety inside them, like a different running route each day, and see how much more you get done.',
     ],
   },
   growth: [
-    'The main lesson for Uranus trine Ascendant is to use the flow on purpose. Pick one creative or inventive project and give it a real deadline. Show it to people. Ask for feedback and make it better. Ease gets you started. Commitment turns your natural gift into something others can hold in their hands.',
+    'Use the flow on purpose: that is the heart of working with Uranus trine Ascendant. Pick one creative or inventive project and give it a real deadline. Show it to people. Ask for feedback and make it better. Ease gets you started. Commitment turns your natural gift into something others can hold in their hands.',
     'Next, seek a little friction. Take a class where you are the beginner, or join a team where people disagree with you. Challenge sharpens a trine the way a whetstone sharpens a knife. You will find that your adaptability shines brightest when something real is at stake and people are counting on you.',
     'In love and friendship, show up for the heavy days too. Bring soup when someone is sick. Stay on the phone when a friend is crying. Your lightness is a gift to people, and it means the most when they know it will still be there on a dark Tuesday in February.',
   ],
@@ -96,11 +96,11 @@ export const URANUS_TRINE_ASCENDANT: AspectCopy = {
     'In water signs, the trine flows through intuition. Cancer, Scorpio or Pisces rises, with Uranus in another water sign, so sudden insight arrives as a feeling more than a thought. You might sense that a friend is about to change careers before they say a word. Creative work often comes from dreams or strong moods. Change happens from the inside out. The risk is hiding your originality behind a soft surface, where nobody gets to see it.',
   ],
   outOfSign:
-    'Sometimes the trine forms across sign lines. Picture the Ascendant at 28 degrees of Aries and Uranus at 2 degrees of Virgo. They sit 124 degrees apart, inside the 6 degree orb, yet Aries is fire and Virgo is earth. This out of sign trine is real and still flows, though with a little more texture. Read it through both signs it touches. Here, a bold Aries manner might team up with a Virgo gift for useful invention, like a firefighter who designs a better grip for rescue ladders.',
+    'Sometimes the trine forms across sign lines. Imagine Aries rising at 28 degrees and Uranus at 2 degrees of Virgo. The gap is 124 degrees, well within the 6 degree orb, even though Aries is fire and Virgo is earth. This out of sign trine is real and still flows, though with a little more texture. Read it through both signs it touches. Here, a bold Aries manner might team up with a Virgo gift for useful invention, like a firefighter who designs a better grip for rescue ladders.',
   faq: [
     {
       q: 'What does Uranus trine Ascendant mean in a birth chart?',
-      a: 'It means Uranus and your Ascendant were about 120 degrees apart when you were born, within 6 degrees of exact. Your sense of freedom and your outer self work together. You handle change well and tend to be accepted for your quirks. The trine is a gift that grows when you use it on purpose.',
+      a: 'At your birth, Uranus stood about 120 degrees from your Ascendant, within 6 degrees of exact. Your sense of freedom and your outer self work together. You handle change well and tend to be accepted for your quirks. The trine is a gift that grows when you use it on purpose.',
     },
     {
       q: 'Why do I need an exact birth time for Uranus trine Ascendant?',

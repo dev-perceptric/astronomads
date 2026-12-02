@@ -7,7 +7,7 @@ export const JUPITER_SQUARE_NORTH_NODE: AspectCopy = {
   b: 'nnode',
   essence: 'Your beliefs and your life path meet at a sharp corner, and growth comes from turning that corner again and again.',
   intro:
-    'Jupiter square North Node sets the planet of faith and growth at a right angle to the axis of your life path. The two nodes always face each other, so Jupiter squares both ends at once. Astrologers call squares to the nodes skipped steps: a lesson about belief or generosity that life keeps handing back until you learn it. Roughly one person in twelve has it, part of a large group born over the same few months. It feels like sailing into the wind. You still reach the harbor, by tacking.',
+    'Jupiter square North Node sets the planet of faith and growth at a right angle to the axis of your life path. The North and South Nodes sit back to back, so Jupiter squares both ends at once. Astrologers call squares to the nodes skipped steps: a lesson about belief or generosity that life keeps handing back until you learn it. Roughly one person in twelve has it, part of a large group born over the same few months. It feels like sailing into the wind. You still reach the harbor, by tacking.',
   keywords: {
     best: ['faith that is earned', 'tacking toward the goal', 'outgrowing old creeds', 'bold course corrections', 'learning by trying', 'generous with lessons', 'beliefs that fit', 'growth through challenge'],
     strained: ['promises too big', 'borrowed beliefs', 'restless detours', 'swinging between extremes', 'overdoing to cope', 'doubting your path', 'preaching to hide doubt', 'skipping the slow part'],

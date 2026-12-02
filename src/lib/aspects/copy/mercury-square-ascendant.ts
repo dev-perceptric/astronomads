@@ -14,7 +14,7 @@ export const MERCURY_SQUARE_ASCENDANT: AspectCopy = {
   },
   description: [
     'Mercury is the thinking planet. It governs how you learn, how you put thoughts into words and how you trade information with the world. Phone calls, notes, lessons, gossip and contracts all fall under it. Mercury is also linked with the nerves and the hands, the quick signals that carry messages through the body. In any chart it shows your mental style, whether that runs fast and blunt or slow and careful.',
-    'The Ascendant is the rising degree on the eastern horizon at your birth, the front door of your chart. It shows your body, your reflexes and the style people meet first. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. It usually links signs of the same mode, such as two cardinal signs. Its nature is friction. The two points push on each other, and that push drives growth and action.',
+    'The Ascendant is the rising degree on the eastern horizon at your birth, the front door of your chart. It governs your reflexes and the style people meet first. A square is an angle of 90 degrees, a quarter of the circle, counted within 6 degrees on our charts. It usually links signs of the same mode, such as two cardinal signs. Its nature is friction. The two points push on each other, and that push drives growth and action.',
     'With Mercury square the Ascendant, your thoughts and your outer manner must work for their teamwork. A point 90 degrees from the rising degree falls near the top or the bottom of the chart. So Mercury often sits close to the Midheaven, around the 9th or 10th house, where your mind is tied to career and public life. Or it sits near the IC, around the 3rd or 4th house, where your thinking was shaped at home. Either way, speaking up carries stakes.',
   ],
   quote: 'With Mercury square Ascendant, every hard conversation is a whetstone.',
@@ -44,7 +44,7 @@ export const MERCURY_SQUARE_ASCENDANT: AspectCopy = {
     ],
     feelings: [
       'Inside, the square often feels like a strong engine with a tight belt. Your mind runs hard. You notice what is wrong in a room quickly, and you want to say so. When you pick your moment well, that tension turns into focus. A chess game or a stubborn bug in your code can feel deeply satisfying.',
-      'You also grow tougher with time. Many people with this aspect were shy or misunderstood as kids, then found their voice in their twenties or thirties. Each time you spoke up and survived, the next time got easier. You carry that history with pride, and it shows in how steady you look now.',
+      'You also grow tougher with time. Plenty of people with this aspect were shy or misunderstood as kids, then found their voice in their twenties or thirties. Each time you spoke up and survived, the next time got easier. You carry that history with pride, and it shows in how steady you look now.',
     ],
     actions: [
       'In action, you go straight at problems with your mind. When a plan stalls, you ask why and keep asking until you find the knot. You might stay up late taking apart a broken dishwasher, manual open on the floor, set on trying every fix before calling for help. Persistence is your secret weapon.',
@@ -65,7 +65,7 @@ export const MERCURY_SQUARE_ASCENDANT: AspectCopy = {
     love: [
       'In love, the danger is turning every disagreement into a trial. You present evidence, quote what your partner said three weeks ago and close with a strong argument. You may win. Your partner, though, feels cross examined in their own kitchen. Being right can cost you closeness when it becomes the goal.',
       'Tone causes trouble too. A plain question like "Why did you buy that?" can sound like an attack from you, even when you were only curious. Your partner hears the edge and defends. Then you defend against their defense. Soon you are fighting about the fight, and nobody remembers the purchase.',
-      'The way back is to name your intent first. Try saying "I am just curious about this" before the question. Ask your partner to tell you when your tone lands hard, and thank them when they do. Most of the hurt here comes from mixed signals, and signals can be fixed.',
+      'Lead with your intent. Try saying "I am just curious about this" before you ask. Ask your partner to tell you when your tone lands hard, and thank them when they do. Most of the hurt here comes from mixed signals, and signals can be fixed.',
     ],
     career: [
       'At work, you may become known as the person who argues. Your points are often right, and still people brace when you raise your hand. If Mercury sits near your Midheaven, public slips can follow you, like a heated email that gets forwarded around the office. A pause before you hit send saves a lot of repair.',
@@ -92,7 +92,7 @@ export const MERCURY_SQUARE_ASCENDANT: AspectCopy = {
   ],
   bySign: [
     'When the square links cardinal signs, the friction is quick and direct. Maybe you have Aries rising with Mercury in Capricorn, up near the Midheaven, or Cancer rising with Mercury in Libra, down near the IC. Cardinal signs start things, so you tend to speak first and sort out the fallout later. A person with this mix might fire off a complaint to a landlord within minutes of a leak and get it fixed by noon, while also starting a feud. The gift is initiative in talk. The lesson is timing.',
-    'When the square links fixed signs, the friction digs in. Maybe you have Taurus rising with Mercury in Aquarius, or Leo rising with Mercury in Scorpio. Fixed signs hold their ground, so once you form an opinion, you defend it for years. A person with this mix might argue the same point about a family recipe every holiday for a decade. The gift is depth and staying power in thought. The work is letting new facts in before the door slams shut.',
+    'When the square links fixed signs, the friction digs in. Maybe you have Taurus rising with Mercury in Aquarius, or Leo rising with Mercury in Scorpio. Fixed signs hold their ground, so once you form an opinion, you defend it for years. You might argue the same point about a family recipe every holiday for a decade. The gift is depth and staying power in thought. The work is letting new facts in before the door slams shut.',
     'When the square links mutable signs, the friction is restless and changeable. Maybe you have Virgo rising with Mercury in Gemini, or Sagittarius rising with Mercury in Pisces. Mutable signs adapt, so your views can shift as fast as the talk does. A person with this mix might argue one side at lunch and the other side at dinner, sincerely both times. In the first example Mercury rules both signs, so the tension feels very personal. The challenge is focus, since your mind can scatter under pressure.',
   ],
   outOfSign:

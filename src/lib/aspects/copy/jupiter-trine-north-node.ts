@@ -85,7 +85,7 @@ export const JUPITER_TRINE_NORTH_NODE: AspectCopy = {
     ],
   },
   growth: [
-    'The core lesson of Jupiter trine North Node is to row with the current. Your path already supports you. Add effort and you go twice as far. Pick one area of growth each year and work at it on purpose, the way you would train for a race you fully expect to finish.',
+    'Row with the current: Jupiter trine North Node asks for that above all. Your path already supports you. Add effort and you go twice as far. Pick one area of growth each year and work at it on purpose, the way you would train for a race you fully expect to finish.',
     'Seek out a little healthy challenge. Take the class that scares you. Ask the person who disagrees with you out for coffee. The South Node sextile gives you old skills to lean on, so you can afford to stretch. Growth that includes some struggle sticks better.',
     'Share the flow. People with this trine often make wonderful guides, because they can show others a gentle way forward. Volunteer to tutor someone starting out. Teaching makes you look at your own gifts clearly, and that keeps them alive and growing. Your students will ask questions you never thought to ask yourself.',
   ],

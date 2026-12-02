@@ -47,11 +47,11 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
       'Commitment comes easily when the openings get used. A couple who set one new goal each year, like learning a language or building a cabin, give this aspect a job. Friends who meet for a monthly experiment, from a chili cookoff to a night hike, often stay close for decades. The sextile rewards those who keep showing up.',
     ],
     forA: [
-      'For the Mars person, this contact feels like a fresh supply of good ideas. You love to act, and the Uranus person keeps handing you things worth acting on. Your energy feels better spent. Tasks that once felt dull get a twist that makes them fun, like turning a daily jog into a hunt for street art.',
+      'As the Mars person, you get a fresh supply of good ideas from this contact. You love to act, and the Uranus person keeps handing you things worth acting on. Your energy feels better spent. Tasks that once felt dull get a twist that makes them fun, like turning a daily jog into a hunt for street art.',
       'You also feel accepted as you are. The Uranus person likes your directness and rarely asks you to tone it down. When you want to try something bold, they say go for it, then suggest a smarter angle. You come away from time with them feeling sharper and a little more willing to be original.',
     ],
     forB: [
-      'For the Uranus person, the Mars person feels like a friendly engine. Your ideas usually stay in notebooks. With this person they leave the page and enter the world. You feel useful in a new way, because your strange thoughts lead somewhere real, like a mended fence or a band that plays its first show.',
+      'As the Uranus person, you find a friendly engine in the Mars person. Your ideas usually stay in notebooks. With this person they leave the page and enter the world. You feel useful in a new way, because your strange thoughts lead somewhere real, like a mended fence or a band that plays its first show.',
       'You also feel safe being unusual. The Mars person enjoys your quirks and treats them as strengths. Their energy gives you courage to break a rule you have been circling for years, whether that means changing careers or wearing the bright orange jacket. With them, freedom feels active and shared, and much less lonely.',
     ],
   },
@@ -78,20 +78,20 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
       'The way back is to treat a problem like one more project. Name it, then try a fix for a week and see what happens. This pair are good at experiments, so frame the hard talk as an experiment too. Asking what should we try next feels lighter than asking what is wrong with us.',
     ],
     longRun: [
-      'Years in, the danger is drifting. The sextile asks for effort, and life gets busy. Without shared projects, the Mars person pours energy into work and the Uranus person into online worlds or new friends. The two still like each other. They simply stopped making things together, and the spark went dim from lack of use.',
+      'A decade on, drifting is the real danger. The sextile asks for effort, and life gets busy. Without shared projects, the Mars person pours energy into work and the Uranus person into online worlds or new friends. The two still like each other. They simply stopped making things together, and the spark went dim from lack of use.',
       'Reviving it is easier than with most contacts. One small shared risk, like signing up for a weekend course or planning a move, can wake it up again. The openings never really close. They wait, like a bike in the garage that still rides fine once the tires get some air.',
     ],
     forA: [
-      'For the Mars person, strain feels like having energy with nowhere to put it. The Uranus person talks about ideas, and you wait for the plan that never comes. You may start pushing, then feel like a nag. Or you may give up and take your drive somewhere else, to the gym or to work, and feel a little lonely there.',
+      'If you are the Mars person, strain means having energy with nowhere to put it. The Uranus person talks about ideas, and you wait for the plan that never comes. You may start pushing, then feel like a nag. Or you may give up and take your drive somewhere else, to the gym or to work, and feel a little lonely there.',
       'Your best move is to lead with an offer. Pick one of the Uranus person\'s ideas and say let\'s do this one on Saturday. Make it small. When you act on their vision with respect, they usually light up and join in. Your push is a gift here when it comes with an open hand.',
     ],
     forB: [
-      'For the Uranus person, strain feels like being rushed. The Mars person grabs your idea and runs before you finish explaining it. You may pull back and keep your best thoughts to yourself, which leaves the Mars person guessing. Or you may jump to the next idea to stay ahead, and nothing ever gets finished.',
+      'If you are the Uranus person, strain shows up as feeling rushed. The Mars person grabs your idea and runs before you finish explaining it. You may pull back and keep your best thoughts to yourself, which leaves the Mars person guessing. Or you may jump to the next idea to stay ahead, and nothing ever gets finished.',
       'Your best move is to share the whole idea and then commit to one piece of it. Say which part matters most to you. Let the Mars person carry it, and check in as it grows. You will find that seeing your idea made real feels better than keeping it perfect in your head.',
     ],
   },
   growth: [
-    'The growth path for Mars sextile Uranus is simple: use it. Make a habit of saying yes to one of each other\'s ideas every month. Keep a list on the fridge of things you both want to try, from making hot sauce to camping in the snow, and cross one off before the season ends.',
+    'Growing with Mars sextile Uranus comes down to two words: use it. Make a habit of saying yes to one of each other\'s ideas every month. Keep a list on the fridge of things you both want to try, from making hot sauce to camping in the snow, and cross one off before the season ends.',
     'Let each person play to their strength. The Uranus person can be the one who spots new ways, and the Mars person the one who starts. Swap now and then, so neither gets stuck in a role. A pair of friends might take turns choosing the monthly adventure, so each gets to lead and each gets to follow.',
     'Watch for the moment when easy turns into idle. If talk keeps replacing action, pause and pick one thing to finish. Finishing gives this sextile its power. The pair who complete even small projects together build trust, and trust lets them try bigger ones, like a joint business or a move abroad.',
   ],
@@ -100,7 +100,7 @@ export const SYNASTRY_MARS_SEXTILE_URANUS: AspectCopy = {
     'In earth and water signs, the openings arrive through home and money, and they build slowly. Earth gives the Mars person patience and skill with the hands. Water gives the Uranus person sudden flashes of feeling and intuition. If your Mars is in Taurus and their Uranus is in Pisces, the pair might turn a soggy backyard into a pond garden that surprises the whole street. Change here feels safe because it is grounded. The risk is waiting too long to start, so set a date.',
   ],
   outOfSign:
-    'A sextile can also form across a sign line, by degree. One person\'s Mars at 29° Taurus and the other person\'s Uranus at 1° Leo sit 62 degrees apart, which counts on our charts, even though Taurus and Leo usually make a square. The opening is real, yet a little less smooth. The Mars person moves with Taurus patience, and the Uranus person shakes things up with Leo flair. Expect some friction mixed in with the help, and a need to explain your pace to each other.',
+    'A sextile can also form across a sign line, by degree. One person\'s Mars at 29° Taurus and the other person\'s Uranus at 1° Leo sit 62 degrees apart, which counts on our charts, even though Taurus and Leo usually make a square. The opening counts, with a bit more grit in it. The Mars person moves with Taurus patience, and the Uranus person shakes things up with Leo flair. Expect some friction mixed in with the help, and a need to explain your pace to each other.',
   faq: [
     {
       q: 'Is Mars sextile Uranus in synastry a good aspect?',

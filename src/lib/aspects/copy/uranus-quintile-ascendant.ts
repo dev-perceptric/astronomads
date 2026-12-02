@@ -7,13 +7,13 @@ export const URANUS_QUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'A knack for surprise lives in your style, and with practice it becomes a craft people recognize as yours.',
   intro:
-    'Uranus quintile Ascendant links the planet of invention to your rising sign at 72 degrees, one fifth of the circle. Quintiles are talent aspects. They point to a skill that grows through play and practice, far more than one that arrives finished. Here the skill is surprise itself: a way of presenting ideas, objects or yourself that makes people look twice. Because the orb is only 2 degrees, this aspect needs a birth time accurate to within minutes. Those who have it often find their oddest habits turning into their best work.',
+    'In Uranus quintile Ascendant, the planet of invention sits 72 degrees from your rising degree, one fifth of the circle. Quintiles are talent aspects. They point to a skill that grows through play and practice, far more than one that arrives finished. Here the skill is surprise itself: a way of presenting ideas, objects or yourself that makes people look twice. Because the orb is only 2 degrees, this aspect needs a birth time accurate to within minutes. Those who have it often find their oddest habits turning into their best work.',
   keywords: {
     best: ['signature style', 'clever twists', 'inventive presentation', 'playful experiments', 'surprise as a craft', 'tinkering hands', 'fresh combinations', 'skill that sparkles'],
     strained: ['gimmicks', 'cleverness for show', 'restless dabbling', 'odd for its own sake', 'impatient with practice', 'hiding behind quirks', 'novelty burnout', 'talent left raw'],
   },
   description: [
-    'Uranus is the planet of the unexpected. It rules invention, sudden insight, freedom and the parts of you that refuse to follow a script. It travels slowly, so its sign is shared by everyone born across several years. The Ascendant is the personal point. It is the degree rising in the east at your birth, and it shapes your manner, your body and the first thing people notice about you.',
+    'Uranus is the planet of the unexpected. It rules invention, sudden insight, freedom and the parts of you that refuse to follow a script. It travels slowly, so its sign is shared by everyone born across several years. The Ascendant is the personal point, fixed by the minute and the town where you arrived. It shapes your manner, your body and the first thing people notice about you.',
     'A quintile is an angle of 72 degrees, made by dividing the circle by five. On our charts it counts only within 2 degrees, which makes it a fine detail. Astrologers who use the fifth harmonic link it with talent, style and the urge to make things. A quintile is less a force than a knack, and it rewards the hours you put into it. Since the Ascendant moves so fast, this aspect lasts only about a quarter of an hour, twice on any given day.',
     'With Uranus quintile Ascendant, the talent shows in how you put things together and how you present them. You might arrange a bookshelf by color and era so that guests stop to stare, or give a class report as a radio play. The urge is to surprise, and the gift is doing it with skill. Over the years, people come to recognize your touch the way they recognize a familiar handwriting.',
   ],
@@ -40,7 +40,7 @@ export const URANUS_QUINTILE_ASCENDANT: AspectCopy = {
     ],
     money: [
       'With money, this quintile pays best once your signature skill is polished. Early on, odd ideas may earn little. After a few years of practice, people seek out your particular style and pay more for it. A potter who glazes in strange colors might struggle at first and later have a waiting list for every firing.',
-      'You may also find clever ways to earn. A small business with an odd twist, like a bakery that makes cakes shaped like houseplants, can find loyal fans fast. Your best money move is to keep refining the twist while handling the plain basics, like prices and taxes, with steady care.',
+      'Clever ways to earn tend to find you as well. A small business with an odd twist, like a bakery that makes cakes shaped like houseplants, can find loyal fans fast. Your best money move is to keep refining the twist while handling the plain basics, like prices and taxes, with steady care.',
     ],
     feelings: [
       'Inside, this aspect often feels like a playful itch to make something new. You see a pile of scrap wood and picture a bench. You hear two songs and imagine them blended. That inner game keeps life interesting, even on long days. It also gives you a deep sense of joy when an idea finally clicks into place.',
@@ -55,7 +55,7 @@ export const URANUS_QUINTILE_ASCENDANT: AspectCopy = {
     overview: [
       'The hard side of Uranus quintile Ascendant is cleverness without depth. It can be tempting to rely on the twist alone, adding odd touches to work that has weak bones. People enjoy the surprise once, then lose interest. A great trick needs a solid base. Strong structure gives your surprises something worth revealing.',
       'Another strain is skipping the practice. Because this talent shows early in small sparks, you may assume it will grow on its own. It rarely does. Quintiles need hours. Without them, the gift stays a party trick, charming at dinner and missing when a real chance shows up. Like any instrument, it drifts out of tune when left alone.',
-      'Some people with this aspect also use oddness as armor. A strange outfit or a clever remark keeps others from getting close. It feels safer to be admired for a quirk than known for a feeling. Letting people past the style, at least now and then, makes your work warmer and your life less lonely.',
+      'Oddness can also become armor. A strange outfit or a clever remark keeps others from getting close. It feels safer to be admired for a quirk than known for a feeling. Letting people past the style, at least now and then, makes your work warmer and your life less lonely.',
     ],
     lines: {
       love: 'Grand creative gestures in place of plain, honest talk.',
@@ -64,35 +64,35 @@ export const URANUS_QUINTILE_ASCENDANT: AspectCopy = {
     },
     love: [
       'In love, you may hide behind clever gestures. A handmade puzzle as an apology is charming, yet sometimes a partner just needs to hear you say sorry. Creative romance works best alongside simple words. Say the plain thing first, then add the flourish, and your partner will feel both loved and heard.',
-      'You may also get bored when a relationship stops feeling new. The early weeks, full of fresh ideas, can feel like your best work. Later, the partner may start to feel like an old project. Seeing love as a long craft, one you keep refining for years, helps you stay curious about a person who keeps changing too.',
-      'Some people with this quintile choose partners as a style statement, drawn to how unusual they look or what they do. The thrill fades if there is little underneath. Look for someone whose inner life fascinates you as much as their outer one. That kind of match stays interesting long after the novelty wears thin.',
+      'Boredom can creep in when a relationship stops feeling new. The early weeks, full of fresh ideas, can feel like your best work. Later, the partner may start to feel like an old project. Seeing love as a long craft, one you keep refining for years, helps you stay curious about a person who keeps changing too.',
+      'Partners can even become a style statement, chosen for how unusual they look or what they do. The thrill fades if there is little underneath. Look for someone whose inner life fascinates you as much as their outer one. That kind of match stays interesting long after the novelty wears thin.',
     ],
     career: [
       'At work, the strain can be gimmicks. A flashy idea wins the pitch, and then the product falls apart in use. Clients come once and leave. Pair each creative twist with testing and plain hard work. When the clever part rests on solid skill, people return again and again, and they bring their friends.',
       'You may also resist learning the classic methods in your field, afraid that rules will flatten your style. In truth, knowing the rules lets you break them on purpose. A chef who masters basic sauces can invent wild dishes that still taste good. Learn the scales first, then play your strange music.',
     ],
     money: [
-      'With money, you may underprice your unusual skills or never sell them at all. Odd projects pile up in the closet, unfinished or unpriced. A friend admires your hand painted lamps, and you give them away. Learning to name a fair price, and to finish pieces so they can be sold, turns a hobby into income.',
-      'You may also spend a lot chasing new tools for your craft. A better camera or a rare synthesizer promises the next breakthrough. Often the breakthrough comes from practice with what you already own. Set a rule to use a new tool fully for three months before buying the next one, and your skill and savings both grow.',
+      'Underpricing is the classic money trap here, along with never selling at all. Odd projects pile up in the closet, unfinished or unpriced. A friend admires your hand painted lamps, and you give them away. Learning to name a fair price, and to finish pieces so they can be sold, turns a hobby into income.',
+      'New tools for your craft can drain the budget too. A better camera or a rare synthesizer promises the next breakthrough. Often the breakthrough comes from practice with what you already own. Set a rule to use a new tool fully for three months before buying the next one, and your skill and savings both grow.',
     ],
     feelings: [
-      'Inside, the strain can feel like pressure to always be original. Every idea must be new, every project unlike the last. That standard can freeze you. Some of the best work comes from returning to an old idea and doing it better. Permission to repeat yourself, now and then, can free your creativity.',
+      'A private pressure to always be original can weigh on you. Every idea must be new, every project unlike the last. That standard can freeze you. Some of the best work comes from returning to an old idea and doing it better. Permission to repeat yourself, now and then, can free your creativity.',
       'Some people with this quintile also feel unseen when their oddness is the only thing people notice. They want credit for the skill behind the surprise. Talking openly about your process, the hours and the failed tries, helps others see the craft. It also reminds you how much work your style really holds.',
     ],
     actions: [
-      'In action, the strain is jumping between projects before any one is finished. A half built robot and a half knitted sweater may share the same shelf for years. Each was exciting at the start. Choosing one to finish this month, even imperfectly, builds the skill that this aspect promises.',
-      'You may also show off when nervous. A strange joke at a job interview or a wild outfit at a funeral can backfire. Reading the room is part of the craft. The best surprises fit their moment, like the right spice in the right dish, and they leave people smiling.',
+      'Half finished projects are the trademark of this quintile on a bad run. A half built robot and a half knitted sweater may share the same shelf for years. Each was exciting at the start. Choosing one to finish this month, even imperfectly, builds the skill that this aspect promises.',
+      'Nerves can bring out a show off streak. A strange joke at a job interview or a wild outfit at a funeral can backfire. Reading the room is part of the craft. The best surprises fit their moment, like the right spice in the right dish, and they leave people smiling.',
     ],
   },
   growth: [
-    'The main lesson for Uranus quintile Ascendant is to practice your oddness. Choose a craft that lets your love of surprise show, whether that is drawing, cooking, coding or comedy. Then practice it the way a musician practices scales: daily and patiently, even on dull days. The quintile grows in proportion to the hours you give it.',
+    'Practice your oddness. That one habit does more for Uranus quintile Ascendant than anything else. Choose a craft that lets your love of surprise show, whether that is drawing, cooking, coding or comedy. Then practice it the way a musician practices scales: daily and patiently, even on dull days. The quintile grows in proportion to the hours you give it.',
     'Next, collect and refine. Keep a notebook of strange ideas, and return to it every few weeks. Pick the best and develop them. Throw out the rest without guilt. A style depends less on having many odd ideas and more on choosing the right ones and shaping them with care.',
     'Finally, let people see the person behind the style. Share your process and your doubts along with the finished work. People connect with craft more deeply when they glimpse the effort. Your talent for surprise becomes far richer when it also carries warmth, so others can feel the person who made it.',
   ],
   faq: [
     {
       q: 'What does Uranus quintile Ascendant mean in a birth chart?',
-      a: 'It means Uranus and your Ascendant were about 72 degrees apart at your birth, within 2 degrees of exact. Quintiles mark talent and style. This one points to a gift for surprise, invention and fresh presentation that grows stronger the more you practice it.',
+      a: 'Your chart shows Uranus about 72 degrees from the Ascendant, within 2 degrees of exact. Quintiles mark talent and style. This one points to a gift for surprise, invention and fresh presentation that grows stronger the more you practice it.',
     },
     {
       q: 'Why does Uranus quintile Ascendant need an exact birth time?',
