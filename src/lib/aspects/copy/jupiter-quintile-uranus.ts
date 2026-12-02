@@ -48,7 +48,7 @@ export const JUPITER_QUINTILE_URANUS: AspectCopy = {
     ],
     actions: [
       'In action, you tinker. You build rough versions, test them and improve them. You might sketch a dozen versions of a logo before landing on the one that feels right. This habit of quick experiments makes you fast at learning, and it turns each mistake into a step forward.',
-      'You also share your inventions. Teaching others what you made helps you see it more clearly. You might post a guide online about your homemade compost system and get questions from people in other countries. Sharing spreads your style and sharpens your thinking.',
+      'You also share your inventions. Teaching others what you made helps you see it more clearly. You might post a guide online about your homemade compost system and get questions from people in other countries. Sharing spreads your style and sharpens your thinking, and a stranger\'s question can spark your next invention.',
     ],
   },
   strained: {
@@ -69,7 +69,7 @@ export const JUPITER_QUINTILE_URANUS: AspectCopy = {
     ],
     career: [
       'At work, the strain is often bright ideas without follow through. You pitch a clever fix, then move on before it is built. Coworkers may admire your thinking and doubt your reliability. A person with this aspect might design a brilliant app concept and never learn enough code to build even a simple version.',
-      'The fix is practice and partnership. Pick one idea and learn the skills to finish it. Find a teammate who loves details. Over time, your reputation shifts from "full of ideas" to "makes things happen," and doors open wider for you.',
+      'The fix is practice and partnership. Pick one idea and learn the skills to finish it. Find a teammate who loves details. Over time, your reputation shifts from "full of ideas" to "makes things happen," and doors open wider for you. Finished work, even modest work, earns a kind of trust that clever talk never does.',
     ],
     money: [
       'With money, the strain can look like schemes that never launch. You might buy supplies for a dozen side businesses and sell nothing. Or you might spend too much on new gadgets because they spark your curiosity. Your garage fills with clever tools you used once and then forgot.',

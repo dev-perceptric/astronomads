@@ -398,6 +398,7 @@ import { PLUTO_BIQUINTILE_ASCENDANT } from './pluto-biquintile-ascendant';
 import { PLUTO_CONJUNCT_MIDHEAVEN } from './pluto-conjunct-midheaven';
 import { PLUTO_SEXTILE_MIDHEAVEN } from './pluto-sextile-midheaven';
 import { PLUTO_SQUARE_MIDHEAVEN } from './pluto-square-midheaven';
+import { PLUTO_TRINE_MIDHEAVEN } from './pluto-trine-midheaven';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -1049,6 +1050,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-conjunct-midheaven': PLUTO_CONJUNCT_MIDHEAVEN,
   'pluto-sextile-midheaven': PLUTO_SEXTILE_MIDHEAVEN,
   'pluto-square-midheaven': PLUTO_SQUARE_MIDHEAVEN,
+  'pluto-trine-midheaven': PLUTO_TRINE_MIDHEAVEN,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,

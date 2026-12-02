@@ -44,7 +44,7 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
     ],
     longRun: [
       'Over the years, Mars opposite Uranus can make a balanced partnership. One person brings drive, and the other brings fresh vision. Together they cover more ground than either could alone. A couple might run a business where one closes deals and the other dreams up the next product. Each respects the role the other plays.',
-      'Commitment lasts when both people accept the polarity as a strength. The Uranus person will always need some freedom, and the Mars person will always want some pursuit. Wise pairs build a life around that difference, with room to move apart and good reasons to come back together.',
+      'Commitment lasts when both people accept the polarity as a strength. The Uranus person will always need some freedom, and the Mars person will always want some pursuit. Wise pairs build a life around that difference, with room to move apart and good reasons to come back together. The difference stops being a problem to solve.',
     ],
     forA: [
       'For the Mars person, the Uranus person feels like a thrilling mystery. You can never fully catch them, and that keeps your desire awake. They show you a way of living that is looser and more open than yours. Being near them makes you question rules you never thought to question.',
@@ -52,7 +52,7 @@ export const SYNASTRY_MARS_OPPOSITE_URANUS: AspectCopy = {
     ],
     forB: [
       'For the Uranus person, the Mars person feels like a strong force pulling you back to earth. Their heat and certainty attract you, even when they make you nervous. Next to them, you notice how often you avoid wanting things out loud. Their directness gives you permission to admit your own desires.',
-      'You also learn that freedom can include commitment. The Mars person shows you that choosing someone, and acting on that choice, can feel freeing. Over time you find you can stay close without losing yourself. Their steady pursuit becomes a kind of home base for your wandering spirit.',
+      'You also learn that freedom can include commitment. The Mars person shows you that choosing someone, and acting on that choice, can feel freeing. Over time you find you can stay close without losing yourself. Their steady pursuit becomes a kind of home base for your wandering spirit, a place you choose to return to.',
     ],
   },
   strained: {
