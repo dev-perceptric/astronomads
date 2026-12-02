@@ -85,10 +85,10 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     forA: [
       "For the Venus person, strain can feel like a fear of loss. You love how the Ascendant person looks, and any change can unsettle you. You might feel shallow for noticing, then hide it. Or you may catch yourself giving style advice that sounds more like a rule than a friendly idea.",
-      "What helps you is widening your taste on purpose. Each week, notice one thing you love about them that no camera could catch. Then say it. Your Venus is strong, and when it reaches past the surface, your partner feels truly cherished. You feel more at peace too.",
+      "What helps you is widening your taste on purpose. Each week, notice one thing you love about them that no camera could catch. Then say it. Your Venus is strong, and when it reaches past the surface, your partner feels truly cherished. You feel more at peace too. Their kindness to a stranger counts, and so does their laugh at a bad joke.",
     ],
     forB: [
-      "For the Ascendant person, strain can feel like living under a spotlight. You feel admired, yet you also feel watched. You may dress for the Venus person's approval and lose track of your own style. Some days you wonder if they would still want you after a hard year.",
+      "For the Ascendant person, strain can feel like living under a spotlight. You feel admired, yet you also feel watched. You may dress for the Venus person's approval and lose track of your own style. Some days you wonder if they would still want you after a hard year. That question can sit in your chest for weeks.",
       "Your best move is to show up as you are, gently and often. Wear what you like. Share the worry out loud rather than hiding it behind a good outfit. Most Venus people answer with relief, because they want the real you, and your honesty gives them room to be real too.",
     ],
   },
