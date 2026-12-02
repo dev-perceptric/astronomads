@@ -43,57 +43,57 @@ export const SYNASTRY_JUPITER_QUINTILE_URANUS: AspectCopy = {
       "Making up often involves a shared project. Instead of a long talk, they might bake something odd together or rearrange the garden. Working side by side softens hurt feelings. A good habit is to name the real feeling first, then turn to the workbench, so the repair is complete.",
     ],
     longRun: [
-      "Over the years, this pair build a shared body of work. It might be a family business, a long run of costume parties, a set of songs or a home full of their own inventions. Each project adds to the bond. Looking back, they can point to things they made that would never exist without both of them.",
-      "Commitment here grows through practice. Like musicians who play together for decades, they learn each other's rhythms. The bond deepens as the skill deepens. Steadier contacts elsewhere help them through the dry spells when creativity stalls.",
+      "Over the years, this pair build a shared body of work. It might be a family business, a long run of themed parties, a shelf of songs or a home full of their own inventions, like a rain barrel that waters the tomatoes by itself. Each project adds to the bond. Looking back, they can point to things that would never exist without both of them.",
+      "Commitment here grows through practice. Like two musicians who play together for decades, they learn each other's timing and know when the other is about to change key. The bond deepens as the skill deepens. Steadier contacts elsewhere, like Saturn to the Moon, help them through the dry spells when ideas stall and life asks for plain patience.",
     ],
     forA: [
-      "For the Jupiter person, this contact feels like finding a creative muse. The Uranus person gives your generosity a fresh target and your hopes a clever form. You may discover talents you never knew you had, like designing or inventing.",
-      "You also enjoy being the one who says yes. The Uranus person needs a partner who backs wild ideas, and you are that partner. Your faith helps their genius take shape. Watching it come alive feels deeply rewarding.",
+      "For the Jupiter person, this contact feels like finding a muse who also rolls up their sleeves. The Uranus person gives your generosity a fresh target and your hopes a clever form. You may find talents you never knew you had. Someone who never drew a line might end up designing the label for a hot sauce the two of you bottle in the kitchen.",
+      "You also enjoy being the one who says yes. The Uranus person has often heard too many people say that will never work, and your warm welcome means more than you know. Your faith gives their strange ideas a runway. Watching a sketch on a napkin become a real object on a real shelf is one of the deepest joys this bond offers you.",
     ],
     forB: [
-      "For the Uranus person, the Jupiter person feels like the perfect audience and collaborator. Your strange ideas get warmth and scope. You feel valued for exactly the traits that set you apart. Your inventiveness finds a home.",
-      "You also learn to finish things. The Jupiter person's steady faith helps you see a project through. Your ideas grow from flashes into finished works. That growth builds your confidence and your craft.",
+      "For the Uranus person, the Jupiter person feels like the perfect audience and the perfect partner at once. Your strange ideas get warmth and scope instead of a raised eyebrow. You feel valued for the very traits that set you apart at school or at work. Your restless mind finally has a place to play, and someone who wants to play too.",
+      "You also learn to finish things. Many of your flashes used to fade before they took shape. The Jupiter person's steady cheer helps you push past the dull middle of a project, the part where the glue dries and the paint needs a second coat. Your ideas grow from sparks into finished works, and your confidence grows with them.",
     ],
   },
   strained: {
     overview: [
-      "Under strain, the talent sits unused. The pair sense they could make something great together, yet they never start. Life gets busy. The improv stage stays dark. Both feel a vague loss without knowing its name.",
-      "Another strain is style over substance. The pair may chase clever gimmicks that impress friends but lack depth. Projects start with a splash and fizzle out. The way back is choosing one idea and practicing it until it becomes real skill.",
+      "Under strain, the talent sits unused. The pair sense they could make something great together, yet they never start. Work fills the week, chores fill the weekend, and the improv stage stays dark. Both feel a vague ache when they see other people's projects online. Each one waits for the other to call the first rehearsal, and so nobody does.",
+      "Another strain is flash over depth. The pair may chase gimmicks that win a laugh at a party and fall apart under use. A phone app with a funny name and no real purpose. A costume that looks great and comes apart in the rain. Projects start with a splash and fizzle out. The way back is choosing one idea and practicing it until it holds weight.",
     ],
     lines: {
-      attraction: "A clever spark that stays on the surface.",
+      attraction: "A clever spark that keeps the feelings at arm's length.",
       friendship: "Brilliant plans that never leave the napkin.",
-      conflict: "Competing to be the cleverest in the room.",
+      conflict: "A contest to be the cleverest person in the room.",
     },
     attraction: [
-      "The attraction can feel more like a contest of wits than real closeness. Each tries to impress the other with clever lines. The banter is fun, but feelings stay hidden. Years can pass in a playful bond that never deepens.",
-      "In a couple, romance can become a performance. Gifts and dates grow ever more elaborate, and both feel pressure to top the last one. The simple joy of being together gets lost. Slowing down and sharing plain feelings brings the warmth back.",
+      "The attraction can feel more like a duel of wits than real closeness. Each tries to impress the other with sharp lines and odd facts. The banter is fun, and it also works as a shield. Feelings stay tucked behind the jokes. Years can pass in a playful bond where neither person says the simple thing, which might be as plain as I miss you.",
+      "In a couple, romance can turn into a show. Gifts and dates grow ever more elaborate, and each person feels pressure to top the last surprise. A treasure hunt across the city one year means a hot air balloon the next. The simple joy of a slow evening on the couch gets lost. Sharing plain feelings, with no twist at the end, brings the warmth back.",
     ],
     friendship: [
-      "As friends, the creative energy can scatter. They start a podcast, a zine and a food truck, and finish none. Each new idea pushes out the last. Over time, both feel frustrated by the pile of half done projects.",
-      "Credit can also become a sore spot. One friend feels they did the real work while the other took the praise. Agreeing on roles and sharing credit openly keeps the friendship strong.",
+      "As friends, the creative energy can scatter. They start a podcast, then a zine, then a plan for a food truck that serves only soup in bread bowls. Each new idea pushes out the last before it has a chance to grow. Over time, both feel worn out by the pile of half done projects in the spare room, and each one blames the other in private for the mess.",
+      "Credit can also become a sore spot. One friend feels they did the long, dull work of building the thing, while the other got the praise for the bright idea. Small hurts pile up. Agreeing on roles at the start, and naming each person's part out loud when the work is shown, keeps the friendship fair and the creative trust intact.",
     ],
     conflict: [
-      "Fights under strain can turn into battles of cleverness. Each tries to win with a sharper argument. Nobody listens. The real issue gets buried under wit.",
-      "The fix is dropping the clever act. Say plainly what you feel and need. Then use your shared gift to solve the problem together. Cleverness works best as a tool for both.",
+      "Fights under strain can turn into battles of cleverness. Each person reaches for the sharper comeback, the funnier jab, the smarter angle. It can look like play from the outside. Inside, both feel unheard. The real issue, maybe a missed birthday or a broken promise about money, gets buried under so much wit that nobody can find it again.",
+      "The fix is dropping the clever act for ten minutes. Say plainly what you feel and what you need, with no punchline. Then, once both feel heard, bring the shared gift back in and design a solution together. Cleverness works best as a tool the two of you hold side by side, and it hurts when it gets turned into a weapon.",
     ],
     longRun: [
-      "Years in, the risk is regret. The pair may look back on all the ideas they never pursued. Or they may have made many things, but nothing that lasted. The bond can feel full of promise but light on results.",
-      "What helps is a long project with a clear goal. Commit to one creative work for a year: a book, a garden, a business. Practice together. The quintile rewards steady effort with real mastery.",
+      "Years in, the risk is regret. The pair may look back on a long list of ideas they never chased, from the shop they almost opened to the album they almost recorded. Or they may have made many small things and nothing that lasted. The bond can start to feel full of promise and light on proof, and that gap can sour the mood at home.",
+      "What helps is one long project with a clear finish line. Commit to a single creative work for a year: a book of family recipes, a rebuilt boat, a small online shop. Meet at the same time each week to work on it. The quintile rewards steady effort with real mastery, and finishing one big thing together restores faith in the whole partnership.",
     ],
     forA: [
-      "For the Jupiter person, strain feels like your support gets wasted on ideas that go nowhere. You keep saying yes, and nothing gets built. You may grow tired of believing.",
-      "Your best move is to ask for follow through. Pick one idea together and set a deadline. Your faith works best when paired with a plan.",
+      "For the Jupiter person, strain feels like pouring support into ideas that drain away. You keep saying yes, buying supplies and clearing space in the garage, and nothing gets built. Your generosity starts to feel foolish. You may grow tired of believing, or you may start to resent the Uranus person's endless stream of new plans.",
+      "Your best move is to ask for follow through before you give more. Pick one idea together, write down the first three steps and set a date to show the result to a friend. Your faith works best when it has a plan to ride on. A small, finished win will do more for both of you than ten bright starts.",
     ],
     forB: [
-      "For the Uranus person, strain feels like your ideas get admired but never used. The Jupiter person praises your genius but helps little with the work. You may stop sharing.",
-      "Your best move is to ask for specific help. Say what you need to finish a project. The Jupiter person loves to give when the request is clear.",
+      "For the Uranus person, strain feels like your ideas get applause and then sit on a shelf. The Jupiter person praises your genius, tells friends how clever you are, and then helps very little with the actual work. You may feel like a party trick. Over time you might stop sharing your best ideas, which leaves both of you poorer.",
+      "Your best move is to ask for specific help. Instead of describing the whole dream, name the one task you need a hand with this week, like finding a printer or testing the prototype. The Jupiter person loves to give when the request is clear. Seeing their help turn into progress rebuilds your trust and their sense of purpose.",
     ],
   },
   growth: [
-    "The growth path for this quintile is practice. Talent shows up as a spark, and skill comes from doing the work again and again. Set a regular time to create together, even an hour a week. Over months, the shared style will deepen into real craft.",
-    "Choose projects with a finish line. Short, clear goals help this pair avoid the trap of endless starts. A small exhibition, a single album or one finished piece of furniture gives the energy a shape. Each finished work builds confidence for the next.",
-    "Keep play at the heart. The quintile thrives on delight. When the work starts to feel heavy, try something silly together. Laughter resets the creative engine and reminds both people why they love making things side by side.",
+    "The growth path for this quintile is practice. Talent arrives as a spark, and skill comes from doing the work again and again. Set a regular time to create together, even one hour on Thursday evenings. Keep a notebook of ideas so none get lost. Over months, the shared style will deepen into real craft that others recognize at a glance.",
+    "Choose projects with a finish line. Short, clear goals help this pair avoid the trap of endless starts. A small exhibition at a local cafe, a single album of five songs or one finished piece of furniture gives the energy a shape. Each finished work builds confidence for the next, and slowly the pair become known for what they make.",
+    "Keep play at the heart. The quintile thrives on delight, and it wilts under too much pressure. When the work starts to feel heavy, try something silly together, like building the worst possible paper airplane or cooking dinner with only five ingredients chosen at random. Laughter resets the creative engine and reminds both people why they love making things side by side.",
   ],
   faq: [
     {
