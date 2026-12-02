@@ -60,7 +60,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     overview: [
       "In its undeveloped form, Uranus in Scorpio turns its radar into suspicion. It reads betrayal into a late reply or a locked phone. A man wakes at two in the morning, sees his partner's phone light up on the nightstand, and lies there for an hour deciding whether to look. The truth may be harmless. The habit of searching for danger is what wears the relationship thin.",
       "All or nothing moods can take over. This Uranus may be deeply devoted one week and gone the next, with no middle ground. It keeps secrets because it fears what people would do with the truth, then feels lonely because nobody really knows it. Friends describe it as a locked room: interesting, magnetic, and impossible to enter without a key it keeps hidden.",
-      "A hard aspect from Pluto or Mars can make the swings sharper and the temper hotter. A hard Saturn link may freeze feelings behind a wall for years. Grief that was never mourned, or a betrayal in the teen years, often sits underneath. The way back starts with small risks in trust: one honest sentence to one safe person, then another, then another, until the room has a door again.",
+      "A hard aspect from Pluto or Mars can make the swings sharper and the temper hotter. A hard Saturn link may freeze feelings behind a wall for years. Grief that was never mourned, or a betrayal in the teen years, often sits underneath. Recovery begins with small risks in trust: one honest sentence to one safe person, then another, then another, until the room has a door again.",
     ],
     lines: {
       love: "Jealous tests, sudden coldness and a fear of betrayal that pushes love away.",
@@ -70,7 +70,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     love: [
       "In love, an undeveloped Uranus in Scorpio can test a partner to see if they will stay. It picks a fight on purpose, goes silent for two days, or flirts with someone else to watch the reaction. A woman tells her boyfriend she is fine while every part of her body says otherwise, then holds it against him that he believed her. These tests rarely bring the proof of love it craves.",
       "Jealousy can run hot. A friendly coworker or an old flame becomes a threat in the mind, and the person starts collecting evidence: a liked photo, a long lunch, a new shirt. Sometimes the fear is right, and the betrayal arrives. More often the constant watching becomes the thing that drives a good partner out the door, which then seems to confirm the fear.",
-      "The way back is saying the fear out loud before it turns into a test. 'I felt scared when you went quiet tonight' opens a talk; checking the phone closes one. Agreeing together on what privacy and honesty mean in your relationship helps, too. With a patient partner and some honest work, this placement can build the deep trust it has always wanted.",
+      "Say the fear out loud before it turns into a test. 'I felt scared when you went quiet tonight' opens a talk; checking the phone closes one. Agreeing together on what privacy and honesty mean in your relationship helps, too. With a patient partner and some honest work, this placement can build the deep trust it has always wanted.",
     ],
     career: [
       "At work, the undeveloped side shows as power struggles. It may clash with a boss it sees as weak or dishonest, and the clash turns personal. A project manager leaks a damning email to the whole team instead of raising it through the right channel. He was right about the problem, and he still loses the job, because the way he exposed it made him the story.",
@@ -119,7 +119,7 @@ export const URANUS_IN_SCORPIO: PlacementCopy = {
     },
     {
       q: 'What does Uranus in Scorpio mean in the 8th house?',
-      a: "It doubles the theme, since the 8th is Scorpio's natural house. Sex, trust, debt, inheritance and shared money bring sudden changes and big awakenings. You may meet partners who change your life in one night, or face money shocks that force a fresh start. Open talk about money and desire, and steady support, keep this placement healthy.",
+      a: "The 8th is Scorpio's natural house, so this placement speaks twice as loud there. Sex, trust, debt, inheritance and shared money bring sudden changes and big awakenings. You may meet partners who change your life in one night, or face money shocks that force a fresh start. Open talk about money and desire, and steady support, keep this placement healthy.",
     },
     {
       q: 'Is Uranus in Scorpio jealous in love?',
