@@ -47,7 +47,7 @@ export const SYNASTRY_MERCURY_TRINE_ASCENDANT: AspectCopy = {
       "Peace comes back quickly and warmly. A joke, a hug, a shared snack. The Ascendant person's body softens fast when the Mercury person's tone changes. Neither person tends to hold grudges here. The developed pair learn that the ease is a tool, and they use it to stay close through bumps that might split other couples.",
     ],
     longRun: [
-      "Decades in, the talk still feels fresh. A couple might read the same book every month and argue happily about the ending over breakfast. They take classes together, plan trips and share new interests. The bond grows through shared learning, and both feel that the other keeps them young.",
+      "Decades in, the talk still feels fresh, and neither of them can quite say why. A couple might read the same book every month and argue happily about the ending over breakfast. They take classes together, plan trips and share new interests. The bond grows through shared learning, and both feel that the other keeps them young.",
       "The Ascendant person often grows more relaxed and confident through a long bond with this contact. Years of hearing the Mercury person's warm, playful words shape how they carry themselves. A partner who was stiff in photos at the start may be the first to pull silly faces in them ten years later. That ease is the trine's gift over time.",
       "Friendships built on this trine can last half a lifetime with little drama. The pair may move apart and still pick up where they left off. Old college friends might reunite every few years for a long weekend and talk as if no time has passed. Early in the bond the fun is new. Later it becomes a deep comfort, a place where both can always be themselves.",
     ],
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_TRINE_ASCENDANT: AspectCopy = {
     overview: [
       "An undeveloped trine stays pleasant but shallow. The talk flows, but it never goes anywhere hard. Two friends meet for brunch every month for five years and always talk about the same things: work gossip, shows, weekend plans. Neither knows what the other is really worried about. The ease that brought them together keeps them from going deeper.",
       "The undeveloped trine can also lead to taking each other for granted. Because the bond is so easy, neither person puts in much effort. The Mercury person stops asking real questions. The Ascendant person stops sharing news. The friendship coasts until one day it feels thin. Nothing went wrong. It just was never tended.",
-      "Busy calendars and a wide orb both make this side louder. Trines ask for little, so they can be the first thing to slide when life gets full. A single honest talk can bring the depth back fast. The ease is still there, ready to carry a deeper conversation the moment someone starts one.",
+      "A trine asks for so little that it is the first thing to slide when a new baby or a double shift fills the week. A wide orb, near 6 degrees, makes that slide easier still. A single honest talk can bring the depth back fast. The ease is still there, ready to carry a deeper conversation the moment someone starts one.",
     ],
     lines: {
       attraction: "A sweet spark that never gets past small talk.",
@@ -79,7 +79,7 @@ export const SYNASTRY_MERCURY_TRINE_ASCENDANT: AspectCopy = {
       "Lazy desire is the next risk. The pair feel comfortable, so they stop making effort. Dates become nights on the couch with the same shows. The Ascendant person may miss being noticed in the playful way they were at the start. A small effort, like planning a surprise outing, can bring the spark back quickly.",
     ],
     friendship: [
-      "An undeveloped trine between friends can feel like a nice acquaintance who never becomes close. Two coworkers have fun at every office party, dancing badly and trading gossip by the punch bowl, but they never meet outside work. When one leaves the job, they lose touch within months. The friendship was easy, so neither thought to protect it.",
+      "Between friends, the undeveloped version can feel like a nice acquaintance who never becomes close. Two coworkers have fun at every office party, dancing badly and trading gossip by the punch bowl, but they never meet outside work. When one leaves the job, they lose touch within months. The friendship was easy, so neither thought to protect it.",
       "Listening can also get lazy. The Mercury friend assumes they know what the Ascendant friend thinks and stops really hearing them. The Ascendant friend shares big news, and the Mercury friend responds with a quick joke and changes the subject. The Ascendant friend feels brushed off, even though the Mercury friend meant no harm.",
       "Easy, empty talk is a family version of this pattern. A grandparent and grandchild might chat every holiday about school and sports for years, without ever sharing a real story. Both enjoy the time, but both miss the chance to really know each other. A single question, 'What was your life like at my age?' can open a whole new side of the bond.",
     ],
