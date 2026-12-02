@@ -74,7 +74,7 @@ export const MERCURY_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     career: [
       'At work, the undeveloped form shows as missed chances. You draft an email asking about the open team lead role, reread it four times and leave it in drafts. The role goes to someone with less skill who simply asked. Many people with this aspect have a folder of unsent messages that, if sent, would have changed their path. That folder is worth opening.',
-      'You can also come across as pleasant but light. You agree in meetings, keep everyone happy and avoid stating a firm view. Managers like you and still pass you over for bigger roles, because they cannot picture you making a hard call. A clear opinion, offered kindly and backed by one fact, changes that picture faster than years of being agreeable.',
+      'You can also come across as pleasant but light. You agree in meetings, keep everyone happy and avoid stating a firm view. Managers like you and still pass you over for bigger roles, because they struggle to picture you making a hard call. A clear opinion, offered kindly and backed by one fact, changes that picture faster than years of being agreeable.',
       'Follow up can lapse too. You meet a useful contact at a training day, swap details and never write. Each lost link is small, yet over ten years they add up to a smaller circle than your talent deserves. A simple rule helps: any useful person you meet gets a short message within two days, even if it only says it was nice to meet them.',
     ],
     money: [

@@ -16,8 +16,8 @@ export const JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     "Jupiter is your sense of meaning and growth. It wants to learn, expand and trust that life is on your side. Neptune is your imagination and compassion. It dissolves walls between you and other people, and it hears the music under ordinary life. In old astrology Jupiter ruled Pisces, and modern astrology gives Pisces to Neptune, so the two planets share a home sign and speak a similar language of mercy and hope.",
     "A sextile forms when two planets sit about 60 degrees apart. Our charts count it within 4 degrees. It usually links signs of friendly elements: fire with air, or earth with water. The sextile is softer than a trine and needs a little more effort. Think of it as a friend who leaves the gate open for you. The gate stays open for a while, and then it closes. You still have to walk through.",
     "Between these two planets, the opportunity is to turn imagination into good works and faith into art. Picture a retired bus driver who hears that the hospice down the road needs someone to read aloud on Tuesday afternoons. He has always loved stories. He calls, and soon he reads to patients every week, and one of them leaves him a box of poetry books. That is how this sextile tends to work: small openings, a yes, then growth.",
-    "The same sextile carries both developed and undeveloped traits. Developed, it brings a habit of acting on gentle hunches and kind impulses. Undeveloped, it lets chances sit and turns big hopes into pleasant daydreams. Most people show some of each, often in the same week. You might sign up to coach a kids' art club on Monday and ignore a grant deadline you cared about on Thursday. The mix shifts with age, stress, the people around you and the effort you put in.",
-    "That means the undeveloped side is a starting point, never a verdict. Because this aspect marks a whole cohort of births, its personal flavor comes from the houses Jupiter and Neptune occupy in your chart and from any aspects they make to your Sun, Moon or Venus. Those details show where your openings tend to appear.",
+    "The same sextile carries both developed and undeveloped traits. Developed, it brings a habit of acting on gentle hunches and kind impulses. Undeveloped, it lets chances sit and turns big hopes into pleasant daydreams. Most people show some of each, often in the same week. You might sign up to coach a kids' art club on Monday and ignore a grant deadline you cared about on Thursday. Which side leads depends on your age, your stress level, the company you keep and how much effort you give it.",
+    "So think of the undeveloped side as where you begin, never where you must stay. Because this aspect marks a whole cohort of births, its personal flavor comes from the houses Jupiter and Neptune occupy in your chart and from any aspects they make to your Sun, Moon or Venus. Those details show where your openings tend to appear.",
   ],
   quote: "With Jupiter sextile Neptune, grace knocks softly, and the ones who answer find the room already set for them.",
   best: {
@@ -61,7 +61,7 @@ export const JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     overview: [
       "In its undeveloped form, this generational ease can turn into pleasant drift. A cohort that grew up with easy access to inspiration can scroll past a hundred causes and creative ideas a day and act on none of them. A young adult saves forty posts about starting a community garden and never visits the empty lot two streets away. The hope is sincere. The step that turns hope into soil never comes.",
       "In one person, the undeveloped sextile looks like chances left on the table. An old teacher writes to say a local theater needs a set painter, and the email sits unanswered for three weeks until the role is filled. The person meant to reply. They felt warm about it. They just waited for the perfect moment, the perfect sketch, the perfect mood. The sextile offers and then moves on, and opportunity has a shelf life.",
-      "There is often a soft comfort in daydreams here. Imagining the art you will make, the trip you will take or the cause you will help can feel almost as good as doing it. That feeling keeps you on the couch. None of this is a flaw of character. It is simply an aspect that hands out invitations without forcing you to accept them. Growth begins the day you start saying yes.",
+      "There is often a soft comfort in daydreams here. Imagining the art you will make, the trip you will take or the cause you will help can feel almost as good as doing it. That feeling keeps you on the couch. Nothing here is a flaw of character. This is simply an aspect that hands out invitations without forcing you to accept them. Growth begins the day you start saying yes.",
     ],
     lines: {
       love: "Sweet daydreams about love that stay daydreams, and kindness that waits to be asked.",
@@ -122,7 +122,7 @@ export const JUPITER_SEXTILE_NEPTUNE: AspectCopy = {
     },
     {
       q: "Can someone show both the developed and undeveloped sides?",
-      a: "Yes, and most people do. The same sextile carries both sets of traits. You might jump on a creative chance one week and let a kind impulse slide the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Most people do. One sextile holds both sets of traits. You might jump on a creative chance one week and let a kind impulse slide the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "How does Jupiter sextile Neptune show in love?",

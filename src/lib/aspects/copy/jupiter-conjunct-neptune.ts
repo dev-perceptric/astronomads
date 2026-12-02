@@ -61,7 +61,7 @@ export const JUPITER_CONJUNCT_NEPTUNE: AspectCopy = {
     overview: [
       "In its undeveloped form, this generational gift for ideals can turn into a hunger to be rescued. Whole groups born under the conjunction can be drawn to a shining promise: a leader who sounds like a savior, a trend that will fix everything, a scheme that sounds like kindness. A teen spends a summer's wages on a course from an online coach who promises freedom by autumn. The hope is real. The look at the fine print never happens.",
       "In one person, the undeveloped conjunction shows as blur. You believe what you wish were true and skip what you hope is false. A woman tells her friends the man she met online is a doctor working overseas. Every sign says otherwise. Each time he asks for money, she sends it, sure that love will make it right. Jupiter swells the hope, and Neptune hides the warning lights on the dash.",
-      "There is often a pull toward escape too. Too much wine, too many shows, too many hours in bed scrolling through other lives. The undeveloped person reaches for the bigger, softer world whenever this one feels sharp. None of this makes you bad. It means the dream has outgrown its banks for now, and it needs a riverbed. The work in the growth section below gives it one.",
+      "There is often a pull toward escape too. Too much wine, too many shows, too many hours in bed scrolling through other lives. The undeveloped person reaches for the bigger, softer world whenever this one feels sharp. Bad is the wrong word for any of it. The dream simply outgrew its banks for now, and it needs a riverbed. Steady habits can dig one.",
     ],
     lines: {
       love: "A partner seen through a rosy fog, and a habit of saving people who leave.",

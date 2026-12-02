@@ -47,7 +47,7 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
       'Once the point gets heard, the thaw is quick. These two rarely hold grudges, because the fight itself releases the pressure. A hug in the kitchen, a joke about who was more stubborn, a cup of tea made just the way the other likes it. The repair is simple, and it carries the message that the bond is stronger than any single disagreement.',
     ],
     longRun: [
-      'Long after the wedding cake is gone, this square keeps a couple from going stale. They still argue about the news, about which neighbor has the worst taste in lawn ornaments, about where to go for their anniversary. The talks never get dull. Friends who visit often say the house feels lively. Being with someone who still challenges you, decades on, is its own kind of romance.',
+      'Long after the wedding cake is gone, this square keeps a couple from going stale. They still argue about the news, about which neighbor has the worst taste in lawn ornaments, about where to go for their anniversary. The talks never get dull. Visiting friends leave saying the place has a buzz to it. Being with someone who still challenges you, decades on, is its own kind of romance.',
       'Under one roof, the square tends to show up in shared spaces and shared money. The Venus person wants the nice towels. The Mercury person wants to know why towels cost that much. The developed couple turn this into a game of trades: you pick the towels, I pick the next trip. Over time, they build a home that has both beauty and good sense in it.',
       'In the gray haired years, the square becomes a kind of mutual polish. Each person has rubbed off some of the other\'s rough edges. The Mercury person speaks more gently than they did at thirty. The Venus person speaks up more boldly. Old friends notice how each has grown, and the pair know the friction had a lot to do with it.',
     ],
@@ -74,7 +74,7 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
       conflict: 'Fights about taste that are really about respect.',
     },
     attraction: [
-      'Love can loop between attraction and irritation. The pair feel a strong pull, yet small things keep rubbing. A gift misses the mark, like a practical kitchen tool for a birthday when the Venus person hoped for something pretty. The Venus person feels unseen. The Mercury person feels their effort went unnoticed. Both go to bed a little sore.',
+      'Love can loop between attraction and irritation. The pull is strong, yet small things keep rubbing. A gift misses the mark, like a practical kitchen tool for a birthday when the Venus person hoped for something pretty. The Venus person feels unseen. The Mercury person feels their effort went unnoticed. Both go to bed a little sore.',
       'Teasing can cross a line. What started as playful banter about the Venus person\'s love of reality shows slowly turns into a habit of mocking. The Venus person stops sharing what they enjoy, because it might become a target. The bond loses its sweetness, even though the spark of attraction is still there under the bruises.',
       'Love languages can clash. The Mercury person shows care with advice and helpful facts. The Venus person wants warmth, touch or a pretty gesture. One offers a long article about sleep tips when the other just wanted a hug after a hard night. Neither is wrong, yet without words for the gap, both feel unloved by someone trying hard.',
     ],
@@ -94,9 +94,9 @@ export const SYNASTRY_MERCURY_SQUARE_VENUS: AspectCopy = {
       'Some house rules for the friction help a great deal. Agree to talk about money once a month, calmly, with a set budget for fun and beauty that needs no defense. Agree that critique happens in private and is always paired with something kind. These small rules let the square stay lively without leaving scars.',
     ],
     forA: [
-      'To the Mercury person, the undeveloped form feels like being punished for honesty. You say what you think, and the Venus person goes cold. You start to feel that you can never say anything real without causing a fight. So you either go silent or say it anyway, louder, which makes things worse.',
+      'To the Mercury person, the undeveloped square seems to punish honesty. You say what you think, and the Venus person goes cold. You start to feel that you can never say anything real without causing a fight. So you either go silent or say it anyway, louder, which makes things worse.',
       'Keep the truth and change the delivery. Your honest view is valuable, and the Venus person needs it. Wrap it in warmth. "I love how much thought you put into this. One thing I would change is the color." That small shift can turn a fight into a talk, and a talk into trust.',
-      'Wit makes a tempting weapon. A clever jab feels good in the moment, especially when you feel hurt. Yet it leaves the Venus person wary for days. Save your sharpest lines for ideas and politics, and keep your words soft when talking about what the other person loves.',
+      'Wit makes a tempting weapon, and you keep it sharp. A clever jab feels good in the moment, especially when you feel hurt. Yet it leaves the Venus person wary for days. Save your sharpest lines for ideas and politics, and keep your words soft when talking about what the other person loves.',
     ],
     forB: [
       'To the Venus person, the undeveloped square feels like living with a critic. You pick something you love and wait for the comment. Even praise from the Mercury person can feel suspicious, as if a "but" is coming. Over time you may stop sharing your tastes, and your joy in pretty things starts to shrink.',

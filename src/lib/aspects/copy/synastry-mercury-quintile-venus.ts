@@ -24,7 +24,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     overview: [
       'Once the quintile wakes up, the pair notice that they make good things together. Two friends offer to paint the chalkboard sign outside a cafe owned by a mutual friend. The Mercury person writes a pun about coffee and Mondays. The Venus person letters it in curly chalk with a tiny drawing of a steaming cup. Strangers stop to photograph it, and the owner asks them to do it every week.',
       'Their style has a signature. Friends can spot something the pair made without being told: a certain dry wit on a party invitation, a way of mixing old frames and bright paint on a wall. The Mercury person brings the twist, and the Venus person brings the grace. The result feels fresh and personal, like nothing either would have made alone, and both feel proud of it.',
-      "Practice deepens the bond. Each project teaches them more about each other's strengths. Over time they build a shorthand: a glance that means 'make it simpler,' a nod that means 'that line is perfect.' Working together becomes one of the main ways they feel close, and some of their happiest hours happen at a kitchen table covered in scraps of paper and coffee rings.",
+      "Practice deepens the bond. Each project teaches them more about each other's strengths. Gradually a shorthand forms between them: a glance that means 'make it simpler,' a nod that means 'that line is perfect.' Working together becomes one of the main ways they feel close, and some of their happiest hours happen at a kitchen table covered in scraps of paper and coffee rings.",
     ],
     lines: {
       attraction: 'Falling for the way someone thinks and creates.',
@@ -66,7 +66,7 @@ export const SYNASTRY_MERCURY_QUINTILE_VENUS: AspectCopy = {
     overview: [
       'In the undeveloped version, the talent sits on a shelf. The pair sense they could make something special together, and they say so at every dinner. Two cousins have talked for years about writing a children\'s book, one doing the story and the other the pictures. They have a title and a main character, a shy hedgehog. They have zero pages. Each holiday the idea comes up again, wrapped in a small sigh.',
       'Perfectionism can block the flow too. Each person holds high standards, and those standards can harden into harsh critique. The Mercury person picks apart the Venus person\'s sketch, line by line. The Venus person winces at a clumsy phrase in the Mercury person\'s draft. Soon neither wants to show unfinished work, so projects die in private before the other ever sees them.',
-      'The shelf gathers dust mostly when the pair are busy or unsure of their own skill. It also shows when one person cares more about the result than about the bond, and starts treating the other like a hired hand. The good news is that quintiles respond well to practice. Even tiny creative efforts, done often and kindly, can wake the talent up again within a season.',
+      'The shelf gathers dust mostly when the pair are busy or unsure of their own skill. It also shows when one person cares more about the result than about the bond, and starts treating the other like a hired hand. Happily, quintiles respond well to practice. Even tiny creative efforts, done often and kindly, can wake the talent up again within a season.',
     ],
     lines: {
       attraction: "Admiring each other's talent from a distance.",

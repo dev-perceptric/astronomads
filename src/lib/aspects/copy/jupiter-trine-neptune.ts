@@ -16,8 +16,8 @@ export const JUPITER_TRINE_NEPTUNE: AspectCopy = {
     "Jupiter is the part of you that expands. It trusts, grows and seeks meaning, and it brings a sense that life will provide. Neptune is the part of you that dreams and dissolves. It feels the pain of strangers, hears beauty in ordinary sounds, and longs for something beyond the everyday. Jupiter ruled Pisces before Neptune was found, and Neptune now rules it in modern charts. The two share a home sign and a love of mercy, art and faith.",
     "A trine forms when two planets sit about 120 degrees apart. Our charts count it within 6 degrees. It usually links signs of the same element: fire, earth, air or water. Trines are the smoothest aspect. The planets support each other without effort, the way two rivers join and keep flowing. The catch is that ease can make you lazy. Gifts that never meet resistance can stay small, simply because you never had to push them.",
     "Between Jupiter and Neptune, the flow runs between faith and imagination. You tend to trust life, feel for others and create with a light, unforced touch. A substitute teacher walks into a rowdy class of fourteen year olds, sits on the desk, and starts telling a ghost story about the school's old boiler room. Within five minutes the room is silent. She never planned it. The calm and the story simply came to her, as they often do.",
-    "Every person with this trine carries both developed and undeveloped traits. Developed, it brings easy grace, healing kindness and creative work that touches people. Undeveloped, it brings coasting, rosy blind spots and gifts left unused. Most people show some of each, often in the same week. You might comfort a grieving neighbor perfectly on Wednesday and skip a class you paid for on Thursday because the couch felt nicer. The mix shifts with age, stress, the people around you and the effort you put in.",
-    "So read the undeveloped side as a starting point, never a verdict. The trine's talents keep waiting for you, patient as a piano in a spare room. Because it marks a whole cohort, look to the houses these planets sit in and to aspects with your Sun, Moon or Venus to see where its ease flows in your own life.",
+    "Each trine holds a developed side and an undeveloped side, and nobody gets only one. Developed, it brings easy grace, healing kindness and creative work that touches people. Undeveloped, it brings coasting, rosy blind spots and gifts left unused. Most people show some of each, often in the same week. You might comfort a grieving neighbor perfectly on Wednesday and skip a class you paid for on Thursday because the couch felt nicer. The balance moves with your age, your stress, the people near you and the effort you choose to make.",
+    "The undeveloped side is a place to start from, and never a final word. The trine's talents keep waiting for you, patient as a piano in a spare room. Because it marks a whole cohort, look to the houses these planets sit in and to aspects with your Sun, Moon or Venus to see where its ease flows in your own life.",
   ],
   quote: "With Jupiter trine Neptune, grace is the current under your boat, and the oars are still yours to pull.",
   best: {
@@ -61,7 +61,7 @@ export const JUPITER_TRINE_NEPTUNE: AspectCopy = {
     overview: [
       "In its undeveloped form, this generational ease can become a habit of looking away. A cohort with soft, hopeful hearts may prefer comforting stories to hard facts. A teen might repost a sweet message about world peace and scroll past the request to help at the local food bank on Saturday. The care is real, but it stays in the comfortable zone, where it costs little and changes little.",
       "In one person, the undeveloped trine looks like coasting. You have natural gifts, so you rarely push them. A young man with a lovely singing voice sings at friends' parties for years and never takes a lesson, joins a choir or records a song. People tell him he should do something with it. He smiles and agrees, and then nothing changes. The talent stays at the level it was when he was sixteen.",
-      "There can also be a rosy blind spot. You trust people and life so much that you miss warning signs. None of this makes you naive or lazy at heart. It means the trine has made things easy enough that you have never needed to sharpen your edges. The growth section below gives you ways to add a little effort and clarity to all that natural grace.",
+      "There can also be a rosy blind spot. You trust people and life so much that you miss warning signs. Naive or lazy at heart? Hardly. The trine simply made things easy enough that you never needed to sharpen your edges. A little effort and clarity, added to all that natural grace, changes the picture fast.",
     ],
     lines: {
       love: "Sweet but sleepy love, with problems smoothed over and blind spots kept.",
@@ -124,7 +124,7 @@ export const JUPITER_TRINE_NEPTUNE: AspectCopy = {
     },
     {
       q: "Can I show both the developed and undeveloped sides of this trine?",
-      a: "Yes, and most people do. The same trine carries both sets of traits. You might share your gifts generously one day and let them sit idle the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "You can, and most people do. A single trine carries both sets of traits. You might share your gifts generously one day and let them sit idle the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "How does Jupiter trine Neptune show in love?",

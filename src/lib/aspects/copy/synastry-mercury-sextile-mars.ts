@@ -14,7 +14,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
   },
   description: [
     'Mercury rules the busy part of the mind: reading, listening, joking, deciding what to say and how to say it. Mars rules the part of you that gets up off the couch. It is desire, effort and the temper that rises when something stands in the way. Every chart has both. Synastry asks how one person\'s thinking and the other person\'s doing get along when two lives touch.',
-    'A sextile is a 60 degree angle, a sixth of the circle. On our charts it counts within 4 degrees of exact. Its nature is opportunity: easy help that pays off when you use it. Sextiles usually link signs that get along, fire with air or earth with water, so the two planets speak a common language. The help is gentle. It waits to be picked up, and it rewards the pair who reach for it.',
+    'Sixty degrees, one sixth of the circle, makes a sextile. On our charts it counts within 4 degrees of exact. Its nature is opportunity: easy help that pays off when you use it. Sextiles usually link signs that get along, fire with air or earth with water, so the two planets speak a common language. The help is gentle. It waits to be picked up, and it rewards the pair who reach for it.',
     'With this sextile, the Mercury person keeps handing the Mars person openings. "The rec center has a climbing wall now," they say on the drive home, and the Mars person feels a small spark of yes. The Mars person, for their part, gives the Mercury person the little push they need to send the email or make the call. Each sharpens the other a notch. Neither overwhelms the other, which makes this one of the calmer ways for words and drive to meet.',
     'Every pair with this sextile gets both versions of it, developed and undeveloped, and most show a bit of each, often in the same week. One evening they plan a weekend away in twenty easy minutes. Two days later the same pair lets a good idea die because neither wants to be the one who books it. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict on the bond.',
     'Which of you holds Mercury changes how the help feels. The Mercury person tends to feel heard and gently energized. The Mars person tends to feel guided and gently challenged. If the contact runs both ways, with each person\'s Mercury sextile the other\'s Mars, the roles swap from day to day. It works the same between lovers of any gender, close friends, siblings, coworkers or a parent and a grown child.',
@@ -59,7 +59,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
     forB: [
       'Good targets are what the Mars person gets from this partner. Energy that might scatter gets a clear aim. A Mars person who wants a new challenge might hear the Mercury person say, "You would be great at coaching the kids\' team," and suddenly the season has a purpose. The Mars person feels seen for their drive and trusted to use it.',
       'They also gain a thinking partner who never slows them down too much. Before a big move, a job switch or a large purchase, the Mars person can talk it through with the Mercury person and walk away with a plan instead of a hunch. The advice comes light and fast. Most Mars people say this partner makes them feel capable and wise at once.',
-      'Saying yes to openings, even small ones, is how the Mars person grows here. The sextile pays best when they act on part of what they hear. Saying thank you for a good idea, and telling the Mercury person how it turned out, keeps the ideas coming. It is a loop that feeds both of them.',
+      'Saying yes to openings, even small ones, is how the Mars person grows here. The sextile pays best when they act on part of what they hear. Saying thank you for a good idea, and telling the Mercury person how it turned out, keeps the ideas coming. It is a loop that feeds both of them, and it tends to grow: the more the Mars person acts, the better the ideas get, and the better the ideas, the more the Mars person wants to act.',
     ],
   },
   strained: {
@@ -74,7 +74,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
       conflict: 'Small, nagging gripes that never quite get said.',
     },
     attraction: [
-      'Undeveloped attraction simmers and never boils. Two people flirt pleasantly at work for a year and neither asks the other out. The Mercury person drops hints and the Mars person waits for a clearer signal. Both go home wondering. The chemistry is real, yet it needs one brave step that neither has taken.',
+      'Undeveloped attraction simmers and never boils. Two people flirt pleasantly at work for a year and neither asks the other out. The Mercury person drops hints and the Mars person waits for a clearer signal. Both go home wondering. The chemistry is real, yet it needs one brave step that neither has taken. Often a friend at the office party is the one who finally says, "Just ask them already."',
       'In a settled couple, desire can slip into routine. The talk is friendly and the touch is kind, and both are a little bored. The Mercury person may stop saying what they want, and the Mars person may stop making the first move. A simple fix works well here: one new thing a month, picked by turns, from a slow dance in the kitchen to a weekend in a cabin.',
       'The risk is taking the ease for granted. Because things are rarely hard, the pair may skip the small gestures that keep romance alive. A text that says "I loved what you said last night" costs five seconds. In an undeveloped pair, it goes unsent. Sending it, and saying yes to the plans it starts, wakes up the sextile fast.',
     ],
@@ -101,7 +101,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
     forB: [
       'Underused is how the Mars person often feels. They have drive to spare and nothing aimed at it. The Mercury person seems content to talk, and the Mars person grows restless. A Mars person in this spot might take up a solo hobby, like long weekend rides, and slowly spend less time at home. The energy goes somewhere, just away from the bond.',
       'Openings slip past them as well. The Mercury person drops a hint about a job lead or a concert, and the Mars person is too busy to catch it. Later they feel the pair never does anything fun. Listening for the small ideas, and asking "Did you mean that?" when one appears, puts the Mars person back in the game.',
-      'Taking the first step more often brings the Mars person back. A sextile hands over a chance and waits. Booking the table, making the call, putting on the shoes: these small acts are the Mars person\'s side of the deal. When they do it, the Mercury person tends to light up and offer even better ideas.',
+      'Taking the first step more often brings the Mars person back. A sextile hands over a chance and waits. Booking the table, making the call, putting on the shoes: these small acts are the Mars person\'s side of the deal. When they do it, the Mercury person tends to light up and offer even better ideas. One booked table can restart a whole season of plans.',
     ],
   },
   growth: [
@@ -115,7 +115,7 @@ export const SYNASTRY_MERCURY_SEXTILE_MARS: AspectCopy = {
     'In earth and water signs, the sextile works slowly and well. Earth gives water a shape, and water softens earth. With your Mercury in Virgo and their Mars in Cancer, your careful plans help them protect what they love. With your Mercury in Pisces and their Mars in Taurus, your soft hunches guide their steady effort. A pair like this might restore an old family cabin over three summers, talking through every memory. Pace is the risk, so set dates.',
   ],
   outOfSign:
-    'This sextile can also form across a sign line, such as your Mercury at 29° Taurus and their Mars at 2° Leo. Our charts count it, because the angle sits within 4 degrees of exact. The help is real, though a little less smooth, since it links earth and fire, two elements that usually rub. The Mercury person thinks with Taurus patience while the Mars person acts with Leo flair. The teamwork needs a bit more translation, and it can still pay off well.',
+    'Sometimes the sextile crosses a sign line, as with your Mercury at 29° Taurus and their Mars at 2° Leo. Our charts count it, because the angle sits within 4 degrees of exact. The help is real, though a little less smooth, since it links earth and fire, two elements that usually rub. The Mercury person thinks with Taurus patience while the Mars person acts with Leo flair. The teamwork needs a bit more translation, and it can still pay off well.',
   faq: [
     {
       q: 'Is Mercury sextile Mars good in synastry?',

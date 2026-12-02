@@ -5,7 +5,7 @@ export const SYNASTRY_MERCURY_CONJUNCT_MARS: AspectCopy = {
   a: 'mercury',
   aspect: 'conjunction',
   b: 'mars',
-  essence: 'Your Mercury sits on their Mars, so words and will fuse. A thought said out loud becomes a plan in motion, and talk runs hot.',
+  essence: 'Your Mercury sits on their Mars, so words and will fuse. A spoken thought becomes a plan in motion, and talk runs hot.',
   intro:
     'Mercury conjunct Mars in synastry means one person\'s Mercury sits within 8 degrees of the other person\'s Mars. Mercury is the mind and the mouth: how a person notices, explains and jokes. Mars is the engine: how a person wants, pushes and gets angry. When the two share a spot across two charts, there is almost no gap between saying and doing. The Mercury person names an idea and the Mars person is already reaching for the car keys. Talk feels fast, bold and a little electric. The same heat that finishes a weekend project can turn one small remark into a loud evening.',
   keywords: {

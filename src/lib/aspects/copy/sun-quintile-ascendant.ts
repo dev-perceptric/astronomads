@@ -13,8 +13,8 @@ export const SUN_QUINTILE_ASCENDANT: AspectCopy = {
     strained: ['talent left unpracticed', 'style as a disguise', 'perfectionism', 'clever over honest', 'showing off', 'chasing novelty', 'stalled by comparison', 'a gift kept secret'],
   },
   description: [
-    'The Sun is the steady fire at the heart of your chart. It stands for your purpose and your pride, and for the energy you bring to anything you care about. In creative terms, the Sun is the maker inside you, the part that wants to build something and sign its name in the corner. Its sign shapes what kind of maker you are, from the bold brushwork of Aries to the fine stitching of Virgo.',
-    'The Ascendant is the rising degree, the point coming up in the east when you were born. It rules your body, your style and the first thing people notice about you. A quintile is an angle of 72 degrees. Cut a pie into five equal slices, and each slice is a quintile. On our charts it counts within 2 degrees, so it needs a close match. Within half a degree, the talent tends to show early, even in childhood. Near the 2 degree edge, it still works and may take longer to surface.',
+    'Think of the Sun as the workshop lamp of your chart, the light you do your real work by. It holds your purpose, your pride and the energy you pour into whatever you love. In creative terms, it is the craftsperson in you, the one who wants to finish a piece and stamp a mark on the underside. Its sign decides what kind of craftsperson: bold and quick in Aries, patient and exact in Virgo, dreamy and fluid in Pisces.',
+    'The Ascendant is the degree that was climbing into view on the eastern horizon at your birth. It shapes the body you carry, the clothes you reach for and the first thing a stranger registers about you across a room. A quintile is an angle of 72 degrees. Cut a pie into five equal slices, and each slice is a quintile. On our charts it counts within 2 degrees, so it needs a close match. Within half a degree, the talent tends to show early, even in childhood. Near the 2 degree edge, it still works and may take longer to surface.',
     'With the Sun quintile the Ascendant, a creative streak joins your core self to your outer manner. The result is a talent for presenting yourself like a piece of work: a way of speaking, dressing, teaching or performing that people recognize as yours. The Sun usually sits near the 10th or 11th house, born in the late morning, or near the 3rd, born in the hours after midnight. Near the top of the chart, the talent tends to show in public work. Near the 3rd, it shows in words, teaching and the way you tell a story.',
     'The nature of a quintile is talent: a fifth harmonic aspect of creative skill and style, built through practice. Picture a tailor in a small shop who has never had a lesson in public speaking. When a customer stands at the mirror, she says exactly the right thing about the cut of the jacket, adds a small joke, and the customer stands taller. Her craft and her manner have merged into one skill. She built it over twenty years, one fitting at a time, and it still looks effortless to anyone watching.',
     'The same quintile carries a developed and an undeveloped set of traits. Most people show some of each, often in the same week: a moment of real flair at a meeting, then an evening spent comparing your work with a stranger\'s online and feeling small. The mix shifts with age, with stress, with the people around you and with the effort you put in. Undeveloped is a starting point, never a verdict. Like any craft, this one improves each time you practice it, at nineteen or at seventy.',
@@ -112,7 +112,7 @@ export const SUN_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why do I need an exact birth time for this aspect?',
-      a: 'The orb is only 2 degrees, and the Ascendant moves about a degree every four minutes as the Earth turns. A birth time off by ten minutes can make or break a quintile. Look for a time on a birth certificate or hospital record before you count on it. For the same reason, Astronomads gives no share of births for this aspect.',
+      a: 'This aspect allows just 2 degrees of orb, and the rising degree travels roughly one degree every four minutes as the planet spins. A clock reading ten minutes off can add a quintile that was never there or hide one that was. Check the birth certificate or the hospital record before leaning on it. That sensitivity is also why Astronomads gives no share of births for it.',
     },
     {
       q: 'Is Sun quintile Ascendant good or bad?',
@@ -128,7 +128,7 @@ export const SUN_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Does Sun quintile Ascendant make me an artist?',
-      a: 'It gives a creative edge to how you present yourself. That may lead to art or performance, or it may show in how you dress, speak, cook or run a meeting. The talent is there either way. What you build with it depends on how many hours you give it.',
+      a: 'Only if you want it to. The aspect hands you a flair for self presentation, and that flair can grow into painting, acting or music. Just as often it lives in everyday things: a toast at a wedding, the layout of a shop window, the way you teach a child to ride a bike. Either way, the hours you invest decide how far it goes.',
     },
     {
       q: 'How does Sun quintile Ascendant show in love and at work?',
@@ -136,7 +136,7 @@ export const SUN_QUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why are there no sign readings for this aspect?',
-      a: 'Quintiles cut the circle into fifths, and fifths cross the sign lines in no steady pattern. A trine joins signs of one element and a square joins signs of one mode, while a quintile can link many different pairs of signs. So the reading rests on the Sun, the Ascendant and the houses involved.',
+      a: 'Twelve signs split neatly into thirds and quarters, which is why trines share an element and squares share a mode. Fifths never line up with that grid. A 72 degree gap can join fire to earth in one chart and water to air in the next, with no family resemblance. So this page reads the aspect through the two points and the houses they occupy instead.',
     },
     {
       q: 'Does this talent grow with age?',

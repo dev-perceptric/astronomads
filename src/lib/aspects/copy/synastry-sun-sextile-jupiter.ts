@@ -110,10 +110,11 @@ export const SYNASTRY_SUN_SEXTILE_JUPITER: AspectCopy = {
     "Protect a little spare time for the bond. Opportunity needs room to land, and a packed calendar leaves none. Even a free Saturday afternoon each month, kept open on purpose, gives the pair space to act on what turns up. Many couples find the most useful chances arrive on exactly those open days.",
   ],
   bySign: [
-    "In fire and air, your Sun and their Jupiter mix flame with wind. One of you sits in Aries, Leo or Sagittarius, the other in Gemini, Libra or Aquarius. Air brings ideas and contacts, and fire brings the nerve to act. A Jupiter person in Libra might introduce a Sun person in Leo to a gallery owner at a party, and a first show is booked by spring. The risk is moving so fast that plans outrun the budget. A quick check before each leap keeps the blaze useful.",
-    "In earth and water, the sextile feels steady and caring. One of you sits in Taurus, Virgo or Capricorn, the other in Cancer, Scorpio or Pisces. Water brings a feel for what the other needs. Earth brings practical steps and patience. A Jupiter person in Cancer might help a Sun person in Virgo turn a love of baking into a stall at the farmers market. Growth comes slowly and lasts. The risk is playing it too safe, so a yearly stretch goal helps.",
+    "In fire and air, your Sun and their Jupiter mix flame with wind. One of you sits in Aries, Leo or Sagittarius, the other in Gemini, Libra or Aquarius. Air brings ideas, contacts and quick talk; fire brings the nerve to act on them. A Jupiter person in Gemini might mention a stand up open mic, and a Sun person in Sagittarius is on that stage by Thursday. The risk is chasing every spark at once. Saying yes to one offer per month keeps the blaze useful.",
+    "In earth and water, the sextile feels steady and caring. One of you sits in Taurus, Virgo or Capricorn, the other in Cancer, Scorpio or Pisces. Water senses what the other needs; earth supplies the practical steps and the patience. A Jupiter person in Scorpio might slip a Sun person in Taurus the name of a good financial adviser over lunch, and ten years later the two own their home outright. The risk is playing it too safe, so a yearly stretch goal helps.",
   ],
-  outOfSign:
+  
+outOfSign:
     "A sextile can also form across the usual sign line. The Sun person's Sun might sit at 29° Aries and the Jupiter person's Jupiter at 1° Cancer. The two are 62 degrees apart, inside our 4 degree orb, so the contact counts. Yet Aries and Cancer are both cardinal signs that usually square each other. The help still flows, with an edge of tension mixed in. The Jupiter person offers comfort and family ties while the Sun person wants to charge ahead, and learning each other's pace turns that edge into drive.",
   faq: [
     {

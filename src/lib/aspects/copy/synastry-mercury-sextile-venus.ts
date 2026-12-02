@@ -111,7 +111,7 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
     'Celebrate what you build. Keep a simple list or a photo folder of the things you have done together. On an anniversary or at the new year, look back through it. Many pairs with this contact are surprised by how much they made, one small yes at a time, and the list becomes a reminder to keep saying yes.',
   ],
   bySign: [
-    "In fire and air, your Mercury and their Venus sit in lively, social signs, one fire and one air. Ideas spark warmth, and warmth sparks more ideas. Picture a Mercury in Aquarius and a Venus in Aries at a neighborhood meeting: one suggests a block party, and the other is already choosing the music and the food trucks. This pair talk fast and act faster. The risk is starting ten things and finishing two, so pick a winner and see it through.",
+    "In fire and air, the two planets sit in lively, social signs, one fire and one air. Ideas spark warmth, and warmth sparks more ideas. Picture a Mercury in Aquarius and a Venus in Aries at a neighborhood meeting: one suggests a block party, and the other is already choosing the music and the food trucks. This pair talk fast and act faster. The risk is starting ten things and finishing two, so pick a winner and see it through.",
     'In earth and water, the sextile links a practical sign with a feeling one, and the talk turns slower and more caring. A Mercury in Capricorn and a Venus in Pisces might plan a friend\'s memorial together, one handling the schedule and the room while the other picks the photos and the songs. Words become a kind of shelter here. The risk is too much worry, so balance careful talk with some easy play.',
   ],
   outOfSign:
@@ -151,7 +151,7 @@ export const SYNASTRY_MERCURY_SEXTILE_VENUS: AspectCopy = {
     },
     {
       q: 'Does this contact change over the years?',
-      a: 'The contact itself never changes, since birth charts stay the same. How it feels does shift. Early on it tends to show as easy talk and small shared plans. Later it can grow into a long record of things built together. Couples who keep starting new projects often find it grows warmer with time.',
+      a: 'The contact itself never changes, since birth charts stay the same. What shifts is the feel of it. In the early years it tends to show as easy talk and small shared plans. Later it can grow into a long record of things built together. Couples who keep starting new projects often find it grows warmer with time.',
     },
   ],
 };

@@ -13,13 +13,13 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     strained: ['gift left hidden', 'impatience', 'odd timing', 'misread signals', 'overlooked talent', 'restless dabbling', 'feeling out of sync', 'giving up too soon'],
   },
   description: [
-    'Mercury is how a person thinks, speaks and notices the small print of life. Venus is what they love and how they offer warmth and charm. Mercury sorts and names. Venus enjoys and adorns. In one person these two always stay fairly close, since both hug the Sun. Across two charts they can land at angles a single chart could never hold, and the bi-quintile is one of those angles.',
+    'Mercury is how a person thinks, speaks and notices the small print of life. Venus holds their loves and the way they offer warmth and charm. Mercury sorts and names. Venus enjoys and adorns. In one person these two always stay fairly close, since both hug the Sun. Across two charts they can land at angles a single chart could never hold, and the bi-quintile is one of those angles.',
     'A bi-quintile spans 144 degrees, twice the 72 degree quintile, and on our charts it counts within 2 degrees. Both belong to the fifth harmonic, the family astrologers link with skill, style and a personal stamp. Where the quintile tends to show early and plainly, the bi-quintile works on a slant. Its gift often hides at first, like a seed that sits in cold soil all winter before it sends up a shoot.',
     "Between two people, Mercury bi-quintile Venus suggests a creative bond with an unusual twist. The Mercury person's odd ideas meet the Venus person's refined taste, and the result can be lovely in a way no one expected. Picture a couple who spend ten years fixing up an old farmhouse. One keeps a running log of every repair in funny little notes. The other picks the faded colors. Only when they read the log aloud at a housewarming do they see what they made.",
     'Because the gift is slow, patience is part of it. Early on, the pair may feel only a curious pull, an interest in how the other thinks and what they find beautiful. Over seasons, that interest turns into a shared style that friends begin to recognize. The bi-quintile rewards pairs who stay with each other long enough to let it ripen.',
     'Those two sides carry the names developed and undeveloped. The same bi-quintile carries both sets of traits, and most pairs show some of each, often in the same week: a moment of creative magic one evening, a feeling of being out of step the next. The mix shifts with age, with stress, with the people around them and with the effort both put in. Undeveloped is a starting point, never a verdict. With this aspect, time is often the best teacher.',
   ],
-  quote: 'Some gifts arrive late. Yours waits in the space between your words and their eye.',
+  quote: 'Some gifts arrive late. Yours is a bulb planted deep, so mark the spot and wait for spring.',
   best: {
     overview: [
       'Given room to grow, the bi-quintile hands the pair a talent they never planned. Two neighbors start trading notes over a shared fence about the birds that visit. One writes funny descriptions of each bird\'s personality. The other sketches them in pencil. Years later, a stack of those notes becomes a small printed book for the whole street, and both are amazed at how good it is.',
@@ -33,7 +33,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     },
     attraction: [
       'The pull tends to sneak up on them. Two people take the same pottery class on Tuesday nights for a whole winter. They chat a little each week, trading dry remarks about their lopsided bowls. Nothing seems to happen. Then one spring evening, walking out to the parking lot, one says something so oddly perfect that the other stops and really looks at them for the first time.',
-      'Their romance has an offbeat charm. The Mercury person might leave strange, lovely notes in odd places: inside a cereal box, tucked into a winter glove. The Venus person might answer with a single flower from the yard set in a jam jar on the windowsill. These gestures are small and unusual. Over time they add up to a love story that feels like nobody else\'s.',
+      'Their romance has an offbeat charm. The Mercury person might leave strange, lovely notes in odd places: inside a cereal box, tucked into a winter glove. The Venus person might reply by leaving a smooth gray stone from the beach on the Mercury person\'s pillow. These gestures are small and unusual. Over time they add up to a love story that feels like nobody else\'s.',
       'Slow discovery keeps desire alive. The pair keep finding new things to admire in each other, often years in. A wide orb near 2 degrees may make the pull feel faint for a long time. A tight one, within half a degree, can bring a sense of fate that only becomes clear in hindsight, when they look back and see how well they always fit.',
     ],
     friendship: [
@@ -54,7 +54,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
     forA: [
       'Your strangest ideas look beautiful to the Venus person. You share a half formed thought about turning old letters into a mural, and they get a gleam in their eye. Months later, the mural is real, and it is lovely. You learn that your odd angles have value, and that the right partner can turn them into something people want to look at.',
       'Patience comes along too. The Venus person moves at their own pace, and the bond reveals itself slowly. At first that can be frustrating. Over time, you come to love the slow unfolding, the way each year brings a new layer of understanding. Your words grow richer and more careful as you learn to let ideas ripen.',
-      'Best of all, someone finally gets your strange side. Many people find your mind a little too odd. The Venus person finds it charming, a source of delight. That acceptance lets you be more fully yourself, and your best ideas often come in their company, sometimes years into the bond.',
+      'Best of all, someone finally gets your strange side. Many people find your mind a little too odd. The Venus person finds it charming, a source of delight. That acceptance lets you be more fully yourself, and some of your finest ideas surface during long, aimless talks with them, sometimes years into the bond.',
     ],
     forB: [
       'Your taste has always been a little unusual, and the Mercury person gives it words. You love things others overlook: a chipped teacup with a perfect glaze, a song from an obscure album. The Mercury person notices and can say why it is beautiful. Suddenly your odd taste feels like a gift instead of a quirk.',
@@ -94,7 +94,7 @@ export const SYNASTRY_MERCURY_BIQUINTILE_VENUS: AspectCopy = {
       'Pick one shared project and give it real time. A rose garden, planted with a plan to tend it for ten years. A slow renovation of one room, done right. A long running correspondence with old friends. Choose one and stay with it through the boring middle. The bi-quintile shines brightest when it is given years to unfold.',
     ],
     forA: [
-      "In the Mercury seat of an undeveloped bi-quintile, you may feel your ideas never land. You share a strange thought, maybe a plan to plant a garden shaped like a map of your hometown, and the Venus person looks puzzled or politely changes the subject. After a few of those moments, you start keeping your odd ideas to yourself, and the bond loses the spark only you can bring.",
+      "In the Mercury seat of an undeveloped bi-quintile, you may feel your ideas never land. You share a strange thought, maybe a plan to plant a garden shaped like a map of your hometown, and the Venus person looks puzzled or politely changes the subject. A few rounds of that, and you start keeping your odd ideas to yourself, and the bond loses the spark only you can bring.",
       'Or the hurry may be yours. You may want results now, and the slow pace of the Venus person drives you up the wall. You send three follow up texts while they are still thinking about the first. Try giving them room. The Venus person may need a week to see the beauty in your idea, and when they do, they often see more in it than you did.',
       'Walking away too soon is the real danger. When the bond feels faint, it is tempting to decide it was never much. Yet this aspect is a slow gift by nature. Many Mercury people with it say the best years of the friendship or the marriage came long after they had nearly given up. Stay curious a little longer than feels natural.',
     ],

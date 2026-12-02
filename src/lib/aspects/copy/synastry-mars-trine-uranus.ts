@@ -112,8 +112,8 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
   ],
   bySign: [
     'In fire signs, your Mars and their Uranus share Aries, Leo or Sagittarius, and the trine burns bright. Action and rebellion feed each other. This pair might take a sudden trip to a music festival in another country and have the time of their lives. The risk is too much speed with no plan. A shared rule, like always booking the first night\'s bed, keeps the fire from burning out.',
-    'In earth signs, Taurus, Virgo and Capricorn, the trine becomes practical and steady. Your Mars builds with patience, and their Uranus brings new methods that actually work. A couple might start a small farm using odd, smart tricks, like raising chickens to fertilize the garden. Change comes slowly here, and it lasts. The risk is getting too comfortable, so try one new thing each season.',
-    'In air signs, Gemini, Libra and Aquarius, the trine lives in ideas and talk. Your Mars argues and acts through words, and their Uranus brings bright, odd insights. A pair might start a debate club or a newsletter that grows a following. The risk is talking more than doing. Turning one idea into action each month keeps the trine grounded.',
+    'In earth signs, Taurus, Virgo and Capricorn, the trine becomes practical and steady. Your Mars builds with patience, and their Uranus brings new methods that actually work. A couple might turn a dusty garage into a workshop they rent out by the hour, with clever touches like bikes hoisted to the ceiling on pulleys. Change comes slowly here, and it lasts. The risk is getting too comfortable, so try one new thing each season.',
+    'In air signs, Gemini, Libra and Aquarius, the trine lives in ideas and talk. Your Mars argues and acts through words, and their Uranus brings bright, odd insights. A pair might host a monthly salon in their living room where friends bring one wild idea each, and some of those ideas turn into real projects. The risk is talking more than doing. Turning one idea into action each month keeps the trine grounded.',
     'In water signs, Cancer, Scorpio and Pisces, the trine runs through feelings and instinct. Your Mars acts on gut feelings, and their Uranus brings sudden emotional insights. A couple might follow a hunch and adopt a rescue dog the same day they meet it, and never regret it. The risk is moodiness, so naming feelings out loud keeps the flow clear.',
   ],
   outOfSign:
@@ -149,7 +149,7 @@ export const SYNASTRY_MARS_TRINE_URANUS: AspectCopy = {
     },
     {
       q: 'Can this trine work between friends or family?',
-      a: 'Very well. Between friends it makes travel buddies who handle missed trains with a laugh. Between a grandparent and grandchild, it can show up as a shared taste for odd hobbies, from rock tumbling to amateur radio. Teams with this trine often come up with clever fixes and act on them before the meeting is over.',
+      a: 'Very well. Between friends it makes travel buddies who handle missed trains with a laugh. Between a grandparent and grandchild, it can show up as a shared taste for odd hobbies, from rock tumbling to building model trains. Teams with this trine often come up with clever fixes and act on them before the meeting is over.',
     },
     {
       q: 'Do we need birth times to see this aspect?',
