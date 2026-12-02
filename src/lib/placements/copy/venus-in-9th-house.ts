@@ -51,7 +51,7 @@ export const VENUS_IN_9TH_HOUSE: PlacementCopy = {
     ],
     actions: [
       "Day to day, the developed 9th house Venus brings the world to the table. Your dinner parties are a clue: every dish comes from a different country, each one with a story, and guests who barely knew each other end up planning a trip together. You introduce people across lines of faith, age and culture. You sign up for evening classes, join reading groups and say yes to invitations that stretch you.",
-      "You also act with generous fairness. You give people the benefit of the doubt, you speak up when someone is judged for where they come from, and you share what you know without showing off. Venus in Leo here does this with flair and humor. Venus in Virgo does it with careful research and practical help, such as tutoring a neighbor's child for an exam.",
+      "Generous fairness guides your actions too. You give people the benefit of the doubt, you speak up when someone is judged for where they come from, and you share what you know without showing off. Venus in Leo here does this with flair and humor. Venus in Virgo does it with careful research and practical help, such as tutoring a neighbor's child for an exam.",
       "You act more wisely as the years pass. Early on you may act on every new passion at once. In midlife you choose the few that truly matter. Later in life you often turn your learning into service, through teaching, mentoring or giving to causes you believe in. In the next seven days, invite someone from a different background to coffee and ask them about a tradition they love.",
     ],
   },
