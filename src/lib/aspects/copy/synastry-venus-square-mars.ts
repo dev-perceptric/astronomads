@@ -46,7 +46,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
       `Over time, the friction teaches both people the other's language. The Mars person learns that a sharp tone lands like a slap for the Venus person, so they lead with a hand on the shoulder. The Venus person learns that silence feels like punishment to Mars, so they say what they need out loud. The rows get shorter and the laughs come sooner.`,
     ],
     longRun: [
-      `Years in, the developed square keeps a couple from going stale. Some friction stays, and so does the attraction it feeds. A pair married twenty years might still argue over how to load the dishwasher, then catch each other's eye mid rant and burst out laughing. The old fight has become a private joke, and the spark it carries is still real.`,
+      `Long after the honeymoon, the developed square keeps a couple from going stale. Some friction stays, and so does the attraction it feeds. A pair married twenty years might still argue over how to load the dishwasher, then catch each other's eye mid rant and burst out laughing. The old fight has become a private joke, and the spark it carries is still real.`,
       `Living together asks for clear lanes. The Venus person may own the look of the home and the Mars person the repairs, with big choices made together. One couple keeps a short list taped inside a cupboard of things each person gets final say on. It sounds stiff. It saves them an hour of arguing every week and leaves more room for the fun kind of friction.`,
       `Big decisions often go better with this square than with easier contacts, because neither person rubber stamps the other. When they buy a house, the Mars person pushes for the bold choice and the Venus person checks the light in every room. The final pick is usually sharper for the pushback. Commitment here feels like a team that tests every plan before it moves.`,
     ],
@@ -80,7 +80,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     friendship: [
       `Friendly rivalry can turn into scorekeeping. Two friends who started a running club together might end up tracking each other's times in secret and sulking when the other wins a race. Every compliment carries a hidden jab. The fun drains away, and both start making excuses to skip the Saturday run that once was the best hour of their week.`,
       `In a couple, the friendship side can shrink as debates turn sour. A talk about a movie becomes a fight about whose taste is better. One stops sharing what they love to avoid the eye roll. Over time the pair talk less about joys and more about logistics, where the friction has less room to sting and the closeness has less room to grow.`,
-      `Families feel this too. A mother with Venus square her son's Mars might find every visit turns into a fight over his choices, from his car to his career. Each feels judged. A simple fix helps: one topic per visit is off limits, chosen in advance. With that line drawn, the old warmth often slips back in through the gaps.`,
+      `Parents and grown children can land here as well. A mother with Venus square her son's Mars might find every visit turns into a fight over his choices, from his car to his career. Each feels judged. A simple fix helps: one topic per visit is off limits, chosen in advance. With that line drawn, the old warmth often slips back in through the gaps.`,
     ],
     conflict: [
       `The same fight repeats in new clothes. On Monday it is about the dishes, on Friday about a missed call, and next month about holiday plans. Underneath, it is the same clash between two styles of wanting. The Mars person feels blocked. The Venus person feels pushed. Until someone names that pattern, the costume changes and the play stays the same.`,
@@ -104,7 +104,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
     ],
   },
   growth: [
-    `The main task of Venus square Mars is learning to want each other well. Talk early, in calm moments, about what makes each of you feel loved and desired. Write it down if that helps. A list on the fridge that reads "loves surprise flowers, hates being rushed in the morning" can prevent a dozen fights before they start.`,
+    `The main task of Venus square Mars is learning to want each other well. Talk early, in calm moments, about what makes each of you feel loved and desired. Write it down if that helps. A note on the bathroom mirror that reads "loves surprise flowers, hates being rushed in the morning" can prevent a dozen fights before they start.`,
     `Set fighting rules together. No name calling, no dragging up old fights, and a pause button either person can press when voices rise. Agree on how long a pause lasts and how you come back. Rules like these take the danger out of conflict, so the friction can do its real work, which is pushing both of you to grow.`,
     `Give the heat a healthy outlet. Couples with this square do well with shared challenges, like a hard mountain hike or a dance class with a demanding teacher. Game night works too, as long as both play to win and both shake hands after. The competitive energy finds a playground, and less of it spills into the kitchen at ten at night.`,
     `Notice when the square is loudest. Busy seasons and family stress both turn the volume up. When you can see a tense month coming, like a move or a big deadline, agree in advance to go easy on each other and plan a small treat for the far end of it. Knowing the friction is temporary makes it far easier to carry, and it keeps a hard month from turning into a hard year.`,
@@ -129,7 +129,7 @@ export const SYNASTRY_VENUS_SQUARE_MARS: AspectCopy = {
       a: `Both feel it, in different ways. The Mars person tends to feel the push to pursue and the frustration when it goes wrong. The Venus person tends to feel both thrilled and pressured. Either role can belong to anyone. If the square runs both ways, both people play both roles and the dance gets even livelier.`,
     },
     {
-      q: 'We see both the developed and the undeveloped side. Is that normal?',
+      q: 'Some weeks we are wonderful and some weeks we clash. Does that fit this square?',
       a: `Yes. The same square carries both sets of traits, and most couples show some of each, often in the same week. A tender Sunday can follow a sharp Friday. The mix shifts with age, stress, the people around you and the effort you both put in. Undeveloped is a starting point, never a verdict, and many pairs move toward the developed side as they learn each other.`,
     },
     {
