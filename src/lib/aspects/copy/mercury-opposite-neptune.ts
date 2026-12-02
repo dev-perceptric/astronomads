@@ -23,7 +23,7 @@ export const MERCURY_OPPOSITE_NEPTUNE: AspectCopy = {
   best: {
     overview: [
       "Developed, this opposition makes you a bridge. A family mediator with it sits between a separating couple. The husband speaks in feelings and vague hopes. The wife wants dates, numbers and a signed plan. The mediator translates for each: \"What he means is that he wants Sunday dinners with the kids to stay sacred. Can we put that on the schedule?\" Both nod. She has lived on both shores her whole life, so she speaks both languages.",
-      "You learn to choose your mode. A mother with this aspect can tell her son a dreamy bedtime story about a whale who sings to the stars, then switch at the bank the next morning to sharp, careful questions about a loan. People who see only one side of her would never guess the other. The developed opposition stops picking a winner and lets each part of the mind take its turn.",
+      "You learn to choose your mode. A mother with this aspect can spend a Saturday building her son a treasure hunt with every clue written as a riddle about pirates and moons, then switch at the bank on Monday morning to sharp, careful questions about a loan. People who see only one side of her would never guess the other. The developed opposition stops picking a winner and lets each part of the mind take its turn.",
       "Other people become your teachers. In your twenties, you might keep befriending dreamers who flake, or literal minded people who make you feel silly. Later, you notice what each one showed you. A friend who always asked \"Where is your evidence?\" taught you to check facts. A friend who lived on hunches taught you to trust a feeling. The developed side gathers those lessons and carries both inside.",
     ],
     lines: {

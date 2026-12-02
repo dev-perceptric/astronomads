@@ -22,7 +22,7 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
   quote: 'Moon quintile Chiron gives the old ache a pair of hands, and the hands get wiser every time they make something.',
   best: {
     overview: [
-      'Developed, this quintile turns feeling into craft. A woman who lost her grandmother at twelve now sews memory quilts from the clothes of people who have died. Families bring her a bag of shirts and dresses, and she gives back something they can wrap around themselves. Her first quilts were lumpy. After fifteen years, her stitches are tiny and her color sense is famous in her town. The hurt gave her the reason, and practice gave her the skill.',
+      'Feeling becomes craft in the hands of a developed quintile. A woman who lost her grandmother at twelve now sews memory quilts from the clothes of people who have died. Families bring her a bag of shirts and dresses, and she gives back something they can wrap around themselves. Her first quilts were lumpy. After fifteen years, her stitches are tiny and her color sense is famous in her town. The hurt gave her the reason, and practice gave her the skill.',
       'Your comfort has a signature. Two people can bake a cake for a sad friend, and yours will be the one with a tiny note in the frosting that only that friend would understand. The quintile is strongest when it is close to exact, within half a degree, and when the Moon sits in a sign that loves to create, such as Leo or Pisces. Near the 2 degree edge it is more like a flicker that shows up when you are relaxed.',
       'This talent often shows itself in the teenage years through a hobby that feels like a lifeline: a guitar, a sketchbook, a notebook of poems. Many people drop it during busy years and pick it up again later. Each time they return, they find the skill has kept growing under the surface, because they kept feeling and noticing even while they were away. The craft and the healing deepen together.',
     ],
@@ -42,12 +42,12 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
       'Practice is your career secret. You keep a sketchbook, a notebook of recipe ideas or a folder of rough recordings, and you return to them often. You revise. You ask for feedback from a teacher you trust and take it well. Over the years, small steady improvements add up to work that feels both personal and polished, and that combination is rare.',
     ],
     money: [
-      'With money, this quintile often brings income through a craft. A woodcarver with this aspect makes small boxes for keeping keepsakes of loved ones who have died. She sells them at a weekend market and online, and families write to thank her. She started by giving them away. As her skill grew, so did her prices, and now the boxes cover her rent.',
+      'A craft can slowly turn into income. A woodcarver with this aspect makes small boxes for keeping keepsakes of loved ones who have died. She sells them at a weekend market and online, and families write to thank her. She started by giving them away. As her skill grew, so did her prices, and now the boxes cover her rent.',
       'You see tools and lessons as good investments. A secondhand guitar, a course with a teacher you admire or a better set of knives for your cooking all pay back in skill. You weigh these purchases carefully and use what you buy. Spending on your craft feels like spending on your own healing, and in a real way it is.',
       'Money grows for you the way skill grows: slowly and through repetition. A small amount saved from each sale, each commission or each paycheck adds up over years. You may never be flashy with money. Yet a steady income from work you love, built one piece at a time, gives you a deep sense of security that feels earned.',
     ],
     feelings: [
-      'Inside, making things is how you process. After a hard loss, one man with this aspect spent a summer building a small wooden bench in his garden. He sanded each slat by hand and carved a single word into the backrest. When it was finished, he sat on it and cried for the first time in months. The making let the feeling move.',
+      'Making things is how you process what you feel. After a hard loss, one man with this aspect spent a summer building a small wooden bench in his garden. He sanded each slat by hand and carved a single word into the backrest. When it was finished, he sat on it and cried for the first time in months. The making let the feeling move.',
       'You find words, images and sounds for feelings that others struggle to name. You might describe a sadness as "a wet coat I keep forgetting to take off," and a friend says, "Yes, exactly that." Those images help you understand yourself. They also help others feel understood, which is one of the deepest comforts a person can give.',
       'As you heal, your work changes. Early pieces may be raw, full of the hurt itself. Later pieces often hold the hurt with more distance and more tenderness, and they reach more people because of it. Around 50, when Chiron returns to its birth place, many people with this aspect find their craft takes on a new depth, as if the old ache finally has room to sing.',
     ],
@@ -59,7 +59,7 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      'Undeveloped, this quintile leaves the talent in a drawer. At 2 in the morning you write a raw, honest poem about your father. By breakfast it feels embarrassing, so you delete it. This happens again and again. The spark keeps arriving, yet without practice it never grows into a craft, and the feelings it could shape stay knotted inside you.',
+      'The talent often lives in a drawer while this quintile is undeveloped. At 2 in the morning you write a raw, honest poem about your father. By breakfast it feels embarrassing, so you delete it. This happens again and again. The spark keeps arriving, yet without practice it never grows into a craft, and the feelings it could shape stay knotted inside you.',
       'Cleverness can become a shield. You may be the funniest person at the table, telling stories about your chaotic childhood that make everyone howl. Inside you feel hollow, because the joke let you skip the feeling. Humor is a real gift of this aspect. Used only as armor, it keeps you from the healing the craft could bring.',
       'A harsh inner critic often comes with the territory. You compare your first sketches to a master\'s finished work and give up. The undeveloped side gets louder when you are tired, when you scroll through other people\'s polished work online and when someone criticizes you early on. It gets softer when you make things just for yourself, with no audience in mind.',
     ],
@@ -69,27 +69,27 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
       money: 'Art supplies bought and never used, and work priced far too low.',
     },
     love: [
-      'In love, the undeveloped quintile can express feelings beautifully in writing and freeze up in person. You send long, moving texts after a fight, yet when your partner sits across from you, you go blank or make a joke. They may feel close to your words and far from you. The talent works, yet only at a distance.',
+      'Written words may flow while spoken ones freeze. You send long, moving texts after a fight, yet when your partner sits across from you, you go blank or make a joke. They may feel close to your words and far from you. The talent works, yet only at a distance.',
       'Love can turn into performance. You plan grand creative gestures, a surprise party with handmade invitations, a scrapbook of your year, and then feel let down when your partner wanted something simpler, like you sitting with them on a bad day. The art becomes a way to show love without being fully present for it.',
       'A gentle shift helps. Try saying one feeling out loud in plain words before reaching for the creative version. "I felt hurt when you forgot" can sit beside the poem. Your partner gets both the plain truth and the beauty, and you get the chance to be loved for more than what you make.',
     ],
     career: [
-      'At work, the undeveloped quintile may hide its talent entirely. A man with a rare gift for drawing works in a call center, doodling brilliant cartoons on sticky notes and throwing them away at the end of each shift. Coworkers fish them out of the bin to keep. He never shows anyone on purpose, because showing would mean risking judgment.',
+      'Some jobs hide the talent entirely. A man with a rare gift for drawing works in a call center, doodling brilliant cartoons on sticky notes and throwing them away at the end of each shift. Coworkers fish them out of the bin to keep. He never shows anyone on purpose, because showing would mean risking judgment.',
       'You may compare yourself constantly to others in your field. You scroll through the portfolios of artists your age and feel sick with envy, sure you are years behind. That feeling can freeze you for months. Comparison steals the hours you could spend practicing, which is the only thing that actually closes the gap.',
       'Some people with this aspect give their work away for nothing. Friends ask for a logo, a wedding cake or a song for a funeral, and you say yes without charging, then feel used. Your gift came from pain, so asking money for it may feel wrong. Yet fair payment honors both the work and the hurt that made it possible.',
     ],
     money: [
-      'With money, the undeveloped quintile buys the dream and skips the practice. An easel stands in the corner of your bedroom, still wrapped. A box of fine paints sits unopened. A course you paid for has twelve lessons, and you watched one. Each purchase felt like a promise to yourself. The promise needs hours, and the hours keep slipping away.',
+      'Money goes on the dream while the practice gets skipped. An easel stands in the corner of your bedroom, still wrapped. A box of fine paints sits unopened. A course you paid for has twelve lessons, and you watched one. Each purchase felt like a promise to yourself. The promise needs hours, and the hours keep slipping away.',
       'You may price your work far too low. A friend loves your hand painted mugs and asks you to sell her a set. You name a price that barely covers the clay. Underneath, a voice says the work is worth little because it came so easily, or because it came from somewhere sore. That voice is wrong, and your bank balance shows it.',
       'A simple rule helps: buy no new supplies until you have used up what you have. Then set your prices by asking two or three people in your field what they charge. You can start a little lower while you build confidence. Each fair sale teaches you that your craft has real value, and the lesson heals more than money.',
     ],
     feelings: [
-      'Inside, the undeveloped quintile can vent without shaping. You pour feelings onto the page or into a guitar every night, yet the same hurt comes back each time, as if you were picking a scab. Making something can heal. Making the same raw thing over and over can keep the wound open instead.',
+      'Venting and shaping are two different acts. You pour feelings onto the page or into a guitar every night, yet the same hurt comes back each time, as if you were picking a scab. Making something can heal. Making the same raw thing over and over can keep the wound open instead.',
       'You may play the same sad song forty times in a row, letting it soak you in old feelings until the whole evening turns gray. Music and art are powerful tools for this aspect, and like any tool they can cut both ways. Notice whether a piece leaves you lighter or heavier, and choose accordingly.',
       'The way out is shaping. Instead of only venting, give the feeling a form: a beginning, a middle and an end. Write the poem, then revise it the next day. Paint the storm, then add a patch of light in one corner. The act of shaping turns raw pain into something you can hold at arm\'s length, and that is where the healing starts.',
     ],
     actions: [
-      'In action, the undeveloped quintile starts and quits. A guitar lies under the bed with three strings left. A half written novel sits in a folder named "someday." A pottery class was great for four weeks. Each beginning was full of hope, and each stop came right when the work got hard, which is exactly when the skill begins to grow.',
+      'Beginnings come easily, and so do endings that arrive too soon. A guitar lies under the bed with three strings left. A half written novel sits in a folder named "someday." A pottery class was great for four weeks. Each beginning was full of hope, and each stop came right when the work got hard, which is exactly when the skill begins to grow.',
       'You may wait for inspiration instead of showing up for practice. On days when the spark feels strong, you make wonderful things. On other days you wait, and wait, and nothing comes. The quintile works best with a schedule, because the spark tends to arrive once you are already working.',
       'Fifteen minutes a day can change everything. Set a timer, open the sketchbook or pick up the instrument, and stop when it rings. Small sessions lower the stakes and silence the critic. Over a year, those minutes add up to more than ninety hours of practice, and you will be amazed at what your hands have learned.',
     ],
@@ -131,8 +131,8 @@ export const MOON_QUINTILE_CHIRON: AspectCopy = {
       a: 'In love, it shows through made things like playlists, poems and meals with meaning. At work, it suits creative jobs that comfort people. With money, it can bring income from a craft that grows in value with skill. The undeveloped side hides the talent, prices it too low or uses it as a shield.',
     },
     {
-      q: 'I see both sides of Moon quintile Chiron in myself. What does that mean?',
-      a: 'It means you are like most people with this aspect. The same aspect carries both sets of traits, and most people show some of each, often in the same week. The mix shifts with age, stress, the people around them and the effort they put in. Undeveloped is a starting point, never a verdict.',
+      q: 'Some weeks my Moon quintile Chiron feels developed and some weeks it feels stuck. Why?',
+      a: 'That swing is how most people live with a quintile. One aspect carries both sets of traits, and most people show some of each, often in the same week. How the mix tilts depends on age, stress, the people around you and the effort you put in, practice above all. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Is Moon quintile Chiron a good aspect to have?',

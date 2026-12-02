@@ -79,7 +79,7 @@ export const SYNASTRY_SUN_QUINTILE_MERCURY: AspectCopy = {
       'The fix is to create for each other instead of for an audience. Write a letter only the other will read. Plan a small surprise with no witnesses. Make something simple together, like a meal or a playlist, just for the two of you. The quintile works best when it serves the bond itself.',
     ],
     friendship: [
-      'Between friends, the undeveloped quintile can stay all talk. They meet for coffee every month and come up with amazing ideas: a comic book, a food truck, a podcast. Each idea is better than the last. None of them happen. Years later, both feel a pang when they see someone else launch something similar at a street fair, almost down to the name.',
+      'Between friends, the undeveloped quintile can stay all talk. They meet for coffee every month and come up with amazing ideas: a comic book, a food truck, a ghost walking tour of their old neighborhood. Each idea is better than the last. None of them happen. Years later, both feel a pang when they see someone else launch something similar at a street fair, almost down to the name.',
       'In jokes can also shut others out. These two have a private language of references and riffs that nobody else understands. At first it is charming. Over time, other friends feel left out and drift away. The pair end up with a small, closed world that limits them both.',
       'Moving the friendship forward takes one finished thing. Pick the smallest idea on the list, set a date, and do it. Open the door to others, too: invite a third friend into a project, or share your work with a wider circle. A quintile grows stronger when the gift reaches beyond the pair.',
     ],
