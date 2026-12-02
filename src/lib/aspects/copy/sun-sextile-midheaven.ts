@@ -76,21 +76,21 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
     career: [
       "The job is fine. That is the whole problem. You are good at it and people like you. Yet the role sits a size too small. A graphic designer has spent six years making the same kind of brochures for the same insurance company. Every spring she thinks about building a portfolio for a bigger agency. Every spring something else comes up first.",
       "Contacts go cold when you treat them as a one time thing. You meet a recruiter at a career fair, enjoy the chat and never write back. A year later, when you finally want a new role, she has forgotten your name. A man with this sextile keeps a stack of business cards in a drawer, each one a door he once found open and later let swing shut. One short note per card would have kept them all ajar.",
-      "Blaming luck is the other habit to watch. When a coworker gets promoted, it is easy to say she was simply in the right place. Often she was in the same place as you and acted faster. That realization stings, and it is also good news. The openings are still coming. You can start answering them this month.",
+      "Blaming luck is the other habit to watch. When a coworker gets promoted, it is easy to say she was simply in the right place. Often she was in the same place as you and acted faster. That realization stings, and it is also good news. The openings are still coming. You can start answering them this month, beginning with the next email that mentions a role you would enjoy.",
     ],
     money: [
-      "Playing it safe with money can slide into standing still. You stay with the same bank, the same rent and the same salary because changing feels like effort. A teacher who could earn far more by tutoring on weekends keeps meaning to set it up. The extra income stays a someday idea for a decade.",
+      "Playing it safe with money can slide into standing still. You stay with the same bank, the same rent and the same salary because changing feels like effort. A teacher who could earn far more by tutoring on weekends keeps meaning to set it up. The extra income stays a someday idea for a decade, while a colleague who started the same plan in one weekend now earns a second salary.",
       "Offers of help can go to waste. A relative offers to explain investing over coffee, and you keep postponing it. A friend suggests you raise your freelance rates, and you nod and leave them where they are. Easy money advice is one of the gifts of this sextile. Take one piece of it and act on it within the week.",
       "There can also be a habit of spending small and often, on coffee runs and little treats, without noticing the total. Nothing about it feels reckless. It simply leaves less room for bolder moves. Look at one month of spending, choose one leak to plug and point that money at a goal with a name and a date attached, like a course fee or a deposit.",
     ],
     feelings: [
-      "Some evenings bring a soft restlessness you cannot quite name. Life is good enough, so complaining feels ungrateful. Yet some part of you knows you were meant for more. Picture a woman scrolling through photos of an old classmate's new restaurant late at night, happy for her friend and also aching a little, wondering where her own plans went.",
+      "Some evenings bring a soft restlessness that is hard to name. Life is good enough, so complaining feels ungrateful. Yet some part of you knows you were meant for more. Picture a woman scrolling through photos of an old classmate's new restaurant late at night, happy for her friend and also aching a little, wondering where her own plans went.",
       "You may feel a low guilt about wasted chances. Each opportunity you let pass adds a pebble to a bag you carry. The bag rarely feels heavy on any single day. Over the years it can weigh on your confidence, so you start to doubt whether the next door will even open for you. It will, and the weight lifts as soon as you walk through one.",
       "Fear of change can hide behind words like timing and readiness. You tell yourself you will act once things settle down. They rarely settle down on their own. Notice when you say later about something that matters to you, and ask what would happen if you did one small piece of it today. Often the honest answer is that nothing bad would happen at all.",
     ],
     actions: [
-      "Moves get made slowly, or sideways. You research for months and never apply. You draft the email and leave it in your drafts folder. A man who wants to teach woodworking at the community center has written the class plan three times and never sent it to the director, whose office is two blocks from his house.",
-      "Scattering is the opposite trap. You say yes to every favor and side project, so nothing gets your full effort. Your calendar is full, and your main goal is still waiting. Choose one opening that matters most this season and give it your best hours, even if it means turning down a few nice offers.",
+      "Moves get made slowly, or sideways. You research for months and never apply. You draft the email and leave it in your drafts folder. A man who wants to teach woodworking at the community center has written the class plan three times and never sent it to the director, whose office is two blocks from his house. He walks past it every morning with his dog.",
+      "Scattering is the opposite trap. You say yes to every favor and side project, so nothing gets your full effort. Your calendar is full, and your main goal is still waiting. Choose one opening that matters most this season and give it your best hours, even if it means turning down a few nice offers. A polite no to a small favor is often a yes to your own future.",
       "Follow through is the missing link. The sextile hands you the first step, and the undeveloped form stops there. A woman meets a gallery owner at a party, gets a warm invitation to bring in her paintings and never calls. The fix is plain and a little dull: put the next step in your calendar before you leave the room, with a time and a phone number.",
     ],
   },
@@ -117,7 +117,7 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Does this aspect need an exact birth time?",
-      a: "Yes. The Midheaven, like the Ascendant, needs an exact birth time. It moves about one degree every four minutes, so even a 20 minute error can push a sextile in or out of its 4 degree orb. A rounded time like around three in the afternoon is a starting point. A recorded time from a birth certificate is far better.",
+      a: "Yes. Only an exact birth time places the Midheaven or the Ascendant with any confidence. The Midheaven moves about one degree every four minutes, so even a 20 minute error can push a sextile in or out of its 4 degree orb. A rounded time like around three in the afternoon is a starting point. A recorded time from a birth certificate is far better.",
     },
     {
       q: "Is Sun sextile Midheaven good or bad?",
@@ -137,7 +137,7 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Can I have both developed and undeveloped traits of this aspect?",
-      a: "Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might jump on one chance and let another slide. The mix shifts with age, stress, the people around you and the effort you make. Undeveloped is a starting point, never a verdict.",
+      a: "Yes, and that is normal. One sextile carries both sides, so you might jump on one chance on Monday and let a better one slide by Friday. Most people show some of each. The mix changes with age and stress, with the friends and coworkers around you and with the effort you choose to make. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "Does Sun sextile Midheaven get stronger with age?",

@@ -43,12 +43,12 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     money: [
       "Home and land are where wealth tends to gather. Buying a house, paying it off and passing it on may matter more to you than a flashy salary. A young couple with this aspect might buy a small duplex, live in one half, rent the other and slowly build a family nest egg over two decades. The rent from the other half pays the mortgage, and the house later pays for a child's college.",
-      "Caution with money comes from the gut. You want security first, especially for the people under your roof. That instinct keeps you away from wild bets. It also makes you a good saver. An emergency fund feels to you like a warm coat on a cold day, and you rarely let it run thin.",
+      "Caution with money comes from the gut. You want security first, especially for the people under your roof. That instinct keeps you away from wild bets. It also makes you a good saver. An emergency fund feels to you like a warm coat on a cold day, and you rarely let it run thin. When the furnace dies in January, you call the repair company without a flicker of panic.",
       "Family ties can play a role in your finances. You may inherit property, join a family business or help an older relative manage their money. The developed form handles these with care and fairness. A woman who helps her aging mother sell the family home sets aside time to listen to the stories each room holds before she calls the agent.",
     ],
     feelings: [
       "A deep well sits inside you, and the developed opposition knows how to draw from it. Your inner life is rich, and you know how to refill it. A woman with this opposition walks her old neighborhood on a Sunday afternoon, passing the corner store and the school, and feels the past settle around her like a familiar blanket. That inner calm carries you through public storms.",
-      "The family line feels close. You might keep old photos on the fridge, cook your grandmother's recipes or visit the town where your parents grew up. These links feed your sense of self. They remind you that you belong to something larger than one career or one season of life, and that brings real peace.",
+      "The family line feels close. You might keep old photos on the fridge, cook your grandmother's recipes or visit the town where your parents grew up. These links feed your sense of self. They remind you that you belong to something larger than one career or one season of life, and that brings real peace. A rough quarter at work shrinks beside a family story that spans four generations.",
       "With time, many people with this aspect make friends with their ambition. You stop seeing it as a threat to home and start seeing it as home's way of reaching outward. The guilt eases. A man who once felt selfish for wanting a promotion realizes that his kids are proud of him. That shift frees you to shine in both places.",
     ],
     actions: [
@@ -61,7 +61,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     overview: [
       "Undeveloped, this opposition becomes a tug of war between home and career. Every hour at work can feel like an hour stolen from family, and every evening at home feels like falling behind. You end up guilty wherever you are. Picture a father on the sidelines of his daughter's soccer game, half watching, thumb scrolling through work emails, missing her goal by a second.",
       "Handing your ambition to someone else is a common move. You may push a partner or a child toward the spotlight because claiming it yourself feels selfish or frightening. The other end of the opposition gets lived through them. That can work for a while, and it can also leave you feeling invisible in your own life, cheering for everyone except yourself.",
-      "Hiding in private life altogether is the other path. The public world feels cold and harsh, so they stay close to home and avoid stepping forward. The Sun wants to shine, even from the bottom of the chart. Hiding it can lead to a slow ache, a sense that a whole side of you is waiting to be used.",
+      "Hiding in private life altogether is the other path. The public world feels cold and harsh, so they stay close to home and avoid stepping forward. The Sun wants to shine, even from the bottom of the chart. Hiding it can lead to a slow ache, a sense that a whole side of you is waiting to be used. Friends often see it before you do.",
     ],
     lines: {
       love: "Leaning on a partner to carry your ambition, or letting home swallow your public self.",
@@ -74,12 +74,12 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
       "Some people with this aspect carry old family patterns into love without noticing. You might repeat a parent's way of handling money or conflict, even when you swore you never would. A man in the middle of an argument hears his mother's exact words come out of his own mouth and freezes mid sentence. Naming the pattern is the first step out of it.",
     ],
     career: [
-      "Work can feel like a foreign country. The public world asks for a face you never quite feel comfortable wearing. You may do good work and still feel like a visitor. A talented accountant at a big firm leaves every networking event early, slips into her car and breathes out for the first time in two hours.",
+      "Work can feel like a foreign country. The public world asks for a face you never quite feel comfortable wearing. You may do good work and still feel like a visitor. A talented accountant at a big firm leaves every networking event early, slips into her car and breathes out for the first time in two hours. Her work is excellent. The room simply never feels like hers.",
       "A career plan written by a parent is a real risk here. The MC often carries family expectations, and with the Sun at the other end, your own light may never get a say. A man who became a dentist because his father did might feel successful on paper and empty on Sunday nights, dreading the week ahead without knowing why.",
       "Work can also feel like an intrusion on your real life. You resent the calls after hours and the travel. That resentment can show, and bosses may read it as a lack of commitment. The fix is to find work that fits your private self better, or to set limits clearly instead of letting the frustration leak out sideways in short emails and late replies.",
     ],
     money: [
-      "Too safe is the usual money mistake. You may keep savings in a basic account for decades because investing feels risky. Security matters, and a little growth matters too. A woman who has kept her money in the same low interest account since college could have doubled it with a simple plan she never got around to making.",
+      "Too safe is the usual money mistake. You may keep savings in a basic account for decades because investing feels risky. Security matters, and a little growth matters too. A woman who has kept her money in the same low interest account since college could have doubled it with a simple plan she never got around to making. One hour with a fee only adviser would have done it.",
       "Family money can also tangle things. Loans to relatives that never get repaid, a family business you feel trapped in or an inheritance fight can drain both your bank account and your peace. A brother who keeps asking for one more small loan may never mean harm. Still, clear rules and written agreements protect the bond as well as the cash.",
       "Heavy spending on the house can become a way to feel safe. Renovations, new furniture and bigger houses can become a way to soothe worries about the outside world. A beautiful home is a joy. When it becomes a fortress against your fears, the spending can grow beyond what makes sense. Ask what feeling each big purchase is trying to fix.",
     ],
@@ -121,7 +121,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Do I need an exact birth time for this aspect?",
-      a: "Yes. The Midheaven, like the Ascendant, needs an exact birth time. It moves about one degree every four minutes, and the IC across from it moves with it. A time off by half an hour can shift them around 7 degrees, which can make the opposition come or go. A recorded time from a birth certificate gives the clearest answer.",
+      a: "Yes. Both angles of a chart, the Ascendant and the Midheaven, need an exact birth time. The Midheaven moves about one degree every four minutes, and the IC across from it moves with it. A time off by half an hour can shift them around 7 degrees, which can make the opposition come or go. A recorded time from a birth certificate gives the clearest answer.",
     },
     {
       q: "Is the Sun in the 3rd or the 4th house with this aspect?",
@@ -145,7 +145,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Can I have both the developed and undeveloped traits?",
-      a: "Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might feel deeply at peace at home on Sunday and out of place at work on Monday. The mix shifts with age, stress, the people around you and your effort. Undeveloped is a starting point, never a verdict.",
+      a: "Yes. Both sets of traits come from this one opposition, and most people swing between them, sometimes within a few days: deeply at peace in the kitchen on Sunday, out of place at the office on Monday. The balance moves as you age, when stress rises or falls, with the people close to you and with the effort you make. Undeveloped marks where you start, never where you must stay.",
     },
   ],
 };

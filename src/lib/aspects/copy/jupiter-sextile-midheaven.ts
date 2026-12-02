@@ -38,7 +38,7 @@ export const JUPITER_SEXTILE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       "Career is where this sextile pays out steadily. Jupiter in the 11th house brings chances through friends, clubs and professional groups. In the 12th, help tends to work behind the scenes, like a manager who puts your name forward in a meeting you never see. In the 9th, study, travel and publishing open the way. In the 8th, investors, partners or shared funds give your work room to grow.",
-      "A developed version of you collects skills that link up over time. A radio producer with this aspect took a short course in sound design on a whim, then a weekend class in interviewing. Five years on, she runs a small studio making podcasts for museums, a job nobody had heard of when she started. Each class was a small door. Together they made a whole house.",
+      "A developed version of you collects skills that link up over time. A radio producer with this aspect took a short course in sound design on a whim, then a weekend class in interviewing. Five years on, she runs a small studio making podcasts for botanical gardens, a job nobody had heard of when she started. Each class was a small door. Together they made a whole house.",
       "Over the years, this aspect tends to build a career sideways before it builds upward. Your twenties may look like a patchwork of short roles and side gigs. Your middle years often pull those patches into one clear role. Later, you become the person who connects younger people with the same kinds of chances you once received, and that keeps your own work fresh.",
     ],
     money: [
@@ -59,7 +59,7 @@ export const JUPITER_SEXTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "In its undeveloped form, the sextile lets chances slip by. A graphic designer gets an email from a former boss asking if she wants to pitch for a museum rebrand. She flags it, means to reply, and finds it three weeks later under a pile of newsletters. The job went to someone else. Nothing went wrong, exactly. Nothing happened at all, and that is how this aspect fades.",
+      "In its undeveloped form, the sextile lets chances slip by. An illustrator gets an email from a former boss asking if she wants to pitch for a brewery's new labels. She flags it, means to reply, and finds it three weeks later under a pile of newsletters. The job went to someone else. Nothing went wrong, exactly. Nothing happened at all, and that is how this aspect fades.",
       "The undeveloped side can also wait for a bigger door. You turn down the small contract because a grand offer surely waits around the corner. Sometimes it does. More often the small contract was the corner. People with this sextile sometimes look back on years of polite refusals and see a career that could have grown, one modest step at a time.",
       "Stress and comfort both make this louder. When life is hard you may feel too tired to answer anything new. When life is easy you may feel no need to. Either way the hallway of doors stays lined with unanswered knocks. The fix starts with a habit far smaller than the problem: reply to one lead a day, even with a short no.",
     ],

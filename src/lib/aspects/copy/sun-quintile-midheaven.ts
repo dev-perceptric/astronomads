@@ -42,14 +42,14 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
       "Recognition often comes from peers before the wider public. Other people in your trade notice your skill early, sometimes before you do. A sound engineer with this aspect gets asked by other engineers how she gets that warm vocal sound, years before any band puts her name on an album. Listen when colleagues praise a particular habit of yours. That habit is often the seed of your signature.",
     ],
     money: [
-      "Skill pays, given time. Early pay may be ordinary. As your style becomes known, people seek you out and pay more for your touch. A cabinetmaker with this aspect charges standard rates for years, then finds he has a waiting list of clients who want his particular joinery. His prices double, and the list stays just as long.",
-      "Side income often hides inside your craft. A personal style often has value beyond your main job. An office manager who designs beautiful spreadsheets might sell templates online, or a nurse who sketches might illustrate a children's health book. These side paths can grow into real income, and some of them grow into the main path over time.",
+      "Skill pays, given time. Early pay may be ordinary. As your style becomes known, people seek you out and pay more for your touch. A cabinetmaker with this aspect charges standard rates for years, then finds he has a waiting list of clients who want his particular joinery. His prices double, and the list stays just as long. People are paying for the look of his corners as much as the wood.",
+      "Side income often hides inside your craft. A personal style often has value beyond your main job. An office manager who designs beautiful spreadsheets might sell templates online, or a nurse who sketches might illustrate a children's health book. These side paths can grow into real income, and some of them grow into the main path over time. Keep a folder of every small paid request; it shows you where demand lives.",
       "Pricing creativity fairly is part of the developed form. Your work carries extra value because nobody else can do it quite the same way. Once you see that clearly, you stop charging the going rate for something that has no real equal. A tailor who realizes clients come for her fit, never her prices, raises her fees and keeps every loyal customer.",
     ],
     feelings: [
-      "Getting something exactly right brings a deep pleasure. When a project clicks into place, you feel a calm glow that lasts all evening. A bricklayer steps back from a finished garden wall, runs his hand along the pattern he invented and grins at nobody. That satisfaction keeps you going through the dull parts of practice.",
+      "Getting something exactly right brings a deep pleasure. When a project clicks into place, you feel a calm glow that lasts all evening. A bricklayer steps back from a finished garden wall, runs his hand along the pattern he invented and grins at nobody. That satisfaction keeps you going through the dull parts of practice, the hours of repetition nobody sees.",
       "Making or improving something is when you feel most yourself. A day of pure routine can leave you flat, while a day with one creative problem to solve can leave you buzzing. Knowing this about yourself helps. You can build small creative challenges into even the most ordinary job, and your mood follows. A bank teller with this aspect times herself learning every regular customer's name in a new branch and turns a dull month into a game.",
-      "Confidence grows as the skill matures. Early on, your style might feel odd or out of place. As it ripens, you start to trust it. The things that once made you different become the things people praise. That shift, from feeling strange to feeling gifted, can be one of the sweetest parts of the whole aspect.",
+      "Confidence grows as the skill matures. Early on, your style might feel odd or out of place. As it ripens, you start to trust it. The things that once made you different become the things people praise. That shift, from feeling strange to feeling gifted, can be one of the sweetest parts of the whole aspect. The kid who got teased for odd drawings becomes the adult whose odd drawings sell.",
     ],
     actions: [
       "Practice happens on purpose. You set aside regular time for your craft and protect it. A man who wants to become a great coffee roaster roasts one small batch every morning before work for a year, writing notes on each one. By the end, his beans have a dark cherry taste that people at his office ask about by name.",
@@ -89,7 +89,7 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
       "Self doubt often hides under the perfectionism. If your work never gets finished, it can never be judged. That feels safe. It also keeps your talent locked away where nobody, including you, can enjoy it. Sharing rough work with one trusted person can loosen the grip of that fear. A man finally emails his half finished short story to his sister, then paces the kitchen until she writes back that she cried at the ending.",
     ],
     actions: [
-      "Inspiration becomes the boss. You feel creative on some days and stuck on others, and you only work when the mood strikes. Progress comes in bursts and then stalls for months. A woman who wants to be a potter throws a dozen beautiful bowls in a single weekend, then leaves the wheel covered for half a year.",
+      "Inspiration becomes the boss. You feel creative on some days and stuck on others, and you only work when the mood strikes. Progress comes in bursts and then stalls for months. A woman who wants to be a potter throws a dozen beautiful bowls in a single weekend, then leaves the wheel covered for half a year. A standing Tuesday night session at a shared studio would carry her further than any burst.",
       "Tinkering without finishing is its close cousin. You start new projects with great energy, then drop them for the next shiny idea. Your workspace fills with half made things. A man with a basement full of half built model ships has real skill and nothing to show a buyer. Choosing one project and seeing it through would do more than starting ten. Pick the one closest to done and give it the next three weekends.",
       "Copying others can replace trusting your own touch. You see a style that works for someone else and try to match it. The result looks fine and feels hollow. Your quintile gift lies in your own odd angle. Lean into the strange choice that only you would make. A wedding singer who stops copying famous covers and starts slowing every song down to a whisper suddenly finds couples asking for her by name.",
     ],
@@ -112,7 +112,7 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Do I need an exact birth time for Sun quintile Midheaven?",
-      a: "Yes, very much. The Midheaven, like the Ascendant, needs an exact birth time. It moves about one degree every four minutes, and the quintile only counts within 2 degrees. A time off by ten minutes can make it vanish. Trust this aspect only if your birth time comes from a record, like a birth certificate.",
+      a: "Very much so. Any aspect to the Midheaven or the Ascendant needs an exact birth time, and a tight one like this needs it most. The Midheaven moves about one degree every four minutes, and the quintile only counts within 2 degrees. A time off by ten minutes can make it vanish. Trust this aspect only if your birth time comes from a record, like a birth certificate.",
     },
     {
       q: "What time of day was I born with this aspect?",
@@ -136,7 +136,7 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Can I have both the developed and undeveloped traits?",
-      a: "Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might solve a problem brilliantly one day and get lost in fussy details the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "You almost certainly will. The quintile carries both sets of traits at once, so a brilliant fix on Tuesday and three lost hours of fussing on Thursday can sit in the same week. Which side leads depends on your age, your stress level, the people around you and how much practice you put in. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "Does Sun quintile Midheaven get stronger with age?",

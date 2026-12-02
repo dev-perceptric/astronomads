@@ -38,12 +38,12 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     career: [
       "The right roles suit your nature so well that they feel almost obvious. Your best career tends to grow from something you were already doing for fun or out of habit. A teenager who helps everyone in the family set up their phones becomes the IT person at a law firm, then the head of the department, without ever feeling like she forced it.",
-      "Bosses and authority rarely give you trouble. You rarely need to fight for respect, because you earn it by being steady and capable. A dispatcher at a school bus depot keeps forty routes running through a snowstorm, calm on the radio, and the director brings it up at her next review as the reason she is getting a raise.",
+      "Bosses and authority rarely give you trouble. You rarely need to fight for respect, because you earn it by being steady and capable. A dispatcher at a school bus depot keeps forty routes running through a snowstorm, calm on the radio, and the director brings it up at her next review as the reason she is getting a raise. She had assumed nobody noticed.",
       "The house of the Sun hints at the path. A 2nd house Sun links your career to earning and to your values, so you may build a trade you can always sell, like carpentry or bookkeeping. A 6th house Sun links it to daily work and service, like a trusted optician or a skilled machinist. A tight orb makes the fit clearer, while a wide one may take a few tries to find.",
     ],
     money: [
-      "Skill turns into reliable income. You may never get rich overnight, and you rarely go broke either. A translator with this aspect builds a client list slowly, one law firm at a time, until she has more work than she can take. Her rates rise without drama because her name keeps getting passed along.",
-      "Calm good sense runs your budget. Saving comes naturally when your work is steady and your needs are modest. A man with this trine might set aside a fixed share of every paycheck from his first job and never think twice about it. Twenty years later, the habit has built a solid cushion he barely noticed growing.",
+      "Skill turns into reliable income. You may never get rich overnight, and you rarely go broke either. A translator with this aspect builds a client list slowly, one law firm at a time, until she has more work than she can take. Her rates rise without drama because her name keeps getting passed along from one lawyer to the next over lunch.",
+      "Calm good sense runs your budget. Saving comes naturally when your work is steady and your needs are modest. A man with this trine might set aside a fixed share of every paycheck from his first job and never think twice about it. Twenty years later, the habit has built a solid cushion he barely noticed growing, enough to fund a sabbatical.",
       "Fair pricing takes a conscious effort. Because your skills come easily, you have to remind yourself that they are worth real money. Once you do, the market tends to agree. A garden designer who finally raises her rates finds that her best clients stay, and the new ones respect her more for it. She wonders, a little ruefully, why she waited three full seasons to send that short email.",
     ],
     feelings: [
@@ -53,7 +53,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       "Your pace is steady and unhurried. You make progress the way a river shapes a canyon, a little every day. A woman with this trine practices her calligraphy for twenty minutes every evening after dinner. Three years later, she is lettering wedding invitations for strangers who found her work at a local stationery shop, and the extra income pays for a trip she had wanted for years.",
-      "Good choices get made without much fuss. When a job offer arrives, you weigh it calmly and usually pick well. You rarely need a crisis to make you move. That steadiness lets you build a career in clear stages, each one resting on the last, like courses of brick in a wall that will stand for a long time.",
+      "Good choices get made without much fuss. When a job offer arrives, you weigh it calmly and usually pick well. You rarely need a crisis to make you move. That steadiness lets you build a career in clear stages, each one resting on the last, like courses of brick in a wall that will stand for a long time. Looking back, the path seems obvious, even though you chose it one calm step at a time.",
       "The developed version adds a stretch goal now and then. You know the easy road will carry you far, so you choose a challenge on purpose: a harder certification, a bigger client, a public talk. A dental hygienist with this aspect volunteers to teach a class at the local college and discovers she loves it. The trine flows even better once you give it a new channel.",
     ],
   },
@@ -69,7 +69,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
       money: "Steady income that stays flat because you rarely ask for more.",
     },
     love: [
-      "A kind, calm relationship can stop growing without anyone noticing. Nobody rocks the boat, so nobody steers it either. A husband with this trine realizes, while filling in a form at the doctor, that he cannot name a single new thing he and his wife have tried in five years. He loves her. He has simply let the easy current carry them both past every bend where they could have explored.",
+      "A kind, calm relationship can stop growing without anyone noticing. Nobody rocks the boat, so nobody steers it either. A husband with this trine realizes, while filling in a form at the doctor, that he struggles to name a single new thing he and his wife have tried in five years. He loves her. He has simply let the easy current carry them both past every bend where they could have explored.",
       "Hard conversations get skipped to keep the peace. A small worry about money or the future goes unspoken because raising it might spoil a nice evening. Over time those small worries pile up. A partner who finally asks what you really want might be surprised to hear a dream you never mentioned, like moving to the coast or going back to school. Say it sooner, over an ordinary breakfast, while there is still time to plan it together.",
       "Sometimes one partner carries the ambition for both. The partner chases goals while you keep the home running smoothly. That can work. Still, if your own Sun never gets a chance to shine in public, a slow resentment can build on either side. Each of you deserves a goal of your own, written down and talked about, even if yours is as small as a weekend class.",
     ],
@@ -79,19 +79,19 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
       "Invisibility is the other trap. Your work runs so smoothly that nobody sees it. Crises never happen on your watch, so nobody thanks you for preventing them. Keep a simple log of problems you solved and results you delivered. Bring it to every review. Smooth work still needs a spokesperson, and that spokesperson has to be you. Five lines in a shared document each Friday is enough to start.",
     ],
     money: [
-      "Pay tends to stay flat. You earn a fair wage and rarely ask for more. Raises come slowly, if at all, because you never push. An accountant for small shops with this aspect has been at the same rate for four years while her client list grew. She keeps meaning to raise it and keeps finding reasons to wait.",
+      "Pay tends to stay flat. You earn a fair wage and rarely ask for more. Raises come slowly, if at all, because you never push. An accountant for small shops with this aspect has been at the same rate for four years while her client list grew. She keeps meaning to raise it and keeps finding reasons to wait, mostly fear that a loyal client will be upset.",
       "Politeness leaves money on the table. You do extra work for free because it feels easy, or you accept the first offer in a negotiation because haggling feels awkward. Each choice seems small. Over a career they add up to a large sum. Practice asking for ten percent more than feels comfortable. Rehearse the sentence out loud in the car until it sounds ordinary to your own ears.",
       "Saving can drift too. Because life feels safe, you may skip planning for the future. The steady job will always be there, you assume. Then a company merger or a health scare shakes things up. Build a cushion now, while life is calm, so a rough patch stays a rough patch and never turns into a crisis. Three months of costs set aside is a good first target.",
     ],
     feelings: [
       "A mild boredom can settle in that you struggle to explain. Life is good, so complaining feels silly. Yet some part of you knows the gift is being wasted. A dental office manager with this trine catches herself reorganizing the supply closet for the fourth time in a month, just to feel the small thrill of a problem. She loves her coworkers. She simply misses the feeling of being stretched.",
-      "Guilt about how easy things have been can creep in. Friends struggled and you did fine. That guilt can make you shy away from bigger goals, as if asking for more would be greedy. It would be honest. Your ease is a resource, and using it fully is a kind of respect for the luck you were given.",
+      "Guilt about how easy things have been can creep in. Friends struggled and you did fine. That guilt can make you shy away from bigger goals, as if asking for more would be greedy. It would be honest. Your ease is a resource, and using it fully is a kind of respect for the luck you were given. Your struggling friends would cheer you on.",
       "Fear of failure can hide under the comfort. Because you have rarely failed in public, the idea of trying something hard and missing can feel huge. So you avoid trying. Small risks help here. Take a class you might flunk, enter a contest you might lose. Discovering that failure is survivable frees the trine to grow, and your first public miss usually feels far smaller than you feared.",
     ],
     actions: [
       "Drifting is the default when this trine is undeveloped. You let opportunities come to you and rarely go after them. A man who has thought about starting a woodworking business for ten years has a full workshop, a waiting list of friends and no business license. The ease that built his skill also let him put off the leap. Each year he tells himself the timing will be better after the holidays.",
       "The path of least resistance wins every vote. When two options appear, you take the familiar one. That habit keeps life smooth and keeps you small. Once a season, choose the option that scares you a little. The trine will carry you through it more easily than you expect. Even a small swap, like a new route to work or a different lunch table, trains you to pick the less familiar door.",
-      "Helping others shine can become a hiding place. You edit your friend's book, fix your boss's slides and coach the new hire to a promotion. All of it is generous. Some of it can also be a way to avoid the spotlight. Put your own name on one project this year and see how it feels.",
+      "Helping others shine can become a hiding place. You edit your friend's book, fix your boss's slides and coach the new hire to a promotion. All of it is generous. Some of it can also be a way to avoid the spotlight. Put your own name on one project this year and see how it feels. The discomfort fades faster than you expect.",
     ],
   },
   growth: [
@@ -119,7 +119,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Do I need an exact birth time for this aspect?",
-      a: "Yes. The Midheaven, like the Ascendant, needs an exact birth time. It shifts about one degree every four minutes, so an hour of error moves it roughly 15 degrees. That can turn a trine into a square, or into no aspect at all. Look for a recorded time on a birth certificate before you lean on this aspect.",
+      a: "Yes. An exact birth time is the price of entry for the Midheaven, just as it is for the Ascendant. The Midheaven shifts about one degree every four minutes, so an hour of error moves it roughly 15 degrees. That can turn a trine into a square, or into no aspect at all. Look for a recorded time on a birth certificate before you lean on this aspect.",
     },
     {
       q: "Is Sun trine Midheaven good?",
@@ -139,7 +139,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Can I have both the developed and undeveloped traits?",
-      a: "Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might take on a bold project one day and hide from a promotion talk the next. The mix shifts with age, stress, the people around you and your effort. Undeveloped is a starting point, never a verdict.",
+      a: "Yes. This trine carries both sets of traits in one person, and most people show a little of each, often in the same week: a bold project taken on gladly one day, a promotion talk dodged the next. As you age the balance shifts, and stress, the people around you and the effort you make all move it too. Undeveloped is a starting point, never a verdict.",
     },
     {
       q: "Does this trine change with age?",

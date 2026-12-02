@@ -99,7 +99,7 @@ export const SATURN_QUINTILE_NORTH_NODE: AspectCopy = {
     'Practice it like an apprentice. Set aside a regular time, even fifteen minutes a day, to work on your craft. Track your progress in a notebook. Saturn loves a steady routine, and quintiles respond strongly to repetition. Within a few months you will likely see real improvement, and that progress will motivate you more than any pep talk.',
     'Use limits as play. Give yourself creative rules, like a word count, a budget or a single color, and see what you can make inside them. This is where your quintile shines. Constraints that would frustrate others can spark your best ideas, and the habit spills over into how you shape the rest of your life.',
     'Share your work. Show a friend, enter a contest, post it where others can see. Feedback helps your craft grow and connects it to the wider world, which is where the North Node points. Quintile talents that stay hidden tend to stay small. Seen talents get invitations. One shared piece a month is enough to start the flow of feedback.',
-    'Find a teacher, and later become one. A mentor in your craft can save you years of guesswork, and teaching it later will deepen your skill even further. Many people with this aspect discover their calling through teaching what they once practiced alone. Your craft becomes your contribution, and your contribution becomes your path.',
+    'A mentor in your craft can save you years of guesswork, and teaching it later will deepen your skill even further. Many people with this aspect discover their calling through teaching what they once practiced alone. Your craft becomes your contribution, and your contribution becomes your path.',
   ],
   faq: [
     {

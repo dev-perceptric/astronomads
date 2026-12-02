@@ -61,7 +61,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     overview: [
       "Undeveloped, this aspect keeps its gift hidden for too long. You sense you have something unusual to offer, and you wait for the right moment, the right permission or the right feeling of readiness. The moment keeps slipping away. A woman who has been designing beautiful gardens for friends for twenty years still introduces herself at parties as just an office administrator, and changes the subject when anyone asks about her yard.",
       "Everyone else seems to be on schedule. Peers seem to know their path, and you feel like you are wandering. You might compare yourself to people who found success early and decide you have missed your chance. That comparison is one of the main snares of this aspect. Your talent was always going to arrive on a slower clock, and measuring it against fast ones only makes you doubt it.",
-      "Some people collect skills and never join them. They have a bit of training in five fields and a full career in none. The bi-quintile wants a synthesis, a way to blend those threads into one strong cord. The undeveloped form leaves the threads loose, tangled in a drawer, waiting for a weaver who never quite arrives.",
+      "Some people collect skills and never join them. They have a bit of training in five fields and a full career in none. The bi-quintile wants a synthesis, a way to blend those threads into one strong cord. The undeveloped form leaves the threads loose, tangled in a drawer, waiting for a weaver who never quite arrives. The weaver was always going to be you.",
     ],
     lines: {
       love: "Hiding your deeper gifts from a partner, or envying their earlier success.",
@@ -81,7 +81,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     money: [
       "Flat earnings usually mean the rare skills never got paid. You may earn a fair wage in a job that ignores your unusual mix. Meanwhile the talent that could earn far more sits idle or gets given away. A retired teacher who restores vintage radios as a hobby gives them to friends for free, never realizing that collectors would pay him well for that work.",
       "Investing in your own talent can feel like a waste. A course, better tools or time off to build a portfolio can feel like a waste when you doubt the gift will ever pay. So you never spend the money, and the talent never gets the support it needs. Treat a small, steady budget for your own growth as a real investment in your future earnings.",
-      "Fear that a late career change will wreck your finances is common. That fear is reasonable and still manageable. Building the new path slowly on the side, while keeping the old income, lets you test the waters. A careful plan with a cushion turns a scary leap into a series of small, safe steps that still move you forward.",
+      "Fear that a late career change will wreck your finances is common. That fear is reasonable and still manageable. Building the new path slowly on the side, while keeping the old income, lets you test the waters. A careful plan with a cushion turns a scary leap into a series of small, safe steps that still move you forward, one paid weekend at a time.",
     ],
     feelings: [
       "Feeling out of step with the world is the core ache. You watch friends settle into clear careers and wonder why you still feel unfinished. At a cousin's wedding, a man with this aspect dreads the table talk, because every relative asks what he does now and he has a new answer each time. He feels like a book whose best chapters are still unwritten. That ache is real, and it is also a sign of something waiting.",
@@ -112,7 +112,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Do I need an exact birth time for Sun bi-quintile Midheaven?",
-      a: "Yes. The Midheaven, like the Ascendant, needs an exact birth time. It moves about one degree every four minutes, and the bi-quintile only counts within 2 degrees. A birth time that is off by ten minutes can make it disappear. Use a recorded time from a birth certificate or hospital papers before you rely on it.",
+      a: "It does. Like the Ascendant, the Midheaven only works with an exact birth time. It moves about one degree every four minutes, and the bi-quintile only counts within 2 degrees. A birth time that is off by ten minutes can make it disappear. Use a recorded time from a birth certificate or hospital papers before you rely on it.",
     },
     {
       q: "What time of day was I born with this aspect?",
@@ -136,7 +136,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Can I have both the developed and undeveloped traits?",
-      a: "Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might feel sure of your path one evening and hopelessly behind the next morning. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Almost everyone does. One bi-quintile holds both lists, so a single week can bring an evening of certainty about your path and a morning of feeling hopelessly behind. Age changes the balance, and so do stress, the company you keep and the work you put in. Read undeveloped as a starting point. It is never a verdict on what you can become.",
     },
     {
       q: "Is it too late to use this aspect if I am older?",

@@ -33,7 +33,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
     },
     love: [
       "Whoever loves you signs up for change. Your career may shift direction more than once, and the person beside you has to be ready for it. A woman listens while her partner explains, over a late plate of pasta, that he wants to leave accounting and train as a carpenter. She asks two hard questions about money, then says she has seen this coming for a year.",
-      "Loyalty runs fierce. If someone treats your partner badly at work, you want to march in and fix it. You also respect a partner who pushes back. Easy agreement bores you. You fall for people who have their own fire, and the best bonds feel like two strong trees growing side by side with roots tangled underneath.",
+      "Loyalty runs fierce. If someone treats your partner badly at work, you want to march in and fix it. You also respect a partner who pushes back. Easy agreement bores you. You fall for people who have their own fire, and the best bonds feel like two strong trees growing side by side with roots tangled underneath. Storms bend you both, and neither one falls.",
       "Friction can come home in a useful way. You argue, and then you listen. A couple with this square might hold a monthly money meeting at the kitchen table that sometimes gets loud and always ends with a plan. Over time, the honesty becomes a source of trust. Your partner knows you will tell them the truth, even when it is uncomfortable to hear.",
     ],
     career: [
@@ -48,11 +48,11 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
     ],
     feelings: [
       "From the inside, the developed square feels like a strong engine. You have energy for hard things, and challenges wake you up. A setback makes you angry for an hour and then curious. You start asking how to get around the obstacle. That bounce back is one of the best gifts of this aspect. A grant writer reads a rejection letter, mutters at the screen for a minute and then opens a new document to plan the next pitch.",
-      "Self respect runs deep. You know who you are, even when your job title says something else. That inner sense keeps you steady while the outer picture keeps changing. It may have taken years to build, through fights and false starts, and it holds better because of them. Nobody can hand it to you or take it away.",
+      "Self respect runs deep. You know who you are, even when your job title says something else. That inner sense keeps you steady while the outer picture keeps changing. It may have taken years to build, through fights and false starts, and it holds better because of them. Nobody can hand it to you or take it away. A layoff or a demotion stings, and your sense of who you are stays standing.",
       "Over time, many people with this square make a kind of peace with the old family voice. You stop arguing with it in your head. You can even thank it for what it gave you, the work ethic or the high bar, while still choosing your own way. That peace frees up a lot of energy for the work you love.",
     ],
     actions: [
-      "Bold moves come naturally. When a role stops fitting, you act. You apply for the program, hand in your notice or pitch the new project to your boss. A nurse who keeps seeing the same safety problem on her ward writes a two page proposal over a weekend and walks it into the director's office on Monday morning.",
+      "Bold moves come naturally. When a role stops fitting, you act. You apply for the program, hand in your notice or pitch the new project to your boss. A nurse who keeps seeing the same safety problem on her ward writes a two page proposal over a weekend and walks it into the director's office on Monday morning. By spring, the new rule carries her name in the staff handbook.",
       "You are a natural fixer in a crisis. When others freeze, you move. The pressure that has always lived in this aspect trains you for moments like a power cut in a busy restaurant or a lost child at a fair. You start giving clear directions while everyone else is still looking around for someone in charge. People remember that.",
       "Picking battles is a learned skill here. You have learned that you can take on every battle and win none, or pick the few that matter and win those. A union rep with this square lets the small complaints go and saves her energy for the safety rule that could cost someone a hand. That focus makes your force count.",
     ],
@@ -71,7 +71,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
     love: [
       "Work battles have a way of following you home. You come in angry about a coworker and pick a fight about the dishes. Your partner becomes the stand in for every boss who ever annoyed you. A bus mechanic slams a cupboard after a bad shift while his wife decides to sleep on the couch rather than ask what is wrong. Nobody says a word about the coworker who started it all.",
       "Rivals can look a lot like soulmates at first. The spark feels exciting at first. Over time, every choice becomes a contest about who is right. Two people with big plans and no shared map can spend years pulling in different directions. Love does better when you agree on a few shared goals, like where to live and how to spend weekends, and leave the rest open.",
-      "A partner's opinion of your career can weigh far too much. A critical word over dinner about your new business can feel like an echo of a parent's doubt. You either crumble or fight back hard. Saying aloud that the comment hurt, and why, often stops the old echo before it starts another long argument that runs past midnight.",
+      "A partner's opinion of your career can weigh far too much. A critical word over dinner about your new business can feel like an echo of a parent's doubt. You either crumble or fight back hard. Saying aloud that the comment hurt, and why, often stops the old echo before it starts another long argument that runs past midnight. Your partner is usually relieved to hear what was really going on.",
     ],
     career: [
       "Clashes with authority form a pattern. You challenge decisions in public, push back on feedback and roll your eyes at policies you think are silly. Sometimes you are right. Still, being right in the wrong way costs you. A talented engineer who calls her manager's plan foolish in a team meeting finds herself passed over for the project she wanted most.",
@@ -79,9 +79,9 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
       "Some people with this square overwork to prove a point. You stay late every night because you need to show you deserve to be there. The effort is real, and so is the toll. A paralegal answers emails at midnight and works through lunch for two years. Then her body forces a pause her mind would never allow. Rest is part of the work, and booking it ahead is a skill worth learning.",
     ],
     money: [
-      "Income can lurch. A fight with a boss leads to a sudden exit, and savings take the hit. A bold new venture eats the emergency fund before it earns a dollar. The pattern feels like bad luck, though it usually traces back to decisions made in anger or in a hurry to prove something.",
+      "Income can lurch. A fight with a boss leads to a sudden exit, and savings take the hit. A bold new venture eats the emergency fund before it earns a dollar. The pattern feels like bad luck, though it usually traces back to decisions made in anger or in a hurry to prove something. A simple rule helps: no big money move within a week of a fight.",
       "Status spending tends to follow a setback. A new car after a demotion or a pricey dinner after a rejection can feel like a way to say you are still somebody. The relief lasts a week. The bill lasts longer. Watch for spending that follows a sting to your pride, and give yourself a cooling off period of three days.",
-      "Pride can keep your wallet closed to advice. You may avoid asking a mentor how to price their services or a relative how to read a contract. That pride can cost real dollars. Asking is a strength. Pick one person who knows more than you do about money and buy them lunch this month, with your questions written down.",
+      "Pride can keep your wallet closed to advice. You may avoid asking a mentor how to price their services or a relative how to read a contract. That pride can cost real dollars. Asking is a strength. Pick one person who knows more than you do about money and buy them lunch this month, with your questions written down. Most people love being asked.",
     ],
     feelings: [
       "Tension hums underneath. You may lie awake replaying arguments with your boss, writing perfect comebacks that you will never use. The anger fades and returns. Underneath it there is often a fear of being small or overlooked, sometimes from a childhood where your real gifts went unseen while the family praised a different path and a sibling got the applause.",
@@ -89,7 +89,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
       "Loneliness can sneak in too. When you see every boss as a rival and every coworker as a judge, there is nobody left to lean on. You end up carrying the whole fight alone. Trusting one person at work, a peer or a mentor, softens the edges more than any victory would. The square was never meant to be faced solo, and help tends to arrive once you ask.",
     ],
     actions: [
-      "Too fast and too hard is the usual speed. You send the angry email before you sleep on it. You quit before you have a plan. A man who feels slighted in a meeting drafts a resignation on his phone in the parking lot, sends it and spends the next month regretting it while he looks for work.",
+      "Too fast and too hard is the usual speed. You send the angry email before you sleep on it. You quit before you have a plan. A man who feels slighted in a meeting drafts a resignation on his phone in the parking lot, sends it and spends the next month regretting it while he looks for work. One night of sleep would have changed everything.",
       "Rebelling by reflex is another habit. When someone tells you to do something, part of you wants to do the opposite, even if the idea is good. That habit can block your own progress. A woman refuses to take a management course her boss suggests, mostly because her boss suggested it, and loses a year she could have spent moving up.",
       "Then there are fights on behalf of others that nobody asked you to start. Standing up for people is a gift. Charging in without checking can embarrass the person you meant to help. Ask first. A short question like do you want me to say something lets your courage land where it is truly wanted, and the person you help keeps their dignity.",
     ],
@@ -118,7 +118,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Do I need an exact birth time for this aspect?",
-      a: "Yes. The Midheaven, like the Ascendant, needs an exact birth time. It moves about one degree every four minutes, so a time that is half an hour off can shift it around 7 degrees, enough to make a square appear or disappear. If your time is a family guess, treat this aspect as a maybe until you find a recorded time.",
+      a: "Yes. The Midheaven and the Ascendant are the two points in a chart that depend most on the clock, so both need an exact birth time. The Midheaven moves about one degree every four minutes, so a time that is half an hour off can shift it around 7 degrees, enough to make a square appear or disappear. If your time is a family guess, treat this aspect as a maybe until you find a recorded time.",
     },
     {
       q: "Is Sun square Midheaven a bad aspect?",
@@ -142,7 +142,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
     },
     {
       q: "Can I show both the developed and undeveloped sides?",
-      a: "Yes. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might lead calmly through a crisis one day and storm out over a small slight the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.",
+      a: "Most people with this square do. The traits on both lists belong to one aspect, which is why the same person can lead calmly through a crisis on Tuesday and storm out over a small slight on Wednesday. Age shifts the mix. So do stress, the people you work and live with and the effort you put into your reactions. Undeveloped is a starting point, never a verdict.",
     },
   ],
 };
