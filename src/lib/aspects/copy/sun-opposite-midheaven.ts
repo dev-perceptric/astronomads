@@ -20,7 +20,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
   quote: "With the Sun opposite the Midheaven, you are a tree whose roots carry as much life as its crown.",
   best: {
     overview: [
-      "At its best, Sun opposite Midheaven gives you a self that rests on solid ground. You know where you come from, and that knowledge steadies you. Titles and trends matter less to you than the people who knew you before you were anyone in particular. When work gets rough, you have a deep well to draw from.",
+      "The bright side of this opposition is a self that rests on solid ground. You know where you come from, and that knowledge steadies you. Titles and trends matter less to you than the people who knew you before you were anyone in particular. When work gets rough, you have a deep well to draw from.",
       "This aspect often builds a career from the inside out. Your public role tends to grow from private loves, like cooking, local history, old houses or caring for children. A person with this opposition might restore old homes on weekends for years, then turn it into a business the whole town trusts with its oldest buildings.",
       "Success may also come later, and it tends to last. With the Sun under the horizon, you spend years building a base before stepping into view. When you do, people sense the depth behind you. The career sits on a foundation that took decades to pour, and storms that topple others rarely shake it.",
     ],
@@ -30,7 +30,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
       money: "Wealth built slowly through property, savings and family ties.",
     },
     love: [
-      "In love, Sun opposite Midheaven puts home at the center. You want a partner to build a nest with, a place where both of you can drop your public faces. Evenings matter to you. A shared pot of soup and a long talk on the couch can feel like the best date of the year.",
+      "Home sits at the center of love for you. You want a partner to build a nest with, a place where both of you can drop your public faces. Evenings matter to you. A shared pot of soup and a long talk on the couch can feel like the best date of the year.",
       "You also tend to love with loyalty and depth. Once you let someone into your private world, they become family. You remember their mother's birthday and keep their childhood photos safe. A partner feels known by you in a way few others manage, because you pay attention to where they came from.",
       "Partners may also carry some of the public side for you. You might fall for someone ambitious, and the pair works well when you each honor the other's end. One of you is the anchor and one is the sail. Over time, you may swap roles, and the boat still moves forward.",
     ],
@@ -53,7 +53,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Sun opposite Midheaven is the tug of war between home and career. Every hour at work can feel like an hour stolen from family, and every evening at home can feel like falling behind. You may feel guilty wherever you are. The seesaw rarely rests, and the strain can wear you down if you never set clear rules.",
+      "Under pressure, Sun opposite Midheaven turns into a tug of war between home and career. Every hour at work can feel like an hour stolen from family, and every evening at home can feel like falling behind. You may feel guilty wherever you are. The seesaw rarely rests, and the strain can wear you down if you never set clear rules.",
       "Another strain is giving away the public role. With your Sun at the bottom of the chart, you may assume the spotlight belongs to others. You might let a boss, a partner or a parent carry the ambition while you hold the fort. That can feel safe. Over time, it can also leave you resentful, watching others rise on ground you helped build.",
       "Old family patterns can also run your career. You may chase a job your parents admired, or avoid success because no one in your family had it. These scripts work below the surface. None of this is a life sentence. Seeing the pattern clearly is the first step toward choosing your own course.",
     ],
@@ -85,7 +85,7 @@ export const SUN_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Sun opposite Midheaven is to let home and career feed each other. Look for work that uses what you love in private, like teaching cooking classes or designing homes. When your public role draws from your roots, the seesaw starts to work like a bridge.",
+    "Growth here means letting home and career feed each other. Look for work that uses what you love in private, like teaching cooking classes or designing homes. When your public role draws from your roots, the seesaw starts to work like a bridge.",
     "Claim your own ambition. Notice when you hand the spotlight to someone else out of habit. Set one public goal that is yours alone, and tell the people at home about it. A family that loves you will want to see you shine outside the house as well as inside it.",
     "Finally, honor your roots and choose your branches. You can carry family values into the world without carrying every family rule. Keep the recipes and the warmth. Let go of the scripts that keep you small. Your Sun at the base of the chart gives you strength for a life that reaches as high as it reaches deep.",
   ],

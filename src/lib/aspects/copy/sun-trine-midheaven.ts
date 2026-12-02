@@ -20,7 +20,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
   quote: "With Sun trine Midheaven, the river of who you are already runs toward the work you are meant to do.",
   best: {
     overview: [
-      "At its best, Sun trine Midheaven makes your career feel like a natural part of you. You may find your field early and stay with it, growing as it grows. Or you may try a few things and land somewhere that fits so well people say it was meant to be. Either way, the work and the worker match.",
+      "Used well, this trine makes your career feel like a natural part of you. You may find your field early and stay with it, growing as it grows. Or you may try a few things and land somewhere that fits so well people say it was meant to be. Either way, the work and the worker match.",
       "This trine also gives you an easy reputation. People tend to trust you and speak well of you, often before you have done much to earn it. You come across as sincere, because you are. A park ranger with this aspect might become the one every school group asks for, simply because kids sense how much she loves the forest.",
       "There is a calm in how you handle success. A promotion rarely goes to your head, and a setback rarely knocks you flat. You know your worth without needing a title to prove it. That steady center makes you good company at work, and it helps you last in your field for decades.",
     ],
@@ -39,7 +39,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
       "Mentors and bosses often help you along. They see promise in you and give you chances early. A young pastry cook with this trine might get noticed by a head chef and trained personally for two years. You tend to repay that help with loyalty and good work, and later you pass it forward to someone new.",
     ],
     money: [
-      "With money, Sun trine Midheaven often brings steady income from work you like. Pay may start modest and climb year after year as your skill and name grow. You rarely need to chase money hard. A dental hygienist with this aspect might build a loyal list of patients who follow her to every new office.",
+      "Steady income from work you like is common with this trine. Pay may start modest and climb year after year as your skill and name grow. You rarely need to chase money hard. A dental hygienist with this aspect might build a loyal list of patients who follow her to every new office.",
       "You also tend to make sensible choices with what you earn. Since your work feels secure, you can plan ahead without much fear. A retirement account and a paid off home can come together over time without drama. Money serves your life and rarely runs it.",
     ],
     feelings: [
@@ -53,7 +53,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Sun trine Midheaven comes from ease. When work fits this well, it is tempting to stop growing. You may stay at the same level for years because things are pleasant enough. The talent sits there, ready, and never gets pushed to see how far it could go.",
+      "Ease is the trouble spot for Sun trine Midheaven. When work fits this well, it is tempting to stop growing. You may stay at the same level for years because things are pleasant enough. The talent sits there, ready, and never gets pushed to see how far it could go.",
       "Another strain is a lack of hunger. People with harder aspects may fight for every step, and that fight builds muscle. You may never need to build it. When a real crisis comes, like a layoff or a new boss who dislikes you, it can catch you off guard, since little in your past has prepared you.",
       "Some people with this trine also hide behind their own comfort. With the Sun below the horizon, it can feel natural to work backstage and let others take the credit. That can be a wise choice. It can also mean the world never learns what you could do. None of this is a flaw. It is a gift waiting for a bigger stage.",
     ],
@@ -85,7 +85,7 @@ export const SUN_TRINE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Sun trine Midheaven is to use the gift on purpose. Choose one stretch goal each year that makes you a little nervous, like leading a project or teaching a class. The flow will carry you farther than you expect, once you step into deeper water.",
+    "A trine this easy grows best under a little load. Choose one stretch goal each year that makes you a little nervous, like leading a project or teaching a class. The flow will carry you farther than you expect, once you step into deeper water.",
     "Keep learning when nothing forces you to. Trade skills shift, and a natural fit can loosen over time. Read in your field, and find a younger mentor who knows the new tools. A surveyor might pick up drone mapping in her fifties and become the person the whole office calls. Staying curious keeps your easy reputation backed by real skill.",
     "Finally, step into the light a little more. Let people see what you do and who you are. Apply for the award, or put your name on the report you wrote. The trine makes being seen feel natural once you try it, and others gain a lot from seeing your talent up close.",
   ],

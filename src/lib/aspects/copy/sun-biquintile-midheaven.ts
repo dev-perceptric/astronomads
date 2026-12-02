@@ -20,7 +20,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   quote: "Sun bi-quintile Midheaven is a photograph in the darkroom: the image is there all along, and time brings it into view.",
   best: {
     overview: [
-      "At its best, Sun bi-quintile Midheaven gives you a talent that deepens with age. The things you learn in one job and in one hard season can feed a skill that comes together years later. When it does, it feels like you, and it carries the weight of real experience. People sense that your work has been ripening for a long time.",
+      "In its best form, this bi-quintile gives you a talent that deepens with age. The things you learn in one job and in one hard season can feed a skill that comes together years later. When it does, it feels like you, and it carries the weight of real experience. People sense that your work has been ripening for a long time.",
       "This aspect also gives you an unusual angle on your field. You may see an old problem from the side, where others only see it head on. A school janitor with this aspect might notice how kids move through the halls and help redesign the building so fewer fights break out. Your insight comes from looking where few others bother to look.",
       "There is often a gift for reinvention too. Many people with this bi-quintile have a strong second act. A dentist might become a guitar maker at fifty five, using the same steady hands and patient eye. The new career fits better than the first, because it draws on everything that came before it.",
     ],
@@ -35,7 +35,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
       "Relationships often improve with time for you, much like your career. The person you are at fifty may be a better partner than the one at twenty five, wiser and more at ease. Couples who stay together through your slow bloom often find the later years the richest ones, full of shared projects and long talks.",
     ],
     career: [
-      "At work, this bi-quintile does well in fields where experience counts more than speed. Restoration work, editing, consulting, research, counseling and fine crafts all reward long practice. You may start in one field and drift toward another that suits you better. A truck driver with this aspect might start writing mystery novels on long hauls and publish a series by sixty.",
+      "Fields where experience counts more than speed suit this bi-quintile. Restoration work, editing, consulting, research, counseling and fine crafts all reward long practice. You may start in one field and drift toward another that suits you better. A truck driver with this aspect might start writing mystery novels on long hauls and publish a series by sixty.",
       "You also make a fine mentor. Since your own path took time, you have patience with others who are still finding theirs. Younger coworkers seek you out for advice that blends skill with perspective. A retired engineer might teach robotics at the local library and find it the most rewarding work of a long career.",
     ],
     money: [
@@ -53,7 +53,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Sun bi-quintile Midheaven is the waiting. While friends land big jobs in their twenties, you may still be searching. It can feel like you missed the train. That feeling is painful, and it often turns out to be wrong. The bi-quintile works on a longer clock, and its best years tend to come later.",
+      "Waiting is the hardest part of Sun bi-quintile Midheaven. While friends land big jobs in their twenties, you may still be searching. It can feel like you missed the train. That feeling is painful, and it often turns out to be wrong. The bi-quintile works on a longer clock, and its best years tend to come later.",
       "Another strain is distrust of your own gift. Because the talent is subtle and a bit odd, you may doubt it. You might brush off your knack as a silly hobby, or hide it because it fails to fit the usual career boxes. A gift kept in a drawer has no air to ripen in.",
       "Some people with this aspect also keep preparing forever. One more class, then one more draft before showing anyone. Preparation feels safe. Yet the gift needs real use and real feedback to grow. None of this means you are late or lacking. It means the next step is to let the world see what you have been building.",
     ],
@@ -85,7 +85,7 @@ export const SUN_BIQUINTILE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Sun bi-quintile Midheaven is to trust the long clock. Your career may bloom later than most, and that is part of its strength. Keep practicing the odd skill that keeps calling you, even when it seems to lead nowhere. Years of patient work tend to add up to something only you could make.",
+    "Trust the long clock. Your career may bloom later than most, and that is part of its strength. Keep practicing the odd skill that keeps calling you, even when it seems to lead nowhere. Years of patient work tend to add up to something only you could make.",
     "Look for the thread. Write down every job, hobby and interest you have had, and circle the skills that keep showing up. That pattern is a map of your gift. Many people with this aspect find their calling in the place where two old interests meet, like gardening and teaching, or music and medicine.",
     "Finally, step into view when the time comes. Once your gift feels ready, share it with the world, even if it still feels new. Show your work at a local fair, or pitch the idea to an old boss. The bi-quintile often saves its best for the second half of life, so welcome that half with open hands.",
   ],

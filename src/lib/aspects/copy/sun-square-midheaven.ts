@@ -20,7 +20,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
   quote: "Sun square Midheaven is a crosswind on the runway: harder to land, and you come out a better pilot.",
   best: {
     overview: [
-      "At its best, Sun square Midheaven gives you a career with your own stamp on it. Since the ready made path rarely fits, you cut your own. Many people with this aspect end up in roles they shaped themselves, or in fields they found by accident after a few false starts. The detours become part of the skill.",
+      "Handled well, Sun square Midheaven gives you a career with your own stamp on it. Since the ready made path rarely fits, you cut your own. Many people with this aspect end up in roles they shaped themselves, or in fields they found by accident after a few false starts. The detours become part of the skill.",
       "This square also builds grit. Every time you push against a limit, you get a little stronger. A welder with this aspect might fail the certification test twice, then pass with the top score in the class. Setbacks teach you more than easy wins ever could, and you come to trust your own power to recover.",
       "You also tend to speak up. When something at work seems unfair or foolish, you say so, even to the person in charge. This can cost you at first. Over time, people see that you speak for the work and for the people doing it. Respect earned that way lasts, and it often turns into leadership.",
     ],
@@ -39,11 +39,11 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
       "Many people with this square change careers at least once, and the change tends to stick. An accountant might leave the office at thirty five to become a tattoo artist and build a waiting list a year long. The early career was training in discipline. The later one adds the heart. Both parts feed the final shape.",
     ],
     money: [
-      "With money, Sun square Midheaven often earns through effort and courage. You may take risks that others avoid, like going out on your own or buying a run down building to fix up. Some of those risks fail, and you learn. The ones that work tend to pay well, because few others were willing to try them.",
+      "Money tends to come to you through effort and courage. You may take risks that others avoid, like going out on your own or buying a run down building to fix up. Some of those risks fail, and you learn. The ones that work tend to pay well, because few others were willing to try them.",
       "You also get good at stretching money during lean times. Career changes can mean a year of tight budgets, and you learn to cook from scratch and fix your own sink. That skill stays with you. Later, when income rises, you keep the habits that once carried you, and savings grow faster than you expected.",
     ],
     feelings: [
-      "Inside, this aspect often feels like a strong will. You know who you are, even when the world asks you to be someone else. That inner spine carries you through doubt. When a boss or a parent pushes you toward a role that feels wrong, you notice the mismatch fast and start looking for a way out.",
+      "A strong will runs through this square. You know who you are, even when the world asks you to be someone else. That inner spine carries you through doubt. When a boss or a parent pushes you toward a role that feels wrong, you notice the mismatch fast and start looking for a way out.",
       "There is also a deep satisfaction in earned success. When a project you fought for works, the joy runs deeper than luck could give. You can look at your career and say you built it. That pride is healthy, and it gives you the strength to take on the next hard climb.",
     ],
     actions: [
@@ -85,7 +85,7 @@ export const SUN_SQUARE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Sun square Midheaven is to design work around the person you are. Write down what drains you at work and what lights you up. Then shape your next move around the second list. The friction eases once the role and the self point in more similar directions.",
+    "Growth for Sun square Midheaven means designing work around the person you are. Write down what drains you at work and what lights you up. Then shape your next move around the second list. The friction eases once the role and the self point in more similar directions.",
     "Learn to pick your fights. Some rules are worth breaking, and many are just paperwork. Save your fire for the battles that change something real, like better pay for your team or a safer work site. People listen more closely when you speak up less often and with clear reasons.",
     "Make peace with authority, inside and out. Over time, you may become the boss, the parent or the expert others push against. Remember how it felt to be pressed into a shape. Give the people under you more room than you were given. That is how this square turns old friction into wisdom.",
   ],

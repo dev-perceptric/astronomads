@@ -30,7 +30,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
       money: "Earns through reputation, with income that grows as your name does.",
     },
     love: [
-      "In love, Sun conjunct Midheaven wants a partner who sees the whole of you, work included. Your career is part of who you are, so someone who asks about your big presentation wins your heart faster than flowers. You light up when a partner shows up at your gallery opening or reads the draft of your grant proposal at midnight.",
+      "Romance with this aspect calls for a partner who sees the whole of you, work included. Your career is part of who you are, so someone who asks about your big presentation wins your heart faster than flowers. You light up when a partner shows up at your gallery opening or reads the draft of your grant proposal at midnight.",
       "You tend to be a proud and loyal partner. You like to be seen together, and you speak well of the people you love in public. A partner of yours might hear about their own good qualities from a stranger who met you at a work dinner. Being chosen by you feels like standing next to someone in good light.",
       "You also bring purpose into a relationship. Many people with this aspect build a shared life around a goal, like a family farm, a joint business or a home with an open door for the neighborhood. Love grows strongest when both people have something to aim at. A partner with ambitions of their own keeps the balance fair.",
     ],
@@ -43,7 +43,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
       "You also tend to spend with pride. You may invest in the tools of your trade, like a good suit for court or a proper set of knives for the kitchen, because looking the part feels right. Spending on your work rarely feels wasteful to you. Most of the time it pays back in trust and better jobs.",
     ],
     feelings: [
-      "Inside, this aspect often feels like a sense of being on purpose. When your work goes well, your whole self feels well. A good day at the office can carry you through a hard week at home. There is strength in that, a steady inner fire that comes from knowing what you are for.",
+      "Deep down, this aspect often feels like being on purpose. When your work goes well, your whole self feels well. A good day at the office can carry you through a hard week at home. There is strength in that, a steady inner fire that comes from knowing what you are for.",
       "Many people with this aspect also feel a strong pull to honor a parent or an early mentor. You may carry their hopes with you like a photo in a wallet, and doing well can feel like a thank you. When that bond is warm, it gives your ambition a kind heart and a long memory.",
     ],
     actions: [
@@ -53,7 +53,7 @@ export const SUN_CONJUNCT_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of this conjunction comes from the same fusion that makes it strong. When who you are and what you do become one, a bad review at work can feel like a verdict on your whole worth. A missed promotion stings like a personal wound. The gap between self and role, which protects most people, runs thin here.",
+      "Trouble with this conjunction grows from the same fusion that gives it power. When who you are and what you do become one, a bad review at work can feel like a verdict on your whole worth. A missed promotion stings like a personal wound. The gap between self and role, which protects most people, runs thin here.",
       "Another strain is the hunger for an audience. The Sun likes to be seen, and on the Midheaven it can start to need it. You may chase titles, followers or the corner office long after they stop bringing joy. When the applause fades for a week, the silence can feel like proof that you have slipped.",
       "Rest can also be hard to allow. With the self parked at the top of the chart, stepping down for a season feels like losing your place. Vacation days pile up unused. None of this is a flaw in you. The light simply needs a dimmer switch, and learning to use it is part of the gift.",
     ],

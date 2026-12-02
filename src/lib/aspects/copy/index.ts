@@ -227,6 +227,7 @@ import { MERCURY_TRINE_CHIRON } from './mercury-trine-chiron';
 import { MERCURY_OPPOSITE_CHIRON } from './mercury-opposite-chiron';
 import { MERCURY_QUINTILE_CHIRON } from './mercury-quintile-chiron';
 import { MERCURY_BIQUINTILE_CHIRON } from './mercury-biquintile-chiron';
+import { MERCURY_CONJUNCT_NORTH_NODE } from './mercury-conjunct-north-node';
 import { MERCURY_CONJUNCT_ASCENDANT } from './mercury-conjunct-ascendant';
 import { MERCURY_SEXTILE_ASCENDANT } from './mercury-sextile-ascendant';
 import { MERCURY_SQUARE_ASCENDANT } from './mercury-square-ascendant';
@@ -297,6 +298,7 @@ import { VENUS_BIQUINTILE_ASCENDANT } from './venus-biquintile-ascendant';
 import { VENUS_CONJUNCT_MIDHEAVEN } from './venus-conjunct-midheaven';
 import { VENUS_SEXTILE_MIDHEAVEN } from './venus-sextile-midheaven';
 import { VENUS_SQUARE_MIDHEAVEN } from './venus-square-midheaven';
+import { VENUS_TRINE_MIDHEAVEN } from './venus-trine-midheaven';
 import { MARS_CONJUNCT_JUPITER } from './mars-conjunct-jupiter';
 import { MARS_SEXTILE_JUPITER } from './mars-sextile-jupiter';
 import { MARS_SQUARE_JUPITER } from './mars-square-jupiter';
@@ -437,6 +439,7 @@ import { SATURN_SEXTILE_NORTH_NODE } from './saturn-sextile-north-node';
 import { SATURN_SQUARE_NORTH_NODE } from './saturn-square-north-node';
 import { SATURN_TRINE_NORTH_NODE } from './saturn-trine-north-node';
 import { SATURN_OPPOSITE_NORTH_NODE } from './saturn-opposite-north-node';
+import { SATURN_QUINTILE_NORTH_NODE } from './saturn-quintile-north-node';
 import { SATURN_CONJUNCT_ASCENDANT } from './saturn-conjunct-ascendant';
 import { SATURN_SEXTILE_ASCENDANT } from './saturn-sextile-ascendant';
 import { SATURN_SQUARE_ASCENDANT } from './saturn-square-ascendant';
@@ -484,6 +487,7 @@ import { NEPTUNE_QUINTILE_ASCENDANT } from './neptune-quintile-ascendant';
 import { NEPTUNE_BIQUINTILE_ASCENDANT } from './neptune-biquintile-ascendant';
 import { NEPTUNE_CONJUNCT_MIDHEAVEN } from './neptune-conjunct-midheaven';
 import { NEPTUNE_SEXTILE_MIDHEAVEN } from './neptune-sextile-midheaven';
+import { NEPTUNE_SQUARE_MIDHEAVEN } from './neptune-square-midheaven';
 import { PLUTO_CONJUNCT_NORTH_NODE } from './pluto-conjunct-north-node';
 import { PLUTO_SEXTILE_NORTH_NODE } from './pluto-sextile-north-node';
 import { PLUTO_SQUARE_NORTH_NODE } from './pluto-square-north-node';
@@ -1023,6 +1027,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'mercury-opposite-chiron': MERCURY_OPPOSITE_CHIRON,
   'mercury-quintile-chiron': MERCURY_QUINTILE_CHIRON,
   'mercury-biquintile-chiron': MERCURY_BIQUINTILE_CHIRON,
+  'mercury-conjunct-north-node': MERCURY_CONJUNCT_NORTH_NODE,
   'mercury-conjunct-ascendant': MERCURY_CONJUNCT_ASCENDANT,
   'mercury-sextile-ascendant': MERCURY_SEXTILE_ASCENDANT,
   'mercury-square-ascendant': MERCURY_SQUARE_ASCENDANT,
@@ -1093,6 +1098,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-conjunct-midheaven': VENUS_CONJUNCT_MIDHEAVEN,
   'venus-sextile-midheaven': VENUS_SEXTILE_MIDHEAVEN,
   'venus-square-midheaven': VENUS_SQUARE_MIDHEAVEN,
+  'venus-trine-midheaven': VENUS_TRINE_MIDHEAVEN,
   'mars-conjunct-jupiter': MARS_CONJUNCT_JUPITER,
   'mars-sextile-jupiter': MARS_SEXTILE_JUPITER,
   'mars-square-jupiter': MARS_SQUARE_JUPITER,
@@ -1233,6 +1239,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-square-north-node': SATURN_SQUARE_NORTH_NODE,
   'saturn-trine-north-node': SATURN_TRINE_NORTH_NODE,
   'saturn-opposite-north-node': SATURN_OPPOSITE_NORTH_NODE,
+  'saturn-quintile-north-node': SATURN_QUINTILE_NORTH_NODE,
   'saturn-conjunct-ascendant': SATURN_CONJUNCT_ASCENDANT,
   'saturn-sextile-ascendant': SATURN_SEXTILE_ASCENDANT,
   'saturn-square-ascendant': SATURN_SQUARE_ASCENDANT,
@@ -1280,6 +1287,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-biquintile-ascendant': NEPTUNE_BIQUINTILE_ASCENDANT,
   'neptune-conjunct-midheaven': NEPTUNE_CONJUNCT_MIDHEAVEN,
   'neptune-sextile-midheaven': NEPTUNE_SEXTILE_MIDHEAVEN,
+  'neptune-square-midheaven': NEPTUNE_SQUARE_MIDHEAVEN,
   'pluto-conjunct-north-node': PLUTO_CONJUNCT_NORTH_NODE,
   'pluto-sextile-north-node': PLUTO_SEXTILE_NORTH_NODE,
   'pluto-square-north-node': PLUTO_SQUARE_NORTH_NODE,

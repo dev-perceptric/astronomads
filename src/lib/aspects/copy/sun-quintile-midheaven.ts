@@ -30,7 +30,7 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
       money: "Income that rises as your skill becomes a signature people pay for.",
     },
     love: [
-      "In love, Sun quintile Midheaven often draws partners who notice your talent before others do. They see the care in how you plate a dinner or hang a shelf. Being admired for your craft means a lot to you. A partner who asks how you made something, and listens to the whole answer, can win you for life.",
+      "Partners often notice your talent before anyone else does. They see the care in how you plate a dinner or hang a shelf. Being admired for your craft means a lot to you. A partner who asks how you made something, and listens to the whole answer, can win you for life.",
       "You also bring creativity into romance. Dates may be small works of art, like a scavenger hunt across the city or a mixtape with liner notes you wrote by hand. You show love by making things. A partner might keep a shoebox of the cards you designed, each one a little better than the last.",
       "You tend to respect a partner's own craft too. If they paint or fix engines, you take an interest and offer good feedback. Two makers can build a lively home together, full of projects at every stage. The shared joy of making things well can keep a relationship fresh for decades.",
     ],
@@ -53,7 +53,7 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
   },
   strained: {
     overview: [
-      "The hard side of Sun quintile Midheaven is perfectionism. When craft matters this much, the work never seems finished. You may polish a project long after it was good enough, missing deadlines and chances. A designer with this aspect might rework a logo forty times while the client waits and the invoice sits unpaid.",
+      "Perfectionism is the shadow of Sun quintile Midheaven. When craft matters this much, the work never seems finished. You may polish a project long after it was good enough, missing deadlines and chances. A designer with this aspect might rework a logo forty times while the client waits and the invoice sits unpaid.",
       "Another strain is a gap between talent and recognition. Quintile gifts can be subtle. Your style may look strange to people who expect the usual approach, and bosses may ask you to do it the normal way. That can feel crushing. The world sometimes takes years to catch up to an original touch.",
       "Some people with this aspect also keep their best work hidden. The craft feels personal, so they practice it at home and work a plain job by day. That can be a fine choice. It can also leave a real gift on the shelf. None of this is a flaw. The talent simply asks for more room than you have given it so far.",
     ],
@@ -85,7 +85,7 @@ export const SUN_QUINTILE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Sun quintile Midheaven is to practice on purpose. Set aside regular time for your craft, even an hour on Saturday mornings, and protect it. Talent of this kind grows with use. Each year of steady effort makes your public work look more like you, until the link between them is plain to anyone who looks.",
+    "Practice on purpose, and make it a ritual. Set aside regular time for your craft, even an hour on Saturday mornings, and protect it. Talent of this kind grows with use. Each year of steady effort makes your public work look more like you, until the link between them is plain to anyone who looks.",
     "Learn to finish and release. Pick a deadline for each project and honor it, even when part of you wants another pass. Share the result, take the feedback and move on. The next piece will be better because you let this one go out into the world.",
     "Finally, let your style show in public. If your field rewards the usual approach, look for a corner of it where your touch can lead. Start small, like one project done your way each season. Over time, people come to seek out exactly what makes your work different, and your career finds its true shape.",
   ],

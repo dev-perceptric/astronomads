@@ -20,7 +20,7 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
   quote: "With Sun sextile Midheaven, the door to your life's work is often open a crack, and your hand fits the handle.",
   best: {
     overview: [
-      "At its best, Sun sextile Midheaven gives you a career that grows out of who you are, one small step at a time. You rarely need a dramatic leap. A part time job, a volunteer shift or a favor for a friend tends to lead somewhere. Years later the path looks planned, though it was built from many easy yeses.",
+      "When it works well, Sun sextile Midheaven grows a career out of who you are, one small step at a time. You rarely need a dramatic leap. A part time job, a volunteer shift or a favor for a friend tends to lead somewhere. Years later the path looks planned, though it was built from many easy yeses.",
       "This aspect also gives you a pleasant way with people in charge. Bosses, teachers and clients tend to like you and want to help. You can talk to a manager the way you talk to a cousin, with respect and some humor. That ease turns into references, tips and invitations that others have to work hard for.",
       "There is a light confidence here as well. You know your worth without needing to prove it loudly. When an opening comes, you can picture yourself in it. A person with this sextile might see a notice for a museum guide, think 'I could do that,' and be leading tours by spring.",
     ],
@@ -47,13 +47,13 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
       "There is often a feeling of being in the right place too. Your work tends to match your values well enough that Monday mornings feel bearable, even pleasant. You may hum on the drive in. That good fit leaves energy to spare for friends, family and the projects you do for love.",
     ],
     actions: [
-      "In action, you move best by taking the next small step. You may sign up for the workshop, send the note or join the team before you feel fully ready. Each step brings a new opening. A person with this sextile might go to one community meeting and leave as the new treasurer, happy about it.",
+      "You move best by taking the next small step. You may sign up for the workshop, send the note or join the team before you feel fully ready. Each step brings a new opening. A person with this sextile might go to one community meeting and leave as the new treasurer, happy about it.",
       "You also show others what is possible. Friends ask how you landed a job, and you share what worked. You might pass along a lead that you could have kept for yourself. That habit builds goodwill, and goodwill comes back around, often in a phone call you never saw coming.",
     ],
   },
   strained: {
     overview: [
-      "The hard side of Sun sextile Midheaven is easy to miss, because it looks like a pleasant life. Chances come, and you let some of them go by. A friend mentions an opening, and you mean to follow up. A class sounds great, and the sign up date passes. The sextile keeps offering, though it stops offering the same things.",
+      "Under strain, Sun sextile Midheaven is easy to miss, because it looks like a pleasant life. Chances come, and you let some of them go by. A friend mentions an opening, and you mean to follow up. A class sounds great, and the sign up date passes. The sextile keeps offering, though it stops offering the same things.",
       "Another strain is settling for a job that is fine. Since the fit is decent, there is little pain to push you forward. You may stay at the same desk for eight years, liked by everyone and challenged by nothing. Comfort turns into a ceiling. Many people with this aspect wake up at forty wondering what they could have tried.",
       "Some people with this sextile also wait to be invited. They are capable and warm, and they assume someone will notice. Sometimes someone does. Often, the louder coworker gets the role. None of this means you lack talent. It means the talent needs your voice behind it, and a little more nerve than feels natural.",
     ],
@@ -85,7 +85,7 @@ export const SUN_SEXTILE_MIDHEAVEN: AspectCopy = {
     ],
   },
   growth: [
-    "The main lesson for Sun sextile Midheaven is to treat small chances as real ones. When a door cracks open, step through within a week. Send the email the same day you think of it. The sextile rewards motion, and each step makes the next opening easier to see.",
+    "For Sun sextile Midheaven, growth starts with treating small chances as real ones. When a door cracks open, step through within a week. Send the email the same day you think of it. The sextile rewards motion, and each step makes the next opening easier to see.",
     "Name your goal out loud. Tell a friend or a mentor what you want your work to look like in a few years. People with this aspect have plenty of helpers around them. Those helpers can only aim at a target they can see, so paint it for them in plain words.",
     "Finally, stretch past fine. Once a year, take on something that scares you a little, like teaching a workshop or applying for a job one level up. The ease of this sextile gives you a soft landing if it goes badly. More often it goes well, and your path gets a new and wider lane.",
   ],
