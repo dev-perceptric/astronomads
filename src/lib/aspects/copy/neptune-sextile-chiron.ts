@@ -76,7 +76,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
       'Pick one clear money step and tie it to a day. On the first of the month, move a set amount to savings. On Saturdays, list one piece of your work for sale. Simple routines turn the dream of income into a steady stream of it.',
     ],
     feelings: [
-      'Inside, the strain can feel like a low hum of sadness you have learned to live with. It never gets loud enough to demand attention. You might feel a little numb on holidays or a little lost on Sunday evenings. Paying attention to that hum is the first step to easing it.',
+      'Inside, there may be a low hum of sadness you have learned to live with. It never gets loud enough to demand attention. You might feel a little numb on holidays or a little lost on Sunday evenings. Paying attention to that hum is the first step to easing it.',
       'You may also wait for a sign before acting on your feelings. A dream or a song on the radio might feel like the cue. Signs are lovely, and they work best as nudges. Once you get one, take a real step within the week, or the message fades back into the fog.',
     ],
     actions: [
@@ -102,7 +102,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Neptune sextile Chiron a generational aspect?',
-      a: 'Mostly, yes. Both bodies move slowly, so many people born across a year or more share it. As a group, they tend to treat healing as something you can learn and share. Your houses, and aspects from either body to your Sun, Moon or Venus, show how strongly it works in your own life.',
+      a: 'Mostly, yes. Neptune and Chiron both crawl, so many people born across a year or more share it. As a group, they tend to treat healing as something you can learn and share. Your houses, and aspects from either body to your Sun, Moon or Venus, show how strongly it works in your own life.',
     },
     {
       q: 'Is Neptune sextile Chiron a good aspect?',
@@ -110,7 +110,7 @@ export const NEPTUNE_SEXTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune sextile Chiron?',
-      a: 'Our birth statistics leave Chiron out, so we give no exact share. Chiron moves fast through some signs and slowly through others, which makes the sextile come and go unevenly. When it forms, it can hold for a year or longer, so a large group of people shares it.',
+      a: 'We have no exact figure, since our birth statistics skip Chiron. Chiron moves fast through some signs and slowly through others, which makes the sextile come and go unevenly. When it forms, it can hold for a year or longer, so a large group of people shares it.',
     },
     {
       q: 'Do I need my birth time for Neptune sextile Chiron?',

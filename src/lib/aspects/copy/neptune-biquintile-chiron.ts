@@ -48,14 +48,14 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     ],
     actions: [
       'In action, you move slowly and wisely. You take time before big choices and often let ideas sit for a season. When you act, the action tends to fit the moment. You might start a support group in your sixties that becomes a lifeline for hundreds of people in your town.',
-      'You also act as a bridge between generations. You may listen to young people with patience and share stories that help them see their struggles in a new light. Your actions plant seeds that bloom long after you leave the room.',
+      'You also act as a bridge between generations. You may listen to young people with patience and share stories that help them see their struggles in a new light. Your actions plant seeds that bloom long after you leave the room. A teenager you listened to at a bus stop may pass your words on to their own kids.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, this aspect can feel like a gift that never arrives. You sense you have something to offer, and yet years pass with little sign of it. Many people with a bi-quintile compare themselves to early bloomers and feel behind. As a generation, people with this aspect may feel late to their own wisdom.',
+      'Under strain, this aspect can feel like a gift that never arrives. You sense you have something to offer, and yet years pass with little sign of it. Many people with a bi-quintile compare themselves to early bloomers and feel behind. A whole generation with this aspect may feel late to its own wisdom.',
       'There can also be a hidden sensitivity that confuses you. You feel the pain of others in odd, sideways ways, perhaps through dreams or strange moods. Without understanding it, you may dismiss it or feel swamped by it. The gift stays muddled until you give it attention.',
-      'The fix is patience and curiosity. This aspect works on its own clock. Keep a journal, notice small moments of insight and trust that the gift is growing underground. Like a bulb in winter, it is alive even when nothing shows above the soil.',
+      'The fix is patience and curiosity. This aspect works on its own clock. Keep a journal, notice small moments of insight and trust that the gift is growing underground. Like a bulb in winter, it is alive even when nothing shows above the soil. Spring tends to come all at once for people with this aspect.',
     ],
     lines: {
       love: 'Waiting too long for love to feel wise, or doubting your own depth.',
@@ -65,7 +65,7 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     love: [
       'In love, you may feel your gift for healing is missing just when a partner needs it. Young relationships can feel clumsy, and you may judge yourself harshly. Remember that this aspect matures. The skill you lack at 25 may arrive in full at 45, and the wait can make it sweeter.',
       'You might also stay in hard relationships too long, hoping time will heal them. Patience is part of the gift, and it can turn into waiting for a change that never comes. Ask yourself honestly whether things are improving. If they are, stay. If they are stuck, speak up or step away.',
-      'Some people with this aspect hide their sensitivity from partners, fearing it seems strange. The vivid dreams and odd hunches stay secret. Sharing them gently can bring a partner closer. A loving partner often finds those quirks charming once they understand them.',
+      'Some people with this aspect hide their sensitivity from partners, fearing it seems strange. The vivid dreams and odd hunches stay secret. Sharing them gently can bring a partner closer. A loving partner often finds those quirks charming once they understand them. Some even start asking about your dreams over breakfast.',
     ],
     career: [
       'At work, you may feel misplaced for years. Jobs that seem fine leave you restless. You sense a calling and struggle to name it. Friends seem to find their paths early while you drift. The frustration is real, and it is part of how this aspect ripens.',
@@ -73,15 +73,15 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, early years may feel lean or unsteady. You might change jobs often, searching for meaning, and earn less than your peers. That can bring worry and shame, especially when friends buy homes and you still rent a small flat with a leaky tap.',
-      'Build a simple safety net while you search. Save a small amount every month, even if it feels tiny. Keep costs low. Trust that your best earning years may come later, and prepare for them by keeping debt light and skills growing.',
+      'Build a simple safety net while you search. Save a small amount every month, even if it feels tiny. Keep costs low. Trust that your best earning years may come later, and prepare for them by keeping debt light and skills growing. A modest cushion buys you the freedom to say yes when the calling knocks.',
     ],
     feelings: [
-      'Inside, the strain can feel like a vague longing without a target. You sense depth in yourself and feel frustrated that it stays hidden. Some days you doubt it exists at all. That doubt can turn into sadness, or a sense of being out of step with everyone else.',
+      'Inside, a vague longing may hover without a target. You sense depth in yourself and feel frustrated that it stays hidden. Some days you doubt it exists at all. That doubt can turn into sadness, or a sense of being out of step with everyone else.',
       'Be kind to that longing. It points to something real. Spend time in nature, near water or in creative play, where the gift likes to show itself. Talk with older people who bloomed late. Their stories can remind you that timing varies, and yours is on its way.',
     ],
     actions: [
       'In action, you may wait for a clear sign before moving. Because this gift works subtly, the sign may never feel clear enough. You keep putting off the course or the volunteer shift. Waiting becomes a habit, and the habit starts to feel like who you are.',
-      'Take small steps without full certainty. Try one evening of volunteering. Write one page. Each small act gives the gift a chance to show up. Over time, these steps add up, and the bloom arrives in its own season.',
+      'Take small steps without full certainty. Try one evening of volunteering. Write one page. Each small act gives the gift a chance to show up. Over time, these steps add up, and the bloom arrives in its own season. Small moves keep the soil turned so the gift has room to rise.',
     ],
   },
   growth: [
@@ -104,15 +104,15 @@ export const NEPTUNE_BIQUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Neptune bi-quintile Chiron a generational aspect?',
-      a: 'In part. Both bodies move slowly, so people born within the same stretch of months share it. The narrow orb keeps the group smaller than for wider aspects. Each person expresses it differently, shaped by houses and by links to the Sun, Moon or Ascendant.',
+      a: 'In part. Neptune and Chiron drift slowly, so people born within the same stretch of months share it. The narrow orb keeps the group smaller than for wider aspects. Each person expresses it differently, shaped by houses and by links to the Sun, Moon or Ascendant.',
     },
     {
       q: 'How common is Neptune bi-quintile Chiron?',
-      a: 'Our birth statistics leave Chiron out, so we give no exact share. The bi-quintile forms twice in each long cycle of the two bodies and uses a tight 2 degree orb. That makes it rarer than most major aspects, though everyone born in its window shares it.',
+      a: 'We leave Chiron out of our birth statistics, so no exact share is given here. The bi-quintile forms twice in each long cycle of the two bodies and uses a tight 2 degree orb. That makes it rarer than most major aspects, though everyone born in its window shares it.',
     },
     {
       q: 'Do I need my birth time for Neptune bi-quintile Chiron?',
-      a: 'Your birth date is usually enough to know if you have it, since both bodies move slowly. The houses need an exact birth time. They show where the gift tends to ripen, such as in your work, your home or your friendships. Without a time, look at aspects to your faster planets.',
+      a: 'Your birth date is usually enough to know if you have it, since both bodies move slowly. You need an exact birth time for the houses. They show where the gift tends to ripen, such as in your work, your home or your friendships. Without a time, look at aspects to your faster planets.',
     },
   ],
 };

@@ -76,7 +76,7 @@ export const NEPTUNE_SQUARE_CHIRON: AspectCopy = {
       'Slow down every money choice that promises a miracle. Wait three days. Ask someone you trust who has no stake in it. Keep a plain savings account that grows a little every month. Boring money is often the most healing money of all. Watching a small balance grow can soothe an old fear better than any big win.',
     ],
     feelings: [
-      'Inside, the strain can feel like a spiritual ache. You may doubt everything you once believed, or feel that nothing will ever truly help. Some days are heavy with a vague guilt. Other days bring a flash of hope that fades by evening. The swings wear you out.',
+      'Inside, this square can leave a spiritual ache. You may doubt everything you once believed, or feel that nothing will ever truly help. Some days are heavy with a vague guilt. Other days bring a flash of hope that fades by evening. The swings wear you out.',
       'Be gentle with that ache. It comes from caring deeply and being let down. Talk about it with someone who will listen without rushing to fix it. Journaling helps too. Writing the old hope and the old letdown side by side often shows a pattern you can finally change.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const NEPTUNE_SQUARE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Neptune square Chiron is to trade magic for method. Keep your hope, and give it a plan. When a new idea about healing appeals to you, test it for a month, write down what changes and talk it over with a friend who will be honest. Faith grows strong when it has evidence.',
+    'For Neptune square Chiron, the big lesson is to trade magic for method. Keep your hope, and give it a plan. When a new idea about healing appeals to you, test it for a month, write down what changes and talk it over with a friend who will be honest. Faith grows strong when it has evidence.',
     'Next, forgive the old letdowns. The healer who failed you was human. So was the parent, or the church that went silent when you needed it. Forgiving them means putting down a heavy bag you have carried too long. You can keep the lesson and drop the weight.',
     'Finally, use your friction for others. You know where the cracks in care are, because you fell through them. Volunteer to guide newcomers through the system that confused you. Write the guide you wish you had. The square turns into a bridge when you build it for someone else.',
   ],
@@ -103,7 +103,7 @@ export const NEPTUNE_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Neptune square Chiron a generational aspect?',
-      a: 'Yes. Both bodies move slowly, so people born across a span of a year or more share it. As a group, they tend to distrust easy answers about pain. Your houses, and any links to your Sun, Moon or Ascendant, show how strongly it shapes your own life.',
+      a: 'Yes. Two slow movers make it, so people born across a span of a year or more share it. As a group, they tend to distrust easy answers about pain. Your houses, and any links to your Sun, Moon or Ascendant, show how strongly it shapes your own life.',
     },
     {
       q: 'Is Neptune square Chiron bad?',
@@ -111,11 +111,11 @@ export const NEPTUNE_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune square Chiron?',
-      a: 'Our birth statistics leave Chiron out, so we give no exact share. The square forms twice in each full cycle of the two bodies, and the uneven speed of Chiron makes some squares last much longer than others. When it forms, it covers many months of births.',
+      a: 'No exact share is on offer, because Chiron sits outside our birth statistics. The square forms twice in each full cycle of the two bodies, and the uneven speed of Chiron makes some squares last much longer than others. When it forms, it covers many months of births.',
     },
     {
       q: 'Do I need my birth time for Neptune square Chiron?',
-      a: 'Your birth date shows whether you have the aspect. The houses need an exact birth time. They tell you where the friction lands, such as at home, in your career or in love. Without a time, look at the signs and at aspects from either body to your faster planets.',
+      a: 'Your birth date shows whether you have the aspect. For the houses, you need an exact birth time. They tell you where the friction lands, such as at home, in your career or in love. Without a time, look at the signs and at aspects from either body to your faster planets.',
     },
     {
       q: 'How can I work with Neptune square Chiron?',

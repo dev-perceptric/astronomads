@@ -76,7 +76,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
       'Set a fair price, plus a few free slots each month for people in need. That way you keep your generosity and also respect your time. Write the price down so you can point to it when guilt tries to talk you out of it.',
     ],
     feelings: [
-      'Inside, the strain can feel like a pleasant fog. Life seems fine, yet something deep stays untouched. You may notice that you rarely cry, or that you drift into daydreams whenever a hard feeling knocks. The calm is real, and it can also cover an old hurt.',
+      'Inside, the trouble often feels like a pleasant fog. Life seems fine, yet something deep stays untouched. You may notice that you rarely cry, or that you drift into daydreams whenever a hard feeling knocks. The calm is real, and it can also cover an old hurt.',
       'Try letting the hard feeling in for a few minutes. Sit with it, name it and breathe. You have the gift of healing others. Turning that gift toward yourself can free a depth you forgot you had, and it often makes your care for others richer.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Neptune trine Chiron is to notice your gift. What feels ordinary to you is rare. Ask a few friends how you help them, and listen to their answers. You may find that your calm presence has carried people through hard times you never even heard about.',
+    'Your first task with Neptune trine Chiron is to notice your gift. What feels ordinary to you is rare. Ask a few friends how you help them, and listen to their answers. You may find that your calm presence has carried people through hard times you never even heard about.',
     'Next, build on it. Take a class in counseling, music or bodywork. Volunteer on a crisis line one evening a week. Practice turns a soft talent into a skill that can help many people. The flow is your head start. Training is what carries it across the finish line.',
     'Finally, use the gift on yourself. Face the old wound with the same tenderness you offer others. Write a letter to your younger self, or sit by the sea and let the sadness come. Healing yourself makes your healing for others deeper and more honest.',
   ],
@@ -104,7 +104,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Neptune trine Chiron a generational aspect?',
-      a: 'Yes. Both bodies move slowly, so people born across a year or more share it. As a group, they tend toward gentle, intuitive ways of healing. Your houses, and links from either body to your Sun, Moon or Ascendant, show how strongly it works for you personally.',
+      a: 'Yes. Neptune and Chiron are both slow, so people born across a year or more share it. As a group, they tend toward gentle, intuitive ways of healing. Your houses, and links from either body to your Sun, Moon or Ascendant, show how strongly it works for you personally.',
     },
     {
       q: 'Does Neptune trine Chiron make you a healer?',
@@ -112,7 +112,7 @@ export const NEPTUNE_TRINE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune trine Chiron?',
-      a: 'Our birth statistics leave Chiron out, so we give no exact share. The trine forms twice in each long cycle of the two bodies. Because Chiron speeds up and slows down along its orbit, some trines last a few months and others hold for a year or more.',
+      a: 'Chiron is left out of our birth statistics, so we can only describe the pattern. The trine forms twice in each long cycle of the two bodies. Because Chiron speeds up and slows down along its orbit, some trines last a few months and others hold for a year or more.',
     },
     {
       q: 'Do I need my birth time for Neptune trine Chiron?',

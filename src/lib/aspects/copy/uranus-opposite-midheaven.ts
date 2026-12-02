@@ -47,7 +47,7 @@ export const URANUS_OPPOSITE_MIDHEAVEN: AspectCopy = {
       'You may also feel at home in many places. A hotel room, a friend\'s couch or a tent in the woods can all feel like home for a night. That inner flexibility helps you weather big moves and big changes with grace.',
     ],
     actions: [
-      'In action, you often make private changes before public ones. You might redo your home, change your daily rhythm or move to a new town, then watch your career shift to match. Inner change leads outer change.',
+      'In action, you often make private changes before public ones. You might redo your home, change your daily rhythm or move to a new town, then watch your career shift to match. Inner change leads outer change. A person might repaint every wall in the flat on a Sunday and walk into work on Monday ready to ask for the transfer they had been putting off for a year.',
       'You also act best when your base is secure in its own way. When home feels right, you can take risks at work, speak up in meetings and chase bigger goals. Your roots, odd as they may be, are your launch pad.',
     ],
   },
@@ -81,7 +81,7 @@ export const URANUS_OPPOSITE_MIDHEAVEN: AspectCopy = {
     ],
     actions: [
       'In action, the strain can look like moving to escape. When feelings get heavy, you might pack a bag or sign a new lease instead of facing what hurts. A new city brings relief for a while, then the old feelings arrive with the mail.',
-      'Try a pause before a big move. Ask what you hope to leave behind and whether it will follow you. Sometimes a new room, a new routine or a talk with family solves what a new city would only hide.',
+      'Try a pause before a big move. Ask what you hope to leave behind and whether it will follow you. Sometimes a new room, a new routine or a talk with family solves what a new city would only hide. If you still want to go after that, go with a clear head and a plan, and the move will feel like a choice.',
     ],
   },
   growth: [

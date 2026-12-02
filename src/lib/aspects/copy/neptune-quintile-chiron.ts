@@ -76,7 +76,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
       'Decide in advance how much free work you will do each year. Charge fairly for the rest, and keep a simple price list on hand. When you treat your craft as a real skill, others treat it that way too, and income follows. A craft that pays its own way also gets more of your time.',
     ],
     feelings: [
-      'Inside, the strain can feel like a hunger for meaning with no outlet. You sense you have something to give and feel stuck about how. Or you make work and feel it never captures the pain well enough. Either way, frustration builds, and it can sour into self doubt.',
+      'Inside, you may feel a hunger for meaning with no outlet. You sense you have something to give and feel stuck about how. Or you make work and feel it never captures the pain well enough. Either way, frustration builds, and it can sour into self doubt.',
       'Be patient with the gift. Quintiles take time. Make something small and imperfect this week and let it be enough. Share it with one trusted person. Each small finished piece loosens the grip of perfectionism and lets the talent breathe. Done beats perfect, and done is how a style gets built.',
     ],
     actions: [
@@ -85,7 +85,7 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Neptune quintile Chiron is to practice. Choose one form that feels natural, such as writing or pottery, and make it a habit. Show up even when it feels dull. The talent grows in the doing, the way a runner builds stamina one ordinary morning at a time.',
+    'Everything about Neptune quintile Chiron comes back to practice. Choose one form that feels natural, such as writing or pottery, and make it a habit. Show up even when it feels dull. The talent grows in the doing, the way a runner builds stamina one ordinary morning at a time.',
     'Next, let your pain be raw material. You can make art about hurt without reliving every detail. Use symbols, colors and stories that hold the feeling at a safe distance. A painting of a stormy sea can carry grief without showing the hospital room. Distance gives you room to work, and it gives viewers room to feel.',
     'Finally, share the work. Your craft is meant to help others, and it can only do that when people see it. Start small, perhaps with a close friend or a local group. Each time someone says, "That helped me," the old wound feels a little more purposeful.',
   ],
@@ -104,11 +104,11 @@ export const NEPTUNE_QUINTILE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune quintile Chiron?',
-      a: 'Our birth statistics leave Chiron out, so we give no exact share. Quintiles use a narrow 2 degree orb, which makes each window shorter than for a square or trine. The quintile forms twice in each long cycle of the two bodies, so it is rarer than most major aspects.',
+      a: 'Chiron is missing from our birth statistics, so an exact share is out of reach. Quintiles use a narrow 2 degree orb, which makes each window shorter than for a square or trine. The quintile forms twice in each long cycle of the two bodies, so it is rarer than most major aspects.',
     },
     {
       q: 'Do I need my birth time for Neptune quintile Chiron?',
-      a: 'Your birth date is usually enough to know if you have it, since both bodies move slowly. The houses need an exact birth time. They show where your healing craft is likely to find its home, such as in your work, your home life or your friendships.',
+      a: 'Your birth date is usually enough to know if you have it, since both bodies move slowly. An exact birth time adds the houses, and they show where your healing craft is likely to find its home, such as in your work, your home life or your friendships.',
     },
     {
       q: 'How is Neptune quintile Chiron different from Neptune bi-quintile Chiron?',

@@ -130,7 +130,7 @@ export const NEPTUNE_CONJUNCT_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune conjunct Chiron?',
-      a: 'It comes in clumps. Our birth statistics leave Chiron out, so we give no exact share. What we can say is that the two meet only every several decades, and each meeting covers a long run of births. The lopsided orbit of Chiron makes some meetings last much longer than others.',
+      a: 'It comes in clumps. Chiron sits outside the birth statistics on our site, so there is no exact share to quote. What we can say is that the two meet only every several decades, and each meeting covers a long run of births. The lopsided orbit of Chiron makes some meetings last much longer than others.',
     },
     {
       q: 'Do I need my birth time for Neptune conjunct Chiron?',

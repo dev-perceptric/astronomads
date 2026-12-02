@@ -53,7 +53,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
   },
   strained: {
     overview: [
-      'Under strain, this opposition can push the wound outside of you. You may see the hurt in everyone else and miss it in yourself. As a generation, people with this aspect may swing between blaming others for their pain and trying to fix the whole world. In one life, the seesaw lands in the houses the pair occupies.',
+      'Under strain, this opposition can push the wound outside of you. You may see the hurt in everyone else and miss it in yourself. Across the generation that shares it, people may swing between blaming others for their pain and trying to fix the whole world. In one life, the seesaw lands in the houses the pair occupies.',
       'There is a classic trap here: rescuer and rescued. You may keep choosing partners who need saving, or keep hoping someone will save you. Both roles feel familiar. Neither lets two people meet as equals. The pattern repeats until you notice it and step off the seesaw on purpose.',
       'This polarity can also bring confusion about who is the healer and who is hurt. A guru who seemed wise turns out to be damaged. A partner who seemed broken turns out to be your teacher. The way through is to see people as whole, with both wound and gift, just like you.',
     ],
@@ -85,7 +85,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Neptune opposite Chiron is to take back your projections. When someone triggers your rescuer urge or your longing to be saved, ask what part of you they reflect. That question turns every relationship into a teacher, and it makes your love far less tangled.',
+    'Neptune opposite Chiron asks you, above all, to take back your projections. When someone triggers your rescuer urge or your longing to be saved, ask what part of you they reflect. That question turns every relationship into a teacher, and it makes your love far less tangled.',
     'Next, build relationships of equals. Take turns giving and receiving care. Say what you need out loud, and ask what your partner needs. A simple weekly check in, like a Sunday walk where each person shares one worry, keeps the seesaw level. Small, regular talks prevent the big, painful ones.',
     'Finally, honor the healers and the hurting in your life as whole people. The friend who struggles also has gifts. The mentor who helps also has wounds. When you see others that way, you start seeing yourself that way too, and the old split begins to heal.',
   ],
@@ -114,7 +114,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Neptune opposite Chiron a generational aspect?',
-      a: 'Yes. Both bodies move slowly, so people born across a year or more share it. As a group, they tend to heal and learn through relationships. Your houses, and aspects from either body to your Sun, Moon or Venus, show how strongly it plays out in your own life.',
+      a: 'Yes. With two slow bodies involved, people born across a year or more share it. As a group, they tend to heal and learn through relationships. Your houses, and aspects from either body to your Sun, Moon or Venus, show how strongly it plays out in your own life.',
     },
     {
       q: 'Why does Neptune opposite Chiron show up in relationships?',
@@ -122,7 +122,7 @@ export const NEPTUNE_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Neptune opposite Chiron?',
-      a: 'Our birth statistics leave Chiron out, so we give no exact share. The opposition forms once in each long cycle of the two bodies. Because Chiron changes speed along its stretched orbit, the window can be short or long, and it covers many months of births either way.',
+      a: 'There is no exact share for this one, as our birth statistics skip Chiron. The opposition forms once in each long cycle of the two bodies. Because Chiron changes speed along its stretched orbit, the window can be short or long, and it covers many months of births either way.',
     },
     {
       q: 'Do I need my birth time for Neptune opposite Chiron?',
