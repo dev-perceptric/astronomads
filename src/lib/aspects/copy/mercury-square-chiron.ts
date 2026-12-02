@@ -7,7 +7,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
   b: 'chiron',
   essence: 'Your thinking keeps bumping into an old bruise. The friction hurts, and it also sharpens your mind like a blade on a whetstone.',
   intro:
-    'Mercury square Chiron sets the planet of thought at a tense right angle to the wounded healer. Your mind and your old hurt keep crossing paths, and each time they rub. You may have felt misunderstood growing up, or learned to argue hard because nobody seemed to hear you the first time. That rub can make speaking feel risky. It also builds a tough mind that does its best work under pressure. About 7 in 100 people are born with this square.',
+    'Mercury square Chiron sets the planet of thought at a tense right angle to the wounded healer. Thought and old hurt keep crossing paths, and each time they rub. You may have felt misunderstood growing up, or learned to argue hard because nobody seemed to hear you the first time. That rub can make speaking feel risky. It also builds a tough mind that does its best work under pressure. About 7 in 100 people are born with this square.',
   keywords: {
     best: ['sharp under pressure', 'hard won wisdom', 'fearless questions', 'fighting for the unheard', 'precise words', 'grit in learning', 'honest debate', 'teaching from struggle'],
     strained: ['defensive arguing', 'feeling misunderstood', 'tongue tied under stress', 'proving you are smart', 'stinging sarcasm', 'replaying old insults', 'nervous overthinking', 'quitting before the test'],
@@ -69,15 +69,15 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     ],
     career: [
       'At work, criticism can feel like proof of your worst fear. A manager marks up your report and you lie awake all night. You may argue every point in the review, which makes you look defensive even when you are right. Or you may stop sharing ideas at all, so nobody can judge them. Both choices hold you back.',
-      'Try treating feedback as data. Write down each comment, then sort them into useful and less useful. Answer the useful ones with action. Over months, you will build proof that your mind can take a note and get better. That proof slowly replaces the old belief that every note means you failed.',
+      'Try treating feedback as data. Write down each comment, then sort them into useful and less useful. Answer the useful ones with action. Over months, you will build proof that your mind can take a note and get better. That proof slowly replaces the old idea that every note means you failed.',
     ],
     money: [
-      'With money, the strain often shows as rushed choices made to avoid feeling confused. You sign the phone contract because asking more questions feels embarrassing. Later the bill surprises you, and you fight the company in anger that is half about the money and half about feeling tricked again, like a kid fooled on the playground.',
+      'With money, the strain can look like rushed choices made to avoid feeling confused. You sign the phone contract because asking more questions feels embarrassing. Later the bill surprises you, and you fight the company in anger that is half about the money and half about feeling tricked again, like a kid fooled on the playground.',
       'A better habit is the twenty four hour rule. Take every contract home. Read it at your own pace with a highlighter, and write down questions. Bring a friend if you like. Asking "what does this line mean?" is a sign of a sharp mind. The salesperson who rushes you is the one with something to hide.',
     ],
     feelings: [
       'Inside, the strain can be a loud critic who never rests. You replay a stumble from a meeting while you brush your teeth. You rewrite old arguments in your head, this time winning. Sleep can suffer. The mind keeps grinding on the sore spot, like a tongue that keeps finding a chipped tooth.',
-      'Anxiety may also show up in the body, as a tight jaw or a knot in the stomach before a phone call. These are Mercury\'s nerves on alert. Simple tools help a lot. Try slow breathing for two minutes, or a walk where you name five things you can see. Calming the body gives the mind room to think again.',
+      'Anxiety may also live in the body, as a tight jaw or a knot in the stomach when the phone rings. These are Mercury\'s nerves on alert. Simple tools help a lot. Try slow breathing for two minutes, or a walk where you name five things you can see. Calming the body gives the mind room to think again.',
     ],
     actions: [
       'In action, you might avoid anything where your thinking could be judged. You put off the application or let someone else give the toast. Avoidance feels safe for a day and costly for a decade. The square keeps pushing, and the unspoken words pile up until they come out sideways.',
@@ -85,7 +85,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     ],
   },
   growth: [
-    'The growth path for Mercury square Chiron runs straight through practice. Pick the thing that scares you most about speaking or learning, and do a small version of it often. Join a speaking club that meets each week. Take the class you think you will fail. Each round of friction builds the muscle, and the fear loses its grip a little at a time.',
+    'Mercury square Chiron grows through practice, plain and simple. Pick the thing that scares you most about speaking or learning, and do a small version of it often. Join a speaking club that meets each week. Take the class you think you will fail. Each round of friction builds the muscle, and the fear loses its grip a little at a time.',
     'Rewrite the old story. Many people with this square carry a single sentence from childhood, like "you are bad at math" or "nobody wants to hear that." Write it down. Then write what an adult who loves you would say in its place. Read the new sentence every morning for a month. It sounds simple, and it can shift a lot.',
     'Finally, turn the friction into service. Your hard won clarity is exactly what someone else needs. Coach a debate team, or stand up for a coworker who keeps getting talked over. When you use your sharpened mind for others, the old wound starts to feel like a source of strength.',
   ],
@@ -95,7 +95,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     'In mutable signs, Gemini, Virgo, Sagittarius and Pisces, the square scatters and shifts. Mercury rules two of these signs, so the mind is busy and the friction can show up as worry or distraction. You might start five books and finish none, then feel ashamed. The gift is flexible thinking and a knack for explaining things many ways. Picture a tutor who tries a drawing and then a silly song until a struggling child finally gets fractions.',
   ],
   outOfSign:
-    'Sometimes Mercury and Chiron form a square by degree from signs of different modes. Picture Mercury at 28 degrees of Gemini and Chiron at 2 degrees of Libra. They are 94 degrees apart, inside the orb, yet Gemini is mutable and Libra is cardinal, and both are air signs. This out of sign square is real, though the friction feels a little softer and harder to pin down. Read it through both signs: a restless Gemini mind meeting a Libra wound around fairness, like someone who argues every side because choosing one once caused trouble at home.',
+    'Sometimes Mercury and Chiron form a square by degree from signs of different modes. Picture Mercury at 28 degrees of Gemini and Chiron at 2 degrees of Libra. They are 94 degrees apart, inside the orb, yet Gemini is mutable and Libra is cardinal, and both are air signs. This out of sign square is real, though the friction feels a little softer and harder to pin down. Let both signs speak: a restless Gemini mind meeting a Libra wound around fairness, like someone who argues every side because choosing one once caused trouble at home.',
   faq: [
     {
       q: 'What does Mercury square Chiron mean in a birth chart?',
@@ -107,7 +107,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'How common is Mercury square Chiron?',
-      a: 'Our engine leaves Chiron out, so the number is an estimate. A square can form on either side of Chiron, each within 6 degrees, which covers about 24 degrees of the circle. That makes it roughly 7 in 100 people. Mercury reaches those spots every year, so your birth date decides it more than your birth year.',
+      a: 'Our engine leaves Chiron out, so the number is an estimate. Mercury can square Chiron from either side, each time within 6 degrees, which covers about 24 degrees of the circle. That makes it roughly 7 in 100 people. Mercury reaches those points once a year or so, so your birth date decides it more than your birth year.',
     },
     {
       q: 'Why do people with Mercury square Chiron get defensive?',
@@ -115,7 +115,7 @@ export const MERCURY_SQUARE_CHIRON: AspectCopy = {
     },
     {
       q: 'Does Mercury square Chiron get easier with age?',
-      a: 'For most people, yes. Practice and life experience build confidence, and the fear of speaking fades. Many feel a turning point around age 50, when Chiron returns to its birth place. By then, the friction has often shaped a wise and steady voice.',
+      a: 'For most people, yes. Practice and life experience build confidence, and the fear of speaking fades. Many feel a turning point around age 50, when Chiron comes back to the spot it held at your birth. By then, the friction has often shaped a wise and steady voice.',
     },
     {
       q: 'Do the signs matter for Mercury square Chiron?',

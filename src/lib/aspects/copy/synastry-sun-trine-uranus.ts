@@ -103,7 +103,7 @@ export const SYNASTRY_SUN_TRINE_URANUS: AspectCopy = {
     'In water signs, the trine brings intuitive change. Your Sun in Cancer might meet their Uranus in Pisces, or your Sun in Scorpio might meet their Uranus in Cancer. The Uranus person senses what the Sun person needs and offers it in surprising ways. A pair like this might turn a painful past into a shared art project. The flow feels deep. The risk is drifting in feelings, so clear plans keep the bond on course.',
   ],
   outOfSign:
-    'Some trines form out of sign. For example, your Sun might sit at 29° Leo while their Uranus sits at 2° Capricorn. They are 123 degrees apart, inside our 6 degree orb, yet Leo is fire and Capricorn is earth. The flow is real, though less smooth. The Sun person wants to shine boldly, while the Uranus person offers change through careful structure. They may need time to see how the two styles fit. Once they do, the trine works well.',
+    'Some trines form out of sign. For example, your Sun might sit at 29° Leo while their Uranus sits at 2° Capricorn. At 123 degrees apart they count, though Leo is fire and Capricorn is earth. The flow is real, though less smooth. The Sun person wants to shine boldly, while the Uranus person offers change through careful structure. They may need time to see how the two styles fit. Once they do, the trine works well.',
   faq: [
     {
       q: 'Is Sun trine Uranus the best Sun and Uranus aspect in synastry?',

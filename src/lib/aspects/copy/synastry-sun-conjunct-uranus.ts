@@ -13,14 +13,14 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
     strained: ['an on and off bond', 'plans upended', 'cold distance', 'bruised pride', 'restless exits', 'rebelling against the spotlight', 'unsteady footing', 'change for its own sake'],
   },
   description: [
-    'The Sun is the center of a birth chart. It stands for the self you grow into and the work that makes you feel alive. In synastry, the Sun person is the one whose identity gets touched. Their Sun is the part of them that says, this is me. When another person\'s planet lands on it, that planet changes how the Sun person sees their own face in the mirror.',
+    'The Sun is the center of a birth chart. It stands for the self you grow into and the work that makes you feel alive. In synastry, the Sun person is the one whose identity gets touched. When another person\'s planet lands on it, that planet changes how the Sun person sees their own face in the mirror.',
     'Uranus is the planet of the sudden and the new. It takes about 84 years to circle the Sun, so it spends roughly seven years in each sign, and people born near each other share it. Each person\'s Uranus still sits at a personal degree. It marks where they break rules, crave space and get flashes of insight. Uranus works like a bolt of static, quick and hard to hold.',
     'A conjunction joins two points at the same spot, within 8 degrees on our charts. Here it fuses one person\'s core self with the other person\'s urge to change things. The Uranus person seems to flip a breaker inside the Sun person. The Sun person, in turn, gives the Uranus person\'s wild streak a warm center to circle. Contacts within two degrees can bring a shock of recognition at the first meeting.',
   ],
   quote: 'Their Uranus touched your Sun, and the person you used to be started to look like a rough draft.',
   best: {
     overview: [
-      'When this contact works, it feels like meeting someone who hands you the key to a room you forgot was in your own house. The Sun person often says, I feel more like myself around you. That can sound odd, because the Uranus person also brings chaos. Yet the chaos clears space. Plans that felt fixed start to look like choices, and the Sun person picks again with fresh eyes.',
+      'When this contact works, it feels like meeting someone who hands you the key to a room you forgot was in your own house. The Sun person often says, I feel more like myself around you. That can sound odd, because the Uranus person also brings chaos. Yet the chaos clears space. Plans that felt fixed start to look like choices.',
       'The Uranus person gets something just as rare. Many people find their quirks too much, or too strange to follow. The Sun person looks at the same quirks and sees talent. Their warmth turns a wild idea into a plan with a heartbeat. For the Uranus person, that is like plugging a clever gadget into a working outlet for the first time.',
       'The fusion makes the two of them a team for change. Couples with this contact often start something new soon after meeting, like moving to a new city or recording a podcast in a spare room. Friends with it take the trip nobody else will take. Both enjoy the surprise of who the other turns into next.',
     ],
@@ -31,11 +31,11 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
     },
     attraction: [
       'Attraction under this conjunction tends to arrive fast and from an odd angle. It might start with a heated debate about a film at a friend\'s party, or a shared laugh in a stuck elevator. The Sun person feels lit up, almost fizzy. The Uranus person feels drawn to that glow and a little wary of it, the way you feel standing near a bonfire on a windy night.',
-      'Romance here thrives on surprise. A date might be a midnight drive to watch a meteor shower, or a sudden plan to learn the tango. Routine dims the spark, so the pair do best when they keep finding new things to try. Couples of any gender feel this pull, and roles stay loose. One plans the weekend, the other scraps the plan, and both enjoy what happens instead.',
+      'Romance here thrives on surprise. A date might be a midnight drive to watch a meteor shower, or a sudden plan to learn the tango. Routine dims the spark, so the pair do best when they keep finding new things to try. Couples of any gender feel this pull, and roles stay loose.',
       'Desire also has a mental edge. The Uranus person is attracted to the Sun person\'s confidence, and the Sun person finds the Uranus person\'s mind thrilling. Long talks about the future can feel like foreplay. Touch often comes with a buzz, as if the air between them carries a small charge. The space between them matters too, since a little distance keeps the wanting fresh.',
     ],
     friendship: [
-      'As friends, these two act like a pair of inventors. They swap strange ideas over late coffee and actually test some of them, from a homemade solar oven to a band with two kazoos and a drum machine. The Uranus friend pushes the Sun friend to drop an image that no longer fits. The Sun friend helps the Uranus friend finish one idea before jumping to the next.',
+      'As friends, these two act like a pair of inventors. They swap strange ideas over late coffee and actually test some of them, from a homemade solar oven to a band with two kazoos. The Uranus friend pushes the Sun friend to drop an image that no longer fits. The Sun friend helps the Uranus friend finish one idea before jumping to the next.',
       'Inside a couple, the friendship part is often the glue. They like each other as people, beyond the romance. They can spend an afternoon in the same room doing separate things and still feel close. Each gives the other room to roam. Siblings, or a parent and child, with this contact often share that same easy, independent bond.',
     ],
     conflict: [
@@ -43,7 +43,7 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
       'Making up happens through honesty and space. The Uranus person needs a walk or a night alone to cool off, and the Sun person learns to give it without reading it as rejection. Then the Sun person needs a clear sign of respect, and the Uranus person learns to offer it. A short, plain talk beats a long apology.',
     ],
     longRun: [
-      'Over the years, this pair rarely settles into a rut, because one of them keeps moving the furniture of their shared life. They might switch careers twice or rebuild an old van into a home. Commitment works best when it leaves room for growth. Couples who write their own rules, such as separate hobby nights or one big shared adventure each year, tend to last.',
+      'Over the years, this pair rarely settles into a rut, because one of them keeps moving the furniture of their shared life. They might switch careers twice or rebuild an old van into a home. Couples who write their own rules, such as separate hobby nights or one big shared adventure each year, tend to last.',
       'Staying power comes from the rest of the two charts. Moon and Saturn contacts give the bond a floor to stand on. With that support, the Sun and Uranus conjunction becomes the engine of a lively life together. Each year brings a new version of both people, and the pair get to fall for each other\'s latest self all over again.',
     ],
     forA: [
@@ -85,7 +85,7 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
     ],
     forA: [
       'For the Sun person, strain feels like living with a weather system. You never know which version of the Uranus person will walk through the door. You may start shrinking your plans so there is less to lose. Or you may cling to control, which only makes the Uranus person bolt. Either way, you lose some of your shine.',
-      'Your way back is a self that stands on its own. Build parts of your life that the Uranus person has no power to shake, like a craft you love or old friends who know your history. When your light comes from inside, their surprises feel smaller. You can say what you need, calmly, and let the Uranus person choose how to meet it.',
+      'Your way back is a self that stands on its own. Build parts of your life that the Uranus person has no power to shake, like a craft you love. When your light comes from inside, their surprises feel smaller. You can say what you need, calmly, and let the Uranus person choose how to meet it.',
     ],
     forB: [
       'For the Uranus person, strain feels like being asked to hold still for a photo that never ends. The Sun person wants you to cheer for them and fit into their plan, and each request feels like a tighter collar. You may rebel just to prove you still can. Afterward you might feel guilty, and that guilt makes you pull away even more.',
@@ -116,7 +116,7 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
   faq: [
     {
       q: 'Is Sun conjunct Uranus a good sign in synastry?',
-      a: 'It is a strong sign of excitement and growth. The Uranus person helps the Sun person become more fully themselves, and the Sun person gives the Uranus person warmth and an audience. What it lacks is built in calm. Look for Moon and Saturn contacts too, since they show comfort and staying power. Together they tell the fuller story.',
+      a: 'It is a strong sign of excitement and growth. The Uranus person helps the Sun person become more fully themselves, and the Sun person gives the Uranus person warmth and an audience. What it lacks is built in calm. Look for Moon and Saturn contacts too, since they show comfort and staying power.',
     },
     {
       q: 'Why does our relationship keep switching on and off?',
@@ -133,10 +133,6 @@ export const SYNASTRY_SUN_CONJUNCT_URANUS: AspectCopy = {
     {
       q: 'Do we need birth times to check this aspect?',
       a: 'Usually no. Uranus moves so slowly that a birth date places it within a fraction of a degree. The Sun moves about one degree a day, so a birth date is enough for it too. A time helps when a planet sits near the edge of a sign, or when you want to know which house of the Sun person\'s chart the Uranus falls in.',
-    },
-    {
-      q: 'Can this contact show up between friends or family?',
-      a: 'Yes, and it often does. A parent with Uranus on a child\'s Sun may raise a kid who is cheered on for being different. Friends with it tend to push each other toward bold choices. In families it can feel exciting and unsettling by turns. Clear words about what each person needs keep the energy helpful.',
     },
   ],
 };

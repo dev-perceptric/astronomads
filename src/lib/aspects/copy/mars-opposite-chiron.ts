@@ -106,7 +106,7 @@ export const MARS_OPPOSITE_CHIRON: AspectCopy = {
     'Across the 6th and 12th houses, the pull runs between daily work and hidden rest. Routines, jobs and health sit at one end. Retreat, sleep and secret worries sit at the other. You may work until you crash, then hide until you recover. A person with this might work long hospital shifts, then learn that one weekly day of true rest keeps the old exhaustion from coming back.',
   ],
   outOfSign:
-    'Sometimes Mars and Chiron make an opposition by degree from signs off the usual axis. Picture Mars at 2 degrees of Cancer and Chiron at 27 degrees of Sagittarius. They sit 175 degrees apart, inside the orb, yet Cancer faces Capricorn and Sagittarius faces Gemini. This out of sign opposition is real. The pull still works through other people, though it can feel a bit lopsided. Read it through the two signs it touches. Here a Cancer drive to protect the family faces a Sagittarius hurt around belief, like a person who defends a younger sibling who left the family faith.',
+    'Sometimes Mars and Chiron make an opposition by degree from signs off the usual axis. Picture Mars at 2 degrees of Cancer and Chiron at 27 degrees of Sagittarius. They sit 175 degrees apart, inside the orb, yet Cancer faces Capricorn and Sagittarius faces Gemini. This out of sign opposition is real, and the pull still works through other people, though a bit lopsided. Read it through the two signs it touches. Here a Cancer drive to protect the family faces a Sagittarius hurt around belief, like a person who defends a younger sibling who left the family faith.',
   faq: [
     {
       q: 'What does Mars opposite Chiron mean in a birth chart?',

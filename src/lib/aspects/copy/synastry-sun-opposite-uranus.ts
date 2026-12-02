@@ -105,7 +105,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     'Across Virgo and Pisces, the pull runs between order and flow. Virgo wants plans and useful work. Pisces wants dreams and room to drift. A Sun in Pisces might live by mood and hunch while their Uranus in Virgo invents a new system for every part of the day. One tidies, and the other blurs. Each can teach the other, since order makes dreams real and flow keeps order kind.',
   ],
   outOfSign:
-    'Oppositions can also form out of sign. Imagine your Sun at 1° Virgo facing their Uranus at 27° Aquarius. That is 176 degrees, inside our 7 degree orb, yet the signs are Virgo and Aquarius instead of the usual pair. The polarity is real, though it mixes themes. The Sun person shines through care and craft, while the Uranus person pushes change through groups and ideas. The tension feels less like a mirror and more like two strangers learning a shared language.',
+    'Oppositions can also form out of sign. Imagine your Sun at 1° Virgo facing their Uranus at 27° Aquarius. That is 176 degrees, near enough to count, though the signs are Virgo and Aquarius instead of the usual pair. The polarity is real, though it mixes themes. The Sun person shines through care and craft, while the Uranus person pushes change through groups and ideas. The tension feels less like a mirror and more like two strangers learning a shared language.',
   faq: [
     {
       q: 'Why am I drawn to someone so different from me?',
@@ -125,7 +125,7 @@ export const SYNASTRY_SUN_OPPOSITE_URANUS: AspectCopy = {
     },
     {
       q: 'Does this aspect need birth times?',
-      a: 'Seldom. Uranus inches along at well under a tenth of a degree a day, so a birth date fixes it, and a date fixes the Sun closely enough for a 7 degree orb. Birth times matter if you want to see which houses the opposition falls across.',
+      a: 'Seldom. Uranus inches along at well under a tenth of a degree a day, and the Sun\'s place from a date alone is close enough for a 7 degree orb. Birth times matter if you want to see which houses the opposition falls across.',
     },
   ],
 };

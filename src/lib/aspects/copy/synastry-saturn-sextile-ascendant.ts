@@ -93,7 +93,7 @@ export const SYNASTRY_SATURN_SEXTILE_ASCENDANT: AspectCopy = {
   },
   growth: [
     "The growth path for Saturn sextile Ascendant is simple: use it. Sextiles reward action more than any other aspect. Pick one area where the Saturn person's skill meets the Ascendant person's need, and work on it together. It might be getting fit for a hiking trip, or practicing for a big speech in front of the bathroom mirror.",
-    "Keep the trade fair. The Saturn person gives structure, and the Ascendant person gives warmth and a fresh face to the world. When one side gives far more, the sextile turns stale. A simple habit helps: once a month, each person names one thing the other taught them lately.",
+    "Keep the trade fair. The Saturn person gives structure, and the Ascendant person gives warmth and a fresh face to the world. When one side gives far more, the sextile turns stale. A simple habit helps: once a month, each person names one thing the other taught them lately, even something as small as a better way to fold a shirt.",
     "Let the friendship lead. This contact is at its best when the two truly enjoy each other. Laugh about the time the Saturn person tried to teach the Ascendant person to parallel park. Those stories become the glue of the bond, and they make the next round of help feel welcome.",
   ],
   bySign: [

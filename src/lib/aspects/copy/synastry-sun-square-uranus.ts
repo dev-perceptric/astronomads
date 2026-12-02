@@ -13,7 +13,7 @@ export const SYNASTRY_SUN_SQUARE_URANUS: AspectCopy = {
     strained: ['sudden reversals', 'power struggles', 'broken plans', 'rebellion on reflex', 'pride under fire', 'cold exits', 'breakup and return cycles', 'nerves on edge'],
   },
   description: [
-    'The Sun is the steady fire at the center of a chart. It is how a person wants to be known and what they hope to make of their life. A hard contact from another person\'s chart tests that sense of self. It can sting, and it can also make them stronger.',
+    'The Sun is the steady fire at the center of a chart. It is how a person wants to be known and what they hope to make of their life. A hard contact from another person\'s chart tests that picture of the self. It can sting, and it can also make them stronger.',
     'Uranus brings shocks and breakthroughs. It circles the zodiac in about 84 years, so whole age groups share its sign. Its exact degree in one chart still says where that person refuses to follow the script. Uranus prizes freedom over comfort and truth over manners, and it tends to act fast.',
     'A square is a 90 degree angle, and we count it up to 6 degrees from exact. It usually links signs of the same mode, such as two fixed signs, which share a strength yet aim in different directions. Squares create friction. Between these two points, it is friction between building a self and breaking a pattern. Neither one gives way easily, so both learn.',
   ],

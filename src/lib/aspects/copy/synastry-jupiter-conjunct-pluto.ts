@@ -47,12 +47,12 @@ export const SYNASTRY_JUPITER_CONJUNCT_PLUTO: AspectCopy = {
       'Commitment grows strong when the two share a belief, whether a faith or simply a code about how to treat people. They may give generously together, funding a scholarship or opening their home to a foster child. The bond deepens through what they build for others as much as for themselves, and that shared purpose carries them through dull stretches.',
     ],
     forA: [
-      'For the Jupiter person, this contact feels like finding someone worth believing in. You sense a deep reserve of strength in the Pluto person, and you feel called to help it out into the light. Your optimism, which some people call naive, lands on solid ground with them. They take your faith and turn it into results, and that makes you trust your own hope more.',
-      'You also grow deeper. Near the Pluto person, your big ideas get tested, and the weak ones fall away. At first that can sting. Over time you notice that your plans have roots now. You start to see that real growth sometimes means letting something end, and you meet that truth with more courage than you expected.',
+      'As the Jupiter person, you find someone here worth believing in. You sense a deep reserve of strength in the Pluto person, and you feel called to help it out into the light. Your optimism, which some people call naive, lands on solid ground with them. They take your faith and turn it into results, and that makes you trust your own hope more.',
+      'Something in you deepens too. Near the Pluto person, your big ideas get tested, and the weak ones fall away. At first that can sting. Over time you notice that your plans have roots now. You start to see that real growth sometimes means letting something end, and you meet that truth with more courage than you expected.',
     ],
     forB: [
-      'For the Pluto person, the Jupiter person feels like daylight in a basement. You are used to people backing away from your intensity or trying to manage it. The Jupiter person does neither. They seem glad to know the whole of you, including the parts you keep locked up. That welcome makes you feel less alone with your own power.',
-      'You also feel lucky in their company. Doors open. People say yes. The Jupiter person\'s faith seems to rub off, and you start to believe your hardest years were training for something good. Your drive to control everything relaxes a little, because the future feels friendlier when someone this hopeful stands beside you.',
+      'If you hold the Pluto, the Jupiter person arrives like daylight in a basement. You are used to people backing away from your intensity or trying to manage it. The Jupiter person does neither. They seem glad to know the whole of you, including the parts you keep locked up. That welcome makes you feel less alone with your own power.',
+      'Luck seems to travel with them. Doors open. People say yes. The Jupiter person\'s faith seems to rub off, and you start to believe your hardest years were training for something good. Your drive to control everything relaxes a little, because the future feels friendlier when someone this hopeful stands beside you.',
     ],
   },
   strained: {
@@ -82,16 +82,16 @@ export const SYNASTRY_JUPITER_CONJUNCT_PLUTO: AspectCopy = {
       'Honest yearly talks help a great deal. Sit down and ask what still fits and what has died. Pluto is good at endings, and Jupiter is good at fresh starts, so this pair can redesign their life more than once. Open accounts and shared decisions keep power flowing both ways, and they keep either person from feeling like an employee in their own home.',
     ],
     forA: [
-      'For the Jupiter person, strain can feel like being used for your hope. You may notice that your encouragement fuels plans you never agreed to, or that your generosity has turned into an expected payment. You might also feel pulled into the Pluto person\'s storms and lose your natural lightness. Your easy laugh shows up less often, and you miss it.',
-      'Your way back is to keep your faith your own. Say yes to what you truly believe in and a clear no to the rest. Keep friends and interests outside the bond. When you protect your optimism, you have more of it to share, and the Pluto person usually respects you more for holding a line.',
+      'When this goes wrong, you as the Jupiter person can feel used for your hope. You may notice that your encouragement fuels plans you never agreed to, or that your generosity has turned into an expected payment. You might also feel pulled into the Pluto person\'s storms and lose your natural lightness. Your easy laugh shows up less often, and you miss it.',
+      'Keep your faith your own. Say yes to what you truly believe in and a clear no to the rest. Keep friends and interests outside the bond. When you protect your optimism, you have more of it to share, and the Pluto person usually respects you more for holding a line.',
     ],
     forB: [
-      'For the Pluto person, strain can feel like being preached at or puffed up. The Jupiter person may keep insisting things will work out when you can see the cracks. Or their praise may push you into a bigger role than you wanted, and the fear of falling from that height can make you grip harder on everything around you.',
-      'Your path forward starts with saying your fears out loud. Tell the Jupiter person where you feel exposed, and ask for steady support in place of pep talks. Let go of one thing you have been controlling and watch what happens. Often the Jupiter person rises to the trust and gives you room to breathe.',
+      'On the Pluto side, you may feel preached at or puffed up. The Jupiter person may keep insisting things will work out when you can see the cracks. Or their praise may push you into a bigger role than you wanted, and the fear of falling from that height can make you grip harder on everything around you.',
+      'Start by saying your fears out loud. Tell the Jupiter person where you feel exposed, and ask for steady support in place of pep talks. Let go of one thing you have been controlling and watch what happens. Often the Jupiter person rises to the trust and gives you room to breathe.',
     ],
   },
   growth: [
-    'The growth path for Jupiter conjunct Pluto is learning the right size. This pair can grow almost anything, from a savings account to a church choir. The work is choosing what deserves that power. Before a big move, ask whether it serves both people, and whether it still makes sense if it takes twice as long and costs twice as much.',
+    'Jupiter conjunct Pluto asks the pair to learn the right size. This pair can grow almost anything, from a savings account to a church choir. The work is choosing what deserves that power. Before a big move, ask whether it serves both people, and whether it still makes sense if it takes twice as long and costs twice as much.',
     'Make room for endings. Pluto teaches that some things must close before others can open. Jupiter can resist this, hoping every plan can be saved. Let a failed project go cleanly, with a toast and a lesson, and the next one starts lighter. Many couples with this contact say their best chapter began right after they gave up on the wrong one.',
     'Share the power on purpose. Take turns leading on money and family choices. Keep secrets to a minimum, especially about debt. Give some of what you build away, through time or money, because generosity keeps Pluto\'s grip loose and Jupiter\'s heart honest. A pair who give together tend to stay humble together, even when life goes very well.',
   ],

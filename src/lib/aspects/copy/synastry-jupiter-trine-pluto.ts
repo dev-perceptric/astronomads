@@ -7,20 +7,20 @@ export const SYNASTRY_JUPITER_TRINE_PLUTO: AspectCopy = {
   b: 'pluto',
   essence: 'Your Jupiter and their Pluto share a trine: faith and depth feed each other, and both people grow stronger almost without trying.',
   intro:
-    'Jupiter trine Pluto in synastry means one person\'s Jupiter sits about 120 degrees from the other person\'s Pluto. Jupiter is hope and good fortune. Pluto is depth and the power to renew. In a trine, they flow together like a river into a lake. The Jupiter person lifts the Pluto person\'s spirits, and the Pluto person gives the Jupiter person\'s faith real roots. The ease is lovely, and it can be taken for granted. Both planets move slowly, so this tie counts most when the two were born years apart, or when personal planets join in.',
+    'Jupiter trine Pluto in synastry puts one person\'s Jupiter roughly 120 degrees from the other person\'s Pluto. Jupiter is hope and good fortune. Pluto is depth and the power to renew. In a trine, they flow together like a river into a lake. The Jupiter person lifts the Pluto person\'s spirits, and the Pluto person gives the Jupiter person\'s faith real roots. The ease is lovely, and it can be taken for granted. Both planets move slowly, so an age gap of several years, or a personal planet joining in, is what makes this tie stand out.',
   keywords: {
     best: ['natural trust', 'healing faith', 'easy influence', 'steady abundance', 'deep generosity', 'shared resilience', 'growth without force', 'calm in a crisis'],
     strained: ['taking luck for granted', 'shared blind spots', 'coasting together', 'enabling excess', 'smug certainty', 'depth left unused', 'avoiding hard truths', 'too comfortable to change'],
   },
   description: [
-    'Jupiter is the planet of faith and growth. It shows where life feels generous, what you believe and how you widen your world. It spends about a year in each sign. Pluto is the planet of hidden power. It moves so slowly that people born across many years share its sign, and it shows where you face loss and come back changed. Jupiter is a wide open window. Pluto is the deep foundation under the house.',
+    'Think of Jupiter as faith and growth. It shows where life feels generous, what you believe and how you widen your world. It spends about a year in each sign. Pluto is the planet of hidden power. It moves so slowly that people born across many years share its sign, and it shows where you face loss and come back changed. Jupiter is a wide open window. Pluto is the deep foundation under the house.',
     'A trine is an angle of 120 degrees, a third of the circle. On our charts it counts within 6 degrees. Trines usually link signs of one element, fire with fire or water with water, so the two planets share a basic nature. The trine is the aspect of flow. Things work between these points the way a tailwind works on a bike ride: you notice it most when you turn around and it is gone.',
     'Across two charts, Jupiter trine Pluto lets hope and power cooperate. The Jupiter person trusts the Pluto person\'s depth. The Pluto person welcomes the Jupiter person\'s light. Since both planets move slowly, a couple born in the same year may share this trine only because their whole birth year had it. It grows personal when the two were born years apart, or when the trine also links a Sun, Moon, Venus or Ascendant.',
   ],
   quote: 'Their Pluto is a deep well. Your Jupiter is the rope and the bucket, and between you the water keeps coming up clean.',
   best: {
     overview: [
-      'At its best, Jupiter trine Pluto feels like an easy kind of strength. The two spend time together and come away steadier. Problems that would rattle either one alone seem smaller with the other nearby. The Jupiter person brings perspective and humor. The Pluto person brings focus and grit. Neither has to ask for it.',
+      'On a good day, Jupiter trine Pluto feels like an easy kind of strength. The two spend time together and come away steadier. Problems that would rattle either one alone seem smaller with the other nearby. The Jupiter person brings perspective and humor. The Pluto person brings focus and grit. Neither has to ask for it.',
       'This contact heals. The Pluto person often carries old wounds, and the Jupiter person\'s steady faith helps those wounds close without forcing anything. In turn, the Pluto person helps the Jupiter person see below the surface, so their optimism grows wiser. Friends notice that both seem calmer and more sure of themselves after the bond forms.',
       'The gift is influence that feels natural. Together these two can rally a whole family behind a plan with little strain. They tend to make good decisions as a pair, because hope and caution sit at the same table and like each other. Luck seems to follow them, though much of it comes from that balance.',
     ],
@@ -31,11 +31,11 @@ export const SYNASTRY_JUPITER_TRINE_PLUTO: AspectCopy = {
     },
     attraction: [
       'The pull here feels like coming home to a place you never knew you had. The Pluto person senses they can show their full intensity and the Jupiter person will smile. The Jupiter person senses a depth in the Pluto person that makes their own joy feel more meaningful. Neither has to perform. That alone feels romantic.',
-      'Romance grows through shared depth more than grand displays. These two might fall for each other over a long talk on a porch, trading stories about the worst year of their lives and laughing by the end. Couples of any gender with this trine tend to feel lucky to have found each other, and they say so often.',
+      'Romance grows through shared depth more than grand displays. These two might fall for each other over a long talk on a porch, trading stories about the worst year of their lives and laughing by the end. Pairs of every kind with this trine tend to feel lucky to have found each other, and they say so often.',
       'Intimacy has a generous, healing quality. Pluto brings a wish for full closeness. Jupiter brings warmth and a sense of plenty. Together they make the bedroom a place where old shame can melt. Over years, desire tends to deepen more than fade, because each person keeps finding new layers in the other.',
     ],
     friendship: [
-      'As friends, these two are each other\'s best support in a storm. When one loses a parent or a job, the other shows up with food and a plan, and somehow the plan is hopeful. Their talks go deep quickly, yet they also laugh a lot. An afternoon together leaves both feeling lighter.',
+      'Friends with this trine are each other\'s best support in a storm. When one loses a parent or a job, the other shows up with food and a plan, and somehow the plan is hopeful. Their talks go deep quickly, yet they also laugh a lot. An afternoon together leaves both feeling lighter.',
       'In families, this trine often links generations who understand each other without much talk. A grandmother with Jupiter trine her grandson\'s Pluto might be the one he calls when life falls apart, because she never panics and always believes he will rise. Those calls, repeated over years, can shape a whole life.',
     ],
     conflict: [
@@ -43,21 +43,21 @@ export const SYNASTRY_JUPITER_TRINE_PLUTO: AspectCopy = {
       'Making up comes naturally. A hand on the shoulder and a joke about how serious they both got, and the air clears. The danger is that it comes too easily, so real issues get smoothed over. A habit of checking in after the warmth returns keeps small problems from settling in for good.',
     ],
     longRun: [
-      'Years in, this pair tends to build steady abundance. That might mean money, like a home that slowly grows in value, or it might mean a rich family life full of friends and long dinners. Their life together has a deep, calm confidence. Crises come, and they meet them as a team that expects to win.',
+      'With time, this pair tends to build steady abundance. That might mean money, like a home that slowly grows in value, or it might mean a rich family life full of friends and long dinners. Their life together has a deep, calm confidence. Crises come, and they meet them as a team that expects to win.',
       'Commitment feels easy, and that is both the gift and the risk. These two rarely doubt each other. They can rely on that trust to take big steps, like moving abroad or raising a child with special needs. The bond grows strongest when they keep choosing challenges that ask them to use the strength they share.',
     ],
     forA: [
-      'For the Jupiter person, this contact feels like being trusted with something precious. The Pluto person lets you see the parts they hide, and your faith in them helps those parts heal. You feel useful in the deepest way. Your optimism, which some people find too much, lands softly and does real good here.',
-      'You also grow roots. The Pluto person shows you that hope works best when it knows the dark too. You become less likely to skip over pain and more able to sit with it. That makes your faith sturdier and your advice more trusted by everyone around you, at home and beyond it.',
+      'Holding the Jupiter side of this trine is like being handed something precious to keep. The Pluto person lets you see the parts they hide, and your faith in them helps those parts heal. You feel useful in the deepest way. Your optimism, which some people find too much, lands softly and does real good here.',
+      'In return, you grow roots. The Pluto person shows you that hope works best when it knows the dark too. You become less likely to skip over pain and more able to sit with it. That makes your faith sturdier and your advice more trusted by everyone around you, at home and beyond it.',
     ],
     forB: [
-      'For the Pluto person, the Jupiter person feels like sunlight that never burns. You can be intense and wary, and they meet all of it with steady warmth. Being near them makes you feel lucky, maybe for the first time. Trust comes faster than usual, and for once it feels safe to give.',
-      'You also feel your power used for good. With the Jupiter person beside you, your drive to transform things turns toward growth. You might finally start the business or the move you have been circling for years. Their belief makes the change feel possible and even joyful, like a door you always had the key to.',
+      'As the Pluto person, you may come to call your Jupiter partner sunlight that never burns. You can be intense and wary, and they meet all of it with steady warmth. Being near them makes you feel lucky, maybe for the first time. Trust comes faster than usual, and for once it feels safe to give.',
+      'Your power finds a good use here. With the Jupiter person beside you, your drive to transform things turns toward growth. You might finally start the business or the move you have been circling for years. Their belief makes the change feel possible and even joyful, like a door you always had the key to.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, the trine turns lazy. Everything feels so easy that neither person pushes. The Jupiter person assumes things will work out. The Pluto person assumes they have it handled. Together they drift, and chances to grow pass by. The bond stays warm, yet it stops building anything new, and neither one notices for a while.',
+      'The trouble with this trine is laziness. Everything feels so easy that neither person pushes. The Jupiter person assumes things will work out. The Pluto person assumes they have it handled. Together they drift, and chances to grow pass by. The bond stays warm, yet it stops building anything new, and neither one notices for a while.',
       'The ease can also hide a shared blind spot. Two people who agree too comfortably can talk each other into a bad investment or a harsh view of outsiders. Nobody plays the doubter. The way back is to invite challenge on purpose, from each other and from friends who see things differently.',
     ],
     lines: {
@@ -82,16 +82,16 @@ export const SYNASTRY_JUPITER_TRINE_PLUTO: AspectCopy = {
       'The cure is a shared stretch. Pick something that asks both to grow, like learning a language before a long trip or starting a project that serves others. The trine wakes up when it has work to do. Couples who keep stretching find their luck keeps renewing too, year after year.',
     ],
     forA: [
-      'For the Jupiter person, strain can feel like your hope has become wallpaper. The Pluto person counts on your cheer without noticing it. Or you may realize you have been avoiding their darker moods, keeping things light because heavy feels hard. The bond feels nice and a little thin, like a song with the bass turned down.',
-      'Your way back is to go deeper on purpose. Ask the Pluto person a real question and stay for the full answer. Share one fear of your own. Do it again next week, and the week after that. Your warmth is a gift, and it works best when it reaches all the way down.',
+      'On the Jupiter side, strain shows up as hope turned into wallpaper. The Pluto person counts on your cheer without noticing it. Or you may realize you have been avoiding their darker moods, keeping things light because heavy feels hard. The bond feels nice and a little thin, like a song with the bass turned down.',
+      'Go deeper on purpose, even when keeping it light feels safer. Ask the Pluto person a real question and stay for the full answer. Share one fear of your own. Do it again next week, and the week after that. Your warmth is a gift, and it works best when it reaches all the way down.',
     ],
     forB: [
-      'For the Pluto person, strain can feel like being soothed when you want to be met. The Jupiter person\'s optimism can seem like a way to skip your pain. You may stop sharing the heavy stuff, and the closeness thins. Or you may lean on their good luck and stop using your own strength.',
-      'Your path forward is to ask for what you need. Tell the Jupiter person when you want comfort and when you want them to just listen. Take on one challenge with your own power, and let them cheer. The trine works best when both people bring their full selves to the table.',
+      'Strain shows up for you, the Pluto person, as being soothed when you want to be met. The Jupiter person\'s optimism can seem like a way to skip your pain. You may stop sharing the heavy stuff, and the closeness thins. Or you may lean on their good luck and stop using your own strength.',
+      'What helps is asking for exactly what you need. Tell the Jupiter person when you want comfort and when you want them to just listen. Take on one challenge with your own power, and let them cheer. The trine works best when both people bring their full selves to the table.',
     ],
   },
   growth: [
-    'The growth path for Jupiter trine Pluto is using the gift on purpose. This trine brings natural trust and steady strength. Point it at something meaningful, like healing an old family rift or building a home meant to last for decades. Ease becomes power when it has a direction. Without one, it drifts.',
+    'Use the gift on purpose, and say out loud what you are using it for. This trine brings natural trust and steady strength. Point it at something meaningful, like healing an old family rift or building a home meant to last for decades. Ease becomes power when it has a direction. Without one, it drifts.',
     'Invite friction now and then. Ask each other hard questions. Bring in friends who disagree. Take on a goal that scares you both a little. A trine with no challenge goes soft, while a trine that gets tested stays strong and grows more generous with time. Pick one stretch goal each year and see it through.',
     'Share the abundance. Many pairs with this contact find they have more than enough, whether money or calm. Give some away through mentoring or simple kindness to a neighbor who needs it. The generosity keeps the trine flowing outward, and it brings fresh luck back in from places neither of you expected.',
   ],
@@ -110,7 +110,7 @@ export const SYNASTRY_JUPITER_TRINE_PLUTO: AspectCopy = {
     },
     {
       q: 'Does it matter if we were born the same year?',
-      a: 'It matters for how personal it feels. Two people born close together share a Pluto position, so a Jupiter trine Pluto between them may echo the same aspect in their own charts. It turns personal when it ties to a Sun, Moon, Venus or Ascendant, or when one person was born years earlier.',
+      a: 'It matters for how personal it feels. Pluto barely moves in a year or two, so a Jupiter trine Pluto between people of nearly the same age may echo the same aspect in their own charts. It turns personal when it ties to a Sun, Moon, Venus or Ascendant, or when one person was born years earlier.',
     },
     {
       q: 'Who gets more from this trine?',
@@ -121,8 +121,8 @@ export const SYNASTRY_JUPITER_TRINE_PLUTO: AspectCopy = {
       a: 'Often, yes. Friends and relatives with this tie tend to show up for each other in hard times. The Jupiter person offers hope, and the Pluto person offers the strength to rebuild. Many people say a bond with this contact helped them through the worst year of their lives.',
     },
     {
-      q: 'Do we need birth times?',
-      a: 'Birth dates are enough to see the trine, since Jupiter and Pluto move slowly. Birth times add the houses, showing where the flow lands, such as home life or shared finances. They also show whether the trine touches an Ascendant or Midheaven, which makes it feel much more personal.',
+      q: 'What do birth times add?',
+      a: 'Mostly the houses. Dates alone find the trine, since Jupiter and Pluto move slowly. The houses show where the flow lands, such as home life or shared finances. They also show whether the trine touches an Ascendant or Midheaven, which makes it feel much more personal.',
     },
     {
       q: 'How close does a trine need to be?',

@@ -7,7 +7,7 @@ export const SYNASTRY_SUN_QUINTILE_URANUS: AspectCopy = {
   b: 'uranus',
   essence: 'Your Sun and their Uranus share a creative knack: together you invent things with a style all your own.',
   intro:
-    'Sun quintile Uranus in synastry means one person\'s Sun and the other person\'s Uranus sit 72 degrees apart, a fifth of the circle, within a tight 2 degree orb. The quintile is a talent aspect. It rarely shouts. It shows up when the two of you make something or solve a problem. The Uranus person brings the odd twist. The Sun person brings the will to finish and the flair to present it. Over time, with practice, the pair develop a shared style that others notice and remember.',
+    'Sun quintile Uranus in synastry happens when one person\'s Sun and the other person\'s Uranus sit 72 degrees apart, a fifth of the circle, within a tight 2 degree orb. The quintile is a talent aspect. It rarely shouts. It shows up when the two of you make something or solve a problem. The Uranus person brings the odd twist. The Sun person brings the will to finish and the flair to present it. Over time, with practice, the pair develop a shared style that others notice and remember.',
   keywords: {
     best: ['shared creative knack', 'inventive play', 'a signature style', 'clever problem solving', 'original humor', 'skill grown by practice', 'making odd things work', 'pride in what you build'],
     strained: ['talent left in the drawer', 'cleverness for show', 'competing for credit', 'restless tinkering', 'style over warmth', 'projects left half done', 'odd jokes that sting', 'missing the subtle gift'],
@@ -44,7 +44,7 @@ export const SYNASTRY_SUN_QUINTILE_URANUS: AspectCopy = {
     ],
     longRun: [
       'With time, this quintile grows stronger. Like any skill, it improves with use. Couples who keep making things together, from a shared business to a holiday tradition they invented, find that their bond deepens. Their home fills with objects that tell their story, like a lamp they built from driftwood or a quilt sewn from old band shirts.',
-      'Commitment benefits from a shared purpose. The pair do well with a long project, such as renovating an old house or raising a child with a rich creative life. The quintile gives them the feeling of being a team with a special gift. Supportive contacts from the Moon or Saturn add the warmth and steadiness that let that gift last.',
+      'Commitment benefits from a shared purpose. The pair do well with a long project, such as renovating an old house or raising a child with a rich creative life. The quintile gives them the feeling of being a team with a special gift. Moon or Saturn ties between the charts supply the steadiness that lets that gift last.',
     ],
     forA: [
       'For you as the Sun person, the Uranus person works like a spark plug for your creative life. You find yourself making things you never imagined, and doing it with more confidence. Their odd suggestions push you past your usual style. You start to see yourself as someone with a unique voice, worth sharing with the world.',
@@ -71,7 +71,7 @@ export const SYNASTRY_SUN_QUINTILE_URANUS: AspectCopy = {
       'Some pairs lean on cleverness to avoid real feeling. They trade witty banter, yet they never say, I miss you, or, that hurt. The style is sharp and the heart stays guarded. Letting the jokes rest for an evening and speaking plainly gives the romance a deeper floor to stand on.',
     ],
     friendship: [
-      'As friends, the pair may start many creative projects and finish few. The Uranus friend jumps to the next idea. The Sun friend loses interest when there is no audience. The basement fills with half built things. Picking one project with a deadline, and inviting a few friends to see the result, can break the pattern.',
+      'Friends under this strain start many creative projects and finish few. The Uranus friend jumps to the next idea. The Sun friend loses interest when there is no audience. The basement fills with half built things. Picking one project with a deadline, and inviting a few friends to see the result, can break the pattern.',
       'Between partners, the shared hobby can become a source of friction. One person wants to perfect every detail, and the other wants to rush ahead. Criticism replaces play. Agreeing on roles, such as one person handling design and the other handling the finish, helps the fun return. So does remembering why they started.',
     ],
     conflict: [
