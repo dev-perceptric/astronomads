@@ -55,7 +55,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
     overview: [
       'The hard side of Venus trine Pluto comes from ease. Because depth comes so naturally, you may forget that it is a gift to use. You might coast, letting relationships run on old trust while new effort dries up. The well is deep, yet a bucket still has to go down for water.',
       'There can also be a soft, hidden kind of control. You read people so well that you may steer them without meaning to. A partner might find they always end up at your favorite restaurant, or always agree with your view of their family. You never pushed. Still, you held the wheel.',
-      'Comfort can become a trap too. You may stay in a familiar relationship or job long after it stopped feeding you, because leaving feels like too much work. The way back is simple, though simple differs from easy: ask yourself each season whether this life still fits you.',
+      'Comfort can become a trap too. You may stay in a familiar relationship or job long after it stopped feeding you, because leaving feels like too much work. The fix is simple, though simple differs from easy: ask yourself each season whether this life still fits you.',
     ],
     lines: {
       love: 'Coasting on old trust, and steering a partner without either of you seeing it.',
@@ -63,7 +63,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
       money: 'Trusting that money will always work out, and skipping the plan.',
     },
     love: [
-      'In love, the strain often looks like assuming. You assume a partner knows how much you care, so you stop saying it. You assume the bond will hold, so you skip the date nights. Years pass. One day your partner says they feel like a roommate, and the words land like cold water.',
+      'With a partner, the strain often looks like assuming. You assume a partner knows how much you care, so you stop saying it. You assume the bond will hold, so you skip the date nights. Years pass. One day your partner says they feel like a roommate, and the words land like cold water.',
       'You may also expect to be read without speaking. Because you sense other people\'s moods so easily, you may expect the same from them. When a partner misses your hint, you feel let down and say nothing. Say what you need in words. Most people need a map.',
       'There can be a habit of hidden standards too. You may hold a partner to rules you never shared, then pull back when they break one. A clear talk solves most of this. Tell them what matters to you, and ask what matters to them, over a slow dinner with the phones put away.',
     ],
@@ -73,7 +73,7 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
     ],
     money: [
       'With money, ease can make you careless. Because things usually work out, you may skip the budget or put off writing a will. Then a surprise bill arrives, or a family member needs help, and there is no plan. A little structure goes a long way for you.',
-      'You may also hold on to things for their story long after they stop serving you. A storage unit full of inherited furniture costs money every month. Keep the pieces you love. Sell or give away the rest, and let someone else enjoy them.',
+      'You may also hold on to things for their story long after they stop serving you. A storage unit full of inherited furniture costs money every month. Keep the pieces you love. Sell or give away the rest, and let someone else enjoy them. A lighter home often brings a lighter mood.',
     ],
     feelings: [
       'Inside, the strain can feel like a calm that hides restlessness. Everything looks fine. Yet some part of you hungers for change and never gets fed. You may notice it as a dull mood on Sunday nights, or a pang when a friend takes a big risk and it pays off.',
@@ -85,10 +85,10 @@ export const VENUS_TRINE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Venus trine Pluto is to use your depth on purpose. Pick one place to put it to work, like volunteering at a hospice one evening a week or taking up an art form that deals with real feeling. The gift grows each time you practice it.',
-    'In love, keep choosing your partner. Say the warm thing out loud, often. Plan the date even when life is busy. Ask new questions after ten years together. Deep roots still need water, and a trine works best when you tend it on purpose.',
+    'Put your depth to work on purpose. Pick one place to put it to work, like volunteering at a hospice one evening a week or taking up an art form that deals with real feeling. The gift grows each time you practice it.',
+    'In love, keep choosing your partner. Say the warm thing out loud, often. Plan the date even when life is busy. Ask new questions after ten years together. Deep roots still need water, and a trine works best when you tend it on purpose. Couples who keep learning about each other rarely end up feeling like roommates.',
     'Stretch past comfort now and then. Once a year, do one thing that makes you a little nervous, like signing up for a class where you know no one. Trines can let life settle into a pleasant loop. A small risk keeps your deep warmth fresh and keeps you curious about yourself.',
-    'Finally, check your influence. Ask people what they want before you guess. Let a partner lead sometimes, even when you think you know best. Your power is real, and sharing it makes your relationships stronger and your own life lighter.',
+    'Keep an eye on your influence. Ask people what they want before you guess. Say, "What would you like?" and then wait for the answer. Let a partner lead sometimes, even when you think you know best. Your power is real, and sharing it makes your relationships stronger and your own life lighter.',
   ],
   bySign: [
     'In fire signs, Venus trine Pluto burns with steady courage. Pluto in Leo or Sagittarius links with Venus in another fire sign, so love feels bold and generous. A person with this placement might plan a surprise trip back to the town where they first met a partner, twenty years later to the day. Passion renews itself through adventure and play. The thing to watch is pride, since fire likes to be right as well as warm.',

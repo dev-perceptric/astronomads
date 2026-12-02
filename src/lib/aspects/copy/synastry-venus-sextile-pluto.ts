@@ -7,7 +7,7 @@ export const SYNASTRY_VENUS_SEXTILE_PLUTO: AspectCopy = {
   b: 'pluto',
   essence: 'Your Venus and their Pluto offer each other a door to deeper love, and it opens wider each time one of you knocks.',
   intro:
-    'Venus sextile Pluto in synastry links one person\'s Venus and the other person\'s Pluto at a friendly angle of 60 degrees. Venus is affection and taste. Pluto is depth, power and the urge to transform. The sextile makes them helpful to each other, though the help comes as an offer. The Pluto person invites the Venus person to go deeper, and the Venus person makes that depth feel safe, even pleasant. The bond grows richer each time either one says yes to the invitation.',
+    'Venus sextile Pluto in synastry links one person\'s Venus and the other person\'s Pluto at a friendly angle of 60 degrees. Venus is affection and taste. Pluto is depth and the urge to transform. The sextile makes them helpful to each other, though the help comes as an offer. The Pluto person invites the Venus person to go deeper, and the Venus person makes that depth feel safe, even pleasant. The bond grows richer each time either one says yes to the invitation.',
   keywords: {
     best: ['trust that grows', 'honest talk', 'gentle depth', 'shared values', 'healing affection', 'loyal friendship', 'steady passion', 'growth by choice'],
     strained: ['staying on the surface', 'missed chances', 'polite distance', 'small tests', 'guarded hearts', 'buried resentment', 'leaning on charm', 'depth put off for later'],
@@ -100,7 +100,7 @@ export const SYNASTRY_VENUS_SEXTILE_PLUTO: AspectCopy = {
     'In earth and water, the sextile grows like a plant in good soil. Many living Pluto people have Pluto in Virgo or Scorpio, and a Venus in a friendly earth or water sign brings comfort to that depth. Trust builds through care and practical help. Picture a Pluto in Scorpio person in their thirties and a partner with Venus in Capricorn fixing up a run down flat one room at a time, talking through old hurts while they paint. Patience pays well here. The risk is a habit of keeping feelings private.',
   ],
   outOfSign:
-    'Venus and Pluto can also form a sextile across the usual sign line, such as one person\'s Venus at 29° Virgo and the other person\'s Pluto at 2° Sagittarius, a Pluto person born around 1995 or 1996. The angle is 63 degrees, inside our 4 degree orb, so the help is real. It mixes earth with fire, two elements that usually rub. The Venus person wants careful steps, and the Pluto person wants big truths. The door still opens. It takes a little more effort for the two to walk through it side by side.',
+    'Venus and Pluto can also form a sextile across the usual sign line, such as one person\'s Venus at 29° Virgo and the other person\'s Pluto at 2° Sagittarius, a Pluto person born in 1996. The angle is 63 degrees, inside our 4 degree orb, so the help is real. It mixes earth with fire, two elements that usually rub. The Venus person wants careful steps, and the Pluto person wants big truths. The door still opens. It takes a little more effort for the two to walk through it side by side.',
   faq: [
     {
       q: 'Is Venus sextile Pluto a good sign in synastry?',

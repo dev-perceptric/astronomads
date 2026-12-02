@@ -94,7 +94,7 @@ export const SATURN_SEXTILE_NEPTUNE: AspectCopy = {
     'In earth and water signs, the sextile pairs tools with feelings. Earth gives patience and hands that know how to build, while water brings care and a feel for what people need. The 2018 to 2019 group has Saturn in Capricorn and Neptune in Pisces, and the 1959 to 1960 group had Saturn in Capricorn with Neptune in Scorpio. Someone with this blend might open a small care home and run it with warmth and tidy books. The risk is too much caution.',
   ],
   outOfSign:
-    'An out of sign sextile forms when Saturn and Neptune sit about 60 degrees apart by degree while their signs suggest another angle. In 1983, Saturn moved through the first degrees of Scorpio while Neptune sat in the last degrees of Sagittarius. Those are neighboring signs, water and fire, yet the planets were close to 60 degrees apart. The sextile still works and still offers help. It just feels a little less smooth, mixing deep Scorpio feeling with Sagittarius faith, like someone who turns a private grief into a public cause.',
+    'An out of sign sextile forms when Saturn and Neptune sit about 60 degrees apart by degree while their signs suggest another angle. In spring 1983, Saturn moved through the first degrees of Scorpio while Neptune sat in the last degrees of Sagittarius. Those are neighboring signs, water and fire, yet the planets were close to 60 degrees apart. The sextile still works and still offers help. It just feels a little less smooth, mixing deep Scorpio feeling with Sagittarius faith, like someone who turns a private grief into a public cause.',
   faq: [
     {
       q: 'What does Saturn sextile Neptune mean in a birth chart?',

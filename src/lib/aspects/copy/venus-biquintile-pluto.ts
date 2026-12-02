@@ -36,7 +36,7 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
     ],
     career: [
       'At work, Venus bi-quintile Pluto often blooms in midlife. You might start in one field and move into counseling, art therapy, antiques or grief work after a personal change. Your past becomes your strength. Clients trust you because you have lived through what they are facing now.',
-      'You also have an eye for value that grows sharper with age. Appraisers, curators and editors use this kind of slow judgment. You can tell a passing fad from something that will last. Over time people come to rely on your taste, and many will pay well for it.',
+      'You also have an eye for value that grows sharper with age. Appraisers, curators and editors use this kind of slow judgment. You can tell a passing fad from something that will last. In time people come to rely on your taste, and many will pay well for it.',
     ],
     money: [
       'With money, this aspect favors the long game. You may invest early and leave it alone, or buy art and antiques that grow in value over decades. Your best financial years often come later, when patience and experience pay off together. A shoebox of baseball cards kept since childhood might one day cover a grandchild\'s first year of college.',
@@ -63,9 +63,9 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
       money: 'Waiting for the perfect moment, or holding on to things long past their use.',
     },
     love: [
-      'In love, the strain can look like waiting. You may hold back for years, sure that the right time or person has yet to arrive. Meanwhile chances slip by. You might admire someone for a decade without saying a word. Speaking sooner can save you years of wondering.',
+      'Romance can stall in waiting. You may hold back for years, sure that the right time or person has yet to arrive. Meanwhile chances slip by. You might admire someone for a decade without saying a word. Speaking sooner can save you years of wondering.',
       'You may also carry a past love too long. A first heartbreak can echo through later relationships and shape who you trust. A new partner may feel they are competing with a ghost. Grieving fully, perhaps with help, lets the past settle so the present can grow.',
-      'Some people with this aspect use their subtle insight to steer a partner. You might guide a talk until your partner suggests exactly what you hoped, then act surprised. It feels harmless. Over time it can wear down trust. Say what you want openly, even when a gentle nudge would work.',
+      'Some people with this aspect use their subtle insight to steer a partner. You might guide a talk until your partner suggests exactly what you hoped, then act surprised. It feels harmless. Bit by bit it can wear down trust. Say what you want openly, even when a gentle nudge would work.',
     ],
     career: [
       'At work, the risk is a gift that never gets its chance. You may stay in a safe job for years, sensing you are meant for something deeper. The bi-quintile can wait a long time, yet it still needs you to move. Even one night class can wake it up.',
@@ -76,7 +76,7 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
       'You may also hold on to things past their use. Boxes of old letters or a parent\'s furniture can carry so many memories that letting go feels like losing the past. Keep the few pieces that matter most. Let the rest find new homes with people who will use them.',
     ],
     feelings: [
-      'Inside, the strain feels like being misunderstood. Your depth may seem like too much for the people around you, so you keep it private. That can feel isolating. Find even one person who gets it, maybe a mentor or a friend with your odd interests, and the loneliness eases.',
+      'Privately, you may feel misunderstood. Your depth may seem like too much for the people around you, so you keep it private. That can feel isolating. Find even one person who gets it, maybe a mentor or a friend with your odd interests, and the loneliness eases.',
       'You may also feel stuck in the past. Old losses replay, and you wonder what might have been. Pluto rules endings and rebirth, and the rebirth part matters too. Ask yourself what the old pain taught you, and what you can build with that lesson now.',
     ],
     actions: [

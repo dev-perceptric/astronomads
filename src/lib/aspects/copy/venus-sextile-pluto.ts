@@ -20,7 +20,7 @@ export const VENUS_SEXTILE_PLUTO: AspectCopy = {
   quote: 'Venus sextile Pluto leaves the door to deeper love open a crack. You still have to push it.',
   best: {
     overview: [
-      'At its best, Venus sextile Pluto lets you go deep without going dark. You can talk about grief, money fears or old family trouble in a calm voice. Friends find this rare. One honest chat with you on a park bench can do more for them than a month of polite visits. You make heavy topics feel safe to touch.',
+      'Used well, Venus sextile Pluto lets you go deep without going dark. You can talk about grief, money fears or old family trouble in a calm voice. Friends find this rare. One honest chat with you on a park bench can do more for them than a month of polite visits. You make heavy topics feel safe to touch.',
       'There is also a knack for renewal. When something in your life wears out, you see the next version of it. A tired friendship gets a fresh start over a weekend road trip. A faded living room becomes a cozy reading nook with one can of paint and a better lamp. You know where to press for the biggest change.',
       'Your intensity comes in measured doses. People feel your strength, yet they rarely feel crowded by it. You can hold a firm line with a pushy salesman and still part on good terms. That balance makes others trust you with their secrets and their savings, and sometimes with their kids for a weekend.',
     ],
@@ -55,7 +55,7 @@ export const VENUS_SEXTILE_PLUTO: AspectCopy = {
     overview: [
       'The harder side of Venus sextile Pluto is mostly about chances left on the table. A sextile helps only when you use it. If you shy away from depth, the aspect sits idle, like a gym card forgotten in a drawer. You may stay in thin friendships for years and wonder why they feel so light.',
       'You may also use your insight in small, sneaky ways. Because you read people well, it is tempting to steer them, nudging a partner toward the restaurant you want or a friend toward the choice you prefer. Each move seems harmless. Over time people sense being handled, and trust slips away.',
-      'There can be a fear of real intensity too. You know how deep things can go, so you keep the lid on. That feels safe, yet it costs you closeness. The kind way back is gentle practice: one honest sentence at a time, with people who have earned it.',
+      'There can be a fear of real intensity too. You know how deep things can go, so you keep the lid on. That feels safe, yet it costs you closeness. What helps is gentle practice: one honest sentence at a time, with people who have earned it.',
     ],
     lines: {
       love: 'Holding back the depth you crave, or steering a partner instead of asking.',
@@ -76,7 +76,7 @@ export const VENUS_SEXTILE_PLUTO: AspectCopy = {
       'Money and love can tangle in small ways. You might keep a secret savings account for emergencies, or feel tense when a partner spends without asking. These habits come from a wish for safety. Talk about them openly. A clear plan for shared and private money keeps small tensions from growing.',
     ],
     feelings: [
-      'Inside, the strain feels like a gap between what you sense and what you say. You notice everything, yet you share little. That gap can feel lonely. You may also overthink love, turning a simple text over and over in your head before you reply.',
+      'On the inside, there can be a gap between what you sense and what you say. You notice everything, yet you share little. That gap can feel lonely. You may also overthink love, turning a simple text over and over in your head before you reply.',
       'Some people with this sextile carry an old hurt they half remember. It stays out of sight and shapes choices from a distance. A good counselor, a long letter or a talk with a sibling can bring it into view. Once it is seen, it often turns out smaller than it felt.',
     ],
     actions: [

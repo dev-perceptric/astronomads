@@ -20,7 +20,7 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
   quote: 'Venus quintile Pluto gives you a jeweler\'s eye: you find the gem inside the rough stone and keep cutting until it shines.',
   best: {
     overview: [
-      'At its best, Venus quintile Pluto gives you a signature style with depth. People recognize your touch. It might be the way you light a room with candles and one bare bulb, or the way your photos find beauty in a rusted gate. Your work carries feeling under the surface, and people keep coming back to it.',
+      'When it is working, Venus quintile Pluto gives you a signature style with depth. People recognize your touch. It might be the way you light a room with candles and one bare bulb, or the way your photos find beauty in a rusted gate. Your work carries feeling under the surface, and people keep coming back to it.',
       'This aspect also shapes how you love. You have a skill for intimacy that feels almost crafted. You know when to ask the deeper question and when to let silence do the work. A date with you might end with the other person saying, "I have never told anyone that," and feeling glad they did.',
       'Most of all, you can turn pain into art. A loss or a hard season often becomes material for you. You might write a short story after a divorce, or knit a blanket from a late parent\'s sweaters. The making helps you heal, and the finished piece can help other people heal too.',
     ],
@@ -55,7 +55,7 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
     overview: [
       'Trouble with Venus quintile Pluto usually starts with a gift that sits unused. Quintiles need practice. Without it, you may sense a talent inside and feel frustrated that it never shows. You might own a box of paints that has sat untouched since college, and feel a pang each time you see it.',
       'Perfectionism can also block you. Because you see so deeply, your early work may feel shallow by your own standards. You may toss drafts that others would love. Some people with this aspect stop making things altogether, because showing unfinished work feels unbearable. A drawer full of abandoned starts can feel like proof of failure, when it is really proof of effort.',
-      'There can also be a pull to use charm as a tool. You read people so well that steering them can become a habit. The way back is to point your skill at the work and let love stay honest. Make things, share them, and let people meet the real you behind the style.',
+      'There can also be a pull to use charm as a tool. You read people so well that steering them can become a habit. The better path is to point your skill at the work and let love stay honest. Make things, share them, and let people meet the real you behind the style.',
     ],
     lines: {
       love: 'Using a skill for reading people to steer them, or hiding behind charm.',
@@ -65,7 +65,7 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
     love: [
       'In love, the strain can look like performance. You know how to create the perfect romantic moment, and you may lean on that skill in place of showing your real self. Partners enjoy the magic, then sense something held back. Real closeness asks for the unpolished version of you too.',
       'You may also be drawn to wounded partners as projects. Their pain feels like raw material, something you can shape. That urge can come from kindness, yet it can slide into control. A partner is a whole person with plans of their own. Love them as they are, and let them choose their own changes.',
-      'Some people with this aspect hide their dark side from lovers. They show the polished art and keep the messy process private. Over time that hiding can feel lonely. Let someone see the sketches as well as the finished piece, smudges and all.',
+      'Some people with this aspect hide their dark side from lovers. They show the polished art and keep the messy process private. Over time that hiding can feel lonely. Let someone see the sketches as well as the finished piece, smudges and all. They may be moved by what they find.',
     ],
     career: [
       'At work, the main risk is a stalled gift. You may take a safe job and tell yourself you will make art later. Years pass while the talent waits. Even an hour a week can keep it alive, and small steps often lead to bigger chances than you expect.',
@@ -73,10 +73,10 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
     ],
     money: [
       'With money, the strain can mean spending big on the perfect tool or object. A new camera or an antique desk seems like the missing piece for your art. Often it sits unused in the corner. The real missing piece is practice, which costs nothing at all.',
-      'You may also charge too little for your skill. Creative people often feel guilty asking for money. Set fair prices and raise them as your skill grows. Trust that good work deserves good pay, because that trust is part of the craft too.',
+      'You may also charge too little for your skill. Creative people often feel guilty asking for money. Set fair prices and raise them as your skill grows. Trust that good work deserves good pay, because that trust is part of the craft too. A client who values your eye will stay when the price is fair.',
     ],
     feelings: [
-      'Inside, the strain feels like a pressure with no outlet. Strong feelings build up and have nowhere to go. You may feel moody or restless without knowing why. Often the cure is simple: make something. Even a rough sketch on a napkin can release the pressure.',
+      'Blocked, the gift turns into pressure with no outlet. Strong feelings build up and have nowhere to go. You may feel moody or restless without knowing why. Often the cure is simple: make something. Even a rough sketch on a napkin can release the pressure.',
       'You might also compare yourself to others who seem more gifted or more successful. Envy can sour your love of the craft. Remember that your eye is your own. No one else sees the world the way you do, and that difference is the whole point of making things.',
     ],
     actions: [

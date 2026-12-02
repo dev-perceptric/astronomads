@@ -39,7 +39,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_PLUTO: AspectCopy = {
       'Inside a couple, the friendship side grows richer with age. Shared memories pile up like layers of paint on an old door, each one adding character. Talks get deeper as the years go by. Retirement or an empty nest can open a new chapter of friendship that feels like a reward for everything that came before.',
     ],
     conflict: [
-      'Fights with this bi-quintile can be serious, because Pluto is involved. Yet this pair has a gift for coming back. After a breakup or a long freeze, they often find their way to each other again, wiser for the time apart. Each return brings new honesty and fewer games.',
+      'Fights with this bi-quintile can be serious, because Pluto is involved. Yet this pair has a gift for coming back. After a breakup or a long freeze, they often find their way to each other again, wiser for the time apart. Each return brings new honesty and fewer games. Friends who saw the first round often say the second looks nothing like it.',
       'Making up is a slow art for these two, and it may take weeks. The Pluto person needs time to let go of the hurt. The Venus person needs time to trust again. When repair comes, it is thorough. Old patterns get dropped for good, and both feel the relief like a window opened after a long winter.',
     ],
     longRun: [
@@ -74,7 +74,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_PLUTO: AspectCopy = {
       'Inside a couple, the friendship side can drift during busy middle years. Work and children take over, and the pair forget to enjoy each other. The gift of the bi-quintile is still there, waiting. A shared hobby picked up after a long gap, like the dancing they did when they were young, can wake it.',
     ],
     conflict: [
-      'Fights under strain can circle old ground. The same betrayal or disappointment comes up in every argument, years after it happened. The Pluto person may struggle to forgive. The Venus person may struggle to stop apologizing. The repair this aspect promises keeps getting put off until next year.',
+      'Fights under strain can circle old ground. The same betrayal or disappointment comes up in every argument, years after it happened. The Pluto person may struggle to forgive. The Venus person may struggle to stop apologizing. The repair this aspect promises keeps getting put off until next year, and then the year after that.',
       'Real repair asks for a clear ending to the old story. Some couples write a letter about the old hurt and burn it together in the fireplace. Others work with a counselor to close it for good. Once the past is laid to rest, the pair can use their gift for renewal on the present.',
     ],
     longRun: [
@@ -82,17 +82,17 @@ export const SYNASTRY_VENUS_BIQUINTILE_PLUTO: AspectCopy = {
       'The fix is honest renewal. Ask what this bond needs to become now, at this stage of life. Sometimes the answer is a fresh start in a new home. Sometimes it is a loving separation that frees both people. Either way, the gift of this aspect is rebirth, and it works best when the pair loosen their grip on the old shape.',
     ],
     forA: [
-      'For the Venus person, strain may feel like waiting for a love that never fully arrives. You sense depth in the Pluto person, yet it stays hidden. Or you may feel stuck repairing the same hurt over and over, giving warmth that never seems to be enough for them.',
+      'For the Venus person, strain may feel like waiting for a love that never fully arrives. You sense depth in the Pluto person, yet it stays hidden. Or you may feel stuck repairing the same hurt over and over, giving warmth that never seems to be enough for them. You start to wonder if the door they keep closed will ever open.',
       'Your way back is to trust your own timing. Ask plainly for what you need now. Let go of what has run its course. Your warmth has real power to renew a bond, and it works best when you also protect your own worth and keep a life that is yours.',
     ],
     forB: [
-      'For the Pluto person, strain may feel like being haunted by old losses. Past hurts in this bond, or in earlier ones, color how you see the Venus person. You may hold back love to protect yourself, and then feel lonely behind the wall you built.',
-      'Your way back is to let the old story end. Grieve what happened. Then look at the Venus person as they are today, with fresh eyes. Your gift for rebirth works on yourself too, and when you use it, the bond can begin again on new ground.',
+      'For the Pluto person, strain may feel like being haunted by old losses. Past hurts in this bond, or in earlier ones, color how you see the Venus person. You may hold back love to protect yourself, and then feel lonely behind the wall you built. The wall kept old pain out, and it keeps new love out too.',
+      'Your way back is to let the old story end. Grieve what happened. Then look at the Venus person as they are today, with fresh eyes. Your gift for rebirth works on yourself too, and when you use it, the bond can begin again on new ground. Start with one small act of trust and see what grows from it.',
     ],
   },
   growth: [
     'The growth path for Venus bi-quintile Pluto is patience. This gift ripens slowly. Give the bond time, and trust that hard seasons can make it stronger. Many couples with this aspect say their best years came late, after they stopped expecting fireworks and started noticing the deep warmth that had grown between them.',
-    'Practice the art of renewal on purpose. Mark new chapters with small rituals. After each hard season, ask together: what ended, and what can begin? That simple question turns loss into growth and keeps the bond alive through the decades, as each of you keeps changing.',
+    'Practice the art of renewal on purpose. Mark new chapters with small rituals. After each hard season, ask together: what ended, and what can begin? That simple question turns loss into growth and keeps the bond alive through the decades, as each of you keeps changing. A walk on the anniversary of a hard day can become a ritual of its own.',
     'Share what you have learned. Couples and friends with this bi-quintile often have rare insight into how love survives. Mentoring younger couples, or simply being honest with friends who are going through hard times, lets the gift reach beyond the two of you. It also reminds you how far you have come.',
   ],
   faq: [

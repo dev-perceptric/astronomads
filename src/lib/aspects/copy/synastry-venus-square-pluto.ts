@@ -93,7 +93,7 @@ export const SYNASTRY_VENUS_SQUARE_PLUTO: AspectCopy = {
   },
   growth: [
     'The growth path for Venus square Pluto is learning to love without a contest. The friction is real. It points straight at the fears both people carry about love and power. Facing those fears, together or apart, turns the square from a battle into a teacher that both people can thank years later.',
-    'Make fairness visible. Write down agreements about money, time with friends and phone privacy, then revisit them every few months. It may sound dry. For this square, clear rules create the safety that lets passion grow without fear, and they give both people something solid to point to when a fight starts.',
+    'Make fairness visible. Write down agreements about money and phone privacy, then revisit them every few months. It may sound dry. For this square, clear rules create the safety that lets passion grow without fear, and they give both people something solid to point to when a fight starts.',
     'Point the intensity outward. This pair has huge energy when they aim it at a shared goal, such as a small business or a home renovation. Hard projects give the square a job other than fighting. Many couples with this contact find that their best years together came while building something difficult, side by side.',
   ],
   bySign: [

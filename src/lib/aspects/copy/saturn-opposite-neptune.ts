@@ -107,7 +107,7 @@ export const SATURN_OPPOSITE_NEPTUNE: AspectCopy = {
     'Across the 6th and 12th houses, the pull runs between daily routine and the unseen. One end wants schedules, health habits and useful work, the other wants retreat, rest and spirit. Someone with this placement might work in a hospital and crave solitude on days off. Vague health worries can appear under strain. The balance is a routine with built in quiet time, like a short walk alone after every shift.',
   ],
   outOfSign:
-    'An out of sign opposition forms when Saturn and Neptune sit about 180 degrees apart while their signs fail to face each other. In spring 1971, Saturn was in the last degrees of Taurus while Neptune had moved into the first degrees of Sagittarius. Those signs are five apart, earth and fire, yet the planets were close to opposite by degree. The polarity is real, a little less clean, mixing Taurus comfort with Sagittarius faith. Picture someone torn between a safe home with a garden and a call to teach overseas.',
+    'An out of sign opposition forms when Saturn and Neptune sit about 180 degrees apart while their signs fail to face each other. In late May 1971, Saturn was in the last degrees of Taurus while Neptune sat in the first degrees of Sagittarius. Those signs are five apart, earth and fire, yet the planets were close to opposite by degree. The polarity is real, a little less clean, mixing Taurus comfort with Sagittarius faith. Picture someone torn between a safe home with a garden and a call to teach overseas.',
   faq: [
     {
       q: 'What does Saturn opposite Neptune mean in a birth chart?',
