@@ -19,6 +19,7 @@ import { MOON_SQUARE_PLUTO } from './moon-square-pluto';
 import { MOON_TRINE_PLUTO } from './moon-trine-pluto';
 import { MOON_OPPOSITE_PLUTO } from './moon-opposite-pluto';
 import { MOON_QUINTILE_PLUTO } from './moon-quintile-pluto';
+import { MOON_BIQUINTILE_PLUTO } from './moon-biquintile-pluto';
 import { VENUS_CONJUNCT_MARS } from './venus-conjunct-mars';
 import { VENUS_SQUARE_MARS } from './venus-square-mars';
 import { VENUS_TRINE_MARS } from './venus-trine-mars';
@@ -96,6 +97,7 @@ import { SYNASTRY_MOON_SQUARE_PLUTO } from './synastry-moon-square-pluto';
 import { SYNASTRY_MOON_TRINE_PLUTO } from './synastry-moon-trine-pluto';
 import { SYNASTRY_MOON_OPPOSITE_PLUTO } from './synastry-moon-opposite-pluto';
 import { SYNASTRY_MOON_QUINTILE_PLUTO } from './synastry-moon-quintile-pluto';
+import { SYNASTRY_MOON_BIQUINTILE_PLUTO } from './synastry-moon-biquintile-pluto';
 import { SYNASTRY_VENUS_CONJUNCT_MARS } from './synastry-venus-conjunct-mars';
 import { SYNASTRY_VENUS_SEXTILE_MARS } from './synastry-venus-sextile-mars';
 import { SYNASTRY_VENUS_SQUARE_MARS } from './synastry-venus-square-mars';
@@ -162,6 +164,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'moon-trine-pluto': MOON_TRINE_PLUTO,
   'moon-opposite-pluto': MOON_OPPOSITE_PLUTO,
   'moon-quintile-pluto': MOON_QUINTILE_PLUTO,
+  'moon-biquintile-pluto': MOON_BIQUINTILE_PLUTO,
   'venus-conjunct-mars': VENUS_CONJUNCT_MARS,
   'venus-square-mars': VENUS_SQUARE_MARS,
   'venus-trine-mars': VENUS_TRINE_MARS,
@@ -239,6 +242,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-moon-trine-pluto': SYNASTRY_MOON_TRINE_PLUTO,
   'synastry-moon-opposite-pluto': SYNASTRY_MOON_OPPOSITE_PLUTO,
   'synastry-moon-quintile-pluto': SYNASTRY_MOON_QUINTILE_PLUTO,
+  'synastry-moon-biquintile-pluto': SYNASTRY_MOON_BIQUINTILE_PLUTO,
   'synastry-venus-conjunct-mars': SYNASTRY_VENUS_CONJUNCT_MARS,
   'synastry-venus-sextile-mars': SYNASTRY_VENUS_SEXTILE_MARS,
   'synastry-venus-square-mars': SYNASTRY_VENUS_SQUARE_MARS,
