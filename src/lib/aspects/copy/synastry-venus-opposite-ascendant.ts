@@ -72,7 +72,7 @@ export const SYNASTRY_VENUS_OPPOSITE_ASCENDANT: AspectCopy = {
       "Tenderness returns when both step toward the middle. The Ascendant person can plan the next date and do the small kind things. The Venus person can ask for what they want plainly. When giving flows both ways, desire gets its spark back, and both feel wanted as real people. A surprise picnic planned by the Ascendant person can say a lot.",
     ],
     friendship: [
-      "Between friends, strain can show as a lopsided bond. One friend always listens, and the other always talks. One always picks the restaurant, and the other always goes along. Neither says anything, yet resentment grows. Swapping roles now and then, on purpose, keeps the friendship fair and fresh. Let the quiet one pick the movie for once.",
+      "Between friends, strain can show as a lopsided bond. One friend always listens, and the other always talks. One always picks the restaurant, and the other always goes along. Neither says anything, yet resentment grows. Swapping roles now and then, on purpose, keeps the friendship fair and fresh. Let the listener pick the movie for once.",
       "In a couple, the friendship side can shrink to the roles. One handles the social calendar, the other handles the money, and they rarely meet in the middle. The fun fades. Doing something where both are beginners, like learning to cook a new cuisine, puts them back on equal footing.",
     ],
     conflict: [
