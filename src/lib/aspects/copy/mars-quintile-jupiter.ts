@@ -14,7 +14,7 @@ export const MARS_QUINTILE_JUPITER: AspectCopy = {
   },
   description: [
     'Mars is the part of you that moves and fights. It holds your drive, your daring, your temper and your will to win. Jupiter is the part of you that sees far. It holds your faith, your sense of meaning and your hunger for more. Mars handles the how. Jupiter handles the why and the how big. Together they decide what kind of bold you turn out to be.',
-    'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, a tight orb. Astrologers began using it in the early 1600s, and it belongs to the fifth harmonic, the family of aspects tied to skill and creative signature. Quintiles rarely shout. They show a gift that grows through practice, like a muscle that only shows once you train it.',
+    'A quintile is an angle of 72 degrees, one fifth of the circle. On our charts it counts within 2 degrees of exact, a tight orb. Astrologers began using it in the early 1600s, and it belongs to the fifth harmonic, the family of aspects tied to skill and creative signature. Quintiles rarely shout. They show a gift that grows through practice, like a muscle that only appears once you train it.',
     'With Mars quintile Jupiter, the talent is for well judged daring. You can see a big opening and find a clever, practical way to seize it. In sport this looks like the trick play that wins the game. At work it can look like a sales pitch that turns a firm no into a yes with one surprising offer. The aspect gives flair to courage, and it rewards years of patient practice.',
   ],
   quote: 'With Mars quintile Jupiter, boldness becomes a craft, and the craft becomes a signature.',
@@ -81,13 +81,13 @@ export const MARS_QUINTILE_JUPITER: AspectCopy = {
     ],
     actions: [
       'In action, the strain looks like playing games when the moment calls for plain effort. You may try to outsmart a problem that simply needs hard work. Or you may turn a simple task into a contest. Sometimes the fastest way through is the boring way, and accepting that saves time and pride.',
-      'Burnout can also come from chasing mastery too hard. You train every day, push for the next level and forget to rest. The body and mind both need recovery. Planning rest days, and keeping one hobby purely for fun, keeps your talent fresh for the long haul.',
+      'Burnout can also come from chasing mastery too hard. You train every day, push for the next level and forget to rest. The body and mind both need recovery. Planning rest days, and keeping one hobby purely for fun, keeps your talent fresh for the long haul, and reminds you why you fell for the craft in the first place.',
     ],
   },
   growth: [
     'The main lesson for Mars quintile Jupiter is to train the gift. Talent aspects grow through practice, and this one rewards steady work more than most. Pick a craft that uses both nerve and vision, like coaching or stage work, and give it years. The flair will show up on its own once the hours are in.',
-    'Respect the basics. Practice the plain moves until they are automatic, so your creative moves have a solid base. A dancer who drills basic steps can improvise freely. A coach who knows the rules can bend them wisely. Your flair grows stronger when it rests on a strong floor.',
-    'Teach what you learn. This quintile often becomes a gift for others once you share it. Show a younger player your trick shot, or write down the method behind your best work. Teaching sharpens your own skill and spreads your style well beyond your own life.',
+    'Respect the basics. Practice the plain moves until they are automatic, so your creative moves have a solid base. A dancer who drills basic steps can improvise freely. A coach who knows the rules can bend them wisely. Your flair grows stronger when it rests on a strong floor, the way a jazz solo soars over a steady beat.',
+    'Teach what you learn. This quintile often becomes a gift for others once you share it. Show a younger player your trick shot, or write down the method behind your best work. Teaching sharpens your own skill and spreads your style well beyond your own life. Years later, you may spot your old move in a stranger\'s game.',
     'Let the work speak. Aim for moves that work as well as they look. When you stop needing applause, you can take on deeper projects and longer goals. The finest form of this aspect is a skill so well honed that it looks effortless, with the effort behind it kept as a source of private pride.',
   ],
   faq: [
