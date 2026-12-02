@@ -21,7 +21,7 @@ export const VENUS_SQUARE_SATURN: AspectCopy = {
   quote: `Venus square Saturn draws the bow tight. It hurts the arm, and it is also how the arrow learns to fly.`,
   best: {
     overview: [
-      `When Venus square Saturn is developed, the old friction has turned into backbone. You know your worth because you had to build it by hand. You love with open eyes. A person in this place, asked on a third date about past relationships, can answer honestly and kindly, naming what went wrong and what they learned, without bitterness and without hiding. That kind of earned self knowledge makes you a solid, trustworthy partner.`,
+      `Once Venus square Saturn is developed, the old friction has turned into backbone. You know your worth because you had to build it by hand. You love with open eyes. A person in this place, asked on a third date about past relationships, can answer honestly and kindly, naming what went wrong and what they learned, without bitterness and without hiding. That kind of earned self knowledge makes you a solid, trustworthy partner.`,
       `The developed square also brings stamina. Hard times rarely make you quit on someone you love. When a partner loses a job or a parent gets sick, you roll up your sleeves. One woman with this aspect spends a full year driving three hours each weekend to help her brother through cancer treatment, and she still makes it to her own book club. Effort is something you understand, and you give it freely.`,
       `Many people with this square do their finest creative work inside limits. A songwriter who sets a rule of one finished song every week, polished or rough, writes fifty songs a year and keeps the strongest five. Saturn gives Venus deadlines, forms and standards, and over time those turn taste into skill. The developed square knows that beauty is often the product of long, patient effort, and it enjoys the effort as well as the result.`,
     ],
@@ -58,7 +58,7 @@ export const VENUS_SQUARE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      `When Venus square Saturn is undeveloped, love can feel like a door that sticks in damp weather. You want closeness and fear it at the same time. A person in this place might write a long, warm message to someone they like, read it eleven times, and delete it, sure it will be laughed at. The wish for love is strong. So is the fear that you are too much, too little or simply unlovable.`,
+      `Undeveloped, Venus square Saturn makes love feel like a door that sticks in damp weather. You want closeness and fear it at the same time. A person in this place might write a long, warm message to someone they like, read it eleven times, and delete it, sure it will be laughed at. The wish for love is strong. So is the fear that you are too much, too little or simply unlovable.`,
       `The undeveloped square often carries old lessons about worth. Maybe love at home came with criticism, distance or high demands. Maybe early crushes ended in rejection that cut deep. These experiences can leave a belief that you must earn every bit of affection. That belief made sense once, as a way to stay safe. It can hold you back now, and it can change.`,
       `Many people meet this side first, especially in their teens and twenties. The friction is loud when you are young and still finding your footing. It often eases with time, therapy, good friends or a patient partner. The Saturn return around age 29 or 30 is a common turning point. Seeing this pattern is the first step toward working with it, and every step counts.`,
     ],
@@ -94,7 +94,7 @@ export const VENUS_SQUARE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    `The main lesson of Venus square Saturn is that your worth was there before you earned anything. Write a list of qualities people love in you that have nothing to do with achievement: your laugh, your loyalty, the way you remember birthdays. Keep it somewhere you will see it. When the old voice says you have to prove yourself, read the list.`,
+    `Start from this: your worth was there before you earned anything. Write a list of qualities people love in you that have nothing to do with achievement: your laugh, your loyalty, the way you remember birthdays. Keep it somewhere you will see it. When the old voice says you have to prove yourself, read the list slowly, out loud if you can.`,
     `Work with the friction instead of fighting it. This square gives you discipline, and you can aim it at things you love. Pick a craft, an instrument or a skill and practice it steadily. The same energy that once made you self critical can make you excellent. Many people with this aspect find their deepest joy in a pleasure they worked hard for.`,
     `Choose partners and friends who are consistent. Watch what people do over months more than what they say on a good night. Kind, steady people may seem less exciting at first. Give them time. The square heals best in relationships where warmth shows up reliably, without tests or games, and where a bad day gets talked through over breakfast the next morning.`,
     `Practice receiving. When someone compliments you, say "thank you" and stop there. When a friend offers help, accept it. When a partner wants to treat you to dinner, let them. Each time you receive without arguing, the old belief that you are unworthy loses a little ground. Over months and years, that small practice can change the whole feel of this aspect.`,
@@ -127,7 +127,7 @@ export const VENUS_SQUARE_SATURN: AspectCopy = {
     },
     {
       q: 'What if I see both developed and undeveloped traits in myself?',
-      a: 'That is common. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might set a firm boundary in one moment and doubt yourself in the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'It would be odd if you did otherwise. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might set a firm boundary in one moment and doubt yourself in the next. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'What helps the most with Venus square Saturn?',

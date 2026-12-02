@@ -21,7 +21,7 @@ export const VENUS_TRINE_SATURN: AspectCopy = {
   quote: `Venus trine Saturn is a river in its own bed. The water runs easy because the banks were set long ago.`,
   best: {
     overview: [
-      `When Venus trine Saturn is developed, love feels like a craft you were born knowing. You build trust without trying hard, and you keep it with small, steady acts. A man with this aspect still meets his oldest friend for breakfast at the same diner every other Saturday, thirty years after they met in a high school chemistry lab. Neither of them would call it a ritual. It is simply part of who they are.`,
+      `Developed, Venus trine Saturn makes love feel like a craft you were born knowing. You build trust without trying hard, and you keep it with small, steady acts. A man with this aspect still meets his oldest friend for breakfast at the same diner every other Saturday, thirty years after they met in a high school chemistry lab. Neither of them would call it a ritual. It is simply part of who they are.`,
       `The developed trine also gives a calm sense of style and value. You know what suits you and what will last. You might wear the same kind of simple watch for decades, replacing it only when it truly wears out, and always look put together. Your home has a lived in warmth. Guests notice that everything seems chosen with care, and nothing shouts for attention.`,
       `People often trust you with responsibility early. You seem older than your years in a good way, steady without being stiff. A teenager with this trine might be the one the neighbors ask to house sit and feed their cat, because she always locks up and leaves a note. As an adult, that same reliability brings promotions, loyal friends and partners who feel safe with you from the first month.`,
     ],
@@ -58,7 +58,7 @@ export const VENUS_TRINE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      `When Venus trine Saturn is undeveloped, the ease can turn into coasting. Love feels so safe that you stop tending it. A partner's birthday comes and goes with a card bought at the gas station on the way home. Nothing is wrong, exactly. The warmth is still there underneath. It has just stopped showing on the surface, and the people you love may wonder where it went.`,
+      `The undeveloped trine lets ease slide into coasting. Love feels so safe that you stop tending it. A partner's birthday comes and goes with a card bought at the gas station on the way home. Nothing is wrong, exactly. The warmth is still there underneath. It has just stopped showing on the surface, and the people you love may wonder where it went.`,
       `The undeveloped trine can also make you too comfortable with limits. You might stay in a town, a job or a relationship long after it stops feeding you, because change feels like too much trouble. The trine rarely forces your hand. Without a push, you can drift for years in a life that is fine and small. One friend notices at a reunion that you tell the same stories you told a decade ago, and you realize she is right.`,
       `Many people with this trine meet the undeveloped side in the middle years, when life has settled and the effort feels optional. It is easy to fix once you notice. A little intention, a surprise date, a new hobby, an honest talk about what you both still want, wakes the trine up. The talent never left. It was simply waiting for you to use it again.`,
     ],
@@ -94,7 +94,7 @@ export const VENUS_TRINE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    `The main lesson of Venus trine Saturn is to use your gift on purpose. The trine gives you lasting love, good taste and steady effort. Those things grow richer when you tend them actively. Once a month, do something for a partner or friend that goes beyond the routine: a handwritten note, a surprise picnic, a question you have never asked them.`,
+    `Ease is the gift here, and intention is the work. The trine gives you lasting love, good taste and steady effort. Those things grow richer when you tend them actively. Once a month, do something for a partner or friend that goes beyond the routine: a handwritten note, a surprise picnic, a question you have never asked them before, even after all these years.`,
     `Keep growing in love. Long relationships can stall when both people assume they know each other completely. Ask your partner what they dream about now, ten years in, and listen to the answer. People change, and the trine helps you change together. Couples with this aspect often find their best years come after they decide to keep learning about each other.`,
     `Take one small risk a season. Try a new place, a new skill or a new kind of conversation. The trine makes it easy to stay where you are, so give it a reason to move. Each new experience gives your steady love and taste something fresh to work with, and it keeps your life from shrinking into habit as the years go by.`,
     `Say the warm things out loud. Your loyalty shows in what you do, and people still need to hear it. Tell a friend what their friendship has meant to you. Tell your partner what you love about them, in detail. Saturn tends to keep feelings inside, and Venus wants them shared. Words make your steady love visible, and they cost you only a little courage.`,
@@ -127,7 +127,7 @@ export const VENUS_TRINE_SATURN: AspectCopy = {
     },
     {
       q: 'What if I see both developed and undeveloped traits in myself?',
-      a: 'That is normal. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might be wonderfully loyal to a friend and still coast in your marriage. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'You are in good company. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might be wonderfully loyal to a friend and still coast in your marriage. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'How is the trine different from the conjunction or sextile?',

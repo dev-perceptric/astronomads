@@ -58,7 +58,7 @@ export const VENUS_SEXTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      `When Venus sextile Saturn is undeveloped, the gifts sit unused. The aspect is gentle, so it rarely pushes you into action. You may drift into safe routines and let chances pass by, telling yourself there will be another one. A friend invites you to a salsa class three times, and three times you say "maybe next month." The door stays open for a while, then it softly swings shut.`,
+      `In its undeveloped form, this sextile leaves its gifts unused. The aspect is gentle, so it rarely pushes you into action. You may drift into safe routines and let chances pass by, telling yourself there will be another one. A friend invites you to a salsa class three times, and three times you say "maybe next month." The door stays open for a while, then it softly swings shut.`,
       `The undeveloped form can also make love feel tidy and polite and a little flat. You keep things pleasant and safe, and you sidestep the risk of real closeness. Partners may sense that you are holding part of yourself in reserve. You are kind, reliable and present, and still slightly out of reach. The comfort is real. The depth is waiting for you to choose it.`,
       `Many people with this sextile live in the undeveloped zone for a while without noticing, because nothing feels wrong. Life is fine. Then one day, perhaps on a birthday that ends in a zero, you notice that the music lessons, the travel plans and the friend you meant to call all slipped away. That moment of noticing is useful. The aspect is still there, ready to help the minute you act.`,
     ],
@@ -94,7 +94,7 @@ export const VENUS_SEXTILE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    `The main lesson of Venus sextile Saturn is that your gifts need use. The aspect gives you steady love, good taste and patient effort, and it gives them most to the person who reaches. Make a short list of chances you turned down this year, from a party to a class to a friend's offer of help. Pick one kind of chance and say yes to the next one that comes along.`,
+    `Gifts left on a shelf gather dust, and this sextile hands you a shelf full of them. The aspect gives you steady love, good taste and patient effort, and it gives them most to the person who reaches. Make a short list of chances you turned down this year, from a party to a class to a friend's offer of help. Pick one kind of chance and say yes to the next one that comes along.`,
     `Practice asking. Ask for the date, the raise, the introduction, the help with your taxes. The sextile makes people inclined to say yes to you, because you come across as reasonable and kind. Most people with this aspect are surprised by how often a simple, polite request works. Each yes teaches you that the door was open all along, and the next ask comes a little easier.`,
     `Add play to your routines. Saturn loves a schedule, so give pleasure a slot on it. A standing Friday movie night, a Sunday walk to a new cafe, a yearly trip to somewhere you have never been. Rituals like these keep love fresh without asking you to give up the steadiness you value. Over the years they become the stories you tell.`,
     `Accept mentors and become one. When an older colleague or relative offers advice, take notes and follow up. Later, when a younger person asks you for help, give it generously. This aspect runs on a chain of kindness through time. Each link you add makes your own life richer, and it ties your love to something larger than yourself and your own small circle.`,
@@ -127,7 +127,7 @@ export const VENUS_SEXTILE_SATURN: AspectCopy = {
     },
     {
       q: 'What if I see both developed and undeveloped traits in myself?',
-      a: 'That is normal. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might take a chance at work and pass on one in love. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Most people do. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might take a chance at work and pass on one in love. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Is a sextile weaker than a trine?',

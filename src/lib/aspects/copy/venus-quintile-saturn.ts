@@ -21,7 +21,7 @@ export const VENUS_QUINTILE_SATURN: AspectCopy = {
   quote: `Venus quintile Saturn writes love as a sonnet: fourteen strict lines, and inside them, all the room a heart could want.`,
   best: {
     overview: [
-      `When Venus quintile Saturn is developed, you have a signature style built from patient choices. People recognize your touch. A friend opens a gift from you, a small box wrapped in plain brown paper with a sprig of rosemary tucked under the string, and knows before reading the tag who sent it. You give beauty a careful shape, and the care is part of the beauty. That is the quintile at work.`,
+      `Developed, this quintile gives you a signature style built from patient choices. People recognize your touch. A friend opens a gift from you, a small box wrapped in plain brown paper with a sprig of rosemary tucked under the string, and knows before reading the tag who sent it. You give beauty a careful shape, and the care is part of the beauty. That is the quintile at work.`,
       `The developed quintile turns limits into a creative game. Give you a small budget, a tiny room or a strict deadline, and you make something lovely. A teacher with this aspect turns a windowless classroom into a warm space with paper lanterns, one good rug and a reading corner built from milk crates. She spent forty dollars. Students remember that room for years. The limits sharpened her eye.`,
       `This talent deepens with practice. The quintile rarely arrives finished. You might start with a vague sense that you like things neat and lovely, then spend years learning a craft that gives that sense a voice. A man who doodled careful lettering in school notebooks might become a sign painter in his thirties, his shop windows admired up and down the street. The gift was always there. Practice made it a craft.`,
     ],
@@ -58,7 +58,7 @@ export const VENUS_QUINTILE_SATURN: AspectCopy = {
   },
   strained: {
     overview: [
-      `When Venus quintile Saturn is undeveloped, the talent stays asleep or turns stiff. You may have a strong sense of how things should look and no outlet for it. Or the outlet becomes control: straightening a friend's picture frame at a dinner party, rearranging the dishwasher after a partner loads it. The eye is real. Without a craft to use it on, it can turn into fussiness that wears on people.`,
+      `An undeveloped quintile lets the talent sleep, or lets it turn stiff. You may have a strong sense of how things should look and no outlet for it. Or the outlet becomes control: straightening a friend's picture frame at a dinner party, rearranging the dishwasher after a partner loads it. The eye is real. Without a craft to use it on, it can turn into fussiness that wears on people.`,
       `The undeveloped quintile can also make style a kind of armor. You might use good taste to keep people at a distance, judging their clothes, their homes or their music. A beautiful, perfect home can become a place where guests feel afraid to put down a glass. The gift is meant to share beauty. When it becomes a wall, it isolates the very person who has it.`,
       `Many people with this aspect never discover it fully because quintiles are subtle. They feel a vague pull toward order and beauty and never take up a craft. Or they start one, see that their first attempts are clumsy, and quit. The quintile asks for practice through the clumsy stage. Those who stay with it often find a talent they never knew they had.`,
     ],
@@ -94,7 +94,7 @@ export const VENUS_QUINTILE_SATURN: AspectCopy = {
     ],
   },
   growth: [
-    `The main lesson of Venus quintile Saturn is to practice your craft. The talent is real, and it grows only with use. Choose one form that calls to you, sewing, gardening, lettering, cooking or music, and give it a regular slot in your week. Expect the first attempts to be clumsy. The quintile rewards those who keep going past that stage.`,
+    `Talent of this kind lives in the hands, so practice your craft. The talent is real, and it grows only with use. Choose one form that calls to you, sewing, gardening, lettering, cooking or music, and give it a regular slot in your week. Expect the first attempts to be clumsy. The quintile rewards those who keep going past that stage.`,
     `Use limits on purpose. This aspect loves rules, so give yourself creative constraints: a poem of exactly fourteen lines, a meal from five ingredients, a room decorated for under fifty dollars. These limits spark your best ideas. Many people with this quintile find that strict rules free their imagination more than open choices do. One constrained project a month keeps the work sharp.`,
     `Share your beauty generously. Give handmade gifts, host thoughtful dinners, help friends make their homes feel lovely. The gift grows when it is shared. It also softens the habit of judging, because you start to see beauty as something to offer more than something to defend. Others will remember your touch for years, often longer than you remember making the thing.`,
     `Let love be imperfect. In relationships, notice when your eye for detail turns into control. Let a partner load the dishwasher their way, choose the paint color or plan the trip. Say the warm words even when the gesture feels unfinished. Love is a craft too, and much of its beauty lies in its rough edges and its second tries.`,
@@ -131,7 +131,7 @@ export const VENUS_QUINTILE_SATURN: AspectCopy = {
     },
     {
       q: 'What if I see both developed and undeveloped traits in myself?',
-      a: 'That is normal. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might make a lovely gift for a friend and then fuss over the shirt a partner picked. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
+      a: 'Nearly everyone with it does. The same aspect carries both sets of traits, and most people show some of each, often in the same week. You might make a lovely gift for a friend and then fuss over the shirt a partner picked. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
     {
       q: 'Does Venus quintile Saturn grow stronger with age?',
