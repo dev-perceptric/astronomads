@@ -130,11 +130,11 @@ export const SYNASTRY_PLUTO_CONJUNCT_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'What does Pluto conjunct Ascendant mean in synastry?',
-      a: "It means one person's Pluto sits within 8 degrees of the other person's rising degree. The Pluto person sees past the other's surface and often has a lasting effect on how that person looks, moves and presents. The Ascendant person feels deeply seen. The contact brings intensity and change, and how it plays out depends on trust, respect and the rest of both charts.",
+      a: "One person's Pluto lands within 8 degrees of the other person's rising degree, so Pluto's depth fuses with the most visible point in their chart. The Pluto person reads past the polite surface almost at once. Over time the Ascendant person's style, posture and voice tend to change around the bond. Whether that change feels like freedom or pressure depends on trust and on the rest of both charts.",
     },
     {
       q: 'Do we both need birth times to see this contact?',
-      a: "Yes. The Ascendant moves about one degree every four minutes, so the Ascendant person needs an exact birth time. Pluto moves so slowly that a birth date places it well. To read the contact both ways, your Pluto on their Ascendant and their Pluto on yours, you need both birth times. A time off by twenty minutes can shift a rising degree by five degrees, enough to make or break a contact.",
+      a: "Yes. Pluto creeps so slowly that a birth date places it to within a degree or so. The rising degree races by comparison, about one degree every four minutes, so the Ascendant person needs a recorded birth time. To check the fusion both ways, your Pluto on their rising degree and theirs on yours, you need both times. A family memory of around dinner time can be off by an hour, which moves the Ascendant fifteen degrees.",
     },
     {
       q: 'How common is Pluto conjunct Ascendant in synastry?',
@@ -162,11 +162,11 @@ export const SYNASTRY_PLUTO_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Can this happen between a parent and a child?',
-      a: "Yes, and it often does. Pluto stays in one sign for many years, so a parent's or grandparent's Pluto can land on a child's rising degree. The elder may see the child's true nature early and shape how the child learns to show themselves. The best version is an elder who guards that nature and lets the child grow into it at their own pace.",
+      a: "Often. Because Pluto lingers in a sign for decades, a parent's or grandparent's Pluto can easily fall on a child's rising degree. The elder tends to spot the child's real nature early, sometimes before the child can talk, and has a strong hand in how the child learns to present. The developed version is an elder who protects that nature and lets the child grow into it on their own clock.",
     },
     {
       q: 'How close does the conjunction need to be?',
-      a: 'Our charts count it within 8 degrees. Within about three degrees, both people usually feel it strongly from the first meeting. Wider orbs still work, with a slower build. Check which side of the rising degree Pluto falls on too. Just above it, in the twelfth house, the effect starts hidden and grows over time. Just below, in the first house, it shows from day one.',
+      a: 'Our charts count it up to 8 degrees apart. Under three degrees, most pairs feel it on the first meeting, often as a jolt of being looked at. From five to eight degrees it builds more slowly, over a season or two. The side matters as well. Pluto just above the rising degree, in the twelfth house, works out of sight at first. Pluto just below it, in the first house, shows in public from day one.',
     },
   ],
 };

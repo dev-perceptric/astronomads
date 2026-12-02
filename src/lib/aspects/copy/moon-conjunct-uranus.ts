@@ -33,7 +33,7 @@ export const MOON_CONJUNCT_URANUS: AspectCopy = {
     },
     love: [
       `In love, you need a partner who gives you air. When someone trusts you to roam and come back, you come back gladly. One couple with this aspect in the mix keeps one fixed night a week, a Sunday dinner neither of them ever skips, and leaves the other six nights open. They feel closer than friends who spend every evening on the same couch. For you, closeness grows when nobody clutches.`,
-      `You also bring surprise into romance. A random Tuesday picnic on the fire escape. A voice note at dawn because a song on the radio sounded like them. You fall for minds as much as faces, and a strange sense of humor can win you faster than good looks. Partners rarely get bored around you, and many say the bond keeps feeling new years in.`,
+      `You also bring surprise into romance. A random Tuesday breakfast eaten on the fire escape. A voice note at dawn because a song on the radio sounded like them. You fall for minds as much as faces, and a strange sense of humor can win you faster than good looks. Partners rarely get bored around you, and many say the bond keeps feeling new years in.`,
       `Your feelings in love are honest and quick. If something hurts, you say so, and ten minutes later the cloud may have passed. Partners learn that your storms move through fast and leave clean air behind. Many people with this conjunction stay friends with their exes, because the care lasts even when the romance changes shape. Later in life, this often grows into a calm, roomy kind of loyalty.`,
     ],
     career: [

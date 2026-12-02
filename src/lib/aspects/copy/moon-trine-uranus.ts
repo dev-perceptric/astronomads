@@ -54,7 +54,7 @@ export const MOON_TRINE_URANUS: AspectCopy = {
     actions: [
       `When you act, you act lightly. You can try new things without turning them into big dramas. You might sign up for a sailing class on a whim, love it, and own a small secondhand dinghy by midsummer. Or you might go twice, find it cold and dull and drop it without a shred of guilt. That light touch lets you learn quickly what suits you, without wasting years on the wrong hobby.`,
       `You are also good at refreshing old traditions. When the yearly family gathering starts to feel stale, you might turn it into a scavenger hunt through the town where your grandparents grew up, with clues hidden at the old bakery and the school gate. The relatives grumble at first, then talk about it for years. You change things in ways that make people feel lighter, and that is why they let you.`,
-      `In a crisis, your trine helps you see quick, simple ways forward. When the coach breaks down on a school trip two hours from home, a parent helper with this aspect might turn the roadside into a picnic, phone a local minibus firm and have thirty children home by dinner. Teachers remember moments like that for years, and they remember who kept the day from falling apart.`,
+      `In a crisis, your trine helps you see quick, simple ways forward. When the coach breaks down on a school trip two hours from home, a parent helper with this aspect might start a roadside game of spotting red cars, phone a local minibus firm and have thirty children home by dinner. Teachers remember moments like that for years, and they remember who kept the day from falling apart.`,
     ],
   },
   strained: {
