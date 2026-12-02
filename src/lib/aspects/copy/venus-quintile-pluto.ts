@@ -44,7 +44,7 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
     ],
     feelings: [
       'Inside, this aspect feels like an urge to make sense of feelings through form. When something hurts, you want to shape it into a poem or a sketch or a rearranged room. Making things calms you. It turns raw feeling into something you can look at and hold in your hands.',
-      'You may also feel a deep satisfaction in finished work. When a piece comes together, it feels like a small rebirth. That feeling keeps you going through long hours of practice, and it grows stronger as your skill grows over the years.',
+      'You may also feel a deep satisfaction in finished work. When a piece comes together, it feels like a small rebirth. That feeling keeps you going through long hours of practice, and it grows stronger as your skill grows over the years. You may catch yourself humming while you rinse the brushes.',
     ],
     actions: [
       'In action, you practice. You might sketch every morning for years or rework a song twenty times until the bridge lands. You enjoy the slow climb of skill. Each draft teaches you something, and you keep the old drafts, because they show how far you have come.',
@@ -53,8 +53,8 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Venus quintile Pluto is usually a gift that sits unused. Quintiles need practice. Without it, you may sense a talent inside and feel frustrated that it never shows. You might own a box of paints that has sat untouched since college, and feel a pang each time you see it.',
-      'Perfectionism can also block you. Because you see so deeply, your early work may feel shallow by your own standards. You may toss drafts that others would love. Some people with this aspect stop making things altogether, because showing unfinished work feels unbearable.',
+      'Trouble with Venus quintile Pluto usually starts with a gift that sits unused. Quintiles need practice. Without it, you may sense a talent inside and feel frustrated that it never shows. You might own a box of paints that has sat untouched since college, and feel a pang each time you see it.',
+      'Perfectionism can also block you. Because you see so deeply, your early work may feel shallow by your own standards. You may toss drafts that others would love. Some people with this aspect stop making things altogether, because showing unfinished work feels unbearable. A drawer full of abandoned starts can feel like proof of failure, when it is really proof of effort.',
       'There can also be a pull to use charm as a tool. You read people so well that steering them can become a habit. The way back is to point your skill at the work and let love stay honest. Make things, share them, and let people meet the real you behind the style.',
     ],
     lines: {
@@ -85,10 +85,10 @@ export const VENUS_QUINTILE_PLUTO: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson of Venus quintile Pluto is practice. Talent of this kind grows through use. Pick one craft and work at it on a schedule, like a musician running scales. Write for twenty minutes before work, or spend Sunday afternoons in the garage with your tools and a radio.',
+    'Practice is everything with Venus quintile Pluto. Talent of this kind grows through use. Pick one craft and work at it on a schedule, like a musician running scales. Write for twenty minutes before work, or spend Sunday afternoons in the garage with your tools and a radio.',
     'Share your work. Show it to one trusted friend first, then to a small group. Feedback helps, and so does knowing your work matters to someone. Many people with this aspect find their courage grows each time they let a piece out of the drawer and into the light.',
-    'In love, put the skill aside sometimes. Let moments be messy and unplanned. Say the clumsy thing. Laugh at the burnt dinner. Your craft can make love beautiful, and your honesty makes it real, and a good bond needs both.',
-    'Finally, use your gift to heal. Make things from your hard seasons, and help others find beauty in theirs. A memorial quilt or a song for a grieving friend is exactly where Venus and Pluto do their best work together.',
+    'In love, put the skill aside sometimes. Let moments be messy and unplanned. Say the clumsy thing. Laugh at the burnt dinner. Your craft can make love beautiful, and your honesty makes it real, and a good bond needs both. Some of the best nights you share will be the ones that went wrong.',
+    'Use your gift to heal. Make things from your hard seasons, and help others find beauty in theirs. Your own worst years may turn out to be your richest material. A memorial quilt or a song for a grieving friend is exactly where Venus and Pluto do their best work together.',
   ],
   faq: [
     {

@@ -20,7 +20,7 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
   quote: 'Venus bi-quintile Pluto is like an old violin: the sound grows richer with every year it is played.',
   best: {
     overview: [
-      'At its best, Venus bi-quintile Pluto gives you a wise heart. You may have walked through loss or change in love, and you came out with insight in place of bitterness. Friends notice. They bring you their hardest relationship questions, because your answers feel earned and kind. You rarely give advice fast, and when you do, it lands.',
+      'In full bloom, Venus bi-quintile Pluto gives you a wise heart. You may have walked through loss or change in love, and you came out with insight in place of bitterness. Friends notice. They bring you their hardest relationship questions, because your answers feel earned and kind. You rarely give advice fast, and when you do, it lands.',
       'This aspect also gives you an eye for hidden worth. At an estate sale, you find the one chair with real history. In a new coworker, you spot the talent behind the shyness. You see beauty that takes time to appear, and you have the patience to wait while it does.',
       'Over the years your gift tends to grow. What felt like an odd interest at twenty becomes a real skill at fifty. Many people with this bi-quintile find their best creative and loving years come later, when life experience gives depth to everything they touch. A hobby kept private for years may suddenly find an eager audience.',
     ],
@@ -53,9 +53,9 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
   },
   strained: {
     overview: [
-      'The hard side of Venus bi-quintile Pluto is that the gift can take a long time to show. In your early years you may feel out of step, drawn to things your friends find strange or heavy. You might love old blues records and walks through cemeteries while everyone else is at the mall. That can feel lonely.',
+      'The struggle with Venus bi-quintile Pluto is that the gift can take a long time to show. In your early years you may feel out of step, drawn to things your friends find strange or heavy. You might love old blues records and walks through cemeteries while everyone else is at the mall. That can feel lonely.',
       'You may also doubt your own eye. Because the talent is subtle, it is easy to dismiss. You notice something others miss, then talk yourself out of it. Years later you see you were right all along. Learning to trust that inner sense is a big part of the work.',
-      'There can also be a habit of holding hurt close. Pluto likes to keep things, and you may carry an old wound for decades. The way back is gentle: let the wound become wisdom. Write about it or talk it through, and let it teach you instead of trapping you.',
+      'There can also be a habit of holding hurt close. Pluto likes to keep things, and you may carry an old wound for decades. The remedy is gentle: let the wound become wisdom. Write about it or talk it through, and let it teach you instead of trapping you.',
     ],
     lines: {
       love: 'Holding old hurts close, or waiting too long to trust.',
@@ -101,7 +101,7 @@ export const VENUS_BIQUINTILE_PLUTO: AspectCopy = {
     },
     {
       q: 'How common is Venus bi-quintile Pluto?',
-      a: 'About 2 in 100 people have it. From 1900 to 2025, Venus and Pluto sat 144 degrees apart within our 2 degree orb about 2.2 percent of the time. It is rare mostly because the orb is so tight.',
+      a: 'About 2 in 100 people have it. From 1900 to 2025, Venus and Pluto sat 144 degrees apart within our 2 degree orb about 2.2 percent of the time. It is rare mostly because the orb is so tight. Venus moves about a degree a day, so each window lasts only a few days, about twice a year.',
     },
     {
       q: 'Why does Venus bi-quintile Pluto show up later in life?',

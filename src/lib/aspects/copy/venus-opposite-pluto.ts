@@ -20,7 +20,7 @@ export const VENUS_OPPOSITE_PLUTO: AspectCopy = {
   quote: 'Venus opposite Pluto hands you a mirror shaped like another person, and asks you to look closely.',
   best: {
     overview: [
-      'At its best, Venus opposite Pluto makes you a powerful partner. You understand that love involves power, and you face that truth openly. You can talk about who decides what and who needs what without it turning into a war. Partners feel respected as equals, and that respect becomes the floor the whole bond stands on.',
+      'In its best form, Venus opposite Pluto makes you a powerful partner. You understand that love involves power, and you face that truth openly. You can talk about who decides what and who needs what without it turning into a war. Partners feel respected as equals, and that respect becomes the floor the whole bond stands on.',
       'This aspect also brings deep insight into people. Because your relationships have mirrored you so clearly, you learn to read others fast. You may notice the power lines in a room within minutes, like which sibling the parents favor at a holiday dinner. That insight makes you a fine mediator when tempers rise.',
       'Over time, many people with this opposition find a balance that holds. They can be tender and strong in the same evening. They choose partners who are equals, and the bonds they build tend to change both people for the better. A long marriage with this aspect can feel like two rivers that met and became one wide current.',
     ],
@@ -39,23 +39,23 @@ export const VENUS_OPPOSITE_PLUTO: AspectCopy = {
       'You also do well with powerful clients or bosses. Where others feel small, you see a person with fears and needs. A real estate agent with this aspect might calm a tense seller and a tough buyer in the same afternoon, and close the deal by dinner.',
     ],
     money: [
-      'With money, this opposition often brings strength in shared resources. You may handle joint accounts, business partnerships or family money well once you learn the rules. Many people with this aspect build wealth through partnership, growing a shared pot over years with someone they trust.',
+      'With money, this opposition often brings strength in shared resources. You may handle joint accounts, business partnerships or family money well once you learn the rules. Many people with this aspect build wealth through partnership, growing a shared pot over years with someone they trust. A couple might open a small bakery together and split the work by strengths, one at the ovens and one at the books.',
       'You also learn to negotiate. Asking for a raise or setting a price for your work can feel natural to you. You know your worth, and you can say it out loud without apology. That skill alone can add a great deal to a lifetime of earning.',
     ],
     feelings: [
       'Inside, this aspect can feel like a sense of self that grows through others. Each important bond shows you something new. You might realize, through a partner\'s jealousy, how much you value freedom. A friend\'s generosity might show you how much you crave being cared for. You learn yourself through contrast.',
-      'Over time you find your own center. You stop needing a partner to carry your intensity or your sweetness, because you can hold both. That brings a calm confidence, the kind that lets you love fully without losing yourself in the other person.',
+      'Over time you find your own center. You stop needing a partner to carry your intensity or your sweetness, because you can hold both. That brings a calm confidence, the kind that lets you love fully without losing yourself in the other person. A weekend alone, once dreaded, starts to feel like a treat.',
     ],
     actions: [
       'In action, you work well in pairs. You might build a business with a partner or train for a race with a close friend. The other person brings out your best, and you bring out theirs. You thrive on the push and pull of working shoulder to shoulder with someone you respect.',
-      'You also stand firm when someone tries to control you. Having learned the signs, you notice early. You might calmly say, "I need to make this choice myself," and mean it. That clear limit protects your relationships and your peace of mind.',
+      'You also stand firm when someone tries to control you. Having learned the signs, you notice early. You might calmly say, "I need to make this choice myself," and mean it. That clear limit protects your relationships and your peace of mind. Friends who once watched you bend over backward notice the change and cheer you on.',
     ],
   },
   strained: {
     overview: [
-      'Under strain, Venus opposite Pluto turns relationships into a seesaw of power. One person holds all the weight while the other floats up. You may give yourself away to keep a partner happy, then feel trapped. Or you hold on so tight that the other person gasps for air.',
+      'When it goes wrong, Venus opposite Pluto turns relationships into a seesaw of power. One person holds all the weight while the other floats up. You may give yourself away to keep a partner happy, then feel trapped. Or you hold on so tight that the other person gasps for air.',
       'Projection is the classic trap. You may see a partner as controlling or obsessed while missing those same traits in yourself. Or you may see yourself as the innocent one who keeps meeting difficult people. When the same kind of partner shows up three times, it is worth looking at your own part.',
-      'This can hurt, and it can heal. Most people with this aspect go through at least one relationship that shakes them to the core. Afterward many come out wiser and stronger. The way back is to take back both ends of the rope, your softness and your power, and stop handing either one away.',
+      'This can hurt, and it can heal. Most people with this aspect go through at least one relationship that shakes them to the core. Afterward many come out wiser and stronger. Recovery means taking back both ends of the rope, your softness and your power, and stop handing either one away.',
     ],
     lines: {
       love: 'Power seesaws, possessive partners and love that feels like a contest.',
@@ -64,31 +64,31 @@ export const VENUS_OPPOSITE_PLUTO: AspectCopy = {
     },
     love: [
       'In love, the strain often shows as attraction to controlling or intense partners. They seem magnetic at first. Over time they start making the rules. You may shrink to keep the peace, giving up friends or hobbies one at a time. One day you realize your world has gotten very small.',
-      'The roles can also flip. You might become the possessive one, checking a partner\'s location or feeling threatened by their friends. Often both people swing back and forth. A fight about one night out can grow into a war about who loves whom more.',
+      'The roles can also flip. You might become the possessive one, checking a partner\'s location or feeling threatened by their friends. Often both people swing back and forth. A fight about one night out can grow into a war about who loves whom more. Neither person feels safe, so both grip harder.',
       'Breakups can feel like being torn in half. You may go back to someone again and again, drawn by the pull even when you know it hurts. Each return teaches something. The healing comes when you find, inside yourself, the strength you kept looking for in them.',
     ],
     career: [
-      'At work, power struggles with bosses or partners can be draining. You may clash with a manager who reminds you of a parent, or give too much to a business partner who takes the credit. Contracts and deals can turn tense when trust breaks down.',
+      'At work, power struggles with bosses or partners can be draining. You may clash with a manager who reminds you of a parent, or give too much to a business partner who takes the credit. Contracts and deals can turn tense when trust breaks down. A clear contract and a paper trail protect you more than charm ever will.',
       'Some people with this aspect also attract rivals. Someone at work may seem set on beating you, and you may get pulled into the contest. Step back and ask whether this fight matters. Often the best move is to do great work and let the rivalry fade by itself.',
     ],
     money: [
-      'With money, the strain often shows in shared finances. One partner may hold all the money while the other feels powerless. Or money becomes the battleground for every other tension. A fight about a vacation budget can really be a fight about trust.',
-      'Divorces and business splits can hit hard here, with tangled assets and long negotiations. Keep clear records and some money in your own name, and talk about money while things are calm. Get advice before you sign anything big, however sure you feel.',
+      'With money, the strain often shows in shared finances. One partner may hold all the money while the other feels powerless. Or money becomes the battleground for every other tension. A fight about a vacation budget can really be a fight about trust. Talk about the trust first, and the budget often sorts itself out.',
+      'Divorces and business splits can hit hard here, with tangled assets and long negotiations. Keep clear records and some money in your own name, and talk about money while things are calm. Get advice before you sign anything big, however sure you feel. A fair mediator is often worth every cent of the fee.',
     ],
     feelings: [
       'Inside, the strain feels like being pulled in two directions. Part of you wants peace and sweetness. Another part wants depth and control. You may swing between them, pleasing people one week and pushing hard the next. That swing can leave you unsure who you really are.',
       'You may also feel that love always comes with a cost. Every close bond seems to carry a hidden price. That belief often starts early, maybe with a parent whose love felt conditional. Naming it is the first step. A counselor can help you see where it came from and how to set it down.',
     ],
     actions: [
-      'In action, the strain can look like waiting for others to move first. You may let a partner make every decision, then resent the results. Or you may push others into choices to avoid facing your own. Either way, the power sits outside you.',
+      'In action, the strain can look like waiting for others to move first. You may let a partner make every decision, then resent the results. Or you may push others into choices to avoid facing your own. Either way, the power sits outside you. Try making one small choice a day on your own, like where to eat or which movie to watch, and build from there.',
       'You might also stay in a relationship out of fear more than love. Leaving feels impossible, and being alone feels unbearable. Small steps help here. Build friendships outside the relationship. Find a hobby that is yours alone. Each step returns some power to your own hands.',
     ],
   },
   growth: [
-    'The main lesson of Venus opposite Pluto is to hold both ends of the rope. You are allowed to be tender and strong at once. When you notice yourself giving all your power to a partner, take a little back. When you notice yourself gripping, loosen your hand one finger at a time.',
+    'Working with Venus opposite Pluto means holding both ends of the rope. You are allowed to be tender and strong at once. When you notice yourself giving all your power to a partner, take a little back. When you notice yourself gripping, loosen your hand one finger at a time.',
     'Watch your patterns in partners. If the same kind of person keeps showing up, ask what they carry for you. Maybe they hold the anger you never express, or the power you fear using. Owning those parts yourself changes who you attract, often within a year or two.',
-    'Talk about power openly. Who decides where to live? Who handles the money? Couples who talk about these things early fight less about them later. Fairness in love is something you build, one honest conversation at a time over a long stretch of years.',
-    'Finally, use the mirror kindly. Every intense bond teaches you something about yourself, even the painful ones. Keep what helped and let the rest go. Over time the mirror stops showing a stranger, and starts showing someone whole.',
+    'Talk about power openly. Who decides where to live? Who handles the money? Couples who talk about these things early fight less about them later. Fairness in love is something you build, one honest conversation at a time over a long stretch of years. A yearly check in over breakfast, with each of you naming one thing to change, keeps the scale from tipping.',
+    'Use the mirror kindly. Every intense bond teaches you something about yourself, even the painful ones. A hard former partner can become, in memory, a strange sort of teacher. Some people even write that person a thank you note they never send. Keep what helped and let the rest go. Over time the mirror stops showing a stranger, and starts showing someone whole.',
   ],
   bySign: [
     'Across Aries and Libra, the opposition pulls between self and partner. Aries wants to act alone and fast, while Libra wants harmony and fair play. With Pluto in Libra and Venus in Aries, as for many born from the early 1970s to the early 1980s, love can swing between bold independence and a deep need for partnership. A person with this placement might insist on separate vacations, then feel jealous of a partner\'s trip. Balance comes from honoring both pulls.',
