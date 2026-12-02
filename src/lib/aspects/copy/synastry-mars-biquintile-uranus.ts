@@ -92,7 +92,7 @@ export const SYNASTRY_MARS_BIQUINTILE_URANUS: AspectCopy = {
   },
   growth: [
     'The growth path for Mars bi-quintile Uranus is patience. This is a slow gift. Stay curious about each other through the years, and keep trying new things together, especially when life changes. The talent often shows up in moments of upheaval, when the pair must improvise and find they are good at it.',
-    'Build something unusual together. Pick a project that fits neither person alone, like a business that mixes your odd skills or a home built in a new way. The bi-quintile shines when two people combine talents that seemed unrelated. The stranger the mix, the more original the result.',
+    'Build something unusual together. Pick a project that fits neither person alone, like a business that mixes your odd skills or a home built in a new way. The bi-quintile shines when two people combine talents that seemed unrelated. The stranger the mix, the more original the result, and the more fun the work becomes.',
     'Learn each other\'s language. Spend time explaining how you think, and listen to how the other thinks. Misunderstandings fade with practice. Over years, the pair develop a kind of shorthand, a set of signals and shared jokes, that lets them act together with grace even in a crisis. Few pairs ever reach that ease.',
   ],
   faq: [

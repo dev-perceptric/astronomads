@@ -90,12 +90,12 @@ export const NEPTUNE_SQUARE_PLUTO: AspectCopy = {
     'For anyone holding the chart of a child born from 2055 to 2071, the gift is worth protecting. Teach them that disappointment is a teacher. Let them see adults who admit mistakes and fix them. A child who learns that ideals can be tested and kept will grow into an adult who leaves a place more honest than they found it.',
   ],
   bySign: [
-    'In cardinal signs, the square turns into bold action. Cardinal signs start things, so the clash between dream and power pushes people to launch something new. The later years of these squares fall here, with Neptune in Cancer or Capricorn and Pluto in Aries. From about 2066 to 2071, Neptune in Cancer will square Pluto in Aries, setting dreams of a safe home against the drive to fight and begin again. Picture a young adult who turns a family farm into a shelter for people who lost their homes to floods.',
+    'In cardinal signs, the square turns into bold action. Cardinal signs start things, so the clash between dream and power pushes people to launch something new. The later years of these squares fall here, with Neptune in Cancer or Capricorn and Pluto in Aries. From about 2067 to 2071, Neptune in Cancer will square Pluto in Aries, setting dreams of a safe home against the drive to fight and begin again. Picture a young adult who turns a family farm into a shelter for people who lost their homes to floods.',
     'In fixed signs, the square would dig in hard. Fixed signs hold on, so the clash would feel like a dream that refuses to move meeting a force that refuses to stop. No Neptune and Pluto square in fixed signs falls between 1400 and 2600, so read this for a chart far outside that span. Its people might spend decades on one cause, like a woman who fights a single factory over its smoke for thirty years and wins. Stubbornness would be their strength and their trap.',
     'In mutable signs, the square stays restless and searching. Mutable signs adapt, so the clash shows up as shifting beliefs and a hunger for truth. Most of these squares begin here, with Neptune in Gemini or Sagittarius and Pluto in Pisces. From about 2055 to 2065, Neptune in Gemini will square Pluto in Pisces, setting a flood of ideas and talk against deep currents of faith and loss. A teenager then might fact check rumors for a whole school. Scattered focus is the weak spot.',
   ],
   outOfSign:
-    'An out of sign square forms when the planets are 90 degrees apart but sit in signs of different modes. Most Neptune and Pluto squares make one as they move from mutable to cardinal signs. Around 2066 and 2067, Neptune will step into early Cancer while Pluto still slips back into the last degree of Pisces. Cancer and Pisces are both water signs, so the friction softens a little and turns more emotional. Picture a nurse who argues hard for her patients all day and then cries in the car.',
+    'An out of sign square forms when the planets are 90 degrees apart but sit in signs of different modes. Most Neptune and Pluto squares make one as they move from mutable to cardinal signs. In the middle 2060s, Neptune will step into early Cancer while Pluto lingers in the last degrees of Pisces. Cancer and Pisces are both water signs, so the friction softens a little and turns more emotional. Picture a nurse who argues hard for her patients all day and then cries in the car.',
   faq: [
     {
       q: 'What does Neptune square Pluto mean in a birth chart?',
@@ -115,7 +115,7 @@ export const NEPTUNE_SQUARE_PLUTO: AspectCopy = {
     },
     {
       q: 'What signs will the next Neptune square Pluto be in?',
-      a: 'From about 2055 to 2065, Neptune in Gemini squares Pluto in Pisces, a mutable square. Around 2066 Neptune moves into Cancer and Pluto into Aries, so the last years become a cardinal square. The houses in each child\'s chart will show where the pressure lands for them.',
+      a: 'From about 2055 to 2065, Neptune in Gemini squares Pluto in Pisces, a mutable square. In the middle 2060s Neptune moves into Cancer and Pluto into Aries, so the last years become a cardinal square. The houses in each child\'s chart will show where the pressure lands for them.',
     },
     {
       q: 'How does the square differ from the Neptune and Pluto sextile?',

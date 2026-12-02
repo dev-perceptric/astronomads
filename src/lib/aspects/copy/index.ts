@@ -351,6 +351,7 @@ import { JUPITER_BIQUINTILE_ASCENDANT } from './jupiter-biquintile-ascendant';
 import { SATURN_CONJUNCT_URANUS } from './saturn-conjunct-uranus';
 import { SATURN_SEXTILE_URANUS } from './saturn-sextile-uranus';
 import { SATURN_SQUARE_URANUS } from './saturn-square-uranus';
+import { SATURN_TRINE_URANUS } from './saturn-trine-uranus';
 import { SATURN_CONJUNCT_NEPTUNE } from './saturn-conjunct-neptune';
 import { SATURN_SEXTILE_NEPTUNE } from './saturn-sextile-neptune';
 import { SATURN_SQUARE_NEPTUNE } from './saturn-square-neptune';
@@ -412,6 +413,7 @@ import { PLUTO_CONJUNCT_MIDHEAVEN } from './pluto-conjunct-midheaven';
 import { PLUTO_SEXTILE_MIDHEAVEN } from './pluto-sextile-midheaven';
 import { PLUTO_SQUARE_MIDHEAVEN } from './pluto-square-midheaven';
 import { PLUTO_TRINE_MIDHEAVEN } from './pluto-trine-midheaven';
+import { PLUTO_OPPOSITE_MIDHEAVEN } from './pluto-opposite-midheaven';
 import { SYNASTRY_SUN_CONJUNCT_MOON } from './synastry-sun-conjunct-moon';
 import { SYNASTRY_SUN_SEXTILE_MOON } from './synastry-sun-sextile-moon';
 import { SYNASTRY_SUN_SQUARE_MOON } from './synastry-sun-square-moon';
@@ -1019,6 +1021,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-conjunct-uranus': SATURN_CONJUNCT_URANUS,
   'saturn-sextile-uranus': SATURN_SEXTILE_URANUS,
   'saturn-square-uranus': SATURN_SQUARE_URANUS,
+  'saturn-trine-uranus': SATURN_TRINE_URANUS,
   'saturn-conjunct-neptune': SATURN_CONJUNCT_NEPTUNE,
   'saturn-sextile-neptune': SATURN_SEXTILE_NEPTUNE,
   'saturn-square-neptune': SATURN_SQUARE_NEPTUNE,
@@ -1080,6 +1083,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-sextile-midheaven': PLUTO_SEXTILE_MIDHEAVEN,
   'pluto-square-midheaven': PLUTO_SQUARE_MIDHEAVEN,
   'pluto-trine-midheaven': PLUTO_TRINE_MIDHEAVEN,
+  'pluto-opposite-midheaven': PLUTO_OPPOSITE_MIDHEAVEN,
   'synastry-sun-conjunct-moon': SYNASTRY_SUN_CONJUNCT_MOON,
   'synastry-sun-sextile-moon': SYNASTRY_SUN_SEXTILE_MOON,
   'synastry-sun-square-moon': SYNASTRY_SUN_SQUARE_MOON,

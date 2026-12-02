@@ -91,12 +91,12 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
   ],
   bySign: [
     'In fire signs, the trine burns with faith and courage. Dreams turn into bold action, and deep change feels like an adventure. The short trines of 1589 to 1603 and 2082 to 2096 fall mostly here, with Neptune in Leo and Pluto in Aries. A child born in 2088 might grow up to found a theater that tours tiny villages and helps them tell their own stories. The risk is a faith so confident that it stops listening.',
-    'In earth signs, the trine grows slow and practical. Dreams take the shape of farms, buildings and healing that works through the body. During the long trine of the 1700s, Neptune in Taurus with Pluto in Virgo, and later Neptune in Virgo with Pluto in Capricorn, gave this tone. The 2082 trine ends here too, with Neptune in Virgo and Pluto in Taurus. Picture an herbalist who grows every remedy she sells. Stubborn routine is the weak spot.',
+    'In earth signs, the trine grows slow and practical. Dreams take the shape of farms, buildings and healing that works through the body. During the long trine of the 1700s, Neptune in Taurus with Pluto in Virgo, and later Neptune in Virgo with Pluto in Capricorn, gave this tone. The 2082 trine brushes earth at its very end, as Pluto reaches Taurus with Neptune in Virgo. Picture an herbalist who grows every remedy she sells. Stubborn routine is the weak spot.',
     'In air signs, the trine flows through ideas, talk and fairness. Deep change spreads through books, letters and debate. In the long trine of the 1700s, Neptune in Gemini with Pluto in Libra, and later Neptune in Libra with Pluto in Aquarius, carried this tone through decades of new thinking about rights and reason. A person with it might write pamphlets that change how a town thinks about the poor. The trap is living in the head.',
     'In water signs, the trine runs deepest. Feeling and power blend with almost no resistance, and compassion becomes a source of strength. The long trine of the 1700s passed through Neptune in Cancer with Pluto in Scorpio around the 1740s. People with this tone might heal through care, like a nurse who sits through the night with frightened patients and makes them feel at home. Moods are the weak point, since deep feelings can pool and go stale.',
   ],
   outOfSign:
-    'An out of sign trine forms when the planets sit 120 degrees apart in signs of two different elements. The next one comes near the end of the 2082 to 2096 trine. Around 2093 and 2094, Neptune will cross into early Virgo while Pluto stays in the last degrees of Aries. Virgo is earth and Aries is fire, so the flow feels a little less smooth. It mixes Aries courage with Virgo care. Picture a firefighter who also trains volunteers in first aid on weekends.',
+    'An out of sign trine forms when the planets sit 120 degrees apart in signs of two different elements. The next one comes near the end of the 2082 to 2096 trine. From about 2092 to 2096, Neptune will sit in early Virgo while Pluto finishes the last degrees of Aries. Virgo is earth and Aries is fire, so the flow feels a little less smooth. It mixes Aries courage with Virgo care. Picture a firefighter who also trains volunteers in first aid on weekends.',
   faq: [
     {
       q: 'What does Neptune trine Pluto mean in a birth chart?',
@@ -120,7 +120,7 @@ export const NEPTUNE_TRINE_PLUTO: AspectCopy = {
     },
     {
       q: 'What signs will the next Neptune trine Pluto be in?',
-      a: 'From 2082 into the early 2090s, Neptune sits in Leo and Pluto in Aries, a fire trine. Near the end, Neptune moves into Virgo while Pluto finishes Aries and then enters Taurus, closing with an earth trine. The houses in each chart will show where the flow is strongest.',
+      a: 'From 2082 into the early 2090s, Neptune sits in Leo and Pluto in Aries, a fire trine. Near the end, Neptune moves into Virgo while Pluto finishes Aries, and the trine brushes earth in its last months as Pluto reaches Taurus. The houses in each chart will show where the flow is strongest.',
     },
   ],
 };

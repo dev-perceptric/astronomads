@@ -115,7 +115,7 @@ export const SUN_OPPOSITE_CHIRON: AspectCopy = {
     },
     {
       q: 'Is Sun opposite Chiron a difficult aspect?',
-      a: 'It can be, mostly in relationships. You may swing between rescuing others and waiting to be rescued, or feel small beside confident people. Oppositions also bring balance once you learn to own both ends. Many people with this aspect become wise, fair and deeply kind partners and helpers.',
+      a: 'It can be, mostly in relationships. You may swing between rescuing others and waiting to be rescued, or feel small beside confident people. Oppositions also bring balance once you learn to own both ends. Many people with this aspect grow into fair and deeply kind partners and helpers.',
     },
     {
       q: 'How common is Sun opposite Chiron?',
