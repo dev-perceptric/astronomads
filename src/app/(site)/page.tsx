@@ -38,7 +38,7 @@ export default function Home() {
               <br />
               {words('Read yours to the minute.', 4)}
             </p>
-            <p className={`${s.heroAside} fade-up`} style={{ ['--fade-delay' as string]: '900ms' }}>
+            <p className={s.heroAside}>
               Free birth charts, drawn from the exact minute you arrived.
             </p>
           </div>

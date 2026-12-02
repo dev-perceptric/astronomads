@@ -86,7 +86,7 @@ function Side({ id, label, title, side, theme, strained = false }: { id: string;
           {p}
         </p>
       ))}
-      <ul className={`${s.lines} ${v.reveal}`} data-reveal style={{ ['--el' as string]: theme.color }}>
+      <ul className={s.lines} style={{ ['--el' as string]: theme.color }}>
         <li>
           <LineIcon kind="love" />
           <strong>Love</strong>
@@ -104,7 +104,7 @@ function Side({ id, label, title, side, theme, strained = false }: { id: string;
         </li>
       </ul>
       {subs.map(([key, heading, paras]) => (
-        <div key={key} className={v.reveal} data-reveal>
+        <div key={key}>
           <h3 id={`${id}-${key}`} className={s.sub}>
             {heading}
           </h3>
@@ -308,7 +308,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
               <OrbitWheel theme={theme} index={sign ? sign.index : house!.n - 1} ring={sign ? 'signs' : 'houses'} />
             </div>
             {copy.description.map((x, i) => (
-              <p key={i} className={`${z.para} ${v.reveal}`} data-reveal>
+              <p key={i} className={z.para}>
                 {x}
               </p>
             ))}
@@ -318,7 +318,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             </h2>
             <Side id="best" label={`${title}`} title={title} side={copy.best} theme={theme} />
 
-            <blockquote className={`${z.quote} ${v.reveal}`} data-reveal>
+            <blockquote className={z.quote}>
               {sign ? <Glyph name={sign.key as SignKey} size={26} color={color} weight={1.8} /> : <Glyph3D name={point.key} size={26} color={point.color} />}
               <p>{copy.quote}</p>
             </blockquote>
@@ -349,7 +349,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             </h2>
             <Scene kind="growth" theme={theme} label={`Working with ${title}`} />
             {copy.growth.map((x, i) => (
-              <p key={i} className={`${z.para} ${v.reveal}`} data-reveal>
+              <p key={i} className={z.para}>
                 {x}
               </p>
             ))}
@@ -357,7 +357,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             <h2 id="cheat-sheet" className={z.sectionTitle}>
               {title} cheat sheet
             </h2>
-            <div className={`${s.sheet} ${v.card} ${v.reveal}`} data-reveal>
+            <div className={`${s.sheet} ${v.card}`}>
               <div className={s.sheetArt}>
                 <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                   <Glyph3D name={point.key} size={56} color={point.color} ground="dark" />
@@ -417,7 +417,7 @@ export default function PlacementPage({ slug }: { slug: string }) {
             {famous.map((x, i) => {
               const face = (FACES as Record<string, { file: string; artist: string; license: string; source: string }>)[x.slug];
               return (
-                <li key={x.name} className={`${z.person} ${s.face} ${v.reveal}`} data-reveal style={{ transitionDelay: `${(i % 4) * 0.08}s` }}>
+                <li key={x.name} className={`${z.person} ${s.face}`}>
                   <span className={z.rank}>{String(i + 1).padStart(2, '0')}</span>
                   <span className={s.portrait} style={{ ['--tilt' as string]: `${((i * 37) % 9) - 4}deg` }}>
                     {face ? (

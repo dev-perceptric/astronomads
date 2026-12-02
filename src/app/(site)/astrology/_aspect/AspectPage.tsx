@@ -69,11 +69,11 @@ function howCommon(x: AspPoint, y: AspPoint, aspect: string): [string, string] {
   return ['Last and next', [past && `${past[0]} to ${past[1]}`, next && `${next[0]} to ${next[1]}`].filter(Boolean).join('; ')];
 }
 
-function Paras({ items, reveal = false }: { items: string[]; reveal?: boolean }) {
+function Paras({ items }: { items: string[] }) {
   return (
     <>
       {items.map((p, i) => (
-        <p key={i} className={`${z.para} ${reveal ? v.reveal : ''}`} data-reveal={reveal || undefined}>
+        <p key={i} className={z.para}>
           {p}
         </p>
       ))}
@@ -83,7 +83,7 @@ function Paras({ items, reveal = false }: { items: string[]; reveal?: boolean })
 
 function Lines({ items, color }: { items: [string, string][]; color: string }) {
   return (
-    <ul className={`${s.lines} ${v.reveal}`} data-reveal style={{ ['--el' as string]: color }}>
+    <ul className={s.lines} style={{ ['--el' as string]: color }}>
       {items.map(([k, t], i) => (
         <li key={k}>
           <LineIcon kind={(['love', 'career', 'money'] as const)[i]} />
@@ -115,7 +115,7 @@ function NatalSide({ id, title, side, theme, strained = false }: { id: string; t
         ]}
       />
       {subs.map(([key, heading, paras]) => (
-        <div key={key} className={v.reveal} data-reveal>
+        <div key={key}>
           <h3 id={`${id}-${key}`} className={s.sub}>
             {heading}
           </h3>
@@ -146,7 +146,7 @@ function SynSide({ id, title, side, theme, A, B, strained = false }: { id: strin
         ]}
       />
       {subs.map(([key, section, heading, paras]) => (
-        <div key={key} className={v.reveal} data-reveal>
+        <div key={key}>
           <h3 id={`${id}-${key}`} className={s.sub}>
             {heading}
           </h3>
@@ -154,7 +154,7 @@ function SynSide({ id, title, side, theme, A, B, strained = false }: { id: strin
           <Paras items={paras} />
         </div>
       ))}
-      <div className={v.reveal} data-reveal>
+      <div>
         <Scene kind="money" theme={theme} strained={strained} label={`How ${title} feels for each person`} section="Each person" />
         <h3 id={`${id}-a`} className={s.sub}>
           For the {A} person
@@ -331,11 +331,11 @@ export default function AspectPage({ slug }: { slug: string }) {
                 <div data-reveal className={v.reveal}>
                   <AspectDial kind="never" a={copy.a} b={copy.b} aspect={copy.aspect} variant="detail" widest={widest} />
                 </div>
-                <Paras items={copy.why} reveal />
+                <Paras items={copy.why} />
                 <h2 id="instead" className={z.sectionTitle}>
                   What to read instead
                 </h2>
-                <Paras items={copy.instead} reveal />
+                <Paras items={copy.instead} />
               </>
             ) : (
               <>
@@ -378,7 +378,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                 <div data-reveal className={v.reveal}>
                   <AspectDial kind={kind} a={copy.a} b={copy.b} aspect={copy.aspect} variant="detail" />
                 </div>
-                <Paras items={copy.description} reveal />
+                <Paras items={copy.description} />
 
                 {sg && copy.bySign?.length === sg.groups.length && (
                   <>
@@ -388,7 +388,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                     <p className={a.groupLead}>{GROUP_LEAD[m.key]}</p>
                     <SignGroups m={m} groups={sg.groups} texts={copy.bySign} />
                     {copy.outOfSign && (
-                      <div className={`${a.outOfSign} ${v.reveal}`} data-reveal style={{ ['--asp' as string]: m.color }}>
+                      <div className={a.outOfSign} style={{ ['--asp' as string]: m.color }}>
                         <h3>Out of sign</h3>
                         <p>{copy.outOfSign}</p>
                       </div>
@@ -410,7 +410,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                 </h2>
                 {copy.kind === 'natal' ? <NatalSide id="best" title={title} side={copy.best} theme={theme} /> : <SynSide id="best" title={title} side={copy.best} theme={theme} A={A.name} B={B.name} />}
 
-                <blockquote className={`${z.quote} ${v.reveal}`} data-reveal>
+                <blockquote className={z.quote}>
                   <Glyph name={m.glyph} size={26} color={m.color} weight={1.8} />
                   <p>{copy.quote}</p>
                 </blockquote>
@@ -446,12 +446,12 @@ export default function AspectPage({ slug }: { slug: string }) {
                   Working with {title}
                 </h2>
                 <Scene kind="growth" theme={theme} label={`Working with ${title}`} />
-                <Paras items={copy.growth} reveal />
+                <Paras items={copy.growth} />
 
                 <h2 id="cheat-sheet" className={z.sectionTitle}>
                   {title} cheat sheet
                 </h2>
-                <div className={`${s.sheet} ${v.card} ${v.reveal}`} data-reveal>
+                <div className={`${s.sheet} ${v.card}`}>
                   <div className={s.sheetArt}>
                     <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                       <Glyph3D name={A.key} size={48} color={A.color} ground="dark" />
@@ -515,7 +515,7 @@ export default function AspectPage({ slug }: { slug: string }) {
             {famous.map((x, i) => {
               const face = (FACES as Record<string, { file: string; artist: string; license: string; source: string }>)[x.slug];
               return (
-                <li key={x.name} className={`${z.person} ${s.face} ${v.reveal}`} data-reveal style={{ transitionDelay: `${(i % 4) * 0.08}s` }}>
+                <li key={x.name} className={`${z.person} ${s.face}`}>
                   <span className={z.rank}>{String(i + 1).padStart(2, '0')}</span>
                   <span className={s.portrait} style={{ ['--tilt' as string]: `${((i * 37) % 9) - 4}deg` }}>
                     {face ? (

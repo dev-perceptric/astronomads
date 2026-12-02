@@ -1,7 +1,6 @@
 import { Glyph, type SignKey } from '@/components/Glyph';
 import { ELEMENT_COLORS, SIGNS } from '@/lib/astro/constants';
 import type { AspMeta, HouseGroup, SignGroup } from '@/lib/aspects/meta';
-import v from '../_placement/scenes.module.css';
 import a from './aspect.module.css';
 
 /*
@@ -67,7 +66,7 @@ export function SignGroups({ m, groups, texts }: { m: AspMeta; groups: SignGroup
   return (
     <div className={a.groups}>
       {groups.map((g, i) => (
-        <article key={g.key} className={`${a.group} ${v.reveal}`} data-reveal style={{ transitionDelay: `${(i % 3) * 0.06}s` }}>
+        <article key={g.key} className={a.group}>
           <MiniDial lit={g.signs} m={m} />
           <div>
             <h3 className={a.groupTitle}>{g.title}</h3>
@@ -83,7 +82,7 @@ export function HouseGroups({ m, groups, texts }: { m: AspMeta; groups: HouseGro
   return (
     <div className={a.groups}>
       {groups.map((g, i) => (
-        <article key={g.key} className={`${a.group} ${v.reveal}`} data-reveal style={{ transitionDelay: `${(i % 3) * 0.06}s` }}>
+        <article key={g.key} className={a.group}>
           <MiniDial lit={g.houses.map((h) => h - 1)} m={m} houses />
           <div>
             <h3 className={a.groupTitle}>{g.title}</h3>
