@@ -522,6 +522,7 @@ import { NEPTUNE_OPPOSITE_CHIRON } from './neptune-opposite-chiron';
 import { NEPTUNE_CONJUNCT_NORTH_NODE } from './neptune-conjunct-north-node';
 import { NEPTUNE_SEXTILE_NORTH_NODE } from './neptune-sextile-north-node';
 import { NEPTUNE_SQUARE_NORTH_NODE } from './neptune-square-north-node';
+import { NEPTUNE_TRINE_NORTH_NODE } from './neptune-trine-north-node';
 import { NEPTUNE_CONJUNCT_ASCENDANT } from './neptune-conjunct-ascendant';
 import { NEPTUNE_SEXTILE_ASCENDANT } from './neptune-sextile-ascendant';
 import { NEPTUNE_SQUARE_ASCENDANT } from './neptune-square-ascendant';
@@ -542,6 +543,7 @@ import { PLUTO_SQUARE_CHIRON } from './pluto-square-chiron';
 import { PLUTO_TRINE_CHIRON } from './pluto-trine-chiron';
 import { PLUTO_OPPOSITE_CHIRON } from './pluto-opposite-chiron';
 import { PLUTO_QUINTILE_CHIRON } from './pluto-quintile-chiron';
+import { PLUTO_BIQUINTILE_CHIRON } from './pluto-biquintile-chiron';
 import { PLUTO_CONJUNCT_NORTH_NODE } from './pluto-conjunct-north-node';
 import { PLUTO_SEXTILE_NORTH_NODE } from './pluto-sextile-north-node';
 import { PLUTO_SQUARE_NORTH_NODE } from './pluto-square-north-node';
@@ -563,6 +565,7 @@ import { PLUTO_TRINE_MIDHEAVEN } from './pluto-trine-midheaven';
 import { PLUTO_OPPOSITE_MIDHEAVEN } from './pluto-opposite-midheaven';
 import { PLUTO_QUINTILE_MIDHEAVEN } from './pluto-quintile-midheaven';
 import { PLUTO_BIQUINTILE_MIDHEAVEN } from './pluto-biquintile-midheaven';
+import { CHIRON_CONJUNCT_NORTH_NODE } from './chiron-conjunct-north-node';
 import { CHIRON_CONJUNCT_ASCENDANT } from './chiron-conjunct-ascendant';
 import { CHIRON_SEXTILE_ASCENDANT } from './chiron-sextile-ascendant';
 import { CHIRON_SQUARE_ASCENDANT } from './chiron-square-ascendant';
@@ -570,6 +573,7 @@ import { CHIRON_TRINE_ASCENDANT } from './chiron-trine-ascendant';
 import { CHIRON_OPPOSITE_ASCENDANT } from './chiron-opposite-ascendant';
 import { CHIRON_QUINTILE_ASCENDANT } from './chiron-quintile-ascendant';
 import { CHIRON_BIQUINTILE_ASCENDANT } from './chiron-biquintile-ascendant';
+import { CHIRON_CONJUNCT_MIDHEAVEN } from './chiron-conjunct-midheaven';
 import { NORTH_NODE_CONJUNCT_ASCENDANT } from './north-node-conjunct-ascendant';
 import { NORTH_NODE_SEXTILE_ASCENDANT } from './north-node-sextile-ascendant';
 import { NORTH_NODE_SQUARE_ASCENDANT } from './north-node-square-ascendant';
@@ -1411,6 +1415,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'neptune-conjunct-north-node': NEPTUNE_CONJUNCT_NORTH_NODE,
   'neptune-sextile-north-node': NEPTUNE_SEXTILE_NORTH_NODE,
   'neptune-square-north-node': NEPTUNE_SQUARE_NORTH_NODE,
+  'neptune-trine-north-node': NEPTUNE_TRINE_NORTH_NODE,
   'neptune-conjunct-ascendant': NEPTUNE_CONJUNCT_ASCENDANT,
   'neptune-sextile-ascendant': NEPTUNE_SEXTILE_ASCENDANT,
   'neptune-square-ascendant': NEPTUNE_SQUARE_ASCENDANT,
@@ -1431,6 +1436,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-trine-chiron': PLUTO_TRINE_CHIRON,
   'pluto-opposite-chiron': PLUTO_OPPOSITE_CHIRON,
   'pluto-quintile-chiron': PLUTO_QUINTILE_CHIRON,
+  'pluto-biquintile-chiron': PLUTO_BIQUINTILE_CHIRON,
   'pluto-conjunct-north-node': PLUTO_CONJUNCT_NORTH_NODE,
   'pluto-sextile-north-node': PLUTO_SEXTILE_NORTH_NODE,
   'pluto-square-north-node': PLUTO_SQUARE_NORTH_NODE,
@@ -1452,6 +1458,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'pluto-opposite-midheaven': PLUTO_OPPOSITE_MIDHEAVEN,
   'pluto-quintile-midheaven': PLUTO_QUINTILE_MIDHEAVEN,
   'pluto-biquintile-midheaven': PLUTO_BIQUINTILE_MIDHEAVEN,
+  'chiron-conjunct-north-node': CHIRON_CONJUNCT_NORTH_NODE,
   'chiron-conjunct-ascendant': CHIRON_CONJUNCT_ASCENDANT,
   'chiron-sextile-ascendant': CHIRON_SEXTILE_ASCENDANT,
   'chiron-square-ascendant': CHIRON_SQUARE_ASCENDANT,
@@ -1459,6 +1466,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'chiron-opposite-ascendant': CHIRON_OPPOSITE_ASCENDANT,
   'chiron-quintile-ascendant': CHIRON_QUINTILE_ASCENDANT,
   'chiron-biquintile-ascendant': CHIRON_BIQUINTILE_ASCENDANT,
+  'chiron-conjunct-midheaven': CHIRON_CONJUNCT_MIDHEAVEN,
   'north-node-conjunct-ascendant': NORTH_NODE_CONJUNCT_ASCENDANT,
   'north-node-sextile-ascendant': NORTH_NODE_SEXTILE_ASCENDANT,
   'north-node-square-ascendant': NORTH_NODE_SQUARE_ASCENDANT,

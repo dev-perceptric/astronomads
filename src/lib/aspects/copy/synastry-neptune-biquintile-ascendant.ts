@@ -83,7 +83,7 @@ export const SYNASTRY_NEPTUNE_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     forA: [
       'For the Neptune person, strain can feel like holding a vision nobody asked for. You see the potential in the Ascendant person, and they seem busy or uninterested. You may feel your insight is wasted. Or you may push too hard, then pull back hurt when your encouragement feels like pressure to them.',
-      'Your best move is to offer your vision once, kindly, and then let go. Tell them what you see, as a gift with no strings attached. Then enjoy who they are today. Some seeds need years to sprout, and they sprout best without someone digging them up to check.',
+      'Your best move is to offer your vision once, kindly, and then let go. Tell them what you see, as a gift with no strings attached. Then simply enjoy who they are today. Some seeds need years to sprout, and they sprout best without someone digging them up to check.',
     ],
     forB: [
       'For the Ascendant person, strain can feel like being measured against a future self. The Neptune person seems to love who you might become more than who you are. That can leave you feeling never quite enough. You might resist their ideas just to prove you can choose your own path.',
