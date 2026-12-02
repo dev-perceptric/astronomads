@@ -52,14 +52,14 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
       "The trine also deepens with age. In youth it can feel like easy fun, a friend or partner who makes life lighter. In midlife it often turns into real teamwork on something that matters, like raising kids with open minds or caring for an aging parent with creativity. Late in life, many pairs with this trine say their bond feels like a long river that carried them both somewhere good.",
     ],
     forA: [
-      "For the Uranus person, the Neptune person feels like a calm harbor for a restless mind. Your ideas, which can seem too strange or too fast for others, land softly with them. They see the heart inside your plans. You may notice that you feel less defensive around them, and that you explain yourself less, because they already understand.",
+      "For the Uranus person, the Neptune person feels like a calm harbor for a restless mind. Your ideas, which can seem too strange or too fast for others, land softly with them. They see the heart inside your plans. You may notice that you feel less defensive around them, and that you explain yourself less, because they already understand what you meant.",
       "You also find that your inventions gain meaning. A gadget you built for fun turns into a tool for a friend who uses a wheelchair, because the Neptune person saw how it could help. Your talent for change starts to serve something larger than novelty. That shift can reshape a whole career over a few years, steering you toward work that feels kind as well as clever.",
       "The bond also gives you rest. With most people you feel you must keep moving or keep proving yourself. With the Neptune person, you can sit on a porch and say nothing for an hour and feel fully at peace. Those slow hours feed your best ideas later. Many Uranus people say this bond is the place where they recharge.",
     ],
     forB: [
       "For the Neptune person, the Uranus person feels like a breath of fresh air that never chills you. They bring new ideas and new chances without shaking your sense of safety. You find yourself trying things you had only imagined, like a pottery class at sixty or a move to a smaller, freer home. Change feels like an adventure instead of a threat.",
       "You also feel your dreams respected. When you talk about a vision, they lean in and ask how it would work. They help you find the first step without draining the magic. Over time you trust your own imagination more, because someone with a sharp mind takes it seriously. You may start sharing ideas at work that you used to keep private.",
-      "The bond helps you stay grounded in the present. The Uranus person's curiosity pulls you out of long daydreams and into real experience, like a strange little museum or a protest march on a cold morning. You come home with stories. Your inner world gets richer because your outer world got bigger, and you have them to thank.",
+      "The bond helps you stay grounded in the present. The Uranus person's curiosity pulls you out of long daydreams and into real experience, like a strange little museum or a protest march on a cold morning. You come home with stories. Your inner world gets richer because your outer world got bigger, and you have them to thank for the push.",
     ],
   },
   strained: {
@@ -84,9 +84,9 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
       "Sometimes one friend leans too much on the other's calm. The Uranus friend shows up only when life is chaotic and needs soothing. The Neptune friend gives comfort and never asks for anything back. Over years, the Neptune friend feels used, and the Uranus friend never knew. A simple question now and then, like how are you really, keeps the giving balanced.",
     ],
     conflict: [
-      "In the undeveloped form, conflict is avoided at almost any cost. Small hurts get swallowed to keep the peace. The Uranus person feels restless and says nothing. The Neptune person feels overlooked and says nothing either. Then, years in, one of them leaves suddenly, and the other is stunned. The calm surface hid a lot of unspoken weather.",
-      "When an issue does surface, both may try to smooth it over too quickly. One says, it is fine, really, and the other gladly agrees. The issue goes underground and comes back later, bigger. Slowing down helps: sit with the discomfort for ten minutes, ask what is really going on and let the answer be messy.",
-      "Some pairs use shared escapes instead of fights. After a tense day, they open a bottle and binge a show instead of talking. It feels like closeness. It is actually distance. A better habit is a short walk after any tense moment, phones left at home, with one rule: each says one true thing before they reach the corner.",
+      "In the undeveloped form, conflict is avoided at almost any cost. Small hurts get swallowed to keep the peace. The Uranus person feels restless and says nothing. The Neptune person feels overlooked and says nothing either. Then, years in, one of them leaves suddenly, and the other is stunned. The calm surface hid a lot of unspoken weather, and it broke all at once.",
+      "When an issue does surface, both may try to smooth it over too quickly. One says, it is fine, really, and the other gladly agrees. The issue goes underground and comes back months later, bigger and harder to name. Slowing down helps: sit with the discomfort for ten minutes, ask what is really going on and let the answer be messy for a while.",
+      "Some pairs use shared escapes instead of fights. After a tense day, they open a bottle and binge a show instead of talking. It feels like closeness. It is actually distance. A better habit is a short walk after any tense moment, phones left at home, with one rule: each says one true thing before they reach the corner shop.",
     ],
     longRun: [
       "Years in, the risk is a life that feels pleasant and unlived. The couple or the friends stay kind and never take the risks they once dreamed of. The cabin and the world trip both stay in the someday pile. Both feel a gentle regret that neither names. The trine still works at sixty or seventy; it simply needs someone to say, this year, let us actually go.",
@@ -100,7 +100,7 @@ export const SYNASTRY_URANUS_TRINE_NEPTUNE: AspectCopy = {
     ],
     forB: [
       "For the undeveloped Neptune person, the Uranus person can become a source of ideas you admire and never act on. You love their vision and float along with it, putting your own dreams on hold. Over time you may feel like a passenger in your own life. Choosing one dream of your own and taking a real step toward it puts you back in the driver's seat.",
-      "You may also avoid saying hard things to keep the peace. When the Uranus person makes a decision you dislike, you go along and feel hurt later. When they forget something important, you say nothing. Your silence keeps the calm and builds a hidden wall. Speaking up gently, even once a week, protects both the bond and you.",
+      "You may also avoid saying hard things to keep the peace. When the Uranus person makes a decision you dislike, you go along and feel hurt later. When they forget something important, you say nothing. Your silence keeps the calm and builds a hidden wall. Speaking up gently, even once a week, protects both the bond and you from a slow chill.",
       "Your best move is to bring structure to the dream. You are good at seeing the beautiful version of the future. Write it down, give it a date and ask the Uranus person to help with the first concrete step. They usually love a clear challenge. When you lead in this way, the trine turns into real progress for both of you.",
     ],
   },
