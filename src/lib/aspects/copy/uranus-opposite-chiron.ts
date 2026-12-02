@@ -44,7 +44,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
     ],
     feelings: [
       'Inside, the best of this opposition feels like holding two truths at once. You can want to run away and want to be held in the same hour, and you no longer judge yourself for it. That acceptance is hard won. Once you have it, inner storms pass faster, because neither side has to fight to be heard.',
-      'You also learn a lot about yourself through others. When someone annoys you deeply, you ask what part of you they reflect. A wild friend may show you your own hunger for freedom. A hurting friend may show you a wound you hid. Each mirror makes you more whole.',
+      'You also learn a lot about yourself through others. When someone annoys you deeply, you ask what part of you they reflect. A wild friend may show you your own hunger for freedom. A hurting friend may show you a wound you hid. Each mirror makes you a little more whole.',
     ],
     actions: [
       'In action, you are a balancer. You might plan a bold move, like starting your own business, and also build a support system before you leap. You weigh both ends before you act. Others see you as brave and sensible at once, which is a rare mix and a trusted one.',
@@ -64,7 +64,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
     },
     love: [
       'In love, the strain often looks like a repeat pattern. You fall for someone thrilling and free, and they disappear just when you need them. Or you fall for someone deeply hurt, and pour yourself into fixing them while your own needs fade. Each time it feels new. Each time it ends in the same sore place.',
-      'You may also swing between clinging and running. When a partner gets close, you feel trapped and pull away. When they step back, the old fear of being left flares and you chase. Partners feel confused, and so do you. The seesaw keeps both of you from resting.',
+      'You may also swing between clinging and running. When a partner gets close, you feel trapped and pull away. When they step back, the old fear of being left flares and you chase. Partners feel confused, and so do you. The seesaw keeps both of you from resting, even on good days.',
       'The way back is to notice which role you hand your partner. Ask yourself, "What part of me are they carrying?" Then take a little of it back. If they always bring the excitement, plan the next adventure yourself. If they always carry the hurt, share one of your own. Balance starts inside.',
     ],
     career: [
@@ -73,7 +73,7 @@ export const URANUS_OPPOSITE_CHIRON: AspectCopy = {
     ],
     money: [
       'With money, the strain often lives in shared accounts. A partner makes a sudden big purchase or a risky bet, and your old fear of losing everything flares. Or you are the one who leaps, and a partner\'s worry feels like a cage. Fights about money turn into fights about freedom and safety.',
-      'Clear agreements help most. Decide together how much each person can spend without asking, and keep a joint savings goal you both care about. Write it down. When the rules are fair and visible, the seesaw slows, and money stops being the place where old wounds play out.',
+      'Clear agreements help most. Decide together how much each person can spend without asking, and keep a joint savings goal you both care about. Write it down. When the rules are fair and visible, the seesaw slows, and money stops being the place where old wounds play out. Calm money talks become possible.',
     ],
     feelings: [
       'Inside, the strain feels like being split. Part of you longs to break free of everything. Another part aches to be cared for. You may feel guilty for each wish in turn, as if wanting one betrays the other. That inner tug can leave you tired and unsure what you really want.',

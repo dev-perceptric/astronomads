@@ -32,14 +32,14 @@ export const URANUS_TRINE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, this trine brings a relaxed, open style. You give partners room to be themselves, and you enjoy watching them change over the years. You are rarely jealous of a partner\'s friends or hobbies. A couple with this gift might each have their own weekend passions and still save Sunday night for a long walk together.',
       'You also bring a fresh outlook to old relationship rules. You and a partner can set up your life in a way that fits you both, even if it looks different from your parents\' marriage. Maybe you split chores by talent instead of tradition. Maybe one of you works from home while the other travels. It tends to work out.',
-      'Your relationships grow best when they keep learning. A new skill together, like sailing or learning a language, can keep the bond alive for decades. You make change feel like play. Partners often say life with you feels light, friendly and a little adventurous, in the best way.',
+      'Your relationships grow best when they keep learning. A new skill together, like sailing or learning a language, can keep the bond alive for decades. You make change feel like play. Partners often say life with you feels light, friendly and a little adventurous, in the best way. Laughter comes easily in your home.',
     ],
     career: [
       'At work, this trine helps you move with the times. You pick up new tools without fuss and often teach others. Careers in tech, science, media, social work and any field that keeps evolving can suit you. An accountant with this aspect might be the first in the firm to use new software, and then train the whole team.',
       'Your career may change shape several times, often smoothly. A side interest becomes a new role. A move opens a better job. You tend to find work that fits each stage of life. The path makes sense in hindsight, like a river that bends gently and keeps finding its way to the sea.',
     ],
     money: [
-      'With money, you tend to sense where value is heading. You might notice that people in your area want something new, like bike repairs or online lessons, and start offering it before the crowd. These early, calm moves can pay off well over time without a lot of risk.',
+      'With money, you tend to sense where value is heading. You might notice that people in your area want something new, like bike repairs or online lessons, and start offering it before the crowd. These early, calm moves can pay off well over time without a lot of risk. You rarely need to gamble.',
       'You also handle money changes with grace. A new job, a move or a shift in income rarely throws you. You adjust the budget and keep going. That steady flexibility helps you build wealth over the long run. Many people with this trine like money that buys freedom more than money that buys status.',
     ],
     feelings: [
@@ -55,7 +55,7 @@ export const URANUS_TRINE_NORTH_NODE: AspectCopy = {
     overview: [
       'The weak spot of this trine is that ease can turn into drift. Change comes so smoothly that you may stop steering. You go where life takes you, and it often takes you somewhere pleasant. Years later, you might wonder what you would have built if you had picked a direction and pushed.',
       'There can also be a mild detachment. Because change rarely hurts you, you may miss how much it hurts others. A friend struggles with a move, and you say, "it will be fine," a little too fast. Your calm is real. It helps to add patience for people who feel the ground shake harder.',
-      'As a generation, people with this trine can take progress for granted. They may assume new freedoms will last on their own and skip the work of protecting them. The way back is simple: use the gift on purpose, and lend a hand to people who find change hard.',
+      'As a generation, people with this trine can take progress for granted. They may assume new freedoms will last on their own and skip the work of protecting them. The way back is simple: use the gift on purpose, and lend a hand to people who find change hard. Ease shared is ease kept.',
     ],
     lines: {
       love: 'Easy love that drifts when it needs a deeper commitment.',
@@ -64,16 +64,16 @@ export const URANUS_TRINE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'In love, ease can make you a bit too relaxed. You give a partner space, and sometimes you give too much. They may want you to fight for the relationship once in a while. If things cool off, you might shrug instead of reaching out. A partner can feel like they matter less than your freedom.',
-      'You may also avoid the heavy talks. Since change feels easy to you, you might skip the long conversation about where the relationship is going. Then a partner surprises you with a choice you should have seen coming. Ask the big questions on purpose, even when life feels smooth.',
+      'You may also avoid the heavy talks. Since change feels easy to you, you might skip the long conversation about where the relationship is going. Then a partner surprises you with a choice you should have seen coming. Ask the big questions on purpose, even when life feels smooth. Smooth times are the best times for them.',
       'Sometimes you float between relationships without much thought. One ends, another begins, and each feels pleasant. Yet you might wonder why none go deep. Depth needs some friction and a choice to stay through the dull part. Your gift can carry a long love, if you decide to build one.',
     ],
     career: [
-      'At work, strain looks like talent without a target. You can do many things well, so you may never choose one to master. Others with less natural ease might pass you by simply by staying focused. A clear goal, written down, gives your gift a place to land.',
-      'You might also wait for the right wave instead of making one. Since luck has helped you before, you may lean on it too much. Some seasons call for hard, steady effort. Sending the applications and making the calls will turn your easy talent into real progress.',
+      'At work, strain looks like talent without a target. You can do many things well, so you may never choose one to master. Others with less natural ease might pass you by simply by staying focused. A clear goal, written down, gives your gift a place to land. Read it every Monday.',
+      'You might also wait for the right wave instead of making one. Since luck has helped you before, you may lean on it too much. Some seasons call for hard, steady effort. Sending the applications and making the calls will turn your easy talent into real progress. Luck likes a person who is already moving.',
     ],
     money: [
       'With money, this trine under strain can mean good ideas left on the shelf. You sense a trend early and then never act on it. Watching others profit from your idea stings. Next time, take one small step, like testing a product with friends, while the idea is still fresh.',
-      'You may also be casual about planning. Since money tends to work out, you might skip saving or ignore a retirement account. Ease today can turn into worry later. A simple automatic transfer each payday lets your future self enjoy the same calm you feel now.',
+      'You may also be casual about planning. Since money tends to work out, you might skip saving or ignore a retirement account. Ease today can turn into worry later. A simple automatic transfer each payday lets your future self enjoy the same calm you feel now. Set it once and forget it.',
     ],
     feelings: [
       'Inside, strain can feel like a flatness. Life is fine, yet nothing seems to really grab you. You float above the ups and downs, which is calm, but also a bit distant. Choosing something to care about deeply, like a cause or a craft, can bring color back to your days.',
@@ -85,9 +85,9 @@ export const URANUS_TRINE_NORTH_NODE: AspectCopy = {
     ],
   },
   growth: [
-    'The main lesson is to steer as well as flow. Your gift lets change carry you far. Choose where you want it to carry you. Write down one goal for the next five years, and let your easy adaptability work toward it instead of drifting.',
-    'Use your calm to help others. Many people find change frightening. You can make it feel safe. Teach the new skill, explain the new rule, walk a friend through a hard move. Your gift grows when you share it, and it builds deep bonds with the people you help.',
-    'Add a little friction on purpose. Take on a challenge that feels hard at first, like a tough class or a hard conversation. Trines get stronger when they meet some resistance. The skills you build there will make your natural ease even more useful.',
+    'The main lesson is to steer as well as flow. Your gift lets change carry you far. Choose where you want it to carry you. Write down one goal for the next five years, and let your easy adaptability work toward it instead of drifting. Check in with it each birthday.',
+    'Use your calm to help others. Many people find change frightening. You can make it feel safe. Teach the new skill, explain the new rule, walk a friend through a hard move. Your gift grows when you share it, and it builds deep bonds with the people you help. Someone will remember your patience for years.',
+    'Add a little friction on purpose. Take on a challenge that feels hard at first, like a tough class or a hard conversation. Trines get stronger when they meet some resistance. The skills you build there will make your natural ease even more useful. A river cuts its deepest path where it meets rock, and you can grow the same way.',
   ],
   bySign: [
     'In fire signs, the trine between Uranus and the North Node feels bold and hopeful. Change shows up as adventure, and you grow by jumping in. A person with this placement might sign up for a volunteer trip overseas on a whim and come home with a whole new career plan. Fire brings courage and warmth to new ideas. The risk is rushing ahead and leaving others behind, so remember to look back and invite them along.',

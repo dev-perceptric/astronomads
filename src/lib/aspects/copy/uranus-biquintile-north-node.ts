@@ -55,7 +55,7 @@ export const URANUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     overview: [
       'Under strain, this bi-quintile can feel like a gift that arrives too slowly. You sense you have something original to offer, but the world seems slow to notice. You may give up before your talent has a chance to ripen. The early years can feel like waiting for a train that keeps running late.',
       'You may also doubt your own view. Because your ideas mix old and new in unusual ways, others may dismiss them at first. If you hear that often, you may start to dismiss them too. The gift then stays hidden, and you may feel out of step with the people around you.',
-      'As a generation, people with this aspect can feel stuck between the past and the future, unsure where they belong. The way back is to trust the slow build. Keep notes, keep practicing, and keep showing up. The ripening is real, even when you cannot see it yet.',
+      'As a generation, people with this aspect can feel stuck between the past and the future, unsure where they belong. The way back is to trust the slow build. Keep notes, keep practicing, and keep showing up. The ripening is real, even when you cannot see it yet. Fruit on a tree looks hard and green for months before it turns sweet in a single week.',
     ],
     lines: {
       love: 'Restlessness in long love when renewal feels too slow.',
@@ -65,10 +65,10 @@ export const URANUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, strain can show up as impatience. A long relationship hits a flat stretch and you wonder if you should start over. Your gift is renewal, yet you may forget to use it at home. Before leaving, try one fresh change inside the bond, like a new weekly ritual or a talk about a dream you have both shelved.',
       'You may also feel misunderstood by partners. Your odd tastes and sudden hunches can confuse people who prefer plain plans. You might hide that side of yourself to keep the peace. Over time, that hiding builds distance. Share your strange ideas with your partner, even the small ones. Let them see the real you.',
-      'Sometimes you look back at past relationships with regret, wishing you had known then what you know now. That wish is natural with a late blooming aspect. Be kind to your younger self. They were gathering the very lessons that make your love wiser today.',
+      'Sometimes you look back at past relationships with regret, wishing you had known then what you know now. That wish is natural with a late blooming aspect. Be kind to your younger self. They were gathering the very lessons that make your love wiser today. Write one of those lessons down and share it with the person you love now.',
     ],
     career: [
-      'At work, strain often looks like frustration with slow progress. You see a better way, but no one listens. You may jump ship before your ideas have a track record. Try staying long enough to prove one small change works. That proof gives weight to your bigger ideas later.',
+      'At work, strain often looks like frustration with slow progress. You see a better way, but no one listens. You may jump ship before your ideas have a track record. Try staying long enough to prove one small change works. That proof gives weight to your bigger ideas later. A tidier filing system or a better sign on the door counts.',
       'You may also feel behind your peers. Others seem to find their path early while you wander. Remember that bi-quintile gifts often bloom later. Keep a notebook of ideas and lessons from each job. One day those notes may become the plan for the work you were meant to do.',
     ],
     money: [
@@ -77,18 +77,18 @@ export const URANUS_BIQUINTILE_NORTH_NODE: AspectCopy = {
     ],
     feelings: [
       'Inside, strain can feel like being out of step with your own time. You may feel too old for some things and too young for others, or sense that your ideas belong to a future that has yet to arrive. That can feel lonely. Find others who share your view, even if they are older or younger than you.',
-      'You may also feel restless about the wait. The gift seems close but unclear. That restlessness can push you into sudden, poorly timed changes. Try channeling it into steady practice instead. A daily walk with a notebook, collecting ideas, can turn waiting into gathering.',
+      'You may also feel restless about the wait. The gift seems close but unclear. That restlessness can push you into sudden, poorly timed changes. Try channeling it into steady practice instead. A daily walk with a notebook, collecting ideas, can turn waiting into gathering. The page fills up, and the wait starts to feel useful.',
     ],
     actions: [
-      'In action, strain shows up as scattered hunches. You chase one idea, then another, never letting any ripen. Pick one project and give it a full season. Watch how it grows when you return to it again and again. Bi-quintile gifts reward that kind of patient return.',
+      'In action, strain shows up as scattered hunches. You chase one idea, then another, never letting any ripen. Pick one project and give it a full season. Watch how it grows when you return to it again and again. Bi-quintile gifts reward that kind of patient return. Each visit, you see the project a little more clearly than the last time.',
       'You might also reinvent yourself on a whim, then regret it. A sudden move or career change can feel exciting and then leave you missing what you had. Before a big leap, ask what you could renew in your current life first. Often the fresh start you want is hiding in what you already have.',
     ],
   },
   growth: [
-    'The main lesson is to trust the slow build. Your gift ripens with time and experience. Keep collecting ideas, skills and lessons, even when they seem unrelated. One day they will click together into something only you could make.',
-    'Practice renewal in small ways. Rearrange a room, rework an old recipe, restore a piece of furniture. These small acts train your eye. They also remind you that your talent is real, even before it shows up in big ways in your career or public life.',
-    'Share your fresh view with others. Mentor someone younger. Help an older friend see a new idea in familiar terms. Your bridge between past and future can make change easier for everyone around you, and it often leads you straight toward your own path.',
-    'Be patient with your timing. Many people with this aspect find that their best work begins after forty. That is a strength, since you arrive with depth and perspective that early bloomers may lack. Let your second act be the one that carries your name.',
+    'The main lesson is to trust the slow build. Your gift ripens with time and experience. Keep collecting ideas, skills and lessons, even when they seem unrelated. One day they will click together into something only you could make. A box of odd puzzle pieces often turns out to hold one picture, and you are the one who sees it.',
+    'Practice renewal in small ways. Rearrange a room, rework an old recipe, restore a piece of furniture. These small acts train your eye. They also remind you that your talent is real, even before it shows up in big ways in your career or public life. Take a photo before and after.',
+    'Share your fresh view with others. Mentor someone younger. Help an older friend see a new idea in familiar terms. Your bridge between past and future can make change easier for everyone around you, and it often leads you straight toward your own path. Teaching sharpens your own eye, too.',
+    'Be patient with your timing. Many people with this aspect find that their best work begins after forty. That is a strength, since you arrive with depth and perspective that early bloomers may lack. Let your second act be the one that carries your name. The first act was the rehearsal, and nothing in it was wasted.',
   ],
   faq: [
     {

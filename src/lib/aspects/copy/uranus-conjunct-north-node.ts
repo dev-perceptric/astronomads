@@ -39,23 +39,23 @@ export const URANUS_CONJUNCT_NORTH_NODE: AspectCopy = {
       'Your career can also bend in sudden ways that turn out right. A layoff can push you into the field you were meant for. Your best moves often look strange on paper. Later they make perfect sense, like a trail that only shows its shape from the top of the hill.',
     ],
     money: [
-      'With money, this conjunction rewards bold, early choices. You may spot a trend while it is still small and back it. A side project built on a new idea can turn into your main income. Your gift is seeing value where others see a passing fad.',
+      'With money, this conjunction rewards bold, early choices. You may spot a trend while it is still small and back it. A side project built on a new idea can turn into your main income. Your gift is seeing value where others see a passing fad. You also know when to sell and move on.',
       'You also tend to earn in unusual ways. Freelance work, online shops or a mix of small jobs may suit you better than one steady paycheck. You like money that buys freedom. A savings fund named "my escape hatch" can keep you calm and ready for the next big leap.',
     ],
     feelings: [
-      'Inside, this aspect often feels like a pull toward something you can almost see. You sense that life has a next chapter, and you lean toward it. When things change, part of you relaxes. The change feels like proof that you are on track.',
-      'You also tend to wake up to yourself in sudden flashes. One morning you just know you are done with a job, a habit or an old belief. These flashes can feel strange at first. With practice, you learn to trust them and act on them calmly.',
+      'Inside, this aspect often feels like a pull toward something you can almost see. You sense that life has a next chapter, and you lean toward it. When things change, part of you relaxes. The change feels like proof that you are on track. Moving day, a new job or a fresh haircut can give you a lift that lasts for weeks.',
+      'You also tend to wake up to yourself in sudden flashes. One morning you just know you are done with a job, a habit or an old belief. These flashes can feel strange at first. With practice, you learn to trust them and act on them calmly. Many of your best choices began as one of these sudden knowings.',
     ],
     actions: [
-      'In action, you move fast when the moment is right. You can drop a plan that stopped working and pick up a better one in the same afternoon. That speed helps you catch chances other people miss while they are still thinking it over.',
-      'You also like to test things for yourself. Instead of taking advice on faith, you try the experiment. You might cut sugar for a month just to see what happens, then share what you learned. This hands on curiosity keeps you growing in every season of life.',
+      'In action, you move fast when the moment is right. You can drop a plan that stopped working and pick up a better one in the same afternoon. That speed helps you catch chances other people miss while they are still thinking it over. You still check the facts, just faster than most.',
+      'You also like to test things for yourself. Instead of taking advice on faith, you try the experiment. You might cut sugar for a month just to see what happens, then share what you learned. This hands on curiosity keeps you growing in every season of life. Your own life becomes the lab.',
     ],
   },
   strained: {
     overview: [
       'Under strain, the urge for change can become a habit with no direction. You may quit, move or start over every time life feels a little dull. Each break feels like growth in the moment. Later you look back and see a long line of fresh starts and very few finishes.',
-      'There can also be a tendency to live in shock mode. Sudden events seem to follow you, and you may start to brace for the next one. Some of these jolts come from outside. Others come from your own impulse to shake things up before anyone else can.',
-      'As a generation, people with this aspect can grow impatient with anything old. They may toss out good traditions along with stale ones. The way back is simple to say and harder to do: keep the parts that still work, and change the rest with a clear reason.',
+      'There can also be a tendency to live in shock mode. Sudden events seem to follow you, and you may start to brace for the next one. Some of these jolts come from outside. Others come from your own impulse to shake things up before anyone else can. Telling the two apart is a big part of the work.',
+      'As a generation, people with this aspect can grow impatient with anything old. They may toss out good traditions along with stale ones. The way back is simple to say and harder to do: keep the parts that still work, and change the rest with a clear reason. An old song can still be worth singing.',
     ],
     lines: {
       love: 'Pulling away when closeness starts to feel like a cage.',
@@ -63,30 +63,30 @@ export const URANUS_CONJUNCT_NORTH_NODE: AspectCopy = {
       money: 'Risky bets and sudden spending in the name of freedom.',
     },
     love: [
-      'In love, strain can show up as a fear of being pinned down. When a relationship gets serious, you might feel a sudden need for space. You may pick fights about small rules, or plan a solo trip right after a big step like moving in together.',
-      'You may also chase the thrill of the new person. Fresh love feels like growth, so the start of a romance can seem more real than the middle. Partners can feel like they are always auditioning. It helps to see that change can happen inside one relationship, too.',
-      'Another trap is cutting ties too fast. One hard talk and you are gone, sure that the bond was holding you back. Sometimes that is true. Often it is just a rough patch. Try waiting one week before any big decision about love. Let the shock settle first.',
+      'In love, strain can show up as a fear of being pinned down. When a relationship gets serious, you might feel a sudden need for space. You may pick fights about small rules, or plan a solo trip right after a big step like moving in together. The urge to flee can show up right when love is going well.',
+      'You may also chase the thrill of the new person. Fresh love feels like growth, so the start of a romance can seem more real than the middle. Partners can feel like they are always auditioning. It helps to see that change can happen inside one relationship, too. The same partner can surprise you for decades.',
+      'Another trap is cutting ties too fast. One hard talk and you are gone, sure that the bond was holding you back. Sometimes that is true. Often it is just a rough patch. Try waiting one week before any big decision about love. Let the shock settle first. Clear eyes make better choices than a racing heart.',
     ],
     career: [
-      'At work, the pull toward change can turn into job hopping. You love the first months in a new role, when everything is fresh. Then the routine sets in and you start looking at listings. Bosses may see talent and wonder if you will stay.',
+      'At work, the pull toward change can turn into job hopping. You love the first months in a new role, when everything is fresh. Then the routine sets in and you start looking at listings. Bosses may see talent and wonder if you will stay. Staying through one full cycle of a project, from start to finish, can change that view.',
       'You can also clash with rules for the sake of it. A slow process at work feels like an insult to your ideas. Pushing back has value, but picking every fight wears out your welcome. Choose the one rule that matters most and change it the right way, with data and allies.',
     ],
     money: [
-      'With money, strain can mean big swings. You may pour savings into a hot new idea because it feels like the future. Some bets pay off. Others vanish. If your gut says "now," give it a cooling off day and a set limit before you buy.',
-      'You might also spend to feel free. A sudden road trip or a new gadget can feel like a way out of a boring week. Build a small fund for these bursts. Then the urge has a place to go, and the rent money stays safe.',
+      'With money, strain can mean big swings. You may pour savings into a hot new idea because it feels like the future. Some bets pay off. Others vanish. If your gut says "now," give it a cooling off day and a set limit before you buy. Only bet what you can lose with a smile.',
+      'You might also spend to feel free. A sudden road trip or a new gadget can feel like a way out of a boring week. Build a small fund for these bursts. Then the urge has a place to go, and the rent money stays safe. Freedom feels better when it is paid for.',
     ],
     feelings: [
-      'Inside, strain can feel like a hum of restlessness. Even good days can feel too still. You may scroll for news, plans or new places to live just to feel the buzz of change. When the buzz fades, the unease comes right back.',
-      'Sudden flashes of insight can also feel like panic. One day you are sure you must change your whole life. Slow down when this happens. Write the idea down and look at it again in three days. Real guidance will still be there. Pure nerves will have faded.',
+      'Inside, strain can feel like a hum of restlessness. Even good days can feel too still. You may scroll for news, plans or new places to live just to feel the buzz of change. When the buzz fades, the unease comes right back. Try sitting with the stillness for ten minutes a day. It gets easier, and the calm starts to feel like rest.',
+      'Sudden flashes of insight can also feel like panic. One day you are sure you must change your whole life. Slow down when this happens. Write the idea down and look at it again in three days. Real guidance will still be there. Pure nerves will have faded. A trusted friend can help you tell which is which.',
     ],
     actions: [
-      'In action, strain often looks like starting over too often. You redo the plan, change the tools and switch the goal, all before the first version had time to work. Progress needs some sameness. A garden needs the same plants watered every day before it can surprise you.',
-      'You may also act in jolts, all or nothing. Weeks of calm, then one wild weekend where you change everything. Try smaller, steady steps. Change one habit a month. You will still grow fast, and the people around you will have time to keep up.',
+      'In action, strain often looks like starting over too often. You redo the plan, change the tools and switch the goal, all before the first version had time to work. Progress needs some sameness. A garden needs the same plants watered every day before it can surprise you. Give each plan at least a season.',
+      'You may also act in jolts, all or nothing. Weeks of calm, then one wild weekend where you change everything. Try smaller, steady steps. Change one habit a month. You will still grow fast, and the people around you will have time to keep up. Slow change sticks, and it lasts.',
     ],
   },
   growth: [
-    'The main lesson is to give your changes a purpose. Before each big leap, ask a simple question: what am I moving toward? If you can name it, go. If you are only running from boredom, stay a little longer and see what grows.',
-    'Learn to love some routine. Pick one daily habit that stays the same through every move and every new job, like a morning walk or a weekly call with an old friend. That steady thread lets the rest of your life change without falling apart.',
+    'The main lesson is to give your changes a purpose. Before each big leap, ask a simple question: what am I moving toward? If you can name it, go. If you are only running from boredom, stay a little longer and see what grows. Boredom often comes just before a breakthrough.',
+    'Learn to love some routine. Pick one daily habit that stays the same through every move and every new job, like a morning walk or a weekly call with an old friend. That steady thread lets the rest of your life change without falling apart. It also tells the people you love where to find you.',
     'Use your gift for others. Your generation tends to see the next step early. Share what you see in a way people can use. Teach a parent the new tool. Help a team test a better system. When your love of change helps others grow, it stops feeling lonely and starts feeling like a calling.',
   ],
   bySign: [

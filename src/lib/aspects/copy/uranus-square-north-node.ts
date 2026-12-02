@@ -32,7 +32,7 @@ export const URANUS_SQUARE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, this square teaches you to handle change as a pair. Relationships often meet a surprise early on, like a job offer in another city or a sudden family need. The couples who make it learn to talk fast and fair. You grow into a partner who can say, "this is hard, so let us make a plan," and mean it.',
       'You may also learn love by trial. Early relationships might have ended in a jolt, and each one showed you a step you missed. Maybe you learned to ask for space before you exploded. Maybe you learned to stay in the room during a fight. Later love benefits from all those lessons, even the painful ones.',
-      'You bring life and honesty to a partnership. You tend to say what everyone else is thinking. When a relationship falls into a rut, you notice first and push for change. With a partner who values that, your restless streak keeps the bond awake and real over many years.',
+      'You bring life and honesty to a partnership. You tend to say what everyone else is thinking. When a relationship falls into a rut, you notice first and push for change. With a partner who values that, your restless streak keeps the bond awake and real over many years. Honesty becomes a gift you give each other.',
     ],
     career: [
       'At work, this aspect makes you good at turnaround jobs. Broken systems, failing projects and teams in chaos can bring out your best. You see the odd fix that no one tried. A nurse with this square might redesign the shift chart that kept everyone exhausted, and suddenly the whole unit runs smoother and kinder.',
@@ -64,8 +64,8 @@ export const URANUS_SQUARE_NORTH_NODE: AspectCopy = {
     },
     love: [
       'In love, strain can look like sudden distance. Things are going well, then something small sets off a need to escape. You might go cold after a sweet weekend, or end things by text after a minor fight. Partners feel whiplash. You may feel it too, without knowing where the urge came from.',
-      'You may also pick partners who bring chaos. The thrill feels like aliveness, yet the constant drama drains you. Each breakup seems to come out of nowhere. Looking back, there were warnings you rushed past. Learning to read those early signs is often the skipped step in love.',
-      'Sometimes the conflict sits inside you. Part of you wants a stable home. Another part wants total freedom. You may swing between the two and blame your partner for whichever one you are missing. Naming both needs out loud, and making room for each, can calm the swings.',
+      'You may also pick partners who bring chaos. The thrill feels like aliveness, yet the constant drama drains you. Each breakup seems to come out of nowhere. Looking back, there were warnings you rushed past. Learning to read those early signs is often the skipped step in love. A slow start can save a lot of pain.',
+      'Sometimes the conflict sits inside you. Part of you wants a stable home. Another part wants total freedom. You may swing between the two and blame your partner for whichever one you are missing. Naming both needs out loud, and making room for each, can calm the swings. A weekend alone each month might be enough.',
     ],
     career: [
       'At work, strain often shows as clashing with authority. A rule seems silly, and you break it in front of the boss. You might be right about the rule. The timing still costs you. Learning when and how to push for change is part of the lesson this square brings.',
@@ -80,15 +80,15 @@ export const URANUS_SQUARE_NORTH_NODE: AspectCopy = {
       'You may also feel torn between your past and your future, unsure which one is really you. Old habits pull, new goals pull, and Uranus keeps flipping the table. Journaling can help. Write what each side wants. Often the skipped step shows up between them, something simple like learning to ask for help.',
     ],
     actions: [
-      'In action, strain looks like all or nothing. You either push hard or drop everything. A new workout plan lasts four intense days and then stops. A home project gets torn open and left half done for months. Smaller, steady steps will carry you further than another dramatic restart.',
+      'In action, strain looks like all or nothing. You either push hard or drop everything. A new workout plan lasts four intense days and then stops. A home project gets torn open and left half done for months. Smaller, steady steps will carry you further than another dramatic restart. Finish one room before you open the next wall.',
       'You may also act on shock instead of choice. A harsh email arrives and you reply in thirty seconds. A friend cancels and you cancel the friendship. Build a pause into your reactions. Wait an hour, or a night. Most choices made after that pause will be ones you are glad you made.',
     ],
   },
   growth: [
     'The main lesson is to find the skipped step. Look at where life keeps interrupting you. Is it money, love, work or health? The same kind of surprise often points to the same missing skill. Name it, then learn it on purpose, through a class, a mentor or plain practice.',
-    'Learn to choose your rebellions. You have a real gift for spotting what needs to change. Save your energy for the battles that matter, and fight them with patience and allies. One well planned change will do more good than ten angry exits.',
-    'Build a steady base. Routines, savings and a few trusted people give you somewhere to stand when the next surprise comes. With that base, a shock becomes a challenge instead of a crisis. You may even start to enjoy the turns, since you know you can handle them.',
-    'Be gentle with your past self. Many of your sudden moves made sense at the time. Thank the part of you that broke free, then teach it new tools. Growth here is less about fighting change and more about steering it, one calm choice at a time.',
+    'Learn to choose your rebellions. You have a real gift for spotting what needs to change. Save your energy for the battles that matter, and fight them with patience and allies. One well planned change will do more good than ten angry exits. Patience can be its own form of rebellion, and a very effective one.',
+    'Build a steady base. Routines, savings and a few trusted people give you somewhere to stand when the next surprise comes. With that base, a shock becomes a challenge instead of a crisis. You may even start to enjoy the turns, since you know you can handle them. The ground feels steadier under your feet.',
+    'Be gentle with your past self. Many of your sudden moves made sense at the time. Thank the part of you that broke free, then teach it new tools. Growth here is less about fighting change and more about steering it, one calm choice at a time. You hold the wheel now.',
   ],
   bySign: [
     'In cardinal signs, the square between Uranus and the North Node plays out through big starts and sudden turns in direction. Aries, Cancer, Libra and Capricorn all want to lead, and they each lead a different way. You may feel the clash between home and career, or between your own needs and a partner\'s. A person with this placement might accept a dream job abroad the same week their parent needs care. The lesson is learning to start things with others in mind, then follow through.',
@@ -96,7 +96,7 @@ export const URANUS_SQUARE_NORTH_NODE: AspectCopy = {
     'In mutable signs, the square scatters energy in many directions. Gemini, Virgo, Sagittarius and Pisces adapt fast, sometimes too fast. You may change plans so often that nothing gets a fair chance. A person with this placement might switch college majors four times and graduate late, yet with an unusual blend of skills that later lands a creative job. The lesson is picking one path long enough to learn it well, while staying flexible about the details.',
   ],
   outOfSign:
-    'Sometimes Uranus squares the North Node by degree from signs of two different modes. Picture Uranus at 28 degrees of Aries and the North Node at 1 degree of Leo. They sit 93 degrees apart, inside the 6 degree orb, yet one sign is cardinal and the other fixed. This out of sign square is real and still brings friction, though it feels less like a head on crash and more like a grinding gear. Read it through the two signs it touches. Here, the lesson might be learning to turn a sudden bold start into something that lasts, like a pop up bakery that grows into a shop.',
+    'Sometimes Uranus squares the North Node by degree from signs of two different modes. Picture Uranus at 28 degrees of Aries and the North Node at 1 degree of Leo. They sit 93 degrees apart, inside the 6 degree orb, yet one sign is cardinal and the other fixed. This out of sign square is real, though it feels more like a grinding gear than a head on crash. Read it through the two signs it touches. Here, the lesson might be to turn a sudden bold start into something that lasts, like a pop up bakery that grows into a shop.',
   faq: [
     {
       q: 'What does Uranus square North Node mean?',

@@ -39,15 +39,15 @@ export const URANUS_OPPOSITE_NORTH_NODE: AspectCopy = {
       'Many people with this aspect find their best work in roles that join innovation with care. A software designer who builds apps for elder care, or a teacher who brings new methods to a small school, fits the pattern. The work satisfies both ends of the axis: your freedom and your need to belong.',
     ],
     money: [
-      'With money, your instinct for freedom can help you avoid traps, like debt that ties you down. You prefer flexible choices. At its best, you add patience and teamwork. You learn to build wealth with a partner or a plan, rather than in sudden, solo leaps.',
-      'You might earn from your knack for what is new, then grow that income by staying with it. A freelancer who settles into one loyal set of clients, for example, often earns more than one who keeps chasing the next gig. Your growth lies in letting good things last.',
+      'With money, your instinct for freedom can help you avoid traps, like debt that ties you down. You prefer flexible choices. At its best, you add patience and teamwork. You learn to build wealth with a partner or a plan, rather than in sudden, solo leaps. A shared savings goal, like a house fund, can teach you that teamwork with money still leaves room to breathe.',
+      'You might earn from your knack for what is new, then grow that income by staying with it. A freelancer who settles into one loyal set of clients, for example, often earns more than one who keeps chasing the next gig. Your growth lies in letting good things last. Loyal clients often bring friends.',
     ],
     feelings: [
       'Inside, the best of this opposition feels like peace with yourself. You know who you are, and you no longer need to rebel to feel it. That security lets you soften. You can let people in, ask for help and admit when you need someone. Each time you do, you feel more whole.',
-      'You may also feel a growing joy in belonging. A club, a team, a faith group or a circle of friends can become a second home. Your independence stays intact. It simply finds a place to rest. That rest is something many free spirits never find, and you can.',
+      'You may also feel a growing joy in belonging. A club, a team, a faith group or a circle of friends can become a second home. Your independence stays intact. It simply finds a place to rest. That rest is something many free spirits never find, and you can. It feels like coming home.',
     ],
     actions: [
-      'In action, you mix bold moves with steady follow through. You still act fast when change is needed. Now you also stick around to help the change take root. You might start a community garden, then show up every Saturday for years to keep it alive and growing.',
+      'In action, you mix bold moves with steady follow through. You still act fast when change is needed. Now you also stick around to help the change take root. You might start a community garden, then show up every Saturday for years to keep it alive and growing. The staying is the new skill.',
       'You also act on behalf of others more than you used to. The energy that once went into breaking free now goes into helping someone else find their freedom. Mentoring a young person who feels like an outsider can be deeply meaningful for you, since you know that road well.',
     ],
   },
@@ -63,32 +63,32 @@ export const URANUS_OPPOSITE_NORTH_NODE: AspectCopy = {
       money: 'Freedom first spending that skips the long term plan.',
     },
     love: [
-      'In love, strain often looks like distance. You enjoy the start of a relationship, then feel a sudden urge to escape when it gets serious. You might go quiet for days or plan a solo trip right after a big step. Partners feel confused, and you may too.',
+      'In love, strain often looks like distance. You enjoy the start of a relationship, then feel a sudden urge to escape when it gets serious. You might go quiet for days or plan a solo trip right after a big step. Partners feel confused, and you may too. The urge often has more to do with old habits than with the person in front of you.',
       'You may also pick partners who are hard to pin down, so you never have to face your own fear of closeness. Or you pick partners who want more than you can give, then feel smothered. Both patterns keep you on the South Node side. Growth comes when you choose someone kind and let them stay.',
       'Sometimes you see a partner as the opposite of your freedom. Every request feels like a rule. Try hearing it as an invitation instead. When your partner asks for a weekly date night, they are asking to belong to your life. Saying yes can feel strange at first and good later.',
     ],
     career: [
-      'At work, strain shows up as lone wolf habits. You may resist teamwork, skip meetings or work around the rules. Your ideas might be brilliant, yet without allies they rarely get built. Others may see you as talented and hard to work with, which limits your growth.',
-      'You may also leave jobs as soon as they feel stable. The comfort zone of change can be its own trap. Staying put long enough to see a project through, or to earn trust, could open doors you never reached. Try one more year before your next jump.',
+      'At work, strain shows up as lone wolf habits. You may resist teamwork, skip meetings or work around the rules. Your ideas might be brilliant, yet without allies they rarely get built. Others may see you as talented and hard to work with, which limits your growth. Sharing credit can change that fast.',
+      'You may also leave jobs as soon as they feel stable. The comfort zone of change can be its own trap. Staying put long enough to see a project through, or to earn trust, could open doors you never reached. Try one more year before your next jump. You may be surprised by what opens up.',
     ],
     money: [
-      'With money, strain means spending for freedom and skipping the plan. A sudden trip or a big gadget feels like escape. Shared accounts or long term savings can feel like chains. Yet a simple plan can protect the very freedom you value most.',
+      'With money, strain means spending for freedom and skipping the plan. A sudden trip or a big gadget feels like escape. Shared accounts or long term savings can feel like chains. Yet a simple plan can protect the very freedom you value most. Savings are what let you leave a bad job or take a long trip without fear.',
       'You may also resist money help from others, like a partner\'s advice or a financial planner. Pride in going alone can cost you. Try one honest money talk with someone you trust. A fresh view from the other side of the axis often fixes problems you could never solve alone.',
     ],
     feelings: [
-      'Inside, strain can feel like loneliness wearing the mask of freedom. You tell yourself you like being alone, and some days that is true. On other days the silence weighs on you. Admitting that you want connection is the first step out of the old pattern.',
+      'Inside, strain can feel like loneliness wearing the mask of freedom. You tell yourself you like being alone, and some days that is true. On other days the silence weighs on you. Admitting that you want connection is the first step out of the old pattern. Saying it to one person you trust is the second.',
       'You may also feel a quick flash of panic when someone counts on you. A friend asks for a big favor, or a partner talks about the future, and your chest tightens. Breathe through it. You can say yes to closeness and keep your freedom too. The two can live together.',
     ],
     actions: [
-      'In action, strain often looks like escape. When life gets heavy, you leave, change plans or start over. Each exit feels clean. Over years, the pattern can leave a trail of unfinished bonds and projects. Notice the urge to run, and try staying one more day.',
-      'You may also act against groups just to stand apart. If everyone likes something, you dislike it on principle. That reflex can cost you friends and chances. Try joining in once in a while, without losing yourself. You might find you enjoy the parade after all.',
+      'In action, strain often looks like escape. When life gets heavy, you leave, change plans or start over. Each exit feels clean. Over years, the pattern can leave a trail of unfinished bonds and projects. Notice the urge to run, and try staying one more day. Then try one more.',
+      'You may also act against groups just to stand apart. If everyone likes something, you dislike it on principle. That reflex can cost you friends and chances. Try joining in once in a while, without losing yourself. You might find you enjoy the parade after all. Being part of a crowd for an afternoon takes nothing away from who you are.',
     ],
   },
   growth: [
     'The main lesson is to keep your freedom and add belonging. Your South Node gift is real, and you never need to give it up. The North Node simply asks you to share it. Join something. Stay with someone. Let people count on you, and count on them in return.',
-    'Watch the people who frustrate you most. They often carry the North Node lesson. The partner who wants more closeness, or the friend who loves tradition, may be showing you what you need to grow. Learn from them instead of running from them.',
-    'Practice small commitments. A weekly call with a parent, a monthly dinner with friends or a year long class can all build your belonging muscle. Each one teaches you that commitment can be freeing too, since it gives you people and places to come home to.',
-    'Use your old gift for others. Your feel for change and difference can help people who feel stuck or out of place. Mentor, guide, teach. When your independence turns into service, the two ends of the axis start working together.',
+    'Watch the people who frustrate you most. They often carry the North Node lesson. The partner who wants more closeness, or the friend who loves tradition, may be showing you what you need to grow. Learn from them instead of running from them. Ask them how they do it. Their answers may sound strange at first and make deep sense later.',
+    'Practice small commitments. A weekly call with a parent, a monthly dinner with friends or a year long class can all build your belonging muscle. Each one teaches you that commitment can be freeing too, since it gives you people and places to come home to. Start smaller than you think you need to.',
+    'Use your old gift for others. Your feel for change and difference can help people who feel stuck or out of place. Mentor, guide, teach. When your independence turns into service, the two ends of the axis start working together. You may find that helping one person feel less alone is the best use of everything you learned as an outsider.',
   ],
   bySign: [
     'Across Aries and Libra, this axis pulls between going alone and going together. If Uranus and the South Node sit in Aries, your old gift is bold independence, and growth lies in Libra\'s fairness and partnership. If Uranus sits in Libra, you may know how to keep relationships loose and modern, and growth lies in Aries\' courage to stand up for yourself. A person with Uranus in Aries might run solo for years, then find real joy in a business partnership built on trust.',

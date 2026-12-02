@@ -44,18 +44,18 @@ export const URANUS_QUINTILE_NORTH_NODE: AspectCopy = {
     ],
     feelings: [
       'Inside, this quintile feels best when you are making something. A good project can lift a bad mood within an hour. You may lose track of time at the workbench or the keyboard, and come out feeling calm and clear. That flow is a sign you are on track, so make room for it often.',
-      'You also feel proud of solving a puzzle in your own way. The pride is quiet and deep. It comes from knowing you found a path no one showed you. That inner glow builds self trust, which helps you take bolder steps toward the life you want.',
+      'You also feel proud of solving a puzzle in your own way. The pride is quiet and deep. It comes from knowing you found a path no one showed you. That inner glow builds self trust, which helps you take bolder steps toward the life you want. Keep a list of the puzzles you solved.',
     ],
     actions: [
-      'In action, you learn by doing. You would rather take a thing apart than read the manual. That hands on habit lets you master new skills fast. You might learn video editing by making silly clips for your nephew, then end up editing short films for local bands.',
-      'You also act with a sense of play. Experiments feel fun to you, and failure feels like data. You try, adjust and try again. That playful persistence is the real engine of this quintile. Talent gets you started. Practice carried out with joy is what turns it into mastery.',
+      'In action, you learn by doing. You would rather take a thing apart than read the manual. That hands on habit lets you master new skills fast. You might learn video editing by making silly clips for your nephew, then end up editing short films for local bands. Play is your classroom.',
+      'You also act with a sense of play. Experiments feel fun to you, and failure feels like data. You try, adjust and try again. That playful persistence is the real engine of this quintile. Talent gets you started. Practice carried out with joy is what turns it into mastery. Keep it fun.',
     ],
   },
   strained: {
     overview: [
       'Under strain, this quintile can stay a hidden talent. You might have a box of half finished projects in the closet, each one clever, none of them done. The gift needs practice to grow, and without it, it fades into a vague sense that you could have made something special.',
       'There can also be a habit of cleverness for show. You may come up with an odd fix just to prove you can, even when a simple one would work better. Others may admire the idea and still feel frustrated by the extra steps. Originality works best when it serves a purpose.',
-      'As a group, people with this aspect can get lost in tinkering and forget to share. They build brilliant things that no one ever sees. The way back is to finish one project, show it to a few people and let their response guide the next step.',
+      'As a group, people with this aspect can get lost in tinkering and forget to share. They build brilliant things that no one ever sees. The way back is to finish one project, show it to a few people and let their response guide the next step. Shared work grows faster.',
     ],
     lines: {
       love: 'Creative gestures that replace honest talk when love gets hard.',
@@ -65,7 +65,7 @@ export const URANUS_QUINTILE_NORTH_NODE: AspectCopy = {
     love: [
       'In love, strain can mean hiding behind cleverness. Instead of saying "I am hurt," you build a funny gift to smooth things over. The gift is sweet. The hurt stays. Partners may want the plain words more than the creative workaround. Try saying the simple thing first and saving the clever touch for later.',
       'You may also get so absorbed in a project that love takes a back seat. A partner waits while you finish one more step at the workbench. Over time, they may feel second to your craft. Set clear times for projects and clear times for each other. Both deserve your full attention.',
-      'Sometimes you try to fix a relationship like a machine. You look for the right tweak or system. People are more than puzzles. A partner may need you to just listen while they talk through a hard day. Your inventive mind can rest while your heart does the work.',
+      'Sometimes you try to fix a relationship like a machine. You look for the right tweak or system. People are more than puzzles. A partner may need you to just listen while they talk through a hard day. Your inventive mind can rest while your heart does the work. A hug can fix more than a clever system.',
     ],
     career: [
       'At work, strain shows up as unfinished work. You start a dozen smart ideas and finish none. A boss sees your talent and waits for results. Pick the one idea with the best chance and see it through. One finished project will do more for your career than ten brilliant drafts.',
@@ -80,14 +80,14 @@ export const URANUS_QUINTILE_NORTH_NODE: AspectCopy = {
       'You might also doubt your gift. Because your ideas come in odd shapes, others may miss their value, and you may start to agree. Find a few people who get your style. A maker group, an online forum or one trusted friend can remind you that your strangeness is a strength.',
     ],
     actions: [
-      'In action, strain often looks like scattered tinkering. You take something apart, get distracted and leave the pieces on the table for a month. Try finishing what you start before you begin something new. A simple list of open projects can help you see what needs closing.',
-      'You may also act odd just to stand out. A plain solution feels boring, so you choose the strange one. Sometimes that works. Other times it costs time and trust. Ask yourself whether the twist makes things better or just different. Keep the twists that really help.',
+      'In action, strain often looks like scattered tinkering. You take something apart, get distracted and leave the pieces on the table for a month. Try finishing what you start before you begin something new. A simple list of open projects can help you see what needs closing. Cross one off each week.',
+      'You may also act odd just to stand out. A plain solution feels boring, so you choose the strange one. Sometimes that works. Other times it costs time and trust. Ask yourself whether the twist makes things better or just different. Keep the twists that really help. Let the rest go without regret, since you will always have more ideas.',
     ],
   },
   growth: [
-    'The main lesson is to practice your gift on purpose. Set a regular time for making things, whether that is a Saturday morning in the garage or an hour each night at the computer. Quintiles grow through repetition. The more you make, the clearer your path becomes.',
-    'Finish and share. Pick one project at a time, complete it and show it to someone. Feedback helps your craft grow and connects your talent to the world. Many people with this aspect find that their path opens the moment they start sharing their work.',
-    'Let your inventions serve a need. Look for real problems around you, at home, at work or in your town. When your clever mind meets a real need, the result can change lives. That is where this quintile does its best work and where your growth feels most alive.',
+    'The main lesson is to practice your gift on purpose. Set a regular time for making things, whether that is a Saturday morning in the garage or an hour each night at the computer. Quintiles grow through repetition. The more you make, the clearer your path becomes. Even a bad project teaches you what to try next.',
+    'Finish and share. Pick one project at a time, complete it and show it to someone. Feedback helps your craft grow and connects your talent to the world. Many people with this aspect find that their path opens the moment they start sharing their work. Post it, show it or give it away.',
+    'Let your inventions serve a need. Look for real problems around you, at home, at work or in your town. When your clever mind meets a real need, the result can change lives. That is where this quintile does its best work and where your growth feels most alive. Start with one small need you see this week.',
   ],
   faq: [
     {
