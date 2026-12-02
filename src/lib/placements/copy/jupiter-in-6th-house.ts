@@ -68,7 +68,7 @@ export const JUPITER_IN_6TH_HOUSE: PlacementCopy = {
     },
     love: [
       "Over dinner, your partner mentions they feel tired lately. Before they finish, you are telling them about a new sleep routine, a better diet and a fitness app. You mean well, but they go quiet. They wanted comfort. Instead, they got a plan. Undeveloped, this placement can turn a partner into a project, or be too busy with work to show up for love at all.",
-      "From your partner's side of the table, the advice can sound like a quiz they are failing. They start hiding the late night snack or skipping the story about their sore knee, because every small complaint turns into homework. Jupiter in Virgo fusses over habits most of all. Jupiter in Pisces tends to give care past the point of comfort and then feel unseen. When the 7th house cusp falls in a fire sign, a partner may push back hard, which can be a useful wake up call.",
+      "Across the table, the advice can sound like a quiz they are failing. They start hiding the late night snack or skipping the story about their sore knee, because every small complaint turns into homework. Jupiter in Virgo fusses over habits most of all. Jupiter in Pisces tends to give care past the point of comfort and then feel unseen. When the 7th house cusp falls in a fire sign, a partner may push back hard, which can be a useful wake up call.",
       "The way back is simple and hard: sit with someone you love and do nothing useful together. Watch a movie, take a slow walk or lie in the grass. No fixing, no plans. For people with this placement, these quiet hours can feel strange at first, then turn into some of the warmest moments in a relationship.",
     ],
     career: [
