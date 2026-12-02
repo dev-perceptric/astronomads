@@ -30,7 +30,7 @@ export const SUN_TRINE_SATURN: AspectCopy = {
       money: 'Patient saving and wise choices that grow into lasting wealth.',
     },
     love: [
-      'In love, you offer something rare: steadiness with real warmth inside it. You show up, you stay, and you mean it. A partner of yours knows that the plans you make will happen. If you say you will be at the airport at six, you are there at a quarter to, holding two cups of coffee.',
+      'In love, you offer something rare: steadiness with real warmth inside it. You show up, and you stay for good. A partner of yours knows that the plans you make will happen. If you say you will be at the airport at six, you are there at a quarter to, holding two cups of coffee.',
       'Your love grows deeper with time. The early stage may feel low key, more like a good friendship than a fireworks show. Year by year, the bond thickens like the trunk of a tree. Couples where one partner has this trine often describe their marriage as a safe harbor in a rough world.',
       'You also handle the practical side of love with grace. Shared bills and long range plans feel natural to talk about. You might sit down with a partner on New Year\'s Day to sketch out the year ahead and actually enjoy it. That ease with structure gives the relationship a strong frame to grow inside.',
     ],

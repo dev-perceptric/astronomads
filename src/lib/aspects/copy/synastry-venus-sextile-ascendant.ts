@@ -14,13 +14,13 @@ export const SYNASTRY_VENUS_SEXTILE_ASCENDANT: AspectCopy = {
   },
   description: [
     "Venus shows what you enjoy and how you like to give love. It is the part of you that lights up at a pretty view or a kind face. The Ascendant is the degree rising in the east at your birth. It shapes your look and your manner, the first thing others meet before they know your story.",
-    "A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. It usually links signs of friendly elements, fire with air or earth with water. Astrologers call it the aspect of opportunity. It works like a gate left open a few inches. The help is real, and you still have to push.",
+    "A sextile is an angle of 60 degrees, one sixth of the circle. On our charts it counts within 4 degrees. It usually links signs of friendly elements, fire with air or earth with water. Astrologers call it the aspect of opportunity. It works like a gate left open a few inches. The help is real, and someone still has to lean on the gate.",
     "When one person's Venus sextiles the other's Ascendant, the Venus person likes the way the Ascendant person comes across. Venus often falls in the Ascendant person's 3rd or 11th house, the parts of a chart tied to talk and friendship. So affection tends to arrive through conversation and shared circles. A chat at the bus stop becomes a habit, and the habit becomes a bond.",
   ],
   quote: 'Your Venus leaves the gate open, and their smile finds the path in.',
   best: {
     overview: [
-      "At its best, Venus sextile Ascendant feels like easy company from the first hello. These two can talk at a crowded party as if they had known each other for years. Very little about it feels forced. The Venus person enjoys the Ascendant person's manner, and the Ascendant person feels liked without having to perform.",
+      "At its best, Venus sextile Ascendant feels like easy company from the first hello. These two can find a corner at a crowded party and talk until the hosts start stacking chairs. Very little about it feels forced. The Venus person enjoys the Ascendant person's manner, and the Ascendant person feels liked without having to perform.",
       "The gift here is a chance that keeps coming back. The pair keep running into each other at the gym, the school gate or a friend's birthday. Each meeting adds a little warmth. When one of them finally says 'Want to grab dinner?', the answer is usually yes, because the ground was ready long before.",
       "This contact rewards small effort. A text after a long day or a question about a sick parent goes a long way. The Venus person learns that their kindness lands well. The Ascendant person learns they can lean on that kindness. Used often, the sextile builds a bond that feels both light and strong.",
     ],
@@ -57,7 +57,7 @@ export const SYNASTRY_VENUS_SEXTILE_ASCENDANT: AspectCopy = {
   },
   strained: {
     overview: [
-      "Under strain, the sextile can sit unused. The two like each other, and both wait for the other to act. Months pass in pleasant chats and friendly waves. Neither one wants to risk a good thing by pushing it. The opening stays open, yet no one walks through, and the chance slowly fades.",
+      "Under strain, the sextile can sit unused. The two like each other, and each one hopes the other will make the move. Months pass in pleasant chats and friendly waves. Neither one wants to risk a good thing by pushing it. The opening stays open, yet no one walks through, and the chance slowly fades.",
       "The other strain is taking the ease for granted. Because things feel so simple, one person may stop trying. The Venus person stops offering praise, or the Ascendant person stops showing up for plans. Nothing breaks, yet the warmth cools a little each month. The way back is small, steady effort, made on purpose.",
     ],
     lines: {
@@ -80,7 +80,7 @@ export const SYNASTRY_VENUS_SEXTILE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Years in, the danger is a comfortable stall. The couple get along fine, yet growth stops. Each one has a separate world of work and hobbies, and they meet at dinner like friendly roommates. The warmth is still there, waiting, yet neither one reaches for it on an ordinary night.",
-      "The way back is to treat the sextile like a muscle. Plan one new thing each month, even something small, like a new hiking trail or a dish from a country neither has visited. Ask each other fresh questions. The contact responds fast to effort, and the old warmth often returns within weeks.",
+      "The way back is to treat the sextile like a muscle. Plan one new thing each month, even something small, like a new bakery across town or a free concert in the park. Ask each other fresh questions. This contact wakes quickly when someone tries, and the friendly glow tends to be back within weeks.",
     ],
     forA: [
       "For the Venus person, strain can feel like caring from the sidelines. You like the Ascendant person, and you show it in small ways, yet you hold back the bigger feelings. You may worry you are reading too much into a smile. Or you may give and give and wonder why nothing changes.",
@@ -116,11 +116,11 @@ export const SYNASTRY_VENUS_SEXTILE_ASCENDANT: AspectCopy = {
       a: 'It can be either, and often it is both in turn. Many couples with this contact began as friends, coworkers or neighbors. The sextile makes liking each other easy. Whether it turns romantic depends on other contacts and on the choices the two people make.',
     },
     {
-      q: 'Why does nothing seem to happen between us?',
+      q: 'Why are we stuck at friendly?',
       a: 'The sextile offers a chance and then waits. It rarely pushes anyone into action the way a conjunction or a square can. If both people hold back, the warmth stays at the level of friendly chats. Someone has to take the first clear step, and this contact gives that step good odds.',
     },
     {
-      q: 'Is a sextile weaker than a trine?',
+      q: 'How does a sextile compare with a trine?',
       a: 'It is milder, and some astrologers find it more useful. A trine flows on its own. A sextile needs a little effort, and that effort tends to build skill and commitment. Pairs who use their sextile often end up with a bond they feel they made together.',
     },
     {

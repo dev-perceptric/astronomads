@@ -47,7 +47,7 @@ export const SUN_CONJUNCT_SATURN: AspectCopy = {
       'There is also a deep pride in earned things. A degree finished at forty or a deck you built with your own hands adds to an inner store of self respect. That store grows every year. By midlife, many people with this aspect feel more at home in their own skin than they ever did at twenty.',
     ],
     actions: [
-      'In action, you move like a tortoise with a map. You plan first, then you go, and you rarely quit. A person with this conjunction might train for a marathon for a full year, logging every run in a small notebook. The steps are small. The total is huge. Others start faster and stop sooner, and you pass them somewhere around mile twenty.',
+      'In action, you move like a tortoise with a map. You plan first, and once you go, you rarely quit. A person with this conjunction might train for a marathon for a full year, logging every run in a small notebook. The steps are small. The total is huge. Others start faster and stop sooner, and you pass them somewhere around mile twenty.',
       'Your body often grows stronger with age, too. Saturn rules bones and teeth, and many people with this aspect take care of their frame with long walks and early bedtimes. They may look serious at twenty and fit at seventy. Discipline that once felt like a weight becomes a daily habit they would miss if it were gone.',
     ],
   },

@@ -5,7 +5,7 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
   a: 'venus',
   aspect: 'conjunction',
   b: 'asc',
-  essence: 'Your Venus rests on their rising degree: you find them lovely on sight, and they feel more at home in their own skin.',
+  essence: 'Your Venus rests on their rising degree: you find them lovely on sight, and they glow under your gaze.',
   intro:
     "Venus conjunct Ascendant in synastry means one person's Venus sits within a few degrees of the other person's Ascendant, the sign and degree that was rising at their birth. Venus is taste and affection. The Ascendant is the body, the face and the first impression. So the Venus person looks at the Ascendant person and sees their own idea of lovely walking through the door. The Ascendant person feels that warm gaze and softens. Many pairs with this contact remember the exact moment they met. It is one of the plainest signs of attraction in synastry, and it also asks both people to look past the surface.",
   keywords: {
@@ -40,14 +40,14 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     conflict: [
       "Fights under this contact tend to cool fast. It is hard to stay angry at a face you find lovely, and the Venus person feels that strongly. The Ascendant person also tends to look softer to them in the middle of an argument. One honest look across the kitchen table can end a quarrel that words were only making longer.",
-      "Making up is often physical and kind. A long hug works. So does a cup of tea set down without a word. The best repairs pair that warmth with a real talk afterward, so the reason for the fight gets heard as well as forgiven. Then the softness both people feel has something solid under it.",
+      "Making up is often physical and kind. A long hug works. So does a plate of buttered toast slid across the table as a peace offering. The best repairs pair that warmth with a real talk afterward, so the reason for the fight gets heard as well as forgiven. Then the softness both people feel has something solid under it.",
     ],
     longRun: [
       "Over the years, this contact helps attraction survive change. Faces age and bodies change shape. The Venus person tends to keep finding the Ascendant person lovely, because the pull was always about more than one season of looks. Couples with this contact often still reach for each other's hand in a crowd, decades after the first glance.",
       "Sharing a home tends to go smoothly on the surface. The two often agree on how a place should look, from the paint color to where the couch goes. Commitment grows strongest when the pair also talk about what lies under the surface, such as money worries or old family hurts. Then the beauty they share has deep roots.",
     ],
     forA: [
-      "For the Venus person, the Ascendant person is a pleasure to be near. You like how they look and how they move, and you feel lucky to see them up close. Your own taste feels confirmed. Being with them is like finding the exact shade of blue you had in your head for years and never saw in a store.",
+      "For the Venus person, simply being near the Ascendant person feels like a treat. You like how they look and how they move, and you feel lucky to see them up close. Your own taste feels confirmed. Being with them is like finding the exact shade of blue you had in your head for years and never saw in a store.",
       "You also get to show love easily. Your praise lands well, and your small gifts get used and worn. That makes you feel generous and good at loving. Watching the Ascendant person grow more confident around you brings a deep sense of reward, as if your affection had helped something bloom in the open air.",
     ],
     forB: [
@@ -88,7 +88,7 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
       "What helps you is widening your taste on purpose. Each week, notice one thing you love about them that no camera could catch. Then say it. Your Venus is strong, and when it reaches past the surface, your partner feels truly cherished. You feel more at peace too. Their kindness to a stranger counts, and so does their laugh at a bad joke.",
     ],
     forB: [
-      "For the Ascendant person, strain can feel like living under a spotlight. You feel admired, yet you also feel watched. You may dress for the Venus person's approval and lose track of your own style. Some days you wonder if they would still want you after a hard year. That question can sit in your chest for weeks.",
+      "For the Ascendant person, strain can feel like standing in a shop window. You feel admired, yet you also feel watched. You may dress for the Venus person's approval and lose track of your own style. Some days you wonder if they would still want you after a hard year. That question can sit in your chest for weeks.",
       "Your best move is to show up as you are, gently and often. Wear what you like. Share the worry out loud rather than hiding it behind a good outfit. Most Venus people answer with relief, because they want the real you, and your honesty gives them room to be real too.",
     ],
   },
@@ -98,7 +98,7 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
     "Keep shared beauty in daily life. Cook a pretty meal on a work night, or dress up once in a while for no reason at all. Let style be play. When both people feel free to change their look and still feel wanted, the conjunction turns into a lasting delight that grows with them.",
   ],
   bySign: [
-    "In Aries, your Venus sits on their Aries rising. Venus is in its detriment in Aries, so the Venus person loves in a direct, impatient way. The Ascendant person looks quick and sporty, and that energy is exactly what the Venus person wants. Attraction comes fast, often during something physical. Picture two people who meet at a climbing gym and agree to coffee before they reach the top of the wall. The task here is giving tenderness room to catch up with the rush.",
+    "In Aries, your Venus sits on their Aries rising. Venus sits uneasily in Aries, a sign of its detriment, and loves here in a direct, impatient way. The Ascendant person looks quick and sporty, and that energy is exactly what the Venus person wants. Attraction comes fast, often during something physical. Picture two people who meet at a climbing gym and agree to coffee before they reach the top of the wall. The task here is giving tenderness room to catch up with the rush.",
     "In Taurus, the Venus person's Venus is in a sign it rules, sitting right on a Taurus Ascendant. The Ascendant person looks calm and solid, with a slow, warm manner. The Venus person finds that steadiness deeply attractive. Comfort is the language here: soft fabric, good bread, an unhurried kiss. Two people might lose a whole morning sharing a bench at a farmers market. Stubborn habits are the risk, since both may resist any change in routine or look.",
     "In Gemini, your Venus lands on their Gemini rising, and the attraction lives in quick talk and bright eyes. The Ascendant person looks alert and youthful, always about to tell a story. The Venus person loves that motion. Flirting runs through jokes and texts. These two might strike up a chat in a long line at the post office and laugh the whole wait away. Restlessness is the trap, so fresh plans and new places keep the spark alive.",
     "In Cancer, Venus on a Cancer Ascendant feels tender and protective. The Ascendant person has a soft, open face and a caring manner, and the Venus person wants to hold and shelter them. Home is where this love shines. One pair might first connect while cooking for a sick friend, passing spoons back and forth in a small kitchen. Moods can swing, and the Ascendant person may hide a hurt behind a shell. Gentle words help both feel safe.",
@@ -124,7 +124,7 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Who feels what with this contact?',
-      a: 'The Venus person usually feels the attraction first: they like how the other person looks and moves. The Ascendant person feels admired and more at ease in their own body. Gender has nothing to do with it. When both people have Venus on the other one\'s Ascendant, the admiration flows both ways.',
+      a: 'The Venus person usually feels the attraction first: they like how the other person looks and moves. The Ascendant person feels admired and more at ease in their own body. Any gender can hold either role. When both people have Venus on the other one\'s Ascendant, the admiration flows both ways.',
     },
     {
       q: 'Can this contact show up between friends or family?',
@@ -132,7 +132,7 @@ export const SYNASTRY_VENUS_CONJUNCT_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is this aspect only about looks?',
-      a: 'It starts with looks and manner, because the Ascendant describes the body and the first impression. It can grow far deeper. Over time the Venus person often comes to love the way the Ascendant person handles life, from bad news to good luck. The surface is the doorway into everything else.',
+      a: 'It starts with looks and manner, because the Ascendant describes the body and the first impression. It can grow far deeper. Over months and years, the admiration tends to spread to the way the Ascendant person handles life, from bad news to good luck. The surface is the doorway into everything else.',
     },
     {
       q: 'What if the attraction fades?',

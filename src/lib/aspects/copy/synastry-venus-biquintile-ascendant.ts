@@ -14,7 +14,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
   },
   description: [
     "Venus describes your taste and the way you show love. It points to the faces, colors and manners that make you feel warm inside. The Ascendant is the degree that was rising in the east at your birth. It describes your body and your outward style, the part of you that walks into a room ahead of your words.",
-    "A bi-quintile spans 144 degrees, which is two of five even pie slices laid side by side. We count it only within 2 degrees of exact. It shares the quintile's link to creative skill, yet its gifts tend to work below the surface. They often show up later, after years of practice or plain living side by side.",
+    "A bi-quintile spans 144 degrees, which is two of five even pie slices laid side by side. We count it only within 2 degrees of exact. It shares the quintile's link to creative skill, yet it works out of sight, like roots before the first green shoot. They often show up later, after years of practice or plain living side by side.",
     "Across two charts, Venus bi-quintile Ascendant makes for an unusual kind of attraction. The two signs involved often have little in common, so the pull can feel unlikely at first. The Venus person notices something in the Ascendant person that others walk past. Over time, that eye helps the Ascendant person grow into their own looks and manner, the way a glaze on a pot changes in the heat of the kiln and comes out richer.",
   ],
   quote: 'Some beauty takes years to show. Your Venus saw it on the first day and waited.',
@@ -30,7 +30,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
       conflict: 'Slow repairs that leave the bond stronger and more graceful.',
     },
     attraction: [
-      "Attraction under the bi-quintile is often a slow burn. The Venus person may feel drawn to the Ascendant person without knowing why. They might be an odd match on paper, with different styles and different crowds. Yet the Venus person keeps looking. Something about the Ascendant person's face or manner holds a beauty that takes time to name.",
+      "This attraction tends to warm by degrees, like a stone in the afternoon sun. The Venus person keeps glancing back at the Ascendant person and has no idea why. They might be an odd match on paper, with different styles and different crowds. Yet the Venus person keeps looking. Something about the Ascendant person's face or manner holds a beauty that takes time to name.",
       "For the Ascendant person, this kind of attention can feel puzzling at first. They may wonder what the Venus person sees. Over months, the steady admiration starts to sink in. Romance unfolds gently, through long letters or late night talks on a back step. Many couples with this contact say they fell in love slowly, almost without noticing.",
       "Desire deepens with time. The longer these two are together, the more the Venus person finds to love about how the Ascendant person looks and moves. The Ascendant person, in turn, starts to feel truly attractive, sometimes for the first time. A couple might look at photos from their first year and laugh at how much more themselves they look now.",
     ],
@@ -44,7 +44,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Over the years, the bi-quintile is a gift that keeps opening. Many couples with this contact say their bond feels richer at fifty than it did at twenty five. The Venus person's admiration has helped the Ascendant person bloom. Their home and their style as a pair often grow more striking with time.",
-      "Commitment feels like tending something rare. Neither person may have expected this bond to last, given how unlikely it seemed at first. Yet it does, and it deepens. Couples with this contact often find new talents together in later life, such as hosting long dinners for friends or restoring an old house room by room.",
+      "Commitment feels like tending something rare. Neither person may have expected this bond to last, given how unlikely it seemed at first. Yet it does, and it deepens. Couples with this contact often find new talents together in later life, such as hosting long dinners for friends or tending an orchard that took ten years to fruit.",
     ],
     forA: [
       "For the Venus person, the Ascendant person is a hidden wonder. You see beauty in them that others miss, and you feel lucky to be the one who sees it. You may struggle to explain it to friends. Watching the Ascendant person grow into that beauty over the years becomes one of the deepest pleasures of your life.",
@@ -52,7 +52,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     ],
     forB: [
       "For the Ascendant person, the Venus person can feel like the first person who truly saw you. Their admiration may feel strange at first, even hard to believe. Over time it sinks in. You start to carry yourself with more grace, as if their eyes had taught your body a new way to stand.",
-      "You also find yourself growing into a style that feels like your own. With the Venus person's steady support, you try new things and keep the ones that fit. Years later, you may catch your reflection in a shop window and like the person you see, and know they helped you get there.",
+      "You also find yourself growing into a style that feels like your own. With the Venus person's steady support, you try new things and keep the ones that fit. Years later, you may catch your reflection in a train window and like the person you see, and know they helped you get there.",
     ],
   },
   strained: {
@@ -112,7 +112,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Is a bi-quintile weaker than a quintile?',
-      a: 'It is subtler and often slower. Both belong to the fifth harmonic and point to talent. The quintile tends to show its gift through active practice. The bi-quintile often shows its gift later, sometimes after years together, and it can feel more mysterious.',
+      a: 'It is subtler and often slower. The two share the same family of creative angles. A quintile tends to show its gift once you start working at it. The bi-quintile often shows its gift later, sometimes after years together, and it can feel more mysterious.',
     },
     {
       q: 'Can this contact show up in friendships or families?',
@@ -120,7 +120,7 @@ export const SYNASTRY_VENUS_BIQUINTILE_ASCENDANT: AspectCopy = {
     },
     {
       q: 'Why does this bond feel better now than when we met?',
-      a: 'That is a classic sign of the bi-quintile. Its gifts tend to unfold over time. As both people grow and practice loving each other, the shared grace becomes clearer. Many couples with this contact say the best years came later.',
+      a: 'That pattern fits the bi-quintile well. Its gifts tend to unfold over time. As both people grow and practice loving each other, the shared grace becomes clearer. Many couples with this contact say the best years came later.',
     },
   ],
 };

@@ -14,7 +14,7 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
   },
   description: [
     "Venus is the planet of what we love. It points to the colors, faces and manners that make your heart lift, and to the way you show care. The Ascendant is the degree that was rising in the east when you were born. It speaks for your body and your style, the outer shape that people meet before they know you well.",
-    "A square is an angle of 90 degrees, one quarter of the circle. On our charts it counts within 6 degrees. It usually links two signs of the same mode that want different things. Squares bring friction. The two points press against each other, and that pressure turns into action and growth when people work with it on purpose.",
+    "A square is an angle of 90 degrees, one quarter of the circle. On our charts it counts within 6 degrees. It usually joins two signs that share a mode yet aim in different directions. Squares bring friction. The two points press against each other, and that pressure turns into action and growth when people work with it on purpose.",
     "When one person's Venus squares the other's Ascendant, the Venus person likes what they see, yet something in it rubs against their taste. Venus often lands near the top or bottom of the Ascendant person's chart, close to the 10th or 4th house, so the feeling also touches public life or home. The pull is strong and a little restless. Both people get a chance to stretch.",
   ],
   quote: 'Your Venus wants to straighten the picture, and their Ascendant keeps it at its own angle. In time, you both learn to like the tilt.',
@@ -26,7 +26,7 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
     ],
     lines: {
       attraction: 'Chemistry that comes from contrast and stays fresh.',
-      friendship: 'A friend who tells you the truth about the outfit and makes you laugh about it.',
+      friendship: 'The friend whose honest verdict on your coat ends in a fit of giggles.',
       conflict: 'Heated words that end in a better plan.',
     },
     attraction: [
@@ -47,7 +47,7 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
       "Because Venus often sits near the Ascendant person's 4th or 10th house, the bond may also shape home life or public life. The Venus person might help the Ascendant person dress for a big promotion or turn a rented flat into a warm home. Commitment grows as the pair learn that their differences make them a stronger team.",
     ],
     forA: [
-      "For the Venus person, the Ascendant person is a puzzle you want to solve. You are drawn to them, and some part of their style rubs you the wrong way. That mix keeps you curious. You may notice your own ideas of beauty starting to shift as you get to know them better, one surprise at a time.",
+      "For the Venus person, the Ascendant person is a riddle you keep turning over. You are drawn to them, and some part of their style rubs you the wrong way. That mix keeps you curious. You may notice your own ideas of beauty starting to shift as you get to know them better, one surprise at a time.",
       "You also learn to love with an open hand. The square teaches you that admiring someone means enjoying them as they are, and offering ideas only when asked. When you get this right, you feel a deeper kind of love, one that grows from respect as well as attraction. It tends to last longer, too.",
     ],
     forB: [
@@ -81,7 +81,7 @@ export const SYNASTRY_VENUS_SQUARE_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Years in, the risk is a slow wearing down. The Ascendant person may lose confidence after years of small notes. Or the Venus person may feel tired of a partner who brushes off their taste. Both feel unseen, in different ways, and the attraction dims under the weight of old grudges.",
-      "The fix is to treat the square as a shared project. Agree on areas where each one has the final say, such as one choosing the art and the other the furniture. Praise each other's style in front of friends. Couples who do this often find the friction becomes a private joke, a sign of how far they have come.",
+      "The fix is to treat the square as a shared project. Agree on areas where each one has the final say, such as one choosing the art and the other the furniture. Praise each other's style in front of friends. Pairs who manage this often see the friction turn into a private joke, a sign of how far they have come.",
     ],
     forA: [
       "For the Venus person, strain can feel like an itch that keeps coming back. You love the Ascendant person, and still something about their look or manner bothers you. You may feel guilty for that, or you may keep trying to fix it. Either way, it pulls your attention from the real person in front of you.",

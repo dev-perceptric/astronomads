@@ -35,7 +35,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
       "Romance often has a playful side, since Venus here touches the Ascendant person's house of fun or of adventure. These two might plan dates around music or travel. A weekend in a new city, or a night of bowling in borrowed shoes, can become a favorite memory. Pleasure comes easily, and both share it.",
     ],
     friendship: [
-      "As friends, these two have an easy rhythm. They can sit on a porch swing for an hour without needing to fill the silence. The Venus friend enjoys the Ascendant friend's style and manner, and the Ascendant friend feels at home with them. Old friends with this contact often pick up right where they left off, even after years apart.",
+      "As friends, these two have an easy rhythm. They can share a porch swing through a long summer dusk and feel no urge to talk. The Venus friend enjoys the Ascendant friend's style and manner, and the Ascendant friend feels at home with them. Old friends with this contact often pick up right where they left off, even after years apart.",
       "In a couple, the friendship side runs on shared fun. They like the same kind of outing, maybe a lazy breakfast and a stroll through a flea market. Talk flows without effort. Cousins or siblings with this contact tend to be the ones who organize the family trips and make them feel like holidays for everyone.",
     ],
     conflict: [
@@ -66,7 +66,7 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
       conflict: 'Hard talks skipped to keep the peace.',
     },
     attraction: [
-      "In romance, the strain is often a slow fade. The attraction holds, yet it dims through lack of attention. The Venus person stops noticing the Ascendant person's new haircut. The Ascendant person stops dressing up for dates. Each assumes the other is fine. Months later, both feel a little unseen and a little lonely.",
+      "In romance, the strain is often a slow fade. The attraction holds, yet it dims through lack of attention. The Venus person stops noticing the Ascendant person's new haircut. The Ascendant person wears the same gray hoodie to every dinner out. Each assumes the other is fine. Months later, both feel a little unseen and a little lonely.",
       "Comfort can also turn into indulgence. These two may enjoy rich meals and long lazy weekends a bit too much. Pleasure is part of the bond, and that is good, yet it can crowd out effort and growth. The romance stays sweet and starts to feel a bit sticky, like dessert eaten every single night.",
       "Desire returns with a little intention. Plan a real date, with nice clothes and a new place. Say out loud what you find attractive about each other. The trine responds quickly to small efforts, so even one thoughtful evening can bring back the glow that made this bond so easy at the start.",
     ],
@@ -87,27 +87,27 @@ export const SYNASTRY_VENUS_TRINE_ASCENDANT: AspectCopy = {
       "What helps you is choosing to notice. Each day, find one thing about them you enjoy, and say it. Your Venus works best when it is active. A little effort brings back the delight that made this bond feel so easy, and it often comes back faster than you expect.",
     ],
     forB: [
-      "For the Ascendant person, strain can feel like being taken for granted. You feel liked, yet less seen. The Venus person's warmth is steady, and steady can start to feel like background noise. You may miss the early days when every glance felt special. You might even start to wonder if they still see you at all.",
+      "For the Ascendant person, strain can feel like being taken for granted. You feel liked, yet less seen. The Venus person's warmth is steady, and steady can start to feel like background noise. You may long for the first months, when a single look across the room made your day. You might even start to wonder if they still see you at all.",
       "Your best move is to invite fresh attention. Plan a date, or try a new look. The Ascendant is about showing up, and showing up in a new way can wake the Venus person's eye. Most Venus people respond with real delight, and they may thank you for the nudge.",
     ],
   },
   growth: [
     "The growth path for Venus trine Ascendant is learning to treasure ease without leaning on it. The flow between these two is a real gift, the kind many couples wish for. The work is noticing it and adding effort where the trine invites it. Ease plus care makes something rare.",
     "Practice small, deliberate kindness. The Venus person can keep saying what they love about the Ascendant person, even after years. The Ascendant person can keep showing up with fresh energy. A thank you for a cooked dinner counts as much as a big gift. These habits turn natural ease into a lasting bond.",
-    "Use the trine's talent for fun and adventure. Take a class in something neither of you knows, or plan a long drive to a town you have only seen on a map. Let the easy rhythm carry you into new places, so the bond keeps growing along with you both.",
+    "Use the trine's talent for fun and adventure. Take a class in something neither of you knows, or drive out to the lake town your grandparents always talked about. Let the easy rhythm carry you into new places, so the bond keeps growing along with you both. Ease is a fine engine for discovery.",
   ],
   bySign: [
     "In fire signs, your Venus and their Ascendant both burn bright, like Venus in Sagittarius with a Leo Ascendant, or Venus in Aries with a Sagittarius Ascendant. The ease here is playful and bold. The Venus person loves the Ascendant person's confident energy, and the Ascendant person feels cheered on. These two might decide at midnight to drive two hours to watch a meteor shower, and call it one of their best nights. The risk is restlessness, so some calm time together helps.",
     "In earth signs, your Venus and their Ascendant share a love of comfort and steady pleasure, like Venus in Taurus with a Capricorn Ascendant, or Venus in Virgo with a Taurus Ascendant. The flow feels solid and sensual. The Venus person admires the Ascendant person's calm, capable manner. Love shows through practical care and touch. Picture a pair spending Saturdays restoring an old wooden table, sanding side by side in the garage. Routine is the danger, so a new trail or a new recipe keeps the pleasure fresh.",
-    "In air signs, your Venus and their Ascendant meet through talk and ideas, like Venus in Gemini with an Aquarius Ascendant, or Venus in Libra with a Gemini Ascendant. The ease is social and bright. The Venus person loves the Ascendant person's wit and friendly manner, and the Ascendant person feels clever and charming around them. These two might start a podcast for fun or swap books every week. The risk is staying in the head, so touch and feeling words help keep it warm.",
+    "In air signs, your Venus and their Ascendant meet through talk and ideas, like Venus in Gemini with an Aquarius Ascendant, or Venus in Libra with a Gemini Ascendant. The ease is social and bright. The Venus person loves the Ascendant person's wit and friendly manner, and the Ascendant person feels clever and charming around them. These two might start a podcast for fun or swap books every week. Talk can crowd out touch here, so a hand held during the debate keeps it warm.",
     "In water signs, your Venus and their Ascendant share deep feeling, like Venus in Cancer with a Pisces Ascendant, or Venus in Scorpio with a Cancer Ascendant. The flow is tender and intuitive. The Venus person senses the Ascendant person's moods and knows how to comfort them. One might bring the other a blanket and their favorite tea before a word is said about a bad day. The risk is sinking into moods together, so gentle plans and fresh air help.",
   ],
   outOfSign:
-    "Venus can also trine the Ascendant across a sign line, such as one person's Venus at 29° Aries and the other person's Ascendant at 1° Virgo. The two sit 122 degrees apart, so our charts count it. Aries and Virgo usually share little, so the flow is real yet a little less smooth. The Venus person loves with bold, quick warmth, while the Ascendant person meets the world with Virgo care and a tidy manner. Each learns the other's style, and the ease grows as they do.",
+    "Venus can also trine the Ascendant across a sign line, such as one person's Venus at 29° Aries and the other person's Ascendant at 1° Virgo. The two sit 122 degrees apart, so our charts count it. Aries and Virgo rarely get along by sign, so this flow runs with a few bumps. The Venus person loves with bold, quick warmth, while the Ascendant person greets life with a careful Virgo eye and a neat collar. Each learns the other's style, and the ease grows as they do.",
   faq: [
     {
       q: 'Is Venus trine Ascendant good in synastry?',
-      a: 'Yes, it is one of the kindest contacts between two charts. The Venus person enjoys the Ascendant person\'s look and manner, and the Ascendant person feels relaxed and attractive. It brings ease to romance and friendship. Like any trine, it works best when both people notice the gift and keep tending it.',
+      a: 'Yes, it is one of the kindest contacts between two charts. The Venus person enjoys the Ascendant person\'s look and manner, and the Ascendant person feels relaxed and attractive. It brings ease to romance and friendship. Like any trine, it pays to stop now and then and say thank you for it.',
     },
     {
       q: 'Do we need birth times for this aspect?',

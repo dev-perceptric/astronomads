@@ -7,7 +7,7 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: 'Your Venus sits a fifth of the circle from their rising degree: a shared eye for style that sharpens each time you use it.',
   intro:
-    "Venus quintile Ascendant in synastry means one person's Venus sits about 72 degrees from the other person's Ascendant. That is one fifth of the zodiac wheel. Small aspects like this hide in plain sight on a chart, and this one holds a real gift. Venus brings an eye for beauty and a wish to make things lovely. The Ascendant is the body, the face and the way a person enters a room. Together they make the Venus person something like a gifted portrait artist for the Ascendant person. These two find a style together, and like any craft, it grows with practice.",
+    "Venus quintile Ascendant in synastry means one person's Venus sits about 72 degrees from the other person's Ascendant. That is one fifth of the zodiac wheel. Small aspects like this hide in plain sight on a chart, and this one holds a real gift. Venus brings an eye for beauty and a wish to make things lovely. The Ascendant is the body, the face and the way a person enters a room. Together they make the Venus person something like a gifted portrait artist for the Ascendant person. These two find a style together, and it sharpens each time they work at it.",
   keywords: {
     best: ['a shared eye', 'creative attraction', 'style with a signature', 'the muse and the artist', 'craft built together', 'playful dressing up', 'praise that teaches', 'a look all your own'],
     strained: ['perfectionism', 'a partner as a project', 'performing for others', 'critique over warmth', 'style without depth', 'rivalry over taste', 'a gift left unused', 'image over intimacy'],
@@ -35,12 +35,12 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
       "Desire keeps growing as the pair practice. Like learning a dance, the first steps feel awkward, and then something clicks. The Venus person learns which compliments make the Ascendant person glow. The Ascendant person learns how to show off for the one person whose opinion they love most. The attraction becomes a craft they share.",
     ],
     friendship: [
-      "As friends, these two make a strong creative team. One might style and the other model for a friend's small clothing shop. They might plan a party where every detail fits, from the lights to the menu. Picture two friends who spend a rainy weekend sewing costumes for a school play and end up earning praise from every parent.",
+      "Friends with this contact tend to make things together. One might style and the other model for a friend's small clothing shop. They might plan a party where every detail fits, from the lights to the menu. Picture two friends who spend a rainy weekend sewing costumes for a school play and end up earning praise from every parent.",
       "In a couple, the friendship side thrives on shared projects. They enjoy making things together, from a photo book of their travels to a garden with a color plan. Siblings with this contact may develop a shared style as kids and still swap ideas about clothes and homes as adults, often by sending photos late at night.",
     ],
     conflict: [
       "Fights here often start over taste, and they can end in something better. The Venus person may suggest a change, and the Ascendant person may resist. If both stay curious, they find a third option neither had thought of. A disagreement about a wedding outfit might end in a choice that suits the Ascendant person better than either first idea.",
-      "Making up tends to be creative too. One might leave a funny drawing on the bathroom mirror. The other might cook a dish they learned just to say sorry. These gestures work because they show attention, the core of this contact. An apology here looks like time and care spent on the other person.",
+      "Making up tends to be creative too. One might tape a silly cartoon to the coffee maker. The other might cook a dish they learned just to say sorry. These gestures work because they show attention, the core of this contact. An apology here looks like time and care spent on the other person.",
     ],
     longRun: [
       "Over the years, the quintile helps a couple build a shared look and life. Their home reflects both their tastes, blended through years of small choices. Friends can spot their style from across the room. The Venus person's eye and the Ascendant person's presence keep growing together, like two hands working on one painting.",
@@ -73,14 +73,14 @@ export const SYNASTRY_VENUS_QUINTILE_ASCENDANT: AspectCopy = {
     ],
     friendship: [
       "Between friends, the strain can show as rivalry over taste. Each one wants to be the stylish one. Compliments come with a small sting. A shared project turns into a contest. Naming the rivalry out loud, with a laugh, often clears the air and lets the teamwork return. Then both can enjoy the other's wins.",
-      "In a couple, the friendship side can shrink to projects. The pair talk about the next room to redo or the next party to plan, and little else. When the project ends, they feel oddly empty together. Spending time with no goal, just talking on a park bench, helps refill the friendship.",
+      "In a couple, the friendship side can turn into a to do list of projects. The pair talk about the next room to redo or the next party to plan, and little else. When the project ends, they feel oddly empty together. Spending time with no goal, just talking on a park bench, helps refill the friendship.",
     ],
     conflict: [
-      "Fights under strain often look like arguments about taste. Underneath, they are about feeling accepted. The Ascendant person hears 'that color is wrong on you' as 'you are wrong.' The Venus person may feel their gift is unwanted. Both feel misunderstood, and both dig in. A scarf can start a cold war that lasts all weekend.",
+      "Strained fights here wear the costume of a style debate. Underneath, they are about feeling accepted. The Ascendant person hears 'that color is wrong on you' as 'you are wrong.' The Venus person may feel their gift is unwanted. Both feel misunderstood, and both dig in. A scarf can start a cold war that lasts all weekend.",
       "Better repair means saying the real feeling. 'I felt judged' or 'I just wanted to help' opens the door. The Venus person can learn to offer ideas as gifts, with no strings. The Ascendant person can learn to take or leave them without feeling attacked. A simple 'thanks, I will think about it' keeps the peace.",
     ],
     longRun: [
-      "Years in, the risk is that the creative spark fades or turns stale. The pair may stop making things together, and the shared style freezes. Or the Venus person may keep pushing new looks on an Ascendant person who just wants to be comfortable. Either way, the special gift of this contact goes unused.",
+      "Years in, the shared craft can go dusty, like a sewing machine pushed to the back of a closet. The pair may stop making things together, and the shared style freezes. Or the Venus person may keep pushing new looks on an Ascendant person who just wants to be comfortable. Either way, the special gift of this contact goes unused.",
       "The fix is to keep practicing, gently. Start a new shared craft every few years, such as cooking a new cuisine or learning to take portraits of each other. Let the Ascendant person lead sometimes. The quintile thrives on fresh practice, and it can keep a long marriage creative and alive.",
     ],
     forA: [

@@ -72,7 +72,7 @@ export const PLUTO_OPPOSITE_ASCENDANT: AspectCopy = {
       'You may also find yourself under demanding bosses or clients who seem to test you constantly. Sometimes they truly are difficult. Other times, you hand them more power than they deserve. Setting firm terms early, in writing, protects you and keeps the working bond fair.',
     ],
     money: [
-      'With money, shared resources can become a battleground. Joint accounts or an inheritance can spark fierce disputes. You might find yourself in a long fight with a sibling over a parent\'s house. Clear agreements, made before trouble starts, save a great deal of pain.',
+      'With money, shared resources can become a battleground. Joint accounts or an inheritance can spark fierce disputes. You might find yourself in a long fight with a sibling over a parent\'s house. Clear agreements, made before trouble starts, save a great deal of pain. Put them in writing while everyone still feels friendly.',
       'Some people with this opposition let a partner run all the money and lose track of their own position. If the bond ends, they start over with little. Keep your own account and stay informed about shared finances. Knowing the numbers is a form of power you should never give away.',
     ],
     feelings: [
