@@ -64,6 +64,7 @@ import { SUN_BIQUINTILE_PLUTO } from './sun-biquintile-pluto';
 import { SUN_CONJUNCT_CHIRON } from './sun-conjunct-chiron';
 import { SUN_SEXTILE_CHIRON } from './sun-sextile-chiron';
 import { SUN_SQUARE_CHIRON } from './sun-square-chiron';
+import { SUN_TRINE_CHIRON } from './sun-trine-chiron';
 import { SUN_CONJUNCT_NORTH_NODE } from './sun-conjunct-north-node';
 import { SUN_SEXTILE_NORTH_NODE } from './sun-sextile-north-node';
 import { SUN_CONJUNCT_ASCENDANT } from './sun-conjunct-ascendant';
@@ -251,6 +252,7 @@ import { VENUS_SQUARE_NORTH_NODE } from './venus-square-north-node';
 import { VENUS_TRINE_NORTH_NODE } from './venus-trine-north-node';
 import { VENUS_OPPOSITE_NORTH_NODE } from './venus-opposite-north-node';
 import { VENUS_QUINTILE_NORTH_NODE } from './venus-quintile-north-node';
+import { VENUS_BIQUINTILE_NORTH_NODE } from './venus-biquintile-north-node';
 import { VENUS_CONJUNCT_ASCENDANT } from './venus-conjunct-ascendant';
 import { VENUS_SEXTILE_ASCENDANT } from './venus-sextile-ascendant';
 import { VENUS_SQUARE_ASCENDANT } from './venus-square-ascendant';
@@ -334,6 +336,7 @@ import { JUPITER_SEXTILE_ASCENDANT } from './jupiter-sextile-ascendant';
 import { JUPITER_SQUARE_ASCENDANT } from './jupiter-square-ascendant';
 import { JUPITER_TRINE_ASCENDANT } from './jupiter-trine-ascendant';
 import { JUPITER_OPPOSITE_ASCENDANT } from './jupiter-opposite-ascendant';
+import { JUPITER_QUINTILE_ASCENDANT } from './jupiter-quintile-ascendant';
 import { SATURN_CONJUNCT_URANUS } from './saturn-conjunct-uranus';
 import { SATURN_SEXTILE_URANUS } from './saturn-sextile-uranus';
 import { SATURN_CONJUNCT_NEPTUNE } from './saturn-conjunct-neptune';
@@ -366,6 +369,7 @@ import { SATURN_QUINTILE_ASCENDANT } from './saturn-quintile-ascendant';
 import { SATURN_BIQUINTILE_ASCENDANT } from './saturn-biquintile-ascendant';
 import { URANUS_CONJUNCT_PLUTO } from './uranus-conjunct-pluto';
 import { URANUS_SEXTILE_PLUTO } from './uranus-sextile-pluto';
+import { URANUS_SQUARE_PLUTO } from './uranus-square-pluto';
 import { URANUS_CONJUNCT_ASCENDANT } from './uranus-conjunct-ascendant';
 import { URANUS_SEXTILE_ASCENDANT } from './uranus-sextile-ascendant';
 import { URANUS_SQUARE_ASCENDANT } from './uranus-square-ascendant';
@@ -707,6 +711,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'sun-conjunct-chiron': SUN_CONJUNCT_CHIRON,
   'sun-sextile-chiron': SUN_SEXTILE_CHIRON,
   'sun-square-chiron': SUN_SQUARE_CHIRON,
+  'sun-trine-chiron': SUN_TRINE_CHIRON,
   'sun-conjunct-north-node': SUN_CONJUNCT_NORTH_NODE,
   'sun-sextile-north-node': SUN_SEXTILE_NORTH_NODE,
   'sun-conjunct-ascendant': SUN_CONJUNCT_ASCENDANT,
@@ -894,6 +899,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'venus-trine-north-node': VENUS_TRINE_NORTH_NODE,
   'venus-opposite-north-node': VENUS_OPPOSITE_NORTH_NODE,
   'venus-quintile-north-node': VENUS_QUINTILE_NORTH_NODE,
+  'venus-biquintile-north-node': VENUS_BIQUINTILE_NORTH_NODE,
   'venus-conjunct-ascendant': VENUS_CONJUNCT_ASCENDANT,
   'venus-sextile-ascendant': VENUS_SEXTILE_ASCENDANT,
   'venus-square-ascendant': VENUS_SQUARE_ASCENDANT,
@@ -977,6 +983,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'jupiter-square-ascendant': JUPITER_SQUARE_ASCENDANT,
   'jupiter-trine-ascendant': JUPITER_TRINE_ASCENDANT,
   'jupiter-opposite-ascendant': JUPITER_OPPOSITE_ASCENDANT,
+  'jupiter-quintile-ascendant': JUPITER_QUINTILE_ASCENDANT,
   'saturn-conjunct-uranus': SATURN_CONJUNCT_URANUS,
   'saturn-sextile-uranus': SATURN_SEXTILE_URANUS,
   'saturn-conjunct-neptune': SATURN_CONJUNCT_NEPTUNE,
@@ -1009,6 +1016,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'saturn-biquintile-ascendant': SATURN_BIQUINTILE_ASCENDANT,
   'uranus-conjunct-pluto': URANUS_CONJUNCT_PLUTO,
   'uranus-sextile-pluto': URANUS_SEXTILE_PLUTO,
+  'uranus-square-pluto': URANUS_SQUARE_PLUTO,
   'uranus-conjunct-ascendant': URANUS_CONJUNCT_ASCENDANT,
   'uranus-sextile-ascendant': URANUS_SEXTILE_ASCENDANT,
   'uranus-square-ascendant': URANUS_SQUARE_ASCENDANT,

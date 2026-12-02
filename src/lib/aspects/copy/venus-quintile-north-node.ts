@@ -112,7 +112,7 @@ export const VENUS_QUINTILE_NORTH_NODE: AspectCopy = {
     },
     {
       q: 'Do I need my birth time for this aspect?',
-      a: 'A birth date is usually enough, though the tight 2 degree orb means a birth near midnight can matter. The houses need an exact birth time and place. They show where the creative gift is most likely to show up in your life.',
+      a: 'A birth date is usually enough. With a tight 2 degree orb, though, the hour of birth can decide an aspect that sits near the edge. The houses need an exact birth time and place. They show where the creative gift is most likely to appear in your life.',
     },
   ],
 };
