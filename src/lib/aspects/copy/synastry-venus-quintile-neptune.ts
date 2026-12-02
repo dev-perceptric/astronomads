@@ -133,10 +133,6 @@ export const SYNASTRY_VENUS_QUINTILE_NEPTUNE: AspectCopy = {
       a: 'They help more here than with most aspects. The orb is only 2 degrees, and Venus moves about a degree a day, so the hour of birth can push it in or out. Neptune barely moves, so its position from the date alone is fine.',
     },
     {
-      q: 'Why do we work so well on creative projects?',
-      a: 'This quintile links taste with imagination. The Venus person knows what looks or sounds right, and the Neptune person brings the vision. Together they reach results neither would reach alone. Using this gift often is the best way to grow the bond.',
-    },
-    {
       q: 'Can we show both the developed and undeveloped sides?',
       a: 'Yes, and most pairs do. The same quintile carries both sets of traits. Most couples show some of each, often in the same week: a joyful afternoon making something together and an evening of sniping over taste. The mix shifts with age, stress, the people around you and the effort you put in. Undeveloped is a starting point, never a verdict.',
     },
