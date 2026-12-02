@@ -108,7 +108,7 @@ export const SYNASTRY_SUN_OPPOSITE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Sun opposite Ascendant a marriage aspect?',
-      a: "It is one of the classic ones. The Sun lands on the Ascendant person's Descendant, the point of partnership, so the Sun person often feels like the right kind of partner from the start. Many married couples have it. Like every contact, it works best with support from Moon, Venus and Saturn links, and with two people willing to share power.",
+      a: "It is one of the classic ones. The Sun lands on the Ascendant person's Descendant, the point of partnership, so the Sun person often feels like the right kind of partner from the start. Many married couples have it. Like every contact, it works best with support from Moon and Saturn links, and with two people willing to share power.",
     },
     {
       q: 'Do we need birth times for this?',

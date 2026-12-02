@@ -7,7 +7,7 @@ export const SYNASTRY_SUN_CONJUNCT_ASCENDANT: AspectCopy = {
   b: 'asc',
   essence: "One person's Sun rises on the other's Ascendant, and the Sun person's core self lights up the way the other meets the world.",
   intro:
-    "Sun conjunct Ascendant in synastry means one person's Sun sits within a few degrees of the other person's rising degree. The Sun is the core self: the will, the pride, the person someone is here to become. The Ascendant is the body and the manner, the doorway every stranger walks through first. When the two fuse, the Sun person looks at the Ascendant person and sees their own nature walking around in someone else's shoes. The Ascendant person feels warmed and visible, as if a light came on. In the Ascendant person's chart, this contact is a sunrise.",
+    "Sun conjunct Ascendant in synastry means one person's Sun sits within a few degrees of the other person's rising degree. The Sun is the core self, the person someone is here to become. The Ascendant is the body and the manner, the doorway every stranger walks through first. When the two fuse, the Sun person looks at the Ascendant person and sees their own nature walking around in someone else's shoes. The Ascendant person feels warmed and visible, as if a light came on. In the Ascendant person's chart, this contact is a sunrise.",
   keywords: {
     best: ['seen at first glance', 'a light switched on', 'shared style', 'confidence in the body', 'cheering each other on', 'feeling like teammates', 'physical ease', 'a face that feels familiar'],
     strained: ['one bright light, one shadow', 'living in the glare', 'copying each other', 'pressure to perform', 'ego clashes up close', 'losing your own look', 'too much attention', 'pride on the line'],
@@ -22,7 +22,7 @@ export const SYNASTRY_SUN_CONJUNCT_ASCENDANT: AspectCopy = {
     overview: [
       "At its best, this contact feels like a mirror that flatters both people. Two friends meet at a climbing gym, and within an hour they are finishing each other's jokes. The Sun person thinks: there goes someone who carries themselves the way I feel inside. The Ascendant person thinks: I like who I am when this person is watching. Both leave the gym in a better mood.",
       "The fusion gives the Ascendant person a boost of confidence in their own skin. They speak up a bit more and dress a bit bolder. They stop shrinking to the edge of group photos. The Sun person, in turn, gets a living picture of their own strengths, and seeing those strengths in someone else makes them easier to trust in themselves.",
-      "There is real physical ease here as well. The two often move at a similar pace, laugh at the same moments and like the same light in a room. Strangers may ask if they are related. That sense of belonging in each other's company can carry a couple, a friendship or a parent and child through a great many ordinary days.",
+      "There is real physical ease here as well. The two often move at a similar pace, laugh at the same moments and like the same light in a room. Strangers may ask if they are related. That sense of belonging in each other's company can carry a couple or a parent and child through a great many ordinary days.",
     ],
     lines: {
       attraction: "Drawn to each other on sight, as if the other person's look fits your heart.",
@@ -30,7 +30,7 @@ export const SYNASTRY_SUN_CONJUNCT_ASCENDANT: AspectCopy = {
       conflict: 'Arguments that end fast, because neither one likes to see the other dimmed.',
     },
     attraction: [
-      "Attraction with this contact often starts with the eyes. The Sun person is struck by the Ascendant person's face, walk or voice, and the feeling is less about beauty and more like recognition. The Ascendant person senses that warm attention and opens up. Many couples with Sun conjunct Ascendant remember exactly what the other was wearing the first time they met.",
+      "Attraction with this contact often starts with the eyes. The Sun person is struck by the Ascendant person's face or walk, and the feeling is less about beauty and more like recognition. The Ascendant person senses that warm attention and opens up. Many couples with Sun conjunct Ascendant remember exactly what the other was wearing the first time they met.",
       "Romance has a sunny, open quality. The Sun person likes to show the Ascendant person off, to bring them to the family barbecue and say, with obvious pride, this is who I am with. The Ascendant person enjoys being seen on the Sun person's arm. Public affection comes easily, from holding hands at the market to a kiss at the bus stop.",
       "Desire grows from feeling seen. The Ascendant person feels most attractive when the Sun person looks at them, and that feeling shows in how they move. The Sun person feels most alive when the Ascendant person lights up in return. Each one becomes a kind of audience for the other, and both enjoy the show more than they expected to.",
     ],
@@ -79,7 +79,7 @@ export const SYNASTRY_SUN_CONJUNCT_ASCENDANT: AspectCopy = {
     ],
     longRun: [
       "Years in, the risk is that one person's identity swallows the other. The Ascendant person may find that their whole life is built around the Sun person's goals and the Sun person's friends. If the Sun person leaves or changes, the Ascendant person may wonder who they are without them. That fear can make them cling.",
-      "The cure is a life with two centers. Each person needs work, friends or a craft that feeds their own fire. Couples who make space for this often find the bond gets stronger, because the Ascendant person now brings something new home to share, and the Sun person gets to admire a partner who shines on their own.",
+      "The cure is a life with two centers. Each person needs work or a craft that feeds their own fire. Couples who make space for this often find the bond gets stronger, because the Ascendant person now brings something new home to share, and the Sun person gets to admire a partner who shines on their own.",
     ],
     forA: [
       "For the Sun person, strain can feel like carrying someone else's confidence. You notice the Ascendant person waiting for your praise before they decide anything. At first it flatters you. Later it feels heavy, and you may pull back, which only makes them reach harder. You may also feel let down when they fail to shine the way you hoped.",
@@ -93,7 +93,7 @@ export const SYNASTRY_SUN_CONJUNCT_ASCENDANT: AspectCopy = {
   growth: [
     "The growth path for Sun conjunct Ascendant is turning fusion into a bond between two whole selves. The recognition is real and rare. The work is keeping two separate faces inside one relationship. Notice when you start to borrow each other's opinions, and ask, gently, what you would choose on your own.",
     "Share the stage on purpose. Take turns being the one who speaks first at a gathering. Let the Ascendant person plan the trip while the Sun person carries the bags. Small swaps like these keep the Sun person from turning into a boss, and they keep the Ascendant person from turning into a fan.",
-    "Use the light for something outside yourselves. Couples and friends with this contact do well when they show up together for a cause, a team or a neighborhood project. The Sun person's will and the Ascendant person's presence make a strong front. Pointed outward, the sunrise warms far more than two people.",
+    "Use the light for something outside yourselves. Couples and friends with this contact do well when they show up together for a cause or a neighborhood project. The Sun person's will and the Ascendant person's presence make a strong front. Pointed outward, the sunrise warms far more than two people.",
   ],
   bySign: [
     "In Aries, your Sun meets their Aries rising, and the spark is fast and physical. The Ascendant person moves through the world headfirst, and the Sun person sees their own courage in that charge. The Sun is exalted here, so the warmth runs hot. Picture two friends who meet at a charity race and sprint the last block side by side, laughing too hard to talk. The risk is two people racing for the same front seat, so take turns leading.",
@@ -114,7 +114,7 @@ export const SYNASTRY_SUN_CONJUNCT_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Sun conjunct Ascendant a good sign in synastry?',
-      a: "It is one of the brightest contacts two people can share. It shows recognition and an easy confidence in each other's company. It says less about daily comfort or staying power, so look at Moon, Venus and Saturn contacts too. Think of it as a strong opening scene that the rest of the two charts still have to write.",
+      a: "It is one of the brightest contacts two people can share. It shows recognition and an easy confidence in each other's company. It says less about daily comfort or staying power, so look at Moon and Saturn contacts too. Think of it as a strong opening scene that the rest of the two charts still have to write.",
     },
     {
       q: 'Do we need birth times to see this aspect?',

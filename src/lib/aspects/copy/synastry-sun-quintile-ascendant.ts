@@ -86,7 +86,7 @@ export const SYNASTRY_SUN_QUINTILE_ASCENDANT: AspectCopy = {
       "Share the canvas. Ask for their input early, and take it seriously. Let some projects be theirs to lead, even if their choices surprise you. When both people feel ownership, the quintile's talent flows again, and you remember why creating with them felt so good.",
     ],
     forB: [
-      "When it sours on your side, as the Ascendant person, you may feel like the decorator of someone else's dream. The Sun person brings the vision, and you feel like you only polish it. Or their comments on your style feel like criticism. You may hold back your own ideas to avoid conflict.",
+      "As the Ascendant person, you may feel like the decorator of someone else's dream when things sour. The Sun person brings the vision, and you feel like you only polish it. Or their comments on your style feel like criticism. You may hold back your own ideas to avoid conflict.",
       "Bring your own spark. Start something and invite the Sun person in, instead of always responding to them. Speak up about your taste with confidence, the way you would with a friend who asked for your eye. The quintile works both ways, and your creativity deserves as much room as theirs.",
     ],
   },

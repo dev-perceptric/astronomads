@@ -106,7 +106,7 @@ export const SYNASTRY_SUN_TRINE_ASCENDANT: AspectCopy = {
   faq: [
     {
       q: 'Is Sun trine Ascendant a good aspect in synastry?',
-      a: 'Yes, it is one of the most pleasant contacts two people can share. It brings ease and acceptance. It does little to force growth, so pairs do best when they add challenge on purpose. With supportive contacts from the Moon, Venus or Saturn, it can anchor a happy, lasting bond.',
+      a: 'Yes, it is one of the most pleasant contacts two people can share. It brings ease and acceptance. It does little to force growth, so pairs do best when they add challenge on purpose. With supportive contacts from the Moon or Saturn, it can anchor a happy, lasting bond.',
     },
     {
       q: 'Do both of us need exact birth times?',
