@@ -125,6 +125,7 @@ import { SYNASTRY_VENUS_SQUARE_PLUTO } from './synastry-venus-square-pluto';
 import { SYNASTRY_VENUS_TRINE_PLUTO } from './synastry-venus-trine-pluto';
 import { SYNASTRY_VENUS_OPPOSITE_PLUTO } from './synastry-venus-opposite-pluto';
 import { SYNASTRY_VENUS_QUINTILE_PLUTO } from './synastry-venus-quintile-pluto';
+import { SYNASTRY_VENUS_BIQUINTILE_PLUTO } from './synastry-venus-biquintile-pluto';
 import { SYNASTRY_MARS_CONJUNCT_SATURN } from './synastry-mars-conjunct-saturn';
 import { SYNASTRY_MARS_SEXTILE_SATURN } from './synastry-mars-sextile-saturn';
 import { SYNASTRY_MARS_SQUARE_SATURN } from './synastry-mars-square-saturn';
@@ -270,6 +271,7 @@ export const ASPECT_COPY: Record<string, AspectCopy> = {
   'synastry-venus-trine-pluto': SYNASTRY_VENUS_TRINE_PLUTO,
   'synastry-venus-opposite-pluto': SYNASTRY_VENUS_OPPOSITE_PLUTO,
   'synastry-venus-quintile-pluto': SYNASTRY_VENUS_QUINTILE_PLUTO,
+  'synastry-venus-biquintile-pluto': SYNASTRY_VENUS_BIQUINTILE_PLUTO,
   'synastry-mars-conjunct-saturn': SYNASTRY_MARS_CONJUNCT_SATURN,
   'synastry-mars-sextile-saturn': SYNASTRY_MARS_SEXTILE_SATURN,
   'synastry-mars-square-saturn': SYNASTRY_MARS_SQUARE_SATURN,
