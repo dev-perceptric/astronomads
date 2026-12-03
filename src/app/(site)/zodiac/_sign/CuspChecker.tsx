@@ -108,7 +108,7 @@ export default function CuspChecker({ sign }: { sign?: number }) {
               Your Moon, Rising sign and houses tell the rest of the story.
             </p>
             <div className={s.checkActions}>
-              <Link href="/#start" className="nm-btn nm-btn-primary">
+              <Link href="/chart/new" className="nm-btn nm-btn-primary">
                 Draw my full chart
               </Link>
               {(!here || result.sign !== sign) && (

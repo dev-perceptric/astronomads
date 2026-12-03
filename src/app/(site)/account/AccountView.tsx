@@ -24,7 +24,7 @@ export default function AccountView() {
       <section className={`nm-section nm-void ${s.blank}`}>
         <p className="nm-label">Account</p>
         <h1 className={s.heroTitle}>Accounts open soon</h1>
-        <Link href="/#start" className="nm-btn nm-btn-primary">
+        <Link href="/chart/new" className="nm-btn nm-btn-primary">
           Draw a chart
         </Link>
       </section>

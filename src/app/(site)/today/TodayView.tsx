@@ -82,7 +82,7 @@ export default function TodayView() {
               {isExample ? (
                 <>
                   <span>Showing an example chart.</span>
-                  <Link href="/#start" className="nm-btn nm-btn-primary">
+                  <Link href="/chart/new" className="nm-btn nm-btn-primary">
                     Make it mine
                   </Link>
                 </>

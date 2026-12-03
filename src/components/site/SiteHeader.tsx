@@ -260,7 +260,7 @@ export default function SiteHeader() {
               Support
             </Link>
           </nav>
-          <Link href="/#start" className="nm-sheet-cta">
+          <Link href="/chart/new" className="nm-sheet-cta">
             Free birth chart
           </Link>
         </div>

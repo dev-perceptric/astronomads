@@ -38,7 +38,7 @@ export default function ChartView() {
       <section className={`nm-section nm-void ${s.blank}`}>
         <p className="nm-label">Birth chart</p>
         <p className={s.errorText}>{'error' in state ? state.error : 'This birth date or time can’t be read. Check it and draw the chart again.'}</p>
-        <Link href="/#start" className="nm-btn nm-btn-primary">
+        <Link href="/chart/new" className="nm-btn nm-btn-primary">
           Start over
         </Link>
       </section>
@@ -84,7 +84,7 @@ export default function ChartView() {
                   {stored === 'saving' ? 'Saving…' : 'Save to my profiles'}
                 </button>
               ))}
-              <Link href="/#start" className={`nm-btn ${state.isExample ? 'nm-btn-primary' : 'nm-btn-glass'}`}>
+              <Link href="/chart/new" className={`nm-btn ${state.isExample ? 'nm-btn-primary' : 'nm-btn-glass'}`}>
                 {state.isExample ? 'Calculate yours' : 'New chart'}
               </Link>
             </div>
