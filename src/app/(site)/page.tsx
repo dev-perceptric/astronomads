@@ -1,5 +1,7 @@
 import Link from 'next/link';
+import { Glyph, type SignKey } from '@/components/Glyph';
 import { Glyph3D } from '@/components/Glyph3D';
+import { ELEMENT_COLORS, SIGNS } from '@/lib/astro/constants';
 import Logo from '@/components/Logo';
 import Stipple from '@/components/Stipple';
 import { ARTICLES } from '@/lib/learn';
@@ -27,11 +29,27 @@ const LIBRARY = [
 
 const FEATURED = ['portrait', 'synastry-global', 'horoscope-2027'];
 
+/** A taste of the blog: one article of each kind people search for most. */
+const POPULAR = [
+  { kind: 'Placement', title: 'Venus in Scorpio', href: '/astrology/venus-in-scorpio' },
+  { kind: 'Placement', title: 'Moon in Cancer', href: '/astrology/moon-in-cancer' },
+  { kind: 'Rising sign', title: 'Scorpio rising', href: '/astrology/scorpio-rising' },
+  { kind: 'House', title: 'Saturn in the 12th house', href: '/astrology/saturn-in-12th-house' },
+  { kind: 'Aspect', title: 'Venus conjunct Mars', href: '/astrology/venus-conjunct-mars' },
+  { kind: 'Aspect', title: 'Sun square Moon', href: '/astrology/sun-square-moon' },
+  { kind: 'Synastry', title: 'Venus conjunct Mars between two charts', href: '/astrology/synastry-venus-conjunct-mars' },
+  { kind: 'Black Moon Lilith', title: 'Lilith in Scorpio', href: '/astrology/lilith-in-scorpio' },
+  { kind: 'Sign match', title: 'Leo and Scorpio', href: '/compatibility/leo-and-scorpio' },
+  { kind: 'Sign match', title: 'Aries and Libra', href: '/compatibility/aries-and-libra' },
+  { kind: 'Guide', title: 'Your Saturn return', href: '/tools/saturn-return' },
+  { kind: 'Guide', title: 'Find your rising sign', href: '/tools/rising-sign' },
+];
+
 const TOOLS = [
   { title: 'Birth chart', body: 'Every planet, house and aspect at the minute you were born, checked against Swiss Ephemeris.', href: '/chart/new' },
   { title: 'Today', body: 'The Moon’s phase and sign, and the planets touching your chart right now.', href: '/today' },
   { title: 'Compatibility', body: 'Two charts side by side: where you meet, and where you grow.', href: '/compatibility' },
-  { title: 'All free tools', body: 'Rising sign, Saturn return, solar return, transits, planetary hours and more.', href: '/tools' },
+  { title: 'All tools', body: 'Rising sign, Saturn return, solar return, transits, planetary hours and more.', href: '/tools' },
 ];
 
 export default function Home() {
@@ -122,6 +140,27 @@ export default function Home() {
             </Link>
           ))}
         </div>
+        <p className={s.miniLabelLight}>Start with your sign</p>
+        <div className={s.signs}>
+          {SIGNS.map((sg) => (
+            <Link key={sg.key} href={`/zodiac/${sg.key}`} className={s.sign}>
+              <Glyph name={sg.key as SignKey} size={26} color={ELEMENT_COLORS[sg.element]} weight={1.8} />
+              <span>{sg.name}</span>
+            </Link>
+          ))}
+        </div>
+        <p className={s.miniLabelLight}>Popular reads</p>
+        <ul className={s.popular}>
+          {POPULAR.map((x) => (
+            <li key={x.href}>
+              <Link href={x.href}>
+                <span className={s.popKind}>{x.kind}</span>
+                <span className={s.popTitle}>{x.title}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className={s.miniLabelLight}>The library</p>
         <div className={s.library}>
           {LIBRARY.map((x) => (
             <Link key={x.href} href={x.href} className={s.shelf}>
@@ -172,10 +211,10 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Free tools */}
+      {/* Tools */}
       <section className={`${s.section} ${s.void}`}>
-        <p className={s.label}>04 Free tools</p>
-        <h2 className={s.sectionTitle}>Your sky, free</h2>
+        <p className={s.label}>04 Tools</p>
+        <h2 className={s.sectionTitle}>Your sky, worked out</h2>
         <div className={s.cards}>
           {TOOLS.map((p) => (
             <Link key={p.title} href={p.href} className={`${s.bracket} ${s.card} ${s.cardLive}`}>

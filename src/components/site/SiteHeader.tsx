@@ -207,7 +207,7 @@ export default function SiteHeader() {
               <Link href="/services/join">Become a reader</Link>
               <Link href="/services">How it works</Link>
             </SheetSection>
-            <SheetSection title="Free tools">
+            <SheetSection title="Tools">
               {GROUPS.map((g) => (
                 <div key={g.key} className="nm-sheet-group">
                   <p className="nm-mega-label">{g.title}</p>
@@ -261,7 +261,7 @@ export default function SiteHeader() {
             </Link>
           </nav>
           <Link href="/chart/new" className="nm-sheet-cta">
-            Free birth chart
+            Your birth chart
           </Link>
         </div>
       )}
@@ -360,7 +360,7 @@ function ShopPanel() {
           <span className="nm-mega-line">{p.tagline}</span>
           <span className="nm-mega-product-foot">
             <span className="nm-mega-price">{price(p)}</span>
-            <span className="nm-mega-preview">Preview yours free</span>
+            <span className="nm-mega-preview">Preview yours</span>
           </span>
         </Link>
       ))}
@@ -434,7 +434,7 @@ function ServicesPanel() {
               </Link>
             </li>
           </ul>
-          <p className="nm-mega-label">Free tools</p>
+          <p className="nm-mega-label">Tools</p>
           <ul>
             {chartTools.map((t) => (
               <li key={t.slug}>
@@ -446,7 +446,7 @@ function ServicesPanel() {
             ))}
           </ul>
           <div className="nm-mega-foot nm-mega-foot-inline">
-            <Link href="/tools">All {TOOLS.length} free tools</Link>
+            <Link href="/tools">All {TOOLS.length} tools</Link>
           </div>
         </div>
         <RightNow />

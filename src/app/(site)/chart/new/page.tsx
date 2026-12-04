@@ -3,8 +3,8 @@ import BirthForm from '@/components/BirthForm';
 import ExampleWheel from '@/components/ExampleWheel';
 import s from '../../home.module.css';
 
-const title = 'Free Birth Chart Calculator';
-const description = 'Draw your free birth chart to the minute: every planet, house and aspect at the moment you were born, with Placidus houses checked against Swiss Ephemeris.';
+const title = 'Birth Chart Calculator';
+const description = 'Draw your birth chart to the minute: every planet, house and aspect at the moment you were born, with Placidus houses checked against Swiss Ephemeris.';
 
 export const metadata: Metadata = {
   title: { absolute: `${title} · Astronomads` },
@@ -18,7 +18,7 @@ export default function NewChartPage() {
   return (
     <div className={s.root}>
       <section className={`${s.section} ${s.marble} ${s.light}`} id="start">
-        <p className={s.label}>Free birth chart</p>
+        <p className={s.label}>Birth chart</p>
         <h1 className={s.sectionTitle}>Draw your chart</h1>
         <div className={s.startGrid}>
           <div className={s.formCol}>

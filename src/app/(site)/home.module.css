@@ -232,3 +232,19 @@
 .reportPrice { font-family: var(--display); font-size: 26px; margin-right: auto; }
 
 @media (prefers-reduced-motion: reduce) { .topic, .ctaPrimary, .ctaGhost, .ctaDark, .read { transition: none; } }
+
+/* Blog: signs, popular reads */
+.miniLabelLight { font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--stone); margin: 44px 0 14px; }
+.signs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .signs { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .signs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.sign { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 16px 8px; border-radius: 12px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); color: var(--marble); text-decoration: none; font-size: 13px; transition: background-color 0.2s; }
+.sign:hover { background: rgba(255, 255, 255, 0.08); }
+.sign svg { background: rgba(255, 255, 255, 0.92); border-radius: 50%; padding: 7px; box-sizing: content-box; }
+.popular { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); column-gap: 28px; }
+.popular li { border-top: 1px solid rgba(255, 255, 255, 0.18); }
+.popular a { display: flex; flex-direction: column; gap: 4px; padding: 14px 0; color: var(--marble); text-decoration: none; }
+.popular a:hover .popTitle { text-decoration: underline; text-underline-offset: 4px; }
+.popKind { font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--stone); }
+.popTitle { font-family: var(--serif); font-size: 21px; line-height: 1.2; }
+@media (prefers-reduced-motion: reduce) { .sign { transition: none; } }

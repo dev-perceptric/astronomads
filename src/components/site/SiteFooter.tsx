@@ -23,7 +23,7 @@ export default function SiteFooter() {
           <Link href="/today">Today</Link>
           <Link href="/zodiac">Zodiac</Link>
           <Link href="/compatibility">Compatibility</Link>
-          <Link href="/tools">Free tools</Link>
+          <Link href="/tools">Tools</Link>
           <Link href="/account">Account</Link>
           <span>
             City data © <a href="https://www.geonames.org" target="_blank" rel="noreferrer">GeoNames</a> (CC BY 4.0)
