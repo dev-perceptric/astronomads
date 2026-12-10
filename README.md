@@ -31,3 +31,12 @@ npm run build
 ## Data
 - City data © GeoNames, CC BY 4.0.
 - `data/celebs/top5500.csv`: famous people list from Pantheon 2025 (Datawheel, CC BY-SA 4.0), with researched birth times and sources.
+
+## Deploy
+
+The site runs on the OVH server (149.56.19.140). Every push to `claude/magical-bohr-eqys37` runs
+`.github/workflows/build-images.yml`: it builds the image (`Dockerfile`), publishes `ghcr.io/dev-perceptric/astronomads-web`,
+and the server's autodeploy container restarts the site within 5 minutes. The run then checks the server shows the new
+commit at `/version.json`. On the server the site lives in `/docker/astronomads-web/` (`deploy/docker-compose.yml`), behind
+Traefik, with its MariaDB database in the same compose project. The settings are in `.env` (and `.env.db` for the
+database) in that folder, never in the repo.

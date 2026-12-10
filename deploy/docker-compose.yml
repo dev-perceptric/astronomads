@@ -1,0 +1,41 @@
+# astronomads.com on the OVH server, in /docker/astronomads-web/. Started once by hand:
+#   docker compose -f /docker/astronomads-web/docker-compose.yml up -d
+# After that every push to the deploy branch publishes a new :latest image and the server's autodeploy container restarts this one
+# within 5 minutes. Next.js inside listens on 8080 without HTTPS; Traefik handles HTTPS (Let's Encrypt) from the labels.
+# The settings (database, Stripe, SMTP, Google sign-in, Anthropic) are in /docker/astronomads-web/.env on the server,
+# never in the repo. The database is the astronomads-db MariaDB container below; its data stays in the db volume.
+services:
+  site:
+    image: ghcr.io/dev-perceptric/astronomads-web:latest
+    container_name: astronomads-web
+    restart: unless-stopped
+    mem_limit: 768m
+    env_file: .env
+    environment:
+      PORT: "8080"
+      HOSTNAME: 0.0.0.0
+    depends_on: [db]
+    labels:
+      - traefik.enable=true
+      - traefik.http.routers.astronomads.rule=Host(`astronomads.com`) || Host(`www.astronomads.com`)
+      - traefik.http.routers.astronomads.entrypoints=websecure
+      - traefik.http.routers.astronomads.tls=true
+      - traefik.http.routers.astronomads.tls.certresolver=letsencrypt
+      - traefik.http.services.astronomads.loadbalancer.server.port=8080
+      # One host: www goes to the bare domain.
+      - traefik.http.routers.astronomads.middlewares=astronomads-www
+      - traefik.http.middlewares.astronomads-www.redirectregex.regex=^https://www\.astronomads\.com/(.*)
+      - traefik.http.middlewares.astronomads-www.redirectregex.replacement=https://astronomads.com/$${1}
+      - traefik.http.middlewares.astronomads-www.redirectregex.permanent=true
+
+  db:
+    image: mariadb:11
+    container_name: astronomads-db
+    restart: unless-stopped
+    mem_limit: 512m
+    env_file: .env.db
+    volumes:
+      - db:/var/lib/mysql
+
+volumes:
+  db:
