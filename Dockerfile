@@ -8,7 +8,8 @@ COPY . .
 # The commit this image is built from, at astronomads.com/version.json, so a deploy can check it went live.
 ARG GIT_COMMIT=""
 RUN printf '{"commit":"%s"}\n' "$GIT_COMMIT" > public/version.json
-RUN npm run build && npm prune --omit=dev
+# typescript stays installed: Next.js reads next.config.ts when the server starts.
+RUN npm run build
 
 FROM public.ecr.aws/docker/library/node:20-alpine
 WORKDIR /app
