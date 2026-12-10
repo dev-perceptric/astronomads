@@ -9,11 +9,12 @@ services:
     image: ghcr.io/dev-perceptric/astronomads-web:latest
     container_name: astronomads-web
     restart: unless-stopped
-    mem_limit: 768m
+    mem_limit: 2g
     env_file: .env
     environment:
       PORT: "8080"
       HOSTNAME: 0.0.0.0
+      NODE_OPTIONS: --max-old-space-size=1536
     depends_on: [db]
     labels:
       - traefik.enable=true
