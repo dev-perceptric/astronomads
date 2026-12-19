@@ -32,7 +32,7 @@ Say these things in simple, warm words. Use images from daily life (a kitchen at
 
 ## Rules
 
-- Plain words a 9th grader knows. Short sentences. Vary their shape.
+- Plain words a 9th grader knows. Mix short and longer sentences, and vary their shape.
 - Never the words "not", "quietly" or "strain" (nor strained, strains, straining), no contractions ending in n't, no "cannot", no em or en dashes, no "at its best". Say what is, in positive form.
 - Never guess anyone's gender from a name. Speak to the reader as "you"; for a partner or a child, use their first name or "they".
 - No real people's names besides the person the report is for (and their partner on two person reports). No celebrities.

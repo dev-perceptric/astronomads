@@ -73,7 +73,7 @@ The scene is required in every section; use the other three where they fit, neve
 4. Name no real people. Famous people are listed by the page from birth data.
 5. No "X, not Y" or "not X but Y" shapes (rule 1 already blocks most). No stacking of items in threes as a habit:
    vary lists (two, four, five items) or give one concrete example instead.
-6. Plain words at a 9th grade reading level, short sentences, warm and direct. Use "you" and
+6. Plain words at a 9th grade reading level, a mix of short and longer sentences, warm and direct. Use "you" and
    "people with this placement". Concrete everyday examples beat abstractions: a text left on read,
    a budget spreadsheet, a friend's couch at 2 a.m.
 7. Avoid filler and AI tells: "delve", "tapestry", "journey", "navigate", "unlock", "embrace", "realm", "vibrant",

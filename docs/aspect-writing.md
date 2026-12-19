@@ -126,7 +126,7 @@ person sees both sides in themselves.
 3. Never the words "quietly" or "strain" (also "strained", "strains").
 4. Name no real people.
 5. No "X, not Y" shapes. No stacking of items in threes as a habit: vary list lengths or give one example.
-6. Plain words at a 9th grade reading level, short sentences, warm and direct, concrete everyday examples.
+6. Plain words at a 9th grade reading level, a mix of short and longer sentences, warm and direct, concrete everyday examples.
 7. None of these: "delve", "tapestry", "journey", "navigate", "unlock", "embrace", "realm", "vibrant",
    "testament", "in today's world", "it's important to note". No closing summary that repeats the page.
 8. Every page is different. Fresh images, examples and sentence shapes on each one.
