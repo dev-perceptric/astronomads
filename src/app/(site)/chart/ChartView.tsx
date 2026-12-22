@@ -111,7 +111,7 @@ export default function ChartView() {
 
       {/* Wheel and ledger */}
       <section className={`nm-section nm-marble ${s.wheelSection}`}>
-        <p className="nm-label">01 The wheel</p>
+        <p className="nm-label">The wheel</p>
         <h2 className="nm-title">Your sky at the minute you arrived</h2>
         <div className={s.wheelGrid}>
           <div className={s.wheelCol}>
@@ -188,7 +188,7 @@ export default function ChartView() {
 
       {/* Planets */}
       <section className={`nm-section nm-marble ${s.joined}`}>
-        <p className="nm-label">02 Your planets</p>
+        <p className="nm-label">Your planets</p>
         <h2 className="nm-title">What each planet says about you</h2>
         <div className={s.planetGrid}>
           {chart.placements.map((p) => {
@@ -239,7 +239,7 @@ export default function ChartView() {
 
       {/* Aspects */}
       <section className="nm-section nm-marble">
-        <p className="nm-label">04 Aspects</p>
+        <p className="nm-label">Aspects</p>
         <h2 className="nm-title">How your planets speak to each other</h2>
         <div className={s.aspectGrid}>
           <AspectTable chart={chart} />
@@ -351,7 +351,7 @@ function Balance({ chart }: { chart: Chart }) {
   );
   return (
     <section className="nm-section nm-void">
-      <p className="nm-label">03 Balance</p>
+      <p className="nm-label">Balance</p>
       <h2 className="nm-title">
         Mostly {cap(topEl)} and {cap(topMd)}
       </h2>

@@ -65,12 +65,12 @@ export default function AspectsHub() {
     <>
       <Hero label="Astrology" title="Aspects" lead="How two planets talk to each other: in your own birth chart, and between your chart and someone else's." />
       <section id="natal" className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">01 · Natal</p>
+        <p className="nm-label">Natal</p>
         <h2 className="nm-title">Aspects in one birth chart</h2>
         <Grid kind="natal" />
       </section>
       <section id="synastry" className={`nm-section nm-void ${s.group}`}>
-        <p className="nm-label">02 · Synastry</p>
+        <p className="nm-label">Synastry</p>
         <h2 className="nm-title">Aspects between two charts</h2>
         <Grid kind="synastry" />
       </section>

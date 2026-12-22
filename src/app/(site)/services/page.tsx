@@ -22,12 +22,12 @@ export default function ServicesPage() {
         <AskChips base="/services" />
       </Hero>
       <section id="readers" className={`nm-section nm-marble ${s.group}`} style={{ scrollMarginTop: 80 }}>
-        <p className="nm-label">01 · Readers</p>
+        <p className="nm-label">Readers</p>
         <h2 className="nm-title">Find your reader</h2>
         <Readers />
       </section>
       <section className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">02 · How it works</p>
+        <p className="nm-label">How it works</p>
         <h2 className="nm-title">From question to reading</h2>
         <HowItWorks />
         <div style={{ height: 18 }} />

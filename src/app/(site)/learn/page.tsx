@@ -29,7 +29,7 @@ export default function LearnPage() {
         </div>
       </section>
       <section className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">01 Guides</p>
+        <p className="nm-label">Guides</p>
         <h2 className="nm-title">Chart structure</h2>
         <div className={s.cards}>
           {ARTICLES.map((a) => (
@@ -50,7 +50,7 @@ export default function LearnPage() {
         </Link>
       </section>
       <section className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">02 The zodiac</p>
+        <p className="nm-label">The zodiac</p>
         <h2 className="nm-title">The twelve signs</h2>
         <div className={s.cards}>
           {SIGN_FACTS.map((x) => (
@@ -65,7 +65,7 @@ export default function LearnPage() {
         </div>
       </section>
       <section className={`nm-section nm-void ${s.how}`}>
-        <p className="nm-label">03 Compatibility</p>
+        <p className="nm-label">Compatibility</p>
         <h2 className="nm-title">Every sign with every sign</h2>
         <p className={s.howText} style={{ maxWidth: '56ch', fontSize: 16 }}>
           All 78 Sun sign pairings, read in depth for love, intimacy, friendship, work and family. <Link href="/compatibility#signs" style={{ color: 'var(--marble)' }}>See all pairings</Link>

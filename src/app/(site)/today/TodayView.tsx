@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Glyph, type SignKey } from '@/components/Glyph';
 import { Glyph3D } from '@/components/Glyph3D';
 import Stipple from '@/components/Stipple';
+import StippleMoon from '@/components/sky/StippleMoon';
 import PersonPicker from '@/components/site/PersonPicker';
 import { useChart } from '@/components/useChart';
 import { moonPhase, positionsAt } from '@/lib/astro/chart';
@@ -117,7 +118,7 @@ export default function TodayView() {
       )}
 
       <section className={`nm-section nm-marble ${s.section}`}>
-        <p className="nm-label">01 Today for you</p>
+        <p className="nm-label">Today for you</p>
         <h2 className="nm-title">The sky meets your chart</h2>
         {today.length === 0 ? (
           <p className={s.empty}>A calm day: the fast planets make no close contacts with your chart. Follow the Moon’s mood below.</p>
@@ -150,7 +151,7 @@ export default function TodayView() {
 
       {big.length > 0 && (
         <section className={`nm-section nm-void ${s.section}`}>
-          <p className="nm-label">02 The bigger picture</p>
+          <p className="nm-label">The bigger picture</p>
           <h2 className="nm-title">Longer chapters right now</h2>
           <ul className={s.cards}>
             {big.map((t, i) => (
@@ -162,7 +163,7 @@ export default function TodayView() {
 
       {week.length > 0 && (
         <section className={`nm-section nm-marble ${s.section}`}>
-          <p className="nm-label">03 The days ahead</p>
+          <p className="nm-label">The days ahead</p>
           <h2 className="nm-title">Your week</h2>
           <ol className={s.week}>
             {week.slice(0, 10).map((t, i) => (
@@ -224,18 +225,9 @@ function TransitCard({ t, label, ground }: { t: Transit; label: string; ground: 
 
 /** Tonight's Moon, drawn from its real phase angle. */
 function MoonArt({ angle }: { angle: number }) {
-  const r = 80;
-  const a = (angle * Math.PI) / 180;
-  const rx = Math.abs(r * Math.cos(a)).toFixed(2);
-  const waxing = angle < 180;
-  const gibbous = angle > 90 && angle < 270;
-  const d = `M0 ${-r} A${r} ${r} 0 0 ${waxing ? 1 : 0} 0 ${r} A${rx} ${r} 0 0 ${waxing ? (gibbous ? 1 : 0) : gibbous ? 0 : 1} 0 ${-r} Z`;
   return (
-    <svg className={s.moon} viewBox="-120 -120 240 240" role="img" aria-label="Tonight's Moon">
-      <circle r={r + 14} fill="none" stroke="var(--rule)" />
-      <circle r={r + 22} fill="none" stroke="var(--rule)" strokeDasharray="1 5" />
-      <circle r={r} fill="var(--secondary)" />
-      <path d={d} fill="var(--marble)" />
-    </svg>
+    <div className={s.moon} role="img" aria-label="Tonight's Moon">
+      <StippleMoon angle={Math.round(angle)} className={s.moonFace} />
+    </div>
   );
 }

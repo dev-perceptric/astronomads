@@ -69,7 +69,7 @@ export default function SupportPage() {
     <>
       <Hero label="Support" title="How can we help?" lead="Answers to common questions, and a way to reach a person when you need one." />
       <section className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">01 · Questions</p>
+        <p className="nm-label">Questions</p>
         <h2 className="nm-title">Common questions</h2>
         <div className={m.faq}>
           {FAQ.map((f) => (
@@ -81,7 +81,7 @@ export default function SupportPage() {
         </div>
       </section>
       <section id="contact" className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">02 · Contact</p>
+        <p className="nm-label">Contact</p>
         <h2 className="nm-title">Send us a message</h2>
         <p className={m.lede}>We reply by email, most often within one working day.</p>
         <SupportForm />

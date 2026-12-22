@@ -8,10 +8,10 @@ export default function SiteFooter() {
     <footer className="nm-section nm-void nm-signature">
       <Stipple kind="field" tone="astral" className="nm-signature-field" />
       <div className="nm-signature-inner">
-        <p className="nm-label" style={{ textTransform: 'none' }}>
+        <p className="nm-label">
           Astronomads © 2026
         </p>
-        <Logo kind="wordmark" fg="#fff" ground="#000" className="nm-signature-mark" title="Astronomads" />
+        <Logo kind="wordmark" fg="var(--moon)" ground="#111321" className="nm-signature-mark" title="Astronomads" />
         <div className="nm-foot-links">
           <Link href="/shop">Shop</Link>
           <Link href="/services/tarot">Tarot readers</Link>

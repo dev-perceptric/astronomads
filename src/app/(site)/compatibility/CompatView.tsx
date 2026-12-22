@@ -110,7 +110,7 @@ function Result({ a, b }: { a: BirthProfile; b: BirthProfile }) {
       </section>
 
       <section className={`nm-section nm-marble ${s.themes}`}>
-        <p className="nm-label">01 Scores</p>
+        <p className="nm-label">Scores</p>
         <h2 className="nm-title">Where you meet</h2>
         <div className={s.themeList}>
           {THEMES.map((t: Theme) => (
@@ -129,7 +129,7 @@ function Result({ a, b }: { a: BirthProfile; b: BirthProfile }) {
       </section>
 
       <section className={`nm-section nm-void ${s.contacts}`}>
-        <p className="nm-label">02 Your strongest contacts</p>
+        <p className="nm-label">Your strongest contacts</p>
         <h2 className="nm-title">What happens between you</h2>
         <ul className={s.contactList}>
           {r.contacts.slice(0, 8).map((c, i) => (
@@ -157,7 +157,7 @@ function Result({ a, b }: { a: BirthProfile; b: BirthProfile }) {
       </section>
 
       <section className={`nm-section nm-marble ${s.blend}`}>
-        <p className="nm-label">03 Elements</p>
+        <p className="nm-label">Elements</p>
         <h2 className="nm-title">Your mix of fire, earth, air and water</h2>
         <div className={s.blendGrid}>
           {[

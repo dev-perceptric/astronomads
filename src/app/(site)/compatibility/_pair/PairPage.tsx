@@ -101,7 +101,7 @@ export default function PairPage({ a, b, copy }: { a: string; b: string; copy: P
       </section>
 
       <section className={`nm-section nm-marble ${s.glance}`}>
-        <p className="nm-label">01 At a glance</p>
+        <p className="nm-label">At a glance</p>
         <h2 className="nm-title">{pair} in one look</h2>
         <div className={s.glanceGrid}>
           {(
@@ -140,7 +140,7 @@ export default function PairPage({ a, b, copy }: { a: string; b: string; copy: P
             <Toc items={toc} />
           </aside>
           <article className={t.article}>
-            <p className="nm-label">02 The pairing</p>
+            <p className="nm-label">The pairing</p>
             <h2 id="overview" className={t.sectionTitle}>
               {pair} compatibility
             </h2>
@@ -162,7 +162,7 @@ export default function PairPage({ a, b, copy }: { a: string; b: string; copy: P
       </section>
 
       <section className={`nm-section nm-marble ${t.faq}`}>
-        <p className="nm-label">03 Questions</p>
+        <p className="nm-label">Questions</p>
         <h2 className="nm-title">{pair}: common questions</h2>
         <div className={t.faqList}>
           {copy.faq.map((f) => (
@@ -175,7 +175,7 @@ export default function PairPage({ a, b, copy }: { a: string; b: string; copy: P
       </section>
 
       <section className={`nm-section nm-void ${t.more}`}>
-        <p className="nm-label">04 More pairings</p>
+        <p className="nm-label">More pairings</p>
         <h2 className="nm-title">Every match for {A.name}{A.key === B.key ? '' : ` and ${B.name}`}</h2>
         {[A, ...(A.key === B.key ? [] : [B])].map((sign) => (
           <div key={sign.key} className={s.moreRow}>

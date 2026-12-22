@@ -1,6 +1,6 @@
 /* The zodiac hub */
 .hero { padding-block: 16px 64px; }
-.field { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.45; }
+.field { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.9; }
 .heroFrame { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 18px; padding-block: 28px 48px; min-height: min(620px, 72svh); }
 .heroFrame :global(.nm-label) { margin: 24px 0 0; }
 .title { font-family: var(--display); font-weight: 400; font-size: clamp(64px, 11vw, 168px); line-height: 0.9; letter-spacing: -0.03em; margin: 0; }

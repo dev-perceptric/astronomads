@@ -15,9 +15,9 @@ export const metadata: Metadata = {
 };
 
 const GROUPS = [
-  { key: 'chart', label: '01 Your birth chart', title: 'Who you are', text: 'Calculators that read the sky at the moment you were born.' },
-  { key: 'timing', label: '02 Timing', title: 'What is happening now', text: 'Calculators that follow the moving sky against your chart, from today to the decades ahead.' },
-  { key: 'pairs', label: '03 Two people', title: 'You and someone else', text: 'Calculators that compare two charts, for love, friendship, work and family.' },
+  { key: 'chart', label: 'Your birth chart', title: 'Who you are', text: 'Calculators that read the sky at the moment you were born.' },
+  { key: 'timing', label: 'Timing', title: 'What is happening now', text: 'Calculators that follow the moving sky against your chart, from today to the decades ahead.' },
+  { key: 'pairs', label: 'Two people', title: 'You and someone else', text: 'Calculators that compare two charts, for love, friendship, work and family.' },
 ] as const;
 
 const HOW = [
@@ -54,7 +54,7 @@ export default function ToolsPage() {
         </section>
       ))}
       <section className={`nm-section nm-void ${s.how}`}>
-        <p className="nm-label">04 How they work</p>
+        <p className="nm-label">How they work</p>
         <h2 className="nm-title">Built on the real sky</h2>
         <div className={s.howGrid}>
           {HOW.map(([h, t]) => (

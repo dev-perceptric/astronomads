@@ -1,14 +1,20 @@
 import Link from 'next/link';
 import { Glyph, type SignKey } from '@/components/Glyph';
-import { Glyph3D } from '@/components/Glyph3D';
-import { ELEMENT_COLORS, SIGNS } from '@/lib/astro/constants';
-import Logo from '@/components/Logo';
 import Stipple from '@/components/Stipple';
+import Dunes from '@/components/sky/Dunes';
+import StippleMoon from '@/components/sky/StippleMoon';
+import TarotCard from '@/components/sky/TarotCard';
+import ZodiacRing, { SignFigure } from '@/components/sky/ZodiacRing';
+import { eclipticLongitude, moonPhase } from '@/lib/astro/chart';
+import { SIGNS } from '@/lib/astro/constants';
 import { ARTICLES } from '@/lib/learn';
 import { CATALOG, money, salePrice } from '@/lib/reports/catalog';
 import { reportHref } from '@/lib/reports/products';
 import { TOPICS } from '@/lib/services/readers';
 import s from './home.module.css';
+
+/** The hero shows the Moon as it stands now, so the page is drawn again every hour. */
+export const revalidate = 3600;
 
 const words = (text: string, start: number) =>
   text.split(' ').map((w, i) => (
@@ -52,45 +58,56 @@ const TOOLS = [
   { title: 'All tools', body: 'Rising sign, Saturn return, solar return, transits, planetary hours and more.', href: '/tools' },
 ];
 
+const CARDS = [
+  { face: 'moon', label: 'Tarot readers', href: '/services/tarot' },
+  { face: 'sun', label: 'Astrologers', href: '/services/astrology' },
+  { face: 'lovers', label: 'Love and two charts', href: '/services?topic=love' },
+] as const;
+
 export default function Home() {
+  const now = new Date();
+  const phase = moonPhase(now);
+  const moonSign = SIGNS[Math.floor(eclipticLongitude('Moon', now) / 30)];
   const featured = FEATURED.map((k) => CATALOG.find((c) => c.key === k)!).filter(Boolean);
   return (
     <div className={s.root} id="top">
-      {/* Hero */}
-      <section className={`${s.section} ${s.void} ${s.hero}`}>
-        <div className={s.bracket + ' ' + s.heroFrame}>
+      {/* Hero: tonight's Moon inside the ring of the zodiac, over the dunes */}
+      <section className={s.hero}>
+        <Stipple kind="field" className={s.heroStars} />
+        <div className={s.orrery} aria-hidden="true">
+          <ZodiacRing className={s.ring} />
+          <span className={s.moonGlow} />
+          <StippleMoon angle={Math.round(phase.angle * 10) / 10} className={s.moon} />
+        </div>
+        <Dunes className={s.dunes} />
+        <div className={s.heroText}>
           <h1 className={s.srOnly}>Astronomads</h1>
-          <div className={`${s.heroLogo} fade-up`}>
-            <Logo kind="wordmark" fg="#fff" ground="#000" title="Astronomads" className={s.heroMark} />
-          </div>
-          <Stipple kind="bust-ring" className={s.heroArt} />
-          <div className={s.heroBottom}>
-            <p className={s.heroTitle} style={{ ['--reveal-delay' as string]: '250ms' }}>
-              {words('Every sky is different.', 0)}
-              <br />
-              {words('Read yours with care.', 4)}
-            </p>
-            <div className={s.heroSide}>
-              <p className={s.heroAside}>Readings with real people, reports written for you, and long reads on the craft.</p>
-              <div className={s.heroCtas}>
-                <Link href="/services" className={s.ctaPrimary}>
-                  Talk to a reader
-                </Link>
-                <Link href="/learn" className={s.ctaGhost}>
-                  Read the blog
-                </Link>
-              </div>
-            </div>
+          <p className={s.heroTitle} style={{ ['--reveal-delay' as string]: '250ms' }}>
+            {words('Every sky is different.', 0)}
+            <br />
+            {words('Read yours with care.', 4)}
+          </p>
+          <p className={s.heroAside}>Readings with real people, reports written for you, and long reads on the craft.</p>
+          <div className={s.heroCtas}>
+            <Link href="/services" className="nm-btn nm-btn-moon">
+              Talk to a reader
+            </Link>
+            <Link href="/learn" className="nm-btn nm-btn-glass">
+              Read the blog
+            </Link>
           </div>
         </div>
+        <Link href="/today" className={s.moonNow}>
+          The Moon right now: {phase.name} in {moonSign.name}, {Math.round(phase.illumination * 100)}% lit
+        </Link>
       </section>
 
       {/* Services */}
-      <section className={`${s.section} ${s.marble}`} id="readers">
+      <section className={`nm-section nm-void ${s.services}`} id="readers">
         <div className={s.split}>
           <div>
-            <p className={s.label}>01 Services</p>
-            <h2 className={s.sectionTitle}>Talk to a reader</h2>
+            <p className="nm-label">Services</p>
+            <h2 className="nm-title">Talk to a reader</h2>
             <p className={s.lede}>Tarot readers and astrologers, each one checked by us, reading for your question by video, phone, chat or in writing.</p>
             <p className={s.miniLabel}>What is on your mind?</p>
             <div className={s.topics}>
@@ -101,38 +118,32 @@ export default function Home() {
               ))}
             </div>
             <div className={s.rowCtas}>
-              <Link href="/services" className={s.ctaDark}>
+              <Link href="/services" className="nm-btn nm-btn-primary">
                 Find your reader
               </Link>
-              <Link href="/services/join" className={s.linkDark}>
+              <Link href="/services/join" className={s.link}>
                 Become a reader
               </Link>
             </div>
           </div>
-          <div className={s.deck} aria-hidden="true">
-            {(
-              [
-                ['moon', 'Tarot readers', '/services/tarot'],
-                ['sun', 'Astrologers', '/services/astrology'],
-                ['venus', 'Love and two charts', '/services?topic=love'],
-              ] as const
-            ).map(([g, label], i) => (
-              <div key={label} className={s.deckCard} style={{ ['--r' as string]: `${(i - 1) * 6}deg`, ['--y' as string]: `${i === 1 ? -18 : 0}px` }}>
-                <Glyph3D name={g} size={64} color={`var(--p-${g})`} ground="dark" />
-                <span>{label}</span>
-              </div>
+          <div className={s.deck}>
+            {CARDS.map((x, i) => (
+              <Link key={x.face} href={x.href} className={s.deckCard} style={{ ['--r' as string]: `${(i - 1) * 7}deg`, ['--y' as string]: `${i === 1 ? -26 : 0}px` }}>
+                <TarotCard face={x.face} className={s.deckArt} />
+                <span>{x.label}</span>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
       {/* Blog */}
-      <section className={`${s.section} ${s.void}`}>
-        <p className={s.label}>02 Blog</p>
-        <h2 className={s.sectionTitle}>Read the craft</h2>
+      <section className="nm-section nm-void">
+        <p className="nm-label">Blog</p>
+        <h2 className="nm-title">Read the craft</h2>
         <div className={s.reads}>
           {ARTICLES.map((a) => (
-            <Link key={a.slug} href={`/learn/${a.slug}`} className={`${s.bracket} ${s.read}`}>
+            <Link key={a.slug} href={`/learn/${a.slug}`} className={`nm-bracket ${s.read}`}>
               <span className={s.readKicker}>{a.kicker}</span>
               <span className={s.readTitle}>{a.h1}</span>
               <span className={s.readLead}>{a.lead}</span>
@@ -140,16 +151,16 @@ export default function Home() {
             </Link>
           ))}
         </div>
-        <p className={s.miniLabelLight}>Start with your sign</p>
+        <p className={s.miniLabel}>Start with your sign</p>
         <div className={s.signs}>
           {SIGNS.map((sg) => (
             <Link key={sg.key} href={`/zodiac/${sg.key}`} className={s.sign}>
-              <Glyph name={sg.key as SignKey} size={26} color={ELEMENT_COLORS[sg.element]} weight={1.8} />
+              <SignFigure sign={sg.key as SignKey} className={s.signFigure} />
               <span>{sg.name}</span>
             </Link>
           ))}
         </div>
-        <p className={s.miniLabelLight}>Popular reads</p>
+        <p className={s.miniLabel}>Popular reads</p>
         <ul className={s.popular}>
           {POPULAR.map((x) => (
             <li key={x.href}>
@@ -160,7 +171,7 @@ export default function Home() {
             </li>
           ))}
         </ul>
-        <p className={s.miniLabelLight}>The library</p>
+        <p className={s.miniLabel}>The library</p>
         <div className={s.library}>
           {LIBRARY.map((x) => (
             <Link key={x.href} href={x.href} className={s.shelf}>
@@ -170,34 +181,35 @@ export default function Home() {
             </Link>
           ))}
         </div>
-        <Link href="/learn" className={s.linkLight}>
+        <Link href="/learn" className={s.link}>
           Everything on the blog
         </Link>
       </section>
 
       {/* Reports */}
-      <section className={`${s.section} ${s.marble}`}>
-        <p className={s.label}>03 Reports</p>
-        <h2 className={s.sectionTitle}>Written for you, in 48 hours</h2>
-        <p className={s.lede} style={{ marginTop: -24 }}>
+      <section className="nm-section nm-marble">
+        <p className="nm-label">Reports</p>
+        <h2 className="nm-title">Written for you, in 48 hours</h2>
+        <p className={s.lede}>
           Long readings made from your exact chart and written in our own voice: exact, personal and spiritual at the root. Read a full sample of any report first.
         </p>
         <div className={s.reports}>
           {featured.map((c) => (
             <div key={c.key} className={s.report}>
-              <span className={s.reportArt} style={{ ['--tint' as string]: `var(--el-${c.element})` }}>
+              <span className={s.reportArt}>
                 <span className={s.reportPhoto} style={{ backgroundImage: `url(/plates/${c.element}.webp)` }} />
-                <span className={s.reportTint} />
-                <Glyph3D name={c.symbol as 'sun'} size={60} color={`var(--p-${c.symbol})`} ground="light" />
+                <span className={s.reportSeal}>
+                  <Glyph name={c.symbol as 'sun'} size={54} color="var(--moon)" weight={1.3} />
+                </span>
               </span>
               <span className={s.reportName}>{c.name}</span>
               <span className={s.reportLine}>{c.tagline}</span>
               <span className={s.reportFoot}>
                 <span className={s.reportPrice}>{money(salePrice(c))}</span>
-                <Link href={`/reports/sample?r=${c.key}`} className={s.linkDark}>
+                <Link href={`/reports/sample?r=${c.key}`} className={s.link}>
                   Read a sample
                 </Link>
-                <Link href={reportHref(c.key)} className={s.linkDark}>
+                <Link href={reportHref(c.key)} className={s.link}>
                   Order
                 </Link>
               </span>
@@ -205,19 +217,19 @@ export default function Home() {
           ))}
         </div>
         <div className={s.rowCtas}>
-          <Link href="/reports" className={s.ctaDark}>
+          <Link href="/reports" className="nm-btn nm-btn-primary">
             See all {CATALOG.length} reports
           </Link>
         </div>
       </section>
 
       {/* Tools */}
-      <section className={`${s.section} ${s.void}`}>
-        <p className={s.label}>04 Tools</p>
-        <h2 className={s.sectionTitle}>Your sky, worked out</h2>
+      <section className="nm-section nm-void">
+        <p className="nm-label">Tools</p>
+        <h2 className="nm-title">Your sky, worked out</h2>
         <div className={s.cards}>
           {TOOLS.map((p) => (
-            <Link key={p.title} href={p.href} className={`${s.bracket} ${s.card} ${s.cardLive}`}>
+            <Link key={p.title} href={p.href} className={`nm-bracket ${s.card}`}>
               <h3 className={s.cardTitle}>{p.title}</h3>
               <div className={s.cardRight}>
                 <p className={s.cardBody}>{p.body}</p>
@@ -229,16 +241,14 @@ export default function Home() {
       </section>
 
       {/* Statement */}
-      <section className={`${s.section} ${s.marble}`}>
-        <div className={s.twoCol}>
-          <div className={s.colText}>
-            <p className={s.label}>05 Method</p>
-            <p className={s.statement}>The sky you were born under, read with care.</p>
-            <p className={s.body}>
-              We place every planet where it stood at your birth, using your city’s own time zone history, and every word we publish is our own. Charts are checked against Swiss Ephemeris, the reference astrologers use, and every reader on the site is checked by us.
-            </p>
-          </div>
-          <Stipple kind="planet" tone="marble" className={s.sideArt} />
+      <section className={`nm-section nm-void ${s.closing}`}>
+        <Stipple kind="bust-ring" className={s.closingArt} />
+        <div className={s.closingText}>
+          <p className="nm-label">Method</p>
+          <p className={s.statement}>The sky you were born under, read with care.</p>
+          <p className={s.body}>
+            We place every planet where it stood at your birth, using your city’s own time zone history, and every word we publish is our own. Charts are checked against Swiss Ephemeris, the reference astrologers use, and every reader on the site is checked by us.
+          </p>
         </div>
       </section>
     </div>

@@ -9,7 +9,8 @@ const COLORS: Record<Tone, string> = { void: '255,255,255', marble: '0,0,0', ast
 
 /**
  * Stippled point-cloud art drawn on canvas. A planet is a lit sphere of dots that turns slowly;
- * a field is a drifting scatter of stars, denser toward one corner. Still under reduced motion.
+ * a field is a night sky: many faint stars and a few bright ones, gathered along a band like the
+ * Milky Way, twinkling and drifting. Drawing pauses off screen. Still under reduced motion.
  */
 export default function Stipple({ kind, tone = 'void', className }: { kind: Kind; tone?: Tone; className?: string }) {
   const ref = useRef<HTMLCanvasElement>(null);
@@ -22,6 +23,7 @@ export default function Stipple({ kind, tone = 'void', className }: { kind: Kind
     const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const rgb = COLORS[tone];
     let raf = 0;
+    let visible = true;
     let w = 0;
     let h = 0;
 
@@ -45,11 +47,18 @@ export default function Stipple({ kind, tone = 'void', className }: { kind: Kind
       const d = 1.35 + rand() * 0.45 + (rand() < 0.5 ? 0 : rand() * 0.15);
       ring.push([a, d]);
     }
-    const field: [number, number, number][] = [];
-    for (let i = 0; i < 1500; i++) {
-      // Denser toward the right edge, like light gathering.
-      const x = Math.pow(rand(), 0.55);
-      field.push([x, rand(), 0.6 + rand() * 1.2]);
+    // Each star: x, y, size, brightness, twinkle phase, twinkle speed, and whether it is tinted.
+    type Star = { x: number; y: number; r: number; a: number; p: number; v: number; tint: boolean };
+    const field: Star[] = [];
+    if (kind === 'field') {
+      for (let i = 0; i < 950; i++) {
+        const x = rand();
+        // Two thirds of the stars gather around a slanted band; the rest are scattered.
+        const spread = (rand() + rand() + rand()) / 3 - 0.5;
+        const y = i % 3 ? 0.82 - 0.62 * x + spread * 0.75 : rand();
+        const m = rand() ** 7; // most stars are faint
+        field.push({ x, y: ((y % 1) + 1) % 1, r: 0.45 + 1.35 * m + rand() * 0.3, a: 0.28 + 0.35 * rand() + 0.4 * m, p: rand() * 6.3, v: 0.4 + rand() * 1.1, tint: rand() < 0.3 });
+      }
     }
 
     const resize = () => {
@@ -65,12 +74,24 @@ export default function Stipple({ kind, tone = 'void', className }: { kind: Kind
       ctx.clearRect(0, 0, w, h);
       ctx.fillStyle = `rgba(${rgb},0.95)`;
       if (kind === 'field') {
-        const drift = still ? 0 : (time / 1000) * 0.004;
-        for (const [x, y, s] of field) {
-          const px = (((x + drift * (0.5 + s)) % 1) + 1) % 1;
+        const t = still ? 0 : time / 1000;
+        const base = tone === 'marble' ? rgb : '244,240,255';
+        // Smaller skies show fewer stars, so words over them stay easy to read.
+        const count = Math.min(field.length, Math.round((w * h) / 850));
+        for (const s of field.slice(0, count)) {
+          const x = ((s.x + t * 0.0006) % 1) * w;
+          const y = s.y * h;
+          const a = s.a * (still ? 1 : 0.78 + 0.22 * Math.sin(s.p + t * s.v));
+          ctx.fillStyle = `rgba(${s.tint ? (tone === 'marble' ? rgb : '170,168,255') : base},${a.toFixed(2)})`;
           ctx.beginPath();
-          ctx.arc(px * w, y * h, s, 0, Math.PI * 2);
+          ctx.arc(x, y, s.r, 0, Math.PI * 2);
           ctx.fill();
+          if (s.r > 1.68) {
+            // The brightest stars carry a fine four-point glint.
+            const g = s.r * 4.5;
+            ctx.fillRect(x - g, y - 0.25, g * 2, 0.5);
+            ctx.fillRect(x - 0.25, y - g, 0.5, g * 2);
+          }
         }
       } else {
         const R = Math.min(w, h) * (kind === 'bust-ring' ? 0.27 : 0.4);
@@ -105,7 +126,7 @@ export default function Stipple({ kind, tone = 'void', className }: { kind: Kind
           }
         }
       }
-      if (!still) raf = requestAnimationFrame(draw);
+      raf = !still && visible ? requestAnimationFrame(draw) : 0;
     };
 
     resize();
@@ -115,9 +136,15 @@ export default function Stipple({ kind, tone = 'void', className }: { kind: Kind
       if (still) draw(0);
     });
     ro.observe(canvas);
+    const io = new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      if (visible && !still && !raf) raf = requestAnimationFrame(draw);
+    });
+    io.observe(canvas);
     return () => {
       cancelAnimationFrame(raf);
       ro.disconnect();
+      io.disconnect();
     };
   }, [kind, tone]);
 

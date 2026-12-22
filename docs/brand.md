@@ -1,16 +1,17 @@
 # Astronomads brand guideline
 
-**Night and marble.** Astronomads looks like a classical inscription set against the night sky: black and white, a carved Roman wordmark, a calm book serif for what matters, a typewriter-like mono for everything else, and one astral blue that stands for the sky. Pictures are drawn in dots, like stars.
+**Night and marble.** Astronomads looks like a traveler's night under a real sky: deep blue ink with soft light in it, a carved Roman wordmark, a calm book serif, moonlight for titles, and one astral blue that stands for the sky. Pictures are drawn in dots and fine engraved lines. Nothing on the page has a hard edge unless it is a tool or a table.
 
 The live reference is the `/brand` page in the app, and the homepage (`src/app/(site)/page.tsx`) is the first page built in it. Tokens live in `src/app/brand/brand.module.css` until the whole app moves over.
 
 ## 1. Principles
 
-1. **Two grounds.** Every section is either Void (black) or Marble (white). Never gray, never gradients.
-2. **One accent.** Astral appears once or twice per screen: a statement line, a primary button, a dot field. Planet colors are the only other colors, and they live inside charts.
-3. **Brackets hold things.** Content groups sit in bracket frames, not in boxes. No card shadows.
-4. **Dots draw pictures.** Images are stippled point clouds (statues, planets, star fields), never photos.
-5. **Quiet type, big moments.** Mono for reading, serif for meaning, the carved wordmark for the brand.
+1. **Two grounds.** Every section is Void (night) or Marble (moonlit white). Night carries two faint glows, blue and teal, that fade out before the section's edges, plus a breath of grain.
+2. **Horizons, never slabs.** Marble rises over night on a wide curve with a thin rim of light, and sets the same way. `site.css` does this for every page by itself.
+3. **One accent.** Astral appears once or twice per screen. Ember, the last light on the horizon, belongs to the homepage hero and small lights. Planet colors live inside charts.
+4. **Corners hold things.** Content groups sit inside the four rounded corners of a card, with open sides.
+5. **The sky is real.** The Moon is drawn at its true phase, constellations come from star data, and dates are computed. Mystery comes from the real sky.
+6. **Dots and fine lines draw pictures.** Stippled Moon and planets, engraved tarot faces, constellations.
 
 ## 2. Logo and wordmark
 
@@ -28,17 +29,20 @@ The live reference is the `/brand` page in the app, and the homepage (`src/app/(
 
 | Token | Value | Use |
 |---|---|---|
-| `--void` | `#000000` | Dark sections, text on Marble |
-| `--marble` | `#FFFFFF` | Light sections, text on Void |
+| `--void` | `#090B18` | Dark sections, text on Marble |
+| `--marble` | `#F5F3F8` | Light sections, text on Void |
+| `--moon` | `#F3ECDC` | Moonlight: titles, fine lines and the main button on Void |
+| `--ember` | `#E6A889` | The last light on the horizon |
+| `--astral-soft` | `#B3AEFF` | Astral text on Void |
 | `--astral` | `#6A62F7` | The one accent: statement lines on Marble, primary buttons, accent dot fields |
 | `--astral-ink` | `#4B42E0` | Astral text on Marble when it must pass contrast at small sizes |
-| `--stone` | `#A6A6A6` | Secondary text on Void |
-| `--ash` | `#5E5E5E` | Secondary text on Marble |
+| `--stone` | `#A9ABC2` | Secondary text on Void |
+| `--ash` | `#5A5A6E` | Secondary text on Marble |
 | `--rule-void` | `rgba(255,255,255,.22)` | Hairlines on Void |
 | `--rule-marble` | `rgba(0,0,0,.14)` | Hairlines on Marble |
 | `--glass` | `rgba(255,255,255,.5)` + `blur(7.5px)` | Floating navigation only |
 
-Contrast: white on Void and black on Marble are 21:1. Astral `#6A62F7` on Marble is 4.6:1, fine for 18px and up; use `--astral-ink` below that. Astral on Void is 4.5:1.
+Contrast: use `--astral-ink` for small Astral text on Marble and `--astral-soft` for Astral text on Void.
 
 Planet, element and aspect colors keep their current tokens (`--p-*`, `--el-*`, `--asp-*`) and appear only inside charts and planet tables.
 
@@ -54,37 +58,44 @@ All fonts are free on Google Fonts.
 | Section title | EB Garamond 400 | 48px / 1.05 | -0.01em | |
 | Card title | EB Garamond 400 | 24px / 1.2 | 0 | |
 | Quote | EB Garamond 400 | 24px / 1.0 | 0 | |
-| Body | Geist Mono 400 | 16 to 18px / 1.3 | -0.02em | Max 62 characters a line |
-| Label, eyebrow | Geist Mono 400 | 12 to 14px / 1 | -0.02em | All capitals |
-| Navigation | Geist Mono 400 | 12px / 1 | -0.02em | All capitals |
+| Body | Inter 400 | 16 to 18.5px / 1.6 | 0 | Max 62 characters a line |
+| Label, eyebrow | EB Garamond italic 400 | 20 to 21px / 1.2 | 0 | Sentence case, a small star in front, no numbers |
+| Navigation, buttons | EB Garamond 500 | 19px / 1 | 0 | Sentence case |
 | Micro, legal | Geist Mono 400 | 11 to 12px / 1.2 | -0.01em | |
 | Degrees, data | Geist Mono 500 | as needed | 0 | Tabular numbers |
 
-Rules: serif for meaning, mono for information. Never bold the serif; emphasis comes from size or Astral. No italics in the interface.
+Rules: Garamond for meaning, Inter for reading, mono only for degrees and data. Never bold the serif. Italic Garamond is for labels and small asides.
 
 ## 5. Layout and spacing
 
 - **Grid:** 4px base. Side gutter 20px on phones, 20 to 32px on desktop. Full-bleed sections, content up to 1440px.
 - **Section rhythm:** 120px padding top and bottom on desktop, 72px on phones. Each section opens with a label (`PRACTICE AREAS` style), then a serif title, then content.
 - **Two-column story:** text on the left (up to 620px), dot imagery bleeding off the right edge.
-- **Corners:** frames and sections are square. Pills are fully round. Small controls (inputs) use 10px.
-- **Shadows:** none, except the floating navigation's soft 30px glow.
+- **Corners:** frames are rounded, sections curve like a horizon, windows have arched tops. Pills are fully round. Small controls (inputs) use 10px.
+- **Shadows:** light, never boxes: the rim of a horizon, a glow behind the Moon, the lift under a tarot card.
 
 ## 6. Components
 
-**Bracket frame.** A 2px vertical line on each side with an 8px serif at its top and bottom, no top or bottom border. Used for the hero, cards, quotes and the contact block. White on Void, black on Marble. Inner padding 20px.
+**Corner frame** (`.nm-bracket`). A 1px line that turns each corner on a 34px radius and fades out along the sides, like the border of a tarot card.
 
-**Floating navigation.** Fixed at the bottom center, 24px from the bottom. Glass pill (radius 24px, padding 6px). Items are 40px tall pills with 12px mono capitals; hover darkens text, the current page shows a 15% white fill, and the last item is the Astral call to action.
+**Header.** A pill of night glass at the top with moonlit text. Inside it the two grounds swap, so the menus are night too. The search box stays Marble.
+
+**Tarot cards** (`src/components/sky/TarotCard.tsx`). Our own line engravings (the Moon, the Sun, the Lovers) in moonlight on night, in an arched window.
+
+**The zodiac ring and sign figures** (`src/components/sky/ZodiacRing.tsx`). The twelve real constellations, on an astrolabe ring or alone.
+
+**The Moon** (`src/components/sky/StippleMoon.tsx`). Stippled, with its real seas and ray craters, lit at the phase angle it is given.
 
 **Buttons.**
-- Primary: Astral pill, white 12px mono capitals, 44px tall, 22px side padding.
+- Moon (`.nm-btn-moon`): moonlight pill with dark text, the main button in the homepage hero.
+- Primary: Astral pill, white 19px Garamond, 46px tall, a soft glow on hover.
 - Secondary on Void: white at 15% with glass blur, white text.
 - Secondary on Marble: 1px black outline pill.
 - Press: scale 0.98. No other button styles.
 
 **Fields.** Marble ground, 1px `--rule-marble` border, radius 10px, 44px tall, 16px mono text. Focus: 1px black border and a 3px Astral ring at 30%.
 
-**Cards.** Bracket frame, serif title top left, mono description in a second column on desktop (stacks on phones).
+**Cards.** Corner frame, serif title, Inter description under it.
 
 **Quotes.** Bracket frame, serif quote 24px, mono attribution 16px below.
 
@@ -106,6 +117,7 @@ Rules: serif for meaning, mono for information. Never bold the serif; emphasis c
 - Sections fade up 12px as they enter.
 - Dot clouds drift slowly; the cursor can gently push nearby dots.
 - Nav pills change color in 200ms.
+- The zodiac ring turns once in seven minutes, stars twinkle, the Moon's glow breathes. Star fields stop drawing off screen.
 - Everything stops under `prefers-reduced-motion`.
 
 ## 9. Voice
@@ -114,4 +126,4 @@ Short, plain, confident sentences. Talk about the person's sky, not about astrol
 
 ## 10. Running cost
 
-Fonts (Cinzel, EB Garamond, Geist Mono) are free under the Open Font License. Stippled images are rendered once in the browser from point data. Adds $0 a month at Beta and Growth.
+Fonts (Cinzel, EB Garamond, Geist Mono) are free under the Open Font License. Stippled images are rendered once in the browser from point data. The Moon, dunes, tarot faces and constellations are drawn in code, and the homepage is drawn again on our own server once an hour to keep the Moon's phase true. Adds $0 a month at Beta and Growth.

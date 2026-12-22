@@ -61,7 +61,7 @@
 
 /* ---------- Hub sections ---------- */
 .ask { margin-top: 10px; display: flex; flex-direction: column; gap: 12px; }
-.askLabel { font-family: var(--mono, monospace); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.75; margin: 0; }
+.askLabel { font-family: var(--display); font-style: italic; font-size: 20px; color: var(--muted-foreground); margin: 0; }
 .askChips { display: flex; flex-wrap: wrap; gap: 8px; }
 .askChip { padding: 10px 16px; border-radius: 999px; background: color-mix(in oklch, var(--marble) 12%, transparent); box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--marble) 30%, transparent); color: var(--marble); text-decoration: none; font-size: 14px; min-height: 44px; display: inline-flex; align-items: center; transition: background-color 0.2s; }
 .askChip:hover { background: color-mix(in oklch, var(--marble) 22%, transparent); }

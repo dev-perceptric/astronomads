@@ -22,13 +22,13 @@ export default function ShopPage() {
     <>
       <Hero label="Shop" title="Decks and readings" lead="Tarot decks for your table and astrology readings made from your exact birth chart." />
       <section id="decks" className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">01 · Tarot decks</p>
+        <p className="nm-label">Tarot decks</p>
         <h2 className="nm-title">Tarot decks</h2>
         <p className={m.lede}>Full 78 card decks, shipped by post.</p>
         <DeckGrid />
       </section>
       <section id="readings" className={`nm-section nm-marble ${s.group}`}>
-        <p className="nm-label">02 · Astrology readings</p>
+        <p className="nm-label">Astrology readings</p>
         <h2 className="nm-title">Astrology readings</h2>
         <p className={m.lede}>Long reads made from your birth chart, ready the moment you pay. Preview yours free first.</p>
         <div className={s.cards}>
@@ -47,7 +47,7 @@ export default function ShopPage() {
         </div>
       </section>
       <section className={`nm-section nm-void ${s.how}`}>
-        <p className="nm-label">03 · Talk to a person</p>
+        <p className="nm-label">Talk to a person</p>
         <h2 className="nm-title">Want a live reading?</h2>
         <div className={s.howGrid}>
           {Object.values(KINDS).map((k) => (

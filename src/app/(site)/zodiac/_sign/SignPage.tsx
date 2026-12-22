@@ -153,7 +153,7 @@ export default function SignPage({ slug }: { slug: string }) {
 
       {/* At a glance */}
       <section className={`nm-section nm-marble ${s.glance}`} aria-labelledby="glance-title">
-        <p className="nm-label">01 At a glance</p>
+        <p className="nm-label">At a glance</p>
         <h2 id="glance-title" className="nm-title">
           {f.name} in one look
         </h2>
@@ -212,7 +212,7 @@ export default function SignPage({ slug }: { slug: string }) {
       {/* Sun check */}
       <section className={`nm-section nm-marble ${s.check}`} id="check">
         <div className={s.checkHead}>
-          <p className="nm-label">02 Your Sun</p>
+          <p className="nm-label">Your Sun</p>
           <h2 className="nm-title">Is your Sun in {f.name}?</h2>
           <p className={s.lead}>
             In {seasonYear} the Sun enters {f.name} on {fmt(season.start)} and leaves on {fmt(season.end)}. The edges move a little every year, so check your own birthday.
@@ -228,7 +228,7 @@ export default function SignPage({ slug }: { slug: string }) {
             <Toc items={toc} />
           </aside>
           <article className={s.article}>
-            <p className="nm-label">03 The sign</p>
+            <p className="nm-label">The sign</p>
             <h2 id="overview" className={s.articleTitle}>
               {f.name} zodiac sign: {f.symbol.toLowerCase()}
             </h2>
@@ -272,7 +272,7 @@ export default function SignPage({ slug }: { slug: string }) {
 
       {/* Through every planet */}
       <section className={`nm-section nm-void ${s.points}`}>
-        <p className="nm-label">04 {f.name} in your chart</p>
+        <p className="nm-label">{f.name} in your chart</p>
         <h2 className="nm-title">Planets in {f.name}</h2>
         <p className={s.leadDark}>Every planet can sit in {f.name}. Here is what each one means there. Open a card to read it all.</p>
         <div className={s.pointGrid}>
@@ -305,7 +305,7 @@ export default function SignPage({ slug }: { slug: string }) {
 
       {/* Compatibility */}
       <section className={`nm-section nm-marble ${s.compat}`}>
-        <p className="nm-label">05 Compatibility</p>
+        <p className="nm-label">Compatibility</p>
         <h2 className="nm-title">{f.name} compatibility with every sign</h2>
         <div className={s.compatGrid}>
           <div className={s.compatArt}>
@@ -343,14 +343,14 @@ export default function SignPage({ slug }: { slug: string }) {
 
       {/* Live sky */}
       <section className={`nm-section nm-void ${s.sky}`}>
-        <p className="nm-label">06 Live</p>
+        <p className="nm-label">Live</p>
         <h2 className="nm-title">{f.name} in the sky today</h2>
         <LiveSky sign={f.index} />
       </section>
 
       {/* Famous */}
       <section className={`nm-section nm-marble ${s.famous}`}>
-        <p className="nm-label">07 Famous {f.name}</p>
+        <p className="nm-label">Famous {f.name}</p>
         <h2 className="nm-title">Famous {f.name} people</h2>
         <ol className={s.famousGrid}>
           {famous.map((p, i) => (
@@ -373,7 +373,7 @@ export default function SignPage({ slug }: { slug: string }) {
 
       {/* FAQ */}
       <section className={`nm-section nm-marble ${s.faq}`}>
-        <p className="nm-label">08 Questions</p>
+        <p className="nm-label">Questions</p>
         <h2 className="nm-title">{f.name} questions</h2>
         <div className={s.faqList}>
           {copy.faq.map((q) => (

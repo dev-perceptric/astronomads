@@ -91,7 +91,7 @@ export default function ZodiacHub() {
 
       <section className={`nm-section nm-marble ${z.check}`} id="find">
         <div className={z.checkHead}>
-          <p className="nm-label">01 Your sign</p>
+          <p className="nm-label">Your sign</p>
           <h2 className="nm-title">Find your zodiac sign</h2>
           <p className={z.lead}>Enter your birthday. Our engine finds where the Sun really was, and asks for your time and city if you were born on the day it changed signs.</p>
         </div>
@@ -99,7 +99,7 @@ export default function ZodiacHub() {
       </section>
 
       <section className={`nm-section nm-marble ${s.matrix}`}>
-        <p className="nm-label">02 Elements and modes</p>
+        <p className="nm-label">Elements and modes</p>
         <h2 className="nm-title">Zodiac signs by element</h2>
         <div className={s.table} role="table" aria-label="Zodiac signs by element and mode">
           <div role="row" className={s.headRow}>
@@ -131,7 +131,7 @@ export default function ZodiacHub() {
       </section>
 
       <section className={`nm-section nm-void ${s.list}`}>
-        <p className="nm-label">03 Every sign</p>
+        <p className="nm-label">Every sign</p>
         <h2 className="nm-title">All twelve zodiac signs</h2>
         <ol className={s.cards}>
           {SIGN_FACTS.map((f) => {
