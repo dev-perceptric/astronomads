@@ -9,7 +9,8 @@ COPY . .
 ARG GIT_COMMIT=""
 RUN printf '{"commit":"%s"}\n' "$GIT_COMMIT" > public/version.json
 # typescript stays installed: Next.js reads next.config.ts when the server starts.
-RUN npm run build
+# The site has over 1,400 pages, and Node's usual limit of about 2 GB is too small to build them.
+RUN NODE_OPTIONS=--max-old-space-size=4096 npm run build
 
 FROM public.ecr.aws/docker/library/node:20-alpine
 WORKDIR /app
