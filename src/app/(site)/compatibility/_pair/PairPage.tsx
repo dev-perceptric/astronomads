@@ -141,7 +141,7 @@ export default function PairPage({ a, b, copy }: { a: string; b: string; copy: P
           </aside>
           <article className={t.article}>
             <p className="nm-label">The pairing</p>
-            <h2 id="overview" className={t.sectionTitle}>
+            <h2 id="overview" className={t.sectionTitle} style={{ marginTop: 0 }}>
               {pair} compatibility
             </h2>
             <p className={t.para}>{copy.intro}</p>

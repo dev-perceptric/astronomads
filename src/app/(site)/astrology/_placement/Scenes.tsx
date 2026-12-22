@@ -121,12 +121,12 @@ function Decal({ id, name, x, y, size, rot, color = 'var(--void)' }: { id: strin
 
 /** A label-maker strip. */
 function Label({ x, y, rot, text, anchor = 'start' }: { x: number; y: number; rot: number; text: string; anchor?: 'start' | 'end' }) {
-  const w = Math.round(text.length * 8.9 + 22);
+  const w = Math.round(text.length * 10.2 + 22);
   const x0 = anchor === 'end' ? -w : 0;
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot})`}>
       <rect x={x0} y="-13" width={w} height="22" className={v.labelStrip} />
-      <text x={x0 + 11} y="2.5" className={v.labelText}>
+      <text x={x0 + 11} y="2.5" textLength={w - 22} className={v.labelText}>
         {text}
       </text>
     </g>

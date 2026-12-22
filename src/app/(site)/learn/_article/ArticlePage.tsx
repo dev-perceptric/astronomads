@@ -84,7 +84,7 @@ export default function ArticlePage({ article, more }: { article: Article; more:
                   <span className={a.num}>{roman(i + 1)}</span> {sec.title}
                 </h2>
                 {sec.paras.map((p, j) => (
-                  <p key={j} className={`${t.para} ${i === 0 && j === 0 ? a.dropcap : ''}`}>
+                  <p key={j} className={`${t.para} ${i === 0 && j === 0 ? a.opening : ''}`}>
                     {p}
                   </p>
                 ))}

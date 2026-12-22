@@ -60,12 +60,12 @@ All fonts are free on Google Fonts.
 | Card title | EB Garamond 400 | 24px / 1.2 | 0 | |
 | Quote | EB Garamond 400 | 24px / 1.0 | 0 | |
 | Interface text | Garamond Text 400 | 13 to 21px / 1.45 | 0 | EB Garamond drawn 18% larger (`--text`) |
-| Long articles | Inter 400 | 18.5px / 1.75 | 0 | `--read`, max 62 characters a line |
+| Long articles | Newsreader 400 | 19.5 to 22px / 1.8 (`--read-size`) | 0 | `--read`, a 700px column in the middle of the page, about 70 characters a line. The opening paragraph is a step larger |
 | Label, eyebrow | Cinzel 500 | 13 to 15px / 1.4 | 0.07 to 0.14em | Capitals in gilt, a star on each side |
 | Navigation, buttons | EB Garamond 500 | 20px / 1 | 0 | Sentence case |
 | Numbers of sections and steps | Cinzel | 15 to 17px | 0.06em | Roman numerals (`src/lib/roman.ts`) |
 
-Rules: Garamond for everything except long articles, which read in Inter. No code font and no italics on brand pages. EB Garamond is served from `public/fonts`.
+Rules: Garamond for everything except long articles, which read in Newsreader: plain, with no ornate first letters. No code font and no italics on brand pages. EB Garamond and Newsreader are served from `public/fonts`.
 
 ## 5. Layout and spacing
 

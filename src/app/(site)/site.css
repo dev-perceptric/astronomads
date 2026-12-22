@@ -21,9 +21,10 @@
   --plaque: url('/ornaments/plaque-night.svg') 18 fill / 18px;
   --lamp: rgba(217, 187, 128, 0.17);
   --glass: rgba(255, 255, 255, 0.5);
-  /* Interface text is Garamond, drawn a little larger; long articles read in Inter (--read). The old names
+  /* Interface text is Garamond, drawn a little larger; long articles read in Newsreader (--read). The old names
      --serif, --sans and --mono all point at the book face, so no page falls back to a code font. */
-  --read: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --read: 'Newsreader', 'Iowan Old Style', Georgia, serif;
+  --read-size: clamp(19.5px, 17.6px + 0.32vw, 22px); /* the size of an article's text, on every kind of article */
   --text: 'Garamond Text', 'Iowan Old Style', Georgia, serif;
   --serif: var(--text);
   --display: 'EB Garamond', 'Iowan Old Style', Georgia, serif;
@@ -415,6 +416,9 @@
 }
 @media (max-width: 380px) {
   .nm-header-logo svg { height: 15px; }
+}
+@media (max-width: 345px) {
+  .nm-header-logo svg { height: 12px; }
 }
 
 /* Signature footer */

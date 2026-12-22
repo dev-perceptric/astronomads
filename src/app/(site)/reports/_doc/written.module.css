@@ -14,7 +14,7 @@
 .kicker { font-family: var(--mono, monospace); font-size: 17px; letter-spacing: 0.06em; color: var(--gilt); margin: 0 0 8px; }
 .h2 { font-family: var(--display); font-weight: 400; font-size: clamp(32px, 4vw, 46px); line-height: 1.05; letter-spacing: -0.015em; margin: 0 0 22px; text-wrap: balance; }
 .h3 { font-family: var(--sans, inherit); font-weight: 600; font-size: 19px; margin: 30px 0 10px; }
-.p { font-family: var(--read); font-size: 18.5px; line-height: 1.75; margin: 0 0 18px; }
+.p { font-family: var(--read); font-size: 20.5px; line-height: 1.78; margin: 0 0 1.3em; }
 .lead { font-size: 21px; line-height: 1.65; }
 .lead::first-letter { font-family: var(--roman); float: left; font-size: 76px; line-height: 0.82; padding: 8px 12px 0 0; color: var(--gilt); }
 .practices { list-style: none; margin: 8px 0 22px; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); display: flex; flex-direction: column; gap: 10px; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
