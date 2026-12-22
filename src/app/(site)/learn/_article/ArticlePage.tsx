@@ -46,7 +46,7 @@ export default function ArticlePage({ article, more }: { article: Article; more:
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: site },
-        { '@type': 'ListItem', position: 2, name: 'Learn', item: `${site}/learn` },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${site}/learn` },
         { '@type': 'ListItem', position: 3, name: article.h1, item: url },
       ],
     },
@@ -61,7 +61,7 @@ export default function ArticlePage({ article, more }: { article: Article; more:
         <Stipple kind="field" tone="astral" className={t.field} />
         <div className={`nm-bracket ${t.heroFrame}`}>
           <nav className={t.crumbs} aria-label="Breadcrumb">
-            <Link href="/">Home</Link> <span aria-hidden="true">/</span> <Link href="/learn">Learn</Link> <span aria-hidden="true">/</span> <span aria-current="page">{article.h1}</span>
+            <Link href="/">Home</Link> <span aria-hidden="true">/</span> <Link href="/learn">Blog</Link> <span aria-hidden="true">/</span> <span aria-current="page">{article.h1}</span>
           </nav>
           <p className="nm-label">{article.kicker}</p>
           <h1 className={`${t.title} fade-up`}>{article.h1}</h1>

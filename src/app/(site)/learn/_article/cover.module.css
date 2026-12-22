@@ -1,0 +1,15 @@
+/* A cover is always night, whatever ground it sits on, so it carries the night's colors with it. */
+.cover {
+  --gilt: #d9bb80; --moon: #f3ecdc; --astral: #6a62f7;
+  --p-sun: #f97c04; --p-moon: #f9cc4c; --p-mercury: #a77bff; --p-venus: #f972c6; --p-mars: #ff5a5a; --p-jupiter: #1cc2c2; --p-saturn: #ff7a5c; --p-uranus: #d77a7a; --p-neptune: #4fb3b0; --p-pluto: #ff6a7c; --p-node: #b9b9c8;
+  --el-fire: #ff6a5c; --el-earth: #d3b263; --el-air: #6cc7c4; --el-water: #8a9bff;
+  --asp-ease: #8086ff; --asp-soft: #3fb0e0; --asp-hard: #ff5566; --asp-blend: #4fc75d; --asp-quint: #c77bea;
+  position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 2; background: radial-gradient(ellipse at 50% 115%, #37337c, #171a3a 48%, #0b0d1e 82%);
+}
+.cover::after { content: ''; position: absolute; inset: 8px; border: 1px solid rgba(217, 187, 128, 0.5); outline: 1px solid rgba(217, 187, 128, 0.22); outline-offset: 3px; pointer-events: none; transition: inset 0.5s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.cover svg { display: block; width: 100%; height: 100%; transition: scale 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ring { transform-box: fill-box; transform-origin: center; transition: rotate 1.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+a:hover .ring { rotate: 30deg; }
+a:hover .cover svg { scale: 1.06; }
+a:hover .cover::after { inset: 13px; }
+@media (prefers-reduced-motion: reduce) { .cover::after, .cover svg, .ring { transition: none; } a:hover .ring { rotate: none; } a:hover .cover svg { scale: none; } }

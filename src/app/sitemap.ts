@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { PAIRS_WRITTEN } from '@/lib/compat/pairs';
+import { TOPICS } from '@/lib/blog';
 import { ARTICLES } from '@/lib/learn';
 import { PLACEMENT_COPY } from '@/lib/placements/copy';
 import { TOOLS } from '@/lib/tools/registry';
@@ -24,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${site}/reports/portrait`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${site}/reports/synastry`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${site}/learn`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
+    ...TOPICS.map((t) => ({ url: `${site}/learn?topic=${t.key}`, lastModified: now, changeFrequency: 'weekly' as const, priority: 0.6 })),
     ...ARTICLES.map((a) => ({ url: `${site}/learn/${a.slug}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 })),
     { url: `${site}/tools`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     ...TOOLS.filter((t) => t.href.startsWith('/tools/')).map((t) => ({ url: `${site}${t.href}`, lastModified: now, changeFrequency: 'monthly' as const, priority: 0.8 })),
