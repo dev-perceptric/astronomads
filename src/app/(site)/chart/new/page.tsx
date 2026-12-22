@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import BirthForm from '@/components/BirthForm';
 import ExampleWheel from '@/components/ExampleWheel';
-import s from '../../home.module.css';
+import s from './new.module.css';
 
 const title = 'Birth Chart Calculator';
 const description = 'Draw your birth chart to the minute: every planet, house and aspect at the moment you were born, with Placidus houses checked against Swiss Ephemeris.';
@@ -16,22 +16,18 @@ export const metadata: Metadata = {
 /** The birth chart form, on its own page, beside an example chart. */
 export default function NewChartPage() {
   return (
-    <div className={s.root}>
-      <section className={`${s.section} ${s.marble} ${s.light}`} id="start">
-        <p className={s.label}>Birth chart</p>
-        <h1 className={s.sectionTitle}>Draw your chart</h1>
-        <div className={s.startGrid}>
-          <div className={s.formCol}>
-            <BirthForm />
-          </div>
-          <figure className={s.exampleCol}>
-            <div className={`${s.bracket} ${s.bracketMarble}`}>
-              <ExampleWheel />
-            </div>
-            <figcaption className={s.caption}>Example: Nova, born 20 March 1996 at 06:40 in Lisbon</figcaption>
-          </figure>
+    <section className="nm-section nm-marble" id="start">
+      <p className="nm-label">Birth chart</p>
+      <h1 className="nm-title">Draw your chart</h1>
+      <div className={s.grid}>
+        <div className={s.form}>
+          <BirthForm />
         </div>
-      </section>
-    </div>
+        <figure className={s.example}>
+          <ExampleWheel />
+          <figcaption className={s.caption}>Example: Nova, born 20 March 1996 at 06:40 in Lisbon</figcaption>
+        </figure>
+      </div>
+    </section>
   );
 }

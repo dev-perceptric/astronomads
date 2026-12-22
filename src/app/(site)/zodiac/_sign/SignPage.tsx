@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -103,7 +104,7 @@ export default function SignPage({ slug }: { slug: string }) {
           <div className={s.heroGrid}>
             <div className={s.heroText}>
               <p className="nm-label">
-                {String(f.index + 1).padStart(2, '0')} of 12 · {cap(f.element)} · {cap(f.mode)}
+                {roman(f.index + 1)} of XII · {cap(f.element)} · {cap(f.mode)}
               </p>
               <h1 className={`${s.signName} fade-up`}>{f.name}</h1>
               <p className={s.symbolLine}>
@@ -355,7 +356,7 @@ export default function SignPage({ slug }: { slug: string }) {
         <ol className={s.famousGrid}>
           {famous.map((p, i) => (
             <li key={p.name} className={s.person}>
-              <span className={s.rank}>{String(i + 1).padStart(2, '0')}</span>
+              <span className={s.rank}>{roman(i + 1)}</span>
               <a href={p.wiki} target="_blank" rel="noreferrer" className={s.personName}>
                 {p.name}
               </a>

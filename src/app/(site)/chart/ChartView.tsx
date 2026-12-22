@@ -195,7 +195,7 @@ export default function ChartView() {
             const b = bodyByKey(p.body);
             const sg = SIGNS[p.sign];
             return (
-              <button key={p.body} className={`nm-bracket ${s.planetCard} ${open === p.body ? s.planetOn : ''}`} onClick={() => setOpen(p.body)} aria-haspopup="dialog">
+              <button key={p.body} className={`${s.planetCard} ${open === p.body ? s.planetOn : ''}`} onClick={() => setOpen(p.body)} aria-haspopup="dialog">
                 <span className={s.planetGlyph}>
                   <Glyph3D name={p.body} size={72} color={b.color} ground="light" />
                 </span>
@@ -215,7 +215,7 @@ export default function ChartView() {
           {chart.nodes.map((n) => {
             const sg = SIGNS[n.sign];
             return (
-              <button key={n.key} className={`nm-bracket ${s.planetCard} ${open === n.key ? s.planetOn : ''}`} onClick={() => setOpen(n.key)} aria-haspopup="dialog">
+              <button key={n.key} className={`${s.planetCard} ${open === n.key ? s.planetOn : ''}`} onClick={() => setOpen(n.key)} aria-haspopup="dialog">
                 <span className={s.planetGlyph}>
                   <Glyph3D name={n.key} size={72} color={pointColor(n.key)} ground="light" />
                 </span>

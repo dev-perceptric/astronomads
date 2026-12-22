@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
 import Hero from '../../_market/Hero';
 import Readers from '../../_market/Readers';
-import { AskChips, HowItWorks } from '../../_market/ServicesSections';
+import JumpSelect from '../../_market/JumpSelect';
+import { TopicSelect, HowItWorks } from '../../_market/ServicesSections';
 import m from '../../_market/market.module.css';
 import s from '../../tools/hub.module.css';
 
@@ -20,17 +20,19 @@ export default function Page() {
   return (
     <>
       <Hero label="Services" title="Tarot readers" lead="A spread laid for your question, read live or written up for you.">
-        <AskChips base="/services/tarot" skipChart />
+        <TopicSelect base="/services/tarot" skipChart />
       </Hero>
       <section id="readers" className={`nm-section nm-marble ${s.group} ${m.page}`} style={{ scrollMarginTop: 80 }}>
-        <nav className={m.tabs} aria-label="Kinds of reader">
-          <Link href="/services/tarot" className={m.tab} aria-current="page">
-            Tarot readers
-          </Link>
-          <Link href="/services/astrology" className={m.tab}>
-            Astrologers
-          </Link>
-        </nav>
+        <div style={{ marginBottom: 32, position: 'relative', zIndex: 5 }}>
+          <JumpSelect
+            label="Kind of reader"
+            value="/services/tarot"
+            options={[
+              { value: '/services/tarot', label: 'Tarot readers' },
+              { value: '/services/astrology', label: 'Astrologers' },
+            ]}
+          />
+        </div>
         <Readers kind="tarot" />
       </section>
       <section className={`nm-section nm-marble ${s.group}`}>

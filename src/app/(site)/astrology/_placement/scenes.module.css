@@ -1,9 +1,8 @@
 /* Celestial plates for placement pages: a framed night sky with the article's planet and sign. */
-.plate {
-  --gold: color-mix(in oklch, var(--p-moon), var(--p-sun) 35%);
-  margin: 10px 0 24px; border-radius: 22px; overflow: hidden; aspect-ratio: 720 / 320; background: var(--void);
-  box-shadow: 0 18px 50px -24px color-mix(in srgb, var(--el) 70%, transparent), 0 0 0 1px rgba(255, 255, 255, 0.06);
-}
+.plate { position: relative;
+ --gold: color-mix(in oklch, var(--p-moon), var(--p-sun) 35%);
+ margin: 10px 0 24px;  overflow: hidden; aspect-ratio: 720 / 320; background: var(--void);
+ box-shadow: 0 18px 50px -24px color-mix(in srgb, var(--el) 70%, transparent), 0 0 0 1px rgba(255, 255, 255, 0.06); animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .plate svg { width: 100%; height: 100%; display: block; }
 .plate text { font-family: var(--mono); }
 
@@ -18,7 +17,7 @@
 @keyframes floaty { from { transform: translateY(0) rotate(0deg); } to { transform: translateY(-5px) rotate(0.6deg); } }
 .tape { fill: rgba(236, 226, 198, 0.78); stroke: rgba(255, 255, 255, 0.35); stroke-width: 0.6; }
 .labelStrip { fill: var(--marble); filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.5)); }
-.labelText { fill: var(--void); font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+.labelText { fill: var(--void); font-family: var(--roman); font-size: 13px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; }
 .doodle { fill: none; stroke: var(--marble); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 2 7; opacity: 0.9; }
 
 /* Library art */
@@ -159,7 +158,7 @@
 /* Card frame */
 .frame rect { fill: none; stroke: rgba(255, 255, 255, 0.22); stroke-width: 1; }
 .corner { fill: var(--gold); opacity: 0.8; }
-.caption { fill: rgba(255, 255, 255, 0.72); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; }
+.caption { fill: rgba(255, 255, 255, 0.72); font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; font-family: var(--roman); }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
 /* Zodiac wheel */
@@ -219,3 +218,5 @@
 @keyframes arc-draw { to { stroke-dashoffset: 0; } }
 :global([data-motion='on']) [data-reveal]:not([data-seen='true']) .arc { animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) { .arc { animation: none; stroke-dashoffset: 0; } }
+
+.plate::after { content: ''; position: absolute; inset: 0; z-index: 3; border: 1px solid transparent; border-image: var(--frame-s); pointer-events: none; }

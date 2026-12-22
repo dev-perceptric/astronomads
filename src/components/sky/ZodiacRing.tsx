@@ -57,10 +57,10 @@ export function SignFigure({ sign, className }: { sign: SignKey; className?: str
   return (
     <svg viewBox="-54 -54 108 108" className={className} aria-hidden="true">
       {f.lines.map((l, n) => (
-        <polyline key={n} points={l.map((p) => p.join(',')).join(' ')} fill="none" stroke="currentColor" strokeWidth="0.9" opacity="0.5" />
+        <polyline key={n} className="fig-line" pathLength={1} strokeDasharray="1" points={l.map((p) => p.join(',')).join(' ')} fill="none" stroke="currentColor" strokeWidth="1.1" opacity="0.65" />
       ))}
       {f.stars.map((s, n) => (
-        <circle key={n} cx={s.x} cy={s.y} r={s.r} fill="currentColor" />
+        <circle key={n} className="fig-star" cx={s.x} cy={s.y} r={s.r} fill="currentColor" />
       ))}
     </svg>
   );

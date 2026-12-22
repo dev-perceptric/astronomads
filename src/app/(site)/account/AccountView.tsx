@@ -6,6 +6,7 @@ import BirthForm from '@/components/BirthForm';
 import Stipple from '@/components/Stipple';
 import { api, profileBody, takeUrlError, toBirthProfile, useAccount, type SavedProfile } from '@/lib/account';
 import { loadProfile, profileToQuery, type BirthProfile } from '@/lib/profile';
+import OrnateSelect from '@/components/OrnateSelect';
 import s from './account.module.css';
 
 const dateLabel = (iso: string) => {
@@ -277,19 +278,16 @@ function Profiles({ max, onChange }: { max: number; onChange: () => void }) {
         {profiles && profiles.length > 0 && (
           <div className={s.tools}>
             <input className={`input ${s.search}`} type="search" placeholder="Search by name or city" aria-label="Search profiles" value={search} onChange={(e) => setSearch(e.target.value)} />
-            <div className={s.sort} role="group" aria-label="Sort">
-              {(
-                [
-                  ['name', 'Name'],
-                  ['newest', 'Newest'],
-                  ['birth', 'Birth date'],
-                ] as const
-              ).map(([k, label]) => (
-                <button key={k} className={s.sortBtn} aria-pressed={sort === k} onClick={() => setSort(k)}>
-                  {label}
-                </button>
-              ))}
-            </div>
+            <OrnateSelect
+              label="Sort by"
+              value={sort}
+              onChange={setSort}
+              options={[
+                { value: 'name', label: 'Name' },
+                { value: 'newest', label: 'Newest' },
+                { value: 'birth', label: 'Birth date' },
+              ]}
+            />
           </div>
         )}
 

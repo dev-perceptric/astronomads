@@ -10,46 +10,50 @@
 .groupText { font-family: var(--serif); font-size: 20px; line-height: 1.45; margin: 0 0 22px; max-width: 56ch; color: var(--muted-foreground); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 16px; }
 
-.card { display: flex; flex-direction: column; border-radius: 16px; overflow: hidden; background: var(--background); box-shadow: inset 0 0 0 1px var(--rule), 0 10px 28px -18px color-mix(in oklch, var(--foreground) 40%, transparent); }
-.art { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; color: inherit; text-decoration: none; isolation: isolate; }
+.card { position: relative; display: flex; flex-direction: column; overflow: hidden; background: var(--background); box-shadow: 0 10px 28px -18px color-mix(in oklch, var(--foreground) 40%, transparent); animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
+.art { position: relative; display: block; aspect-ratio: 1; overflow: hidden; color: inherit; text-decoration: none; isolation: isolate; }
 .photo { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(1) contrast(1.05); transition: transform 0.4s; }
 .tint { position: absolute; inset: 0; background: color-mix(in oklch, var(--tint) 55%, transparent); mix-blend-mode: multiply; z-index: 0; }
 .symbol { position: absolute; inset: 0; display: grid; place-items: center; z-index: 1; filter: drop-shadow(0 6px 14px color-mix(in oklch, black 25%, transparent)); }
-.symbol svg { background: color-mix(in oklch, white 82%, transparent); border-radius: 50%; padding: 10px; box-sizing: content-box; }
-.ribbon { position: absolute; top: 14px; left: -34px; transform: rotate(-35deg); z-index: 2; background: var(--peak); color: var(--background); font-family: var(--mono, monospace); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; padding: 5px 40px; }
-.artName { position: absolute; left: 10px; right: 10px; bottom: 10px; z-index: 2; padding: 6px 10px; border-radius: 8px; background: color-mix(in oklch, white 88%, transparent); color: oklch(0.2 0 0); font-size: 14px; font-weight: 600; letter-spacing: -0.01em; text-align: right; }
+.symbol { transition: scale 0.7s; }
+.symbol::before { content: ''; grid-area: 1 / 1; width: 150px; height: 150px; background: url('/ornaments/sunburst-gilt.svg') center / contain no-repeat, radial-gradient(closest-side, rgba(10, 12, 34, 0.9) 62%, transparent 63%); transition: rotate 1.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.symbol svg { grid-area: 1 / 1; }
+.card:hover .symbol { scale: 1.08; }
+.card:hover .symbol::before { rotate: 90deg; }
+.ribbon { position: absolute; top: 14px; left: -34px; transform: rotate(-35deg); z-index: 2; background: var(--peak); color: var(--background); font-family: var(--roman); font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; padding: 5px 40px; }
+.artName { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 44px 20px 16px; background: linear-gradient(transparent, rgba(8, 10, 26, 0.92)); color: #f3ecdc; font-family: var(--display); font-size: 25px; line-height: 1.05; text-align: center; }
 .card:hover .photo { transform: scale(1.04); }
 
-.body { display: flex; flex-direction: column; gap: 12px; padding: 16px 18px 18px; flex: 1; }
+.body { display: flex; flex-direction: column; gap: 12px; padding: 18px 26px 30px; flex: 1; }
 .tagline { font-family: var(--serif); font-size: 16.5px; line-height: 1.5; margin: 0; color: var(--muted-foreground); }
 .priceRow { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin: auto 0 0; }
 .price { font-family: var(--display); font-size: 30px; line-height: 1; }
 .was { font-size: 15px; color: var(--muted-foreground); }
 .per { font-size: 13px; color: var(--muted-foreground); }
-.live, .soon { margin-left: auto; font-family: var(--mono, monospace); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; }
-.live { background: color-mix(in oklch, var(--el-earth) 22%, transparent); }
-.soon { box-shadow: inset 0 0 0 1px var(--rule); color: var(--muted-foreground); }
+.live, .soon { margin-left: auto; font-size: 15px; }
+.live { color: var(--gilt); }
+.soon { color: var(--muted-foreground); }
 .actions { display: flex; gap: 8px; flex-wrap: wrap; }
-.actions :global(.nm-btn) { flex: 1; justify-content: center; }
+.actions :global(.nm-btn) { flex: 1; padding-inline: 24px; justify-content: center; }
 
 .side { position: sticky; top: 96px; display: flex; flex-direction: column; gap: 16px; }
 @media (max-width: 1080px) { .side { position: static; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); } }
-.sideCard { display: flex; flex-direction: column; gap: 10px; padding: 20px; border-radius: 16px; background: var(--background); box-shadow: inset 0 0 0 1px var(--rule), 0 10px 28px -18px color-mix(in oklch, var(--foreground) 40%, transparent); }
+.sideCard { display: flex; flex-direction: column; gap: 10px; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); background: var(--background); box-shadow: 0 10px 28px -18px color-mix(in oklch, var(--foreground) 40%, transparent); animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .sideCard :global(.nm-label) { margin: 0; }
 .sideCard :global(.nm-btn) { justify-content: center; }
-.sideWhen { font-family: var(--mono, monospace); font-size: 12px; color: var(--peak); margin: 0; }
+.sideWhen { font-family: var(--mono, monospace); font-size: 13px; color: var(--peak); margin: 0; }
 .sideWheel { width: 100%; }
 .sky { width: 100%; border-collapse: collapse; font-size: 13px; }
 .sky th { text-align: left; font-weight: 500; padding: 4px 0; }
 .sky td { padding: 4px 0 4px 8px; white-space: nowrap; }
 .sky tr + tr { border-top: 1px solid var(--rule); }
 .deg { font-family: var(--mono, monospace); text-align: right; }
-.retro { margin-left: 4px; font-size: 10px; color: var(--peak); }
+.retro { margin-left: 4px; font-size: 13px; color: var(--peak); }
 .moonRow { display: flex; align-items: center; gap: 14px; }
 .moonDisc { flex: none; }
 .moonDark { fill: color-mix(in oklch, var(--foreground) 82%, transparent); }
 .moonLit { fill: oklch(0.96 0.02 90); }
-.moonName { font-family: var(--serif); font-size: 22px; margin: 0; }
+.moonName { font-family: var(--display); font-size: 24px; margin: 0; }
 .moonLine { font-size: 13px; color: var(--muted-foreground); margin: 2px 0 0; }
 .moonNext { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
 .moonNext span { font-weight: 600; }
@@ -59,12 +63,14 @@
 .famousSigns span { display: inline-flex; align-items: center; gap: 6px; }
 
 /* The sample viewer */
-.pick { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 14px; margin: 0 0 18px; scrollbar-width: thin; }
-.chip { flex: none; padding: 8px 14px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--rule); font-size: 13px; color: inherit; text-decoration: none; white-space: nowrap; }
-.chip[aria-current='page'] { background: var(--foreground); color: var(--background); box-shadow: none; }
-.sampleBar { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; max-width: 760px; margin: 0 auto 28px; padding: 16px 20px; border-radius: 16px; background: var(--secondary); }
+.sampleBar { border: 1px solid transparent; border-image: var(--frame-s); display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; max-width: 760px; margin: 0 auto 28px; padding: 32px 38px; background: var(--secondary); }
 .sampleBar p { margin: 0; font-size: 14px; line-height: 1.5; }
 .sampleBar strong { font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) { .photo { transition: none; } .card:hover .photo { transform: none; } }
-@media print { .pick, .sampleBar { display: none !important; } }
+@media print { .choose, .sampleBar { border: 1px solid transparent; border-image: var(--frame-s); display: none !important; } }
+
+/* The engraved frame lies over the picture */
+.card::after { content: ''; position: absolute; inset: 0; z-index: 3; border: 1px solid transparent; border-image: var(--frame-s); pointer-events: none; }
+
+.choose { position: relative; z-index: 4; display: flex; justify-content: center; margin: 0 0 32px; }

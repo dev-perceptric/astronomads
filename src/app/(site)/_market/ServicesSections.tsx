@@ -1,21 +1,18 @@
+import { roman } from '@/lib/roman';
 import Link from 'next/link';
 import { TOPICS } from '@/lib/services/readers';
+import JumpSelect from './JumpSelect';
 import { Icon } from './ReaderParts';
 import r from './readers.module.css';
 
-/** "What is on your mind?" inside the dark hero: each topic opens the readers it fits. */
-export function AskChips({ base, skipChart }: { base: string; skipChart?: boolean }) {
+/** "What is on your mind?": each topic opens the readers it fits. */
+export function TopicSelect({ base, skipChart }: { base: string; skipChart?: boolean }) {
   return (
-    <div className={r.ask}>
-      <p className={r.askLabel}>What is on your mind?</p>
-      <div className={r.askChips}>
-        {TOPICS.filter((t) => !skipChart || t.key !== 'chart').map((t) => (
-          <Link key={t.key} href={`${base}?topic=${t.key}#readers`} className={r.askChip} scroll={false}>
-            {t.label}
-          </Link>
-        ))}
-      </div>
-    </div>
+    <JumpSelect
+      label="What is on your mind?"
+      placeholder="Choose a topic"
+      options={TOPICS.filter((t) => !skipChart || t.key !== 'chart').map((t) => ({ value: `${base}?topic=${t.key}#readers`, label: t.label }))}
+    />
   );
 }
 
@@ -34,7 +31,7 @@ export function HowItWorks() {
           <span className={r.stepIcon}>
             <Icon name={s.icon} />
           </span>
-          <p className={r.stepNum}>{String(i + 1).padStart(2, '0')}</p>
+          <p className={r.stepNum}>{roman(i + 1)}</p>
           <p className={r.stepTitle}>{s.title}</p>
           <p className={r.stepText}>{s.text}</p>
         </div>
@@ -69,7 +66,7 @@ export function Trust() {
 export function JoinPanel({ feePercent }: { feePercent: number }) {
   const keep = (dollars: number) => `$${(Math.floor(dollars * (100 - feePercent)) / 100).toFixed(2).replace(/\.00$/, '')}`;
   return (
-    <div className={r.join}>
+    <div className={`nm-brass ${r.join}`}>
       <div>
         <p className="nm-label" style={{ margin: '0 0 10px' }}>
           For readers

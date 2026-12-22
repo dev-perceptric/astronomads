@@ -9,7 +9,8 @@ The live reference is the `/brand` page in the app, and the homepage (`src/app/(
 1. **Two grounds.** Every section is Void (night) or Marble (moonlit white). Night carries two faint glows, blue and teal, that fade out before the section's edges, plus a breath of grain.
 2. **Horizons, never slabs.** Marble rises over night on a wide curve with a thin rim of light, and sets the same way. `site.css` does this for every page by itself.
 3. **One accent.** Astral appears once or twice per screen. Ember, the last light on the horizon, belongs to the homepage hero and small lights. Planet colors live inside charts.
-4. **Corners hold things.** Content groups sit inside the four rounded corners of a card, with open sides.
+4. **Ornament, never outlines.** Every box is an engraved gilt frame (bronze on Marble). A thin rounded outline looks like software.
+5. **No pills and no italics.** Choices are dropdowns, tags are plain words with a small star in front, buttons are plaques.
 5. **The sky is real.** The Moon is drawn at its true phase, constellations come from star data, and dates are computed. Mystery comes from the real sky.
 6. **Dots and fine lines draw pictures.** Stippled Moon and planets, engraved tarot faces, constellations.
 
@@ -58,27 +59,32 @@ All fonts are free on Google Fonts.
 | Section title | EB Garamond 400 | 48px / 1.05 | -0.01em | |
 | Card title | EB Garamond 400 | 24px / 1.2 | 0 | |
 | Quote | EB Garamond 400 | 24px / 1.0 | 0 | |
-| Body | Inter 400 | 16 to 18.5px / 1.6 | 0 | Max 62 characters a line |
-| Label, eyebrow | EB Garamond italic 400 | 20 to 21px / 1.2 | 0 | Sentence case, a small star in front, no numbers |
-| Navigation, buttons | EB Garamond 500 | 19px / 1 | 0 | Sentence case |
-| Micro, legal | Geist Mono 400 | 11 to 12px / 1.2 | -0.01em | |
-| Degrees, data | Geist Mono 500 | as needed | 0 | Tabular numbers |
+| Interface text | Garamond Text 400 | 13 to 21px / 1.45 | 0 | EB Garamond drawn 18% larger (`--text`) |
+| Long articles | Inter 400 | 18.5px / 1.75 | 0 | `--read`, max 62 characters a line |
+| Label, eyebrow | Cinzel 500 | 13 to 15px / 1.4 | 0.07 to 0.14em | Capitals in gilt, a star on each side |
+| Navigation, buttons | EB Garamond 500 | 20px / 1 | 0 | Sentence case |
+| Numbers of sections and steps | Cinzel | 15 to 17px | 0.06em | Roman numerals (`src/lib/roman.ts`) |
 
-Rules: Garamond for meaning, Inter for reading, mono only for degrees and data. Never bold the serif. Italic Garamond is for labels and small asides.
+Rules: Garamond for everything except long articles, which read in Inter. No code font and no italics on brand pages. EB Garamond is served from `public/fonts`.
 
 ## 5. Layout and spacing
 
 - **Grid:** 4px base. Side gutter 20px on phones, 20 to 32px on desktop. Full-bleed sections, content up to 1440px.
 - **Section rhythm:** 120px padding top and bottom on desktop, 72px on phones. Each section opens with a label (`PRACTICE AREAS` style), then a serif title, then content.
 - **Two-column story:** text on the left (up to 620px), dot imagery bleeding off the right edge.
-- **Corners:** frames are rounded, sections curve like a horizon, windows have arched tops. Pills are fully round. Small controls (inputs) use 10px.
+- **Corners:** frames have scooped, engraved corners, sections curve like a horizon, windows have arched tops. Controls are square. Nothing is a pill.
 - **Shadows:** light, never boxes: the rim of a horizon, a glow behind the Moon, the lift under a tarot card.
 
 ## 6. Components
 
-**Corner frame** (`.nm-bracket`). A 1px line that turns each corner on a 34px radius and fades out along the sides, like the border of a tarot card.
+**Ornament.** Drawn by `node scripts/ornaments.mjs` into `public/ornaments/` (never edit the SVG files by hand), and used through variables that change with the ground: `--frame`, `--frame-s`, `--plaque`, `--crest`, `--foot`, `--sunburst`, `--gilt`.
+- Large frame (`.nm-bracket`): scrollwork corners, beaded sides, a moon crest above and a sun below. For heroes and main cards.
+- Small frame: `border: 1px solid transparent; border-image: var(--frame-s)` with at least 30px of padding. For cards in a grid. Over a photo, put it on `::after`. Never write `border:` after it, which removes it.
+- A night panel inside a Marble section takes the class `nm-brass`, so its ornament stays gold.
 
-**Header.** A pill of night glass at the top with moonlit text. Inside it the two grounds swap, so the menus are night too. The search box stays Marble.
+**Dropdowns** (`src/components/OrnateSelect.tsx`, and `_market/JumpSelect.tsx` when each choice is a page). For every choice between a few options.
+
+**Header.** A night plaque at the top. Inside it the two grounds swap, so the menus are night too. A star rises over the word under the pointer.
 
 **Tarot cards** (`src/components/sky/TarotCard.tsx`). Our own line engravings (the Moon, the Sun, the Lovers) in moonlight on night, in an arched window.
 
@@ -87,21 +93,20 @@ Rules: Garamond for meaning, Inter for reading, mono only for degrees and data. 
 **The Moon** (`src/components/sky/StippleMoon.tsx`). Stippled, with its real seas and ray craters, lit at the phase angle it is given.
 
 **Buttons.**
-- Moon (`.nm-btn-moon`): moonlight pill with dark text, the main button in the homepage hero.
-- Primary: Astral pill, white 19px Garamond, 46px tall, a soft glow on hover.
-- Secondary on Void: white at 15% with glass blur, white text.
-- Secondary on Marble: 1px black outline pill.
-- Press: scale 0.98. No other button styles.
+- Moon (`.nm-btn-moon`): moonlight plaque with dark text, the main button in the homepage hero.
+- Primary: Astral plaque, white 20px Garamond, 52px tall. On hover it glows and a star slides out on each side.
+- Secondary: a night plaque on Void, a clear one with a bronze line on Marble.
+- Press: scale 0.97. No other button styles.
 
-**Fields.** Marble ground, 1px `--rule-marble` border, radius 10px, 44px tall, 16px mono text. Focus: 1px black border and a 3px Astral ring at 30%.
+**Fields.** Square, a fine line, 19px Garamond. Focus: a gilt line and a soft glow.
 
-**Cards.** Corner frame, serif title, Inter description under it.
+**Cards.** Ornate frame, Garamond title and text.
 
-**Quotes.** Bracket frame, serif quote 24px, mono attribution 16px below.
+**Quotes.** Ornate frame, serif quote 24px, attribution 16px below.
 
-**Footer signature.** The wordmark across the full width, Astral dot field behind, mono links in one row underneath.
+**Footer signature.** The wordmark across the full width, Astral dot field behind, links in one row underneath.
 
-**Chart wheel.** On Marble: black rings and lines. On Void: white rings and lines. Planet colors stay as they are. The wheel sits inside a bracket frame, never a shadowed card.
+**Chart wheel.** On Marble: black rings and lines. On Void: white rings and lines. Planet colors stay as they are. The wheel never sits on a shadowed card.
 
 ## 7. Imagery: stippled point clouds
 
@@ -114,9 +119,9 @@ Rules: Garamond for meaning, Inter for reading, mono only for degrees and data. 
 ## 8. Motion
 
 - Headlines rise in word by word (85ms per word, 850ms each).
-- Sections fade up 12px as they enter.
+- **Scroll:** motion is tied to the scroll with CSS scroll timelines, so it plays forward and back and needs no script. Boxes rise (`animation: var(--rise)`), frames unfold, titles are unveiled, tarot cards are dealt, constellations draw themselves, the traveler walks the dune. Browsers without scroll timelines, and print, show everything in place.
+- **Hover:** a warm light follows the pointer inside ornate boxes and links tilt a little (`src/components/sky/Lantern.tsx`), tarot faces move, sunbursts turn, stars appear beside buttons.
 - Dot clouds drift slowly; the cursor can gently push nearby dots.
-- Nav pills change color in 200ms.
 - The zodiac ring turns once in seven minutes, stars twinkle, the Moon's glow breathes. Star fields stop drawing off screen.
 - Everything stops under `prefers-reduced-motion`.
 

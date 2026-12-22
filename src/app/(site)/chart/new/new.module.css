@@ -1,0 +1,7 @@
+/* The birth chart form beside an example chart. */
+.grid { display: grid; grid-template-columns: minmax(0, 500px) minmax(0, 1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }
+.form { min-width: 0; padding: 44px 40px; border: 1px solid transparent; border-image: var(--frame-s); background: var(--secondary); }
+.form :global(.card) { border: 0; box-shadow: none; background: none; padding: 0; }
+.example { margin: 0; min-width: 0; }
+.caption { font-size: 17px; text-align: center; color: var(--muted-foreground); margin: 16px 0 0; }
+@media (max-width: 960px) { .grid { grid-template-columns: minmax(0, 1fr); } .form { padding: 34px 24px; } }

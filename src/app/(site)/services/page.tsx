@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { feePercent } from '@/lib/services/readers';
 import Hero from '../_market/Hero';
 import Readers from '../_market/Readers';
-import { AskChips, HowItWorks, JoinPanel, Trust } from '../_market/ServicesSections';
+import { TopicSelect, HowItWorks, JoinPanel, Trust } from '../_market/ServicesSections';
 import s from '../tools/hub.module.css';
 
 const title = 'Talk to a Tarot Reader or Astrologer';
@@ -19,7 +19,7 @@ export default function ServicesPage() {
   return (
     <>
       <Hero label="Services" title="Talk to a reader" lead="Tarot readers and astrologers, each one checked by us, reading for you by video, phone, chat or in writing.">
-        <AskChips base="/services" />
+        <TopicSelect base="/services" />
       </Hero>
       <section id="readers" className={`nm-section nm-marble ${s.group}`} style={{ scrollMarginTop: 80 }}>
         <p className="nm-label">Readers</p>

@@ -1,5 +1,6 @@
 'use client';
 
+import OrnateSelect from '@/components/OrnateSelect';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import CityPicker from '@/components/CityPicker';
@@ -259,17 +260,9 @@ export function CityField({ id, label, value, onChange }: { id: string; label: s
   );
 }
 
-/** Small segmented switch, for two to four choices. */
-export function Switch<T extends string>({ label, value, options, onChange }: { label: string; value: T; options: { value: T; label: string }[]; onChange: (v: T) => void }) {
-  return (
-    <div className={s.switch} role="radiogroup" aria-label={label}>
-      {options.map((o) => (
-        <button key={o.value} type="button" role="radio" aria-checked={value === o.value} onClick={() => onChange(o.value)}>
-          {o.label}
-        </button>
-      ))}
-    </div>
-  );
+/** A choice between a few views of a result, as a dropdown. */
+export function Switch<T extends string>(props: { label: string; value: T; options: { value: T; label: string }[]; onChange: (v: T) => void }) {
+  return <OrnateSelect {...props} />;
 }
 
 /* ---------- Results ---------- */

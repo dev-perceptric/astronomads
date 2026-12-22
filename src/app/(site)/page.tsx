@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Glyph, type SignKey } from '@/components/Glyph';
 import Stipple from '@/components/Stipple';
 import Dunes from '@/components/sky/Dunes';
+import MoonDivider from '@/components/sky/MoonDivider';
 import StippleMoon from '@/components/sky/StippleMoon';
 import TarotCard from '@/components/sky/TarotCard';
 import ZodiacRing, { SignFigure } from '@/components/sky/ZodiacRing';
@@ -10,7 +11,7 @@ import { SIGNS } from '@/lib/astro/constants';
 import { ARTICLES } from '@/lib/learn';
 import { CATALOG, money, salePrice } from '@/lib/reports/catalog';
 import { reportHref } from '@/lib/reports/products';
-import { TOPICS } from '@/lib/services/readers';
+import { TopicSelect } from './_market/ServicesSections';
 import s from './home.module.css';
 
 /** The hero shows the Moon as it stands now, so the page is drawn again every hour. */
@@ -109,14 +110,7 @@ export default function Home() {
             <p className="nm-label">Services</p>
             <h2 className="nm-title">Talk to a reader</h2>
             <p className={s.lede}>Tarot readers and astrologers, each one checked by us, reading for your question by video, phone, chat or in writing.</p>
-            <p className={s.miniLabel}>What is on your mind?</p>
-            <div className={s.topics}>
-              {TOPICS.map((t) => (
-                <Link key={t.key} href={`/services?topic=${t.key}#readers`} className={s.topic}>
-                  {t.label}
-                </Link>
-              ))}
-            </div>
+            <TopicSelect base="/services" />
             <div className={s.rowCtas}>
               <Link href="/services" className="nm-btn nm-btn-primary">
                 Find your reader
@@ -128,7 +122,7 @@ export default function Home() {
           </div>
           <div className={s.deck}>
             {CARDS.map((x, i) => (
-              <Link key={x.face} href={x.href} className={s.deckCard} style={{ ['--r' as string]: `${(i - 1) * 7}deg`, ['--y' as string]: `${i === 1 ? -26 : 0}px` }}>
+              <Link key={x.face} href={x.href} className={s.deckCard} style={{ ['--r' as string]: `${(i - 1) * 7}deg`, ['--y' as string]: `${i === 1 ? -26 : 0}px`, ['--from' as string]: (1 - i) * 100 }} data-tilt>
                 <TarotCard face={x.face} className={s.deckArt} />
                 <span>{x.label}</span>
               </Link>
@@ -136,6 +130,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <MoonDivider />
 
       {/* Blog */}
       <section className="nm-section nm-void">
@@ -155,7 +151,9 @@ export default function Home() {
         <div className={s.signs}>
           {SIGNS.map((sg) => (
             <Link key={sg.key} href={`/zodiac/${sg.key}`} className={s.sign}>
-              <SignFigure sign={sg.key as SignKey} className={s.signFigure} />
+              <span className={s.signDisc}>
+                <SignFigure sign={sg.key as SignKey} className={s.signFigure} />
+              </span>
               <span>{sg.name}</span>
             </Link>
           ))}
@@ -199,7 +197,7 @@ export default function Home() {
               <span className={s.reportArt}>
                 <span className={s.reportPhoto} style={{ backgroundImage: `url(/plates/${c.element}.webp)` }} />
                 <span className={s.reportSeal}>
-                  <Glyph name={c.symbol as 'sun'} size={54} color="var(--moon)" weight={1.3} />
+                  <Glyph name={c.symbol as 'sun'} size={62} color="var(--moon)" weight={1.3} />
                 </span>
               </span>
               <span className={s.reportName}>{c.name}</span>
@@ -239,6 +237,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <MoonDivider />
 
       {/* Statement */}
       <section className={`nm-section nm-void ${s.closing}`}>

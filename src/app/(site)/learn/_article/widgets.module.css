@@ -1,4 +1,4 @@
-.box { margin: 8px 0 36px; padding: 22px; border-radius: 24px; box-shadow: inset 0 0 0 1px var(--rule); }
+.box { margin: 8px 0 36px; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .grid { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 24px; align-items: start; }
 @media (max-width: 760px) { .grid { grid-template-columns: minmax(0, 1fr); } }
 .wheel { width: 100%; height: auto; display: block; overflow: visible; }

@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
@@ -53,7 +54,7 @@ export default function AstrologyHub() {
       {POINTS.map((m, i) => (
         <section key={m.key} id={m.slug} className={`nm-section ${i % 2 ? 'nm-void' : 'nm-marble'} ${s.group}`}>
           <p className="nm-label">
-            {String(i + 1).padStart(2, '0')} · {m.name}
+            {roman(i + 1)} · {m.name}
           </p>
           <h2 className="nm-title" style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
             <Glyph3D name={m.key} size={40} color={m.color} ground={i % 2 ? 'dark' : 'light'} /> {heading(m)}

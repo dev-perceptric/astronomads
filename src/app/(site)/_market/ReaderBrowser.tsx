@@ -6,6 +6,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { api } from '@/lib/account';
 import { FORMATS, KINDS, TOPICS, matchesTopic, type Reader, type ReaderKind, type SessionFormat } from '@/lib/services/readers';
 import { Glyph3D } from '@/components/Glyph3D';
+import OrnateSelect from '@/components/OrnateSelect';
 import { ReaderCard } from './ReaderParts';
 import r from './readers.module.css';
 
@@ -49,7 +50,7 @@ export default function ReaderBrowser({ kind: fixedKind }: { kind?: ReaderKind }
 
   if (!readers.length)
     return (
-      <div className={r.founding}>
+      <div className={`nm-brass ${r.founding}`}>
         <div className={r.foundingText}>
           <p className="nm-label">Opening now</p>
           <p className={r.foundingTitle}>Our first {fixedKind ? KINDS[fixedKind].plural.toLowerCase() : 'readers'} are joining</p>
@@ -82,46 +83,38 @@ export default function ReaderBrowser({ kind: fixedKind }: { kind?: ReaderKind }
 
   return (
     <>
-      <div className={r.topics} role="group" aria-label="What is on your mind">
-        <button type="button" className={r.topic} aria-pressed={!topic} onClick={() => setTopic('')}>
-          Everything
-        </button>
-        {TOPICS.filter((t) => fixedKind !== 'tarot' || t.key !== 'chart').map((t) => (
-          <button key={t.key} type="button" className={r.topic} aria-pressed={topic === t.key} onClick={() => setTopic(topic === t.key ? '' : t.key)}>
-            {t.label}
-          </button>
-        ))}
-      </div>
       <div className={r.toolbar}>
+        <OrnateSelect
+          label="On your mind"
+          value={topic}
+          onChange={setTopic}
+          options={[{ value: '', label: 'Everything' }, ...TOPICS.filter((t) => fixedKind !== 'tarot' || t.key !== 'chart').map((t) => ({ value: t.key, label: t.label }))]}
+        />
         {!fixedKind && (
-          <div className={r.segment} role="group" aria-label="Kind of reader">
-            {(['all', 'tarot', 'astrology'] as const).map((k) => (
-              <button key={k} type="button" aria-pressed={kind === k} onClick={() => setKind(k)}>
-                {k === 'all' ? 'All readers' : KINDS[k].plural}
-              </button>
-            ))}
-          </div>
+          <OrnateSelect<ReaderKind | 'all'>
+            label="Reader"
+            value={kind}
+            onChange={setKind}
+            options={(['all', 'tarot', 'astrology'] as const).map((k) => ({ value: k, label: k === 'all' ? 'All readers' : KINDS[k].plural }))}
+          />
         )}
-        <label className={r.select}>
-          Meet by
-          <select value={format} onChange={(e) => setFormat(e.target.value as SessionFormat | 'any')}>
-            <option value="any">Any way</option>
-            {(Object.keys(FORMATS) as SessionFormat[]).map((f) => (
-              <option key={f} value={f}>
-                {FORMATS[f]}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className={r.select}>
-          Sort
-          <select value={sort} onChange={(e) => setSort(e.target.value as Sort)}>
-            <option value="best">Recommended</option>
-            <option value="low">Price: low to high</option>
-            <option value="high">Price: high to low</option>
-            <option value="years">Most experienced</option>
-          </select>
-        </label>
+        <OrnateSelect<SessionFormat | 'any'>
+          label="Meet by"
+          value={format}
+          onChange={setFormat}
+          options={[{ value: 'any', label: 'Any way' }, ...(Object.keys(FORMATS) as SessionFormat[]).map((f) => ({ value: f, label: FORMATS[f] }))]}
+        />
+        <OrnateSelect<Sort>
+          label="Sort"
+          value={sort}
+          onChange={setSort}
+          options={[
+            { value: 'best', label: 'Recommended' },
+            { value: 'low', label: 'Price: low to high' },
+            { value: 'high', label: 'Price: high to low' },
+            { value: 'years', label: 'Most experienced' },
+          ]}
+        />
         <span className={r.count} aria-live="polite">
           {shown.length} {shown.length === 1 ? 'reader' : 'readers'}
         </span>

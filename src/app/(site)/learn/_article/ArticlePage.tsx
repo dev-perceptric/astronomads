@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
@@ -80,7 +81,7 @@ export default function ArticlePage({ article, more }: { article: Article; more:
             {article.sections.map((sec, i) => (
               <div key={sec.id}>
                 <h2 id={sec.id} className={t.sectionTitle}>
-                  <span className={a.num}>{String(i + 1).padStart(2, '0')}</span> {sec.title}
+                  <span className={a.num}>{roman(i + 1)}</span> {sec.title}
                 </h2>
                 {sec.paras.map((p, j) => (
                   <p key={j} className={`${t.para} ${i === 0 && j === 0 ? a.dropcap : ''}`}>

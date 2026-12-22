@@ -12,17 +12,28 @@
   --stone: #a9abc2;
   --ash: #5a5a6e;
   --arc: clamp(26px, 6vw, 92px); /* how far a horizon curves */
+  --frame-w: clamp(58px, 8.4vw, 122px); --frame-sw: clamp(42px, 4vw, 54px); /* how large the ornament is drawn */
+  --rise: none; --open: none; /* scroll motion, switched on below where the browser can do it */
+  --gilt: #d9bb80; /* old gold: ornament and labels */
+  --frame: url('/ornaments/frame-gilt.svg') 156 / var(--frame-w) round;
+  --frame-s: url('/ornaments/frame-small-gilt.svg') 72 / var(--frame-sw) round;
+  --crest: url('/ornaments/crest-gilt.svg'); --foot: url('/ornaments/foot-gilt.svg'); --sunburst: url('/ornaments/sunburst-gilt.svg');
+  --plaque: url('/ornaments/plaque-night.svg') 18 fill / 18px;
+  --lamp: rgba(217, 187, 128, 0.17);
   --glass: rgba(255, 255, 255, 0.5);
-  /* Reading text: Inter, a sans made for screens. (Named --serif from when the brand set body text in a serif.) Big titles keep the Garamond display face. */
-  --serif: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Interface text is Garamond, drawn a little larger; long articles read in Inter (--read). The old names
+     --serif, --sans and --mono all point at the book face, so no page falls back to a code font. */
+  --read: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text: 'Garamond Text', 'Iowan Old Style', Georgia, serif;
+  --serif: var(--text);
   --display: 'EB Garamond', 'Iowan Old Style', Georgia, serif;
-  --sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --sans: var(--text);
   --roman: 'Cinzel', 'Trajan Pro', Georgia, serif;
-  --mono: 'Geist Mono', ui-monospace, Menlo, monospace;
+  --mono: var(--text);
   --gutter: clamp(20px, 2.5vw, 32px);
   background: var(--grain) var(--void);
   color: var(--marble);
-  font-family: var(--sans);
+  font-family: var(--text); font-variant-numeric: lining-nums;
   min-height: 100%;
 }
 
@@ -30,6 +41,12 @@
 .nm-root { --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .8 0 0 0 0 .8 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"); }
 
 .nm-void {
+  --gilt: #d9bb80; /* old gold: ornament and labels */
+  --frame: url('/ornaments/frame-gilt.svg') 156 / var(--frame-w) round;
+  --frame-s: url('/ornaments/frame-small-gilt.svg') 72 / var(--frame-sw) round;
+  --crest: url('/ornaments/crest-gilt.svg'); --foot: url('/ornaments/foot-gilt.svg'); --sunburst: url('/ornaments/sunburst-gilt.svg');
+  --plaque: url('/ornaments/plaque-night.svg') 18 fill / 18px;
+  --lamp: rgba(217, 187, 128, 0.17);
   background-color: var(--void);
   background-image:
     var(--grain),
@@ -52,6 +69,12 @@
 }
 
 .nm-marble {
+  --gilt: #80602c; /* bronze, the gilt of light grounds */
+  --frame: url('/ornaments/frame-bronze.svg') 156 / var(--frame-w) round;
+  --frame-s: url('/ornaments/frame-small-bronze.svg') 72 / var(--frame-sw) round;
+  --crest: url('/ornaments/crest-bronze.svg'); --foot: url('/ornaments/foot-bronze.svg'); --sunburst: url('/ornaments/sunburst-bronze.svg');
+  --plaque: url('/ornaments/plaque-clear.svg') 18 fill / 18px;
+  --lamp: rgba(217, 187, 128, 0.2);
   background: var(--marble);
   color: var(--void);
   --background: #f5f3f8; --foreground: #0c0e1c; --card: #ffffff; --card-foreground: #0c0e1c;
@@ -82,6 +105,8 @@
   border-radius: 50% 50% 0 0 / var(--arc) var(--arc) 0 0;
   box-shadow: 0 -2px 0 rgba(255, 255, 255, 0.5), 0 -14px 70px rgba(150, 146, 255, 0.34);
 }
+/* A Marble section lies over its neighbors, so its glow crosses the seam. */
+.nm-section.nm-marble { z-index: 1; }
 .nm-section.nm-marble:has(+ .nm-section.nm-void), .nm-root main > .nm-section.nm-marble:last-child {
   border-bottom-left-radius: 50% var(--arc);
   border-bottom-right-radius: 50% var(--arc);
@@ -90,50 +115,119 @@
 .nm-section.nm-void + .nm-section.nm-marble { border-top: calc(var(--arc) * 0.45) solid transparent; }
 .nm-section.nm-marble:has(+ .nm-section.nm-void), .nm-root main > .nm-section.nm-marble:last-child { border-bottom: calc(var(--arc) * 0.8) solid transparent; }
 
-/* Eyebrow: a small star, then a few words in Garamond italic */
+/* Eyebrow: carved Roman capitals in gilt, a small star on each side */
 .nm-label {
-  display: flex; align-items: center; gap: 10px;
-  font-family: var(--display); font-style: italic; font-size: 21px; line-height: 1.2; letter-spacing: 0; margin: 0 0 14px; opacity: 0.86;
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--roman); font-weight: 500; font-size: 14.5px; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gilt); margin: 0 0 16px;
 }
-.nm-label::before {
+.nm-label::before, .nm-label::after {
   content: ''; flex: none; width: 13px; height: 13px; background: currentColor;
   clip-path: polygon(50% 0, 57% 43%, 100% 50%, 57% 57%, 50% 100%, 43% 57%, 0 50%, 43% 43%);
 }
-.nm-title { font-family: var(--display); font-weight: 400; font-size: clamp(38px, 4.6vw, 62px); line-height: 1.04; letter-spacing: -0.015em; margin: 0 0 48px; color: inherit; text-wrap: balance; }
+.nm-title { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 5vw, 70px); line-height: 1.02; letter-spacing: -0.015em; margin: 0 0 48px; color: inherit; text-wrap: balance; }
 .nm-void .nm-title, .nm-void h1 { color: var(--moon); }
 .nm-body { font-family: var(--sans); font-size: 17px; line-height: 1.45; letter-spacing: -0.01em; margin: 0; max-width: 60ch; }
 
-/* Bracket frame: the four rounded corners of a card, the sides fading out between them */
-.nm-bracket { position: relative; padding: 20px 22px; }
-.nm-bracket::before, .nm-bracket::after {
-  content: ''; position: absolute; top: 0; bottom: 0; width: 44px; border: 1px solid currentColor; opacity: 0.5; pointer-events: none;
-  -webkit-mask-image: linear-gradient(#000 44px, transparent min(150px, 42%), transparent max(calc(100% - 150px), 58%), #000 calc(100% - 44px));
-  mask-image: linear-gradient(#000 44px, transparent min(150px, 42%), transparent max(calc(100% - 150px), 58%), #000 calc(100% - 44px));
+/* Ornate frame: engraved scrollwork at the corners, beading along the sides, a moon crest on top and a
+   sun at the foot. Drawn by scripts/ornaments.mjs. Smaller boxes use border-image: var(--frame-s). */
+.nm-bracket { position: relative; }
+.nm-root .nm-bracket { margin-block: 26px 20px; padding-block: calc(var(--frame-w) * 0.62); padding-inline: max(26px, calc(var(--frame-w) * 0.92 - 26px)); border-radius: 0; }
+.nm-bracket p, .nm-bracket h1 { text-wrap: balance; }
+.nm-bracket::before { content: ''; position: absolute; inset: 0; border: 1px solid transparent; border-image: var(--frame); pointer-events: none; transition: filter 0.5s; }
+.nm-bracket::after {
+  content: ''; position: absolute; inset: -22px 0 -13px; pointer-events: none; transition: filter 0.5s;
+  background: var(--crest) top center / clamp(150px, 20vw, 232px) auto no-repeat, var(--foot) bottom center / clamp(100px, 13vw, 150px) auto no-repeat;
 }
-.nm-bracket::before { left: 0; border-right: 0; border-radius: 34px 0 0 34px; }
-.nm-bracket::after { right: 0; border-left: 0; border-radius: 0 34px 34px 0; }
 
-/* Buttons */
+/* Light from the pointer (see Lantern.tsx) */
+.nm-root [data-lit]:not([data-tilt]) { background-image: radial-gradient(380px circle at var(--mx) var(--my), var(--lamp), transparent 75%); }
+.nm-root [data-lit='tilt'] { transform: perspective(1100px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-5px); transition: transform 0.18s ease-out; }
+.nm-bracket[data-lit]::before, .nm-bracket[data-lit]::after { filter: brightness(1.22) drop-shadow(0 0 9px var(--lamp)); }
+
+/* Buttons: engraved plaques. On hover a star slides out to each side. */
 .nm-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 46px; padding: 0 24px 2px; border-radius: 999px; border: 0;
-  font-family: var(--display); font-weight: 500; font-size: 19px; letter-spacing: 0;
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 52px; padding: 0 36px 2px; border: 1px solid transparent; border-radius: 0; background: none; border-image: var(--plaque);
+  font-family: var(--display); font-weight: 500; font-size: 20px; letter-spacing: 0; color: inherit;
   text-decoration: none; cursor: pointer; white-space: nowrap;
-  transition: background-color 0.3s, box-shadow 0.3s, transform 0.2s;
+  transition: filter 0.4s, transform 0.3s, letter-spacing 0.4s;
 }
-.nm-btn:active { transform: scale(0.98); }
+.nm-btn::before, .nm-btn::after {
+  content: ''; position: absolute; top: 50%; width: 12px; height: 12px; margin-top: -6px; background: currentColor; opacity: 0;
+  clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); transition: opacity 0.35s, transform 0.45s cubic-bezier(0.2, 0.9, 0.3, 1.3);
+}
+.nm-btn::before { left: 15px; transform: translateX(22px) rotate(-90deg) scale(0.3); }
+.nm-btn::after { right: 15px; transform: translateX(-22px) rotate(90deg) scale(0.3); }
+.nm-btn:hover::before, .nm-btn:hover::after, .nm-btn:focus-visible::before, .nm-btn:focus-visible::after { opacity: 1; transform: none; }
+.nm-btn:hover, .nm-btn:focus-visible { letter-spacing: 0.02em; filter: brightness(1.12) drop-shadow(0 0 16px rgba(217, 187, 128, 0.5)); }
+.nm-btn:active { transform: scale(0.97); }
 .nm-btn:disabled { opacity: 0.6; cursor: default; }
-.nm-btn-primary { background: var(--astral); color: #fff; box-shadow: 0 0 0 0 rgba(106, 98, 247, 0); }
-.nm-btn-primary:hover { background: var(--astral-ink); color: #fff; box-shadow: 0 0 34px rgba(106, 98, 247, 0.6); }
-.nm-btn-moon { background: var(--moon); color: #0c0e1c; }
-.nm-btn-moon:hover { background: #fff; box-shadow: 0 0 38px rgba(243, 236, 220, 0.45); }
-.nm-btn-glass { background: rgba(214, 214, 255, 0.12); color: #fff; backdrop-filter: blur(7.5px); -webkit-backdrop-filter: blur(7.5px); }
-.nm-btn-glass:hover { background: rgba(214, 214, 255, 0.22); }
-.nm-btn-outline { background: transparent; color: currentColor; box-shadow: inset 0 0 0 1px currentColor; }
+.nm-btn-primary { --plaque: url('/ornaments/plaque-astral.svg') 18 fill / 18px; color: #fff; }
+.nm-btn-moon { --plaque: url('/ornaments/plaque-moon.svg') 18 fill / 18px; color: #0c0e1c; }
+.nm-btn-glass { --plaque: url('/ornaments/plaque-night.svg') 18 fill / 18px; color: var(--moon); }
+
+/* Dropdown */
+.nm-select { position: relative; display: inline-flex; flex-direction: column; gap: 10px; width: min(100%, 380px); text-align: left; }
+.nm-select-label { font-family: var(--roman); font-weight: 500; font-size: 13.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gilt); }
+.nm-select-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.nm-select-button {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 58px; padding: 0 22px 2px 26px; border: 1px solid transparent; border-radius: 0; background: none;
+  border-image: var(--plaque); font-family: var(--display); font-size: 21px; color: inherit; cursor: pointer; transition: filter 0.4s;
+}
+.nm-select-button svg { flex: none; fill: var(--gilt); transition: rotate 0.6s cubic-bezier(0.2, 0.9, 0.3, 1.2), scale 0.4s; }
+.nm-select-button:hover, .nm-select-button[aria-expanded='true'] { filter: brightness(1.1) drop-shadow(0 0 14px var(--lamp)); }
+.nm-select-button:hover svg { rotate: 90deg; scale: 1.2; }
+.nm-select-button[aria-expanded='true'] svg { rotate: 225deg; scale: 1.2; }
+.nm-select-list {
+  position: absolute; z-index: 30; top: calc(100% + 6px); left: 0; right: 0; max-height: 380px; overflow-y: auto; list-style: none; margin: 0; padding: 20px 14px;
+  background: var(--card); color: var(--card-foreground); border: 1px solid transparent; border-image: var(--frame-s); box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.6);
+  transform-origin: top; animation: nm-unroll 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes nm-unroll { from { opacity: 0; clip-path: inset(0 0 100% 0); } to { opacity: 1; clip-path: inset(0 -60px -80px -60px); } }
+.nm-select-list li { position: relative; display: flex; align-items: center; min-height: 46px; padding: 0 14px; font-family: var(--display); font-size: 21px; cursor: pointer; transition: padding 0.3s, color 0.3s; animation: nm-pop 0.4s ease both; animation-delay: calc(var(--i) * 35ms + 60ms); }
+.nm-select-list li::before { content: ''; position: absolute; left: 12px; width: 12px; height: 12px; background: var(--gilt); clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); opacity: 0; rotate: -90deg; transition: opacity 0.3s, rotate 0.4s; }
+.nm-select-list li[data-active], .nm-select-list li[aria-selected='true'] { padding-left: 36px; }
+.nm-select-list li[data-active]::before, .nm-select-list li[aria-selected='true']::before { opacity: 1; rotate: 0deg; }
+.nm-select-list li[data-active] { color: var(--gilt); }
+/* An open list may hang past the end of its section. */
+.nm-section:has(.nm-select-button[aria-expanded='true']) { overflow: visible; z-index: 5; }
+
+/* Moon phase divider between two night sections */
+.nm-divider { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 10px var(--gutter); color: var(--gilt); }
+.nm-divider svg { flex: none; width: min(56vw, 340px); height: auto; fill: currentColor; overflow: visible; }
+.nm-divider-line { flex: 1; max-width: 420px; height: 7px; background: linear-gradient(currentColor, currentColor) center / 100% 1px no-repeat, radial-gradient(circle, currentColor 1.5px, transparent 2px) left center / 18px 7px repeat-x; -webkit-mask-image: linear-gradient(90deg, transparent, #000); mask-image: linear-gradient(90deg, transparent, #000); }
+.nm-divider-line:last-child { rotate: 180deg; }
+
+/* Scroll motion. Tied to the scroll itself, so it plays forward and back; browsers without scroll
+   timelines show everything in place. Boxes use translate here and transform on hover, so both work. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .nm-root { --rise: nm-rise linear both; --open: nm-open linear both; }
+    .nm-title { animation: nm-unveil linear both; animation-timeline: view(); animation-range: entry 20% entry calc(100% + 190px); }
+    .nm-section > .nm-label { animation: nm-label linear both; animation-timeline: view(); animation-range: entry 0% entry calc(100% + 150px); }
+    .nm-bracket::before { animation: nm-open linear both; animation-timeline: view(); animation-range: entry 0% entry min(70%, 380px); }
+    .nm-bracket::after { animation: nm-crest linear both; animation-timeline: view(); animation-range: entry 5% entry min(80%, 420px); }
+    .nm-dune { animation: nm-dune linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+    .nm-traveler { animation: nm-walk linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+    .nm-divider { view-timeline-name: --divider; }
+    .nm-divider-moon { animation: nm-moon linear both; animation-timeline: --divider; animation-range: entry calc(40% + var(--i) * 26px) entry calc(200% + var(--i) * 34px); }
+    .nm-divider-line { animation: nm-line linear both; animation-timeline: --divider; animation-range: entry 50% cover 42%; }
+    .nm-signature-mark { animation: nm-unveil linear both; animation-timeline: view(); animation-range: entry 0% entry 100%; }
+  }
+}
+@keyframes nm-rise { from { opacity: 0; translate: 0 70px; scale: 0.95; } to { opacity: 1; translate: 0 0; scale: 1; } }
+@keyframes nm-open { from { clip-path: inset(48% 0 48% 0); opacity: 0; } 25% { opacity: 1; } to { clip-path: inset(0); opacity: 1; } }
+@keyframes nm-crest { from { opacity: 0; scale: 0.4 1; } to { opacity: 1; scale: 1; } }
+@keyframes nm-unveil { from { opacity: 0; clip-path: inset(0 100% -20% 0); translate: 0 26px; } to { opacity: 1; clip-path: inset(-10% -5% -20% -5%); translate: 0 0; } }
+@keyframes nm-label { from { opacity: 0; letter-spacing: 0.6em; } to { opacity: 1; letter-spacing: 0.14em; } }
+@keyframes nm-moon { from { opacity: 0; scale: 0; rotate: -120deg; } to { opacity: 1; scale: 1; rotate: 0deg; } }
+@keyframes nm-dune { to { transform: translateY(var(--sink)); } }
+@keyframes nm-walk { to { transform: translate(-190px, 14px); } }
+@keyframes nm-line { from { scale: 0 1; } to { scale: 1 1; } }
 
 /* Floating glass navigation */
 /* Skip link: hidden until a keyboard user tabs to it */
-.nm-skip { position: fixed; top: 12px; left: 12px; z-index: 60; padding: 10px 16px; border-radius: 999px; background: var(--marble); color: var(--void); font-size: 13px; transform: translateY(-200%); }
+.nm-skip { position: fixed; top: 12px; left: 12px; z-index: 60; padding: 10px 16px; border-radius: 0; background: var(--marble); color: var(--void); font-size: 13px; transform: translateY(-200%); }
 .nm-skip:focus { transform: none; outline: 2px solid var(--astral); }
 
 /* Header: a floating glass bar at the top of every brand page */
@@ -148,12 +242,10 @@
   --p-mercury: #a77bff; --p-uranus: #d77a7a; --p-neptune: #4fb3b0;
 }
 .nm-header-bar {
-  pointer-events: auto;
-  max-width: 1120px; margin: 0 auto; height: 60px; padding: 0 10px 0 14px;
+  pointer-events: auto; position: relative;
+  max-width: 1200px; margin: 0 auto; height: 66px; padding: 0 20px;
   display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px;
-  border-radius: 30px; background: rgba(14, 17, 38, 0.78); backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3);
-  box-shadow: 0 0 30px color-mix(in srgb, currentColor 9%, transparent), inset 0 0 0 1px rgba(214, 214, 255, 0.16);
-  color: var(--void);
+  border: 1px solid transparent; border-image: url('/ornaments/plaque-night.svg') 18 fill / 18px; color: var(--void);
 }
 .nm-header-logo { display: inline-flex; align-items: center; justify-self: center; color: inherit; padding-inline: clamp(8px, 2vw, 32px); }
 .nm-header-logo svg { height: 26px; width: auto; display: block; }
@@ -161,20 +253,24 @@
 .nm-header-start { justify-content: flex-start; }
 .nm-header-links { display: flex; gap: 2px; }
 .nm-header-trigger, .nm-header-signin {
-  display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 16px; border: 0; border-radius: 30px; background: none; cursor: pointer;
-  font-family: var(--display); font-size: 19px; font-weight: 500; letter-spacing: 0;
-  color: var(--void); text-decoration: none; white-space: nowrap; transition: background-color 0.2s;
+  position: relative; display: inline-flex; align-items: center; gap: 6px; height: 44px; padding: 0 16px; border: 0; background: none; cursor: pointer;
+  font-family: var(--display); font-size: 20px; font-weight: 500; color: var(--void); text-decoration: none; white-space: nowrap; transition: color 0.3s, translate 0.3s;
 }
 .nm-header-trigger svg { fill: none; stroke: currentColor; stroke-width: 2; transition: transform 0.2s; }
 .nm-header-trigger[aria-expanded="true"] svg { transform: rotate(180deg); }
-.nm-header-trigger:hover, .nm-header-signin:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
-.nm-header-trigger[aria-current="page"], .nm-header-trigger[aria-expanded="true"] { background: color-mix(in srgb, currentColor 11%, transparent); }
+.nm-header-trigger:hover, .nm-header-signin:hover { color: var(--gilt); }
+.nm-header-trigger[aria-current="page"], .nm-header-trigger[aria-expanded="true"] { color: var(--gilt); }
+/* A star rises over a menu word and a fine line grows under it */
+.nm-header-trigger::before { content: ''; position: absolute; left: 50%; top: 0; width: 11px; height: 11px; margin-left: -6px; background: var(--gilt); clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); opacity: 0; transform: translateY(12px) rotate(-120deg) scale(0.2); transition: opacity 0.3s, transform 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
+.nm-header-trigger::after { content: ''; position: absolute; left: 14px; right: 14px; bottom: 6px; height: 1px; background: linear-gradient(90deg, transparent, var(--gilt), transparent); scale: 0 1; transition: scale 0.45s; }
+.nm-header-trigger:hover::before, .nm-header-trigger[aria-current="page"]::before, .nm-header-trigger[aria-expanded="true"]::before { opacity: 1; transform: none; }
+.nm-header-trigger:hover::after, .nm-header-trigger[aria-current="page"]::after, .nm-header-trigger[aria-expanded="true"]::after { scale: 1 1; }
 .nm-header-end { justify-content: flex-end; gap: 6px; }
 .nm-header-cart {
-  position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 40px; border-radius: 30px;
-  background: var(--void); color: var(--marble); text-decoration: none; transition: background-color 0.2s;
+  position: relative; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  background: none; color: var(--gilt); text-decoration: none; transition: color 0.3s, transform 0.4s;
 }
-.nm-header-cart:hover, .nm-header-cart[aria-current="page"] { background: var(--astral); }
+.nm-header-cart:hover, .nm-header-cart[aria-current="page"] { color: var(--void); transform: rotate(-8deg) scale(1.1); }
 .nm-header-cart svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .nm-header-count {
   position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px;
@@ -182,30 +278,23 @@
   font-family: var(--mono); font-size: 11px; line-height: 20px; text-align: center;
 }
 .nm-header-cart:hover .nm-header-count { background: var(--void); }
-.nm-header-cta {
-  display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 30px;
-  font-family: var(--mono); font-size: 12px; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap;
-  background: var(--astral); color: var(--marble); text-decoration: none; transition: background-color 0.2s;
-}
-.nm-header-cta:hover { background: var(--astral-ink); }
-.nm-header a:focus-visible, .nm-header button:focus-visible { outline: 2px solid var(--astral); outline-offset: 2px; }
+.nm-header a:focus-visible, .nm-header button:focus-visible { outline: 2px solid var(--gilt); outline-offset: 3px; }
 
 /* Account menu */
 .nm-account { position: relative; }
 .nm-account-button {
-  display: inline-flex; align-items: center; gap: 4px; height: 40px; padding: 0 8px 0 4px; border: 0; border-radius: 30px;
-  background: color-mix(in srgb, currentColor 8%, transparent); color: var(--void); cursor: pointer; transition: background-color 0.2s;
+  display: inline-flex; align-items: center; gap: 2px; height: 44px; padding: 0 4px; border: 0;
+  background: none; color: var(--gilt); cursor: pointer; transition: color 0.3s;
 }
-.nm-account-button:hover, .nm-account-button[aria-expanded="true"], .nm-account-button[aria-current="page"] { background: color-mix(in srgb, currentColor 15%, transparent); }
+.nm-account-button:hover, .nm-account-button[aria-expanded="true"], .nm-account-button[aria-current="page"] { color: var(--void); }
 .nm-account-initial svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .nm-account-button svg { fill: none; stroke: currentColor; stroke-width: 1.8; }
 .nm-account-initial {
-  width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
-  background: var(--void); color: var(--marble); font-family: var(--roman); font-size: 15px; font-weight: 600;
+  width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; color: inherit; font-family: var(--roman); font-size: 17px; font-weight: 600;
 }
 .nm-account-menu {
-  position: absolute; top: calc(100% + 10px); right: 0; min-width: 260px; padding: 8px;
-  border-radius: 18px; background: var(--marble); color: var(--void);
+  position: absolute; top: calc(100% + 10px); right: 0; min-width: 280px; padding: 24px 20px;
+  border: 1px solid transparent; border-image: var(--frame-s); background: var(--marble); color: var(--void);
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18), 0 0 0 1px color-mix(in srgb, currentColor 9%, transparent);
   display: flex; flex-direction: column; animation: nm-pop 0.16s ease both;
 }
@@ -214,17 +303,17 @@
 .nm-header-email { font-size: 13px; letter-spacing: -0.02em; overflow-wrap: anywhere; margin: 0; }
 .nm-account-count { font-size: 12px; color: var(--ash); letter-spacing: -0.02em; }
 .nm-account-item {
-  display: flex; align-items: center; min-height: 42px; padding: 0 12px; border: 0; border-radius: 10px; background: none;
+  display: flex; align-items: center; min-height: 42px; padding: 0 12px; border: 0; background: none;
   font-family: var(--sans); font-size: 14px; letter-spacing: -0.01em; color: var(--void); text-decoration: none; text-align: left; cursor: pointer;
 }
 .nm-account-item:hover, .nm-account-item:focus-visible { background: color-mix(in srgb, currentColor 9%, transparent); outline: none; }
 .nm-account-rule { height: 1px; background: color-mix(in srgb, currentColor 12%, transparent); margin: 6px 4px; }
 
 /* Phones: links and account fold into a menu */
-.nm-header-toggle { display: none; width: 40px; height: 40px; border: 0; border-radius: 30px; background: color-mix(in srgb, currentColor 8%, transparent); color: var(--void); cursor: pointer; align-items: center; justify-content: center; }
+.nm-header-toggle { display: none; width: 40px; height: 40px; border: 0; background: none; color: var(--void); cursor: pointer; align-items: center; justify-content: center; }
 .nm-header-toggle svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .nm-header-sheet {
-  pointer-events: auto; max-width: 1360px; margin: 8px auto 0; padding: 10px; border-radius: 22px;
+  pointer-events: auto; max-width: 1360px; margin: 8px auto 0; padding: 24px 16px; border: 1px solid transparent; border-image: var(--frame-s);
   background: var(--marble); color: var(--void); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
   display: flex; flex-direction: column; gap: 6px; animation: nm-pop 0.16s ease both;
 }
@@ -232,13 +321,13 @@
 .nm-header-sheet-account { border-top: 1px solid color-mix(in srgb, currentColor 12%, transparent); padding-top: 6px; }
 .nm-header-sheet-account .nm-header-email { padding: 8px 14px; color: var(--ash); }
 .nm-header-sheet a, .nm-header-sheet button {
-  display: flex; align-items: center; min-height: 48px; padding: 0 14px; border: 0; border-radius: 12px; background: none;
+  display: flex; align-items: center; min-height: 48px; padding: 0 14px; border: 0; background: none;
   font-family: var(--display); font-size: 20px; font-weight: 500; color: var(--void); text-decoration: none; text-align: left; cursor: pointer;
 }
 .nm-header-sheet a:hover, .nm-header-sheet button:hover, .nm-header-sheet a[aria-current='page'] { background: color-mix(in srgb, currentColor 8%, transparent); }
 /* Wide panels under the bar */
 .nm-mega {
-  pointer-events: auto; max-width: 1240px; margin: 8px auto 0; padding: 28px 30px 22px; border-radius: 24px;
+  pointer-events: auto; max-width: 1240px; margin: 8px auto 0; padding: 38px 40px 34px; border: 1px solid transparent; border-image: var(--frame-s);
   background: var(--marble); color: var(--void); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18), 0 0 0 1px color-mix(in srgb, currentColor 8%, transparent);
   max-height: calc(100svh - 110px); overflow-y: auto; animation: nm-pop 0.16s ease both;
 }
@@ -249,13 +338,13 @@
 .nm-mega-learn { grid-template-columns: minmax(0, 2fr) minmax(0, 1.1fr) minmax(0, 1fr); }
 .nm-mega-shop { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, 0.8fr); }
 .nm-mega-services { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, 0.9fr); }
-.nm-mega-services > .nm-mega-now:first-child .nm-mega-product { flex: 1; }
-.nm-mega-label { font-family: var(--display); font-style: italic; font-size: 17px; color: var(--ash); margin: 0 0 10px; padding-left: 10px; min-height: 1em; }
-.nm-mega-item, .nm-mega-sign { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px; border-radius: 12px; color: var(--void); text-decoration: none; transition: background-color 0.15s; }
+.nm-mega-services > .nm-mega-now:first-child .nm-mega-product { display: flex; flex-direction: column; gap: 10px; padding: 32px; border: 1px solid transparent; border-image: var(--frame-s); color: var(--void); text-decoration: none; }
+.nm-mega-label { font-family: var(--roman); font-weight: 500; font-size: 13px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gilt); margin: 0 0 10px; padding-left: 10px; min-height: 1em; }
+.nm-mega-item, .nm-mega-sign { display: flex; align-items: flex-start; gap: 10px; padding: 8px 10px;  color: var(--void); text-decoration: none; transition: color 0.3s, translate 0.35s; }
 .nm-mega-item svg, .nm-mega-sign svg { margin-top: 2px; }
-.nm-mega-item:hover, .nm-mega-sign:hover, .nm-mega-item:focus-visible, .nm-mega-sign:focus-visible { background: color-mix(in srgb, currentColor 8%, transparent); }
+.nm-mega-item:hover, .nm-mega-sign:hover, .nm-mega-item:focus-visible, .nm-mega-sign:focus-visible { color: var(--gilt); translate: 6px 0; }
 .nm-mega-item > span, .nm-mega-sign > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.nm-mega-name { font-family: var(--serif); font-size: 18px; line-height: 1.15; }
+.nm-mega-name { font-family: var(--display); font-size: 20px; line-height: 1.15; }
 .nm-mega-line { font-size: 13px; line-height: 1.4; letter-spacing: -0.005em; color: var(--ash); }
 .nm-mega-pair { align-items: center; gap: 6px; }
 .nm-mega-tool { align-items: center; padding-block: 7px; }
@@ -266,17 +355,16 @@
 .nm-mega-foot-inline { border-top: 0; padding-top: 6px; margin-top: 4px; }
 .nm-mega-foot a { font-family: var(--display); font-size: 18px; color: var(--void); text-decoration: underline; text-underline-offset: 3px; }
 .nm-mega-now { display: flex; flex-direction: column; gap: 10px; }
-.nm-mega-card { display: flex; flex-direction: column; gap: 4px; padding: 16px; border-radius: 16px; background: color-mix(in srgb, currentColor 6%, transparent); color: var(--void); text-decoration: none; transition: background-color 0.15s; }
+.nm-mega-card { display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 1px solid transparent; border-image: var(--frame-s); padding: 30px 34px; color: var(--void); text-decoration: none; transition: background-color 0.15s; }
 .nm-mega-card:hover { background: color-mix(in srgb, currentColor 11%, transparent); }
-.nm-mega-big { display: flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 24px; line-height: 1.1; }
-.nm-mega-product { display: flex; flex-direction: column; gap: 10px; padding: 22px; border-radius: 20px; background: var(--void); color: var(--marble); text-decoration: none; transition: transform 0.2s; }
-.nm-mega-product:hover { transform: translateY(-2px); }
-.nm-mega-product .nm-mega-label { color: var(--stone); padding-left: 0; margin: 0; }
-.nm-mega-product .nm-mega-line { color: var(--stone); font-size: 13px; }
-.nm-mega-product-name { font-family: var(--serif); font-size: 30px; line-height: 1.05; }
+.nm-mega-big { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-size: 24px; line-height: 1.1; }
+.nm-mega-product { display: flex; flex-direction: column; gap: 10px; padding: 32px; border: 1px solid transparent; border-image: var(--frame-s); color: var(--void); text-decoration: none; }
+.nm-mega-product .nm-mega-label { color: var(--gilt); padding-left: 0; margin: 0; }
+.nm-mega-product .nm-mega-line { color: var(--ash); font-size: 13px; }
+.nm-mega-product-name { font-family: var(--display); font-size: 30px; line-height: 1.05; }
 .nm-mega-product-foot { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: auto; padding-top: 12px; }
-.nm-mega-price { font-family: var(--serif); font-size: 32px; }
-.nm-mega-preview { font-family: var(--mono); font-size: 11px; letter-spacing: -0.02em; text-transform: uppercase; color: var(--astral); background: var(--marble); padding: 6px 10px; border-radius: 30px; }
+.nm-mega-price { font-family: var(--display); font-size: 32px; }
+.nm-mega-preview { font-family: var(--display); font-size: 18px; color: var(--gilt); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .nm-mega-note { font-size: 12px; line-height: 1.4; letter-spacing: -0.02em; color: var(--ash); margin: 12px 0 0; padding-left: 10px; }
 @media (max-width: 1180px) {
   .nm-mega-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -303,8 +391,8 @@
 .nm-sheet-signs { display: grid; grid-template-columns: 1fr 1fr; }
 .nm-header-sheet .nm-sheet-body a, .nm-header-sheet .nm-sheet-body button { gap: 10px; min-height: 44px; font-family: var(--sans); font-weight: 400; font-size: 15px; }
 .nm-header-sheet .nm-sheet-link { min-height: 52px; border-bottom: 1px solid color-mix(in srgb, currentColor 12%, transparent); border-radius: 0; }
-.nm-header-sheet .nm-sheet-cta { justify-content: center; margin-top: 8px; background: var(--astral); color: var(--marble); border-radius: 30px; }
-.nm-header-sheet .nm-sheet-cta:hover { background: var(--astral-ink); }
+.nm-header-sheet .nm-sheet-cta { justify-content: center; margin-top: 12px; background: none; color: #fff; border: 1px solid transparent; border-image: url('/ornaments/plaque-astral.svg') 18 fill / 18px; }
+.nm-header-sheet .nm-sheet-cta:hover { background: none; filter: brightness(1.15); }
 .nm-header-sheet { max-height: calc(100svh - 90px); overflow-y: auto; }
 
 @media (max-width: 900px) {
@@ -336,14 +424,15 @@
 .nm-signature-mark svg { width: 100%; height: auto; display: block; }
 .nm-foot-links { display: flex; gap: 10px 26px; flex-wrap: wrap; margin-top: 28px; font-family: var(--display); font-size: 18px; }
 .nm-foot-links a { color: var(--moon); text-decoration: none; }
-.nm-foot-links a:hover { text-decoration: underline; }
+.nm-foot-links a { display: inline-block; transition: color 0.3s, translate 0.3s; }
+.nm-foot-links a:hover { color: var(--gilt); translate: 0 -4px; }
 
 /* Site search: a round button in the header, and a box over the page */
 .nm-header-search {
-  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 0; border-radius: 30px;
-  background: color-mix(in srgb, currentColor 8%, transparent); color: var(--void); cursor: pointer; transition: background-color 0.2s;
+  flex: none; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 0;
+  background: none; color: var(--gilt); cursor: pointer; transition: color 0.3s, transform 0.4s;
 }
-.nm-header-search:hover, .nm-header-search[aria-expanded="true"] { background: color-mix(in srgb, currentColor 15%, transparent); }
+.nm-header-search:hover, .nm-header-search[aria-expanded="true"] { color: var(--void); transform: rotate(12deg) scale(1.1); }
 .nm-header-search svg { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; }
 .nm-search {
   position: fixed; inset: 0; z-index: 200; display: flex; justify-content: center; align-items: flex-start;
@@ -352,7 +441,7 @@
 }
 .nm-search-box {
   width: min(640px, 100%); max-height: min(560px, calc(100svh - 120px)); display: flex; flex-direction: column;
-  background: var(--marble); color: var(--void); border-radius: 16px; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35), 0 0 0 1px color-mix(in srgb, currentColor 9%, transparent);
+  background: var(--marble); color: var(--void); border: 1px solid transparent; border-image: var(--frame-s); padding: 18px 16px; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.35), 0 0 0 1px color-mix(in srgb, currentColor 9%, transparent);
   overflow: hidden; animation: nm-search-up 0.22s ease both;
 }
 .nm-search-field { display: flex; align-items: center; gap: 12px; padding: 0 12px 0 18px; border-bottom: 1px solid color-mix(in srgb, currentColor 12%, transparent); }
@@ -371,7 +460,7 @@
 .nm-search-status { margin: 0; padding: 12px 18px 6px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ash); }
 .nm-search-list { list-style: none; margin: 0; padding: 0 8px 8px; overflow-y: auto; overscroll-behavior: contain; }
 .nm-search-item {
-  display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 10px 12px; border-radius: 10px; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; padding: 10px 12px; cursor: pointer;
 }
 .nm-search-item[aria-selected="true"] { background: color-mix(in oklch, var(--astral), transparent 90%); }
 .nm-search-item[aria-selected="true"] .nm-search-title { color: var(--astral-ink); }
@@ -395,7 +484,8 @@
 .nm-asp-cell:hover, .nm-asp-cell:focus-visible { background: color-mix(in oklch, currentColor, transparent 88%); }
 
 @media (prefers-reduced-motion: reduce) {
-  .nm-asp-link, .nm-header-search { transition: none; }
+  .nm-asp-link, .nm-header-search, .nm-btn, .nm-btn::before, .nm-btn::after, .nm-select-button svg, .nm-select-list li, .nm-header-trigger::before, .nm-header-trigger::after { transition: none; }
+  .nm-select-list, .nm-select-list li { animation: none; }
   .nm-search, .nm-search-box { animation: none; }
   .nm-header a, .nm-header button, .nm-btn, .nm-header-cart { transition: none; }
   .nm-account-menu, .nm-header-sheet, .nm-mega { animation: none; }
@@ -409,3 +499,28 @@
   .nm-root { padding-top: 0 !important; background: var(--marble); }
   .nm-section { padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
 }
+
+/* Fields on brand pages: square, with a fine line */
+.nm-root .input { border-radius: 0; font-family: var(--display); font-size: 19px; }
+.nm-root .input:focus { border-color: var(--gilt); box-shadow: 0 0 0 1px var(--gilt), 0 0 24px var(--lamp); }
+
+/* The tarot faces move when a card is hovered */
+.tarot-turn, .tarot-left, .tarot-right, .tarot-glow { transition: transform 1.2s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.6s; }
+.tarot-stars path { transform-box: fill-box; transform-origin: center; transition: transform 0.8s; }
+a:hover .tarot-turn { transform: rotate(51.43deg); }
+a:hover .tarot-left { transform: translateX(14px); }
+a:hover .tarot-right { transform: translateX(-14px); }
+a:hover .tarot-glow { opacity: 1; }
+a:hover .tarot-stars path { transform: rotate(90deg) scale(1.7); }
+@media (prefers-reduced-motion: reduce) { .tarot-turn, .tarot-left, .tarot-right, .tarot-glow, .tarot-stars path { transition: none; transform: none !important; } }
+
+/* Forms from the shared components, dressed for these pages */
+.nm-root .btn { border: 1px solid transparent; border-radius: 0; border-image: url('/ornaments/plaque-clear.svg') 18 fill / 18px; background: none; min-height: 52px; padding: 0 32px 2px; font-family: var(--display); font-size: 20px; font-weight: 500; letter-spacing: 0; text-transform: none; transition: filter 0.4s, transform 0.3s; }
+.nm-root .btn-primary { border-image-source: url('/ornaments/plaque-astral.svg'); color: #fff; }
+.nm-root .btn:hover { background: none; filter: brightness(1.1) drop-shadow(0 0 14px var(--lamp)); }
+.nm-root .nm-brass { /* a night panel lying inside a Marble section keeps its gold */
+  --gilt: #d9bb80; --frame-s: url('/ornaments/frame-small-gilt.svg') 72 / var(--frame-sw) round; --plaque: url('/ornaments/plaque-night.svg') 18 fill / 18px; --lamp: rgba(217, 187, 128, 0.17);
+}
+
+.nm-root :focus-visible { outline-color: var(--gilt); }
+.nm-header .nm-select-button:focus-visible, .nm-select-button:focus-visible { outline: 2px solid var(--gilt); outline-offset: 3px; }

@@ -49,13 +49,21 @@ export default function TarotCard({ face, className }: { face: keyof typeof FACE
       <g fill="none" stroke="currentColor" strokeWidth="1.1">
         <rect x="9" y="9" width="222" height="382" rx="15" opacity="0.75" />
         <rect x="14" y="14" width="212" height="372" rx="11" opacity="0.35" />
+        {/* Scrolls in the four corners, stars between them */}
+        {['', 'translate(240 0) scale(-1 1)', 'translate(6 394) scale(0.7 -0.7)', 'translate(234 394) scale(-0.7 -0.7)'].map((t) => (
+          <g key={t} transform={t}>
+            <path d="M20 62C20 38 38 20 62 20M20 50C30 50 37 44 36 36C35 30 27 30 27 36C27 40 32 40 32 37M50 20C50 30 44 37 36 36" />
+            <path d="M40 40C48 38 54 42 58 50C50 52 43 48 40 40ZM40 40C38 48 42 54 50 58C52 50 48 43 40 40Z" fill="currentColor" stroke="none" />
+            <path d={star(21, 21, 5.5)} fill="currentColor" stroke="none" />
+          </g>
+        ))}
         <path d={arch} />
         <path d="M28 322V134A92 92 0 0 1 212 134V322Z" opacity="0.4" />
       </g>
       <g clipPath={`url(#${id})`} fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinejoin="round">
         {face === 'moon' && (
           <>
-            <path d={rays(120, 138, 52, 74, 62, 48)} opacity="0.6" />
+            <path className="tarot-turn" style={{ transformOrigin: '120px 138px' }} d={rays(120, 138, 52, 74, 62, 48)} opacity="0.6" />
             <circle cx="120" cy="138" r="45" opacity="0.5" />
             <path d="M136 97A44 44 0 1 0 136 179A34 34 0 1 1 136 97Z" fill="currentColor" stroke="none" />
             {/* Two towers, and the path between them down to the water */}
@@ -69,7 +77,7 @@ export default function TarotCard({ face, className }: { face: keyof typeof FACE
         {face === 'sun' && (
           <>
             <path d={rays(120, 160, 74, 150, 104, 64)} opacity="0.42" />
-            <path d={flames(120, 160, 45, 78, 14)} fill="currentColor" stroke="none" />
+            <path className="tarot-turn" style={{ transformOrigin: '120px 160px' }} d={flames(120, 160, 45, 78, 14)} fill="currentColor" stroke="none" />
             <circle cx="120" cy="160" r="40" />
             <circle cx="120" cy="160" r="34" opacity="0.5" />
             <circle cx="120" cy="160" r="5" fill="currentColor" stroke="none" />
@@ -82,9 +90,9 @@ export default function TarotCard({ face, className }: { face: keyof typeof FACE
             <path d={rays(120, 176, 0, 132, 112, 72)} opacity="0.26" />
             <circle cx="96" cy="176" r="50" fill="var(--card-ground)" />
             <circle cx="144" cy="176" r="50" fill="var(--card-ground)" />
-            <circle cx="96" cy="176" r="50" />
-            <path d={rays(96, 176, 44, 50, 47, 36)} opacity="0.6" />
-            <path d={rays(144, 176, 44, 50, 47, 36)} opacity="0.6" />
+            <circle className="tarot-left" cx="96" cy="176" r="50" />
+            <path className="tarot-left" d={rays(96, 176, 44, 50, 47, 36)} opacity="0.6" />
+            <path className="tarot-right" d={rays(144, 176, 44, 50, 47, 36)} opacity="0.6" />
             <path d="M120 132A50 50 0 0 1 120 220A50 50 0 0 1 120 132Z" fill="currentColor" stroke="none" />
             <circle cx="76" cy="176" r="9" />
             <circle cx="76" cy="176" r="1.8" fill="currentColor" stroke="none" />
@@ -93,7 +101,11 @@ export default function TarotCard({ face, className }: { face: keyof typeof FACE
             <path d="M34 308C64 290 94 292 120 304C146 292 176 290 206 308" opacity="0.5" />
           </>
         )}
-        <path d={f.stars.map(([x, y, s]) => star(x, y, s)).join('')} fill="currentColor" stroke="none" />
+        <g className="tarot-stars" fill="currentColor" stroke="none">
+          {f.stars.map(([x, y, s]) => (
+            <path key={`${x}-${y}`} d={star(x, y, s)} />
+          ))}
+        </g>
       </g>
       <text x="120" y="38" textAnchor="middle" fill="currentColor" fontSize="15" letterSpacing="1.5" style={{ fontFamily: 'var(--roman)' }}>
         {f.numeral}

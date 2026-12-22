@@ -4,7 +4,7 @@
 .title { font-family: var(--display); font-weight: 400; font-size: clamp(56px, 8.5vw, 132px); line-height: 0.9; letter-spacing: -0.03em; margin: 0; }
 .byline { font-size: 13px; color: var(--stone); margin: 0; }
 .essence { font-family: var(--serif); font-size: clamp(18px, 1.7vw, 21px); line-height: 1.5; margin: 0; max-width: 34ch; }
-.art { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 3vw, 40px); padding: clamp(24px, 4vw, 48px); border-radius: 28px; box-shadow: inset 0 0 0 1px var(--rule); aspect-ratio: 5 / 4; }
+.art { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 3vw, 40px); padding: clamp(24px, 4vw, 48px); border: 1px solid transparent; border-image: var(--frame-s); aspect-ratio: 5 / 4; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .plus { font-family: var(--display); font-size: 40px; color: var(--stone); }
 .heroArt { position: relative; width: min(100%, 520px); justify-self: center; }
 .heroArt svg { width: 100%; height: auto; display: block; }
@@ -13,25 +13,25 @@
 @media (prefers-reduced-motion: reduce) { .heroBody { animation: none; } }
 
 /* Keywords box, like the upright and reversed box on a tarot page */
-.kw { display: grid; grid-template-columns: 1fr 1fr; border-radius: 22px; overflow: hidden; box-shadow: inset 0 0 0 1px var(--rule); }
+.kw { position: relative; display: grid; grid-template-columns: 1fr 1fr;  overflow: hidden; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 @media (max-width: 700px) { .kw { grid-template-columns: 1fr; } }
 .kwCol { padding: 28px; }
 .kwCol + .kwCol { border-left: 1px solid var(--rule); }
 @media (max-width: 700px) { .kwCol + .kwCol { border-left: 0; border-top: 1px solid var(--rule); } }
-.kwLabel { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin: 0 0 14px; }
+.kwLabel { display: flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; margin: 0 0 14px; font-family: var(--roman); }
 .kwLabel span { width: 10px; height: 10px; border-radius: 50%; }
 .kwList { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.kwList li { font-family: var(--serif); font-size: 16px; padding: 6px 14px; border-radius: 999px; background: var(--secondary); }
+.kwList li { font-family: var(--serif); font-size: 16px; padding: 0; }
 .dignity { margin: 18px 0 0; font-size: 15px; line-height: 1.5; color: var(--muted-foreground); max-width: 70ch; }
 
 /* Bold one-line summaries under each side's overview */
-.lines { list-style: none; margin: 8px 0 28px; padding: 20px 24px; border-radius: 18px; background: var(--secondary); display: flex; flex-direction: column; gap: 10px; }
+.lines { list-style: none; margin: 8px 0 28px; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); background: var(--secondary); display: flex; flex-direction: column; gap: 10px; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .lines li { font-family: var(--serif); font-size: 17px; line-height: 1.55; }
-.lines strong { font-family: var(--sans); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; margin-right: 8px; }
-.sub { font-family: var(--serif); font-weight: 600; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.3; letter-spacing: -0.015em; margin: 34px 0 10px; scroll-margin-top: 100px; }
+.lines strong { font-family: var(--roman); font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; margin-right: 8px; }
+.sub { font-family: var(--read); font-weight: 600; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.3; letter-spacing: -0.015em; margin: 34px 0 10px; scroll-margin-top: 100px; }
 
 /* Promo blocks inside the read */
-.promo { margin: 44px 0; padding: 28px; border-radius: 22px; background: var(--void); color: var(--marble); display: flex; flex-direction: column; gap: 14px; }
+.promo { margin: 44px 0; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); background: var(--void); color: var(--marble); display: flex; flex-direction: column; gap: 14px; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .promo :global(.nm-label) { margin: 0; color: var(--stone); }
 .promoTitle { font-family: var(--display); font-size: clamp(28px, 3vw, 38px); line-height: 1.05; margin: 0; }
 .promoText { font-size: 16px; line-height: 1.5; color: var(--stone); margin: 0; max-width: 56ch; }
@@ -42,39 +42,39 @@
 .promoText a { color: inherit; }
 
 /* Cheat sheet */
-.sheet { margin: 28px 0 0; padding: 28px; border-radius: 24px; background: var(--void); color: var(--marble); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 24px 32px; }
+.sheet { margin: 28px 0 0; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); background: var(--void); color: var(--marble); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 24px 32px; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 @media (max-width: 640px) { .sheet { grid-template-columns: 1fr; } }
-.sheetArt { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 24px; border-radius: 18px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18); }
+.sheetArt { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 24px; border-radius: 0; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18); }
 .sheetName { font-family: var(--display); font-size: 30px; line-height: 1; text-align: center; }
 .sheet dl { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px 20px; }
-.sheet dt { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--stone); margin-bottom: 4px; }
+.sheet dt { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--stone); margin-bottom: 4px; font-family: var(--roman); }
 .sheet dd { margin: 0; font-family: var(--serif); font-size: 17px; line-height: 1.35; }
 
 /* Checker and next visits */
 .check { display: flex; flex-direction: column; gap: 12px; }
 .answer { font-family: var(--display); font-size: clamp(28px, 3vw, 36px); line-height: 1.1; margin: 0; }
 .visits { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
-.visits li { padding: 16px 18px; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--rule); font-size: 15px; line-height: 1.4; }
+.visits li { padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); font-size: 15px; line-height: 1.4; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .visits strong { display: block; font-family: var(--serif); font-size: 20px; font-weight: 400; }
 
 /* Quick navigation, like the list of every card */
 .nav { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 @media (max-width: 800px) { .nav { grid-template-columns: 1fr; } }
 .navList { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 6px; }
-.navList a, .navList span { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; font-size: 15px; color: inherit; text-decoration: none; }
+.navList a, .navList span { display: flex; align-items: center; gap: 10px; padding: 10px 12px; font-size: 15px; color: inherit; text-decoration: none; }
 .navList a:hover { background: rgba(255, 255, 255, 0.08); }
 .navList span { color: var(--stone); }
 .navList [aria-current] { background: rgba(255, 255, 255, 0.12); }
 .navTitle { font-family: var(--display); font-size: 30px; margin: 0 0 14px; }
-.soon { font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; margin-left: auto; opacity: 0.7; }
+.soon { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; margin-left: auto; opacity: 0.7; font-family: var(--roman); }
 
 /* Products */
 .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 14px; }
-.product { display: flex; flex-direction: column; gap: 10px; padding: 24px; border-radius: 22px; box-shadow: inset 0 0 0 1px var(--rule); color: inherit; text-decoration: none; transition: background-color 0.2s; }
+.product { display: flex; flex-direction: column; gap: 10px; padding: 30px 30px; border: 1px solid transparent; border-image: var(--frame-s); color: inherit; text-decoration: none; transition: background-color 0.2s; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .product:hover { background: var(--secondary); }
 .productName { font-family: var(--display); font-size: 30px; line-height: 1.05; }
 .productText { font-size: 15px; line-height: 1.5; color: var(--muted-foreground); }
-.productPrice { font-family: var(--serif); font-size: 24px; margin-top: auto; }
+.productPrice { font-family: var(--display); font-size: 26px; margin-top: auto; }
 @media (prefers-reduced-motion: reduce) { .product { transition: none; } }
 
 /* Famous people with their faces: little black and white prints, slightly tilted */
@@ -85,14 +85,14 @@
 .portrait img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .face:hover .portrait { transform: rotate(0deg) scale(1.06); }
 .initials { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: var(--void); color: var(--marble); font-family: var(--display); font-size: 30px; }
-.photoCredit { font-size: 11px; color: var(--faint-foreground); text-decoration: none; margin-top: 2px; }
+.photoCredit { font-size: 13px; color: var(--faint-foreground); text-decoration: none; margin-top: 2px; }
 .photoCredit:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) { .portrait { transition: none; } }
 
 /* Keywords as two tarot cards: the strained card is dealt reversed and turns upright as it comes into view */
 .deck { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 3vw, 32px); perspective: 1400px; padding: 10px 0 6px; }
 @media (max-width: 640px) { .deck { grid-template-columns: 1fr; } }
-.tarot { position: relative; margin: 0; min-height: 460px; border-radius: 18px; overflow: hidden; background: var(--void); color: var(--marble); box-shadow: 0 22px 40px -22px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(0, 0, 0, 0.2); transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s ease; }
+.tarot { position: relative; margin: 0; min-height: 460px; overflow: hidden; background: var(--void); color: var(--marble); box-shadow: 0 22px 40px -22px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(0, 0, 0, 0.2); transform-style: preserve-3d; transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s ease; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
 .tarot:hover { transform: translateY(-6px) rotateX(4deg) rotateY(-4deg); box-shadow: 0 32px 50px -24px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(0, 0, 0, 0.2); }
 .reversed:hover { transform: translateY(-6px) rotateX(4deg) rotateY(4deg); }
 .tarotPhoto { position: absolute; inset: 0; background-size: cover; background-position: center; filter: grayscale(1) contrast(1.1); opacity: 0.55; transform: scale(1.08); animation: tarot-drift 30s ease-in-out infinite alternate; }
@@ -103,15 +103,15 @@
 .tarotSheen { position: absolute; inset: -40%; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.22) 50%, transparent 60%); transform: translateX(-60%); pointer-events: none; }
 .tarotTape { position: absolute; top: -6px; left: 50%; width: 86px; height: 24px; margin-left: -43px; background: rgba(236, 226, 198, 0.82); transform: rotate(-3deg); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25); z-index: 2; }
 .reversed .tarotTape { transform: rotate(4deg); }
-.tarotInner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 18px; height: 100%; min-height: 460px; padding: 40px 26px 26px; margin: 10px; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 12px; outline: 1px solid rgba(255, 255, 255, 0.14); outline-offset: 4px; box-sizing: border-box; min-height: calc(100% - 20px); }
-.tarotLabel { font-family: var(--mono); font-size: 12px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; background: var(--marble); color: var(--void); padding: 6px 12px; transform: rotate(-2deg); box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35); }
+.tarotInner { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 18px; height: 100%; min-height: 460px; padding: 40px 26px 26px; margin: 10px; border: 1px solid rgba(255, 255, 255, 0.35); outline: 1px solid rgba(255, 255, 255, 0.14); outline-offset: 4px; box-sizing: border-box; min-height: calc(100% - 20px); }
+.tarotLabel { font-family: var(--roman); font-size: 13px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; background: var(--marble); color: var(--void); padding: 6px 12px; transform: rotate(-2deg); box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35); }
 .reversed .tarotLabel { transform: rotate(2deg); }
-.tarotSigil { display: flex; align-items: center; gap: 12px; padding: 12px 18px; border-radius: 999px; background: rgba(0, 0, 0, 0.35); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2); }
+.tarotSigil { display: flex; align-items: center; gap: 12px; padding: 0; }
 .tarotDot { width: 5px; height: 5px; border-radius: 50%; background: var(--marble); opacity: 0.7; }
 .tarotWords { list-style: none; margin: auto 0; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
 .tarotWords li { font-family: var(--display); font-size: clamp(22px, 2.3vw, 28px); line-height: 1.15; display: flex; align-items: center; gap: 12px; }
 .tarotWords li::after, .tarotWords li::before { content: ''; width: 5px; height: 5px; transform: rotate(45deg); background: color-mix(in oklch, var(--el), white 50%); flex: none; opacity: 0.8; }
-.tarotFoot { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0.75; text-align: center; }
+.tarotFoot { font-family: var(--roman); font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; opacity: 0.75; text-align: center; }
 
 /* The deal: cards slide in from a stack; the reversed card turns upright; words appear one by one; a sheen passes */
 :global([data-motion='on']) .tarot { opacity: 0; transform: translateY(60px) rotate(-8deg) scale(0.94); transition: opacity 0.7s ease, transform 1.1s cubic-bezier(0.2, 0.8, 0.2, 1); }
@@ -136,3 +136,13 @@
 .navNumeral { font-family: var(--display); font-weight: 600; font-size: 15px; min-width: 26px; text-align: center; padding: 0 !important; }
 .navNote { margin: 14px 0 0; font-size: 15px; }
 .navNote a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+
+/* The engraved frame lies over the picture */
+.tarot::after { content: ''; position: absolute; inset: 0; z-index: 3; border: 1px solid transparent; border-image: var(--frame-s); pointer-events: none; }
+
+.kw::after { content: ''; position: absolute; inset: 0; z-index: 3; border: 1px solid transparent; border-image: var(--frame-s); pointer-events: none; }
+
+.kwList li { display: inline-flex; align-items: center; gap: 9px; font-family: var(--display); font-size: 20px; line-height: 1.25; letter-spacing: 0; text-transform: none; color: inherit; }
+.kwList li::before { content: ''; flex: none; width: 9px; height: 9px; background: var(--gilt); clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); }
+
+.kwList { gap: 8px 20px; }

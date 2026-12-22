@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import type { WrittenReport } from '@/lib/reports/writer/format';
 import s from './written.module.css';
 
@@ -27,7 +28,7 @@ export default function WrittenDoc({ report, label, meta }: { report: WrittenRep
       )}
       {[first, ...rest].filter(Boolean).map((c, i) => (
         <section key={i} id={`ch-${i}`} className={s.chapter}>
-          <p className={s.kicker}>{String(i + 1).padStart(2, '0')}</p>
+          <p className={s.kicker}>{roman(i + 1)}</p>
           {c.title && <h2 className={s.h2}>{c.title}</h2>}
           {c.blocks.map((b, j) =>
             b.kind === 'h3' ? (

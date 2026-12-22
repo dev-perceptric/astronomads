@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
@@ -344,7 +345,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                 </h2>
                 <div className={s.deck} style={{ ['--el' as string]: m.color }}>
                   {(['best', 'strained'] as const).map((side) => (
-                    <figure key={side} className={`${s.tarot} ${side === 'strained' ? s.reversed : ''}`} data-reveal>
+                    <figure key={side} className={`nm-brass ${s.tarot} ${side === 'strained' ? s.reversed : ''}`} data-reveal>
                       <span className={s.tarotPhoto} style={{ backgroundImage: `url(/plates/${m.plate}.webp)` }} aria-hidden="true" />
                       <span className={s.tarotTint} aria-hidden="true" />
                       <span className={s.tarotSheen} aria-hidden="true" />
@@ -416,7 +417,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                   <p>{copy.quote}</p>
                 </blockquote>
 
-                <div className={s.promo}>
+                <div className={`nm-brass ${s.promo}`}>
                   <p className="nm-label">Go deeper</p>
                   <p className={s.promoTitle}>{synastry ? 'Every contact between your two charts' : 'Your whole chart, in one long read'}</p>
                   <p className={s.promoText}>
@@ -452,7 +453,7 @@ export default function AspectPage({ slug }: { slug: string }) {
                 <h2 id="cheat-sheet" className={z.sectionTitle}>
                   {title} cheat sheet
                 </h2>
-                <div className={`${s.sheet} ${v.card}`}>
+                <div className={`nm-brass ${s.sheet} ${v.card}`}>
                   <div className={s.sheetArt}>
                     <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                       <Glyph3D name={A.key} size={48} color={A.color} ground="dark" />
@@ -517,7 +518,7 @@ export default function AspectPage({ slug }: { slug: string }) {
               const face = (FACES as Record<string, { file: string; artist: string; license: string; source: string }>)[x.slug];
               return (
                 <li key={x.name} className={`${z.person} ${s.face}`}>
-                  <span className={z.rank}>{String(i + 1).padStart(2, '0')}</span>
+                  <span className={z.rank}>{roman(i + 1)}</span>
                   <span className={s.portrait} style={{ ['--tilt' as string]: `${((i * 37) % 9) - 4}deg` }}>
                     {face ? (
                       // eslint-disable-next-line @next/next/no-img-element

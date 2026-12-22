@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Glyph } from '@/components/Glyph';
@@ -140,7 +141,7 @@ export default function ZodiacHub() {
               <>
                 <span className={s.cardTop}>
                   <Glyph name={f.key} size={34} color={ELEMENT_COLORS[f.element]} weight={1.6} />
-                  <span className={s.cardNum}>{String(f.index + 1).padStart(2, '0')}</span>
+                  <span className={s.cardNum}>{roman(f.index + 1)}</span>
                 </span>
                 <span className={s.cardName}>{f.name}</span>
                 <span className={s.cardMeta}>

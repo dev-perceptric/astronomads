@@ -10,6 +10,7 @@ import { parseReport, type WrittenReport } from '@/lib/reports/writer/format';
 import { REPORT_DOCS } from '../_doc/samples';
 import WrittenDoc from '../_doc/WrittenDoc';
 import s from '../_doc/reports.module.css';
+import JumpSelect from '../../_market/JumpSelect';
 import st from '../_doc/store.module.css';
 
 /** A full sample of any report, for made up people, picked with ?r=<report>. */
@@ -44,13 +45,9 @@ export default function SampleView() {
         </div>
       </section>
       <section className="nm-section nm-marble">
-        <nav className={st.pick} aria-label="Sample reports">
-          {CATALOG.map((c) => (
-            <Link key={c.key} href={`/reports/sample?r=${c.key}`} className={st.chip} aria-current={c.key === item.key ? 'page' : undefined} scroll={false}>
-              {c.name}
-            </Link>
-          ))}
-        </nav>
+        <div className={st.choose}>
+          <JumpSelect label="Choose a sample" value={`/reports/sample?r=${item.key}`} options={CATALOG.map((c) => ({ value: `/reports/sample?r=${c.key}`, label: c.name }))} stay />
+        </div>
         <div className={st.sampleBar}>
           <p>
             <strong>This is a full sample</strong> for {who}, made up people, written from 2 December 2026: the written reading first, then the chart data it comes from. Yours is written from your own birth details and delivered within 48 hours.

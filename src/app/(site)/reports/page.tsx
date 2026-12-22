@@ -1,3 +1,4 @@
+import { roman } from '@/lib/roman';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { Metadata } from 'next';
@@ -105,7 +106,7 @@ export default function ReportsPage() {
               return (
                 <section key={g} className={st.group} id={g.toLowerCase().replace(/\s+/g, '-')}>
                   <p className="nm-label">
-                    {String(i + 1).padStart(2, '0')} · {g}
+                    {roman(i + 1)} · {g}
                   </p>
                   <p className={st.groupText}>{GROUP_TEXT[g]}</p>
                   <div className={st.cards}>

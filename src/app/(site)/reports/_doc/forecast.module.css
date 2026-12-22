@@ -1,22 +1,22 @@
 /* Forecast reports and the weekly horoscope: extra pieces on top of doc.module.css. */
-.note { font-size: 13px; letter-spacing: -0.02em; color: var(--muted-foreground); border-left: 2px solid var(--rule); padding: 4px 0 4px 12px; margin: 0 0 20px; }
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; margin: 8px 0 24px; }
+.note { font-size: 13px; color: var(--muted-foreground); border-left: 2px solid var(--rule); padding: 4px 0 4px 12px; margin: 0 0 20px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 0; overflow: hidden; margin: 8px 0 24px; }
 .stat { background: var(--background); padding: 14px 16px; }
 .statNum { display: block; font-family: var(--display); font-size: 34px; line-height: 1; }
-.statLabel { display: block; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin-top: 6px; }
+.statLabel { display: block; font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted-foreground); margin-top: 6px; font-family: var(--roman); }
 
 /* A slow chapter */
 .chapterCard { padding: 26px 0 10px; border-top: 1px solid var(--rule); break-inside: avoid-page; }
 .chapterCard:first-of-type { border-top: 0; }
 .cardHead { display: flex; align-items: center; gap: 14px; margin: 0 0 10px; }
 .cardGlyphs { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; }
-.cardTitle { display: block; font-family: var(--serif); font-size: 28px; line-height: 1.1; font-weight: 400; margin: 0; }
-.cardMeta { display: block; font-size: 13px; letter-spacing: -0.02em; color: var(--muted-foreground); margin-top: 4px; }
-.tone { display: inline-block; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; box-shadow: inset 0 0 0 1px currentColor; margin: 0 0 12px; }
-.passes { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; padding: 0; margin: 0 0 14px; font-size: 13px; letter-spacing: -0.02em; }
+.cardTitle { display: block; font-family: var(--display); font-size: 31px; line-height: 1.1; font-weight: 400; margin: 0; }
+.cardMeta { display: block; font-size: 13px; color: var(--muted-foreground); margin-top: 4px; }
+.tone { display: inline-block; font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; padding: 0; margin: 0 0 12px; font-family: var(--roman); }
+.passes { display: flex; flex-wrap: wrap; gap: 6px 18px; list-style: none; padding: 0; margin: 0 0 14px; font-size: 13px; }
 .passes li { display: inline-flex; gap: 6px; align-items: baseline; }
 .passes b { font-weight: 600; }
-.angle { font-family: var(--roman); font-size: 12px; font-weight: 600; width: 26px; height: 26px; border-radius: 50%; box-shadow: inset 0 0 0 1.2px currentColor; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.angle { font-family: var(--roman); font-size: 13px; font-weight: 600; width: 26px; height: 26px; border-radius: 50%; box-shadow: inset 0 0 0 1.2px currentColor; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
 
 /* Time bar: the report window with the orb span and the exact passes */
 .bar { position: relative; height: 10px; border-radius: 999px; background: var(--secondary); margin: 4px 0 16px; }
@@ -25,11 +25,11 @@
 
 /* Gantt of slow chapters */
 .gantt { margin: 10px 0 26px; }
-.ganttHead { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; font-size: 10px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); }
+.ganttHead { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted-foreground); font-family: var(--roman); }
 .ganttMonths { display: flex; }
 .ganttMonths span { flex: 1; border-left: 1px solid var(--rule); padding-left: 3px; overflow: hidden; white-space: nowrap; }
 .ganttRow { display: grid; grid-template-columns: minmax(120px, 34%) 1fr; align-items: center; min-height: 28px; border-top: 1px solid var(--rule); }
-.ganttLabel { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; letter-spacing: -0.02em; padding-right: 8px; overflow: hidden; white-space: nowrap; }
+.ganttLabel { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; padding-right: 8px; overflow: hidden; white-space: nowrap; }
 .ganttTrack { position: relative; height: 28px; }
 .ganttSpan { position: absolute; top: 9px; height: 10px; border-radius: 999px; opacity: 0.4; }
 .ganttTick { position: absolute; top: 5px; width: 2px; height: 18px; border-radius: 1px; transform: translateX(-1px); }
@@ -37,19 +37,19 @@
 /* Fast transits and dated rows */
 .rows { list-style: none; margin: 6px 0 20px; padding: 0; border-top: 1px solid var(--rule); }
 .row { display: grid; grid-template-columns: 92px 1fr; gap: 6px 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); break-inside: avoid; }
-.rowDate { font-size: 13px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.rowDate small { display: block; color: var(--muted-foreground); font-size: 12px; }
+.rowDate { font-size: 13px; font-variant-numeric: tabular-nums; }
+.rowDate small { display: block; color: var(--muted-foreground); font-size: 13px; }
 .rowTitle { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-family: var(--serif); font-size: 20px; line-height: 1.25; margin: 0 0 4px; }
-.rowMeta { font-size: 12px; letter-spacing: -0.02em; color: var(--muted-foreground); margin: 0 0 6px; }
+.rowMeta { font-size: 13px; color: var(--muted-foreground); margin: 0 0 6px; }
 .rowText { font-family: var(--serif); font-size: 18px; line-height: 1.5; margin: 0; color: var(--muted-foreground); }
 .rowText + .rowText { margin-top: 8px; }
 
 /* Day by day */
 .day { padding: 18px 0; border-bottom: 1px solid var(--rule); break-inside: avoid; }
 .dayHead { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 6px; }
-.dayName { font-family: var(--serif); font-size: 24px; line-height: 1.1; }
-.dayMoon { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; letter-spacing: -0.02em; color: var(--muted-foreground); }
-.tag { font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; }
+.dayName { font-family: var(--display); font-size: 26px; line-height: 1.1; }
+.dayMoon { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted-foreground); }
+.tag { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; padding: 0; font-family: var(--roman); }
 .tagGood { background: var(--peak-soft, var(--secondary)); color: var(--foreground); }
 .tagEasy { background: var(--secondary); color: var(--muted-foreground); }
 .dayEvents { list-style: none; margin: 8px 0 0; padding: 0; }
@@ -59,7 +59,7 @@
 /* Best and gentle days */
 .twoCol { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0 32px; }
 .dayList { list-style: none; margin: 0 0 18px; padding: 0; }
-.dayList li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; letter-spacing: -0.02em; }
+.dayList li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
 .dayList b { font-weight: 600; font-variant-numeric: tabular-nums; }
 .dayList span { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; color: var(--muted-foreground); }
 
@@ -67,29 +67,29 @@
 .month { padding: 34px 0 10px; border-top: 1px solid var(--rule); }
 .month:first-of-type { border-top: 0; padding-top: 0; }
 .monthName { font-family: var(--display); font-weight: 400; font-size: clamp(34px, 5vw, 52px); line-height: 1; margin: 0 0 14px; }
-.sub { font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin: 22px 0 6px; }
-.continues { font-size: 14px; letter-spacing: -0.02em; margin: 0 0 8px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.sub { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted-foreground); margin: 22px 0 6px; font-family: var(--roman); }
+.continues { font-size: 14px; margin: 0 0 8px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .continues span { color: var(--muted-foreground); }
 
 /* Timeline */
 .timeline { list-style: none; margin: 0 0 18px; padding: 0; }
-.timeline li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--rule); font-size: 14px; letter-spacing: -0.02em; }
+.timeline li { display: grid; grid-template-columns: 74px 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
 .timeline b { font-weight: 600; font-variant-numeric: tabular-nums; }
 .timeline span { display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; }
 
 /* Weekly letter */
-.mail { border: 1px solid var(--rule); border-radius: 16px; padding: 18px 20px; margin: 0 0 8px; font-size: 13px; letter-spacing: -0.02em; display: grid; grid-template-columns: 70px 1fr; gap: 6px 12px; text-align: left; width: 100%; }
-.mail dt { color: var(--muted-foreground); text-transform: uppercase; font-size: 11px; letter-spacing: 0.04em; padding-top: 1px; }
+.mail { border: 1px solid transparent; border-image: var(--frame-s); padding: 30px 30px; margin: 0 0 8px; font-size: 13px; display: grid; grid-template-columns: 70px 1fr; gap: 6px 12px; text-align: left; width: 100%; animation: var(--rise); animation-timeline: view(); animation-range: entry 0% entry min(100%, 300px); }
+.mail dt { color: var(--muted-foreground); text-transform: uppercase; font-size: 13px; letter-spacing: 0.07em; padding-top: 1px; font-family: var(--roman); }
 .mail dd { margin: 0; }
 .lean { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; }
-.lean li { font-size: 12px; letter-spacing: -0.02em; padding: 3px 9px; border-radius: 999px; background: var(--secondary); }
+.lean li { font-size: 13px; padding: 0; }
 .leanOff li { background: transparent; box-shadow: inset 0 0 0 1px var(--rule); color: var(--muted-foreground); }
-.leanLabel { font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted-foreground); margin: 10px 0 0; }
+.leanLabel { font-size: 13px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted-foreground); margin: 10px 0 0; font-family: var(--roman); }
 
 @media (max-width: 560px) {
   .row { grid-template-columns: 1fr; }
   .ganttHead, .ganttRow { grid-template-columns: 96px 1fr; }
-  .ganttLabel { font-size: 11px; }
+  .ganttLabel { font-size: 13px; }
   .mail { grid-template-columns: 1fr; }
 }
 
@@ -97,3 +97,8 @@
   .rowText, .dayLine { font-size: 11pt; }
   .chapterCard, .month { break-inside: auto; }
 }
+
+.lean li { display: inline-flex; align-items: center; gap: 9px; font-family: var(--display); font-size: 18px; line-height: 1.25; letter-spacing: 0; text-transform: none; color: inherit; }
+.lean li::before { content: ''; flex: none; width: 9px; height: 9px; background: var(--gilt); clip-path: polygon(50% 0, 58% 42%, 100% 50%, 58% 58%, 50% 100%, 42% 58%, 0 50%, 42% 42%); }
+
+.lean { gap: 6px 18px; }
